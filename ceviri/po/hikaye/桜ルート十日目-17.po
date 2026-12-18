@@ -1,0 +1,101 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1017_shi_0000  (Shirou)
+#: 桜ルート十日目-17.ks:10
+msgctxt "page0.0"
+msgid "“It’s Tohsaka. I don’t even have to think about it.”"
+msgstr "“Tohsaka. Düşünmeme bile gerek yok.”"
+
+#. ses: sak1017_iri_0000  (Illya)
+#: 桜ルート十日目-17.ks:13
+msgctxt "page0.1"
+msgid "“W-Why? Rin’s oppressive, greedy, and loud like a myna bird. But you still like her more? Are you [if exp=sf.gmature]a pervert[else]into that kind of thing[endif]?”"
+msgstr "“N-Neden? Rin baskıcı, açgözlü ve bir mina kuşu gibi gürültücü. Yine de onu mu daha çok seviyorsun? [if exp=sf.gmature]Sapık mısın[else]Böyle şeylerden mi hoşlanıyorsun[endif]?”"
+
+#. ses: sak1017_shi_0010  (Shirou)
+#: 桜ルート十日目-17.ks:17
+msgctxt "page1.0"
+msgid "“No. This isn’t like that."
+msgstr "“Hayır. Öyle değil."
+
+#. ses: sak1017_shi_0020  (Shirou)
+#: 桜ルート十日目-17.ks:19
+msgctxt "page1.1"
+msgid "This is about whether I’m going to obey Tohsaka, right? Then I’m going to obey her. I can’t stop Zouken by myself, and Archer saved my life.”"
+msgstr "Mesele Tohsaka'ya itaat edip etmeyeceğim, değil mi? O zaman ona itaat edeceğim. Zouken'i tek başıma durduramam ve Archer hayatımı kurtardı.”"
+
+#. ses: sak1017_iri_0010  (Illya)
+#: 桜ルート十日目-17.ks:24
+msgctxt "page2.0"
+msgid "“That’s… because Archer is your…”"
+msgstr "“Bu… çünkü Archer senin…”"
+
+#. ses: sak1017_shi_0030  (Shirou)
+#: 桜ルート十日目-17.ks:28
+msgctxt "page3.0"
+msgid "“I’ll give her the right to command me. See, that’s just like being a Servant. Tohsaka, if that’s what you want, it won’t bother me at all.”"
+msgstr "“Ona bana emir verme hakkını vereceğim. Bak, tıpkı bir Hizmetkar olmak gibi. Tohsaka, istediğin buysa beni hiç rahatsız etmez.”"
+
+#: 桜ルート十日目-17.ks:30
+msgctxt "page3.1"
+msgid "I confirm with Tohsaka."
+msgstr "Tohsaka'ya teyit ettiriyorum."
+
+#: 桜ルート十日目-17.ks:34
+msgctxt "page4.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: sak1017_shi_0040  (Shirou)
+#: 桜ルート十日目-17.ks:36
+msgctxt "page4.1"
+msgid "“Tohsaka? Hey, don’t ask someone a question and then ignore the answer.”"
+msgstr "“Tohsaka? Hey, birine soru sorup cevabı yok sayma.”"
+
+#. ses: sak1017_rin_0000  (Rin)
+#: 桜ルート十日目-17.ks:41
+msgctxt "page5.0"
+msgid "“Oh[line3]y-yeah, I’m glad you understand."
+msgstr "“Ah[line3]e-evet, anlamana sevindim."
+
+#. ses: sak1017_rin_0010  (Rin)
+#: 桜ルート十日目-17.ks:43
+msgctxt "page5.1"
+msgid "My Archer put his trust in you, so we’re working together now. He gave everything for you, so work hard and return the favor.”"
+msgstr "Archer'ım sana güvendi, o yüzden artık birlikte çalışıyoruz. Senin için her şeyini verdi, o yüzden sıkı çalışıp iyiliğini öde.”"
+
+#. ses: sak1017_shi_0050  (Shirou)
+#: 桜ルート十日目-17.ks:45
+msgctxt "page5.2"
+msgid "“Of course. I have to return what I borrowed.”"
+msgstr "“Tabii ki. Ödünç aldığımı geri vermem gerek.”"
+
+#: 桜ルート十日目-17.ks:49
+msgctxt "page6.0"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十日目-17.ks:50
+msgctxt "page6.1"
+msgid "No matter how things ended up this way, my left arm has been replaced by Archer’s."
+msgstr "İşler nasıl bu hale gelmiş olursa olsun, sol kolum Archer'ınkiyle değiştirildi."
+
+#: 桜ルート十日目-17.ks:51
+msgctxt "page6.2"
+msgid "But Archer disappeared without fulfilling his contract with Tohsaka."
+msgstr "Ama Archer, Tohsaka'yla yaptığı sözleşmeyi yerine getiremeden kayboldu."
+
+#: 桜ルート十日目-17.ks:52
+msgctxt "page6.3"
+msgid "It’s only right that I succeed the promises he’s made."
+msgstr "Verdiği sözleri devralmam hakkaniyetin gereği."
+

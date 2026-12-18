@@ -1,0 +1,1800 @@
+# Fate/stay night Realta Nua - セイバールート十四日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十四日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十四日目-11.ks:19
+msgctxt "page0.0"
+msgid "[line4]At the end…"
+msgstr "[line4]En sonunda…"
+
+#: セイバールート十四日目-11.ks:21
+msgctxt "page0.1"
+msgid "I see that red hill once more."
+msgstr "O kızıl tepeyi bir kez daha görüyorum."
+
+#: セイバールート十四日目-11.ks:30
+msgctxt "page1.0"
+msgid "A red memory."
+msgstr "Kızıl bir hatıra."
+
+#: セイバールート十四日目-11.ks:31
+msgctxt "page1.1"
+msgid "I dive deeper into her memory, and I realize this is the last time."
+msgstr "Onun hatırasının daha derinlerine dalıyorum ve bunun son sefer olduğunu anlıyorum."
+
+#: セイバールート十四日目-11.ks:35
+msgctxt "page2.0"
+msgid "These are the memories of a knight which I have seen many times before."
+msgstr "Bunlar, daha önce defalarca gördüğüm bir şövalyenin hatıraları."
+
+#: セイバールート十四日目-11.ks:36
+msgctxt "page2.1"
+msgid "After becoming king and becoming the will of the country by killing her own will, her days were filled with neglect even from her trusted knights."
+msgstr "Kral olduktan ve kendi iradesini öldürerek ülkenin iradesine dönüştükten sonra, günleri güvendiği şövalyeler tarafından bile ihmal edilmekle doluydu."
+
+#: セイバールート十四日目-11.ks:40
+msgctxt "page3.0"
+msgid "Every time she won a battle, Arturia was made to wish for a battle she did not wish for."
+msgstr "Her savaş kazandığında, Arturia arzulamadığı bir başka savaşı arzulamak zorunda bırakılıyordu."
+
+#: セイバールート十四日目-11.ks:41
+msgctxt "page3.1"
+msgid "She continued to hide her sex, surrounded by suspicion. What awaited this isolated girl was a rebellion by one of her relatives."
+msgstr "Şüphelerle kuşatılmış halde cinsiyetini gizlemeye devam etti. Bu yapayalnız kızı bekleyen şey ise akrabalarından birinin başlattığı isyandı."
+
+#: セイバールート十四日目-11.ks:49
+msgctxt "page4.0"
+msgid "A young knight took over the country while the king was on an expedition."
+msgstr "Kral seferdeyken genç bir şövalye ülkeyi ele geçirdi."
+
+#: セイバールート十四日目-11.ks:51
+msgctxt "page4.1"
+msgid "The man’s name was Mordred."
+msgstr "Bu adamın adı Mordred’di."
+
+#: セイバールート十四日目-11.ks:53
+msgctxt "page4.2"
+msgid "That knight who was son of Morgan, the sister of the king of knights, was actually the son of the king of knights."
+msgstr "Şövalyeler Kralı’nın ablası Morgan’ın oğlu olan bu şövalye, aslında Şövalyeler Kralı’nın kendi oğluydu."
+
+#: セイバールート十四日目-11.ks:57
+msgctxt "page5.0"
+msgid "[line3]To start at the end, Arturia could not have children as a woman."
+msgstr "[line3]Sonucunu baştan söylemek gerekirse, Arturia bir kadın olarak çocuk sahibi olamazdı."
+
+#: セイバールート十四日目-11.ks:59
+msgctxt "page5.1"
+msgid "But Mordred certainly inherited the blood of Arturia."
+msgstr "Ama Mordred kesinlikle Arturia’nın kanını taşıyordu."
+
+#: セイバールート十四日目-11.ks:60
+msgctxt "page5.2"
+msgid "Arturia’s older sister, Morgan[line2]I am not sure how far she went, but she despised Arturia for becoming king even though Arturia was younger than her."
+msgstr "Arturia’nın ablası Morgan[line2]ne kadar ileri gittiğinden emin değilim ama kendisinden küçük olduğu halde kral olduğu için Arturia’dan nefret ediyordu."
+
+#: セイバールート十四日目-11.ks:64
+msgctxt "page6.0"
+msgid "Mordred was created as her other self. He served the king as a knight with an unknown father, waited for his chance to take over the throne, and finally organized a revolt."
+msgstr "Mordred onun bir diğer benliği olarak yaratıldı. Babası belirsiz bir şövalye olarak krala hizmet etti, tahtı ele geçirmek için fırsat kolladı ve sonunda bir isyan çıkardı."
+
+#: セイバールート十四日目-11.ks:85
+msgctxt "page7.0"
+msgid "[line3][indent]This was the battle later known as the battle of Camlann."
+msgstr "[line3][indent]Bu, daha sonra Camlann Savaşı olarak bilinecek olan savaştı."
+
+#: セイバールート十四日目-11.ks:86
+msgctxt "page7.1"
+msgid "The [if exp=sf.gtext=='classic']end[else]final battle[endif] of King Arthur."
+msgstr "Kral Arthur’un [if exp=sf.gtext=='classic']sonu[else]son savaşı[endif]."
+
+#: セイバールート十四日目-11.ks:96
+msgctxt "page8.0"
+msgid "King Arthur discovered Mordred’s betrayal on her expedition and returned to her homeland with her tired troops to invade her own territory."
+msgstr "Kral Arthur seferdeyken Mordred’in ihanetini öğrendi ve kendi topraklarını istila etmek üzere yorgun birlikleriyle anavatanına döndü."
+
+#: セイバールート十四日目-11.ks:98
+msgctxt "page8.1"
+msgid "She slashed away knights that used to serve her."
+msgstr "Bir zamanlar kendisine hizmet etmiş şövalyeleri biçip geçti."
+
+#: セイバールート十四日目-11.ks:99
+msgctxt "page8.2"
+msgid "She attacked the lands she once protected."
+msgstr "Bir zamanlar koruduğu topraklara saldırdı."
+
+#: セイバールート十四日目-11.ks:101
+msgctxt "page8.3"
+msgid "The few knights that stayed with her died off, and the only ones standing in the end were her and Mordred."
+msgstr "Yanında kalan az sayıdaki şövalye teker teker öldü ve sonunda ayakta kalanlar yalnızca o ve Mordred oldu."
+
+#: セイバールート十四日目-11.ks:105
+msgctxt "page9.0"
+msgid "Their personal combat ended with the king’s victory."
+msgstr "Teke tek çarpışmaları kralın zaferiyle sonuçlandı."
+
+#: セイバールート十四日目-11.ks:106
+msgctxt "page9.1"
+msgid "…But she did not emerge unscathed."
+msgstr "…Ama tek bir çizik almadan kurtulamadı."
+
+#: セイバールート十四日目-11.ks:107
+msgctxt "page9.2"
+msgid "Mordred was bound by a strong curse, so he still swung his sword even after his death and left a fatal wound on the king."
+msgstr "Mordred güçlü bir lanetle bağlı olduğu için öldükten sonra bile kılıcını savurdu ve krala ölümcül bir yara açtı."
+
+#: セイバールート十四日目-11.ks:109
+msgctxt "page9.3"
+msgid "That is the end of this battle."
+msgstr "Bu savaşın sonu budur."
+
+#: セイバールート十四日目-11.ks:110
+msgctxt "page9.4"
+msgid "The last of her, the one called the king of knights."
+msgstr "Şövalyeler Kralı diye anılan onun son anı."
+
+#: セイバールート十四日目-11.ks:114
+msgctxt "page10.0"
+msgid "[line3]It must have been painful."
+msgstr "[line3]Acı verici olmuş olmalı."
+
+#: セイバールート十四日目-11.ks:116
+msgctxt "page10.1"
+msgid "Come to think of it, none of her battles were painless."
+msgstr "Düşününce, savaşlarının hiçbiri acısız değildi."
+
+#: セイバールート十四日目-11.ks:117
+msgctxt "page10.2"
+msgid "Every one of her twelve battles was severe, and this just happened to be the greatest wound appropriate for her end."
+msgstr "On iki savaşının her biri çetindi ve bu da onun sonuna yaraşır en büyük yara oluverdi."
+
+#: セイバールート十四日目-11.ks:121
+msgctxt "page11.0"
+msgid "She returned to [if exp=sf.gtext=='classic']Britain[else]her territory[endif] and destroyed her own army."
+msgstr "[if exp=sf.gtext=='classic']Britanya’ya[else]Kendi topraklarına[endif] döndü ve kendi ordusunu yok etti."
+
+#: セイバールート十四日目-11.ks:122
+msgctxt "page11.1"
+msgid "She punished the knights who used to serve her, and the knights following her all died."
+msgstr "Bir zamanlar kendisine hizmet eden şövalyeleri cezalandırdı ve peşinden gelen şövalyelerin hepsi öldü."
+
+#: セイバールート十四日目-11.ks:123
+msgctxt "page11.2"
+msgid "And in the end, she had to kill her own son, even if he was son only in name."
+msgstr "Ve sonunda, sadece adı öyle olsa bile kendi oğlunu öldürmek zorunda kaldı."
+
+#: セイバールート十四日目-11.ks:128
+msgctxt "page12.0"
+msgid "…I cannot tell what went through her mind."
+msgstr "…Aklından neler geçtiğini bilemem."
+
+#: セイバールート十四日目-11.ks:130
+msgctxt "page12.1"
+msgid "But I have to wish."
+msgstr "Ama dilemek zorundayım."
+
+#: セイバールート十四日目-11.ks:132
+msgctxt "page12.2"
+msgid "The lone king, who tried to be a king until her last moments…"
+msgstr "Son anlarına dek kral olmaya çalışan o yalnız kral…"
+
+#: セイバールート十四日目-11.ks:133
+msgctxt "page12.3"
+msgid "I wish that her last dream might be a normal dream, one that the girl called Arturia might wish for."
+msgstr "Dilerim son rüyası, Arturia adındaki kızın dileyebileceği sıradan bir rüya olur."
+
+#. ses: sav1411s_shi_0000  (Shirou)
+#: セイバールート十四日目-11.ks:142
+msgctxt "page13.0"
+msgid "“Hm…”"
+msgstr "“Hm…”"
+
+#: セイバールート十四日目-11.ks:144
+msgctxt "page13.1"
+msgid "I open my eyes."
+msgstr "Gözlerimi açıyorum."
+
+#: セイバールート十四日目-11.ks:145
+msgctxt "page13.2"
+msgid "I don’t know when I got back, but I’m in my room lying on my futon."
+msgstr "Ne zaman döndüğümü bilmiyorum ama kendi odamda, futonumun üzerinde yatıyorum."
+
+#. ses: sav1411s_sav_0000  (sav)
+#: セイバールート十四日目-11.ks:150
+msgctxt "page14.0"
+msgid "“[line2]Oh. You have awoken, Shirou.”"
+msgstr "“[line2]Ah. Uyanmışsın, Shirou.”"
+
+#. ses: sav1411s_shi_0010  (Shirou)
+#: セイバールート十四日目-11.ks:152
+msgctxt "page14.1"
+msgid "“…Saber, why am I…”"
+msgstr "“…Saber, ben neden…”"
+
+#. ses: sav1411s_sav_0010  (sav)
+#: セイバールート十四日目-11.ks:154
+msgctxt "page14.2"
+msgid "“You have been sleeping since that time. Your body is almost completely healed, so you do not need to worry.”"
+msgstr "“O zamandan beri uyuyorsun. Bedenin neredeyse tamamen iyileşti, bu yüzden endişelenmene gerek yok.”"
+
+#. ses: sav1411s_shi_0020  (Shirou)
+#: セイバールート十四日目-11.ks:158
+msgctxt "page15.0"
+msgid "“…I see. That’s great, but…”"
+msgstr "“…Anlıyorum. Bu harika ama…”"
+
+#: セイバールート十四日目-11.ks:160
+msgctxt "page15.1"
+msgid "What about Saber?"
+msgstr "Peki ya Saber?"
+
+#: セイバールート十四日目-11.ks:162
+msgctxt "page15.2"
+msgid "If my wound has healed, I’m fine."
+msgstr "Benim yaram iyileştiyse sorun yok."
+
+#: セイバールート十四日目-11.ks:163
+msgctxt "page15.3"
+msgid "But Saber’s different. Even though she can heal her wounds, her magical energy isn’t infinite."
+msgstr "Ama Saber farklı. Yaralarını iyileştirebilse bile Büyü Enerjisi sonsuz değil."
+
+#: セイバールート十四日目-11.ks:164
+msgctxt "page15.4"
+msgid "It wouldn’t be a problem if she had just fought, but she used Excalibur."
+msgstr "Sadece savaşmış olsaydı sorun olmazdı ama Excalibur’u kullandı."
+
+#: セイバールート十四日目-11.ks:166
+msgctxt "page15.5"
+msgid "She used Excalibur. She may not even have enough magical energy to heal herself."
+msgstr "Excalibur’u kullandı. Kendini iyileştirmeye yetecek kadar Büyü Enerjisi bile kalmamış olabilir."
+
+#. ses: sav1411s_shi_0030  (Shirou)
+#: セイバールート十四日目-11.ks:171
+msgctxt "page16.0"
+msgid "“Saber, were you treating me all this time?”"
+msgstr "“Saber, bunca zamandır beni mi tedavi ediyordun?”"
+
+#. ses: sav1411s_sav_0020  (sav)
+#: セイバールート十四日目-11.ks:174
+msgctxt "page16.1"
+msgid "“I merely wiped your sweat. I cannot treat wounds as Rin does.”"
+msgstr "“Sadece terini sildim. Ben Rin gibi yaraları tedavi edemem.”"
+
+#. ses: sav1411s_shi_0040  (Shirou)
+#: セイバールート十四日目-11.ks:178
+msgctxt "page17.0"
+msgid "“[line2]Idiot. You didn’t need to do that."
+msgstr "“[line2]Aptal. Bunu yapmana gerek yoktu."
+
+#. ses: sav1411s_shi_0050  (Shirou)
+#: セイバールート十四日目-11.ks:180
+msgctxt "page17.1"
+msgid "It must be more painful for you right now.”"
+msgstr "Şu an senin için çok daha acı verici olmalı.”"
+
+#. ses: sav1411s_sav_0030  (sav)
+#: セイバールート十四日目-11.ks:187
+msgctxt "page18.0"
+msgid "“That is not true. I only have a light wound compared to you."
+msgstr "“Bu doğru değil. Sana kıyasla benimki sadece hafif bir yara."
+
+#. ses: sav1411s_sav_0040  (sav)
+#: セイバールート十四日目-11.ks:189
+msgctxt "page18.1"
+msgid "But I cannot ignore what you just said. Even if your wounds have healed, they were bad enough that you could have died. Please worry about yourself for now.”"
+msgstr "Ama az önce söylediklerini görmezden gelemem. Yaraların iyileşmiş olsa bile ölebileceğin kadar ağırdı. Lütfen şimdilik kendin için endişelen.”"
+
+#: セイバールート十四日目-11.ks:192
+msgctxt "page19.0"
+msgid "Saying so, Saber reaches for the washbowl beside her."
+msgstr "Böyle diyerek Saber yanındaki leğene uzanıyor."
+
+#: セイバールート十四日目-11.ks:194
+msgctxt "page19.1"
+msgid "There’s a cold towel in there. After squeezing the water out of it, she wipes my sweating body."
+msgstr "İçinde soğuk bir havlu var. Suyunu sıktıktan sonra terlemiş bedenimi siliyor."
+
+#. ses: sav1411s_shi_0060  (Shirou)
+#: セイバールート十四日目-11.ks:196
+msgctxt "page19.2"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十四日目-11.ks:197
+msgctxt "page19.3"
+msgid "I’m really embarrassed."
+msgstr "Gerçekten çok utanıyorum."
+
+#. ses: sav1411s_sav_0050  (sav)
+#: セイバールート十四日目-11.ks:202
+msgctxt "page20.0"
+msgid "“…? Shirou, does your wound hurt? It seems you are getting a fever again[line2]”"
+msgstr "“…? Shirou, yaran mı ağrıyor? Görünüşe göre ateşin yine yükseliyor[line2]”"
+
+#. ses: sav1411s_shi_0070  (Shirou)
+#: セイバールート十四日目-11.ks:206
+msgctxt "page21.0"
+msgid "“I-I [shock count=-3 time=300 vmax=20]don’t have a fever…! No, you can just rest for now."
+msgstr "“A-Ateşim [shock count=-3 time=300 vmax=20]falan yok…! Hayır, sen şimdilik dinlen yeter."
+
+#. ses: sav1411s_shi_0080  (Shirou)
+#: セイバールート十四日目-11.ks:208
+msgctxt "page21.1"
+msgid "You might be all right, but you used Excalibur. So you should be the one resting! You’ll collapse again at this rate.”"
+msgstr "İyi olabilirsin ama Excalibur’u kullandın. Yani dinlenmesi gereken kişi sensin! Bu gidişle yine yığılıp kalacaksın.”"
+
+#. ses: sav1411s_sav_0060  (sav)
+#: セイバールート十四日目-11.ks:214
+msgctxt "page22.0"
+msgid "“Eh… well, that is true, but…”"
+msgstr "“Ha… şey, bu doğru ama…”"
+
+#: セイバールート十四日目-11.ks:217
+msgctxt "page22.1"
+msgid "She hesitates, squeezing the towel."
+msgstr "Havluyu sıkarak tereddüt ediyor."
+
+#. ses: sav1411s_sav_0071  (sav)
+#: セイバールート十四日目-11.ks:223
+msgctxt "page23.0"
+msgid "“But, I am doing better than you right now. It is only natural for me to protect you until you get better.”"
+msgstr "“Ama şu an senden daha iyi durumdayım. Sen iyileşene kadar seni korumam son derece doğal.”"
+
+#. ses: sav1411s_shi_0090  (Shirou)
+#: セイバールート十四日目-11.ks:225
+msgctxt "page23.1"
+msgid "“Ugh… You’ve got a point there.”"
+msgstr "“Ah… Haklısın aslında.”"
+
+#: セイバールート十四日目-11.ks:228
+msgctxt "page24.0"
+msgid "…Crap."
+msgstr "…Kahretsin."
+
+#: セイバールート十四日目-11.ks:229
+msgctxt "page24.1"
+msgid "I can’t object if she says so with that kind of an expression."
+msgstr "Böyle bir ifadeyle bunu söylerse itiraz edemem."
+
+#. ses: sav1411s_shi_0100  (Shirou)
+#: セイバールート十四日目-11.ks:233
+msgctxt "page25.0"
+msgid "“Okay. I’ll rest, so please rest too, Saber. I can’t sleep with a peace of mind unless you rest too.”"
+msgstr "“Tamam. Ben dinleneceğim, o yüzden sen de lütfen dinlen, Saber. Sen de dinlenmezsen içim rahat bir şekilde uyuyamam.”"
+
+#. ses: sav1411s_sav_0090  (sav)
+#: セイバールート十四日目-11.ks:236
+msgctxt "page25.1"
+msgid "“…That is true. I need to sleep as well.”"
+msgstr "“…Bu doğru. Benim de uyumaya ihtiyacım var.”"
+
+#: セイバールート十四日目-11.ks:241
+msgctxt "page26.0"
+msgid "Saber nods, squeezes the cloth, and puts it on the side of the washbowl."
+msgstr "Saber başını sallıyor, bezi sıkıyor ve leğenin kenarına koyuyor."
+
+#: セイバールート十四日目-11.ks:242
+msgctxt "page26.1"
+msgid "…So, I let Saber take care of me and suppress my embarrassment."
+msgstr "…Böylece utancımı bastırıp Saber’ın benimle ilgilenmesine izin veriyorum."
+
+#. ses: sav1411s_sav_0100  (sav)
+#: セイバールート十四日目-11.ks:247
+msgctxt "page27.0"
+msgid "“Then I shall be going to bed."
+msgstr "“O halde ben yatmaya gidiyorum."
+
+#. ses: sav1411s_sav_0110  (sav)
+#: セイバールート十四日目-11.ks:249
+msgctxt "page27.1"
+msgid "Please take care of your body, Shirou.”"
+msgstr "Lütfen kendine dikkat et, Shirou.”"
+
+#. ses: sav1411s_shi_0110  (Shirou)
+#: セイバールート十四日目-11.ks:251
+msgctxt "page27.2"
+msgid "“O-Okay.”"
+msgstr "“T-Tamam.”"
+
+#. ses: sav1411s_sav_0120  (sav)
+#: セイバールート十四日目-11.ks:253
+msgctxt "page27.3"
+msgid "“[line3]Good night."
+msgstr "“[line3]İyi geceler."
+
+#. ses: sav1411s_sav_0130  (sav)
+#: セイバールート十四日目-11.ks:256
+msgctxt "page27.4"
+msgid "I forgot to say this, but thank you, Shirou."
+msgstr "Bunu söylemeyi unuttum ama teşekkür ederim, Shirou."
+
+#. ses: sav1411s_sav_0140  (sav)
+#: セイバールート十四日目-11.ks:258
+msgctxt "page27.5"
+msgid "I am really glad that you are okay.”"
+msgstr "İyi olmana gerçekten çok sevindim.”"
+
+#: セイバールート十四日目-11.ks:265
+msgctxt "page28.0"
+msgid "Saber is smiling in the moonlight."
+msgstr "Saber ay ışığında gülümsüyor."
+
+#: セイバールート十四日目-11.ks:266
+msgctxt "page28.1"
+msgid "Did it look ephemeral because of the weak moonlight?"
+msgstr "Zayıf ay ışığı yüzünden mi bu kadar geçici ve kırılgan göründü?"
+
+#: セイバールート十四日目-11.ks:267
+msgctxt "page28.2"
+msgid "The sliding door is shut before I can find out."
+msgstr "Bunu anlayamadan sürgülü kapı kapanıyor."
+
+#. ses: sav1411s_shi_0120  (Shirou)
+#: セイバールート十四日目-11.ks:275
+msgctxt "page29.0"
+msgid "“……Phew.”"
+msgstr "“……Oh be.”"
+
+#: セイバールート十四日目-11.ks:277
+msgctxt "page29.1"
+msgid "I don’t know if I’m happy or lonely now that Saber’s gone."
+msgstr "Saber gittiği için şimdi mutlu muyum yoksa yalnız mı hissediyorum bilmiyorum."
+
+#: セイバールート十四日目-11.ks:278
+msgctxt "page29.2"
+msgid "I did want her to stay by my side, but that’ll be a burden on Saber."
+msgstr "Yanımda kalmasını gerçekten istedim ama bu Saber’a yük olurdu."
+
+#: セイバールート十四日目-11.ks:279
+msgctxt "page29.3"
+msgid "…And if we stay like that, it’ll just be like that night[line3]"
+msgstr "…Hem öyle kalırsak tıpkı o gece gibi olacak[line3]"
+
+#: セイバールート十四日目-11.ks:287
+msgctxt "page30.0"
+msgid "…I shake off the image in my head."
+msgstr "…Kafamdaki görüntüyü silkeleyip atıyorum."
+
+#: セイバールート十四日目-11.ks:288
+msgctxt "page30.1"
+msgid "Too many things happened today. It was only a day, but it felt like a week."
+msgstr "Bugün çok fazla şey oldu. Sadece bir gündü ama bir hafta gibi geldi."
+
+#: セイバールート十四日目-11.ks:289
+msgctxt "page30.2"
+msgid "The date with Saber was more troublesome than fun. We ended up having an argument and I left Saber alone."
+msgstr "Saber’la randevumuz eğlenceli olmaktan çok zahmetliydi. Sonunda tartıştık ve Saber’ı yalnız bıraktım."
+
+#: セイバールート十四日目-11.ks:290
+msgctxt "page30.3"
+msgid "And[line3]"
+msgstr "Ve[line3]"
+
+#: セイバールート十四日目-11.ks:309
+msgctxt "page31.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: セイバールート十四日目-11.ks:310
+msgctxt "page31.1"
+msgid "…No, I have to rest for now. I can think later."
+msgstr "…Hayır, şimdilik dinlenmem gerek. Sonra düşünebilirim."
+
+#: セイバールート十四日目-11.ks:311
+msgctxt "page31.2"
+msgid "There’s not only Gilgamesh, but Lancer as well, and his unknown Master."
+msgstr "Sadece Gilgamesh değil, Lancer ve onun kimliği belirsiz Efendisi de var."
+
+#: セイバールート十四日目-11.ks:312
+msgctxt "page31.3"
+msgid "We can’t win unless we start over in our best conditions."
+msgstr "En iyi halimizle yeniden başlamadığımız sürece kazanamayız."
+
+#. ses: sav1411s_shi_0130  (Shirou)
+#: セイバールート十四日目-11.ks:321
+msgctxt "page32.0"
+msgid "“[line6]!”"
+msgstr "“[line6]!”"
+
+#: セイバールート十四日目-11.ks:322
+msgctxt "page32.1"
+msgid "It happened a few hours ago."
+msgstr "Birkaç saat önce olmuştu."
+
+#: セイバールート十四日目-11.ks:323
+msgctxt "page32.2"
+msgid "…She said something about me being her sheath."
+msgstr "…Benim onun kını olduğuma dair bir şey söylemişti."
+
+#: セイバールート十四日目-11.ks:324
+msgctxt "page32.3"
+msgid "I was badly injured and about to fall asleep, so I couldn’t ask her why."
+msgstr "Ağır yaralıydım ve uykuya dalmak üzereydim, bu yüzden ona nedenini soramadım."
+
+#. ses: sav1411s_shi_0140  (Shirou)
+#: セイバールート十四日目-11.ks:328
+msgctxt "page33.0"
+msgid "“…Damn it.”"
+msgstr "“…Kahretsin.”"
+
+#: セイバールート十四日目-11.ks:331
+msgctxt "page33.1"
+msgid "I can’t fall asleep."
+msgstr "Uyuyamıyorum."
+
+#: セイバールート十四日目-11.ks:332
+msgctxt "page33.2"
+msgid "…Saber’s dream. Her resolute face in front of death and her face when she nursed me overlap each other."
+msgstr "…Saber’ın rüyası. Ölüm karşısındaki o kararlı yüzü ile bana bakarkenki yüzü birbirinin üzerine biniyor."
+
+#: セイバールート十四日目-11.ks:333
+msgctxt "page33.3"
+msgid "“Good night.”"
+msgstr "“İyi geceler.”"
+
+#: セイバールート十四日目-11.ks:334
+msgctxt "page33.4"
+msgid "The frailness of her smile won’t get out of my head."
+msgstr "Gülümsemesindeki o kırılganlık aklımdan çıkmıyor."
+
+#: セイバールート十四日目-11.ks:341
+msgctxt "page34.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十四日目-11.ks:342
+msgctxt "page34.1"
+msgid "The smile that never showed up on the girl in my dream."
+msgstr "Rüyamdaki kızda hiç görmediğim o gülümseme."
+
+#: セイバールート十四日目-11.ks:343
+msgctxt "page34.2"
+msgid "She says that it makes her happier when I smile."
+msgstr "Ben gülümsediğimde kendisinin daha mutlu olduğunu söylüyor."
+
+#: セイバールート十四日目-11.ks:344
+msgctxt "page34.3"
+msgid "…It’s vexing."
+msgstr "…Bu çok can sıkıcı."
+
+#: セイバールート十四日目-11.ks:345
+msgctxt "page34.4"
+msgid "Why is it vexing instead of saddening?"
+msgstr "Neden üzücü olmak yerine can sıkıcı?"
+
+#: セイバールート十四日目-11.ks:346
+msgctxt "page34.5"
+msgid "I don’t know why I’m annoyed to the point of anger."
+msgstr "Neden öfkelenecek kadar sinirlendiğimi bilmiyorum."
+
+#: セイバールート十四日目-11.ks:354
+msgctxt "page35.0"
+msgid "I smack the futon."
+msgstr "Futona vuruyorum."
+
+#: セイバールート十四日目-11.ks:355
+msgctxt "page35.1"
+msgid "I’m about to rage around because of this unknown irritation."
+msgstr "Bu ne olduğu belirsiz öfke yüzünden etrafı dağıtasım geliyor."
+
+#. ses: sav1411s_sav_0150  (sav)
+#: セイバールート十四日目-11.ks:359
+msgctxt "page35.2"
+msgid "“…Shirou? Are you not feeling well?”"
+msgstr "“…Shirou? Kendini iyi hissetmiyor musun?”"
+
+#: セイバールート十四日目-11.ks:361
+msgctxt "page35.3"
+msgid "I hear her worried voice from the other side of the sliding screen."
+msgstr "Sürgülü kapının diğer tarafından endişeli sesini duyuyorum."
+
+#: セイバールート十四日目-11.ks:362
+msgctxt "page35.4"
+msgid "I was out of breath, so it must have sounded like I tossed around because of pain."
+msgstr "Nefes nefeseydim, bu yüzden acıdan kıvranıp duruyormuşum gibi duyulmuş olmalı."
+
+#. ses: sav1411s_shi_0150  (Shirou)
+#: セイバールート十四日目-11.ks:366
+msgctxt "page36.0"
+msgid "“…No, I’m fine. Are you still awake?”"
+msgstr "“…Hayır, iyiyim. Hala uyanık mısın?”"
+
+#. ses: sav1411s_sav_0160  (sav)
+#: セイバールート十四日目-11.ks:369
+msgctxt "page36.1"
+msgid "“Yes, but… Are you sure you are all right? I can go there if you are in pain.”"
+msgstr "“Evet, ama… Gerçekten iyi olduğuna emin misin? Acı çekiyorsan oraya gelebilirim.”"
+
+#: セイバールート十四日目-11.ks:372
+msgctxt "page37.0"
+msgid "No, it’s better if I go over there[line3]no, that’s bad."
+msgstr "Hayır, benim oraya gitmem daha iyi[line3]hayır, bu kötü olur."
+
+#: セイバールート十四日目-11.ks:373
+msgctxt "page37.1"
+msgid "Something I’ve kept in myself would overflow if I see Saber right now."
+msgstr "Şu an Saber’ı görürsem içimde tuttuğum bir şeyler taşacak."
+
+#. ses: sav1411s_shi_0160  (Shirou)
+#: セイバールート十四日目-11.ks:381
+msgctxt "page38.0"
+msgid "“…Saber. Can I talk with you a bit?”"
+msgstr "“…Saber. Seninle biraz konuşabilir miyim?”"
+
+#. ses: sav1411s_sav_0170  (sav)
+#: セイバールート十四日目-11.ks:383
+msgctxt "page38.1"
+msgid "“…? Yes, if we can talk like this…”"
+msgstr "“…? Evet, böyle konuşabileceksek…”"
+
+#: セイバールート十四日目-11.ks:384
+msgctxt "page38.2"
+msgid "We start talking through the sliding screen."
+msgstr "Sürgülü kapının arkasından konuşmaya başlıyoruz."
+
+#: セイバールート十四日目-11.ks:385
+msgctxt "page38.3"
+msgid "Maybe it’s because I can’t see her, but I recall the smile I last saw on her."
+msgstr "Belki onu göremediğimdendir ama yüzünde son gördüğüm gülümsemeyi anımsıyorum."
+
+#: セイバールート十四日目-11.ks:390
+msgctxt "page39.0"
+msgid "…Saber was smiling happily."
+msgstr "…Saber mutlulukla gülümsüyordu."
+
+#: セイバールート十四日目-11.ks:391
+msgctxt "page39.1"
+msgid "My frustration increases instead of calming down."
+msgstr "İçimdeki sıkıntı yatışmak yerine daha da artıyor."
+
+#: セイバールート十四日目-11.ks:392
+msgctxt "page39.2"
+msgid "I don’t know why my body is heating up."
+msgstr "Vücudumun neden ısındığını bilmiyorum."
+
+#: セイバールート十四日目-11.ks:393
+msgctxt "page39.3"
+msgid "But I need to talk to Saber."
+msgstr "Ama Saber’la konuşmam gerek."
+
+#: セイバールート十四日目-11.ks:394
+msgctxt "page39.4"
+msgid "I have to say that it’s wrong. I don’t know what’s really right, but I have to tell her that I’m not wrong about this."
+msgstr "Bunun yanlış olduğunu söylemeliyim. Gerçekte neyin doğru olduğunu bilmiyorum ama ona bu konuda yanılmadığımı söylemek zorundayım."
+
+#: セイバールート十四日目-11.ks:397
+msgctxt "page40.0"
+msgid "My tongue and throat tremble."
+msgstr "Dilim ve boğazım titriyor."
+
+#: セイバールート十四日目-11.ks:398
+msgctxt "page40.1"
+msgid "I can’t turn back once I say this."
+msgstr "Bunu söyledikten sonra geri dönemem."
+
+#: セイバールート十四日目-11.ks:399
+msgctxt "page40.2"
+msgid "I fully acknowledge it, and…"
+msgstr "Bunu tamamen kabulleniyorum ve…"
+
+#. ses: sav1411s_shi_0170  (Shirou)
+#: セイバールート十四日目-11.ks:403
+msgctxt "page40.3"
+msgid "“[line3]It’s all right. It’s fine, so you should smile for your own sake.”"
+msgstr "“[line3]Sorun değil. Her şey yolunda, bu yüzden kendi iyiliğin için gülümsemelisin.”"
+
+#: セイバールート十四日目-11.ks:405
+msgctxt "page40.4"
+msgid "I’m pushed by an unknown impulse and say this."
+msgstr "Bilinmez bir dürtüyle itilerek bunu söylüyorum."
+
+#. ses: sav1411s_sav_0181  (sav)
+#: セイバールート十四日目-11.ks:409
+msgctxt "page41.0"
+msgid "“[line3]Shirou? Why…?”"
+msgstr "“[line3]Shirou? Neden…?”"
+
+#: セイバールート十四日目-11.ks:411
+msgctxt "page41.1"
+msgid "She doesn’t even need to ask."
+msgstr "Sormasına bile gerek yok."
+
+#: セイバールート十四日目-11.ks:412
+msgctxt "page41.2"
+msgid "I’ll keep repeating myself until you realize it."
+msgstr "Sen fark edene kadar tekrarlamaya devam edeceğim."
+
+#. ses: sav1411s_shi_0180  (Shirou)
+#: セイバールート十四日目-11.ks:422
+msgctxt "page42.0"
+msgid "“…Saber. Isn’t this enough? You’ve done your best. You fought even by yourself."
+msgstr "“…Saber. Bu kadarı yetmez mi? Elinden geleni yaptın. Tek başına bile savaştın."
+
+#. ses: sav1411s_shi_0190  (Shirou)
+#: セイバールート十四日目-11.ks:424
+msgctxt "page42.1"
+msgid "So[line2]you have to find your own happiness."
+msgstr "Bu yüzden[line2]kendi mutluluğunu bulmalısın."
+
+#. ses: sav1411s_shi_0200  (Shirou)
+#: セイバールート十四日目-11.ks:426
+msgctxt "page42.2"
+msgid "You’ve fulfilled your oath, so you can return to being Arturia.”"
+msgstr "Yeminini yerine getirdin, artık yeniden Arturia olabilirsin.”"
+
+#. ses: sav1411s_sav_0200  (sav)
+#: セイバールート十四日目-11.ks:430
+msgctxt "page43.0"
+msgid "“Wha[line2]you are still talking about that?”"
+msgstr "“Ne[line2]hala bundan mı bahsediyorsun?”"
+
+#. ses: sav1411s_shi_0210  (Shirou)
+#: セイバールート十四日目-11.ks:433
+msgctxt "page43.1"
+msgid "“Yeah, I’ll keep on saying it…! I can’t help it because I’ve fallen in love with you…! That’s why, Saber, no, you can go back to being Arturia[line3]”"
+msgstr "“Evet, söylemeye devam edeceğim…! Elimde değil çünkü sana aşık oldum…! İşte bu yüzden, Saber, hayır, yeniden Arturia olabilirsin[line3]”"
+
+#: セイバールート十四日目-11.ks:438
+msgctxt "page44.0"
+msgid "I suppress my sudden fury."
+msgstr "Aniden kabaran öfkemi bastırıyorum."
+
+#: セイバールート十四日目-11.ks:439
+msgctxt "page44.1"
+msgid "It’s about to burst out."
+msgstr "Taşmak üzere."
+
+#: セイバールート十四日目-11.ks:440
+msgctxt "page44.2"
+msgid "Saber only needs to say one thing before that."
+msgstr "Ondan önce Saber’ın tek bir şey söylemesi yeterli."
+
+#. ses: sav1411s_sav_0210  (sav)
+#: セイバールート十四日目-11.ks:443
+msgctxt "page44.3"
+msgid "“…Shirou. Please do not trouble me."
+msgstr "“…Shirou. Lütfen beni zor durumda bırakma."
+
+#. ses: sav1411s_sav_0220  (sav)
+#: セイバールート十四日目-11.ks:445
+msgctxt "page44.4"
+msgid "Even if you say that, I[line3]I…”"
+msgstr "Sen böyle söylesen de, ben[line3]ben…”"
+
+#: セイバールート十四日目-11.ks:447
+msgctxt "page44.5"
+msgid "[line3]Her answer doesn’t change."
+msgstr "[line3]Cevabı değişmiyor."
+
+#: セイバールート十四日目-11.ks:448
+msgctxt "page44.6"
+msgid "My heart aches at her determination."
+msgstr "Kararlılığı karşısında kalbim sızlıyor."
+
+#. ses: sav1411s_sav_0230  (sav)
+#: セイバールート十四日目-11.ks:452
+msgctxt "page45.0"
+msgid "“You knew my past, but you continued to invade me. You should know my answer already, so why"
+msgstr "“Geçmişimi bildiğin halde bana sokulmaya devam ettin. Cevabımı zaten biliyor olmalısın, o halde neden"
+
+#: セイバールート十四日目-11.ks:453
+msgctxt "page45.1"
+msgid "[line3]why are you still concerned about me?"
+msgstr "[line3]neden hala benim için endişeleniyorsun?"
+
+#. ses: sav1411s_sav_0240  (sav)
+#: セイバールート十四日目-11.ks:455
+msgctxt "page45.2"
+msgid "…You must have seen all the sins I have committed.”"
+msgstr "…İşlediğim tüm günahları görmüş olmalısın.”"
+
+#: セイバールート十四日目-11.ks:459
+msgctxt "page46.0"
+msgid "[line3]Yeah, I did."
+msgstr "[line3]Evet, gördüm."
+
+#: セイバールート十四日目-11.ks:460
+msgctxt "page46.1"
+msgid "She sacrificed many people in the name of the king and killed many enemies."
+msgstr "Kral adına pek çok insanı feda etti ve pek çok düşmanı öldürdü."
+
+#: セイバールート十四日目-11.ks:461
+msgctxt "page46.2"
+msgid "I don’t intend to ignore that or pretend it didn’t happen."
+msgstr "Bunu görmezden gelmeye ya da hiç yaşanmamış gibi davranmaya niyetim yok."
+
+#: セイバールート十四日目-11.ks:462
+msgctxt "page46.3"
+msgid "But still, even knowing that, I want the girl named Arturia to become happy."
+msgstr "Ama yine de, bunu bile bile, Arturia adındaki kızın mutlu olmasını istiyorum."
+
+#. ses: sav1411s_shi_0220  (Shirou)
+#: セイバールート十四日目-11.ks:470
+msgctxt "page47.0"
+msgid "“[line3]So what? I don’t know what this emotion is. I just can’t leave you alone."
+msgstr "“[line3]Ne olmuş yani? Bu duygunun ne olduğunu bilmiyorum. Sadece seni yalnız bırakamıyorum."
+
+#. ses: sav1411s_shi_0230  (Shirou)
+#: セイバールート十四日目-11.ks:472
+msgctxt "page47.1"
+msgid "Please smile. I want to be with you, Saber.”"
+msgstr "Lütfen gülümse. Seninle olmak istiyorum, Saber.”"
+
+#: セイバールート十四日目-11.ks:476
+msgctxt "page48.0"
+msgid "A child-like unilateral confession."
+msgstr "Çocukça, tek taraflı bir itiraf."
+
+#: セイバールート十四日目-11.ks:477
+msgctxt "page48.1"
+msgid "Within the silence, I wait for her answer."
+msgstr "Sessizliğin içinde cevabını bekliyorum."
+
+#: セイバールート十四日目-11.ks:478
+msgctxt "page48.2"
+msgid "What is Saber doing on the other side of the sliding screen?"
+msgstr "Saber sürgülü kapının diğer tarafında ne yapıyor?"
+
+#: セイバールート十四日目-11.ks:479
+msgctxt "page48.3"
+msgid "Are my words reaching her[line3]?"
+msgstr "Sözlerim ona ulaşıyor mu[line3]?"
+
+#. ses: sav1411s_sav_0250  (sav)
+#: セイバールート十四日目-11.ks:483
+msgctxt "page49.0"
+msgid "“…My answer will not change."
+msgstr "“…Cevabım değişmeyecek."
+
+#. ses: sav1411s_sav_0260  (sav)
+#: セイバールート十四日目-11.ks:485
+msgctxt "page49.1"
+msgid "I cannot break my oath as a king. Even if I was not appropriate for the role, I was entrusted with my country as the king."
+msgstr "Bir kral olarak ettiğim yemini bozamam. Bu role uygun olmasam bile, ülkem kral olarak bana emanet edildi."
+
+#. ses: sav1411s_sav_0270  (sav)
+#: セイバールート十四日目-11.ks:487
+msgctxt "page49.2"
+msgid "I could not fulfill my duty, so this… this freedom is not permitted to me.”"
+msgstr "Görevimi yerine getiremedim, bu yüzden bu… bu özgürlüğe hakkım yok.”"
+
+#: セイバールート十四日目-11.ks:498
+msgctxt "page50.0"
+msgid "I can’t hold myself back any longer because her voice sounds so sad."
+msgstr "Sesi o kadar hüzünlü geliyor ki kendimi daha fazla tutamıyorum."
+
+#: セイバールート十四日目-11.ks:499
+msgctxt "page50.1"
+msgid "I don’t want to hear the lonely oath to be the king instead of her words as Arturia."
+msgstr "Arturia olarak söyleyeceği sözler yerine, kral olmaya dair o yalnız yemini duymak istemiyorum."
+
+#: セイバールート十四日目-11.ks:500
+msgctxt "page50.2"
+msgid "I already know that."
+msgstr "Onu zaten biliyorum."
+
+#: セイバールート十四日目-11.ks:501
+msgctxt "page50.3"
+msgid "I didn’t become this vexed to hear those screams."
+msgstr "Bu haykırışları duymak için bu kadar kahrolmadım."
+
+#: セイバールート十四日目-11.ks:510
+msgctxt "page51.0"
+msgid "I kick my futon."
+msgstr "Futonumu tekmeleyip kalkıyorum."
+
+#: セイバールート十四日目-11.ks:511
+msgctxt "page51.1"
+msgid "In front of me is the sliding screen separating our rooms."
+msgstr "Önümde odalarımızı ayıran sürgülü kapı var."
+
+#. ses: sav1411s_sav_0280  (sav)
+#: セイバールート十四日目-11.ks:521
+msgctxt "page52.0"
+msgid "“Shirou[line3]”"
+msgstr "“Shirou[line3]”"
+
+#: セイバールート十四日目-11.ks:524
+msgctxt "page52.1"
+msgid "The sound of the sliding screen feels distant."
+msgstr "Sürgülü kapının sesi uzaklardan geliyor gibi."
+
+#: セイバールート十四日目-11.ks:538
+msgctxt "page53.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十四日目-11.ks:539
+msgctxt "page53.1"
+msgid "My mind blanks out."
+msgstr "Zihnim bomboş kalıyor."
+
+#: セイバールート十四日目-11.ks:540
+msgctxt "page53.2"
+msgid "Why was I so angry? Why was I so sad?"
+msgstr "Neden bu kadar öfkeliydim? Neden bu kadar üzgündüm?"
+
+#: セイバールート十四日目-11.ks:549
+msgctxt "page54.0"
+msgid "Her eyes shake as if about to cry."
+msgstr "Gözleri ağlamak üzereymiş gibi titriyor."
+
+#: セイバールート十四日目-11.ks:551
+msgctxt "page54.1"
+msgid "Her gorgeous neck and slender shoulders."
+msgstr "Zarif boynu ve ince omuzları."
+
+#: セイバールート十四日目-11.ks:552
+msgctxt "page54.2"
+msgid "Her golden hair reflects the moonlight just like when we first met."
+msgstr "Altın sarısı saçları, tıpkı ilk karşılaştığımız zamanki gibi ay ışığını yansıtıyor."
+
+#: セイバールート十四日目-11.ks:555
+msgctxt "page55.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: セイバールート十四日目-11.ks:557
+msgctxt "page55.1"
+msgid "…I’m embracing her when I notice."
+msgstr "…Kendime geldiğimde ona sarılıyorum."
+
+#: セイバールート十四日目-11.ks:558
+msgctxt "page55.2"
+msgid "I embrace her so hard that I could break her, but she doesn’t resist."
+msgstr "Onu kıracakmış gibi sımsıkı sarıyorum ama hiç direnmiyor."
+
+#: セイバールート十四日目-11.ks:575
+msgctxt "page56.0"
+msgid "…It’s different from that night."
+msgstr "…O geceden farklı."
+
+#: セイバールート十四日目-11.ks:576
+msgctxt "page56.1"
+msgid "I didn’t feel like this back then."
+msgstr "O zamanlar böyle hissetmemiştim."
+
+#: セイバールート十四日目-11.ks:577
+msgctxt "page56.2"
+msgid "…What a ridiculous story."
+msgstr "…Ne gülünç bir hikaye."
+
+#: セイバールート十四日目-11.ks:578
+msgctxt "page56.3"
+msgid "I wanted to become a superhero."
+msgstr "Bir kahraman olmak istiyordum."
+
+#: セイバールート十四日目-11.ks:579
+msgctxt "page56.4"
+msgid "But I never fell in love with anyone, nor was I ever unwilling to let go of anyone."
+msgstr "Ama hiç kimseye aşık olmamıştım, hiç kimseyi bırakmak istemeyecek kadar da bağlanmamıştım."
+
+#. ses: sav1411s_shi_0240  (Shirou)
+#: セイバールート十四日目-11.ks:583
+msgctxt "page57.0"
+msgid "“……Saber.”"
+msgstr "“……Saber.”"
+
+#: セイバールート十四日目-11.ks:586
+msgctxt "page57.1"
+msgid "It feels like she’d disappear if I don’t keep holding her."
+msgstr "Onu tutmaya devam etmezsem yok olup gidecekmiş gibi geliyor."
+
+#: セイバールート十四日目-11.ks:587
+msgctxt "page57.2"
+msgid "I don’t know how long I’ve held her, but I finally figure out that she won’t disappear and loosen up[line3]"
+msgstr "Onu ne kadar süre tuttuğumu bilmiyorum ama sonunda yok olmayacağını anlayıp kollarımı gevşetiyorum[line3]"
+
+#. ses: sav1411s_sav_0290  (sav)
+#: セイバールート十四日目-11.ks:592
+msgctxt "page58.0"
+msgid "“…Shirou? What is it, all of a sudden? What is the meaning of this? Even if you do this, I…”"
+msgstr "“…Shirou? Bu da ne böyle, birdenbire? Bunun anlamı ne? Böyle yapsan bile, ben…”"
+
+#: セイバールート十四日目-11.ks:595
+msgctxt "page59.0"
+msgid "She moves slightly in my arms."
+msgstr "Kollarımın arasında hafifçe kıpırdanıyor."
+
+#: セイバールート十四日目-11.ks:597
+msgctxt "page59.1"
+msgid "Her hair smoothly brushes her cheek. With her hair down, Saber's face almost looks like a child's."
+msgstr "Saçları yumuşakça yanağına değiyor. Saçları açıkken Saber’ın yüzü neredeyse bir çocuğunki gibi görünüyor."
+
+#: セイバールート十四日目-11.ks:599
+msgctxt "page59.2"
+msgid "Her lips tremble and try to say something, but…"
+msgstr "Dudakları titriyor ve bir şey söylemeye çalışıyor, ama…"
+
+#. ses: sav1411s_sav_0300  (sav)
+#: セイバールート十四日目-11.ks:606
+msgctxt "page59.3"
+msgid "“……Ah……”"
+msgstr "“……Ah……”"
+
+#: セイバールート十四日目-11.ks:610
+msgctxt "page59.4"
+msgid "I close them with a soft touch."
+msgstr "Yumuşak bir dokunuşla dudaklarını susturuyorum."
+
+#: セイバールート十四日目-11.ks:613
+msgctxt "page60.0"
+msgid "Her body is slightly trembling."
+msgstr "Bedeni hafifçe titriyor."
+
+#: セイバールート十四日目-11.ks:614
+msgctxt "page60.1"
+msgid "I’m staring at Saber, but I’m not seeing anything."
+msgstr "Saber’a dik dik bakıyorum ama hiçbir şey görmüyorum."
+
+#: セイバールート十四日目-11.ks:615
+msgctxt "page60.2"
+msgid "In its place, my lips feel Saber’s kindness."
+msgstr "Onun yerine dudaklarım Saber’ın şefkatini hissediyor."
+
+#: セイバールート十四日目-11.ks:625
+msgctxt "page61.0"
+msgid "Our lips part."
+msgstr "Dudaklarımız ayrılıyor."
+
+#: セイバールート十四日目-11.ks:626
+msgctxt "page61.1"
+msgid "Saber’s hand on my chest pushes us apart a bit."
+msgstr "Göğsümdeki Saber’ın eli bizi biraz birbirimizden uzaklaştırıyor."
+
+#. ses: sav1411s_sav_0310  (sav)
+#: セイバールート十四日目-11.ks:637
+msgctxt "page62.0"
+msgid "“……Shirou. That kiss was…”"
+msgstr "“……Shirou. O öpücük…”"
+
+#: セイバールート十四日目-11.ks:638
+msgctxt "page62.1"
+msgid "Does she want to say it’s a mistake?"
+msgstr "Bunun bir hata olduğunu mu söylemek istiyor?"
+
+#: セイバールート十四日目-11.ks:639
+msgctxt "page62.2"
+msgid "She looks up at me with a face about to cry."
+msgstr "Ağlamak üzere olan bir yüzle başını kaldırıp bana bakıyor."
+
+#. ses: sav1411s_shi_0250  (Shirou)
+#: セイバールート十四日目-11.ks:643
+msgctxt "page63.0"
+msgid "“It’s not a mistake. I’ll say it as many times as I need to. I love you and I can’t just let you go."
+msgstr "“Bu bir hata değil. Gerekirse defalarca söylerim. Seni seviyorum ve öylece gitmene izin veremem."
+
+#. ses: sav1411s_shi_0260  (Shirou)
+#: セイバールート十四日目-11.ks:645
+msgctxt "page63.1"
+msgid "Tell me if you don’t like it."
+msgstr "Hoşuna gitmiyorsa bana söyle."
+
+#. ses: sav1411s_shi_0270  (Shirou)
+#: セイバールート十四日目-11.ks:647
+msgctxt "page63.2"
+msgid "Tell me that we’re only a Master and a Servant and contradict me.”"
+msgstr "Sadece Efendi ve Hizmetkar olduğumuzu söyle ve bana karşı çık.”"
+
+#. ses: sav1411s_sav_0320  (sav)
+#: セイバールート十四日目-11.ks:650
+msgctxt "page63.3"
+msgid "“……How unfair. Are you telling me to say such a thing?”"
+msgstr "“……Ne haksızlık. Benden böyle bir şey söylememi mi istiyorsun?”"
+
+#. ses: sav1411s_shi_0280  (Shirou)
+#: セイバールート十四日目-11.ks:654
+msgctxt "page64.0"
+msgid "“Yeah. I won’t hold back if you won’t tell me clearly."
+msgstr "“Evet. Bana açıkça söylemezsen kendimi tutmayacağım."
+
+#. ses: sav1411s_shi_0290  (Shirou)
+#: セイバールート十四日目-11.ks:656
+msgctxt "page64.1"
+msgid "If you won’t refuse me, I’ll do as I want.”"
+msgstr "Beni reddetmezsen dilediğim gibi davranacağım.”"
+
+#: セイバールート十四日目-11.ks:657
+msgctxt "page64.2"
+msgid "Even if it would make her temporarily forget her determination to be the king."
+msgstr "Bu, ona kral olma kararlılığını geçici olarak unutturacak olsa bile."
+
+#: セイバールート十四日目-11.ks:660
+msgctxt "page65.0"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: セイバールート十四日目-11.ks:666
+msgctxt "page65.1"
+msgid "A long silence."
+msgstr "Uzun bir sessizlik."
+
+#: セイバールート十四日目-11.ks:667
+msgctxt "page65.2"
+msgid "I keep holding her and feel her softness."
+msgstr "Onu tutmaya devam ediyor ve yumuşaklığını hissediyorum."
+
+#: セイバールート十四日目-11.ks:668
+msgctxt "page65.3"
+msgid "She’s still tense, not wanting to be embraced."
+msgstr "Kucaklanmak istemezcesine hala gergin."
+
+#: セイバールート十四日目-11.ks:669
+msgctxt "page65.4"
+msgid "All we hear are our breaths and the beatings of our hearts."
+msgstr "Duyduğumuz tek şey nefeslerimiz ve kalplerimizin atışı."
+
+#: セイバールート十四日目-11.ks:678
+msgctxt "page66.0"
+msgid "How many times did our hearts beat?"
+msgstr "Kalplerimiz kaç kez attı?"
+
+#: セイバールート十四日目-11.ks:679
+msgctxt "page66.1"
+msgid "Saber slightly puts more power into the hand on my chest."
+msgstr "Saber göğsümdeki eline hafifçe daha fazla güç veriyor."
+
+#. ses: sav1411s_sav_0330  (sav)
+#: セイバールート十四日目-11.ks:688
+msgctxt "page67.0"
+msgid "“……I cannot answer your feeling. As you cannot change your way, there are things I cannot change."
+msgstr "“……Duygularına karşılık veremem. Senin kendi yolunu değiştiremeyeceğin gibi, benim de değiştiremeyeceğim şeyler var."
+
+#. ses: sav1411s_sav_0340  (sav)
+#: セイバールート十四日目-11.ks:690
+msgctxt "page67.1"
+msgid "……All I can do, if forgiven, is to…”"
+msgstr "……Eğer bağışlanırsa, yapabileceğim tek şey…”"
+
+#: セイバールート十四日目-11.ks:700
+msgctxt "page68.0"
+msgid "Her pause aches my heart."
+msgstr "Duraksayışı kalbimi sızlatıyor."
+
+#: セイバールート十四日目-11.ks:701
+msgctxt "page68.1"
+msgid "She bites her lip, trembles, and says this as if to make a confession that this night is unforgivable."
+msgstr "Dudağını ısırıyor, titriyor ve sanki bu gecenin bağışlanamaz olduğunu itiraf edermişçesine konuşuyor."
+
+#: セイバールート十四日目-11.ks:708
+msgctxt "page69.0"
+msgid "…But still."
+msgstr "…Ama yine de."
+
+#: セイバールート十四日目-11.ks:709
+msgctxt "page69.1"
+msgid "Her unresisting body and her wavering eyes tell me that…"
+msgstr "Direnmeyen bedeni ve titreyen gözleri bana şunu söylüyor…"
+
+#: セイバールート十四日目-11.ks:710
+msgctxt "page69.2"
+msgid "[line3]Only this one night."
+msgstr "[line3]Sadece bu tek gece."
+
+#: セイバールート十四日目-11.ks:711
+msgctxt "page69.3"
+msgid "She wants to stay like this until the night ends."
+msgstr "Gece bitene kadar böyle kalmak istiyor."
+
+#. ses: sav1411s_shi_0300  (Shirou)
+#: セイバールート十四日目-11.ks:715
+msgctxt "page70.0"
+msgid "“[line3]Saber, I…”"
+msgstr "“[line3]Saber, ben…”"
+
+#: セイバールート十四日目-11.ks:716
+msgctxt "page70.1"
+msgid "I raise my hand to embrace her again."
+msgstr "Ona tekrar sarılmak için elimi kaldırıyorum."
+
+#: セイバールート十四日目-11.ks:717
+msgctxt "page70.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sav1411s_sav_0350  (sav)
+#: セイバールート十四日目-11.ks:719
+msgctxt "page70.3"
+msgid "“……I have used my Noble Phantasm, so I cannot fight unless I receive energy from you.”"
+msgstr "“……Asil İmgemi kullandım, bu yüzden senden enerji almadığım sürece savaşamam.”"
+
+#: セイバールート十四日目-11.ks:720
+msgctxt "page70.4"
+msgid "Her quiet voice stops me."
+msgstr "Alçak sesi beni durduruyor."
+
+#: セイバールート十四日目-11.ks:726
+msgctxt "page71.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: セイバールート十四日目-11.ks:727
+msgctxt "page71.1"
+msgid "I can’t say anything."
+msgstr "Hiçbir şey söyleyemiyorum."
+
+#: セイバールート十四日目-11.ks:728
+msgctxt "page71.2"
+msgid "That reason is her best absolution and her biggest modest wish."
+msgstr "Bu bahane, onun en büyük bağışlanma yolu ve en mütevazı dileği."
+
+#. ses: sav1411s_shi_0310  (Shirou)
+#: セイバールート十四日目-11.ks:732
+msgctxt "page72.0"
+msgid "“………Yeah, you’re right. But is the connection still working?”"
+msgstr "“………Evet, haklısın. Ama bağlantı hala çalışıyor mu?”"
+
+#. ses: sav1411s_sav_0360  (sav)
+#: セイバールート十四日目-11.ks:736
+msgctxt "page72.1"
+msgid "“…Yes. You are charging me even as we speak."
+msgstr "“…Evet. Şu an konuşurken bile bana enerji aktarıyorsun."
+
+#. ses: sav1411s_sav_0370  (sav)
+#: セイバールート十四日目-11.ks:738
+msgctxt "page72.2"
+msgid "…So to heal, we must[line3]”"
+msgstr "…Bu yüzden iyileşmek için[line3]”"
+
+#: セイバールート十四日目-11.ks:741
+msgctxt "page73.0"
+msgid "Be close to each other like this."
+msgstr "Böyle birbirimize yakın olmalıyız."
+
+#: セイバールート十四日目-11.ks:742
+msgctxt "page73.1"
+msgid "…That’s the limit."
+msgstr "…Sınırımız bu."
+
+#: セイバールート十四日目-11.ks:743
+msgctxt "page73.2"
+msgid "This is the distance between us, a girl bound by her oath and myself who cannot destroy her oath."
+msgstr "Yeminine bağlı bir kızla onun yeminini bozamayan benim aramdaki mesafe bu."
+
+#: セイバールート十四日目-11.ks:747
+msgctxt "page74.0"
+msgid "…Saber moves within my arms."
+msgstr "…Saber kollarımın arasında kıpırdanıyor."
+
+#: セイバールート十四日目-11.ks:753
+msgctxt "page74.1"
+msgid "[line3]At the same time, the feverish heat in my body returned."
+msgstr "[line3]Aynı anda, bedenimdeki ateşli sıcaklık geri döndü."
+
+#: セイバールート十四日目-11.ks:755
+msgctxt "page74.2"
+msgid "My arms panic at her warmth."
+msgstr "Kollarım onun sıcaklığı karşısında panikliyor."
+
+#: セイバールート十四日目-11.ks:757
+msgctxt "page74.3"
+msgid "I’m painfully aware of her softness and slenderness."
+msgstr "Onun yumuşaklığının ve inceliğinin acı verecek kadar farkındayım."
+
+#: セイバールート十四日目-11.ks:758
+msgctxt "page74.4"
+msgid "…I’m ashamed for panicking."
+msgstr "…Paniklediğim için utanıyorum."
+
+#: セイバールート十四日目-11.ks:759
+msgctxt "page74.5"
+msgid "Saber’s cheeks are red as well, and she looks embarrassed."
+msgstr "Saber’ın da yanakları kızarmış ve utanmış görünüyor."
+
+#. ses: sav1411s_sav_0380  (sav)
+#: セイバールート十四日目-11.ks:763
+msgctxt "page75.0"
+msgid "“…So please, Shirou."
+msgstr "“…O yüzden lütfen, Shirou."
+
+#. ses: sav1411s_sav_0390  (sav)
+#: セイバールート十四日目-11.ks:765
+msgctxt "page75.1"
+msgid "Please allow me to sleep here tonight. It is easier for the sword and the sheath to regain powers if they are together. And if we bring our bodies and minds closer like during that ritual[line3]”"
+msgstr "Bu gece burada uyumama izin ver. Kılıç ve kın bir arada olursa güçlerini geri kazanmaları daha kolay olur. Ve eğer o ritüeldeki gibi bedenlerimizi ve zihinlerimizi yakınlaştırırsak[line3]”"
+
+#: セイバールート十四日目-11.ks:769
+msgctxt "page76.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: セイバールート十四日目-11.ks:770
+msgctxt "page76.1"
+msgid "I nod back."
+msgstr "Başımı sallayarak onaylıyorum."
+
+#: セイバールート十四日目-11.ks:771
+msgctxt "page76.2"
+msgid "Happiness overwhelms my embarrassment."
+msgstr "Mutluluk utancımı bastırıyor."
+
+#: セイバールート十四日目-11.ks:772
+msgctxt "page76.3"
+msgid "I’m going to be with Saber until morning. We can’t touch each other anymore, but we can still be close using our hearts."
+msgstr "Sabaha kadar Saber’la birlikte olacağım. Artık birbirimize dokunamasak da kalplerimizle yine yakın olabiliriz."
+
+#. ses: sav1411s_sav_0400  (sav)
+#: セイバールート十四日目-11.ks:776
+msgctxt "page77.0"
+msgid "“…Good. Then, Shirou."
+msgstr "“…Güzel. O halde, Shirou."
+
+#. ses: sav1411s_sav_0410  (sav)
+#: セイバールート十四日目-11.ks:778
+msgctxt "page77.1"
+msgid "I will do the preparation tonight, so can you go back to your room?”"
+msgstr "Bu gece hazırlığı ben yapacağım, o yüzden odana dönebilir misin?”"
+
+#: セイバールート十四日目-11.ks:781
+msgctxt "page78.0"
+msgid "Saber stands."
+msgstr "Saber ayağa kalkıyor."
+
+#: セイバールート十四日目-11.ks:782
+msgctxt "page78.1"
+msgid "I’m reluctant to let her go, but I can’t be like this forever. I head to the sliding screen."
+msgstr "Onu bırakmak istemiyorum ama sonsuza dek böyle kalamam. Sürgülü kapıya doğru yöneliyorum."
+
+#: セイバールート十四日目-11.ks:785
+msgctxt "page79.0"
+msgid "I turn back to look at Saber as I close the screen."
+msgstr "Kapıyı kapatırken Saber’a bakmak için arkama dönüyorum."
+
+#: セイバールート十四日目-11.ks:787
+msgctxt "page79.1"
+msgid "With her hands at her collar, Saber shyly returns my gaze."
+msgstr "Elleri yakasındayken Saber utangaç bir şekilde bakışıma karşılık veriyor."
+
+#: セイバールート十四日目-11.ks:789
+msgctxt "page79.2"
+msgid "It feels like I’m doing something impure, so I quickly close it."
+msgstr "Sanki uygunsuz bir şey yapıyormuşum gibi hissedip kapıyı çabucak kapatıyorum."
+
+#: セイバールート十四日目-11.ks:795
+msgctxt "page80.0"
+msgid "“………………………”"
+msgstr "“………………………”"
+
+#: セイバールート十四日目-11.ks:797
+msgctxt "page80.1"
+msgid "For some reason, I sit Japanese style on the futon as I wait."
+msgstr "Nedense beklerken futonun üzerinde seiza oturuşuyla oturuyorum."
+
+#: セイバールート十四日目-11.ks:798
+msgctxt "page80.2"
+msgid "I’m going to be sleeping together with Saber. Just the thought of it causes me to dance inside my head. This is to help Saber, and also to grant her small wish."
+msgstr "Saber’la birlikte uyuyacağım. Sırf bunu düşünmek bile kafamın içinde dans etmeme yetiyor. Bu Saber’a yardım etmek ve aynı zamanda onun küçük dileğini yerine getirmek için."
+
+#: セイバールート十四日目-11.ks:799
+msgctxt "page80.3"
+msgid "Saber may be able to smile someday if we pile up such small wishes."
+msgstr "Böyle küçük dilekleri üst üste koyarsak Saber bir gün gülümseyebilir."
+
+#: セイバールート十四日目-11.ks:800
+msgctxt "page80.4"
+msgid "…But the battle is nearing its end. Will we have enough time?"
+msgstr "…Ama savaş sonuna yaklaşıyor. Yeterli vaktimiz olacak mı?"
+
+#. ses: sav1411s_sav_0420  (sav)
+#: セイバールート十四日目-11.ks:806
+msgctxt "page81.0"
+msgid "“[line3]Excuse me, Shirou.”"
+msgstr "“[line3]İzninle, Shirou.”"
+
+#: セイバールート十四日目-11.ks:808
+msgctxt "page81.1"
+msgid "The screen opens."
+msgstr "Sürgülü kapı açılıyor."
+
+#: セイバールート十四日目-11.ks:809
+msgctxt "page81.2"
+msgid "I shake the depressing thought from my mind and welcome Saber."
+msgstr "İç karartıcı düşünceyi zihnimden silkeleyip Saber’ı karşılıyorum."
+
+#: セイバールート十四日目-11.ks:810
+msgctxt "page81.3"
+msgid "I turn around and see[line3]"
+msgstr "Arkamı dönüp bakıyorum ve[line3]"
+
+#: セイバールート十四日目-11.ks:821
+msgctxt "page82.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十四日目-11.ks:822
+msgctxt "page82.1"
+msgid "I quietly swallow my breath."
+msgstr "Sessizce nefesimi tutuyorum."
+
+#: セイバールート十四日目-11.ks:844
+msgctxt "page83.0"
+msgid "Her white figure shows up in the darkness."
+msgstr "Karanlığın içinde onun beyaz silüeti beliriyor."
+
+#: セイバールート十四日目-11.ks:845
+msgctxt "page83.1"
+msgid "With that, my agitation disappears."
+msgstr "Bununla birlikte tüm tedirginliğim kayboluyor."
+
+#: セイバールート十四日目-11.ks:846
+msgctxt "page83.2"
+msgid "…It’s probably because she’s too beautiful."
+msgstr "…Muhtemelen fazla güzel olduğu için."
+
+#: セイバールート十四日目-11.ks:847
+msgctxt "page83.3"
+msgid "My agitated mind comes to its senses and clears up."
+msgstr "Çalkalanan zihnim kendine geliyor ve berraklaşıyor."
+
+#. ses: sav1411s_sav_0430  (sav)
+#: セイバールート十四日目-11.ks:851
+msgctxt "page84.0"
+msgid "“D-Do I look strange in this…?”"
+msgstr "“B-Bunun içinde tuhaf mı görünüyorum…?”"
+
+#. ses: sav1411s_shi_0320  (Shirou)
+#: セイバールート十四日目-11.ks:853
+msgctxt "page84.1"
+msgid "“N-No, that’s not true. I’m probably troubled because you’re so dazzling.”"
+msgstr "“H-Hayır, öyle değil. Muhtemelen fazla göz kamaştırıcı olduğun için afalladım.”"
+
+#: セイバールート十四日目-11.ks:856
+msgctxt "page85.0"
+msgid "…I murmur strange things such as how troubling it is for a girl to be too beautiful."
+msgstr "…Bir kızın fazla güzel olmasının ne kadar zor bir durum olduğu gibi tuhaf şeyler mırıldanıyorum."
+
+#: セイバールート十四日目-11.ks:857
+msgctxt "page85.1"
+msgid "Saber wouldn’t understand what I mean, but my mind won’t move unless I say this."
+msgstr "Saber ne demek istediğimi anlamayacaktır ama bunu söylemezsem zihnim ilerlemeyecek."
+
+#. ses: sav1411s_sav_0440  (sav)
+#: セイバールート十四日目-11.ks:866
+msgctxt "page86.0"
+msgid "“May I go over there, Shirou?”"
+msgstr "“Oraya gelebilir miyim, Shirou?”"
+
+#. ses: sav1411s_shi_0330  (Shirou)
+#: セイバールート十四日目-11.ks:868
+msgctxt "page86.1"
+msgid "“Y-Yeah.”"
+msgstr "“E-Evet.”"
+
+#: セイバールート十四日目-11.ks:870
+msgctxt "page86.2"
+msgid "I notice for the first time how her small toes look beautiful."
+msgstr "Küçük ayak parmaklarının ne kadar güzel göründüğünü ilk kez fark ediyorum."
+
+#: セイバールート十四日目-11.ks:871
+msgctxt "page86.3"
+msgid "As Saber makes her way over, I draw back and spread the futon."
+msgstr "Saber yanıma doğru yürürken ben geri çekilip futonu açıyorum."
+
+#: セイバールート十四日目-11.ks:876
+msgctxt "page87.0"
+msgid "I realize that I need another pillow, but it’s too late now."
+msgstr "Bir yastığa daha ihtiyacım olduğunu fark ediyorum ama artık çok geç."
+
+#: セイバールート十四日目-11.ks:877
+msgctxt "page87.1"
+msgid "Saber and I are sitting by the futon, side by side."
+msgstr "Saber ve ben futonun yanında, yan yana oturuyoruz."
+
+#: セイバールート十四日目-11.ks:880
+msgctxt "page88.0"
+msgid "There’s only one room and one futon, but Saber’s with me."
+msgstr "Sadece tek bir oda ve tek bir futon var, ama Saber yanımda."
+
+#: セイバールート十四日目-11.ks:881
+msgctxt "page88.1"
+msgid "I have no dirty thoughts, but my face is burning and I can’t even sneak a glance at Saber."
+msgstr "Aklımdan kirli düşünceler geçmiyor ama yüzüm alev alev yanıyor ve Saber’a kaçamak bir bakış bile atamıyorum."
+
+#. ses: sav1411s_sav_0450  (sav)
+#: セイバールート十四日目-11.ks:885
+msgctxt "page89.0"
+msgid "“…Please go ahead, Shirou.”"
+msgstr "“…Lütfen önce sen gir, Shirou.”"
+
+#. ses: sav1411s_shi_0340  (Shirou)
+#: セイバールート十四日目-11.ks:887
+msgctxt "page89.1"
+msgid "“No, you can go ahead…”"
+msgstr "“Hayır, önce sen girebilirsin…”"
+
+#: セイバールート十四日目-11.ks:890
+msgctxt "page90.0"
+msgid "…No, we’ll make no progress like this."
+msgstr "…Hayır, böyle giderse hiçbir ilerleme kaydedemeyeceğiz."
+
+#: セイバールート十四日目-11.ks:891
+msgctxt "page90.1"
+msgid "I slip under the futon, then make a space for Saber."
+msgstr "Futonun altına girip Saber için yer açıyorum."
+
+#: セイバールート十四日目-11.ks:892
+msgctxt "page90.2"
+msgid "I try to give the pillow to her, but she quietly pushes it back towards me."
+msgstr "Yastığı ona vermeye çalışıyorum ama sessizce bana doğru geri itiyor."
+
+#. ses: sav1411s_sav_0460  (sav)
+#: セイバールート十四日目-11.ks:896
+msgctxt "page91.0"
+msgid "“You can use this."
+msgstr "“Bunu sen kullanabilirsin."
+
+#. ses: sav1411s_sav_0470  (sav)
+#: セイバールート十四日目-11.ks:898
+msgctxt "page91.1"
+msgid "May I, um… use your arm as my pillow?”"
+msgstr "Şey… kolunu yastığım olarak kullanabilir miyim?”"
+
+#: セイバールート十四日目-11.ks:900
+msgctxt "page91.2"
+msgid "She murmurs such a thing."
+msgstr "Böyle bir şey mırıldanıyor."
+
+#: セイバールート十四日目-11.ks:901
+msgctxt "page91.3"
+msgid "Saber is in my arms and is surprisingly calm."
+msgstr "Saber kollarımın arasında ve şaşırtıcı derecede sakin."
+
+#: セイバールート十四日目-11.ks:902
+msgctxt "page91.4"
+msgid "I’m not hugging her, but rather, she has settled in there."
+msgstr "Ben ona sarılmıyorum; daha ziyade o oraya yerleşmiş durumda."
+
+#: セイバールート十四日目-11.ks:910
+msgctxt "page92.0"
+msgid "[line3]Sword and sheath."
+msgstr "[line3]Kılıç ve kın."
+
+#: セイバールート十四日目-11.ks:912
+msgctxt "page92.1"
+msgid "I recall Saber’s words."
+msgstr "Saber’ın sözlerini hatırlıyorum."
+
+#: セイバールート十四日目-11.ks:913
+msgctxt "page92.2"
+msgid "Saber is about to fall asleep using my arm as her pillow, and she looks like a beautiful sword in its sheath."
+msgstr "Kolumu yastık ederek uykuya dalmak üzere olan Saber, kınına girmiş güzel bir kılıç gibi görünüyor."
+
+#: セイバールート十四日目-11.ks:914
+msgctxt "page92.3"
+msgid "Her warmth and her faint smell calms me down instead of exciting me."
+msgstr "Sıcaklığı ve hafif kokusu beni heyecanlandırmak yerine sakinleştiriyor."
+
+#: セイバールート十四日目-11.ks:917
+msgctxt "page92.4"
+msgid "It seemed unthinkable that I was ever worried about falling asleep with Saber."
+msgstr "Bir zamanlar Saber’la birlikte uyuyakalma konusunda endişelendiğim düşünülemez gibi geliyor."
+
+#: セイバールート十四日目-11.ks:925
+msgctxt "page93.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十四日目-11.ks:926
+msgctxt "page93.1"
+msgid "Saber holds out her hand."
+msgstr "Saber elini uzatıyor."
+
+#: セイバールート十四日目-11.ks:927
+msgctxt "page93.2"
+msgid "I take her hand under the futon and clasp it."
+msgstr "Futonun altında elini tutup kavrıyorum."
+
+#: セイバールート十四日目-11.ks:931
+msgctxt "page93.3"
+msgid "We quietly fall asleep."
+msgstr "Sessizce uykuya dalıyoruz."
+
+#: セイバールート十四日目-11.ks:932
+msgctxt "page93.4"
+msgid "[line3]But before that."
+msgstr "[line3]Ama ondan önce."
+
+#. ses: sav1411s_shi_0350  (Shirou)
+#: セイバールート十四日目-11.ks:936
+msgctxt "page94.0"
+msgid "“…Saber.”"
+msgstr "“…Saber.”"
+
+#: セイバールート十四日目-11.ks:938
+msgctxt "page94.1"
+msgid "I call out to the girl lying beside me."
+msgstr "Yanımda yatan kıza sesleniyorum."
+
+#: セイバールート十四日目-11.ks:939
+msgctxt "page94.2"
+msgid "I want to ask her in the end."
+msgstr "En sonunda ona sormak istiyorum."
+
+#: セイバールート十四日目-11.ks:940
+msgctxt "page94.3"
+msgid "[line3]To hear her reply to my question."
+msgstr "[line3]Soruma vereceği cevabı duymak için."
+
+#. ses: sav1411s_sav_0480  (sav)
+#: セイバールート十四日目-11.ks:944
+msgctxt "page95.0"
+msgid "“Do you feel it, Shirou? My magical energy should be replenished by tomorrow morning at this rate. …I can fight as your Servant starting tomorrow.”"
+msgstr "“Hissediyor musun, Shirou? Bu gidişle yarın sabaha kadar Büyü Enerjim yenilenmiş olacak. …Yarından itibaren Hizmetkarın olarak savaşabilirim.”"
+
+#. ses: sav1411s_shi_0360  (Shirou)
+#: セイバールート十四日目-11.ks:946
+msgctxt "page95.1"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#. ses: sav1411s_sav_0490  (sav)
+#: セイバールート十四日目-11.ks:950
+msgctxt "page96.0"
+msgid "“……That is it for now, Shirou."
+msgstr "“……Şimdilik bu kadar, Shirou."
+
+#. ses: sav1411s_sav_0500  (sav)
+#: セイバールート十四日目-11.ks:952
+msgctxt "page96.1"
+msgid "My role is to protect you and to obtain the Holy Grail. I cannot think about anything else until the battle is over.”"
+msgstr "Benim görevim seni korumak ve Kutsal Kaseyi elde etmek. Savaş bitene kadar başka hiçbir şey düşünemem.”"
+
+#. ses: sav1411s_shi_0370  (Shirou)
+#: セイバールート十四日目-11.ks:954
+msgctxt "page96.2"
+msgid "“That’s[line3]”"
+msgstr "“Bu[line3]”"
+
+#. ses: sav1411s_sav_0510  (sav)
+#: セイバールート十四日目-11.ks:956
+msgctxt "page96.3"
+msgid "“……Is that not right? Because you have…”"
+msgstr "“……Öyle değil mi? Çünkü sen…”"
+
+#. ses: sav1411s_sav_0520  (sav)
+#: セイバールート十四日目-11.ks:971
+msgctxt "page97.0"
+msgid "“…Chosen to fight to end this war.”"
+msgstr "“…Bu savaşı sona erdirmek için savaşmayı seçtin.”"
+
+#: セイバールート十四日目-11.ks:980
+msgctxt "page97.1"
+msgid "“………”"
+msgstr "“………”"
+
+#: セイバールート十四日目-11.ks:981
+msgctxt "page97.2"
+msgid "That’s something I cannot argue against."
+msgstr "Buna karşı çıkamam."
+
+#: セイバールート十四日目-11.ks:982
+msgctxt "page97.3"
+msgid "If I want to do something about our problem, I have to end this war beforehand."
+msgstr "Sorunumuzla ilgili bir şey yapmak istiyorsam, önce bu savaşı bitirmem gerek."
+
+#: セイバールート十四日目-11.ks:983
+msgctxt "page97.4"
+msgid "First of all, I can’t protect Saber unless we defeat that man who’s after Saber."
+msgstr "Her şeyden önce, Saber’ın peşinde olan o adamı yenmediğimiz sürece Saber’ı koruyamam."
+
+#: セイバールート十四日目-11.ks:986
+msgctxt "page97.5"
+msgid "[line3]But."
+msgstr "[line3]Ama."
+
+#: セイバールート十四日目-11.ks:987
+msgctxt "page97.6"
+msgid "Do we have a way to defeat that king of heroes?"
+msgstr "O Kahramanlar Kralı’nı yenmenin bir yolu var mı?"
+
+#: セイバールート十四日目-11.ks:990
+msgctxt "page98.0"
+msgid "“[line9]”"
+msgstr "“[line9]”"
+
+#: セイバールート十四日目-11.ks:991
+msgctxt "page98.1"
+msgid "“[line9]”"
+msgstr "“[line9]”"
+
+#: セイバールート十四日目-11.ks:992
+msgctxt "page98.2"
+msgid "…We grow quiet and stare at the darkness."
+msgstr "…Sessizleşip karanlığa bakıyoruz."
+
+#: セイバールート十四日目-11.ks:993
+msgctxt "page98.3"
+msgid "……How long were we like that?"
+msgstr "……Ne kadar süre öyle kaldık?"
+
+#: セイバールート十四日目-11.ks:994
+msgctxt "page98.4"
+msgid "My tired body wants to take a rest and my eyes start to close…"
+msgstr "Yorgun bedenim dinlenmek istiyor ve gözlerim kapanmaya başlıyor…"
+
+#: セイバールート十四日目-11.ks:995
+msgctxt "page98.5"
+msgid "But our clasped hands are warm."
+msgstr "Ama kenetlenmiş ellerimiz sıcacık."
+
+#. ses: sav1411s_shi_0380  (Shirou)
+#: セイバールート十四日目-11.ks:999
+msgctxt "page99.0"
+msgid "“Saber……?”"
+msgstr "“Saber……?”"
+
+#. ses: sav1411s_sav_0530  (sav)
+#: セイバールート十四日目-11.ks:1001
+msgctxt "page99.1"
+msgid "“……Yes. Let us think tomorrow, Shirou."
+msgstr "“……Evet. Yarın düşünelim, Shirou."
+
+#. ses: sav1411s_sav_0540  (sav)
+#: セイバールート十四日目-11.ks:1003
+msgctxt "page99.2"
+msgid "We might come up with a good plan tomorrow. And…”"
+msgstr "Yarın iyi bir plan bulabiliriz. Ve…”"
+
+#: セイバールート十四日目-11.ks:1005
+msgctxt "page99.3"
+msgid "[line3]I would like to sleep like this for now."
+msgstr "[line3]Şimdilik böyle uyumak istiyorum."
+
+#: セイバールート十四日目-11.ks:1007
+msgctxt "page99.4"
+msgid "She says so while gently clasping my hand."
+msgstr "Elimi nazikçe sıkarak böyle söylüyor."
+
+#. ses: sav1411s_shi_0390  (Shirou)
+#: セイバールート十四日目-11.ks:1011
+msgctxt "page100.0"
+msgid "“[line4]Yeah. I wanted to do so too.”"
+msgstr "“[line4]Evet. Ben de öyle yapmak istiyordum.”"
+
+#. ses: sav1411s_sav_0550  (sav)
+#: セイバールート十四日目-11.ks:1013
+msgctxt "page100.1"
+msgid "“……Yes. Good night, Shirou. ……Let us return to our previous selves when we wake up.”"
+msgstr "“……Evet. İyi geceler, Shirou. ……Uyandığımızda eski halimize dönelim.”"
+
+#: セイバールート十四日目-11.ks:1015
+msgctxt "page100.2"
+msgid "I close my eyes with her close to me."
+msgstr "O bana yakınken gözlerimi kapatıyorum."
+
+#: セイバールート十四日目-11.ks:1019
+msgctxt "page101.0"
+msgid "……My last vision of Saber sees her smiling warmly."
+msgstr "……Saber’a dair son görüntüm onun sıcacık gülümseyişi oluyor."
+
+#: セイバールート十四日目-11.ks:1020
+msgctxt "page101.1"
+msgid "I don’t care if that was just for this night."
+msgstr "Bu sadece bu geceye mahsus olsa bile umurumda değil."
+
+#: セイバールート十四日目-11.ks:1021
+msgctxt "page101.2"
+msgid "Right now, her hand is warm."
+msgstr "Şu an eli sıcacık."
+
+#: セイバールート十四日目-11.ks:1023
+msgctxt "page101.3"
+msgid "That is more than enough for me right now as I fall into a comfortable sleep."
+msgstr "Rahat bir uykuya dalarken bu benim için fazlasıyla yeterli."
+
+#: セイバールート十四日目-11.ks:1037
+msgctxt "page102.0"
+msgid "[line3]We approach the end of this battle…"
+msgstr "[line3]Bu savaşın sonuna yaklaşıyoruz…"
+
+#: セイバールート十四日目-11.ks:1038
+msgctxt "page102.1"
+msgid "…Without knowing if we would be able to keep our hands connected even after everything is over."
+msgstr "…Her şey bittikten sonra bile ellerimizi kenetli tutabilecek miyiz bilmeden."
+

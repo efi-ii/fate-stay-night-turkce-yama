@@ -1,0 +1,529 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-13.ks:12
+msgctxt "page0.0"
+msgid "We run through the forest."
+msgstr "Ormanın içinden koşuyoruz."
+
+#: 桜ルート十日目-13.ks:13
+msgctxt "page0.1"
+msgid "In front of me is Tohsaka, leading the way."
+msgstr "Önümde yolu gösteren Tohsaka var."
+
+#: 桜ルート十日目-13.ks:14
+msgctxt "page0.2"
+msgid "Behind us is Assassin, pursuing us through the trees."
+msgstr "Arkamızda ağaçların arasından bizi kovalayan Assassin."
+
+#. ses: sak1019_rin_0001  (Rin)
+#: 桜ルート十日目-13.ks:19
+msgctxt "page1.0"
+msgid "“Behind you, Emiya-kun…!”"
+msgstr "“Arkanda, Emiya-kun…!”"
+
+#: 桜ルート十日目-13.ks:21
+msgctxt "page1.1"
+msgid "She must be worried about us. Even though she could’ve escaped by now, she slows down and turns to look at us."
+msgstr "Bizim için endişeleniyor olmalı. Şimdiye kadar kaçabilecekken yavaşlayıp dönüp bize bakıyor."
+
+#. ses: sak1013_shi_0010  (Shirou)
+#: 桜ルート十日目-13.ks:25
+msgctxt "page2.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十日目-13.ks:26
+msgctxt "page2.1"
+msgid "I know that the enemy is right behind us."
+msgstr "Düşmanın hemen arkamızda olduğunu biliyorum."
+
+#: 桜ルート十日目-13.ks:27
+msgctxt "page2.2"
+msgid "But I can’t shake him off."
+msgstr "Ama onu atlatamıyorum."
+
+#: 桜ルート十日目-13.ks:28
+msgctxt "page2.3"
+msgid "Servant Assassin is after us."
+msgstr "Hizmetkar Assassin peşimizde."
+
+#: 桜ルート十日目-13.ks:29
+msgctxt "page2.4"
+msgid "There’s no way I can shake him off when I have Illya with[line4]"
+msgstr "Illya yanımdayken onu atlatmam mümkün değil[line4]"
+
+#. ses: sak1013_has_0000  (Hassan)
+#: 桜ルート十日目-13.ks:38
+msgctxt "page3.0"
+msgid "“[line4]That is far enough. There is no need for you.”"
+msgstr "“[line4]Bu kadarı yeter. Sana gerek yok.”"
+
+#. ses: sak1013_shi_0020  (Shirou)
+#: 桜ルート十日目-13.ks:43
+msgctxt "page4.0"
+msgid "“What…?”"
+msgstr "“Ne…?”"
+
+#: 桜ルート十日目-13.ks:44
+msgctxt "page4.1"
+msgid "I hear an ominous voice right by my ear."
+msgstr "Kulağımın hemen yanında uğursuz bir ses duyuyorum."
+
+#: 桜ルート十日目-13.ks:45
+msgctxt "page4.2"
+msgid "When I look to my side…"
+msgstr "Yanıma bakınca…"
+
+#: 桜ルート十日目-13.ks:54
+msgctxt "page4.3"
+msgid "I see a white death’s head, smiling as he licks the dagger."
+msgstr "Hançeri yalayarak gülümseyen beyaz bir ölüm başı görüyorum."
+
+#. ses: sak1013_has_0010  (Hassan)
+#: 桜ルート十日目-13.ks:75
+msgctxt "page5.0"
+msgid "“Guh[line4]!?”"
+msgstr "“Guh[line4]!?”"
+
+#: 桜ルート十日目-13.ks:77
+msgctxt "page5.1"
+msgid "The masked figure is knocked away."
+msgstr "Maskeli figür savruluyor."
+
+#: 桜ルート十日目-13.ks:78
+msgctxt "page5.2"
+msgid "While running beside me, Assassin was thrown off-guard by a kick to the side."
+msgstr "Yanımda koşarken Assassin, yandan gelen bir tekmeyle hazırlıksız yakalandı."
+
+#. ses: sak1013_arc_0000  (Archer)
+#: 桜ルート十日目-13.ks:86
+msgctxt "page6.0"
+msgid "“…Hah. So you cannot even kill a kid unless you attack him by surprise, you third-rate?”"
+msgstr "“…Hah. Yani bir çocuğu bile sürpriz saldırı olmadan öldüremiyorsun, üçüncü sınıf?”"
+
+#: 桜ルート十日目-13.ks:91
+msgctxt "page6.1"
+msgid "Archer does not slacken his pace as he talks."
+msgstr "Archer konuşurken adımlarını yavaşlatmıyor."
+
+#. ses: sak1013_arc_0010  (Archer)
+#: 桜ルート十日目-13.ks:96
+msgctxt "page7.0"
+msgid "“I will take the rear. You take Illya and run."
+msgstr "“Arkayı ben tutacağım. Sen Illya’yı al ve koş."
+
+#. ses: sak1013_arc_0020  (Archer)
+#: 桜ルート十日目-13.ks:98
+msgctxt "page7.1"
+msgid "[line3]Hurry. We’ll all die if that thing catches up to us.”"
+msgstr "[line3]Acele et. O şey bize yetişirse hepimiz öleceğiz.”"
+
+#: 桜ルート十日目-13.ks:100
+msgctxt "page7.2"
+msgid "Archer is looking at Assassin and something else that is coming from behind him."
+msgstr "Archer, Assassin’e ve arkasından gelen başka bir şeye bakıyor."
+
+#: 桜ルート十日目-13.ks:109
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-13.ks:110
+msgctxt "page8.1"
+msgid "…It’s after us."
+msgstr "…Peşimizde."
+
+#: 桜ルート十日目-13.ks:111
+msgctxt "page8.2"
+msgid "That shadow is coming after us while staining the ground black[line4]!"
+msgstr "O gölge zemini siyaha boyayarak peşimizden geliyor[line4]!"
+
+#. ses: sak1019_shi_0050  (Shirou)
+#: 桜ルート十日目-13.ks:115
+msgctxt "page9.0"
+msgid "“Archer…!?”"
+msgstr "“Archer…!?”"
+
+#. ses: sak1013_arc_0030  (Archer)
+#: 桜ルート十日目-13.ks:117
+msgctxt "page9.1"
+msgid "“We can talk later. Run, kid. You took Illya’s hand, so protect her until the very end.”"
+msgstr "“Sonra konuşuruz. Koş, çocuk. Illya’nın elini tuttun, o yüzden sonuna kadar onu koru.”"
+
+#: 桜ルート十日目-13.ks:120
+msgctxt "page10.0"
+msgid "Archer slows down a bit and goes behind us."
+msgstr "Archer biraz yavaşlayıp arkamıza geçiyor."
+
+#: 桜ルート十日目-13.ks:121
+msgctxt "page10.1"
+msgid "…At that instant."
+msgstr "…O anda."
+
+#: 桜ルート十日目-13.ks:122
+msgctxt "page10.2"
+msgid "Right before he leaves, he gives Illya a look heavy with regret."
+msgstr "Ayrılmadan hemen önce Illya’ya pişmanlıkla dolu ağır bir bakış atıyor."
+
+#: 桜ルート十日目-13.ks:131
+msgctxt "page11.0"
+msgid "I go through the forest with the sound of clashing swords at my back."
+msgstr "Arkamda kılıç şakırtıları eşliğinde ormandan geçiyorum."
+
+#: 桜ルート十日目-13.ks:132
+msgctxt "page11.1"
+msgid "As Assassin follows, he is obstructed by Archer’s efforts."
+msgstr "Assassin takip ederken Archer’ın çabasıyla engelleniyor."
+
+#. ses: sak1013_has_0020  (Hassan)
+#: 桜ルート十日目-13.ks:146
+msgctxt "page12.0"
+msgid "“Nu, guh[line4]”"
+msgstr "“Nu, guh[line4]”"
+
+#: 桜ルート十日目-13.ks:147
+msgctxt "page12.1"
+msgid "Unable to sustain the offensive, Assassin is once again forced to retreat."
+msgstr "Saldırıyı sürdüremeyen Assassin bir kez daha geri çekilmek zorunda kalıyor."
+
+#: 桜ルート十日目-13.ks:148
+msgctxt "page12.2"
+msgid "Their attacks are matched."
+msgstr "Saldırıları dengede."
+
+#: 桜ルート十日目-13.ks:149
+msgctxt "page12.3"
+msgid "Even the daggers thrown at me are shot down, and it’s obvious that Assassin is not in control of the fight."
+msgstr "Bana atılan hançerler bile vuruluyor ve Assassin’in dövüşü yönetmediği belli."
+
+#: 桜ルート十日目-13.ks:150
+msgctxt "page12.4"
+msgid "But it’s not because Assassin is weak."
+msgstr "Ama bu Assassin’in zayıf olmasından değil."
+
+#. ses: sak1013_arc_0040  (Archer)
+#: 桜ルート十日目-13.ks:193
+msgctxt "page13.0"
+msgid "“Hah[line4]!”"
+msgstr "“Hah[line4]!”"
+
+#: 桜ルート十日目-13.ks:195
+msgctxt "page13.1"
+msgid "Archer repels the multitude of daggers."
+msgstr "Archer sayısız hançeri savuşturuyor."
+
+#: 桜ルート十日目-13.ks:196
+msgctxt "page13.2"
+msgid "His vigor is incomparable to before."
+msgstr "Zindeliği öncekiyle kıyaslanamaz."
+
+#: 桜ルート十日目-13.ks:198
+msgctxt "page13.3"
+msgid "[line4]The scales of victory are tipping towards Archer."
+msgstr "[line4]Zaferin terazisi Archer’dan yana eğiliyor."
+
+#: 桜ルート十日目-13.ks:200
+msgctxt "page13.4"
+msgid "I don’t know why, but he is as strong as a fierce god right now."
+msgstr "Nedenini bilmiyorum ama şu an şiddetli bir tanrı kadar güçlü."
+
+#. ses: sak1013_has_0030  (Hassan)
+#: 桜ルート十日目-13.ks:228
+msgctxt "page14.0"
+msgid "“Nu[line4]how can you still move…!?”"
+msgstr "“Nu[line4]nasıl hâlâ hareket edebiliyorsun…!?”"
+
+#: 桜ルート十日目-13.ks:230
+msgctxt "page14.1"
+msgid "With even his strongest attack repelled, Assassin raises his voice as he retreats."
+msgstr "En güçlü saldırısı bile püskürtülen Assassin geri çekilirken sesini yükseltiyor."
+
+#: 桜ルート十日目-13.ks:231
+msgctxt "page14.2"
+msgid "In response…"
+msgstr "Buna karşılık…"
+
+#. ses: sak1013_arc_0050  (Archer)
+#: 桜ルート十日目-13.ks:239
+msgctxt "page15.0"
+msgid "“It’s simple. I’m not a respectable hero like the others. A heroic spirit that is not pure is no different from that mud."
+msgstr "“Basit. Ben diğerleri gibi saygın bir kahraman değilim. Saf olmayan bir Kahraman Ruh o çamurdan farksızdır."
+
+#. ses: sak1013_arc_0060  (Archer)
+#: 桜ルート十日目-13.ks:241
+msgctxt "page15.1"
+msgid "In other words[line4]”"
+msgstr "Yani[line4]”"
+
+#: 桜ルート十日目-13.ks:247
+msgctxt "page15.2"
+msgid "Archer must consider it his chance of victory, as Archer charges."
+msgstr "Archer bunu zafer şansı olarak görmüş olmalı, hücuma kalkıyor."
+
+#. ses: sak1013_arc_0070  (Archer)
+#: 桜ルート十日目-13.ks:250
+msgctxt "page15.3"
+msgid "“Although it is not to your degree, I am a distorted heroic spirit as well……!”"
+msgstr "“Senin derecende olmasa da ben de çarpık bir Kahraman Ruhum……!”"
+
+#: 桜ルート十日目-13.ks:262
+msgctxt "page15.4"
+msgid "He cuts the white skull with one blow."
+msgstr "Beyaz kafatasını tek hamlede kesiyor."
+
+#. ses: sak1013_has_0040  (Hassan)
+#: 桜ルート十日目-13.ks:270
+msgctxt "page16.0"
+msgid "“Gi[line4]!”"
+msgstr "“Gi[line4]!”"
+
+#: 桜ルート十日目-13.ks:271
+msgctxt "page16.1"
+msgid "The black cloak scatters in all directions."
+msgstr "Siyah pelerin dört bir yana dağılıyor."
+
+#: 桜ルート十日目-13.ks:273
+msgctxt "page16.2"
+msgid "Assassin retreats, clutching at his broken mask."
+msgstr "Assassin kırık maskesini tutarak geri çekiliyor."
+
+#: 桜ルート十日目-13.ks:276
+msgctxt "page17.0"
+msgid "It is not a retreat to regroup, but a retreat to save his life."
+msgstr "Bu yeniden toparlanmak için değil, canını kurtarmak için bir geri çekilme."
+
+#: 桜ルート十日目-13.ks:277
+msgctxt "page17.1"
+msgid "The black Servant runs away from Archer and disappears into the trees."
+msgstr "Kara Hizmetkar Archer’dan kaçıp ağaçların arasında kayboluyor."
+
+#. ses: sak1013_rin_0010  (Rin)
+#: 桜ルート十日目-13.ks:281
+msgctxt "page18.0"
+msgid "“Nice job…! We don’t have to worry about getting overtaken now…!”"
+msgstr "“Aferin…! Artık yakalanmaktan endişe etmemize gerek yok…!”"
+
+#. ses: sak1013_rin_0020  (Rin)
+#: 桜ルート十日目-13.ks:290
+msgctxt "page19.0"
+msgid "“Thanks for the hard work, Archer. You’re tired right? You can return to spirit form and rest.”"
+msgstr "“Eline sağlık, Archer. Yorgunsun, değil mi? Ruh formuna dönüp dinlenebilirsin.”"
+
+#: 桜ルート十日目-13.ks:294
+msgctxt "page20.0"
+msgid "Tohsaka looks relieved."
+msgstr "Tohsaka rahatlamış görünüyor."
+
+#. ses: sak1013_arc_0080  (Archer)
+#: 桜ルート十日目-13.ks:296
+msgctxt "page20.1"
+msgid "“[line4]Rin!”"
+msgstr "“[line4]Rin!”"
+
+#: 桜ルート十日目-13.ks:298
+msgctxt "page20.2"
+msgid "Behind her…"
+msgstr "Arkasında…"
+
+#. ses: sak1013_shi_0030  (Shirou)
+#: 桜ルート十日目-13.ks:306
+msgctxt "page20.3"
+msgid "“[line4]Toh-”"
+msgstr "“[line4]Toh-”"
+
+#: 桜ルート十日目-13.ks:307
+msgctxt "page20.4"
+msgid "It appears, as if born from the trees’ shadows."
+msgstr "Ağaçların gölgelerinden doğmuş gibi beliriyor."
+
+#. ses: sak1013_rin_0030  (Rin)
+#: 桜ルート十日目-13.ks:312
+msgctxt "page21.0"
+msgid "“Huh, what?”"
+msgstr "“Ha, ne?”"
+
+#: 桜ルート十日目-13.ks:314
+msgctxt "page21.1"
+msgid "She looks behind her."
+msgstr "Arkasına bakıyor."
+
+#: 桜ルート十日目-13.ks:315
+msgctxt "page21.2"
+msgid "At the same time, the black shadow extends its tentacle and[line4]"
+msgstr "Aynı anda kara gölge dokunacını uzatıyor ve[line4]"
+
+#. ses: sak1013_shi_0040  (Shirou)
+#: 桜ルート十日目-13.ks:320
+msgctxt "page22.0"
+msgid "“Toh… saka[line4]”"
+msgstr "“Toh… saka[line4]”"
+
+#: 桜ルート十日目-13.ks:322
+msgctxt "page22.1"
+msgid "I won’t make it even if I run."
+msgstr "Koşsam bile yetişemem."
+
+#: 桜ルート十日目-13.ks:323
+msgctxt "page22.2"
+msgid "I’ll witness Tohsaka getting pierced by that black tentacle."
+msgstr "Tohsaka’nın o kara dokunaçla delinmesine tanık olacağım."
+
+#. ses: sak1013_arc_0090  (Archer)
+#: 桜ルート十日目-13.ks:340
+msgctxt "page23.0"
+msgid "“Guh[line4]”"
+msgstr "“Guh[line4]”"
+
+#: 桜ルート十日目-13.ks:342
+msgctxt "page23.1"
+msgid "But the one I actually see impaled is Archer, who pushes Tohsaka aside."
+msgstr "Ama gerçekte delindiğini gördüğüm kişi, Tohsaka’yı kenara iten Archer."
+
+#. ses: sak1013_rin_0040  (Rin)
+#: 桜ルート十日目-13.ks:352
+msgctxt "page24.0"
+msgid "“Huh……?”"
+msgstr "“Ha……?”"
+
+#: 桜ルート十日目-13.ks:354
+msgctxt "page24.1"
+msgid "Tohsaka looks up at Archer without comprehension."
+msgstr "Tohsaka anlamsızca Archer’a bakıyor."
+
+#: 桜ルート十日目-13.ks:357
+msgctxt "page25.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-13.ks:358
+msgctxt "page25.1"
+msgid "It’s the end for Archer."
+msgstr "Archer için son."
+
+#: 桜ルート十日目-13.ks:359
+msgctxt "page25.2"
+msgid "He’s still breathing, and he’s not bleeding much."
+msgstr "Hâlâ nefes alıyor ve fazla kanamıyor."
+
+#: 桜ルート十日目-13.ks:360
+msgctxt "page25.3"
+msgid "It should be possible for him to heal himself even if he is pierced, as long as it’s not fatal."
+msgstr "Ölümcül olmadığı sürece delinse bile kendini iyileştirebilmeli."
+
+#: 桜ルート十日目-13.ks:362
+msgctxt "page25.4"
+msgid "…But somehow, I understand that Archer cannot fight anymore."
+msgstr "…Ama nedense Archer’ın artık savaşamayacağını anlıyorum."
+
+#: 桜ルート十日目-13.ks:365
+msgctxt "page26.0"
+msgid "…That thing kills Servants."
+msgstr "…O şey Hizmetkarları öldürüyor."
+
+#: 桜ルート十日目-13.ks:366
+msgctxt "page26.1"
+msgid "No matter how strong a heroic spirit one is, one cannot beat that black shadow as long as one is summoned as a Servant."
+msgstr "Ne kadar güçlü bir Kahraman Ruh olursa olsun, Hizmetkar olarak çağrıldığı sürece o kara gölgeyi yenemez."
+
+#: 桜ルート十日目-13.ks:367
+msgctxt "page26.2"
+msgid "I vaguely comprehend that fact for some reason."
+msgstr "Bu gerçeği nedense belli belirsiz kavrıyorum."
+
+#. ses: sak1013_rin_0050  (Rin)
+#: 桜ルート十日目-13.ks:372
+msgctxt "page27.0"
+msgid "“No way… What… are you doing… Archer?”"
+msgstr "“Olamaz… Ne… yapıyorsun… Archer?”"
+
+#: 桜ルート十日目-13.ks:373
+msgctxt "page27.1"
+msgid "…Tohsaka must have felt the same thing."
+msgstr "…Tohsaka da aynı şeyi hissetmiş olmalı."
+
+#: 桜ルート十日目-13.ks:375
+msgctxt "page27.2"
+msgid "She calls to Archer with a trembling voice, stands up unsteadily, and[line4]"
+msgstr "Titreyen bir sesle Archer’a sesleniyor, sendeleyerek ayağa kalkıyor ve[line4]"
+
+#. ses: sak1013_arc_0100  (Archer)
+#: 桜ルート十日目-13.ks:382
+msgctxt "page27.3"
+msgid "“Don’t come…! Run away, you fool…!”"
+msgstr "“Gelme…! Kaç, aptal…!”"
+
+#: 桜ルート十日目-13.ks:384
+msgctxt "page27.4"
+msgid "Archer’s shout stops her cold."
+msgstr "Archer’ın bağırışı onu olduğu yerde durduruyor."
+
+#: 桜ルート十日目-13.ks:408
+msgctxt "page28.0"
+msgid "[line3]The black shadow throbs."
+msgstr "[line3]Kara gölge zonkluyor."
+
+#: 桜ルート十日目-13.ks:410
+msgctxt "page28.1"
+msgid "The forest is dying."
+msgstr "Orman ölüyor."
+
+#: 桜ルート十日目-13.ks:411
+msgctxt "page28.2"
+msgid "All the magical energy here is being sucked by that shadow."
+msgstr "Buradaki tüm büyü enerjisi o gölge tarafından emiliyor."
+
+#: 桜ルート十日目-13.ks:414
+msgctxt "page29.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十日目-13.ks:415
+msgctxt "page29.1"
+msgid "For some stupid reason, it reminds me of a water balloon."
+msgstr "Aptalca bir sebeple bana su balonunu anımsatıyor."
+
+#: 桜ルート十日目-13.ks:416
+msgctxt "page29.2"
+msgid "It’s like putting more water into an already-full balloon."
+msgstr "Zaten dolu bir balona daha fazla su koymak gibi."
+
+#: 桜ルート十日目-13.ks:417
+msgctxt "page29.3"
+msgid "It’s expanding beyond capacity, and I get the bad image of it explo[line4]"
+msgstr "Kapasitesinin ötesinde şişiyor ve patlaya[line4] diye kötü bir görüntü geliyor aklıma"
+
+#. ses: sak1013_shi_0050  (Shirou)
+#: 桜ルート十日目-13.ks:421
+msgctxt "page30.0"
+msgid "“Crap.”"
+msgstr "“Eyvah.”"
+
+#: 桜ルート十日目-13.ks:422
+msgctxt "page30.1"
+msgid "We’ll get sucked up."
+msgstr "Emileceğiz."
+
+#: 桜ルート十日目-13.ks:423
+msgctxt "page30.2"
+msgid "If we stay here, we’ll be engulfed for sure."
+msgstr "Burada kalırsak kesinlikle yutulacağız."
+
+#: 桜ルート十日目-13.ks:424
+msgctxt "page30.3"
+msgid "…Archer pulls out the tentacle that pierced him and starts to run to Tohsaka."
+msgstr "…Archer kendisini delen dokunacı çekip çıkarıyor ve Tohsaka’ya doğru koşmaya başlıyor."
+
+#: 桜ルート十日目-13.ks:425
+msgctxt "page30.4"
+msgid "Then I[line4]"
+msgstr "O zaman ben[line4]"
+

@@ -1,0 +1,667 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-21.ks:11
+msgctxt "page0.0"
+msgid "We run up the stone steps."
+msgstr "Taş basamakları koşarak çıkıyoruz."
+
+#: 桜ルート五日目-21.ks:12
+msgctxt "page0.1"
+msgid "Saber is already armed."
+msgstr "Saber şimdiden silahlanmış."
+
+#: 桜ルート五日目-21.ks:15
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:16
+msgctxt "page1.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:17
+msgctxt "page1.2"
+msgid "We’re both straining our nerves in preparation for an enemy attack."
+msgstr "İkimiz de bir düşman saldırısına karşı sinirlerimizi geriyoruz."
+
+#: 桜ルート五日目-21.ks:18
+msgctxt "page1.3"
+msgid "The steps are long, and the wind is warm even though we’re near the mountaintop."
+msgstr "Basamaklar uzun ve dağın tepesine yakın olmamıza rağmen rüzgâr ılık."
+
+#: 桜ルート五日目-21.ks:21
+msgctxt "page2.0"
+msgid "According to Saber, this mountain has a boundary field that repels Servants."
+msgstr "Saber’a göre bu dağda Hizmetkarları geri püskürten bir Sınır Alanı var."
+
+#: 桜ルート五日目-21.ks:22
+msgctxt "page2.1"
+msgid "Servants will lose most of their power and magical energy if they enter the mountain from anywhere other than the front gate."
+msgstr "Hizmetkarlar dağa ön kapı dışında bir yerden girerlerse güçlerinin ve Büyü Enerjisinin çoğunu kaybedecekler."
+
+#: 桜ルート五日目-21.ks:23
+msgctxt "page2.2"
+msgid "Therefore, the only way we can enter is through the front gate, but…"
+msgstr "Dolayısıyla girebileceğimiz tek yol ön kapı ama…"
+
+#. ses: sak0521_shi_0000  (Shirou)
+#: 桜ルート五日目-21.ks:27
+msgctxt "page3.0"
+msgid "“…I thought they would be setting up an ambush. Do you sense a Servant around here, Saber?”"
+msgstr "“…Pusu kuracaklarını sanmıştım. Buralarda bir Hizmetkar hissediyor musun, Saber?”"
+
+#. ses: sak0521_sav_0000  (sav)
+#: 桜ルート五日目-21.ks:30
+msgctxt "page3.1"
+msgid "“No."
+msgstr "“Hayır."
+
+#. ses: sak0521_sav_0010  (sav)
+#: 桜ルート五日目-21.ks:32
+msgctxt "page3.2"
+msgid "There are no other Servants around[line4]”"
+msgstr "Etrafta başka Hizmetkar yok[line4]”"
+
+#: 桜ルート五日目-21.ks:34
+msgctxt "page3.3"
+msgid "Saber suddenly stops and looks down."
+msgstr "Saber birden duruyor ve aşağı bakıyor."
+
+#. ses: sak0521_shi_0010  (Shirou)
+#: 桜ルート五日目-21.ks:38
+msgctxt "page4.0"
+msgid "“Saber…? Did you see something?”"
+msgstr "“Saber…? Bir şey mi gördün?”"
+
+#. ses: sak0521_sav_0020  (sav)
+#: 桜ルート五日目-21.ks:41
+msgctxt "page4.1"
+msgid "“…No, it must be my imagination. I thought I saw a katana, but I cannot find it anywhere."
+msgstr "“…Hayır, hayalimde olmalı. Bir katana gördüğümü sandım ama hiçbir yerde bulamıyorum."
+
+#. ses: sak0521_sav_0030  (sav)
+#: 桜ルート五日目-21.ks:43
+msgctxt "page4.2"
+msgid "The mountain gate is not guarded. Let us go inside the temple.”"
+msgstr "Dağ kapısında nöbetçi yok. Tapınağa girelim.”"
+
+#: 桜ルート五日目-21.ks:47
+msgctxt "page5.0"
+msgid "Saber starts running again."
+msgstr "Saber yeniden koşmaya başlıyor."
+
+#: 桜ルート五日目-21.ks:48
+msgctxt "page5.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート五日目-21.ks:49
+msgctxt "page5.2"
+msgid "I tilt my head in wonder, but hurry to keep up with her."
+msgstr "Şaşkınlıkla başımı yana eğiyorum ama ona yetişmek için acele ediyorum."
+
+#: 桜ルート五日目-21.ks:61
+msgctxt "page6.0"
+msgid "…The compound is dead silent."
+msgstr "…Avlu ölüm sessizliğinde."
+
+#: 桜ルート五日目-21.ks:62
+msgctxt "page6.1"
+msgid "The wind is strong."
+msgstr "Rüzgâr sert esiyor."
+
+#: 桜ルート五日目-21.ks:63
+msgctxt "page6.2"
+msgid "All around is thick darkness."
+msgstr "Her yer koyu bir karanlıkla kaplı."
+
+#: 桜ルート五日目-21.ks:64
+msgctxt "page6.3"
+msgid "Despite the moon overhead, the terrible darkness remains."
+msgstr "Tepemizde ay olmasına rağmen o korkunç karanlık dağılmıyor."
+
+#: 桜ルート五日目-21.ks:73
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:74
+msgctxt "page7.1"
+msgid "I look up."
+msgstr "Yukarı bakıyorum."
+
+#: 桜ルート五日目-21.ks:75
+msgctxt "page7.2"
+msgid "The moon is there, of course."
+msgstr "Ay elbette orada."
+
+#: 桜ルート五日目-21.ks:76
+msgctxt "page7.3"
+msgid "Its rays shine down on the compound."
+msgstr "Işıkları avluya düşüyor."
+
+#: 桜ルート五日目-21.ks:77
+msgctxt "page7.4"
+msgid "But the area is still shrouded in darkness."
+msgstr "Ama çevre yine de karanlığa gömülü."
+
+#. ses: sak0521_shi_0020  (Shirou)
+#: 桜ルート五日目-21.ks:86
+msgctxt "page8.0"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#. ses: sak0521_sav_0040  (sav)
+#: 桜ルート五日目-21.ks:89
+msgctxt "page8.1"
+msgid "“Yes, something is wrong. No one would let us come this far without offering resistance. And[line3]this place is too quiet.”"
+msgstr "“Evet, bir şey ters. Hiç kimse direnç göstermeden bu kadar ilerlememize izin vermez. Üstelik[line3]burası çok sessiz.”"
+
+#. ses: sak0521_shi_0030  (Shirou)
+#: 桜ルート五日目-21.ks:91
+msgctxt "page8.2"
+msgid "“…Let’s go inside. The Ryuudou Temple has close to fifty people living in it."
+msgstr "“…İçeri girelim. Ryuudou Tapınağı’nda elliye yakın kişi yaşıyor."
+
+#. ses: sak0521_shi_0040  (Shirou)
+#: 桜ルート五日目-21.ks:93
+msgctxt "page8.3"
+msgid "It can’t be this quiet.”"
+msgstr "Bu kadar sessiz olamaz.”"
+
+#: 桜ルート五日目-21.ks:97
+msgctxt "page9.0"
+msgid "We head for the temple."
+msgstr "Tapınağa yöneliyoruz."
+
+#: 桜ルート五日目-21.ks:98
+msgctxt "page9.1"
+msgid "[line3]There’s no one around."
+msgstr "[line3]Etrafta kimse yok."
+
+#: 桜ルート五日目-21.ks:99
+msgctxt "page9.2"
+msgid "After confirming that the compound is empty, we go inside."
+msgstr "Avlunun boş olduğunu doğruladıktan sonra içeri giriyoruz."
+
+#: 桜ルート五日目-21.ks:108
+msgctxt "page10.0"
+msgid "[line3]Everyone in the temple is sleeping."
+msgstr "[line3]Tapınaktaki herkes uyuyor."
+
+#: 桜ルート五日目-21.ks:109
+msgctxt "page10.1"
+msgid "They do not even twitch."
+msgstr "Kıpırdamıyorlar bile."
+
+#: 桜ルート五日目-21.ks:110
+msgctxt "page10.2"
+msgid "They don’t react even when we touch them."
+msgstr "Onlara dokunsak da tepki vermiyorlar."
+
+#: 桜ルート五日目-21.ks:111
+msgctxt "page10.3"
+msgid "All the monks, without exception, are weakened."
+msgstr "Bütün keşişler, istisnasız, güçten düşmüş."
+
+#: 桜ルート五日目-21.ks:112
+msgctxt "page10.4"
+msgid "No matter how hard we try to rouse them, they just lie there, breathing peacefully as if enjoying a dream."
+msgstr "Onları uyandırmak için ne kadar uğraşsak da öylece yatıp bir rüya görüyormuş gibi huzurla nefes alıyorlar."
+
+#: 桜ルート五日目-21.ks:116
+msgctxt "page11.0"
+msgid "Of course, my classmate is among them."
+msgstr "Elbette sınıf arkadaşım da aralarında."
+
+#: 桜ルート五日目-21.ks:117
+msgctxt "page11.1"
+msgid "Ryuudou Issei is sleeping peacefully as well."
+msgstr "Ryuudou Issei de huzurla uyuyor."
+
+#: 桜ルート五日目-21.ks:120
+msgctxt "page12.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:121
+msgctxt "page12.1"
+msgid "We quickly move across the wooden hallway."
+msgstr "Ahşap koridordan hızla geçiyoruz."
+
+#: 桜ルート五日目-21.ks:122
+msgctxt "page12.2"
+msgid "…It’s because Saber felt a presence."
+msgstr "…Çünkü Saber bir varlık hissetti."
+
+#: 桜ルート五日目-21.ks:123
+msgctxt "page12.3"
+msgid "Saber pointed toward the main temple building."
+msgstr "Saber ana tapınak binasını işaret etti."
+
+#: 桜ルート五日目-21.ks:124
+msgctxt "page12.4"
+msgid "The Master responsible for this disaster is there."
+msgstr "Bu felaketin sorumlusu olan Efendi orada."
+
+#: 桜ルート五日目-21.ks:132
+msgctxt "page13.0"
+msgid "We step into the shrine."
+msgstr "Türbeye adım atıyoruz."
+
+#: 桜ルート五日目-21.ks:139
+msgctxt "page13.1"
+msgid "The first thing we see is the red blood spreading on the floor."
+msgstr "İlk gördüğümüz şey, zemine yayılan kırmızı kan."
+
+#. ses: sak0521_shi_0050  (Shirou)
+#: 桜ルート五日目-21.ks:144
+msgctxt "page14.0"
+msgid "“…!?”"
+msgstr "“…!?”"
+
+#: 桜ルート五日目-21.ks:145
+msgctxt "page14.1"
+msgid "The center of the temple is wet with blood."
+msgstr "Tapınağın ortası kanla ıslanmış."
+
+#: 桜ルート五日目-21.ks:146
+msgctxt "page14.2"
+msgid "There is a man lying there as well."
+msgstr "Orada yatan bir adam da var."
+
+#: 桜ルート五日目-21.ks:147
+msgctxt "page14.3"
+msgid "His chest must be pierced, as the man is dyeing the floor red."
+msgstr "Göğsü delinmiş olmalı, adam zemini kırmızıya boyuyor."
+
+#: 桜ルート五日目-21.ks:150
+msgctxt "page15.0"
+msgid "The wound is fatal, and the man has lost enough blood to die."
+msgstr "Yara ölümcül ve adam ölmeye yetecek kadar kan kaybetmiş."
+
+#: 桜ルート五日目-21.ks:151
+msgctxt "page15.1"
+msgid "He’s already dead."
+msgstr "Çoktan ölmüş."
+
+#: 桜ルート五日目-21.ks:152
+msgctxt "page15.2"
+msgid "I know this man, and it seems he was Master to the one standing beside his body."
+msgstr "Bu adamı tanıyorum ve görünüşe göre cesedinin yanında duran Hizmetkarın Efendisiymiş."
+
+#: 桜ルート五日目-21.ks:156
+msgctxt "page16.0"
+msgid "The Servant is looking down at her Master with a mysterious dagger in hand."
+msgstr "Hizmetkar elinde esrarengiz bir hançerle Efendisine bakıyor."
+
+#. ses: sak0521_shi_0060  (Shirou)
+#: 桜ルート五日目-21.ks:170
+msgctxt "page16.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート五日目-21.ks:171
+msgctxt "page16.2"
+msgid "Pain lances through my head, accompanied by a sense of apprehension."
+msgstr "Kafama bir ağrı saplanıyor, yanında da bir tedirginlik hissi."
+
+#: 桜ルート五日目-21.ks:172
+msgctxt "page16.3"
+msgid "It’s not that I’m scared of this scene."
+msgstr "Bu manzaradan korktuğumdan değil."
+
+#: 桜ルート五日目-21.ks:175
+msgctxt "page17.0"
+msgid "That[line4]"
+msgstr "O[line4]"
+
+#: 桜ルート五日目-21.ks:183
+msgctxt "page17.1"
+msgid "That dagger is ominous."
+msgstr "O hançer uğursuz."
+
+#: 桜ルート五日目-21.ks:184
+msgctxt "page17.2"
+msgid "It seems Saber does not feel anything, but I can tell that the dagger has dreadful power."
+msgstr "Görünüşe göre Saber hiçbir şey hissetmiyor ama hançerin korkunç bir gücü olduğunu anlayabiliyorum."
+
+#. ses: sak0521_sav_0050  (sav)
+#: 桜ルート五日目-21.ks:193
+msgctxt "page18.0"
+msgid "“Caster…!”"
+msgstr "“Caster…!”"
+
+#: 桜ルート五日目-21.ks:194
+msgctxt "page18.1"
+msgid "Saber readies herself."
+msgstr "Saber kendini hazırlıyor."
+
+#: 桜ルート五日目-21.ks:196
+msgctxt "page18.2"
+msgid "The Servant in a purple robe, Caster, does not answer."
+msgstr "Mor cübbeli Hizmetkar, Caster, cevap vermiyor."
+
+#: 桜ルート五日目-21.ks:197
+msgctxt "page18.3"
+msgid "I don’t know if Saber took it as an opening or as an insult…"
+msgstr "Saber bunu bir fırsat mı yoksa hakaret mi olarak aldı bilmiyorum…"
+
+#: 桜ルート五日目-21.ks:199
+msgctxt "page18.4"
+msgid "But she tries to charge[line4]"
+msgstr "Ama saldırmaya çalışıyor[line4]"
+
+#. ses: sak0521_shi_0070  (Shirou)
+#: 桜ルート五日目-21.ks:204
+msgctxt "page19.0"
+msgid "“No, hold on, Saber…!”"
+msgstr "“Hayır, dur Saber…!”"
+
+#. ses: sak0521_sav_0060  (sav)
+#: 桜ルート五日目-21.ks:207
+msgctxt "page19.1"
+msgid "“Shirou…!? Why are you stopping me? This is our best chance to defeat Cast[line4]”"
+msgstr "“Shirou…!? Neden beni durduruyorsun? Bu Caster’ı yenmek için en iyi fırsatımız[line4]”"
+
+#. ses: sak0521_shi_0080  (Shirou)
+#: 桜ルート五日目-21.ks:211
+msgctxt "page20.0"
+msgid "“No, just don’t go near that dagger…! That thing can break contracts. It might even cut the bond between a Servant and a Master.”"
+msgstr "“Hayır, sadece o hançere yaklaşma…! O şey sözleşmeleri bozabiliyor. Bir Hizmetkar ile Efendi arasındaki bağı bile kesebilir.”"
+
+#. ses: sak0521_sav_0070  (sav)
+#: 桜ルート五日目-21.ks:218
+msgctxt "page20.1"
+msgid "“Then[line3]Caster killed her own Master?”"
+msgstr "“Yani[line3]Caster kendi Efendisini mi öldürdü?”"
+
+#: 桜ルート五日目-21.ks:221
+msgctxt "page21.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート五日目-21.ks:222
+msgctxt "page21.1"
+msgid "I don’t know if she did."
+msgstr "Öyle yaptı mı bilmiyorum."
+
+#: 桜ルート五日目-21.ks:223
+msgctxt "page21.2"
+msgid "But I’m sure the dagger she’s holding has unearthly power."
+msgstr "Ama elindeki hançerin dünya dışı bir gücü olduğundan eminim."
+
+#. ses: sak0521_sav_0080  (sav)
+#: 桜ルート五日目-21.ks:227
+msgctxt "page22.0"
+msgid "“Caster[line3]you killed your own master…!!”"
+msgstr "“Caster[line3]kendi Efendini öldürdün…!!”"
+
+#: 桜ルート五日目-21.ks:232
+msgctxt "page22.1"
+msgid "Saber rushes in with an angry roar."
+msgstr "Saber öfkeli bir kükremeyle hücuma geçiyor."
+
+#: 桜ルート五日目-21.ks:234
+msgctxt "page22.2"
+msgid "…Caster turns around."
+msgstr "…Caster arkasını dönüyor."
+
+#: 桜ルート五日目-21.ks:235
+msgctxt "page22.3"
+msgid "With her vigor gone, she looks more like a ghost than a heroic spirit."
+msgstr "Canlılığı gitmiş, bir Kahraman Ruhtan çok bir hayalete benziyor."
+
+#: 桜ルート五日目-21.ks:246
+msgctxt "page23.0"
+msgid "The sword flashes through the air."
+msgstr "Kılıç havayı yarıp geçiyor."
+
+#: 桜ルート五日目-21.ks:247
+msgctxt "page23.1"
+msgid "It slices the robe, but Caster manages to jump back."
+msgstr "Cübbeyi kesiyor ama Caster geriye sıçramayı başarıyor."
+
+#. ses: sak0521_cas_0000  (Caster)
+#: 桜ルート五日目-21.ks:257
+msgctxt "page24.0"
+msgid "“[line3]Saber…?"
+msgstr "“[line3]Saber…?"
+
+#. ses: sak0521_cas_0010  (Caster)
+#: 桜ルート五日目-21.ks:259
+msgctxt "page24.1"
+msgid "I see. You must have come to finish me off. I don’t know whose plot this is, but he is quite thorough.”"
+msgstr "Anlıyorum. Beni bitirmeye gelmiş olmalısın. Bunun kimin planı olduğunu bilmiyorum ama oldukça titiz biri.”"
+
+#. ses: sak0521_sav_0090  (sav)
+#: 桜ルート五日目-21.ks:264
+msgctxt "page25.0"
+msgid "“Silence. I do not want anything from a person who betrayed her master. Regret your actions and take your punishment.”"
+msgstr "“Sus. İhanet eden birinden hiçbir şey istemiyorum. Yaptıklarına pişman ol ve cezanı çek.”"
+
+#. ses: sak0521_cas_0020  (Caster)
+#: 桜ルート五日目-21.ks:267
+msgctxt "page25.1"
+msgid "“Hah[line3]I killed my Master? I killed Souichirou-sama?"
+msgstr "“Hah[line3]Ben Efendimi öldürdüm? Souichirou-sama’yı ben mi öldürdüm?"
+
+#. ses: sak0521_cas_0030  (Caster)
+#: 桜ルート五日目-21.ks:269
+msgctxt "page25.2"
+msgid "Fuh[line3]haha, ahahahahaha! That is funny! Perhaps I should have done so, if it was going to turn out like this…!”"
+msgstr "Fuh[line3]haha, ahahahahaha! Ne komik! Belki de böyle olacaksa gerçekten öldürmeliydim…!”"
+
+#: 桜ルート五日目-21.ks:272
+msgctxt "page26.0"
+msgid "She starts laughing [if exp=sf.gtext=='realta']as if coughing up blood[else]maniacally[endif]."
+msgstr "[if exp=sf.gtext=='realta']Kan öksürüyormuş gibi[else]Çılgınca[endif] gülmeye başlıyor."
+
+#: 桜ルート五日目-21.ks:273
+msgctxt "page26.1"
+msgid "The black-robed magus puts her dagger away and points at Saber."
+msgstr "Siyah cübbeli büyücü hançerini kaldırıp Saber’ı işaret ediyor."
+
+#. ses: sak0521_cas_0040  (Caster)
+#: 桜ルート五日目-21.ks:278
+msgctxt "page27.0"
+msgid "“[line3]You’re an eyesore, Saber. Disappear along with your master.”"
+msgstr "“[line3]Gözüme batıyorsun, Saber. Efendinle birlikte yok ol.”"
+
+#: 桜ルート五日目-21.ks:280
+msgctxt "page27.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:282
+msgctxt "page27.2"
+msgid "Saber does not even need to answer."
+msgstr "Saber’ın cevap vermesine bile gerek yok."
+
+#: 桜ルート五日目-21.ks:283
+msgctxt "page27.3"
+msgid "She raises her sword without hesitation."
+msgstr "Tereddütsüz kılıcını kaldırıyor."
+
+#: 桜ルート五日目-21.ks:321
+msgctxt "page28.0"
+msgid "…Caster disappears."
+msgstr "…Caster yok oluyor."
+
+#: 桜ルート五日目-21.ks:322
+msgctxt "page28.1"
+msgid "The battle between the two could not be called a battle."
+msgstr "İkisinin arasındaki çarpışmaya savaş denemezdi."
+
+#: 桜ルート五日目-21.ks:326
+msgctxt "page29.0"
+msgid "Caster’s magic was supreme, but it did no good against Saber, who has high magic resistance."
+msgstr "Caster’ın büyüsü üstündü ama yüksek büyü direncine sahip Saber’a karşı işe yaramadı."
+
+#: 桜ルート五日目-21.ks:327
+msgctxt "page29.1"
+msgid "Saber nullified every magic Caster used and killed her in one blow."
+msgstr "Saber, Caster’ın kullandığı her büyüyü etkisiz kıldı ve onu tek vuruşta öldürdü."
+
+#. ses: sak0521_sav_0100  (sav)
+#: 桜ルート五日目-21.ks:332
+msgctxt "page30.0"
+msgid "“I have defeated Caster. Please give me your order, Master.”"
+msgstr "“Caster’ı yendim. Lütfen emrini ver, Efendim.”"
+
+#. ses: sak0521_shi_0090  (Shirou)
+#: 桜ルート五日目-21.ks:334
+msgctxt "page30.1"
+msgid "“Eh[line3]? O-Oh. …Well, we can’t do anything here. Let’s contact the hospital… no, Kotomine first. We should be able to save the people here that way.”"
+msgstr "“Ha[line3]? A-Ah. …Şey, burada yapabileceğimiz bir şey yok. Hastaneyle iletişime geçelim… hayır, önce Kotomine’yle. Böylece buradaki insanları kurtarabiliriz.”"
+
+#: 桜ルート五日目-21.ks:337
+msgctxt "page31.0"
+msgid "…But we can’t save the corpse in front of us."
+msgstr "…Ama önümüzdeki cesedi kurtaramayız."
+
+#: 桜ルート五日目-21.ks:338
+msgctxt "page31.1"
+msgid "Caster has disappeared, leaving only her Master’s corpse at our feet."
+msgstr "Caster yok oldu, ayaklarımızın dibinde yalnızca Efendisinin cesedi kaldı."
+
+#: 桜ルート五日目-21.ks:339
+msgctxt "page31.2"
+msgid "…His death will likely be kept a secret."
+msgstr "…Ölümü büyük ihtimalle gizli tutulacak."
+
+#: 桜ルート五日目-21.ks:340
+msgctxt "page31.3"
+msgid "Nobody will know what happened to him, and he will disappear from everyone’s memory."
+msgstr "Ona ne olduğunu kimse bilmeyecek ve herkesin hafızasından silinecek."
+
+#. ses: sak0521_sav_0110  (sav)
+#: 桜ルート五日目-21.ks:345
+msgctxt "page32.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#. ses: sak0521_shi_0100  (Shirou)
+#: 桜ルート五日目-21.ks:347
+msgctxt "page32.1"
+msgid "“…I know. There are still four more Masters. We have no time to waste.”"
+msgstr "“…Biliyorum. Hâlâ dört Efendi daha var. Kaybedecek vaktimiz yok.”"
+
+#. ses: sak0521_sav_0120  (sav)
+#: 桜ルート五日目-21.ks:349
+msgctxt "page32.2"
+msgid "“That is a wise decision. I understand your feelings, but this is not the time for sentiment.”"
+msgstr "“Bu akıllıca bir karar. Hislerini anlıyorum ama şimdi duygusallığın sırası değil.”"
+
+#: 桜ルート五日目-21.ks:353
+msgctxt "page33.0"
+msgid "Saber turns and starts to walk."
+msgstr "Saber dönüp yürümeye başlıyor."
+
+#: 桜ルート五日目-21.ks:354
+msgctxt "page33.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:355
+msgctxt "page33.2"
+msgid "Engraving the sight of the corpse into my mind, I follow."
+msgstr "Cesedin görüntüsünü aklıma kazıyarak peşinden gidiyorum."
+
+#. ses: sak0521_shi_0110  (Shirou)
+#: 桜ルート五日目-21.ks:366
+msgctxt "page34.0"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 桜ルート五日目-21.ks:367
+msgctxt "page34.1"
+msgid "Wait…"
+msgstr "Dur…"
+
+#: 桜ルート五日目-21.ks:368
+msgctxt "page34.2"
+msgid "What was that…?"
+msgstr "O neydi…?"
+
+#. ses: sak0521_sav_0130  (sav)
+#: 桜ルート五日目-21.ks:373
+msgctxt "page35.0"
+msgid "“Shirou? Why did you stop?”"
+msgstr "“Shirou? Neden durdun?”"
+
+#. ses: sak0521_shi_0120  (Shirou)
+#: 桜ルート五日目-21.ks:375
+msgctxt "page35.1"
+msgid "“Eh… um. I felt someone’s gaze on me, like we’re being watched. Didn’t you feel it?”"
+msgstr "“Ha… şey. Üzerimde birinin bakışlarını hissettim, sanki izleniyoruz. Sen hissetmedin mi?”"
+
+#. ses: sak0521_sav_0140  (sav)
+#: 桜ルート五日目-21.ks:384
+msgctxt "page36.0"
+msgid "“No, I did not feel anything. We have already determined that there is nobody here. Is it not your imagination?”"
+msgstr "“Hayır, hiçbir şey hissetmedim. Burada kimsenin olmadığını zaten belirlemiştik. Hayal gücün olmasın?”"
+
+#. ses: sak0521_shi_0130  (Shirou)
+#: 桜ルート五日目-21.ks:386
+msgctxt "page36.1"
+msgid "“Uh… maybe. If you put it that way, I guess that’s right. Yeah, it must be just me.”"
+msgstr "“Şey… belki. Öyle deyince haklısın galiba. Evet, sadece bana öyle gelmiş olmalı.”"
+
+#. ses: sak0521_sav_0150  (sav)
+#: 桜ルート五日目-21.ks:391
+msgctxt "page37.0"
+msgid "“Then let us hurry. The people should wake up now that Caster is dead. It would be troublesome if somebody saw us here.”"
+msgstr "“O hâlde acele edelim. Caster öldüğüne göre insanlar şimdi uyanmalı. Birisi bizi burada görürse sorun olur.”"
+
+#: 桜ルート五日目-21.ks:394
+msgctxt "page38.0"
+msgid "…She’s right."
+msgstr "…Haklı."
+
+#: 桜ルート五日目-21.ks:395
+msgctxt "page38.1"
+msgid "Tonight will leave a bad taste in my mouth, but it should put an end to the mysterious coma incidents."
+msgstr "Bu gece ağzımda kötü bir tat bırakacak ama gizemli koma olaylarına son vermeli."
+
+#: 桜ルート五日目-21.ks:396
+msgctxt "page38.2"
+msgid "That should be good enough for tonight."
+msgstr "Bu gece için yeterli sayılır."
+
+#. ses: sak0521_shi_0140  (Shirou)
+#: 桜ルート五日目-21.ks:400
+msgctxt "page39.0"
+msgid "“All right. Let’s get out of here and contact Kotomine, then go home and rest.”"
+msgstr "“Pekâlâ. Buradan çıkıp Kotomine’yle iletişime geçelim, sonra eve gidip dinlenelim.”"
+
+#: 桜ルート五日目-21.ks:406
+msgctxt "page39.1"
+msgid "Saber nods in satisfaction and leaves the temple."
+msgstr "Saber memnuniyetle başını sallayıp tapınaktan çıkıyor."
+
+#: 桜ルート五日目-21.ks:409
+msgctxt "page40.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-21.ks:410
+msgctxt "page40.1"
+msgid "I follow after Saber, even though it’s really hard for me to leave this place."
+msgstr "Burayı terk etmek gerçekten zor gelse de Saber’ın ardından gidiyorum."
+
+#: 桜ルート五日目-21.ks:411
+msgctxt "page40.2"
+msgid "…The man who used to be a Master lies silently in this holy place."
+msgstr "…Eskiden Efendi olan adam bu kutsal yerde sessizce yatıyor."
+

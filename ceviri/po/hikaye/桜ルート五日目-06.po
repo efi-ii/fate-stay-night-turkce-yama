@@ -1,0 +1,71 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0506_shi_0000  (Shirou)
+#: 桜ルート五日目-06.ks:10
+msgctxt "page0.0"
+msgid "“[line3]I’m over it. My wound healed up, and you let me go."
+msgstr "“[line3]Geçti gitti. Yaram iyileşti ve beni bıraktın."
+
+#. ses: sak0506_shi_0010  (Shirou)
+#: 桜ルート五日目-06.ks:12
+msgctxt "page0.1"
+msgid "…But I won’t bring it up again if it bothers you. Is that okay?”"
+msgstr "…Ama seni rahatsız ediyorsa bir daha açmam. Tamam mı?”"
+
+#. ses: sak0506_iri_0000  (Illya)
+#: 桜ルート五日目-06.ks:17
+msgctxt "page1.0"
+msgid "“Oh… yeah. Um, so you’re not mad, Shirou…?”"
+msgstr "“Oh… evet. Şey, yani kızgın değilsin, Shirou…?”"
+
+#. ses: sak0506_shi_0020  (Shirou)
+#: 桜ルート五日目-06.ks:19
+msgctxt "page1.1"
+msgid "“I probably should be mad, but I’m not for some reason."
+msgstr "“Muhtemelen kızgın olmalıyım ama nedense değilim."
+
+#. ses: sak0506_shi_0030  (Shirou)
+#: 桜ルート五日目-06.ks:21
+msgctxt "page1.2"
+msgid "Actually, I want to talk to you now.”"
+msgstr "Aslında şimdi seninle konuşmak istiyorum.”"
+
+#: 桜ルート五日目-06.ks:29
+msgctxt "page2.0"
+msgid "She was about to cry, but now she smiles."
+msgstr "Ağlamak üzereydi ama şimdi gülümsüyor."
+
+#: 桜ルート五日目-06.ks:31
+msgctxt "page2.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-06.ks:32
+msgctxt "page2.2"
+msgid "That smile makes me happy as well."
+msgstr "O gülümseme beni de mutlu ediyor."
+
+#: 桜ルート五日目-06.ks:33
+msgctxt "page2.3"
+msgid "I don’t feel any hostility from her."
+msgstr "Ondan hiçbir düşmanlık hissetmiyorum."
+
+#: 桜ルート五日目-06.ks:34
+msgctxt "page2.4"
+msgid "Then I should stop thinking like a Master."
+msgstr "O zaman bir Efendi gibi düşünmeyi bırakmalıyım."
+
+#: 桜ルート五日目-06.ks:35
+msgctxt "page2.5"
+msgid "I guess I’ll have to talk with her, just like she wants[line4]"
+msgstr "Sanırım tıpkı onun istediği gibi onunla konuşmak zorunda kalacağım[line4]"
+

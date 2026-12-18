@@ -1,0 +1,779 @@
+# Fate/stay night Realta Nua - タイガー道場すぺしゃる.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn タイガー道場すぺしゃる.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: tigsp_dtg_0000  (dtg)
+#: タイガー道場すぺしゃる.ks:17
+msgctxt "page0.0"
+msgid "Thank you for your hard work."
+msgstr "Emeğiniz için teşekkürler."
+
+#. ses: tigsp_dtg_0010  (dtg)
+#: タイガー道場すぺしゃる.ks:19
+msgctxt "page0.1"
+msgid "Congratulations on clearing the main story and collecting all the Tiger Stamps."
+msgstr "Ana hikâyeyi bitirip tüm Kaplan Damgalarını topladığınız için tebrikler."
+
+#. ses: tigsp_dir_0000  (dir)
+#: タイガー道場すぺしゃる.ks:23
+msgctxt "page0.2"
+msgid "Congratulations!"
+msgstr "Tebrikler!"
+
+#. ses: tigsp_dtg_0020  (dtg)
+#: タイガー道場すぺしゃる.ks:27
+msgctxt "page0.3"
+msgid "Welcome to the Tiger Dojo Special that rewards you for clearing the long story of Fate and completing the Tiger Stamps!"
+msgstr "Fate'in uzun hikâyesini bitirmeniz ve Kaplan Damgalarını tamamlamanızın ödülü olan Kaplan Dojo Özel'e hoş geldiniz!"
+
+#. ses: tigsp_dtg_0030  (dtg)
+#: タイガー道場すぺしゃる.ks:30
+msgctxt "page0.4"
+msgid "I have nothing to say if you’ve played this game to this degree."
+msgstr "Bu oyunu bu dereceye kadar oynadıysanız diyecek hiçbir şeyim yok."
+
+#. ses: tigsp_dtg_0040  (dtg)
+#: タイガー道場すぺしゃる.ks:32
+msgctxt "page0.5"
+msgid "Yes, you can go anywhere, sir!"
+msgstr "Evet, istediğiniz her yere gidebilirsiniz, efendim!"
+
+#. ses: tigsp_dir_0010  (dir)
+#: タイガー道場すぺしゃる.ks:36
+msgctxt "page0.6"
+msgid "Yeah, we can finally say goodbye to mouse-clicking hell."
+msgstr "Evet, sonunda fare tıklama cehennemine elveda diyebiliriz."
+
+#. ses: tigsp_dir_0020  (dir)
+#: タイガー道場すぺしゃる.ks:38
+msgctxt "page0.7"
+msgid "Well, we’re on our incentive trip and are at Einzbern’s secret hot spring, the Valhalla Hot Spring."
+msgstr "Pekâlâ, ödül gezimizdeyiz ve Einzbernlerin gizli kaplıcası olan Valhalla Kaplıcasındayız."
+
+#. ses: tigsp_dir_0030  (dir)
+#: タイガー道場すぺしゃる.ks:41
+msgctxt "page0.8"
+msgid "How do you like the hot spring, Taiga?"
+msgstr "Kaplıcayı nasıl buldun, Taiga?"
+
+#. ses: tigsp_dtg_0050  (dtg)
+#: タイガー道場すぺしゃる.ks:50
+msgctxt "page0.9"
+msgid "It’s great. It’s really relaxing."
+msgstr "Harika. Gerçekten çok rahatlatıcı."
+
+#. ses: tigsp_dtg_0060  (dtg)
+#: タイガー道場すぺしゃる.ks:52
+msgctxt "page0.10"
+msgid "I feel like I’ll go to heaven if I relax a little too much."
+msgstr "Biraz fazla gevşersem cennete gidecekmişim gibi hissediyorum."
+
+#. ses: tigsp_dir_0040  (dir)
+#: タイガー道場すぺしゃる.ks:60
+msgctxt "page0.11"
+msgid "Right? The benefits of this hot spring include relieving fatigue and sending souls to heaven."
+msgstr "Değil mi? Bu kaplıcanın faydaları arasında yorgunluğu gidermek ve ruhları cennete göndermek de var."
+
+#. ses: tigsp_dir_0050  (dir)
+#: タイガー道場すぺしゃる.ks:62
+msgctxt "page0.12"
+msgid "You won’t be able to come back if you drop your guard."
+msgstr "Gardını düşürürsen bir daha geri dönemezsin."
+
+#. ses: tigsp_dtg_0070  (dtg)
+#: タイガー道場すぺしゃる.ks:71
+msgctxt "page0.13"
+msgid "Huh……!?"
+msgstr "Ha……!?"
+
+#. ses: tigsp_dtg_0080  (dtg)
+#: タイガー道場すぺしゃる.ks:73
+msgctxt "page0.14"
+msgid "I think I saw a butter field…!"
+msgstr "Sanırım bir tereyağı tarlası gördüm…!"
+
+#. ses: tigsp_dtg_0090  (dtg)
+#: タイガー道場すぺしゃる.ks:75
+msgctxt "page0.15"
+msgid "That was close. I shouldn’t sleep in the bath."
+msgstr "Ucuz atlattım. Banyoda uyumamalıyım."
+
+#. ses: tigsp_dtg_0100  (dtg)
+#: タイガー道場すぺしゃる.ks:81
+msgctxt "page0.16"
+msgid "Well this is the grand finale of the Tiger Dojo."
+msgstr "Neyse, bu Kaplan Dojo'nun büyük finali."
+
+#. ses: tigsp_dtg_0110  (dtg)
+#: タイガー道場すぺしゃる.ks:83
+msgctxt "page0.17"
+msgid "We will now hold a review meeting to wrap up Fate."
+msgstr "Şimdi Fate'i toparlamak için bir değerlendirme toplantısı yapacağız."
+
+#. ses: tigsp_dir_0060  (dir)
+#: タイガー道場すぺしゃる.ks:92
+msgctxt "page0.18"
+msgid "Hey, it’s boring to be scolded until the very end."
+msgstr "Hey, en sonuna kadar azarlanmak sıkıcı oluyor."
+
+#. ses: tigsp_dir_0070  (dir)
+#: タイガー道場すぺしゃる.ks:94
+msgctxt "page0.19"
+msgid "We’re at a hot spring, so let’s just stick to talking about what happened."
+msgstr "Kaplıcadayız, o yüzden sadece olan bitenden konuşmakla yetinelim."
+
+#. ses: tigsp_dtg_0120  (dtg)
+#: タイガー道場すぺしゃる.ks:101
+msgctxt "page0.20"
+msgid "Huh!? I’m being expostulated by an underage loli-girl?"
+msgstr "Ha!? Reşit olmayan bir loli kız tarafından mı uyarılıyorum?"
+
+#. ses: tigsp_dtg_0130  (dtg)
+#: タイガー道場すぺしゃる.ks:107
+msgctxt "page0.21"
+msgid "But you’re right. The hot spring feels good. Review meetings are what lions do [heart]"
+msgstr "Ama haklısın. Kaplıca iyi geliyor. Değerlendirme toplantıları aslanların işidir [heart]"
+
+#. ses: tigsp_dtg_0140  (dtg)
+#: タイガー道場すぺしゃる.ks:110
+msgctxt "page0.22"
+msgid "Yeah, I contemplate my actions. Let’s look back at what’s happened without thinking about anything."
+msgstr "Evet, yaptıklarım üzerine düşünüyorum. Hiçbir şey düşünmeden olan bitene dönüp bir bakalım."
+
+#. ses: tigsp_dtg_0150  (dtg)
+#: タイガー道場すぺしゃる.ks:115
+msgctxt "page0.23"
+msgid "So, what was your favorite part of the main story?"
+msgstr "Ee, ana hikâyede en sevdiğin kısım hangisiydi?"
+
+#. ses: tigsp_dir_0080  (dir)
+#: タイガー道場すぺしゃる.ks:121
+msgctxt "page0.24"
+msgid "Me? Hmm, I’ll say the part where I got killed in Rin’s route. There wasn’t a CG there, but they added one later on."
+msgstr "Ben mi? Hım, Rin'in rotasında öldürüldüğüm kısım derim. Orada bir CG yoktu ama sonradan bir tane eklediler."
+
+#. ses: tigsp_dtg_0160  (dtg)
+#: タイガー道場すぺしゃる.ks:127
+msgctxt "page0.25"
+msgid "Oh, the one where you get your heart ripped out? Yeah, my heart skipped on that scene."
+msgstr "Oh, kalbinin söküldüğü sahne mi? Evet, o sahnede benim de kalbim tekledi."
+
+#. ses: tigsp_dir_0090  (dir)
+#: タイガー道場すぺしゃる.ks:134
+msgctxt "page0.26"
+msgid "Why don’t you just die like that?"
+msgstr "Sen de öylece ölüp gitsene?"
+
+#. ses: tigsp_dir_0100  (dir)
+#: タイガー道場すぺしゃる.ks:136
+msgctxt "page0.27"
+msgid "I’m talking about the CG of me and Berserker."
+msgstr "Benimle Berserker'ın olduğu CG'den bahsediyorum."
+
+#. ses: tigsp_dir_0110  (dir)
+#: タイガー道場すぺしゃる.ks:139
+msgctxt "page0.28"
+msgid "By the way, the one you’re talking about is a mysterious CG that was the top candidate to be dumped, but was completed and inserted before everyone realized it."
+msgstr "Bu arada, senin bahsettiğin o gizemli CG, çöpe atılmaya en büyük adaydı ama herkes farkına bile varmadan tamamlanıp oyuna eklendi."
+
+#. ses: tigsp_dtg_0170  (dtg)
+#: タイガー道場すぺしゃる.ks:145
+msgctxt "page0.29"
+msgid "I-I see."
+msgstr "A-Anlıyorum."
+
+#. ses: tigsp_dtg_0180  (dtg)
+#: タイガー道場すぺしゃる.ks:148
+msgctxt "page0.30"
+msgid "That’s weird. So they kept such a nasty CG and dumped the one where I transform using the God of Babylonia’s power to fight one-on-one against Angra Mainyu?"
+msgstr "Bu tuhaf. Yani o kadar iğrenç bir CG'yi tutup, benim Babil Tanrısının gücüyle dönüşüp Angra Mainyu'ya karşı bire bir dövüştüğüm CG'yi mi çöpe attılar?"
+
+#. ses: tigsp_dir_0120  (dir)
+#: タイガー道場すぺしゃる.ks:152
+msgctxt "page0.31"
+msgid "[line3]Hey, Taiga. It doesn’t matter, but it’s Jaguar Man that transforms using the God of Babylonia’s power. It’s not tiger."
+msgstr "[line3]Hey, Taiga. Önemli değil ama Babil Tanrısının gücüyle dönüşen Jaguar Man. Kaplan değil."
+
+#. ses: tigsp_dtg_0190  (dtg)
+#: タイガー道場すぺしゃる.ks:161
+msgctxt "page0.32"
+msgid "What!? No way! But that tiger with the mantle has these really cute whiskers!"
+msgstr "Ne!? Olamaz! Ama pelerinli o kaplanın çok şirin bıyıkları var!"
+
+#. ses: tigsp_dir_0130  (dir)
+#: タイガー道場すぺしゃる.ks:165
+msgctxt "page0.33"
+msgid "If having whiskers makes you a tiger, even Mobi** Suits will be tigers."
+msgstr "Bıyıklı olmak seni kaplan yapıyorsa, Mobi** Suit'ler bile kaplan olur."
+
+#. ses: tigsp_dtg_0200  (dtg)
+#: タイガー道場すぺしゃる.ks:169
+msgctxt "page0.34"
+msgid "Shock! It’s as shocking as finding out oshiruko and zenzai are two different kinds of food!"
+msgstr "Şok! Bu, oshiruko ve zenzai'nin iki farklı yiyecek olduğunu öğrenmek kadar şoke edici!"
+
+#. ses: tigsp_dir_0140  (dir)
+#: タイガー道場すぺしゃる.ks:173
+msgctxt "page0.35"
+msgid "Sigh… I’ve been wondering, but why are you concerned about tigers?"
+msgstr "Of… Merak edip duruyordum, ama kaplanlarla derdin ne senin?"
+
+#. ses: tigsp_dir_0150  (dir)
+#: タイガー道場すぺしゃる.ks:176
+msgctxt "page0.36"
+msgid "You don’t like being called Tiger, but the clothes you wear have tiger patterns. Do you like them or not?"
+msgstr "Sana Kaplan denmesinden hoşlanmıyorsun ama giydiğin kıyafetlerde kaplan deseni var. Seviyor musun sevmiyor musun?"
+
+#. ses: tigsp_dtg_0210  (dtg)
+#: タイガー道場すぺしゃる.ks:183
+msgctxt "page0.37"
+msgid "Hm. I love them and detest them at the same time."
+msgstr "Hım. Onları hem çok seviyorum hem de onlardan nefret ediyorum."
+
+#. ses: tigsp_dir_0160  (dir)
+#: タイガー道場すぺしゃる.ks:187
+msgctxt "page0.38"
+msgid "……Well, okay. People have their tastes, so I won’t pursue the question."
+msgstr "……Eh, tamam. İnsanların zevkleri farklıdır, o yüzden soruyu uzatmayacağım."
+
+#. ses: tigsp_dir_0170  (dir)
+#: タイガー道場すぺしゃる.ks:189
+msgctxt "page0.39"
+msgid "So, what part of the main story is your favorite?"
+msgstr "Peki, ana hikâyede en sevdiğin kısım hangisi?"
+
+#. ses: tigsp_dtg_0220  (dtg)
+#: タイガー道場すぺしゃる.ks:195
+msgctxt "page0.40"
+msgid "Hmm. I like the opening movie."
+msgstr "Hım. Açılış videosunu seviyorum."
+
+#. ses: tigsp_dtg_0230  (dtg)
+#: タイガー道場すぺしゃる.ks:197
+msgctxt "page0.41"
+msgid "Especially the part where Fujimura Taiga shows up."
+msgstr "Özellikle de Fujimura Taiga'nın göründüğü kısmı."
+
+#. ses: tigsp_dir_0180  (dir)
+#: タイガー道場すぺしゃる.ks:201
+msgctxt "page0.42"
+msgid "I guess it was stupid of me to ask."
+msgstr "Sormam aptallıktı sanırım."
+
+#. ses: tigsp_dir_0190  (dir)
+#: タイガー道場すぺしゃる.ks:203
+msgctxt "page0.43"
+msgid "We won’t make any progress like this, so let’s go in order."
+msgstr "Böyle bir yere varamayacağız, o yüzden sırayla gidelim."
+
+#. ses: tigsp_dir_0200  (dir)
+#: タイガー道場すぺしゃる.ks:210
+msgctxt "page0.44"
+msgid "We’ll start out with the first part, Saber route."
+msgstr "İlk bölümle, Saber rotasıyla başlayacağız."
+
+#. ses: tigsp_dir_0210  (dir)
+#: タイガー道場すぺしゃる.ks:212
+msgctxt "page0.45"
+msgid "It’s a route that represents the game Fate, just like the route name “Fate” indicates."
+msgstr "Tıpkı rota adı “Fate”in işaret ettiği gibi, Fate oyununu temsil eden rota bu."
+
+#. ses: tigsp_dir_0220  (dir)
+#: タイガー道場すぺしゃる.ks:215
+msgctxt "page0.46"
+msgid "I have no complaint about this route because I have a big part and Taiga comes out in the ending."
+msgstr "Bu rotadan hiç şikâyetim yok çünkü büyük bir rolüm var ve Taiga da finalde görünüyor."
+
+#. ses: tigsp_dtg_0240  (dtg)
+#: タイガー道場すぺしゃる.ks:221
+msgctxt "page0.47"
+msgid "Yeah. I was one of the main heroines back then. Time sure is cruel. Fufufu. I should kill the guy who wrote the story [heart]"
+msgstr "Evet. O zamanlar ana kadın kahramanlardan biriydim. Zaman gerçekten acımasız. Fufufu. Hikâyeyi yazan herifi öldürmeliyim [heart]"
+
+#. ses: tigsp_dir_0230  (dir)
+#: タイガー道場すぺしゃる.ks:227
+msgctxt "page0.48"
+msgid "Okay, don’t feel sorry for yourself."
+msgstr "Tamam, kendine acıyıp durma."
+
+#. ses: tigsp_dir_0240  (dir)
+#: タイガー道場すぺしゃる.ks:229
+msgctxt "page0.49"
+msgid "The purpose of Saber’s route is to give the details of the Holy Grail War with the main focus on Saber."
+msgstr "Saber'ın rotasındaki amaç, ana odak noktası Saber olacak şekilde Kutsal Kase Savaşının ayrıntılarını vermek."
+
+#. ses: tigsp_dir_0250  (dir)
+#: タイガー道場すぺしゃる.ks:232
+msgctxt "page0.50"
+msgid "It’s a standard story intended for beginner Masters."
+msgstr "Yeni başlayan Efendiler için hazırlanmış standart bir hikâye."
+
+#. ses: tigsp_dtg_0250  (dtg)
+#: タイガー道場すぺしゃる.ks:238
+msgctxt "page0.51"
+msgid "You were one of the bosses too."
+msgstr "Sen de bosslardan biriydin."
+
+#. ses: tigsp_dtg_0260  (dtg)
+#: タイガー道場すぺしゃる.ks:240
+msgctxt "page0.52"
+msgid "Shirou had to part with Saber-chan, but this should make him stronger…"
+msgstr "Shirou, Saber-chan'dan ayrılmak zorunda kaldı ama bu onu daha güçlü yapmalı…"
+
+#. ses: tigsp_dtg_0270  (dtg)
+#: タイガー道場すぺしゃる.ks:245
+msgctxt "page0.53"
+msgid "…Wait."
+msgstr "…Dur."
+
+#. ses: tigsp_dtg_0280  (dtg)
+#: タイガー道場すぺしゃる.ks:247
+msgctxt "page0.54"
+msgid "Does that mean there’s a big danger of Shirou becoming Archer-san in this route?"
+msgstr "Bu, o rotada Shirou'nun Archer-san'a dönüşme tehlikesinin büyük olduğu anlamına mı geliyor?"
+
+#. ses: tigsp_dir_0260  (dir)
+#: タイガー道場すぺしゃる.ks:251
+msgctxt "page0.55"
+msgid "That would depend on how Shirou lives."
+msgstr "O, Shirou'nun nasıl yaşadığına bağlı."
+
+#. ses: tigsp_dir_0270  (dir)
+#: タイガー道場すぺしゃる.ks:253
+msgctxt "page0.56"
+msgid "Well, I think that’s a pretty small possibility. I’m by his side, after all."
+msgstr "Eh, bence bu oldukça düşük bir ihtimal. Ne de olsa yanında ben varım."
+
+#. ses: tigsp_dtg_0290  (dtg)
+#: タイガー道場すぺしゃる.ks:259
+msgctxt "page0.57"
+msgid "I see. I’m relieved to know that Shirou will head down the path of evil with this small devil."
+msgstr "Anlıyorum. Shirou'nun bu küçük şeytanla birlikte kötülük yoluna sapacağını bilmek içimi rahatlattı."
+
+#. ses: tigsp_dtg_0300  (dtg)
+#: タイガー道場すぺしゃる.ks:266
+msgctxt "page0.58"
+msgid "Oh, wait a minute."
+msgstr "Ah, bir dakika."
+
+#. ses: tigsp_dtg_0310  (dtg)
+#: タイガー道場すぺしゃる.ks:268
+msgctxt "page0.59"
+msgid "You can live that long, Illya-chan!?"
+msgstr "O kadar uzun yaşayabiliyor musun, Illya-chan!?"
+
+#. ses: tigsp_dir_0280  (dir)
+#: タイガー道場すぺしゃる.ks:275
+msgctxt "page0.60"
+msgid "That’s a secret."
+msgstr "O bir sır."
+
+#. ses: tigsp_dir_0290  (dir)
+#: タイガー道場すぺしゃる.ks:277
+msgctxt "page0.61"
+msgid "Well, everyone eventually dies, so don’t worry about it."
+msgstr "Neyse, herkes eninde sonunda ölür, o yüzden dert etme."
+
+#. ses: tigsp_dir_0300  (dir)
+#: タイガー道場すぺしゃる.ks:283
+msgctxt "page0.62"
+msgid "So, next is Rin route, “Unlimited Blade Works”…"
+msgstr "Ee, sırada Rin rotası var, “Unlimited Blade Works”…"
+
+#. ses: tigsp_dir_0310  (dir)
+#: タイガー道場すぺしゃる.ks:286
+msgctxt "page0.63"
+msgid "It follows many perspectives, and the story is more oriented towards the Servants."
+msgstr "Pek çok bakış açısını takip ediyor ve hikâye daha çok Hizmetkarlara odaklanıyor."
+
+#. ses: tigsp_dtg_0320  (dtg)
+#: タイガー道場すぺしゃる.ks:291
+msgctxt "page0.64"
+msgid "And quite frankly…"
+msgstr "Ve açık konuşmak gerekirse…"
+
+#. ses: tigsp_dtg_0330  (dtg)
+#: タイガー道場すぺしゃる.ks:296
+msgctxt "page0.65"
+msgid "We had no part in the story."
+msgstr "Hikâyede hiç rolümüz yoktu."
+
+#. ses: tigsp_dtg_0340  (dtg)
+#: タイガー道場すぺしゃる.ks:298
+msgctxt "page0.66"
+msgid "Illya-chan exited the stage midway, and I was treated without much consideration."
+msgstr "Illya-chan yarı yolda sahneden çekildi, bana da pek özen gösterilmedi."
+
+#. ses: tigsp_drn_0000  (drn)
+#: タイガー道場すぺしゃる.ks:305
+msgctxt "page0.67"
+msgid "You’re always treated without consideration."
+msgstr "Sana zaten hiçbir zaman özen gösterilmiyor."
+
+#. ses: tigsp_dtg_0350  (dtg)
+#: タイガー道場すぺしゃる.ks:314
+msgctxt "page0.68"
+msgid "Guwa! The truth pierces my heart!"
+msgstr "Guva! Gerçek kalbimi delip geçiyor!"
+
+#. ses: tigsp_dtg_0360  (dtg)
+#: タイガー道場すぺしゃる.ks:319
+msgctxt "page0.69"
+msgid "But Tohsaka-san’s pretty unimportant, even though she’s the main heroine."
+msgstr "Ama Tohsaka-san da ana kadın kahraman olmasına rağmen epey önemsiz kalmış."
+
+#. ses: tigsp_dtg_0370  (dtg)
+#: タイガー道場すぺしゃる.ks:322
+msgctxt "page0.70"
+msgid "I think Archer took all the great moments."
+msgstr "Bence bütün harika anları Archer çaldı."
+
+#. ses: tigsp_dir_0320  (dir)
+#: タイガー道場すぺしゃる.ks:328
+msgctxt "page0.71"
+msgid "That can’t be helped."
+msgstr "Buna yapacak bir şey yok."
+
+#. ses: tigsp_dir_0330  (dir)
+#: タイガー道場すぺしゃる.ks:330
+msgctxt "page0.72"
+msgid "As the title “Unlimited Blade Works” indicates, Rin’s route is a story about Shirou."
+msgstr "“Unlimited Blade Works” başlığının da işaret ettiği gibi, Rin'in rotası Shirou hakkında bir hikâye."
+
+#. ses: tigsp_dir_0340  (dir)
+#: タイガー道場すぺしゃる.ks:333
+msgctxt "page0.73"
+msgid "“Fate” and “Unlimited Blade Works” are two sides of one story."
+msgstr "“Fate” ve “Unlimited Blade Works” tek bir hikâyenin iki yüzüdür."
+
+#. ses: tigsp_dir_0350  (dir)
+#: タイガー道場すぺしゃる.ks:336
+msgctxt "page0.74"
+msgid "Shirou is the protagonist of this game, so the game has to be about Shirou."
+msgstr "Bu oyunun başkahramanı Shirou, dolayısıyla oyun da Shirou hakkında olmak zorunda."
+
+#. ses: tigsp_drn_0010  (drn)
+#: タイガー道場すぺしゃる.ks:341
+msgctxt "page0.75"
+msgid "He’s a pretty warped person, after all."
+msgstr "Ne de olsa epey çarpık bir tip."
+
+#. ses: tigsp_dtg_0380  (dtg)
+#: タイガー道場すぺしゃる.ks:346
+msgctxt "page0.76"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#. ses: tigsp_dtg_0390  (dtg)
+#: タイガー道場すぺしゃる.ks:348
+msgctxt "page0.77"
+msgid "So the first two routes completely covered all the themes."
+msgstr "Yani ilk iki rota bütün temaları tamamen kapsadı."
+
+#. ses: tigsp_dir_0360  (dir)
+#: タイガー道場すぺしゃる.ks:355
+msgctxt "page0.78"
+msgid "Yup."
+msgstr "Evet."
+
+#. ses: tigsp_dir_0370  (dir)
+#: タイガー道場すぺしゃる.ks:357
+msgctxt "page0.79"
+msgid "So this is the front side of Fate. The story you get if you do everything you can as a Master."
+msgstr "Yani burası Fate'in ön yüzü. Bir Efendi olarak elinden gelen her şeyi yaptığında elde ettiğin hikâye."
+
+#. ses: tigsp_dir_0380  (dir)
+#: タイガー道場すぺしゃる.ks:363
+msgctxt "page0.80"
+msgid "Next is Sakura’s route, the back side of Fate."
+msgstr "Sırada Sakura'nın rotası, Fate'in arka yüzü var."
+
+#. ses: tigsp_dir_0390  (dir)
+#: タイガー道場すぺしゃる.ks:365
+msgctxt "page0.81"
+msgid "It’s the deadly struggle chapter, where you fight through from the beginning to the end of the Holy Grail War!"
+msgstr "Kutsal Kase Savaşının başından sonuna kadar çarpıştığın ölümcül mücadele bölümü!"
+
+#. ses: tigsp_dtg_0400  (dtg)
+#: タイガー道場すぺしゃる.ks:369
+msgctxt "page0.82"
+msgid "Deadly struggle chapter, huh? You’re right. You die the most in Sakura-chan’s route, after all."
+msgstr "Ölümcül mücadele bölümü, ha? Haklısın. Ne de olsa en çok Sakura-chan'ın rotasında ölüyorsun."
+
+#. ses: tigsp_dtg_0410  (dtg)
+#: タイガー道場すぺしゃる.ks:374
+msgctxt "page0.83"
+msgid "I can’t laugh at how the shortest route ended up being the longest."
+msgstr "En kısa rotanın nasıl olup da en uzunu haline geldiğine gülemiyorum bile."
+
+#. ses: tigsp_dtg_0420  (dtg)
+#: タイガー道場すぺしゃる.ks:377
+msgctxt "page0.84"
+msgid "There would’ve been a route for me and Illya-chan if this one had been shorter."
+msgstr "Bu rota daha kısa olsaydı benimle Illya-chan için de bir rota olacaktı."
+
+#. ses: tigsp_drn_0020  (drn)
+#: タイガー道場すぺしゃる.ks:388
+msgctxt "page0.85"
+msgid "Your route didn’t exist from the plot stage."
+msgstr "Senin rotan daha taslak aşamasında bile yoktu."
+
+#. ses: tigsp_dtg_0430  (dtg)
+#: タイガー道場すぺしゃる.ks:407
+msgctxt "page0.86"
+msgid "Well, Sakura-chan’s route was full of quick twists and turns, but what do you think, Illya-chan?"
+msgstr "Neyse, Sakura-chan'ın rotası ani iniş çıkışlarla doluydu ama sen ne düşünüyorsun, Illya-chan?"
+
+#. ses: tigsp_dtg_0440  (dtg)
+#: タイガー道場すぺしゃる.ks:409
+msgctxt "page0.87"
+msgid "Can you call it a grand finale?"
+msgstr "Buna büyük final diyebilir misin?"
+
+#. ses: tigsp_dir_0400  (dir)
+#: タイガー道場すぺしゃる.ks:415
+msgctxt "page0.88"
+msgid "Of course you can. Something ridiculous like the Great Holy Grail was destroyed, and everyone’s alive except me and Saber."
+msgstr "Elbette diyebilirsin. Büyük Kutsal Kase gibi saçma sapan bir şey yok edildi ve benimle Saber dışında herkes hayatta."
+
+#. ses: tigsp_dir_0410  (dir)
+#: タイガー道場すぺしゃる.ks:417
+msgctxt "page0.89"
+msgid "You can’t ask for more."
+msgstr "Daha fazlasını isteyemezsin."
+
+#. ses: tigsp_dtg_0450  (dtg)
+#: タイガー道場すぺしゃる.ks:421
+msgctxt "page0.90"
+msgid "Oh. But I guess there was a plan to have a ridiculous ending where Sakura-chan, Rider-san, and Saber-chan are alive."
+msgstr "Oh. Ama sanırım Sakura-chan, Rider-san ve Saber-chan'ın hayatta olduğu saçma bir son yapma planı da varmış."
+
+#. ses: tigsp_dtg_0460  (dtg)
+#: タイガー道場すぺしゃる.ks:426
+msgctxt "page0.91"
+msgid "……………Um, is that heaven?"
+msgstr "……………Şey, o cennet mi oluyor?"
+
+#. ses: tigsp_dir_0420  (dir)
+#: タイガー道場すぺしゃる.ks:432
+msgctxt "page0.92"
+msgid "It’s more like hell than heaven."
+msgstr "Cennetten çok cehennem gibi."
+
+#. ses: tigsp_dir_0430  (dir)
+#: タイガー道場すぺしゃる.ks:434
+msgctxt "page0.93"
+msgid "Well, life’s fun because you can’t have it your way. It’s just right when some people are missing."
+msgstr "Eh, hayat her istediğin olmadığı için eğlencelidir. Bazı insanlar eksik olunca tam kıvamında oluyor."
+
+#. ses: tigsp_dtg_0470  (dtg)
+#: タイガー道場すぺしゃる.ks:438
+msgctxt "page0.94"
+msgid "Wow, your words are filled with dignity."
+msgstr "Vay be, sözlerin ne kadar vakur."
+
+#. ses: tigsp_dtg_0480  (dtg)
+#: タイガー道場すぺしゃる.ks:440
+msgctxt "page0.95"
+msgid "As expected from a character that’s both a younger sister and an older sister."
+msgstr "Hem küçük kız kardeş hem de abla olan bir karakterden beklendiği gibi."
+
+#. ses: tigsp_dtg_0490  (dtg)
+#: タイガー道場すぺしゃる.ks:443
+msgctxt "page0.96"
+msgid "So, would you say Shirou is your younger brother or your older brother?"
+msgstr "Peki, Shirou senin küçük erkek kardeşin mi yoksa ağabeyin mi dersin?"
+
+#. ses: tigsp_dir_0440  (dir)
+#: タイガー道場すぺしゃる.ks:449
+msgctxt "page0.97"
+msgid "That’s a secret!"
+msgstr "O bir sır!"
+
+#. ses: tigsp_dir_0450  (dir)
+#: タイガー道場すぺしゃる.ks:451
+msgctxt "page0.98"
+msgid "As I have both attributes, Shirou also has both!"
+msgstr "Ben her iki özelliğe de sahip olduğuma göre Shirou da her ikisine sahip!"
+
+#. ses: tigsp_dtg_0500  (dtg)
+#: タイガー道場すぺしゃる.ks:459
+msgctxt "page0.99"
+msgid "Oh, I understand."
+msgstr "Oh, anladım."
+
+#. ses: tigsp_dtg_0510  (dtg)
+#: タイガー道場すぺしゃる.ks:462
+msgctxt "page0.100"
+msgid "But it’s interesting and sad at the same time, considering that he might end up like Archer-san if he matures in the wrong way."
+msgstr "Ama yanlış şekilde büyürse sonunun Archer-san gibi olabileceğini düşününce hem ilginç hem de üzücü."
+
+#. ses: tigsp_dir_0460  (dir)
+#: タイガー道場すぺしゃる.ks:468
+msgctxt "page0.101"
+msgid "Well, it’ll depend on how he grows up, so let’s leave it to Rin and Sakura."
+msgstr "Eh, nasıl büyüyeceğine bağlı olacak, o yüzden bunu Rin ve Sakura'ya bırakalım."
+
+#. ses: tigsp_dir_0470  (dir)
+#: タイガー道場すぺしゃる.ks:471
+msgctxt "page0.102"
+msgid "I said it before, but Fate is Shirou’s story. The question of how Shirou should exist is presented in Saber and Rin’s routes."
+msgstr "Daha önce de söylemiştim, Fate Shirou'nun hikâyesidir. Shirou'nun nasıl var olması gerektiği sorusu Saber ve Rin'in rotalarında sunuluyor."
+
+#. ses: tigsp_dir_0480  (dir)
+#: タイガー道場すぺしゃる.ks:474
+msgctxt "page0.103"
+msgid "One of the answers is Sakura’s route, “Heavens Feel”."
+msgstr "Cevaplardan biri de Sakura'nın rotası, “Heavens Feel”."
+
+#. ses: tigsp_dtg_0520  (dtg)
+#: タイガー道場すぺしゃる.ks:480
+msgctxt "page0.104"
+msgid "We don’t even need to say what the answer was."
+msgstr "Cevabın ne olduğunu söylememize bile gerek yok."
+
+#. ses: tigsp_dtg_0530  (dtg)
+#: タイガー道場すぺしゃる.ks:483
+msgctxt "page0.105"
+msgid "He lost many things, but he’ll be accumulating new things from now on."
+msgstr "Pek çok şey kaybetti, ama bundan sonra yeni şeyler biriktirecek."
+
+#. ses: tigsp_dir_0490  (dir)
+#: タイガー道場すぺしゃる.ks:487
+msgctxt "page0.106"
+msgid "Yup. That’s why this is a grand finale."
+msgstr "Evet. İşte bu yüzden bu bir büyük final."
+
+#. ses: tigsp_dir_0500  (dir)
+#: タイガー道場すぺしゃる.ks:489
+msgctxt "page0.107"
+msgid "Everyone’s going to be as happy as they can get."
+msgstr "Herkes olabileceği kadar mutlu olacak."
+
+#. ses: tigsp_dtg_0540  (dtg)
+#: タイガー道場すぺしゃる.ks:495
+msgctxt "page0.108"
+msgid "Oh, you’re such a good girl. We don’t learn how good you are until after you’re dead. You really are like an evil heroine."
+msgstr "Ah, ne kadar iyi bir kızsın. Ne kadar iyi olduğunu ancak sen öldükten sonra öğreniyoruz. Gerçekten kötü kadın kahraman gibisin."
+
+#. ses: tigsp_dir_0510  (dir)
+#: タイガー道場すぺしゃる.ks:501
+msgctxt "page0.109"
+msgid "Heh. That’s my role from the beginning. I have no regrets."
+msgstr "Heh. En başından beri rolüm bu. Hiç pişmanlığım yok."
+
+#. ses: tigsp_dir_0520  (dir)
+#: タイガー道場すぺしゃる.ks:504
+msgctxt "page0.110"
+msgid "The rest is a battle for the remaining people. I’m just going to enjoy my hot spring and look down at the earth."
+msgstr "Gerisi hayatta kalanların savaşı. Ben sadece kaplıcamın tadını çıkarıp yukarıdan dünyaya bakacağım."
+
+#. ses: tigsp_dtg_0550  (dtg)
+#: タイガー道場すぺしゃる.ks:512
+msgctxt "page0.111"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#. ses: tigsp_dtg_0560  (dtg)
+#: タイガー道場すぺしゃる.ks:514
+msgctxt "page0.112"
+msgid "Then let’s wrap this up nicely with a smile, pupil number one!"
+msgstr "O zaman bunu güzelce, bir gülümsemeyle kapatalım, bir numaralı öğrencim!"
+
+#. ses: tigsp_dir_0530  (dir)
+#: タイガー道場すぺしゃる.ks:520
+msgctxt "page0.113"
+msgid "Osu, all right, master!"
+msgstr "Osu, anlaşıldı, ustam!"
+
+#. ses: tigsp_dtg_0570  (dtg)
+#: タイガー道場すぺしゃる.ks:524
+msgctxt "page0.114"
+msgid "All right!"
+msgstr "Pekâlâ!"
+
+#. ses: tigsp_dtg_0580  (dtg)
+#: タイガー道場すぺしゃる.ks:526
+msgctxt "page0.115"
+msgid "This is the end of Fate/stay night!"
+msgstr "Fate/stay night'ın sonuna geldik!"
+
+#. ses: tigsp_dtg_0590  (dtg)
+#: タイガー道場すぺしゃる.ks:528
+msgctxt "page0.116"
+msgid "Thanks for not getting discouraged from the long playing time and fighting through the whole game!"
+msgstr "Uzun oynanış süresinden yılmayıp bütün oyun boyunca mücadele ettiğiniz için teşekkürler!"
+
+#. ses: tigsp_dir_0540  (dir)
+#: タイガー道場すぺしゃる.ks:534
+msgctxt "page0.117"
+msgid "Yeah, thanks for playing the game!"
+msgstr "Evet, oyunu oynadığınız için teşekkürler!"
+
+#. ses: tigsp_dir_0550  (dir)
+#: タイガー道場すぺしゃる.ks:536
+msgctxt "page0.118"
+msgid "We took part after every dead end, but our duties are over now."
+msgstr "Her kötü sondan sonra sahneye çıktık, ama artık görevimiz sona erdi."
+
+#. ses: tigsp_dir_0560  (dir)
+#: タイガー道場すぺしゃる.ks:539
+msgctxt "page0.119"
+msgid "This is the real farewell, but let’s meet again in the main story!"
+msgstr "Bu gerçek bir veda, ama ana hikâyede tekrar görüşelim!"
+
+#. ses: tigsp_dtg_0600  (dtg)
+#: タイガー道場すぺしゃる.ks:543
+msgctxt "page0.120"
+msgid "Goodbye! Don’t die again!"
+msgstr "Hoşça kalın! Bir daha ölmeyin!"
+
+#. ses: tigsp_dir_0570  (dir)
+#: タイガー道場すぺしゃる.ks:547
+msgctxt "page0.121"
+msgid "Goodbye!"
+msgstr "Hoşça kalın!"
+
+#. ses: tigsp_dtg_0610  (dtg)
+#: タイガー道場すぺしゃる.ks:596
+msgctxt "page1.0"
+msgid "Huh…? By the way, Illya-chan. Were you saying something about looking down at earth from here?"
+msgstr "Ha…? Bu arada, Illya-chan. Az önce buradan aşağıya, dünyaya bakmaktan mı bahsediyordun?"
+
+#. ses: tigsp_dir_0580  (dir)
+#: タイガー道場すぺしゃる.ks:600
+msgctxt "page1.1"
+msgid "Yeah. I said I’ll watch over the earth from here."
+msgstr "Evet. Buradan dünyayı izleyeceğimi söyledim."
+
+#. ses: tigsp_dtg_0620  (dtg)
+#: タイガー道場すぺしゃる.ks:604
+msgctxt "page1.2"
+msgid "………C-C-Could this hot spring be…"
+msgstr "………Y-Y-Yoksa bu kaplıca…"
+
+#. ses: tigsp_dir_0590  (dir)
+#: タイガー道場すぺしゃる.ks:608
+msgctxt "page1.3"
+msgid "Um…… Heaven?"
+msgstr "Şey…… Cennet mi?"
+
+#. ses: tigsp_dtg_0630  (dtg)
+#: タイガー道場すぺしゃる.ks:612
+msgctxt "page1.4"
+msgid "Gyaaaaaaaaaaaaaaa!!"
+msgstr "Gyaaaaaaaaaaaaaaa!!"
+
+#. ses: tigsp_dtg_0640  (dtg)
+#: タイガー道場すぺしゃる.ks:614
+msgctxt "page1.5"
+msgid "It’s not ending nicely at all!!"
+msgstr "Hiç de güzel bitmiyor!!"
+

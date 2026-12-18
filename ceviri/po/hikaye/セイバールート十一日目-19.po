@@ -1,0 +1,835 @@
+# Fate/stay night Realta Nua - セイバールート十一日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十一日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十一日目-19.ks:13
+msgctxt "page0.0"
+msgid "We go down the long hallway and pass through the gate."
+msgstr "Uzun koridordan inip kapıdan geçiyoruz."
+
+#: セイバールート十一日目-19.ks:14
+msgctxt "page0.1"
+msgid "[line2]Unbelievably, the place really is a castle."
+msgstr "[line2]İnanılmaz ama burası gerçekten bir şato."
+
+#: セイバールート十一日目-19.ks:15
+msgctxt "page0.2"
+msgid "An old castle hidden deep in the forest."
+msgstr "Ormanın derinliklerine gizlenmiş eski bir şato."
+
+#: セイバールート十一日目-19.ks:16
+msgctxt "page0.3"
+msgid "This whole place is surrounded by trees as far as the eye can see, and neither buildings nor sky can be seen in the distance."
+msgstr "Göz alabildiğine her yer ağaçlarla çevrili, uzaklarda ne binalar ne de gökyüzü görünüyor."
+
+#. ses: sav1119_rin_0000  (Rin)
+#: セイバールート十一日目-19.ks:20
+msgctxt "page1.0"
+msgid "“This way. We’ll reach the main road in about three hours, so run until then.”"
+msgstr "“Bu taraftan. Yaklaşık üç saate ana yola ulaşırız, o zamana kadar koşun.”"
+
+#: セイバールート十一日目-19.ks:23
+msgctxt "page1.1"
+msgid "Leading the way, Tohsaka turns to face us."
+msgstr "Önden giden Tohsaka yüzünü bize dönüyor."
+
+#. ses: sav1119_shi_0000  (Shirou)
+#: セイバールート十一日目-19.ks:28
+msgctxt "page2.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十一日目-19.ks:29
+msgctxt "page2.1"
+msgid "…Three hours, huh? I honestly don’t know if my body will last that long."
+msgstr "…Üç saat mi? Bedenimin o kadar dayanıp dayanmayacağını gerçekten bilmiyorum."
+
+#: セイバールート十一日目-19.ks:30
+msgctxt "page2.2"
+msgid "The pain gets worse the more I move."
+msgstr "Hareket ettikçe acı daha da kötüleşiyor."
+
+#: セイバールート十一日目-19.ks:31
+msgctxt "page2.3"
+msgid "The heat should go away if I rest, but we don’t have time for that right now."
+msgstr "Dinlenirsem bu ateş geçer ama şu an bunun için vaktimiz yok."
+
+#. ses: sav1119_rin_0010  (Rin)
+#: セイバールート十一日目-19.ks:35
+msgctxt "page3.0"
+msgid "“Shirou, hurry up.”"
+msgstr "“Shirou, acele et.”"
+
+#: セイバールート十一日目-19.ks:36
+msgctxt "page3.1"
+msgid "Tohsaka sounds pressed as well."
+msgstr "Tohsaka’nın sesi de gergin çıkıyor."
+
+#: セイバールート十一日目-19.ks:37
+msgctxt "page3.2"
+msgid "Tohsaka’s the one who gave Archer that order."
+msgstr "Archer’a o emri veren kişi Tohsaka."
+
+#: セイバールート十一日目-19.ks:38
+msgctxt "page3.3"
+msgid "She looks calm, but her mind is filled with regret."
+msgstr "Sakin görünüyor ama zihni pişmanlıkla dolu."
+
+#. ses: sav1119_shi_0010  (Shirou)
+#: セイバールート十一日目-19.ks:42
+msgctxt "page4.0"
+msgid "“I know, we’ll catch up right away. Saber, let’s hurry.”"
+msgstr "“Biliyorum, hemen yetişiriz. Saber, acele edelim.”"
+
+#. ses: sav1119_sav_0000  (sav)
+#: セイバールート十一日目-19.ks:44
+msgctxt "page4.1"
+msgid "“…Yes. Let us hurry, Shirou.”"
+msgstr "“…Evet. Acele edelim, Shirou.”"
+
+#: セイバールート十一日目-19.ks:45
+msgctxt "page4.2"
+msgid "Answering and nodding, Saber starts to run as well."
+msgstr "Cevap verip başını sallayan Saber de koşmaya başlıyor."
+
+#: セイバールート十一日目-19.ks:55
+msgctxt "page5.0"
+msgid "Making my way through the trees, I follow Tohsaka."
+msgstr "Ağaçların arasından geçerek Tohsaka’yı takip ediyorum."
+
+#: セイバールート十一日目-19.ks:56
+msgctxt "page5.1"
+msgid "Saber is visibly breathing hard."
+msgstr "Saber’ın zor nefes aldığı açıkça belli oluyor."
+
+#: セイバールート十一日目-19.ks:57
+msgctxt "page5.2"
+msgid "I can’t see in the darkness, but she must be in pain."
+msgstr "Karanlıkta göremiyorum ama acı çekiyor olmalı."
+
+#: セイバールート十一日目-19.ks:59
+msgctxt "page5.3"
+msgid "…I can’t leave her alone any longer."
+msgstr "…Onu daha fazla kendi haline bırakamam."
+
+#. ses: sav1119_sav_0010  (sav)
+#: セイバールート十一日目-19.ks:70
+msgctxt "page6.0"
+msgid "“[line2]Ah…”"
+msgstr "“[line2]Ah…”"
+
+#: セイバールート十一日目-19.ks:72
+msgctxt "page6.1"
+msgid "Saber loses her balance."
+msgstr "Saber dengesini kaybediyor."
+
+#: セイバールート十一日目-19.ks:73
+msgctxt "page6.2"
+msgid "I grab her forcibly from right beside her as she falls to the ground."
+msgstr "Yere düşmek üzereyken hemen yanından onu zorla kavrıyorum."
+
+#. ses: sav1119_shi_0020  (Shirou)
+#: セイバールート十一日目-19.ks:77
+msgctxt "page7.0"
+msgid "“That’s it. You can’t go on anymore, Saber.”"
+msgstr "“Bu kadar yeter. Daha fazla devam edemezsin, Saber.”"
+
+#. ses: sav1119_sav_0020  (sav)
+#: セイバールート十一日目-19.ks:80
+msgctxt "page7.1"
+msgid "“What…? What are you saying, Shirou?"
+msgstr "“Ne…? Ne diyorsun sen, Shirou?"
+
+#. ses: sav1119_sav_0030  (sav)
+#: セイバールート十一日目-19.ks:82
+msgctxt "page7.2"
+msgid "I have experienced difficulties like this many times before. I am still able to run.”"
+msgstr "Daha önce bunun gibi zorlukları defalarca yaşadım. Hâlâ koşabilirim.”"
+
+#. ses: sav1119_shi_0030  (Shirou)
+#: セイバールート十一日目-19.ks:86
+msgctxt "page8.0"
+msgid "“What are you saying? No matter how many times you’ve experienced it, pain always hurts. It’s fine, so you can complain a bit.”"
+msgstr "“Ne diyorsun sen? Kaç kez yaşamış olursan ol, acı her zaman acıtır. Sorun değil, biraz sızlanabilirsin.”"
+
+#: セイバールート十一日目-19.ks:87
+msgctxt "page8.1"
+msgid "I pull at the arm I’m holding."
+msgstr "Tuttuğum kolundan onu kendime çekiyorum."
+
+#: セイバールート十一日目-19.ks:89
+msgctxt "page8.2"
+msgid "It must be because Saber’s light."
+msgstr "Saber hafif olduğu için olmalı."
+
+#: セイバールート十一日目-19.ks:90
+msgctxt "page8.3"
+msgid "I’m able to hold her up in my arms rather easily."
+msgstr "Onu kollarıma oldukça kolayca kaldırabiliyorum."
+
+#. ses: sav1119_sav_0040  (sav)
+#: セイバールート十一日目-19.ks:95
+msgctxt "page9.0"
+msgid "“Eh[line2]w-what are you doing, Shirou…!?”"
+msgstr "“Ha[line2]n-ne yapıyorsun, Shirou…!?”"
+
+#. ses: sav1119_shi_0040  (Shirou)
+#: セイバールート十一日目-19.ks:97
+msgctxt "page9.1"
+msgid "“Just rest for now. I’ll collapse first if you keep running with that expression.”"
+msgstr "“Şimdilik sadece dinlen. Bu yüz ifadesiyle koşmaya devam edersen önce ben yığılıp kalacağım.”"
+
+#. ses: sav1119_sav_0050  (sav)
+#: セイバールート十一日目-19.ks:105
+msgctxt "page10.0"
+msgid "“…! How rude, let me go! Do you think I will collapse from just this…!?”"
+msgstr "“…! Ne büyük saygısızlık, bırak beni! Sırf bu kadarcık şeyden yığılacağımı mı sanıyorsun…!?”"
+
+#: セイバールート十一日目-19.ks:112
+msgctxt "page11.0"
+msgid "Saber struggles in my arms."
+msgstr "Saber kollarımda çırpınıyor."
+
+#: セイバールート十一日目-19.ks:113
+msgctxt "page11.1"
+msgid "But her opposition is too weak."
+msgstr "Ama direnci çok zayıf."
+
+#: セイバールート十一日目-19.ks:114
+msgctxt "page11.2"
+msgid "The arms that try to push me away are too small and too weak."
+msgstr "Beni itmeye çalışan kolları fazla küçük ve fazla güçsüz."
+
+#: セイバールート十一日目-19.ks:115
+msgctxt "page11.3"
+msgid "…That makes me painfully realize how weak she’s become."
+msgstr "…Bu, onun ne kadar zayıf düştüğünü acı bir şekilde fark etmemi sağlıyor."
+
+#: セイバールート十一日目-19.ks:116
+msgctxt "page11.4"
+msgid "I never thought Saber would be unable to push away someone picking her up."
+msgstr "Saber’ın kendisini kucağına alan birini itemeyecek hale geleceğini hiç düşünmezdim."
+
+#. ses: sav1119_sav_0060  (sav)
+#: セイバールート十一日目-19.ks:121
+msgctxt "page12.0"
+msgid "“What are you thinking, Shirou!? I will not allow such a thing even from my Master…!”"
+msgstr "“Ne düşünüyorsun sen, Shirou!? Efendimden bile olsa böyle bir şeye izin veremem…!”"
+
+#: セイバールート十一日目-19.ks:126
+msgctxt "page12.1"
+msgid "Saber is struggling with a bright red face."
+msgstr "Saber kıpkırmızı bir yüzle çırpınıyor."
+
+#: セイバールート十一日目-19.ks:127
+msgctxt "page12.2"
+msgid "…Well, certainly."
+msgstr "…Eh, elbette."
+
+#: セイバールート十一日目-19.ks:128
+msgctxt "page12.3"
+msgid "The position she is in right now must be embarrassing for a knight, but now isn’t the time to worry about appearances."
+msgstr "Şu an içinde bulunduğu pozisyon bir şövalye için utanç verici olmalı, ama şimdi görünüşü dert etme vakti değil."
+
+#. ses: sav1119_shi_0050  (Shirou)
+#: セイバールート十一日目-19.ks:132
+msgctxt "page13.0"
+msgid "“Don’t lie. You can’t be all right when you’re so weak you can’t even push me away. Just stay quiet for now. This is my order as a Master."
+msgstr "“Yalan söyleme. Beni bile itemeyecek kadar güçsüzken iyi olman imkansız. Şimdilik sessiz kal. Bu, bir Efendi olarak emrim."
+
+#. ses: sav1119_shi_0060  (Shirou)
+#: セイバールート十一日目-19.ks:134
+msgctxt "page13.1"
+msgid "If you still won’t listen, I’ll have to use the Command Spell.”"
+msgstr "Hâlâ dinlemezsen Komut Büyüsünü kullanmak zorunda kalacağım.”"
+
+#. ses: sav1119_sav_0070  (sav)
+#: セイバールート十一日目-19.ks:139
+msgctxt "page14.0"
+msgid "“What[line2]? H-How unfair. There is no way I would allow such nonsense as using a Command Spell for something like this.”"
+msgstr "“Ne[line2]? N-Ne kadar adaletsizce. Böyle bir şey için Komut Büyüsü kullanmak gibi bir saçmalığa asla izin veremem.”"
+
+#. ses: sav1119_shi_0070  (Shirou)
+#: セイバールート十一日目-19.ks:141
+msgctxt "page14.1"
+msgid "“Then stay quiet. Tohsaka will leave us behind if we don’t hurry.”"
+msgstr "“Öyleyse sessiz kal. Acele etmezsek Tohsaka bizi geride bırakacak.”"
+
+#. ses: sav1119_sav_0080  (sav)
+#: セイバールート十一日目-19.ks:146
+msgctxt "page15.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-19.ks:147
+msgctxt "page15.1"
+msgid "Saber reluctantly falls silent, so she must have accepted it."
+msgstr "Saber isteksizce sessizleşiyor, yani kabul etmiş olmalı."
+
+#: セイバールート十一日目-19.ks:150
+msgctxt "page15.2"
+msgid "[line2]That’s fine for now."
+msgstr "[line2]Şimdilik bu iyi."
+
+#: セイバールート十一日目-19.ks:151
+msgctxt "page15.3"
+msgid "If she doesn’t struggle, I’ll be able to run while carrying her."
+msgstr "Çırpınmazsa onu taşırken koşabilirim."
+
+#: セイバールート十一日目-19.ks:170
+msgctxt "page16.0"
+msgid "My vision flashes on and off."
+msgstr "Görüşüm gidip geliyor."
+
+#: セイバールート十一日目-19.ks:171
+msgctxt "page16.1"
+msgid "Does my blood accelerate the more I run?"
+msgstr "Koştukça kanım daha mı hızlı akıyor?"
+
+#: セイバールート十一日目-19.ks:172
+msgctxt "page16.2"
+msgid "Bearing the nausea in my throat, I run through the forest while gritting my teeth."
+msgstr "Boğazımdaki mide bulantısına katlanarak, dişlerimi sıkıp ormanın içinden koşuyorum."
+
+#. ses: sav1119_shi_0080  (Shirou)
+#: セイバールート十一日目-19.ks:176
+msgctxt "page17.0"
+msgid "“Ha[line2]Haa, haa, hah[line2]”"
+msgstr "“Ha[line2]Haa, haa, hah[line2]”"
+
+#: セイバールート十一日目-19.ks:178
+msgctxt "page17.1"
+msgid "I breathe wildly, but I hide my pain as well as I can."
+msgstr "Hızlı hızlı nefes alıyorum ama acımı elimden geldiğince gizliyorum."
+
+#: セイバールート十一日目-19.ks:179
+msgctxt "page17.2"
+msgid "There is only one reason to do so."
+msgstr "Bunu yapmamın tek bir sebebi var."
+
+#. ses: sav1119_sav_0090  (sav)
+#: セイバールート十一日目-19.ks:184
+msgctxt "page18.0"
+msgid "“Shirou, please let me down."
+msgstr "“Shirou, lütfen beni indir."
+
+#. ses: sav1119_sav_0100  (sav)
+#: セイバールート十一日目-19.ks:186
+msgctxt "page18.1"
+msgid "I will run myself[line2]”"
+msgstr "Kendim koşarım[line2]”"
+
+#: セイバールート十一日目-19.ks:188
+msgctxt "page18.2"
+msgid "Because if I look even a bit pained, she looks up at me uneasily."
+msgstr "Çünkü birazcık bile acı çekiyormuşum gibi görünürsem, bana endişeyle bakıyor."
+
+#: セイバールート十一日目-19.ks:189
+msgctxt "page18.3"
+msgid "I can’t stop here."
+msgstr "Burada duramam."
+
+#. ses: sav1119_shi_0090  (Shirou)
+#: セイバールート十一日目-19.ks:193
+msgctxt "page19.0"
+msgid "“Heh, don’t take me too lightly. I have no problem carrying just you."
+msgstr "“Heh, beni o kadar hafife alma. Sadece seni taşımakta hiçbir sorun yaşamam."
+
+#. ses: sav1119_shi_0100  (Shirou)
+#: セイバールート十一日目-19.ks:195
+msgctxt "page19.1"
+msgid "Compared to a broken stove, one girl is like air to me.”"
+msgstr "Bozuk bir sobayla kıyaslandığında, tek bir kız benim için tüy gibidir.”"
+
+#. ses: sav1119_sav_0110  (sav)
+#: セイバールート十一日目-19.ks:198
+msgctxt "page19.2"
+msgid "“But[line2]”"
+msgstr "“Ama[line2]”"
+
+#. ses: sav1119_shi_0110  (Shirou)
+#: セイバールート十一日目-19.ks:202
+msgctxt "page20.0"
+msgid "“Just be quiet, okay? You know the phrase ‘give and take’? You’ve helped me out until now, so it doesn’t even out unless I do something like this."
+msgstr "“Sessiz ol yeter, tamam mı? ‘Al gülüm ver gülüm’ sözünü bilir misin? Şimdiye kadar bana hep sen yardım ettin, o yüzden böyle bir şey yapmazsam ödeşmiş olmayız."
+
+#. ses: sav1119_shi_0120  (Shirou)
+#: セイバールート十一日目-19.ks:204
+msgctxt "page20.1"
+msgid "I have to return the debt now or I can’t have you protecting me tomorrow.”"
+msgstr "Borcumu şimdi ödemeliyim ki yarın beni korumana yüzüm olsun.”"
+
+#. ses: sav1119_sav_0120  (sav)
+#: セイバールート十一日目-19.ks:209
+msgctxt "page21.0"
+msgid "“No, that is not true, but… if you do this, I will be the one in debt to you.”"
+msgstr "“Hayır, öyle değil ama… böyle yaparsan sana borçlu kalan ben olurum.”"
+
+#. ses: sav1119_shi_0130  (Shirou)
+#: セイバールート十一日目-19.ks:211
+msgctxt "page21.1"
+msgid "“That’s good. That means this will be the only time I have to do something so hard."
+msgstr "“İyi işte. Demek ki bu kadar zor bir şeyi yapmak zorunda kalacağım tek sefer bu olacak."
+
+#. ses: sav1119_shi_0140  (Shirou)
+#: セイバールート十一日目-19.ks:213
+msgctxt "page21.2"
+msgid "I’m much more motivated now.”"
+msgstr "Şimdi çok daha motive oldum.”"
+
+#: セイバールート十一日目-19.ks:217
+msgctxt "page22.0"
+msgid "I let a huge breath out and kick the ground."
+msgstr "Kocaman bir nefes verip yerden güç alıyorum."
+
+#: セイバールート十一日目-19.ks:218
+msgctxt "page22.1"
+msgid "Tohsaka is choosing to go through narrow openings even though she knows I’m carrying Saber."
+msgstr "Tohsaka, Saber’ı taşıdığımı bildiği halde dar açıklıklardan geçmeyi seçiyor."
+
+#: セイバールート十一日目-19.ks:219
+msgctxt "page22.2"
+msgid "It’s fine because Saber is light, but following her takes all my effort."
+msgstr "Saber hafif olduğu için sorun değil ama onu takip etmek tüm gücümü tüketiyor."
+
+#. ses: sav1119_shi_0150  (Shirou)
+#: セイバールート十一日目-19.ks:223
+msgctxt "page23.0"
+msgid "“Hey, you’ll bite your tongue if you talk. It’ll help me out if you stay quiet, so please stay still.”"
+msgstr "“Hey, konuşursan dilini ısırırsın. Sessiz kalırsan işimi kolaylaştırırsın, o yüzden lütfen kıpırdama.”"
+
+#. ses: sav1119_sav_0130  (sav)
+#: セイバールート十一日目-19.ks:225
+msgctxt "page23.1"
+msgid "“[line2]Yes. Then I will obey your command, Master.”"
+msgstr "“[line2]Evet. Öyleyse emrine itaat ediyorum, Efendim.”"
+
+#: セイバールート十一日目-19.ks:228
+msgctxt "page24.0"
+msgid "Saying so, Saber relaxes in my arms."
+msgstr "Bunu söyleyen Saber kollarımda kendini bırakıyor."
+
+#: セイバールート十一日目-19.ks:229
+msgctxt "page24.1"
+msgid "It was hard to carry her before since she was unwilling, but it’ll be a bit easier now."
+msgstr "Daha önce isteksiz olduğu için onu taşımak zordu ama artık biraz daha kolay olacak."
+
+#: セイバールート十一日目-19.ks:230
+msgctxt "page24.2"
+msgid "The problem now is[line2]whether Saber’s body and my body will make it."
+msgstr "Şimdiki sorun[line2]Saber’ın bedeninin ve benim bedenimin dayanıp dayanamayacağı."
+
+#: セイバールート十一日目-19.ks:248
+msgctxt "page25.0"
+msgid "…How long have we been running?"
+msgstr "…Ne kadar zamandır koşuyoruz?"
+
+#: セイバールート十一日目-19.ks:249
+msgctxt "page25.1"
+msgid "It feels like thirty minutes, and it feels like an hour."
+msgstr "Otuz dakika gibi geliyor, aynı zamanda bir saat gibi de geliyor."
+
+#. ses: sav1119_shi_0160  (Shirou)
+#: セイバールート十一日目-19.ks:252
+msgctxt "page25.2"
+msgid "“Haa[line2]Haa, haa, hah[line2]”"
+msgstr "“Haa[line2]Haa, haa, hah[line2]”"
+
+#: セイバールート十一日目-19.ks:254
+msgctxt "page25.3"
+msgid "No, running isn’t that bad."
+msgstr "Hayır, koşmak o kadar da kötü değil."
+
+#: セイバールート十一日目-19.ks:255
+msgctxt "page25.4"
+msgid "I haven’t been training for nothing, and Saber really is light."
+msgstr "Boşuna antrenman yapmadım ve Saber gerçekten çok hafif."
+
+#: セイバールート十一日目-19.ks:259
+msgctxt "page26.0"
+msgid "But, now[line2]"
+msgstr "Ama şimdi[line2]"
+
+#: セイバールート十一日目-19.ks:271
+msgctxt "page26.1"
+msgid "Inside, my body is messed up."
+msgstr "İçimden bedenim darmadağın olmuş durumda."
+
+#: セイバールート十一日目-19.ks:272
+msgctxt "page26.2"
+msgid "I get dizzier the more I move, and I feel like throwing up."
+msgstr "Hareket ettikçe başım daha da dönüyor ve kusacak gibi hissediyorum."
+
+#: セイバールート十一日目-19.ks:273
+msgctxt "page26.3"
+msgid "We’re in a forest, so I would understand if I was bitten by a poisonous snake or something…"
+msgstr "Ormandayız, yani zehirli bir yılan falan ısırmış olsa anlardım…"
+
+#. ses: sav1119_shi_0170  (Shirou)
+#: セイバールート十一日目-19.ks:277
+msgctxt "page27.0"
+msgid "“Kuh[line2]I can’t, let this[line2]”"
+msgstr "“Kuh[line2]Buna izin, veremem[line2]”"
+
+#: セイバールート十一日目-19.ks:279
+msgctxt "page27.1"
+msgid "This isn’t pain that’ll kill me."
+msgstr "Bu beni öldürecek bir acı değil."
+
+#: セイバールート十一日目-19.ks:280
+msgctxt "page27.2"
+msgid "It’s just that my chest feels heavy and I feel like throwing up."
+msgstr "Sadece göğsüm ağırlaşıyor ve kusacak gibi hissediyorum."
+
+#: セイバールート十一日目-19.ks:281
+msgctxt "page27.3"
+msgid "This is nothing compared to the warmth in my arms right now."
+msgstr "Şu an kollarımdaki sıcaklıkla kıyaslandığında bu hiçbir şey."
+
+#: セイバールート十一日目-19.ks:285
+msgctxt "page28.0"
+msgid "…Saber is closing her eyes as if asleep."
+msgstr "…Saber uyuyormuş gibi gözlerini kapatıyor."
+
+#: セイバールート十一日目-19.ks:286
+msgctxt "page28.1"
+msgid "She’s not resting because she’s relaxed."
+msgstr "Rahatladığı için dinlenmiyor."
+
+#: セイバールート十一日目-19.ks:287
+msgctxt "page28.2"
+msgid "Her body is getting hotter by the minute."
+msgstr "Bedeninin ateşi dakikadan dakikaya yükseliyor."
+
+#: セイバールート十一日目-19.ks:288
+msgctxt "page28.3"
+msgid "Even though it’s winter, her body is sweating and she’s hanging her head to try to hide her ragged breathing."
+msgstr "Kış olmasına rağmen vücudu terliyor ve düzensiz nefes alışverişini gizlemek için başını öne eğiyor."
+
+#. ses: sav1119_shi_0180  (Shirou)
+#: セイバールート十一日目-19.ks:292
+msgctxt "page29.0"
+msgid "“Crap[line2]this is really…”"
+msgstr "“Kahretsin[line2]bu gerçekten…”"
+
+#: セイバールート十一日目-19.ks:294
+msgctxt "page29.1"
+msgid "A repeat of that night."
+msgstr "O gecenin tekrarı."
+
+#: セイバールート十一日目-19.ks:295
+msgctxt "page29.2"
+msgid "Saber collapsed from using all her energy after using [if exp=sf.gtext=='realta']her Noble Phantasm[else]that sword[endif] on Rider."
+msgstr "Saber, Rider’a karşı [if exp=sf.gtext=='realta']Asil İmgesini[else]o kılıcı[endif] kullandıktan sonra tüm enerjisini tüketip yığılmıştı."
+
+#: セイバールート十一日目-19.ks:296
+msgctxt "page29.3"
+msgid "…Saber hasn’t healed a bit since that night."
+msgstr "…Saber o geceden beri zerrece iyileşmedi."
+
+#: セイバールート十一日目-19.ks:297
+msgctxt "page29.4"
+msgid "Was her ability to talk now just a brief spark before she disappears?"
+msgstr "Şimdi konuşabilmesi, yok olmadan önceki son bir kıvılcım mıydı?"
+
+#. ses: sav1119_shi_0190  (Shirou)
+#: セイバールート十一日目-19.ks:301
+msgctxt "page30.0"
+msgid "“Ha[line2]Haa, haa, haa, ha[line2]!”"
+msgstr "“Ha[line2]Haa, haa, haa, ha[line2]!”"
+
+#: セイバールート十一日目-19.ks:303
+msgctxt "page30.1"
+msgid "I run, trying to deny that."
+msgstr "Bunu inkar etmeye çalışarak koşuyorum."
+
+#: セイバールート十一日目-19.ks:314
+msgctxt "page30.2"
+msgid "I don’t care about my body."
+msgstr "Bedenim umurumda değil."
+
+#: セイバールート十一日目-19.ks:315
+msgctxt "page30.3"
+msgid "I [if exp=sf.gtext!='realta']just[endif] make myself believe that something will be possible if I get home, and keep running[line2]"
+msgstr "Kendimi[if exp=sf.gtext!='realta'] sadece[endif] eve varırsam bir çaresi bulunacağına inandırıyor ve koşmaya devam ediyorum[line2]"
+
+#: セイバールート十一日目-19.ks:339
+msgctxt "page31.0"
+msgid "I almost fall, and stop myself from collapsing by leaning against a tree."
+msgstr "Neredeyse düşüyorum ve bir ağaca yaslanarak yığılmaktan kendimi zor alıkoyuyorum."
+
+#. ses: sav1119_shi_0200  (Shirou)
+#: セイバールート十一日目-19.ks:344
+msgctxt "page32.0"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十一日目-19.ks:346
+msgctxt "page32.1"
+msgid "…I can taste blood."
+msgstr "…Ağzımda kan tadı var."
+
+#: セイバールート十一日目-19.ks:347
+msgctxt "page32.2"
+msgid "So this is the cause of my nausea."
+msgstr "Demek mide bulantımın sebebi bu."
+
+#: セイバールート十一日目-19.ks:348
+msgctxt "page32.3"
+msgid "I didn’t spill it onto Saber since it was only a bit, but I still feel the cause of the nausea in my chest."
+msgstr "Sadece biraz olduğu için Saber’ın üstüne bulaştırmadım, ama mide bulantısının sebebini hâlâ göğsümde hissediyorum."
+
+#. ses: sav1119_shi_0210  (Shirou)
+#: セイバールート十一日目-19.ks:352
+msgctxt "page33.0"
+msgid "“…Well, it’s better than the worst possibility if I think about it…”"
+msgstr "“…Eh, düşününce en kötü ihtimalden daha iyi…”"
+
+#: セイバールート十一日目-19.ks:354
+msgctxt "page33.1"
+msgid "Saber would be mad at me for a different reason if I threw up the contents of my stomach."
+msgstr "Midemdekileri çıkarsaydım Saber bana bambaşka bir sebepten kızardı."
+
+#: セイバールート十一日目-19.ks:355
+msgctxt "page33.2"
+msgid "Actually, I bet Saber would seriously try to cut me in half if I did that."
+msgstr "Aslında, öyle bir şey yapsaydım Saber cidden beni ikiye bölmeye çalışırdı herhalde."
+
+#. ses: sav1119_shi_0220  (Shirou)
+#: セイバールート十一日目-19.ks:359
+msgctxt "page34.0"
+msgid "“Hah[line2]”"
+msgstr "“Hah[line2]”"
+
+#: セイバールート十一日目-19.ks:361
+msgctxt "page34.1"
+msgid "…Yeah, that’s funny."
+msgstr "…Evet, bu komik."
+
+#: セイバールート十一日目-19.ks:362
+msgctxt "page34.2"
+msgid "Imagining a funny thing gives me some strength."
+msgstr "Komik bir şey hayal etmek bana biraz güç veriyor."
+
+#: セイバールート十一日目-19.ks:363
+msgctxt "page34.3"
+msgid "All right, I’m done resting."
+msgstr "Pekala, dinlenme bitti."
+
+#. ses: sav1119_sav_0140  (sav)
+#: セイバールート十一日目-19.ks:369
+msgctxt "page35.0"
+msgid "“No, you are done pushing yourself, Shirou.”"
+msgstr "“Hayır, kendini zorlaman bitti, Shirou.”"
+
+#. ses: sav1119_shi_0230  (Shirou)
+#: セイバールート十一日目-19.ks:371
+msgctxt "page35.1"
+msgid "“Saber…?”"
+msgstr "“Saber…?”"
+
+#: セイバールート十一日目-19.ks:372
+msgctxt "page35.2"
+msgid "She wasn’t asleep?"
+msgstr "Uyumuyor muydu?"
+
+#: セイバールート十一日目-19.ks:373
+msgctxt "page35.3"
+msgid "Saber speaks in my arms."
+msgstr "Saber kollarımda konuşuyor."
+
+#. ses: sav1119_shi_0240  (Shirou)
+#: セイバールート十一日目-19.ks:377
+msgctxt "page36.0"
+msgid "“What do you mean I’m done now?”"
+msgstr "“Ne demek artık bitti?”"
+
+#. ses: sav1119_sav_0150  (sav)
+#: セイバールート十一日目-19.ks:379
+msgctxt "page36.1"
+msgid "“You should escape by yourself, Shirou. You cannot take me with you in your state.”"
+msgstr "“Tek başına kaçmalısın, Shirou. Bu halinle beni yanında götüremezsin.”"
+
+#. ses: sav1119_shi_0250  (Shirou)
+#: セイバールート十一日目-19.ks:381
+msgctxt "page36.2"
+msgid "“Wha[line2]!? That’s not true…! I just fell down. This is nothing[line2]”"
+msgstr "“Ne[line2]!? Öyle bir şey yok…! Sadece sendeledim. Bu hiçbir şey[line2]”"
+
+#. ses: sav1119_rin_0020  (Rin)
+#: セイバールート十一日目-19.ks:386
+msgctxt "page37.0"
+msgid "“It is something. What are you saying with a pale face like a corpse?”"
+msgstr "“Hiçbir şey değil. Ceset gibi bembeyaz bir suratla ne diyorsun sen?”"
+
+#: セイバールート十一日目-19.ks:387
+msgctxt "page37.1"
+msgid "[line2]Hey."
+msgstr "[line2]Hey."
+
+#: セイバールート十一日目-19.ks:388
+msgctxt "page37.2"
+msgid "Tohsaka, who was leading the way, is back here now for some reason."
+msgstr "Önden giden Tohsaka nedense şu an buraya geri dönmüş."
+
+#. ses: sav1119_rin_0030  (Rin)
+#: セイバールート十一日目-19.ks:393
+msgctxt "page38.0"
+msgid "“Heh, it’s your choice to bluff, but you should at least hide the blood near your mouth even if we’re in a dark forest. It’s only natural for Saber to worry if you’re in that state.”"
+msgstr "“Heh, blöf yapmak senin tercihin ama karanlık bir ormanda olsak bile en azından ağzının kenarındaki kanı gizlemelisin. Bu haldeyken Saber’ın endişelenmesi son derece doğal.”"
+
+#: セイバールート十一日目-19.ks:397
+msgctxt "page39.0"
+msgid "Tohsaka glares at me."
+msgstr "Tohsaka bana dik dik bakıyor."
+
+#: セイバールート十一日目-19.ks:398
+msgctxt "page39.1"
+msgid "Saber must have noticed that voice."
+msgstr "Saber o sesi fark etmiş olmalı."
+
+#. ses: sav1119_sav_0160  (sav)
+#: セイバールート十一日目-19.ks:402
+msgctxt "page39.2"
+msgid "“…Good. Things are simpler if Rin is here.”"
+msgstr "“…Güzel. Rin buradaysa işler daha kolay.”"
+
+#: セイバールート十一日目-19.ks:405
+msgctxt "page39.3"
+msgid "Saber says so without looking at Tohsaka."
+msgstr "Saber, Tohsaka’ya bakmadan konuşuyor."
+
+#. ses: sav1119_rin_0040  (Rin)
+#: セイバールート十一日目-19.ks:411
+msgctxt "page40.0"
+msgid "“I would think so. I know what Saber wants to say. We don’t have time, so say it quickly, so even that idiot can understand it.”"
+msgstr "“Öyle olmalı. Saber’ın ne söylemek istediğini biliyorum. Vaktimiz yok, o yüzden çabuk söyle ki şu aptal bile anlayabilsin.”"
+
+#: セイバールート十一日目-19.ks:412
+msgctxt "page40.1"
+msgid "Saber nods."
+msgstr "Saber başını sallıyor."
+
+#. ses: sav1119_sav_0170  (sav)
+#: セイバールート十一日目-19.ks:416
+msgctxt "page41.0"
+msgid "“…Yes. Rin, I want you to leave me here."
+msgstr "“…Evet. Rin, beni burada bırakmanı istiyorum."
+
+#. ses: sav1119_sav_0180  (sav)
+#: セイバールート十一日目-19.ks:418
+msgctxt "page41.1"
+msgid "You will not be able to make it with me, and most of all[line2]I will not last long.”"
+msgstr "Benimle birlikte kurtulamazsınız ve her şeyden önemlisi[line2]ben uzun süre dayanamayacağım.”"
+
+#: セイバールート十一日目-19.ks:422
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート十一日目-19.ks:424
+msgctxt "page42.1"
+msgid "I can’t yell at her for saying such a ridiculous thing."
+msgstr "Böyle saçma bir şey söylediği için ona bağıramıyorum."
+
+#: セイバールート十一日目-19.ks:426
+msgctxt "page42.2"
+msgid "I have no intention of leaving Saber."
+msgstr "Saber’ı bırakmaya hiç niyetim yok."
+
+#: セイバールート十一日目-19.ks:428
+msgctxt "page42.3"
+msgid "[if exp=sf.gtext!='realta']But still[line2][endif]I know well enough that Saber’s condition is worsening."
+msgstr "[if exp=sf.gtext!='realta']Ama yine de[line2][endif]Saber’ın durumunun kötüleştiğini gayet iyi biliyorum."
+
+#: セイバールート十一日目-19.ks:432
+msgctxt "page43.0"
+msgid "Saber won’t last long."
+msgstr "Saber uzun süre dayanamayacak."
+
+#: セイバールート十一日目-19.ks:433
+msgctxt "page43.1"
+msgid "I vaguely knew that she wouldn’t be able to make it until morning like this."
+msgstr "Bu gidişle sabaha kadar dayanamayacağını belli belirsiz biliyordum zaten."
+
+#. ses: sav1119_rin_0050  (Rin)
+#: セイバールート十一日目-19.ks:438
+msgctxt "page44.0"
+msgid "“I see. So how about you, Shirou? Will you die with Saber here?”"
+msgstr "“Anladım. Peki ya sen, Shirou? Saber’la birlikte burada ölecek misin?”"
+
+#. ses: sav1119_shi_0260  (Shirou)
+#: セイバールート十一日目-19.ks:440
+msgctxt "page44.1"
+msgid "“[line2]Of course not. I have no such intention, and I won’t let Saber disappear either. If she’s going to disappear, I’ll use the Command Spell and[line2]”"
+msgstr "“[line2]Elbette hayır. Öyle bir niyetim yok, Saber’ın yok olmasına da izin vermeyeceğim. Eğer yok olacaksa, Komut Büyüsünü kullanır ve[line2]”"
+
+#. ses: sav1119_rin_0060  (Rin)
+#: セイバールート十一日目-19.ks:445
+msgctxt "page45.0"
+msgid "“Okay, that’s good enough. Then let’s solve both problems at once."
+msgstr "“Tamam, bu kadarı yeterli. Öyleyse iki sorunu da tek seferde çözelim."
+
+#. ses: sav1119_rin_0070  (Rin)
+#: セイバールート十一日目-19.ks:447
+msgctxt "page45.1"
+msgid "We’ll save Saber and all escape from the forest. That’s our plan now.”"
+msgstr "Hem Saber’ı kurtaracağız hem de hep birlikte ormandan kaçacağız. Şimdiki planımız bu.”"
+
+#. ses: sav1119_shi_0270  (Shirou)
+#: セイバールート十一日目-19.ks:451
+msgctxt "page46.0"
+msgid "“…Huh?”"
+msgstr "“…Ha?”"
+
+#: セイバールート十一日目-19.ks:452
+msgctxt "page46.1"
+msgid "My brain turns into tofu."
+msgstr "Beynim tofuya dönüyor."
+
+#: セイバールート十一日目-19.ks:453
+msgctxt "page46.2"
+msgid "Tohsaka says the most difficult things so easily at times."
+msgstr "Tohsaka bazen en zor şeyleri o kadar kolay söylüyor ki."
+
+#. ses: sav1119_shi_0280  (Shirou)
+#: セイバールート十一日目-19.ks:457
+msgctxt "page47.0"
+msgid "“Hold on…! I-I really want to do that, but since we can’t[line2]”"
+msgstr "“Bir dakika…! B-Ben de gerçekten bunu istiyorum ama yapamadığımıza göre[line2]”"
+
+#. ses: sav1119_rin_0080  (Rin)
+#: セイバールート十一日目-19.ks:462
+msgctxt "page48.0"
+msgid "“Just come here. I’ll say this, but I have no intention of letting Saber die like this either."
+msgstr "“Sadece buraya gel. Şunu söyleyeyim, benim de Saber’ın böyle ölmesine izin vermeye hiç niyetim yok."
+
+#. ses: sav1119_rin_0090  (Rin)
+#: セイバールート十一日目-19.ks:465
+msgctxt "page48.1"
+msgid "…Yes, I won’t let this chance slip away. I’ll have you fulfill your duty. You said it’s okay, so you won’t mind either, right Saber?”"
+msgstr "…Evet, bu fırsatı elimden kaçırmayacağım. Sana görevini yerine getirteceğim. Sorun olmadığını söylemiştin, o yüzden senin için de sakıncası yoktur, değil mi Saber?”"
+
+#: セイバールート十一日目-19.ks:468
+msgctxt "page49.0"
+msgid "Tohsaka looks at Saber with a meaningful expression."
+msgstr "Tohsaka anlamlı bir ifadeyle Saber’a bakıyor."
+
+#. ses: sav1119_sav_0190  (sav)
+#: セイバールート十一日目-19.ks:471
+msgctxt "page49.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-19.ks:473
+msgctxt "page49.2"
+msgid "Saber does not answer, but merely looks downward awkwardly."
+msgstr "Saber cevap vermiyor, yalnızca mahcupça gözlerini yere indiriyor."
+

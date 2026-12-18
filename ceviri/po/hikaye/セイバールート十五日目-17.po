@@ -1,0 +1,615 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-17.ks:10
+msgctxt "page0.0"
+msgid "The enemy is gone and I face the final large task."
+msgstr "Düşman gitti ve önümde son büyük görev duruyor."
+
+#: セイバールート十五日目-17.ks:15
+msgctxt "page1.0"
+msgid "The black “void” in the sky."
+msgstr "Gökyüzündeki siyah “boşluk”."
+
+#: セイバールート十五日目-17.ks:16
+msgctxt "page1.1"
+msgid "That mud has stopped, but the strange void is still beating."
+msgstr "O çamur durdu, ama tuhaf boşluk hala atmaya devam ediyor."
+
+#: セイバールート十五日目-17.ks:18
+msgctxt "page1.2"
+msgid "[line2]That is the Holy Grail."
+msgstr "[line2]İşte Kutsal Kase o."
+
+#: セイバールート十五日目-17.ks:19
+msgctxt "page1.3"
+msgid "The omnipotent grail that would have been given to the winner of this war."
+msgstr "Bu savaşın galibine verilecek olan her şeye kadir kase."
+
+#: セイバールート十五日目-17.ks:24
+msgctxt "page2.0"
+msgid "There’s a wind blowing."
+msgstr "Bir rüzgar esiyor."
+
+#: セイバールート十五日目-17.ks:25
+msgctxt "page2.1"
+msgid "Kotomine is gone and the power binding Illya must have vanished."
+msgstr "Kotomine gitti ve Illya'yı bağlayan güç de yok olmuş olmalı."
+
+#: セイバールート十五日目-17.ks:26
+msgctxt "page2.2"
+msgid "Illya is now free of that “void” and she’s sleeping by my side."
+msgstr "Illya artık o “boşluk”tan kurtuldu ve yanı başımda uyuyor."
+
+#: セイバールート十五日目-17.ks:29
+msgctxt "page3.0"
+msgid "[if exp=sf.gtext=='realta']It[else]I don’t know what condition she’s in, but it[endif] doesn’t seem like her life is in danger."
+msgstr "[if exp=sf.gtext=='realta']Hayati[else]Ne durumda olduğunu bilmiyorum ama hayati[endif] bir tehlikesi var gibi görünmüyor."
+
+#: セイバールート十五日目-17.ks:30
+msgctxt "page3.1"
+msgid "She should wake up fine if I go home and have Tohsaka look at her."
+msgstr "Eve dönüp Tohsaka'ya baktırırsam sağ salim uyanacaktır."
+
+#: セイバールート十五日目-17.ks:36
+msgctxt "page4.0"
+msgid "…The war has ended."
+msgstr "…Savaş sona erdi."
+
+#: セイバールート十五日目-17.ks:37
+msgctxt "page4.1"
+msgid "Nobody else is going to get hurt, and I won’t lose anyone else."
+msgstr "Artık kimse zarar görmeyecek ve başka kimseyi kaybetmeyeceğim."
+
+#: セイバールート十五日目-17.ks:38
+msgctxt "page4.2"
+msgid "The Masters are gone and the Servants will disappear as their tasks are over."
+msgstr "Efendiler gitti ve Hizmetkarlar da görevleri bittiği için kaybolacaklar."
+
+#: セイバールート十五日目-17.ks:43
+msgctxt "page5.0"
+msgid "I already knew this was going to happen."
+msgstr "Bunun olacağını zaten biliyordum."
+
+#: セイバールート十五日目-17.ks:44
+msgctxt "page5.1"
+msgid "We climbed those long stairs together."
+msgstr "O uzun merdivenleri birlikte tırmandık."
+
+#: セイバールート十五日目-17.ks:45
+msgctxt "page5.2"
+msgid "Our parting is already done."
+msgstr "Vedalaşmamız çoktan bitti."
+
+#: セイバールート十五日目-17.ks:46
+msgctxt "page5.3"
+msgid "All that’s left is to close the curtains."
+msgstr "Geriye sadece perdeleri kapatmak kaldı."
+
+#: セイバールート十五日目-17.ks:52
+msgctxt "page6.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-17.ks:53
+msgctxt "page6.1"
+msgid "I wait with an empty mind, looking up at the “void”."
+msgstr "Zihnim bomboş, gökyüzündeki “boşluk”a bakarak bekliyorum."
+
+#: セイバールート十五日目-17.ks:55
+msgctxt "page6.2"
+msgid "…And she appears."
+msgstr "…Ve o beliriyor."
+
+#: セイバールート十五日目-17.ks:57
+msgctxt "page6.3"
+msgid "She walks straight towards me, her figure unchanged since the first time I saw her[line2]"
+msgstr "Onu ilk gördüğüm andan beri hiç değişmemiş silüetiyle dosdoğru bana yürüyor[line2]"
+
+#: セイバールート十五日目-17.ks:60
+msgctxt "page7.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-17.ks:62
+msgctxt "page7.1"
+msgid "She stops close enough that I could reach out to her."
+msgstr "El uzatsam dokunabileceğim kadar yakınımda duruyor."
+
+#: セイバールート十五日目-17.ks:63
+msgctxt "page7.2"
+msgid "There are no words to confirm her safety or to congratulate her of the victory."
+msgstr "Ne güvende olduğunu teyit edecek, ne de zaferini kutlayacak tek bir söz var."
+
+#: セイバールート十五日目-17.ks:65
+msgctxt "page7.3"
+msgid "This was something that was already decided."
+msgstr "Bu çoktan kararlaştırılmış bir şeydi."
+
+#: セイバールート十五日目-17.ks:66
+msgctxt "page7.4"
+msgid "So there is only one thing left to do."
+msgstr "Bu yüzden yapılacak tek bir şey kaldı."
+
+#. ses: sav1517_sav_0000  (sav)
+#: セイバールート十五日目-17.ks:76
+msgctxt "page8.0"
+msgid "“…I will destroy the Holy Grail. That is my role.”"
+msgstr "“…Kutsal Kaseyi yok edeceğim. Benim görevim bu.”"
+
+#: セイバールート十五日目-17.ks:78
+msgctxt "page8.1"
+msgid "So saying, she starts to walk."
+msgstr "Böyle söyleyerek yürümeye başlıyor."
+
+#: セイバールート十五日目-17.ks:79
+msgctxt "page8.2"
+msgid "The strong winds do not affect her as she approaches it step by step."
+msgstr "Şiddetli rüzgarlardan etkilenmeden adım adım ona yaklaşıyor."
+
+#: セイバールート十五日目-17.ks:88
+msgctxt "page9.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-17.ks:90
+msgctxt "page9.1"
+msgid "She must be in range."
+msgstr "Menziline girmiş olmalı."
+
+#: セイバールート十五日目-17.ks:91
+msgctxt "page9.2"
+msgid "She quietly readies her sword and looks at the black “void”."
+msgstr "Sessizce kılıcını hazırlıyor ve siyah “boşluk”a bakıyor."
+
+#: セイバールート十五日目-17.ks:96
+msgctxt "page10.0"
+msgid "…I stare at her back."
+msgstr "…Onun sırtına bakıyorum."
+
+#: セイバールート十五日目-17.ks:97
+msgctxt "page10.1"
+msgid "I clench my fists hard, bite my lip, stifle the words about to come out of my mouth, and engrave her figure into my memory."
+msgstr "Yumruklarımı sımsıkı sıkıyor, dudağımı ısırıyor, ağzımdan çıkmak üzere olan sözleri bastırıyor ve silüetini hafızama kazıyorum."
+
+#: セイバールート十五日目-17.ks:98
+msgctxt "page10.2"
+msgid "And then."
+msgstr "Ve sonra."
+
+#. ses: sav1517_sav_0010  (sav)
+#: セイバールート十五日目-17.ks:103
+msgctxt "page11.0"
+msgid "“Master, please give me the order. I cannot destroy it without your order.”"
+msgstr "“Efendi, lütfen bana emir ver. Senin emrin olmadan onu yok edemem.”"
+
+#: セイバールート十五日目-17.ks:105
+msgctxt "page11.1"
+msgid "With her back to me, she tells me to use my last Command Spell."
+msgstr "Sırtı bana dönük halde, son Komut Büyümü kullanmamı söylüyor."
+
+#: セイバールート十五日目-17.ks:109
+msgctxt "page12.0"
+msgid "Saber will disappear once the Holy Grail is destroyed."
+msgstr "Kutsal Kase yok edildiğinde Saber kaybolacak."
+
+#: セイバールート十五日目-17.ks:110
+msgctxt "page12.1"
+msgid "No[line2]as she will destroy the Holy Grail, she will never again become a Servant."
+msgstr "Hayır[line2]Kutsal Kaseyi yok edeceği için, bir daha asla Hizmetkar olmayacak."
+
+#: セイバールート十五日目-17.ks:113
+msgctxt "page13.0"
+msgid "Saber became a Servant because she sought the Holy Grail."
+msgstr "Saber, Kutsal Kaseyi arzuladığı için Hizmetkar olmuştu."
+
+#: セイバールート十五日目-17.ks:114
+msgctxt "page13.1"
+msgid "Destroying the Holy Grail out of her own will means destroying her contract as well."
+msgstr "Kutsal Kaseyi kendi iradesiyle yok etmesi, sözleşmesini de yok etmesi demek."
+
+#: セイバールート十五日目-17.ks:116
+msgctxt "page13.2"
+msgid "[line2]If she destroys the Holy Grail…"
+msgstr "[line2]Eğer Kutsal Kaseyi yok ederse…"
+
+#: セイバールート十五日目-17.ks:117
+msgctxt "page13.3"
+msgid "She will end her life as the king."
+msgstr "Kral olarak yaşamına son verecek."
+
+#. ses: sav1517_sav_0020  (sav)
+#: セイバールート十五日目-17.ks:123
+msgctxt "page14.0"
+msgid "“[line2]Shirou. I want to hear you say it.”"
+msgstr "“[line2]Shirou. Bunu senin ağzından duymak istiyorum.”"
+
+#: セイバールート十五日目-17.ks:125
+msgctxt "page14.1"
+msgid "Saber’s voice."
+msgstr "Saber’ın sesi."
+
+#: セイバールート十五日目-17.ks:126
+msgctxt "page14.2"
+msgid "Every time I hear it, I want to scream."
+msgstr "Bunu her duyuşumda çığlık atmak istiyorum."
+
+#: セイバールート十五日目-17.ks:127
+msgctxt "page14.3"
+msgid "[line2]To tell her not to go."
+msgstr "[line2]Gitmemesini söylemek istiyorum."
+
+#: セイバールート十五日目-17.ks:128
+msgctxt "page14.4"
+msgid "I want to scream for her to stay here."
+msgstr "Burada kalması için haykırmak istiyorum."
+
+#: セイバールート十五日目-17.ks:131
+msgctxt "page15.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-17.ks:133
+msgctxt "page15.1"
+msgid "But."
+msgstr "Ama."
+
+#: セイバールート十五日目-17.ks:134
+msgctxt "page15.2"
+msgid "That’s something I should not do even for the sake of my life."
+msgstr "Hayatım pahasına bile olsa bunu yapmamalıyım."
+
+#: セイバールート十五日目-17.ks:140
+msgctxt "page16.0"
+msgid "I love Saber."
+msgstr "Saber'ı seviyorum."
+
+#: セイバールート十五日目-17.ks:141
+msgctxt "page16.1"
+msgid "I want her to be happier than anyone else and I want to be with her forever."
+msgstr "Herkesten daha mutlu olmasını ve onunla sonsuza dek birlikte olmayı istiyorum."
+
+#: セイバールート十五日目-17.ks:142
+msgctxt "page16.2"
+msgid "But if I truly love her, that’s wrong."
+msgstr "Ama onu gerçekten seviyorsam, bu yanlış."
+
+#: セイバールート十五日目-17.ks:143
+msgctxt "page16.3"
+msgid "I loved Saber as she continued to fight even after getting hurt."
+msgstr "Ben, yaralandıktan sonra bile savaşmaya devam eden Saber'ı sevdim."
+
+#: セイバールート十五日目-17.ks:144
+msgctxt "page16.4"
+msgid "She was a girl who discarded everything, was filled with injuries, yet still protected all the way through."
+msgstr "Her şeyinden vazgeçmiş, yaralar içinde kalmış ama yine de sonuna kadar korumaya devam etmiş bir kızdı o."
+
+#: セイバールート十五日目-17.ks:149
+msgctxt "page17.0"
+msgid "[line2]If I consider that beautiful and want to protect it…"
+msgstr "[line2]Eğer bunu güzel buluyor ve korumak istiyorsam…"
+
+#: セイバールート十五日目-17.ks:151
+msgctxt "page17.1"
+msgid "I cannot destroy her life just for my own selfishness."
+msgstr "Kendi bencilliğim uğruna onun hayatını mahvedemem."
+
+#: セイバールート十五日目-17.ks:159
+msgctxt "page18.0"
+msgid "She was born as a king and lived as a king."
+msgstr "Bir kral olarak doğdu ve bir kral olarak yaşadı."
+
+#: セイバールート十五日目-17.ks:160
+msgctxt "page18.1"
+msgid "That will not change no matter what. From the time she swore to carry the sword, the girl became a king and nothing else."
+msgstr "Ne olursa olsun bu değişmeyecek. Kılıcı taşımaya yemin ettiği andan itibaren, o kız bir kral oldu ve başka hiçbir şey olmadı."
+
+#: セイバールート十五日目-17.ks:162
+msgctxt "page18.2"
+msgid "That is her pride."
+msgstr "Bu onun gururu."
+
+#: セイバールート十五日目-17.ks:163
+msgctxt "page18.3"
+msgid "She ran through the battles so that in her final moments, she would be able to believe her path was the right one."
+msgstr "Son anlarında yürüdüğü yolun doğru olduğuna inanabilmek için savaşların içinden koşup geçti."
+
+#: セイバールート十五日目-17.ks:173
+msgctxt "page19.0"
+msgid "The dreams of the girl Arturia."
+msgstr "Genç kız Arturia'nın düşleri."
+
+#: セイバールート十五日目-17.ks:174
+msgctxt "page19.1"
+msgid "The mind that chose to be the king over her own life."
+msgstr "Kendi hayatı yerine kral olmayı seçen o yürek."
+
+#: セイバールート十五日目-17.ks:175
+msgctxt "page19.2"
+msgid "To fight."
+msgstr "Savaşmak için."
+
+#: セイバールート十五日目-17.ks:176
+msgctxt "page19.3"
+msgid "Even after she learned it would be unrewarded, she still clasped the sword and defended the oath of the king."
+msgstr "Karşılıksız kalacağını öğrendikten sonra bile kılıcı sımsıkı kavrayıp kralın yeminini savundu."
+
+#: セイバールート十五日目-17.ks:181
+msgctxt "page19.4"
+msgid "[line2]For many years."
+msgstr "[line2]Uzun yıllar boyunca."
+
+#: セイバールート十五日目-17.ks:183
+msgctxt "page19.5"
+msgid "I cannot do anything to dishonor the pride that she has held until the time of her death."
+msgstr "Ölüm anına dek koruduğu o gururu lekeleyecek hiçbir şey yapamam."
+
+#. ses: sav1517_shi_0000  (Shirou)
+#: セイバールート十五日目-17.ks:188
+msgctxt "page20.0"
+msgid "“[line2]Saber. Please fulfill your role.”"
+msgstr "“[line2]Saber. Lütfen görevini yerine getir.”"
+
+#: セイバールート十五日目-17.ks:190
+msgctxt "page20.1"
+msgid "I say so with a flood of emotions."
+msgstr "Taşan duygularla böyle söylüyorum."
+
+#: セイバールート十五日目-17.ks:211
+msgctxt "page21.0"
+msgid "[line2]An overflowing light."
+msgstr "[line2]Taşıp yayılan bir ışık."
+
+#: セイバールート十五日目-17.ks:213
+msgctxt "page21.1"
+msgid "The “void” in the sky is cut in half by the light and disappears without a trace."
+msgstr "Gökyüzündeki “boşluk” ışıkla ikiye bölünüyor ve ardında hiçbir iz bırakmadan yok oluyor."
+
+#: セイバールート十五日目-17.ks:227
+msgctxt "page22.0"
+msgid "There’s nothing left."
+msgstr "Geriye hiçbir şey kalmıyor."
+
+#: セイバールート十五日目-17.ks:228
+msgctxt "page22.1"
+msgid "The destroyed mountain is now a flat field."
+msgstr "Yıkılan dağ artık dümdüz bir ova."
+
+#: セイバールート十五日目-17.ks:230
+msgctxt "page22.2"
+msgid "Dawn is in the distance."
+msgstr "Uzakta şafak söküyor."
+
+#: セイバールート十五日目-17.ks:231
+msgctxt "page22.3"
+msgid "The horizon is shining in gleaming gold."
+msgstr "Ufuk, parıldayan bir altın rengiyle ışıldıyor."
+
+#. ses: sav1517_shi_0010  (Shirou)
+#: セイバールート十五日目-17.ks:235
+msgctxt "page23.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-17.ks:237
+msgctxt "page23.1"
+msgid "My left hand hurts."
+msgstr "Sol elim sızlıyor."
+
+#: セイバールート十五日目-17.ks:238
+msgctxt "page23.2"
+msgid "My last Command Spell disappears."
+msgstr "Son Komut Büyüm kayboluyor."
+
+#: セイバールート十五日目-17.ks:240
+msgctxt "page23.3"
+msgid "[line2]That…"
+msgstr "[line2]Bu da…"
+
+#: セイバールート十五日目-17.ks:241
+msgctxt "page23.4"
+msgid "Makes me accept that the curtains have been drawn."
+msgstr "Perdelerin kapandığını kabullenmemi sağlıyor."
+
+#. ses: sav1517_sav_0030  (sav)
+#: セイバールート十五日目-17.ks:253
+msgctxt "page24.0"
+msgid "“[line2]So, everything is over?”"
+msgstr "“[line2]Demek her şey bitti?”"
+
+#. ses: sav1517_shi_0020  (Shirou)
+#: セイバールート十五日目-17.ks:255
+msgctxt "page24.1"
+msgid "“…Yeah. This is it. There’s nothing left.”"
+msgstr "“…Evet. Bu kadar. Geriye hiçbir şey kalmadı.”"
+
+#. ses: sav1517_sav_0040  (sav)
+#: セイバールート十五日目-17.ks:264
+msgctxt "page25.0"
+msgid "“I see. Then our contract is at an end. I became your sword, defeated your enemies, and protected you."
+msgstr "“Anlıyorum. O halde sözleşmemiz sona erdi. Senin kılıcın oldum, düşmanlarını yendim ve seni korudum."
+
+#. ses: sav1517_sav_0050  (sav)
+#: セイバールート十五日目-17.ks:266
+msgctxt "page25.1"
+msgid "…I am glad to have fulfilled this promise.”"
+msgstr "…Bu sözü yerine getirebildiğim için mutluyum.”"
+
+#. ses: sav1517_shi_0030  (Shirou)
+#: セイバールート十五日目-17.ks:270
+msgctxt "page26.0"
+msgid "“…Yeah. You did well, Saber.”"
+msgstr "“…Evet. Çok iyi iş çıkardın, Saber.”"
+
+#: セイバールート十五日目-17.ks:272
+msgctxt "page26.1"
+msgid "Nothing more needs to be said."
+msgstr "Söylenecek başka bir şey yok."
+
+#: セイバールート十五日目-17.ks:273
+msgctxt "page26.2"
+msgid "Saber is far away, and I do not run to her."
+msgstr "Saber çok uzakta ve ben ona doğru koşmuyorum."
+
+#: セイバールート十五日目-17.ks:289
+msgctxt "page27.0"
+msgid "The morning sun rises."
+msgstr "Sabah güneşi yükseliyor."
+
+#: セイバールート十五日目-17.ks:290
+msgctxt "page27.1"
+msgid "The halted wind begins again."
+msgstr "Durmuş olan rüzgar yeniden esmeye başlıyor."
+
+#: セイバールート十五日目-17.ks:291
+msgctxt "page27.2"
+msgid "A gold that seems to last forever."
+msgstr "Sonsuza dek sürecekmiş gibi görünen bir altın sarısı."
+
+#: セイバールート十五日目-17.ks:292
+msgctxt "page27.3"
+msgid "In it…"
+msgstr "Onun içindeyse…"
+
+#. ses: sav1517_sav_0060  (sav)
+#: セイバールート十五日目-17.ks:298
+msgctxt "page27.4"
+msgid "“In the end, there is one thing I must tell you.”"
+msgstr "“Son olarak, sana söylemem gereken bir şey var.”"
+
+#: セイバールート十五日目-17.ks:300
+msgctxt "page27.5"
+msgid "She says in a voice filled with determination."
+msgstr "Kararlılıkla dolu bir sesle söylüyor."
+
+#. ses: sav1517_shi_0040  (Shirou)
+#: セイバールート十五日目-17.ks:304
+msgctxt "page28.0"
+msgid "“…What is it?”"
+msgstr "“…Nedir?”"
+
+#: セイバールート十五日目-17.ks:306
+msgctxt "page28.1"
+msgid "I reply like always with my best bluff."
+msgstr "Her zamanki gibi elimden gelen en iyi blöfle karşılık veriyorum."
+
+#: セイバールート十五日目-17.ks:307
+msgctxt "page28.2"
+msgid "Saber’s body wavers."
+msgstr "Saber'ın bedeni titreyip bulanıklaşıyor."
+
+#: セイバールート十五日目-17.ks:331
+msgctxt "page29.0"
+msgid "She is facing me."
+msgstr "Yüzü bana dönük."
+
+#: セイバールート十五日目-17.ks:332
+msgctxt "page29.1"
+msgid "She looks straight at me and in a voice without regret…"
+msgstr "Dosdoğru bana bakıyor ve pişmanlıktan uzak bir sesle…"
+
+#. ses: sav1517_sav_0070  (sav)
+#: セイバールート十五日目-17.ks:338
+msgctxt "page29.2"
+msgid "[align anchor=0.44 text=\"“Shirou[line2]I love you.”\"]"
+msgstr "[align anchor=0.44 text=\"“Shirou[line2]Seni seviyorum.”\"]"
+
+#: セイバールート十五日目-17.ks:342
+msgctxt "page29.3"
+msgid "Says those words."
+msgstr "Bu sözleri söylüyor."
+
+#: セイバールート十五日目-17.ks:353
+msgctxt "page30.0"
+msgid "Wind blows."
+msgstr "Rüzgar esiyor."
+
+#: セイバールート十五日目-17.ks:354
+msgctxt "page30.1"
+msgid "I close my blinded eyes and open them again."
+msgstr "Kamaşan gözlerimi kapatıp yeniden açıyorum."
+
+#: セイバールート十五日目-17.ks:361
+msgctxt "page31.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-17.ks:362
+msgctxt "page31.1"
+msgid "I don’t think there’s any surprise."
+msgstr "Şaşırdığımı sanmıyorum."
+
+#: セイバールート十五日目-17.ks:363
+msgctxt "page31.2"
+msgid "I kind of saw this coming."
+msgstr "Bunun geleceğini bir şekilde görmüştüm."
+
+#: セイバールート十五日目-17.ks:364
+msgctxt "page31.3"
+msgid "That…"
+msgstr "Bu…"
+
+#: セイバールート十五日目-17.ks:365
+msgctxt "page31.4"
+msgid "…Our parting would be like this."
+msgstr "…Vedalaşmamızın böyle olacağını."
+
+#: セイバールート十五日目-17.ks:373
+msgctxt "page32.0"
+msgid "An open field fills my eyes."
+msgstr "Gözlerimi uçsuz bucaksız bir ova dolduruyor."
+
+#: セイバールート十五日目-17.ks:374
+msgctxt "page32.1"
+msgid "As the wind blew, the knight disappeared."
+msgstr "Rüzgar estiğinde, şövalye kaybolup gitti."
+
+#: セイバールート十五日目-17.ks:376
+msgctxt "page32.2"
+msgid "Just as she appeared."
+msgstr "Tıpkı ortaya çıktığı gibi."
+
+#: セイバールート十五日目-17.ks:377
+msgctxt "page32.3"
+msgid "Leaving no trace."
+msgstr "Ardında hiçbir iz bırakmadan."
+
+#. ses: sav1517_shi_0050  (Shirou)
+#: セイバールート十五日目-17.ks:382
+msgctxt "page33.0"
+msgid "“Yeah[line2]it really is just like you.”"
+msgstr "“Evet[line2]gerçekten de tam sana yakışır şekilde.”"
+
+#: セイバールート十五日目-17.ks:384
+msgctxt "page33.1"
+msgid "There are no regrets in my voice."
+msgstr "Sesimde hiçbir pişmanlık yok."
+
+#: セイバールート十五日目-17.ks:385
+msgctxt "page33.2"
+msgid "I squint at the rising sun, keeping everything I lost close to my heart."
+msgstr "Kaybettiğim her şeyi kalbimde saklayarak doğan güneşe gözlerimi kısıyorum."
+
+#: セイバールート十五日目-17.ks:389
+msgctxt "page34.0"
+msgid "I stare at the horizon, wishing never to forget, and for it to never fade away."
+msgstr "Asla unutmamayı ve bunun asla solup gitmemesini dileyerek ufka bakıyorum."
+
+#: セイバールート十五日目-17.ks:399
+msgctxt "page35.0"
+msgid "[line2][indent]A distant land glowing in sunlight."
+msgstr "[line2][indent]Güneş ışığında parıldayan uzak bir diyar."
+
+#: セイバールート十五日目-17.ks:400
+msgctxt "page35.1"
+msgid "Resembling the golden fields she ran through."
+msgstr "Onun içinde koştuğu altın tarlaları andırıyor."
+

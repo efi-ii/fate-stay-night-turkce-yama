@@ -1,0 +1,75 @@
+﻿FATE/STAY NIGHT RÉALTA NUA — TÜRKÇE YAMA — ANDROID KURULUMU
+==========================================================
+Türkçe yama: efi Discord: efi_ii
+
+Bu klasördekiler:
+  Kirikiroid2.apk    Oyunu Android'de çalıştıran uygulama (Kirikiroid2 Yuri 1.4.0, debloated v1.1)
+  xp3filter.tjs      Oyun klasörüne konacak küçük yardımcı dosya
+
+GEREKENLER
+- Android 10 veya üstü bir telefon/tablet.
+- Fate/stay night Réalta Nua ULTIMATE EDITION v1.1.4.
+  Steam'deki REMASTERED sürümü çalışmaz ve Ultimate'in diğer sürümleri denenmemiştir ona göre
+indiriniz. İndirmek için OKUBENI.txt dosyasına göz atınız.  
+- Telefonda yaklaşık 10 GB boş yer.
+
+ADIM ADIM
+1) UYGULAMAYI KURUN
+   - Kirikiroid2.apk dosyasını telefona kopyalayın ve dosya yöneticisinden açın.
+   - "Bilinmeyen kaynaklardan yükleme" izni sorulursa izin verin, sonra "Yükle"ye basın.
+
+2) OYUN KLASÖRÜNÜ TELEFONA KOPYALAYIN
+   - İndirdiğiniz oyun klasörünü (içinde Fate.exe ve data.xp3 olan klasör) telefonun dahili
+     depolamasına kopyalayın. Örnek: Dahili depolama/FSN
+   - Kopyalamanız GEREKMEYENLER (yer kazanmak için): patch_hd_1600.xp3, patch_hd_1920.xp3,
+     .exe ve .dll dosyaları.
+
+3) YAMAYI EKLEYİN
+   - Bu klasördeki xp3filter.tjs dosyasını telefondaki oyun klasörüne koyun.
+   - Paketteki patch_lang_turkish.xp3 dosyasını telefondaki oyun klasörüne koyun ve adını
+         patch_lang_portuguese.xp3
+     olarak değiştirin. (Android'de oyun yalnızca belirli dil adlarını tanıyor. Bu adla
+     koyunca menüde "Türkçe" olarak görünür. Portekizce DEĞİLDİR, sadece dosya adıdır.)
+
+4) DOSYA İZNİNİ AÇIN
+   - Telefon Ayarları → Uygulamalar → Kirikiroid2 → İzinler → Dosyalar ve medya
+     → "Tüm dosyaları yönetmeye izin ver" seçin.
+   - Bunu yapmazsanız Kirikiroid2'de klasörler boş görünür.
+
+5) OYUNU AÇIN
+   - Kirikiroid2'yi açın, sağdaki listeden oyun klasörünüze girin ve data.xp3'e dokunun.
+     Oyun başlar (ilk açılış biraz sürebilir).
+   - Sonraki seferlerde soldaki son açılanlar listesinde oyunun yanındaki ▶ düğmesine
+     dokunmanız yeterli.
+
+6) DİLİ TÜRKÇE YAPIN (yalnızca ilk seferde)
+   - Oyun ilk açılışta Japonca (veya İngilizce) başlar.
+   - Sağ alt köşedeki ≡ düğmesine, sonra soldaki menü simgesine dokunun.
+   - 言語(&Language) → &Türkçe seçin. Oyun kendini yeniden başlatır ve Türkçe açılır.
+   - Bu ayar kaydedilir; sonraki açılışlarda oyun Türkçe başlar.
+
+PC KAYITLARINIZLA DEVAM ETMEK İSTERSENİZ
+- PC'deki oyun klasöründe bulunan faterealtanua_savedata klasörünün İÇİNDEKİ dosyaları,
+  telefondaki oyun klasörünün içindeki savedata klasörüne kopyalayın (yoksa oluşturun).
+- Bundan sonra dili 6. adımdaki gibi bir kez daha Türkçe seçin.
+
+SORUN GİDERME
+- Klasörler boş görünüyor: 4. adımdaki izni açın.
+- Dil menüsünde Türkçe yok: dosyanın adının tam olarak patch_lang_portuguese.xp3 olduğundan
+  ve oyun klasörünün içinde (alt klasörde değil) durduğundan emin olun.
+- Oyun yavaş: Kirikiroid2 ayarlarında "Dec XP3" seçeneğini açın.
+- "wide string" hatası / açılmıyor: oyun sürümünüz Ultimate Edition v1.1.4 değildir.
+
+Bu kurulum Android 11 emülatöründe denendi: menüler, kayıt ekranları, ayarlar ve hikâye
+metni Türkçe çalıştı.
+
+UYGULAMA HAKKINDA
+Kirikiroid2.apk bizim yapımımız değildir; aşağıdaki açık kaynaklı projelerden alınmıştır
+ve değiştirilmeden eklenmiştir:
+  - Kirikiroid2-debloated (enaix): https://github.com/enaix/Kirikiroid2-debloated
+    (sürüm v1.1, dosya Kirikiroid2_yuri_1.4.0_debloated.apk)
+  - Temel aldığı projeler: zeas2/Kirikiroid2, YuriSizuku/Kirikiroid2Yuri,
+    Kirikiri Z (Copyright (c) W.Dee and contributors).
+  Lisans ve üçüncü taraf bildirimleri için yukarıdaki GitHub sayfasındaki LICENSE dosyasına
+  bakın. Bu proje kirikiroid2.com ile ilişkili değildir.
+  SHA-256: 3CD2192C55EDA6292D995C517E2A1E1630F0545D39C62AEEB6791BC23388A0EB

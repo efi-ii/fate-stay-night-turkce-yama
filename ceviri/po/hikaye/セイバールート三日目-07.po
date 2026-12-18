@@ -1,0 +1,283 @@
+# Fate/stay night Realta Nua - セイバールート三日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート三日目-07.ks:12
+msgctxt "page0.0"
+msgid "I[line3]can’t abandon someone who needs help."
+msgstr "Yardıma ihtiyacı olan birini[line3]terk edemem."
+
+#: セイバールート三日目-07.ks:13
+msgctxt "page0.1"
+msgid "Emiya Shirou has chosen to live like that."
+msgstr "Emiya Shirou böyle yaşamayı seçti."
+
+#: セイバールート三日目-07.ks:14
+msgctxt "page0.2"
+msgid "And most importantly… I can’t leave the girl who fought to protect me."
+msgstr "Ve en önemlisi… beni korumak için savaşan kızı bırakıp gidemem."
+
+#. ses: sav0307_iri_0000  (Illya)
+#: セイバールート三日目-07.ks:19
+msgctxt "page1.0"
+msgid "“All right, Berserker. She will regenerate, so bring her down in one blow.”"
+msgstr "“Pekâlâ, Berserker. Kendini yenileyecek, o yüzden tek vuruşta indir onu.”"
+
+#: セイバールート三日目-07.ks:20
+msgctxt "page1.1"
+msgid "Berserker resumes his action."
+msgstr "Berserker harekete geçti."
+
+#: セイバールート三日目-07.ks:21
+msgctxt "page1.2"
+msgid "I[line3]"
+msgstr "Ben[line3]"
+
+#. ses: sav0307_shi_0000  (Shirou)
+#: セイバールート三日目-07.ks:31
+msgctxt "page2.0"
+msgid "“Y-Youuuuuuuuuu…!!”"
+msgstr "“Se-Seeeeeeeen…!!”"
+
+#: セイバールート三日目-07.ks:33
+msgctxt "page2.1"
+msgid "I run with all my strength."
+msgstr "Var gücümle koştum."
+
+#: セイバールート三日目-07.ks:34
+msgctxt "page2.2"
+msgid "There’s no way I can do anything against that monster."
+msgstr "O canavara karşı yapabileceğim hiçbir şey yoktu."
+
+#: セイバールート三日目-07.ks:35
+msgctxt "page2.3"
+msgid "So the least I can do is to push Saber away and save her from Berserker’s attack[line4]"
+msgstr "O yüzden yapabileceğim en azından Saber’ı itip onu Berserker’ın saldırısından kurtarmaktı[line4]"
+
+#. ses: sav0307_shi_0010  (Shirou)
+#: セイバールート三日目-07.ks:53
+msgctxt "page3.0"
+msgid "“[line2]Huh?”"
+msgstr "“[line2]Ha?”"
+
+#: セイバールート三日目-07.ks:55
+msgctxt "page3.1"
+msgid "I fall."
+msgstr "Düştüm."
+
+#: セイバールート三日目-07.ks:56
+msgctxt "page3.2"
+msgid "Why…?"
+msgstr "Neden…?"
+
+#: セイバールート三日目-07.ks:57
+msgctxt "page3.3"
+msgid "I was going to push Saber away, get Saber away from Berserker, and think about what to do after that, so why…?"
+msgstr "Saber’ı itecek, onu Berserker’dan uzaklaştıracak, sonrasını da sonra düşünecektim; peki neden…?"
+
+#. ses: sav0307_shi_0020  (Shirou)
+#: セイバールート三日目-07.ks:65
+msgctxt "page4.0"
+msgid "“Ga[line2]ha…”"
+msgstr "“Ga[line2]ha…”"
+
+#: セイバールート三日目-07.ks:67
+msgctxt "page4.1"
+msgid "Why?"
+msgstr "Neden?"
+
+#: セイバールート三日目-07.ks:68
+msgctxt "page4.2"
+msgid "Why am I on the ground, unable to breathe?"
+msgstr "Neden yerdeyim, nefes bile alamıyorum?"
+
+#. ses: sav0307_thf_0000  (thf)
+#: セイバールート三日目-07.ks:76
+msgctxt "page5.0"
+msgid "“…!?”"
+msgstr "“…!?”"
+
+#: セイバールート三日目-07.ks:78
+msgctxt "page5.1"
+msgid "…I hear shocked voices."
+msgstr "…Şaşkın sesler duydum."
+
+#: セイバールート三日目-07.ks:79
+msgctxt "page5.2"
+msgid "First is from Saber, who is right in front of me."
+msgstr "İlki hemen önümdeki Saber’dandı."
+
+#: セイバールート三日目-07.ks:80
+msgctxt "page5.3"
+msgid "And Tohsaka is astonished at a distance."
+msgstr "Tohsaka da biraz ötede dehşete düşmüştü."
+
+#: セイバールート三日目-07.ks:81
+msgctxt "page5.4"
+msgid "And for some reason, Illya, who is looking down at me dumbfounded, is also surprised."
+msgstr "Ve nedense bana donakalmış bakan Illya da şaşırmıştı."
+
+#. ses: sav0307_shi_0030  (Shirou)
+#: セイバールート三日目-07.ks:85
+msgctxt "page6.0"
+msgid "“…Hu… h?”"
+msgstr "“…Hu… h?”"
+
+#: セイバールート三日目-07.ks:86
+msgctxt "page6.1"
+msgid "[if exp=sf.gmature]I’m missing my stomach.[else]My body is missing from the chest down.[endif]"
+msgstr "[if exp=sf.gmature]Midem yoktu.[else]Göğsümden aşağısı yoktu.[endif]"
+
+#: セイバールート三日目-07.ks:87
+msgctxt "page6.2"
+msgid "I’m on the ground."
+msgstr "Yerdeydim."
+
+#: セイバールート三日目-07.ks:88
+msgctxt "page6.3"
+msgid "On the asphalt are a small amount of [if exp=sf.gmature]blood[else]body fluids[endif] compared to the wound, soft-looking [if exp=sf.gmature]organs[else]things[endif], [if exp=sf.gmature]bones[else]thin broken things like dry branches[endif], and many things like that."
+msgstr "Asfaltın üzerinde yarayla kıyaslanınca çok az [if exp=sf.gmature]kan[else]vücut sıvısı[endif], yumuşak görünen [if exp=sf.gmature]organlar[else]şeyler[endif], [if exp=sf.gmature]kemikler[else]kuru dallar gibi ince kırık şeyler[endif] ve buna benzer bir sürü şey vardı."
+
+#. ses: sav0307_shi_0040  (Shirou)
+#: セイバールート三日目-07.ks:93
+msgctxt "page7.0"
+msgid "“…I see. How stupid of me.”"
+msgstr "“…Anlıyorum. Ne aptalım.”"
+
+#: セイバールート三日目-07.ks:95
+msgctxt "page7.1"
+msgid "In short, I didn’t make it in time."
+msgstr "Kısacası, yetişemedim."
+
+#: セイバールート三日目-07.ks:96
+msgctxt "page7.2"
+msgid "Yes[line3]it was impossible to push Saber out of the way, so I just shielded her."
+msgstr "Evet[line3]Saber’ı kenara itmek imkânsızdı, o yüzden sadece onu siper ettim."
+
+#: セイバールート三日目-07.ks:97
+msgctxt "page7.3"
+msgid "And my stomach was blown out by that sword."
+msgstr "Ve midem o kılıçla uçup gitti."
+
+#. ses: sav0307_shi_0050  (Shirou)
+#: セイバールート三日目-07.ks:110
+msgctxt "page8.0"
+msgid "“[line3]Guh.”"
+msgstr "“[line3]Guh.”"
+
+#: セイバールート三日目-07.ks:112
+msgctxt "page8.1"
+msgid "Geez, I’m ashamed of myself for failing even in a situation like this."
+msgstr "Off, böyle bir durumda bile başarısız olduğum için kendimden utanıyorum."
+
+#: セイバールート三日目-07.ks:113
+msgctxt "page8.2"
+msgid "I’ve been working hard to become a superhero, but I keep making mistakes when it really counts."
+msgstr "Süper kahraman olmak için bu kadar çok çalıştım ama iş gerçekten önem kazandığında hep hata yapıyorum."
+
+#. ses: sav0307_iri_0010  (Illya)
+#: セイバールート三日目-07.ks:123
+msgctxt "page9.0"
+msgid "“[line3]Why?”"
+msgstr "“[line3]Neden?”"
+
+#: セイバールート三日目-07.ks:125
+msgctxt "page9.1"
+msgid "The silver-haired girl asks in a daze."
+msgstr "Gümüş saçlı kız şaşkınlık içinde sordu."
+
+#: セイバールート三日目-07.ks:128
+msgctxt "page10.0"
+msgid "After standing there dumbfounded for a while,"
+msgstr "Bir süre donakalmış bir halde orada durduktan sonra,"
+
+#. ses: sav0307_iri_0020  (Illya)
+#: セイバールート三日目-07.ks:132
+msgctxt "page10.1"
+msgid "“…That’s enough. This is boring.”"
+msgstr "“…Yeter. Sıkıcı bu.”"
+
+#: セイバールート三日目-07.ks:134
+msgctxt "page10.2"
+msgid "Without finishing off Saber, she calls Berserker back."
+msgstr "Saber’ı bitirmeden Berserker’ı geri çağırdı."
+
+#. ses: sav0307_iri_0030  (Illya)
+#: セイバールート三日目-07.ks:139
+msgctxt "page11.0"
+msgid "“[line3]Rin, I’ll kill you if I see you again.”"
+msgstr "“[line3]Rin, seni bir daha görürsem öldürürüm.”"
+
+#: セイバールート三日目-07.ks:141
+msgctxt "page11.1"
+msgid "The girl leaves."
+msgstr "Kız gitti."
+
+#: セイバールート三日目-07.ks:142
+msgctxt "page11.2"
+msgid "After watching her leave, my vision cuts out."
+msgstr "Gidişini izledikten sonra görüşüm karardı."
+
+#: セイバールート三日目-07.ks:152
+msgctxt "page12.0"
+msgid "My consciousness fades away."
+msgstr "Bilincim bulanıklaşıyordu."
+
+#: セイバールート三日目-07.ks:153
+msgctxt "page12.1"
+msgid "I really can’t recover this time."
+msgstr "Bu sefer gerçekten kurtulamayacaktım."
+
+#: セイバールート三日目-07.ks:154
+msgctxt "page12.2"
+msgid "I was somehow saved when I was killed by Lancer, but that won’t happen again."
+msgstr "Lancer tarafından öldürüldüğümde bir şekilde kurtarılmıştım ama bu bir daha olmayacaktı."
+
+#: セイバールート三日目-07.ks:155
+msgctxt "page12.3"
+msgid "There’s probably no magic that can save a person who has lost most of their stomach."
+msgstr "Midesinin çoğunu kaybetmiş bir insanı kurtarabilecek bir büyü muhtemelen yoktur."
+
+#. ses: sav0307_rin_0000  (Rin)
+#: セイバールート三日目-07.ks:164
+msgctxt "page13.0"
+msgid "“…W-What were you thinking!? Don’t you know I can’t save you again…!?”"
+msgstr "“…Ne düşünüyordun sen!? Seni bir daha kurtaramayacağımı bilmiyor musun…!?”"
+
+#: セイバールート三日目-07.ks:168
+msgctxt "page14.0"
+msgid "I hear an angry voice."
+msgstr "Öfkeli bir ses duydum."
+
+#: セイバールート三日目-07.ks:169
+msgctxt "page14.1"
+msgid "It’s probably Tohsaka. She seems really angry, and I’m sorry."
+msgstr "Muhtemelen Tohsaka’ydı. Gerçekten çok kızgın görünüyor, üzgünüm."
+
+#: セイバールート三日目-07.ks:173
+msgctxt "page15.0"
+msgid "But it can’t be helped."
+msgstr "Ama elden bir şey gelmez."
+
+#: セイバールート三日目-07.ks:174
+msgctxt "page15.1"
+msgid "It’s not like I can do everything like Tohsaka. All I could use was my body."
+msgstr "Tohsaka gibi her şeyi yapabilen biri değilim. Kullanabildiğim tek şey bedenimdi."
+
+#: セイバールート三日目-07.ks:176
+msgctxt "page15.2"
+msgid "…So that’s why…"
+msgstr "…İşte bu yüzden…"
+
+#: セイバールート三日目-07.ks:177
+msgctxt "page15.3"
+msgid "The only thing I could do was to use my body to shield Saber."
+msgstr "Yapabildiğim tek şey Saber’a bedenimi siper etmekti."
+

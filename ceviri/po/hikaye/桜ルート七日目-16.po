@@ -1,0 +1,271 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-16.ks:8
+msgctxt "page0.0"
+msgid "It’s past seven o’clock."
+msgstr "Saat yediyi geçmiş."
+
+#: 桜ルート七日目-16.ks:9
+msgctxt "page0.1"
+msgid "Fuji-nee left for school, and we’re cleaning now."
+msgstr "Fuji-nee okula gitti ve şimdi toparlıyoruz."
+
+#: 桜ルート七日目-16.ks:10
+msgctxt "page0.2"
+msgid "Sakura has time as well, so we relax and do the dishes."
+msgstr "Sakura’nın da vakti var, o yüzden rahatça bulaşıkları yıkıyoruz."
+
+#: 桜ルート七日目-16.ks:13
+msgctxt "page1.0"
+msgid "With the two of us, it doesn’t take long."
+msgstr "İkimiz olunca uzun sürmüyor."
+
+#: 桜ルート七日目-16.ks:14
+msgctxt "page1.1"
+msgid "…I was keeping an eye on Sakura because of her health, but she really seems okay now."
+msgstr "…Sağlığı yüzünden Sakura’yı gözlüyordum ama gerçekten iyi görünüyor artık."
+
+#: 桜ルート七日目-16.ks:15
+msgctxt "page1.2"
+msgid "It looks like her fever’s gone, and she’s full of energy."
+msgstr "Ateşi düşmüş gibi ve enerji dolu."
+
+#. ses: sak0716_sak_0000  (Sakura)
+#: 桜ルート七日目-16.ks:23
+msgctxt "page2.0"
+msgid "“Um, Senpai…!"
+msgstr "“Şey, Senpai…!"
+
+#. ses: sak0716_sak_0010  (Sakura)
+#: 桜ルート七日目-16.ks:25
+msgctxt "page2.1"
+msgid "I-I have something to tell you, so could you spare me some time!?”"
+msgstr "S-Sana söyleyeceğim bir şey var, biraz vaktini ayırabilir misin!?”"
+
+#: 桜ルート七日目-16.ks:28
+msgctxt "page3.0"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート七日目-16.ks:29
+msgctxt "page3.1"
+msgid "Sakura stammers a question, looking as nervous as if she were breaking into somebody’s house."
+msgstr "Sakura sanki birinin evine giriyormuş kadar gergin görünerek kekeleyerek soruyor."
+
+#. ses: sak0716_shi_0000  (Shirou)
+#: 桜ルート七日目-16.ks:33
+msgctxt "page4.0"
+msgid "“Sure. We still have time.”"
+msgstr "“Tabii. Hâlâ vaktimiz var.”"
+
+#. ses: sak0716_sak_0020  (Sakura)
+#: 桜ルート七日目-16.ks:36
+msgctxt "page4.1"
+msgid "“O-Okay. …U-Um, well. I made, um, some lunch for you…”"
+msgstr "“T-Tamam. …Ş-Şey, yani. Senin için, şey, biraz öğle yemeği hazırladım…”"
+
+#: 桜ルート七日目-16.ks:37
+msgctxt "page4.2"
+msgid "She looks down as she hands me a lunchbox."
+msgstr "Bana bir beslenme çantası uzatırken aşağı bakıyor."
+
+#: 桜ルート七日目-16.ks:41
+msgctxt "page5.0"
+msgid "It’s not my usual lunchbox, and it seems Sakura prepared it for me."
+msgstr "Benim her zamanki beslenme çantam değil, Sakura benim için hazırlamış gibi."
+
+#: 桜ルート七日目-16.ks:42
+msgctxt "page5.1"
+msgid "It has a cute shape, and it’s wrapped in vivid colors."
+msgstr "Sevimli bir şekli var ve canlı renklerle sarılmış."
+
+#: 桜ルート七日目-16.ks:43
+msgctxt "page5.2"
+msgid "The taste is guaranteed if Sakura made it, and I appreciate the fact that someone made lunch for me."
+msgstr "Sakura yaptıysa lezzeti garantili ve biri benim için öğle yemeği hazırladığı için minnettarım."
+
+#. ses: sak0716_shi_0010  (Shirou)
+#: 桜ルート七日目-16.ks:47
+msgctxt "page6.0"
+msgid "“Uh, thanks. …Wait, did you wake up early to make me lunch?”"
+msgstr "“Ee, teşekkürler. …Dur, bana öğle yemeği yapmak için erken mi kalktın?”"
+
+#: 桜ルート七日目-16.ks:48
+msgctxt "page6.1"
+msgid "Sakura was done with cooking breakfast when I came to the living room this morning."
+msgstr "Bu sabah oturma odasına geldiğimde Sakura kahvaltıyı çoktan hazırlamıştı."
+
+#: 桜ルート七日目-16.ks:49
+msgctxt "page6.2"
+msgid "I admired how early she got up, but it seems she actually woke up earlier than I thought."
+msgstr "Ne kadar erken kalktığına hayran kalmıştım ama sandığımdan da erken kalkmış gibi."
+
+#. ses: sak0716_sak_0030  (Sakura)
+#: 桜ルート七日目-16.ks:54
+msgctxt "page7.0"
+msgid "“Oh, yes. I woke up early, and I didn’t have anything to do, so I thought I’d make lunch. …Um, and I want to ask you about something[line4]”"
+msgstr "“Ah, evet. Erken uyandım ve yapacak bir şeyim yoktu, ben de öğle yemeği yapayım dedim. …Şey, ayrıca sana bir şey sormak istiyorum[line4]”"
+
+#. ses: sak0716_shi_0020  (Shirou)
+#: 桜ルート七日目-16.ks:56
+msgctxt "page7.1"
+msgid "“…? Why are you all formal? Do you need to consult me about something important?”"
+msgstr "“…? Neden bu kadar resmîsin? Önemli bir şey mi danışacaksın?”"
+
+#. ses: sak0716_sak_0040  (Sakura)
+#: 桜ルート七日目-16.ks:65
+msgctxt "page8.0"
+msgid "“N-No, it’s nothing big…!"
+msgstr "“H-Hayır, önemli bir şey değil…!"
+
+#. ses: sak0716_sak_0050  (Sakura)
+#: 桜ルート七日目-16.ks:67
+msgctxt "page8.1"
+msgid "It’s not, but…… umm… oh, yes! S-Senpai, you don’t make lunch that often. You like cooking, so I’m wondering why!”"
+msgstr "Değil ama…… şey… ah, evet! S-Senpai, sen pek sık öğle yemeği yapmıyorsun. Yemek yapmayı seviyorsun, neden diye merak ediyorum!”"
+
+#. ses: sak0716_shi_0030  (Shirou)
+#: 桜ルート七日目-16.ks:69
+msgctxt "page8.2"
+msgid "“…Sakura. It’s not like I like to cook.”"
+msgstr "“…Sakura. Yemek yapmayı sevdiğim yok.”"
+
+#: 桜ルート七日目-16.ks:73
+msgctxt "page9.0"
+msgid "I don’t know about a guy’s hobby being cooking, so I wish she’d keep it as something I can do."
+msgstr "Bir erkeğin hobisinin yemek yapmak olması konusunda bir şey bilmiyorum, bunu yapabileceğim bir şey olarak bırakmasını isterdim."
+
+#: 桜ルート七日目-16.ks:74
+msgctxt "page9.1"
+msgid "Oh, wait. We’re talking about why I don’t make my own lunch."
+msgstr "Ah, dur. Kendi öğle yemeğimi neden yapmadığımı konuşuyoruz."
+
+#. ses: sak0716_shi_0040  (Shirou)
+#: 桜ルート七日目-16.ks:78
+msgctxt "page10.0"
+msgid "“Well. I know it’s cheaper to make my own lunch. But the guys in my class crowd around it if I do make it. Half my lunch is taken away before I know it.”"
+msgstr "“Şey. Kendi öğle yemeğimi yapmanın daha ucuz olduğunu biliyorum. Ama yaparsam sınıftaki herkes etrafında toplanıyor. Ben farkına varmadan öğle yemeğimin yarısı gidiyor.”"
+
+#: 桜ルート七日目-16.ks:82
+msgctxt "page11.0"
+msgid "Sakura nods in satisfaction."
+msgstr "Sakura memnuniyetle başını sallıyor."
+
+#: 桜ルート七日目-16.ks:83
+msgctxt "page11.1"
+msgid "…To be accurate, it’s the girls that take most of my lunch, but I don’t say it because it’s too pathetic."
+msgstr "…Doğrusu, öğle yemeğimin çoğunu alan kızlar ama bunu çok acınası olduğu için söylemiyorum."
+
+#. ses: sak0716_shi_0050  (Shirou)
+#: 桜ルート七日目-16.ks:88
+msgctxt "page12.0"
+msgid "“Yeah, so I only make lunch when I can use the student council room. Then, I can eat alone with Issei.”"
+msgstr "“Evet, o yüzden sadece öğrenci konseyi odasını kullanabildiğimde öğle yemeği yapıyorum. O zaman Issei’yle yalnız yiyebiliyorum.”"
+
+#. ses: sak0716_sak_0060  (Sakura)
+#: 桜ルート七日目-16.ks:102
+msgctxt "page13.0"
+msgid "“…U-Um, Senpai? How about eating at the archery range in that case?"
+msgstr "“…Ş-Şey, Senpai? O durumda okçuluk sahasında yemeye ne dersin?"
+
+#. ses: sak0716_sak_0070  (Sakura)
+#: 桜ルート七日目-16.ks:104
+msgctxt "page13.1"
+msgid "It’s open during lunchtime, I can make you some tea, and it’s quiet there[line4]”"
+msgstr "Öğle arasında açık, sana çay yapabilirim ve orası sessiz[line4]”"
+
+#: 桜ルート七日目-16.ks:107
+msgctxt "page14.0"
+msgid "…?"
+msgstr "…?"
+
+#: 桜ルート七日目-16.ks:108
+msgctxt "page14.1"
+msgid "Oh, that’s a good idea."
+msgstr "Ah, güzel bir fikir."
+
+#: 桜ルート七日目-16.ks:109
+msgctxt "page14.2"
+msgid "The archery range isn’t locked, and the club members rarely go there during lunchtime."
+msgstr "Okçuluk sahası kilitli değil ve kulüp üyeleri öğle arasında nadiren oraya gider."
+
+#: 桜ルート七日目-16.ks:110
+msgctxt "page14.3"
+msgid "Mitsuzuri might be there, but she’s not so cruel as to eat someone else’s lunch."
+msgstr "Mitsuzuri orada olabilir ama başkasının öğle yemeğini yiyecek kadar acımasız değil."
+
+#. ses: sak0716_shi_0060  (Shirou)
+#: 桜ルート七日目-16.ks:114
+msgctxt "page15.0"
+msgid "“…Yeah, you’re right. That’s a good idea.”"
+msgstr "“…Evet, haklısın. Güzel fikir.”"
+
+#. ses: sak0716_sak_0080  (Sakura)
+#: 桜ルート七日目-16.ks:123
+msgctxt "page15.1"
+msgid "“Y-Yes!"
+msgstr "“E-Evet!"
+
+#. ses: sak0716_sak_0090  (Sakura)
+#: 桜ルート七日目-16.ks:125
+msgctxt "page15.2"
+msgid "It is a good idea!”"
+msgstr "Güzel bir fikir!”"
+
+#. ses: sak0716_shi_0070  (Shirou)
+#: 桜ルート七日目-16.ks:139
+msgctxt "page15.3"
+msgid "“But I don’t know about an outsider going in there. I guess we have to ask Mitsuzuri for permission.”"
+msgstr "“Ama dışarıdan birinin oraya girmesinden emin değilim. Sanırım Mitsuzuri’den izin almamız gerekecek.”"
+
+#. ses: sak0716_sak_0100  (Sakura)
+#: 桜ルート七日目-16.ks:147
+msgctxt "page16.0"
+msgid "“I-It’s all right! The archery range is part of the school, so any student should be able to use it when the archery club isn’t using it!”"
+msgstr "“S-Sorun değil! Okçuluk sahası okulun bir parçası, okçuluk kulübü kullanmadığı zaman her öğrenci kullanabilmeli!”"
+
+#: 桜ルート七日目-16.ks:148
+msgctxt "page16.1"
+msgid "Sakura presses her point."
+msgstr "Sakura ısrar ediyor."
+
+#. ses: sak0716_shi_0080  (Shirou)
+#: 桜ルート七日目-16.ks:152
+msgctxt "page17.0"
+msgid "“…Hmm, you’re right. I guess it’s fine if I’m not causing anyone trouble.”"
+msgstr "“…Hmm, haklısın. Kimseye sorun çıkarmıyorsam sanırım sorun değil.”"
+
+#: 桜ルート七日目-16.ks:153
+msgctxt "page17.1"
+msgid "I nod to myself."
+msgstr "Kendi kendime başımı sallıyorum."
+
+#: 桜ルート七日目-16.ks:158
+msgctxt "page17.2"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート七日目-16.ks:159
+msgctxt "page17.3"
+msgid "I don’t know why, but Sakura is making a victory pose with a big smile."
+msgstr "Nedense Sakura kocaman bir gülümsemeyle zafer pozu veriyor."
+
+#: 桜ルート七日目-16.ks:166
+msgctxt "page18.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート七日目-16.ks:167
+msgctxt "page18.1"
+msgid "…Hmm. Maybe some of Fuji-nee’s energy transferred to Sakura."
+msgstr "…Hmm. Belki Fuji-nee’nin enerjisinden bir kısmı Sakura’ya geçti."
+

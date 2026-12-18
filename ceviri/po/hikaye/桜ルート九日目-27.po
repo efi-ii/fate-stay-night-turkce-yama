@@ -1,0 +1,563 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-27.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-27.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート九日目-27.ks:15
+msgctxt "page0.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-27.ks:16
+msgctxt "page0.1"
+msgid "I wait for Tohsaka by the front gate."
+msgstr "Tohsaka’yı ana kapının yanında bekliyorum."
+
+#: 桜ルート九日目-27.ks:17
+msgctxt "page0.2"
+msgid "The sky is gray, and it looks like it’ll rain any minute now."
+msgstr "Gökyüzü gri ve her an yağmur yağacak gibi görünüyor."
+
+#: 桜ルート九日目-27.ks:18
+msgctxt "page0.3"
+msgid "There’s a chill wind, so it’ll be a cold night if it rains."
+msgstr "Soğuk bir rüzgâr esiyor, yağmur yağarsa gece ayaz olacak."
+
+#. ses: sak0927_rin_0000  (Rin)
+#: 桜ルート九日目-27.ks:28
+msgctxt "page1.0"
+msgid "“What are you thinking about?”"
+msgstr "“Ne düşünüyorsun?”"
+
+#: 桜ルート九日目-27.ks:29
+msgctxt "page1.1"
+msgid "[line3]Then."
+msgstr "—O halde."
+
+#: 桜ルート九日目-27.ks:30
+msgctxt "page1.2"
+msgid "Tohsaka is in front of me when I notice."
+msgstr "Fark ettiğimde Tohsaka karşımda."
+
+#: 桜ルート九日目-27.ks:31
+msgctxt "page1.3"
+msgid "She must have ran here, as her shoulders are moving up and down."
+msgstr "Buraya koşarak gelmiş olmalı, omuzları inip kalkıyor."
+
+#. ses: sak0927_shi_0000  (Shirou)
+#: 桜ルート九日目-27.ks:35
+msgctxt "page2.0"
+msgid "“Nothing. I just thought it might rain.”"
+msgstr "“Hiçbir şey. Sadece yağmur yağabilir diye düşündüm.”"
+
+#. ses: sak0927_rin_0010  (Rin)
+#: 桜ルート九日目-27.ks:38
+msgctxt "page2.1"
+msgid "“Oh, the weather? I guess it’ll just be a drizzle. We have to go patrol at night, so it’ll be a pain if it rains too much.”"
+msgstr "“Ha, hava mı? Sanırım sadece çiselese. Geceleri devriyeye çıkmamız gerekiyor, çok yağarsa baş belası olur.”"
+
+#: 桜ルート九日目-27.ks:41
+msgctxt "page3.0"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 桜ルート九日目-27.ks:42
+msgctxt "page3.1"
+msgid "It seems Tohsaka has already made plans for us to go on patrol tonight."
+msgstr "Görünüşe göre Tohsaka bu gece devriyeye çıkmamız için çoktan plan yapmış."
+
+#: 桜ルート九日目-27.ks:43
+msgctxt "page3.2"
+msgid "I don’t mind, but I’d like to go by my house and check on Sakura before that."
+msgstr "Sorun değil ama ondan önce evime uğrayıp Sakura’yı kontrol etmek istiyorum."
+
+#. ses: sak0927_shi_0010  (Shirou)
+#: 桜ルート九日目-27.ks:47
+msgctxt "page4.0"
+msgid "“Tohsaka, about that…”"
+msgstr "“Tohsaka, bu konuda…”"
+
+#. ses: sak0927_rin_0020  (Rin)
+#: 桜ルート九日目-27.ks:50
+msgctxt "page4.1"
+msgid "“I know. I’ll train you as your cooperator, so prepare yourself. I’ll make you a proper magus.”"
+msgstr "“Biliyorum. İşbirlikçin olarak seni eğiteceğim, o yüzden hazırlan. Seni düzgün bir büyücü yapacağım.”"
+
+#: 桜ルート九日目-27.ks:54
+msgctxt "page5.0"
+msgid "With those confident words, Tohsaka sets off down the hill."
+msgstr "Bu kendinden emin sözlerle Tohsaka yokuştan aşağı yürümeye başlıyor."
+
+#: 桜ルート九日目-27.ks:55
+msgctxt "page5.1"
+msgid "…Crap."
+msgstr "…Kahretsin."
+
+#: 桜ルート九日目-27.ks:56
+msgctxt "page5.2"
+msgid "I can’t bring up the subject of going home early if she smiles like that."
+msgstr "Öyle gülümserken eve erken dönmekten söz edemem."
+
+#: 桜ルート九日目-27.ks:61
+msgctxt "page6.0"
+msgid "We make the long walk up the hill south of the intersection."
+msgstr "Kavşağın güneyindeki yokuşu uzun uzun tırmanıyoruz."
+
+#: 桜ルート九日目-27.ks:62
+msgctxt "page6.1"
+msgid "This residential area is filled with Western-style houses."
+msgstr "Bu yerleşim bölgesi Batı tarzı evlerle dolu."
+
+#: 桜ルート九日目-27.ks:63
+msgctxt "page6.2"
+msgid "Tohsaka’s house is at the top of this hill, past Sakura’s."
+msgstr "Tohsaka’nın evi bu yokuşun tepesinde, Sakura’nınkinin ötesinde."
+
+#. ses: sak0927_shi_0020  (Shirou)
+#: 桜ルート九日目-27.ks:69
+msgctxt "page7.0"
+msgid "“Wow[line4]”"
+msgstr "“Vay[line4]”"
+
+#: 桜ルート九日目-27.ks:70
+msgctxt "page7.1"
+msgid "So this is Tohsaka’s place."
+msgstr "Demek Tohsaka’nın evi burası."
+
+#: 桜ルート九日目-27.ks:71
+msgctxt "page7.2"
+msgid "Sakura’s house is bigger, but this house feels more like a Western mansion."
+msgstr "Sakura’nın evi daha büyük ama bu ev daha çok bir Batı konağı gibi hissettiriyor."
+
+#: 桜ルート九日目-27.ks:74
+msgctxt "page8.0"
+msgid "…And it somehow feels cold."
+msgstr "…Ve nedense soğuk hissettiriyor."
+
+#: 桜ルート九日目-27.ks:75
+msgctxt "page8.1"
+msgid "There’s been an air that seems to reject anyone nearing this place ever since we finished climbing up the hill."
+msgstr "Yokuşu tırmanmayı bitirdiğimizden beri buraya yaklaşan herkesi reddeden bir hava var."
+
+#. ses: sak0927_rin_0030  (Rin)
+#: 桜ルート九日目-27.ks:80
+msgctxt "page9.0"
+msgid "“Why did you stop? This is my house.”"
+msgstr "“Neden durdun? Burası benim evim.”"
+
+#. ses: sak0927_shi_0030  (Shirou)
+#: 桜ルート九日目-27.ks:82
+msgctxt "page9.1"
+msgid "“Y[line3]Yeah, I know. I was just coerced.”"
+msgstr "“E[line3]Evet, biliyorum. Sadece zorla getirildim.”"
+
+#. ses: sak0927_rin_0040  (Rin)
+#: 桜ルート九日目-27.ks:91
+msgctxt "page10.0"
+msgid "“…Yeah. My house is different from yours. It’s just that even someone who’s ignorant of magical energy like you can feel the coldness of this house.”"
+msgstr "“…Evet. Benim evim seninkinden farklı. Sadece senin gibi büyü enerjisinden bihaber biri bile bu evin soğukluğunu hissedebiliyor.”"
+
+#: 桜ルート九日目-27.ks:93
+msgctxt "page10.1"
+msgid "Tohsaka goes into her home, speaking in bored tones."
+msgstr "Tohsaka sıkılmış bir sesle konuşarak evine giriyor."
+
+#. ses: sak0927_rin_0050  (Rin)
+#: 桜ルート九日目-27.ks:97
+msgctxt "page11.0"
+msgid "“Hey, come on. I don’t have any traps set up, so you don’t need to hesitate.”"
+msgstr "“Hey, hadi ama. Hiçbir tuzak kurmadım, tereddüt etmene gerek yok.”"
+
+#: 桜ルート九日目-27.ks:98
+msgctxt "page11.1"
+msgid "She beckons me from the entrance."
+msgstr "Girişten bana işaret ediyor."
+
+#. ses: sak0927_shi_0040  (Shirou)
+#: 桜ルート九日目-27.ks:102
+msgctxt "page12.0"
+msgid "“……No. It’s not because of the atmosphere that I’m hesitating.”"
+msgstr "“……Hayır. Tereddüt etmemin sebebi atmosfer değil.”"
+
+#: 桜ルート九日目-27.ks:103
+msgctxt "page12.1"
+msgid "Muttering to myself, I gather my composure and go in."
+msgstr "Kendi kendime mırıldanıp kendimi toparlayarak içeri giriyorum."
+
+#: 桜ルート九日目-27.ks:106
+msgctxt "page13.0"
+msgid "…This place certainly does have a cold atmosphere, but that’s nothing."
+msgstr "…Burası kesinlikle soğuk bir atmosfere sahip ama önemli değil."
+
+#: 桜ルート九日目-27.ks:107
+msgctxt "page13.1"
+msgid "She has no idea what a big deal it is for a guy to come over to Tohsaka Rin’s house."
+msgstr "Bir erkeğin Tohsaka Rin’in evine gelmesinin ne kadar büyük bir olay olduğundan haberi yok."
+
+#: 桜ルート九日目-27.ks:108
+msgctxt "page13.2"
+msgid "…Well, I’m sure she won’t understand even if I explain it to her. If I’m lucky, she’ll just laugh."
+msgstr "…Neyse, anlatsam bile anlamaz. Şansım varsa sadece güler."
+
+#: 桜ルート九日目-27.ks:118
+msgctxt "page14.0"
+msgid "[line4]Wait."
+msgstr "[line4]Dur."
+
+#. ses: sak0927_shi_0050  (Shirou)
+#: 桜ルート九日目-27.ks:122
+msgctxt "page15.0"
+msgid "“W-Why are we in your room and not the living room!”"
+msgstr "“N-Neden oturma odasında değil de senin odandayız!”"
+
+#: 桜ルート九日目-27.ks:125
+msgctxt "page16.0"
+msgid "With an utter lack of concern, she shows me through the living room and into her bedroom."
+msgstr "Hiç umursamadan beni oturma odasından geçirip yatak odasına götürüyor."
+
+#. ses: sak0927_rin_0060  (Rin)
+#: 桜ルート九日目-27.ks:130
+msgctxt "page17.0"
+msgid "“It’s because this place has more instruments ready."
+msgstr "“Çünkü burada daha fazla alet hazır."
+
+#. ses: sak0927_rin_0070  (Rin)
+#: 桜ルート九日目-27.ks:132
+msgctxt "page17.1"
+msgid "The living room is where you have tea, but we didn’t come here to drink tea, right?”"
+msgstr "Oturma odası çay içmek için, ama biz buraya çay içmeye gelmedik, değil mi?”"
+
+#. ses: sak0927_shi_0060  (Shirou)
+#: 桜ルート九日目-27.ks:134
+msgctxt "page17.2"
+msgid "“Uh[line4]um. You’re… right, but…”"
+msgstr "“Şey[line4]şey. Haklısın… ama…”"
+
+#: 桜ルート九日目-27.ks:135
+msgctxt "page17.3"
+msgid "Um, I wish she’d think of me as a boy her age."
+msgstr "Şey, keşke beni kendi yaşında bir erkek olarak düşünse."
+
+#. ses: sak0927_rin_0080  (Rin)
+#: 桜ルート九日目-27.ks:140
+msgctxt "page18.0"
+msgid "“…? Just sit down wherever. I’ll be using sage and cards to consecrate you, but tell me now if you don’t like either.”"
+msgstr "“…? Nereye istersen otur. Seni kutsamak için adaçayı ve kartlar kullanacağım ama ikisinden birini sevmiyorsan şimdi söyle.”"
+
+#: 桜ルート九日目-27.ks:144
+msgctxt "page19.0"
+msgid "Tohsaka opens the box by her bed."
+msgstr "Tohsaka yatağının yanındaki sandığı açıyor."
+
+#: 桜ルート九日目-27.ks:145
+msgctxt "page19.1"
+msgid "It looks like a treasure chest from an adventure movie."
+msgstr "Bir macera filmindeki hazine sandığına benziyor."
+
+#. ses: sak0927_rin_0090  (Rin)
+#: 桜ルート九日目-27.ks:150
+msgctxt "page20.0"
+msgid "“Hmm… Kischur’s agate is useless for this. …Oh, I’m out of sage. Can you bring some up from downstairs, Archer?”"
+msgstr "“Hmm… Kischur’un akiki bunun için işe yaramaz. …Ah, adaçayım bitmiş. Aşağıdan biraz getirir misin, Archer?”"
+
+#. ses: sak0927_arc_0000  (Archer)
+#: 桜ルート九日目-27.ks:152
+msgctxt "page20.1"
+msgid "“Scarlet sage, right? …Well, I don’t think you’ll need to go that far to distinguish this man.”"
+msgstr "“Kızıl adaçayı, değil mi? …Şey, bu adamı ayırt etmek için o kadarına gerek olmayacağını düşünüyorum.”"
+
+#. ses: sak0927_rin_0100  (Rin)
+#: 桜ルート九日目-27.ks:157
+msgctxt "page21.0"
+msgid "“I’ll do whatever I please. You can rest downstairs after that. We have a pact, so you don’t need to protect me.”"
+msgstr "“Ne istersem onu yaparım. Ondan sonra aşağıda dinlenebilirsin. Bir paktımız var, beni korumana gerek yok.”"
+
+#. ses: sak0927_arc_0010  (Archer)
+#: 桜ルート九日目-27.ks:159
+msgctxt "page21.1"
+msgid "“[line3]You’re right. I doubt he has the nerve to betray you. I shall get ready for tonight.”"
+msgstr "“[line3]Haklısın. Sana ihanet edecek cesareti olduğunu sanmıyorum. Bu geceye hazırlanacağım.”"
+
+#: 桜ルート九日目-27.ks:163
+msgctxt "page22.0"
+msgid "That must be Archer."
+msgstr "Bu Archer olmalı."
+
+#: 桜ルート九日目-27.ks:164
+msgctxt "page22.1"
+msgid "His presence must be thin when in spirit form. I didn’t feel much magical energy from him."
+msgstr "Ruh formundayken varlığı zayıf olmalı. Ondan fazla büyü enerjisi hissetmedim."
+
+#. ses: sak0927_shi_0070  (Shirou)
+#: 桜ルート九日目-27.ks:168
+msgctxt "page23.0"
+msgid "“…I’m surprised. I didn’t notice that he was in the room.”"
+msgstr "“…Şaşırdım. Odada olduğunu fark etmemiştim.”"
+
+#. ses: sak0927_rin_0110  (Rin)
+#: 桜ルート九日目-27.ks:171
+msgctxt "page23.1"
+msgid "“That’s how it is if he’s in spirit form. Even if he takes form, his magical energy won’t leak outside as long as he’s in this house. It’s elementary for a workshop to shut in the magical energy.”"
+msgstr "“Ruh formundaysa böyle olur. Beden alsa bile bu evdeyken büyü enerjisi dışarı sızmaz. Bir atölyenin büyü enerjisini içeride tutması en temel şeydir.”"
+
+#. ses: sak0927_shi_0080  (Shirou)
+#: 桜ルート九日目-27.ks:175
+msgctxt "page24.0"
+msgid "“Oh. So is it the same for Makiri… no, Matou’s place?”"
+msgstr "“Ah. Makiri… hayır, Matou’nun evinde de aynı mı?”"
+
+#. ses: sak0927_rin_0120  (Rin)
+#: 桜ルート九日目-27.ks:178
+msgctxt "page24.1"
+msgid "“Yes. But that place has no need to hide magical energy anymore. If they are hiding magical energy, it’d be the energy leaking out from the magus himself and not from the house.”"
+msgstr "“Evet. Ama orada artık büyü enerjisini saklamaya gerek yok. Saklıyorlarsa bu, evden değil büyücünün kendisinden sızan enerji olurdu.”"
+
+#. ses: sak0927_rin_0130  (Rin)
+#: 桜ルート九日目-27.ks:183
+msgctxt "page25.0"
+msgid "“Well, either way, it takes nothing to hide magical energy. I’d take Archer with me to school too, but I’m resting him during the day since he’s not up to par.”"
+msgstr "“Neyse, ne olursa olsun büyü enerjisini saklamak hiçbir şey değil. Archer’ı okula da götürürdüm ama formda olmadığı için gündüzleri dinlendiriyorum.”"
+
+#: 桜ルート九日目-27.ks:187
+msgctxt "page26.0"
+msgid "Tohsaka rummages through the treasure chest with a difficult expression."
+msgstr "Tohsaka zor bir ifadeyle hazine sandığını karıştırıyor."
+
+#: 桜ルート九日目-27.ks:188
+msgctxt "page26.1"
+msgid "…It seems she can’t find what she wants. Is she the kind of person that never keeps anything in order?"
+msgstr "…Görünüşe göre istediğini bulamıyor. Hiçbir şeyi düzenli tutmayan türden biri mi acaba?"
+
+#. ses: sak0927_rin_0140  (Rin)
+#: 桜ルート九日目-27.ks:194
+msgctxt "page27.0"
+msgid "“…Really, why doesn’t the wound he received from Saber heal when all other wounds can be healed easily? I’m sure they had some connection… Geez, why am I finding my master’s jewels now? I can never find them when I want them, dammit!”"
+msgstr "“…Gerçekten, Saber’dan aldığı yara neden iyileşmiyor, diğer bütün yaralar kolayca iyileşirken? Eminim bir bağlantıları vardı… Hay aksi, şimdi neden efendimin mücevherlerini buluyorum? İstediğimde hiç bulamıyorum, kahretsin!”"
+
+#: 桜ルート九日目-27.ks:198
+msgctxt "page28.0"
+msgid "She leans forward and keeps fumbling around."
+msgstr "Öne eğilip karıştırmaya devam ediyor."
+
+#: 桜ルート九日目-27.ks:199
+msgctxt "page28.1"
+msgid "…That chest looks small, but it seems big enough to be able to fit Tohsaka inside."
+msgstr "…O sandık küçük görünüyor ama Tohsaka’nın içine sığabileceği kadar büyük gibi."
+
+#. ses: sak0927_shi_0090  (Shirou)
+#: 桜ルート九日目-27.ks:203
+msgctxt "page29.0"
+msgid "“[line4]Man.”"
+msgstr "“[line4]Yahu.”"
+
+#: 桜ルート九日目-27.ks:204
+msgctxt "page29.1"
+msgid "There’s nothing to prepare for."
+msgstr "Hazırlanacak bir şey yok."
+
+#: 桜ルート九日目-27.ks:205
+msgctxt "page29.2"
+msgid "All I can do is pray that she’ll find the thing she wants, or just look around her room aimlessly[line4]"
+msgstr "Tek yapabileceğim, istediği şeyi bulması için dua etmek ya da amaçsızca odasına bakmak[line4]"
+
+#: 桜ルート九日目-27.ks:212
+msgctxt "page30.0"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 桜ルート九日目-27.ks:214
+msgctxt "page30.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート九日目-27.ks:215
+msgctxt "page30.2"
+msgid "I see something."
+msgstr "Bir şey görüyorum."
+
+#: 桜ルート九日目-27.ks:224
+msgctxt "page31.0"
+msgid "[line3]It’s a photo."
+msgstr "[line3]Bir fotoğraf."
+
+#: 桜ルート九日目-27.ks:226
+msgctxt "page31.1"
+msgid "A bookshelf that’s about waist-high is at the corner of the room."
+msgstr "Odanın köşesinde bel yüksekliğinde bir kitaplık var."
+
+#: 桜ルート九日目-27.ks:227
+msgctxt "page31.2"
+msgid "On it is a photo that looks to have been forgotten."
+msgstr "Üstünde unutulmuş gibi duran bir fotoğraf."
+
+#: 桜ルート九日目-27.ks:228
+msgctxt "page31.3"
+msgid "Dust falls off of it when I pick it up, and I can tell it has been left alone for a long time."
+msgstr "Elime alınca tozlar dökülüyor, uzun zamandır dokunulmadığı belli."
+
+#. ses: sak0927_shi_0100  (Shirou)
+#: 桜ルート九日目-27.ks:233
+msgctxt "page32.0"
+msgid "“…It’s not that she never cleans. Just this picture is undisturbed.”"
+msgstr "“…Hiç temizlik yapmadığından değil. Sadece bu fotoğrafa dokunulmamış.”"
+
+#: 桜ルート九日目-27.ks:235
+msgctxt "page32.1"
+msgid "Does Tohsaka not like seeing herself as a kid?"
+msgstr "Tohsaka çocukken kendini görmekten hoşlanmıyor mu?"
+
+#: 桜ルート九日目-27.ks:236
+msgctxt "page32.2"
+msgid "…No, if that were all, she could just put it away. Maybe it’s important to her, but she doesn’t want to touch it…"
+msgstr "…Hayır, sadece buysa kaldırıp koyabilirdi. Belki onun için önemli ama ona dokunmak istemiyor…"
+
+#. ses: sak0927_shi_0110  (Shirou)
+#: 桜ルート九日目-27.ks:240
+msgctxt "page33.0"
+msgid "“……But…”"
+msgstr "“……Ama…”"
+
+#: 桜ルート九日目-27.ks:241
+msgctxt "page33.1"
+msgid "People sure can change."
+msgstr "İnsanlar gerçekten değişebiliyor."
+
+#: 桜ルート九日目-27.ks:242
+msgctxt "page33.2"
+msgid "Tohsaka looks like she’s five or six years old, and she’s really cute in the picture."
+msgstr "Tohsaka fotoğrafta beş altı yaşında görünüyor ve gerçekten çok sevimli."
+
+#. ses: sak0927_shi_0120  (Shirou)
+#: 桜ルート九日目-27.ks:246
+msgctxt "page34.0"
+msgid "“…So she had long hair back then, too… Huh?”"
+msgstr "“…Demek o zaman da saçları uzunmuş… Ha?”"
+
+#: 桜ルート九日目-27.ks:247
+msgctxt "page34.1"
+msgid "The girl in the picture looks just like she is now, except younger."
+msgstr "Fotoğraftaki kız, daha küçük olması dışında şimdiki haline tıpatıp benziyor."
+
+#: 桜ルート九日目-27.ks:248
+msgctxt "page34.2"
+msgid "That’s why I notice the one thing that’s different."
+msgstr "Bu yüzden farklı olan tek şeyi fark ediyorum."
+
+#. ses: sak0927_rin_0150  (Rin)
+#: 桜ルート九日目-27.ks:258
+msgctxt "page35.0"
+msgid "“Thanks for waiting, I’m all ready now. There’ll be a little pain, but it’s nothing you should be worried about… Huh, what’s going on, Emiya-kun?”"
+msgstr "“Beklettiğim için sağ ol, artık hazırım. Biraz acıyacak ama endişelenecek bir şey değil… Ha, ne oluyor, Emiya-kun?”"
+
+#. ses: sak0927_shi_0130  (Shirou)
+#: 桜ルート九日目-27.ks:263
+msgctxt "page36.0"
+msgid "“Oh. This, Tohsaka.”"
+msgstr "“Ah. Bu, Tohsaka.”"
+
+#: 桜ルート九日目-27.ks:264
+msgctxt "page36.1"
+msgid "I show her the picture I found."
+msgstr "Bulduğum fotoğrafı ona gösteriyorum."
+
+#. ses: sak0927_rin_0160  (Rin)
+#: 桜ルート九日目-27.ks:273
+msgctxt "page37.0"
+msgid "“Oh, that’s an old photo. I just put that in the corner, but is something wrong with it?”"
+msgstr "“Ha, eski bir fotoğraf. Onu öylece köşeye koymuştum, bir sorun mu var?”"
+
+#. ses: sak0927_shi_0140  (Shirou)
+#: 桜ルート九日目-27.ks:275
+msgctxt "page37.1"
+msgid "“Huh… Well, there’s nothing wrong, but…”"
+msgstr "“Ha… Şey, bir sorun yok ama…”"
+
+#: 桜ルート九日目-27.ks:278
+msgctxt "page38.0"
+msgid "It’s nothing much, so I hesitate."
+msgstr "Önemli bir şey olmadığı için tereddüt ediyorum."
+
+#: 桜ルート九日目-27.ks:279
+msgctxt "page38.1"
+msgid "It’s nothing I need to ask about, but it just caught my attention."
+msgstr "Sormam gereken bir şey değil ama dikkatimi çekti."
+
+#. ses: sak0927_rin_0170  (Rin)
+#: 桜ルート九日目-27.ks:284
+msgctxt "page39.0"
+msgid "“Oh. I see, you want to say I have a different ribbon on, right?”"
+msgstr "“Ha. Anladım, farklı bir kurdele taktığımı söylemek istiyorsun, değil mi?”"
+
+#: 桜ルート九日目-27.ks:285
+msgctxt "page39.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-27.ks:286
+msgctxt "page39.2"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#. ses: sak0927_rin_0180  (Rin)
+#: 桜ルート九日目-27.ks:294
+msgctxt "page40.0"
+msgid "“That’s natural. I’m a girl, so I have lots of ribbons. Even if it’s my favorite, do you think I’d keep the same ribbon for over ten years?”"
+msgstr "“Doğal. Ben bir kızım, bir sürü kurdelem var. En sevdiğim olsa bile on yıldan uzun süre aynı kurdeleyi taşıyacağımı mı sandın?”"
+
+#: 桜ルート九日目-27.ks:297
+msgctxt "page41.0"
+msgid "Oh."
+msgstr "Ah."
+
+#: 桜ルート九日目-27.ks:298
+msgctxt "page41.1"
+msgid "She’s right now that she mentions it."
+msgstr "Söyleyince haklı olduğu görülüyor."
+
+#: 桜ルート九日目-27.ks:299
+msgctxt "page41.2"
+msgid "It’s just an ordinary ribbon. Why was I so concerned about it?"
+msgstr "Sıradan bir kurdele sadece. Neden bu kadar takıldım ki?"
+
+#. ses: sak0927_rin_0190  (Rin)
+#: 桜ルート九日目-27.ks:304
+msgctxt "page42.0"
+msgid "“I’m kidding. That’s what I want to say, but ribbons are special. It’s the last resort for female magi. It’s an appropriate magical item, so there aren’t many substitutes for it.”"
+msgstr "“Şaka yapıyorum. Öyle demek isterdim ama kurdeleler özeldir. Kadın büyücülerin son çaresidir. Uygun bir büyülü eşyadır, yerini tutacak çok şey yoktur.”"
+
+#. ses: sak0927_shi_0150  (Shirou)
+#: 桜ルート九日目-27.ks:306
+msgctxt "page42.1"
+msgid "“…Wow. Then is that ribbon some sort of a magical item?”"
+msgstr "“…Vay. Yani o kurdele bir tür büyülü eşya mı?”"
+
+#. ses: sak0927_rin_0200  (Rin)
+#: 桜ルート九日目-27.ks:310
+msgctxt "page43.0"
+msgid "“Yes. Holding the hair in place means holding the magical energy in place. My family doesn’t have mystic eyes, so we have to at least keep our reserve magical energy from our hair."
+msgstr "“Evet. Saçı yerinde tutmak büyü enerjisini yerinde tutmak demektir. Ailemin mistik gözleri yok, o yüzden en azından yedek büyü enerjimizi saçımızdan tutmalıyız."
+
+#. ses: sak0927_rin_0210  (Rin)
+#: 桜ルート九日目-27.ks:312
+msgctxt "page43.1"
+msgid "It’s something that controls your body, so it’s best if you make it yourself, right?”"
+msgstr "Bedenini kontrol eden bir şey olduğu için kendi yapmanın en iyisi olduğunu biliyorsun, değil mi?”"
+
+#. ses: sak0927_rin_0220  (Rin)
+#: 桜ルート九日目-27.ks:317
+msgctxt "page44.0"
+msgid "“That’s the first ribbon I made. It was my favorite, but I parted with it for various reasons."
+msgstr "“Bu yaptığım ilk kurdele. En sevdiğimdi ama çeşitli sebeplerle ondan ayrıldım."
+
+#. ses: sak0927_rin_0230  (Rin)
+#: 桜ルート九日目-27.ks:319
+msgctxt "page44.1"
+msgid "…Well, let’s stop with the idle talk. I’m starting the consecration, so sit down in that chair[line3]”"
+msgstr "…Neyse, boş sohbeti bırakalım. Kutsamaya başlıyorum, şu sandalyeye otur[line3]”"
+

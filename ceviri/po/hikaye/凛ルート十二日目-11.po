@@ -1,0 +1,114 @@
+# Fate/stay night Realta Nua - 凛ルート十二日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十二日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1211_cas_0000  (Caster)
+#: 凛ルート十二日目-11.ks:24
+msgctxt "page0.0"
+msgid "“It’s useless. With so little power, you cannot run away from me no matter what you do.”"
+msgstr "“Boşuna. Bu kadar az güçle ne yaparsan yap benden kaçamazsın.”"
+
+#: 凛ルート十二日目-11.ks:26
+msgctxt "page0.1"
+msgid "Caster’s voice echoes."
+msgstr "Caster'ın sesi yankılanıyor."
+
+#: 凛ルート十二日目-11.ks:27
+msgctxt "page0.2"
+msgid "Where am I[line4]no, what happened to my vision…!?"
+msgstr "Neredeyim[line4]hayır, gözlerime ne oldu…!?"
+
+#. ses: rin1211_shi_0000  (Shirou)
+#: 凛ルート十二日目-11.ks:31
+msgctxt "page1.0"
+msgid "“Caster…!”"
+msgstr "“Caster…!”"
+
+#: 凛ルート十二日目-11.ks:40
+msgctxt "page1.1"
+msgid "I swing my wooden sword in a world without any direction."
+msgstr "Yönü olmayan bir dünyada tahta kılıcımı savuruyorum."
+
+#: 凛ルート十二日目-11.ks:41
+msgctxt "page1.2"
+msgid "I don’t feel it hitting anything and I don’t hear the sound of its swing. I just use up my energy and worsen my wound."
+msgstr "Bir şeye çarptığını hissetmiyorum, savrulma sesini de duymuyorum. Sadece gücümü tüketiyor ve yaramı kötüleştiriyorum."
+
+#. ses: rin1211_cas_0010  (Caster)
+#: 凛ルート十二日目-11.ks:53
+msgctxt "page2.0"
+msgid "“Do not worry. I won’t kill you. You are valuable since you are rare. I shall [if exp=sf.gmature]rip off those annoying limbs of yours[else]prune you appropriately[endif] and use you as a wand for projection magic.”"
+msgstr "“Endişelenme. Seni öldürmeyeceğim. Nadir olduğun için değerlisin. [if exp=sf.gmature]Şu can sıkıcı uzuvlarını söküp alacağım[else]Seni uygun şekilde budayacağım[endif] ve yansıtma büyüsü için bir asa olarak kullanacağım.”"
+
+#. ses: rin1211_shi_0010  (Shirou)
+#: 凛ルート十二日目-11.ks:57
+msgctxt "page2.1"
+msgid "“Ah[line4], gah.”"
+msgstr "“Ah[line4], gah.”"
+
+#: 凛ルート十二日目-11.ks:59
+msgctxt "page2.2"
+msgid "My insides writhe."
+msgstr "İçim kıvranıyor."
+
+#: 凛ルート十二日目-11.ks:60
+msgctxt "page2.3"
+msgid "My body won’t even budge, but my insides are turning like laundry inside a dryer."
+msgstr "Vücudum kıpırdamıyor bile ama içim kurutma makinesindeki çamaşırlar gibi dönüyor."
+
+#. ses: rin1211_cas_0020  (Caster)
+#: 凛ルート十二日目-11.ks:63
+msgctxt "page2.4"
+msgid "“…I’m surprised. Your body has not given up yet even though I have your mind. …Fufu, I like you all the more now. Saber will soon be mine, so I will treat you gently like I will her.”"
+msgstr "“…Şaşırtıcı. Zihnin elimdeyken bedenin hâlâ pes etmedi. …Fufu, artık senden daha da hoşlandım. Saber yakında benim olacak; ona davranacağım gibi sana da nazik davranacağım.”"
+
+#. ses: rin1211_shi_0020  (Shirou)
+#: 凛ルート十二日目-11.ks:67
+msgctxt "page2.5"
+msgid "“[line4]………”"
+msgstr "“[line4]………”"
+
+#: 凛ルート十二日目-11.ks:69
+msgctxt "page2.6"
+msgid "The nausea that almost causes me to throw up my organs stops."
+msgstr "İç organlarımı kusturacak kadar şiddetli mide bulantısı diniyor."
+
+#: 凛ルート十二日目-11.ks:70
+msgctxt "page2.7"
+msgid "The magus in purple reaches out with her finger, wet with someone else’s blood."
+msgstr "Mor giyimli büyücü, başkasının kanıyla ıslanmış parmağını uzatıyor."
+
+#. ses: rin1211_cas_0030  (Caster)
+#: 凛ルート十二日目-11.ks:78
+msgctxt "page2.8"
+msgid "“That man got away, but I will not let you go."
+msgstr "“O adam kaçtı ama seni bırakmayacağım."
+
+#. ses: rin1211_cas_0040  (Caster)
+#: 凛ルート十二日目-11.ks:80
+msgctxt "page2.9"
+msgid "Here[line3]I shall let you see your beloved princess.”"
+msgstr "Gel[line3]sana sevgili prensesini göstereyim.”"
+
+#: 凛ルート十二日目-11.ks:84
+msgctxt "page2.10"
+msgid "My vision is cut off."
+msgstr "Görüşüm kesiliyor."
+
+#: 凛ルート十二日目-11.ks:85
+msgctxt "page2.11"
+msgid "I don’t feel my limbs, and the only certain thing I feel is the pain in my shoulder."
+msgstr "Uzuvlarımı hissetmiyorum, hissettiğim tek şey omzumdaki acı."
+
+#: 凛ルート十二日目-11.ks:98
+msgctxt "page2.12"
+msgid "But that ends quickly as well."
+msgstr "Ama o da çabucak sona eriyor."
+

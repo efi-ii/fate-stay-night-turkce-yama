@@ -1,0 +1,118 @@
+# Fate/stay night Realta Nua - 桜ルート六日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート六日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート六日目-16.ks:10
+msgctxt "page0.0"
+msgid "[line3]We’ll patrol Shinto."
+msgstr "—Shinto'da devriye gezeceğiz."
+
+#: 桜ルート六日目-16.ks:12
+msgctxt "page0.1"
+msgid "We can’t let our guards down, even if Caster’s been defeated."
+msgstr "Caster yenilmiş olsa da gardımızı düşüremeyiz."
+
+#: 桜ルート六日目-16.ks:13
+msgctxt "page0.2"
+msgid "We have to find Lancer’s Master and determine whether he’s good or evil."
+msgstr "Lancer'ın Efendisini bulup iyi mi kötü mü olduğunu belirlemeliyiz."
+
+#. ses: sak0616_shi_0000  (Shirou)
+#: 桜ルート六日目-16.ks:17
+msgctxt "page1.0"
+msgid "“We’ll go to Shinto. Please follow me like that.”"
+msgstr "“Shinto'ya gideceğiz. Lütfen beni öyle takip et.”"
+
+#. ses: sak0616_sav_0000  (sav)
+#: 桜ルート六日目-16.ks:20
+msgctxt "page1.1"
+msgid "“Understood. So the plan is the same as yesterday?”"
+msgstr "“Anlaşıldı. Yani plan dünkiyle aynı mı?”"
+
+#. ses: sak0616_shi_0010  (Shirou)
+#: 桜ルート六日目-16.ks:22
+msgctxt "page1.2"
+msgid "“Yeah. We’ll pretend we’re normal citizens until we sense the enemy.”"
+msgstr "“Evet. Düşmanı hissedene kadar sıradan vatandaşlar gibi davranacağız.”"
+
+#: 桜ルート六日目-16.ks:31
+msgctxt "page2.0"
+msgid "I turn off the light in the living room."
+msgstr "Oturma odasındaki ışığı kapatıyorum."
+
+#: 桜ルート六日目-16.ks:32
+msgctxt "page2.1"
+msgid "We exit the house silently so that we won’t wake Sakura."
+msgstr "Sakura'yı uyandırmamak için evden sessizce çıkıyoruz."
+
+#: 桜ルート六日目-16.ks:46
+msgctxt "page3.0"
+msgid "We patrolled the town for an hour, but we didn’t find anything."
+msgstr "Kasabada bir saat devriye gezdik ama hiçbir şey bulamadık."
+
+#: 桜ルート六日目-16.ks:49
+msgctxt "page4.0"
+msgid "According to Saber, Caster’s magical energy, which once permeated Shinto, is now fading away. However, I cannot sense the change."
+msgstr "Saber'a göre Shinto'yu bir zamanlar kaplayan Caster'ın Büyü Enerjisi artık yok oluyor. Ancak ben değişikliği hissedemiyorum."
+
+#: 桜ルート六日目-16.ks:50
+msgctxt "page4.1"
+msgid "I don’t feel any magical energy that stands out, so there must be no Masters in Shinto…"
+msgstr "Dikkat çeken hiçbir Büyü Enerjisi hissetmiyorum, yani Shinto'da hiç Efendi olmamalı…"
+
+#. ses: sak0616_sav_0010  (sav)
+#: 桜ルート六日目-16.ks:55
+msgctxt "page5.0"
+msgid "“What is wrong, Shirou? You look gloomy.”"
+msgstr "“Ne oldu, Shirou? Kasvetli görünüyorsun.”"
+
+#. ses: sak0616_shi_0020  (Shirou)
+#: 桜ルート六日目-16.ks:57
+msgctxt "page5.1"
+msgid "“Huh…? Oh, it’s nothing. I’m just wondering if the station was always this desolate. This place feels like a…”"
+msgstr "“Ha…? Ah, bir şey yok. Sadece istasyon hep bu kadar ıssız mıydı diye merak ediyorum. Burası sanki bir…”"
+
+#: 桜ルート六日目-16.ks:60
+msgctxt "page6.0"
+msgid "I stop myself before I finish with the term “ghost town”."
+msgstr "“Hayalet kasaba” terimini söylemeden kendimi durduruyorum."
+
+#: 桜ルート六日目-16.ks:61
+msgctxt "page6.1"
+msgid "…I bet it just happened to be like this tonight."
+msgstr "…Bu gece tesadüfen böyle olmuştur herhalde."
+
+#: 桜ルート六日目-16.ks:62
+msgctxt "page6.2"
+msgid "There’s nothing wrong. It’s just that there isn’t anybody walking about tonight."
+msgstr "Bir sorun yok. Sadece bu gece etrafta yürüyen kimse yok."
+
+#. ses: sak0616_shi_0030  (Shirou)
+#: 桜ルート六日目-16.ks:66
+msgctxt "page7.0"
+msgid "“Let’s go home, Saber. I don’t think we’ll find anything even if we walk around aimlessly.”"
+msgstr "“Eve gidelim, Saber. Amaçsızca dolaşsak da bir şey bulacağımızı sanmıyorum.”"
+
+#. ses: sak0616_sav_0020  (sav)
+#: 桜ルート六日目-16.ks:69
+msgctxt "page7.1"
+msgid "“…You are right. You do not seem to be feeling well, so we should go home for tonight.”"
+msgstr "“…Haklısın. Kendini iyi hissetmiyor gibisin, bu gece eve dönelim.”"
+
+#: 桜ルート六日目-16.ks:74
+msgctxt "page8.0"
+msgid "We leave Shinto."
+msgstr "Shinto'dan ayrılıyoruz."
+
+#: 桜ルート六日目-16.ks:75
+msgctxt "page8.1"
+msgid "Our footsteps echo through the empty station."
+msgstr "Ayak seslerimiz boş istasyonda yankılanıyor."
+

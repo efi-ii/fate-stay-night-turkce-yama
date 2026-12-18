@@ -1,0 +1,796 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-09.ks:7
+msgctxt "page0.0"
+msgid "I go outside with Illya."
+msgstr "Illya’yla birlikte dışarı çıkıyorum."
+
+#: 桜ルート十二日目-09.ks:8
+msgctxt "page0.1"
+msgid "We can’t spare the time to go shopping often, so we’ll have to push ourselves and buy about three days’ worth of groceries."
+msgstr "Sık sık alışverişe çıkacak vaktimiz yok, o yüzden kendimizi zorlayıp yaklaşık üç günlük erzak almamız gerek."
+
+#. ses: sak1209_shi_0000  (Shirou)
+#: 桜ルート十二日目-09.ks:19
+msgctxt "page1.0"
+msgid "“Then let’s buy a lot. What do you want, Illya? Well, we have to start with today’s lunch.”"
+msgstr "“O zaman bol bol alalım. Sen ne istiyorsun, Illya? Önce bugünün öğle yemeğinden başlamamız lazım.”"
+
+#. ses: sak1209_iri_0000  (Illya)
+#: 桜ルート十二日目-09.ks:24
+msgctxt "page2.0"
+msgid "“Aren’t we having stew for lunch? You said so earlier.”"
+msgstr "“Öğle yemeğinde güveç yemeyecek miydik? Biraz önce öyle demiştin.”"
+
+#. ses: sak1209_shi_0010  (Shirou)
+#: 桜ルート十二日目-09.ks:26
+msgctxt "page2.1"
+msgid "“O[line3]Oh yeah. It’s good if it’s decided. Sakura makes white stew, so let’s go look at the chicken meat.”"
+msgstr "“A[line3]Ah, evet. Karar verilmişse iyi. Sakura beyaz güveç yapıyor, hadi tavuk etine bakalım.”"
+
+#: 桜ルート十二日目-09.ks:32
+msgctxt "page3.0"
+msgid "We head to the familiar butcher."
+msgstr "Tanıdık kasaba gidiyoruz."
+
+#: 桜ルート十二日目-09.ks:33
+msgctxt "page3.1"
+msgid "We’re buying three days’ worth of groceries after all."
+msgstr "Sonuçta üç günlük erzak alıyoruz."
+
+#: 桜ルート十二日目-09.ks:34
+msgctxt "page3.2"
+msgid "We can’t waste money, so we have to walk around to find cheap, high-quality goods."
+msgstr "Para harcayamayız, o yüzden ucuz ve kaliteli şeyler bulmak için dolaşmamız gerek."
+
+#: 桜ルート十二日目-09.ks:45
+msgctxt "page4.0"
+msgid "[line3]And after thirty minutes of fast-paced store-hopping…"
+msgstr "[line3]Ve hızlı tempolu otuz dakikalık dükkân gezmesinden sonra…"
+
+#. ses: sak1209_iri_0010  (Illya)
+#: 桜ルート十二日目-09.ks:50
+msgctxt "page5.0"
+msgid "“Aha, we bought a lot, Shirou!”"
+msgstr "“Aha, çok şey aldık, Shirou!”"
+
+#: 桜ルート十二日目-09.ks:51
+msgctxt "page5.1"
+msgid "Illya looked bored while we shopped, but she’s laughing now with the groceries in hand."
+msgstr "Illya alışveriş yaparken sıkılmış görünüyordu, ama şimdi elinde erzaklarla gülüyor."
+
+#. ses: sak1209_shi_0020  (Shirou)
+#: 桜ルート十二日目-09.ks:55
+msgctxt "page6.0"
+msgid "“[line3]I’m sorry, I bought too much. Are those too heavy, Illya?"
+msgstr "“[line3]Üzgünüm, fazla aldım. Onlar çok ağır mı, Illya?"
+
+#. ses: sak1209_shi_0030  (Shirou)
+#: 桜ルート十二日目-09.ks:57
+msgctxt "page6.1"
+msgid "This bag is lighter, so let’s swap.”"
+msgstr "Bu çanta daha hafif, değiştirelim.”"
+
+#: 桜ルート十二日目-09.ks:58
+msgctxt "page6.2"
+msgid "I hold out the lightest of the seven bags I’m holding."
+msgstr "Taşıdığım yedi çantanın en hafifini uzatıyorum."
+
+#. ses: sak1209_iri_0020  (Illya)
+#: 桜ルート十二日目-09.ks:63
+msgctxt "page7.0"
+msgid "“No, it’s not heavy, so I’m fine."
+msgstr "“Hayır, ağır değil, ben iyiyim."
+
+#. ses: sak1209_iri_0030  (Illya)
+#: 桜ルート十二日目-09.ks:66
+msgctxt "page7.1"
+msgid "Should I carry one more bag? You’re carrying lots of bags and you look like grapes.”"
+msgstr "Bir çanta daha taşıyayım mı? Bir sürü çanta taşıyorsun, üzüm salkımı gibi görünüyorsun.”"
+
+#. ses: sak1209_shi_0040  (Shirou)
+#: 桜ルート十二日目-09.ks:70
+msgctxt "page8.0"
+msgid "“Well, I’m fine too, but grapes? That’s a weird comparison.”"
+msgstr "“Ben de iyiyim ama, üzüm mü? Garip bir benzetme.”"
+
+#. ses: sak1209_iri_0040  (Illya)
+#: 桜ルート十二日目-09.ks:73
+msgctxt "page8.1"
+msgid "“Yeah. You’re more like a clown with balloons, but grapes are cuter, right?”"
+msgstr "“Evet. Daha çok balonlu bir palyaçoya benziyorsun, ama üzüm daha tatlı, değil mi?”"
+
+#: 桜ルート十二日目-09.ks:77
+msgctxt "page9.0"
+msgid "Illya chatters happily, then starts running."
+msgstr "Illya neşeyle cıvıldıyor, sonra koşmaya başlıyor."
+
+#. ses: sak1209_shi_0050  (Shirou)
+#: 桜ルート十二日目-09.ks:79
+msgctxt "page9.1"
+msgid "“Hey, wait, Illya. It’s not heavy, but it’s hard to run with these.”"
+msgstr "“Hey, dur, Illya. Ağır değil ama bunlarla koşmak zor.”"
+
+#: 桜ルート十二日目-09.ks:85
+msgctxt "page10.0"
+msgid "It’s not heavy, but I’m scared of the tofus and eggs breaking."
+msgstr "Ağır değil, ama tofuların ve yumurtaların kırılmasından korkuyorum."
+
+#: 桜ルート十二日目-09.ks:86
+msgctxt "page10.1"
+msgid "I’m scared, so I sigh and follow after Illya with quick steps."
+msgstr "Korktuğum için içimi çekip Illya’nın ardından hızlı adımlarla gidiyorum."
+
+#: 桜ルート十二日目-09.ks:87
+msgctxt "page10.2"
+msgid "That’s the biggest compromise I can make, since I was put in charge of buying groceries."
+msgstr "Alışverişten ben sorumlu tutulduğuma göre yapabileceğim en büyük taviz bu."
+
+#: 桜ルート十二日目-09.ks:90
+msgctxt "page11.0"
+msgid "…So I follow after Illya while being careful with what I’m carrying."
+msgstr "…Böylece taşıdıklarıma dikkat ederek Illya’nın peşinden gidiyorum."
+
+#: 桜ルート十二日目-09.ks:91
+msgctxt "page11.1"
+msgid "Illya must like it,"
+msgstr "Illya bunu sevmiş olmalı,"
+
+#: 桜ルート十二日目-09.ks:100
+msgctxt "page11.2"
+msgid "because she looks really happy."
+msgstr "çünkü gerçekten çok mutlu görünüyor."
+
+#: 桜ルート十二日目-09.ks:120
+msgctxt "page12.0"
+msgid "Illya stops running and starts to walk beside me once we get to the intersection."
+msgstr "Kavşağa gelince Illya koşmayı bırakıp yanımda yürümeye başlıyor."
+
+#. ses: sak1209_iri_0050  (Illya)
+#: 桜ルート十二日目-09.ks:132
+msgctxt "page13.0"
+msgid "“♪～[indent]Die Luft ist k[uuml]hl und es dunkelt,"
+msgstr "“♪～[indent]Die Luft ist k[uuml]hl und es dunkelt,"
+
+#: 桜ルート十二日目-09.ks:133
+msgctxt "page13.1"
+msgid "Und ruhig flie[szlig]t der Rhein."
+msgstr "Und ruhig flie[szlig]t der Rhein."
+
+#: 桜ルート十二日目-09.ks:134
+msgctxt "page13.2"
+msgid "Der Gipfel des Berges funkelt"
+msgstr "Der Gipfel des Berges funkelt"
+
+#: 桜ルート十二日目-09.ks:135
+msgctxt "page13.3"
+msgid "Im Abendsonnenschein～♪”"
+msgstr "Im Abendsonnenschein～♪”"
+
+#: 桜ルート十二日目-09.ks:138
+msgctxt "page14.0"
+msgid "Illya’s singing."
+msgstr "Illya şarkı söylüyor."
+
+#: 桜ルート十二日目-09.ks:139
+msgctxt "page14.1"
+msgid "It’s a familiar melody."
+msgstr "Tanıdık bir melodi."
+
+#: 桜ルート十二日目-09.ks:140
+msgctxt "page14.2"
+msgid "I think I heard this song in school when I was a kid."
+msgstr "Sanırım bu şarkıyı çocukken okulda duymuştum."
+
+#. ses: sak1209_iri_0060  (Illya)
+#: 桜ルート十二日目-09.ks:148
+msgctxt "page15.0"
+msgid "“♪～[indent]Die sch[ouml]nste Jungfrau sitzet"
+msgstr "“♪～[indent]Die sch[ouml]nste Jungfrau sitzet"
+
+#: 桜ルート十二日目-09.ks:149
+msgctxt "page15.1"
+msgid "Dort oben wunderbar."
+msgstr "Dort oben wunderbar."
+
+#: 桜ルート十二日目-09.ks:150
+msgctxt "page15.2"
+msgid "Ihr goldnes Geschmeide blitzet,"
+msgstr "Ihr goldnes Geschmeide blitzet,"
+
+#: 桜ルート十二日目-09.ks:151
+msgctxt "page15.3"
+msgid "Sie k[auml]mmt ihr goldenes Haar～♪”"
+msgstr "Sie k[auml]mmt ihr goldenes Haar～♪”"
+
+#: 桜ルート十二日目-09.ks:155
+msgctxt "page16.0"
+msgid "I can’t see her expression since we’re walking side by side."
+msgstr "Yan yana yürüdüğümüz için yüzündeki ifadeyi göremiyorum."
+
+#: 桜ルート十二日目-09.ks:156
+msgctxt "page16.1"
+msgid "There’s no way for me to check…"
+msgstr "Kontrol etmemin yolu yok…"
+
+#: 桜ルート十二日目-09.ks:157
+msgctxt "page16.2"
+msgid "what kind of a face she’s making as she sings,"
+msgstr "şarkı söylerken nasıl bir yüz yaptığını,"
+
+#: 桜ルート十二日目-09.ks:158
+msgctxt "page16.3"
+msgid "or how she’s feeling as she walks back home."
+msgstr "eve yürürken ne hissettiğini."
+
+#. ses: sak1209_iri_0070  (Illya)
+#: 桜ルート十二日目-09.ks:166
+msgctxt "page17.0"
+msgid "“♪～[indent]Den Schiffer im kleinen Schiffe"
+msgstr "“♪～[indent]Den Schiffer im kleinen Schiffe"
+
+#: 桜ルート十二日目-09.ks:167
+msgctxt "page17.1"
+msgid "Ergreift es mit wildem Weh."
+msgstr "Ergreift es mit wildem Weh."
+
+#: 桜ルート十二日目-09.ks:168
+msgctxt "page17.2"
+msgid "Er schaut nicht die Felsenriffe"
+msgstr "Er schaut nicht die Felsenriffe"
+
+#: 桜ルート十二日目-09.ks:169
+msgctxt "page17.3"
+msgid "Er schaut nur hinauf in die H[ouml]h～♪”"
+msgstr "Er schaut nur hinauf in die H[ouml]h～♪”"
+
+#: 桜ルート十二日目-09.ks:173
+msgctxt "page18.0"
+msgid "A familiar melody."
+msgstr "Tanıdık bir melodi."
+
+#: 桜ルート十二日目-09.ks:174
+msgctxt "page18.1"
+msgid "The simple song is easy and kind, but because of that, it sounds lonely."
+msgstr "Sade şarkı kolay ve nazik, ama tam da bu yüzden yalnız geliyor kulağa."
+
+#: 桜ルート十二日目-09.ks:175
+msgctxt "page18.2"
+msgid "[line4]Illya’s probably happy."
+msgstr "[line4]Illya muhtemelen mutlu."
+
+#: 桜ルート十二日目-09.ks:176
+msgctxt "page18.3"
+msgid "That’s why she’s singing as we walk home."
+msgstr "Bu yüzden eve yürürken şarkı söylüyor."
+
+#: 桜ルート十二日目-09.ks:180
+msgctxt "page19.0"
+msgid "But I think of another reason at the same time."
+msgstr "Ama aynı zamanda başka bir sebep daha aklıma geliyor."
+
+#: 桜ルート十二日目-09.ks:181
+msgctxt "page19.1"
+msgid "It’s natural for Illya to sing."
+msgstr "Illya’nın şarkı söylemesi doğal."
+
+#: 桜ルート十二日目-09.ks:182
+msgctxt "page19.2"
+msgid "She could only sing by herself on her way home, as she had neither friends to talk to nor a father to wait for her."
+msgstr "Konuşacak arkadaşı da, onu bekleyecek babası da olmadığı için eve dönerken ancak tek başına şarkı söyleyebilirdi."
+
+#. ses: sak1209_iri_0080  (Illya)
+#: 桜ルート十二日目-09.ks:191
+msgctxt "page20.0"
+msgid "“♪～[indent]Ich glaube die Wellen verschlingen"
+msgstr "“♪～[indent]Ich glaube die Wellen verschlingen"
+
+#: 桜ルート十二日目-09.ks:192
+msgctxt "page20.1"
+msgid "Am Ende Schiffer und Kahn"
+msgstr "Am Ende Schiffer und Kahn"
+
+#: 桜ルート十二日目-09.ks:193
+msgctxt "page20.2"
+msgid "Und das hat mit ihrem Singen"
+msgstr "Und das hat mit ihrem Singen"
+
+#: 桜ルート十二日目-09.ks:194
+msgctxt "page20.3"
+msgid "Die Lorelei getan～♪”"
+msgstr "Die Lorelei getan～♪”"
+
+#: 桜ルート十二日目-09.ks:198
+msgctxt "page21.0"
+msgid "On the side of the road."
+msgstr "Yolun kenarında."
+
+#: 桜ルート十二日目-09.ks:199
+msgctxt "page21.1"
+msgid "I look at the tall concave mirror."
+msgstr "Uzun bir içbükey aynaya bakıyorum."
+
+#: 桜ルート十二日目-09.ks:200
+msgctxt "page21.2"
+msgid "In the mirror is me, holding many groceries, and a girl, singing with her eyes closed."
+msgstr "Aynada elinde bir sürü erzak taşıyan ben ve gözleri kapalı şarkı söyleyen bir kız var."
+
+#: 桜ルート十二日目-09.ks:206
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-09.ks:207
+msgctxt "page22.1"
+msgid "It’s nothing."
+msgstr "Bir şey yok."
+
+#: 桜ルート十二日目-09.ks:208
+msgctxt "page22.2"
+msgid "It looks like normal siblings going home after shopping."
+msgstr "Alışverişten eve dönen sıradan kardeşler gibi görünüyoruz."
+
+#: 桜ルート十二日目-09.ks:209
+msgctxt "page22.3"
+msgid "It looks so natural that it makes me imagine."
+msgstr "O kadar doğal görünüyor ki hayal etmeme neden oluyor."
+
+#: 桜ルート十二日目-09.ks:211
+msgctxt "page22.4"
+msgid "…What if Kiritsugu were between the boy holding the bags and the singing girl?"
+msgstr "…Ya çantaları taşıyan çocukla şarkı söyleyen kızın arasında Kiritsugu olsaydı?"
+
+#: 桜ルート十二日目-09.ks:212
+msgctxt "page22.5"
+msgid "How happy would that be?"
+msgstr "Ne kadar mutlu olurdu?"
+
+#. ses: sak1209_shi_0060  (Shirou)
+#: 桜ルート十二日目-09.ks:222
+msgctxt "page23.0"
+msgid "“Illya.”"
+msgstr "“Illya.”"
+
+#: 桜ルート十二日目-09.ks:223
+msgctxt "page23.1"
+msgid "I call out to her."
+msgstr "Ona sesleniyorum."
+
+#. ses: sak1209_iri_0090  (Illya)
+#: 桜ルート十二日目-09.ks:226
+msgctxt "page23.2"
+msgid "“Hm? What is it, Shirou?”"
+msgstr "“Hm? Ne oldu, Shirou?”"
+
+#: 桜ルート十二日目-09.ks:229
+msgctxt "page24.0"
+msgid "She turns back innocently."
+msgstr "Masumca arkasına dönüyor."
+
+#: 桜ルート十二日目-09.ks:230
+msgctxt "page24.1"
+msgid "…That’s because she’s suppressing her true feelings."
+msgstr "…Çünkü gerçek duygularını bastırıyor."
+
+#: 桜ルート十二日目-09.ks:235
+msgctxt "page25.0"
+msgid "Illya’s killing her own emotions."
+msgstr "Illya kendi duygularını öldürüyor."
+
+#: 桜ルート十二日目-09.ks:236
+msgctxt "page25.1"
+msgid "Illya’s kept something bottled up within ever since Archer disappeared."
+msgstr "Illya, Archer kaybolduğundan beri içinde bir şeyi biriktiriyor."
+
+#: 桜ルート十二日目-09.ks:237
+msgctxt "page25.2"
+msgid "That’s why we can hang out like this."
+msgstr "Bu yüzden böyle vakit geçirebiliyoruz."
+
+#: 桜ルート十二日目-09.ks:238
+msgctxt "page25.3"
+msgid "Because Illya can’t smile like this unless she keeps her true self hidden."
+msgstr "Çünkü Illya gerçek benliğini saklamadıkça böyle gülemez."
+
+#: 桜ルート十二日目-09.ks:241
+msgctxt "page26.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-09.ks:242
+msgctxt "page26.1"
+msgid "I’m the same way."
+msgstr "Ben de aynıyım."
+
+#: 桜ルート十二日目-09.ks:243
+msgctxt "page26.2"
+msgid "I’m postponing something I already know."
+msgstr "Zaten bildiğim bir şeyi erteliyorum."
+
+#: 桜ルート十二日目-09.ks:244
+msgctxt "page26.3"
+msgid "I’m running away from what I have to say."
+msgstr "Söylemem gerekenlerden kaçıyorum."
+
+#: 桜ルート十二日目-09.ks:245
+msgctxt "page26.4"
+msgid "I just went along with Illya’s lie."
+msgstr "Sadece Illya’nın yalanına uydum."
+
+#. ses: sak1209_iri_0100  (Illya)
+#: 桜ルート十二日目-09.ks:254
+msgctxt "page27.0"
+msgid "“…Shirou?”"
+msgstr "“…Shirou?”"
+
+#: 桜ルート十二日目-09.ks:255
+msgctxt "page27.1"
+msgid "…Illya probably gave up."
+msgstr "…Illya muhtemelen pes etti."
+
+#: 桜ルート十二日目-09.ks:256
+msgctxt "page27.2"
+msgid "She stopped pressing the problem on us, and going along with our end."
+msgstr "Sorunu bize dayatmayı bıraktı ve bizim tarafımıza uyum sağlıyor."
+
+#: 桜ルート十二日目-09.ks:257
+msgctxt "page27.3"
+msgid "That’s fine."
+msgstr "Sorun değil."
+
+#: 桜ルート十二日目-09.ks:258
+msgctxt "page27.4"
+msgid "If Illya likes this relationship and wants to keep ignoring that, I won’t lose anyone."
+msgstr "Illya bu ilişkiyi seviyorsa ve bunu görmezden gelmeye devam etmek istiyorsa, kimseyi kaybetmem."
+
+#: 桜ルート十二日目-09.ks:260
+msgctxt "page27.5"
+msgid "But still…"
+msgstr "Yine de…"
+
+#. ses: sak1209_shi_0070  (Shirou)
+#: 桜ルート十二日目-09.ks:265
+msgctxt "page28.0"
+msgid "“Illya. If you have no place to go back to after the war[line3]”"
+msgstr "“Illya. Savaştan sonra gidecek yerin yoksa[line3]”"
+
+#: 桜ルート十二日目-09.ks:272
+msgctxt "page29.0"
+msgid "There’s something wrong with me."
+msgstr "Bende bir terslik var."
+
+#: 桜ルート十二日目-09.ks:273
+msgctxt "page29.1"
+msgid "I’m about to say something I don’t have to."
+msgstr "Söylemem gerekmeyen bir şey söylemek üzereyim."
+
+#: 桜ルート十二日目-09.ks:274
+msgctxt "page29.2"
+msgid "But I have to say it while I still can."
+msgstr "Ama hâlâ söyleyebilecekken söylemeliyim."
+
+#: 桜ルート十二日目-09.ks:281
+msgctxt "page29.3"
+msgid "…I’m going to go crazy."
+msgstr "…Çıldıracağım."
+
+#: 桜ルート十二日目-09.ks:282
+msgctxt "page29.4"
+msgid "I’m going to go crazy, so…"
+msgstr "Çıldıracağım, o yüzden…"
+
+#. ses: sak1209_shi_0080  (Shirou)
+#: 桜ルート十二日目-09.ks:287
+msgctxt "page30.0"
+msgid "“Illya. Do you want to live at my place?”"
+msgstr "“Illya. Benim evimde yaşamak ister misin?”"
+
+#: 桜ルート十二日目-09.ks:290
+msgctxt "page30.1"
+msgid "I have to ask her before I go crazy."
+msgstr "Çıldırmadan önce ona sormam gerek."
+
+#: 桜ルート十二日目-09.ks:294
+msgctxt "page31.0"
+msgid "…She stops."
+msgstr "…Duruyor."
+
+#: 桜ルート十二日目-09.ks:295
+msgctxt "page31.1"
+msgid "Illya answers in an emotionless voice…"
+msgstr "Illya duygusuz bir sesle cevap veriyor…"
+
+#. ses: sak1209_iri_0110  (Illya)
+#: 桜ルート十二日目-09.ks:298
+msgctxt "page31.2"
+msgid "“You mean that as Kiritsugu’s son?”"
+msgstr "“Bunu Kiritsugu’nun oğlu olarak mı söylüyorsun?”"
+
+#: 桜ルート十二日目-09.ks:300
+msgctxt "page31.3"
+msgid "…Looking quietly at my face."
+msgstr "…Yüzüme sessizce bakıyor."
+
+#: 桜ルート十二日目-09.ks:303
+msgctxt "page32.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-09.ks:304
+msgctxt "page32.1"
+msgid "Kiritsugu’s son."
+msgstr "Kiritsugu’nun oğlu."
+
+#: 桜ルート十二日目-09.ks:305
+msgctxt "page32.2"
+msgid "What Kiritsugu couldn’t do, what Kiritsugu abandoned."
+msgstr "Kiritsugu’nun yapamadığı, terk ettiği şey."
+
+#: 桜ルート十二日目-09.ks:306
+msgctxt "page32.3"
+msgid "I’m Kiritsugu’s son, even if I’m not blood-related, so I must assume his duties."
+msgstr "Kan bağı olmasa da Kiritsugu’nun oğluyum, bu yüzden onun görevlerini üstlenmeliyim."
+
+#: 桜ルート十二日目-09.ks:307
+msgctxt "page32.4"
+msgid "I have to face this girl not as Emiya Shirou, but as Emiya Kiritsugu’s son."
+msgstr "Bu kızla Emiya Shirou olarak değil, Emiya Kiritsugu’nun oğlu olarak yüzleşmem gerek."
+
+#: 桜ルート十二日目-09.ks:310
+msgctxt "page33.0"
+msgid "That’s what Illya is asking me."
+msgstr "Illya bana bunu soruyor."
+
+#: 桜ルート十二日目-09.ks:311
+msgctxt "page33.1"
+msgid "And of course[line4]"
+msgstr "Ve tabii ki[line4]"
+
+#. ses: sak1209_shi_0090  (Shirou)
+#: 桜ルート十二日目-09.ks:315
+msgctxt "page34.0"
+msgid "“Yeah. I’m my father’s son, and I like you. That’s the only reason I want to live with you.”"
+msgstr "“Evet. Babamın oğluyum ve senden hoşlanıyorum. Seninle yaşamak istememin tek sebebi bu.”"
+
+#. ses: sak1209_iri_0120  (Illya)
+#: 桜ルート十二日目-09.ks:317
+msgctxt "page34.1"
+msgid "“[line3]Are you serious? Are you going to take Kiritsugu’s place?”"
+msgstr "“[line3]Ciddi misin? Kiritsugu’nun yerini mi alacaksın?”"
+
+#. ses: sak1209_shi_0100  (Shirou)
+#: 桜ルート十二日目-09.ks:319
+msgctxt "page34.2"
+msgid "“No. I can’t be Kiritsugu, and I can’t take his place. Kiritsugu and I are two different people. There’s nothing I can give you as Kiritsugu.”"
+msgstr "“Hayır. Kiritsugu olamam, onun yerini alamam. Kiritsugu ve ben iki ayrı insanız. Sana Kiritsugu olarak verebileceğim hiçbir şey yok.”"
+
+#. ses: sak1209_shi_0110  (Shirou)
+#: 桜ルート十二日目-09.ks:323
+msgctxt "page35.0"
+msgid "“But I like my father. I want to do what he couldn’t."
+msgstr "“Ama babamı seviyorum. Onun yapamadığını yapmak istiyorum."
+
+#. ses: sak1209_shi_0120  (Shirou)
+#: 桜ルート十二日目-09.ks:325
+msgctxt "page35.1"
+msgid "So despite how much you hate him, if you could bring yourself to forgive him, even a little[line4]”"
+msgstr "O yüzden ondan ne kadar nefret etsen de, onu affetmeye kendini ikna edebilirsen, azıcık bile[line4]”"
+
+#: 桜ルート十二日目-09.ks:329
+msgctxt "page36.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: sak1209_shi_0130  (Shirou)
+#: 桜ルート十二日目-09.ks:331
+msgctxt "page36.1"
+msgid "“I want to live with you, Illya."
+msgstr "“Seninle yaşamak istiyorum, Illya."
+
+#. ses: sak1209_shi_0140  (Shirou)
+#: 桜ルート十二日目-09.ks:333
+msgctxt "page36.2"
+msgid "Can we make up for what we couldn’t do until now? I’m fine with the way things are right now, so can’t we live together?”"
+msgstr "Şimdiye kadar yapamadıklarımızı telafi edebilir miyiz? Şu anki halimle sorun yok, o yüzden birlikte yaşayamaz mıyız?”"
+
+#: 桜ルート十二日目-09.ks:337
+msgctxt "page37.0"
+msgid "…There’s no reply."
+msgstr "…Cevap yok."
+
+#: 桜ルート十二日目-09.ks:338
+msgctxt "page37.1"
+msgid "Illya looks down, and after shaking her head…"
+msgstr "Illya aşağı bakıyor ve başını salladıktan sonra…"
+
+#. ses: sak1209_iri_0130  (Illya)
+#: 桜ルート十二日目-09.ks:344
+msgctxt "page38.0"
+msgid "“That’s not possible. I can’t live long, and you can’t live long either. So it’s not possible to live together.”"
+msgstr "“Bu mümkün değil. Ben uzun yaşayamam, sen de uzun yaşayamazsın. O yüzden birlikte yaşamak mümkün değil.”"
+
+#: 桜ルート十二日目-09.ks:346
+msgctxt "page38.1"
+msgid "She refuses me with a bright smile."
+msgstr "Parlak bir gülümsemeyle beni reddediyor."
+
+#. ses: sak1209_shi_0150  (Shirou)
+#: 桜ルート十二日目-09.ks:350
+msgctxt "page39.0"
+msgid "“[line3]Can’t… live long?”"
+msgstr "“[line3]Uzun… yaşayamaz mısın?”"
+
+#. ses: sak1209_iri_0140  (Illya)
+#: 桜ルート十二日目-09.ks:355
+msgctxt "page40.0"
+msgid "“You know that already, right?"
+msgstr "“Bunu zaten biliyorsun, değil mi?"
+
+#. ses: sak1209_iri_0150  (Illya)
+#: 桜ルート十二日目-09.ks:357
+msgctxt "page40.1"
+msgid "…Yes, one of us might be able to live a bit longer if the other is sacrificed. But I think having both of us is impossible. If I’m alive after the war, that means you’re dead.”"
+msgstr "…Evet, birimiz diğeri feda edilirse biraz daha uzun yaşayabilir. Ama ikimizin birden yaşaması imkânsız bence. Savaştan sonra ben hayattaysam, sen ölmüşsün demektir.”"
+
+#. ses: sak1209_iri_0160  (Illya)
+#: 桜ルート十二日目-09.ks:362
+msgctxt "page41.0"
+msgid "“See, it’s impossible. There’s no place for me in your house if you’re not there.”"
+msgstr "“Gördün mü, imkânsız. Sen orada değilsen, senin evinde benim için yer yok.”"
+
+#: 桜ルート十二日目-09.ks:365
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-09.ks:366
+msgctxt "page42.1"
+msgid "Illya’s voice contains conviction."
+msgstr "Illya’nın sesinde kesin bir inanç var."
+
+#: 桜ルート十二日目-09.ks:367
+msgctxt "page42.2"
+msgid "The silver-haired girl describes an ominous fate like a prophet."
+msgstr "Gümüş saçlı kız, bir kâhin gibi uğursuz bir kaderi anlatıyor."
+
+#. ses: sak1209_iri_0170  (Illya)
+#: 桜ルート十二日目-09.ks:372
+msgctxt "page43.0"
+msgid "“…Heehee. But it’s a bit vexing. I wish you’d said it a bit sooner."
+msgstr "“…Hihi. Ama biraz canımı sıkıyor. Keşke bunu biraz daha erken söyleseydin."
+
+#. ses: sak1209_iri_0180  (Illya)
+#: 桜ルート十二日目-09.ks:375
+msgctxt "page43.1"
+msgid "If you had… fate might’ve taken a different turn.”"
+msgstr "Söyleseydin… kader farklı bir yöne dönebilirdi.”"
+
+#: 桜ルート十二日目-09.ks:385
+msgctxt "page44.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-09.ks:386
+msgctxt "page44.1"
+msgid "I don’t get what Illya’s saying."
+msgstr "Illya’nın ne dediğini anlamıyorum."
+
+#: 桜ルート十二日目-09.ks:387
+msgctxt "page44.2"
+msgid "I don’t get why one of us has to die, or why she has given up and can say such things with a smile."
+msgstr "Birimizin neden ölmesi gerektiğini, ya da onun neden pes edip böyle şeyleri gülümseyerek söyleyebildiğini anlamıyorum."
+
+#. ses: sak1209_shi_0160  (Shirou)
+#: 桜ルート十二日目-09.ks:396
+msgctxt "page45.0"
+msgid "“[line3]Don’t be stupid. That’ll never happen."
+msgstr "“[line3]Saçmalama. Bu asla olmayacak."
+
+#. ses: sak1209_shi_0170  (Shirou)
+#: 桜ルート十二日目-09.ks:398
+msgctxt "page45.1"
+msgid "Even if Zouken’s after you, we’ll beat him before he can do anything. That’s why you’re helping Tohsaka, right?”"
+msgstr "Zouken peşinde olsa bile, o bir şey yapamadan onu yeneriz. Bu yüzden Tohsaka’ya yardım ediyorsun, değil mi?”"
+
+#. ses: sak1209_iri_0190  (Illya)
+#: 桜ルート十二日目-09.ks:407
+msgctxt "page46.0"
+msgid "“…Yes, but that’s the problem."
+msgstr "“…Evet, ama sorun da bu."
+
+#. ses: sak1209_iri_0200  (Illya)
+#: 桜ルート十二日目-09.ks:409
+msgctxt "page46.1"
+msgid "Don’t tell this to Rin, okay?"
+msgstr "Bunu Rin’e söyleme, tamam mı?"
+
+#. ses: sak1209_iri_0210  (Illya)
+#: 桜ルート十二日目-09.ks:411
+msgctxt "page46.2"
+msgid "The projection of the gem sword. You can’t reproduce the Tohsaka heirloom using Rin’s method.”"
+msgstr "Mücevher kılıcın yansıtması. Tohsaka yadigârını Rin’in yöntemiyle yeniden üretemezsin.”"
+
+#. ses: sak1209_iri_0220  (Illya)
+#: 桜ルート十二日目-09.ks:416
+msgctxt "page47.0"
+msgid "“Because your projection isn’t projection magic."
+msgstr "“Çünkü senin yansıtman yansıtma büyüsü değil."
+
+#. ses: sak1209_iri_0230  (Illya)
+#: 桜ルート十二日目-09.ks:418
+msgctxt "page47.1"
+msgid "Normal projection magic would let us layer a projection onto something that’s close to the original and strengthen it."
+msgstr "Normal yansıtma büyüsü, orijinaline yakın bir şeyin üzerine bir yansıtma bindirip onu güçlendirmemize izin verir."
+
+#. ses: sak1209_iri_0240  (Illya)
+#: 桜ルート十二日目-09.ks:420
+msgctxt "page47.2"
+msgid "But your projection is different. You can’t give something form unless you create it from scratch based on your image."
+msgstr "Ama seninki farklı. Hayalin temelinde sıfırdan yaratmadıkça bir şeye biçim veremezsin."
+
+#. ses: sak1209_iri_0250  (Illya)
+#: 桜ルート十二日目-09.ks:422
+msgctxt "page47.3"
+msgid "Because your magic is not projection, but putting shape to your mind.”"
+msgstr "Çünkü senin büyün yansıtma değil, zihnine şekil vermek.”"
+
+#. ses: sak1209_shi_0180  (Shirou)
+#: 桜ルート十二日目-09.ks:426
+msgctxt "page48.0"
+msgid "“What[line4]how do you know that?”"
+msgstr "“Ne[line4]bunu nereden biliyorsun?”"
+
+#: 桜ルート十二日目-09.ks:428
+msgctxt "page48.1"
+msgid "How does she know the nature of Archer’s magic?"
+msgstr "Archer’ın büyüsünün doğasını nereden biliyor?"
+
+#. ses: sak1209_iri_0260  (Illya)
+#: 桜ルート十二日目-09.ks:433
+msgctxt "page49.0"
+msgid "“…That’s why it’s impossible. You have to use Archer’s arm to make what Rin needs. But you already know what that means."
+msgstr "“…Bu yüzden imkânsız. Rin’in ihtiyacı olanı yapmak için Archer’ın kolunu kullanman gerekir. Ama bunun ne anlama geldiğini zaten biliyorsun."
+
+#. ses: sak1209_iri_0270  (Illya)
+#: 桜ルート十二日目-09.ks:435
+msgctxt "page49.1"
+msgid "…It won’t just be partial loss of memory like earlier. If you use it even once, you won’t be yourself anymore.”"
+msgstr "…Az önceki gibi sadece kısmi bir hafıza kaybı olmayacak. Bir kez bile kullanırsan, artık kendin olmayacaksın.”"
+
+#. ses: sak1209_iri_0280  (Illya)
+#: 桜ルート十二日目-09.ks:440
+msgctxt "page50.0"
+msgid "“You’re just a bit confused because of everything that’s happened with you, Sakura, and me."
+msgstr "“Sadece seninle, Sakura’yla ve benimle olan her şey yüzünden biraz kafan karışık."
+
+#. ses: sak1209_iri_0290  (Illya)
+#: 桜ルート十二日目-09.ks:442
+msgctxt "page50.1"
+msgid "So I’ll forget about your offer."
+msgstr "O yüzden teklifini unutacağım."
+
+#. ses: sak1209_iri_0300  (Illya)
+#: 桜ルート十二日目-09.ks:444
+msgctxt "page50.2"
+msgid "You know it too, right? You can’t choose all, and you can only save one.”"
+msgstr "Sen de biliyorsun, değil mi? Hepsini seçemezsin, sadece birini kurtarabilirsin.”"
+
+#: 桜ルート十二日目-09.ks:448
+msgctxt "page51.0"
+msgid "Illya turns her back to me and goes up the hill."
+msgstr "Illya bana sırtını dönüp tepeye çıkıyor."
+
+#: 桜ルート十二日目-09.ks:449
+msgctxt "page51.1"
+msgid "I can’t hear the familiar song anymore, and her words linger in my ears."
+msgstr "Tanıdık şarkıyı artık duyamıyorum, sözleri kulaklarımda yankılanıyor."
+

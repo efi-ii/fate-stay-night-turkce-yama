@@ -1,0 +1,459 @@
+# Fate/stay night Realta Nua - セイバールート二日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート二日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート二日目-01.ks:8
+msgctxt "page0.0"
+msgid "Unlike Shinto, there’s no one in Miyama City."
+msgstr "Shinto'nun aksine Miyama Şehri'nde kimse yok."
+
+#: セイバールート二日目-01.ks:9
+msgctxt "page0.1"
+msgid "After eight o’clock, there are no people around, and the town is terribly quiet."
+msgstr "Saat sekizden sonra etrafta insan yok ve kasaba korkunç derecede sessiz."
+
+#: セイバールート二日目-01.ks:13
+msgctxt "page1.0"
+msgid "At the junction is the house I saw this morning."
+msgstr "Kavşakta bu sabah gördüğüm ev var."
+
+#: セイバールート二日目-01.ks:14
+msgctxt "page1.1"
+msgid "There’s no sign of people, and the door has a “do not enter” sign."
+msgstr "İnsan izi yok ve kapıda “girmek yasaktır” levhası asılı."
+
+#: セイバールート二日目-01.ks:17
+msgctxt "page2.0"
+msgid "…After only one day, the house is as quiet as an abandoned building."
+msgstr "…Sadece bir gün sonra ev terk edilmiş bir bina kadar sessiz."
+
+#: セイバールート二日目-01.ks:18
+msgctxt "page2.1"
+msgid "Parents and older sister killed by the burglar."
+msgstr "Anne babası ve ablası hırsız tarafından öldürülmüş."
+
+#: セイバールート二日目-01.ks:19
+msgctxt "page2.2"
+msgid "What kind of life remains for the child left behind?"
+msgstr "Geride kalan çocuğa nasıl bir hayat kalıyor?"
+
+#: セイバールート二日目-01.ks:22
+msgctxt "page3.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート二日目-01.ks:23
+msgctxt "page3.1"
+msgid "I bite my lip, feeling powerless."
+msgstr "Çaresiz hissederek dudağımı ısırıyorum."
+
+#: セイバールート二日目-01.ks:24
+msgctxt "page3.2"
+msgid "Even after swearing to become like Kiritsugu, I can’t do anything about something that happened so close by."
+msgstr "Kiritsugu gibi olacağıma yemin etmiş olsam bile, bu kadar yakında olan bir şey için hiçbir şey yapamıyorum."
+
+#: セイバールート二日目-01.ks:25
+msgctxt "page3.3"
+msgid "Even though I want to help someone, in the end, I don’t even know what I can do."
+msgstr "Birine yardım etmek istesem de sonunda ne yapabileceğimi bile bilmiyorum."
+
+#: セイバールート二日目-01.ks:32
+msgctxt "page4.0"
+msgid "I climb the hill and reach the Emiya house."
+msgstr "Tepeyi tırmanıp Emiya evine ulaşıyorum."
+
+#: セイバールート二日目-01.ks:33
+msgctxt "page4.1"
+msgid "The lights are still on, so Sakura or Fuji-nee must still be there."
+msgstr "Işıklar hâlâ açık, yani Sakura ya da Fuji-nee hâlâ orada olmalı."
+
+#. ses: sav0201_shi_0000  (Shirou)
+#: セイバールート二日目-01.ks:41
+msgctxt "page5.0"
+msgid "“I’m home… Oh, just you, Fuji-nee?”"
+msgstr "“Döndüm… Ah, sadece sen misin, Fuji-nee?”"
+
+#. ses: sav0201_tig_0000  (Taiga)
+#: セイバールート二日目-01.ks:43
+msgctxt "page5.1"
+msgid "“Hm? Oh, welcome home, Shirou.”"
+msgstr "“Hm? Ah, hoş geldin, Shirou.”"
+
+#: セイバールート二日目-01.ks:45
+msgctxt "page5.2"
+msgid "Fuji-nee turns around, munching on a rice cracker."
+msgstr "Fuji-nee pirinç krakeri çiğneyerek arkasını dönüyor."
+
+#: セイバールート二日目-01.ks:46
+msgctxt "page5.3"
+msgid "The TV shows a loud variety show."
+msgstr "Televizyonda gürültülü bir varyete programı var."
+
+#. ses: sav0201_tig_0010  (Taiga)
+#: セイバールート二日目-01.ks:51
+msgctxt "page6.0"
+msgid "“Geez, coming home at a time like this again… I told you to come home early since it gets dark early in the winter.”"
+msgstr "“Off, yine böyle bir saatte eve geliyorsun… Kışın hava erken karardığı için erken gel demiştim.”"
+
+#. ses: sav0201_shi_0010  (Shirou)
+#: セイバールート二日目-01.ks:54
+msgctxt "page6.1"
+msgid "“I am home early. I’m taking part-time jobs that finish at eight, so don’t be so unreasonable."
+msgstr "“Erken geldim. Sekizde biten yarı zamanlı işlere giriyorum, o yüzden bu kadar mantıksız olma."
+
+#. ses: sav0201_shi_0020  (Shirou)
+#: セイバールート二日目-01.ks:56
+msgctxt "page6.2"
+msgid "…So, where’s Sakura? It looks like dinner’s ready, but…”"
+msgstr "…Peki Sakura nerede? Yemek hazır gibi görünüyor ama…”"
+
+#. ses: sav0201_tig_0020  (Taiga)
+#: セイバールート二日目-01.ks:61
+msgctxt "page7.0"
+msgid "“Sakura-chan went home early. She said she had something to do today, so she just cooked dinner and left.”"
+msgstr "“Sakura-chan erken gitti. Bugün yapacak bir işi olduğunu söyledi, o yüzden sadece yemeği pişirip gitti.”"
+
+#: セイバールート二日目-01.ks:62
+msgctxt "page7.1"
+msgid "Fuji-nee says so happily."
+msgstr "Fuji-nee bunu mutlu bir şekilde söylüyor."
+
+#: セイバールート二日目-01.ks:63
+msgctxt "page7.2"
+msgid "As far as she’s concerned, anyone who cooks for her is a good person."
+msgstr "Onun açısından, ona yemek yapan herkes iyi insandır."
+
+#. ses: sav0201_shi_0030  (Shirou)
+#: セイバールート二日目-01.ks:68
+msgctxt "page8.0"
+msgid "“I see. That might be a good idea for a while. It’s been dangerous recently, so maybe I should just cook dinner myself until next term.”"
+msgstr "“Anlıyorum. Bir süre böylesi iyi olabilir. Son zamanlarda tehlikeli, belki gelecek döneme kadar akşam yemeğini kendim yapmalıyım.”"
+
+#. ses: sav0201_tig_0030  (Taiga)
+#: セイバールート二日目-01.ks:71
+msgctxt "page8.1"
+msgid "“What? I protest! You come home so late, Shirou. If you don’t cook until after that, we won’t eat until after ten.”"
+msgstr "“Ne? İtiraz ediyorum! Çok geç geliyorsun Shirou. O zamana kadar yemek yapmazsan saat ondan sonra yeriz.”"
+
+#. ses: sav0201_shi_0040  (Shirou)
+#: セイバールート二日目-01.ks:76
+msgctxt "page9.0"
+msgid "“…Hold on. Can’t you just eat at home?”"
+msgstr "“…Dur bir dakika. Evinde yiyemez misin?”"
+
+#. ses: sav0201_tig_0040  (Taiga)
+#: セイバールート二日目-01.ks:79
+msgctxt "page9.1"
+msgid "“What? I am at home.”"
+msgstr "“Ne? Evdeyim zaten.”"
+
+#: セイバールート二日目-01.ks:80
+msgctxt "page9.2"
+msgid "Fuji-nee seems puzzled."
+msgstr "Fuji-nee şaşkın görünüyor."
+
+#: セイバールート二日目-01.ks:81
+msgctxt "page9.3"
+msgid "Honestly, I’m not sure if that makes me happy or sad."
+msgstr "Dürüst olmak gerekirse bunun beni sevindirdiğinden mi üzdüğünden mi emin değilim."
+
+#. ses: sav0201_shi_0050  (Shirou)
+#: セイバールート二日目-01.ks:85
+msgctxt "page10.0"
+msgid "“…Alright, I understand. I can’t exactly expect you to cook for yourself, can I?"
+msgstr "“…Tamam, anladım. Senden kendi yemeğini yapmanı bekleyemem, değil mi?"
+
+#. ses: sav0201_shi_0060  (Shirou)
+#: セイバールート二日目-01.ks:87
+msgctxt "page10.1"
+msgid "…Anyways, what’s that thing by your feet? Don’t tell me you’ve been picking up junk again.”"
+msgstr "…Neyse, ayaklarının dibindeki şey ne? Sakın yine hurda toplamadığını söyleme.”"
+
+#: セイバールート二日目-01.ks:91
+msgctxt "page11.0"
+msgid "Fuji-nee has a terrible habit of leaving junk at my place."
+msgstr "Fuji-nee'nin hurdaları bende bırakmak gibi korkunç bir alışkanlığı var."
+
+#: セイバールート二日目-01.ks:92
+msgctxt "page11.1"
+msgid "Large bowls from restaurants, a heavy teapot she got in the shopping district, a strange guitar that plays by itself… I think she thinks of this place as some kind of a warehouse."
+msgstr "Restoranlardan büyük kâseler, alışveriş bölgesinden aldığı ağır bir çaydanlık, kendi kendine çalan tuhaf bir gitar… Sanırım burayı bir tür depo olarak görüyor."
+
+#. ses: sav0201_shi_0070  (Shirou)
+#: セイバールート二日目-01.ks:96
+msgctxt "page12.0"
+msgid "“Let me see. I’ll throw it away if it’s junk.”"
+msgstr "“Göster bakayım. Hurdaysa atarım.”"
+
+#. ses: sav0201_tig_0050  (Taiga)
+#: セイバールート二日目-01.ks:99
+msgctxt "page12.1"
+msgid "“This? Uh, it’s a poster that was left over at my place…”"
+msgstr "“Bu mu? Şey, bende artan bir poster…”"
+
+#: セイバールート二日目-01.ks:100
+msgctxt "page12.2"
+msgid "Fuji-nee hands me the poster."
+msgstr "Fuji-nee bana posteri uzatıyor."
+
+#: セイバールート二日目-01.ks:101
+msgctxt "page12.3"
+msgid "It’s probably some infamous idol or something."
+msgstr "Muhtemelen kötü şöhretli bir idol falan."
+
+#. ses: sav0201_shi_0080  (Shirou)
+#: セイバールート二日目-01.ks:106
+msgctxt "page13.0"
+msgid "“Let’s see…”"
+msgstr "“Bakalım…”"
+
+#: セイバールート二日目-01.ks:107
+msgctxt "page13.1"
+msgid "Here we have, a military-style guy with his thumbs up, on a cheap looking blue sky background."
+msgstr "Burada ucuz görünüşlü mavi bir gökyüzü fonu önünde, başparmaklarını kaldırmış askerî tarzda bir adam var."
+
+#: セイバールート二日目-01.ks:108
+msgctxt "page13.2"
+msgid "In letters like blood, it reads:"
+msgstr "Kan gibi harflerle şöyle yazıyor:"
+
+#: セイバールート二日目-01.ks:111
+msgctxt "page13.3"
+msgid "[align anchor=center indent=true indentOffset=1 text=\"“Love’s Lovely Ranger Land.\" textforlength=\"Please join the Self-Defense Force”\"]"
+msgstr "[align anchor=center indent=true indentOffset=1 text=\"“Sevginin Sevimli Korucu Diyarı.\" textforlength=\"Lütfen Öz Savunma Kuvvetleri'ne katılın”\"]"
+
+#: セイバールート二日目-01.ks:112
+msgctxt "page13.4"
+msgid "Please join the Self-Defense Force”"
+msgstr "Lütfen Öz Savunma Kuvvetleri'ne katılın”"
+
+#: セイバールート二日目-01.ks:116
+msgctxt "page13.5"
+msgid "…Hold on, this is an army recruiting poster…!"
+msgstr "…Dur bir dakika, bu bir ordu askerlik afişi…!"
+
+#. ses: sav0201_tig_0060  (Taiga)
+#: セイバールート二日目-01.ks:121
+msgctxt "page14.0"
+msgid "“I don’t want it, so you can have it.”"
+msgstr "“İstemiyorum, sen alabilirsin.”"
+
+#. ses: sav0201_shi_0090  (Shirou)
+#: セイバールート二日目-01.ks:123
+msgctxt "page14.1"
+msgid "“Whoa, I don’t want this either!”"
+msgstr "“Vay, ben de istemiyorum bunu!”"
+
+#: セイバールート二日目-01.ks:124
+msgctxt "page14.2"
+msgid "I roll up the poster and hit Fuji-nee with it."
+msgstr "Posteri sarıp Fuji-nee'ye vuruyorum."
+
+#. ses: sav0201_tig_0070  (Taiga)
+#: セイバールート二日目-01.ks:129
+msgctxt "page15.0"
+msgid "“Heheh, missed.”"
+msgstr "“Hehe, ıskaladın.”"
+
+#: セイバールート二日目-01.ks:130
+msgctxt "page15.1"
+msgid "But."
+msgstr "Ama."
+
+#: セイバールート二日目-01.ks:131
+msgctxt "page15.2"
+msgid "Fuji-nee deflects my attack with a poster she had hidden, and counterattacks mercilessly."
+msgstr "Fuji-nee saldırımı sakladığı bir posterle savuşturuyor ve acımasızca karşı saldırıya geçiyor."
+
+#: セイバールート二日目-01.ks:132
+msgctxt "page15.3"
+msgid "Bam."
+msgstr "Pat."
+
+#: セイバールート二日目-01.ks:133
+msgctxt "page15.4"
+msgid "The poster lightly knocks my[line4]"
+msgstr "Poster hafifçe benim[line4]"
+
+#. ses: sav0201_shi_0100  (Shirou)
+#: セイバールート二日目-01.ks:148
+msgctxt "page16.0"
+msgid "“Guhhh!?”"
+msgstr "“Guhhh!?”"
+
+#: セイバールート二日目-01.ks:149
+msgctxt "page16.1"
+msgid "Stars! I saw stars!"
+msgstr "Yıldızlar! Yıldız gördüm!"
+
+#. ses: sav0201_tig_0080  (Taiga)
+#: セイバールート二日目-01.ks:159
+msgctxt "page17.0"
+msgid "“Heheh, don’t imagine you can hit me with your skills. You need to practice more.”"
+msgstr "“Hehe, becerilerinle bana vurabileceğini sanma. Daha çok pratik yapmalısın.”"
+
+#. ses: sav0201_shi_0110  (Shirou)
+#: セイバールート二日目-01.ks:161
+msgctxt "page17.1"
+msgid "“Guh… t-that’s not the problem. What was that? Why does a poster make a crash like that…?”"
+msgstr "“Guh… s-sorun bu değil. O neydi? Bir poster neden böyle çarpar…?”"
+
+#: セイバールート二日目-01.ks:163
+msgctxt "page17.2"
+msgid "Could this be the skill of a master…!?"
+msgstr "Bu bir ustanın becerisi olabilir mi…!?"
+
+#. ses: sav0201_tig_0090  (Taiga)
+#: セイバールート二日目-01.ks:168
+msgctxt "page18.0"
+msgid "“Huh? Oh, sorry, this poster is the special first edition made from steel plate."
+msgstr "“Hı? Ah, kusura bakma, bu poster çelik levhadan yapılmış özel birinci baskı."
+
+#. ses: sav0201_tig_0100  (Taiga)
+#: セイバールート二日目-01.ks:170
+msgctxt "page18.1"
+msgid "…Shirou, is your head all right…?”"
+msgstr "…Shirou, kafan iyi mi…?”"
+
+#. ses: sav0201_shi_0120  (Shirou)
+#: セイバールート二日目-01.ks:172
+msgctxt "page18.2"
+msgid "“…Fuji-nee, your personality is going to kill someone one day…”"
+msgstr "“…Fuji-nee, bu kişiliğin bir gün birini öldürecek…”"
+
+#. ses: sav0201_tig_0110  (Taiga)
+#: セイバールート二日目-01.ks:177
+msgctxt "page19.0"
+msgid "“Hehe. I’m not worried. Shirou would marry me if that happened.”"
+msgstr "“Hehe. Endişelenmiyorum. Öyle olursa Shirou benimle evlenir.”"
+
+#. ses: sav0201_shi_0130  (Shirou)
+#: セイバールート二日目-01.ks:179
+msgctxt "page19.1"
+msgid "“Huh, I completely refuse. I have no intention of marrying such a thoughtless killer.”"
+msgstr "“Hı, kesinlikle reddediyorum. Böyle düşüncesiz bir katille evlenmeye niyetim yok.”"
+
+#. ses: sav0201_tig_0120  (Taiga)
+#: セイバールート二日目-01.ks:184
+msgctxt "page20.0"
+msgid "“Hey… I don’t think I’m that dangerous of a person.”"
+msgstr "“Hey… O kadar tehlikeli biri olduğumu sanmıyorum.”"
+
+#. ses: sav0201_shi_0140  (Shirou)
+#: セイバールート二日目-01.ks:186
+msgctxt "page20.1"
+msgid "“I knew it. So it’s true that people never know themselves.”"
+msgstr "“Bildiğim gibi. İnsanların kendilerini hiç tanımadığı doğruymuş.”"
+
+#: セイバールート二日目-01.ks:187
+msgctxt "page20.2"
+msgid "How true, how true."
+msgstr "Ne kadar doğru, ne kadar doğru."
+
+#: セイバールート二日目-01.ks:188
+msgctxt "page20.3"
+msgid "I’ll have to watch out or I’ll be killed."
+msgstr "Dikkat etmeliyim yoksa öldürülürüm."
+
+#. ses: sav0201_tig_0130  (Taiga)
+#: セイバールート二日目-01.ks:193
+msgctxt "page21.0"
+msgid "“Huh, just keep saying that. Anyways, I’m hungry, Shirou. I’ve waited all this time, so let’s have dinner.”"
+msgstr "“Hı, söyleyip dur. Neyse, karnım aç Shirou. Bunca zaman bekledim, hadi yemek yiyelim.”"
+
+#: セイバールート二日目-01.ks:194
+msgctxt "page21.1"
+msgid "Fuji-nee stands up."
+msgstr "Fuji-nee ayağa kalkıyor."
+
+#: セイバールート二日目-01.ks:195
+msgctxt "page21.2"
+msgid "…How strange. Fuji-nee is helping out (even if it’s only setting up the dishes). She must be really hungry."
+msgstr "…Ne tuhaf. Fuji-nee yardım ediyor (sadece tabakları dizmek olsa bile). Gerçekten çok aç olmalı."
+
+#. ses: sav0201_shi_0150  (Shirou)
+#: セイバールート二日目-01.ks:203
+msgctxt "page22.0"
+msgid "“Okay. Then you can get the dishes out. You can pour rice, right?”"
+msgstr "“Tamam. O zaman tabakları çıkarabilirsin. Pilav koyabilir misin?”"
+
+#. ses: sav0201_tig_0140  (Taiga)
+#: セイバールート二日目-01.ks:206
+msgctxt "page22.1"
+msgid "“I can. Hey, Shirou, can I use a bowl?”"
+msgstr "“Koyabilirim. Hey Shirou, bir kase kullanabilir miyim?”"
+
+#. ses: sav0201_shi_0160  (Shirou)
+#: セイバールート二日目-01.ks:208
+msgctxt "page22.2"
+msgid "“I guess so. Sakura isn’t here today, so there’ll be some left over anyway.”"
+msgstr "“Sanırım olur. Sakura bugün yok, nasılsa artan olur.”"
+
+#. ses: sav0201_tig_0150  (Taiga)
+#: セイバールート二日目-01.ks:211
+msgctxt "page22.3"
+msgid "“All right. I’ll use the same for you, then.”"
+msgstr "“Tamam. O zaman seninkiyle aynısını kullanırım.”"
+
+#: セイバールート二日目-01.ks:212
+msgctxt "page22.4"
+msgid "Fuji-nee pours rice into two bowls."
+msgstr "Fuji-nee iki kaseye pilav koyuyor."
+
+#: セイバールート二日目-01.ks:215
+msgctxt "page23.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート二日目-01.ks:217
+msgctxt "page23.1"
+msgid "Oh well. I was going to have seconds anyway. And besides, if I argue with Fuji-nee, she’ll take my dinner away."
+msgstr "Neyse. Zaten ikinci porsiyon alacaktım. Ayrıca Fuji-nee'yle tartışırsam yemeğimi elimden alır."
+
+#: セイバールート二日目-01.ks:218
+msgctxt "page23.2"
+msgid "And to add…"
+msgstr "Ve ekleyeyim…"
+
+#: セイバールート二日目-01.ks:219
+msgctxt "page23.3"
+msgid "Chaotic dinners like this have been common scenes for many years now."
+msgstr "Bunun gibi kaotik akşam yemekleri artık yıllardır sıradan sahneler."
+
+#: セイバールート二日目-01.ks:230
+msgctxt "page24.0"
+msgid "…The day ends."
+msgstr "…Gün bitiyor."
+
+#: セイバールート二日目-01.ks:232
+msgctxt "page24.1"
+msgid "Finishing a rowdy dinner and seeing Fuji-nee off, I take a bath."
+msgstr "Gürültülü bir yemeği bitirip Fuji-nee'yi yolcu ettikten sonra banyo yapıyorum."
+
+#: セイバールート二日目-01.ks:233
+msgctxt "page24.2"
+msgid "After that, I practice my daily routine in the shed."
+msgstr "Sonra depoda günlük rutinimi uyguluyorum."
+
+#: セイバールート二日目-01.ks:234
+msgctxt "page24.3"
+msgid "I complete it as usual and go to sleep."
+msgstr "Her zamanki gibi tamamlayıp uyuyorum."
+
+#: セイバールート二日目-01.ks:235
+msgctxt "page24.4"
+msgid "It is one in the morning."
+msgstr "Saat gece bir."
+
+#: セイバールート二日目-01.ks:236
+msgctxt "page24.5"
+msgid "The day ends peacefully without any troubles."
+msgstr "Gün hiçbir sorun olmadan huzurlu bir şekilde bitiyor."
+

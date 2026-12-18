@@ -1,0 +1,854 @@
+# Fate/stay night Realta Nua - セイバールート七日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート七日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0702_shi_0000  (Shirou)
+#: セイバールート七日目-02.ks:12
+msgctxt "page0.0"
+msgid "“Well, I should at least wash the floor.”"
+msgstr "“Neyse, en azından zemini yıkamalıyım.”"
+
+#: セイバールート七日目-02.ks:14
+msgctxt "page0.1"
+msgid "I already told Saber to come here in a little while."
+msgstr "Saber'a biraz sonra buraya gelmesini zaten söyledim."
+
+#: セイバールート七日目-02.ks:15
+msgctxt "page0.2"
+msgid "I always do the minimum cleaning necessary, but it’s been a few years since I last had a contest with someone."
+msgstr "Temizliği hep gerekli asgari düzeyde yaparım ama en son biriyle maç yapalı birkaç yıl oldu."
+
+#: セイバールート七日目-02.ks:16
+msgctxt "page0.3"
+msgid "It’d be impolite to the dojo and Saber if I don’t at least clean the floor."
+msgstr "En azından zemini temizlemezsem dojoya ve Saber'a saygısızlık olur."
+
+#. ses: sav0702_shi_0010  (Shirou)
+#: セイバールート七日目-02.ks:20
+msgctxt "page1.0"
+msgid "“…But man. I wonder what she’ll make me do.”"
+msgstr "“…Ama yahu. Acaba bana ne yaptıracak.”"
+
+#: セイバールート七日目-02.ks:23
+msgctxt "page2.0"
+msgid "I’ve fought Kiritsugu a few times with shinais, but neither of us considered form and it was more like amateurs beating each other up."
+msgstr "Kiritsugu'yla birkaç kez shinaiyle dövüşmüştüm ama ikimiz de formu düşünmedik, daha çok amatörlerin birbirini dövmesi gibiydi."
+
+#: セイバールート七日目-02.ks:24
+msgctxt "page2.1"
+msgid "I never intended to take kendo seriously, and I was only taught what to do if an opponent had a long weapon."
+msgstr "Kendoyu hiçbir zaman ciddiye almak istemedim, bana sadece rakibin uzun silahı olursa ne yapılacağı öğretildi."
+
+#. ses: sav0702_shi_0020  (Shirou)
+#: セイバールート七日目-02.ks:28
+msgctxt "page3.0"
+msgid "“…Anyways, I wasn’t good at using things to fight. I’m only interested in making and fixing.”"
+msgstr "“…Neyse, bir şeyleri dövüşte kullanmakta iyi değildim. Sadece yapmak ve onarmakla ilgileniyorum.”"
+
+#: セイバールート七日目-02.ks:31
+msgctxt "page4.0"
+msgid "In that regard, this is the first time I will be seriously studying swordsmanship."
+msgstr "Bu bakımdan, kılıç ustalığını ciddi biçimde ilk kez öğreneceğim."
+
+#: セイバールート七日目-02.ks:32
+msgctxt "page4.1"
+msgid "It seems Saber’s style is different from kendo, but it should have some similarities and it shouldn’t be so confusing that I can’t follow it."
+msgstr "Saber'ın stili kendodan farklı görünüyor ama bazı benzerlikleri olmalı ve takip edemeyeceğim kadar kafa karıştırıcı olmamalı."
+
+#: セイバールート七日目-02.ks:36
+msgctxt "page5.0"
+msgid "I hear the door."
+msgstr "Kapıyı duyuyorum."
+
+#: セイバールート七日目-02.ks:37
+msgctxt "page5.1"
+msgid "Saber must have arrived on time."
+msgstr "Saber tam zamanında gelmiş olmalı."
+
+#: セイバールート七日目-02.ks:38
+msgctxt "page5.2"
+msgid "That’s good, as I just finished cleaning too."
+msgstr "İyi, ben de temizliği yeni bitirdim."
+
+#. ses: sav0702_shi_0030  (Shirou)
+#: セイバールート七日目-02.ks:44
+msgctxt "page6.0"
+msgid "“Sorry to keep you waiting. I’ll be learning here starting today[line3]”"
+msgstr "“Beklettiğim için kusura bakma. Bugünden itibaren burada öğreneceğim[line3]”"
+
+#. ses: sav0702_sav_0000  (sav)
+#: セイバールート七日目-02.ks:47
+msgctxt "page6.1"
+msgid "“…? What is it, Shirou? You look like you’re surprised at something.”"
+msgstr "“…? Ne oldu, Shirou? Bir şeye şaşırmış gibi görünüyorsun.”"
+
+#. ses: sav0702_shi_0040  (Shirou)
+#: セイバールート七日目-02.ks:51
+msgctxt "page7.0"
+msgid "“Oh[line2]well, I’m surprised because you’re still in those clothes. I thought you’d be in the other outfit.”"
+msgstr "“Ah[line2]şey, hâlâ o kıyafetlerle olduğun için şaşırdım. Diğer kıyafetle olacağını sanmıştım.”"
+
+#: セイバールート七日目-02.ks:52
+msgctxt "page7.1"
+msgid "We’re training with swords and my image of Saber fighting is in that armor, so I selfishly imagined that."
+msgstr "Kılıçlarla antrenman yapıyoruz ve Saber'ın savaşırkenki imgesi o zırhlı hali olduğu için bencilce onu hayal etmiştim."
+
+#. ses: sav0702_sav_0010  (sav)
+#: セイバールート七日目-02.ks:57
+msgctxt "page8.0"
+msgid "“I see. If you wish for me to be armed, I can be. …You are correct, I was not thinking."
+msgstr "“Anlıyorum. Silahlı olmamı istiyorsan olabilirim. …Haklısın, düşünmemişim."
+
+#. ses: sav0702_sav_0020  (sav)
+#: セイバールート七日目-02.ks:59
+msgctxt "page8.1"
+msgid "Even though it is only a match, it is impolite to Shirou not to wear my armor. I am sorry, I will change right away.”"
+msgstr "Sadece bir maç olsa da zırhımı giymemek Shirou'ya saygısızlık. Özür dilerim, hemen değiştireceğim.”"
+
+#: セイバールート七日目-02.ks:64
+msgctxt "page9.0"
+msgid "It seems Saber has come up with a solution on her own too."
+msgstr "Görünüşe göre Saber kendi başına da bir çözüm bulmuş."
+
+#. ses: sav0702_shi_0050  (Shirou)
+#: セイバールート七日目-02.ks:67
+msgctxt "page9.1"
+msgid "“Oh[line2]no, that’s not it. It’s fine, it was just a misunderstanding. If you ask me, I prefer this outfit to the armor.”"
+msgstr "“Ah[line2]hayır, öyle değil. Sorun yok, sadece bir yanlış anlaşıldı. Bana sorarsan bu kıyafeti zırhtan daha çok seviyorum.”"
+
+#. ses: sav0702_sav_0030  (sav)
+#: セイバールート七日目-02.ks:72
+msgctxt "page10.0"
+msgid "“Huh…? But this appearance does not satisfy you, right?”"
+msgstr "“Ha…? Ama bu görünüş seni tatmin etmiyor, değil mi?”"
+
+#. ses: sav0702_shi_0060  (Shirou)
+#: セイバールート七日目-02.ks:74
+msgctxt "page10.1"
+msgid "“Satisfy… well, it certainly doesn’t look like we’re going to be having a match now, but it shouldn’t be a problem if that’s easy to move in. You’d get tired too if you wear that armor.”"
+msgstr "“Tatmin… neyse, şu an maç yapacak gibi görünmediğimiz kesin ama hareket etmesi kolaysa sorun olmamalı. O zırhı giyersen sen de yorulursun.”"
+
+#. ses: sav0702_sav_0040  (sav)
+#: セイバールート七日目-02.ks:79
+msgctxt "page11.0"
+msgid "“That is true, but[line2]is it not strange for me to use a sword with this appearance?”"
+msgstr "“Doğru ama[line2]bu görünümle kılıç kullanmam tuhaf değil mi?”"
+
+#. ses: sav0702_shi_0070  (Shirou)
+#: セイバールート七日目-02.ks:81
+msgctxt "page11.1"
+msgid "“Why? It looks good on you, so there’s nothing strange about it."
+msgstr "“Neden? Sana yakışıyor, tuhaf bir şey yok."
+
+#. ses: sav0702_shi_0080  (Shirou)
+#: セイバールート七日目-02.ks:83
+msgctxt "page11.2"
+msgid "I think you look better in that than the armor.”"
+msgstr "Bence bunda zırhtan daha güzel görünüyorsun.”"
+
+#. ses: sav0702_sav_0050  (sav)
+#: セイバールート七日目-02.ks:88
+msgctxt "page12.0"
+msgid "“…? I fail to understand. These clothes are certainly light, but they would not be able to withstand a fight. I believe this outfit is unsuitable for a Saber.”"
+msgstr "“…? Anlayamıyorum. Bu kıyafetler gerçekten hafif ama bir savaşa dayanamazlar. Bu kıyafetin bir Saber için uygunsuz olduğuna inanıyorum.”"
+
+#. ses: sav0702_shi_0090  (Shirou)
+#: セイバールート七日目-02.ks:90
+msgctxt "page12.1"
+msgid "“Don’t fight in that outfit, stupid. You’re a girl. And those clothes suit girls, so it’s fine.”"
+msgstr "“O kıyafetle savaşma, aptal. Sen bir kızsın. Ve o kıyafetler kızlara yakışıyor, sorun yok.”"
+
+#: セイバールート七日目-02.ks:98
+msgctxt "page13.0"
+msgid "Well."
+msgstr "Neyse."
+
+#: セイバールート七日目-02.ks:99
+msgctxt "page13.1"
+msgid "I put the rag I was using into the bucket and take two shinais down from the wall."
+msgstr "Kullandığım bezi kovaya bırakıp duvardan iki shinai indiriyorum."
+
+#. ses: sav0702_shi_0100  (Shirou)
+#: セイバールート七日目-02.ks:103
+msgctxt "page14.0"
+msgid "“Well. So what kind of training should we be doing? I’ll let you decide, so you can give me anything.”"
+msgstr "“Peki. Nasıl bir antrenman yapmalıyız? Karar vermeyi sana bırakıyorum, bana ne istersen verebilirsin.”"
+
+#: セイバールート七日目-02.ks:104
+msgctxt "page14.1"
+msgid "I toss a shinai to Saber."
+msgstr "Saber'a bir shinai fırlatıyorum."
+
+#: セイバールート七日目-02.ks:108
+msgctxt "page15.0"
+msgid "Saber catches the shinai as if she’s distracted, and looks at me."
+msgstr "Saber shinaiyi sanki dalgınmış gibi yakalıyor ve bana bakıyor."
+
+#. ses: sav0702_shi_0110  (Shirou)
+#: セイバールート七日目-02.ks:112
+msgctxt "page16.0"
+msgid "“…? What? We can’t use shinai?"
+msgstr "“…? Ne? Shinai kullanamaz mıyız?"
+
+#. ses: sav0702_shi_0120  (Shirou)
+#: セイバールート七日目-02.ks:114
+msgctxt "page16.1"
+msgid "D-Don’t tell me to use solid wood swords[line2]no, real swords!”"
+msgstr "S-Sakın masif tahta kılıç kullanmamı söyleme[line2]hayır, gerçek kılıç!”"
+
+#: セイバールート七日目-02.ks:115
+msgctxt "page16.2"
+msgid "What a Spartan! That’s well beyond what I expected."
+msgstr "Ne Spartalı! Beklediğimin çok ötesinde."
+
+#. ses: sav0702_sav_0060  (sav)
+#: セイバールート七日目-02.ks:120
+msgctxt "page17.0"
+msgid "“Ah[line2]no, there’s no need for that. Since these are excellent imitation swords for matches, let us use them.”"
+msgstr "“Ah[line2]hayır, buna gerek yok. Bunlar maç için mükemmel taklit kılıçlar olduğundan onları kullanalım.”"
+
+#: セイバールート七日目-02.ks:122
+msgctxt "page17.1"
+msgid "Saber takes a deep breath quietly."
+msgstr "Saber sessizce derin bir nefes alıyor."
+
+#: セイバールート七日目-02.ks:123
+msgctxt "page17.2"
+msgid "And she’s back to her usual self."
+msgstr "Ve her zamanki haline dönüyor."
+
+#. ses: sav0702_shi_0130  (Shirou)
+#: セイバールート七日目-02.ks:127
+msgctxt "page18.0"
+msgid "“Thank God. It’s too dangerous to fight with solid wood swords."
+msgstr "“Çok şükür. Masif tahta kılıçlarla dövüşmek çok tehlikeli."
+
+#. ses: sav0702_shi_0140  (Shirou)
+#: セイバールート七日目-02.ks:129
+msgctxt "page18.1"
+msgid "…So, what should I do? Will we start with strength building exercises like swinging the sword five hundred times or running?”"
+msgstr "…Peki, ne yapmalıyım? Kılıcı beş yüz kez savurmak ya da koşmak gibi güç geliştirme egzersizleriyle mi başlayacağız?”"
+
+#. ses: sav0702_sav_0070  (sav)
+#: セイバールート七日目-02.ks:133
+msgctxt "page19.0"
+msgid "“I do not think there is any need for that. Even from what I’ve seen, your strength is up to standards. If you wish to train your body even more, that would not be possible in a day or two.”"
+msgstr "“Buna gerek olduğunu sanmıyorum. Gördüklerimden bile gücün standartlara uygun. Bedenini daha da eğitmek istersen bu bir iki günde mümkün olmaz.”"
+
+#. ses: sav0702_sav_0080  (sav)
+#: セイバールート七日目-02.ks:138
+msgctxt "page20.0"
+msgid "“You are unskilled as a magus, but I do not think you are that bad as a warrior. You must have trained hard from a young age.”"
+msgstr "“Büyücü olarak acemisin ama savaşçı olarak o kadar kötü olduğunu sanmıyorum. Küçüklükten beri çok çalışmış olmalısın.”"
+
+#. ses: sav0702_shi_0150  (Shirou)
+#: セイバールート七日目-02.ks:140
+msgctxt "page20.1"
+msgid "“Uh[line2]well, it was the only thing I was good at. You can train your body even if you don’t have talent as a magus.”"
+msgstr "“Ee[line2]şey, bu yapabildiğim tek şeydi. Büyücü olarak yeteneğin olmasa da bedenini eğitebilirsin.”"
+
+#. ses: sav0702_sav_0090  (sav)
+#: セイバールート七日目-02.ks:144
+msgctxt "page21.0"
+msgid "“That must be good fortune. The result of your effort was not dying when Lancer attacked you.”"
+msgstr "“Bu bir şans olmalı. Çabanın sonucu, Lancer sana saldırdığında ölmemendi.”"
+
+#. ses: sav0702_sav_0100  (sav)
+#: セイバールート七日目-02.ks:149
+msgctxt "page22.0"
+msgid "“But it is not something that you can rely on."
+msgstr "“Ama güvenebileceğin bir şey değil."
+
+#. ses: sav0702_sav_0110  (sav)
+#: セイバールート七日目-02.ks:151
+msgctxt "page22.1"
+msgid "Humans have limits. Your body is a long way from those limits and it would be difficult to overcome them anyway."
+msgstr "İnsanların sınırları vardır. Bedenin bu sınırlardan çok uzak ve zaten onları aşmak zor olurdu."
+
+#. ses: sav0702_sav_0120  (sav)
+#: セイバールート七日目-02.ks:153
+msgctxt "page22.2"
+msgid "So the only thing I will be teaching you is fighting.”"
+msgstr "Bu yüzden sana öğreteceğim tek şey savaşmak.”"
+
+#. ses: sav0702_shi_0160  (Shirou)
+#: セイバールート七日目-02.ks:157
+msgctxt "page23.0"
+msgid "“…? What do you mean ‘just fighting’? From the way you said it, it doesn’t sound like you’ll be teaching me how to fight.”"
+msgstr "“…? ‘Sadece savaşmak’ ne demek? Söyleyişinden savaşmayı öğreteceğin anlaşılmıyor.”"
+
+#. ses: sav0702_sav_0130  (sav)
+#: セイバールート七日目-02.ks:166
+msgctxt "page24.0"
+msgid "“Of course not. Battle techniques cannot be acquired overnight. The only thing I can do is have my Master experience as many battles as possible."
+msgstr "“Tabii ki hayır. Savaş teknikleri bir gecede edinilemez. Yapabileceğim tek şey Efendimin mümkün olduğunca çok savaşı deneyimlemesini sağlamak."
+
+#. ses: sav0702_sav_0140  (sav)
+#: セイバールート七日目-02.ks:168
+msgctxt "page24.1"
+msgid "In the first place, I am not good at teaching, so it would only be troubling if you asked for my guidance.”"
+msgstr "Zaten öğretmekte iyi değilim, bu yüzden benden rehberlik istersen sadece zor durumda kalırım.”"
+
+#. ses: sav0702_shi_0170  (Shirou)
+#: セイバールート七日目-02.ks:172
+msgctxt "page25.0"
+msgid "“[line5]Uh, hello?”"
+msgstr "“[line5]Ee, alo?”"
+
+#: セイバールート七日目-02.ks:173
+msgctxt "page25.1"
+msgid "When she says that so proudly, as a student, I don’t know how to reply."
+msgstr "Bunu bu kadar gururla söyleyince, bir öğrenci olarak ne cevap vereceğimi bilemiyorum."
+
+#. ses: sav0702_shi_0180  (Shirou)
+#: セイバールート七日目-02.ks:177
+msgctxt "page26.0"
+msgid "“…Um, so. In short, we’re just going to fight?”"
+msgstr "“…Şey, yani. Kısacası sadece dövüşeceğiz?”"
+
+#. ses: sav0702_sav_0150  (sav)
+#: セイバールート七日目-02.ks:180
+msgctxt "page26.1"
+msgid "“[line3]Yes. That is it, Master."
+msgstr "“[line3]Evet. Bu kadar, Efendim."
+
+#. ses: sav0702_sav_0160  (sav)
+#: セイバールート七日目-02.ks:182
+msgctxt "page26.2"
+msgid "No stopping our hits, and let us fight as if trying to kill each other."
+msgstr "Vuruşlarımızı durdurmayalım ve birbirimizi öldürmeye çalışır gibi dövüşelim."
+
+#. ses: sav0702_sav_0170  (sav)
+#: セイバールート七日目-02.ks:184
+msgctxt "page26.3"
+msgid "…Let me see… I believe you will understand what it is like in about an hour.”"
+msgstr "…Bakalım… sanırım yaklaşık bir saat içinde nasıl bir şey olduğunu anlarsın.”"
+
+#: セイバールート七日目-02.ks:188
+msgctxt "page27.0"
+msgid "Saber lightly grips the shinai, ready to start."
+msgstr "Saber shinaiyi hafifçe kavrayıp başlamaya hazırlanıyor."
+
+#: セイバールート七日目-02.ks:189
+msgctxt "page27.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート七日目-02.ks:190
+msgctxt "page27.2"
+msgid "Still not understanding, I follow Saber’s example and grab the shinai."
+msgstr "Hâlâ anlamayarak Saber'ı örnek alıp shinaiyi tutuyorum."
+
+#: セイバールート七日目-02.ks:191
+msgctxt "page27.3"
+msgid "As soon as I do so."
+msgstr "Bunu yaptığım anda."
+
+#: セイバールート七日目-02.ks:202
+msgctxt "page27.4"
+msgid "The world turns upside down."
+msgstr "Dünya tepetaklak oluyor."
+
+#: セイバールート七日目-02.ks:211
+msgctxt "page28.0"
+msgid "In short, Saber is only trying to teach me one thing."
+msgstr "Kısacası Saber bana yalnızca tek bir şey öğretmeye çalışıyor."
+
+#: セイバールート七日目-02.ks:212
+msgctxt "page28.1"
+msgid "The truth, that no matter what I do,"
+msgstr "Ne yaparsam yapayım,"
+
+#: セイバールート七日目-02.ks:213
+msgctxt "page28.2"
+msgid "no matter what scheme I come up with,"
+msgstr "ne plan kurarsam kurayım,"
+
+#: セイバールート七日目-02.ks:214
+msgctxt "page28.3"
+msgid "I cannot ever beat someone I have no chance against."
+msgstr "hiç şansım olmayan birini asla yenemeyeceğim gerçeğini."
+
+#. ses: sav0702_shi_0190  (Shirou)
+#: セイバールート七日目-02.ks:218
+msgctxt "page29.0"
+msgid "“[line3]A[line3]Haa, haa, haa… ow[line2]ouch, ouch, this is broken, I’m sure…!”"
+msgstr "“[line3]A[line3]Haa, haa, haa… ay[line2]ay, ay, bu kırıldı, eminim…!”"
+
+#. ses: sav0702_sav_0180  (sav)
+#: セイバールート七日目-02.ks:223
+msgctxt "page30.0"
+msgid "“It would be more swollen if it were broken. It is a bad bruise, but it should heal quickly for you.”"
+msgstr "“Kırılsaydı daha çok şişerdi. Kötü bir morluk ama senin için çabuk iyileşmeli.”"
+
+#. ses: sav0702_shi_0200  (Shirou)
+#: セイバールート七日目-02.ks:225
+msgctxt "page30.1"
+msgid "“…Uh, I see. All right, then let’s continue a bit more.”"
+msgstr "“…Ee, anlıyorum. Peki, o zaman biraz daha devam edelim.”"
+
+#. ses: sav0702_sav_0190  (sav)
+#: セイバールート七日目-02.ks:230
+msgctxt "page31.0"
+msgid "“Eh… are we going to continue, Shirou?"
+msgstr "“Ha… devam mı edeceğiz, Shirou?"
+
+#. ses: sav0702_sav_0200  (sav)
+#: セイバールート七日目-02.ks:232
+msgctxt "page31.1"
+msgid "It is indeed only a bruise, but it is not something you can move immediately.”"
+msgstr "Gerçekten sadece bir morluk ama hemen oynatabileceğin bir şey değil.”"
+
+#. ses: sav0702_shi_0210  (Shirou)
+#: セイバールート七日目-02.ks:236
+msgctxt "page32.0"
+msgid "“What are you saying when you’re the one beating my arm mercilessly?"
+msgstr "“Kolumu acımasızca döven sen değil misin, ne diyorsun?"
+
+#. ses: sav0702_shi_0220  (Shirou)
+#: セイバールート七日目-02.ks:238
+msgctxt "page32.1"
+msgid "[line2]All right, if you’re not up to it, I’ll take this[line2]”"
+msgstr "[line2]Tamam, hazır değilsen ben şunu alırım[line2]”"
+
+#: セイバールート七日目-02.ks:239
+msgctxt "page32.2"
+msgid "Opening!"
+msgstr "Açık!"
+
+#: セイバールート七日目-02.ks:249
+msgctxt "page32.3"
+msgid "…It doesn’t work, of course."
+msgstr "…Tabii ki işe yaramıyor."
+
+#. ses: sav0702_sav_0210  (sav)
+#: セイバールート七日目-02.ks:259
+msgctxt "page33.0"
+msgid "“Please listen to me. You are definitely fatigued. Training will be useless in such a state, so we should take a rest.”"
+msgstr "“Lütfen beni dinle. Kesinlikle yorgunsun. Böyle bir durumda antrenman boşuna olur, o yüzden dinlenelim.”"
+
+#. ses: sav0702_shi_0230  (Shirou)
+#: セイバールート七日目-02.ks:263
+msgctxt "page34.0"
+msgid "“[line2]But… it’s shameful to be beaten so badly when you’re going easy on me."
+msgstr "“[line2]Ama… bana göz yumarken bu kadar kötü dayak yemek utanç verici."
+
+#. ses: sav0702_shi_0240  (Shirou)
+#: セイバールート七日目-02.ks:265
+msgctxt "page34.1"
+msgid "I have to at least make you raise a brow or something, or I’ll be too vexed to collapse.”"
+msgstr "En azından kaşını kaldırtmalıyım yoksa çökemeyecek kadar sinirlenirim.”"
+
+#. ses: sav0702_sav_0220  (sav)
+#: セイバールート七日目-02.ks:270
+msgctxt "page35.0"
+msgid "“If you ask for surprise, I am already more than surprised. I thought you were stubborn, but I did not believe that it was to this extent.”"
+msgstr "“Şaşırtmaktan bahsediyorsan zaten şaşırmaktan öte bir haldeyim. İnatçı olduğunu düşünmüştüm ama bu kadarını sanmazdım.”"
+
+#. ses: sav0702_shi_0250  (Shirou)
+#: セイバールート七日目-02.ks:272
+msgctxt "page35.1"
+msgid "“Sorry. I just hate losing.”"
+msgstr "“Kusura bakma. Sadece kaybetmekten nefret ediyorum.”"
+
+#. ses: sav0702_sav_0230  (sav)
+#: セイバールート七日目-02.ks:277
+msgctxt "page36.0"
+msgid "“Yes, I understand well enough now. Anyways, we will take a break, so please put down your shinai."
+msgstr "“Evet, artık yeterince iyi anlıyorum. Neyse, mola vereceğiz, lütfen shinaiyi bırak."
+
+#. ses: sav0702_sav_0240  (sav)
+#: セイバールート七日目-02.ks:279
+msgctxt "page36.1"
+msgid "The floor is slippery with sweat. We are not imitating a fight in an extreme situation. And it is meaningless to fight in such a fatigued condition.”"
+msgstr "Zemin terden kaygan. Aşırı bir durumdaki kavgayı taklit etmiyoruz. Ve bu kadar yorgun halde dövüşmek anlamsız.”"
+
+#. ses: sav0702_shi_0260  (Shirou)
+#: セイバールート七日目-02.ks:283
+msgctxt "page37.0"
+msgid "“…Why? Battle practice usually assumes the worst situation, right? Then…”"
+msgstr "“…Neden? Savaş pratiği genelde en kötü durumu varsayar, değil mi? O zaman…”"
+
+#. ses: sav0702_sav_0250  (sav)
+#: セイバールート七日目-02.ks:288
+msgctxt "page38.0"
+msgid "“That is even more meaningless."
+msgstr "“O daha da anlamsız."
+
+#. ses: sav0702_sav_0260  (sav)
+#: セイバールート七日目-02.ks:290
+msgctxt "page38.1"
+msgid "Listen, Shirou. If you say you are going to fight a Servant, it will be meaningless unless you have full power, the best ground, and an escape route prepared."
+msgstr "Dinle, Shirou. Bir Hizmetkarla savaşacağını söylüyorsan tam güç, en iyi zemin ve hazır bir kaçış yolu yoksa anlamsız olur."
+
+#. ses: sav0702_sav_0270  (sav)
+#: セイバールート七日目-02.ks:292
+msgctxt "page38.2"
+msgid "You cannot even be a match to a Servant unless everything is perfect. You have already made a mistake when you decide to fight a Servant in a poor condition.”"
+msgstr "Her şey mükemmel olmadıkça bir Hizmetkara denk bile olamazsın. Kötü bir durumda bir Hizmetkarla savaşmaya karar verdiğin anda zaten hata yapmışsındır.”"
+
+#. ses: sav0702_shi_0270  (Shirou)
+#: セイバールート七日目-02.ks:296
+msgctxt "page39.0"
+msgid "“…Ugh. So you mean never fight in this kind of a situation no matter what?”"
+msgstr "“…Of. Yani ne olursa olsun böyle bir durumda asla savaşma demek istiyorsun?”"
+
+#. ses: sav0702_sav_0280  (sav)
+#: セイバールート七日目-02.ks:299
+msgctxt "page39.1"
+msgid "“That is correct. If that happens, no miracle will be able to save you, Shirou."
+msgstr "“Doğru. Öyle olursa hiçbir mucize seni kurtaramaz, Shirou."
+
+#. ses: sav0702_sav_0290  (sav)
+#: セイバールート七日目-02.ks:301
+msgctxt "page39.2"
+msgid "Your battle starts with perfecting your condition and finding the perfect situation.”"
+msgstr "Savaşın, durumunu mükemmelleştirmekle ve mükemmel durumu bulmakla başlar.”"
+
+#. ses: sav0702_shi_0280  (Shirou)
+#: セイバールート七日目-02.ks:306
+msgctxt "page40.0"
+msgid "“…I understand. Then I’m sorry, but let me take a rest.”"
+msgstr "“…Anlıyorum. O zaman kusura bakma ama dinlenmeme izin ver.”"
+
+#: セイバールート七日目-02.ks:312
+msgctxt "page40.1"
+msgid "I lean against the wall and slide down."
+msgstr "Duvara yaslanıp aşağı kayıyorum."
+
+#. ses: sav0702_shi_0290  (Shirou)
+#: セイバールート七日目-02.ks:317
+msgctxt "page41.0"
+msgid "“[line3]Phew.”"
+msgstr "“[line3]Üf.”"
+
+#: セイバールート七日目-02.ks:318
+msgctxt "page41.1"
+msgid "I let out the air collected in my lungs."
+msgstr "Ciğerlerimde toplanan havayı bırakıyorum."
+
+#: セイバールート七日目-02.ks:319
+msgctxt "page41.2"
+msgid "It should be air, but it’s burning hot."
+msgstr "Hava olmalı ama yanıyor gibi sıcak."
+
+#. ses: sav0702_shi_0300  (Shirou)
+#: セイバールート七日目-02.ks:323
+msgctxt "page42.0"
+msgid "“…Ow.”"
+msgstr "“…Ay.”"
+
+#: セイバールート七日目-02.ks:324
+msgctxt "page42.1"
+msgid "While my body is burning with pain, I glance at the clock."
+msgstr "Bedenim acıyla yanarken saate göz atıyorum."
+
+#: セイバールート七日目-02.ks:325
+msgctxt "page42.2"
+msgid "It’s past eleven."
+msgstr "On biri geçmiş."
+
+#: セイバールート七日目-02.ks:326
+msgctxt "page42.3"
+msgid "We started around nine, so that means we’ve been doing this for about two hours."
+msgstr "Dokuz civarında başladık, yani yaklaşık iki saattir bunu yapıyoruz."
+
+#: セイバールート七日目-02.ks:329
+msgctxt "page43.0"
+msgid "The first hour was just me getting beat up."
+msgstr "İlk saat sadece dayak yedim."
+
+#: セイバールート七日目-02.ks:330
+msgctxt "page43.1"
+msgid "Saber’s blows would suddenly strike me and I’d faint slightly."
+msgstr "Saber'ın darbeleri birdenbire bana çarpıyor, hafifçe bayılıyordum."
+
+#: セイバールート七日目-02.ks:331
+msgctxt "page43.2"
+msgid "I’d wake up, and just when I thought I’d be careful next time, I’d be knocked out again."
+msgstr "Uyanıyordum ve bir dahaki sefere dikkatli olacağımı düşündüğüm anda yine bayılıyordum."
+
+#: セイバールート七日目-02.ks:332
+msgctxt "page43.3"
+msgid "Anyways, I was beaten up repeatedly. It may be because my body got used to it or my power came out from anger, but I can now manage to block the first blow."
+msgstr "Neyse, defalarca dövüldüm. Bedenimin alışmasından ya da öfkeden gücümün ortaya çıkmasından olabilir, artık ilk darbeyi engellemeyi başarabiliyorum."
+
+#: セイバールート七日目-02.ks:335
+msgctxt "page44.0"
+msgid "The problem was after that."
+msgstr "Sorun ondan sonrasıydı."
+
+#: セイバールート七日目-02.ks:336
+msgctxt "page44.1"
+msgid "Well, after being shown such a skill difference, can a human readily attack back?"
+msgstr "Böyle bir beceri farkı gösterildikten sonra bir insan kolayca karşılık verebilir mi?"
+
+#. ses: sav0702_shi_0310  (Shirou)
+#: セイバールート七日目-02.ks:340
+msgctxt "page45.0"
+msgid "“…You demon.”"
+msgstr "“…Seni iblis.”"
+
+#: セイバールート七日目-02.ks:341
+msgctxt "page45.1"
+msgid "The answer is, I get knocked out the instant I shrink back."
+msgstr "Cevap şu: Çekildiğim anda bayıltılıyorum."
+
+#: セイバールート七日目-02.ks:342
+msgctxt "page45.2"
+msgid "After that it is like a mouse cornered by a cat."
+msgstr "Sonrası kedi tarafından köşeye sıkıştırılmış fare gibi."
+
+#: セイバールート七日目-02.ks:345
+msgctxt "page46.0"
+msgid "If I am to be knocked out no matter how I block a blow, all I can do is get desperate and attack."
+msgstr "Darbeyi nasıl engellersem engelleyeyim bayılacaksam, çaresiz kalıp saldırmaktan başka yapacak şey yok."
+
+#: セイバールート七日目-02.ks:346
+msgctxt "page46.1"
+msgid "But of course, it’s easily deflected and I’m knocked out. But when I get used to that as well…"
+msgstr "Ama tabii ki kolayca savuşturuluyor ve bayılıyorum. Ama buna da alışınca…"
+
+#: セイバールート七日目-02.ks:347
+msgctxt "page46.2"
+msgid "“Oh dammit.”"
+msgstr "“Lanet olsun.”"
+
+#: セイバールート七日目-02.ks:348
+msgctxt "page46.3"
+msgid "I start to gain the composure to think something like that, and the instincts that let me understand I’ll be dead the next second become keener."
+msgstr "Böyle bir şey düşünecek soğukkanlılığı kazanmaya başlıyorum ve bir sonraki saniye öleceğimi anlamamı sağlayan içgüdüler keskinleşiyor."
+
+#: セイバールート七日目-02.ks:350
+msgctxt "page46.4"
+msgid "People usually call this being in the zone."
+msgstr "İnsanlar buna genelde akışta olmak der."
+
+#: セイバールート七日目-02.ks:353
+msgctxt "page47.0"
+msgid "So then, I frantically went into defense."
+msgstr "Böylece çılgınca savunmaya geçtim."
+
+#: セイバールート七日目-02.ks:354
+msgctxt "page47.1"
+msgid "The instincts that tell me “I’ll be knocked out if that blow hits” come at me in numbers. So as a living being, it’s only natural for me to avoid it."
+msgstr "“O darbe isabet ederse bayılırım” diyen içgüdüler üzerime sayıyla geliyor. Canlı bir varlık olarak bundan kaçınmam gayet doğal."
+
+#: セイバールート七日目-02.ks:357
+msgctxt "page48.0"
+msgid "I would manage to elude Saber’s barrage of attacks, but I would take a fatal blow while I’m waiting for an opening to counter."
+msgstr "Saber'ın saldırı yağmurundan sıyrılmayı başarıyordum ama karşı saldırı için fırsat beklerken ölümcül bir darbe yiyordum."
+
+#: セイバールート七日目-02.ks:358
+msgctxt "page48.1"
+msgid "And I’d stand up and think that I can manage longer this time. From time to time, I would attack thinking it’d be best to attack if I’m doomed anyway."
+msgstr "Ve ayağa kalkıp bu sefer daha uzun dayanabileceğimi düşünüyordum. Arada bir, nasılsa mahvolacaksam en iyisi saldırmak diyerek saldırıyordum."
+
+#: セイバールート七日目-02.ks:362
+msgctxt "page49.0"
+msgid "The two hours were just spent repeating that process over and over."
+msgstr "İki saat sadece bu süreci tekrar tekrar yaşayarak geçti."
+
+#: セイバールート七日目-02.ks:364
+msgctxt "page49.1"
+msgid "…I don’t know if I can get any stronger doing this."
+msgstr "…Bunu yaparak daha güçlenebilir miyim bilmiyorum."
+
+#: セイバールート七日目-02.ks:365
+msgctxt "page49.2"
+msgid "I think this is just a match to help me get used to fighting."
+msgstr "Bence bu sadece savaşa alışmama yardımcı olacak bir maç."
+
+#: セイバールート七日目-02.ks:368
+msgctxt "page50.0"
+msgid "So that I won’t panic or get too relaxed in front of my enemy."
+msgstr "Düşmanın önünde paniğe kapılmamam ya da fazla rahatlamamam için."
+
+#: セイバールート七日目-02.ks:369
+msgctxt "page50.1"
+msgid "I’m just teaching my body that it is always one mistake away from death."
+msgstr "Bedenime sadece ölümden her zaman bir hata uzakta olduğunu öğretiyorum."
+
+#: セイバールート七日目-02.ks:372
+msgctxt "page51.0"
+msgid "But still[line2]if you ask me if this is meaningless, it is not."
+msgstr "Ama yine de[line2]bunun anlamsız olup olmadığını sorarsan, değil."
+
+#: セイバールート七日目-02.ks:373
+msgctxt "page51.1"
+msgid "As I have no weapons, I believe this tension is the thing I have to value the most."
+msgstr "Hiç silahım olmadığı için bu gerginliğin en çok değer vermem gereken şey olduğuna inanıyorum."
+
+#. ses: sav0702_sav_0300  (sav)
+#: セイバールート七日目-02.ks:378
+msgctxt "page52.0"
+msgid "“Well done. Are you hurt anywhere, Shirou?”"
+msgstr "“Aferin. Bir yerin yaralandı mı, Shirou?”"
+
+#: セイバールート七日目-02.ks:381
+msgctxt "page53.0"
+msgid "Before I realize it, Saber is right beside me."
+msgstr "Fark etmeden Saber hemen yanımda."
+
+#: セイバールート七日目-02.ks:382
+msgctxt "page53.1"
+msgid "I’m so sweaty that I’m dripping onto the floor, but Saber is not even sweating."
+msgstr "O kadar terlemişim ki yere damlıyorum ama Saber hiç terlememiş bile."
+
+#. ses: sav0702_shi_0320  (Shirou)
+#: セイバールート七日目-02.ks:386
+msgctxt "page54.0"
+msgid "“It’s harder to find a part that’s not hurting."
+msgstr "“Acımayan bir yer bulmak daha zor."
+
+#. ses: sav0702_shi_0330  (Shirou)
+#: セイバールート七日目-02.ks:388
+msgctxt "page54.1"
+msgid "…You were really merciless, Saber. If things are this one-sided, it’s actually more refreshing.”"
+msgstr "…Gerçekten acımasızdın, Saber. İşler bu kadar tek taraflıysa aslında daha ferahlatıcı.”"
+
+#: セイバールート七日目-02.ks:390
+msgctxt "page54.2"
+msgid "I’ll be honest here. 100 percent of this is me being a poor loser."
+msgstr "Dürüst olayım. Bunun yüzde yüzü benim kötü kaybeden olmam."
+
+#. ses: sav0702_sav_0310  (sav)
+#: セイバールート七日目-02.ks:395
+msgctxt "page55.0"
+msgid "“Yes. I adjusted to your level, but tried to show you no mercy. It would not be a battle if I allowed myself the luxury of consideration.”"
+msgstr "“Evet. Seviyene uyum sağladım ama sana acımamaya çalıştım. Düşünceli olma lüksüne kapılsaydım bu bir savaş olmazdı.”"
+
+#. ses: sav0702_shi_0340  (Shirou)
+#: セイバールート七日目-02.ks:399
+msgctxt "page56.0"
+msgid "“Right. Thanks to that, I can now calmly deal with an unchained Doberman."
+msgstr "“Doğru. Sayende artık zincirsiz bir Doberman'la sakin sakin başa çıkabilirim."
+
+#. ses: sav0702_shi_0350  (Shirou)
+#: セイバールート七日目-02.ks:401
+msgctxt "page56.1"
+msgid "…Though, it’s not good enough if it’s just a Doberman. I guess I still need more training.”"
+msgstr "…Yine de sadece Doberman yeterli değil. Sanırım daha çok antrenman yapmam gerek.”"
+
+#: セイバールート七日目-02.ks:404
+msgctxt "page57.0"
+msgid "I review my actions."
+msgstr "Davranışlarımı gözden geçiriyorum."
+
+#: セイバールート七日目-02.ks:405
+msgctxt "page57.1"
+msgid "I thought I trained my body to be above average, but it’s pitiful for me to give up after only two hours of fighting with Saber."
+msgstr "Bedenimi ortalamanın üstünde eğittiğimi sanıyordum ama Saber'la sadece iki saat dövüştükten sonra pes etmem acınası."
+
+#. ses: sav0702_sav_0320  (sav)
+#: セイバールート七日目-02.ks:410
+msgctxt "page58.0"
+msgid "“No, that is not true. Your attacks were made with all your heart and they were powerful. Sometimes, I forgot to deal with them because you were so enthusiastic.”"
+msgstr "“Hayır, doğru değil. Saldırıların tüm kalbinle yapıldı ve güçlüydü. Bazen o kadar hevesliydin ki onlara karşılık vermeyi unuttum.”"
+
+#: セイバールート七日目-02.ks:413
+msgctxt "page58.1"
+msgid "She’s admiring needless things with gentle eyes."
+msgstr "Gereksiz şeylere nazik gözlerle hayranlık duyuyor."
+
+#. ses: sav0702_shi_0360  (Shirou)
+#: セイバールート七日目-02.ks:418
+msgctxt "page59.0"
+msgid "“[line3]!”"
+msgstr "“[line3]!”"
+
+#: セイバールート七日目-02.ks:419
+msgctxt "page59.1"
+msgid "My embarrassment suddenly returns."
+msgstr "Utancım birdenbire geri geliyor."
+
+#: セイバールート七日目-02.ks:420
+msgctxt "page59.2"
+msgid "Until now, we were just people fighting without any notion of boy or girl, but[line3]isn’t this kind of a surprise attack?"
+msgstr "Şimdiye kadar erkek ya da kız fikri olmadan dövüşen insanlardık ama[line3]bu bir tür sürpriz saldırı değil mi?"
+
+#. ses: sav0702_shi_0370  (Shirou)
+#: セイバールート七日目-02.ks:425
+msgctxt "page60.0"
+msgid "“Hold on. I’m going to go get some water.”"
+msgstr "“Dur bir dakika. Gidip biraz su alacağım.”"
+
+#. ses: sav0702_sav_0330  (sav)
+#: セイバールート七日目-02.ks:428
+msgctxt "page60.1"
+msgid "“Water? Then I will go get some for you, so please rest here.”"
+msgstr "“Su mu? O zaman ben getireyim, lütfen burada dinlen.”"
+
+#: セイバールート七日目-02.ks:433
+msgctxt "page60.2"
+msgid "Saber goes to get me some water."
+msgstr "Saber bana su getirmeye gidiyor."
+
+#. ses: sav0702_shi_0380  (Shirou)
+#: セイバールート七日目-02.ks:437
+msgctxt "page61.0"
+msgid "“[line2]Phew, I’m saved.”"
+msgstr "“[line2]Üf, kurtuldum.”"
+
+#: セイバールート七日目-02.ks:438
+msgctxt "page61.1"
+msgid "…So."
+msgstr "…Peki."
+
+#: セイバールート七日目-02.ks:439
+msgctxt "page61.2"
+msgid "Just what am I saved from…?"
+msgstr "Tam olarak neden kurtuldum…?"
+
+#: セイバールート七日目-02.ks:445
+msgctxt "page62.0"
+msgid "I drink the water Saber has brought me."
+msgstr "Saber'ın getirdiği suyu içiyorum."
+
+#: セイバールート七日目-02.ks:446
+msgctxt "page62.1"
+msgid "It must still be rest time as Saber is sitting in a polite Japanese-style."
+msgstr "Hâlâ dinlenme zamanı olmalı, çünkü Saber nezaketle Japon usulü oturuyor."
+
+#: セイバールート七日目-02.ks:452
+msgctxt "page63.0"
+msgid "…I think Saber is really beautiful like that."
+msgstr "…Bence Saber öyle gerçekten çok güzel."
+
+#: セイバールート七日目-02.ks:453
+msgctxt "page63.1"
+msgid "I’m not thinking she’s beautiful from a man’s perspective, but I feel she is beautiful in everyone’s eyes."
+msgstr "Erkek bakış açısıyla güzel olduğunu düşünmüyorum ama herkesin gözünde güzel olduğunu hissediyorum."
+
+#: セイバールート七日目-02.ks:458
+msgctxt "page64.0"
+msgid "She has melted into the dignified atmosphere of the dojo, and has a quietness free of any conflicts."
+msgstr "Dojonun vakur atmosferine karışmış ve her türlü çatışmadan uzak bir sükûneti var."
+
+#: セイバールート七日目-02.ks:460
+msgctxt "page64.1"
+msgid "There is an incongruity when such a girl is a Servant and showing such willingness to fight."
+msgstr "Böyle bir kızın Hizmetkar olması ve bu kadar savaşma isteği göstermesinde bir uyumsuzluk var."
+
+#: セイバールート七日目-02.ks:467
+msgctxt "page65.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート七日目-02.ks:468
+msgctxt "page65.1"
+msgid "Right now, only Saber and I are here."
+msgstr "Şu an burada yalnızca Saber ve ben varız."
+
+#: セイバールート七日目-02.ks:469
+msgctxt "page65.2"
+msgid "This is a good time to ask her something, so[line3]"
+msgstr "Ona bir şey sormak için iyi bir zaman, o yüzden[line3]"
+

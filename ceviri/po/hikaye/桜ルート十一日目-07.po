@@ -1,0 +1,642 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1107_sak_0000  (Sakura)
+#: 桜ルート十一日目-07.ks:15
+msgctxt "page0.0"
+msgid "“Senpai, I’m done cleaning the turnip. How are the chicken wings going?”"
+msgstr "“Senpai, şalgamı temizledim. Tavuk kanatları nasıl gidiyor?”"
+
+#. ses: sak1107_shi_0000  (Shirou)
+#: 桜ルート十一日目-07.ks:17
+msgctxt "page0.1"
+msgid "“[line3]Yeah, I’m done skimming the foam. Let’s cook it once we’ve cut those into four pieces.”"
+msgstr "“[line3]Evet, köpüğünü aldım. Şunları dörde böldükten sonra pişirelim.”"
+
+#. ses: sak1107_sak_0010  (Sakura)
+#: 桜ルート十一日目-07.ks:22
+msgctxt "page1.0"
+msgid "“Okay. What are you doing with the curry powder, Senpai?”"
+msgstr "“Tamam. Köri tozunu ne yapıyorsun, Senpai?”"
+
+#. ses: sak1107_shi_0010  (Shirou)
+#: 桜ルート十一日目-07.ks:24
+msgctxt "page1.1"
+msgid "“I’m making the sauce. We’ll put it on the sardines. Even if Illya doesn’t like fish, she should be able to eat it if it’s curry flavored, right?”"
+msgstr "“Sos yapıyorum. Sardalyanın üzerine koyacağız. Illya balığı sevmese bile köri aromalıysa yiyebilir, değil mi?”"
+
+#. ses: sak1107_sak_0020  (Sakura)
+#: 桜ルート十一日目-07.ks:29
+msgctxt "page2.0"
+msgid "“I see, you’re smart, Senpai! Then I’ll cut the fish, so please check the simmering.”"
+msgstr "“Anladım, çok akıllısın, Senpai! O zaman balığı ben keseyim, sen de kaynayanı kontrol et.”"
+
+#. ses: sak1107_shi_0020  (Shirou)
+#: 桜ルート十一日目-07.ks:34
+msgctxt "page3.0"
+msgid "“Huh? No, I can cut the sardine without the knife, so you don’t have to. I’ll ask for your help when I get to the center bone, so can you make simmered pumpkin with broth and soy sauce? I think we should have at least one sweet dish.”"
+msgstr "“Ha? Hayır, sardalyayı bıçaksız da kesebilirim, sen uğraşma. Orta kılçığa gelince senden yardım isterim, sen de dashi ve soya sosuyla haşlanmış balkabağı yapabilir misin? Bence en az bir tatlı yemek olmalı.”"
+
+#. ses: sak1107_sak_0030  (Sakura)
+#: 桜ルート十一日目-07.ks:37
+msgctxt "page3.1"
+msgid "“Okay. Oh, you look like a sushi chef when you’re cutting the fish one-handed like that, Senpai.”"
+msgstr "“Tamam. Oh, balığı tek elle öyle keserken bir suşi ustasına benziyorsun, Senpai.”"
+
+#: 桜ルート十一日目-07.ks:41
+msgctxt "page4.0"
+msgid "Sakura goes to the refrigerator."
+msgstr "Sakura buzdolabına gidiyor."
+
+#: 桜ルート十一日目-07.ks:42
+msgctxt "page4.1"
+msgid "Sakura must be feeling better after a good night’s sleep, because she’s in a good mood this morning."
+msgstr "Sakura iyi bir uykunun ardından kendini daha iyi hissediyor olmalı, bu sabah keyfi yerinde."
+
+#. ses: sak1107_shi_0030  (Shirou)
+#: 桜ルート十一日目-07.ks:46
+msgctxt "page5.0"
+msgid "“[line8]Hm.”"
+msgstr "“[line8]Hm.”"
+
+#: 桜ルート十一日目-07.ks:47
+msgctxt "page5.1"
+msgid "And standing in the kitchen with her is fun for me too."
+msgstr "Onunla birlikte mutfakta durmak benim için de eğlenceli."
+
+#: 桜ルート十一日目-07.ks:48
+msgctxt "page5.2"
+msgid "Sakura is thoughtful and is attentive to my needs, preparing things ahead of time."
+msgstr "Sakura düşünceli ve ihtiyaçlarımı gözetiyor, işleri önceden hazırlıyor."
+
+#: 桜ルート十一日目-07.ks:49
+msgctxt "page5.3"
+msgid "It feels really good to cook with someone like that."
+msgstr "Böyle biriyle yemek yapmak gerçekten çok güzel."
+
+#. ses: sak1107_sak_0040  (Sakura)
+#: 桜ルート十一日目-07.ks:54
+msgctxt "page6.0"
+msgid "“Senpai? Sushi chef, your hands aren’t moving.”"
+msgstr "“Senpai? Suşi ustası, ellerin kıpırdamıyor.”"
+
+#. ses: sak1107_shi_0040  (Shirou)
+#: 桜ルート十一日目-07.ks:56
+msgctxt "page6.1"
+msgid "“Hm? Oh, I was spaced out. We should hurry. It’s almost seven o’clock.”"
+msgstr "“Hm? Oh, dalmışım. Acele etmeliyiz. Saat neredeyse yedi.”"
+
+#: 桜ルート十一日目-07.ks:60
+msgctxt "page7.0"
+msgid "I sigh so she can’t see and continue cutting the sardine."
+msgstr "Göremesin diye içimi çekiyor ve sardalyayı kesmeye devam ediyorum."
+
+#: 桜ルート十一日目-07.ks:61
+msgctxt "page7.1"
+msgid "Sardine is soft, so it’s better to use fingers than a knife. It’s something even I, one with my left arm not moving, can manage to cook."
+msgstr "Sardalya yumuşaktır, bu yüzden bıçaktan çok parmak kullanmak daha iyi. Sol kolu kıpırdamayan ben bile pişirebilirim."
+
+#. ses: sak1107_sak_0050  (Sakura)
+#: 桜ルート十一日目-07.ks:66
+msgctxt "page8.0"
+msgid "“But when did you learn such a technique? It’s not normal to do it with just your right hand.”"
+msgstr "“Peki bu tekniği ne zaman öğrendin? Sadece sağ elle yapmak normal değil.”"
+
+#. ses: sak1107_shi_0050  (Shirou)
+#: 桜ルート十一日目-07.ks:68
+msgctxt "page8.1"
+msgid "“It’s not a technique. This is about timing and determination. I’m sure you can do it too if you try.”"
+msgstr "“Teknik değil bu. Mesele zamanlama ve kararlılık. Sen de denersen yapabileceğine eminim.”"
+
+#. ses: sak1107_sak_0060  (Sakura)
+#: 桜ルート十一日目-07.ks:73
+msgctxt "page9.0"
+msgid "“Oh, is that so?”"
+msgstr "“Oh, öyle mi?”"
+
+#. ses: sak1107_shi_0060  (Shirou)
+#: 桜ルート十一日目-07.ks:75
+msgctxt "page9.1"
+msgid "“Yeah. Techniques are things like cutting apart a cow with a kitchen knife or making an ice sculpture."
+msgstr "“Evet. Teknik dediğin şey, mutfak bıçağıyla bir ineği parçalamak ya da buz heykeli yapmak gibi şeyler."
+
+#. ses: sak1107_shi_0070  (Shirou)
+#: 桜ルート十一日目-07.ks:77
+msgctxt "page9.2"
+msgid "Here, take care of the rest. We’ll cook it after you’re done, so put it in the bowl.”"
+msgstr "Al, kalanını sen hallet. Bitirdikten sonra pişireceğiz, kaseye koy.”"
+
+#: 桜ルート十一日目-07.ks:81
+msgctxt "page10.0"
+msgid "I move away from the cutting board and walk to the gas burner."
+msgstr "Kesme tahtasından uzaklaşıp ocağa yürüyorum."
+
+#: 桜ルート十一日目-07.ks:82
+msgctxt "page10.1"
+msgid "I put the frying pan over the fire and pour some oil onto it."
+msgstr "Tavayı ateşin üzerine koyuyor ve içine biraz yağ döküyorum."
+
+#: 桜ルート十一日目-07.ks:83
+msgctxt "page10.2"
+msgid "My body knows how to do this, so I do it absentmindedly."
+msgstr "Vücudum bunu nasıl yapacağını biliyor, o yüzden dalgın dalgın yapıyorum."
+
+#. ses: sak1107_sak_0070  (Sakura)
+#: 桜ルート十一日目-07.ks:87
+msgctxt "page11.0"
+msgid "“Um, Senpai…?”"
+msgstr "“Şey, Senpai…?”"
+
+#. ses: sak1107_shi_0080  (Shirou)
+#: 桜ルート十一日目-07.ks:89
+msgctxt "page11.1"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 桜ルート十一日目-07.ks:90
+msgctxt "page11.2"
+msgid "I vaguely reply."
+msgstr "Belli belirsiz cevap veriyorum."
+
+#. ses: sak1107_sak_0080  (Sakura)
+#: 桜ルート十一日目-07.ks:95
+msgctxt "page12.0"
+msgid "“…This might be none of my concern, but did something happen between you and Illya-san?”"
+msgstr "“…Beni ilgilendirmeyebilir ama senle Illya-san arasında bir şey mi oldu?”"
+
+#: 桜ルート十一日目-07.ks:96
+msgctxt "page12.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-07.ks:97
+msgctxt "page12.2"
+msgid "My hand stops."
+msgstr "Elim duruyor."
+
+#: 桜ルート十一日目-07.ks:98
+msgctxt "page12.3"
+msgid "But it’s only for an instant."
+msgstr "Ama bu yalnızca bir anlığına."
+
+#: 桜ルート十一日目-07.ks:99
+msgctxt "page12.4"
+msgid "I’m sure Sakura didn’t see my disturbance."
+msgstr "Sakura’nın tedirginliğimi görmediğine eminim."
+
+#. ses: sak1107_shi_0090  (Shirou)
+#: 桜ルート十一日目-07.ks:103
+msgctxt "page13.0"
+msgid "“Yeah. We talked before I came to the kitchen. Illya has a lot going on. I really don’t know how to answer her.”"
+msgstr "“Evet. Mutfağa gelmeden önce konuştuk. Illya’nın pek çok derdi var. Ona nasıl cevap vermem gerektiğini gerçekten bilmiyorum.”"
+
+#. ses: sak1107_sak_0090  (Sakura)
+#: 桜ルート十一日目-07.ks:106
+msgctxt "page13.1"
+msgid "“…Is that a problem as a Master?"
+msgstr "“…Efendi olarak bu bir sorun mu?"
+
+#. ses: sak1107_sak_0100  (Sakura)
+#: 桜ルート十一日目-07.ks:108
+msgctxt "page13.2"
+msgid "Does Illya-san still want to fight?”"
+msgstr "Illya-san hâlâ savaşmak istiyor mu?”"
+
+#. ses: sak1107_shi_0100  (Shirou)
+#: 桜ルート十一日目-07.ks:112
+msgctxt "page14.0"
+msgid "“No. I don’t feel a will to fight from her. …No, I don’t think she had such a thing from the start. I think she tried to obtain the Holy Grail as the Master of Einzbern, but Illya had another goal."
+msgstr "“Hayır. Ondan bir savaşma isteği hissetmiyorum. …Hayır, sanırım en başından beri öyle bir şeyi yoktu. Einzbern’in Efendisi olarak Kutsal Kaseyi elde etmeye çalıştı ama Illya’nın başka bir amacı vardı."
+
+#. ses: sak1107_shi_0110  (Shirou)
+#: 桜ルート十一日目-07.ks:114
+msgctxt "page14.1"
+msgid "But…”"
+msgstr "Ama…”"
+
+#: 桜ルート十一日目-07.ks:118
+msgctxt "page15.0"
+msgid "…That goal disappeared long before the war even started."
+msgstr "…O amaç, savaş başlamadan çok önce yok olmuştu."
+
+#: 桜ルート十一日目-07.ks:120
+msgctxt "page15.1"
+msgid "Illya’s goal."
+msgstr "Illya’nın amacı."
+
+#: 桜ルート十一日目-07.ks:121
+msgctxt "page15.2"
+msgid "Emiya Kiritsugu, the one she wanted to meet, died five years ago."
+msgstr "Görmek istediği kişi, Emiya Kiritsugu, beş yıl önce öldü."
+
+#: 桜ルート十一日目-07.ks:122
+msgctxt "page15.3"
+msgid "Then[line3]what can I do and what should I do in his place?"
+msgstr "O hâlde[line3]onun yerine ben ne yapabilirim ve ne yapmalıyım?"
+
+#. ses: sak1107_shi_0120  (Shirou)
+#: 桜ルート十一日目-07.ks:126
+msgctxt "page16.0"
+msgid "“Hey, Sakura. Is it all right if Illya stays here if she doesn’t want to go back to her country?”"
+msgstr "“Hey, Sakura. Illya ülkesine dönmek istemiyorsa burada kalması sorun olur mu?”"
+
+#. ses: sak1107_sak_0110  (Sakura)
+#: 桜ルート十一日目-07.ks:135
+msgctxt "page17.0"
+msgid "“Oh[line3]um. This is your house, Senpai. My opinion doesn’t really matter.”"
+msgstr "“Oh[line3]şey. Burası senin evin, Senpai. Benim fikrimin pek önemi yok.”"
+
+#. ses: sak1107_shi_0130  (Shirou)
+#: 桜ルート十一日目-07.ks:137
+msgctxt "page17.1"
+msgid "“What are you saying? This is your house. I can’t decide on something important like having Illya stay without consulting my partner.”"
+msgstr "“Ne diyorsun? Burası senin de evin. Illya’nın kalması gibi önemli bir konuda ortağıma danışmadan karar veremem.”"
+
+#. ses: sak1107_sak_0120  (Sakura)
+#: 桜ルート十一日目-07.ks:148
+msgctxt "page18.0"
+msgid "“I[line4]I’m your partner…!?”"
+msgstr "“B[line4]ben senin ortağın mıyım…!?”"
+
+#. ses: sak1107_shi_0140  (Shirou)
+#: 桜ルート十一日目-07.ks:150
+msgctxt "page18.1"
+msgid "“Yeah. Who else would it be?”"
+msgstr "“Evet. Başka kim olabilir ki?”"
+
+#: 桜ルート十一日目-07.ks:151
+msgctxt "page18.2"
+msgid "Neither Illya nor Tohsaka can help me with cooking this perfectly."
+msgstr "Ne Illya ne de Tohsaka, yemek pişirmede bana bu kadar mükemmel yardım edemez."
+
+#. ses: sak1107_shi_0150  (Shirou)
+#: 桜ルート十一日目-07.ks:156
+msgctxt "page19.0"
+msgid "“Sakura, the frying pan’s ready.”"
+msgstr "“Sakura, tava hazır.”"
+
+#: 桜ルート十一日目-07.ks:157
+msgctxt "page19.1"
+msgid "I take the sardine Sakura prepared."
+msgstr "Sakura’nın hazırladığı sardalyayı alıyorum."
+
+#: 桜ルート十一日目-07.ks:161
+msgctxt "page19.2"
+msgid "Sakura hands me the sardine with an airy motion."
+msgstr "Sakura sardalyayı bana hafif bir hareketle uzatıyor."
+
+#: 桜ルート十一日目-07.ks:165
+msgctxt "page19.3"
+msgid "……?"
+msgstr "……?"
+
+#: 桜ルート十一日目-07.ks:166
+msgctxt "page19.4"
+msgid "What is it all of a sudden?"
+msgstr "Birdenbire ne oldu?"
+
+#: 桜ルート十一日目-07.ks:167
+msgctxt "page19.5"
+msgid "Did she get a fever again…?"
+msgstr "Yine mi ateşi çıktı…?"
+
+#. ses: sak1107_sak_0130  (Sakura)
+#: 桜ルート十一日目-07.ks:172
+msgctxt "page20.0"
+msgid "“O-Okay, I understand…! I’ll do my best to get along with Illya-san…!”"
+msgstr "“T-Tamam, anlıyorum…! Illya-san ile iyi geçinmek için elimden geleni yapacağım…!”"
+
+#. ses: sak1107_shi_0160  (Shirou)
+#: 桜ルート十一日目-07.ks:174
+msgctxt "page20.1"
+msgid "“[line3]Yeah, it’ll be great if you can. Illya said she doesn’t hate you, so you should be able to get along with her if you talk with her.”"
+msgstr "“[line3]Evet, yapabilirsen çok güzel olur. Illya senden nefret etmediğini söyledi, onunla konuşursan anlaşabilirsiniz.”"
+
+#: 桜ルート十一日目-07.ks:178
+msgctxt "page21.0"
+msgid "…Yeah, I’ll be really happy if that happens."
+msgstr "…Evet, bu gerçekleşirse çok mutlu olacağım."
+
+#: 桜ルート十一日目-07.ks:179
+msgctxt "page21.1"
+msgid "After the Holy Grail War is over, Sakura and Illya will be here making breakfast without worry."
+msgstr "Kutsal Kase Savaşı bittikten sonra Sakura ile Illya burada kaygısızca kahvaltı hazırlayacak."
+
+#: 桜ルート十一日目-07.ks:180
+msgctxt "page21.2"
+msgid "I’ll pay any price for such a wish to come true[line4]"
+msgstr "Böyle bir dileğin gerçekleşmesi için her bedeli öderim[line4]"
+
+#. ses: sak1107_rin_0000  (Rin)
+#: 桜ルート十一日目-07.ks:190
+msgctxt "page22.0"
+msgid "“Good morning. You two sure are up early on Sunday.”"
+msgstr "“Günaydın. Pazar günü ikiniz de çok erken kalkmışsınız.”"
+
+#: 桜ルート十一日目-07.ks:199
+msgctxt "page22.1"
+msgid "…Wait."
+msgstr "…Dur."
+
+#: 桜ルート十一日目-07.ks:200
+msgctxt "page22.2"
+msgid "Something amazing just passed by."
+msgstr "Az önce harika bir şey geçip gitti."
+
+#. ses: sak1107_sak_0140  (Sakura)
+#: 桜ルート十一日目-07.ks:205
+msgctxt "page23.0"
+msgid "“S-Senpai… did some strange person pass by just now?”"
+msgstr "“S-Senpai… az önce garip biri geçti mi?”"
+
+#. ses: sak1107_shi_0170  (Shirou)
+#: 桜ルート十一日目-07.ks:207
+msgctxt "page23.1"
+msgid "“…Ugh. If you saw it too, that means it wasn’t just my imagination.”"
+msgstr "“…Ugh. Sen de gördüysen demek ki hayalim değilmiş.”"
+
+#: 桜ルート十一日目-07.ks:208
+msgctxt "page23.2"
+msgid "We timidly look into the living room."
+msgstr "Çekine çekine oturma odasına bakıyoruz."
+
+#: 桜ルート十一日目-07.ks:217
+msgctxt "page24.0"
+msgid "The person that shambled over to the table glowers as she pours herself some tea and turns on the TV."
+msgstr "Sürüne sürüne masaya gelen kişi, kendine çay doldururken ve televizyonu açarken somurtuyor."
+
+#. ses: sak1107_sak_0150  (Sakura)
+#: 桜ルート十一日目-07.ks:227
+msgctxt "page25.0"
+msgid "“…I’m surprised. Tohsaka-senpai isn’t a morning person…”"
+msgstr "“…Şaşırdım. Tohsaka-senpai sabahçı biri değil…”"
+
+#: 桜ルート十一日目-07.ks:228
+msgctxt "page25.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十一日目-07.ks:229
+msgctxt "page25.2"
+msgid "Wait, Sakura."
+msgstr "Dur, Sakura."
+
+#: 桜ルート十一日目-07.ks:230
+msgctxt "page25.3"
+msgid "Doesn’t someone who’s not a morning person, um, look cuter?"
+msgstr "Sabahçı olmayan biri, şey, daha sevimli görünmez mi?"
+
+#: 桜ルート十一日目-07.ks:240
+msgctxt "page26.0"
+msgid "Breakfast starts."
+msgstr "Kahvaltı başlıyor."
+
+#: 桜ルート十一日目-07.ks:241
+msgctxt "page26.1"
+msgid "Sakura and I sit next to each other, while Tohsaka and Illya sit across from us."
+msgstr "Sakura ile ben yan yana oturuyoruz, Tohsaka ile Illya karşımıza."
+
+#. ses: sak1107_iri_0000  (Illya)
+#: 桜ルート十一日目-07.ks:246
+msgctxt "page27.0"
+msgid "“Oh, wow. This has some refined taste, Sakura. I guess this deserves to be eaten.”"
+msgstr "“Vay canına. Bunda rafine bir lezzet var, Sakura. Sanırım yenmeyi hak ediyor.”"
+
+#: 桜ルート十一日目-07.ks:247
+msgctxt "page27.1"
+msgid "I don’t know if Illya is attacking or praising Sakura."
+msgstr "Illya, Sakura’ya saldırıyor mu yoksa onu övüyor mu, bilmiyorum."
+
+#. ses: sak1107_rin_0010  (Rin)
+#: 桜ルート十一日目-07.ks:252
+msgctxt "page28.0"
+msgid "“Geez. I usually don’t eat in the morning.”"
+msgstr "“Off. Ben sabahları genelde bir şey yemem.”"
+
+#: 桜ルート十一日目-07.ks:254
+msgctxt "page28.1"
+msgid "Tohsaka complains as she eats the omelet."
+msgstr "Tohsaka omleti yerken söyleniyor."
+
+#. ses: sak1107_rin_0020  (Rin)
+#: 桜ルート十一日目-07.ks:257
+msgctxt "page28.2"
+msgid "“[line4]Hm.”"
+msgstr "“[line4]Hm.”"
+
+#: 桜ルート十一日目-07.ks:258
+msgctxt "page28.3"
+msgid "…Then, for some reason, she silently starts concentrating on eating."
+msgstr "…Sonra bir nedenle sessizce yemeğe odaklanmaya başlıyor."
+
+#: 桜ルート十一日目-07.ks:263
+msgctxt "page29.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十一日目-07.ks:264
+msgctxt "page29.1"
+msgid "Breakfast continues quietly."
+msgstr "Kahvaltı sessizce sürüyor."
+
+#: 桜ルート十一日目-07.ks:265
+msgctxt "page29.2"
+msgid "The only loud thing is the TV Tohsaka turned on, offering many topics of information."
+msgstr "Ortamdaki tek gürültü, Tohsaka’nın açtığı televizyon; çeşitli haberler veriyor."
+
+#. ses: sak1107_shi_0180  (Shirou)
+#: 桜ルート十一日目-07.ks:269
+msgctxt "page30.0"
+msgid "“Hm……?”"
+msgstr "“Hm……?”"
+
+#: 桜ルート十一日目-07.ks:271
+msgctxt "page30.1"
+msgid "[line3]A familiar scene is on TV."
+msgstr "[line3]Televizyonda tanıdık bir manzara var."
+
+#: 桜ルート十一日目-07.ks:272
+msgctxt "page30.2"
+msgid "I can’t be mistaken."
+msgstr "Yanılıyor olamam."
+
+#: 桜ルート十一日目-07.ks:273
+msgctxt "page30.3"
+msgid "The TV is showing a baffling story about a park in Shinto."
+msgstr "Televizyon, Shinto’daki bir parkla ilgili şaşırtıcı bir haber gösteriyor."
+
+#. ses: sak1107_shi_0190  (Shirou)
+#: 桜ルート十一日目-07.ks:277
+msgctxt "page31.0"
+msgid "“……A missing person in central park? …A lot of blood around the area…?”"
+msgstr "“……Merkez parkta kayıp bir kişi? …Çevrede çok fazla kan mı var…?”"
+
+#: 桜ルート十一日目-07.ks:281
+msgctxt "page32.0"
+msgid "It’s a pretty vivid incident."
+msgstr "Oldukça vahim bir olay."
+
+#: 桜ルート十一日目-07.ks:282
+msgctxt "page32.1"
+msgid "An old man was jogging in the park, found a trace of blood, and reported it to the police."
+msgstr "Yaşlı bir adam parkta koşu yaparken kan izi bulmuş ve polise bildirmiş."
+
+#: 桜ルート十一日目-07.ks:283
+msgctxt "page32.2"
+msgid "A policeman came to the scene and found what appeared to be one person’s worth of blood and pieces of the apparent victims."
+msgstr "Olay yerine gelen bir polis, bir kişiye yetecek miktarda kan ve görünüşe göre kurbanlara ait parçalar bulmuş."
+
+#: 桜ルート十一日目-07.ks:284
+msgctxt "page32.3"
+msgid "[if exp=sf.gmature]…But it seems the pieces are just scraps of flesh, and that they don’t even weigh fifty kilograms when gathered together.[else]…The remains are in a state where they can only narrow down the number of victims between one and four.[endif]"
+msgstr "[if exp=sf.gmature]…Ama parçaların yalnızca et artıkları olduğu ve bir araya toplandıklarında elli kiloyu bile bulmadıkları anlaşılıyor.[else]…Kalıntılar, kurban sayısını ancak bir ile dört arasına daraltabilecek durumda.[endif]"
+
+#. ses: sak1107_shi_0200  (Shirou)
+#: 桜ルート十一日目-07.ks:288
+msgctxt "page33.0"
+msgid "“…The police are trying to figure out the four victims’ identities… wait, why four people? There was only enough blood for one, right?”"
+msgstr "“…Polis dört kurbanın kimliğini çözmeye çalışıyor… dur, neden dört kişi? Sadece bir kişilik kan vardı, değil mi?”"
+
+#. ses: sak1107_rin_0030  (Rin)
+#: 桜ルート十一日目-07.ks:293
+msgctxt "page34.0"
+msgid "“That’s probably because the scattered flesh came from four people."
+msgstr "“Muhtemelen etrafa saçılmış etler dört kişiye ait olduğu için."
+
+#. ses: sak1107_rin_0040  (Rin)
+#: 桜ルート十一日目-07.ks:295
+msgctxt "page34.1"
+msgid "I’m sure there were only [if exp=sf.gmature]leftovers[else]parts[endif], but that must have been enough to figure it out.”"
+msgstr "Elbette geriye yalnızca [if exp=sf.gmature]artıklar[else]parçalar[endif] kalmıştır ama bunu anlamaya yetmiş olmalı.”"
+
+#. ses: sak1107_shi_0210  (Shirou)
+#: 桜ルート十一日目-07.ks:299
+msgctxt "page35.0"
+msgid "“…Tohsaka."
+msgstr "“…Tohsaka."
+
+#. ses: sak1107_shi_0220  (Shirou)
+#: 桜ルート十一日目-07.ks:301
+msgctxt "page35.1"
+msgid "[if exp=sf.gmature]By ‘leftovers’… do[else]Do[endif] you mean this is a Servant’s[line3]Zouken’s doing?”"
+msgstr "[if exp=sf.gmature]‘Artıklar’ derken… bu[else]Bu[endif] bir Hizmetkarın[line3]Zouken’in işi olduğu anlamına mı geliyor?”"
+
+#. ses: sak1107_rin_0050  (Rin)
+#: 桜ルート十一日目-07.ks:304
+msgctxt "page35.2"
+msgid "“Who knows? I can’t tell if Zouken had a hand in this. But I’m sure that shadow did this. See the corner of the screen? The grass has turned black. It’s exactly like when the shadow appeared in the forest.”"
+msgstr "“Kim bilir? Zouken’in bunda parmağı var mı, anlayamıyorum. Ama bunu o gölgenin yaptığına eminim. Ekranın köşesine bak. Çimenler kararmış. Ormanda gölge ortaya çıktığındaki hâliyle bire bir aynı.”"
+
+#: 桜ルート十一日目-07.ks:307
+msgctxt "page36.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-07.ks:308
+msgctxt "page36.1"
+msgid "Tohsaka states simply."
+msgstr "Tohsaka sade bir şekilde söylüyor."
+
+#: 桜ルート十一日目-07.ks:309
+msgctxt "page36.2"
+msgid "But I’m not convinced for two reasons."
+msgstr "Ama iki sebepten ikna olmuş değilim."
+
+#. ses: sak1107_shi_0230  (Shirou)
+#: 桜ルート十一日目-07.ks:313
+msgctxt "page37.0"
+msgid "“Why? No matter what that shadow may be, it hasn’t done anything like this before. It has sucked up magical energy from people, but it never, um…”"
+msgstr "“Neden? O gölge her neyse, daha önce hiç böyle bir şey yapmadı. İnsanlardan büyü enerjisi emdi ama hiçbir zaman, şey…”"
+
+#: 桜ルート十一日目-07.ks:314
+msgctxt "page37.1"
+msgid "Directly killed people like this."
+msgstr "İnsanları doğrudan böyle öldürmedi."
+
+#. ses: sak1107_rin_0060  (Rin)
+#: 桜ルート十一日目-07.ks:319
+msgctxt "page38.0"
+msgid "“…You’re right. The only reason I can think of is that there aren’t any enemies now. There aren’t any Masters now that can defeat them straight-on. So that means they can do whatever they want without worrying about whose attention they may get, right?”"
+msgstr "“…Haklısın. Aklıma gelen tek sebep, şu anda hiç düşmanın olmaması. Onlarla kafa kafaya çarpışabilecek Efendi kalmadı. Yani kimin dikkatini çekeceklerini düşünmeden istediklerini yapabilirler, öyle değil mi?”"
+
+#. ses: sak1107_shi_0240  (Shirou)
+#: 桜ルート十一日目-07.ks:321
+msgctxt "page38.1"
+msgid "“[line3]Does that mean they’re being indiscriminate?”"
+msgstr "“[line3]Yani ayrım gözetmeden mi davranıyorlar?”"
+
+#. ses: sak1107_rin_0070  (Rin)
+#: 桜ルート十一日目-07.ks:326
+msgctxt "page39.0"
+msgid "“…I don’t know. I’m the one that said it, but it doesn’t seem like it. Even if Zouken and that shadow are related, I’m sure this was an unforeseen accident."
+msgstr "“…Bilmiyorum. Bunu söyleyen benim ama öyle görünmüyor. Zouken ile o gölge arasında bağ olsa bile bunun öngörülmemiş bir kaza olduğuna eminim."
+
+#. ses: sak1107_rin_0080  (Rin)
+#: 桜ルート十一日目-07.ks:328
+msgctxt "page39.1"
+msgid "I’ll bet my omelet that Zouken is surprised to hear this news as well.”"
+msgstr "Zouken’in de bu haberi duyunca şaşırdığına omletimi yatırırım.”"
+
+#: 桜ルート十一日目-07.ks:332
+msgctxt "page40.0"
+msgid "…Tohsaka’s omelet is gone as she speaks."
+msgstr "…Tohsaka konuşurken omleti ortadan kayboluyor."
+
+#: 桜ルート十一日目-07.ks:333
+msgctxt "page40.1"
+msgid "Her hawk-like eyes are looking at the only untouched omelet on the table, mine."
+msgstr "Şahin gibi gözleri masadaki dokunulmamış tek omlete bakıyor, benimkine."
+
+#. ses: sak1107_shi_0250  (Shirou)
+#: 桜ルート十一日目-07.ks:337
+msgctxt "page41.0"
+msgid "“……Hm. Why do you think it’s an unforeseen accident?”"
+msgstr "“……Hm. Neden öngörülmemiş bir kaza olduğunu düşünüyorsun?”"
+
+#. ses: sak1107_rin_0090  (Rin)
+#: 桜ルート十一日目-07.ks:340
+msgctxt "page41.1"
+msgid "“It’s not cleaned up. With the blood aside, Zouken’s not someone that would leave pieces of the dead body behind. In other words, Zouken was not at the scene, and that shadow was the only thing that ate there.”"
+msgstr "“Ortalık temizlenmemiş. Kanı bir kenara bırakırsak, Zouken ceset parçalarını geride bırakacak biri değil. Yani Zouken olay yerinde değildi ve orada yiyen tek şey o gölgeydi.”"
+
+#. ses: sak1107_shi_0260  (Shirou)
+#: 桜ルート十一日目-07.ks:345
+msgctxt "page42.0"
+msgid "“[line3]I see. …Then one more thing. How do they know there were four victims? There was only one person’s worth of blood, and there was only one person’s worth of flesh.”"
+msgstr "“[line3]Anlıyorum. …O zaman bir şey daha. Dört kurban olduğunu nereden biliyorlar? Sadece bir kişilik kan vardı ve sadece bir kişilik et vardı.”"
+
+#. ses: sak1107_rin_0100  (Rin)
+#: 桜ルート十一日目-07.ks:350
+msgctxt "page43.0"
+msgid "“It’s the shape, not the weight. I’m sure there was four of something people only have one of. That way, you’d know how many victims there are without any identification."
+msgstr "“Ağırlık değil, şekil. İnsanların yalnızca bir tane taşıdığı bir şeyden dört tane bulunmuştur eminim. Böylece kimlik tespiti olmadan kaç kurban olduğu anlaşılır."
+
+#. ses: sak1107_rin_0110  (Rin)
+#: 桜ルート十一日目-07.ks:352
+msgctxt "page43.1"
+msgid "See. If there were four [if exp=sf.gmature]left hands[else]different pairs of shoes[endif] in a pool of blood, anyone would know how many victims there were.”"
+msgstr "Bak. Bir kan gölünde dört [if exp=sf.gmature]sol el[else]farklı ayakkabı çifti[endif] olsa, kaç kurban olduğunu herkes anlar.”"
+
+#: 桜ルート十一日目-07.ks:355
+msgctxt "page44.0"
+msgid "Tohsaka states simply."
+msgstr "Tohsaka sade bir şekilde söylüyor."
+
+#: 桜ルート十一日目-07.ks:356
+msgctxt "page44.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-07.ks:357
+msgctxt "page44.2"
+msgid "I imagine the scene and my appetite quickly goes away."
+msgstr "Manzarayı hayal ediyorum ve iştahım bir anda kaçıyor."
+

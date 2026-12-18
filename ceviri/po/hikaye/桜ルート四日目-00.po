@@ -1,0 +1,258 @@
+# Fate/stay night Realta Nua - 桜ルート四日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート四日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート四日目-00.ks:9
+msgctxt "page0.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-00.ks:11
+msgctxt "page0.1"
+msgid "I shouldn’t even need to think twice about it."
+msgstr "Bunu iki kere düşünmeme bile gerek olmamalı."
+
+#: 桜ルート四日目-00.ks:12
+msgctxt "page0.2"
+msgid "I’m a novice, and Tohsaka is at her full potential as a Master and a magus."
+msgstr "Ben acemiyim, Tohsaka ise bir Efendi ve büyücü olarak tam potansiyelinde."
+
+#: 桜ルート四日目-00.ks:13
+msgctxt "page0.3"
+msgid "Considering the events yesterday, it’d be smarter to join up with Tohsaka."
+msgstr "Dünkü olayları göz önünde bulundurunca Tohsaka'yla birleşmek daha akıllıca olur."
+
+#: 桜ルート四日目-00.ks:26
+msgctxt "page1.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 桜ルート四日目-00.ks:27
+msgctxt "page1.1"
+msgid "……I touch my stomach, the place I got cut."
+msgstr "……Kesildiğim yere, karnıma dokunuyorum."
+
+#: 桜ルート四日目-00.ks:28
+msgctxt "page1.2"
+msgid "It’s wrapped in bandages, and touching it sends waves of pain and nausea through me."
+msgstr "Sargılarla sarılı ve dokununca vücuduma acı ve bulantı dalgaları yayılıyor."
+
+#: 桜ルート四日目-00.ks:31
+msgctxt "page2.0"
+msgid "…It’s only natural."
+msgstr "…Çok doğal."
+
+#: 桜ルート四日目-00.ks:32
+msgctxt "page2.1"
+msgid "I wasn’t just cut, I was almost split in half."
+msgstr "Sadece kesilmedim, neredeyse ikiye bölünüyordum."
+
+#: 桜ルート四日目-00.ks:33
+msgctxt "page2.2"
+msgid "Thanks to Tohsaka and Saber, I’m still alive. But as long as Berserker is after me, I’m a dead man."
+msgstr "Tohsaka ve Saber sayesinde hâlâ hayattayım. Ama Berserker peşimde olduğu sürece ölü bir adamım."
+
+#: 桜ルート四日目-00.ks:36
+msgctxt "page3.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-00.ks:37
+msgctxt "page3.1"
+msgid "But something still lingers in the back of my mind."
+msgstr "Ama aklımın bir köşesinde hâlâ bir şey takılı kalıyor."
+
+#: 桜ルート四日目-00.ks:40
+msgctxt "page4.0"
+msgid "The black giant called Berserker."
+msgstr "Berserker denen siyah dev."
+
+#: 桜ルート四日目-00.ks:41
+msgctxt "page4.1"
+msgid "The girl in white, accompanied by the strongest Servant."
+msgstr "En güçlü Hizmetkarın yanındaki beyazlı kız."
+
+#: 桜ルート四日目-00.ks:43
+msgctxt "page4.2"
+msgid "The innocent, whimsical, and cruel girl, Illyasviel."
+msgstr "Masum, kaprisli ve zalim kız, Illyasviel."
+
+#: 桜ルート四日目-00.ks:45
+msgctxt "page4.3"
+msgid "Illyasviel von Einzbern."
+msgstr "Illyasviel von Einzbern."
+
+#: 桜ルート四日目-00.ks:47
+msgctxt "page4.4"
+msgid "[line3]That’s the name Shinji’s grandfather said."
+msgstr "[line3]Shinji'nin büyükbabasının söylediği isim bu."
+
+#. ses: sak0400_rin_0000  (Rin)
+#: 桜ルート四日目-00.ks:52
+msgctxt "page5.0"
+msgid "“Emiya-kun. I want to hear your response.”"
+msgstr "“Emiya-kun. Cevabını duymak istiyorum.”"
+
+#. ses: sak0400_shi_0000  (Shirou)
+#: 桜ルート四日目-00.ks:54
+msgctxt "page5.1"
+msgid "“Oh[line4]I’m sorry. I was thinking about that Illya girl."
+msgstr "“Ah[line4]özür dilerim. O Illya denen kızı düşünüyordum."
+
+#. ses: sak0400_shi_0010  (Shirou)
+#: 桜ルート四日目-00.ks:56
+msgctxt "page5.2"
+msgid "Joining up with you means we’ll be fighting her, right?”"
+msgstr "Seninle birleşmek onunla savaşacağımız anlamına geliyor, değil mi?”"
+
+#. ses: sak0400_rin_0010  (Rin)
+#: 桜ルート四日目-00.ks:60
+msgctxt "page6.0"
+msgid "“Yes. She’s ready to fight, so we just need to retaliate."
+msgstr "“Evet. Savaşmaya hazır, o yüzden karşılık vermemiz yeterli."
+
+#. ses: sak0400_rin_0020  (Rin)
+#: 桜ルート四日目-00.ks:62
+msgctxt "page6.1"
+msgid "We need to defeat all the Masters anyway. If she wants to kill us, we should do likewise.”"
+msgstr "Zaten tüm Efendileri yenmemiz gerekiyor. Bizi öldürmek istiyorsa biz de aynısını yapmalıyız.”"
+
+#: 桜ルート四日目-00.ks:65
+msgctxt "page7.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-00.ks:66
+msgctxt "page7.1"
+msgid "Tohsaka’s mind is made up."
+msgstr "Tohsaka'nın kararı kesin."
+
+#: 桜ルート四日目-00.ks:67
+msgctxt "page7.2"
+msgid "In Tohsaka’s mind, that girl is just an enemy that must be defeated."
+msgstr "Tohsaka'nın zihninde o kız yenilmesi gereken bir düşmandan ibaret."
+
+#: 桜ルート四日目-00.ks:68
+msgctxt "page7.3"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#: 桜ルート四日目-00.ks:74
+msgctxt "page7.4"
+msgid "I know there’s something wrong with me for thinking this way, but I don’t want to fight her."
+msgstr "Böyle düşünmemde bir sorun olduğunu biliyorum ama onunla savaşmak istemiyorum."
+
+#. ses: sak0400_rin_0030  (Rin)
+#: 桜ルート四日目-00.ks:84
+msgctxt "page8.0"
+msgid "“Emiya-kun? I hope this isn’t the case, but don’t tell me her looks are deceiving you.”"
+msgstr "“Emiya-kun? Umarım durum bu değildir ama sakın görünüşü seni kandırıyor deme.”"
+
+#: 桜ルート四日目-00.ks:85
+msgctxt "page8.1"
+msgid "She glares at me."
+msgstr "Bana dik dik bakıyor."
+
+#: 桜ルート四日目-00.ks:88
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート四日目-00.ks:89
+msgctxt "page9.1"
+msgid "She’s sharp."
+msgstr "Zeki biri."
+
+#: 桜ルート四日目-00.ks:90
+msgctxt "page9.2"
+msgid "I didn’t realize it, but my hesitation seems proof that I was being deceived."
+msgstr "Fark etmemiştim ama tereddütüm kandırıldığımın kanıtı gibi."
+
+#: 桜ルート四日目-00.ks:93
+msgctxt "page10.0"
+msgid "…She is Berserker’s Master."
+msgstr "…O Berserker'ın Efendisi."
+
+#: 桜ルート四日目-00.ks:94
+msgctxt "page10.1"
+msgid "If she has such a strong Servant, she must be a powerful magus. I shouldn’t focus too much on her outward appearance."
+msgstr "Böyle güçlü bir Hizmetkarı varsa güçlü bir büyücü olmalı. Dış görünüşüne fazla odaklanmamalıyım."
+
+#: 桜ルート四日目-00.ks:95
+msgctxt "page10.2"
+msgid "I shouldn’t, but[line4]"
+msgstr "Odaklanmamalıyım ama[line4]"
+
+#. ses: sak0400_shi_0020  (Shirou)
+#: 桜ルート四日目-00.ks:99
+msgctxt "page11.0"
+msgid "“[line3]I’m sorry, Tohsaka."
+msgstr "“[line3]Üzgünüm, Tohsaka."
+
+#. ses: sak0400_shi_0030  (Shirou)
+#: 桜ルート四日目-00.ks:101
+msgctxt "page11.1"
+msgid "I’m glad you’re worried about me, but I can’t give you the response you want. This is a serious matter, you know? I feel I shouldn’t rush to a decision.”"
+msgstr "Benim için endişelenmene sevindim ama istediğin cevabı veremem. Bu ciddi bir mesele, biliyorsun, değil mi? Karar vermek için acele etmemem gerektiğini hissediyorum.”"
+
+#: 桜ルート四日目-00.ks:102
+msgctxt "page11.2"
+msgid "I look directly back at her and answer."
+msgstr "Doğrudan gözlerine bakarak cevap veriyorum."
+
+#: 桜ルート四日目-00.ks:104
+msgctxt "page11.3"
+msgid "Tohsaka narrows her eyes a bit and nods emotionlessly."
+msgstr "Tohsaka gözlerini biraz kısıp duygusuzca başını sallıyor."
+
+#. ses: sak0400_rin_0040  (Rin)
+#: 桜ルート四日目-00.ks:109
+msgctxt "page12.0"
+msgid "“Then negotiations have failed. …Well, you have a point too. If you really want to win, you can’t trust anyone.”"
+msgstr "“O zaman müzakereler başarısız. …Eh, senin de haklı olduğun bir yön var. Gerçekten kazanmak istiyorsan kimseye güvenemezsin.”"
+
+#. ses: sak0400_shi_0040  (Shirou)
+#: 桜ルート四日目-00.ks:111
+msgctxt "page12.1"
+msgid "“That’s not it. I trust you, Tohsaka. It’s just that I can’t decide on my own. If I’m Saber’s Master, I can’t make a promise without her consent.”"
+msgstr "“Öyle değil. Sana güveniyorum, Tohsaka. Sadece tek başıma karar veremem. Saber'ın Efendisiysem, onun rızası olmadan söz veremem.”"
+
+#. ses: sak0400_rin_0050  (Rin)
+#: 桜ルート四日目-00.ks:116
+msgctxt "page13.0"
+msgid "“I see. That is true. You are a Master now.”"
+msgstr "“Anlıyorum. Bu doğru. Artık bir Efendisin.”"
+
+#: 桜ルート四日目-00.ks:120
+msgctxt "page14.0"
+msgid "Giving a nod of understanding, Tohsaka turns away."
+msgstr "Anlayışla başını sallayan Tohsaka arkasını dönüyor."
+
+#: 桜ルート四日目-00.ks:121
+msgctxt "page14.1"
+msgid "She strides to the door, her hair fluttering behind her."
+msgstr "Saçları arkasında dalgalanırken kapıya doğru uzun adımlarla yürüyor."
+
+#: 桜ルート四日目-00.ks:124
+msgctxt "page15.0"
+msgid "But just before leaving, the girl who could have been my ally gives me one last look, and…"
+msgstr "Ama ayrılmadan hemen önce müttefikim olabilecek kız bana son bir kez bakıyor ve…"
+
+#. ses: sak0400_rin_0060  (Rin)
+#: 桜ルート四日目-00.ks:128
+msgctxt "page15.1"
+msgid "“Goodbye. We will be enemies the next time we meet.”"
+msgstr "“Hoşça kal. Bir dahaki karşılaşmamızda düşman olacağız.”"
+
+#: 桜ルート四日目-00.ks:131
+msgctxt "page15.2"
+msgid "…Like the girl Illya, she leaves a cold warning."
+msgstr "…Illya gibi o da soğuk bir uyarı bırakıyor."
+

@@ -1,0 +1,75 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1505_shi_0000  (Shirou)
+#: 桜ルート十五日目-05.ks:10
+msgctxt "page0.0"
+msgid "“I’m still taking you home. I’m not going back by myself.”"
+msgstr "“Yine de seni eve götürüyorum. Tek başıma dönmeyeceğim.”"
+
+#: 桜ルート十五日目-05.ks:12
+msgctxt "page0.1"
+msgid "I don’t even need to think about it."
+msgstr "Bunu düşünmeme bile gerek yok."
+
+#: 桜ルート十五日目-05.ks:13
+msgctxt "page0.2"
+msgid "There’s no alternative in my mind."
+msgstr "Aklımda başka bir seçenek yok."
+
+#: 桜ルート十五日目-05.ks:17
+msgctxt "page1.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十五日目-05.ks:18
+msgctxt "page1.1"
+msgid "Illya just stares back at me in surprise."
+msgstr "Illya sadece şaşkınlıkla bana bakakalıyor."
+
+#: 桜ルート十五日目-05.ks:19
+msgctxt "page1.2"
+msgid "I take her hand."
+msgstr "Elini tutuyorum."
+
+#. ses: sak1505_shi_0010  (Shirou)
+#: 桜ルート十五日目-05.ks:21
+msgctxt "page1.3"
+msgid "“Let’s go, Illya. We’ll go home before they find us.”"
+msgstr "“Gidelim, Illya. Bizi bulmadan önce eve döneceğiz.”"
+
+#: 桜ルート十五日目-05.ks:23
+msgctxt "page1.4"
+msgid "I pull her small, light body and start to walk."
+msgstr "Küçük, hafif bedenini çekip yürümeye başlıyorum."
+
+#. ses: sak1506_iri_0000  (Illya)
+#: 桜ルート十五日目-05.ks:28
+msgctxt "page2.0"
+msgid "“I’m stunned. Anything I say to you is useless.”"
+msgstr "“Şaştım kaldım. Sana ne söylesem boş.”"
+
+#: 桜ルート十五日目-05.ks:29
+msgctxt "page2.1"
+msgid "Illya starts to walk without resisting."
+msgstr "Illya direnmeden yürümeye başlıyor."
+
+#. ses: sak1506_iri_0010  (Illya)
+#: 桜ルート十五日目-05.ks:33
+msgctxt "page2.2"
+msgid "“Really. There’s no way this will turn out well.”"
+msgstr "“Gerçekten de. Bunun iyi bitmesine imkan yok.”"
+
+#: 桜ルート十五日目-05.ks:36
+msgctxt "page2.3"
+msgid "She happily closes her hand over mine."
+msgstr "Elini mutlulukla elimin üzerine kapatıyor."
+

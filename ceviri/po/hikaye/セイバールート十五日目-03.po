@@ -1,0 +1,110 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-03.ks:13
+msgctxt "page0.0"
+msgid "[line2]It is something no one could blame her for."
+msgstr "[line2]Bu, kimsenin onu suçlayamayacağı bir şey."
+
+#. ses: sav1503_sav_0000  (sav)
+#: セイバールート十五日目-03.ks:26
+msgctxt "page1.0"
+msgid "“[line2]Eh?”"
+msgstr "“[line2]Ha?”"
+
+#: セイバールート十五日目-03.ks:29
+msgctxt "page1.1"
+msgid "She looks with blank amazement at the thing at her feet."
+msgstr "Ayaklarının dibindeki şeye boş bir şaşkınlıkla bakıyor."
+
+#: セイバールート十五日目-03.ks:30
+msgctxt "page1.2"
+msgid "Her fingers are numb, and she cannot tell what she is feeling."
+msgstr "Parmakları uyuşmuş, ne hissettiğini bilemiyor."
+
+#: セイバールート十五日目-03.ks:31
+msgctxt "page1.3"
+msgid "There is only one truth she can recognize."
+msgstr "Kavrayabildiği tek bir gerçek var."
+
+#: セイバールート十五日目-03.ks:33
+msgctxt "page1.4"
+msgid "Her master’s life has been ended by his own protector’s action."
+msgstr "Efendisinin hayatı, bizzat kendi koruyucusunun eliyle son buldu."
+
+#. ses: sav1503_sav_0010  (sav)
+#: セイバールート十五日目-03.ks:45
+msgctxt "page2.0"
+msgid "“[line2]Shirou?”"
+msgstr "“[line2]Shirou?”"
+
+#: セイバールート十五日目-03.ks:47
+msgctxt "page2.1"
+msgid "She only considered it."
+msgstr "Sadece aklından geçirmişti."
+
+#: セイバールート十五日目-03.ks:48
+msgctxt "page2.2"
+msgid "She wished for the Holy Grail only for an instant."
+msgstr "Kutsal Kaseyi yalnızca bir anlığına dilemişti."
+
+#: セイバールート十五日目-03.ks:49
+msgctxt "page2.3"
+msgid "That wish disappeared in an instant, and she valued the boy’s life."
+msgstr "O dilek bir anda kaybolmuş ve oğlanın hayatına değer vermişti."
+
+#: セイバールート十五日目-03.ks:51
+msgctxt "page2.4"
+msgid "But there was still enough time for her to be driven by evil."
+msgstr "Ama yine de kötülüğe sürüklenmesi için yeterli zaman vardı."
+
+#: セイバールート十五日目-03.ks:53
+msgctxt "page2.5"
+msgid "Thinking about it once was enough."
+msgstr "Bunu bir kez düşünmesi yetmişti."
+
+#: セイバールート十五日目-03.ks:54
+msgctxt "page2.6"
+msgid "Her strained mind crumbled with that small weakness."
+msgstr "Gergin zihni o küçücük zayıflıkla paramparça olmuştu."
+
+#. ses: sav1503_sav_0020  (sav)
+#: セイバールート十五日目-03.ks:59
+msgctxt "page3.0"
+msgid "“No[line2]No, Shirou…”"
+msgstr "“Hayır[line2]Hayır, Shirou…”"
+
+#: セイバールート十五日目-03.ks:61
+msgctxt "page3.1"
+msgid "She reaches out to her [if exp=sf.gtext=='realta']master whose breathing has ceased[else]small master[endif]."
+msgstr "[if exp=sf.gtext=='realta']Nefesi kesilmiş Efendisine[else]Küçük Efendisine[endif] doğru uzanıyor."
+
+#: セイバールート十五日目-03.ks:62
+msgctxt "page3.2"
+msgid "There is nothing sublime in her figure, lifting [if exp=sf.gtext=='realta']his remains[else]the neck of the boy[endif]."
+msgstr "[if exp=sf.gtext=='realta']Onun cansız bedenini[else]Oğlanın başını[endif] kaldıran siluetinde yüce olan hiçbir şey yok."
+
+#. ses: sav1503_kot_0000  (Kotomine)
+#: セイバールート十五日目-03.ks:71
+msgctxt "page4.0"
+msgid "“[line2]Well done, Saber. That lamentation… it is indeed appropriate to receive the Holy Grail.”"
+msgstr "“[line2]Aferin, Saber. Bu feryat… Kutsal Kaseyi almak için gerçekten de pek yaraşır.”"
+
+#: セイバールート十五日目-03.ks:73
+msgctxt "page4.1"
+msgid "A voice echoes through the darkness."
+msgstr "Karanlığın içinde bir ses yankılanıyor."
+
+#: セイバールート十五日目-03.ks:74
+msgctxt "page4.2"
+msgid "As if answering his call, she accepts the Holy Grail in a daze."
+msgstr "Onun çağrısına cevap verircesine, sersemlemiş bir halde Kutsal Kaseyi kabul ediyor."
+

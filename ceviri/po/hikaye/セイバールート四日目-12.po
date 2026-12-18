@@ -1,0 +1,472 @@
+# Fate/stay night Realta Nua - セイバールート四日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート四日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート四日目-12.ks:11
+msgctxt "page0.0"
+msgid "I return to my room."
+msgstr "Odama dönüyorum."
+
+#: セイバールート四日目-12.ks:12
+msgctxt "page0.1"
+msgid "Next door, past this one small sheet, is Saber’s room."
+msgstr "Bu ince bir perdenin ötesinde, yan odada Saber'ın odası var."
+
+#. ses: sav0412_shi_0000  (Shirou)
+#: セイバールート四日目-12.ks:16
+msgctxt "page1.0"
+msgid "“…Saber, are you awake?”"
+msgstr "“…Saber, uyanık mısın?”"
+
+#. ses: sav0412_sav_0000  (sav)
+#: セイバールート四日目-12.ks:22
+msgctxt "page1.1"
+msgid "“I am awake. Is something wrong, Master?”"
+msgstr "“Uyanığım. Bir sorun mu var, Efendi?”"
+
+#: セイバールート四日目-12.ks:23
+msgctxt "page1.2"
+msgid "Opening the sliding screen silently, Saber enters."
+msgstr "Sürgülü kapıyı sessizce açan Saber içeri giriyor."
+
+#. ses: sav0412_shi_0010  (Shirou)
+#: セイバールート四日目-12.ks:27
+msgctxt "page2.0"
+msgid "“[line3]Uh.”"
+msgstr "“[line3]Şey.”"
+
+#: セイバールート四日目-12.ks:28
+msgctxt "page2.1"
+msgid "I hold onto my heart, pounding from having her actually in front of me."
+msgstr "Karşımda gerçekten durmasından dolayı küt küt atan kalbimi tutuyorum."
+
+#: セイバールート四日目-12.ks:29
+msgctxt "page2.2"
+msgid "…Calm down. I’m just going to talk to her as a Master."
+msgstr "…Sakin ol. Sadece bir Efendi olarak onunla konuşacağım."
+
+#. ses: sav0412_sav_0010  (sav)
+#: セイバールート四日目-12.ks:37
+msgctxt "page3.0"
+msgid "“Shirou? You do not look so well. Have your wounds opened up?”"
+msgstr "“Shirou? Pek iyi görünmüyorsun. Yaraların mı açıldı?”"
+
+#. ses: sav0412_shi_0020  (Shirou)
+#: セイバールート四日目-12.ks:39
+msgctxt "page3.1"
+msgid "“Uh[line3]no, that’s not it. I’m fine already. Are you fine?”"
+msgstr "“Şey[line3]hayır, o değil. Zaten iyiyim. Sen iyi misin?”"
+
+#. ses: sav0412_sav_0020  (sav)
+#: セイバールート四日目-12.ks:44
+msgctxt "page4.0"
+msgid "“Yes, there is no problem. With my current condition, it should take some time to fully heal, but I am still above my average. I should be able to match anyone other than Berserker.”"
+msgstr "“Evet, sorun yok. Şu anki durumumla tamamen iyileşmem biraz zaman alacak ama yine de ortalamamın üstündeyim. Berserker dışında herkesle başa çıkabilmeliyim.”"
+
+#: セイバールート四日目-12.ks:48
+msgctxt "page5.0"
+msgid "Saber declares so."
+msgstr "Saber bunu beyan ediyor."
+
+#: セイバールート四日目-12.ks:50
+msgctxt "page5.1"
+msgid "It’s not [if exp=sf.gtext=='realta']a bluff[else]confidence or boasting[endif]."
+msgstr "Bu [if exp=sf.gtext=='realta']blöf[else]özgüven ya da övünme[endif] değil."
+
+#: セイバールート四日目-12.ks:51
+msgctxt "page5.2"
+msgid "She is probably just telling the truth."
+msgstr "Muhtemelen sadece gerçeği söylüyor."
+
+#: セイバールート四日目-12.ks:54
+msgctxt "page6.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-12.ks:55
+msgctxt "page6.1"
+msgid "I have no response."
+msgstr "Cevap veremiyorum."
+
+#: セイバールート四日目-12.ks:56
+msgctxt "page6.2"
+msgid "Saber’s statement should be encouraging to a Master, but I[line3]I don’t want such a slender girl to fight."
+msgstr "Saber'ın bu sözü bir Efendi için cesaret verici olmalı ama ben[line3]böyle narin bir kızın savaşmasını istemiyorum."
+
+#. ses: sav0412_shi_0030  (Shirou)
+#: セイバールート四日目-12.ks:60
+msgctxt "page7.0"
+msgid "“Um… I’ll ask you something. Don’t you have any other objective other than fighting? You’re in this time, so don’t you have anything else you want to do?”"
+msgstr "“Şey… sana bir şey soracağım. Savaşmaktan başka bir amacın yok mu? Bu çağdasın, yapmak istediğin başka bir şey yok mu?”"
+
+#. ses: sav0412_sav_0030  (sav)
+#: セイバールート四日目-12.ks:64
+msgctxt "page8.0"
+msgid "“Other objectives…? I do not have any such things. Servants are only summoned to fight."
+msgstr "“Başka amaçlar mı…? Böyle şeylerim yok. Hizmetkarlar yalnızca savaşmak için çağrılır."
+
+#. ses: sav0412_sav_0040  (sav)
+#: セイバールート四日目-12.ks:66
+msgctxt "page8.1"
+msgid "Any other objectives are useless. Your statements are misdirected.”"
+msgstr "Başka her amaç işe yaramaz. Sözlerin yanlış yere yönelmiş.”"
+
+#: セイバールート四日目-12.ks:69
+msgctxt "page9.0"
+msgid "I thought so."
+msgstr "Tahmin etmiştim."
+
+#: セイバールート四日目-12.ks:70
+msgctxt "page9.1"
+msgid "I’m pretty much asking one who was summoned to fight, not to fight."
+msgstr "Savaşmak için çağrılmış birine savaşma demek gibi bir şey soruyorum."
+
+#: セイバールート四日目-12.ks:71
+msgctxt "page9.2"
+msgid "It’s not that I want to tell her that."
+msgstr "Ona bunu söylemek istediğimden değil."
+
+#: セイバールート四日目-12.ks:72
+msgctxt "page9.3"
+msgid "Well, how should I put this[line3]Saber is lacking in humanity."
+msgstr "Şey, nasıl söylesem[line3]Saber'da insanlık eksik."
+
+#: セイバールート四日目-12.ks:73
+msgctxt "page9.4"
+msgid "It would be fine if she were only going to fight, but she’s in front of me as an actual person."
+msgstr "Sadece savaşacak olsa sorun olmazdı ama karşımda gerçek bir insan olarak duruyor."
+
+#: セイバールート四日目-12.ks:76
+msgctxt "page10.0"
+msgid "So it’s wrong for her to just fight."
+msgstr "Bu yüzden sadece savaşması yanlış."
+
+#: セイバールート四日目-12.ks:77
+msgctxt "page10.1"
+msgid "If Saber is actually here, I have to have her do something she enjoys."
+msgstr "Saber gerçekten burada olduğuna göre, ona keyif alacağı bir şey yaptırmalıyım."
+
+#. ses: sav0412_shi_0040  (Shirou)
+#: セイバールート四日目-12.ks:81
+msgctxt "page11.0"
+msgid "“Hey, Saber. Servants are heroes from the past, right? So[line3]”"
+msgstr "“Hey, Saber. Hizmetkarlar geçmişin kahramanları, değil mi? Yani[line3]”"
+
+#: セイバールート四日目-12.ks:82
+msgctxt "page11.1"
+msgid "I stop myself before I ask her what she was like before."
+msgstr "Daha önce nasıl biri olduğunu sormadan kendimi durduruyorum."
+
+#. ses: sav0412_sav_0050  (sav)
+#: セイバールート四日目-12.ks:87
+msgctxt "page12.0"
+msgid "‘[line3]I cannot tell you my real name.’[r][wsay canskip=1]"
+msgstr "‘[line3]Gerçek ismimi sana söyleyemem.’[r][wsay canskip=1]"
+
+#: セイバールート四日目-12.ks:89
+msgctxt "page12.1"
+msgid "Saber said that before as a secret between us."
+msgstr "Saber bunu daha önce aramızda bir sır olarak söylemişti."
+
+#: セイバールート四日目-12.ks:90
+msgctxt "page12.2"
+msgid "So even if I asked her about her past, she wouldn’t answer."
+msgstr "Yani geçmişini sorsam bile cevap vermez."
+
+#. ses: sav0412_sav_0060  (sav)
+#: セイバールート四日目-12.ks:95
+msgctxt "page13.0"
+msgid "“Shirou? It is not good to stop what you have begun to say. I shall answer if it is necessary.”"
+msgstr "“Shirou? Söylemeye başladığın şeyi yarıda bırakmak iyi değil. Gerekirse cevap veririm.”"
+
+#. ses: sav0412_shi_0050  (Shirou)
+#: セイバールート四日目-12.ks:97
+msgctxt "page13.1"
+msgid "“[line3]No, forget about it. I was just about to say something stupid.”"
+msgstr "“[line3]Yok, boşver. Aptalca bir şey söyleyecektim.”"
+
+#: セイバールート四日目-12.ks:101
+msgctxt "page14.0"
+msgid "I say that, averting my gaze."
+msgstr "Bunu söyleyip bakışlarımı kaçırıyorum."
+
+#: セイバールート四日目-12.ks:102
+msgctxt "page14.1"
+msgid "…It really was something stupid."
+msgstr "…Gerçekten aptalca bir şeydi."
+
+#: セイバールート四日目-12.ks:103
+msgctxt "page14.2"
+msgid "I shouldn’t have been interested in Saber’s true identity, and she refused because she couldn’t tell me."
+msgstr "Saber'ın gerçek kimliğiyle ilgilenmemeliydim, o da söyleyemediği için reddetti."
+
+#: セイバールート四日目-12.ks:104
+msgctxt "page14.3"
+msgid "If I bring it up again, it will only prove that I’m a no-good Master, repeating a useless question."
+msgstr "Bir daha açarsam, işe yaramaz bir soruyu tekrarlayan beceriksiz bir Efendi olduğumu kanıtlamaktan başka işe yaramaz."
+
+#: セイバールート四日目-12.ks:107
+msgctxt "page15.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート四日目-12.ks:108
+msgctxt "page15.1"
+msgid "But what else is there to talk about besides that?"
+msgstr "Ama bunun dışında başka ne konuşulur ki?"
+
+#: セイバールート四日目-12.ks:109
+msgctxt "page15.2"
+msgid "If I can’t ask about Saber, the only thing that remains is about me."
+msgstr "Saber'ı soramazsam geriye sadece benimle ilgili şeyler kalıyor."
+
+#: セイバールート四日目-12.ks:110
+msgctxt "page15.3"
+msgid "…That would be even more meaningless though."
+msgstr "…Ama bu daha da anlamsız olurdu."
+
+#. ses: sav0412_shi_0060  (Shirou)
+#: セイバールート四日目-12.ks:114
+msgctxt "page16.0"
+msgid "“[line3]Hm.”"
+msgstr "“[line3]Hm.”"
+
+#: セイバールート四日目-12.ks:115
+msgctxt "page16.1"
+msgid "Now, I’m just gonna do what I want."
+msgstr "Neyse, ben istediğimi yapacağım."
+
+#: セイバールート四日目-12.ks:116
+msgctxt "page16.2"
+msgid "If I can’t ask about her true identity, I’ll get ready to have her look at me strangely, and I’ll ask about things such as what she likes and what she wants for breakfast and[line3]"
+msgstr "Gerçek kimliğini soramıyorsam, bana tuhaf bakmasına hazırlanıp neyi sevdiğini, kahvaltıda ne istediğini falan soracağım ve[line3]"
+
+#. ses: sav0412_sav_0070  (sav)
+#: セイバールート四日目-12.ks:121
+msgctxt "page17.0"
+msgid "“Shirou. If you do not have any questions, may I ask you?”"
+msgstr "“Shirou. Sorun yoksa ben sorabilir miyim?”"
+
+#. ses: sav0412_shi_0070  (Shirou)
+#: セイバールート四日目-12.ks:123
+msgctxt "page17.1"
+msgid "“Huh[line3]you can, but what?”"
+msgstr "“Ha[line3]sorabilirsin ama ne?”"
+
+#. ses: sav0412_sav_0080  (sav)
+#: セイバールート四日目-12.ks:127
+msgctxt "page18.0"
+msgid "“About yesterday. You were cut by Berserker while trying to save me. You remember that, is that correct?”"
+msgstr "“Dünle ilgili. Beni kurtarmaya çalışırken Berserker tarafından kesildin. Bunu hatırlıyorsun, doğru mu?”"
+
+#. ses: sav0412_shi_0080  (Shirou)
+#: セイバールート四日目-12.ks:131
+msgctxt "page19.0"
+msgid "“I remember… what? You want to continue this morning’s conversation? I know it was a thoughtless action, so don’t remind me about it. It makes me feel sick.”"
+msgstr "“Hatırlıyorum… ne? Sabahki konuşmaya devam etmek mi istiyorsun? Düşüncesizce bir hareket olduğunu biliyorum, o yüzden hatırlatma. Midemi bulandırıyor.”"
+
+#. ses: sav0412_sav_0090  (sav)
+#: セイバールート四日目-12.ks:136
+msgctxt "page20.0"
+msgid "“I feel the same way. But I feel that I must ask you to understand."
+msgstr "“Ben de aynı şekilde hissediyorum. Ama anlamanı istemem gerektiğini düşünüyorum."
+
+#. ses: sav0412_sav_0100  (sav)
+#: セイバールート四日目-12.ks:138
+msgctxt "page20.1"
+msgid "Why did you stand up to Berserker?"
+msgstr "Berserker'ın karşısına neden çıktın?"
+
+#. ses: sav0412_sav_0110  (sav)
+#: セイバールート四日目-12.ks:140
+msgctxt "page20.2"
+msgid "Did you not understand what might happen to you if you approached us?”"
+msgstr "Bize yaklaşırsan başına neler gelebileceğini anlamadın mı?”"
+
+#. ses: sav0412_shi_0090  (Shirou)
+#: セイバールート四日目-12.ks:144
+msgctxt "page21.0"
+msgid "“That’s[line3]”"
+msgstr "“Bu[line3]”"
+
+#: セイバールート四日目-12.ks:147
+msgctxt "page21.1"
+msgid "I knew that."
+msgstr "Biliyordum."
+
+#: セイバールート四日目-12.ks:148
+msgctxt "page21.2"
+msgid "I understood that I’d be killed if I approached."
+msgstr "Yaklaşırsam öldürüleceğimi anlıyordum."
+
+#: セイバールート四日目-12.ks:149
+msgctxt "page21.3"
+msgid "But I didn’t try to save Saber out of optimism that I’d be safe while doing so."
+msgstr "Ama Saber'ı kurtarmaya çalışırken güvende olacağım gibi iyimser bir düşünceyle yapmadım."
+
+#: セイバールート四日目-12.ks:153
+msgctxt "page22.0"
+msgid "…Back then, all I thought about was saving Saber."
+msgstr "…O sırada tek düşündüğüm Saber'ı kurtarmaktı."
+
+#: セイバールート四日目-12.ks:155
+msgctxt "page22.1"
+msgid "I didn’t care about what would happen afterwards."
+msgstr "Sonrasında ne olacağını umursamadım."
+
+#: セイバールート四日目-12.ks:156
+msgctxt "page22.2"
+msgid "At that time, the most important thing for me was saving Saber."
+msgstr "O anda benim için en önemli şey Saber'ı kurtarmaktı."
+
+#: セイバールート四日目-12.ks:160
+msgctxt "page23.0"
+msgid "…Probably, it was just that my fear of not being able to save Saber was greater than my fear of getting killed."
+msgstr "…Muhtemelen Saber'ı kurtaramama korkum, öldürülme korkumdan büyüktü."
+
+#. ses: sav0412_shi_0100  (Shirou)
+#: セイバールート四日目-12.ks:164
+msgctxt "page24.0"
+msgid "“…Sorry, I’ve forgotten."
+msgstr "“…Üzgünüm, unuttum."
+
+#. ses: sav0412_shi_0110  (Shirou)
+#: セイバールート四日目-12.ks:166
+msgctxt "page24.1"
+msgid "It happened in an instant, so I don’t know what I was thinking. I was probably confused. Otherwise, I wouldn’t have been able to do something so suicidal.”"
+msgstr "Bir anda oldu, o yüzden ne düşündüğümü bilmiyorum. Muhtemelen kafam karışmıştı. Yoksa bu kadar intihar gibi bir şey yapamazdım.”"
+
+#: セイバールート四日目-12.ks:169
+msgctxt "page25.0"
+msgid "Perhaps because Saber’s eyes were so serious."
+msgstr "Belki Saber'ın gözleri çok ciddi olduğu içindir."
+
+#: セイバールート四日目-12.ks:170
+msgctxt "page25.1"
+msgid "I don’t tell her the truth. I just say something to get out of this situation."
+msgstr "Ona gerçeği söylemiyorum. Sadece bu durumdan sıyrılmak için bir şey söylüyorum."
+
+#. ses: sav0412_sav_0120  (sav)
+#: セイバールート四日目-12.ks:175
+msgctxt "page26.0"
+msgid "“…So in other words, you automatically tried to save me?”"
+msgstr "“…Yani başka bir deyişle, otomatik olarak beni kurtarmaya mı çalıştın?”"
+
+#. ses: sav0412_shi_0120  (Shirou)
+#: セイバールート四日目-12.ks:177
+msgctxt "page26.1"
+msgid "“[line2]It wasn’t automatic. I told you, I was confused."
+msgstr "“[line2]Otomatik değildi. Sana söyledim, kafam karışmıştı."
+
+#. ses: sav0412_shi_0130  (Shirou)
+#: セイバールート四日目-12.ks:179
+msgctxt "page26.2"
+msgid "If something like that happens again, I’ll probably be trembling.”"
+msgstr "Böyle bir şey tekrar olursa muhtemelen titriyor olurum.”"
+
+#. ses: sav0412_sav_0130  (sav)
+#: セイバールート四日目-12.ks:184
+msgctxt "page27.0"
+msgid "“I see. That is normal for a human. No human would try to save another while ignoring their own life."
+msgstr "“Anlıyorum. İnsan için bu normal. Hiçbir insan kendi hayatını umursamadan başkasını kurtarmaya çalışmaz."
+
+#. ses: sav0412_sav_0140  (sav)
+#: セイバールート四日目-12.ks:186
+msgctxt "page27.1"
+msgid "Even heroes should be no exception to that.”"
+msgstr "Kahramanlar bile buna istisna olmamalı.”"
+
+#. ses: sav0412_sav_0150  (sav)
+#: セイバールート四日目-12.ks:191
+msgctxt "page28.0"
+msgid "“So[line3]if someone like that exists, they would be lacking something."
+msgstr "“Yani[line3]böyle biri varsa, bir şeyi eksik demektir."
+
+#. ses: sav0412_sav_0160  (sav)
+#: セイバールート四日目-12.ks:193
+msgctxt "page28.1"
+msgid "If he continued with that missing thing, only tragedy would await.”"
+msgstr "O eksiklikle devam ederse onu yalnızca trajedi bekler.”"
+
+#: セイバールート四日目-12.ks:194
+msgctxt "page28.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-12.ks:195
+msgctxt "page28.3"
+msgid "Her deep green eyes are trying to tell me something."
+msgstr "Koyu yeşil gözleri bana bir şey anlatmaya çalışıyor."
+
+#: セイバールート四日目-12.ks:198
+msgctxt "page29.0"
+msgid "…I take that and…"
+msgstr "…Bunu alıp…"
+
+#. ses: sav0412_shi_0140  (Shirou)
+#: セイバールート四日目-12.ks:202
+msgctxt "page29.1"
+msgid "“[line3]You’re persistent, Saber. I told you I was just confused. I’m scared of death too. I can’t be a saint."
+msgstr "“[line3]İnatçısın, Saber. Sana kafam karışmıştı dedim. Ben de ölümden korkarım. Aziz olamam."
+
+#. ses: sav0412_shi_0150  (Shirou)
+#: セイバールート四日目-12.ks:204
+msgctxt "page29.2"
+msgid "…If something like that happens again, I’ll save myself before you.”"
+msgstr "…Böyle bir şey tekrar olursa, senden önce kendimi kurtarırım.”"
+
+#: セイバールート四日目-12.ks:206
+msgctxt "page29.3"
+msgid "…I deflect it with heartless words."
+msgstr "…Bunu kalpsiz sözlerle savuşturuyorum."
+
+#. ses: sav0412_sav_0170  (sav)
+#: セイバールート四日目-12.ks:211
+msgctxt "page30.0"
+msgid "“That is good. It should be no problem if it was just a misinterpretation on my part. Yes, you certainly are a coward. If you do not make any mistakes, you will become a proper magus.”"
+msgstr "“Bu iyi. Benim yanlış yorumum olduysa sorun olmaz. Evet, kesinlikle bir korkaksın. Hata yapmazsan düzgün bir büyücü olursun.”"
+
+#. ses: sav0412_shi_0160  (Shirou)
+#: セイバールート四日目-12.ks:213
+msgctxt "page30.1"
+msgid "“Hey. What’s with that? Do I look like a coward?”"
+msgstr "“Hey. Bu da ne? Korkak mı görünüyorum?”"
+
+#. ses: sav0412_sav_0180  (sav)
+#: セイバールート四日目-12.ks:218
+msgctxt "page31.0"
+msgid "“Yes, very much so. Mostly the part where you try your best to accept the situation you are in. Such wisdom is sometimes called as cowardice. It is the same as saying that a man without fear cannot be wise.”"
+msgstr "“Evet, hem de çok. Özellikle içinde bulunduğun durumu kabullenmek için elinden geleni yapman kısmı. Böyle bilgeliğe bazen korkaklık denir. Korkusuz bir adam bilge olamaz demekle aynı şey.”"
+
+#: セイバールート四日目-12.ks:221
+msgctxt "page32.0"
+msgid "She must be relieved."
+msgstr "Rahatlamış olmalı."
+
+#: セイバールート四日目-12.ks:222
+msgctxt "page32.1"
+msgid "Saber says this, smiling a bit."
+msgstr "Saber bunu hafifçe gülümseyerek söylüyor."
+
+#: セイバールート四日目-12.ks:225
+msgctxt "page33.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-12.ks:226
+msgctxt "page33.1"
+msgid "That gesture is so lovely and elegant."
+msgstr "O hareket çok sevimli ve zarif."
+
+#: セイバールート四日目-12.ks:227
+msgctxt "page33.2"
+msgid "Because of it, I cannot think of anything else to say, and we end up staying in the room together a while."
+msgstr "Bu yüzden söyleyecek başka bir şey bulamıyorum ve bir süre birlikte odada kalıyoruz."
+

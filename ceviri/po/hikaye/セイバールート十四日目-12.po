@@ -1,0 +1,83 @@
+# Fate/stay night Realta Nua - セイバールート十四日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十四日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1412_dir_0000  (dir)
+#: セイバールート十四日目-12.ks:20
+msgctxt "page0.0"
+msgid "[line2]You…"
+msgstr "[line2]Seni…"
+
+#. ses: sav1412_dir_0010  (dir)
+#: セイバールート十四日目-12.ks:105
+msgctxt "page0.1"
+msgid "[if exp=sf.gmature]…Fuckin’ chicken grill!!![else]…Dumbass cantare!!![endif]"
+msgstr "[if exp=sf.gmature]…Siktiğimin tavuk ızgarası!!![else]…Aptal herif!!![endif]"
+
+#. ses: sav1412_dir_0020  (dir)
+#: セイバールート十四日目-12.ks:121
+msgctxt "page0.2"
+msgid "I can’t believe this! I can’t believe anyone could be such an insane gamer that they’d come to this Tiger Dojo! Osu!"
+msgstr "Buna inanamıyorum! Bu Kaplan Dojo'ya gelecek kadar çılgın bir oyuncu olabileceğine inanamıyorum! Osu!"
+
+#. ses: sav1412_dir_0030  (dir)
+#: セイバールート十四日目-12.ks:125
+msgctxt "page0.3"
+msgid "You shouldn’t be here!"
+msgstr "Burada olmaman gerekiyordu!"
+
+#. ses: sav1412_dir_0040  (dir)
+#: セイバールート十四日目-12.ks:127
+msgctxt "page0.4"
+msgid "Beat that goldie quickly and protect Saber or I’m going to get mad!"
+msgstr "Şu altın çocuğu çabucak patakla ve Saber'ı koru, yoksa fena kızacağım!"
+
+#. ses: sav1412_drn_0000  (drn)
+#: セイバールート十四日目-12.ks:139
+msgctxt "page0.5"
+msgid "Is that okay, buruma?"
+msgstr "Böyle demen sorun değil mi, buruma?"
+
+#. ses: sav1412_dir_0050  (dir)
+#: セイバールート十四日目-12.ks:145
+msgctxt "page0.6"
+msgid "Oh, hi, Senpai."
+msgstr "Ah, merhaba Senpai."
+
+#. ses: sav1412_dir_0060  (dir)
+#: セイバールート十四日目-12.ks:149
+msgctxt "page0.7"
+msgid "…Well, it’s a bit vexing to be honest."
+msgstr "…Şey, dürüst olmak gerekirse biraz sinir bozucu."
+
+#. ses: sav1412_dir_0070  (dir)
+#: セイバールート十四日目-12.ks:154
+msgctxt "page0.8"
+msgid "But I want him to act cool if things have gone this far."
+msgstr "Ama işler bu noktaya geldiyse havalı davranmasını istiyorum."
+
+#. ses: sav1412_drn_0010  (drn)
+#: セイバールート十四日目-12.ks:158
+msgctxt "page0.9"
+msgid "Fu."
+msgstr "Hıh."
+
+#. ses: sav1412_dir_0080  (dir)
+#: セイバールート十四日目-12.ks:169
+msgctxt "page0.10"
+msgid "Well, this dojo is done."
+msgstr "Neyse, bu dojo bitti."
+
+#. ses: sav1412_dir_0090  (dir)
+#: セイバールート十四日目-12.ks:171
+msgctxt "page0.11"
+msgid "Quickly go back to the choice and beat him, Shirou!"
+msgstr "Çabucak seçime geri dön ve onu yen, Shirou!"
+

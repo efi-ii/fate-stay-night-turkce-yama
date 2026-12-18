@@ -1,0 +1,2022 @@
+# Fate/stay night Realta Nua - セイバーエピローグ.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバーエピローグ.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバーエピローグ.ks:24
+msgctxt "page0.0"
+msgid "I hear a sound."
+msgstr "Bir ses duyuyorum."
+
+#: セイバーエピローグ.ks:25
+msgctxt "page0.1"
+msgid "I hear the sound of the old, heavy, rusted door of the shed open."
+msgstr "Deponun eski, ağır, paslı kapısının açılma sesini duyuyorum."
+
+#: セイバーエピローグ.ks:33
+msgctxt "page1.0"
+msgid "Light comes into the dark shed."
+msgstr "Karanlık depoya ışık doluyor."
+
+#: セイバーエピローグ.ks:35
+msgctxt "page1.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバーエピローグ.ks:37
+msgctxt "page1.2"
+msgid "I start to wake up."
+msgstr "Uyanmaya başlıyorum."
+
+#. ses: savep_sak_0000  (Sakura)
+#: セイバーエピローグ.ks:41
+msgctxt "page2.0"
+msgid "“Senpai, are you awake?”"
+msgstr "“Senpai, uyandın mı?”"
+
+#: セイバーエピローグ.ks:42
+msgctxt "page2.1"
+msgid "I don’t even need to check who’s here."
+msgstr "Gelenin kim olduğuna bakmama bile gerek yok."
+
+#: セイバーエピローグ.ks:44
+msgctxt "page2.2"
+msgid "[line3]Oh, so it’s time already."
+msgstr "[line3]Oh, demek vakit çoktan gelmiş."
+
+#: セイバーエピローグ.ks:46
+msgctxt "page2.3"
+msgid "Taking a breath, I open my eyes."
+msgstr "Bir nefes alıp gözlerimi açıyorum."
+
+#. ses: savep_sak_0010  (Sakura)
+#: セイバーエピローグ.ks:56
+msgctxt "page3.0"
+msgid "“Good morning, Senpai. It’s almost time to wake up.”"
+msgstr "“Günaydın, Senpai. Uyanma vaktin neredeyse geldi.”"
+
+#. ses: savep_shi_0000  (Shirou)
+#: セイバーエピローグ.ks:58
+msgctxt "page3.1"
+msgid "“Hm[line3]I guess you’re right. Morning, Sakura. Thanks for waking me up.”"
+msgstr "“Hım[line3]Haklısın galiba. Günaydın, Sakura. Beni uyandırdığın için sağ ol.”"
+
+#. ses: savep_sak_0020  (Sakura)
+#: セイバーエピローグ.ks:62
+msgctxt "page4.0"
+msgid "“No, it’s nothing you need to thank me for. I knew you would wake up properly, so I only did a needless thing.”"
+msgstr "“Hayır, teşekkür etmene gerek yok. Zaten düzgünce uyanacağını biliyordum, yani boşuna zahmet ettim.”"
+
+#. ses: savep_shi_0010  (Shirou)
+#: セイバーエピローグ.ks:66
+msgctxt "page5.0"
+msgid "“I see. ……Then why did you come to wake me up?”"
+msgstr "“Anlıyorum. ……Peki o zaman neden beni uyandırmaya geldin?”"
+
+#. ses: savep_sak_0030  (Sakura)
+#: セイバーエピローグ.ks:68
+msgctxt "page5.1"
+msgid "“I wanted to wake you up today, so I woke up 30 minutes earlier than usual. Today’s a special day, you know?”"
+msgstr "“Bugün seni ben uyandırmak istedim, o yüzden normalden 30 dakika erken kalktım. Bugün özel bir gün, biliyorsun değil mi?”"
+
+#. ses: savep_shi_0020  (Shirou)
+#: セイバーエピローグ.ks:72
+msgctxt "page6.0"
+msgid "“[line4]Oh.”"
+msgstr "“[line4]Ah.”"
+
+#: セイバーエピローグ.ks:73
+msgctxt "page6.1"
+msgid "That reminds me."
+msgstr "Bunu deyince aklıma geldi."
+
+#: セイバーエピローグ.ks:74
+msgctxt "page6.2"
+msgid "That’s right. Today is a special day."
+msgstr "Doğru ya. Bugün özel bir gün."
+
+#. ses: savep_shi_0030  (Shirou)
+#: セイバーエピローグ.ks:78
+msgctxt "page7.0"
+msgid "“Sakura. I don’t think I even need to ask, but Fuji-nee isn’t here yet, right?”"
+msgstr "“Sakura. Sormama bile gerek yok sanırım ama Fuji-nee henüz gelmedi, değil mi?”"
+
+#. ses: savep_sak_0040  (Sakura)
+#: セイバーエピローグ.ks:80
+msgctxt "page7.1"
+msgid "“No, Fujimura-sensei is not here yet. Oh, but Illya-chan is already here.”"
+msgstr "“Hayır, Fujimura-sensei henüz gelmedi. Oh, ama Illya-chan çoktan geldi.”"
+
+#: セイバーエピローグ.ks:83
+msgctxt "page8.0"
+msgid "[line4]As I thought."
+msgstr "[line4]Tahmin ettiğim gibi."
+
+#: セイバーエピローグ.ks:84
+msgctxt "page8.1"
+msgid "Illya being the only one here means one thing."
+msgstr "Burada sadece Illya’nın olması tek bir anlama geliyor."
+
+#. ses: savep_shi_0040  (Shirou)
+#: セイバーエピローグ.ks:88
+msgctxt "page9.0"
+msgid "“[line3]Crap. Sorry Sakura, but can you take care of breakfast? I’ll go and wake Fuji-nee up.”"
+msgstr "“[line3]Tüh. Kusura bakma Sakura, kahvaltıyla ilgilenebilir misin? Ben gidip Fuji-nee’yi uyandırayım.”"
+
+#. ses: savep_sak_0050  (Sakura)
+#: セイバーエピローグ.ks:90
+msgctxt "page9.1"
+msgid "“Oh, yes. Sorry for your troubles, Senpai.”"
+msgstr "“Oh, tabii. Zahmet olacak ama, Senpai.”"
+
+#: セイバーエピローグ.ks:97
+msgctxt "page10.0"
+msgid "Fortunately, I worked late last night as well, so I’m still in my work clothes."
+msgstr "Neyse ki dün gece de geç saatlere kadar çalıştığım için hala iş kıyafetlerim üzerimde."
+
+#: セイバーエピローグ.ks:98
+msgctxt "page10.1"
+msgid "It’s good I can go outside without having to change."
+msgstr "Üstümü değiştirmek zorunda kalmadan dışarı çıkabilmem iyi oldu."
+
+#. ses: savep_shi_0050  (Shirou)
+#: セイバーエピローグ.ks:102
+msgctxt "page11.0"
+msgid "“I’ll be back in ten minutes, so I’ll leave the rest to you.”"
+msgstr "“On dakikaya dönerim, gerisini sana bırakıyorum.”"
+
+#. ses: savep_sak_0060  (Sakura)
+#: セイバーエピローグ.ks:106
+msgctxt "page11.1"
+msgid "“Yes, please do.”"
+msgstr "“Evet, merak etme.”"
+
+#. ses: savep_iri_0000  (Illya)
+#: セイバーエピローグ.ks:115
+msgctxt "page12.0"
+msgid "“Oh, Shirou’s awake.”"
+msgstr "“Oh, Shirou uyanmış.”"
+
+#. ses: savep_shi_0060  (Shirou)
+#: セイバーエピローグ.ks:117
+msgctxt "page12.1"
+msgid "“Yeah, I just woke up. I’m going to go wake Fuji-nee, so help Sakura out, will you?”"
+msgstr "“Evet, yeni kalktım. Fuji-nee’yi uyandırmaya gidiyorum, Sakura’ya yardım et olur mu?”"
+
+#: セイバーエピローグ.ks:119
+msgctxt "page12.2"
+msgid "Patting Illya on her shoulder, I head to the front entrance."
+msgstr "Illya’nın omzuna hafifçe vurup ön kapıya yöneliyorum."
+
+#. ses: savep_iri_0010  (Illya)
+#: セイバーエピローグ.ks:126
+msgctxt "page13.0"
+msgid "“[line3]I got beat. Geez, I told you I’m going to wake Shirou up, Sakura!”"
+msgstr "“[line3]Benden önce davrandın. Off, Shirou’yu ben uyandıracağım demiştim sana, Sakura!”"
+
+#: セイバーエピローグ.ks:129
+msgctxt "page13.1"
+msgid "Illya runs to the shed screaming."
+msgstr "Illya bağırarak depoya doğru koşuyor."
+
+#: セイバーエピローグ.ks:130
+msgctxt "page13.2"
+msgid "Such a scene isn’t that unusual now."
+msgstr "Böyle bir manzara artık pek de sıradışı değil."
+
+#: セイバーエピローグ.ks:133
+msgctxt "page14.0"
+msgid "Illya said she wouldn’t go back to her country, so I consulted Fuji-nee to see if I could keep her at my place."
+msgstr "Illya kendi ülkesine dönmeyeceğini söyleyince, onu benim evimde tutabilir miyim diye Fuji-nee’ye danışmıştım."
+
+#: セイバーエピローグ.ks:134
+msgctxt "page14.1"
+msgid "Fuji-nee really objected, said her house was better, and ended up taking Illya in."
+msgstr "Fuji-nee şiddetle karşı çıkıp kendi evinin daha iyi olduğunu söyledi ve sonunda Illya’yı yanına aldı."
+
+#: セイバーエピローグ.ks:135
+msgctxt "page14.2"
+msgid "Since then, still staying at the Fujimura house, Illya comes attacking with Fuji-nee at morning and at night."
+msgstr "O zamandan beri Fujimura evinde kalan Illya, sabah akşam Fuji-nee ile birlikte buraya baskına geliyor."
+
+#: セイバーエピローグ.ks:137
+msgctxt "page14.3"
+msgid "Needless to say, their target is breakfast and dinner."
+msgstr "Söylemeye gerek yok, hedefleri kahvaltı ve akşam yemeği."
+
+#: セイバーエピローグ.ks:138
+msgctxt "page14.4"
+msgid "It’s been two months since they started living together, and they seem to be in union now."
+msgstr "Birlikte yaşamaya başlayalı iki ay oldu ve artık iyice kaynaşmış gibi görünüyorlar."
+
+#: セイバーエピローグ.ks:143
+msgctxt "page15.0"
+msgid "When I walk past the shed area, I hear voices over the wall."
+msgstr "Deponun önünden geçerken duvarın arkasından sesler duyuyorum."
+
+#: セイバーエピローグ.ks:144
+msgctxt "page15.1"
+msgid "It’s Sakura and Illya talking."
+msgstr "Konuşanlar Sakura ve Illya."
+
+#: セイバーエピローグ.ks:147
+msgctxt "page16.0"
+msgid "I thought Illya would not get along with Sakura since Illya has that really unreserved personality, but I was wrong."
+msgstr "Illya’nın o pek çekinmeyen kişiliği yüzünden Sakura’yla anlaşamayacağını sanmıştım ama yanılmışım."
+
+#: セイバーエピローグ.ks:148
+msgctxt "page16.1"
+msgid "The two consisting of the energetic Illya and the quiet Sakura are getting along well even though they’re rather noisy."
+msgstr "Enerjik Illya ile sakin Sakura biraz gürültülü olsalar da gayet iyi anlaşıyorlar."
+
+#: セイバーエピローグ.ks:149
+msgctxt "page16.2"
+msgid "In fact, Sakura is regaining her spirit because of Illya."
+msgstr "Hatta Sakura, Illya sayesinde yeniden neşesini kazanıyor."
+
+#: セイバーエピローグ.ks:153
+msgctxt "page17.0"
+msgid "…Sakura stopped smiling when her brother, Matou Shinji, disappeared and was considered missing."
+msgstr "…Sakura, abisi Matou Shinji ortadan kaybolup kayıp ilan edildiğinde gülümsemeyi bırakmıştı."
+
+#: セイバーエピローグ.ks:154
+msgctxt "page17.1"
+msgid "She must have vaguely understood the connection with the mass coma incident at the school."
+msgstr "Okuldaki toplu koma vakasıyla bağlantısını belli belirsiz anlamış olmalı."
+
+#: セイバーエピローグ.ks:155
+msgctxt "page17.2"
+msgid "She was worried about the missing Shinji and moped for a long time."
+msgstr "Kayıp Shinji için endişelenmiş ve uzun süre karamsarlığa kapılmıştı."
+
+#: セイバーエピローグ.ks:158
+msgctxt "page18.0"
+msgid "It was Illya who forcibly made Sakura get over it, and Sakura regains her cheerfulness when Illya is around."
+msgstr "Sakura’nın bunu atlatmasını zorla sağlayan Illya oldu; Sakura, Illya etraftayken yeniden neşeleniyor."
+
+#. ses: savep_shi_0070  (Shirou)
+#: セイバーエピローグ.ks:161
+msgctxt "page18.1"
+msgid "“[line4]Yeah. Sakura is able to laugh now.”"
+msgstr "“[line4]Evet. Sakura artık gülebiliyor.”"
+
+#: セイバーエピローグ.ks:163
+msgctxt "page18.2"
+msgid "I’m purely happy for that."
+msgstr "Buna safça seviniyorum."
+
+#: セイバーエピローグ.ks:164
+msgctxt "page18.3"
+msgid "Because that soft smile certainly suits her."
+msgstr "Çünkü o yumuşak gülümseme ona gerçekten çok yakışıyor."
+
+#. ses: savep_tig_0000  (Taiga)
+#: セイバーエピローグ.ks:172
+msgctxt "page19.0"
+msgid "“Uhh, you’re mean, Illya-chan. I even gave you a special bonus to wake me up no matter what.”"
+msgstr "“Ühü, çok kötüsün Illya-chan. Ne olursa olsun beni uyandırman için sana özel prim bile vermiştim.”"
+
+#: セイバーエピローグ.ks:174
+msgctxt "page19.1"
+msgid "Fuji-nee scoffs down breakfast while crying."
+msgstr "Fuji-nee ağlaya ağlaya kahvaltısını mideye indiriyor."
+
+#. ses: savep_iri_0020  (Illya)
+#: セイバーエピローグ.ks:179
+msgctxt "page20.0"
+msgid "“It’s only natural. I’ll be late too if I wait for Taiga, and I worked enough for what I got paid for. If you want more out of me, you should raise the base pay and not just give me a special pay.”"
+msgstr "“Çok doğal. Taiga’yı beklersem ben de geç kalırım, hem aldığım paranın karşılığı kadar çalıştım. Benden daha fazlasını istiyorsan sadece özel prim vermekle kalmayıp taban maaşımı artırmalısın.”"
+
+#. ses: savep_tig_0010  (Taiga)
+#: セイバーエピローグ.ks:185
+msgctxt "page21.0"
+msgid "“……Hmm. Why are you such a miser when you’re getting paid from grandfather as well?"
+msgstr "“……Hım. Dedemden de para aldığın halde neden bu kadar cimrisin?"
+
+#. ses: savep_tig_0020  (Taiga)
+#: セイバーエピローグ.ks:187
+msgctxt "page21.1"
+msgid "Everyone would hate you if you’re stingy about money from such a young age.”"
+msgstr "Bu kadar küçük yaşta paraya düşkün olursan herkes senden nefret eder.”"
+
+#. ses: savep_iri_0030  (Illya)
+#: セイバーエピローグ.ks:192
+msgctxt "page22.0"
+msgid "“I don’t care if I’m hated. I don’t care what people beside the ones I like think of me. And Taiga, pay me back the money I let you borrow. Your payday was five days ago, right?”"
+msgstr "“Nefret edilsem de umurumda değil. Sevdiğim insanlar dışındakilerin benim hakkımda ne düşündüğü beni ilgilendirmiyor. Hem Taiga, sana ödünç verdiğim parayı geri öde. Maaş günün beş gün önceydi, değil mi?”"
+
+#. ses: savep_tig_0030  (Taiga)
+#: セイバーエピローグ.ks:197
+msgctxt "page23.0"
+msgid "“[line3]Eh? H-How do you know that!?”"
+msgstr "“[line3]Ne? B-Bunu nereden biliyorsun!?”"
+
+#. ses: savep_iri_0040  (Illya)
+#: セイバーエピローグ.ks:200
+msgctxt "page23.1"
+msgid "“I heard from Raiga. I can give you the details as well if you wish.”"
+msgstr "“Raiga’dan duydum. İstersen ayrıntılarını da anlatabilirim.”"
+
+#: セイバーエピローグ.ks:203
+msgctxt "page24.0"
+msgid "Illya smiles daringly."
+msgstr "Illya cüretkarca gülümsüyor."
+
+#: セイバーエピローグ.ks:204
+msgctxt "page24.1"
+msgid "In contrast to Sakura, Illya and Fuji-nee do not get along well."
+msgstr "Sakura’nın aksine Illya ile Fuji-nee pek iyi anlaşamıyor."
+
+#: セイバーエピローグ.ks:205
+msgctxt "page24.2"
+msgid "And to add, Illya gets really mean when she faces Fuji-nee. That smile right now is like that certain someone."
+msgstr "Üstelik Illya, Fuji-nee’nin karşısında iyice acımasızlaşıyor. Şu anki o gülümsemesi malum birine çok benziyor."
+
+#. ses: savep_iri_0050  (Illya)
+#: セイバーエピローグ.ks:210
+msgctxt "page25.0"
+msgid "“You have until tomorrow to repay me. If you can’t, I’ll just take it away from your allowance.”"
+msgstr "“Bana borcunu ödemek için yarına kadar vaktin var. Ödeyemezsen harçlığından keserim.”"
+
+#. ses: savep_tig_0040  (Taiga)
+#: セイバーエピローグ.ks:215
+msgctxt "page25.1"
+msgid "“……! G-Grandfather told you even that!?”"
+msgstr "“……! D-Dedem bunu bile mi söyledi sana!?”"
+
+#. ses: savep_iri_0060  (Illya)
+#: セイバーエピローグ.ks:219
+msgctxt "page26.0"
+msgid "“Yes, we’re together all noon. Raiga praised me that I’m much cuter than Taiga.”"
+msgstr "“Evet, bütün öğlen birlikteyiz. Raiga beni Taiga’dan çok daha sevimli bulduğunu söyleyip övdü.”"
+
+#. ses: savep_tig_0050  (Taiga)
+#: セイバーエピローグ.ks:226
+msgctxt "page26.1"
+msgid "“Awawawa……! What are you going to do about it, Shirou? This girl’s such a devil! She’ll take over the Fujimura group if you let her be!”"
+msgstr "“Avavava……! Ne yapacağız Shirou? Bu kız tam bir şeytan! Kendi haline bırakırsan Fujimura grubunu ele geçirecek!”"
+
+#: セイバーエピローグ.ks:229
+msgctxt "page27.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバーエピローグ.ks:230
+msgctxt "page27.1"
+msgid "Actually, more than that…"
+msgstr "Aslında ondan da öte…"
+
+#: セイバーエピローグ.ks:231
+msgctxt "page27.2"
+msgid "You were still getting allowances at that age…?"
+msgstr "Bu yaşta hala harçlık mı alıyordun sen…?"
+
+#. ses: savep_iri_0070  (Illya)
+#: セイバーエピローグ.ks:241
+msgctxt "page28.0"
+msgid "“See you, Shirou. You’re going to be back early today, right? Then I’ll be waiting here, so come home right away.”"
+msgstr "“Görüşürüz, Shirou. Bugün erken döneceksin, değil mi? O zaman burada bekliyor olacağım, hemen eve gel.”"
+
+#. ses: savep_shi_0080  (Shirou)
+#: セイバーエピローグ.ks:243
+msgctxt "page28.1"
+msgid "“Yeah, I’ll try. Take care while I’m gone.”"
+msgstr "“Evet, çalışacağım. Ben yokken kendine dikkat et.”"
+
+#. ses: savep_tig_0060  (Taiga)
+#: セイバーエピローグ.ks:248
+msgctxt "page29.0"
+msgid "“…Humph. You might as well live here, you idiot.”"
+msgstr "“…Hıh. İstersen doğrudan burada yaşa, aptal.”"
+
+#: セイバーエピローグ.ks:249
+msgctxt "page29.1"
+msgid "Fuji-nee sulks while hiding behind my back."
+msgstr "Fuji-nee sırtımın arkasına saklanıp somurtuyor."
+
+#. ses: savep_iri_0080  (Illya)
+#: セイバーエピローグ.ks:252
+msgctxt "page29.2"
+msgid "“Yeah, yeah. You should get yourself together too. You can’t cause Shirou trouble outside.”"
+msgstr "“Tamam, tamam. Sen de kendine çekidüzen versen iyi olur. Dışarıda Shirou’nun başına dert açamazsın.”"
+
+#: セイバーエピローグ.ks:255
+msgctxt "page30.0"
+msgid "Illya easily turns aside her remark."
+msgstr "Illya onun lafını kolayca geçiştiriyor."
+
+#: セイバーエピローグ.ks:256
+msgctxt "page30.1"
+msgid "The power relationship must already be at a position where Fuji-nee can’t push back by force."
+msgstr "Güç dengesi artık Fuji-nee’nin zorla bile geri püskürtemeyeceği bir noktaya gelmiş olmalı."
+
+#. ses: savep_tig_0070  (Taiga)
+#: セイバーエピローグ.ks:266
+msgctxt "page31.0"
+msgid "“Then I’ll be going ahead, but don’t walk slow and be late for school.”"
+msgstr "“Ben önden gidiyorum o zaman, ama yavaş yürüyüp okula geç kalma sakın.”"
+
+#: セイバーエピローグ.ks:271
+msgctxt "page31.1"
+msgid "*Brrrrrr* Leaving the sound of exhaust, Fuji-nee disappears like a bullet."
+msgstr "*Brrrrrr* Egzoz sesini ardında bırakan Fuji-nee kurşun gibi gözden kayboluyor."
+
+#: セイバーエピローグ.ks:275
+msgctxt "page32.0"
+msgid "Fuji-nee got her license a month ago."
+msgstr "Fuji-nee bir ay önce ehliyetini aldı."
+
+#: セイバーエピローグ.ks:276
+msgctxt "page32.1"
+msgid "Since then, her tardiness decreased considerably, but she has received another nickname of Rocket Tiger… I mean, Rocket Diver that only she doesn’t know about."
+msgstr "O zamandan beri geç kalmaları epey azaldı ama yalnızca kendisinin bilmediği yeni bir lakap kazandı: Roket Kaplan… yani Roket Dalgıç."
+
+#. ses: savep_shi_0090  (Shirou)
+#: セイバーエピローグ.ks:280
+msgctxt "page33.0"
+msgid "“Phew.”"
+msgstr "“Üff.”"
+
+#: セイバーエピローグ.ks:288
+msgctxt "page33.1"
+msgid "I stretch out and take a deep breath."
+msgstr "Gerinip derin bir nefes alıyorum."
+
+#: セイバーエピローグ.ks:289
+msgctxt "page33.2"
+msgid "Sakura has gone to school already."
+msgstr "Sakura çoktan okula gitti."
+
+#: セイバーエピローグ.ks:290
+msgctxt "page33.3"
+msgid "Seeing how she was eating a large bowl of rice today, it seems she is in real high spirits."
+msgstr "Bugün kocaman bir kase pilavı nasıl yediğine bakılırsa keyfi gerçekten yerinde gibi."
+
+#: セイバーエピローグ.ks:291
+msgctxt "page33.4"
+msgid "Today is the big day for the archery club."
+msgstr "Bugün okçuluk kulübü için büyük gün."
+
+#: セイバーエピローグ.ks:292
+msgctxt "page33.5"
+msgid "Sakura must be enthusiastic to work hard as the co-captain of the archery club."
+msgstr "Sakura, okçuluk kulübünün yardımcı kaptanı olarak çok çalışmak için hevesli olmalı."
+
+#. ses: savep_shi_0100  (Shirou)
+#: セイバーエピローグ.ks:296
+msgctxt "page34.0"
+msgid "“[line4]Well.”"
+msgstr "“[line4]Pekâlâ.”"
+
+#: セイバーエピローグ.ks:298
+msgctxt "page34.1"
+msgid "Let’s go to school."
+msgstr "Okula gidelim."
+
+#: セイバーエピローグ.ks:299
+msgctxt "page34.2"
+msgid "Today is April 7th."
+msgstr "Bugün 7 Nisan."
+
+#: セイバーエピローグ.ks:300
+msgctxt "page34.3"
+msgid "There’s the school entrance ceremony, and the season is past the cold winter and already into spring."
+msgstr "Okul açılış töreni var ve mevsim soğuk kışı geride bırakıp çoktan bahara girdi."
+
+#: セイバーエピローグ.ks:308
+msgctxt "page35.0"
+msgid "It’s been two months since then."
+msgstr "O günden bu yana iki ay geçti."
+
+#: セイバーエピローグ.ks:309
+msgctxt "page35.1"
+msgid "It feels like a lot has changed since she has gone away, but I think the changes are trivial."
+msgstr "O gittiğinden beri çok şey değişmiş gibi geliyor ama bence bu değişiklikler önemsiz."
+
+#: セイバーエピローグ.ks:313
+msgctxt "page36.0"
+msgid "Winter ended and spring came."
+msgstr "Kış bitti ve bahar geldi."
+
+#: セイバーエピローグ.ks:314
+msgctxt "page36.1"
+msgid "That’s all that’s changed."
+msgstr "Değişen tek şey bu."
+
+#: セイバーエピローグ.ks:315
+msgctxt "page36.2"
+msgid "I feel like I’ve grown up a bit, but it’s not like that caused me to be any different."
+msgstr "Biraz büyümüş gibi hissediyorum ama bu beni farklı biri yapmış değil."
+
+#: セイバーエピローグ.ks:317
+msgctxt "page36.3"
+msgid "So not much has changed."
+msgstr "Yani pek bir şey değişmedi."
+
+#: セイバーエピローグ.ks:318
+msgctxt "page36.4"
+msgid "Emiya Shirou is clumsily running after Kiritsugu as usual."
+msgstr "Emiya Shirou, her zamanki gibi sakarca Kiritsugu’nun peşinden koşuyor."
+
+#. ses: savep_rin_0000  (Rin)
+#: セイバーエピローグ.ks:327
+msgctxt "page37.0"
+msgid "“Good morning, Emiya-kun. It’s unexpected to see you in the morning.”"
+msgstr "“Günaydın, Emiya-kun. Seni sabah vakti görmek beklenmedik oldu.”"
+
+#. ses: savep_shi_0110  (Shirou)
+#: セイバーエピローグ.ks:329
+msgctxt "page37.1"
+msgid "“Hey. It sure is a good day today, Tohsaka.”"
+msgstr "“Selam. Bugün hava gerçekten güzel, Tohsaka.”"
+
+#: セイバーエピローグ.ks:330
+msgctxt "page37.2"
+msgid "I raise my hand and greet her."
+msgstr "Elimi kaldırıp onu selamlıyorum."
+
+#. ses: savep_shi_0120  (Shirou)
+#: セイバーエピローグ.ks:334
+msgctxt "page38.0"
+msgid "“But is it really unexpected? We’re barely missing each other recently."
+msgstr "“Ama gerçekten beklenmedik mi? Son zamanlarda birbirimizi kıl payı kaçırıyoruz."
+
+#. ses: savep_shi_0130  (Shirou)
+#: セイバーエピローグ.ks:336
+msgctxt "page38.1"
+msgid "Well, I certainly didn’t come across you too many times before.”"
+msgstr "Gerçi daha önce seninle pek sık karşılaşmadığım doğru.”"
+
+#. ses: savep_rin_0010  (Rin)
+#: セイバーエピローグ.ks:339
+msgctxt "page38.2"
+msgid "“…Come across?”"
+msgstr "“…Karşılaşmak mı?”"
+
+#: セイバーエピローグ.ks:342
+msgctxt "page39.0"
+msgid "Tohsaka glares at me as if unhappy about something."
+msgstr "Tohsaka bir şeyden hoşnut kalmamış gibi bana ters ters bakıyor."
+
+#: セイバーエピローグ.ks:343
+msgctxt "page39.1"
+msgid "I don’t think it’s good to send an aura of enmity first thing in the morning."
+msgstr "Sabahın köründe düşmanlık aurası yaymak pek iyi değil bence."
+
+#. ses: savep_shi_0140  (Shirou)
+#: セイバーエピローグ.ks:347
+msgctxt "page40.0"
+msgid "“Tohsaka, did you change the time you leave your house? You came later before, right? You came at a time that wasn’t too late or too early.”"
+msgstr "“Tohsaka, evden çıkma saatini mi değiştirdin? Eskiden daha geç gelirdin, değil mi? Ne çok geç ne de çok erken olan bir saatte gelirdin.”"
+
+#. ses: savep_rin_0020  (Rin)
+#: セイバーエピローグ.ks:352
+msgctxt "page41.0"
+msgid "“That’s not true. I bet it’s only coincidence that we didn’t see each other until now."
+msgstr "“Öyle bir şey yok. Eminim şimdiye kadar birbirimizi görmememiz sadece tesadüftür."
+
+#. ses: savep_rin_0030  (Rin)
+#: セイバーエピローグ.ks:354
+msgctxt "page41.1"
+msgid "Do you know? My house and your house are in the exact opposite locations. So if we get up and go down the hill, it’s only natural that we meet here.”"
+msgstr "Biliyor musun? Benim evimle senin evin tam zıt yönlerde. Yani kalkıp yokuştan aşağı indiğimizde burada karşılaşmamız çok doğal.”"
+
+#. ses: savep_shi_0150  (Shirou)
+#: セイバーエピローグ.ks:358
+msgctxt "page42.0"
+msgid "“[line3]Oh."
+msgstr "“[line3]Oh."
+
+#. ses: savep_shi_0160  (Shirou)
+#: セイバーエピローグ.ks:360
+msgctxt "page42.1"
+msgid "That’s the first time I’ve heard that. I see, that would certainly[line3]”"
+msgstr "Bunu ilk kez duyuyorum. Anlıyorum, o zaman elbette[line3]”"
+
+#: セイバーエピローグ.ks:363
+msgctxt "page42.2"
+msgid "…Wait, hold on."
+msgstr "…Bekle, bir saniye."
+
+#: セイバーエピローグ.ks:364
+msgctxt "page42.3"
+msgid "That’s only if we do the same things around the same time."
+msgstr "Bu ancak aynı saatlerde aynı şeyleri yapıyorsak geçerli."
+
+#: セイバーエピローグ.ks:365
+msgctxt "page42.4"
+msgid "For Tohsaka to come to this intersection at this time, she would have to get up at six."
+msgstr "Tohsaka’nın bu saatte bu kavşağa gelmesi için altıda kalkması gerekir."
+
+#: セイバーエピローグ.ks:366
+msgctxt "page42.5"
+msgid "But that’s…"
+msgstr "Ama bu…"
+
+#. ses: savep_shi_0170  (Shirou)
+#: セイバーエピローグ.ks:370
+msgctxt "page43.0"
+msgid "“Tohsaka, you’re not sleepy?”"
+msgstr "“Tohsaka, uykulu değil misin?”"
+
+#: セイバーエピローグ.ks:371
+msgctxt "page43.1"
+msgid "I ask her directly."
+msgstr "Doğrudan soruyorum."
+
+#. ses: savep_rin_0040  (Rin)
+#: セイバーエピローグ.ks:378
+msgctxt "page44.0"
+msgid "“…What do you mean by that? I’m not sleepy nor pushing myself."
+msgstr "“…Ne demek istiyorsun? Ne uykuluyum ne de kendimi zorluyorum."
+
+#. ses: savep_rin_0050  (Rin)
+#: セイバーエピローグ.ks:380
+msgctxt "page44.1"
+msgid "Why do you ask such a thing?”"
+msgstr "Neden böyle bir şey sordun?”"
+
+#. ses: savep_shi_0180  (Shirou)
+#: セイバーエピローグ.ks:384
+msgctxt "page45.0"
+msgid "“Well, you weren’t a morning person."
+msgstr "“Şey, sabah insanı değildin de ondan."
+
+#. ses: savep_shi_0190  (Shirou)
+#: セイバーエピローグ.ks:386
+msgctxt "page45.1"
+msgid "You’ll unmask your true self if you go to school with lack of sleep. It’ll be terrible if you fall asleep during class."
+msgstr "Uykusuz halde okula gidersen gerçek yüzün ortaya çıkar. Derste uyuyakalırsan fena olur."
+
+#. ses: savep_shi_0200  (Shirou)
+#: セイバーエピローグ.ks:388
+msgctxt "page45.2"
+msgid "I bet you’ll rage around with a face like an awakened demon if someone tries to wake you up.”"
+msgstr "Eminim biri seni uyandırmaya çalışırsa uyanmış bir iblis gibi surat asıp etrafa saldırırsın.”"
+
+#: セイバーエピローグ.ks:389
+msgctxt "page45.3"
+msgid "Like “I will kill all that disturbs my sleep” kind of thing."
+msgstr "Sanki “Uykumu bölen herkesi öldüreceğim” der gibi bir şey."
+
+#. ses: savep_rin_0060  (Rin)
+#: セイバーエピローグ.ks:394
+msgctxt "page46.0"
+msgid "“I-I won’t do such a thing! I won’t make such a mistake just by waking up 30 minutes early!”"
+msgstr "“Ö-Öyle bir şey yapmam! Sırf 30 dakika erken kalktım diye böyle bir hata yapacak değilim!”"
+
+#. ses: savep_shi_0210  (Shirou)
+#: セイバーエピローグ.ks:396
+msgctxt "page46.1"
+msgid "“See. You did wake up early.”"
+msgstr "“Bak işte. Erken kalkmışsın.”"
+
+#. ses: savep_rin_0070  (Rin)
+#: セイバーエピローグ.ks:403
+msgctxt "page47.0"
+msgid "“[line4]!"
+msgstr "“[line4]!"
+
+#. ses: savep_rin_0080  (Rin)
+#: セイバーエピローグ.ks:405
+msgctxt "page47.1"
+msgid "Geez, quit worrying about when other people get up. If you have time to inquire about such boring things, just go to school!”"
+msgstr "Off, başkalarının saat kaçta kalktığını dert etmeyi bırak. Böyle sıkıcı şeyleri sorgulayacak vaktin varsa doğruca okula git!”"
+
+#: セイバーエピローグ.ks:408
+msgctxt "page47.2"
+msgid "Tohsaka gets angry while looking away."
+msgstr "Tohsaka başını başka yöne çevirip sinirleniyor."
+
+#: セイバーエピローグ.ks:409
+msgctxt "page47.3"
+msgid "Her excuse is plausible, so I stop my greeting here and we resume our way to school."
+msgstr "Bahanesi makul görünüyor, bu yüzden selamlaşmayı burada kesip okula doğru yürümeye devam ediyoruz."
+
+#: セイバーエピローグ.ks:427
+msgctxt "page48.0"
+msgid "We go up the hill."
+msgstr "Tepeyi çıkıyoruz."
+
+#: セイバーエピローグ.ks:428
+msgctxt "page48.1"
+msgid "The streets and houses below me have all changed to show the coming of spring."
+msgstr "Aşağıdaki sokaklar ve evler hep baharın gelişini gösterir hale gelmiş."
+
+#: セイバーエピローグ.ks:429
+msgctxt "page48.2"
+msgid "The wind is comfortable, and the cherry blossom flowers flutter down occasionally from the school on top of the hill."
+msgstr "Rüzgar ferahlatıcı, tepedeki okuldan zaman zaman kiraz çiçeği yaprakları süzülerek iniyor."
+
+#: セイバーエピローグ.ks:430
+msgctxt "page48.3"
+msgid "Everything that can be seen and felt is pleasant."
+msgstr "Görülen ve hissedilen her şey hoş."
+
+#. ses: savep_rin_0090  (Rin)
+#: セイバーエピローグ.ks:435
+msgctxt "page49.0"
+msgid "“Do you have work all this week?"
+msgstr "“Bu hafta boyunca hep işin mi var?"
+
+#. ses: savep_rin_0100  (Rin)
+#: セイバーエピローグ.ks:437
+msgctxt "page49.1"
+msgid "…I won’t complain since it’s your time, but don’t you get sick like that?”"
+msgstr "…Senin vaktin olduğu için şikayet etmeyeceğim ama böyle hastalanmıyor musun?”"
+
+#. ses: savep_shi_0220  (Shirou)
+#: セイバーエピローグ.ks:439
+msgctxt "page49.2"
+msgid "“Huh[line3]? No, I got today off."
+msgstr "“Ha[line3]? Hayır, bugün izinliyim."
+
+#. ses: savep_shi_0230  (Shirou)
+#: セイバーエピローグ.ks:441
+msgctxt "page49.3"
+msgid "I heard that the archery club is doing a welcome party for the new members, so I’m thinking of going with Illya.”"
+msgstr "Okçuluk kulübü yeni üyeler için hoş geldin partisi veriyormuş, ben de Illya’yla gitmeyi düşünüyorum.”"
+
+#. ses: savep_rin_0110  (Rin)
+#: セイバーエピローグ.ks:446
+msgctxt "page50.0"
+msgid "“Wow. You have some great guts. You’re a big shot if you’re taking Illya to school with an unconcerned face.”"
+msgstr "“Vay canına. Amma cesaretin varmış. Hiç umursamaz bir yüzle Illya’yı okula götürüyorsan büyük adamsın.”"
+
+#. ses: savep_shi_0240  (Shirou)
+#: セイバーエピローグ.ks:450
+msgctxt "page51.0"
+msgid "“? Is it bad? I think it’ll let Illya kill some time, and it should make her happy.”"
+msgstr "“? Kötü mü ki? Bence Illya biraz vakit öldürür, hem de mutlu olur.”"
+
+#. ses: savep_rin_0120  (Rin)
+#: セイバーエピローグ.ks:453
+msgctxt "page51.1"
+msgid "“It is bad. It’s bad, but I guess I’ll show up as well then. It won’t be boring if Illya’s going to be there, and most of all, I just can’t leave her alone because it’s too dangerous.”"
+msgstr "“Kötü tabii. Kötü ama o zaman ben de uğrarım herhalde. Illya orada olursa sıkıcı olmaz, her şeyden önemlisi fazla tehlikeli olduğu için onu tek başına bırakamam.”"
+
+#: セイバーエピローグ.ks:457
+msgctxt "page52.0"
+msgid "I’m thankful that she says that."
+msgstr "Bunu söylemesine minnettarım."
+
+#: セイバーエピローグ.ks:458
+msgctxt "page52.1"
+msgid "It’s Tohsaka, not Sakura or me, that understands Illya the most."
+msgstr "Illya’yı en iyi anlayan ne Sakura ne de benim; Tohsaka."
+
+#: セイバーエピローグ.ks:459
+msgctxt "page52.2"
+msgid "There’s the fact that she periodically takes care of Illya, but more importantly, Illya and Tohsaka are natural-born magi."
+msgstr "Illya’yla düzenli olarak ilgilenmesinin yanı sıra, daha da önemlisi Illya ve Tohsaka doğuştan büyücüler."
+
+#: セイバーエピローグ.ks:460
+msgctxt "page52.3"
+msgid "I think Tohsaka would be a good teacher for Illya as she doesn’t quite realize what it’s like to live as a magus while hiding that fact."
+msgstr "Bir büyücü olduğunu gizleyerek yaşamanın nasıl bir şey olduğunu henüz pek kavrayamayan Illya için Tohsaka’nın iyi bir öğretmen olacağını düşünüyorum."
+
+#: セイバーエピローグ.ks:464
+msgctxt "page53.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバーエピローグ.ks:465
+msgctxt "page53.1"
+msgid "Thus, things are settling into the way they should be."
+msgstr "Böylece her şey olması gerektiği düzene oturuyor."
+
+#: セイバーエピローグ.ks:466
+msgctxt "page53.2"
+msgid "The damage from the Holy Grail War is almost completely restored by the new priest dispatched by the Church, and our everyday life has returned without problems."
+msgstr "Kutsal Kase Savaşı’nın verdiği hasar Kilise’nin gönderdiği yeni rahip tarafından neredeyse tamamen onarıldı ve günlük hayatımız sorunsuzca geri döndü."
+
+#: セイバーエピローグ.ks:468
+msgctxt "page53.3"
+msgid "There are certainly things that were lost and will not return."
+msgstr "Kaybedilen ve geri dönmeyecek şeyler elbette var."
+
+#: セイバーエピローグ.ks:469
+msgctxt "page53.4"
+msgid "But the wounds have slowly healed and I should be happy about the regrets fading away."
+msgstr "Ama yaralar yavaş yavaş iyileşti ve pişmanlıkların solup gitmesine sevinmeliyim."
+
+#. ses: savep_rin_0130  (Rin)
+#: セイバーエピローグ.ks:476
+msgctxt "page54.0"
+msgid "“[line4]But it was unexpected.”"
+msgstr "“[line4]Ama bu beklenmedikti.”"
+
+#: セイバーエピローグ.ks:478
+msgctxt "page54.1"
+msgid "And then."
+msgstr "Ve sonra."
+
+#: セイバーエピローグ.ks:479
+msgctxt "page54.2"
+msgid "Tohsaka murmurs in a serious tone while looking down at the town below her."
+msgstr "Tohsaka aşağıdaki kasabaya bakarken ciddi bir ses tonuyla mırıldanıyor."
+
+#. ses: savep_shi_0250  (Shirou)
+#: セイバーエピローグ.ks:483
+msgctxt "page55.0"
+msgid "“? What was unexpected?”"
+msgstr "“? Beklenmedik olan ne?”"
+
+#. ses: savep_rin_0140  (Rin)
+#: セイバーエピローグ.ks:486
+msgctxt "page55.1"
+msgid "“…Yeah. I thought you would be more depressed."
+msgstr "“…Evet. Daha çok çökeceğini sanmıştım."
+
+#. ses: savep_rin_0150  (Rin)
+#: セイバーエピローグ.ks:488
+msgctxt "page55.2"
+msgid "I thought you wouldn’t be able to get over it for a while.”"
+msgstr "Bir süre kendini toparlayamazsın diye düşünmüştüm.”"
+
+#: セイバーエピローグ.ks:493
+msgctxt "page56.0"
+msgid "That is about the girl that isn’t here anymore."
+msgstr "Bu, artık burada olmayan o kızla ilgili."
+
+#: セイバーエピローグ.ks:494
+msgctxt "page56.1"
+msgid "It’s been two months since then[line3]it’s about the golden-haired girl that we talk about for the first time since then."
+msgstr "O günden beri iki ay geçti[line3]o zamandan beri altın saçlı kız hakkında ilk kez konuşuyoruz."
+
+#. ses: savep_shi_0260  (Shirou)
+#: セイバーエピローグ.ks:498
+msgctxt "page57.0"
+msgid "“Yeah. That’s what I thought too. I was about to go insane just thinking about the future.”"
+msgstr "“Evet. Ben de öyle sanmıştım. Sırf geleceği düşününce bile delirecek gibi oluyordum.”"
+
+#. ses: savep_rin_0160  (Rin)
+#: セイバーエピローグ.ks:501
+msgctxt "page57.1"
+msgid "“[line3]But it turns out you didn’t change after that. You didn’t even get depressed as you were fine the next day.”"
+msgstr "“[line3]Ama sonrasında hiç değişmediğin ortaya çıktı. Çökmedin bile, ertesi gün gayet iyiydin.”"
+
+#. ses: savep_rin_0170  (Rin)
+#: セイバーエピローグ.ks:506
+msgctxt "page58.0"
+msgid "“…At that time, I wondered if you were really all right. I can’t put this into words real well, but you had the atmosphere of a guy that would die in an accident the next day.”"
+msgstr "“…O zaman gerçekten iyi misin diye merak etmiştim. Bunu kelimelere pek dökemiyorum ama ertesi gün bir kazada ölüp gidecek bir adam havası vardı sende.”"
+
+#. ses: savep_shi_0270  (Shirou)
+#: セイバーエピローグ.ks:510
+msgctxt "page59.0"
+msgid "“What is that? Why would I easily die when I’m doing well?”"
+msgstr "“O da ne demek? Gayet iyiyken neden kolayca öleyim ki?”"
+
+#. ses: savep_rin_0180  (Rin)
+#: セイバーエピローグ.ks:515
+msgctxt "page60.0"
+msgid "“Things like that happen. When people accomplish their lifelong goals by mistake, they can suddenly die."
+msgstr "“Öyle şeyler olur. İnsanlar ömür boyu peşinden koştukları hedeflere yanlışlıkla ulaştıklarında aniden ölebilirler."
+
+#. ses: savep_rin_0190  (Rin)
+#: セイバーエピローグ.ks:517
+msgctxt "page60.1"
+msgid "The instant they think like “Oh, I don’t think I need to live anymore”, cars run into them running red lights and they fall down stairs.”"
+msgstr "“Oh, sanırım artık yaşamama gerek yok” diye düşündükleri an, kırmızı ışıkta geçen arabalar onlara çarpar, merdivenlerden yuvarlanırlar.”"
+
+#: セイバーエピローグ.ks:521
+msgctxt "page61.0"
+msgid "…Okay."
+msgstr "…Pekâlâ."
+
+#: セイバーエピローグ.ks:522
+msgctxt "page61.1"
+msgid "Tohsaka’s metaphor is difficult to understand."
+msgstr "Tohsaka’nın benzetmesini anlamak zor."
+
+#: セイバーエピローグ.ks:523
+msgctxt "page61.2"
+msgid "She might want to say something about peaceful death and going to heaven or something."
+msgstr "Huzurlu bir ölüm ve cennete gitmek gibi bir şeyden söz etmek istiyor olabilir."
+
+#. ses: savep_rin_0200  (Rin)
+#: セイバーエピローグ.ks:528
+msgctxt "page62.0"
+msgid "“So I was worried about that. At times like that, people around you feel more relief if you get really depressed.”"
+msgstr "“O yüzden bunun için endişelenmiştim. Böyle zamanlarda gerçekten çökersen etrafındaki insanlar daha çok rahatlar.”"
+
+#. ses: savep_shi_0280  (Shirou)
+#: セイバーエピローグ.ks:530
+msgctxt "page62.1"
+msgid "“Oh. Then would you have comforted me if I was depressed?”"
+msgstr "“Oh. O zaman çökseydim beni teselli eder miydin?”"
+
+#. ses: savep_rin_0210  (Rin)
+#: セイバーエピローグ.ks:535
+msgctxt "page63.0"
+msgid "“[line3]Of course not. I would have kicked you in the back and made you get over it. I’m just saying that it’s a bit disappointing since I couldn’t do that.”"
+msgstr "“[line3]Elbette hayır. Sırtına bir tekme atıp kendine gelmeni sağlardım. Sadece bunu yapamadığım için biraz hayal kırıklığına uğradım diyorum.”"
+
+#: セイバーエピローグ.ks:537
+msgctxt "page63.1"
+msgid "She looks away in displeasure."
+msgstr "Hoşnutsuzca başını çeviriyor."
+
+#: セイバーエピローグ.ks:538
+msgctxt "page63.2"
+msgid "Her gesture looks so funny that I laugh."
+msgstr "Bu hareketi o kadar komik görünüyor ki gülüyorum."
+
+#. ses: savep_rin_0220  (Rin)
+#: セイバーエピローグ.ks:544
+msgctxt "page64.0"
+msgid "“What? Was it strange?”"
+msgstr "“Ne? Tuhaf mıydı?”"
+
+#. ses: savep_shi_0290  (Shirou)
+#: セイバーエピローグ.ks:546
+msgctxt "page64.1"
+msgid "“No, it was a strict line surely fitting you, so I feel relieved.”"
+msgstr "“Hayır, tam sana yakışan sert bir laftı, o yüzden rahatladım.”"
+
+#: セイバーエピローグ.ks:554
+msgctxt "page65.0"
+msgid "We both walk on looking up at the spring sunlight."
+msgstr "İkimiz de bahar güneşine bakarak yürümeye devam ediyoruz."
+
+#: セイバーエピローグ.ks:555
+msgctxt "page65.1"
+msgid "The hill is long and it looks as if it’ll continue on into the endless blue sky."
+msgstr "Yokuş uzun ve uçsuz bucaksız mavi gökyüzüne doğru uzayıp gidiyormuş gibi görünüyor."
+
+#: セイバーエピローグ.ks:556
+msgctxt "page65.2"
+msgid "And as if saying something trifling…"
+msgstr "Ve sanki önemsiz bir şey söylüyormuş gibi…"
+
+#. ses: savep_rin_0230  (Rin)
+#: セイバーエピローグ.ks:561
+msgctxt "page66.0"
+msgid "“Then you don’t have any regrets? With Saber gone and all?”"
+msgstr "“O halde hiç pişmanlığın yok mu? Saber gittiği ve bütün bunlar olduğu için?”"
+
+#: セイバーエピローグ.ks:563
+msgctxt "page66.1"
+msgid "Tohsaka murmurs while looking up at the sky."
+msgstr "Tohsaka gökyüzüne bakarak mırıldanıyor."
+
+#. ses: savep_shi_0300  (Shirou)
+#: セイバーエピローグ.ks:572
+msgctxt "page67.0"
+msgid "“[line3]No. I probably don’t have any regrets.”"
+msgstr "“[line3]Hayır. Muhtemelen hiç pişmanlığım yok.”"
+
+#: セイバーエピローグ.ks:574
+msgctxt "page67.1"
+msgid "It’s not a bluff, and I say so with a calm state that even surprises me."
+msgstr "Bu bir blöf değil ve bunu kendimi bile şaşırtan bir sakinlikle söylüyorum."
+
+#: セイバーエピローグ.ks:578
+msgctxt "page68.0"
+msgid "There is no regret, and I don’t have anything I forgot to tell her."
+msgstr "Hiç pişmanlık yok ve ona söylemeyi unuttuğum hiçbir şey kalmadı."
+
+#: セイバーエピローグ.ks:579
+msgctxt "page68.1"
+msgid "That parting contained everything."
+msgstr "O ayrılık her şeyi barındırıyordu."
+
+#: セイバーエピローグ.ks:580
+msgctxt "page68.2"
+msgid "What I wanted to do."
+msgstr "Benim yapmak istediklerimi."
+
+#: セイバーエピローグ.ks:581
+msgctxt "page68.3"
+msgid "What she dreamed of."
+msgstr "Onun hayalini kurduğu şeyleri."
+
+#: セイバーエピローグ.ks:582
+msgctxt "page68.4"
+msgid "It was a competition of our determination, and maybe I should have taken her hand and granted her dream."
+msgstr "Bu bizim kararlılıklarımızın bir yarışıydı ve belki de elini tutup hayalini gerçekleştirmeliydim."
+
+#: セイバーエピローグ.ks:586
+msgctxt "page69.0"
+msgid "But[line3]there was something we both felt was beautiful, and we desperately protected it until the very end."
+msgstr "Ama[line3]ikimizin de güzel bulduğu bir şey vardı ve onu sonuna kadar canla başla koruduk."
+
+#: セイバーエピローグ.ks:587
+msgctxt "page69.1"
+msgid "There’s nothing to feel regret about."
+msgstr "Pişmanlık duyacak hiçbir şey yok."
+
+#: セイバーエピローグ.ks:588
+msgctxt "page69.2"
+msgid "As she has properly ended her time…"
+msgstr "O kendi zamanını layıkıyla tamamladığına göre…"
+
+#: セイバーエピローグ.ks:589
+msgctxt "page69.3"
+msgid "I cannot remain in this reminiscence forever."
+msgstr "Ben de sonsuza dek bu anıların içinde kalamam."
+
+#. ses: savep_rin_0240  (Rin)
+#: セイバーエピローグ.ks:595
+msgctxt "page70.0"
+msgid "“…I see. Then you’ve concluded this inside you already."
+msgstr "“…Anlıyorum. O halde bunu kendi içinde çoktan sonuca bağlamışsın."
+
+#. ses: savep_rin_0250  (Rin)
+#: セイバーエピローグ.ks:597
+msgctxt "page70.1"
+msgid "So that’s why you’re not depressed or filling yourself with reminiscence.”"
+msgstr "Demek bu yüzden çökmedin ya da kendini anılara boğmadın.”"
+
+#. ses: savep_shi_0310  (Shirou)
+#: セイバーエピローグ.ks:601
+msgctxt "page71.0"
+msgid "“Yeah. But I still dream about it. I’ll recall her for the rest of my life."
+msgstr "“Evet. Ama hala rüyamda görüyorum. Hayatımın sonuna kadar onu hatırlayacağım."
+
+#. ses: savep_shi_0320  (Shirou)
+#: セイバーエピローグ.ks:603
+msgctxt "page71.1"
+msgid "My memory will fade away someday, and I will forget about her voice and her gestures."
+msgstr "Hafızam bir gün solacak, onun sesini ve hareketlerini unutacağım."
+
+#. ses: savep_shi_0330  (Shirou)
+#: セイバーエピローグ.ks:605
+msgctxt "page71.2"
+msgid "But still[line3]I’ll remember forever that this thing occurred and that I loved Saber.”"
+msgstr "Ama yine de[line3]bunların yaşandığını ve Saber’ı sevdiğimi sonsuza dek hatırlayacağım.”"
+
+#: セイバーエピローグ.ks:611
+msgctxt "page72.0"
+msgid "Tohsaka doesn’t say anything."
+msgstr "Tohsaka hiçbir şey söylemiyor."
+
+#: セイバーエピローグ.ks:612
+msgctxt "page72.1"
+msgid "But for some reason, she looks happy and starts to walk as if she’s skipping."
+msgstr "Ama nedense mutlu görünüyor ve sekerek yürümeye başlıyor."
+
+#. ses: savep_shi_0340  (Shirou)
+#: セイバーエピローグ.ks:616
+msgctxt "page73.0"
+msgid "“What’s going on, Tohsaka? Did something happen to make you hurry?”"
+msgstr "“Ne oluyor, Tohsaka? Acele etmeni gerektirecek bir şey mi oldu?”"
+
+#. ses: savep_rin_0260  (Rin)
+#: セイバーエピローグ.ks:621
+msgctxt "page74.0"
+msgid "“It’s nothing. I just want to get to school quickly."
+msgstr "“Bir şey yok. Sadece okula çabuk varmak istiyorum."
+
+#. ses: savep_rin_0270  (Rin)
+#: セイバーエピローグ.ks:623
+msgctxt "page74.1"
+msgid "So let’s hurry! I’ll leave you behind if you’re slow!”"
+msgstr "Hadi acele edelim! Yavaş kalırsan seni geride bırakırım!”"
+
+#: セイバーエピローグ.ks:626
+msgctxt "page74.2"
+msgid "Turning around, Tohsaka starts running up the hill."
+msgstr "Arkasını dönen Tohsaka yokuş yukarı koşmaya başlıyor."
+
+#. ses: savep_shi_0350  (Shirou)
+#: セイバーエピローグ.ks:631
+msgctxt "page75.0"
+msgid "“[line3]What is she doing? Pushing herself when she’s not a morning person…”"
+msgstr "“[line3]Ne yapıyor bu? Sabah insanı değilken kendini zorluyor…”"
+
+#: セイバーエピローグ.ks:633
+msgctxt "page75.1"
+msgid "Grumbling, I throw the bag over my shoulder and start to run."
+msgstr "Söylenerek çantamı omzuma atıp koşmaya başlıyorum."
+
+#: セイバーエピローグ.ks:634
+msgctxt "page75.2"
+msgid "It’s still 7:30."
+msgstr "Saat henüz 7:30."
+
+#: セイバーエピローグ.ks:635
+msgctxt "page75.3"
+msgid "It’s too early a time for a student not involved in any club activities, but I guess there’s nothing wrong with being early."
+msgstr "Herhangi bir kulüp faaliyetine katılmayan bir öğrenci için fazlasıyla erken bir saat ama erken gitmenin de bir zararı yok sanırım."
+
+#: セイバーエピローグ.ks:639
+msgctxt "page76.0"
+msgid "Running up the road that seems to go up into the sky, I reach the school earlier than usual."
+msgstr "Gökyüzüne doğru yükseliyormuş gibi görünen yoldan koşarak okula normalden daha erken varıyorum."
+
+#: セイバーエピローグ.ks:643
+msgctxt "page77.0"
+msgid "Today is the day the new year starts."
+msgstr "Bugün yeni yılın başladığı gün."
+
+#: セイバーエピローグ.ks:644
+msgctxt "page77.1"
+msgid "If I am to celebrate it, I have to shake off my old memories and hurry up."
+msgstr "Onu kutlayacaksam eski anıları üzerimden silkeleyip acele etmeliyim."
+
+#: セイバーエピローグ.ks:646
+msgctxt "page77.2"
+msgid "Traces will never go away."
+msgstr "İzler asla silinmeyecek."
+
+#: セイバーエピローグ.ks:647
+msgctxt "page77.3"
+msgid "Even if I almost cry from the vacancy hitting my heart."
+msgstr "Kalbime çöken boşluktan neredeyse ağlayacak olsam bile."
+
+#: セイバーエピローグ.ks:663
+msgctxt "page78.0"
+msgid "[align anchor=center indent=true indentOffset=1 text=\"[line3]Blue sky is in the distance.\" textForLength=\"[line3]Yet, I cannot grab it even if I reach out with my hands.\"]"
+msgstr "[align anchor=center indent=true indentOffset=1 text=\"[line3]Uzaklarda mavi gökyüzü var.\" textForLength=\"[line3]Yine de ellerimi uzatsam bile ona uzanamıyorum.\"]"
+
+#: セイバーエピローグ.ks:664
+msgctxt "page78.1"
+msgid "It feels so close."
+msgstr "Çok yakın hissediliyor."
+
+#: セイバーエピローグ.ks:665
+msgctxt "page78.2"
+msgid "Yet, I cannot grab it even if I reach out with my hands."
+msgstr "Yine de ellerimi uzatsam bile ona dokunamıyorum."
+
+#: セイバーエピローグ.ks:669
+msgctxt "page79.0"
+msgid "I looked up at the stars before."
+msgstr "Daha önce yıldızlara bakmıştım."
+
+#: セイバーエピローグ.ks:670
+msgctxt "page79.1"
+msgid "The stars that I cannot reach and the wishes that will not be granted."
+msgstr "Ulaşamadığım yıldızlar ve gerçekleşmeyecek dilekler."
+
+#: セイバーエピローグ.ks:671
+msgctxt "page79.2"
+msgid "There is nothing we have been able to leave behind for each other."
+msgstr "Birbirimize geride bırakabildiğimiz hiçbir şey yok."
+
+#: セイバーエピローグ.ks:672
+msgctxt "page79.3"
+msgid "Therefore, traces and memories will disappear someday."
+msgstr "Bu yüzden izler ve anılar bir gün silinip gidecek."
+
+#: セイバーエピローグ.ks:673
+msgctxt "page79.4"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバーエピローグ.ks:674
+msgctxt "page79.5"
+msgid "But still…"
+msgstr "Yine de…"
+
+#: セイバーエピローグ.ks:675
+msgctxt "page79.6"
+msgid "Even if it will not reach her, there should be something that will remain in our hearts."
+msgstr "Ona ulaşmasa bile, kalplerimizde kalacak bir şey olmalı."
+
+#: セイバーエピローグ.ks:679
+msgctxt "page80.0"
+msgid "There is nothing that remains in our hands, but we lived the same time and looked up at the same things."
+msgstr "Ellerimizde kalan hiçbir şey yok ama aynı zamanı yaşadık ve aynı şeylere baktık."
+
+#: セイバーエピローグ.ks:680
+msgctxt "page80.1"
+msgid "If I can remember that[line3]I can believe that we can be together even if we are far apart."
+msgstr "Bunu hatırlayabilirsem[line3]çok uzaklarda olsak bile birlikte olabileceğimize inanabilirim."
+
+#: セイバーエピローグ.ks:682
+msgctxt "page80.2"
+msgid "I can assent that as there are things that will go away, there are also things that will not go away."
+msgstr "Gidecek şeyler olduğu gibi, gitmeyecek şeyler de olduğunu kabul edebilirim."
+
+#: セイバーエピローグ.ks:686
+msgctxt "page81.0"
+msgid "That is why I will keep running for now."
+msgstr "İşte bu yüzden şimdilik koşmaya devam edeceğim."
+
+#: セイバーエピローグ.ks:687
+msgctxt "page81.1"
+msgid "If I aim for the distance, there should come a day when I will be able to reach out to what I have been aiming for."
+msgstr "Uzakları hedeflersem, bir gün hedeflediğim şeye uzanabileceğim gün de gelecektir."
+
+#: セイバーエピローグ.ks:695
+msgctxt "page82.0"
+msgid "[line3]Winter has passed and it is spring, the season of new beginnings."
+msgstr "[line3]Kış geçti ve artık yeni başlangıçların mevsimi olan bahar geldi."
+
+#: セイバーエピローグ.ks:696
+msgctxt "page82.1"
+msgid "Under the blue sky that she has also seen, I keep running up the hill."
+msgstr "Onun da gördüğü mavi gökyüzünün altında, yokuş yukarı koşmaya devam ediyorum."
+
+#: セイバーエピローグ.ks:713
+msgctxt "page83.0"
+msgid "[line4]The battle has ended."
+msgstr "[line4]Savaş sona erdi."
+
+#: セイバーエピローグ.ks:714
+msgctxt "page83.1"
+msgid "Her last battleground, the battle that was fought between the split halves of her country, ended with the king’s victory."
+msgstr "Onun son savaş alanı, ülkesinin ikiye bölünmüş yarısı arasında yapılan savaş, kralın zaferiyle sonuçlandı."
+
+#. ses: savep_ved_0000  (ved)
+#: セイバーエピローグ.ks:733
+msgctxt "page84.0"
+msgid "“Haa, haa, haa, ha[line4]!”"
+msgstr "“Haa, haa, haa, ha[line4]!”"
+
+#: セイバーエピローグ.ks:735
+msgctxt "page84.1"
+msgid "The knight is running."
+msgstr "Şövalye koşuyor."
+
+#: セイバーエピローグ.ks:736
+msgctxt "page84.2"
+msgid "The battle has ended, the bloody red sun has already set, and the darkness of the night is already ruling over the battlefield."
+msgstr "Savaş sona erdi, kan kızılı güneş çoktan battı ve gecenin karanlığı savaş alanına hükmediyor."
+
+#: セイバーエピローグ.ks:737
+msgctxt "page84.3"
+msgid "The hill, covered with corpses, is filled with curses, crying out to try to take the survivors with them."
+msgstr "Cesetlerle kaplı tepe, hayatta kalanları da yanlarında götürmek için haykıran lanetlerle dolu."
+
+#: セイバーエピローグ.ks:741
+msgctxt "page85.0"
+msgid "Through it all, the knight runs panting."
+msgstr "Tüm bunların içinden şövalye nefes nefese koşuyor."
+
+#: セイバーエピローグ.ks:743
+msgctxt "page85.1"
+msgid "A rein is in the knight’s hand, and the wounded white horse earnestly follows him."
+msgstr "Şövalyenin elinde bir dizgin var ve yaralı beyaz at onu canla başla takip ediyor."
+
+#: セイバーエピローグ.ks:745
+msgctxt "page85.2"
+msgid "The only survivors are this knight and this horse."
+msgstr "Hayatta kalanlar yalnızca bu şövalye ve bu at."
+
+#: セイバーエピローグ.ks:746
+msgctxt "page85.3"
+msgid "And this one king that is lying on the white horse’s back."
+msgstr "Ve bir de beyaz atın sırtında yatan bu tek kral."
+
+#. ses: savep_ved_0010  (ved)
+#: セイバーエピローグ.ks:752
+msgctxt "page86.0"
+msgid "“Your highness…! King Arthur, please come this way[line4]!”"
+msgstr "“Majesteleri…! Kral Arthur, lütfen bu taraftan[line4]!”"
+
+#: セイバーエピローグ.ks:754
+msgctxt "page86.1"
+msgid "He must be wounded himself, but the knight runs through the battlefield with all his energy."
+msgstr "Kendisi de yaralı olmalı ama şövalye tüm enerjisiyle savaş alanından koşarak geçiyor."
+
+#: セイバーエピローグ.ks:755
+msgctxt "page86.2"
+msgid "The king he is serving is on the verge of death."
+msgstr "Hizmet ettiği kral ölümün eşiğinde."
+
+#: セイバーエピローグ.ks:756
+msgctxt "page86.3"
+msgid "The king has defeated the enemy’s king in personal combat, but the king received a fatal wound as well."
+msgstr "Kral düşman kralı birebir dövüşte yendi ama kendisi de ölümcül bir yara aldı."
+
+#: セイバーエピローグ.ks:757
+msgctxt "page86.4"
+msgid "The wound is fatal even in the knight’s eyes."
+msgstr "Yara şövalyenin gözünde bile ölümcül."
+
+#: セイバーエピローグ.ks:758
+msgctxt "page86.5"
+msgid "The king that they have served will soon reach death."
+msgstr "Hizmet ettikleri kral yakında ölüme ulaşacak."
+
+#. ses: savep_ved_0020  (ved)
+#: セイバーエピローグ.ks:763
+msgctxt "page87.0"
+msgid "“Please get a hold of yourself…! If we reach that forest, we shall certainly…!”"
+msgstr "“Lütfen dayanın…! Şu ormana ulaşabilirsek kesinlikle…!”"
+
+#: セイバーエピローグ.ks:765
+msgctxt "page87.1"
+msgid "He desperately calls out."
+msgstr "Çaresizce sesleniyor."
+
+#: セイバーエピローグ.ks:767
+msgctxt "page87.2"
+msgid "[line3]Or possibly, the knight might have really believed it."
+msgstr "[line3]Ya da belki şövalye buna gerçekten inanmış olabilir."
+
+#: セイバーエピローグ.ks:769
+msgctxt "page87.3"
+msgid "That their king is immortal."
+msgstr "Krallarının ölümsüz olduğuna."
+
+#: セイバーエピローグ.ks:770
+msgctxt "page87.4"
+msgid "That as long as the guidance of the holy sword is there, the king would never die."
+msgstr "Kutsal kılıcın rehberliği orada olduğu sürece kralın asla ölmeyeceğine."
+
+#. ses: savep_ved_0030  (ved)
+#: セイバーエピローグ.ks:776
+msgctxt "page88.0"
+msgid "“Haa[line4]Haa, haa, haa, ha[line4]!”"
+msgstr "“Haa[line4]Haa, haa, haa, ha[line4]!”"
+
+#: セイバーエピローグ.ks:778
+msgctxt "page88.1"
+msgid "He breathes hard, passes over mountains of corpses, and heads for the forest that is not covered in blood."
+msgstr "Güçlükle nefes alıyor, ceset dağlarını aşıyor ve kana bulanmamış ormana doğru yöneliyor."
+
+#: セイバーエピローグ.ks:779
+msgctxt "page88.2"
+msgid "He knew of the king’s immortality."
+msgstr "Kralın ölümsüzlüğünü biliyordu."
+
+#: セイバーエピローグ.ks:780
+msgctxt "page88.3"
+msgid "Therefore, he believes that the king’s wound will heal if he escapes this cursed battlefield and makes it to a pure place."
+msgstr "Bu yüzden bu lanetli savaş alanından kaçıp saf bir yere ulaşırlarsa kralın yarasının iyileşeceğine inanıyor."
+
+#: セイバーエピローグ.ks:784
+msgctxt "page89.0"
+msgid "No[line3]he could only believe so."
+msgstr "Hayır[line3]sadece buna inanabiliyordu."
+
+#: セイバーエピローグ.ks:786
+msgctxt "page89.1"
+msgid "He believed his own king, unlike the other knights."
+msgstr "Diğer şövalyelerin aksine, kendi kralına inanıyordu."
+
+#: セイバーエピローグ.ks:787
+msgctxt "page89.2"
+msgid "The king was isolated in the Court, alienated by the knights, and was feared by the people."
+msgstr "Kral Saray’da yalnız bırakılmış, şövalyeler tarafından dışlanmış ve halk tarafından korkulan biri olmuştu."
+
+#: セイバーエピローグ.ks:788
+msgctxt "page89.3"
+msgid "But the king did not show emotion even in such a situation and always stayed as an ideal, and the knight felt pride in his young king."
+msgstr "Ama kral böyle bir durumda bile duygu göstermedi ve her zaman bir ideal olarak kaldı; şövalye ise genç kralıyla gurur duyuyordu."
+
+#: セイバーエピローグ.ks:792
+msgctxt "page90.0"
+msgid "He did not serve his country."
+msgstr "O, ülkesine hizmet etmiyordu."
+
+#: セイバーエピローグ.ks:794
+msgctxt "page90.1"
+msgid "He had entrusted his sword, struggled to be of power, and made his way to be a personal guard of the king as a young man because it was this king."
+msgstr "Kılıcını emanet etmiş, güç kazanmak için çabalamış ve genç yaşta kralın şahsi muhafızı olmayı başarmıştı; sırf bu kral olduğu için."
+
+#: セイバーエピローグ.ks:796
+msgctxt "page90.2"
+msgid "The masked king."
+msgstr "Maskeli kral."
+
+#: セイバーエピローグ.ks:797
+msgctxt "page90.3"
+msgid "The boy who tried to allow no personal feelings and to be fair."
+msgstr "Hiçbir kişisel duyguya izin vermemeye ve adil olmaya çalışan çocuk."
+
+#: セイバーエピローグ.ks:798
+msgctxt "page90.4"
+msgid "He might have hoped to be able to see the king’s true face if he went near the king."
+msgstr "Kralın yakınına giderse onun gerçek yüzünü görebilmeyi ummuş olabilirdi."
+
+#: セイバーエピローグ.ks:802
+msgctxt "page91.0"
+msgid "He just wanted to see the king’s true expressions."
+msgstr "Sadece kralın gerçek ifadelerini görmek istiyordu."
+
+#: セイバーエピローグ.ks:803
+msgctxt "page91.1"
+msgid "Not the face he puts on during battle or in the castle, but a real smiling face of a human."
+msgstr "Savaşta ya da kalede takındığı yüzü değil, bir insanın gerçek gülümseyen yüzünü."
+
+#: セイバーエピローグ.ks:804
+msgctxt "page91.2"
+msgid "It should appear in the Court when he has been released from his duties."
+msgstr "Görevlerinden azat edildiğinde Saray’da ortaya çıkmalıydı bu yüz."
+
+#: セイバーエピローグ.ks:805
+msgctxt "page91.3"
+msgid "No matter how perfect a king is, he cannot strain his mind twenty-four hours a day."
+msgstr "Bir kral ne kadar kusursuz olursa olsun, zihnini günün yirmi dört saati gergin tutamazdı."
+
+#: セイバーエピローグ.ks:809
+msgctxt "page92.0"
+msgid "But that thinking proved wrong."
+msgstr "Ama o düşüncesi yanlış çıktı."
+
+#: セイバーエピローグ.ks:810
+msgctxt "page92.1"
+msgid "The only thing he found out was the truth contrary to his expectation."
+msgstr "Öğrendiği tek şey beklentisinin tam tersi olan gerçekti."
+
+#: セイバーエピローグ.ks:811
+msgctxt "page92.2"
+msgid "He has made it to the rank of Imperial Guard and was able to guard beside the king."
+msgstr "Kraliyet Muhafızı rütbesine kadar yükselmiş ve kralın yanında nöbet tutabilmişti."
+
+#: セイバーエピローグ.ks:812
+msgctxt "page92.3"
+msgid "He has guarded the king closer than any other knights and kept watch on the king’s behaviors."
+msgstr "Kralı diğer tüm şövalyelerden daha yakından korumuş ve kralın davranışlarını gözlemlemişti."
+
+#: セイバーエピローグ.ks:814
+msgctxt "page92.4"
+msgid "But still, it did not happen even once."
+msgstr "Ama yine de bir kez bile olmadı."
+
+#: セイバーエピローグ.ks:816
+msgctxt "page92.5"
+msgid "His king never smiled."
+msgstr "Kralı bir kez bile gülümsemedi."
+
+#. ses: savep_ved_0040  (ved)
+#: セイバーエピローグ.ks:822
+msgctxt "page93.0"
+msgid "“Haa[line4]Haa, haa, haa[line4]!”"
+msgstr "“Haa[line4]Haa, haa, haa[line4]!”"
+
+#: セイバーエピローグ.ks:824
+msgctxt "page93.1"
+msgid "Since when did he feel anger toward it?"
+msgstr "Ne zamandan beri buna öfke duyuyordu?"
+
+#: セイバーエピローグ.ks:825
+msgctxt "page93.2"
+msgid "The king has accomplished so many great deeds and has accrued much glory."
+msgstr "Kral pek çok büyük iş başarmış ve büyük bir şan kazanmıştı."
+
+#: セイバーエピローグ.ks:826
+msgctxt "page93.3"
+msgid "But in fact, the king never showed a peaceful face."
+msgstr "Ama gerçekte, kral bir kez bile huzurlu bir yüz göstermemişti."
+
+#: セイバーエピローグ.ks:828
+msgctxt "page93.4"
+msgid "He could not approve of that fact."
+msgstr "Bu gerçeği kabullenemiyordu."
+
+#: セイバーエピローグ.ks:829
+msgctxt "page93.5"
+msgid "He wanted to believe such a thing should not be allowed."
+msgstr "Böyle bir şeye izin verilmemesi gerektiğine inanmak istiyordu."
+
+#: セイバーエピローグ.ks:831
+msgctxt "page93.6"
+msgid "That is why he wished for his king to be awarded the light."
+msgstr "İşte bu yüzden kralının ışıkla ödüllendirilmesini diledi."
+
+#: セイバーエピローグ.ks:835
+msgctxt "page94.0"
+msgid "But he has yet to accomplish that."
+msgstr "Ama bunu henüz başaramadı."
+
+#: セイバーエピローグ.ks:836
+msgctxt "page94.1"
+msgid "The king is still isolated."
+msgstr "Kral hala yalnız."
+
+#: セイバーエピローグ.ks:837
+msgctxt "page94.2"
+msgid "That is why the knight continuously did not approve of the king’s death."
+msgstr "İşte bu yüzden şövalye kralın ölümünü bir türlü kabullenmiyordu."
+
+#: セイバーエピローグ.ks:839
+msgctxt "page94.3"
+msgid "He cannot end it here."
+msgstr "Burada bitiremezdi."
+
+#: セイバーエピローグ.ks:840
+msgctxt "page94.4"
+msgid "He thinks that this great king is not rewarded enough for his actions."
+msgstr "Bu büyük kralın yaptıklarının karşılığını yeterince almadığını düşünüyordu."
+
+#. ses: savep_ved_0050  (ved)
+#: セイバーエピローグ.ks:848
+msgctxt "page95.0"
+msgid "“Your highness, please stay here. I shall go get someone right away.”"
+msgstr "“Majesteleri, lütfen burada kalın. Hemen birilerini getirmeye gideceğim.”"
+
+#: セイバーエピローグ.ks:854
+msgctxt "page95.1"
+msgid "In the forest he reaches, the knight lays the king by a large tree."
+msgstr "Ulaştığı ormanda şövalye, kralı büyük bir ağacın dibine yatırıyor."
+
+#: セイバーエピローグ.ks:855
+msgctxt "page95.2"
+msgid "The situation is a race against time."
+msgstr "Durum zamana karşı bir yarış."
+
+#: セイバーエピローグ.ks:856
+msgctxt "page95.3"
+msgid "It takes half a day no matter how much he hurries to go to the port where his own army is left."
+msgstr "Ne kadar acele ederse etsin kendi ordusunun kaldığı limana gitmek yarım gün sürer."
+
+#: セイバーエピローグ.ks:857
+msgctxt "page95.4"
+msgid "Anyone with eyes should be able to tell if the king’s life will last till the morning or not."
+msgstr "Gözleri olan herkes kralın ömrünün sabaha kadar yetip yetmeyeceğini anlayabilir."
+
+#. ses: savep_ved_0060  (ved)
+#: セイバーエピローグ.ks:862
+msgctxt "page96.0"
+msgid "“Please endure until then. I shall certainly bring our troops here.”"
+msgstr "“Lütfen o zamana kadar dayanın. Birliklerimizi kesinlikle buraya getireceğim.”"
+
+#: セイバーエピローグ.ks:865
+msgctxt "page96.1"
+msgid "He salutes the unconscious king and runs to his white horse."
+msgstr "Bilinci kapalı kralı selamlıyor ve beyaz atına doğru koşuyor."
+
+#. ses: savep_sav_0000  (sav)
+#: セイバーエピローグ.ks:869
+msgctxt "page96.2"
+msgid "“[line4]Bedivere”"
+msgstr "“[line4]Bedivere”"
+
+#: セイバーエピローグ.ks:872
+msgctxt "page96.3"
+msgid "Before that."
+msgstr "Tam ondan önce."
+
+#: セイバーエピローグ.ks:873
+msgctxt "page96.4"
+msgid "The king that should have been unconscious calls out his name."
+msgstr "Bilinci kapalı olması gereken kral onun adını sesleniyor."
+
+#. ses: savep_ved_0070  (ved)
+#: セイバーエピローグ.ks:882
+msgctxt "page97.0"
+msgid "“Your highness!? Have you regained your consciousness…!?”"
+msgstr "“Majesteleri!? Bilinciniz yerine mi geldi…!?”"
+
+#. ses: savep_sav_0010  (sav)
+#: セイバーエピローグ.ks:884
+msgctxt "page97.1"
+msgid "“…Yes. I was having a dream.”"
+msgstr "“…Evet. Bir rüya görüyordum.”"
+
+#: セイバーエピローグ.ks:886
+msgctxt "page97.2"
+msgid "A faint voice."
+msgstr "Cılız bir ses."
+
+#: セイバーエピローグ.ks:887
+msgctxt "page97.3"
+msgid "But that voice[line3]seems warm to the knight."
+msgstr "Ama o ses[line3]şövalyeye sıcak geliyor."
+
+#. ses: savep_ved_0080  (ved)
+#: セイバーエピローグ.ks:899
+msgctxt "page98.0"
+msgid "“A dream…?”"
+msgstr "“Bir rüya mı…?”"
+
+#: セイバーエピローグ.ks:901
+msgctxt "page98.1"
+msgid "He calls out as if to search."
+msgstr "Yoklarcasına sesleniyor."
+
+#: セイバーエピローグ.ks:902
+msgctxt "page98.2"
+msgid "The king’s consciousness is not certain. He shall go back into the darkness unless he replies so."
+msgstr "Kralın bilinci net değil. Böyle karşılık vermezse yeniden karanlığa dönecek."
+
+#. ses: savep_sav_0020  (sav)
+#: セイバーエピローグ.ks:905
+msgctxt "page98.3"
+msgid "“Yes. I have not seen many dreams, so I had a valuable experience.”"
+msgstr "“Evet. Pek fazla rüya görmedim, bu yüzden değerli bir deneyim oldu.”"
+
+#. ses: savep_ved_0090  (ved)
+#: セイバーエピローグ.ks:908
+msgctxt "page98.4"
+msgid "“…That is great. Then please be at ease and rest. I shall go get the troops in that time.”"
+msgstr "“…Bu harika. Öyleyse lütfen rahatlayın ve dinlenin. Ben de o sırada birlikleri getirmeye gideyim.”"
+
+#. ses: savep_sav_0030  (sav)
+#: セイバーエピローグ.ks:916
+msgctxt "page99.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバーエピローグ.ks:918
+msgctxt "page99.1"
+msgid "A gasping sound."
+msgstr "Hafif bir soluk sesi."
+
+#: セイバーエピローグ.ks:919
+msgctxt "page99.2"
+msgid "It sounds as if what the knight said was unexpected."
+msgstr "Şövalyenin söylediği şey beklenmedik gelmiş gibi."
+
+#. ses: savep_ved_0100  (ved)
+#: セイバーエピローグ.ks:924
+msgctxt "page100.0"
+msgid "“…Your highness? Have I been rude…?”"
+msgstr "“…Majesteleri? Bir saygısızlık mı ettim…?”"
+
+#. ses: savep_sav_0040  (sav)
+#: セイバーエピローグ.ks:926
+msgctxt "page100.1"
+msgid "“[line3]No, I was just surprised at your point. I did not know a dream could be seen after one awakens. Are you saying I will be able to see the same dream if I close my eyes again…?”"
+msgstr "“[line3]Hayır, sadece senin söylediğine şaşırdım. İnsan uyandıktan sonra da bir rüyanın görülebileceğini bilmiyordum. Gözlerimi tekrar kapatırsam aynı rüyayı görebileceğimi mi söylüyorsun…?”"
+
+#: セイバーエピローグ.ks:928
+msgctxt "page100.2"
+msgid "Now, it is the knight’s turn to be surprised."
+msgstr "Şimdi şaşırma sırası şövalyede."
+
+#: セイバーエピローグ.ks:929
+msgctxt "page100.3"
+msgid "He stutters, but replies even though he knows it is a lie."
+msgstr "Kekeliyor ama yalan olduğunu bildiği halde cevap veriyor."
+
+#. ses: savep_ved_0110  (ved)
+#: セイバーエピローグ.ks:934
+msgctxt "page101.0"
+msgid "“[line3]Yes. If you strongly desire so, you should be able to continue watching the same dream. I have that experience as well.”"
+msgstr "“[line3]Evet. Eğer güçlü bir şekilde arzulamaya devam ederseniz, aynı rüyayı görmeye devam edebilirsiniz. Benim de böyle bir deneyimim oldu.”"
+
+#: セイバーエピローグ.ks:936
+msgctxt "page101.1"
+msgid "Such a thing is not possible."
+msgstr "Böyle bir şey mümkün değil."
+
+#: セイバーエピローグ.ks:937
+msgctxt "page101.2"
+msgid "What happens only once and not continuously is what people call a dream."
+msgstr "Sadece bir kez olup devamı gelmeyen şeye insanlar rüya der."
+
+#: セイバーエピローグ.ks:938
+msgctxt "page101.3"
+msgid "But the knight lies in spite of that."
+msgstr "Ama şövalye buna rağmen yalan söylüyor."
+
+#: セイバーエピローグ.ks:939
+msgctxt "page101.4"
+msgid "He apologizes that this will be the first and the last dishonesty he will perform toward the king."
+msgstr "Bunun krala karşı yapacağı ilk ve son dürüstlükten uzak davranış olması için özür diliyor."
+
+#. ses: savep_sav_0050  (sav)
+#: セイバーエピローグ.ks:945
+msgctxt "page102.0"
+msgid "“I see. You are knowledgeable, Bedivere.”"
+msgstr "“Anlıyorum. Bilgilisin, Bedivere.”"
+
+#: セイバーエピローグ.ks:947
+msgctxt "page102.1"
+msgid "The king murmurs as if impressed."
+msgstr "Kral etkilenmiş gibi mırıldanıyor."
+
+#: セイバーエピローグ.ks:948
+msgctxt "page102.2"
+msgid "His face is still looking down and he does not even look up at the knight."
+msgstr "Yüzü hala yere dönük, şövalyeye bakmak için başını bile kaldırmıyor."
+
+#: セイバーエピローグ.ks:949
+msgctxt "page102.3"
+msgid "The king breathes so softly that it can be barely heard, and quietly[line3]"
+msgstr "Kral zar zor duyulacak kadar hafif nefes alıyor ve sessizce[line3]"
+
+#. ses: savep_sav_0060  (sav)
+#: セイバーエピローグ.ks:952
+msgctxt "page102.4"
+msgid "“Bedivere. Take my sword.”"
+msgstr "“Bedivere. Kılıcımı al.”"
+
+#: セイバーエピローグ.ks:954
+msgctxt "page102.5"
+msgid "[line3]The king gives his last order in a faint voice."
+msgstr "[line3]Kral cılız bir sesle son emrini veriyor."
+
+#. ses: savep_sav_0070  (sav)
+#: セイバーエピローグ.ks:959
+msgctxt "page103.0"
+msgid "“Pass through this forest and go over that blood-stained hill. There is a deep lake beyond it. Throw my sword into that lake.”"
+msgstr "“Bu ormandan geç ve o kana bulanmış tepeyi aş. Ötesinde derin bir göl var. Kılıcımı o göle at.”"
+
+#. ses: savep_ved_0120  (ved)
+#: セイバーエピローグ.ks:961
+msgctxt "page103.1"
+msgid "“[line3]! Your highness, that is…!”"
+msgstr "“[line3]! Majesteleri, bu…!”"
+
+#: セイバーエピローグ.ks:963
+msgctxt "page103.2"
+msgid "The knight knows what that means."
+msgstr "Şövalye bunun ne anlama geldiğini biliyor."
+
+#: セイバーエピローグ.ks:964
+msgctxt "page103.3"
+msgid "The sword of the lake."
+msgstr "Gölün kılıcı."
+
+#: セイバーエピローグ.ks:965
+msgctxt "page103.4"
+msgid "To let go of the sword that was the proof of the king and what protected the king means the end of the king he has served."
+msgstr "Kralın kanıtı olan ve kralı koruyan kılıcı elden bırakmak, hizmet ettiği kralın sonu demek."
+
+#. ses: savep_sav_0080  (sav)
+#: セイバーエピローグ.ks:972
+msgctxt "page104.0"
+msgid "“[line4]Go. Once you have accomplished my order, return here and tell me what you saw.”"
+msgstr "“[line4]Git. Emrimi yerine getirdiğinde buraya dön ve bana ne gördüğünü anlat.”"
+
+#: セイバーエピローグ.ks:974
+msgctxt "page104.1"
+msgid "The king does not take back his order."
+msgstr "Kral emrini geri almıyor."
+
+#: セイバーエピローグ.ks:975
+msgctxt "page104.2"
+msgid "The knight takes the holy sword and goes over the hill with his indecision still in mind."
+msgstr "Şövalye kutsal kılıcı alıyor ve zihnindeki kararsızlıkla birlikte tepeyi aşıyor."
+
+#: セイバーエピローグ.ks:984
+msgctxt "page105.0"
+msgid "[line3]And…"
+msgstr "[line3]Ve…"
+
+#: セイバーエピローグ.ks:985
+msgctxt "page105.1"
+msgid "The knight hesitates returning the sword for three times."
+msgstr "Şövalye kılıcı geri vermekte üç kez tereddüt ediyor."
+
+#: セイバーエピローグ.ks:987
+msgctxt "page105.2"
+msgid "The lake was certainly there."
+msgstr "Göl gerçekten de oradaydı."
+
+#: セイバーエピローグ.ks:988
+msgctxt "page105.3"
+msgid "But he just could not throw the sword in it."
+msgstr "Ama kılıcı içine atmayı bir türlü başaramadı."
+
+#: セイバーエピローグ.ks:989
+msgctxt "page105.4"
+msgid "If he throws the sword in, his king will disappear."
+msgstr "Kılıcı atarsa kralı yok olacak."
+
+#: セイバーエピローグ.ks:990
+msgctxt "page105.5"
+msgid "The knight is unable to throw away the sword from his unwillingness to part with the king. And the knight turns around and returns to the king."
+msgstr "Kralından ayrılmak istemeyen şövalye kılıcı atamıyor. Ve şövalye arkasını dönüp krala geri dönüyor."
+
+#: セイバーエピローグ.ks:994
+msgctxt "page106.0"
+msgid "The king repeats to the knight."
+msgstr "Kral, şövalyeye emrini yineliyor."
+
+#: セイバーエピローグ.ks:995
+msgctxt "page106.1"
+msgid "As the knight lies to the king that he has thrown away the sword, the king only replies to “follow his command”."
+msgstr "Şövalye kılıcı attığına dair krala yalan söylediğinde, kral yalnızca “emrine itaat etmesi” cevabını veriyor."
+
+#: セイバーエピローグ.ks:997
+msgctxt "page106.2"
+msgid "To disobey the king’s command is a great sin for a knight."
+msgstr "Kralın emrine itaatsizlik etmek bir şövalye için büyük bir günahtır."
+
+#: セイバーエピローグ.ks:999
+msgctxt "page106.3"
+msgid "But still, he disobeyed the king’s order twice."
+msgstr "Ama yine de kralın emrine iki kez itaatsizlik etti."
+
+#: セイバーエピローグ.ks:1000
+msgctxt "page106.4"
+msgid "He was reluctant for the king’s life when he faced the lake."
+msgstr "Gölün karşısında durduğunda kralın hayatından vazgeçmeye gönlü elvermedi."
+
+#: セイバーエピローグ.ks:1005
+msgctxt "page107.0"
+msgid "[line3]But that comes to an end."
+msgstr "[line3]Ama bu da sona eriyor."
+
+#: セイバーエピローグ.ks:1006
+msgctxt "page107.1"
+msgid "As the knight figures out he cannot change the king’s decision, he throws the sword in the lake on his third visit."
+msgstr "Kralın kararını değiştiremeyeceğini anlayan şövalye, üçüncü gidişinde kılıcı göle atıyor."
+
+#: セイバーエピローグ.ks:1008
+msgctxt "page107.2"
+msgid "The holy sword returns to the lake."
+msgstr "Kutsal kılıç göle geri dönüyor."
+
+#: セイバーエピローグ.ks:1010
+msgctxt "page107.3"
+msgid "A white hand appearing from the water receives the sword, and after going through the sky three times, the holy sword vanishes from this world."
+msgstr "Sudan uzanan beyaz bir el kılıcı kavrıyor ve gökyüzünde üç kez savurduktan sonra kutsal kılıç bu dünyadan silinip gidiyor."
+
+#: セイバーエピローグ.ks:1014
+msgctxt "page108.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバーエピローグ.ks:1016
+msgctxt "page108.1"
+msgid "And the knight finally accepts it."
+msgstr "Ve şövalye sonunda kabulleniyor."
+
+#: セイバーエピローグ.ks:1017
+msgctxt "page108.2"
+msgid "The king’s end."
+msgstr "Kralın sonunu."
+
+#: セイバーエピローグ.ks:1018
+msgctxt "page108.3"
+msgid "That the duty that was too long has finally ended."
+msgstr "Fazlasıyla uzun sürmüş olan görevin nihayet bittiğini."
+
+#: セイバーエピローグ.ks:1028
+msgctxt "page109.0"
+msgid "After crossing the hill three times, the forest is covered in morning sunlight."
+msgstr "Tepeyi üç kez aştıktan sonra orman sabah güneşiyle kaplanmış durumda."
+
+#: セイバーエピローグ.ks:1030
+msgctxt "page109.1"
+msgid "The battlefield is afar."
+msgstr "Savaş alanı uzaklarda."
+
+#: セイバーエピローグ.ks:1031
+msgctxt "page109.2"
+msgid "In the pure, light mist that does not show any trace of a bloody battle…"
+msgstr "Kanlı bir savaştan hiçbir iz taşımayan o saf, hafif sisin içinde…"
+
+#. ses: savep_ved_0130  (ved)
+#: セイバーエピローグ.ks:1037
+msgctxt "page110.0"
+msgid "“[line3]I have thrown the sword into the lake. The sword has returned to the lady of the lake.”"
+msgstr "“[line3]Kılıcı göle attım. Kılıç, Gölün Hanımı’na geri döndü.”"
+
+#: セイバーエピローグ.ks:1039
+msgctxt "page110.1"
+msgid "The king opens his eyes at the knight’s words."
+msgstr "Kral, şövalyenin sözleriyle gözlerini açıyor."
+
+#. ses: savep_sav_0090  (sav)
+#: セイバーエピローグ.ks:1042
+msgctxt "page110.2"
+msgid "“…I see. Then you shall be proud. You have obeyed your king’s command.”"
+msgstr "“…Anlıyorum. Öyleyse gurur duymalısın. Kralının emrine itaat ettin.”"
+
+#: セイバーエピローグ.ks:1046
+msgctxt "page111.0"
+msgid "The knight nods silently to the voice facing death."
+msgstr "Şövalye, ölüme bakan o sese sessizce başını sallıyor."
+
+#: セイバーエピローグ.ks:1048
+msgctxt "page111.1"
+msgid "[line3]Everything has ended."
+msgstr "[line3]Her şey sona erdi."
+
+#: セイバーエピローグ.ks:1049
+msgctxt "page111.2"
+msgid "Chaos in his country would still continue. The battle will not end, and the day of ruin will come around soon."
+msgstr "Ülkesindeki kaos hala sürecek. Savaş bitmeyecek ve yıkım günü yakında gelip çatacak."
+
+#: セイバーエピローグ.ks:1051
+msgctxt "page111.3"
+msgid "But the battle of the king has ended."
+msgstr "Ama kralın savaşı sona erdi."
+
+#: セイバーエピローグ.ks:1052
+msgctxt "page111.4"
+msgid "He[line3]no, she has fulfilled her duty until the very last moment."
+msgstr "O[line3]hayır, genç kız son anına kadar görevini yerine getirdi."
+
+#: セイバーエピローグ.ks:1064
+msgctxt "page112.0"
+msgid "…The light disappears."
+msgstr "…Işık kayboluyor."
+
+#: セイバーエピローグ.ks:1065
+msgctxt "page112.1"
+msgid "Finishing her task, has her last strength disappeared from her body?"
+msgstr "Görevini tamamladığı için bedenindeki son güç de mi çekilip gitti?"
+
+#. ses: savep_sav_0100  (sav)
+#: セイバーエピローグ.ks:1069
+msgctxt "page112.2"
+msgid "“[line3][indent]I am sorry, Bedivere."
+msgstr "“[line3][indent]Üzgünüm, Bedivere."
+
+#. ses: savep_sav_0110  (sav)
+#: セイバーエピローグ.ks:1071
+msgctxt "page112.3"
+msgid "This sleep will be… a… long[line4]”"
+msgstr "Bu uyku… uzun… sürecek[line4]”"
+
+#: セイバーエピローグ.ks:1074
+msgctxt "page112.4"
+msgid "As if going to sleep slowly…"
+msgstr "Yavaşça uykuya dalar gibi…"
+
+#: セイバーエピローグ.ks:1075
+msgctxt "page112.5"
+msgid "She gradually closes her eyes."
+msgstr "Gözlerini usulca kapatıyor."
+
+#: セイバーエピローグ.ks:1079
+msgctxt "page113.0"
+msgid "…The morning sunlight fills the area."
+msgstr "…Sabah güneşinin ışığı etrafı dolduruyor."
+
+#: セイバーエピローグ.ks:1080
+msgctxt "page113.1"
+msgid "The forest stands there quietly, and his king goes into a long sleep."
+msgstr "Orman sessizce duruyor ve kralı uzun bir uykuya dalıyor."
+
+#: セイバーエピローグ.ks:1091
+msgctxt "page114.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバーエピローグ.ks:1093
+msgctxt "page114.1"
+msgid "The knight keeps watching over her figure."
+msgstr "Şövalye onun siluetini izlemeye devam ediyor."
+
+#: セイバーエピローグ.ks:1094
+msgctxt "page114.2"
+msgid "The king that he wished for."
+msgstr "Dileğini tuttuğu kralı."
+
+#: セイバーエピローグ.ks:1095
+msgctxt "page114.3"
+msgid "A lonely king that was seen off by just one knight."
+msgstr "Yalnızca tek bir şövalye tarafından uğurlanan yalnız bir kral."
+
+#: セイバーエピローグ.ks:1097
+msgctxt "page114.4"
+msgid "But[line3]her face is what he wished for."
+msgstr "Ama[line3]yüzü tam da onun dilediği gibi."
+
+#: セイバーエピローグ.ks:1099
+msgctxt "page114.5"
+msgid "A peaceful sleep."
+msgstr "Huzurlu bir uyku."
+
+#: セイバーエピローグ.ks:1100
+msgctxt "page114.6"
+msgid "In her last moments, the king has obtained peace that she has never been able to obtain."
+msgstr "Son anlarında kral, daha önce hiç elde edemediği huzura kavuştu."
+
+#: セイバーエピローグ.ks:1104
+msgctxt "page115.0"
+msgid "He was just happy about that fact."
+msgstr "O da sırf bu gerçek yüzünden mutluydu."
+
+#: セイバーエピローグ.ks:1105
+msgctxt "page115.1"
+msgid "The knight thanks the someone who has given her peace and proudly watches over his king."
+msgstr "Şövalye, ona bu huzuru veren o kişiye teşekkür ediyor ve kralını gururla izliyor."
+
+#: セイバーエピローグ.ks:1123
+msgctxt "page116.0"
+msgid "[align anchor=center indent=true text=\"The heaven is far and the clearing sky is blue.\"]"
+msgstr "[align anchor=center indent=true text=\"Gökler uzak ve açılan gökyüzü masmavi.\"]"
+
+#: セイバーエピローグ.ks:1124
+msgctxt "page116.1"
+msgid "The battle has truly ended."
+msgstr "Savaş gerçekten sona erdi."
+
+#. ses: savep_ved_0140  (ved)
+#: セイバーエピローグ.ks:1129
+msgctxt "page117.0"
+msgid "“Are you watching, King Arthur…?”"
+msgstr "“Görüyor musunuz, Kral Arthur…?”"
+
+#: セイバーエピローグ.ks:1132
+msgctxt "page117.1"
+msgid "His murmur rides through the wind."
+msgstr "Mırıltısı rüzgarla taşınıyor."
+
+#: セイバーエピローグ.ks:1133
+msgctxt "page117.2"
+msgid "As if sinking into the endless blue, the king that went into sleep…"
+msgstr "Sonsuz maviliğe batarcasına uykuya dalan kral ise…"
+
+#. ses: savep_ved_0150  (ved)
+#: セイバーエピローグ.ks:1137
+msgctxt "page117.3"
+msgid "“…The continuation of the dream[line4]?”"
+msgstr "“…Rüyanın devamını mı[line4]?”"
+
+#: セイバーエピローグ.ks:1140
+msgctxt "page117.4"
+msgid "…Sees a distant, distant dream."
+msgstr "…Uzak, çok uzak bir rüya görüyor."
+

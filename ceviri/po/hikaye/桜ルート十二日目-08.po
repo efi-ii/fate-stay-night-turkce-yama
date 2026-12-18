@@ -1,0 +1,292 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-08.ks:13
+msgctxt "page0.0"
+msgid "Whoa."
+msgstr "Vay."
+
+#: 桜ルート十二日目-08.ks:14
+msgctxt "page0.1"
+msgid "I don’t know when Tohsaka got back, but she’s in front of me."
+msgstr "Tohsaka'nın ne zaman döndüğünü bilmiyorum ama tam karşımda duruyor."
+
+#. ses: sak1208_shi_0000  (Shirou)
+#: 桜ルート十二日目-08.ks:19
+msgctxt "page1.0"
+msgid "“[line4]Huh? What are you doing, Tohsaka?”"
+msgstr "“[line4]Hı? Ne yapıyorsun, Tohsaka?”"
+
+#: 桜ルート十二日目-08.ks:24
+msgctxt "page1.1"
+msgid "“                         ”"
+msgstr "“                         ”"
+
+#: 桜ルート十二日目-08.ks:28
+msgctxt "page1.2"
+msgid "“                         ”"
+msgstr "“                         ”"
+
+#. ses: sak1208_rin_0010  (Rin)
+#: 桜ルート十二日目-08.ks:32
+msgctxt "page1.3"
+msgid "“                 state            right?”"
+msgstr "“                 durum            değil mi?”"
+
+#. ses: sak1208_iri_0000  (Illya)
+#: 桜ルート十二日目-08.ks:36
+msgctxt "page1.4"
+msgid "“              rather             lunch         Rin and Sakura        Sakura more             ”"
+msgstr "“              daha çok             öğle yemeği         Rin ve Sakura        Sakura daha fazla             ”"
+
+#: 桜ルート十二日目-08.ks:39
+msgctxt "page2.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十二日目-08.ks:41
+msgctxt "page2.1"
+msgid "…That’s strange."
+msgstr "…Bu tuhaf."
+
+#: 桜ルート十二日目-08.ks:42
+msgctxt "page2.2"
+msgid "Why are they talking secretly in front of me?"
+msgstr "Neden tam önümde gizli gizli konuşuyorlar?"
+
+#. ses: sak1208_shi_0010  (Shirou)
+#: 桜ルート十二日目-08.ks:47
+msgctxt "page3.0"
+msgid "“Tohsaka, Illya.”"
+msgstr "“Tohsaka, Illya.”"
+
+#: 桜ルート十二日目-08.ks:49
+msgctxt "page3.1"
+msgid "……?"
+msgstr "……?"
+
+#: 桜ルート十二日目-08.ks:50
+msgctxt "page3.2"
+msgid "Maybe my throat is bad, as I can’t talk in a big voice."
+msgstr "Boğazım mı bozuk, yüksek sesle konuşamıyorum."
+
+#. ses: sak1208_shi_0020  (Shirou)
+#: 桜ルート十二日目-08.ks:52
+msgctxt "page3.3"
+msgid "“Hmm… All right…[wsay canskip=1]"
+msgstr "“Hmm… Tamam…[wsay canskip=1]"
+
+#. ses: sak1208_shi_0021  (Shirou)
+#: 桜ルート十二日目-08.ks:57
+msgctxt "page3.4"
+msgid "Hey, what are you two talking about!?”"
+msgstr "Hey, siz ikiniz ne konuşuyorsunuz!?”"
+
+#: 桜ルート十二日目-08.ks:63
+msgctxt "page4.0"
+msgid "Their conference abruptly ends."
+msgstr "Toplantıları birdenbire sona eriyor."
+
+#. ses: sak1208_shi_0030  (Shirou)
+#: 桜ルート十二日目-08.ks:65
+msgctxt "page4.1"
+msgid "“Ah, ah, ah.”"
+msgstr "“Ah, ah, ah.”"
+
+#: 桜ルート十二日目-08.ks:66
+msgctxt "page4.2"
+msgid "Oh, it’s back now."
+msgstr "Oh, geri geldi."
+
+#: 桜ルート十二日目-08.ks:67
+msgctxt "page4.3"
+msgid "It seems the loud voice did the trick."
+msgstr "Bağırmak işe yaramış gibi."
+
+#. ses: sak1208_rin_0020  (Rin)
+#: 桜ルート十二日目-08.ks:72
+msgctxt "page5.0"
+msgid "“What? You said my seasoning is new to you. So you don’t like spicy food, Shirou?”"
+msgstr "“Ne? Baharatımın sana yeni geldiğini söyledin. Yani acı yemeği sevmiyor musun, Shirou?”"
+
+#. ses: sak1208_iri_0020  (Illya)
+#: 桜ルート十二日目-08.ks:77
+msgctxt "page6.0"
+msgid "“Your food makes my tongue numb instead of just being spicy."
+msgstr "“Yemeğin sadece acı olmuyor, dilimi uyuşturuyor."
+
+#. ses: sak1208_iri_0030  (Illya)
+#: 桜ルート十二日目-08.ks:79
+msgctxt "page6.1"
+msgid "We already decided to have Sakura cook lunch, so let it go already. Shirou said he wants Sakura’s stew too.”"
+msgstr "Öğle yemeğini Sakura'nın pişirmesine zaten karar verdik, artık bırak. Shirou da Sakura'nın güvecini istediğini söyledi.”"
+
+#: 桜ルート十二日目-08.ks:83
+msgctxt "page7.0"
+msgid "It seems they’re talking about lunch."
+msgstr "Öğle yemeğinden bahsediyorlar anlaşılan."
+
+#. ses: sak1208_shi_0040  (Shirou)
+#: 桜ルート十二日目-08.ks:86
+msgctxt "page7.1"
+msgid "“Hey, now’s not the time to[line4]”"
+msgstr "“Hey, şimdi sırası değil[line4]”"
+
+#: 桜ルート十二日目-08.ks:89
+msgctxt "page7.2"
+msgid "I stop halfway into my sentence."
+msgstr "Cümlemin ortasında duruyorum."
+
+#: 桜ルート十二日目-08.ks:90
+msgctxt "page7.3"
+msgid "I see the clock and find out it’s almost noon."
+msgstr "Saate bakıyorum ve öğleye az kaldığını fark ediyorum."
+
+#: 桜ルート十二日目-08.ks:98
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-08.ks:99
+msgctxt "page8.1"
+msgid "…Something’s nagging at the back of my mind."
+msgstr "…Aklımın bir köşesinde bir şey kemiriyor."
+
+#: 桜ルート十二日目-08.ks:100
+msgctxt "page8.2"
+msgid "Nothing’s strange. The dojo’s the same as always, but I’m getting chills."
+msgstr "Tuhaf bir şey yok. Dojo her zamanki gibi ama tüylerim diken diken oluyor."
+
+#: 桜ルート十二日目-08.ks:101
+msgctxt "page8.3"
+msgid "It…"
+msgstr "O…"
+
+#: 桜ルート十二日目-08.ks:129
+msgctxt "page9.0"
+msgid "Tohsaka left at nine o’clock."
+msgstr "Tohsaka saat dokuzda ayrıldı."
+
+#: 桜ルート十二日目-08.ks:131
+msgctxt "page9.1"
+msgid "[align anchor=right text=\"Information I don’t know in my head.\"]"
+msgstr "[align anchor=right text=\"Kafamda bilmediğim bilgi.\"]"
+
+#: 桜ルート十二日目-08.ks:132
+msgctxt "page9.2"
+msgid "Groceries"
+msgstr "Market alışverişi"
+
+#: 桜ルート十二日目-08.ks:134
+msgctxt "page9.3"
+msgid "[align anchor=right text=\"I responded to their conversation\"]"
+msgstr "[align anchor=right text=\"Konuşmalarına karşılık verdim\"]"
+
+#: 桜ルート十二日目-08.ks:135
+msgctxt "page9.4"
+msgid "[align anchor=center text=something]"
+msgstr "[align anchor=center text=bir_şey]"
+
+#: 桜ルート十二日目-08.ks:137
+msgctxt "page9.5"
+msgid "in my head are details of every      weapon"
+msgstr "kafamın içinde her       silahın ayrıntıları var"
+
+#: 桜ルート十二日目-08.ks:140
+msgctxt "page9.6"
+msgid "[align anchor=0.25 text=\"Illya said something concerning\"]"
+msgstr "[align anchor=0.25 text=\"Illya endişe verici bir şey söyledi\"]"
+
+#: 桜ルート十二日目-08.ks:143
+msgctxt "page9.7"
+msgid "[align anchor=center text=\"the pain of the white arm\"]"
+msgstr "[align anchor=center text=\"beyaz kolun acısı\"]"
+
+#: 桜ルート十二日目-08.ks:146
+msgctxt "page9.8"
+msgid "skipping 40, and 26 times"
+msgstr "40'ı atlayarak ve 26 kez"
+
+#. ortali metin (@align)
+#: 桜ルート十二日目-08.ks:148
+msgctxt "page9.9"
+msgid "the memory disappeared and returned."
+msgstr "anı kayboldu ve geri geldi."
+
+#: 桜ルート十二日目-08.ks:161
+msgctxt "page10.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-08.ks:162
+msgctxt "page10.1"
+msgid "I hit my forehead with my fingers."
+msgstr "Parmaklarımla alnıma vuruyorum."
+
+#: 桜ルート十二日目-08.ks:163
+msgctxt "page10.2"
+msgid "It’s fine."
+msgstr "İyiyim."
+
+#: 桜ルート十二日目-08.ks:164
+msgctxt "page10.3"
+msgid "The dizziness is gone now."
+msgstr "Baş dönmesi geçti artık."
+
+#. ses: sak1208_rin_0021  (Rin)
+#: 桜ルート十二日目-08.ks:169
+msgctxt "page11.0"
+msgid "“Shirou? What’s wrong? You’re going to the shopping district with Illya, right?”"
+msgstr "“Shirou? Ne oldu? Illya'yla alışveriş bölgesine gidiyorsun, değil mi?”"
+
+#: 桜ルート十二日目-08.ks:171
+msgctxt "page11.1"
+msgid "I look through my memory."
+msgstr "Hafızamı tarıyorum."
+
+#: 桜ルート十二日目-08.ks:172
+msgctxt "page11.2"
+msgid "I did indeed say we’ll go shopping together."
+msgstr "Gerçekten de birlikte alışverişe gideceğimizi söylemiştim."
+
+#. ses: sak1208_shi_0060  (Shirou)
+#: 桜ルート十二日目-08.ks:176
+msgctxt "page12.0"
+msgid "“Yeah. Let’s go, Illya.”"
+msgstr "“Evet. Gidelim, Illya.”"
+
+#: 桜ルート十二日目-08.ks:177
+msgctxt "page12.1"
+msgid "I shake my head and start walking."
+msgstr "Başımı sallayıp yürümeye başlıyorum."
+
+#. ses: sak1208_rin_0030  (Rin)
+#: 桜ルート十二日目-08.ks:180
+msgctxt "page12.2"
+msgid "“…Hey. You’re acting strange. You were fine when we put the Shroud back on. Did the fatigue just catch up to you?”"
+msgstr "“…Hey. Garip davranıyorsun. Kefeni geri taktığımızda iyiydin. Yorgunluk şimdi mi çöktü yoksa?”"
+
+#. ses: sak1208_shi_0070  (Shirou)
+#: 桜ルート十二日目-08.ks:184
+msgctxt "page13.0"
+msgid "“Hm? Oh…… Yeah, I’m a bit confused, but it’s all right.”"
+msgstr "“Hm? Oh…… Evet, kafam biraz karışık ama sorun yok.”"
+
+#: 桜ルート十二日目-08.ks:187
+msgctxt "page14.0"
+msgid "This is nothing compared to the pain from yesterday, and my body feels fine."
+msgstr "Dünkü acıyla kıyaslanınca bu hiçbir şey, bedenim de iyi hissediyor."
+
+#: 桜ルート十二日目-08.ks:189
+msgctxt "page14.1"
+msgid "I was just a bit dizzy, so there’s no problem at all."
+msgstr "Sadece biraz başım döndü, hiçbir sorun yok."
+

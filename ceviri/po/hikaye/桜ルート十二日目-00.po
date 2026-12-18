@@ -1,0 +1,738 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1200_rin_0000  (Rin)
+#: 桜ルート十二日目-00.ks:14
+msgctxt "page0.0"
+msgid "“So. First off, how’s your arm doing, Shirou?”"
+msgstr "“Peki. Önce şunu söyle, kolun nasıl, Shirou?”"
+
+#: 桜ルート十二日目-00.ks:15
+msgctxt "page0.1"
+msgid "Tohsaka cuts right to the chase when I get to the dojo."
+msgstr "Dojoya vardığımda Tohsaka doğrudan konuya giriyor."
+
+#. ses: sak1200_shi_0000  (Shirou)
+#: 桜ルート十二日目-00.ks:19
+msgctxt "page1.0"
+msgid "“Well, I can move it fine. But that’s not what you’re asking me, right?”"
+msgstr "“Eh, gayet iyi oynatabiliyorum. Ama bana sorduğun bu değil, değil mi?”"
+
+#. ses: sak1200_rin_0010  (Rin)
+#: 桜ルート十二日目-00.ks:26
+msgctxt "page1.1"
+msgid "“Right. I’m asking you if you understand Archer’s arm.”"
+msgstr "“Doğru. Archer'ın kolunu anlayıp anlamadığını soruyorum.”"
+
+#: 桜ルート十二日目-00.ks:28
+msgctxt "page1.2"
+msgid "Illya is watching us silently."
+msgstr "Illya bizi sessizce izliyor."
+
+#: 桜ルート十二日目-00.ks:32
+msgctxt "page2.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-00.ks:34
+msgctxt "page2.1"
+msgid "…I swear Tohsaka doesn’t know what this arm is."
+msgstr "…Yemin ederim Tohsaka bu kolun ne olduğunu bilmiyor."
+
+#: 桜ルート十二日目-00.ks:35
+msgctxt "page2.2"
+msgid "She doesn’t know about the fear I felt last night."
+msgstr "Dün gece hissettiğim korkudan haberi yok."
+
+#: 桜ルート十二日目-00.ks:36
+msgctxt "page2.3"
+msgid "It’ll be over for me if I take this cloth off."
+msgstr "Bu bezi çıkarırsam işim biter."
+
+#: 桜ルート十二日目-00.ks:37
+msgctxt "page2.4"
+msgid "She doesn’t know my body will be destroyed if I let this arm free, let alone use it."
+msgstr "Bu kolu serbest bırakırsam bedenimin yok olacağını, kullanmak şöyle dursun, bilmiyor."
+
+#: 桜ルート十二日目-00.ks:40
+msgctxt "page3.0"
+msgid "[line4]I recall the sensation."
+msgstr "[line4]O hissi hatırlıyorum."
+
+#: 桜ルート十二日目-00.ks:42
+msgctxt "page3.1"
+msgid "Unavoidable death."
+msgstr "Kaçınılmaz ölüm."
+
+#: 桜ルート十二日目-00.ks:43
+msgctxt "page3.2"
+msgid "It felt like being buried alive."
+msgstr "Diri diri gömülmek gibiydi."
+
+#: 桜ルート十二日目-00.ks:44
+msgctxt "page3.3"
+msgid "Utter obliteration, where the world is covered beneath something mysterious and ends in silence."
+msgstr "Dünyanın gizemli bir şeyin altında kalıp sessizlikte son bulduğu mutlak bir yok oluş."
+
+#: 桜ルート十二日目-00.ks:48
+msgctxt "page4.0"
+msgid "After just a glimpse of it, my mind repeated to itself in terror…"
+msgstr "Ona sadece bir göz attıktan sonra bile aklım dehşet içinde kendi kendine tekrarlıyordu…"
+
+#: 桜ルート十二日目-00.ks:49
+msgctxt "page4.1"
+msgid "That I cannot use this arm."
+msgstr "Bu kolu kullanamam."
+
+#: 桜ルート十二日目-00.ks:50
+msgctxt "page4.2"
+msgid "I’ll die if I use it."
+msgstr "Kullanırsam ölürüm."
+
+#: 桜ルート十二日目-00.ks:51
+msgctxt "page4.3"
+msgid "Without some sort of miracle, I will definitely die."
+msgstr "Bir tür mucize olmazsa kesinlikle ölürüm."
+
+#. ses: sak1200_rin_0020  (Rin)
+#: 桜ルート十二日目-00.ks:56
+msgctxt "page5.0"
+msgid "“How is it? It’s been a day since I transplanted my crest, so it should be working now."
+msgstr "“Nasıl gidiyor? Mührümü nakledeli bir gün oldu, artık çalışıyor olmalı."
+
+#. ses: sak1200_rin_0030  (Rin)
+#: 桜ルート十二日目-00.ks:58
+msgctxt "page5.1"
+msgid "Answer me. Do you know what you can do with Archer’s arm?”"
+msgstr "Cevap ver bana. Archer'ın koluyla neler yapabileceğini biliyor musun?”"
+
+#: 桜ルート十二日目-00.ks:61
+msgctxt "page6.0"
+msgid "“[line4]?”"
+msgstr "“[line4]?”"
+
+#: 桜ルート十二日目-00.ks:62
+msgctxt "page6.1"
+msgid "…Hold on."
+msgstr "…Dur bir."
+
+#: 桜ルート十二日目-00.ks:63
+msgctxt "page6.2"
+msgid "Tohsaka’s question is not exactly what I’d been expecting."
+msgstr "Tohsaka'nın sorusu pek beklediğim gibi değil."
+
+#: 桜ルート十二日目-00.ks:64
+msgctxt "page6.3"
+msgid "I thought she wanted to know if I could use the arm."
+msgstr "Kolu kullanıp kullanamayacağımı öğrenmek istediğini sanmıştım."
+
+#. ses: sak1200_shi_0010  (Shirou)
+#: 桜ルート十二日目-00.ks:68
+msgctxt "page7.0"
+msgid "“Um… so you’re not asking me if I can suppress his arm, but if I know what his Noble Phantasm is?”"
+msgstr "“Şey… yani kolunu bastırıp bastıramayacağımı değil de, Asil İmgesinin ne olduğunu bilip bilmediğimi mi soruyorsun?”"
+
+#. ses: sak1200_rin_0040  (Rin)
+#: 桜ルート十二日目-00.ks:76
+msgctxt "page8.0"
+msgid "“O-Of course! It’ll be terrible if you use Archer’s arm, so there’s no way I’m going to let you! Or what!? Were you thinking about using it!?”"
+msgstr "“T-Tabii ki! Archer'ın kolunu kullanırsan korkunç olur, buna asla izin vermem! Yoksa ne!? Kullanmayı mı düşünüyordun!?”"
+
+#: 桜ルート十二日目-00.ks:77
+msgctxt "page8.1"
+msgid "Oh."
+msgstr "Ah."
+
+#: 桜ルート十二日目-00.ks:78
+msgctxt "page8.2"
+msgid "Tohsaka’s seriously angry."
+msgstr "Tohsaka ciddi ciddi öfkeli."
+
+#. ses: sak1200_shi_0020  (Shirou)
+#: 桜ルート十二日目-00.ks:82
+msgctxt "page9.0"
+msgid "“Uh… No, but I thought that’s where the conversation was going…”"
+msgstr "“Şey… Hayır, ama konuşmanın oraya gittiğini sanmıştım…”"
+
+#. ses: sak1200_rin_0041  (Rin)
+#: 桜ルート十二日目-00.ks:85
+msgctxt "page9.1"
+msgid "“What are you talking about!?”"
+msgstr "“Ne diyorsun sen!?”"
+
+#. ses: sak1200_rin_0050  (Rin)
+#: 桜ルート十二日目-00.ks:90
+msgctxt "page10.0"
+msgid "“…Geez. Let me tell you. I forbid you to use Archer’s arm, no matter the situation."
+msgstr "“…Off. Bak, söyleyeyim. Ne olursa olsun Archer'ın kolunu kullanmanı yasaklıyorum."
+
+#. ses: sak1200_rin_0060  (Rin)
+#: 桜ルート十二日目-00.ks:92
+msgctxt "page10.1"
+msgid "And don’t even consider using it without my permission."
+msgstr "Benim iznim olmadan kullanmayı aklından bile geçirme."
+
+#. ses: sak1200_rin_0070  (Rin)
+#: 桜ルート十二日目-00.ks:94
+msgctxt "page10.2"
+msgid "…Um, you’re taking Archer’s place, so it’ll trouble me if you die.”"
+msgstr "…Şey, Archer'ın yerini alıyorsun, ölürsen benim başım derde girer.”"
+
+#: 桜ルート十二日目-00.ks:97
+msgctxt "page11.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-00.ks:99
+msgctxt "page11.1"
+msgid "Tohsaka’s serious."
+msgstr "Tohsaka ciddi."
+
+#: 桜ルート十二日目-00.ks:101
+msgctxt "page11.2"
+msgid "…I take back what I said earlier."
+msgstr "…Az önce söylediğimi geri alıyorum."
+
+#: 桜ルート十二日目-00.ks:102
+msgctxt "page11.3"
+msgid "She knows."
+msgstr "O biliyor."
+
+#: 桜ルート十二日目-00.ks:103
+msgctxt "page11.4"
+msgid "She’s a much better magus than I am."
+msgstr "Benden çok daha iyi bir büyücü."
+
+#: 桜ルート十二日目-00.ks:104
+msgctxt "page11.5"
+msgid "She knows more than me about what’ll happen if I free this arm."
+msgstr "Bu kolu serbest bırakırsam ne olacağını benden daha iyi biliyor."
+
+#. ses: sak1200_rin_0080  (Rin)
+#: 桜ルート十二日目-00.ks:109
+msgctxt "page12.0"
+msgid "“So, how is it? Do you understand what Archer’s Noble Phantasm is?”"
+msgstr "“Peki, nasıl? Archer'ın Asil İmgesinin ne olduğunu anlıyor musun?”"
+
+#: 桜ルート十二日目-00.ks:111
+msgctxt "page12.1"
+msgid "She repeats the question."
+msgstr "Soruyu tekrarlıyor."
+
+#: 桜ルート十二日目-00.ks:113
+msgctxt "page12.2"
+msgid "I don’t know what kind of an answer Tohsaka is expecting, but…"
+msgstr "Tohsaka nasıl bir cevap bekliyor bilmiyorum ama…"
+
+#. ses: sak1200_iri_0000  (Illya)
+#: 桜ルート十二日目-00.ks:117
+msgctxt "page12.3"
+msgid "“Geez. Why don’t you just tell her, Shirou? That you knew what it is since his arm has been transplanted.”"
+msgstr "“Off. Neden söylemiyorsun ona, Shirou? Kolu nakledildiğinden beri ne olduğunu bildiğini.”"
+
+#. ses: sak1200_rin_0090  (Rin)
+#: 桜ルート十二日目-00.ks:126
+msgctxt "page13.0"
+msgid "“Wait, is that true, Shirou?”"
+msgstr "“Dur, bu doğru mu, Shirou?”"
+
+#. ses: sak1200_shi_0030  (Shirou)
+#: 桜ルート十二日目-00.ks:128
+msgctxt "page13.1"
+msgid "“Ugh[line3]well, I think so. Archer’s Noble Phantasm is his projection magic, and it’s reproducing weapons, right?”"
+msgstr "“Ugh[line3]şey, öyle sanıyorum. Archer'ın Asil İmgesi yansıtma büyüsü ve silahları yeniden üretiyor, değil mi?”"
+
+#: 桜ルート十二日目-00.ks:132
+msgctxt "page14.0"
+msgid "I have a vague idea, but I can’t be sure, so I’m still half in doubt."
+msgstr "Belli belirsiz bir fikrim var ama emin olamıyorum, yani hâlâ yarı şüphedeyim."
+
+#. ses: sak1200_rin_0100  (Rin)
+#: 桜ルート十二日目-00.ks:141
+msgctxt "page15.0"
+msgid "“…I guess I didn’t need to be so nervous. So, you’re already connected to it."
+msgstr "“…Bu kadar gergin olmama gerek yokmuş sanırım. Demek zaten bağlantı kurmuşsun."
+
+#. ses: sak1200_rin_0110  (Rin)
+#: 桜ルート十二日目-00.ks:144
+msgctxt "page15.1"
+msgid "That’s helpful in its own way, but why didn’t you say anything, Illya? If Shirou knew about Archer’s projection magic, I didn’t even need to ask him.”"
+msgstr "Bu bir bakıma işime yarıyor ama sen neden bir şey söylemedin, Illya? Shirou Archer'ın yansıtma büyüsünü biliyorsa ona sormama bile gerek yoktu.”"
+
+#. ses: sak1200_iri_0010  (Illya)
+#: 桜ルート十二日目-00.ks:149
+msgctxt "page16.0"
+msgid "“You didn’t ask. You’re the one who wants Shirou to do projection, so it’s your role to ask. It’s nothing I should butt in on.”"
+msgstr "“Sen sormadın. Shirou'nun yansıtma yapmasını isteyen sensin, sormak senin işin. Benim karışacağım bir şey değil.”"
+
+#. ses: sak1200_rin_0120  (Rin)
+#: 桜ルート十二日目-00.ks:154
+msgctxt "page17.0"
+msgid "“What’s that? Are you going to say we’re stopping after all that preparation?”"
+msgstr "“Bu da ne? Bunca hazırlıktan sonra vazgeçiyoruz mu diyeceksin?”"
+
+#. ses: sak1200_iri_0020  (Illya)
+#: 桜ルート十二日目-00.ks:159
+msgctxt "page18.0"
+msgid "“That’s for you two to decide."
+msgstr "“Bu ikinize kalmış."
+
+#. ses: sak1200_iri_0030  (Illya)
+#: 桜ルート十二日目-00.ks:161
+msgctxt "page18.1"
+msgid "You’ll certainly win if you can reproduce the gem sword. That’s why I gave you a hand. But I only helped you because it’s my obligation. It’s not because I agree with your plan.”"
+msgstr "Mücevher kılıcı yeniden üretebilirseniz kesinlikle kazanırsınız. Bu yüzden size yardım ettim. Ama sadece yükümlülüğüm olduğu için yardım ettim. Planınıza katıldığım için değil.”"
+
+#: 桜ルート十二日目-00.ks:169
+msgctxt "page19.0"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 桜ルート十二日目-00.ks:176
+msgctxt "page19.1"
+msgid "Um…"
+msgstr "Şey…"
+
+#: 桜ルート十二日目-00.ks:177
+msgctxt "page19.2"
+msgid "Judging by their conversation, Tohsaka wants me to project something[line4]"
+msgstr "Konuşmalarına bakılırsa Tohsaka benden bir şey yansıtmamı istiyor[line4]"
+
+#. ses: sak1200_shi_0040  (Shirou)
+#: 桜ルート十二日目-00.ks:181
+msgctxt "page20.0"
+msgid "“Can I say something? So in short, you have something you want reproduced?”"
+msgstr "“Bir şey söyleyebilir miyim? Yani kısacası, yeniden üretmemi istediğin bir şey var, öyle mi?”"
+
+#. ses: sak1200_rin_0130  (Rin)
+#: 桜ルート十二日目-00.ks:191
+msgctxt "page21.0"
+msgid "“Yup. I need you to reproduce something for me."
+msgstr "“Evet. Benim için bir şeyi yeniden üretmeni istiyorum."
+
+#. ses: sak1200_rin_0140  (Rin)
+#: 桜ルート十二日目-00.ks:193
+msgctxt "page21.1"
+msgid "We can’t match Saber or that shadow. So we have to create something in place of Servants, a Conceptual Weapon that exceeds the Servants.”"
+msgstr "Saber'a ya da o gölgeye denk olamayız. Bu yüzden Hizmetkarların yerine geçecek bir şey, Hizmetkarları aşan bir Kavramsal Silah yaratmalıyız.”"
+
+#. ses: sak1200_shi_0050  (Shirou)
+#: 桜ルート十二日目-00.ks:197
+msgctxt "page22.0"
+msgid "“Conceptual Weapon[line4]? Is that the fixed magical item that executes a set phenomenon?”"
+msgstr "“Kavramsal Silah[line4]? Belirli bir olguyu gerçekleştiren sabit büyülü eşya mı?”"
+
+#. ses: sak1200_rin_0150  (Rin)
+#: 桜ルート十二日目-00.ks:199
+msgctxt "page22.1"
+msgid "“Yes. It’s an Outbreaker that defeats its opponent using the weight of its concept rather than physical damage. I’m going to have you project a special Conceptual Weapon that has been passed down through the Tohsaka family.”"
+msgstr "“Evet. Fiziksel hasar yerine kavramının ağırlığıyla rakibini yenen bir Outbreaker. Tohsaka ailesinde nesilden nesile aktarılan özel bir Kavramsal Silahı yansıtmanı istiyorum.”"
+
+#. ses: sak1200_rin_0160  (Rin)
+#: 桜ルート十二日目-00.ks:204
+msgctxt "page23.0"
+msgid "“The goal is to make something that can match Saber’s Noble Phantasm."
+msgstr "“Amaç, Saber'ın Asil İmgesine denk gelebilecek bir şey yapmak."
+
+#. ses: sak1200_rin_0170  (Rin)
+#: 桜ルート十二日目-00.ks:206
+msgctxt "page23.1"
+msgid "You saw Saber’s Noble Phantasm that defeated Berserker, right?"
+msgstr "Saber'ın Berserker'ı yenen Asil İmgesini gördün, değil mi?"
+
+#. ses: sak1200_rin_0180  (Rin)
+#: 桜ルート十二日目-00.ks:208
+msgctxt "page23.2"
+msgid "In terms of raw power, Saber’s weapon is the strongest."
+msgstr "Ham güç bakımından Saber'ın silahı en güçlüsü."
+
+#. ses: sak1200_rin_0190  (Rin)
+#: 桜ルート十二日目-00.ks:210
+msgctxt "page23.3"
+msgid "I’m sure even the shadow would be destroyed by a blow from her Noble Phantasm, and we can’t dodge or block it if it’s used against us."
+msgstr "Gölge bile onun Asil İmgesinin tek darbesiyle yok olur, bize karşı kullanılırsa da ne kaçabiliriz ne savuşturabiliriz."
+
+#. ses: sak1200_rin_0200  (Rin)
+#: 桜ルート十二日目-00.ks:213
+msgctxt "page23.4"
+msgid "Conversely, we can manage a fight if we can make a sword that exceeds Saber’s Noble Phantasm, even if it’s an imitation that breaks easily.”"
+msgstr "Tersine, kolayca kırılan bir taklit bile olsa Saber'ın Asil İmgesini aşan bir kılıç yapabilirsek savaşabiliriz.”"
+
+#: 桜ルート十二日目-00.ks:216
+msgctxt "page24.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: 桜ルート十二日目-00.ks:218
+msgctxt "page24.1"
+msgid "…It’s a sound argument, and a natural conclusion."
+msgstr "…Sağlam bir mantık ve doğal bir sonuç."
+
+#: 桜ルート十二日目-00.ks:219
+msgctxt "page24.2"
+msgid "If Saber’s Noble Phantasm is their strongest weapon, we just need to prepare something that outperforms it."
+msgstr "Saber'ın Asil İmgesi onların en güçlü silahıysa, ondan üstününü hazırlamamız yeterli."
+
+#: 桜ルート十二日目-00.ks:221
+msgctxt "page24.3"
+msgid "Make a weapon that is stronger than your enemy’s."
+msgstr "Düşmanınınkinden daha güçlü bir silah yap."
+
+#: 桜ルート十二日目-00.ks:222
+msgctxt "page24.4"
+msgid "It’s the simplest and surest way to win."
+msgstr "Kazanmanın en basit ve en kesin yolu bu."
+
+#: 桜ルート十二日目-00.ks:223
+msgctxt "page24.5"
+msgid "But."
+msgstr "Ama."
+
+#. ses: sak1200_shi_0060  (Shirou)
+#: 桜ルート十二日目-00.ks:227
+msgctxt "page25.0"
+msgid "“…I don’t know. I can’t project such a strong Noble Phantasm. No, first of all, I’ve never succeeded at projection magic[line4]”"
+msgstr "“…Bilmem. Bu kadar güçlü bir Asil İmgeyi yansıtamam. Hayır, daha en baştan yansıtma büyüsünde hiç başarılı olmadım[line4]”"
+
+#. ses: sak1200_rin_0210  (Rin)
+#: 桜ルート十二日目-00.ks:232
+msgctxt "page26.0"
+msgid "“Yes. I’m sure you’ve never been able to do the kind of projection that we magi are familiar with."
+msgstr "“Evet. Bizim büyücülerin aşina olduğu türden bir yansıtmayı hiç yapamadığına eminim."
+
+#. ses: sak1200_rin_0220  (Rin)
+#: 桜ルート十二日目-00.ks:234
+msgctxt "page26.1"
+msgid "But your projection isn’t on that level. You were merely doing it wrong because you didn’t know how."
+msgstr "Ama senin yansıtman o seviyede değil. Sadece nasıl yapacağını bilmediğin için yanlış yapıyordun."
+
+#. ses: sak1200_rin_0230  (Rin)
+#: 桜ルート十二日目-00.ks:236
+msgctxt "page26.2"
+msgid "But you now have Archer’s knowledge, so you just need to trace it. With Archer as your example, you will succeed.”"
+msgstr "Artık Archer'ın bilgisine sahipsin, yani sadece onu izlemen yeterli. Archer'ı örnek alırsan başarırsın.”"
+
+#: 桜ルート十二日目-00.ks:239
+msgctxt "page27.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十二日目-00.ks:240
+msgctxt "page27.1"
+msgid "Tohsaka sounds confident."
+msgstr "Tohsaka kendinden emin konuşuyor."
+
+#: 桜ルート十二日目-00.ks:241
+msgctxt "page27.2"
+msgid "But even so, I have no confidence in myself."
+msgstr "Yine de ben kendime güvenmiyorum."
+
+#. ses: sak1200_rin_0240  (Rin)
+#: 桜ルート十二日目-00.ks:246
+msgctxt "page28.0"
+msgid "“Look. I’ve told you before, but you’re a magus that uses projection, not strengthening."
+msgstr "“Bak. Daha önce de söyledim, sen güçlendirme değil yansıtma kullanan bir büyücüsün."
+
+#. ses: sak1200_rin_0250  (Rin)
+#: 桜ルート十二日目-00.ks:248
+msgctxt "page28.1"
+msgid "You might not be able to make a replica with the same power as the original, but you should get close to it if you follow Archer’s theory.”"
+msgstr "Aslıyla aynı güçte bir kopya yapamayabilirsin ama Archer'ın teorisini izlersen ona yaklaşırsın.”"
+
+#. ses: sak1200_rin_0260  (Rin)
+#: 桜ルート十二日目-00.ks:252
+msgctxt "page29.0"
+msgid "“Our role is to back you up."
+msgstr "“Bizim görevimiz seni desteklemek."
+
+#. ses: sak1200_rin_0270  (Rin)
+#: 桜ルート十二日目-00.ks:254
+msgctxt "page29.1"
+msgid "We’ll prepare the materials to be as close to the original as possible."
+msgstr "Malzemeleri aslına olabildiğince yakın hazırlayacağız."
+
+#. ses: sak1200_rin_0280  (Rin)
+#: 桜ルート十二日目-00.ks:256
+msgctxt "page29.2"
+msgid "Illya is analyzing the blueprint that you’ll be using during projection, and I’m preparing the materials that were used to make the real weapon.”"
+msgstr "Illya yansıtma sırasında kullanacağın planı analiz ediyor, ben de gerçek silahın yapımında kullanılan malzemeleri hazırlıyorum.”"
+
+#. ses: sak1200_rin_0290  (Rin)
+#: 桜ルート十二日目-00.ks:261
+msgctxt "page30.0"
+msgid "“…It’ll be a little longer, but it’s up to you after that. If you can reproduce my master’s path, even if it’s just the shape, we have a chance of victory against Zouken.”"
+msgstr "“…Biraz daha sürecek ama sonrası sana kalmış. Ustamın kılıcını, sadece biçimini bile olsa yeniden üretebilirsen, Zouken'e karşı kazanma şansımız olur.”"
+
+#: 桜ルート十二日目-00.ks:264
+msgctxt "page31.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十二日目-00.ks:265
+msgctxt "page31.1"
+msgid "Um."
+msgstr "Şey."
+
+#: 桜ルート十二日目-00.ks:266
+msgctxt "page31.2"
+msgid "So they’re going to prepare the blueprint and the materials, and I’m supposed to put it together?"
+msgstr "Yani onlar planı ve malzemeleri hazırlayacak, ben de bunları birleştireceğim, öyle mi?"
+
+#: 桜ルート十二日目-00.ks:267
+msgctxt "page31.3"
+msgid "I have no problem if we can defeat Zouken that way."
+msgstr "Bu yolla Zouken'i yenebileceksek sorun yok."
+
+#: 桜ルート十二日目-00.ks:268
+msgctxt "page31.4"
+msgid "I’ll happily go with her plan, but[line3]"
+msgstr "Planına seve seve uyarım ama[line3]"
+
+#. ses: sak1200_shi_0070  (Shirou)
+#: 桜ルート十二日目-00.ks:273
+msgctxt "page32.0"
+msgid "“Let’s assume I really can project this weapon."
+msgstr "“Bu silahı gerçekten yansıtabildiğimi varsayalım."
+
+#. ses: sak1200_shi_0080  (Shirou)
+#: 桜ルート十二日目-00.ks:275
+msgctxt "page32.1"
+msgid "If that’s the case, we won’t need any materials. If you show me the original, I can copy it."
+msgstr "Öyleyse hiçbir malzemeye ihtiyacımız olmaz. Aslını gösterirsen kopyalayabilirim."
+
+#. ses: sak1200_shi_0090  (Shirou)
+#: 桜ルート十二日目-00.ks:277
+msgctxt "page32.2"
+msgid "We can try it right now instead of waiting for you to get ready.”"
+msgstr "Hazırlanmanı beklemek yerine hemen şimdi deneyebiliriz.”"
+
+#. ses: sak1200_rin_0300  (Rin)
+#: 桜ルート十二日目-00.ks:282
+msgctxt "page33.0"
+msgid "“Are you stupid? If it were that simple, I would’ve had you try it two days ago."
+msgstr "“Aptal mısın? O kadar basit olsaydı iki gün önce denetirdim."
+
+#. ses: sak1200_rin_0310  (Rin)
+#: 桜ルート十二日目-00.ks:284
+msgctxt "page33.1"
+msgid "Look, you’ll be able to project once at most, and the projected weapon is certain to have flaws."
+msgstr "Bak, en fazla bir kez yansıtabileceksin ve yansıtılan silahın kusurlu olacağı kesin."
+
+#. ses: sak1200_rin_0320  (Rin)
+#: 桜ルート十二日目-00.ks:286
+msgctxt "page33.2"
+msgid "But that’s meaningless. We can’t have you make an imitation like the failures in the shed that look the same on the outside, but contain nothing on the inside.”"
+msgstr "Ama bu anlamsız. Depodaki başarısızlıklar gibi dışarıdan aynı görünen ama içi boş bir taklit yaptırmamız olmaz.”"
+
+#. ses: sak1200_shi_0100  (Shirou)
+#: 桜ルート十二日目-00.ks:288
+msgctxt "page33.3"
+msgid "“…Hm. But I can only make such imitations.”"
+msgstr "“…Hm. Ama ben sadece öyle taklitler yapabiliyorum.”"
+
+#. ses: sak1200_rin_0330  (Rin)
+#: 桜ルート十二日目-00.ks:292
+msgctxt "page34.0"
+msgid "“That’s why we’re backing you up."
+msgstr "“Bu yüzden seni destekliyoruz."
+
+#. ses: sak1200_rin_0340  (Rin)
+#: 桜ルート十二日目-00.ks:294
+msgctxt "page34.1"
+msgid "We’re preparing materials that are as close to the real thing as possible to compensate for the required knowledge and magical energy, and have you fix it in place with your image."
+msgstr "Gereken bilgiyi ve büyü enerjisini telafi etmek için aslına olabildiğince yakın malzemeler hazırlıyoruz, sen de onları hayalinle yerine sabitliyorsun."
+
+#. ses: sak1200_rin_0350  (Rin)
+#: 桜ルート十二日目-00.ks:296
+msgctxt "page34.2"
+msgid "It’s simple addition. We add your image and the materials we prepared to achieve a better result.”"
+msgstr "Basit bir toplama. Senin hayalinle hazırladığımız malzemeleri toplayıp daha iyi bir sonuç elde ediyoruz.”"
+
+#. ses: sak1200_iri_0040  (Illya)
+#: 桜ルート十二日目-00.ks:305
+msgctxt "page35.0"
+msgid "“…Well, I’m sure we don’t need the material or the blueprint if you use Archer’s arm to project it, but that’s not possible."
+msgstr "“…Archer'ın kolunu kullanarak yansıtırsan malzemeye de plana da ihtiyacımız olmadığına eminim ama bu mümkün değil."
+
+#. ses: sak1200_iri_0050  (Illya)
+#: 桜ルート十二日目-00.ks:307
+msgctxt "page35.1"
+msgid "This is the only way to prepare a weapon without relying on that arm.”"
+msgstr "O kola güvenmeden bir silah hazırlamanın tek yolu bu.”"
+
+#. ses: sak1200_shi_0110  (Shirou)
+#: 桜ルート十二日目-00.ks:312
+msgctxt "page36.0"
+msgid "“So we’re strengthening what’s there using projection, huh?"
+msgstr "“Yani yansıtmayla mevcut olanı güçlendiriyoruz, öyle mi?"
+
+#. ses: sak1200_shi_0120  (Shirou)
+#: 桜ルート十二日目-00.ks:314
+msgctxt "page36.1"
+msgid "…Yeah, that does sound…”"
+msgstr "…Evet, kulağa öyle geliyor…”"
+
+#: 桜ルート十二日目-00.ks:315
+msgctxt "page36.2"
+msgid "It sounds plausible, and we might be able to do it with practice."
+msgstr "Mantıklı geliyor, pratik yaparak başarabiliriz belki."
+
+#. ses: sak1200_shi_0130  (Shirou)
+#: 桜ルート十二日目-00.ks:319
+msgctxt "page37.0"
+msgid "“But I don’t know if it’ll succeed or not."
+msgstr "“Ama başarıp başarmayacağımı bilmiyorum."
+
+#. ses: sak1200_shi_0140  (Shirou)
+#: 桜ルート十二日目-00.ks:321
+msgctxt "page37.1"
+msgid "I wasn’t able to consistently use strengthening magic until I became a Master. I don’t think I can do something like that on the spot.”"
+msgstr "Efendi olana kadar güçlendirme büyüsünü düzenli kullanamıyordum. Böyle bir şeyi öylece yapabileceğimi sanmıyorum.”"
+
+#. ses: sak1200_rin_0360  (Rin)
+#: 桜ルート十二日目-00.ks:324
+msgctxt "page37.2"
+msgid "“Oh, that’s all right."
+msgstr "“Oh, sorun yok."
+
+#. ses: sak1200_rin_0370  (Rin)
+#: 桜ルート十二日目-00.ks:326
+msgctxt "page37.3"
+msgid "I’m going to have you train your projection and practice retrieving Archer’s knowledge.”"
+msgstr "Yansıtmanı çalıştırıp Archer'ın bilgisini geri almayı pratik etmeni sağlayacağım.”"
+
+#. ses: sak1200_shi_0150  (Shirou)
+#: 桜ルート十二日目-00.ks:330
+msgctxt "page38.0"
+msgid "“…I see. That’s good for me too, but you look happy, Tohsaka.”"
+msgstr "“…Anlıyorum. Bu benim için de iyi ama sen mutlu görünüyorsun, Tohsaka.”"
+
+#. ses: sak1200_rin_0380  (Rin)
+#: 桜ルート十二日目-00.ks:333
+msgctxt "page38.1"
+msgid "“No way. I’ve been playing with building blocks with Illya for a while, so I’m just thinking how refreshing it is to talk with a bad student.”"
+msgstr "“Hayır canım. Bir süredir Illya'yla yapı blokları oynuyordum, kötü bir öğrenciyle konuşmak ne ferahlatıcı diye düşünüyorum sadece.”"
+
+#: 桜ルート十二日目-00.ks:337
+msgctxt "page39.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十二日目-00.ks:338
+msgctxt "page39.1"
+msgid "…Ugh. I get the chills, recalling the weird sensation from yesterday."
+msgstr "…Ugh. Dünkü o tuhaf hissi hatırlayınca tüylerim diken diken oluyor."
+
+#: 桜ルート十二日目-00.ks:339
+msgctxt "page39.2"
+msgid "Tohsaka got me naked, came close to me, and stuck her fingers in me."
+msgstr "Tohsaka beni çıplak bıraktı, yaklaştı ve parmaklarını içime soktu."
+
+#: 桜ルート十二日目-00.ks:342
+msgctxt "page40.0"
+msgid "Nothing happened then, but if we’re going to do that again today…"
+msgstr "O zaman bir şey olmadı ama bugün yine onu yapacaksak…"
+
+#. ses: sak1200_shi_0160  (Shirou)
+#: 桜ルート十二日目-00.ks:352
+msgctxt "page40.1"
+msgid "“[line3]Ugh.”"
+msgstr "“[line3]Ugh.”"
+
+#: 桜ルート十二日目-00.ks:353
+msgctxt "page40.2"
+msgid "I might get a big scolding from Sakura, resting in her room."
+msgstr "Odasında dinlenen Sakura'dan büyük bir azar yiyebilirim."
+
+#. ses: sak1200_rin_0390  (Rin)
+#: 桜ルート十二日目-00.ks:358
+msgctxt "page41.0"
+msgid "“So, do you get it now, with all jokes aside?"
+msgstr "“Peki, şakayı bir kenara bırakırsak şimdi anladın mı?"
+
+#. ses: sak1200_rin_0400  (Rin)
+#: 桜ルート十二日目-00.ks:360
+msgctxt "page41.1"
+msgid "I want to confirm everything one last time.”"
+msgstr "Son bir kez her şeyi doğrulamak istiyorum.”"
+
+#. ses: sak1200_shi_0170  (Shirou)
+#: 桜ルート十二日目-00.ks:362
+msgctxt "page41.2"
+msgid "“Confirm?”"
+msgstr "“Doğrulamak mı?”"
+
+#. ses: sak1200_rin_0410  (Rin)
+#: 桜ルート十二日目-00.ks:367
+msgctxt "page42.0"
+msgid "“I’m asking if you’re okay with this plan."
+msgstr "“Bu plana razı olup olmadığını soruyorum."
+
+#. ses: sak1200_rin_0420  (Rin)
+#: 桜ルート十二日目-00.ks:369
+msgctxt "page42.1"
+msgid "We’ll be relying on your projection."
+msgstr "Yansıtmana güveneceğiz."
+
+#. ses: sak1200_rin_0430  (Rin)
+#: 桜ルート十二日目-00.ks:371
+msgctxt "page42.2"
+msgid "I won’t let you use Archer’s arm, but his influence will still poison you as you imitate his magic. Knowing that, are you still okay with this plan?”"
+msgstr "Archer'ın kolunu kullanmana izin vermeyeceğim ama onun büyüsünü taklit ederken etkisi yine de seni zehirleyecek. Bunu bilerek, bu plana hâlâ razı mısın?”"
+
+#. ses: sak1200_shi_0180  (Shirou)
+#: 桜ルート十二日目-00.ks:376
+msgctxt "page43.0"
+msgid "“Hey, I have no complaints if we can defeat Zouken. And it’s promising if you’re the one training me in magic.”"
+msgstr "“Zouken'i yenebileceksek itirazım yok. Üstelik büyüde beni eğiten sensen umut verici.”"
+
+#. ses: sak1200_rin_0440  (Rin)
+#: 桜ルート十二日目-00.ks:385
+msgctxt "page44.0"
+msgid "“…I’ll be honest here. Using Archer’s magic means releasing the seal on his arm."
+msgstr "“…Burada dürüst olacağım. Archer'ın büyüsünü kullanmak, kolundaki mührü kaldırmak demek."
+
+#. ses: sak1200_rin_0450  (Rin)
+#: 桜ルート十二日目-00.ks:387
+msgctxt "page44.1"
+msgid "In short, I’m telling you to take off that Shroud while we’re training projection.”"
+msgstr "Kısacası yansıtma çalışırken o Kefeni çıkarmanı söylüyorum.”"
+
+#: 桜ルート十二日目-00.ks:391
+msgctxt "page45.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-00.ks:392
+msgctxt "page45.1"
+msgid "My mind freezes."
+msgstr "Aklım donuyor."
+
+#: 桜ルート十二日目-00.ks:393
+msgctxt "page45.2"
+msgid "Take the Shroud off?"
+msgstr "Kefeni çıkarmak mı?"
+
+#: 桜ルート十二日目-00.ks:394
+msgctxt "page45.3"
+msgid "Release this arm that terrified me, made me cry, and made me shake in the corner, just by loosening the cloth?"
+msgstr "Beni dehşete düşüren, ağlatan, köşede titreten bu kolu, bezi gevşeterek serbest bırakmak mı?"
+
+#: 桜ルート十二日目-00.ks:397
+msgctxt "page46.0"
+msgid "[line4]I don’t even need to think about it."
+msgstr "[line4]Düşünmeme bile gerek yok."
+
+#: 桜ルート十二日目-00.ks:398
+msgctxt "page46.1"
+msgid "I…"
+msgstr "Ben…"
+

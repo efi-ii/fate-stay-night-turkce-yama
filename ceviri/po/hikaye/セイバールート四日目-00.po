@@ -1,0 +1,904 @@
+# Fate/stay night Realta Nua - セイバールート四日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート四日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート四日目-00.ks:19
+msgctxt "page0.0"
+msgid "This is a story from a winter five years ago."
+msgstr "Bu, beş yıl önceki bir kıştan bir hikâye."
+
+#: セイバールート四日目-00.ks:28
+msgctxt "page1.0"
+msgid "It was a night with a beautiful moon."
+msgstr "Ayın güzel olduğu bir geceydi."
+
+#: セイバールート四日目-00.ks:29
+msgctxt "page1.1"
+msgid "I wasn’t doing anything, just watching the moon with Kiritsugu."
+msgstr "Bir şey yapmıyordum, sadece Kiritsugu'yla ayı seyrediyordum."
+
+#: セイバールート四日目-00.ks:30
+msgctxt "page1.2"
+msgid "Even though it was winter, the weather wasn’t cold."
+msgstr "Kış olmasına rağmen hava soğuk değildi."
+
+#: セイバールート四日目-00.ks:31
+msgctxt "page1.3"
+msgid "The corridor was only a little chilly, and it was a good night to enjoy the moon."
+msgstr "Koridor yalnızca biraz serindi ve ayın tadını çıkarmak için güzel bir geceydi."
+
+#: セイバールート四日目-00.ks:35
+msgctxt "page2.0"
+msgid "Back then, Kiritsugu didn’t leave the house much."
+msgstr "O zamanlar Kiritsugu evden pek çıkmıyordu."
+
+#: セイバールート四日目-00.ks:36
+msgctxt "page2.1"
+msgid "Not going outside, he would just laze carelessly around the house."
+msgstr "Dışarı çıkmadan, evin içinde tembel tembel vakit geçiriyordu."
+
+#: セイバールート四日目-00.ks:38
+msgctxt "page2.2"
+msgid "…I regret it even now, thinking back to it."
+msgstr "…Geriye dönüp düşününce hâlâ pişmanım."
+
+#: セイバールート四日目-00.ks:39
+msgctxt "page2.3"
+msgid "Why didn’t I notice that it was like the actions of an animal that knows its time of death?"
+msgstr "Bunun, ölüm vaktini bilen bir hayvanın davranışına benzediğini neden fark etmedim?"
+
+#. ses: sav0400_kir_0000  (Kiritsugu)
+#: セイバールート四日目-00.ks:44
+msgctxt "page3.0"
+msgid "“When I was a child, I wanted to be a superhero.”"
+msgstr "“Çocukken bir süper kahraman olmak isterdim.”"
+
+#: セイバールート四日目-00.ks:45
+msgctxt "page3.1"
+msgid "Suddenly."
+msgstr "Birdenbire."
+
+#: セイバールート四日目-00.ks:46
+msgctxt "page3.2"
+msgid "That man, himself a superhero in my child’s eyes, said that as if yearning for it."
+msgstr "Çocuk gözlerimle kendisi bir süper kahraman olan o adam bunu özlem duyarcasına söyledi."
+
+#. ses: sav0400_ksh_0001  (ksh)
+#: セイバールート四日目-00.ks:51
+msgctxt "page4.0"
+msgid "“What? What do you mean by ‘wanted’? Did you give up?”"
+msgstr "“Ne? ‘İsterdim’ ne demek? Vazgeçtin mi?”"
+
+#: セイバールート四日目-00.ks:52
+msgctxt "page4.1"
+msgid "I became angry and asked him."
+msgstr "Öfkelenip ona sordum."
+
+#: セイバールート四日目-00.ks:53
+msgctxt "page4.2"
+msgid "Kiritsugu laughed apologetically and looked up at the sky."
+msgstr "Kiritsugu özür diler gibi gülüp gökyüzüne baktı."
+
+#. ses: sav0400_kir_0010  (Kiritsugu)
+#: セイバールート四日目-00.ks:58
+msgctxt "page5.0"
+msgid "“Yes, unfortunately. Being a hero is a time-limited thing, and it becomes hard to call yourself that when you grow up. I wish I’d found that out earlier.”"
+msgstr "“Evet, maalesef. Kahraman olmak süreli bir şey, büyüyünce kendine öyle demek zorlaşıyor. Keşke bunu daha erken öğrenseydim.”"
+
+#: セイバールート四日目-00.ks:59
+msgctxt "page5.1"
+msgid "I agreed with that."
+msgstr "Buna katıldım."
+
+#: セイバールート四日目-00.ks:60
+msgctxt "page5.2"
+msgid "I didn’t know why, but I thought it couldn’t be wrong because Kiritsugu said so."
+msgstr "Nedenini bilmiyordum ama Kiritsugu öyle dediği için yanlış olamayacağını düşündüm."
+
+#. ses: sav0400_ksh_0002  (ksh)
+#: セイバールート四日目-00.ks:65
+msgctxt "page6.0"
+msgid "“I see. Then I guess it couldn’t be helped.”"
+msgstr "“Anlıyorum. O zaman elden bir şey gelmez sanırım.”"
+
+#. ses: sav0400_kir_0020  (Kiritsugu)
+#: セイバールート四日目-00.ks:67
+msgctxt "page6.1"
+msgid "“Yeah. It really couldn’t be helped.”"
+msgstr "“Evet. Gerçekten elden bir şey gelmezdi.”"
+
+#: セイバールート四日目-00.ks:68
+msgctxt "page6.2"
+msgid "Kiritsugu answers."
+msgstr "Kiritsugu cevap veriyor."
+
+#: セイバールート四日目-00.ks:69
+msgctxt "page6.3"
+msgid "So of course, my response was determined."
+msgstr "Tabii ki benim cevabım da belliydi."
+
+#. ses: sav0400_ksh_0003  (ksh)
+#: セイバールート四日目-00.ks:73
+msgctxt "page7.0"
+msgid "“Yeah, it can’t be helped, so I’ll take your place."
+msgstr "“Evet, elden bir şey gelmediğine göre senin yerini ben alacağım."
+
+#. ses: sav0400_ksh_0004  (ksh)
+#: セイバールート四日目-00.ks:75
+msgctxt "page7.1"
+msgid "It’s impossible since you’re an adult, but it should be all right for me. Let me take on your dream."
+msgstr "Sen yetişkin olduğun için imkânsız ama benim için sorun olmaz. Hayalini ben üstleneyim."
+
+#. ses: sak0411_ksh_0000  (ksh)
+#: セイバールート四日目-00.ks:84
+msgctxt "page8.0"
+msgid "‘[line3]I’ll make it come true.’"
+msgstr "‘[line3]Onu gerçeğe dönüştüreceğim.’"
+
+#: セイバールート四日目-00.ks:88
+msgctxt "page9.0"
+msgid "Before I could finish, my father laughed."
+msgstr "Ben bitirmeden babam güldü."
+
+#: セイバールート四日目-00.ks:89
+msgctxt "page9.1"
+msgid "He made a face like he didn’t even need to hear the rest."
+msgstr "Sanki geri kalanını duymasına bile gerek yokmuş gibi bir ifade takındı."
+
+#: セイバールート四日目-00.ks:90
+msgctxt "page9.2"
+msgid "After breathing in, Emiya Kiritsugu said…"
+msgstr "Nefes aldıktan sonra Emiya Kiritsugu şöyle dedi…"
+
+#. ses: sav0400_kir_0030  (Kiritsugu)
+#: セイバールート四日目-00.ks:93
+msgctxt "page9.3"
+msgid "“Yeah[line3]I’m relieved.”"
+msgstr "“Evet[line3]İçim rahat etti.”"
+
+#: セイバールート四日目-00.ks:95
+msgctxt "page9.4"
+msgid "He quietly closed his eyes and his life ended."
+msgstr "Sessizce gözlerini kapadı ve hayatı sona erdi."
+
+#: セイバールート四日目-00.ks:100
+msgctxt "page10.0"
+msgid "Since he looked so peaceful, I thought he would wake up again in the morning, so I didn’t disturb him."
+msgstr "O kadar huzurlu göründüğü için sabah yeniden uyanacağını düşünüp onu rahatsız etmedim."
+
+#: セイバールート四日目-00.ks:101
+msgctxt "page10.1"
+msgid "Perhaps being used to seeing death factored in too."
+msgstr "Belki ölümü görmeye alışık olmamın da etkisi vardı."
+
+#: セイバールート四日目-00.ks:102
+msgctxt "page10.2"
+msgid "Without doing anything, I just looked up at the man who was my father, as he entered a long sleep."
+msgstr "Hiçbir şey yapmadan, babam olan adama uzun bir uykuya dalışını izleyerek baktım."
+
+#: セイバールート四日目-00.ks:106
+msgctxt "page11.0"
+msgid "There were no sounds of insects in the garden as it was silent."
+msgstr "Bahçede böcek sesi yoktu, sessizdi."
+
+#: セイバールート四日目-00.ks:107
+msgctxt "page11.1"
+msgid "In the bright night, I remember only my eyes being hot."
+msgstr "Aydınlık gecede yalnızca gözlerimin sıcak olduğunu hatırlıyorum."
+
+#: セイバールート四日目-00.ks:108
+msgctxt "page11.2"
+msgid "I did not cry out nor did I feel sad."
+msgstr "Ne bağırdım ne de üzüldüm."
+
+#: セイバールート四日目-00.ks:109
+msgctxt "page11.3"
+msgid "But I could not stop my tears until the moon sank."
+msgstr "Ama ay batana kadar gözyaşlarımı durduramadım."
+
+#: セイバールート四日目-00.ks:117
+msgctxt "page12.0"
+msgid "That is the story from a winter five years ago."
+msgstr "Beş yıl önceki bir kıştan hikâye bu."
+
+#: セイバールート四日目-00.ks:118
+msgctxt "page12.1"
+msgid "Perhaps I cried ten years’ worth of tears since after that, there was nothing."
+msgstr "Belki on yıllık gözyaşı döktüm çünkü ondan sonra hiçbir şey olmadı."
+
+#: セイバールート四日目-00.ks:122
+msgctxt "page13.0"
+msgid "Fuji-nee’s father planned the funeral, and I started living in this house by myself."
+msgstr "Cenaze törenini Fuji-nee'nin babası planladı ve ben bu evde tek başıma yaşamaya başladım."
+
+#: セイバールート四日目-00.ks:123
+msgctxt "page13.1"
+msgid "Nothing changed even though Kiritsugu was gone."
+msgstr "Kiritsugu gitmiş olsa da hiçbir şey değişmedi."
+
+#: セイバールート四日目-00.ks:124
+msgctxt "page13.2"
+msgid "Emiya Shirou would become a superhero like Emiya Kiritsugu, so there was no time to be playing around."
+msgstr "Emiya Shirou, Emiya Kiritsugu gibi bir süper kahraman olacaktı, bu yüzden oyalanacak vakit yoktu."
+
+#: セイバールート四日目-00.ks:128
+msgctxt "page14.0"
+msgid "[line3]That’s right."
+msgstr "[line3]Evet, öyle."
+
+#: セイバールート四日目-00.ks:129
+msgctxt "page14.1"
+msgid "I didn’t mention it, but I remember perfectly."
+msgstr "Bahsetmedim ama mükemmel hatırlıyorum."
+
+#: セイバールート四日目-00.ks:130
+msgctxt "page14.2"
+msgid "The figure of the man who saved me, who was left to the fire ten years ago."
+msgstr "On yıl önce ateşe terk edilmiş beni kurtaran adamın figürü."
+
+#: セイバールート四日目-00.ks:131
+msgctxt "page14.3"
+msgid "He held up in his arms an unconscious child, about to die from burns. He became so happy that tears welled up in his eyes, and took the child outside."
+msgstr "Yanıklardan ölmek üzere olan baygın bir çocuğu kollarında kaldırdı. O kadar mutlu oldu ki gözlerinde yaşlar belirdi ve çocuğu dışarı çıkardı."
+
+#: セイバールート四日目-00.ks:135
+msgctxt "page15.0"
+msgid "From that time, he was the subject of my admiration."
+msgstr "O andan itibaren hayranlık duyduğum kişi o oldu."
+
+#: セイバールート四日目-00.ks:136
+msgctxt "page15.1"
+msgid "No one saved me."
+msgstr "Kimse beni kurtarmadı."
+
+#: セイバールート四日目-00.ks:137
+msgctxt "page15.2"
+msgid "I couldn’t save anyone."
+msgstr "Ben de kimseyi kurtaramadım."
+
+#: セイバールート四日目-00.ks:138
+msgctxt "page15.3"
+msgid "In it all, I was saved, and a person was there to save me."
+msgstr "Bütün bunların içinde ben kurtuldum ve beni kurtaracak bir kişi oradaydı."
+
+#: セイバールート四日目-00.ks:140
+msgctxt "page15.4"
+msgid "[line3]That’s why I decided to become like him."
+msgstr "[line3]Bu yüzden onun gibi olmaya karar verdim."
+
+#: セイバールート四日目-00.ks:144
+msgctxt "page16.0"
+msgid "Become a superhero, so that I could save people and let no one be killed… just like him."
+msgstr "Süper kahraman olmak, insanları kurtarmak ve kimsenin ölmesine izin vermemek için… tıpkı onun gibi."
+
+#: セイバールート四日目-00.ks:145
+msgctxt "page16.1"
+msgid "Kiritsugu died peacefully, leaving me his dream of becoming a superhero himself."
+msgstr "Kiritsugu, bana süper kahraman olma hayalini bırakarak huzur içinde öldü."
+
+#: セイバールート四日目-00.ks:149
+msgctxt "page17.0"
+msgid "It’s only natural for a child to succeed their father."
+msgstr "Bir çocuğun babasının yerini alması çok doğal."
+
+#: セイバールート四日目-00.ks:150
+msgctxt "page17.1"
+msgid "Emiya Shirou must become a superhero and save someone just like the old me."
+msgstr "Emiya Shirou bir süper kahraman olup eski benim gibi birini kurtarmalı."
+
+#: セイバールート四日目-00.ks:152
+msgctxt "page17.2"
+msgid "I swore so as a child."
+msgstr "Çocukken buna yemin ettim."
+
+#: セイバールート四日目-00.ks:153
+msgctxt "page17.3"
+msgid "To fulfill the dream of the man I admired the most."
+msgstr "En çok hayran olduğum adamın hayalini gerçekleştirmek için."
+
+#: セイバールート四日目-00.ks:157
+msgctxt "page18.0"
+msgid "…But honestly, I don’t get it."
+msgstr "…Ama dürüst olmak gerekirse anlamıyorum."
+
+#: セイバールート四日目-00.ks:158
+msgctxt "page18.1"
+msgid "What this superhero thing is supposed to be, how to become one, how to make everyone happy like Kiritsugu always said… and I became this thing called a Master and things like the blond-haired girl following me around is confusing my head and really[line3]"
+msgstr "Bu süper kahraman denen şeyin ne olması gerektiğini, nasıl olunacağını, Kiritsugu'nun hep dediği gibi herkesi nasıl mutlu edeceğimi… ve Efendi denen şey olmamı ve sarı saçlı bir kızın beni takip etmesi gibi şeylerin kafamı karıştırdığını ve gerçekten[line3]"
+
+#. ses: sav0400_shi_0040  (Shirou)
+#: セイバールート四日目-00.ks:168
+msgctxt "page19.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: セイバールート四日目-00.ks:169
+msgctxt "page19.1"
+msgid "When I open my eyes, I’m in a familiar room."
+msgstr "Gözlerimi açtığımda tanıdık bir odadayım."
+
+#. ses: sav0400_shi_0050  (Shirou)
+#: セイバールート四日目-00.ks:172
+msgctxt "page19.2"
+msgid "“What, I’m in my own room?”"
+msgstr "“Ne, kendi odamda mıyım?”"
+
+#: セイバールート四日目-00.ks:173
+msgctxt "page19.3"
+msgid "As soon as I speak, I start to feel terribly sick."
+msgstr "Konuşur konuşmaz korkunç derecede bulantı hissetmeye başlıyorum."
+
+#. ses: sav0400_shi_0060  (Shirou)
+#: セイバールート四日目-00.ks:176
+msgctxt "page19.4"
+msgid "“…Ugh… it tastes bad… in my mouth…”"
+msgstr "“…Öğk… ağzımın tadı… kötü…”"
+
+#: セイバールート四日目-00.ks:177
+msgctxt "page19.5"
+msgid "I taste blood in my mouth."
+msgstr "Ağzımda kan tadı var."
+
+#: セイバールート四日目-00.ks:178
+msgctxt "page19.6"
+msgid "Maybe it was filling my mouth, but I breathe in thick air."
+msgstr "Belki ağzım kanla doluydu, kalın bir hava soluyorum."
+
+#: セイバールート四日目-00.ks:181
+msgctxt "page20.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート四日目-00.ks:182
+msgctxt "page20.1"
+msgid "I’m not sure why I feel like this."
+msgstr "Neden böyle hissettiğimden emin değilim."
+
+#: セイバールート四日目-00.ks:183
+msgctxt "page20.2"
+msgid "I feel really sick to my stomach, so I want to go to the bathroom and wash my face."
+msgstr "Midem gerçekten bulanıyor, bu yüzden banyoya gidip yüzümü yıkamak istiyorum."
+
+#. ses: sav0400_shi_0070  (Shirou)
+#: セイバールート四日目-00.ks:187
+msgctxt "page21.0"
+msgid "“[line3]All right.”"
+msgstr "“[line3]Pekâlâ.”"
+
+#: セイバールート四日目-00.ks:188
+msgctxt "page21.1"
+msgid "I stand up."
+msgstr "Ayağa kalkıyorum."
+
+#: セイバールート四日目-00.ks:194
+msgctxt "page21.2"
+msgid "I feel dizzy."
+msgstr "Başım dönüyor."
+
+#: セイバールート四日目-00.ks:195
+msgctxt "page21.3"
+msgid "I almost fall and support myself by putting a hand against the wall."
+msgstr "Düşecek gibi oluyorum ve elimi duvara dayayarak kendimi tutuyorum."
+
+#. ses: sav0400_shi_0080  (Shirou)
+#: セイバールート四日目-00.ks:197
+msgctxt "page21.4"
+msgid "“…Ugh.”"
+msgstr "“…Öğk.”"
+
+#: セイバールート四日目-00.ks:198
+msgctxt "page21.5"
+msgid "The nausea increases when I move."
+msgstr "Hareket ettikçe bulantı artıyor."
+
+#: セイバールート四日目-00.ks:199
+msgctxt "page21.6"
+msgid "…No, this is more like pain than nausea."
+msgstr "…Hayır, bu bulantıdan çok acıya benziyor."
+
+#: セイバールート四日目-00.ks:202
+msgctxt "page22.0"
+msgid "My body is heavy and it feels like my stomach is turning every time I move. Maybe someone would feel like this if someone poured burning lead into their stomach."
+msgstr "Bedenim ağır ve her hareket ettiğimde midem alt üst oluyormuş gibi hissediyorum. Biri midesine kaynar kurşun dökse belki böyle hissederdi."
+
+#. ses: sav0400_shi_0090  (Shirou)
+#: セイバールート四日目-00.ks:205
+msgctxt "page22.1"
+msgid "“…Ugh… Imagining that is giving me headaches.”"
+msgstr "“…Öğk… Bunu hayal etmek bile baş ağrısı yapıyor.”"
+
+#: セイバールート四日目-00.ks:207
+msgctxt "page22.2"
+msgid "I wipe the sweat off my forehead and wobble out of my room."
+msgstr "Alnımdaki teri silip sendeleyerek odamdan çıkıyorum."
+
+#. ses: sav0400_shi_0100  (Shirou)
+#: セイバールート四日目-00.ks:216
+msgctxt "page23.0"
+msgid "“…All right. I feel better now.”"
+msgstr "“…Pekâlâ. Şimdi daha iyiyim.”"
+
+#: セイバールート四日目-00.ks:217
+msgctxt "page23.1"
+msgid "I wash my face and wipe the sweat off my body."
+msgstr "Yüzümü yıkayıp bedenimdeki teri siliyorum."
+
+#: セイバールート四日目-00.ks:218
+msgctxt "page23.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート四日目-00.ks:219
+msgctxt "page23.3"
+msgid "There are bandages wrapped around my stomach for some reason."
+msgstr "Karnıma nedense sargı bezleri sarılmış."
+
+#: セイバールート四日目-00.ks:220
+msgctxt "page23.4"
+msgid "I can’t recall anything about them, so I leave them be for now."
+msgstr "Bunlarla ilgili hiçbir şey hatırlayamıyorum, o yüzden şimdilik öyle bırakıyorum."
+
+#. ses: sav0400_shi_0110  (Shirou)
+#: セイバールート四日目-00.ks:224
+msgctxt "page24.0"
+msgid "“…I’m hungry. I wonder if there are any leftovers…”"
+msgstr "“…Acıktım. Acaba artan bir şey var mı…”"
+
+#: セイバールート四日目-00.ks:225
+msgctxt "page24.1"
+msgid "Even though my stomach feels terrible, my body wants energy."
+msgstr "Midem berbat hissettirse de bedenim enerji istiyor."
+
+#. ses: sav0400_shi_0120  (Shirou)
+#: セイバールート四日目-00.ks:233
+msgctxt "page25.0"
+msgid "“Guh…”"
+msgstr "“Ugh…”"
+
+#: セイバールート四日目-00.ks:234
+msgctxt "page25.1"
+msgid "Putting my mind into it, I start to walk along the wall."
+msgstr "Kendimi zorlayarak duvar boyunca yürümeye başlıyorum."
+
+#: セイバールート四日目-00.ks:235
+msgctxt "page25.2"
+msgid "I still feel dizzy, and my body feels dull."
+msgstr "Hâlâ başım dönüyor ve bedenim uyuşuk hissediyor."
+
+#. ses: sav0400_shi_0130  (Shirou)
+#: セイバールート四日目-00.ks:237
+msgctxt "page25.3"
+msgid "“Ow[line3]Owww[line3]”"
+msgstr "“Ah[line3]Ahhh[line3]”"
+
+#: セイバールート四日目-00.ks:238
+msgctxt "page25.4"
+msgid "I walk forward, letting out miserable sounds."
+msgstr "Acıklı sesler çıkararak ilerliyorum."
+
+#: セイバールート四日目-00.ks:239
+msgctxt "page25.5"
+msgid "…Really, what did I do before going to bed?"
+msgstr "…Gerçekten, yatmadan önce ne yaptım ben?"
+
+#: セイバールート四日目-00.ks:240
+msgctxt "page25.6"
+msgid "I don’t remember any training that could have caused this pain."
+msgstr "Bu acıya yol açabilecek hiçbir antrenman hatırlamıyorum."
+
+#: セイバールート四日目-00.ks:247
+msgctxt "page26.0"
+msgid "I reach the living room."
+msgstr "Oturma odasına varıyorum."
+
+#: セイバールート四日目-00.ks:248
+msgctxt "page26.1"
+msgid "Sakura and Fuji-nee must be at school."
+msgstr "Sakura ile Fuji-nee okulda olmalı."
+
+#: セイバールート四日目-00.ks:249
+msgctxt "page26.2"
+msgid "There’s no breakfast prepared in the living room, and there’s none of Fuji-nee’s loudness."
+msgstr "Oturma odasında hazırlanmış kahvaltı yok, Fuji-nee'nin gürültüsü de yok."
+
+#: セイバールート四日目-00.ks:250
+msgctxt "page26.3"
+msgid "The quiet living room is like a typical Sunday[line3]"
+msgstr "Sessiz oturma odası sıradan bir Pazar gibi[line3]"
+
+#. ses: sav0400_rin_0000  (Rin)
+#: セイバールート四日目-00.ks:257
+msgctxt "page26.4"
+msgid "“Good morning. I’m afraid I came in without asking you, Emiya-kun.”"
+msgstr "“Günaydın. Sormadan içeri girdiğim için üzgünüm, Emiya-kun.”"
+
+#: セイバールート四日目-00.ks:260
+msgctxt "page26.5"
+msgid "[line2]No, it’s not."
+msgstr "[line2]Hayır, değil."
+
+#. ses: sav0400_shi_0140  (Shirou)
+#: セイバールート四日目-00.ks:265
+msgctxt "page27.0"
+msgid "“Wha[line3]!?”"
+msgstr "“Ne[line3]!?”"
+
+#: セイバールート四日目-00.ks:266
+msgctxt "page27.1"
+msgid "Tohsaka Rin is sitting on a cushion."
+msgstr "Tohsaka Rin bir minderin üzerinde oturuyor."
+
+#: セイバールート四日目-00.ks:267
+msgctxt "page27.2"
+msgid "Her calmness makes me think I’m the guest in this house and not her."
+msgstr "Sakinliği, bu evde misafir olanın o değil ben olduğumu düşündürüyor."
+
+#: セイバールート四日目-00.ks:270
+msgctxt "page27.3"
+msgid "Yeah, that’s why I’m even more surprised."
+msgstr "Evet, bu yüzden daha da şaşırdım."
+
+#: セイバールート四日目-00.ks:274
+msgctxt "page28.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート四日目-00.ks:275
+msgctxt "page28.1"
+msgid "I don’t know how to answer her, so first of all I sit down."
+msgstr "Ona nasıl cevap vereceğimi bilemiyorum, o yüzden önce oturuyorum."
+
+#: セイバールート四日目-00.ks:276
+msgctxt "page28.2"
+msgid "And then, I take a deep breath and ask,"
+msgstr "Ve sonra derin bir nefes alıp soruyorum,"
+
+#. ses: sav0400_shi_0150  (Shirou)
+#: セイバールート四日目-00.ks:280
+msgctxt "page29.0"
+msgid "“Tohsaka, why…”"
+msgstr "“Tohsaka, neden…”"
+
+#. ses: sav0400_rin_0010  (Rin)
+#: セイバールート四日目-00.ks:284
+msgctxt "page29.1"
+msgid "“Hold on. Could you apologize first? I can’t calm down until I hear an apology for last night.”"
+msgstr "“Dur. Önce özür dileyebilir misin? Dün geceyle ilgili bir özür duymadan sakinleşemem.”"
+
+#: セイバールート四日目-00.ks:286
+msgctxt "page29.2"
+msgid "I don’t even have time to ask her why she’s here."
+msgstr "Ona burada ne işi olduğunu sormaya bile vaktim yok."
+
+#: セイバールート四日目-00.ks:289
+msgctxt "page30.0"
+msgid "Tohsaka is glaring at me like she’s really mad."
+msgstr "Tohsaka gerçekten kızgınmış gibi bana ters ters bakıyor."
+
+#: セイバールート四日目-00.ks:290
+msgctxt "page30.1"
+msgid "It seems she’s really angry about last night, but what happened last night[line3]?"
+msgstr "Dün geceye gerçekten kızgın görünüyor ama dün gece ne oldu[line3]?"
+
+#. ses: sav0400_shi_0160  (Shirou)
+#: セイバールート四日目-00.ks:303
+msgctxt "page31.0"
+msgid "“[line3]Hold on.”"
+msgstr "“[line3]Bir dakika.”"
+
+#: セイバールート四日目-00.ks:304
+msgctxt "page31.1"
+msgid "I recall it now."
+msgstr "Şimdi hatırlıyorum."
+
+#: セイバールート四日目-00.ks:305
+msgctxt "page31.2"
+msgid "That’s right, why am I so relaxed?"
+msgstr "Evet, ben neden bu kadar rahatım?"
+
+#: セイバールート四日目-00.ks:306
+msgctxt "page31.3"
+msgid "I tried to save Saber and… Berserker blew away my stomach."
+msgstr "Saber'ı kurtarmaya çalıştım ve… Berserker midemi uçurdu."
+
+#. ses: sav0400_shi_0170  (Shirou)
+#: セイバールート四日目-00.ks:314
+msgctxt "page32.0"
+msgid "“…Ugh.”"
+msgstr "“…Öğk.”"
+
+#: セイバールート四日目-00.ks:315
+msgctxt "page32.1"
+msgid "The nausea returns."
+msgstr "Bulantı geri geliyor."
+
+#: セイバールート四日目-00.ks:316
+msgctxt "page32.2"
+msgid "I feel a chill, remembering the feeling of having a hole in my body."
+msgstr "Bedenimde bir delik olması hissini hatırlayınca üşüyorum."
+
+#: セイバールート四日目-00.ks:319
+msgctxt "page32.3"
+msgid "Something in my stomach moves."
+msgstr "Midemdeki bir şey kıpırdıyor."
+
+#: セイバールート四日目-00.ks:320
+msgctxt "page32.4"
+msgid "It feels really sick."
+msgstr "Gerçekten kötü hissettiriyor."
+
+#: セイバールート四日目-00.ks:321
+msgctxt "page32.5"
+msgid "It feels really sick, but that’s definite proof that I’m alive."
+msgstr "Gerçekten kötü hissettiriyor ama bu hayatta olduğumun kesin kanıtı."
+
+#: セイバールート四日目-00.ks:329
+msgctxt "page33.0"
+msgid "Wait, that’s weird."
+msgstr "Dur, bu tuhaf."
+
+#: セイバールート四日目-00.ks:330
+msgctxt "page33.1"
+msgid "Shouldn’t that have been instant death for me?"
+msgstr "O benim için anında ölüm olması gerekmez miydi?"
+
+#. ses: sav0400_shi_0180  (Shirou)
+#: セイバールート四日目-00.ks:334
+msgctxt "page34.0"
+msgid "“[line3]That’s strange. Why the hell am I alive?”"
+msgstr "“[line3]Bu tuhaf. Ben neden hayattayım?”"
+
+#. ses: sav0400_rin_0020  (Rin)
+#: セイバールート四日目-00.ks:337
+msgctxt "page34.1"
+msgid "“Do you remember? The stupid thing you did last night? If you do, then please review your actions.”"
+msgstr "“Hatırlıyor musun? Dün gece yaptığın aptalca şeyi? Hatırlıyorsan lütfen davranışlarını gözden geçir.”"
+
+#: セイバールート四日目-00.ks:343
+msgctxt "page35.0"
+msgid "Tohsaka lets out a humph and criticizes me."
+msgstr "Tohsaka hmph deyip beni eleştiriyor."
+
+#: セイバールート四日目-00.ks:344
+msgctxt "page35.1"
+msgid "…Huh, that’s really annoying."
+msgstr "…Ha, bu gerçekten sinir bozucu."
+
+#: セイバールート四日目-00.ks:345
+msgctxt "page35.2"
+msgid "My head, which was frozen by the fact that Tohsaka is here, finally resumes activity again."
+msgstr "Tohsaka'nın burada olması yüzünden donan kafam sonunda yeniden çalışmaya başlıyor."
+
+#. ses: sav0400_shi_0190  (Shirou)
+#: セイバールート四日目-00.ks:349
+msgctxt "page36.0"
+msgid "“What are you saying? There was nothing else to do at that time! Oh… well, it does look stupid if you just look at the results, but I was going to do it better."
+msgstr "“Ne diyorsun? O sırada yapacak başka bir şey yoktu! Ah… şey, sadece sonuçlara bakınca aptalca görünüyor ama daha iyisini yapacaktım."
+
+#. ses: sav0400_shi_0200  (Shirou)
+#: セイバールート四日目-00.ks:351
+msgctxt "page36.1"
+msgid "So it wasn’t a mistake.”"
+msgstr "Yani hata değildi.”"
+
+#: セイバールート四日目-00.ks:352
+msgctxt "page36.2"
+msgid "I protest, glaring at her."
+msgstr "Ona ters ters bakarak itiraz ediyorum."
+
+#. ses: sav0400_shi_0210  (Shirou)
+#: セイバールート四日目-00.ks:357
+msgctxt "page37.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: セイバールート四日目-00.ks:358
+msgctxt "page37.1"
+msgid "W-What?"
+msgstr "N-Ne?"
+
+#: セイバールート四日目-00.ks:359
+msgctxt "page37.2"
+msgid "Why is she sighing?"
+msgstr "Neden iç çekiyor?"
+
+#. ses: sav0400_rin_0030  (Rin)
+#: セイバールート四日目-00.ks:364
+msgctxt "page38.0"
+msgid "“Didn’t I tell you that Servants will disappear if their Master is killed? So it’s crazy to try to protect your Servant.”"
+msgstr "“Efendisi öldürülürse Hizmetkarın yok olacağını söylememiş miydim? Yani Hizmetkarını korumaya çalışmak çılgınlık.”"
+
+#. ses: sav0400_rin_0040  (Rin)
+#: セイバールート四日目-00.ks:369
+msgctxt "page39.0"
+msgid "“Look, Saber will disappear if you’re killed. If you want to save Saber, think of a way to do so from a safe place."
+msgstr "“Bak, sen öldürülürsen Saber yok olacak. Saber'ı kurtarmak istiyorsan bunun bir yolunu güvenli bir yerden düşün."
+
+#. ses: sav0400_rin_0050  (Rin)
+#: セイバールート四日目-00.ks:371
+msgctxt "page39.1"
+msgid "…Geez, don’t you understand that protecting your Servant with your life is just meaningless?”"
+msgstr "…Off, Hizmetkarını canınla korumanın anlamsız olduğunu anlamıyor musun?”"
+
+#. ses: sav0400_shi_0220  (Shirou)
+#: セイバールート四日目-00.ks:376
+msgctxt "page40.0"
+msgid "“It’s not that I protected her with my life. I tried to save her, and it just happened to work out like that. I didn’t think things would end up like that either.”"
+msgstr "“Onu canımla korudum diye değil. Onu kurtarmaya çalıştım ve sadece öyle oldu. Ben de işlerin böyle biteceğini düşünmemiştim.”"
+
+#: セイバールート四日目-00.ks:377
+msgctxt "page40.1"
+msgid "I did think I would be killed if I went near that monster, but that’s a different matter."
+msgstr "O canavara yaklaşırsam öldürüleceğimi düşünmüştüm gerçi ama o başka bir mesele."
+
+#. ses: sav0400_rin_0060  (Rin)
+#: セイバールート四日目-00.ks:382
+msgctxt "page41.0"
+msgid "“…I see. You seem to be misunderstanding.”"
+msgstr "“…Anlıyorum. Yanlış anlıyor gibisin.”"
+
+#: セイバールート四日目-00.ks:383
+msgctxt "page41.1"
+msgid "As if she’s read my mind, she sulks even more."
+msgstr "Sanki aklımı okumuş gibi daha da surat asıyor."
+
+#. ses: sav0400_rin_0070  (Rin)
+#: セイバールート四日目-00.ks:388
+msgctxt "page42.0"
+msgid "“Look Emiya-kun. I’ll come out and say it, but I didn’t take you to the church to help you win."
+msgstr "“Bak Emiya-kun. Açıkça söyleyeyim, seni kiliseye kazanmana yardım etmek için götürmedim."
+
+#. ses: sav0400_rin_0080  (Rin)
+#: セイバールート四日目-00.ks:390
+msgctxt "page42.1"
+msgid "I was trying to help you stay alive even if you were left on your own. It seems you didn’t understand that part of it.”"
+msgstr "Kendi başına kalsan bile hayatta kalmana yardım etmeye çalışıyordum. Bu kısmı anlamamışsın gibi görünüyor.”"
+
+#. ses: sav0400_shi_0230  (Shirou)
+#: セイバールート四日目-00.ks:394
+msgctxt "page43.0"
+msgid "“Help me stay alive…?”"
+msgstr "“Hayatta kalmama yardım mı…?”"
+
+#. ses: sav0400_rin_0090  (Rin)
+#: セイバールート四日目-00.ks:397
+msgctxt "page43.1"
+msgid "“That’s right. You shouldn’t take risks if you realize that a loss equals your death. You seem to be someone who would walk out at night by yourself even in a situation like this."
+msgstr "“Doğru. Kaybetmenin ölümün demek olduğunu fark edersen risk almamalısın. Böyle bir durumda bile geceleri tek başına dışarı çıkacak biri gibisin."
+
+#. ses: sav0400_rin_0100  (Rin)
+#: セイバールート四日目-00.ks:399
+msgctxt "page43.2"
+msgid "If I threatened you, I thought you wouldn’t take risks and you might get through this.”"
+msgstr "Seni tehdit edersem risk almazsın ve belki bunu atlatırsın diye düşündüm.”"
+
+#. ses: sav0400_shi_0240  (Shirou)
+#: セイバールート四日目-00.ks:403
+msgctxt "page44.0"
+msgid "“I see. I didn’t notice that.”"
+msgstr "“Anlıyorum. Bunu fark etmemiştim.”"
+
+#: セイバールート四日目-00.ks:406
+msgctxt "page44.1"
+msgid "So that’s why she’s complaining to me about not realizing that and running at Berserker."
+msgstr "Demek ki bunu fark etmeyip Berserker'a saldırdığım için bana şikâyet ediyor."
+
+#. ses: sav0400_shi_0250  (Shirou)
+#: セイバールート四日目-00.ks:411
+msgctxt "page45.0"
+msgid "“…? So why are you mad, Tohsaka? It shouldn’t bother you if I’m the one that made the mistake.”"
+msgstr "“…? Peki neden kızgınsın, Tohsaka? Hatayı yapan ben isem seni ilgilendirmemeli.”"
+
+#. ses: sav0400_rin_0110  (Rin)
+#: セイバールート四日目-00.ks:418
+msgctxt "page46.0"
+msgid "“Of course it bothers me! You made me worry for a whole night!”"
+msgstr "“Elbette ilgilendirir! Beni bütün gece endişelendirdin!”"
+
+#: セイバールート四日目-00.ks:422
+msgctxt "page47.0"
+msgid "Tohsaka throws out a temper."
+msgstr "Tohsaka öfkelenip parlıyor."
+
+#: セイバールート四日目-00.ks:423
+msgctxt "page47.1"
+msgid "…But I see."
+msgstr "…Ama anlıyorum."
+
+#: セイバールート四日目-00.ks:424
+msgctxt "page47.2"
+msgid "I’m honestly happy she’s worrying about me."
+msgstr "Dürüst olmak gerekirse benim için endişelenmesine sevindim."
+
+#: セイバールート四日目-00.ks:425
+msgctxt "page47.3"
+msgid "Looking at the situation, it seems Tohsaka was the one who treated my wound."
+msgstr "Duruma bakılırsa yaramı tedavi eden Tohsaka olmuş."
+
+#. ses: sav0400_shi_0260  (Shirou)
+#: セイバールート四日目-00.ks:429
+msgctxt "page48.0"
+msgid "“I see. I guess you helped me out. Thank you.”"
+msgstr "“Anlıyorum. Bana yardım etmişsin sanırım. Teşekkür ederim.”"
+
+#: セイバールート四日目-00.ks:430
+msgctxt "page48.1"
+msgid "I bow my head to show my thanks and apologize."
+msgstr "Teşekkür etmek ve özür dilemek için başımı eğiyorum."
+
+#. ses: sav0400_rin_0120  (Rin)
+#: セイバールート四日目-00.ks:433
+msgctxt "page48.2"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#. ses: sav0400_rin_0130  (Rin)
+#: セイバールート四日目-00.ks:440
+msgctxt "page49.0"
+msgid "“Heh, it’s fine if you understand. If you’ve learned from this, try to act smarter next time.”"
+msgstr "“Heh, anladıysan sorun yok. Bundan ders aldıysan bir dahaki sefere daha akıllıca davranmaya çalış.”"
+
+#: セイバールート四日目-00.ks:444
+msgctxt "page50.0"
+msgid "Tohsaka looks away."
+msgstr "Tohsaka başını çeviriyor."
+
+#: セイバールート四日目-00.ks:445
+msgctxt "page50.1"
+msgid "Her gesture is snappy, but it seems she’s in a good mood again."
+msgstr "Hareketi sert ama yeniden keyfinin yerinde olduğu anlaşılıyor."
+
+#. ses: sav0400_rin_0140  (Rin)
+#: セイバールート四日目-00.ks:454
+msgctxt "page51.0"
+msgid "“Then we’re done with what happened last night."
+msgstr "“O zaman dün geceki meseleyi kapattık."
+
+#. ses: sav0400_rin_0150  (Rin)
+#: セイバールート四日目-00.ks:456
+msgctxt "page51.1"
+msgid "I’ll go into the main topic, but which do you want to talk about? About last night or about something serious?”"
+msgstr "Asıl konuya geçeyim ama hangisi hakkında konuşmak istersin? Dün gece mi yoksa ciddi bir şey mi?”"
+
+#: セイバールート四日目-00.ks:459
+msgctxt "page52.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート四日目-00.ks:460
+msgctxt "page52.1"
+msgid "Tohsaka starts a conversation as if it’s natural to do so."
+msgstr "Tohsaka doğal olduğu gibi bir konuşma başlatıyor."
+
+#: セイバールート四日目-00.ks:461
+msgctxt "page52.2"
+msgid "Her straight-forwardness surprises me, but thinking about it, she’s here because she has something to talk about."
+msgstr "Dobralığı beni şaşırtıyor ama düşününce burada konuşacak bir şeyi olduğu için bulunuyor."
+
+#: セイバールート四日目-00.ks:464
+msgctxt "page53.0"
+msgid "If she didn’t have business with me, she would have gone home already."
+msgstr "Benimle bir işi olmasaydı çoktan eve gitmiş olurdu."
+
+#: セイバールート四日目-00.ks:465
+msgctxt "page53.1"
+msgid "What is it that Tohsaka, my enemy, wants to discuss in her enemy’s territory?"
+msgstr "Düşmanım Tohsaka, düşmanının toprağında ne konuşmak istiyor olabilir?"
+
+#: セイバールート四日目-00.ks:468
+msgctxt "page54.0"
+msgid "I’m interested in that, and I also want to know what happened last night."
+msgstr "Bu beni ilgilendiriyor, ayrıca dün gece ne olduğunu da bilmek istiyorum."
+
+#: セイバールート四日目-00.ks:469
+msgctxt "page54.1"
+msgid "It’s stupid not to ask, so I[line3]"
+msgstr "Sormamak aptallık olur, bu yüzden ben[line3]"
+

@@ -1,0 +1,1347 @@
+# Fate/stay night Realta Nua - セイバールート四日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート四日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート四日目-10.ks:13
+msgctxt "page0.0"
+msgid "And then."
+msgstr "Ve sonra."
+
+#: セイバールート四日目-10.ks:14
+msgctxt "page0.1"
+msgid "I hear the sound of something heavy falling at the door."
+msgstr "Kapıda ağır bir şeyin düşme sesini duyuyorum."
+
+#. ses: sav0410_shi_0000  (Shirou)
+#: セイバールート四日目-10.ks:16
+msgctxt "page0.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: セイバールート四日目-10.ks:17
+msgctxt "page0.3"
+msgid "I turn around, wondering what it was."
+msgstr "Ne olduğunu merak ederek arkama dönüyorum."
+
+#: セイバールート四日目-10.ks:21
+msgctxt "page1.0"
+msgid "There…"
+msgstr "Orada…"
+
+#: セイバールート四日目-10.ks:23
+msgctxt "page1.1"
+msgid "is Tohsaka with a big bag at her feet."
+msgstr "Ayaklarının dibinde büyük bir çanta olan Tohsaka var."
+
+#. ses: sav0410_shi_0010  (Shirou)
+#: セイバールート四日目-10.ks:27
+msgctxt "page2.0"
+msgid "“Huh[line3]?”"
+msgstr "“Ha[line3]?”"
+
+#: セイバールート四日目-10.ks:28
+msgctxt "page2.1"
+msgid "My mind freezes."
+msgstr "Zihnim donuyor."
+
+#: セイバールート四日目-10.ks:29
+msgctxt "page2.2"
+msgid "Tohsaka, who supposedly went home, is at my dojo, and she’s wearing normal clothes for some reason, and why does she have that big bag[line3]?"
+msgstr "Eve gittiği sanılan Tohsaka benim dojomda, üstelik nedense normal kıyafetler giymiş ve neden o koca çantası var[line3]?"
+
+#. ses: sav0410_shi_0020  (Shirou)
+#: セイバールート四日目-10.ks:34
+msgctxt "page3.0"
+msgid "“…Huh? What are you here for, Tohsaka?”"
+msgstr "“…Ha? Burada ne işin var, Tohsaka?”"
+
+#. ses: sav0410_rin_0000  (Rin)
+#: セイバールート四日目-10.ks:37
+msgctxt "page3.1"
+msgid "“I just went to go get my stuff from my house. It’s natural, since I’ll be living here from now on.”"
+msgstr "“Sadece evimden eşyalarımı almaya gittim. Bundan sonra burada yaşayacağım için doğal.”"
+
+#. ses: sav0410_shi_0030  (Shirou)
+#: セイバールート四日目-10.ks:42
+msgctxt "page4.0"
+msgid "“…!!!!?"
+msgstr "“…!!!!?"
+
+#. ses: sav0410_shi_0040  (Shirou)
+#: セイバールート四日目-10.ks:44
+msgctxt "page4.1"
+msgid "L-Live… you mean you, living in my house…!!!?”"
+msgstr "Y-Yaşa… yani sen, benim evimde yaşayacaksın…!!!?”"
+
+#. ses: sav0410_rin_0010  (Rin)
+#: セイバールート四日目-10.ks:49
+msgctxt "page5.0"
+msgid "“That’s what cooperation means. …What did you think our talk was about earlier?”"
+msgstr "“İş birliği demek bu. …Az önceki konuşmamızın ne hakkında olduğunu sanmıştın?”"
+
+#. ses: sav0410_shi_0050  (Shirou)
+#: セイバールート四日目-10.ks:51
+msgctxt "page5.1"
+msgid "“Uh[line5]Uh.”"
+msgstr "“Ah[line5]Ah.”"
+
+#: セイバールート四日目-10.ks:52
+msgctxt "page5.2"
+msgid "I’m so surprised I can’t speak."
+msgstr "O kadar şaşırdım ki konuşamıyorum."
+
+#: セイバールート四日目-10.ks:53
+msgctxt "page5.3"
+msgid "Something. I have to say something back, or something terrible is going to happen, but my head will not function."
+msgstr "Bir şey. Bir şey söylemeliyim yoksa korkunç bir şey olacak ama kafam çalışmıyor."
+
+#. ses: sav0410_rin_0020  (Rin)
+#: セイバールート四日目-10.ks:58
+msgctxt "page6.0"
+msgid "“Where is my room? If you don’t have one prepared, I’ll choose one myself.”"
+msgstr "“Odam nerede? Hazırlanmış bir oda yoksa kendim seçerim.”"
+
+#: セイバールート四日目-10.ks:59
+msgctxt "page6.1"
+msgid "[if exp=sf.gtext=='realta']The[else]Still, the[endif] unexpected invader mercilessly continues the discussion."
+msgstr "[if exp=sf.gtext=='realta']Beklenmedik[else]Yine de beklenmedik[endif] istilacı acımasızca konuşmaya devam ediyor."
+
+#. ses: sav0410_shi_0060  (Shirou)
+#: セイバールート四日目-10.ks:62
+msgctxt "page6.2"
+msgid "“Ah[line3] hold on, that’s[line3]”"
+msgstr "“Ah[line3] bir dakika, bu[line3]”"
+
+#: セイバールート四日目-10.ks:63
+msgctxt "page6.3"
+msgid "Isn’t this bad, morally?"
+msgstr "Bu ahlaken kötü değil mi?"
+
+#: セイバールート四日目-10.ks:66
+msgctxt "page7.0"
+msgid "Look, Tohsaka is the idol at my school. Just having her in my house will cause a panic, so having her live here would be crazy and Fuji-nee would kill me. Or maybe she’s planning to drive me insane to reduce the number of Masters…!?"
+msgstr "Bak, Tohsaka okulumuzun idolü. Evimde olması bile paniğe yol açar, burada yaşaması çılgınlık olur ve Fuji-nee beni öldürür. Ya da belki Efendi sayısını azaltmak için beni delirtmeyi planlıyordur…!?"
+
+#. ses: sav0410_rin_0030  (Rin)
+#: セイバールート四日目-10.ks:71
+msgctxt "page8.0"
+msgid "“Oh, why don’t you prepare a room for her as well? Your Servant takes up space unlike my Archer, so you should give her a place to sleep. Well, if just one bed is no problem for you then I wouldn’t mind.”"
+msgstr "“Oh, ona da bir oda hazırlasana. Hizmetkarın Archer'ımın aksine yer kaplıyor, o yüzden ona uyuyacak bir yer vermelisin. Şey, sadece bir yatak senin için sorun değilse ben de karışmam.”"
+
+#: セイバールート四日目-10.ks:72
+msgctxt "page8.1"
+msgid "Wait… that… that means sleeping in the same bed, right?!"
+msgstr "Dur… bu… bu aynı yatakta uyumak demek, değil mi?!"
+
+#. ses: sav0410_shi_0070  (Shirou)
+#: セイバールート四日目-10.ks:76
+msgctxt "page9.0"
+msgid "“Of course I won’t! What are you saying while I’m not saying anything!? I wouldn’t do such a thing, Saber is a girl…!”"
+msgstr "“Elbette olmaz! Ben bir şey söylemezken ne diyorsun!? Böyle bir şey yapmam, Saber bir kız…!”"
+
+#. ses: sav0410_rin_0040  (Rin)
+#: セイバールート四日目-10.ks:82
+msgctxt "page9.1"
+msgid "“[line3]You’re missing the point, but oh well. That’s what Shirou says, Saber."
+msgstr "“[line3]Konuyu kaçırıyorsun ama neyse. Shirou böyle diyor, Saber."
+
+#. ses: sav0410_rin_0050  (Rin)
+#: セイバールート四日目-10.ks:84
+msgctxt "page9.2"
+msgid "He says he doesn’t like to be in the same room with a girl.”"
+msgstr "Bir kızla aynı odada olmaktan hoşlanmadığını söylüyor.”"
+
+#: セイバールート四日目-10.ks:88
+msgctxt "page10.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート四日目-10.ks:89
+msgctxt "page10.1"
+msgid "Not moving,"
+msgstr "Kıpırdamadan,"
+
+#: セイバールート四日目-10.ks:90
+msgctxt "page10.2"
+msgid "Saber makes a difficult face."
+msgstr "Saber zor bir yüz ifadesi takınıyor."
+
+#. ses: sav0410_sav_0000  (sav)
+#: セイバールート四日目-10.ks:95
+msgctxt "page11.0"
+msgid "“That is not good, Shirou. Servants are to protect their Masters. The hours of sleep are the most crucial time for protecting you, so I cannot protect you unless I am in the same room.”"
+msgstr "“Bu iyi değil, Shirou. Hizmetkarlar Efendilerini korumak içindir. Uyku saatleri seni korumak için en kritik zaman, bu yüzden aynı odada olmazsam seni koruyamam.”"
+
+#. ses: sav0410_shi_0080  (Shirou)
+#: セイバールート四日目-10.ks:97
+msgctxt "page11.1"
+msgid "“I’m in more trouble even if you say that! What are you thinking, are you two really girls!?”"
+msgstr "“Bunu söyleyince daha da zor durumdayım! Ne düşünüyorsunuz, siz ikiniz gerçekten kız mısınız!?”"
+
+#: セイバールート四日目-10.ks:104
+msgctxt "page12.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート四日目-10.ks:105
+msgctxt "page12.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート四日目-10.ks:106
+msgctxt "page12.2"
+msgid "Why?"
+msgstr "Neden?"
+
+#: セイバールート四日目-10.ks:107
+msgctxt "page12.3"
+msgid "Why are you two looking silently at me like that?"
+msgstr "Neden ikiniz de öyle sessizce bana bakıyorsunuz?"
+
+#. ses: sav0410_rin_0060  (Rin)
+#: セイバールート四日目-10.ks:112
+msgctxt "page13.0"
+msgid "“…Hmm. Servants are Servants, so there’s no need to treat them as humans. But I guess it’s useless to tell Shirou that.”"
+msgstr "“…Hmm. Hizmetkarlar Hizmetkardır, onlara insan gibi davranmaya gerek yok. Ama bunu Shirou'ya söylemenin faydasız olduğunu sanıyorum.”"
+
+#: セイバールート四日目-10.ks:116
+msgctxt "page14.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート四日目-10.ks:117
+msgctxt "page14.1"
+msgid "My mouth, about to protest, stops."
+msgstr "İtiraz etmek üzere olan ağzım duruyor."
+
+#: セイバールート四日目-10.ks:118
+msgctxt "page14.2"
+msgid "The weird feeling I had when talking with Tohsaka in the living room returns."
+msgstr "Tohsaka'yla oturma odasında konuşurken hissettiğim tuhaf his geri geliyor."
+
+#: セイバールート四日目-10.ks:120
+msgctxt "page14.3"
+msgid "[line3]Actually."
+msgstr "[line3]Aslında."
+
+#: セイバールート四日目-10.ks:121
+msgctxt "page14.4"
+msgid "I’ve figured out the cause of this feeling."
+msgstr "Bu hissin sebebini anladım."
+
+#. ses: sav0410_shi_0090  (Shirou)
+#: セイバールート四日目-10.ks:125
+msgctxt "page15.0"
+msgid "“…Hold on, Tohsaka. Since when did you start calling me by my name?”"
+msgstr "“…Dur Tohsaka. Ne zamandan beri bana adımla sesleniyorsun?”"
+
+#. ses: sav0410_rin_0070  (Rin)
+#: セイバールート四日目-10.ks:128
+msgctxt "page15.1"
+msgid "“Oh, am I? I wasn’t really conscious of it, so it must have been a while ago.”"
+msgstr "“Oh, öyle mi yapıyorum? Pek farkında değildim, o zaman epey önce olmuş olmalı.”"
+
+#. ses: sav0410_shi_0100  (Shirou)
+#: セイバールート四日目-10.ks:130
+msgctxt "page15.2"
+msgid "“…It was. I think you’ve been calling me that for a while.”"
+msgstr "“…Öyleymiş. Bir süredir bana öyle seslendiğini sanıyorum.”"
+
+#. ses: sav0410_rin_0080  (Rin)
+#: セイバールート四日目-10.ks:135
+msgctxt "page16.0"
+msgid "“I see. I’ll be careful if you don’t like that, but don’t you like it?”"
+msgstr "“Anlıyorum. Hoşuna gitmediyse dikkat ederim ama hoşuna gitmiyor mu?”"
+
+#: セイバールート四日目-10.ks:136
+msgctxt "page16.1"
+msgid "Tohsaka says so plainly, without realizing what I’m feeling."
+msgstr "Tohsaka ne hissettiğimin farkında olmadan bunu sade bir şekilde söylüyor."
+
+#: セイバールート四日目-10.ks:137
+msgctxt "page16.2"
+msgid "…Geez, it’s just like you said, Issei."
+msgstr "…Off, aynen senin dediğin gibi, Issei."
+
+#: セイバールート四日目-10.ks:138
+msgctxt "page16.3"
+msgid "I think Tohsaka Rin is a real devil."
+msgstr "Bence Tohsaka Rin gerçek bir şeytan."
+
+#. ses: sav0410_shi_0110  (Shirou)
+#: セイバールート四日目-10.ks:142
+msgctxt "page17.0"
+msgid "“…Fine. Call me whatever you like. I don’t care, whichever you prefer is fine.”"
+msgstr "“…Peki. Bana istediğin gibi seslen. Umurumda değil, hangisini tercih edersen olur.”"
+
+#. ses: sav0410_rin_0090  (Rin)
+#: セイバールート四日目-10.ks:145
+msgctxt "page17.1"
+msgid "“Really? Then I’ll do that.”"
+msgstr "“Gerçekten mi? O zaman öyle yapacağım.”"
+
+#. ses: sav0410_sav_0010  (sav)
+#: セイバールート四日目-10.ks:148
+msgctxt "page17.2"
+msgid "“Rin, please do not end the conversation. We have not come up with a solution to the matter of the room for Shirou and I.”"
+msgstr "“Rin, lütfen konuyu kapatma. Shirou ve benim odamızla ilgili meseleye çözüm bulamadık.”"
+
+#. ses: sav0410_rin_0100  (Rin)
+#: セイバールート四日目-10.ks:153
+msgctxt "page18.0"
+msgid "“Oh, of course, of course. But it’ll be hard to stay in the same room with Shirou acting like that. There’s no point in treating a Servant like a human, but why don’t you give up since Shirou doesn’t want it?”"
+msgstr "“Oh, elbette, elbette. Ama Shirou böyle davranırken aynı odada kalmak zor olur. Bir Hizmetkara insan gibi davranmanın anlamı yok ama Shirou istemediğine göre vazgeçsen?”"
+
+#. ses: sav0410_sav_0020  (sav)
+#: セイバールート四日目-10.ks:156
+msgctxt "page18.1"
+msgid "“That is incorrect. Shirou only said it would trouble him, and he did not say he did not want it.”"
+msgstr "“Bu yanlış. Shirou sadece bunun onu zor durumda bırakacağını söyledi, istemediğini söylemedi.”"
+
+#. ses: sav0410_rin_0110  (Rin)
+#: セイバールート四日目-10.ks:159
+msgctxt "page18.2"
+msgid "“Well then. What do you say, Shirou?”"
+msgstr "“Peki o zaman. Ne diyorsun, Shirou?”"
+
+#: セイバールート四日目-10.ks:162
+msgctxt "page19.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-10.ks:164
+msgctxt "page19.1"
+msgid "Hold on."
+msgstr "Bir dakika."
+
+#: セイバールート四日目-10.ks:165
+msgctxt "page19.2"
+msgid "Why, after only a day, does she keep on calling me Shirou like I’m a cat she found?"
+msgstr "Neden sadece bir gün sonra, bulduğu bir kediymişim gibi bana Shirou deyip duruyor?"
+
+#: セイバールート四日目-10.ks:166
+msgctxt "page19.3"
+msgid "…No, that’s not the problem, but Saber’s room is."
+msgstr "…Hayır, sorun bu değil, sorun Saber'ın odası."
+
+#. ses: sav0410_sav_0030  (sav)
+#: セイバールート四日目-10.ks:171
+msgctxt "page20.0"
+msgid "“Shirou, I will ask you again. It is a Servant’s duty to guard you while you sleep. I believe you understand your position as a Master.”"
+msgstr "“Shirou, tekrar soracağım. Sen uyurken seni korumak bir Hizmetkarın görevidir. Bir Efendi olarak konumunu anladığına inanıyorum.”"
+
+#: セイバールート四日目-10.ks:172
+msgctxt "page20.1"
+msgid "Uh… even if you glare at me like that, I can’t do it."
+msgstr "Şey… öyle ters ters baksan da yapamam."
+
+#. ses: sav0410_shi_0120  (Shirou)
+#: セイバールート四日目-10.ks:176
+msgctxt "page21.0"
+msgid "“…No. I’ll prepare a separate room for Saber. Um, I’ll try to prepare one as close to mine as possible, so please be happy with that.”"
+msgstr "“…Hayır. Saber için ayrı bir oda hazırlayacağım. Şey, kendiminkine mümkün olduğunca yakın bir oda hazırlamaya çalışırım, lütfen bununla yetin.”"
+
+#: セイバールート四日目-10.ks:178
+msgctxt "page21.1"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#. ses: sav0410_shi_0130  (Shirou)
+#: セイバールート四日目-10.ks:180
+msgctxt "page21.2"
+msgid "“S-Scaring me won’t work! As a man, I won’t surrender to you on this. Saber, you should understand your situation better…!”"
+msgstr "“B-Beni korkutmak işe yaramaz! Bir erkek olarak bu konuda sana teslim olmayacağım. Saber, kendi durumunu daha iyi anlamalısın…!”"
+
+#. ses: sav0410_sav_0040  (sav)
+#: セイバールート四日目-10.ks:185
+msgctxt "page22.0"
+msgid "“Huh? That is why I am trying to protect my Master as a Servant[line3]”"
+msgstr "“Ha? Bu yüzden bir Hizmetkar olarak Efendimi korumaya çalışıyorum[line3]”"
+
+#. ses: sav0410_shi_0140  (Shirou)
+#: セイバールート四日目-10.ks:187
+msgctxt "page22.1"
+msgid "“No, I mean about yourself…! Geez, if you don’t understand, that’s fine! If you say any more, I’ll make you obey using my Command Spell…!”"
+msgstr "“Hayır, kendinle ilgili diyorum…! Off, anlamıyorsan anlama, sorun değil! Daha fazla söylersen Komut Büyümü kullanıp seni itaat ettiririm…!”"
+
+#: セイバールート四日目-10.ks:188
+msgctxt "page22.2"
+msgid "I breathe out hard and intimidate Saber."
+msgstr "Sert bir nefes verip Saber'ı korkutmaya çalışıyorum."
+
+#. ses: sav0410_sav_0050  (sav)
+#: セイバールート四日目-10.ks:193
+msgctxt "page23.0"
+msgid "“…It is troubling if you use your Command Spell for such a thing. Our future is doomed if you use one of the three rights to order me not to protect you.”"
+msgstr "“…Bunun için Komut Büyüsünü kullanman sıkıntı yaratır. Üç haktan birini beni seni korumamaya emretmek için kullanırsan geleceğimiz mahvolur.”"
+
+#. ses: sav0410_rin_0120  (Rin)
+#: セイバールート四日目-10.ks:198
+msgctxt "page24.0"
+msgid "“Yeah. I’m sure Shirou would be the first and the last Master to do that.”"
+msgstr "“Evet. Bunu yapan ilk ve son Efendi Shirou olurdu eminim.”"
+
+#: セイバールート四日目-10.ks:199
+msgctxt "page24.1"
+msgid "Don’t be stupid. I don’t want to use it for this either."
+msgstr "Aptal olma. Ben de bunun için kullanmak istemiyorum."
+
+#. ses: sav0410_sav_0060  (sav)
+#: セイバールート四日目-10.ks:204
+msgctxt "page25.0"
+msgid "“…I understand, I will follow my Master’s plan. But what will you do when you are attacked by an enemy? Servants such as Assassin will close in without letting their presence become known. In such cases, will you be able to protect yourself until I arrive?”"
+msgstr "“…Anlıyorum, Efendimin planını izleyeceğim. Ama bir düşman saldırdığında ne yapacaksın? Assassin gibi Hizmetkarlar varlıklarını belli etmeden yaklaşır. Böyle durumlarda ben gelene kadar kendini koruyabilecek misin?”"
+
+#. ses: sav0410_shi_0150  (Shirou)
+#: セイバールート四日目-10.ks:208
+msgctxt "page26.0"
+msgid "“Well[line3]”"
+msgstr "“Şey[line3]”"
+
+#: セイバールート四日目-10.ks:209
+msgctxt "page26.1"
+msgid "I can’t claim I’ll manage."
+msgstr "Başarırım diyemem."
+
+#: セイバールート四日目-10.ks:210
+msgctxt "page26.2"
+msgid "I was able to against Lancer, but that luck won’t repeat itself."
+msgstr "Lancer'a karşı yapabilmiştim ama o şans tekrarlanmaz."
+
+#. ses: sav0410_rin_0130  (Rin)
+#: セイバールート四日目-10.ks:215
+msgctxt "page27.0"
+msgid "“That would be impossible. This house has a boundary field that alerts us if an enemy enters. We won’t be able to avoid a raid, but we should be able to detect a surprise attack. In that case, you would be able to protect him before he was attacked, so you can just go ahead and stay in a room you like.”"
+msgstr "“İmkânsız olurdu. Bu evde bir düşman girerse bizi uyaran bir Sınır Alanı var. Baskından kaçınamayız ama sürpriz saldırıyı fark edebilmeliyiz. Bu durumda saldırıdan önce onu koruyabilirsin, yani istediğin bir odada kalabilirsin.”"
+
+#. ses: sav0408_sav_0150  (sav)
+#: セイバールート四日目-10.ks:220
+msgctxt "page28.0"
+msgid "“…That is certainly true, but…”"
+msgstr "“…Bu kesinlikle doğru ama…”"
+
+#. ses: sav0410_rin_0140  (Rin)
+#: セイバールート四日目-10.ks:222
+msgctxt "page28.1"
+msgid "“How about next to Shirou’s room? You’re fine if she’s not in your room, right, Emiya-kun?”"
+msgstr "“Shirou'nun odasının yanı nasıl? Senin odanda olmayacaksa sorun yok, değil mi, Emiya-kun?”"
+
+#: セイバールート四日目-10.ks:224
+msgctxt "page28.2"
+msgid "She pronounces the “Emiya-kun” ostentatiously."
+msgstr "“Emiya-kun”u gösterişli biçimde telaffuz ediyor."
+
+#. ses: sav0410_shi_0160  (Shirou)
+#: セイバールート四日目-10.ks:228
+msgctxt "page29.0"
+msgid "“Tohsaka, that’s just sophistry, you know?”"
+msgstr "“Tohsaka, bu sadece safsata, biliyorsun değil mi?”"
+
+#. ses: sav0410_rin_0150  (Rin)
+#: セイバールート四日目-10.ks:231
+msgctxt "page29.1"
+msgid "“It’s a sound argument because I’m making it for your sake. Well, which room should I choose?”"
+msgstr "“Senin iyiliğin için yaptığım için sağlam bir argüman. Peki, hangi odayı seçeyim?”"
+
+#: セイバールート四日目-10.ks:237
+msgctxt "page29.2"
+msgid "Tohsaka walks to the house with her bag, as if telling us the conversation is over."
+msgstr "Tohsaka çantasıyla konuşmanın bittiğini söylercesine eve yürüyor."
+
+#: セイバールート四日目-10.ks:238
+msgctxt "page29.3"
+msgid "She looks cheerful like a student picking her room on a field trip."
+msgstr "Gezide odasını seçen bir öğrenci gibi neşeli görünüyor."
+
+#: セイバールート四日目-10.ks:242
+msgctxt "page30.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート四日目-10.ks:243
+msgctxt "page30.1"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート四日目-10.ks:245
+msgctxt "page30.2"
+msgid "…Astounding. Her actions are so selfish we just see her off with blank amazement."
+msgstr "…Şaşırtıcı. Davranışları o kadar bencil ki sadece boş bir hayretle onu uğurluyoruz."
+
+#: セイバールート四日目-10.ks:247
+msgctxt "page30.3"
+msgid "Perhaps because her actions are so selfish."
+msgstr "Belki de davranışları bu kadar bencil olduğu için."
+
+#: セイバールート四日目-10.ks:248
+msgctxt "page30.4"
+msgid "Saber and I just see her off with blank amazement."
+msgstr "Saber ile ben sadece boş bir hayretle onu uğurluyoruz."
+
+#: セイバールート四日目-10.ks:260
+msgctxt "page31.0"
+msgid "We return to the main building."
+msgstr "Ana binaya dönüyoruz."
+
+#: セイバールート四日目-10.ks:261
+msgctxt "page31.1"
+msgid "First of all, I should show her around the house so she can choose her own room."
+msgstr "Önce ona evi gezdirip kendi odasını seçmesini sağlamalıyım."
+
+#. ses: sav0410_shi_0170  (Shirou)
+#: セイバールート四日目-10.ks:265
+msgctxt "page32.0"
+msgid "“This is the Japanese-style room. The back side has common rooms like the living room and the bathroom. And if you follow the open corridor to the outbuilding, you reach the guest rooms… It looks like Tohsaka went that way.”"
+msgstr "“Burası Japon usulü oda. Arka tarafta oturma odası ve banyo gibi ortak odalar var. Açık koridoru takip edersen müştemilata, misafir odalarına ulaşırsın… Tohsaka sanırım o tarafa gitti.”"
+
+#: セイバールート四日目-10.ks:268
+msgctxt "page33.0"
+msgid "I explain as I walk."
+msgstr "Yürürken açıklıyorum."
+
+#: セイバールート四日目-10.ks:269
+msgctxt "page33.1"
+msgid "Saber follows me silently without nodding. I’m not sure if she’s listening or not."
+msgstr "Saber başını sallamadan sessizce beni takip ediyor. Dinleyip dinlemediğinden emin değilim."
+
+#. ses: sav0410_sav_0080  (sav)
+#: セイバールート四日目-10.ks:274
+msgctxt "page34.0"
+msgid "“The map of the house is fine. Where is Shirou’s room?”"
+msgstr "“Evin haritası yeterli. Shirou'nun odası nerede?”"
+
+#. ses: sav0410_shi_0180  (Shirou)
+#: セイバールート四日目-10.ks:276
+msgctxt "page34.1"
+msgid "“My room is this way. It’s somewhat back there.”"
+msgstr "“Benim odam bu tarafta. Biraz arkada.”"
+
+#. ses: sav0410_sav_0090  (sav)
+#: セイバールート四日目-10.ks:280
+msgctxt "page35.0"
+msgid "“Then please guide me that way. I must talk to you privately.”"
+msgstr "“O hâlde lütfen beni oraya götür. Seninle özel konuşmam gerek.”"
+
+#. ses: sav0410_shi_0190  (Shirou)
+#: セイバールート四日目-10.ks:282
+msgctxt "page35.1"
+msgid "“Talk to me privately……?”"
+msgstr "“Benimle özel konuşmak mı……?”"
+
+#: セイバールート四日目-10.ks:283
+msgctxt "page35.2"
+msgid "So she doesn’t want Tohsaka to hear it?"
+msgstr "Yani Tohsaka'nın duymasını istemiyor mu?"
+
+#: セイバールート四日目-10.ks:284
+msgctxt "page35.3"
+msgid "Tohsaka is in the outbuilding, so I think this place is okay, but she is a Master after all."
+msgstr "Tohsaka müştemilatta, bu yüzden burası sorun olmaz sanırım ama sonuçta o da bir Efendi."
+
+#: セイバールート四日目-10.ks:285
+msgctxt "page35.4"
+msgid "Someone could overhear us, so the open corridor is no place to talk secretly."
+msgstr "Biri bizi duyabilir, bu yüzden açık koridor gizlice konuşulacak bir yer değil."
+
+#. ses: sav0410_shi_0200  (Shirou)
+#: セイバールート四日目-10.ks:291
+msgctxt "page36.0"
+msgid "“Here. This is my room.”"
+msgstr "“Burası. Benim odam.”"
+
+#. ses: sav0410_sav_0100  (sav)
+#: セイバールート四日目-10.ks:294
+msgctxt "page36.1"
+msgid "“Wha[line3]this is Shirou’s room?”"
+msgstr "“Ne[line3]Shirou'nun odası bu mu?”"
+
+#: セイバールート四日目-10.ks:295
+msgctxt "page36.2"
+msgid "“?”"
+msgstr "“?”"
+
+#: セイバールート四日目-10.ks:296
+msgctxt "page36.3"
+msgid "Saber is surprised the moment she walks in."
+msgstr "Saber içeri girdiği an şaşırıyor."
+
+#. ses: sav0410_shi_0210  (Shirou)
+#: セイバールート四日目-10.ks:300
+msgctxt "page37.0"
+msgid "“What? I don’t think there’s anything here that should be too surprising.”"
+msgstr "“Ne var? Burada fazla şaşırılacak bir şey olduğunu sanmıyorum.”"
+
+#. ses: sav0410_sav_0110  (sav)
+#: セイバールート四日目-10.ks:302
+msgctxt "page37.1"
+msgid "“No, there is nothing here to surprise me, as there is nothing here. Is this really your room, Shirou?”"
+msgstr "“Hayır, burada şaşırtacak bir şey yok, çünkü burada hiçbir şey yok. Bu gerçekten senin odan mı, Shirou?”"
+
+#. ses: sav0410_shi_0220  (Shirou)
+#: セイバールート四日目-10.ks:306
+msgctxt "page38.0"
+msgid "“There’s no point lying to you. I only come here to sleep, so it’s natural there’s nothing here.”"
+msgstr "“Sana yalan söylemenin anlamı yok. Buraya sadece uyumak için geliyorum, bu yüzden hiçbir şey olmaması doğal.”"
+
+#. ses: sav0410_sav_0120  (sav)
+#: セイバールート四日目-10.ks:308
+msgctxt "page38.1"
+msgid "“…I see. I was surprised. I thought you were a more assorted person.”"
+msgstr "“…Anlıyorum. Şaşırdım. Daha çeşitli bir insan olduğunu sanmıştım.”"
+
+#: セイバールート四日目-10.ks:312
+msgctxt "page39.0"
+msgid "Saber enters the Japanese-style room and touches the wall to check the feel of it."
+msgstr "Saber Japon usulü odaya girip dokusunu kontrol etmek için duvara dokunuyor."
+
+#: セイバールート四日目-10.ks:313
+msgctxt "page39.1"
+msgid "It is a soft gesture, as if she understands the object’s memory just by touching it."
+msgstr "Sanki yalnızca dokunarak nesnenin hafızasını anlıyormuş gibi yumuşak bir hareket."
+
+#. ses: sav0410_sav_0130  (sav)
+#: セイバールート四日目-10.ks:318
+msgctxt "page40.0"
+msgid "“…I’m relieved. This is a desolate room, but that does not mean it is treated badly. This is a simple but warm place.”"
+msgstr "“…İçim rahatladı. Bu ıssız bir oda ama kötü muamele gördüğü anlamına gelmiyor. Basit ama sıcak bir yer.”"
+
+#. ses: sav0410_shi_0230  (Shirou)
+#: セイバールート四日目-10.ks:320
+msgctxt "page40.1"
+msgid "“Warm? …Well, I guess so. I don’t know if it’s how the house is built, but this place is cool during the summer and warm during the winter. My father always said I took the good room.”"
+msgstr "“Sıcak mı? …Şey, öyle sanırım. Evin yapısından mı bilmiyorum ama burası yazın serin, kışın sıcak. Babam hep iyi odayı kaptığımı söylerdi.”"
+
+#. ses: sav0410_sav_0140  (sav)
+#: セイバールート四日目-10.ks:324
+msgctxt "page41.0"
+msgid "“Yes, the room is the reflection of its owner, so I was worried about your spirit. But this will not change my impression of you now.”"
+msgstr "“Evet, oda sahibinin yansımasıdır, bu yüzden ruhun için endişeleniyordum. Ama bu şimdi senin hakkındaki izlenimimi değiştirmeyecek.”"
+
+#: セイバールート四日目-10.ks:326
+msgctxt "page41.1"
+msgid "Saber says this with relief, but I don’t understand what she wants to say."
+msgstr "Saber bunu rahatlamış söylüyor ama ne demek istediğini anlamıyorum."
+
+#. ses: sav0410_shi_0240  (Shirou)
+#: セイバールート四日目-10.ks:330
+msgctxt "page42.0"
+msgid "“So? What did you want to talk privately about?”"
+msgstr "“Peki? Özel olarak ne konuşmak istedin?”"
+
+#. ses: sav0410_sav_0150  (sav)
+#: セイバールート四日目-10.ks:333
+msgctxt "page42.1"
+msgid "“I have two things. Both are something I would like to keep a secret between us.”"
+msgstr "“İki şey var. İkisini de aramızda gizli tutmak isterim.”"
+
+#. ses: sav0410_shi_0250  (Shirou)
+#: セイバールート四日目-10.ks:337
+msgctxt "page43.0"
+msgid "“Well, I don’t mind if you say so, but tell me what it’s about. I can’t tell if it’s something good or bad.”"
+msgstr "“Şey, öyle diyorsan sakıncası yok ama bana ne hakkında olduğunu söyle. İyi mi kötü mü olduğunu anlayamıyorum.”"
+
+#. ses: sav0410_sav_0160  (sav)
+#: セイバールート四日目-10.ks:341
+msgctxt "page44.0"
+msgid "“They are both bad. At the very least, it is something I do not want other Masters finding out.”"
+msgstr "“İkisi de kötü. En azından diğer Efendilerin öğrenmesini istemediğim şeyler.”"
+
+#. ses: sav0410_shi_0260  (Shirou)
+#: セイバールート四日目-10.ks:343
+msgctxt "page44.1"
+msgid "“Hm.”"
+msgstr "“Hm.”"
+
+#: セイバールート四日目-10.ks:344
+msgctxt "page44.2"
+msgid "Judging by her expression, the bad thing must be our weakness."
+msgstr "İfadesine bakılırsa kötü olan şey zayıflığımız olmalı."
+
+#. ses: sav0410_shi_0270  (Shirou)
+#: セイバールート四日目-10.ks:348
+msgctxt "page45.0"
+msgid "“…… I see. I see what you mean. I’ll listen seriously, so go ahead.”"
+msgstr "“…… Anlıyorum. Ne demek istediğini anlıyorum. Ciddiyetle dinleyeceğim, söyle.”"
+
+#. ses: sav0410_sav_0170  (sav)
+#: セイバールート四日目-10.ks:351
+msgctxt "page45.1"
+msgid "“Yes. First of all, I would like you to forgive me for not being able to accomplish the first obligation of a Servant.”"
+msgstr "“Evet. Her şeyden önce, bir Hizmetkarın ilk yükümlülüğünü yerine getirememiş olmamı bağışlamanı isterim.”"
+
+#. ses: sav0410_shi_0280  (Shirou)
+#: セイバールート四日目-10.ks:353
+msgctxt "page45.2"
+msgid "“Hm? The first obligation of a Servant?”"
+msgstr "“Hm? Bir Hizmetkarın ilk yükümlülüğü mü?”"
+
+#. ses: sav0410_sav_0180  (sav)
+#: セイバールート四日目-10.ks:355
+msgctxt "page45.3"
+msgid "“To tell you of my identity. Have you not heard about it from Rin?”"
+msgstr "“Sana kimliğimi söylemek. Rin'den bunu duymadın mı?”"
+
+#. ses: sav0410_shi_0290  (Shirou)
+#: セイバールート四日目-10.ks:357
+msgctxt "page45.4"
+msgid "“Tell me your identity[line3]oh, you mean your real name.”"
+msgstr "“Kimliğini söylemek[line3]ah, gerçek adını kastediyorsun.”"
+
+#: セイバールート四日目-10.ks:360
+msgctxt "page46.0"
+msgid "Servants are heroic spirits."
+msgstr "Hizmetkarlar Kahraman Ruhlardır."
+
+#: セイバールート四日目-10.ks:361
+msgctxt "page46.1"
+msgid "Their identities are heroes, famous in every age."
+msgstr "Kimlikleri, her çağda ünlü kahramanlardır."
+
+#: セイバールート四日目-10.ks:362
+msgctxt "page46.2"
+msgid "They hide their identities and the scope of their power with their class names."
+msgstr "Kimliklerini ve güçlerinin kapsamını sınıf adlarıyla gizlerler."
+
+#: セイバールート四日目-10.ks:363
+msgctxt "page46.3"
+msgid "A Servant’s real name is something that should be kept hidden."
+msgstr "Bir Hizmetkarın gerçek adı gizli tutulması gereken bir şeydir."
+
+#: セイバールート四日目-10.ks:366
+msgctxt "page47.0"
+msgid "But it is also something the Master must know."
+msgstr "Ama aynı zamanda Efendinin bilmesi gereken bir şeydir."
+
+#: セイバールート四日目-10.ks:367
+msgctxt "page47.1"
+msgid "Because if one does not know which hero the Servant is, he does not know the Servant’s potential."
+msgstr "Çünkü Hizmetkarın hangi kahraman olduğunu bilmeyen kişi, Hizmetkarın potansiyelini bilmez."
+
+#: セイバールート四日目-10.ks:368
+msgctxt "page47.2"
+msgid "Master and Servant are one."
+msgstr "Efendi ve Hizmetkar birdir."
+
+#: セイバールート四日目-10.ks:369
+msgctxt "page47.3"
+msgid "They won’t be able to fight fully if one keeps a secret from the other."
+msgstr "Biri diğerinden bir sır saklarsa tam olarak savaşamazlar."
+
+#: セイバールート四日目-10.ks:372
+msgctxt "page48.0"
+msgid "[line3]Well, that’s just how it would be if I were a normal Master."
+msgstr "[line3]Şey, ben normal bir Efendi olsaydım böyle olurdu."
+
+#: セイバールート四日目-10.ks:373
+msgctxt "page48.1"
+msgid "Even if I knew Saber’s real name, I wouldn’t be able to come up with an effective plan. Most of all, I don’t care about it."
+msgstr "Saber'ın gerçek adını bilsem bile etkili bir plan çıkaramazdım. Hepsinden önemlisi, umurumda değil."
+
+#. ses: sav0410_shi_0300  (Shirou)
+#: セイバールート四日目-10.ks:377
+msgctxt "page49.0"
+msgid "“Hm. I’m fine with that, but why?”"
+msgstr "“Hm. Benim için sorun yok ama neden?”"
+
+#. ses: sav0408_sav_0030  (sav)
+#: セイバールート四日目-10.ks:380
+msgctxt "page49.1"
+msgid "“This is what I believe is for the best. No matter how hard you try to hide my name, there are many ways to take the information from you."
+msgstr "“Bunun en iyisi olduğuna inanıyorum. Adımı saklamak için ne kadar uğraşırsan uğraş, bilgiyi senden almanın birçok yolu var."
+
+#. ses: sav0408_sav_0040  (sav)
+#: セイバールート四日目-10.ks:382
+msgctxt "page49.2"
+msgid "Since your magic resistance is not high, mental intervention would be simple if the enemy was a superior magus. The enemy could use magic to reveal my true name against your will."
+msgstr "Büyü direncin yüksek olmadığı için düşman üstün bir büyücüyse zihinsel müdahale basit olur. Düşman büyü kullanarak gerçek adımı iradene karşı ortaya çıkarabilir."
+
+#: セイバールート四日目-10.ks:385
+msgctxt "page49.3"
+msgid "I would like to prepare for that, and not have my real name within your knowledge."
+msgstr "Buna hazırlanmak ve gerçek adımın senin bilgin dahilinde olmamasını isterim."
+
+#: セイバールート四日目-10.ks:387
+msgctxt "page49.4"
+msgid "”"
+msgstr "”"
+
+#. ses: sav0410_shi_0310  (Shirou)
+#: セイバールート四日目-10.ks:391
+msgctxt "page50.0"
+msgid "“Oh, I see. That’s right. I would give it right away if they used suggestion on me. All right, keep it a secret in that case.”"
+msgstr "“Oh, anlıyorum. Doğru. Bana telkin kullansalar hemen söylerdim. Peki, öyleyse gizli tut.”"
+
+#. ses: sav0410_sav_0210  (sav)
+#: セイバールート四日目-10.ks:396
+msgctxt "page51.0"
+msgid "“It helps me if you say that. …But then, I am not someone that famous. I should be a few ranks below Berserker, and it would not do too much even if my name were revealed…”"
+msgstr "“Böyle demen bana yardımcı oluyor. …Ama sonuçta o kadar ünlü biri değilim. Berserker'ın birkaç kademe altında olmalıyım ve adım ifşa olsa bile fazla bir şey yapmaz…”"
+
+#: セイバールート四日目-10.ks:399
+msgctxt "page52.0"
+msgid "Saber murmurs in regret."
+msgstr "Saber pişmanlıkla mırıldanıyor."
+
+#: セイバールート四日目-10.ks:400
+msgctxt "page52.1"
+msgid "…That’s bit unexpected. Saber has some human characteristics, and she regrets being inferior to Berserker."
+msgstr "…Bu biraz beklenmedikti. Saber'ın bazı insani özellikleri var ve Berserker'dan düşük olmaya hayıflanıyor."
+
+#. ses: sav0410_shi_0320  (Shirou)
+#: セイバールート四日目-10.ks:404
+msgctxt "page53.0"
+msgid "“Isn’t that alright? A trump is a trump because it’s hidden. Your Master is weak like this, so I understand that you have to try everything."
+msgstr "“Sorun olmaz, değil mi? Koz gizli olduğu için koz. Efendin böyle zayıf, bu yüzden her şeyi denemen gerektiğini anlıyorum."
+
+#. ses: sav0410_shi_0330  (Shirou)
+#: セイバールート四日目-10.ks:406
+msgctxt "page53.1"
+msgid "…And Berserker, he’s unfair."
+msgstr "…Hem Berserker haksız."
+
+#. ses: sav0410_shi_0340  (Shirou)
+#: セイバールート四日目-10.ks:408
+msgctxt "page53.2"
+msgid "There’s nothing to be ashamed of. And[line3]from my point of view, you aren’t inferior. You had that big wound, yet you were exchanging blows straight on.”"
+msgstr "Utanılacak bir şey yok. Ve[line3]benim açımdan, düşük değilsin. O büyük yaran vardı ama yine de doğrudan kılıç sallıyordun.”"
+
+#. ses: sav0410_sav_0220  (sav)
+#: セイバールート四日目-10.ks:413
+msgctxt "page54.0"
+msgid "“You are right. I suffered defeat last night, but the result should be different once my wound heals.”"
+msgstr "“Haklısın. Dün gece yenilgiyi tattım ama yaram iyileştiğinde sonuç farklı olmalı.”"
+
+#. ses: sav0410_shi_0350  (Shirou)
+#: セイバールート四日目-10.ks:417
+msgctxt "page55.0"
+msgid "“Right? Okay then, that’s the end of the first matter."
+msgstr "“Değil mi? Peki o zaman, ilk mesele bitti."
+
+#. ses: sav0410_shi_0360  (Shirou)
+#: セイバールート四日目-10.ks:419
+msgctxt "page55.1"
+msgid "What’s the second one about?”"
+msgstr "İkincisi ne hakkında?”"
+
+#. ses: sav0410_sav_0230  (sav)
+#: セイバールート四日目-10.ks:424
+msgctxt "page56.0"
+msgid "“Yes, about that… this probably is not something we can solve."
+msgstr "“Evet, bu konuda… bu muhtemelen çözebileceğimiz bir şey değil."
+
+#. ses: sav0410_sav_0240  (sav)
+#: セイバールート四日目-10.ks:426
+msgctxt "page56.1"
+msgid "We Servants maintain our body using the magical energy transferred from our Masters. That is why Servants require a Master. But[line3]”"
+msgstr "Biz Hizmetkarlar bedenimizi Efendilerimizden aktarılan büyü enerjisiyle sürdürürüz. Bu yüzden Hizmetkarlar bir Efendiye ihtiyaç duyar. Ama[line3]”"
+
+#. ses: sav0410_shi_0370  (Shirou)
+#: セイバールート四日目-10.ks:430
+msgctxt "page57.0"
+msgid "“…I’m an incomplete Master, so I don’t have enough magical energy for you to maintain your body?”"
+msgstr "“…Ben eksik bir Efendiyim, bu yüzden bedenini sürdürmen için yeterli büyü enerjim yok mu?”"
+
+#. ses: sav0410_sav_0250  (sav)
+#: セイバールート四日目-10.ks:435
+msgctxt "page58.0"
+msgid "“No. It is not a problem if I receive even a small amount of magical energy from you. But I am not receiving any magical energy from you. The spiritual connection we ought to have is not present.”"
+msgstr "“Hayır. Senden küçük bir miktar büyü enerjisi alsam bile sorun olmaz. Ama senden hiç büyü enerjisi almıyorum. Aramızda olması gereken ruhsal bağ yok.”"
+
+#: セイバールート四日目-10.ks:438
+msgctxt "page59.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート四日目-10.ks:439
+msgctxt "page59.1"
+msgid "So that means…"
+msgstr "Yani bu şu demek…"
+
+#: セイバールート四日目-10.ks:440
+msgctxt "page59.2"
+msgid "I, as the gasoline, am not sending any fuel for Saber to work as an engine?"
+msgstr "Ben benzin olarak, Saber'ın motor olarak çalışması için hiç yakıt göndermiyorum mu?"
+
+#. ses: sav0410_shi_0380  (Shirou)
+#: セイバールート四日目-10.ks:444
+msgctxt "page60.0"
+msgid "“Saber, that’s…”"
+msgstr "“Saber, bu…”"
+
+#. ses: sav0410_sav_0260  (sav)
+#: セイバールート四日目-10.ks:446
+msgctxt "page60.1"
+msgid "“It is not your fault. I believe something happened during my summoning. Some fault occurred, and the line that should have connected was not connected.”"
+msgstr "“Senin suçun değil. Çağrılışım sırasında bir şey olduğuna inanıyorum. Bir hata oldu ve bağlanması gereken hat bağlanmadı.”"
+
+#. ses: sav0410_shi_0390  (Shirou)
+#: セイバールート四日目-10.ks:450
+msgctxt "page61.0"
+msgid "“[line3]Some problem during the summoning…”"
+msgstr "“[line3]Çağırma sırasında bir sorun…”"
+
+#: セイバールート四日目-10.ks:451
+msgctxt "page61.1"
+msgid "When Saber appeared, it wasn’t anything like a summoning."
+msgstr "Saber ortaya çıktığında bu bir çağırmaya hiç benzemiyordu."
+
+#: セイバールート四日目-10.ks:452
+msgctxt "page61.2"
+msgid "It was just an accident."
+msgstr "Sadece bir kazaydı."
+
+#: セイバールート四日目-10.ks:453
+msgctxt "page61.3"
+msgid "Since she was summoned like that, it’d be strange if there weren’t anything wrong with her."
+msgstr "Öyle çağrıldığına göre onda bir sorun olmaması tuhaf olurdu."
+
+#. ses: sav0410_shi_0400  (Shirou)
+#: セイバールート四日目-10.ks:457
+msgctxt "page62.0"
+msgid "“…Hold on. Then what’s going to happen? Since you can’t replenish your magical energy, will you disappear?”"
+msgstr "“…Dur. O zaman ne olacak? Büyü enerjini yenileyemediğine göre yok mu olacaksın?”"
+
+#. ses: sav0410_sav_0270  (sav)
+#: セイバールート四日目-10.ks:459
+msgctxt "page62.1"
+msgid "“Yes. If I use up the magical energy I have, I will not be able to stay in this world.”"
+msgstr "“Evet. Elimdeki büyü enerjisini tüketirsem bu dünyada kalamam.”"
+
+#. ses: sav0410_sav_0280  (sav)
+#: セイバールート四日目-10.ks:464
+msgctxt "page63.0"
+msgid "“I have battled three times already since my summoning."
+msgstr "“Çağrıldığımdan beri zaten üç kez savaştım."
+
+#. ses: sav0410_sav_0290  (sav)
+#: セイバールート四日目-10.ks:466
+msgctxt "page63.1"
+msgid "My healing ability is a regeneration magic, so magical energy consumption will increase if I take damage. …Let me see, I used about ten mature magi’s worth of magical energy last night.”"
+msgstr "İyileşme yeteneğim bir yenilenme büyüsü, bu yüzden hasar alırsam büyü enerjisi tüketimi artar. …Bakalım, dün gece yaklaşık on olgun büyücünün büyü enerjisi kadar harcadım.”"
+
+#: セイバールート四日目-10.ks:469
+msgctxt "page64.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート四日目-10.ks:470
+msgctxt "page64.1"
+msgid "I’m astonished."
+msgstr "Şaşkına dönüyorum."
+
+#: セイバールート四日目-10.ks:471
+msgctxt "page64.2"
+msgid "Magical energy is reduced every time she fights and there’s no way to restore it."
+msgstr "Her dövüştüğünde büyü enerjisi azalıyor ve onu yenilemenin yolu yok."
+
+#: セイバールート四日目-10.ks:472
+msgctxt "page64.3"
+msgid "If she already used up that much magical energy, how much longer can she stay in this world[line3]?"
+msgstr "Eğer o kadar büyü enerjisini zaten harcadıysa bu dünyada daha ne kadar kalabilir[line3]?"
+
+#. ses: sav0410_sav_0300  (sav)
+#: セイバールート四日目-10.ks:477
+msgctxt "page65.0"
+msgid "“Do you understand, Master?"
+msgstr "“Anlıyor musun, Efendim?"
+
+#. ses: sav0410_sav_0310  (sav)
+#: セイバールート四日目-10.ks:479
+msgctxt "page65.1"
+msgid "So I must try to use my magical energy as little as possible. If no magical energy is provided, I must sleep and suppress my magical energy usage.”"
+msgstr "Bu yüzden büyü enerjimi mümkün olduğunca az kullanmaya çalışmalıyım. Büyü enerjisi sağlanmazsa uyuyup büyü enerjisi kullanımımı bastırmalıyım.”"
+
+#. ses: sav0410_shi_0410  (Shirou)
+#: セイバールート四日目-10.ks:481
+msgctxt "page65.2"
+msgid "“Sleep… will your magical energy replenish if you sleep?”"
+msgstr "“Uyumak… uyursan büyü enerjin yenilenir mi?”"
+
+#. ses: sav0410_sav_0320  (sav)
+#: セイバールート四日目-10.ks:486
+msgctxt "page66.0"
+msgid "“…I do not know. But at the very least, I will not consume any magical energy while I am asleep."
+msgstr "“…Bilmiyorum. Ama en azından uyurken hiç büyü enerjisi tüketmem."
+
+#. ses: sav0410_sav_0330  (sav)
+#: セイバールート四日目-10.ks:488
+msgctxt "page66.1"
+msgid "So I wish for you to allow me to sleep as much as possible. I will not be able to constantly protect you, but I would like you to understand that this is a measure necessary for us to win.”"
+msgstr "Bu yüzden mümkün olduğunca uyumama izin vermeni dilerim. Seni sürekli koruyamayacağım ama bunun kazanmamız için gerekli bir önlem olduğunu anlamanı isterim.”"
+
+#. ses: sav0410_shi_0420  (Shirou)
+#: セイバールート四日目-10.ks:492
+msgctxt "page67.0"
+msgid "“Oh[line3]”"
+msgstr "“Ah[line3]”"
+
+#: セイバールート四日目-10.ks:493
+msgctxt "page67.1"
+msgid "I sigh with relief."
+msgstr "Rahatlayarak iç çekiyorum."
+
+#: セイバールート四日目-10.ks:494
+msgctxt "page67.2"
+msgid "…Thank God. If that’s all it is, I’ll accept all she wants."
+msgstr "…Çok şükür. Tek sorun buysa istediği her şeyi kabul ederim."
+
+#. ses: sav0410_shi_0430  (Shirou)
+#: セイバールート四日目-10.ks:498
+msgctxt "page68.0"
+msgid "“Of course that’s all right. You can rest when you get tired. If that allows you to stay longer, that’s so much better.”"
+msgstr "“Elbette sorun değil. Yorulduğunda dinlenebilirsin. Bu daha uzun kalmanı sağlıyorsa çok daha iyi.”"
+
+#. ses: sav0410_sav_0340  (sav)
+#: セイバールート四日目-10.ks:503
+msgctxt "page69.0"
+msgid "“Then I will sleep often from now on, so please do not leave the house while I am doing so. If you are attacked somewhere far from here, I will not be able to come and protect you immediately.”"
+msgstr "“O zaman bundan sonra sık sık uyuyacağım, bu yüzden ben uyurken lütfen evden çıkma. Buradan uzakta bir yerde saldırıya uğrarsan hemen gelip seni koruyamam.”"
+
+#. ses: sav0410_sav_0350  (sav)
+#: セイバールート四日目-10.ks:507
+msgctxt "page70.0"
+msgid "“It would be a different story if I could leap through space, but Servants with such an ability are rare."
+msgstr "“Mekânı aşıp sıçrayabilsem durum farklı olurdu ama böyle yeteneği olan Hizmetkarlar nadirdir."
+
+#. ses: sav0410_sav_0360  (sav)
+#: セイバールート四日目-10.ks:509
+msgctxt "page70.1"
+msgid "To call me from a distant place would require backup from the Command Spell, so I would like for you to try to stay near me.”"
+msgstr "Beni uzak bir yerden çağırmak Komut Büyüsünün desteğini gerektirir, bu yüzden yakınımda kalmaya çalışmanı isterim.”"
+
+#. ses: sav0410_shi_0440  (Shirou)
+#: セイバールート四日目-10.ks:513
+msgctxt "page71.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: セイバールート四日目-10.ks:514
+msgctxt "page71.1"
+msgid "As much as I’d like to do that, I can’t nod."
+msgstr "Bunu ne kadar istesem de başımı sallayamıyorum."
+
+#: セイバールート四日目-10.ks:515
+msgctxt "page71.2"
+msgid "I can’t imagine living with Saber, and[if exp=sf.gtext!='realta'] most of all,[endif] I have my own life as well."
+msgstr "Saber'la yaşamayı hayal edemiyorum ve[if exp=sf.gtext!='realta'] en önemlisi,[endif] benim de kendi hayatım var."
+
+#. ses: sav0410_shi_0450  (Shirou)
+#: セイバールート四日目-10.ks:519
+msgctxt "page72.0"
+msgid "“…I’ll try. But are you sure that’s all?"
+msgstr "“…Deneyeceğim. Ama emin misin, sorun sadece bu mu?"
+
+#. ses: sav0410_shi_0460  (Shirou)
+#: セイバールート四日目-10.ks:521
+msgctxt "page72.1"
+msgid "If you sleep, you[line3]”"
+msgstr "Uyursan, sen[line3]”"
+
+#. ses: sav0410_sav_0370  (sav)
+#: セイバールート四日目-10.ks:524
+msgctxt "page72.2"
+msgid "“It should not be a problem. I cannot be certain since this has never happened to me, but I did not fight even seven times last time. Even if I do not defeat them, other Servants defeat other Servants.”"
+msgstr "“Sorun olmamalı. Bana hiç olmadığı için emin olamam ama geçen sefer yedi kez bile savaşmadım. Ben yenmesem bile diğer Hizmetkarlar diğer Hizmetkarları yener.”"
+
+#. ses: sav0410_shi_0470  (Shirou)
+#: セイバールート四日目-10.ks:528
+msgctxt "page73.0"
+msgid "“I see. So not everyone has to fight all the other Servants. If all goes well, we can end this war pretty easily.”"
+msgstr "“Anlıyorum. Yani herkes diğer tüm Hizmetkarlarla savaşmak zorunda değil. Her şey yolunda giderse bu savaşı oldukça kolay bitirebiliriz.”"
+
+#: セイバールート四日目-10.ks:531
+msgctxt "page74.0"
+msgid "The only people I am going to fight are those with inhuman attitudes."
+msgstr "Savaşacağım tek kişiler insanlık dışı tavırları olanlar."
+
+#: セイバールート四日目-10.ks:532
+msgctxt "page74.1"
+msgid "I’m sure that not all of the seven Masters are like that."
+msgstr "Yedi Efendinin hepsinin öyle olduğundan eminim ki değil."
+
+#: セイバールート四日目-10.ks:533
+msgctxt "page74.2"
+msgid "Tohsaka is ready to fight, but she would follow the rules of the magi."
+msgstr "Tohsaka savaşmaya hazır ama büyücülerin kurallarına uyar."
+
+#: セイバールート四日目-10.ks:536
+msgctxt "page75.0"
+msgid "So the five remaining Masters[line3]if they all have humane attitudes, I won’t have to fight."
+msgstr "Yani geriye kalan beş Efendi[line3]hepsi insancıl tavırlıysa savaşmak zorunda kalmayacağım."
+
+#: セイバールート四日目-10.ks:537
+msgctxt "page75.1"
+msgid "Saber said she didn’t even fight seven times last time, so this time[line3]"
+msgstr "Saber geçen sefer yedi kez bile savaşmadığını söyledi, bu sefer de[line3]"
+
+#. ses: sav0410_shi_0480  (Shirou)
+#: セイバールート四日目-10.ks:541
+msgctxt "page76.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: セイバールート四日目-10.ks:542
+msgctxt "page76.1"
+msgid "Hold on."
+msgstr "Dur bir dakika."
+
+#: セイバールート四日目-10.ks:543
+msgctxt "page76.2"
+msgid "Even fight… seven times… last time?"
+msgstr "Yedi kez bile… geçen sefer mi?"
+
+#. ses: sav0410_shi_0490  (Shirou)
+#: セイバールート四日目-10.ks:547
+msgctxt "page77.0"
+msgid "“Hold on, Saber. Um, was it Saber too last time? No, I mean, were you in the last Holy Grail War as well…!?”"
+msgstr "“Dur, Saber. Şey, geçen sefer de Saber mıydın? Yani, bir önceki Kutsal Kase Savaşı'nda da var mıydın…!?”"
+
+#. ses: sav0410_sav_0380  (sav)
+#: セイバールート四日目-10.ks:552
+msgctxt "page78.0"
+msgid "“This is the second time I have participated in the Holy Grail War."
+msgstr "“Kutsal Kase Savaşı'na katılışım bu ikinci."
+
+#. ses: sav0410_sav_0390  (sav)
+#: セイバールート四日目-10.ks:554
+msgctxt "page78.1"
+msgid "I was Saber too at that time. There are heroic spirits that attribute to several classes, but I only correspond to the class of Saber.”"
+msgstr "O zaman da Saber'dım. Birkaç sınıfa uyan Kahraman Ruhlar var ama ben yalnızca Saber sınıfına uyuyorum.”"
+
+#: セイバールート四日目-10.ks:557
+msgctxt "page79.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-10.ks:558
+msgctxt "page79.1"
+msgid "Tohsaka mentioned…"
+msgstr "Tohsaka demişti…"
+
+#: セイバールート四日目-10.ks:559
+msgctxt "page79.2"
+msgid "That out of the seven, Saber is the most powerful Servant."
+msgstr "Yedi arasında en güçlü Hizmetkar Saber'dır diye."
+
+#: セイバールート四日目-10.ks:560
+msgctxt "page79.3"
+msgid "And this girl is saying she has become that twice in a row."
+msgstr "Ve bu kız art arda iki kez o olduğunu söylüyor."
+
+#. ses: sav0410_shi_0500  (Shirou)
+#: セイバールート四日目-10.ks:564
+msgctxt "page80.0"
+msgid "“Then… did you remain until the end last time?”"
+msgstr "“O zaman… geçen sefer sonuna kadar kaldın mı?”"
+
+#. ses: sav0410_sav_0400  (sav)
+#: セイバールート四日目-10.ks:567
+msgctxt "page80.1"
+msgid "“Of course. I had no constraints last time, so I did not fall to any Servants.”"
+msgstr "“Tabii ki. Geçen sefer kısıtlamam yoktu, o yüzden hiçbir Hizmetkara yenilmedim.”"
+
+#: セイバールート四日目-10.ks:570
+msgctxt "page81.0"
+msgid "Saber says this as if it’s just something natural."
+msgstr "Saber bunu sanki çok doğal bir şeymiş gibi söylüyor."
+
+#: セイバールート四日目-10.ks:571
+msgctxt "page81.1"
+msgid "That makes me realize even more,"
+msgstr "Bu bana daha da fazla fark ettiriyor,"
+
+#: セイバールート四日目-10.ks:572
+msgctxt "page81.2"
+msgid "that I have been given a sword I do not deserve."
+msgstr "hak etmediğim bir kılıç aldığımı."
+
+#. ses: sav0410_shi_0510  (Shirou)
+#: セイバールート四日目-10.ks:576
+msgctxt "page82.0"
+msgid "“…Geez. Then you must be full of complaints with someone like me as your Master.”"
+msgstr "“…Off. O zaman benim gibi birinin Efendin olmasından dolayı şikayet dolusundur.”"
+
+#. ses: sav0410_sav_0410  (sav)
+#: セイバールート四日目-10.ks:578
+msgctxt "page82.1"
+msgid "“I only fulfill the duties given to me. If I can obtain the Holy Grail, I have no complaints about my Master.”"
+msgstr "“Yalnızca bana verilen görevleri yerine getiririm. Kutsal Kaseyi elde edebilirsem Efendimden şikayetim olmaz.”"
+
+#. ses: sav0410_shi_0520  (Shirou)
+#: セイバールート四日目-10.ks:582
+msgctxt "page83.0"
+msgid "“I see. That’s a relief, but still[line3]”"
+msgstr "“Anlıyorum. Rahatladım ama yine de[line3]”"
+
+#: セイバールート四日目-10.ks:583
+msgctxt "page83.1"
+msgid "She was flawless last time, but she has already suffered two wounds this time."
+msgstr "Geçen sefer kusursuzdu ama bu sefer şimdiden iki yara aldı."
+
+#: セイバールート四日目-10.ks:586
+msgctxt "page84.0"
+msgid "In her condition, unable to replenish magical energy, she always has to think about her remaining magical energy."
+msgstr "Büyü enerjisini yenileyemeyen bu durumunda her zaman kalan büyü enerjisini düşünmek zorunda."
+
+#: セイバールート四日目-10.ks:588
+msgctxt "page84.1"
+msgid "The result of a battle with such a burden was…"
+msgstr "Böyle bir yükle verilen savaşın sonucu…"
+
+#: セイバールート四日目-10.ks:595
+msgctxt "page84.2"
+msgid "…That image of her covered in blood."
+msgstr "…Kana bulanmış o görüntüsü."
+
+#: セイバールート四日目-10.ks:598
+msgctxt "page85.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-10.ks:599
+msgctxt "page85.1"
+msgid "That image is engraved in my mind."
+msgstr "Bu görüntü aklıma kazındı."
+
+#: セイバールート四日目-10.ks:600
+msgctxt "page85.2"
+msgid "The image of a girl smaller than me, covered miserably in blood."
+msgstr "Benden küçük bir kızın zavallıca kana bulanmış görüntüsü."
+
+#. ses: sav0410_sav_0420  (sav)
+#: セイバールート四日目-10.ks:609
+msgctxt "page86.0"
+msgid "“Shirou, such regret is useless.”"
+msgstr "“Shirou, böyle bir pişmanlık işe yaramaz.”"
+
+#. ses: sav0410_shi_0530  (Shirou)
+#: セイバールート四日目-10.ks:611
+msgctxt "page86.1"
+msgid "“Huh[line3]?”"
+msgstr "“Ha[line3]?”"
+
+#: セイバールート四日目-10.ks:612
+msgctxt "page86.2"
+msgid "Saber’s voice brings me back."
+msgstr "Saber'ın sesi beni geri getiriyor."
+
+#: セイバールート四日目-10.ks:615
+msgctxt "page86.3"
+msgid "When I raise my head, Saber’s expression is serious."
+msgstr "Başımı kaldırdığımda Saber'ın ifadesi ciddi."
+
+#. ses: sav0410_sav_0430  (sav)
+#: セイバールート四日目-10.ks:621
+msgctxt "page87.0"
+msgid "“It is not as if I suffered no defeat."
+msgstr "“Hiç yenilgi yaşamadım değil."
+
+#. ses: sav0410_sav_0440  (sav)
+#: セイバールート四日目-10.ks:623
+msgctxt "page87.1"
+msgid "I am your Servant now because I did not fully win. I am used to taking wounds, so it is not something you should mourn over.”"
+msgstr "Şimdi senin Hizmetkarınım çünkü tam olarak kazanamadım. Yara almaya alışığım, o yüzden yas tutman gereken bir şey değil.”"
+
+#. ses: sav0410_shi_0540  (Shirou)
+#: セイバールート四日目-10.ks:627
+msgctxt "page88.0"
+msgid "“Used to…? Even wounds close to fatal?”"
+msgstr "“Alışık mı…? Ölümcüle yakın yaralara bile mi?”"
+
+#. ses: sav0410_sav_0450  (sav)
+#: セイバールート四日目-10.ks:629
+msgctxt "page88.1"
+msgid "“Yes. To wield a sword means to take injury as well. That should be the same for you too. There is no reason for just me to avoid harm.”"
+msgstr "“Evet. Kılıç kullanmak yara almak demektir. Bu sana da aynı olmalı. Yalnızca benim zarardan kaçınmamın sebebi yok.”"
+
+#. ses: sav0410_shi_0550  (Shirou)
+#: セイバールート四日目-10.ks:633
+msgctxt "page89.0"
+msgid "“That’s[line3]true. But are you saying that you don’t mind getting hurt?”"
+msgstr "“Bu[line3]doğru. Ama yaralanmaktan çekinmediğini mi söylüyorsun?”"
+
+#. ses: sav0410_sav_0460  (sav)
+#: セイバールート四日目-10.ks:635
+msgctxt "page89.1"
+msgid "“If it does not result in death. If I die, I will not be able to protect my Master.”"
+msgstr "“Ölümle sonuçlanmazsa. Ölürsem Efendimi koruyamam.”"
+
+#. ses: sav0410_shi_0560  (Shirou)
+#: セイバールート四日目-10.ks:637
+msgctxt "page89.2"
+msgid "“…What is that? So you’re saying you don’t mind getting hurt to protect your Master?”"
+msgstr "“…Bu da ne? Yani Efendini korumak için yaralanmaktan çekinmiyorsun, öyle mi?”"
+
+#. ses: sav0410_sav_0470  (sav)
+#: セイバールート四日目-10.ks:642
+msgctxt "page90.0"
+msgid "“That is the role of the Servant."
+msgstr "“Hizmetkarın rolü budur."
+
+#. ses: sav0410_sav_0480  (sav)
+#: セイバールート四日目-10.ks:644
+msgctxt "page90.1"
+msgid "…Rin’s words are certainly correct. There is no need to treat Servants as humans. We are a tool to protect our Master. You must understand that.”"
+msgstr "…Rin'in sözleri kesinlikle doğru. Hizmetkarlara insan gibi davranmaya gerek yok. Biz Efendimizi korumak için bir araçız. Bunu anlamalısın.”"
+
+#: セイバールート四日目-10.ks:648
+msgctxt "page91.0"
+msgid "Saying so, Saber walks to the sliding screen."
+msgstr "Bunu söyleyen Saber sürgülü kapıya yürüyor."
+
+#: セイバールート四日目-10.ks:649
+msgctxt "page91.1"
+msgid "Beyond it is the side room."
+msgstr "Ötesi yan oda."
+
+#: セイバールート四日目-10.ks:650
+msgctxt "page91.2"
+msgid "This room was enough for me, so I never used it."
+msgstr "Bana bu oda yettiği için hiç kullanmadım."
+
+#. ses: sav0410_sav_0490  (sav)
+#: セイバールート四日目-10.ks:655
+msgctxt "page92.0"
+msgid "“I will be getting some sleep. I will wake up at dinnertime, so please let me know if you are going outside.”"
+msgstr "“Biraz uyuyacağım. Akşam yemeği vaktinde uyanacağım, o yüzden dışarı çıkacaksan lütfen haber ver.”"
+
+#: セイバールート四日目-10.ks:662
+msgctxt "page92.1"
+msgid "She quietly opens and closes the sliding door."
+msgstr "Sürgülü kapıyı sessizce açıp kapatıyor."
+
+#. ses: sav0408_sav_0510  (sav)
+#: セイバールート四日目-10.ks:671
+msgctxt "page93.0"
+msgid "[line2]We are a tool to protect our Master."
+msgstr "[line2]Biz Efendimizi korumak için bir araçız."
+
+#. ses: sav0408_sav_0520  (sav)
+#: セイバールート四日目-10.ks:673
+msgctxt "page93.1"
+msgid "You must understand that[line3]"
+msgstr "Bunu anlamalısın[line3]"
+
+#. ses: sav0410_shi_0570  (Shirou)
+#: セイバールート四日目-10.ks:677
+msgctxt "page94.0"
+msgid "“…What is that?”"
+msgstr "“…Bu da ne?”"
+
+#: セイバールート四日目-10.ks:678
+msgctxt "page94.1"
+msgid "That pisses me off."
+msgstr "Bu beni çıldırtıyor."
+
+#: セイバールート四日目-10.ks:679
+msgctxt "page94.2"
+msgid "But I can’t call out to her, so I just consider her words in my mind."
+msgstr "Ama ona seslenemiyorum, o yüzden sadece sözlerini aklımda evirip çeviriyorum."
+

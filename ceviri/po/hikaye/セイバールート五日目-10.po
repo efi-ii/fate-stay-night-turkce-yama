@@ -1,0 +1,220 @@
+# Fate/stay night Realta Nua - セイバールート五日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート五日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート五日目-10.ks:9
+msgctxt "page0.0"
+msgid "That guy[line3]"
+msgstr "O herif[line3]"
+
+#: セイバールート五日目-10.ks:16
+msgctxt "page0.1"
+msgid "I’ll ask about Tohsaka’s Servant, Archer."
+msgstr "Tohsaka'nın Hizmetkarı Archer hakkında soracağım."
+
+#: セイバールート五日目-10.ks:17
+msgctxt "page0.2"
+msgid "Saber beat him with one blow, but that was a surprise attack, and his strength is unknown."
+msgstr "Saber onu tek hamlede yendi, ama o bir sürpriz saldırıydı ve gücü bilinmiyor."
+
+#. ses: sav0510_shi_0000  (Shirou)
+#: セイバールート五日目-10.ks:26
+msgctxt "page1.0"
+msgid "“Hey Saber. About Archer… have you noticed anything about him?”"
+msgstr "“Hey Saber. Archer hakkında… onun hakkında fark ettiğin bir şey var mı?”"
+
+#. ses: sav0510_sav_0000  (sav)
+#: セイバールート五日目-10.ks:31
+msgctxt "page2.0"
+msgid "“Archer?"
+msgstr "“Archer?"
+
+#. ses: sav0510_sav_0010  (sav)
+#: セイバールート五日目-10.ks:33
+msgctxt "page2.1"
+msgid "…No, I know no more than you do."
+msgstr "…Hayır, senden fazla bir şey bilmiyorum."
+
+#. ses: sav0510_sav_0020  (sav)
+#: セイバールート五日目-10.ks:35
+msgctxt "page2.2"
+msgid "It seems I am superior in simple battle, but I have not experienced his abilities nor his Noble Phantasm."
+msgstr "Basit bir savaşta benim üstün olduğum anlaşılıyor, ama onun yeteneklerini ya da Asil İmgesini deneyimlemedim."
+
+#. ses: sav0510_sav_0030  (sav)
+#: セイバールート五日目-10.ks:37
+msgctxt "page2.3"
+msgid "He is not one to look lightly upon just because we have defeated him once.”"
+msgstr "Bir kere yendik diye onu hafife alacak biri değil.”"
+
+#. ses: sav0510_shi_0010  (Shirou)
+#: セイバールート五日目-10.ks:41
+msgctxt "page3.0"
+msgid "“…I see. Well, it really was only an instant."
+msgstr "“…Anlıyorum. Gerçekten sadece bir andı."
+
+#. ses: sav0510_shi_0020  (Shirou)
+#: セイバールート五日目-10.ks:43
+msgctxt "page3.1"
+msgid "And, well…”"
+msgstr "Ve, şey…”"
+
+#: セイバールート五日目-10.ks:44
+msgctxt "page3.2"
+msgid "…Back then."
+msgstr "…O zaman."
+
+#: セイバールート五日目-10.ks:45
+msgctxt "page3.3"
+msgid "When Saber attacked him, there was something strange about that moment."
+msgstr "Saber ona saldırdığında, o anda tuhaf bir şey vardı."
+
+#: セイバールート五日目-10.ks:48
+msgctxt "page4.0"
+msgid "I guess you could say it was a surprise attack that wasn’t."
+msgstr "Sürpriz saldırı olmayan bir sürpriz saldırıydı diyebilirsin."
+
+#: セイバールート五日目-10.ks:49
+msgctxt "page4.1"
+msgid "I think that red knight sensed Saber’s presence beforehand."
+msgstr "Bence o kırmızı şövalye Saber'ın varlığını önceden sezmişti."
+
+#: セイバールート五日目-10.ks:50
+msgctxt "page4.2"
+msgid "But he froze when he saw Saber and couldn’t react to Saber’s attack."
+msgstr "Ama Saber'ı görünce donup kaldı ve Saber'ın saldırısına tepki veremedi."
+
+#. ses: sav0510_shi_0030  (Shirou)
+#: セイバールート五日目-10.ks:54
+msgctxt "page5.0"
+msgid "“…Hey, Saber. Do you think he knows you? I feel that he took your blow that time because he was surprised by you yourself, and not by the attack.”"
+msgstr "“…Hey, Saber. Sence seni tanıyor mu? O sefer darbeni, saldırıdan değil de senin kendinden şaşırdığı için yediğini hissediyorum.”"
+
+#. ses: sav0510_sav_0040  (sav)
+#: セイバールート五日目-10.ks:63
+msgctxt "page6.0"
+msgid "“[line3]I see. That is understandable."
+msgstr "“[line3]Anlıyorum. Bu anlaşılır."
+
+#. ses: sav0510_sav_0050  (sav)
+#: セイバールート五日目-10.ks:65
+msgctxt "page6.1"
+msgid "As he is an archer, it is only natural for him to be inferior to me in hand-to-hand combat."
+msgstr "Bir okçu olduğu için yakın dövüşte bana göre aşağı olması çok doğal."
+
+#. ses: sav0510_sav_0060  (sav)
+#: セイバールート五日目-10.ks:67
+msgctxt "page6.2"
+msgid "But still, he was too weak at that time."
+msgstr "Ama yine de o sırada fazla zayıftı."
+
+#. ses: sav0510_sav_0070  (sav)
+#: セイバールート五日目-10.ks:69
+msgctxt "page6.3"
+msgid "I was guessing that he was not able to use his power due to some external factor[line3]”"
+msgstr "Dış bir etken yüzünden gücünü kullanamadığını tahmin ediyordum[line3]”"
+
+#. ses: sav0510_shi_0040  (Shirou)
+#: セイバールート五日目-10.ks:73
+msgctxt "page7.0"
+msgid "“Right? And I’ve seen him fight Lancer. Archer didn’t go on the offensive, but his defense was out of this world. For him to take your first blow, I can only assume there was something wrong with him.”"
+msgstr "“Değil mi? Ve onun Lancer'la dövüştüğünü gördüm. Archer saldırıya geçmedi, ama savunması akıl almazdı. İlk darbeni yemesi için onda bir sorun olduğunu varsaymaktan başka çarem yok.”"
+
+#. ses: sav0510_sav_0080  (sav)
+#: セイバールート五日目-10.ks:78
+msgctxt "page8.0"
+msgid "“…Does that mean he went easy on me?”"
+msgstr "“…Yani bana ayak mı uydurdu?”"
+
+#: セイバールート五日目-10.ks:79
+msgctxt "page8.1"
+msgid "She must be angry at him for going easy on her, rather than at being able to beat him easily, as she glares at an enemy who isn’t here."
+msgstr "Onu kolayca yenebilmekten çok, ona ayak uydurmasına kızıyor olmalı, çünkü orada olmayan bir düşmana öfkeyle bakıyor."
+
+#. ses: sav0510_sav_0090  (sav)
+#: セイバールート五日目-10.ks:84
+msgctxt "page9.0"
+msgid "“[line3]Fine. After our collaboration with Rin is over, I will make him regret insulting me.”"
+msgstr "“[line3]Peki. Rin'le iş birliğimiz bittiğinde, bana hakaret ettiğine pişman olmasını sağlayacağım.”"
+
+#. ses: sav0510_shi_0050  (Shirou)
+#: セイバールート五日目-10.ks:86
+msgctxt "page9.1"
+msgid "“…! Uh, well, I don’t think he went easy on you on purpose, so I don’t think there’s any reason to hold a grudge…”"
+msgstr "“…! Şey, bence bunu kasten yapmadı, o yüzden kin gütmek için bir sebep yok sanırım…”"
+
+#: セイバールート五日目-10.ks:87
+msgctxt "page9.2"
+msgid "I find myself defending Archer."
+msgstr "Kendimi Archer'ı savunurken buluyorum."
+
+#. ses: sav0510_sav_0100  (sav)
+#: セイバールート五日目-10.ks:96
+msgctxt "page10.0"
+msgid "“…? Are you saying you can forgive Archer’s act? No, it rather seems like you are protecting him. …I think it is unlikely, but would you have preferred Archer as your Servant…?”"
+msgstr "“…? Archer'ın davranışını affedebileceğini mi söylüyorsun? Hayır, daha çok onu koruyor gibisin. …Pek olası değil ama Archer'ı Hizmetkarın olarak tercih eder miydin…?”"
+
+#. ses: sav0510_shi_0060  (Shirou)
+#: セイバールート五日目-10.ks:100
+msgctxt "page11.0"
+msgid "“N-No way…! Frankly, I dislike him. I’ve never talked to him, but I could instinctively tell when I saw him from a distance that I wouldn’t get along with him.”"
+msgstr "“A-Asla…! Açıkçası ondan hoşlanmıyorum. Onunla hiç konuşmadım, ama uzaktan gördüğümde içgüdüsel olarak onunla anlaşamayacağımı anladım.”"
+
+#. ses: sav0510_sav_0110  (sav)
+#: セイバールート五日目-10.ks:105
+msgctxt "page12.0"
+msgid "“That is good. It was needless worry. I am relieved, Shirou.”"
+msgstr "“Bu iyi. Gereksiz endişeymiş. Rahatladım, Shirou.”"
+
+#. ses: sav0510_shi_0070  (Shirou)
+#: セイバールート五日目-10.ks:107
+msgctxt "page12.1"
+msgid "“…Geez. I’m the one that’s surprised. But why are you relieved by such a thing? Is it that good for me to dislike Archer?”"
+msgstr "“…Tüh. Şaşıran benim. Ama böyle bir şeye neden rahatladın? Archer'dan hoşlanmamam bu kadar iyi mi?”"
+
+#. ses: sav0510_sav_0120  (sav)
+#: セイバールート五日目-10.ks:112
+msgctxt "page13.0"
+msgid "“…You are right. It is certainly strange."
+msgstr "“…Haklısın. Kesinlikle tuhaf."
+
+#. ses: sav0510_sav_0130  (sav)
+#: セイバールート五日目-10.ks:115
+msgctxt "page13.1"
+msgid "Oh, it is probably because of our compatibility. I am a Servant that specializes in hand-to-hand combat, and Archer specializes in ranged combat."
+msgstr "Ah, muhtemelen uyumumuz yüzünden. Ben yakın dövüşte uzmanlaşmış bir Hizmetkarım, Archer ise uzak mesafede."
+
+#. ses: sav0510_sav_0140  (sav)
+#: セイバールート五日目-10.ks:117
+msgctxt "page13.2"
+msgid "If you were compatible with Archer, that would mean you were not compatible with me. If that was the case, we could not fully utilize our powers.”"
+msgstr "Archer'la uyumlu olsaydın, bu benimle uyumlu olmadığın anlamına gelirdi. Öyle olsaydı güçlerimizi tam olarak kullanamazdık.”"
+
+#: セイバールート五日目-10.ks:120
+msgctxt "page14.0"
+msgid "Saber nods, concluding that it must be why she is relieved."
+msgstr "Saber, rahatlamasının sebebinin bu olması gerektiği sonucuna varıp başını sallıyor."
+
+#. ses: sav0510_shi_0080  (Shirou)
+#: セイバールート五日目-10.ks:122
+msgctxt "page14.1"
+msgid "“…I see. I guess that’s how it works…”"
+msgstr "“…Anlıyorum. Sanırım böyle işliyor…”"
+
+#: セイバールート五日目-10.ks:124
+msgctxt "page14.2"
+msgid "Anyways, there’s no information on Archer."
+msgstr "Her neyse, Archer hakkında bilgi yok."
+
+#: セイバールート五日目-10.ks:125
+msgctxt "page14.3"
+msgid "We still don’t know which hero he is nor what kind of Noble Phantasm he has."
+msgstr "Hâlâ onun hangi kahraman olduğunu ya da nasıl bir Asil İmgesi olduğunu bilmiyoruz."
+

@@ -1,0 +1,205 @@
+# Fate/stay night Realta Nua - 桜ルート六日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート六日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0605_sav_0000  (sav)
+#: 桜ルート六日目-05.ks:10
+msgctxt "page0.0"
+msgid "“Thanks for the meal.”"
+msgstr "“Afiyet olsun.”"
+
+#. ses: sak0605_shi_0000  (Shirou)
+#: 桜ルート六日目-05.ks:13
+msgctxt "page0.1"
+msgid "“Thanks for the meal.”"
+msgstr "“Afiyet olsun.”"
+
+#: 桜ルート六日目-05.ks:14
+msgctxt "page0.2"
+msgid "We bow together."
+msgstr "Birlikte eğiliyoruz."
+
+#. ses: sak0605_sak_0000  (Sakura)
+#: 桜ルート六日目-05.ks:17
+msgctxt "page0.3"
+msgid "“You’re welcome. Wow, you both ate everything in your bowls.”"
+msgstr "“Rica ederim. Vay, ikiniz de kaselerinizdekilerin hepsini yemişsiniz.”"
+
+#: 桜ルート六日目-05.ks:24
+msgctxt "page1.0"
+msgid "Sakura starts to clean up after our lunch."
+msgstr "Sakura öğle yemeğinden sonra toparlamaya başlıyor."
+
+#: 桜ルート六日目-05.ks:25
+msgctxt "page1.1"
+msgid "There are three bowls and condiments on the table."
+msgstr "Masanın üzerinde üç kase ve baharatlar var."
+
+#. ses: sak0605_shi_0010  (Shirou)
+#: 桜ルート六日目-05.ks:29
+msgctxt "page2.0"
+msgid "“Oh, I’ll clean up. I’m feeling better, so please, at least let me do this.”"
+msgstr "“Ah, ben toparlarım. Kendimi daha iyi hissediyorum, lütfen en azından bunu yapayım.”"
+
+#. ses: sak0605_sak_0010  (Sakura)
+#: 桜ルート六日目-05.ks:32
+msgctxt "page2.1"
+msgid "“Really? Then please do, as a test to see if you’ve recovered. I’ll do the dishes, so please take the dishes to the kitchen and clean the table.”"
+msgstr "“Gerçekten mi? O zaman iyileşip iyileşmediğini görmek için lütfen yap. Ben bulaşıkları yıkarım, sen bulaşıkları mutfağa götürüp masayı sil.”"
+
+#: 桜ルート六日目-05.ks:36
+msgctxt "page3.0"
+msgid "Tying on an apron, Sakura heads to the kitchen."
+msgstr "Önlüğünü bağlayan Sakura mutfağa gidiyor."
+
+#: 桜ルート六日目-05.ks:37
+msgctxt "page3.1"
+msgid "Well, I should carry these bowls and the pot in there."
+msgstr "Neyse, bu kaseleri ve tencereyi oraya taşımalıyım."
+
+#. ses: sak0605_sav_0010  (sav)
+#: 桜ルート六日目-05.ks:43
+msgctxt "page4.0"
+msgid "“Are you all right, Shirou? I heard that your fever has broken, but you still look pale.”"
+msgstr "“İyi misin Shirou? Ateşinin düştüğünü duydum ama hâlâ solgun görünüyorsun.”"
+
+#. ses: sak0605_shi_0020  (Shirou)
+#: 桜ルート六日目-05.ks:45
+msgctxt "page4.1"
+msgid "“Huh? Do I look that bad?”"
+msgstr "“Hı? O kadar kötü mü görünüyorum?”"
+
+#. ses: sak0605_sav_0020  (sav)
+#: 桜ルート六日目-05.ks:50
+msgctxt "page5.0"
+msgid "“…Hm. No, your face just looks pale."
+msgstr "“…Hm. Hayır, sadece yüzün solgun görünüyor."
+
+#. ses: sak0605_sav_0030  (sav)
+#: 桜ルート六日目-05.ks:52
+msgctxt "page5.1"
+msgid "You have a shortage of magical energy, the lifeline for a magus. I noticed no problems during the battle last night, but that temple might have been set up to drain magical energy.”"
+msgstr "Bir büyücü için can damarı olan büyü enerjin eksik. Dün geceki savaşta bir sorun fark etmedim ama o tapınak büyü enerjisini emecek şekilde kurulmuş olabilir.”"
+
+#. ses: sak0605_shi_0030  (Shirou)
+#: 桜ルート六日目-05.ks:56
+msgctxt "page6.0"
+msgid "“[line4]Hmm.”"
+msgstr "“[line4]Hmm.”"
+
+#: 桜ルート六日目-05.ks:57
+msgctxt "page6.1"
+msgid "…Now that she mentions it, something was indeed strange at the Ryuudou Temple."
+msgstr "…Şimdi söyleyince, Ryuudou Tapınağı’nda gerçekten de bir tuhaflık vardı."
+
+#: 桜ルート六日目-05.ks:58
+msgctxt "page6.2"
+msgid "Everyone in there was weakened. It’s possible that Caster set up a boundary field to suck the life force from anyone inside."
+msgstr "Oradaki herkes zayıflamıştı. Caster’ın, içeridekilerin yaşam gücünü emen bir Sınır Alanı kurmuş olması mümkün."
+
+#. ses: sak0605_shi_0040  (Shirou)
+#: 桜ルート六日目-05.ks:62
+msgctxt "page7.0"
+msgid "“Well, I’m feeling better, so there’s no problem. My magical energy should return if I get some nourishment. My capacity isn’t that large, so it should be back to normal once I eat dinner.”"
+msgstr "“Neyse, daha iyiyim, sorun yok. Biraz beslenirsem büyü enerjim geri gelir. Kapasitem o kadar büyük değil, akşam yemeğini yedikten sonra normale dönmeli.”"
+
+#. ses: sak0605_sav_0040  (sav)
+#: 桜ルート六日目-05.ks:67
+msgctxt "page8.0"
+msgid "“Geez. I will not inquire any further if you say so. …Sakura is right. It seems you tend to make light of yourself.”"
+msgstr "“Yeter ki. Sen öyle diyorsan daha fazla sormayacağım. …Sakura haklı. Kendini hafife alma eğilimin var gibi.”"
+
+#: 桜ルート六日目-05.ks:69
+msgctxt "page8.1"
+msgid "Saber starts stacking the bowls."
+msgstr "Saber kaseleri üst üste dizmeye başlıyor."
+
+#. ses: sak0605_sav_0050  (sav)
+#: 桜ルート六日目-05.ks:74
+msgctxt "page9.0"
+msgid "“I should hand these to Sakura, correct? I will take the pot as well, so please wipe the table, Shirou.”"
+msgstr "“Bunları Sakura’ya vermem gerekiyor, değil mi? Tencereyi de götüreceğim, sen de masayı sil Shirou.”"
+
+#: 桜ルート六日目-05.ks:76
+msgctxt "page9.1"
+msgid "Saber goes to the kitchen without waiting for my reply."
+msgstr "Saber cevabımı beklemeden mutfağa gidiyor."
+
+#. ses: sak0605_sav_0060  (sav)
+#: 桜ルート六日目-05.ks:80
+msgctxt "page10.0"
+msgid "“Should I put the bowls here, Sakura?”"
+msgstr "“Kaseleri buraya koyayım mı Sakura?”"
+
+#. ses: sak0605_sak_0020  (Sakura)
+#: 桜ルート六日目-05.ks:82
+msgctxt "page10.1"
+msgid "“Saber-san? Oh, yes. Please put the dirty dishes there.”"
+msgstr "“Saber-san? Ah, evet. Kirli bulaşıkları lütfen oraya koy.”"
+
+#. ses: sak0605_sav_0070  (sav)
+#: 桜ルート六日目-05.ks:84
+msgctxt "page10.2"
+msgid "“I see. By the way, Sakura, lunch was very delicious. Please accept my thanks.”"
+msgstr "“Anlıyorum. Bu arada Sakura, öğle yemeği çok lezzetliydi. Teşekkürlerimi kabul et.”"
+
+#. ses: sak0605_sak_0030  (Sakura)
+#: 桜ルート六日目-05.ks:86
+msgctxt "page10.3"
+msgid "“Ahaha, I have a lot to learn. Senpai’s the best when it comes to rice porridge and udon.”"
+msgstr "“Ahaha, daha öğreneceğim çok şey var. Pirinç lapası ve udon konusunda Senpai’nin eline kimse su dökemez.”"
+
+#: 桜ルート六日目-05.ks:89
+msgctxt "page11.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート六日目-05.ks:91
+msgctxt "page11.1"
+msgid "I can hear friendly conversation from the kitchen."
+msgstr "Mutfaktan samimi bir sohbet sesi duyuyorum."
+
+#. ses: sak0605_shi_0050  (Shirou)
+#: 桜ルート六日目-05.ks:93
+msgctxt "page11.2"
+msgid "“Oh. So Sakura is getting along with Saber.”"
+msgstr "“Ha. Demek Sakura Saber’la iyi anlaşıyor.”"
+
+#: 桜ルート六日目-05.ks:94
+msgctxt "page11.3"
+msgid "Maybe it’s because they helped each other clean this morning."
+msgstr "Belki bu sabah birlikte temizlik yaptıkları içindir."
+
+#: 桜ルート六日目-05.ks:95
+msgctxt "page11.4"
+msgid "Either way, it’s a good thing that they’re getting along."
+msgstr "Her halükârda, iyi anlaşmaları güzel bir şey."
+
+#. ses: sak0605_shi_0060  (Shirou)
+#: 桜ルート六日目-05.ks:99
+msgctxt "page12.0"
+msgid "“Well, I should prepare some tea.”"
+msgstr "“Neyse, biraz çay hazırlayayım.”"
+
+#: 桜ルート六日目-05.ks:100
+msgctxt "page12.1"
+msgid "I place the tea leaves and the teapot on the table."
+msgstr "Çay yapraklarını ve çaydanlığı masaya koyuyorum."
+
+#: 桜ルート六日目-05.ks:102
+msgctxt "page12.2"
+msgid "It’s almost one o’clock."
+msgstr "Saat neredeyse bir."
+
+#: 桜ルート六日目-05.ks:103
+msgctxt "page12.3"
+msgid "It’s a good time to take a break, so[line4]"
+msgstr "Mola vermek için iyi bir zaman, o yüzden[line4]"
+

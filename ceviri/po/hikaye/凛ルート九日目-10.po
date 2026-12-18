@@ -1,0 +1,332 @@
+# Fate/stay night Realta Nua - 凛ルート九日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート九日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート九日目-10.ks:12
+msgctxt "page0.0"
+msgid "There’s no one at the house."
+msgstr "Evde kimse yok."
+
+#: 凛ルート九日目-10.ks:13
+msgctxt "page0.1"
+msgid "The hallway’s dead silent."
+msgstr "Koridor ölüm sessizliğinde."
+
+#: 凛ルート九日目-10.ks:14
+msgctxt "page0.2"
+msgid "My ears might still be screwed up, as I can’t even hear my own footsteps."
+msgstr "Kulaklarım hâlâ bozuk olabilir, kendi ayak seslerimi bile duyamıyorum."
+
+#: 凛ルート九日目-10.ks:15
+msgctxt "page0.3"
+msgid "The numbness in my limbs won’t go away, and I don’t feel like I’m stepping on the ground."
+msgstr "Uzuvlarımdaki uyuşukluk geçmiyor ve yere basıyormuşum gibi hissetmiyorum."
+
+#: 凛ルート九日目-10.ks:18
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-10.ks:19
+msgctxt "page1.1"
+msgid "Surprised that I can still walk in this condition, I go with Saber to my room."
+msgstr "Bu durumda hâlâ yürüyebildiğime şaşırarak Saber ile odama gidiyorum."
+
+#. ses: rin0910_shi_0000  (Shirou)
+#: 凛ルート九日目-10.ks:28
+msgctxt "page2.0"
+msgid "“Let’s not train today. You must be tired, right?"
+msgstr "“Bugün antrenman yapmayalım. Yorgunsundur, değil mi?"
+
+#. ses: rin0910_shi_0010  (Shirou)
+#: 凛ルート九日目-10.ks:30
+msgctxt "page2.1"
+msgid "You were pretty badly wounded too.”"
+msgstr "Sen de epey kötü yaralanmıştın.”"
+
+#: 凛ルート九日目-10.ks:31
+msgctxt "page2.2"
+msgid "I talk to Saber once we get to my room."
+msgstr "Odama varınca Saber ile konuşuyorum."
+
+#. ses: rin0910_sav_0000  (sav)
+#: 凛ルート九日目-10.ks:36
+msgctxt "page3.0"
+msgid "“…No, I do not have a problem. I have used magical energy to heal myself, but I am still able to replenish that magical energy."
+msgstr "“…Hayır, sorunum yok. Kendimi iyileştirmek için büyü enerjisi kullandım ama o enerjiyi yeniden doldurabiliyorum."
+
+#. ses: rin0910_sav_0010  (sav)
+#: 凛ルート九日目-10.ks:38
+msgctxt "page3.1"
+msgid "More than that, Shirou. Is there anything wrong with your body?”"
+msgstr "Bundan öte, Shirou. Vücudunda bir sorun var mı?”"
+
+#. ses: rin0910_shi_0020  (Shirou)
+#: 凛ルート九日目-10.ks:42
+msgctxt "page4.0"
+msgid "“…? No, I’m fine. My limbs are still heavy, but this is like muscular pain, so I bet it’ll be gone by tomorrow.”"
+msgstr "“…? Hayır, iyiyim. Uzuvlarım hâlâ ağır ama bu kas ağrısı gibi, yarına geçer eminim.”"
+
+#. ses: rin0910_sav_0020  (sav)
+#: 凛ルート九日目-10.ks:47
+msgctxt "page5.0"
+msgid "“……All right. But please tell me if your body is hurting.”"
+msgstr "“……Peki. Ama vücudun ağrırsa lütfen söyle.”"
+
+#. ses: rin0910_shi_0030  (Shirou)
+#: 凛ルート九日目-10.ks:51
+msgctxt "page6.0"
+msgid "“Yeah. You can wake me up too if anything happens. If you get hungry at night, I’ll make you something.”"
+msgstr "“Evet. Bir şey olursa sen de beni uyandırabilirsin. Geceleyin acıkırsan sana bir şey yaparım.”"
+
+#: 凛ルート九日目-10.ks:52
+msgctxt "page6.1"
+msgid "I can’t provide magical energy for her, so all I can do is make some food to cheer her up."
+msgstr "Ona büyü enerjisi sağlayamıyorum, o yüzden yapabileceğim tek şey yemek yapıp neşelendirmek."
+
+#. ses: rin0910_sav_0030  (sav)
+#: 凛ルート九日目-10.ks:57
+msgctxt "page7.0"
+msgid "“…Shirou. Please do not push yourself.”"
+msgstr "“…Shirou. Lütfen kendini zorlama.”"
+
+#: 凛ルート九日目-10.ks:64
+msgctxt "page7.1"
+msgid "Saber goes to the next room."
+msgstr "Saber yan odaya gidiyor."
+
+#. ses: rin0910_shi_0040  (Shirou)
+#: 凛ルート九日目-10.ks:68
+msgctxt "page8.0"
+msgid "“……Yeah. I guess I’ll go to bed.”"
+msgstr "“……Evet. Sanırım yatacağım.”"
+
+#: 凛ルート九日目-10.ks:73
+msgctxt "page8.1"
+msgid "I set my futon down and lay on it."
+msgstr "Futonumu serip üzerine uzanıyorum."
+
+#: 凛ルート九日目-10.ks:74
+msgctxt "page8.2"
+msgid "My limbs are a bit numb."
+msgstr "Uzuvlarım biraz uyuşuk."
+
+#: 凛ルート九日目-10.ks:80
+msgctxt "page8.3"
+msgid "It might be the effect of magic I’m not used to doing, as I feel like I’ll pass out if I let my guard down."
+msgstr "Alışık olmadığım büyünün etkisi olabilir, tetikte olmazsam bayılacakmışım gibi hissediyorum."
+
+#. ses: rin0910_shi_0050  (Shirou)
+#: 凛ルート九日目-10.ks:84
+msgctxt "page9.0"
+msgid "“…Hm. …What’s going on[line4]?”"
+msgstr "“…Hm. …Neler oluyor[line4]?”"
+
+#: 凛ルート九日目-10.ks:86
+msgctxt "page9.1"
+msgid "I guess… I’m tired."
+msgstr "Sanırım… yorgunum."
+
+#: 凛ルート九日目-10.ks:87
+msgctxt "page9.2"
+msgid "The ringing in my ears annoys me, but I think I can still get a good night’s sleep[line4]"
+msgstr "Kulaklarımdaki çınlama sinirimi bozuyor ama yine de iyi bir uyku çekebileceğimi düşünüyorum[line4]"
+
+#. ses: rin0910_shi_0060  (Shirou)
+#: 凛ルート九日目-10.ks:111
+msgctxt "page10.0"
+msgid "“[line3]! [line3]Ah……”"
+msgstr "“[line3]! [line3]Ah……”"
+
+#. ses: rin0910_shi_0070  (Shirou)
+#: 凛ルート九日目-10.ks:130
+msgctxt "page11.0"
+msgid "“Ah, gu[line3], guh[line3]”"
+msgstr "“Ah, gu[line3], guh[line3]”"
+
+#. ses: rin0910_shi_0080  (Shirou)
+#: 凛ルート九日目-10.ks:149
+msgctxt "page12.0"
+msgid "“Haa[line3]Haa[line3], ha, gi[line3]”"
+msgstr "“Haa[line3]Haa[line3], ha, gi[line3]”"
+
+#. ses: rin0910_shi_0090  (Shirou)
+#: 凛ルート九日目-10.ks:164
+msgctxt "page13.0"
+msgid "“Ah[line3]guh[line3]……!!!!!”"
+msgstr "“Ah[line3]guh[line3]……!!!!!”"
+
+#: 凛ルート九日目-10.ks:168
+msgctxt "page13.1"
+msgid "I squeeze the futon."
+msgstr "Futonu sıkıyorum."
+
+#: 凛ルート九日目-10.ks:169
+msgctxt "page13.2"
+msgid "It feels like hot metal is coming up my throat."
+msgstr "Boğazımdan kızgın metal yükseliyormuş gibi hissediyorum."
+
+#: 凛ルート九日目-10.ks:170
+msgctxt "page13.3"
+msgid "Every muscle, every bone in my body is messed up."
+msgstr "Vücudumdaki her kas, her kemik darmadağın."
+
+#. ses: rin0910_shi_0100  (Shirou)
+#: 凛ルート九日目-10.ks:176
+msgctxt "page14.0"
+msgid "“Gi[line3]ah, guh[line3]!”"
+msgstr "“Gi[line3]ah, guh[line3]!”"
+
+#: 凛ルート九日目-10.ks:179
+msgctxt "page14.1"
+msgid "I hear a grinding sound with my numb ears."
+msgstr "Uyuşuk kulaklarımla bir gıcırtı sesi duyuyorum."
+
+#: 凛ルート九日目-10.ks:180
+msgctxt "page14.2"
+msgid "The sound of creaking bones is coming from within me."
+msgstr "Gıcırdayan kemiklerin sesi içimden geliyor."
+
+#: 凛ルート九日目-10.ks:181
+msgctxt "page14.3"
+msgid "What don’t they like?"
+msgstr "Neyi sevmiyorlar?"
+
+#: 凛ルート九日目-10.ks:182
+msgctxt "page14.4"
+msgid "My bones are twitching as if to complain to me, and my ribs are shaking as if to burst out of my body."
+msgstr "Kemiklerim bana şikâyet eder gibi seğiriyor ve kaburgalarım vücudumdan fırlayacakmış gibi titriyor."
+
+#. ses: rin0910_shi_0110  (Shirou)
+#: 凛ルート九日目-10.ks:188
+msgctxt "page15.0"
+msgid "“Guh[line3]haa[line3]……!”"
+msgstr "“Guh[line3]haa[line3]……!”"
+
+#: 凛ルート九日目-10.ks:191
+msgctxt "page15.1"
+msgid "Pain runs throughout my body."
+msgstr "Acı bütün vücudumdan geçiyor."
+
+#: 凛ルート九日目-10.ks:192
+msgctxt "page15.2"
+msgid "My whole body is pushed down by a great force, but the pain is coming from within."
+msgstr "Bütün vücudum büyük bir güçle aşağı bastırılıyor ama acı içeriden geliyor."
+
+#: 凛ルート九日目-10.ks:193
+msgctxt "page15.3"
+msgid "It’s condensed in a small place, but the contradiction is that my body is expanding."
+msgstr "Küçük bir yerde yoğunlaşmış ama çelişki şu ki vücudum genişliyor."
+
+#. ses: rin0910_shi_0120  (Shirou)
+#: 凛ルート九日目-10.ks:200
+msgctxt "page16.0"
+msgid "“Gah[line3]……!”"
+msgstr "“Gah[line3]……!”"
+
+#: 凛ルート九日目-10.ks:203
+msgctxt "page16.1"
+msgid "On top of my futon,"
+msgstr "Futonumun üzerinde,"
+
+#: 凛ルート九日目-10.ks:204
+msgctxt "page16.2"
+msgid "I wiggle around like a bug and try to bear the unknown pain."
+msgstr "Bir böcek gibi kıvranıp bilinmeyen acıya katlanmaya çalışıyorum."
+
+#. ses: rin0910_shi_0130  (Shirou)
+#: 凛ルート九日目-10.ks:209
+msgctxt "page17.0"
+msgid "“Haa[line3]ah, ah[line3]”"
+msgstr "“Haa[line3]ah, ah[line3]”"
+
+#: 凛ルート九日目-10.ks:216
+msgctxt "page17.1"
+msgid "…My brain’s burning."
+msgstr "…Beynim yanıyor."
+
+#: 凛ルート九日目-10.ks:217
+msgctxt "page17.2"
+msgid "My brain must not be able to endure the pain, as it is like a sauna now."
+msgstr "Beynim acıya dayanamıyor olmalı, şu an sauna gibi."
+
+#: 凛ルート九日目-10.ks:218
+msgctxt "page17.3"
+msgid "I don’t care if this is compensation for magic over my level, or if this is the abnormality Saber was talking about."
+msgstr "Bunun seviyemi aşan büyünün bedeli mi, yoksa Saber’ın bahsettiği anormallik mi olduğu umurumda değil."
+
+#. ses: rin0910_shi_0140  (Shirou)
+#: 凛ルート九日目-10.ks:224
+msgctxt "page18.0"
+msgid "“Guh[line3]ah[line3]………”"
+msgstr "“Guh[line3]ah[line3]………”"
+
+#: 凛ルート九日目-10.ks:227
+msgctxt "page18.1"
+msgid "But for some reason, I don’t want to ask Saber for help."
+msgstr "Ama nedense Saber’dan yardım istemek istemiyorum."
+
+#: 凛ルート九日目-10.ks:228
+msgctxt "page18.2"
+msgid "I don’t want to worry her, and I have to be responsible for what I did."
+msgstr "Onu endişelendirmek istemiyorum ve yaptığımın sorumluluğunu almalıyım."
+
+#. ses: rin0910_shi_0150  (Shirou)
+#: 凛ルート九日目-10.ks:231
+msgctxt "page18.3"
+msgid "“…It’s natural… to do so[line3]”"
+msgstr "“…Böyle olması… doğal[line3]”"
+
+#: 凛ルート九日目-10.ks:233
+msgctxt "page18.4"
+msgid "I suppress my moaning as I sweat."
+msgstr "Terlerken inlememi bastırıyorum."
+
+#: 凛ルート九日目-10.ks:240
+msgctxt "page19.0"
+msgid "…The clock I look at with my vague mind says it’s not yet midnight."
+msgstr "…Bulanık zihnimle baktığım saat henüz gece yarısı olmadığını söylüyor."
+
+#: 凛ルート九日目-10.ks:241
+msgctxt "page19.1"
+msgid "I should be able to escape this pain if I sleep, but I’m sure the pain will wake me up even if I do."
+msgstr "Uyursam bu acıdan kurtulabilmeliyim ama uyusam bile acı beni uyandırır, eminim."
+
+#. ses: rin0910_shi_0160  (Shirou)
+#: 凛ルート九日目-10.ks:247
+msgctxt "page20.0"
+msgid "“Ha[line3]Haa[line3]gu[line3]……!!!”"
+msgstr "“Ha[line3]Haa[line3]gu[line3]……!!!”"
+
+#: 凛ルート九日目-10.ks:250
+msgctxt "page20.1"
+msgid "…I’m going into a daze."
+msgstr "…Sersemliyorum."
+
+#: 凛ルート九日目-10.ks:251
+msgctxt "page20.2"
+msgid "My mind’s boiling up."
+msgstr "Zihnim kaynıyor."
+
+#: 凛ルート九日目-10.ks:252
+msgctxt "page20.3"
+msgid "The pain should go away once the sun comes up."
+msgstr "Güneş doğunca acı geçmeli."
+
+#: 凛ルート九日目-10.ks:253
+msgctxt "page20.4"
+msgid "But until then…"
+msgstr "Ama o zamana kadar…"
+
+#: 凛ルート九日目-10.ks:254
+msgctxt "page20.5"
+msgid "I have to bear this pain for about seven hours, and this fact by itself seems like a bad dream[line4]"
+msgstr "Bu acıya yaklaşık yedi saat katlanmam gerekiyor ve bu gerçek tek başına kötü bir kâbus gibi[line4]"
+

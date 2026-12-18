@@ -1,0 +1,564 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-31.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-31.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十四日目-31.ks:17
+msgctxt "page0.0"
+msgid "I turn off the lights in my house."
+msgstr "Evdeki ışıkları kapatıyorum."
+
+#: 凛ルート十四日目-31.ks:18
+msgctxt "page0.1"
+msgid "It’s four in the morning."
+msgstr "Sabahın dördü."
+
+#: 凛ルート十四日目-31.ks:19
+msgctxt "page0.2"
+msgid "With dawn still a few hours away, we leave the Emiya household."
+msgstr "Şafağa hâlâ birkaç saat var ve Emiya evinden ayrılıyoruz."
+
+#: 凛ルート十四日目-31.ks:22
+msgctxt "page1.0"
+msgid "Everything is arranged already."
+msgstr "Her şey zaten ayarlandı."
+
+#: 凛ルート十四日目-31.ks:23
+msgctxt "page1.1"
+msgid "There’s nothing to talk about now. We just need to go to battle and fulfill our roles."
+msgstr "Artık konuşacak bir şey yok. Sadece savaşa gidip rollerimizi yerine getirmemiz gerek."
+
+#: 凛ルート十四日目-31.ks:26
+msgctxt "page2.0"
+msgid "…There’s no guarantee that we’ll come back alive."
+msgstr "…Canlı döneceğimizin garantisi yok."
+
+#: 凛ルート十四日目-31.ks:27
+msgctxt "page2.1"
+msgid "No, that has been the case all along, but there’s less of a guarantee this time."
+msgstr "Hayır, bu hep böyleydi ama bu sefer garanti daha da az."
+
+#: 凛ルート十四日目-31.ks:28
+msgctxt "page2.2"
+msgid "That’s why I’m carefully turning off all the lights."
+msgstr "Bu yüzden bütün ışıkları dikkatle kapatıyorum."
+
+#. ses: rin1431_shi_0000  (Shirou)
+#: 凛ルート十四日目-31.ks:32
+msgctxt "page3.0"
+msgid "“…Huh?”"
+msgstr "“…Ha?”"
+
+#: 凛ルート十四日目-31.ks:33
+msgctxt "page3.1"
+msgid "There’s someone standing in the yard."
+msgstr "Bahçede biri duruyor."
+
+#: 凛ルート十四日目-31.ks:34
+msgctxt "page3.2"
+msgid "The golden-haired girl is just standing there, looking up at the night sky."
+msgstr "Altın saçlı kız orada öylece durmuş, gece gökyüzüne bakıyor."
+
+#. ses: rin1431_shi_0010  (Shirou)
+#: 凛ルート十四日目-31.ks:40
+msgctxt "page4.0"
+msgid "“Hey. What are you doing, Saber?”"
+msgstr "“Hey. Ne yapıyorsun Saber?”"
+
+#. ses: rin1431_sav_0000  (sav)
+#: 凛ルート十四日目-31.ks:43
+msgctxt "page4.1"
+msgid "“I was watching the sky and this house.”"
+msgstr "“Gökyüzüne ve bu eve bakıyordum.”"
+
+#: 凛ルート十四日目-31.ks:44
+msgctxt "page4.2"
+msgid "Her reply is gentle."
+msgstr "Cevabı yumuşak."
+
+#: 凛ルート十四日目-31.ks:45
+msgctxt "page4.3"
+msgid "She is looking at the house with an expression different from the first time I met her."
+msgstr "Eve, onunla ilk karşılaştığım zamankinden farklı bir ifadeyle bakıyor."
+
+#. ses: rin1431_sav_0010  (sav)
+#: 凛ルート十四日目-31.ks:50
+msgctxt "page5.0"
+msgid "“A lot has happened. I want to engrave the events in my mind so that I will remember them forever.”"
+msgstr "“Çok şey yaşandı. Olayları sonsuza dek hatırlamak için zihnime kazımak istiyorum.”"
+
+#: 凛ルート十四日目-31.ks:51
+msgctxt "page5.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-31.ks:52
+msgctxt "page5.2"
+msgid "It is…"
+msgstr "Bu…"
+
+#: 凛ルート十四日目-31.ks:53
+msgctxt "page5.3"
+msgid "…The voice of one prepared not to return."
+msgstr "…Geri dönmemeye hazırlanmış birinin sesi."
+
+#. ses: rin1431_shi_0020  (Shirou)
+#: 凛ルート十四日目-31.ks:57
+msgctxt "page6.0"
+msgid "“I see. ……Yeah, please remember it if you can.”"
+msgstr "“Anlıyorum. ……Evet, mümkünse hatırla lütfen.”"
+
+#: 凛ルート十四日目-31.ks:58
+msgctxt "page6.1"
+msgid "I make a clumsy wish from the porch."
+msgstr "Verandadan beceriksiz bir dilekte bulunuyorum."
+
+#. ses: rin1431_sav_0020  (sav)
+#: 凛ルート十四日目-31.ks:63
+msgctxt "page7.0"
+msgid "“Yes. Then I have a favor to ask of you as well."
+msgstr "“Evet. O zaman benim de sizden bir ricam var."
+
+#. ses: rin1431_sav_0030  (sav)
+#: 凛ルート十四日目-31.ks:65
+msgctxt "page7.1"
+msgid "I will protect you two. So please come back to this house together.”"
+msgstr "İkinizi de koruyacağım. Bu yüzden lütfen bu eve birlikte geri dönün.”"
+
+#. ses: rin1431_shi_0030  (Shirou)
+#: 凛ルート十四日目-31.ks:67
+msgctxt "page7.2"
+msgid "“[line3]Yeah. We’ll come back here no matter what.”"
+msgstr "“[line3]Evet. Ne olursa olsun buraya geri döneceğiz.”"
+
+#: 凛ルート十四日目-31.ks:71
+msgctxt "page8.0"
+msgid "That’s all I can manage to say."
+msgstr "Söyleyebildiğim tek şey bu."
+
+#: 凛ルート十四日目-31.ks:72
+msgctxt "page8.1"
+msgid "We’re going to go destroy the Holy Grail. At the same time, Servant Saber will be returning to her original place."
+msgstr "Kutsal Kaseyi yok etmeye gideceğiz. Aynı zamanda Hizmetkar Saber de asıl yerine dönecek."
+
+#: 凛ルート十四日目-31.ks:75
+msgctxt "page9.0"
+msgid "Even if I want her to stay here,"
+msgstr "Burada kalmasını istesem bile,"
+
+#: 凛ルート十四日目-31.ks:76
+msgctxt "page9.1"
+msgid "and even if Saber is attached to this house…"
+msgstr "Saber bu eve bağlı olsa bile…"
+
+#: 凛ルート十四日目-31.ks:77
+msgctxt "page9.2"
+msgid "As long as she is a Servant, she cannot go against the law."
+msgstr "Hizmetkar olduğu sürece kanuna karşı gelemez."
+
+#. ses: rin1431_rin_0000  (Rin)
+#: 凛ルート十四日目-31.ks:82
+msgctxt "page10.0"
+msgid "“Hey, what are you doing!? We don’t have time, so hurry up…!”"
+msgstr "“Hey, ne yapıyorsunuz!? Vaktimiz yok, acele edin…!”"
+
+#: 凛ルート十四日目-31.ks:84
+msgctxt "page10.1"
+msgid "A voice urges us from the entrance."
+msgstr "Girişten bir ses bizi dürtüyor."
+
+#: 凛ルート十四日目-31.ks:85
+msgctxt "page10.2"
+msgid "Tohsaka must be waiting at the gate, ready to go."
+msgstr "Tohsaka kapıda hazır bekliyor olmalı."
+
+#. ses: rin1431_sav_0040  (sav)
+#: 凛ルート十四日目-31.ks:90
+msgctxt "page11.0"
+msgid "“[line4]Shirou.”"
+msgstr "“[line4]Shirou.”"
+
+#. ses: rin1431_shi_0040  (Shirou)
+#: 凛ルート十四日目-31.ks:92
+msgctxt "page11.1"
+msgid "“Yeah, let’s go settle this once and for all.”"
+msgstr "“Evet, gidip bu işi bir kerede halledelim.”"
+
+#: 凛ルート十四日目-31.ks:94
+msgctxt "page11.2"
+msgid "I turn off the last light and leave the house with Saber."
+msgstr "Son ışığı kapatıp Saber'la evden çıkıyorum."
+
+#: 凛ルート十四日目-31.ks:100
+msgctxt "page12.0"
+msgid "[line4]A quiet night."
+msgstr "[line4]Sessiz bir gece."
+
+#: 凛ルート十四日目-31.ks:102
+msgctxt "page12.1"
+msgid "The illusion of the girl staring up at the stars is still lingering in the yard."
+msgstr "Yıldızlara bakan kızın hayali hâlâ bahçede dolaşıyor."
+
+#: 凛ルート十四日目-31.ks:113
+msgctxt "page13.0"
+msgid "The plan goes like this."
+msgstr "Plan şöyle."
+
+#: 凛ルート十四日目-31.ks:114
+msgctxt "page13.1"
+msgid "Saber will head into the Ryuudou Temple from the front while Tohsaka and I sneak in from the back."
+msgstr "Saber Ryuudou Tapınağı'na önden girecek, Tohsaka ve ben arkadan sızacağız."
+
+#: 凛ルート十四日目-31.ks:117
+msgctxt "page14.0"
+msgid "Saber will enter before us so that she can get Gilgamesh’s attention."
+msgstr "Saber bizden önce girecek ki Gilgamesh'in dikkatini çeksin."
+
+#: 凛ルート十四日目-31.ks:118
+msgctxt "page14.1"
+msgid "We will use that opening to sneak in, quickly destroy the Holy Grail, and go help Saber."
+msgstr "Bu açıklıktan yararlanıp içeri sızacak, Kutsal Kaseyi çabucak yok edip Saber'a yardıma gideceğiz."
+
+#: 凛ルート十四日目-31.ks:121
+msgctxt "page15.0"
+msgid "…I’ll keep Gilgamesh at bay by projecting his Noble Phantasms, allowing Saber to finish him off[line3]"
+msgstr "…Gilgamesh'in Asil İmgelerini yansıtarak onu oyalayacağım, böylece Saber işini bitirebilecek[line3]"
+
+#: 凛ルート十四日目-31.ks:123
+msgctxt "page15.1"
+msgid "That is the only plan we have."
+msgstr "Elimizdeki tek plan bu."
+
+#: 凛ルート十四日目-31.ks:131
+msgctxt "page16.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-31.ks:133
+msgctxt "page16.1"
+msgid "It is a path that you can barely call a road."
+msgstr "Ancak yol denebilecek bir patika."
+
+#: 凛ルート十四日目-31.ks:134
+msgctxt "page16.2"
+msgid "Tohsaka must have researched it beforehand, as she goes up without hesitation."
+msgstr "Tohsaka önceden araştırmış olmalı, tereddütsüz çıkıyor."
+
+#: 凛ルート十四日目-31.ks:137
+msgctxt "page17.0"
+msgid "At night, the mountain is dark and ominous."
+msgstr "Geceleyin dağ karanlık ve uğursuz."
+
+#: 凛ルート十四日目-31.ks:138
+msgctxt "page17.1"
+msgid "It is natural for the sacred mountain to reject people."
+msgstr "Kutsal bir dağın insanları reddetmesi doğal."
+
+#: 凛ルート十四日目-31.ks:139
+msgctxt "page17.2"
+msgid "The dark mountain is threatening, but it is an embodiment of the pure gods at the same time."
+msgstr "Karanlık dağ tehdit edici ama aynı zamanda saf tanrıların vücut bulmuş hâli."
+
+#: 凛ルート十四日目-31.ks:141
+msgctxt "page17.3"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#. ses: rin1431_rin_0010  (Rin)
+#: 凛ルート十四日目-31.ks:146
+msgctxt "page18.0"
+msgid "“…This isn’t normal. It smells so bloody that I feel sick.”"
+msgstr "“…Bu normal değil. Öyle kanlı kokuyor ki midem bulanıyor.”"
+
+#: 凛ルート十四日目-31.ks:147
+msgctxt "page18.1"
+msgid "Tohsaka stares up at the summit, where the Ryuudou Temple is."
+msgstr "Tohsaka, Ryuudou Tapınağı'nın bulunduğu zirveye bakıyor."
+
+#: 凛ルート十四日目-31.ks:148
+msgctxt "page18.2"
+msgid "“Smelling bloody” is just a phrase Tohsaka used."
+msgstr "“Kanlı kokuyor” sadece Tohsaka'nın kullandığı bir deyim."
+
+#: 凛ルート十四日目-31.ks:150
+msgctxt "page18.3"
+msgid "There is no smell of blood coming from the mountain."
+msgstr "Dağdan kan kokusu gelmiyor."
+
+#: 凛ルート十四日目-31.ks:151
+msgctxt "page18.4"
+msgid "It just feels strange."
+msgstr "Sadece tuhaf hissettiriyor."
+
+#: 凛ルート十四日目-31.ks:152
+msgctxt "page18.5"
+msgid "The air is damp, and it sticks to the skin like a membrane."
+msgstr "Hava nemli ve bir zar gibi cilde yapışıyor."
+
+#: 凛ルート十四日目-31.ks:155
+msgctxt "page19.0"
+msgid "The place is suffused with a life force so strong that I can’t tell if the breathing I hear is mine or the mountain’s."
+msgstr "Yer öyle güçlü bir yaşam gücüyle dolu ki duyduğum nefesin benim mi yoksa dağın mı olduğunu ayırt edemiyorum."
+
+#: 凛ルート十四日目-31.ks:156
+msgctxt "page19.1"
+msgid "I feel like I’m climbing up a big, living organ rather than a mountain."
+msgstr "Bir dağa değil, büyük, yaşayan bir organa tırmanıyormuşum gibi hissediyorum."
+
+#. ses: rin1431_rin_0020  (Rin)
+#: 凛ルート十四日目-31.ks:161
+msgctxt "page20.0"
+msgid "“…I know it’s late to ask, but how do you feel, Shirou?”"
+msgstr "“…Sormak için geç kaldığımı biliyorum ama nasıl hissediyorsun Shirou?”"
+
+#: 凛ルート十四日目-31.ks:162
+msgctxt "page20.1"
+msgid "[line3]Then."
+msgstr "—O halde."
+
+#: 凛ルート十四日目-31.ks:163
+msgctxt "page20.2"
+msgid "Tohsaka suddenly asks me such a question."
+msgstr "Tohsaka aniden bana böyle bir soru soruyor."
+
+#. ses: rin1431_shi_0050  (Shirou)
+#: 凛ルート十四日目-31.ks:167
+msgctxt "page21.0"
+msgid "“Huh…? I feel fine, but really not…"
+msgstr "“Ha…? İyi hissediyorum ama gerçekten değil…"
+
+#. ses: rin1431_shi_0060  (Shirou)
+#: 凛ルート十四日目-31.ks:169
+msgctxt "page21.1"
+msgid "To be honest, it’s beyond my control.”"
+msgstr "Dürüst olmak gerekirse kontrolümün ötesinde.”"
+
+#: 凛ルート十四日目-31.ks:173
+msgctxt "page22.0"
+msgid "I honestly tell her."
+msgstr "Ona dürüstçe söylüyorum."
+
+#: 凛ルート十四日目-31.ks:174
+msgctxt "page22.1"
+msgid "I can easily project dozens of weapons with this amount of magical energy."
+msgstr "Bu kadar büyü enerjisiyle kolayca onlarca silahı yansıtabilirim."
+
+#: 凛ルート十四日目-31.ks:175
+msgctxt "page22.2"
+msgid "But it’s like having a jet engine inside of a worn-out plane, so the fuel might leak out and explode if I let my guard down."
+msgstr "Ama yıpranmış bir uçağın içinde jet motoru olması gibi, dikkatimi kaybedersem yakıt sızıp patlayabilir."
+
+#. ses: rin1431_rin_0030  (Rin)
+#: 凛ルート十四日目-31.ks:180
+msgctxt "page23.0"
+msgid "“Wow, that’s a luxurious worry. But [if exp=sf.ghentai]it did succeed, huh?[else]I’m glad it worked.[endif] I was worried since it was the first time[if exp=sf.ghentai]…[else].[endif]”"
+msgstr "“Vay, lüks bir dert. Ama [if exp=sf.ghentai]işe yaradı, ha?[else]işe yaradığına sevindim.[endif] İlk seferdi, o yüzden endişelenmiştim[if exp=sf.ghentai]…[else].[endif]”"
+
+#: 凛ルート十四日目-31.ks:183
+msgctxt "page23.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-31.ks:184
+msgctxt "page23.2"
+msgid "My face burns up the instant I recall it."
+msgstr "Hatırladığım anda yüzüm yanıyor."
+
+#: 凛ルート十四日目-31.ks:186
+msgctxt "page23.3"
+msgid "“Hold on. Please don’t talk about it right now.”"
+msgstr "“Dur bir dakika. Lütfen şu an bundan bahsetme.”"
+
+#. ses: rin1431_shi_0070  (Shirou)
+#: 凛ルート十四日目-31.ks:189
+msgctxt "page23.4"
+msgid "“Worry? …Don’t tell me you just barely pulled that ritual off.”"
+msgstr "“Endişe mi? …Sakın o ritüeli zar zor başardığını söyleme.”"
+
+#: 凛ルート十四日目-31.ks:193
+msgctxt "page23.5"
+msgid "“I-I know! I feel the same way."
+msgstr "“B-Biliyorum! Ben de aynı şekilde hissediyorum."
+
+#: 凛ルート十四日目-31.ks:194
+msgctxt "page23.6"
+msgid "…I’m talking about something else."
+msgstr "…Başka bir şeyden bahsediyorum."
+
+#. ses: rin1431_rin_0040  (Rin)
+#: 凛ルート十四日目-31.ks:197
+msgctxt "page23.7"
+msgid "“Not the ritual, the part after that."
+msgstr "“Ritüelden değil, ondan sonrasından."
+
+#. ses: rin1431_rin_0050  (Rin)
+#: 凛ルート十四日目-31.ks:200
+msgctxt "page23.8"
+msgid "I’m talking about the balance of the magical energy I’m giving to you and Saber. I’m sharing my magical energy between two people, so Saber is getting less energy now.”"
+msgstr "Sana ve Saber'a verdiğim büyü enerjisinin dengesinden bahsediyorum. Büyü enerjimi iki kişi arasında paylaştırıyorum, bu yüzden Saber şu an daha az enerji alıyor.”"
+
+#. ses: rin1431_shi_0080  (Shirou)
+#: 凛ルート十四日目-31.ks:204
+msgctxt "page24.0"
+msgid "“Oh[line3]I see. Then does that mean Saber can’t fight with all her power?”"
+msgstr "“Ah[line3]anlıyorum. Yani Saber tüm gücüyle savaşamaz mı?”"
+
+#. ses: rin1431_rin_0060  (Rin)
+#: 凛ルート十四日目-31.ks:209
+msgctxt "page25.0"
+msgid "“Hey, don’t take me so lightly."
+msgstr "“Hey, beni bu kadar hafife alma."
+
+#. ses: rin1431_rin_0070  (Rin)
+#: 凛ルート十四日目-31.ks:211
+msgctxt "page25.1"
+msgid "I won’t do such a clumsy thing. The magical energy I’m giving you is small, so it’s fine."
+msgstr "Öyle beceriksiz bir şey yapmam. Sana verdiğim büyü enerjisi az, yani sorun yok."
+
+#. ses: rin1431_rin_0080  (Rin)
+#: 凛ルート十四日目-31.ks:213
+msgctxt "page25.2"
+msgid "But we can’t push it. Saber can only use her holy sword once.”"
+msgstr "Ama zorlayamayız. Saber kutsal kılıcını sadece bir kez kullanabilir.”"
+
+#. ses: rin1431_shi_0090  (Shirou)
+#: 凛ルート十四日目-31.ks:217
+msgctxt "page26.0"
+msgid "“[line4]She can only use her holy sword once?”"
+msgstr "“[line4]Kutsal kılıcını sadece bir kez mi kullanabilir?”"
+
+#: 凛ルート十四日目-31.ks:219
+msgctxt "page26.1"
+msgid "…Then we can’t use the holy sword against Gilgamesh."
+msgstr "…O zaman kutsal kılıcı Gilgamesh'e karşı kullanamayız."
+
+#: 凛ルート十四日目-31.ks:220
+msgctxt "page26.2"
+msgid "Saber’s Noble Phantasm has to be saved to destroy the Holy Grail."
+msgstr "Saber'ın Asil İmgesi Kutsal Kaseyi yok etmek için saklanmalı."
+
+#. ses: rin1431_shi_0100  (Shirou)
+#: 凛ルート十四日目-31.ks:224
+msgctxt "page27.0"
+msgid "“Then Saber has to keep Gilgamesh busy without using her Noble Phantasm!?”"
+msgstr "“Yani Saber, Asil İmgesini kullanmadan Gilgamesh'i meşgul etmek zorunda mı!?”"
+
+#. ses: rin1431_rin_0090  (Rin)
+#: 凛ルート十四日目-31.ks:229
+msgctxt "page28.0"
+msgid "“Yeah, so we’ll have to go help her as quickly as possible."
+msgstr "“Evet, bu yüzden ona olabildiğince çabuk yardıma gitmemiz gerekecek."
+
+#. ses: rin1431_rin_0100  (Rin)
+#: 凛ルート十四日目-31.ks:231
+msgctxt "page28.1"
+msgid "I told her that she can use the holy sword if she can’t stop Gilgamesh by herself."
+msgstr "Ona Gilgamesh'i tek başına durduramazsa kutsal kılıcı kullanabileceğini söyledim."
+
+#. ses: rin1431_rin_0110  (Rin)
+#: 凛ルート十四日目-31.ks:234
+msgctxt "page28.2"
+msgid "…But that would be it for Saber. Only her holy sword can destroy the Holy Grail."
+msgstr "…Ama bu Saber için sonu demek. Kutsal Kaseyi sadece kutsal kılıcı yok edebilir."
+
+#. ses: rin1431_rin_0120  (Rin)
+#: 凛ルート十四日目-31.ks:236
+msgctxt "page28.3"
+msgid "So[line4]”"
+msgstr "Yani[line4]”"
+
+#: 凛ルート十四日目-31.ks:239
+msgctxt "page29.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-31.ks:241
+msgctxt "page29.1"
+msgid "My breathing stops."
+msgstr "Nefesim kesiliyor."
+
+#: 凛ルート十四日目-31.ks:242
+msgctxt "page29.2"
+msgid "In short…"
+msgstr "Kısacası…"
+
+#: 凛ルート十四日目-31.ks:243
+msgctxt "page29.3"
+msgid "She will have to use her holy sword at the cost of her existence[line4]"
+msgstr "Kutsal kılıcını varlığı pahasına kullanmak zorunda kalacak[line4]"
+
+#. ses: rin1431_shi_0110  (Shirou)
+#: 凛ルート十四日目-31.ks:247
+msgctxt "page30.0"
+msgid "“[line3]Tohsaka, that’s…”"
+msgstr "“[line3]Tohsaka, bu…”"
+
+#. ses: rin1431_rin_0130  (Rin)
+#: 凛ルート十四日目-31.ks:250
+msgctxt "page30.1"
+msgid "“…It can’t be helped. It’s what Saber said. She will destroy the Holy Grail even if I stop her.”"
+msgstr "“…Elimizden bir şey gelmez. Saber'ın dediği bu. Ben onu durdursam bile Kutsal Kaseyi yok edecek.”"
+
+#: 凛ルート十四日目-31.ks:251
+msgctxt "page30.2"
+msgid "Tohsaka murmurs as she looks away."
+msgstr "Tohsaka başını çevirerek mırıldanıyor."
+
+#: 凛ルート十四日目-31.ks:254
+msgctxt "page31.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-31.ks:256
+msgctxt "page31.1"
+msgid "…Damn, how stupid of me."
+msgstr "…Kahretsin, ne kadar aptalım."
+
+#: 凛ルート十四日目-31.ks:257
+msgctxt "page31.2"
+msgid "It must be hard for Tohsaka as well."
+msgstr "Tohsaka için de zor olmalı."
+
+#: 凛ルート十四日目-31.ks:258
+msgctxt "page31.3"
+msgid "Tohsaka doesn’t want Saber to disappear either."
+msgstr "Tohsaka da Saber'ın yok olmasını istemiyor."
+
+#: 凛ルート十四日目-31.ks:259
+msgctxt "page31.4"
+msgid "Then[line4]"
+msgstr "O zaman[line4]"
+
+#. ses: rin1431_shi_0120  (Shirou)
+#: 凛ルート十四日目-31.ks:263
+msgctxt "page32.0"
+msgid "“Let’s hurry. We won’t give Saber to Gilgamesh.”"
+msgstr "“Acele edelim. Saber'ı Gilgamesh'e vermeyeceğiz.”"
+
+#. ses: rin1431_rin_0140  (Rin)
+#: 凛ルート十四日目-31.ks:266
+msgctxt "page32.1"
+msgid "“Of course not. She’s mine. I won’t let him kill her.”"
+msgstr "“Tabii ki vermeyeceğiz. O benim. Onu öldürmesine izin vermeyeceğim.”"
+
+#: 凛ルート十四日目-31.ks:270
+msgctxt "page33.0"
+msgid "We run."
+msgstr "Koşuyoruz."
+
+#: 凛ルート十四日目-31.ks:271
+msgctxt "page33.1"
+msgid "We know what we have to do."
+msgstr "Ne yapmamız gerektiğini biliyoruz."
+
+#: 凛ルート十四日目-31.ks:272
+msgctxt "page33.2"
+msgid "We have to stop the Holy Grail as fast as we can and go settle the match with Gilgamesh[line4]"
+msgstr "Kutsal Kaseyi olabildiğince çabuk durdurup Gilgamesh'le olan hesaplaşmayı bitirmeye gitmeliyiz[line4]"
+

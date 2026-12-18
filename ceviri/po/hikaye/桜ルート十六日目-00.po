@@ -1,0 +1,855 @@
+# Fate/stay night Realta Nua - 桜ルート十六日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十六日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ortali metin (@align)
+#: 桜ルート十六日目-00.ks:26
+msgctxt "page0.0"
+msgid "[line4]It’s an altar enshrining the stars."
+msgstr "[line4]Yıldızları kutsayan bir sunak bu."
+
+#: 桜ルート十六日目-00.ks:30
+msgctxt "page1.0"
+msgid "The fire blazes up as if to connect the heaven and the earth."
+msgstr "Ateş, gökle yeri birleştirmek istercesine alevleniyor."
+
+#: 桜ルート十六日目-00.ks:31
+msgctxt "page1.1"
+msgid "The flickering fire illuminates the dark cave,"
+msgstr "Titreyen ateş karanlık mağarayı aydınlatıyor,"
+
+#: 桜ルート十六日目-00.ks:32
+msgctxt "page1.2"
+msgid "and singes the surrounding dome."
+msgstr "ve etrafındaki kubbeyi kavuruyor."
+
+#: 桜ルート十六日目-00.ks:34
+msgctxt "page1.3"
+msgid "But this can’t be a proper enshrinement."
+msgstr "Ama bu düzgün bir kutsama olamaz."
+
+#: 桜ルート十六日目-00.ks:35
+msgctxt "page1.4"
+msgid "It’s said to connect to the sky, but the heavens are still underground."
+msgstr "Gökyüzüne bağlandığı söylense de gökler hâlâ yerin altında."
+
+#: 桜ルート十六日目-00.ks:36
+msgctxt "page1.5"
+msgid "And the shining light isn’t red, but black."
+msgstr "Ve parlayan ışık kırmızı değil, siyah."
+
+#: 桜ルート十六日目-00.ks:37
+msgctxt "page1.6"
+msgid "The air’s impure, the wind’s stagnant, and the drops of water on the walls are colored like poison."
+msgstr "Hava kirli, rüzgâr durgun ve duvarlardaki su damlaları zehir renginde."
+
+#: 桜ルート十六日目-00.ks:41
+msgctxt "page2.0"
+msgid "The underground kingdom that’s said to be the dragon’s lair actually looks like the dragon’s stomach."
+msgstr "Ejderhanın ini olduğu söylenen bu yeraltı krallığı, aslında ejderhanın midesine benziyor."
+
+#: 桜ルート十六日目-00.ks:43
+msgctxt "page2.1"
+msgid "No human would come here."
+msgstr "Hiçbir insan buraya gelmez."
+
+#: 桜ルート十六日目-00.ks:45
+msgctxt "page2.2"
+msgid "The only ones to come and honor this alien world are serpents fleeing from the light."
+msgstr "Bu yabancı dünyaya gelip onu onurlandıran tek varlıklar, ışıktan kaçan yılanlar."
+
+#. ses: sak1600_has_0000  (Hassan)
+#: 桜ルート十六日目-00.ks:50
+msgctxt "page3.0"
+msgid "“Guh[line4]”"
+msgstr "“Guh[line4]”"
+
+#: 桜ルート十六日目-00.ks:52
+msgctxt "page3.1"
+msgid "A white skull coughs in this alien world."
+msgstr "Bu yabancı dünyada beyaz bir kafatası öksürüyor."
+
+#: 桜ルート十六日目-00.ks:53
+msgctxt "page3.2"
+msgid "The one tinted by dark red light is the one who lost his Master, the Servant Assassin."
+msgstr "Koyu kırmızı ışıkla boyanmış olan bu varlık, Efendisini kaybetmiş olan Hizmetkar Assassin."
+
+#. ses: sak1600_has_0010  (Hassan)
+#: 桜ルート十六日目-00.ks:58
+msgctxt "page4.0"
+msgid "“[line3]This is the end. I cannot maintain my body without a supply of magical energy.”"
+msgstr "“[line3]Son bu. Büyü Enerjisi desteği olmadan bedenimi koruyamam.”"
+
+#: 桜ルート十六日目-00.ks:60
+msgctxt "page4.1"
+msgid "The white skull creeps across the wall."
+msgstr "Beyaz kafatası duvarda sürünüyor."
+
+#: 桜ルート十六日目-00.ks:61
+msgctxt "page4.2"
+msgid "A girl stands before him."
+msgstr "Önünde bir kız duruyor."
+
+#: 桜ルート十六日目-00.ks:62
+msgctxt "page4.3"
+msgid "Swathed in a black curse, she blankly stares at the oncoming figure."
+msgstr "Kara bir lanete bürünmüş hâlde, yaklaşan silüete boş boş bakıyor."
+
+#. ses: sak1600_has_0020  (Hassan)
+#: 桜ルート十六日目-00.ks:67
+msgctxt "page5.0"
+msgid "“[line4]I finally made it."
+msgstr "“[line4]Sonunda başardım."
+
+#. ses: sak1600_has_0030  (Hassan)
+#: 桜ルート十六日目-00.ks:69
+msgctxt "page5.1"
+msgid "Magus. I cannot see you, but are you still alive?”"
+msgstr "Büyücü. Seni göremiyorum ama hâlâ hayatta mısın?”"
+
+#: 桜ルート十六日目-00.ks:71
+msgctxt "page5.2"
+msgid "He stops five meters in front of the girl."
+msgstr "Kızın beş metre önünde duruyor."
+
+#: 桜ルート十六日目-00.ks:72
+msgctxt "page5.3"
+msgid "Sticking to the wall like a spider, Assassin speaks into empty space."
+msgstr "Bir örümcek gibi duvara yapışmış olan Assassin, boşluğa doğru konuşuyor."
+
+#. ses: sak1600_zok_0000  (zok)
+#: 桜ルート十六日目-00.ks:77
+msgctxt "page6.0"
+msgid "“[line4]Yes. Glad you could make it back, Assassin.”"
+msgstr "“[line4]Evet. Geri dönebilmene sevindim, Assassin.”"
+
+#: 桜ルート十六日目-00.ks:79
+msgctxt "page6.1"
+msgid "And the call reaches him."
+msgstr "Ve çağrı ona ulaşıyor."
+
+#: 桜ルート十六日目-00.ks:80
+msgctxt "page6.2"
+msgid "The voice of the old magus echoes through the empty chamber."
+msgstr "Yaşlı büyücünün sesi boş odada yankılanıyor."
+
+#: 桜ルート十六日目-00.ks:81
+msgctxt "page6.3"
+msgid "The old man who was killed by Kotomine Kirei still lives in this underground kingdom."
+msgstr "Kotomine Kirei tarafından öldürülen yaşlı adam, bu yeraltı krallığında hâlâ yaşıyor."
+
+#: 桜ルート十六日目-00.ks:85
+msgctxt "page7.0"
+msgid "It’s natural."
+msgstr "Bu doğal."
+
+#: 桜ルート十六日目-00.ks:86
+msgctxt "page7.1"
+msgid "The one killed in the forest was just a collection of worms."
+msgstr "Ormanda öldürülen şey sadece bir kurt yığınıydı."
+
+#: 桜ルート十六日目-00.ks:87
+msgctxt "page7.2"
+msgid "The main body of the old magus, the host that contains his soul, is sleeping in the safest place on earth."
+msgstr "Yaşlı büyücünün ana bedeni, ruhunu barındıran konak, yeryüzündeki en güvenli yerde uyuyor."
+
+#: 桜ルート十六日目-00.ks:88
+msgctxt "page7.3"
+msgid "Even the priest’s holy words cannot kill him unless the main body is destroyed."
+msgstr "Ana beden yok edilmedikçe rahibin kutsal sözleri bile onu öldüremez."
+
+#. ses: sak1600_zok_0010  (zok)
+#: 桜ルート十六日目-00.ks:93
+msgctxt "page8.0"
+msgid "“But having my limbs destroyed got me. I cannot make magical energy to send to you. And it is too much of a bother to go find a new body above ground."
+msgstr "“Ama uzuvlarımın yok edilmesi beni vurdu. Sana gönderecek Büyü Enerjisi üretemiyorum. Yeryüzüne çıkıp yeni bir beden bulmak da fazla zahmetli."
+
+#. ses: sak1600_zok_0020  (zok)
+#: 桜ルート十六日目-00.ks:95
+msgctxt "page8.1"
+msgid "…Hm, this will burden her, but it is about time. Sakura, make a contract with Assassin. You need a new bodyguard now that Berserker is defeated.”"
+msgstr "…Hım, bu ona yük olacak ama zamanı geldi. Sakura, Assassin ile bir sözleşme yap. Berserker yenildiğine göre yeni bir korumaya ihtiyacın var.”"
+
+#: 桜ルート十六日目-00.ks:97
+msgctxt "page8.2"
+msgid "The voice echoes."
+msgstr "Ses yankılanıyor."
+
+#: 桜ルート十六日目-00.ks:98
+msgctxt "page8.3"
+msgid "The girl clad in black curse[line4]Matou Sakura doesn’t answer."
+msgstr "Kara lanete bürünmüş kız[line4]Matou Sakura cevap vermiyor."
+
+#: 桜ルート十六日目-00.ks:99
+msgctxt "page8.4"
+msgid "Ignoring the one who has absolute control over her, she looks off blankly into space."
+msgstr "Üzerinde mutlak kontrol sahibi olan kişiyi görmezden gelerek boşluğa dalıyor."
+
+#. ses: sak1600_zok_0030  (zok)
+#: 桜ルート十六日目-00.ks:104
+msgctxt "page9.0"
+msgid "“…What are you doing, Sakura? Are you disobeying me?”"
+msgstr "“…Ne yapıyorsun, Sakura? Bana karşı mı geliyorsun?”"
+
+#: 桜ルート十六日目-00.ks:106
+msgctxt "page9.1"
+msgid "The irritated voice also contains danger."
+msgstr "Sinirli sesi aynı zamanda tehlike barındırıyor."
+
+#: 桜ルート十六日目-00.ks:107
+msgctxt "page9.2"
+msgid "The old man is irritated."
+msgstr "Yaşlı adam sinirlenmiş."
+
+#: 桜ルート十六日目-00.ks:108
+msgctxt "page9.3"
+msgid "He’s angry that she lost Illyasviel and Berserker."
+msgstr "Illyasviel’i ve Berserker’ı kaybettiği için öfkeli."
+
+#. ses: sak1600_zok_0040  (zok)
+#: 桜ルート十六日目-00.ks:113
+msgctxt "page10.0"
+msgid "“[line3]Sakura. I will ask you one more time. Are you going to defy me?”"
+msgstr "“[line3]Sakura. Sana bir kez daha soracağım. Bana meydan mı okuyorsun?”"
+
+#: 桜ルート十六日目-00.ks:115
+msgctxt "page10.1"
+msgid "Cold scorn."
+msgstr "Soğuk bir küçümseme."
+
+#: 桜ルート十六日目-00.ks:116
+msgctxt "page10.2"
+msgid "The girl has never disobeyed this voice."
+msgstr "Kız bu sese asla karşı gelmemiştir."
+
+#: 桜ルート十六日目-00.ks:117
+msgctxt "page10.3"
+msgid "It’s not fear, but submission to his absolute controlling power."
+msgstr "Bu korku değil, onun mutlak kontrol gücüne boyun eğiştir."
+
+#: 桜ルート十六日目-00.ks:118
+msgctxt "page10.4"
+msgid "The girl does fear the old man."
+msgstr "Kız yaşlı adamdan korkuyor."
+
+#: 桜ルート十六日目-00.ks:119
+msgctxt "page10.5"
+msgid "Moreover, the girl cannot disobey him."
+msgstr "Dahası, kız ona karşı gelemez."
+
+#: 桜ルート十六日目-00.ks:120
+msgctxt "page10.6"
+msgid "Because her heart is…"
+msgstr "Çünkü kalbi…"
+
+#. ses: sak1600_has_0040  (Hassan)
+#: 桜ルート十六日目-00.ks:125
+msgctxt "page11.0"
+msgid "“[line3]Hold, magus. Perhaps her mind has already shattered. She has such a great power within her; it’s not something a weak girl can withstand.”"
+msgstr "“[line3]Dur, büyücü. Belki de zihni çoktan parçalanmıştır. İçinde böylesine büyük bir güç taşıyor; bu zayıf bir kızın dayanabileceği bir şey değil.”"
+
+#. ses: sak1600_zok_0050  (zok)
+#: 桜ルート十六日目-00.ks:127
+msgctxt "page11.1"
+msgid "“[line3]Hm?”"
+msgstr "“[line3]Hm?”"
+
+#: 桜ルート十六日目-00.ks:129
+msgctxt "page11.2"
+msgid "His irritation disappears."
+msgstr "Siniri dağılıyor."
+
+#: 桜ルート十六日目-00.ks:130
+msgctxt "page11.3"
+msgid "…A gentle silence."
+msgstr "…Yumuşak bir sessizlik."
+
+#: 桜ルート十六日目-00.ks:131
+msgctxt "page11.4"
+msgid "The sounds of worms crawling fills the hell lit by black flame."
+msgstr "Sürünen kurtların sesi, kara alevle aydınlanan cehennemi dolduruyor."
+
+#. ses: sak1600_zok_0060  (zok)
+#: 桜ルート十六日目-00.ks:136
+msgctxt "page12.0"
+msgid "“Hm. It seems that way. I thought she would last a while, but the end came rather quickly.”"
+msgstr "“Hım. Öyle görünüyor. Bir süre daha dayanacağını sanmıştım ama sonu oldukça çabuk geldi.”"
+
+#: 桜ルート十六日目-00.ks:138
+msgctxt "page12.1"
+msgid "The old magus sounds disappointed, yet happy."
+msgstr "Yaşlı büyücünün sesi hem hayal kırıklığına uğramış hem de memnun çıkıyor."
+
+#: 桜ルート十六日目-00.ks:139
+msgctxt "page12.2"
+msgid "The girl doesn’t answer."
+msgstr "Kız cevap vermiyor."
+
+#: 桜ルート十六日目-00.ks:140
+msgctxt "page12.3"
+msgid "Her mind has been swallowed by darkness."
+msgstr "Zihni karanlık tarafından yutulmuş."
+
+#. ses: sak1600_has_0050  (Hassan)
+#: 桜ルート十六日目-00.ks:145
+msgctxt "page13.0"
+msgid "“Then[line4]you will take the girl as planned?”"
+msgstr "“O hâlde[line4]planlandığı gibi kızı ele mi geçireceksin?”"
+
+#. ses: sak1600_zok_0070  (zok)
+#: 桜ルート十六日目-00.ks:147
+msgctxt "page13.1"
+msgid "“Do not put it like that. It is not as planned. It cannot be helped. Matou Sakura’s mind disappeared. So there is nothing left that can control the monster."
+msgstr "“Öyle ifade etme. Planlandığı gibi değil. Elimden bir şey gelmez. Matou Sakura’nın zihni yok oldu. Dolayısıyla canavarı kontrol edebilecek hiçbir şey kalmadı."
+
+#. ses: sak1600_zok_0080  (zok)
+#: 桜ルート十六日目-00.ks:149
+msgctxt "page13.2"
+msgid "So although I know it is brutal, I must take over my empty granddaughter.”"
+msgstr "Bu yüzden zalimce olduğunu bilsem de boş kalmış torunumu devralmak zorundayım.”"
+
+#: 桜ルート十六日目-00.ks:151
+msgctxt "page13.3"
+msgid "A laugh."
+msgstr "Bir kahkaha."
+
+#: 桜ルート十六日目-00.ks:152
+msgctxt "page13.4"
+msgid "Coming from the girl’s throat."
+msgstr "Kızın boğazından geliyor."
+
+#: 桜ルート十六日目-00.ks:153
+msgctxt "page13.5"
+msgid "Rising from her throat… is the old man’s laughter."
+msgstr "Boğazından yükselen… yaşlı adamın kahkahası."
+
+#. ses: sak1600_has_0060  (Hassan)
+#: 桜ルート十六日目-00.ks:158
+msgctxt "page14.0"
+msgid "“Then please hurry. My body is disappearing. I will disappear unless I am quickly supplied with magical energy.”"
+msgstr "“O hâlde lütfen acele et. Bedenim yok oluyor. Hızla Büyü Enerjisi sağlanmazsa kaybolacağım.”"
+
+#. ses: sak1600_zok_0090  (zok)
+#: 桜ルート十六日目-00.ks:160
+msgctxt "page14.1"
+msgid "“Very well. I shall start."
+msgstr "“Pekâlâ. Başlıyorum."
+
+#. ses: sak1600_zok_0100  (zok)
+#: 桜ルート十六日目-00.ks:162
+msgctxt "page14.2"
+msgid "…My, this is disappointing, Sakura. You raised it to that degree. I wanted to give you the glory of obtaining the Holy Grail, but it cannot be helped."
+msgstr "…Vah vah, bu hayal kırıklığı oldu, Sakura. Onu bu seviyeye kadar büyüttün. Sana Kutsal Kaseyi elde etme şanını vermek isterdim ama elden bir şey gelmez."
+
+#. ses: sak1600_zok_0110  (zok)
+#: 桜ルート十六日目-00.ks:164
+msgctxt "page14.3"
+msgid "If you must curse someone, curse yourself. The ritual did not succeed in time because you let Illyasviel go.”"
+msgstr "Birine lanet edeceksen kendine et. Illyasviel’i elinden kaçırdığın için ritüel zamanında başarılı olamadı.”"
+
+#: 桜ルート十六日目-00.ks:168
+msgctxt "page15.0"
+msgid "A gritting sound."
+msgstr "Bir diş gıcırdatma sesi."
+
+#: 桜ルート十六日目-00.ks:169
+msgctxt "page15.1"
+msgid "A worm squirms to swap her head."
+msgstr "Kafasını değiştirmek için bir kurt kıvranıyor."
+
+#: 桜ルート十六日目-00.ks:170
+msgctxt "page15.2"
+msgid "It isn’t visible."
+msgstr "Görünmüyor."
+
+#: 桜ルート十六日目-00.ks:171
+msgctxt "page15.3"
+msgid "There are no worms on the girl’s body."
+msgstr "Kızın bedeninde hiç kurt yok."
+
+#: 桜ルート十六日目-00.ks:173
+msgctxt "page15.4"
+msgid "[line3]It’s not on the outside…"
+msgstr "[line3]Dışarıda değil…"
+
+#: 桜ルート十六日目-00.ks:175
+msgctxt "page15.5"
+msgid "It’s a distorted thought that creeps up from her heart."
+msgstr "Kalbinden yukarı doğru sürünen çarpık bir düşünce bu."
+
+#: 桜ルート十六日目-00.ks:179
+msgctxt "page16.0"
+msgid "Worm-user, Matou Zouken."
+msgstr "Kurt kullanıcısı, Matou Zouken."
+
+#: 桜ルート十六日目-00.ks:180
+msgctxt "page16.1"
+msgid "His main body, the host of his rotting soul, is a false nerve hidden within Matou Sakura’s heart."
+msgstr "Onun ana bedeni, çürüyen ruhunun konağı, Matou Sakura’nın kalbinin içine gizlenmiş sahte bir sinir."
+
+#. ses: sak1600_zok_0120  (zok)
+#: 桜ルート十六日目-00.ks:184
+msgctxt "page17.0"
+msgid "“Hah, her body hasn’t changed yet, but I am not one to complain. I shall now take your flesh as my own."
+msgstr "“Hah, bedeni henüz değişmedi ama şikâyet edecek biri değilim. Şimdi etini kendi bedenim olarak alacağım."
+
+#. ses: sak1600_zok_0130  (zok)
+#: 桜ルート十六日目-00.ks:186
+msgctxt "page17.1"
+msgid "Farewell, Sakura. You’ve endured more than I expected from an experiment. You have done well to please me…!”"
+msgstr "Elveda, Sakura. Bir deneyden beklediğimden çok daha fazlasına dayandın. Beni memnun etmek için iyi iş çıkardın…!”"
+
+#: 桜ルート十六日目-00.ks:188
+msgctxt "page17.2"
+msgid "A sound of writhing blood vessels."
+msgstr "Kıvranan kan damarlarının sesi."
+
+#: 桜ルート十六日目-00.ks:189
+msgctxt "page17.3"
+msgid "Matou Zouken’s spirit orders his main body to eat the girl’s brain."
+msgstr "Matou Zouken’in ruhu, ana bedenine kızın beynini yemesini emrediyor."
+
+#: 桜ルート十六日目-00.ks:193
+msgctxt "page18.0"
+msgid "[line4]But."
+msgstr "[line4]Ama."
+
+#. ses: sak1600_sak_0000  (Sakura)
+#: 桜ルート十六日目-00.ks:204
+msgctxt "page19.0"
+msgid "“There’s no need for that, Grandfather. I’m fine.”"
+msgstr "“Buna gerek yok, Büyükbaba. İyiyim.”"
+
+#: 桜ルート十六日目-00.ks:208
+msgctxt "page20.0"
+msgid "The girl puts her hand on her chest and wakes up."
+msgstr "Kız elini göğsüne koyup uyanıyor."
+
+#. ses: sak1600_zok_0140  (zok)
+#: 桜ルート十六日目-00.ks:213
+msgctxt "page21.0"
+msgid "“Oh. I thought it had consumed you, but you still persist? ……Hm. Sakura. The circumstances have changed, and I can no longer maintain Assassin."
+msgstr "“Oo. Seni yuttuğunu sanmıştım ama hâlâ direniyor musun? ……Hım. Sakura. Koşullar değişti ve artık Assassin’i ayakta tutamıyorum."
+
+#. ses: sak1600_zok_0150  (zok)
+#: 桜ルート十六日目-00.ks:215
+msgctxt "page21.1"
+msgid "It will burden you, but form a contract with him.”"
+msgstr "Sana yük olacak ama onunla bir sözleşme yap.”"
+
+#: 桜ルート十六日目-00.ks:217
+msgctxt "page21.2"
+msgid "The old magus gives her an order."
+msgstr "Yaşlı büyücü ona emir veriyor."
+
+#: 桜ルート十六日目-00.ks:218
+msgctxt "page21.3"
+msgid "But the girl shakes her head in refusal."
+msgstr "Ama kız reddederek başını iki yana sallıyor."
+
+#. ses: sak1600_zok_0160  (zok)
+#: 桜ルート十六日目-00.ks:223
+msgctxt "page22.0"
+msgid "“[line4]What? What do you mean?”"
+msgstr "“[line4]Ne? Ne demek istiyorsun?”"
+
+#. ses: sak1600_sak_0010  (Sakura)
+#: 桜ルート十六日目-00.ks:225
+msgctxt "page22.1"
+msgid "“I told you already, Grandfather. There’s no need for that.”"
+msgstr "“Sana zaten söyledim, Büyükbaba. Buna gerek yok.”"
+
+#: 桜ルート十六日目-00.ks:227
+msgctxt "page22.2"
+msgid "An ice-cold voice."
+msgstr "Buz gibi bir ses."
+
+#: 桜ルート十六日目-00.ks:228
+msgctxt "page22.3"
+msgid "At that instant."
+msgstr "O anda."
+
+#: 桜ルート十六日目-00.ks:239
+msgctxt "page22.4"
+msgid "A vast darkness swallows the white skull on the wall."
+msgstr "Engin bir karanlık duvardaki beyaz kafatasını yutuyor."
+
+#. ses: sak1600_has_0070  (Hassan)
+#: 桜ルート十六日目-00.ks:244
+msgctxt "page23.0"
+msgid "“Gi[line4]!?”"
+msgstr "“Gi[line4]!?”"
+
+#. ses: sak1600_zok_0170  (zok)
+#: 桜ルート十六日目-00.ks:246
+msgctxt "page23.1"
+msgid "“Wha[line4]!?”"
+msgstr "“Ne[line4]!?”"
+
+#: 桜ルート十六日目-00.ks:248
+msgctxt "page23.2"
+msgid "The surprise comes too late."
+msgstr "Şaşkınlığı çok geç kalıyor."
+
+#: 桜ルート十六日目-00.ks:249
+msgctxt "page23.3"
+msgid "The assassin’s body is compressed in an instant, his mask the only part not crushed."
+msgstr "Suikastçının bedeni bir anda eziliyor, yalnızca maskesi parçalanmadan kalıyor."
+
+#. ses: sak1600_has_0080  (Hassan)
+#: 桜ルート十六日目-00.ks:252
+msgctxt "page23.4"
+msgid "“Gah[line4]ah, ahhhhhhhhhhhhh!?”"
+msgstr "“Gah[line4]ah, ahhhhhhhhhhhhh!?”"
+
+#: 桜ルート十六日目-00.ks:255
+msgctxt "page23.5"
+msgid "The mask falls."
+msgstr "Maske düşüyor."
+
+#: 桜ルート十六日目-00.ks:256
+msgctxt "page23.6"
+msgid "Under the white skull…"
+msgstr "Beyaz kafatasının altında…"
+
+#: 桜ルート十六日目-00.ks:257
+msgctxt "page23.7"
+msgid "The face that should be there is a skull, just like the mask."
+msgstr "Orada olması gereken yüz, tıpkı maske gibi bir kafatası."
+
+#. ses: sak1600_sak_0020  (Sakura)
+#: 桜ルート十六日目-00.ks:262
+msgctxt "page24.0"
+msgid "“……Fufu. Oh, I wondered what sort of face you had, but you had none to begin with."
+msgstr "“……Fufu. Aa, nasıl bir yüzün olduğunu merak etmiştim ama en başından beri yüzün yokmuş."
+
+#. ses: sak1600_sak_0030  (Sakura)
+#: 桜ルート十六日目-00.ks:264
+msgctxt "page24.1"
+msgid "You didn’t hide your face, but wore the mask to make people think a face lay beneath it. Such a disappointment.”"
+msgstr "Yüzünü saklamıyormuşsun, insanların altında bir yüz olduğunu sanması için maske takıyormuşsun. Ne büyük hayal kırıklığı.”"
+
+#. ses: sak1600_has_0090  (Hassan)
+#: 桜ルート十六日目-00.ks:267
+msgctxt "page24.2"
+msgid "“Gi[line3]Girl, you[line3]”"
+msgstr "“K[line3]Kız, sen[line3]”"
+
+#. ses: sak1600_sak_0040  (Sakura)
+#: 桜ルート十六日目-00.ks:270
+msgctxt "page24.3"
+msgid "“You lost your face and name, but you still wanted eternity? …But how unfortunate. If you seek eternity, you should’ve sought to live forever like my grandfather."
+msgstr "“Yüzünü ve adını kaybettin ama hâlâ sonsuzluğu mu istedin? …Ne yazık. Eğer sonsuzluğu arıyorsan, büyükbabam gibi sonsuza dek yaşamayı aramalıydın."
+
+#. ses: sak1600_sak_0050  (Sakura)
+#: 桜ルート十六日目-00.ks:272
+msgctxt "page24.4"
+msgid "The Holy Grail can’t go back into the past and regain your name.”"
+msgstr "Kutsal Kase geçmişe dönüp sana adını geri veremez.”"
+
+#. ses: sak1600_sak_0060  (Sakura)
+#: 桜ルート十六日目-00.ks:280
+msgctxt "page25.0"
+msgid "“Disappear, old man of the mountain. You’re nothing but an assassin. You can’t become the one and only Hassan.”"
+msgstr "“Kaybol, dağın yaşlı adamı. Sen sadece bir suikastçısın. Biricik Hassan olamazsın.”"
+
+#. ses: sak1600_has_0100  (Hassan)
+#: 桜ルート十六日目-00.ks:283
+msgctxt "page25.1"
+msgid "“Gi, giaaaaaaaaaaaaaaaa[line3]!”"
+msgstr "“Gi, giaaaaaaaaaaaaaaaa[line3]!”"
+
+#: 桜ルート十六日目-00.ks:285
+msgctxt "page25.2"
+msgid "Even his death cry is swallowed by the shadow."
+msgstr "Ölüm çığlığı bile gölge tarafından yutuluyor."
+
+#: 桜ルート十六日目-00.ks:286
+msgctxt "page25.3"
+msgid "The white skulled assassin is swallowed by the girl’s shadow."
+msgstr "Beyaz kafataslı suikastçı, kızın gölgesi tarafından yutuluyor."
+
+#. ses: sak1600_zok_0180  (zok)
+#: 桜ルート十六日目-00.ks:291
+msgctxt "page26.0"
+msgid "“Guh[line3]are you insane!? What are you doing, fool…!?”"
+msgstr "“Guh[line3]delirdin mi!? Ne yapıyorsun, aptal…!?”"
+
+#: 桜ルート十六日目-00.ks:293
+msgctxt "page26.1"
+msgid "His panic is akin to fury."
+msgstr "Paniği öfkeyi andırıyor."
+
+#: 桜ルート十六日目-00.ks:294
+msgctxt "page26.2"
+msgid "Is he surprised, or[line3]is he frightened?"
+msgstr "Şaşırmış mı, yoksa[line3]korkmuş mu?"
+
+#: 桜ルート十六日目-00.ks:298
+msgctxt "page27.0"
+msgid "In response to the old man’s scream, the girl smiles."
+msgstr "Yaşlı adamın çığlığına karşılık kız gülümsüyor."
+
+#. ses: sak1600_sak_0070  (Sakura)
+#: 桜ルート十六日目-00.ks:301
+msgctxt "page27.1"
+msgid "“He attacked Senpai twice."
+msgstr "“Senpai’ye iki kez saldırdı."
+
+#. ses: sak1600_sak_0080  (Sakura)
+#: 桜ルート十六日目-00.ks:303
+msgctxt "page27.2"
+msgid "That’s why I killed him. I’m the only one allowed to hurt him.”"
+msgstr "Onu bu yüzden öldürdüm. Ona zarar vermeye hakkı olan tek kişi benim.”"
+
+#. ses: sak1600_zok_0190  (zok)
+#: 桜ルート十六日目-00.ks:305
+msgctxt "page27.3"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#. ses: sak1600_sak_0090  (Sakura)
+#: 桜ルート十六日目-00.ks:307
+msgctxt "page27.4"
+msgid "“And Grandfather. You don’t need to be protected by him anymore. So we have to give him leave.”"
+msgstr "“Ve Büyükbaba. Artık onun tarafından korunmana gerek yok. O yüzden ona izin vermemiz gerek.”"
+
+#: 桜ルート十六日目-00.ks:312
+msgctxt "page28.0"
+msgid "And then…"
+msgstr "Ve sonra…"
+
+#: 桜ルート十六日目-00.ks:313
+msgctxt "page28.1"
+msgid "She plunges her finger into her [if exp=sf.gmature]heart[else]own body[endif] as if performing psychic surgery, and pulls out a worm that was [if exp=sf.gmature]deep within her nerves[else]buried deep within her[endif]."
+msgstr "Ruhsal bir ameliyat yaparmış gibi parmağını [if exp=sf.gmature]kalbine[else]kendi bedenine[endif] daldırıyor ve [if exp=sf.gmature]sinirlerinin derinliklerindeki[else]içinin derinliklerine gömülü[endif] bir kurdu çekip çıkarıyor."
+
+#. ses: sak1600_zok_0200  (zok)
+#: 桜ルート十六日目-00.ks:328
+msgctxt "page29.0"
+msgid "“[line4]!!!!”"
+msgstr "“[line4]!!!!”"
+
+#: 桜ルート十六日目-00.ks:330
+msgctxt "page29.1"
+msgid "How do you describe the fear, the terror?"
+msgstr "Bu korkuyu, bu dehşeti nasıl tarif edersin?"
+
+#: 桜ルート十六日目-00.ks:331
+msgctxt "page29.2"
+msgid "She gouged her heart[if exp=sf.gmature] and tore her nerves[else], an act that could tear all the nerves in her body[endif], smiling all the while."
+msgstr "Bir yandan gülümseyerek kalbini oydu[if exp=sf.gmature] ve sinirlerini parçaladı[else]; bedenindeki tüm sinirleri parçalayabilecek bir eylem[endif]."
+
+#. ses: sak1600_zok_0210  (zok)
+#: 桜ルート十六日目-00.ks:336
+msgctxt "page30.0"
+msgid "“W[line4]What, what are you doing, Sakura[line4]”"
+msgstr "“N[line4]Ne, ne yapıyorsun, Sakura[line4]”"
+
+#: 桜ルート十六日目-00.ks:338
+msgctxt "page30.1"
+msgid "The worm wriggles."
+msgstr "Kurt kıvranıyor."
+
+#: 桜ルート十六日目-00.ks:339
+msgctxt "page30.2"
+msgid "The girl stares with empty eyes at her grandfather, what used to be her grandfather, what seems to have been her grandfather."
+msgstr "Kız, büyükbabasına, eskiden büyükbabası olan şeye, büyükbabası olmuş gibi görünen o şeye boş gözlerle bakıyor."
+
+#. ses: sak1600_sak_0100  (Sakura)
+#: 桜ルート十六日目-00.ks:344
+msgctxt "page31.0"
+msgid "“Oh. It was easier than I expected. I thought you would be bigger.”"
+msgstr "“Aa. Beklediğimden daha kolay oldu. Daha büyük olacağını sanmıştım.”"
+
+#: 桜ルート十六日目-00.ks:346
+msgctxt "page31.1"
+msgid "No. Actually, Matou Zouken’s true body wasn’t this small."
+msgstr "Hayır. Aslında Matou Zouken’in gerçek bedeni bu kadar küçük değildi."
+
+#: 桜ルート十六日目-00.ks:347
+msgctxt "page31.2"
+msgid "The old magus switched his main body when he planted himself in her heart."
+msgstr "Yaşlı büyücü, kendini onun kalbine yerleştirdiğinde ana bedenini değiştirmişti."
+
+#: 桜ルート十六日目-00.ks:348
+msgctxt "page31.3"
+msgid "To inhabit her heart, he had to be smaller than a heart."
+msgstr "Kalbinde barınabilmek için bir kalpten daha küçük olmak zorundaydı."
+
+#: 桜ルート十六日目-00.ks:349
+msgctxt "page31.4"
+msgid "In retrospect, his strange preference was his downfall."
+msgstr "Geriye dönüp bakıldığında, bu tuhaf tercihi kendi sonunu getirdi."
+
+#. ses: sak1600_zok_0220  (zok)
+#: 桜ルート十六日目-00.ks:354
+msgctxt "page32.0"
+msgid "“Sakura[line3]Sakura, don’t tell me…”"
+msgstr "“Sakura[line3]Sakura, bana sakın…”"
+
+#. ses: sak1600_sak_0110  (Sakura)
+#: 桜ルート十六日目-00.ks:356
+msgctxt "page32.1"
+msgid "“I should thank the priest. I would’ve been swallowed if he hadn’t eliminated you.”"
+msgstr "“Rahibe teşekkür etmeliyim. Seni ortadan kaldırmasaydı yutulmuş olurdum.”"
+
+#: 桜ルート十六日目-00.ks:360
+msgctxt "page33.0"
+msgid "She sees through his plan."
+msgstr "Onun planının içyüzünü görüyor."
+
+#: 桜ルート十六日目-00.ks:361
+msgctxt "page33.1"
+msgid "No, this outcome was inevitable."
+msgstr "Hayır, bu sonuç kaçınılmazdı."
+
+#: 桜ルート十六日目-00.ks:362
+msgctxt "page33.2"
+msgid "The old magus didn’t even try to hide his intentions, and the girl didn’t disobey him."
+msgstr "Yaşlı büyücü niyetini gizlemeye bile çalışmadı ve kız ona hiç karşı gelmedi."
+
+#: 桜ルート十六日目-00.ks:363
+msgctxt "page33.3"
+msgid "So there was no problem."
+msgstr "Bu yüzden bir sorun yoktu."
+
+#: 桜ルート十六日目-00.ks:364
+msgctxt "page33.4"
+msgid "She was just a [if exp=sf.gmature]piece of flesh[else]thing[endif] that the old magus would eventually take over."
+msgstr "Yaşlı büyücünün eninde sonunda ele geçireceği bir [if exp=sf.gmature]et parçasından[else]şeyden[endif] ibaretti."
+
+#: 桜ルート十六日目-00.ks:365
+msgctxt "page33.5"
+msgid "Until she betrayed him."
+msgstr "Ta ki ona ihanet edene kadar."
+
+#. ses: sak1600_zok_0230  (zok)
+#: 桜ルート十六日目-00.ks:370
+msgctxt "page34.0"
+msgid "“H[line3]Hold on, hold on, hold on, hold on…!!"
+msgstr "“D[line3]Dur, dur, dur, dur…!!"
+
+#. ses: sak1600_zok_0240  (zok)
+#: 桜ルート十六日目-00.ks:372
+msgctxt "page34.1"
+msgid "No, no, Sakura…! Possessing you is my last resort. I shall entrust you with the gate as long as you are still conscious. All I want is for the Matou bloodline to prosper."
+msgstr "Hayır, hayır, Sakura…! Seni ele geçirmek son çarem. Bilincin yerinde olduğu sürece kapıyı sana emanet edeceğim. Tek istediğim Matou soyunun yücelmesi."
+
+#. ses: sak1600_zok_0250  (zok)
+#: 桜ルート十六日目-00.ks:374
+msgctxt "page34.2"
+msgid "All I want is for you to win and obtain everything…!”"
+msgstr "Tek istediğim senin kazanman ve her şeyi elde etmen…!”"
+
+#: 桜ルート十六日目-00.ks:378
+msgctxt "page35.0"
+msgid "The worm squirms around."
+msgstr "Kurt etrafta kıvranıp duruyor."
+
+#: 桜ルート十六日目-00.ks:379
+msgctxt "page35.1"
+msgid "The girl smiles at the trash in her fingers."
+msgstr "Kız parmaklarının arasındaki çöpe gülümsüyor."
+
+#. ses: sak1600_sak_0120  (Sakura)
+#: 桜ルート十六日目-00.ks:384
+msgctxt "page36.0"
+msgid "“All the better, then. I don’t need your help anymore. I can open the gate by myself.”"
+msgstr "“O zaman daha da iyi. Artık yardımına ihtiyacım yok. Kapıyı kendi başıma açabilirim.”"
+
+#: 桜ルート十六日目-00.ks:388
+msgctxt "page37.0"
+msgid "The impossible occurs."
+msgstr "İmkânsız olan gerçekleşiyor."
+
+#: 桜ルート十六日目-00.ks:389
+msgctxt "page37.1"
+msgid "The old magus only made one mistake."
+msgstr "Yaşlı büyücü sadece tek bir hata yaptı."
+
+#. ses: sak1600_zok_0260  (zok)
+#: 桜ルート十六日目-00.ks:394
+msgctxt "page38.0"
+msgid "“[line4]! Wait, wait, please, Sakura…!"
+msgstr "“[line4]! Bekle, bekle, lütfen, Sakura…!"
+
+#. ses: sak1600_zok_0270  (zok)
+#: 桜ルート十六日目-00.ks:396
+msgctxt "page38.1"
+msgid "This has all been for you…!"
+msgstr "Bunların hepsi senin içindi…!"
+
+#. ses: sak1600_zok_0280  (zok)
+#: 桜ルート十六日目-00.ks:398
+msgctxt "page38.2"
+msgid "And this is how you repay me[line4]”"
+msgstr "Ve bana karşılığını böyle mi veriyorsun[line4]”"
+
+#. ses: sak1600_sak_0130  (Sakura)
+#: 桜ルート十六日目-00.ks:404
+msgctxt "page39.0"
+msgid "“Goodbye, Grandfather."
+msgstr "“Elveda, Büyükbaba."
+
+#. ses: sak1600_sak_0140  (Sakura)
+#: 桜ルート十六日目-00.ks:406
+msgctxt "page39.1"
+msgid "It must’ve been tiring to crawl about underground for two hundred years, right?"
+msgstr "İki yüz yıl boyunca yeraltında sürünmek yorucu olmuş olmalı, değil mi?"
+
+#. ses: sak1600_sak_0150  (Sakura)
+#: 桜ルート十六日目-00.ks:409
+msgctxt "page39.2"
+msgid "[line3]You can disappear now.”"
+msgstr "[line3]Artık kaybolabilirsin.”"
+
+#: 桜ルート十六日目-00.ks:419
+msgctxt "page39.3"
+msgid "The old man has raised her too much."
+msgstr "Yaşlı adam onu gereğinden fazla büyüttü."
+
+#: 桜ルート十六日目-00.ks:420
+msgctxt "page39.4"
+msgid "Believing her to be pure, he never noticed the darkness within."
+msgstr "Onun saf olduğuna inanarak içindeki karanlığı hiç fark etmedi."
+
+#: 桜ルート十六日目-00.ks:430
+msgctxt "page40.0"
+msgid "…The girl’s the only one left at the altar."
+msgstr "…Sunakta geriye yalnızca kız kalıyor."
+
+#: 桜ルート十六日目-00.ks:431
+msgctxt "page40.1"
+msgid "The swaying black fire rejoices at the independence of the girl that embodies it."
+msgstr "Salınan kara ateş, kendisini cisimleştiren kızın bağımsızlığına seviniyor."
+
+#. ses: sak1600_sak_0160  (Sakura)
+#: 桜ルート十六日目-00.ks:436
+msgctxt "page41.0"
+msgid "“[line7]Fuh.”"
+msgstr "“[line7]Fuh.”"
+
+#: 桜ルート十六日目-00.ks:438
+msgctxt "page41.1"
+msgid "The girl stares at the blood on her hand,"
+msgstr "Kız elindeki kana bakıyor,"
+
+#. ses: sak1600_sak_0170  (Sakura)
+#: 桜ルート十六日目-00.ks:441
+msgctxt "page41.2"
+msgid "“Fufu[line4]Fufu, ahahahahahahaha[line4]”"
+msgstr "“Fufu[line4]Fufu, ahahahahahahaha[line4]”"
+
+#: 桜ルート十六日目-00.ks:443
+msgctxt "page41.3"
+msgid "And laughs like an empty puppet."
+msgstr "Ve içi boş bir kukla gibi gülüyor."
+

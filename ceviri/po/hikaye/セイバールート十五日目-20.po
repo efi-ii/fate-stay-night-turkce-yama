@@ -1,0 +1,399 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-20.ks:13
+msgctxt "page0.0"
+msgid "[line2]That is…"
+msgstr "[line2]İşte bu…"
+
+#: セイバールート十五日目-20.ks:14
+msgctxt "page0.1"
+msgid "The answer her Master arrived at."
+msgstr "Efendisinin ulaştığı cevap."
+
+#: セイバールート十五日目-20.ks:19
+msgctxt "page1.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-20.ks:21
+msgctxt "page1.1"
+msgid "The anger she bore until just a moment ago has disappeared."
+msgstr "Az öncesine kadar taşıdığı öfke yok olup gitti."
+
+#: セイバールート十五日目-20.ks:22
+msgctxt "page1.2"
+msgid "She is at a loss for words, staring at her Master."
+msgstr "Sözcüklerini yitirmiş halde Efendisine bakakalıyor."
+
+#. ses: sav1520_shi_0000  (Shirou)
+#: セイバールート十五日目-20.ks:32
+msgctxt "page2.0"
+msgid "[align anchor=0.11 indent=true indentOffset=1 text=\"‘This path…\"]"
+msgstr "[align anchor=0.11 indent=true indentOffset=1 text=\"‘Bu yol…\"]"
+
+#. ses: sav1520_shi_0010  (Shirou)
+#: セイバールート十五日目-20.ks:34
+msgctxt "page2.1"
+msgid "I don’t believe it’s the wrong one.’"
+msgstr "Yanlış olduğuna inanmıyorum.’"
+
+#: セイバールート十五日目-20.ks:38
+msgctxt "page3.0"
+msgid "With his bloody body."
+msgstr "Kanlar içindeki bedeniyle."
+
+#: セイバールート十五日目-20.ks:39
+msgctxt "page3.1"
+msgid "With his ragged breath."
+msgstr "Kesik kesik nefesiyle."
+
+#: セイバールート十五日目-20.ks:40
+msgctxt "page3.2"
+msgid "Controlling his tears."
+msgstr "Gözyaşlarını bastırarak."
+
+#. ses: sav1520_shi_0020  (Shirou)
+#: セイバールート十五日目-20.ks:50
+msgctxt "page4.0"
+msgid "‘[line2]I can’t stray from my path for the people I’ve left behind.’"
+msgstr "‘[line2]Geride bıraktığım insanlar için yolumdan sapamam.’"
+
+#: セイバールート十五日目-20.ks:54
+msgctxt "page5.0"
+msgid "He has apologized to everything he has stepped on, but he still declares that he will not change his path."
+msgstr "Üzerine bastığı her şeyden özür diledi, ama yine de yolunu değiştirmeyeceğini ilan ediyor."
+
+#: セイバールート十五日目-20.ks:59
+msgctxt "page6.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-20.ks:60
+msgctxt "page6.1"
+msgid "Her vision wavers."
+msgstr "Görüşü dalgalanıyor."
+
+#: セイバールート十五日目-20.ks:61
+msgctxt "page6.2"
+msgid "She cannot breathe right either."
+msgstr "Doğru düzgün nefes de alamıyor."
+
+#: セイバールート十五日目-20.ks:62
+msgctxt "page6.3"
+msgid "She knew of his past."
+msgstr "Onun geçmişini biliyordu."
+
+#: セイバールート十五日目-20.ks:63
+msgctxt "page6.4"
+msgid "As Emiya Shirou has seen Saber’s past, she has also seen his."
+msgstr "Emiya Shirou'nun Saber'ın geçmişini gördüğü gibi, o da onunkini görmüştü."
+
+#: セイバールート十五日目-20.ks:67
+msgctxt "page7.0"
+msgid "That is why she thought he would nod."
+msgstr "İşte bu yüzden başını sallayıp kabul edeceğini sanmıştı."
+
+#: セイバールート十五日目-20.ks:68
+msgctxt "page7.1"
+msgid "No, she thought he had to nod."
+msgstr "Hayır, kabul etmesi gerektiğini düşünmüştü."
+
+#: セイバールート十五日目-20.ks:69
+msgctxt "page7.2"
+msgid "She wanted to say that it was not his fault."
+msgstr "Bunun onun suçu olmadığını söylemek istemişti."
+
+#: セイバールート十五日目-20.ks:70
+msgctxt "page7.3"
+msgid "If he could hear, she wanted to say that it is not something Emiya Shirou should be burdened with."
+msgstr "Duyabilseydi, bunun Emiya Shirou'nun sırtlaması gereken bir yük olmadığını söylemek istemişti."
+
+#: セイバールート十五日目-20.ks:78
+msgctxt "page8.0"
+msgid "But still, he denied it."
+msgstr "Ama yine de o bunu reddetti."
+
+#: セイバールート十五日目-20.ks:79
+msgctxt "page8.1"
+msgid "No matter how painful the past,"
+msgstr "Geçmiş ne kadar acı verici olursa olsun,"
+
+#: セイバールート十五日目-20.ks:80
+msgctxt "page8.2"
+msgid "…one cannot redo it."
+msgstr "…insan onu yeniden yaşayamaz."
+
+#: セイバールート十五日目-20.ks:88
+msgctxt "page9.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-20.ks:90
+msgctxt "page9.1"
+msgid "She almost collapses."
+msgstr "Neredeyse yere yığılacak."
+
+#: セイバールート十五日目-20.ks:91
+msgctxt "page9.2"
+msgid "…Those words are too heavy for her."
+msgstr "…Bu sözler onun için fazlasıyla ağır."
+
+#: セイバールート十五日目-20.ks:92
+msgctxt "page9.3"
+msgid "Making an oath and devoting everything you have to its accomplishment."
+msgstr "Bir yemin etmek ve onun gerçekleşmesi için sahip olduğun her şeyi adamak."
+
+#: セイバールート十五日目-20.ks:93
+msgctxt "page9.4"
+msgid "She had felt that their ways were similar."
+msgstr "Yollarının birbirine benzediğini hissetmişti."
+
+#: セイバールート十五日目-20.ks:94
+msgctxt "page9.5"
+msgid "But that was just conceit."
+msgstr "Ama bu sadece bir kibirmiş."
+
+#: セイバールート十五日目-20.ks:98
+msgctxt "page10.0"
+msgid "[line2]Only she thought they were similar."
+msgstr "[line2]Benzediklerini düşünen yalnızca kendisiymiş."
+
+#: セイバールート十五日目-20.ks:100
+msgctxt "page10.1"
+msgid "They could not be similar."
+msgstr "Benzemeleri mümkün değildi."
+
+#: セイバールート十五日目-20.ks:101
+msgctxt "page10.2"
+msgid "His mind is strong."
+msgstr "Onun zihni güçlü."
+
+#: セイバールート十五日目-20.ks:102
+msgctxt "page10.3"
+msgid "And she, only able to deny his words, was wrong[line2]"
+msgstr "Ve onun sözlerini yalnızca reddedebilen kendisi yanılıyormuş[line2]"
+
+#. ses: sav1520_kot_0000  (Kotomine)
+#: セイバールート十五日目-20.ks:108
+msgctxt "page11.0"
+msgid "“[line2]So, you choose your wishes over your savior.”"
+msgstr "“[line2]Demek kendi dileklerini kurtarıcına tercih ediyorsun.”"
+
+#: セイバールート十五日目-20.ks:110
+msgctxt "page11.1"
+msgid "The priest lets go of the boy."
+msgstr "Rahip çocuğu bırakıyor."
+
+#: セイバールート十五日目-20.ks:111
+msgctxt "page11.2"
+msgid "He looks down at him in annoyance and walks past him as if he’s lost all interest in him."
+msgstr "Ona bezginlikle tepeden bakıp tüm ilgisini yitirmişçesine yanından geçip gidiyor."
+
+#. ses: sav1520_kot_0010  (Kotomine)
+#: セイバールート十五日目-20.ks:116
+msgctxt "page12.0"
+msgid "“[line2]Then, how about you, Saber?"
+msgstr "“[line2]Peki ya sen, Saber?"
+
+#. ses: sav1520_kot_0020  (Kotomine)
+#: セイバールート十五日目-20.ks:118
+msgctxt "page12.1"
+msgid "That kid says he does not need the Holy Grail. But you must have a different opinion. Your goal is to use the Holy Grail to save the world. Do not tell me a heroic spirit like you will be as egotistical as that kid.”"
+msgstr "O çocuk Kutsal Kaseye ihtiyacı olmadığını söylüyor. Ama senin farklı bir düşüncen olmalı. Senin amacın dünyayı kurtarmak için Kutsal Kaseyi kullanmak. Bana senin gibi bir Kahraman Ruhun o çocuk kadar bencil olacağını söyleme.”"
+
+#: セイバールート十五日目-20.ks:120
+msgctxt "page12.2"
+msgid "Her heart is shaken by his question."
+msgstr "Onun sorusuyla kalbi sarsılıyor."
+
+#: セイバールート十五日目-20.ks:121
+msgctxt "page12.3"
+msgid "The priest says he will give the Holy Grail."
+msgstr "Rahip Kutsal Kaseyi vereceğini söylüyor."
+
+#: セイバールート十五日目-20.ks:122
+msgctxt "page12.4"
+msgid "He will give her the Holy Grail if she has a goal and a wish she wants granted."
+msgstr "Bir amacı ve gerçekleşmesini istediği bir dileği varsa Kutsal Kaseyi ona verecek."
+
+#. ses: sav1520_sav_0000  (sav)
+#: セイバールート十五日目-20.ks:127
+msgctxt "page13.0"
+msgid "“Th[line2]That… is…”"
+msgstr "“B[line2]Bu…”"
+
+#: セイバールート十五日目-20.ks:129
+msgctxt "page13.1"
+msgid "There is no reason to refuse."
+msgstr "Reddetmek için hiçbir sebep yok."
+
+#: セイバールート十五日目-20.ks:130
+msgctxt "page13.2"
+msgid "She fought for that alone."
+msgstr "Yalnızca bunun için savaştı."
+
+#: セイバールート十五日目-20.ks:131
+msgctxt "page13.3"
+msgid "She became a Servant for that reason alone."
+msgstr "Yalnızca bu sebeple bir Hizmetkar oldu."
+
+#: セイバールート十五日目-20.ks:132
+msgctxt "page13.4"
+msgid "So[line2]what Shirou said does not matter to her."
+msgstr "O yüzden[line2]Shirou'nun ne dediğinin onun için bir önemi yok."
+
+#: セイバールート十五日目-20.ks:137
+msgctxt "page14.0"
+msgid "To obtain the Holy Grail, Saber[line2]"
+msgstr "Kutsal Kaseyi elde etmek için Saber[line2]"
+
+#. ses: sav1520_kot_0030  (Kotomine)
+#: セイバールート十五日目-20.ks:141
+msgctxt "page14.1"
+msgid "“Then, I shall propose an exchange."
+msgstr "“Öyleyse bir takas önereceğim."
+
+#. ses: sav1520_kot_0040  (Kotomine)
+#: セイバールート十五日目-20.ks:143
+msgctxt "page14.2"
+msgid "Saber. Kill your Master with your own hands to achieve your goal. I shall give you the Holy Grail if you accomplish that.”"
+msgstr "Saber. Amacına ulaşmak için Efendini kendi ellerinle öldür. Bunu başarırsan Kutsal Kaseyi sana vereceğim.”"
+
+#: セイバールート十五日目-20.ks:146
+msgctxt "page14.3"
+msgid "[line2]She would do anything."
+msgstr "[line2]Her şeyi yapardı."
+
+#. ses: sav1520_sav_0010  (sav)
+#: セイバールート十五日目-20.ks:152
+msgctxt "page15.0"
+msgid "“Eh[line5]?”"
+msgstr "“Ha[line5]?”"
+
+#: セイバールート十五日目-20.ks:154
+msgctxt "page15.1"
+msgid "It is an unexpected proposal."
+msgstr "Bu beklenmedik bir teklif."
+
+#: セイバールート十五日目-20.ks:155
+msgctxt "page15.2"
+msgid "She cannot understand it."
+msgstr "Anlayamıyor."
+
+#: セイバールート十五日目-20.ks:156
+msgctxt "page15.3"
+msgid "It’s not that she cannot understand his words, but such a choice has never existed for her."
+msgstr "Sözlerini anlayamadığından değil, böyle bir seçenek onun için hiçbir zaman var olmadığından."
+
+#. ses: sav1520_kot_0050  (Kotomine)
+#: セイバールート十五日目-20.ks:162
+msgctxt "page16.0"
+msgid "“What? You should not hesitate. You can kill this kid before he realizes it."
+msgstr "“Ne oldu? Tereddüt etmemelisin. Bu çocuğu ne olduğunu bile anlamadan öldürebilirsin."
+
+#. ses: sav1520_kot_0060  (Kotomine)
+#: セイバールート十五日目-20.ks:164
+msgctxt "page16.1"
+msgid "…First of all, he cannot be saved. Would it not be compassionate to kill him right now?”"
+msgstr "…Her şeyden önce, o artık kurtarılamaz. Onu hemen şimdi öldürmek merhamet olmaz mı?”"
+
+#: セイバールート十五日目-20.ks:166
+msgctxt "page16.2"
+msgid "The priest steps aside."
+msgstr "Rahip kenara çekiliyor."
+
+#: セイバールート十五日目-20.ks:167
+msgctxt "page16.3"
+msgid "Before her is the door leading to the underground cemetery and a collapsed figure."
+msgstr "Önünde yeraltı mezarlığına açılan kapı ve yere yığılmış bir siluet var."
+
+#. ses: sav1520_sav_0020  (sav)
+#: セイバールート十五日目-20.ks:172
+msgctxt "page17.0"
+msgid "“Ah[line2]Ah.”"
+msgstr "“Ah[line2]Ah.”"
+
+#: セイバールート十五日目-20.ks:174
+msgctxt "page17.1"
+msgid "She walks, as if drawn to it."
+msgstr "Sanki oraya çekiliyormuş gibi yürüyor."
+
+#: セイバールート十五日目-20.ks:175
+msgctxt "page17.2"
+msgid "She walks past the priest and enters the damp room."
+msgstr "Rahibin yanından geçip rutubetli odaya giriyor."
+
+#: セイバールート十五日目-20.ks:182
+msgctxt "page18.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-20.ks:184
+msgctxt "page18.1"
+msgid "…This room is hell."
+msgstr "…Bu oda bir cehennem."
+
+#: セイバールート十五日目-20.ks:185
+msgctxt "page18.2"
+msgid "He writhed in this place, and he was shown his dark side."
+msgstr "O burada kıvrandı ve ona kendi karanlık yüzü gösterildi."
+
+#: セイバールート十五日目-20.ks:187
+msgctxt "page18.3"
+msgid "And yet[line2]he declined the priest’s offer."
+msgstr "Yine de[line2]rahibin teklifini geri çevirdi."
+
+#: セイバールート十五日目-20.ks:189
+msgctxt "page18.4"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-20.ks:191
+msgctxt "page18.5"
+msgid "She places her hands on her sword."
+msgstr "Ellerini kılıcına koyuyor."
+
+#: セイバールート十五日目-20.ks:192
+msgctxt "page18.6"
+msgid "At her feet is her Master, breathing painfully."
+msgstr "Ayaklarının dibinde acı içinde nefes alan Efendisi yatıyor."
+
+#: セイバールート十五日目-20.ks:196
+msgctxt "page19.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-20.ks:198
+msgctxt "page19.1"
+msgid "The end of a long journey."
+msgstr "Uzun bir yolculuğun sonu."
+
+#: セイバールート十五日目-20.ks:199
+msgctxt "page19.2"
+msgid "The Holy Grail she desired at the cost of her life."
+msgstr "Hayatı pahasına arzuladığı Kutsal Kase."
+
+#: セイバールート十五日目-20.ks:200
+msgctxt "page19.3"
+msgid "It will be granted just by swinging her sword down."
+msgstr "Sadece kılıcını aşağı savurmasıyla gerçekleşecek."
+
+#: セイバールート十五日目-20.ks:201
+msgctxt "page19.4"
+msgid "After all, a Master and the Servant cooperate only until they obtain the Holy Grail."
+msgstr "Ne de olsa bir Efendi ve Hizmetkar yalnızca Kutsal Kaseyi elde edene kadar işbirliği yapar."
+
+#: セイバールート十五日目-20.ks:203
+msgctxt "page19.5"
+msgid "Even if it ends here[line2]"
+msgstr "Burada sona erse bile[line2]"
+

@@ -1,0 +1,511 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-29.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-29.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1429_sin_0000  (sin)
+#: 凛ルート十四日目-29.ks:19
+msgctxt "page0.0"
+msgid "“Haa, haa, haa, ha[line4]!”"
+msgstr "“Haa, haa, haa, ha[line4]!”"
+
+#: 凛ルート十四日目-29.ks:21
+msgctxt "page0.1"
+msgid "Matou Shinji is running through the forest with beast-like breath."
+msgstr "Matou Shinji, hayvan gibi soluyarak ormanda koşuyor."
+
+#: 凛ルート十四日目-29.ks:22
+msgctxt "page0.2"
+msgid "He is actually running along a selected route, but his mentality is that of a wanderer."
+msgstr "Aslında seçilmiş bir rota boyunca koşuyor ama ruh hali serserininki."
+
+#: 凛ルート十四日目-29.ks:23
+msgctxt "page0.3"
+msgid "He is running away without aim, so the word “wandering” is more befitting."
+msgstr "Amaçsızca kaçıyor, o yüzden “serseriyle” demek daha uygun."
+
+#. ses: rin1429_sin_0010  (sin)
+#: 凛ルート十四日目-29.ks:28
+msgctxt "page1.0"
+msgid "“Damn[line3]I was so close, and everyone’s getting in my way…!”"
+msgstr "“Kahretsin[line3]Çok yaklaşmıştım, herkes önüme çıkıyor…!”"
+
+#: 凛ルート十四日目-29.ks:30
+msgctxt "page1.1"
+msgid "He pushes the branches aside with one hand and runs while scattering wet dirt."
+msgstr "Bir eliyle dalları iterek, ıslak toprağı savurarak koşuyor."
+
+#: 凛ルート十四日目-29.ks:31
+msgctxt "page1.2"
+msgid "Leaving a trail of blood behind him, Matou Shinji heads to the edge of the forest."
+msgstr "Ardında kan izi bırakarak, Matou Shinji ormanın kenarına doğru ilerliyor."
+
+#: 凛ルート十四日目-29.ks:32
+msgctxt "page1.3"
+msgid "He has not treated the wound he received from Lancer."
+msgstr "Lancer'dan aldığı yarayı tedavi etmedi."
+
+#: 凛ルート十四日目-29.ks:33
+msgctxt "page1.4"
+msgid "He does not feel his right arm anymore."
+msgstr "Sağ kolunu artık hissetmiyor."
+
+#: 凛ルート十四日目-29.ks:34
+msgctxt "page1.5"
+msgid "The wound is inflamed, and his arm will not move, as though dead."
+msgstr "Yara iltihaplanmış ve kolu ölüymüş gibi kımıldamıyor."
+
+#. ses: rin1429_sin_0020  (sin)
+#: 凛ルート十四日目-29.ks:40
+msgctxt "page2.0"
+msgid "“Hah… haa, ha, ah……!”"
+msgstr "“Hah… haa, ha, ah……!”"
+
+#: 凛ルート十四日目-29.ks:45
+msgctxt "page2.1"
+msgid "He must not be able to run with only one arm, as he slips and leans against a tree."
+msgstr "Tek koluyla koşamıyor olmalı ki kayıp bir ağaca yaslanıyor."
+
+#: 凛ルート十四日目-29.ks:46
+msgctxt "page2.2"
+msgid "His dangling right arm is like a piece of trash."
+msgstr "Sarkan sağ kolu bir çöp parçası gibi."
+
+#: 凛ルート十四日目-29.ks:47
+msgctxt "page2.3"
+msgid "As soon as he realizes that a part of his body is a useless piece of trash, Matou Shinji starts laughing."
+msgstr "Vücudunun bir parçasının işe yaramaz bir çöp olduğunu fark eder etmez Matou Shinji gülmeye başlıyor."
+
+#. ses: rin1429_sin_0030  (sin)
+#: 凛ルート十四日目-29.ks:50
+msgctxt "page2.4"
+msgid "“Hah… haha, ahahahaha.”"
+msgstr "“Hah… haha, ahahahaha.”"
+
+#: 凛ルート十四日目-29.ks:52
+msgctxt "page2.5"
+msgid "The laughter comes out like a racking cough."
+msgstr "Kahkaha, boğucu bir öksürük gibi çıkıyor."
+
+#: 凛ルート十四日目-29.ks:61
+msgctxt "page3.0"
+msgid "It hurts."
+msgstr "Acıyor."
+
+#: 凛ルート十四日目-29.ks:64
+msgctxt "page3.1"
+msgid "It must be because of the wound that his body is burning hot."
+msgstr "Vücudunun yanıp tutuşması yaradan olmalı."
+
+#: 凛ルート十四日目-29.ks:65
+msgctxt "page3.2"
+msgid "In a daze, he imagines his wounded arm rotting away. After that, he imagines everyone around him rotting away."
+msgstr "Sersemlik içinde, yaralı kolunun çürüyüp gittiğini hayal ediyor. Ardından etrafındaki herkesin çürüyüp gittiğini hayal ediyor."
+
+#: 凛ルート十四日目-29.ks:67
+msgctxt "page3.3"
+msgid "[if exp=sf.gmature]Not just one of their arms.[else]Not just their arms.[endif]"
+msgstr "[if exp=sf.gmature]Sadece bir kolları değil.[else]Sadece kolları değil.[endif]"
+
+#: 凛ルート十四日目-29.ks:68
+msgctxt "page3.4"
+msgid "[if exp=sf.gmature]He has one arm. All the other idiots should lose both of their arms.[else]He is in this state. All the other idiots should be in an even uglier one.[endif]"
+msgstr "[if exp=sf.gmature]Onun bir kolu var. Diğer bütün aptalların iki kolu da gitmeli.[else]O bu hâlde. Diğer bütün aptallar daha da çirkin bir hâlde olmalı.[endif]"
+
+#. ses: rin1429_sin_0040  (sin)
+#: 凛ルート十四日目-29.ks:73
+msgctxt "page4.0"
+msgid "“Ku[line4]”"
+msgstr "“Ku[line4]”"
+
+#: 凛ルート十四日目-29.ks:75
+msgctxt "page4.1"
+msgid "He can’t stop laughing."
+msgstr "Gülmeyi durduramıyor."
+
+#: 凛ルート十四日目-29.ks:76
+msgctxt "page4.2"
+msgid "With that decision made, the pain becomes bearable."
+msgstr "Bu karara varınca acı katlanılır hâle geliyor."
+
+#: 凛ルート十四日目-29.ks:77
+msgctxt "page4.3"
+msgid "He has a legitimate purpose now."
+msgstr "Artık meşru bir amacı var."
+
+#: 凛ルート十四日目-29.ks:78
+msgctxt "page4.4"
+msgid "The first thing he would do is collect every possible arm."
+msgstr "İlk yapacağı şey, mümkün olan her kolu toplamak."
+
+#: 凛ルート十四日目-29.ks:79
+msgctxt "page4.5"
+msgid "There will be no exceptions."
+msgstr "İstisna olmayacak."
+
+#. ses: rin1429_sin_0050  (sin)
+#: 凛ルート十四日目-29.ks:84
+msgctxt "page5.0"
+msgid "“…Ha, that’s great. I know whose arms I’ll get first.”"
+msgstr "“…Ha, harika. İlk kimin kollarını alacağımı biliyorum.”"
+
+#: 凛ルート十四日目-29.ks:86
+msgctxt "page5.1"
+msgid "The girl that did not become his."
+msgstr "Kendisinin olmayan kız."
+
+#: 凛ルート十四日目-29.ks:87
+msgctxt "page5.2"
+msgid "Since she is his favorite, he cannot allow her to be superior to him."
+msgstr "En sevdiği olduğu için, ondan üstün olmasına izin veremez."
+
+#. ses: rin1429_sin_0060  (sin)
+#: 凛ルート十四日目-29.ks:90
+msgctxt "page5.3"
+msgid "“Yeah, just you wait, Tohsaka. I’ll make you inferior.”"
+msgstr "“Evet, bekle sen Tohsaka. Seni aşağılık yapacağım.”"
+
+#: 凛ルート十四日目-29.ks:92
+msgctxt "page5.4"
+msgid "Laughing, Matou Shinji raises his head."
+msgstr "Gülerek, Matou Shinji başını kaldırıyor."
+
+#. ses: rin1429_sin_0070  (sin)
+#: 凛ルート十四日目-29.ks:101
+msgctxt "page6.0"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 凛ルート十四日目-29.ks:103
+msgctxt "page6.1"
+msgid "When did he appear? His Servant is standing right in front of him."
+msgstr "Ne zaman belirdi? Hizmetkarı tam karşısında duruyor."
+
+#. ses: rin1429_sin_0080  (sin)
+#: 凛ルート十四日目-29.ks:108
+msgctxt "page7.0"
+msgid "“You[line4]”"
+msgstr "“Seni[line4]”"
+
+#: 凛ルート十四日目-29.ks:110
+msgctxt "page7.1"
+msgid "He looks at his Servant in surprise."
+msgstr "Hizmetkarına şaşkınlıkla bakıyor."
+
+#: 凛ルート十四日目-29.ks:111
+msgctxt "page7.2"
+msgid "The golden Servant looks down at Matou Shinji as if looking at livestock."
+msgstr "Altın Hizmetkar, Matou Shinji'ye sanki bir sığıra bakar gibi bakıyor."
+
+#. ses: rin1429_gil_0000  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:114
+msgctxt "page7.3"
+msgid "“You are wounded. That must hurt.”"
+msgstr "“Yaralısın. Çok acıyor olmalı.”"
+
+#: 凛ルート十四日目-29.ks:116
+msgctxt "page7.4"
+msgid "And he says something that he does not mean."
+msgstr "Ve içinden gelmeyen bir şey söylüyor."
+
+#: 凛ルート十四日目-29.ks:120
+msgctxt "page8.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 凛ルート十四日目-29.ks:122
+msgctxt "page8.1"
+msgid "Matou Shinji’s face contorts."
+msgstr "Matou Shinji'nin yüzü buruşuyor."
+
+#: 凛ルート十四日目-29.ks:123
+msgctxt "page8.2"
+msgid "Without realizing the true intention of his Servant, he glares at the man before him."
+msgstr "Hizmetkarının gerçek niyetini fark etmeden, karşısındaki adama öfkeyle bakıyor."
+
+#. ses: rin1429_sin_0090  (sin)
+#: 凛ルート十四日目-29.ks:133
+msgctxt "page9.0"
+msgid "“‘That must hurt’!? Whose fault do you think it is!? I got hit by Lancer because you’re stupid!"
+msgstr "“‘Çok acıyor olmalı’ ha!? Kimin suçu sence!? Sen aptal olduğun için Lancer'a yakalandım!"
+
+#. ses: rin1429_sin_0100  (sin)
+#: 凛ルート十四日目-29.ks:135
+msgctxt "page9.1"
+msgid "Don’t talk shit when you can’t even be my guard dog…!”"
+msgstr "Bekçi köpeğim bile olamıyorsan boktan konuşma…!”"
+
+#: 凛ルート十四日目-29.ks:137
+msgctxt "page9.2"
+msgid "With his head on fire, Matou Shinji insults his Servant."
+msgstr "Kafası ateş gibi yanarak, Matou Shinji Hizmetkarına hakaret ediyor."
+
+#. ses: rin1429_gil_0010  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:140
+msgctxt "page9.3"
+msgid "“[line4]Hm.”"
+msgstr "“[line4]Hm.”"
+
+#: 凛ルート十四日目-29.ks:142
+msgctxt "page9.4"
+msgid "The golden Servant nods,"
+msgstr "Altın Hizmetkar başını sallıyor,"
+
+#: 凛ルート十四日目-29.ks:143
+msgctxt "page9.5"
+msgid "saying “this will do”."
+msgstr "“bu iş görür” dercesine."
+
+#. ses: rin1429_gil_0020  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:148
+msgctxt "page10.0"
+msgid "“So Lancer inflicted that wound of yours, huh? Then it must have been him that released that Master.”"
+msgstr "“Demek o yarayı Lancer açtı. O hâlde o Efendiyi serbest bırakan da o olmalı.”"
+
+#. ses: rin1429_sin_0110  (sin)
+#: 凛ルート十四日目-29.ks:150
+msgctxt "page10.1"
+msgid "“Yeah, Tohsaka ran away because you were such a slowass…! It makes me want to puke, thinking about how I lost her to somebody who was almost dead!”"
+msgstr "“Evet, Tohsaka senin gibi bir yavaş salak yüzünden kaçtı…! Neredeyse ölmüş birine kaybettiğimi düşününce kusasım geliyor!”"
+
+#. ses: rin1429_gil_0030  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:152
+msgctxt "page10.2"
+msgid "“I see. That is too bad.”"
+msgstr "“Anlıyorum. Ne yazık.”"
+
+#. ses: rin1429_sin_0120  (sin)
+#: 凛ルート十四日目-29.ks:158
+msgctxt "page11.0"
+msgid "“…! Why are you so calm!? We can’t obtain the Holy Grail without Tohsaka, right!? Damn, everything’s ruined because of you! Do you understand!? What are we going to[line3]”"
+msgstr "“…! Neden bu kadar sakinsin!? Tohsaka olmadan Kutsal Kaseyi elde edemeyiz, değil mi!? Kahretsin, her şey senin yüzünden mahvoldu! Anlıyor musun!? Şimdi ne yapacağız[line3]”"
+
+#. ses: rin1429_gil_0040  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:160
+msgctxt "page11.1"
+msgid "“Do not worry. Everything is as planned. The Holy Grail can still be created.”"
+msgstr "“Endişelenme. Her şey planlandığı gibi. Kutsal Kase hâlâ yaratılabilir.”"
+
+#: 凛ルート十四日目-29.ks:162
+msgctxt "page11.2"
+msgid "The Servant’s voice contains no emotion."
+msgstr "Hizmetkarın sesinde hiçbir duygu yok."
+
+#: 凛ルート十四日目-29.ks:163
+msgctxt "page11.3"
+msgid "Matou Shinji does not realize that the red eyes aren’t looking at him."
+msgstr "Matou Shinji, o kırmızı gözlerin kendisine bakmadığını fark etmiyor."
+
+#. ses: rin1429_sin_0130  (sin)
+#: 凛ルート十四日目-29.ks:169
+msgctxt "page12.0"
+msgid "“How!? Kotomine said that even if we have the Holy Grail, we can’t make it if there’s no vessel! That kid’s heart is not enough. That won’t turn into a Holy Grail unless we connect it to a Magic Circuit, right…!?”"
+msgstr "“Nasıl!? Kotomine, Kutsal Kase elimizde olsa bile bir kap yoksa yapamayacağımızı söyledi! O çocuğun kalbi yetmez. Bir Büyü Devresine bağlamazsak Kutsal Kaseye dönüşmez, değil mi…!?”"
+
+#: 凛ルート十四日目-29.ks:171
+msgctxt "page12.1"
+msgid "Matou Shinji walks up to his Servant and scolds him for his stupidity."
+msgstr "Matou Shinji Hizmetkarına yaklaşıp aptallığı yüzünden onu azarlıyor."
+
+#: 凛ルート十四日目-29.ks:172
+msgctxt "page12.2"
+msgid "The golden Servant nods and…"
+msgstr "Altın Hizmetkar başını sallıyor ve…"
+
+#. ses: rin1429_gil_0050  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:177
+msgctxt "page13.0"
+msgid "“There is no problem."
+msgstr "“Sorun yok."
+
+#. ses: rin1429_gil_0060  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:179
+msgctxt "page13.1"
+msgid "There is another Master here that can be a vessel.”"
+msgstr "Burada kap olabilecek başka bir Efendi var.”"
+
+#: 凛ルート十四日目-29.ks:181
+msgctxt "page13.2"
+msgid "…He thrusts his arm."
+msgstr "…Kolunu ileri uzatıyor."
+
+#: 凛ルート十四日目-29.ks:193
+msgctxt "page14.0"
+msgid "A piercing sound."
+msgstr "Delici bir ses."
+
+#: 凛ルート十四日目-29.ks:194
+msgctxt "page14.1"
+msgid "Matou Shinji never finds out what the sound is."
+msgstr "Matou Shinji o sesin ne olduğunu hiçbir zaman öğrenemeyecek."
+
+#. ses: rin1429_sin_0140  (sin)
+#: 凛ルート十四日目-29.ks:199
+msgctxt "page15.0"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 凛ルート十四日目-29.ks:201
+msgctxt "page15.1"
+msgid "But he feels something funny in his stomach."
+msgstr "Ama midesinde tuhaf bir şey hissediyor."
+
+#: 凛ルート十四日目-29.ks:202
+msgctxt "page15.2"
+msgid "Looking down, he sees his Servant’s arm there."
+msgstr "Aşağı bakıyor ve Hizmetkarının kolunu orada görüyor."
+
+#: 凛ルート十四日目-29.ks:203
+msgctxt "page15.3"
+msgid "The fist is inside his body."
+msgstr "Yumruk vücudunun içinde."
+
+#: 凛ルート十四日目-29.ks:204
+msgctxt "page15.4"
+msgid "There is neither pain nor blood."
+msgstr "Ne acı var ne kan."
+
+#: 凛ルート十四日目-29.ks:205
+msgctxt "page15.5"
+msgid "The Servant’s arm is in his body, like the absurd spiritual operation he saw before."
+msgstr "Hizmetkarın kolu, daha önce gördüğü o saçma ruhsal ameliyat gibi vücudunun içinde."
+
+#. ses: rin1429_gil_0070  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:210
+msgctxt "page16.0"
+msgid "“You want the Holy Grail, right? Then I shall give it to you. If you want it so much, do not let go of it.”"
+msgstr "“Kutsal Kaseyi istiyorsun, değil mi? O hâlde sana vereceğim. Bu kadar istiyorsan sakın bırakma.”"
+
+#. ses: rin1429_sin_0150  (sin)
+#: 凛ルート十四日目-29.ks:213
+msgctxt "page16.1"
+msgid "“Ah[line3]Ah, ah?”"
+msgstr "“Ah[line3]Ah, ah?”"
+
+#: 凛ルート十四日目-29.ks:215
+msgctxt "page16.2"
+msgid "His blood vessels expand."
+msgstr "Damarları genişliyor."
+
+#: 凛ルート十四日目-29.ks:217
+msgctxt "page16.3"
+msgid "After feeling the sensation of [if exp=sf.gmature]billions of worms, squirming through his body and trying to get out[else]the foreign substance squirming through his body[endif]…"
+msgstr "[if exp=sf.gmature]Milyarlarca solucanın vücudunda kıvrılıp dışarı çıkmaya çalıştığı[else]Yabancı bir maddenin vücudunda kıvrıldığı[endif] hissini duyduktan sonra…"
+
+#. ses: rin1429_sin_0160  (sin)
+#: 凛ルート十四日目-29.ks:220
+msgctxt "page16.4"
+msgid "“Gi[line4]Gi, gi?”"
+msgstr "“Gi[line4]Gi, gi?”"
+
+#: 凛ルート十四日目-29.ks:222
+msgctxt "page16.5"
+msgid "He becomes something that is not Matou Shinji."
+msgstr "Matou Shinji olmayan bir şeye dönüşüyor."
+
+#. ses: rin1429_sin_0170  (sin)
+#: 凛ルート十四日目-29.ks:244
+msgctxt "page17.0"
+msgid "“Gya[line4]gi, bia, ah, ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh…………………!!!!!”"
+msgstr "“Gya[line4]gi, bia, ah, ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh…………………!!!!!”"
+
+#: 凛ルート十四日目-29.ks:250
+msgctxt "page18.0"
+msgid "It convulses."
+msgstr "Seğiriyor."
+
+#: 凛ルート十四日目-29.ks:258
+msgctxt "page18.1"
+msgid "The swollen object is literally a lump of meat."
+msgstr "Şişen nesne tam anlamıyla bir et yığını."
+
+#: 凛ルート十四日目-29.ks:259
+msgctxt "page18.2"
+msgid "There is no shape to it."
+msgstr "Hiçbir biçimi yok."
+
+#: 凛ルート十四日目-29.ks:260
+msgctxt "page18.3"
+msgid "It is composed of exposed meat and blood vessels, quickly forming meat, and quickly decaying meat."
+msgstr "Açıkta kalmış et ve damarlardan, hızla oluşan etten ve hızla çürüyen etten oluşuyor."
+
+#. ses: rin1429_sin_0180  (sin)
+#: 凛ルート十四日目-29.ks:266
+msgctxt "page19.0"
+msgid "“I[line4]It hurts, it hurts, it hurts, it hurts, it’s growing, it’s growing, help, help, help, stop[line4]”"
+msgstr "“A[line4]Acıyor, acıyor, acıyor, acıyor, büyüyor, büyüyor, yardım, yardım, yardım, durdurun[line4]”"
+
+#: 凛ルート十四日目-29.ks:274
+msgctxt "page19.1"
+msgid "Unable to bear the pain of the repeating growth and decay and the sensation of “something” wriggling inside of him, he loses his sanity."
+msgstr "Tekrarlanan büyüme ve çürümenin acısına ve içinde “bir şeyin” kıpırdanma hissine dayanamayarak aklını yitiriyor."
+
+#: 凛ルート十四日目-29.ks:276
+msgctxt "page19.2"
+msgid "After watching it, the Servant lets him go as if nothing has happened."
+msgstr "Bunu izledikten sonra Hizmetkar, hiçbir şey olmamış gibi onu bırakıyor."
+
+#. ses: rin1429_gil_0080  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:287
+msgctxt "page20.0"
+msgid "“[line3]This is ugly. A powerful magus should not change form, but I guess it cannot be helped.”"
+msgstr "“[line3]Çirkin. Güçlü bir büyücü biçim değiştirmemeli ama sanırım elden bir şey gelmez.”"
+
+#: 凛ルート十四日目-29.ks:290
+msgctxt "page20.1"
+msgid "A chain comes down."
+msgstr "Bir zincir iniyor."
+
+#: 凛ルート十四日目-29.ks:291
+msgctxt "page20.2"
+msgid "Descending from the sky, heaven’s chains bind the writhing mass of flesh."
+msgstr "Gökten inen cennet zincirleri, kıvranan et kütlesini bağlıyor."
+
+#: 凛ルート十四日目-29.ks:295
+msgctxt "page21.0"
+msgid "The balance of expansion and decay is about the same right now, but the Holy Grail should figure out its master soon enough."
+msgstr "Genişleme ile çürümenin dengesi şu an hemen hemen aynı ama Kutsal Kase efendisini yakında kavrayacaktır."
+
+#: 凛ルート十四日目-29.ks:296
+msgctxt "page21.1"
+msgid "Expansion should overwhelm the decay by then."
+msgstr "O zamana kadar genişleme çürümeyi bastırmış olmalı."
+
+#: 凛ルート十四日目-29.ks:298
+msgctxt "page21.2"
+msgid "His Holy Grail should be completed in no time."
+msgstr "Kutsal Kasesi çok kısa sürede tamamlanacaktır."
+
+#. ses: rin1429_gil_0090  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:303
+msgctxt "page22.0"
+msgid "“Ugly things are tastier."
+msgstr "“Çirkin şeyler daha lezzetlidir."
+
+#. ses: rin1429_gil_0100  (Gilgamesh)
+#: 凛ルート十四日目-29.ks:305
+msgctxt "page22.1"
+msgid "Most of all[line3]you shall spit out suitable mud, Shinji.”"
+msgstr "Hepsinden önemlisi[line3]uygun çamuru kusacaksın, Shinji.”"
+
+#: 凛ルート十四日目-29.ks:307
+msgctxt "page22.2"
+msgid "The Servant laughs."
+msgstr "Hizmetkar gülüyor."
+
+#: 凛ルート十四日目-29.ks:309
+msgctxt "page22.3"
+msgid "And beside him…"
+msgstr "Ve yanında…"
+
+#: 凛ルート十四日目-29.ks:310
+msgctxt "page22.4"
+msgid "The piece of meat repeats “help me” in a voice that is no longer human."
+msgstr "Et parçası, artık insana ait olmayan bir sesle “yardım edin bana” diye tekrarlıyor."
+

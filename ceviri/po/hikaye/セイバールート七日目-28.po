@@ -1,0 +1,379 @@
+# Fate/stay night Realta Nua - セイバールート七日目-28.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート七日目-28.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート七日目-28.ks:12
+msgctxt "page0.0"
+msgid "I get back to the house."
+msgstr "Eve dönüyorum."
+
+#: セイバールート七日目-28.ks:14
+msgctxt "page0.1"
+msgid "I decide not to mention that I met Illya."
+msgstr "Illya'yla karşılaştığımı söylememeye karar veriyorum."
+
+#: セイバールート七日目-28.ks:15
+msgctxt "page0.2"
+msgid "I know it’s something that I should tell her about right away, but I still don’t want to tell her about it."
+msgstr "Hemen söylemem gereken bir şey olduğunu biliyorum ama yine de söylemek istemiyorum."
+
+#: セイバールート七日目-28.ks:18
+msgctxt "page1.0"
+msgid "The Illya I met at the park wasn’t a Master."
+msgstr "Parkta karşılaştığım Illya bir Efendi değildi."
+
+#: セイバールート七日目-28.ks:19
+msgctxt "page1.1"
+msgid "I talked with Illya about trifling matters and we parted in a trifling manner as well."
+msgstr "Illya'yla ufak tefek şeyler hakkında konuştum ve ufak tefek bir şekilde ayrıldık."
+
+#: セイバールート七日目-28.ks:20
+msgctxt "page1.2"
+msgid "So I’m hesitant to tell others about what happened today."
+msgstr "Bu yüzden bugün olanları başkalarına anlatmakta tereddüt ediyorum."
+
+#: セイバールート七日目-28.ks:21
+msgctxt "page1.3"
+msgid "…I feel guilty since it’s like I’m hiding something from them, but I don’t want to think of the Illya I met today as my enemy."
+msgstr "…Onlardan bir şey saklıyormuş gibi olduğum için kendimi suçlu hissediyorum ama bugün karşılaştığım Illya'yı düşmanım olarak düşünmek istemiyorum."
+
+#: セイバールート七日目-28.ks:30
+msgctxt "page2.0"
+msgid "After eating lunch with Saber, we continue to train at the dojo. And before I know it, it’s time for dinner already."
+msgstr "Saber'la öğle yemeği yedikten sonra dojoda antrenmana devam ediyoruz. Ve ben fark etmeden akşam yemeği vakti geliyor."
+
+#: セイバールート七日目-28.ks:31
+msgctxt "page2.1"
+msgid "I rest my tired body and take a bath to wash my sweat off."
+msgstr "Yorgun bedenimi dinlendirip terimi yıkamak için banyo yapıyorum."
+
+#: セイバールート七日目-28.ks:32
+msgctxt "page2.2"
+msgid "And when I go to the living room, dinner is prepared."
+msgstr "Ve oturma odasına gittiğimde akşam yemeği hazır."
+
+#: セイバールート七日目-28.ks:35
+msgctxt "page3.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート七日目-28.ks:36
+msgctxt "page3.1"
+msgid "I’m a bit moved."
+msgstr "Biraz duygulanıyorum."
+
+#: セイバールート七日目-28.ks:37
+msgctxt "page3.2"
+msgid "It’s nice having dinner ready without me doing anything when I come out of the bath."
+msgstr "Banyodan çıkınca hiçbir şey yapmadan yemeğin hazır olması güzel."
+
+#. ses: sav0728_rin_0000  (Rin)
+#: セイバールート七日目-28.ks:42
+msgctxt "page4.0"
+msgid "“Emiya-kun, it’s dinnertime[line2]what are you doing standing there like an idiot?[if exp=sf.gtext!='realta'] Is it dementia?[endif]”"
+msgstr "“Emiya-kun, yemek zamanı[line2]orada aptal gibi durup ne yapıyorsun?[if exp=sf.gtext!='realta'] Bunama mı?[endif]”"
+
+#: セイバールート七日目-28.ks:43
+msgctxt "page4.1"
+msgid "But."
+msgstr "Ama."
+
+#: セイバールート七日目-28.ks:44
+msgctxt "page4.2"
+msgid "Why does she have to say something that totally destroys the moment?"
+msgstr "Neden anı tamamen mahveden bir şey söylemek zorunda?"
+
+#. ses: sav0728_shi_0000  (Shirou)
+#: セイバールート七日目-28.ks:48
+msgctxt "page5.0"
+msgid "“Nothing. Dinner, right? I’ll eat it gratefully. Where’s Saber?”"
+msgstr "“Hiçbir şey. Yemek, değil mi? Minnetle yiyeceğim. Saber nerede?”"
+
+#. ses: sav0728_tig_0000  (Taiga)
+#: セイバールート七日目-28.ks:51
+msgctxt "page5.1"
+msgid "“Mn? I guess Saber-san went to Shirou’s room. Didn’t you see her? That’s weird, she was here until a second ago.”"
+msgstr "“Mn? Saber-san sanırım Shirou'nun odasına gitti. Görmedin mi? Tuhaf, bir saniye öncesine kadar buradaydı.”"
+
+#. ses: sav0728_rin_0010  (Rin)
+#: セイバールート七日目-28.ks:56
+msgctxt "page6.0"
+msgid "“Maybe you two missed each other since this place is as complicated as a hotel. All right, I’ll go get Saber, so you should go to the bathroom again. Your hair isn’t completely dry yet.”"
+msgstr "“Burası otel kadar karışık olduğu için belki birbirinizi kaçırdınız. Tamam, Saber'ı ben getireyim, sen tekrar banyoya git. Saçların henüz tam kurumamış.”"
+
+#. ses: sav0728_shi_0010  (Shirou)
+#: セイバールート七日目-28.ks:60
+msgctxt "page7.0"
+msgid "“Oh, you’re right. Sorry, then I’ll leave Saber to you.”"
+msgstr "“Ah, haklısın. Kusura bakma, o zaman Saber'ı sana bırakıyorum.”"
+
+#: セイバールート七日目-28.ks:62
+msgctxt "page7.1"
+msgid "I wave my hand to Tohsaka and return to the hallway."
+msgstr "Tohsaka'ya el sallayıp koridora dönüyorum."
+
+#: セイバールート七日目-28.ks:70
+msgctxt "page8.0"
+msgid "As Tohsaka said, the Emiya house has many paths because of the aimless reconstruction."
+msgstr "Tohsaka'nın dediği gibi, Emiya evi amaçsız yeniden inşa yüzünden birçok yola sahip."
+
+#: セイバールート七日目-28.ks:71
+msgctxt "page8.1"
+msgid "The worst one is the route to the bathroom, and it really is like a hotel because you can get there from my room or from the living room."
+msgstr "En kötüsü banyoya giden yol, odamdan ya da oturma odasından gidilebildiği için gerçekten otel gibi."
+
+#: セイバールート七日目-28.ks:75
+msgctxt "page9.0"
+msgid "I enter the bathroom."
+msgstr "Banyoya giriyorum."
+
+#: セイバールート七日目-28.ks:76
+msgctxt "page9.1"
+msgid "I don’t like hair driers, so I’ll use the towel I used before."
+msgstr "Saç kurutma makinesinden hoşlanmam, o yüzden daha önce kullandığım havluyu kullanacağım."
+
+#: セイバールート七日目-28.ks:82
+msgctxt "page9.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート七日目-28.ks:88
+msgctxt "page9.3"
+msgid "In an instant."
+msgstr "Bir anda."
+
+#: セイバールート七日目-28.ks:89
+msgctxt "page9.4"
+msgid "I forget everything that happened today."
+msgstr "Bugün olan her şeyi unutuyorum."
+
+#. ses: sav0728_sav_0000  (sav)
+#: セイバールート七日目-28.ks:98
+msgctxt "page10.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#: セイバールート七日目-28.ks:101
+msgctxt "page10.1"
+msgid "I hear a voice."
+msgstr "Bir ses duyuyorum."
+
+#: セイバールート七日目-28.ks:102
+msgctxt "page10.2"
+msgid "The figure in front of me is saying something."
+msgstr "Önümdeki figür bir şey söylüyor."
+
+#. ses: sav0728_sav_0010  (sav)
+#: セイバールート七日目-28.ks:107
+msgctxt "page11.0"
+msgid "“It seems you are here to take a bath again, but I am using it at the moment. It would be helpful if you could reserve yourself for now.”"
+msgstr "“Görünüşe göre yine banyo yapmaya gelmişsin ama şu an ben kullanıyorum. Şimdilik kendini tutarsan işime yarar.”"
+
+#: セイバールート七日目-28.ks:110
+msgctxt "page11.1"
+msgid "She says so without hesitation."
+msgstr "Bunu tereddütsüz söylüyor."
+
+#. ses: sav0728_shi_0020  (Shirou)
+#: セイバールート七日目-28.ks:115
+msgctxt "page12.0"
+msgid "“Uh, uh, auh, ah.”"
+msgstr "“E, e, aa, ah.”"
+
+#: セイバールート七日目-28.ks:116
+msgctxt "page12.1"
+msgid "I have to explain."
+msgstr "Açıklamam gerek."
+
+#: セイバールート七日目-28.ks:117
+msgctxt "page12.2"
+msgid "[if exp=sf.gtext!='realta']I know [endif]I have to explain to her that this is an accident, but my head is totally blank."
+msgstr "Bunun bir kaza olduğunu ona açıklamam gerek[if exp=sf.gtext!='realta'], biliyorum[endif] ama kafam tamamen boş."
+
+#: セイバールート七日目-28.ks:118
+msgctxt "page12.3"
+msgid "After all, this had enough impact to make me forget everything that happened today."
+msgstr "Sonuçta bunun etkisi, bugün olan her şeyi unutturacak kadar büyüktü."
+
+#. ses: sav0728_shi_0030  (Shirou)
+#: セイバールート七日目-28.ks:122
+msgctxt "page13.0"
+msgid "“S, s-s, s-s-s-s-s-s-”"
+msgstr "“S, s-s, s-s-s-s-s-s-”"
+
+#. ses: sav0728_sav_0020  (sav)
+#: セイバールート七日目-28.ks:124
+msgctxt "page13.1"
+msgid "“Shirou, have you been in the bath too long? Even your ears are red. If you would like to cool down, you should go to the porch.”"
+msgstr "“Shirou, banyoda fazla mı kaldın? Kulakların bile kırmızı. Serinlemek istersen verandaya çıkmalısın.”"
+
+#. ses: sav0728_shi_0040  (Shirou)
+#: セイバールート七日目-28.ks:126
+msgctxt "page13.2"
+msgid "“Uh, yeah, I’ll do so. But I have to apologize first.”"
+msgstr "“Ee, evet, çıkacağım. Ama önce özür dilemem gerek.”"
+
+#: セイバールート七日目-28.ks:130
+msgctxt "page14.0"
+msgid "I look away from Saber and calm my pounding heart."
+msgstr "Saber'dan bakışlarımı çevirip çarpan kalbimi sakinleştiriyorum."
+
+#. ses: sav0728_shi_0050  (Shirou)
+#: セイバールート七日目-28.ks:134
+msgctxt "page15.0"
+msgid "“This was an accident. [if exp=sf.gecchi]I wasn’t trying to look at your naked body. [endif]No, I can’t ask you to forgive me from the moment we met like this, so you can get angry at me.”"
+msgstr "“Bu bir kazaydı. [if exp=sf.gecchi]Çıplak bedenine bakmaya çalışmıyordum. [endif]Hayır, tanıştığımız andan beri böyle olunca beni affetmeni isteyemem, bana kızabilirsin.”"
+
+#: セイバールート七日目-28.ks:135
+msgctxt "page15.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート七日目-28.ks:136
+msgctxt "page15.2"
+msgid "I say so while trying to look down and calming myself the best I can."
+msgstr "Bunu aşağı bakarak ve elimden geldiğince kendimi sakinleştirerek söylüyorum."
+
+#: セイバールート七日目-28.ks:139
+msgctxt "page16.0"
+msgid "Saber thinks for a while."
+msgstr "Saber bir süre düşünüyor."
+
+#. ses: sav0728_sav_0030  (sav)
+#: セイバールート七日目-28.ks:141
+msgctxt "page16.1"
+msgid "“Shirou, please raise your head.”"
+msgstr "“Shirou, lütfen başını kaldır.”"
+
+#: セイバールート七日目-28.ks:144
+msgctxt "page16.2"
+msgid "She says in her usual manner."
+msgstr "Her zamanki tavrıyla söylüyor."
+
+#. ses: sav0728_shi_0060  (Shirou)
+#: セイバールート七日目-28.ks:149
+msgctxt "page17.0"
+msgid "“Uh… yeah.”"
+msgstr "“Ee… evet.”"
+
+#: セイバールート七日目-28.ks:150
+msgctxt "page17.1"
+msgid "I raise my head as she tells me to."
+msgstr "Söylediği gibi başımı kaldırıyorum."
+
+#. ses: sav0728_shi_0070  (Shirou)
+#: セイバールート七日目-28.ks:158
+msgctxt "page17.2"
+msgid "“Wait, why are you still like that…!?”"
+msgstr "“Dur, neden hâlâ öyle duruyorsun…!?”"
+
+#: セイバールート七日目-28.ks:161
+msgctxt "page17.3"
+msgid "In front of me is Saber, still as she was before."
+msgstr "Önümde Saber, hâlâ önceki hâlinde duruyor."
+
+#. ses: sav0728_sav_0040  (sav)
+#: セイバールート七日目-28.ks:166
+msgctxt "page18.0"
+msgid "“It is nothing you should apologize for. I would like to say that there is nothing you should be worried about just from seeing something like [if exp=sf.gecchi]my bare body[else]this[endif].”"
+msgstr "“Özür dilemen gereken bir şey değil. [if exp=sf.gecchi]Çıplak bedenimi[else]Bunu[endif] görmek gibi bir şeyden dolayı endişelenmen gereken bir şey olmadığını söylemek isterim.”"
+
+#. ses: sav0728_shi_0080  (Shirou)
+#: セイバールート七日目-28.ks:170
+msgctxt "page19.0"
+msgid "“Ah[line2]huh?”"
+msgstr "“Ah[line2]ha?”"
+
+#. ses: sav0728_sav_0050  (sav)
+#: セイバールート七日目-28.ks:172
+msgctxt "page19.1"
+msgid "“I have told you before. The Servant’s gender is meaningless."
+msgstr "“Sana daha önce söylemiştim. Hizmetkarın cinsiyeti anlamsız."
+
+#. ses: sav0728_sav_0060  (sav)
+#: セイバールート七日目-28.ks:174
+msgctxt "page19.2"
+msgid "It seems you are in a panic because you saw my body[if exp=sf.gecchi] as a woman[endif], but I am a Servant before I am a woman. So I believe such consideration is unnecessary.”"
+msgstr "Bedenimi[if exp=sf.gecchi] bir kadın olarak[endif] gördüğün için paniğe kapılmış görünüyorsun ama ben kadın olmadan önce bir Hizmetkarım. Bu yüzden böyle bir düşünceliliğe gerek olmadığına inanıyorum.”"
+
+#. ses: sav0728_shi_0090  (Shirou)
+#: セイバールート七日目-28.ks:178
+msgctxt "page20.0"
+msgid "“Wha[line2]?”"
+msgstr "“Ne[line2]?”"
+
+#: セイバールート七日目-28.ks:179
+msgctxt "page20.1"
+msgid "What is she saying?"
+msgstr "Ne diyor bu?"
+
+#: セイバールート七日目-28.ks:180
+msgctxt "page20.2"
+msgid "No, even if Saber herself says that, it doesn’t change the fact that she’s [if exp=sf.gecchi]really feminine[else]a girl[endif]."
+msgstr "Hayır, Saber kendisi öyle dese bile [if exp=sf.gecchi]çok kadınsı[else]bir kız[endif] olduğu gerçeği değişmiyor."
+
+#: セイバールート七日目-28.ks:181
+msgctxt "page20.3"
+msgid "…Or could it be?"
+msgstr "…Yoksa mı?"
+
+#: セイバールート七日目-28.ks:182
+msgctxt "page20.4"
+msgid "I have an idea, but is it true…?"
+msgstr "Bir fikrim var ama doğru mu…?"
+
+#. ses: sav0728_shi_0100  (Shirou)
+#: セイバールート七日目-28.ks:186
+msgctxt "page21.0"
+msgid "“…I’ll ask, but don’t tell me you’re not embarrassed by people seeing [if exp=sf.gecchi]your body[else]you changing[endif].”"
+msgstr "“…Soracağım ama insanların [if exp=sf.gecchi]bedenini[else]üstünü değiştirirken seni[endif] görmesinden utanmadığını söyleme.”"
+
+#. ses: sav0728_sav_0070  (sav)
+#: セイバールート七日目-28.ks:188
+msgctxt "page21.1"
+msgid "“…? Why would I need to be embarrassed?”"
+msgstr "“…? Neden utanmam gereksin?”"
+
+#: セイバールート七日目-28.ks:189
+msgctxt "page21.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート七日目-28.ks:190
+msgctxt "page21.3"
+msgid "I thought so."
+msgstr "Öyle düşünmüştüm."
+
+#: セイバールート七日目-28.ks:191
+msgctxt "page21.4"
+msgid "…But even if she doesn’t care, I’ll definitely go insane."
+msgstr "…Ama o umursamasa bile ben kesinlikle çıldırırım."
+
+#. ses: sav0728_shi_0110  (Shirou)
+#: セイバールート七日目-28.ks:195
+msgctxt "page22.0"
+msgid "“…I’m sorry. Anyways, I’m going to apologize. If anything like this happens again, you can do what you want with me.”"
+msgstr "“…Üzgünüm. Neyse, özür dileyeceğim. Böyle bir şey tekrar olursa bana istediğini yapabilirsin.”"
+
+#: セイバールート七日目-28.ks:197
+msgctxt "page22.1"
+msgid "I turn around 180 degrees and exit the dressing room awkwardly."
+msgstr "180 derece dönüp soyunma odasından beceriksizce çıkıyorum."
+
+#: セイバールート七日目-28.ks:201
+msgctxt "page23.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート七日目-28.ks:202
+msgctxt "page23.1"
+msgid "Saber looks at me in her usual manner until I disappear."
+msgstr "Saber ben kayboluncaya kadar her zamanki tavrıyla bana bakıyor."
+

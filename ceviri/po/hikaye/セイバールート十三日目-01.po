@@ -1,0 +1,399 @@
+# Fate/stay night Realta Nua - セイバールート十三日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十三日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十三日目-01.ks:9
+msgctxt "page0.0"
+msgid "[line2]I’ll let Saber take care of Caster."
+msgstr "[line2]Caster’la ilgilenmesi için Saber’ı göndereceğim."
+
+#: セイバールート十三日目-01.ks:11
+msgctxt "page0.1"
+msgid "There are no Servants left that can beat Saber. And most importantly, Saber has a huge advantage over Caster."
+msgstr "Saber’ı yenebilecek Hizmetkar kalmadı. Ve en önemlisi, Saber’ın Caster’a karşı büyük bir üstünlüğü var."
+
+#: セイバールート十三日目-01.ks:12
+msgctxt "page0.2"
+msgid "Saber has strong magic resistance, so she is the ultimate natural enemy of Caster, a magus."
+msgstr "Saber güçlü bir büyü direncine sahip, yani bir büyücü olan Caster’ın en büyük doğal düşmanı."
+
+#. ses: sav1301_shi_0000  (Shirou)
+#: セイバールート十三日目-01.ks:16
+msgctxt "page1.0"
+msgid "“Saber, can you go?”"
+msgstr "“Saber, gidebilir misin?”"
+
+#. ses: sav1301_sav_0000  (sav)
+#: セイバールート十三日目-01.ks:19
+msgctxt "page1.1"
+msgid "“Yes. I should go alone if it is Caster."
+msgstr "“Evet. Karşıdaki Caster ise tek başıma gitmeliyim."
+
+#. ses: sav1301_sav_0010  (sav)
+#: セイバールート十三日目-01.ks:21
+msgctxt "page1.2"
+msgid "Your judgment is correct.”"
+msgstr "Kararın doğru.”"
+
+#. ses: sav1301_shi_0010  (Shirou)
+#: セイバールート十三日目-01.ks:23
+msgctxt "page1.3"
+msgid "“[line2]All right. We’ll defend this place. You can concentrate on beating Caster.”"
+msgstr "“[line2]Tamam. Biz burayı savunacağız. Sen Caster’ı yenmeye odaklanabilirsin.”"
+
+#: セイバールート十三日目-01.ks:57
+msgctxt "page2.0"
+msgid "[line2]I hear a strange sound."
+msgstr "[line2]Garip bir ses duyuyorum."
+
+#: セイバールート十三日目-01.ks:58
+msgctxt "page2.1"
+msgid "Is it the sound of Saber slashing away Caster’s familiars in the hallway?"
+msgstr "Koridorda Saber’ın Caster’ın Yoldaşlarını biçme sesi mi bu?"
+
+#. ses: sav1301_rin_0000  (Rin)
+#: セイバールート十三日目-01.ks:63
+msgctxt "page3.0"
+msgid "“…They’re increasing. Twenty, thirty, forty[line2]hey, even if they’re weak, that’s too many…”"
+msgstr "“…Çoğalıyorlar. Yirmi, otuz, kırk[line2]hey, zayıf olsalar bile bu kadarı fazla…”"
+
+#. ses: sav1301_iri_0000  (Illya)
+#: セイバールート十三日目-01.ks:68
+msgctxt "page4.0"
+msgid "“It’s no problem at all. There’s no way some fake dragon warrior will be able to beat the incarnation of the dragon. Even a hundred of them would be no match for Saber.”"
+msgstr "“Hiç sorun değil. Sahte bir ejderha savaşçısının, ejderhanın vücut bulmuş hâlini yenmesine imkân yok. Yüz tanesi bile Saber’a denk olamaz.”"
+
+#: セイバールート十三日目-01.ks:76
+msgctxt "page5.0"
+msgid "…The sound moves off into the distance."
+msgstr "…Ses uzaklaşıyor."
+
+#: セイバールート十三日目-01.ks:77
+msgctxt "page5.1"
+msgid "Perhaps they were slashed away by Saber, but the presence around this place is lessening."
+msgstr "Belki de Saber tarafından biçilmişlerdir, ama buranın etrafındaki varlıklar azalıyor."
+
+#: セイバールート十三日目-01.ks:80
+msgctxt "page6.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-01.ks:82
+msgctxt "page6.1"
+msgid "As Illya said, it seems Caster’s familiars can’t stop Saber."
+msgstr "Illya’nın dediği gibi, görünüşe göre Caster’ın Yoldaşları Saber’ı durduramıyor."
+
+#: セイバールート十三日目-01.ks:83
+msgctxt "page6.2"
+msgid "They must not be entering the living room because they have their hands full with Saber."
+msgstr "Saber’la başa çıkmakla meşgul oldukları için oturma odasına giremiyor olmalılar."
+
+#. ses: sav1301_iri_0010  (Illya)
+#: セイバールート十三日目-01.ks:88
+msgctxt "page7.0"
+msgid "“[line2]Just like her. Saber found Caster."
+msgstr "“[line2]Tam ondan beklendiği gibi. Saber, Caster’ı buldu."
+
+#. ses: sav1301_iri_0020  (Illya)
+#: セイバールート十三日目-01.ks:90
+msgctxt "page7.1"
+msgid "Caster’s quickly gathering all her familiars back to her, but I guess this is it.”"
+msgstr "Caster hızla tüm Yoldaşlarını yanına geri topluyor ama sanırım bu iş bitti.”"
+
+#: セイバールート十三日目-01.ks:93
+msgctxt "page8.0"
+msgid "If Illya’s words are true, the battle will end soon."
+msgstr "Illya’nın sözleri doğruysa, savaş yakında bitecek."
+
+#: セイバールート十三日目-01.ks:94
+msgctxt "page8.1"
+msgid "Saber won’t lose in a one-on-one fight."
+msgstr "Saber bire bir bir dövüşte yenilmez."
+
+#: セイバールート十三日目-01.ks:95
+msgctxt "page8.2"
+msgid "As Saber has no need to protect us, she should slash Caster away easily."
+msgstr "Saber’ın bizi korumasına gerek olmadığına göre Caster’ı kolayca biçip geçecektir."
+
+#. ses: sav1301_rin_0010  (Rin)
+#: セイバールート十三日目-01.ks:103
+msgctxt "page9.0"
+msgid "“You look depressed. You seem unhappy even though this battle’s almost at an end.”"
+msgstr "“Moralin bozuk görünüyor. Savaş neredeyse bitmek üzere olmasına rağmen mutsuz gibisin.”"
+
+#. ses: sav1301_shi_0020  (Shirou)
+#: セイバールート十三日目-01.ks:105
+msgctxt "page9.1"
+msgid "“You too, Tohsaka. You look like you don’t like this.”"
+msgstr "“Sen de öyle, Tohsaka. Bu durumdan hiç hoşlanmamış gibisin.”"
+
+#. ses: sav1301_rin_0020  (Rin)
+#: セイバールート十三日目-01.ks:110
+msgctxt "page10.0"
+msgid "“Yeah. …Everything’s going too well."
+msgstr "“Evet. …Her şey fazlasıyla yolunda gidiyor."
+
+#. ses: sav1301_rin_0030  (Rin)
+#: セイバールート十三日目-01.ks:112
+msgctxt "page10.1"
+msgid "Even if Saber is much stronger than Caster expected, I wonder if Caster would come and attack us without a backup plan.”"
+msgstr "Saber, Caster’ın beklediğinden çok daha güçlü olsa bile, Caster bir yedek planı olmadan gelip bize saldırır mıydı acaba?”"
+
+#: セイバールート十三日目-01.ks:115
+msgctxt "page11.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-01.ks:117
+msgctxt "page11.1"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: セイバールート十三日目-01.ks:118
+msgctxt "page11.2"
+msgid "Caster came to this mansion willingly."
+msgstr "Caster bu konağa kendi isteğiyle geldi."
+
+#: セイバールート十三日目-01.ks:119
+msgctxt "page11.3"
+msgid "If Caster knew a Master was here, Caster should also know which Servant is here."
+msgstr "Caster burada bir Efendi olduğunu biliyorsa, hangi Hizmetkarın burada olduğunu da biliyor olmalı."
+
+#: セイバールート十三日目-01.ks:120
+msgctxt "page11.4"
+msgid "Saber, her natural enemy, is here."
+msgstr "Doğal düşmanı olan Saber burada."
+
+#: セイバールート十三日目-01.ks:121
+msgctxt "page11.5"
+msgid "…If Caster comes to attack here in spite of that, that would mean[line2]"
+msgstr "…Eğer Caster buna rağmen buraya saldırmaya geliyorsa, bu demek olur ki[line2]"
+
+#. ses: sav1301_shi_0030  (Shirou)
+#: セイバールート十三日目-01.ks:129
+msgctxt "page12.0"
+msgid "“The sound stopped… Illya, what happened to Caster’s presence?”"
+msgstr "“Ses kesildi… Illya, Caster’ın varlığına ne oldu?”"
+
+#. ses: sav1301_iri_0030  (Illya)
+#: セイバールート十三日目-01.ks:132
+msgctxt "page12.1"
+msgid "“It disappeared. The familiars are still there, but the only Servant remaining is Saber.”"
+msgstr "“Kayboldu. Yoldaşları hâlâ orada ama geriye kalan tek Hizmetkar Saber.”"
+
+#. ses: sav1301_rin_0040  (Rin)
+#: セイバールート十三日目-01.ks:135
+msgctxt "page12.2"
+msgid "“The familiars are still there…?"
+msgstr "“Yoldaşları hâlâ orada mı…?"
+
+#. ses: sav1301_rin_0050  (Rin)
+#: セイバールート十三日目-01.ks:138
+msgctxt "page12.3"
+msgid "…!? Shirou, your hand…!”"
+msgstr "…!? Shirou, elin…!”"
+
+#. ses: sav1301_shi_0040  (Shirou)
+#: セイバールート十三日目-01.ks:143
+msgctxt "page13.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: セイバールート十三日目-01.ks:144
+msgctxt "page13.1"
+msgid "I look at my left hand."
+msgstr "Sol elime bakıyorum."
+
+#: セイバールート十三日目-01.ks:157
+msgctxt "page13.2"
+msgid "What does it mean?"
+msgstr "Bu ne anlama geliyor?"
+
+#: セイバールート十三日目-01.ks:158
+msgctxt "page13.3"
+msgid "The proof of the contract, the Command Spell, has disappeared."
+msgstr "Sözleşmenin kanıtı olan Komut Büyüsü kaybolmuş."
+
+#. ses: sav1301_rin_0060  (Rin)
+#: セイバールート十三日目-01.ks:167
+msgctxt "page14.0"
+msgid "“Shirou, did you use your Command Spell…!?”"
+msgstr "“Shirou, Komut Büyüsünü mü kullandın…!?”"
+
+#. ses: sav1301_shi_0050  (Shirou)
+#: セイバールート十三日目-01.ks:169
+msgctxt "page14.1"
+msgid "“No. I didn’t use it.”"
+msgstr "“Hayır. Kullanmadım.”"
+
+#. ses: sav1301_rin_0070  (Rin)
+#: セイバールート十三日目-01.ks:171
+msgctxt "page14.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-01.ks:175
+msgctxt "page15.0"
+msgid "What’s going on?"
+msgstr "Neler oluyor?"
+
+#: セイバールート十三日目-01.ks:176
+msgctxt "page15.1"
+msgid "Saber should have defeated Caster with no problems."
+msgstr "Saber, Caster’ı hiç sorunsuz yenmiş olmalı."
+
+#: セイバールート十三日目-01.ks:177
+msgctxt "page15.2"
+msgid "So why did my Command Spell disappear?"
+msgstr "Öyleyse Komut Büyüm neden kayboldu?"
+
+#: セイバールート十三日目-01.ks:178
+msgctxt "page15.3"
+msgid "…No, the disappearance of the Command Spell doesn’t mean the end of the contract, so I shouldn’t panic too much."
+msgstr "…Hayır, Komut Büyüsünün kaybolması sözleşmenin bittiği anlamına gelmez, o yüzden fazla paniklememeliyim."
+
+#: セイバールート十三日目-01.ks:181
+msgctxt "page16.0"
+msgid "The Command Spell is there to control disobedient Servants."
+msgstr "Komut Büyüsü, itaatsiz Hizmetkarları kontrol etmek içindir."
+
+#: セイバールート十三日目-01.ks:182
+msgctxt "page16.1"
+msgid "I never needed it with Saber."
+msgstr "Saber’la buna hiç ihtiyacım olmadı."
+
+#: セイバールート十三日目-01.ks:183
+msgctxt "page16.2"
+msgid "So even if it goes away, Saber and I will do just fine."
+msgstr "Yani kaybolsa bile Saber ve ben gayet iyi idare ederiz."
+
+#. ses: sav1301_iri_0040  (Illya)
+#: セイバールート十三日目-01.ks:188
+msgctxt "page17.0"
+msgid "“…Saber’s coming back. She’ll be here soon.”"
+msgstr "“…Saber geri dönüyor. Birazdan burada olur.”"
+
+#: セイバールート十三日目-01.ks:190
+msgctxt "page17.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-01.ks:193
+msgctxt "page17.2"
+msgid "…What are they doing?"
+msgstr "…Ne yapıyor bunlar?"
+
+#: セイバールート十三日目-01.ks:194
+msgctxt "page17.3"
+msgid "Saber’s coming back, so why do they have to be on guard like that?"
+msgstr "Saber geri dönüyor, o hâlde neden böyle tetikte duruyorlar ki?"
+
+#: セイバールート十三日目-01.ks:197
+msgctxt "page18.0"
+msgid "…The door opens."
+msgstr "…Kapı açılıyor."
+
+#: セイバールート十三日目-01.ks:198
+msgctxt "page18.1"
+msgid "Saber enters, and…"
+msgstr "Saber içeri giriyor ve…"
+
+#. ses: sav1301_sav_0020  (sav)
+#: セイバールート十三日目-01.ks:205
+msgctxt "page18.2"
+msgid "“… Guh…”"
+msgstr "“… Güh…”"
+
+#: セイバールート十三日目-01.ks:207
+msgctxt "page18.3"
+msgid "…Steps in, holding her chest in pain."
+msgstr "…Acı içinde göğsünü tutarak adım atıyor."
+
+#. ses: sav1301_shi_0060  (Shirou)
+#: セイバールート十三日目-01.ks:212
+msgctxt "page19.0"
+msgid "“Saber…!”"
+msgstr "“Saber…!”"
+
+#: セイバールート十三日目-01.ks:213
+msgctxt "page19.1"
+msgid "I run to her."
+msgstr "Ona doğru koşuyorum."
+
+#. ses: sav1301_rin_0080  (Rin)
+#: セイバールート十三日目-01.ks:215
+msgctxt "page19.2"
+msgid "“…! Hold on, Shirou…!”"
+msgstr "“…! Dur, Shirou…!”"
+
+#: セイバールート十三日目-01.ks:216
+msgctxt "page19.3"
+msgid "I can’t hear Tohsaka’s warning."
+msgstr "Tohsaka’nın uyarısını duyamıyorum."
+
+#: セイバールート十三日目-01.ks:217
+msgctxt "page19.4"
+msgid "My only concern is Saber in pain."
+msgstr "Tek endişem acı çeken Saber."
+
+#. ses: sav1301_shi_0070  (Shirou)
+#: セイバールート十三日目-01.ks:219
+msgctxt "page19.5"
+msgid "“Are you all right, Saber? Where[line2]”"
+msgstr "“İyi misin, Saber? Neren[line2]”"
+
+#. ses: sav1301_rin_0090  (Rin)
+#: セイバールート十三日目-01.ks:229
+msgctxt "page20.0"
+msgid "“Wha[line2]no, run Shirou…!"
+msgstr "“Ne[line2]hayır, kaç Shirou…!"
+
+#. ses: sav1301_rin_0100  (Rin)
+#: セイバールート十三日目-01.ks:231
+msgctxt "page20.1"
+msgid "Saber, stop[line2]!”"
+msgstr "Saber, dur[line2]!”"
+
+#: セイバールート十三日目-01.ks:233
+msgctxt "page20.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-01.ks:251
+msgctxt "page21.0"
+msgid "[if exp=sf.gmature][line2]I’m slashed from my left shoulder to the waist in a single blow.[else][line2]I’m cut in two from my shoulder downward in a single blow.[endif]"
+msgstr "[if exp=sf.gmature][line2]Tek bir darbeyle sol omzumdan belime kadar yarılıyorum.[else][line2]Tek bir darbeyle omzumdan aşağı ikiye bölünüyorum.[endif]"
+
+#: セイバールート十三日目-01.ks:252
+msgctxt "page21.1"
+msgid "The brilliant slash numbs the pain, and that mysterious healing power doesn’t work against Saber’s sword."
+msgstr "Muhteşem kesiş acıyı uyuşturuyor ve o gizemli iyileşme gücü Saber’ın kılıcına karşı işe yaramıyor."
+
+#. ses: sav1301_shi_0080  (Shirou)
+#: セイバールート十三日目-01.ks:257
+msgctxt "page22.0"
+msgid "“…Saber…”"
+msgstr "“…Saber…”"
+
+#: セイバールート十三日目-01.ks:259
+msgctxt "page22.1"
+msgid "My consciousness fades away."
+msgstr "Bilincim bulanıklaşıyordu."
+
+#: セイバールート十三日目-01.ks:260
+msgctxt "page22.2"
+msgid "…Before I die…"
+msgstr "…Ölmeden önce…"
+
+#: セイバールート十三日目-01.ks:261
+msgctxt "page22.3"
+msgid "Eclipsing my fear of death is the question of why Saber killed me[line2]"
+msgstr "Ölüm korkumu gölgede bırakan tek soru, Saber’ın beni neden öldürdüğü oluyor[line2]"
+

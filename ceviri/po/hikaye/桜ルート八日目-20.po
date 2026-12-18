@@ -1,0 +1,809 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート八日目-20.ks:11
+msgctxt "page0.0"
+msgid "I return to my house."
+msgstr "Evime dönüyorum."
+
+#: 桜ルート八日目-20.ks:12
+msgctxt "page0.1"
+msgid "It’s already past one o’clock."
+msgstr "Saat biri çoktan geçmiş."
+
+#. ses: sak0820_shi_0000  (Shirou)
+#: 桜ルート八日目-20.ks:16
+msgctxt "page1.0"
+msgid "“[line4]Guh.”"
+msgstr "“[line4]Guh.”"
+
+#: 桜ルート八日目-20.ks:17
+msgctxt "page1.1"
+msgid "I put my hand over my mouth as I cough up blood."
+msgstr "Kan öksürürken elimi ağzıma kapatıyorum."
+
+#: 桜ルート八日目-20.ks:18
+msgctxt "page1.2"
+msgid "My stomach still hurts from Assassin’s attack. And my back still burns from hitting the wall."
+msgstr "Karnım Assassin’in saldırısından hâlâ acıyor. Sırtım da duvara çarptığımdan hâlâ yanıyor."
+
+#: 桜ルート八日目-20.ks:19
+msgctxt "page1.3"
+msgid "I don’t know how badly wounded my stomach is, but I bet my back is just scratched."
+msgstr "Karnımdaki yaranın ne kadar kötü olduğunu bilmiyorum ama sırtımın sadece çizik olduğuna eminim."
+
+#: 桜ルート八日目-20.ks:20
+msgctxt "page1.4"
+msgid "The wounds that healed so quickly before aren’t healing at all."
+msgstr "Daha önce çabucak iyileşen yaralar hiç iyileşmiyor."
+
+#. ses: sak0820_shi_0010  (Shirou)
+#: 桜ルート八日目-20.ks:24
+msgctxt "page2.0"
+msgid "“[line4]I see. I’m back to my old self again.”"
+msgstr "“[line4]Anlıyorum. Yine eski halime döndüm.”"
+
+#: 桜ルート八日目-20.ks:26
+msgctxt "page2.1"
+msgid "When I had my contract with Saber, wounds healed themselves."
+msgstr "Saber’la sözleşmem varken yaralar kendiliğinden iyileşirdi."
+
+#: 桜ルート八日目-20.ks:29
+msgctxt "page3.0"
+msgid "But that’s lost."
+msgstr "Ama bu kayboldu."
+
+#: 桜ルート八日目-20.ks:30
+msgctxt "page3.1"
+msgid "Even a slight wound could prove fatal now."
+msgstr "Artık hafif bir yara bile ölümcül olabilir."
+
+#. ses: sak0820_sak_0000  (Sakura)
+#: 桜ルート八日目-20.ks:41
+msgctxt "page4.0"
+msgid "“Senpai.”"
+msgstr "“Senpai.”"
+
+#: 桜ルート八日目-20.ks:42
+msgctxt "page4.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート八日目-20.ks:43
+msgctxt "page4.2"
+msgid "When I go into the front hallway, I find Sakura waiting for me."
+msgstr "Ön koridora girdiğimde Sakura’nın beni beklediğini görüyorum."
+
+#. ses: sak0820_shi_0020  (Shirou)
+#: 桜ルート八日目-20.ks:47
+msgctxt "page5.0"
+msgid "“……Sakura? What are you doing up so late? Did I wake you up?”"
+msgstr "“……Sakura? Bu saatte ne yapıyorsun? Seni uyandırdım mı?”"
+
+#. ses: sak0820_sak_0010  (Sakura)
+#: 桜ルート八日目-20.ks:52
+msgctxt "page6.0"
+msgid "“No, I just couldn’t sleep. I noticed your shoes weren’t here, so I was wondering where you went.”"
+msgstr "“Hayır, sadece uyuyamadım. Ayakkabılarının burada olmadığını fark ettim ve nereye gittin diye merak ettim.”"
+
+#. ses: sak0820_shi_0030  (Shirou)
+#: 桜ルート八日目-20.ks:54
+msgctxt "page6.1"
+msgid "“Oh, I was just taking a walk.”"
+msgstr "“Ah, sadece yürüyüşe çıkmıştım.”"
+
+#: 桜ルート八日目-20.ks:57
+msgctxt "page7.0"
+msgid "…Come to think of it, the light was on when I came home."
+msgstr "…Aklıma gelmişken eve geldiğimde ışık açıktı."
+
+#: 桜ルート八日目-20.ks:58
+msgctxt "page7.1"
+msgid "Then was Sakura waiting here the whole time?"
+msgstr "O zaman Sakura bunca zaman burada mı bekliyordu?"
+
+#. ses: sak0820_shi_0040  (Shirou)
+#: 桜ルート八日目-20.ks:62
+msgctxt "page8.0"
+msgid "“Sakura. Were you waiting at the door all this time?”"
+msgstr "“Sakura. Bunca zamandır kapıda mı bekliyordun?”"
+
+#. ses: sak0820_sak_0020  (Sakura)
+#: 桜ルート八日目-20.ks:65
+msgctxt "page8.1"
+msgid "“Huh[line3]? N-No, that’s not true."
+msgstr "“Hı[line3]? H-Hayır, öyle değil."
+
+#. ses: sak0820_sak_0030  (Sakura)
+#: 桜ルート八日目-20.ks:67
+msgctxt "page8.2"
+msgid "I got up to go to the bathroom, and I just happened to be by the door when you came.”"
+msgstr "Tuvalete gitmek için kalktım ve sen geldiğinde tesadüfen kapının yanındaydım.”"
+
+#: 桜ルート八日目-20.ks:71
+msgctxt "page9.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート八日目-20.ks:72
+msgctxt "page9.1"
+msgid "She was waiting here."
+msgstr "Burada bekliyordu."
+
+#: 桜ルート八日目-20.ks:73
+msgctxt "page9.2"
+msgid "It’s been over three hours since Saber and I left."
+msgstr "Saber’la çıkalı üç saatten fazla oldu."
+
+#: 桜ルート八日目-20.ks:74
+msgctxt "page9.3"
+msgid "Maybe Sakura noticed right away and was waiting here all this time."
+msgstr "Belki Sakura hemen fark edip bunca zaman burada bekliyordu."
+
+#. ses: sak0820_sak_0040  (Sakura)
+#: 桜ルート八日目-20.ks:79
+msgctxt "page10.0"
+msgid "“A-Anyway, do you want some tea!?"
+msgstr "“N-Neyse, çay ister misin!?"
+
+#. ses: sak0820_sak_0050  (Sakura)
+#: 桜ルート八日目-20.ks:81
+msgctxt "page10.1"
+msgid "It’s a bit late, but you’ll get your spirit back if you drink warm tea and relax!”"
+msgstr "Biraz geç oldu ama sıcak çay içip dinlenirsen toparlanırsın!”"
+
+#: 桜ルート八日目-20.ks:84
+msgctxt "page11.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-20.ks:85
+msgctxt "page11.1"
+msgid "I’m surprised."
+msgstr "Şaşırıyorum."
+
+#: 桜ルート八日目-20.ks:86
+msgctxt "page11.2"
+msgid "Sakura is really pushy right now."
+msgstr "Sakura şu an gerçekten ısrarcı."
+
+#: 桜ルート八日目-20.ks:87
+msgctxt "page11.3"
+msgid "…I must really look terrible if she’s forcing herself to act this way."
+msgstr "…Kendini böyle davranmaya zorluyorsa gerçekten berbat görünüyor olmalıyım."
+
+#. ses: sak0820_shi_0050  (Shirou)
+#: 桜ルート八日目-20.ks:91
+msgctxt "page12.0"
+msgid "“[line4]Yeah, please. I’m home. I’m sorry I went out without telling you.”"
+msgstr "“[line4]Evet, lütfen. Döndüm. Sana söylemeden çıktığım için üzgünüm.”"
+
+#: 桜ルート八日目-20.ks:93
+msgctxt "page12.1"
+msgid "I take off my shoes and go into the hallway."
+msgstr "Ayakkabılarımı çıkarıp koridora giriyorum."
+
+#: 桜ルート八日目-20.ks:94
+msgctxt "page12.2"
+msgid "I hold my aching stomach and head to the living room."
+msgstr "Acıyan karnımı tutarak oturma odasına yöneliyorum."
+
+#: 桜ルート八日目-20.ks:97
+msgctxt "page13.0"
+msgid "With me in front of her…"
+msgstr "Ben önünde yürürken…"
+
+#. ses: sak0820_sak_0060  (Sakura)
+#: 桜ルート八日目-20.ks:100
+msgctxt "page13.1"
+msgid "“…Yes. Welcome home, Senpai.”"
+msgstr "“…Evet. Hoş geldin Senpai.”"
+
+#: 桜ルート八日目-20.ks:101
+msgctxt "page13.2"
+msgid "Sakura looks relieved."
+msgstr "Sakura rahatlamış görünüyordu."
+
+#. ses: sak0820_shi_0060  (Shirou)
+#: 桜ルート八日目-20.ks:113
+msgctxt "page14.0"
+msgid "“Ouch!”"
+msgstr "“Ay!”"
+
+#: 桜ルート八日目-20.ks:115
+msgctxt "page14.1"
+msgid "I wince with pain, but lie on the cushion and bear it."
+msgstr "Acıdan yüzümü buruşturuyorum ama minderin üstüne uzanıp dayanıyorum."
+
+#: 桜ルート八日目-20.ks:116
+msgctxt "page14.2"
+msgid "The disinfectant keeps stinging my back."
+msgstr "Dezenfektan sırtımı yakmaya devam ediyor."
+
+#: 桜ルート八日目-20.ks:117
+msgctxt "page14.3"
+msgid "The sizzling sound makes it feel like I’m getting my back scorched."
+msgstr "Cızırtı sesi, sırtım kavruluyormuş gibi hissettiriyor."
+
+#. ses: sak0820_shi_0070  (Shirou)
+#: 桜ルート八日目-20.ks:121
+msgctxt "page15.0"
+msgid "“That hurts, Sakura. I think that’s enough disinfectant. Just wipe the wound and put gauze on it.”"
+msgstr "“Acıyor Sakura. Bence dezenfektan yeter. Sadece yarayı sil ve gazlı bez koy.”"
+
+#. ses: sak0820_sak_0070  (Sakura)
+#: 桜ルート八日目-20.ks:126
+msgctxt "page16.0"
+msgid "“No! We have to disinfect it properly because your back is all red! And it’s natural that it hurts. You came home with such a big wound, so please bear it.”"
+msgstr "“Hayır! Düzgünce dezenfekte etmeliyiz çünkü sırtın tamamen kıpkırmızı! Ve acıması doğal. Bu kadar büyük bir yarayla eve geldin, o yüzden lütfen dayan.”"
+
+#. ses: sak0820_shi_0080  (Shirou)
+#: 桜ルート八日目-20.ks:131
+msgctxt "page17.0"
+msgid "“Ouch!”"
+msgstr "“Ay!”"
+
+#: 桜ルート八日目-20.ks:132
+msgctxt "page17.1"
+msgid "…Is it because of the archery club or Fuji-nee that she’s merciless toward injured people?"
+msgstr "…Yaralılara karşı bu kadar acımasız olması okçuluk kulübü yüzünden mi, Fuji-nee yüzünden mi?"
+
+#. ses: sak0820_sak_0080  (Sakura)
+#: 桜ルート八日目-20.ks:137
+msgctxt "page18.0"
+msgid "“Does it hurt anywhere else, Senpai?”"
+msgstr "“Başka bir yerin acıyor mu Senpai?”"
+
+#. ses: sak0820_shi_0090  (Shirou)
+#: 桜ルート八日目-20.ks:139
+msgctxt "page18.1"
+msgid "“Mm…? No, I only hurt my stomach and back. Everything else is fine.”"
+msgstr "“Mm…? Hayır, sadece karnım ve sırtım yaralandı. Gerisi iyi.”"
+
+#. ses: sak0820_sak_0090  (Sakura)
+#: 桜ルート八日目-20.ks:143
+msgctxt "page19.0"
+msgid "“I see. Then all that’s left is to put some gauze on and tape it up.”"
+msgstr "“Anlıyorum. O zaman geriye gazlı bez koyup bantlamak kaldı.”"
+
+#: 桜ルート八日目-20.ks:145
+msgctxt "page19.1"
+msgid "Sakura handles the first-aid kit with practiced ease."
+msgstr "Sakura ilk yardım çantasını deneyimli bir rahatlıkla kullanıyor."
+
+#: 桜ルート八日目-20.ks:146
+msgctxt "page19.2"
+msgid "She looks so intent on it that I don’t want to interrupt."
+msgstr "O kadar odaklanmış görünüyor ki sözünü kesmek istemiyorum."
+
+#. ses: sak0820_shi_0100  (Shirou)
+#: 桜ルート八日目-20.ks:150
+msgctxt "page20.0"
+msgid "“[line8]Phew.”"
+msgstr "“[line8]Oh.”"
+
+#: 桜ルート八日目-20.ks:151
+msgctxt "page20.1"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 桜ルート八日目-20.ks:152
+msgctxt "page20.2"
+msgid "Let’s explain why this is happening. It’s because I threw up the tea I drank because it stung my stomach."
+msgstr "Bunun neden olduğunu açıklayayım. İçtiğim çayı karnım sızladığı için kustum."
+
+#: 桜ルート八日目-20.ks:153
+msgctxt "page20.3"
+msgid "I didn’t want Sakura to find out, but that gave it away."
+msgstr "Sakura’nın öğrenmesini istemiyordum ama bu beni ele verdi."
+
+#: 桜ルート八日目-20.ks:156
+msgctxt "page21.0"
+msgid "I had no choice but to tell her how badly I was hurt, and now she’s treating me."
+msgstr "Ne kadar yaralı olduğumu ona söylemekten başka çarem kalmadı ve şimdi beni tedavi ediyor."
+
+#: 桜ルート八日目-20.ks:157
+msgctxt "page21.1"
+msgid "Well, she wasn’t that much of a devil to begin with."
+msgstr "Neyse, zaten o kadar şeytan değildi."
+
+#. ses: sak0820_sak_0100  (Sakura)
+#: 桜ルート八日目-20.ks:168
+msgctxt "page22.0"
+msgid "“Eh[line3]you hurt your stomach…!?”"
+msgstr "“Eh[line3]karnından mı yaralandın…!?”"
+
+#: 桜ルート八日目-20.ks:170
+msgctxt "page22.1"
+msgid "When I showed her my stomach…"
+msgstr "Ona karnımı gösterdiğimde…"
+
+#: 桜ルート八日目-20.ks:172
+msgctxt "page22.2"
+msgid "…She was blushing so badly that she couldn’t treat me."
+msgstr "…O kadar kızardı ki tedavi edemedi."
+
+#. ses: sak0820_shi_0110  (Shirou)
+#: 桜ルート八日目-20.ks:176
+msgctxt "page23.0"
+msgid "“Are you okay with this, Sakura? I can treat myself, so you don’t have to push yourself. Besides, my back is even worse.”"
+msgstr "“Bu konuda iyi misin Sakura? Kendimi tedavi edebilirim, o yüzden kendini zorlamana gerek yok. Üstelik sırtım daha da kötü.”"
+
+#. ses: sak0820_sak_0110  (Sakura)
+#: 桜ルート八日目-20.ks:179
+msgctxt "page23.1"
+msgid "“I-It’s all right! I’ll do it! Please let me do it!”"
+msgstr "“S-Sorun değil! Ben yaparım! Lütfen bırak yapayım!”"
+
+#: 桜ルート八日目-20.ks:180
+msgctxt "page23.2"
+msgid "She was so flustered that I half-expected her to faint when she saw the wound on my back."
+msgstr "O kadar telaşlıydı ki sırtımdaki yarayı görünce bayılacağını bile düşündüm."
+
+#. ses: sak0820_sak_0120  (Sakura)
+#: 桜ルート八日目-20.ks:189
+msgctxt "page24.0"
+msgid "“S-S-Senpai, please take off your shirt.”"
+msgstr "“S-S-Senpai, lütfen gömleğini çıkar.”"
+
+#: 桜ルート八日目-20.ks:190
+msgctxt "page24.1"
+msgid "I didn’t want to stop Sakura, since I couldn’t treat my own back."
+msgstr "Kendi sırtımı tedavi edemeyeceğim için Sakura’yı durdurmak istemedim."
+
+#: 桜ルート八日目-20.ks:191
+msgctxt "page24.2"
+msgid "I did as I was told and let her treat me."
+msgstr "Söylenileni yapıp tedavi etmesine izin verdim."
+
+#: 桜ルート八日目-20.ks:203
+msgctxt "page25.0"
+msgid "Still, it was so bad that she couldn’t do anything for a while."
+msgstr "Yine de o kadar kötüydü ki bir süre hiçbir şey yapamadı."
+
+#: 桜ルート八日目-20.ks:205
+msgctxt "page25.1"
+msgid "She stared at it for a few minutes and started treating me after a gulp.[r]  [say storage=sak0820_sak_0121]“I-I’m starting”"
+msgstr "Birkaç dakika ona bakakaldı ve yutkunduktan sonra beni tedavi etmeye başladı.[r]  [say storage=sak0820_sak_0121]“B-Başlıyorum”"
+
+#: 桜ルート八日目-20.ks:207
+msgctxt "page25.2"
+msgid "She stared at it for a few minutes and started treating me after gulping “I-I’m starting”."
+msgstr "Birkaç dakika ona bakakaldı ve “B-Başlıyorum” diyerek yutkunduktan sonra beni tedavi etmeye başladı."
+
+#: 桜ルート八日目-20.ks:216
+msgctxt "page26.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-20.ks:217
+msgctxt "page26.1"
+msgid "That was twenty minutes ago."
+msgstr "Bu yirmi dakika önceydi."
+
+#: 桜ルート八日目-20.ks:218
+msgctxt "page26.2"
+msgid "It’s past two o’clock now."
+msgstr "Şimdi saat ikiyi geçti."
+
+#: 桜ルート八日目-20.ks:219
+msgctxt "page26.3"
+msgid "Sakura’s careful treatment is about to end."
+msgstr "Sakura’nın özenli tedavisi bitmek üzere."
+
+#. ses: sak0820_sak_0130  (Sakura)
+#: 桜ルート八日目-20.ks:224
+msgctxt "page27.0"
+msgid "“[line3]Okay, it’s all done now. Here’s a new shirt, so please put this on.”"
+msgstr "“[line3]Tamam, hepsi bitti. İşte yeni bir gömlek, lütfen bunu giy.”"
+
+#. ses: sak0820_shi_0120  (Shirou)
+#: 桜ルート八日目-20.ks:226
+msgctxt "page27.1"
+msgid "“Huh…? It’s done already? Thanks, Sakura.”"
+msgstr "“Hı…? Bitti mi? Teşekkürler Sakura.”"
+
+#. ses: sak0820_sak_0140  (Sakura)
+#: 桜ルート八日目-20.ks:231
+msgctxt "page28.0"
+msgid "“You’re welcome. Thanks for your patience.”"
+msgstr "“Rica ederim. Sabrın için sağ ol.”"
+
+#: 桜ルート八日目-20.ks:233
+msgctxt "page28.1"
+msgid "I put on the new shirt and take a deep breath."
+msgstr "Yeni gömleği giyip derin bir nefes alıyorum."
+
+#: 桜ルート八日目-20.ks:234
+msgctxt "page28.2"
+msgid "…There’s nothing to be done about my stomach, but my back feels much better."
+msgstr "…Karnım için yapılacak bir şey yok ama sırtım çok daha iyi hissediyor."
+
+#: 桜ルート八日目-20.ks:235
+msgctxt "page28.3"
+msgid "I’ll sleep face-down tonight, and hopefully it’ll be better tomorrow."
+msgstr "Bu gece yüzüstü uyuyacağım, umarım yarın daha iyi olur."
+
+#. ses: sak0820_shi_0130  (Shirou)
+#: 桜ルート八日目-20.ks:239
+msgctxt "page29.0"
+msgid "“Well. Let’s get some sleep. I’m sorry I kept you up so late.”"
+msgstr "“Neyse. Biraz uyuyalım. Seni bu kadar geç saate kadar uyanık tuttuğum için üzgünüm.”"
+
+#. ses: sak0820_sak_0150  (Sakura)
+#: 桜ルート八日目-20.ks:242
+msgctxt "page29.1"
+msgid "“Eh[line3]no, that’s fine, but…”"
+msgstr "“Eh[line3]hayır, sorun değil ama…”"
+
+#: 桜ルート八日目-20.ks:249
+msgctxt "page29.2"
+msgid "Sakura hangs her head."
+msgstr "Sakura başını eğiyor."
+
+#: 桜ルート八日目-20.ks:250
+msgctxt "page29.3"
+msgid "It seems like she wants to say something, but can’t."
+msgstr "Bir şey söylemek istiyor ama söyleyemiyor gibi."
+
+#. ses: sak0820_shi_0140  (Shirou)
+#: 桜ルート八日目-20.ks:254
+msgctxt "page30.0"
+msgid "“Sakura? Did something happen while I was gone?”"
+msgstr "“Sakura? Ben yokken bir şey mi oldu?”"
+
+#. ses: sak0820_sak_0160  (Sakura)
+#: 桜ルート八日目-20.ks:257
+msgctxt "page30.1"
+msgid "“……Um… Senpai, did Saber-san go home?”"
+msgstr "“……Şey… Senpai, Saber-san eve mi gitti?”"
+
+#: 桜ルート八日目-20.ks:265
+msgctxt "page31.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-20.ks:266
+msgctxt "page31.1"
+msgid "I get dizzy for a second."
+msgstr "Bir an başım dönüyor."
+
+#. ses: sak0820_sak_0170  (Sakura)
+#: 桜ルート八日目-20.ks:269
+msgctxt "page31.2"
+msgid "‘Did Saber-san go home?’[r][wsay canskip=1]"
+msgstr "‘Saber-san eve mi gitti?’[r][wsay canskip=1]"
+
+#: 桜ルート八日目-20.ks:271
+msgctxt "page31.3"
+msgid "When I hear the words from someone else, the reality of it finally sinks in."
+msgstr "Bu sözleri başkasından duyunca gerçek nihayet içime işliyor."
+
+#. ses: sak0820_shi_0150  (Shirou)
+#: 桜ルート八日目-20.ks:276
+msgctxt "page32.0"
+msgid "“[line4]Yeah. I know it was sudden, but she went home. She’s not coming back.”"
+msgstr "“[line4]Evet. Ani olduğunu biliyorum ama eve gitti. Geri gelmeyecek.”"
+
+#: 桜ルート八日目-20.ks:279
+msgctxt "page33.0"
+msgid "I endure my dizziness and answer calmly."
+msgstr "Baş dönmeme katlanıp sakince cevap veriyorum."
+
+#: 桜ルート八日目-20.ks:280
+msgctxt "page33.1"
+msgid "…It’s not like it’s a stupid question."
+msgstr "…Aptalca bir soru değil."
+
+#: 桜ルート八日目-20.ks:281
+msgctxt "page33.2"
+msgid "Of course she would think something happened if Saber, who was here four hours ago, is gone."
+msgstr "Dört saat önce burada olan Saber yoksa elbette bir şey olduğunu düşünür."
+
+#: 桜ルート八日目-20.ks:282
+msgctxt "page33.3"
+msgid "But I have to put on a strong face and act like nothing’s wrong."
+msgstr "Ama güçlü bir yüz takınıp hiçbir şey yokmuş gibi davranmalıyım."
+
+#. ses: sak0820_shi_0160  (Shirou)
+#: 桜ルート八日目-20.ks:286
+msgctxt "page34.0"
+msgid "“Saber was talking about you before she went away. She said you should take it easy because you’re the type that thinks too hard.”"
+msgstr "“Saber gitmeden önce senden bahsediyordu. Çok fazla düşünen biri olduğun için sakin olmanı söyledi.”"
+
+#. ses: sak0820_sak_0180  (Sakura)
+#: 桜ルート八日目-20.ks:291
+msgctxt "page35.0"
+msgid "“…I see. I wish I could’ve told her goodbye, since we just made up.”"
+msgstr "“…Anlıyorum. Yeni barışmıştık, ona veda edebilseydim keşke.”"
+
+#: 桜ルート八日目-20.ks:293
+msgctxt "page35.1"
+msgid "[line3]I can’t even nod to that."
+msgstr "[line3]Buna başımı bile sallayamıyorum."
+
+#: 桜ルート八日目-20.ks:294
+msgctxt "page35.2"
+msgid "Saber disappeared before I could even say goodbye."
+msgstr "Saber ben veda bile edemeden ortadan kayboldu."
+
+#: 桜ルート八日目-20.ks:297
+msgctxt "page36.0"
+msgid "…The fact makes my heart feel so heavy that I want to vomit."
+msgstr "…Bu gerçek kalbimi o kadar ağırlaştırıyor ki kusmak istiyorum."
+
+#: 桜ルート八日目-20.ks:299
+msgctxt "page36.1"
+msgid "A collaborator for only six days."
+msgstr "Sadece altı günlük bir iş ortağı."
+
+#: 桜ルート八日目-20.ks:300
+msgctxt "page36.2"
+msgid "My partner for only six days."
+msgstr "Sadece altı günlük bir ortağım."
+
+#: 桜ルート八日目-20.ks:302
+msgctxt "page36.3"
+msgid "How can I repay her[line3]the one who was my sword for only six days?"
+msgstr "Ona nasıl karşılık verebilirim[line3]sadece altı gün kılıcım olan kişiye?"
+
+#. ses: sak0820_sak_0190  (Sakura)
+#: 桜ルート八日目-20.ks:307
+msgctxt "page37.0"
+msgid "“But I’m glad. Ever since she came, you’ve been getting injured all the time. Now everything’s back to normal.”"
+msgstr "“Ama sevindim. O geldiğinden beri sürekli yaralanıyordun. Şimdi her şey normale döndü.”"
+
+#. ses: sak0820_shi_0170  (Shirou)
+#: 桜ルート八日目-20.ks:309
+msgctxt "page37.1"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: sak0820_sak_0200  (Sakura)
+#: 桜ルート八日目-20.ks:314
+msgctxt "page38.0"
+msgid "“Isn’t that right? I won’t ask you what you were doing, but you were going out to help Saber-san, right?"
+msgstr "“Öyle değil mi? Ne yaptığını sormayacağım ama Saber-san’a yardım etmek için dışarı çıkıyordun, değil mi?"
+
+#. ses: sak0820_sak_0210  (Sakura)
+#: 桜ルート八日目-20.ks:316
+msgctxt "page38.1"
+msgid "Now that she’s gone, you’re not going to be exposed to danger anymore.”"
+msgstr "Artık o gittiğine göre tehlikeye maruz kalmayacaksın.”"
+
+#. ses: sak0820_shi_0180  (Shirou)
+#: 桜ルート八日目-20.ks:320
+msgctxt "page39.0"
+msgid "“You’re wrong. I’m going to keep going out at night, even though Saber’s gone. …Um, it’s not that I was helping Saber. Saber was helping me.”"
+msgstr "“Yanılıyorsun. Saber gitse bile geceleri dışarı çıkmaya devam edeceğim. …Şey, Saber’a yardım ediyor değildim. Saber bana yardım ediyordu.”"
+
+#: 桜ルート八日目-20.ks:324
+msgctxt "page40.0"
+msgid "I stand up."
+msgstr "Ayağa kalkıyorum."
+
+#: 桜ルート八日目-20.ks:325
+msgctxt "page40.1"
+msgid "My tension is gone now that the treatment is over."
+msgstr "Tedavi bittiği için gerginliğim gitti."
+
+#: 桜ルート八日目-20.ks:326
+msgctxt "page40.2"
+msgid "I’m getting really sleepy."
+msgstr "Gerçekten uykum geliyor."
+
+#. ses: sak0820_sak_0220  (Sakura)
+#: 桜ルート八日目-20.ks:331
+msgctxt "page41.0"
+msgid "“Eh[line4]Senpai?”"
+msgstr "“Eh[line4]Senpai?”"
+
+#. ses: sak0820_shi_0190  (Shirou)
+#: 桜ルート八日目-20.ks:333
+msgctxt "page41.1"
+msgid "“Good night, Sakura."
+msgstr "“İyi geceler Sakura."
+
+#. ses: sak0820_shi_0200  (Shirou)
+#: 桜ルート八日目-20.ks:335
+msgctxt "page41.2"
+msgid "And while we’re on the topic… I’ll be leaving my house a lot more often starting tomorrow, but you can keep using this place like you’ve been."
+msgstr "Madem konu açıldı… Yarından itibaren evden çok daha sık çıkacağım ama burayı şimdiye kadar olduğu gibi kullanmaya devam edebilirsin."
+
+#. ses: sak0820_shi_0210  (Shirou)
+#: 桜ルート八日目-20.ks:337
+msgctxt "page41.3"
+msgid "I’ll come home late, like tonight, but I don’t want you to worry and go to sleep. Please don’t wait by the door for me like you did tonight.”"
+msgstr "Bu gece olduğu gibi geç geleceğim ama endişelenip yatmanı istemiyorum. Lütfen bu gece yaptığın gibi kapıda beni bekleme.”"
+
+#. ses: sak0820_sak_0230  (Sakura)
+#: 桜ルート八日目-20.ks:342
+msgctxt "page42.0"
+msgid "“…………Okay. Good night, Senpai.”"
+msgstr "“…………Tamam. İyi geceler Senpai.”"
+
+#: 桜ルート八日目-20.ks:354
+msgctxt "page43.0"
+msgid "I rest my body."
+msgstr "Bedenimi dinlendiriyorum."
+
+#: 桜ルート八日目-20.ks:355
+msgctxt "page43.1"
+msgid "…I didn’t feel it until now, but I’m dead tired."
+msgstr "…Şimdiye kadar hissetmemiştim ama bitkin düşmüşüm."
+
+#: 桜ルート八日目-20.ks:356
+msgctxt "page43.2"
+msgid "Drowsiness overtakes me the moment I lay down."
+msgstr "Uzandığım anda uyku bastırıyor."
+
+#: 桜ルート八日目-20.ks:359
+msgctxt "page44.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-20.ks:360
+msgctxt "page44.1"
+msgid "But before I do so, I glare into the darkness to prepare myself."
+msgstr "Ama bunu yapmadan önce kendimi hazırlamak için karanlığa dik dik bakıyorum."
+
+#: 桜ルート八日目-20.ks:361
+msgctxt "page44.2"
+msgid "What Saber lost against, and what I should be fighting…"
+msgstr "Saber’ın karşısında kaybettiği ve benim savaşmam gereken şey…"
+
+#: 桜ルート八日目-20.ks:362
+msgctxt "page44.3"
+msgid "I have to accept them here and now."
+msgstr "Onları şimdi ve burada kabul etmeliyim."
+
+#: 桜ルート八日目-20.ks:378
+msgctxt "page45.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-20.ks:379
+msgctxt "page45.1"
+msgid "…It hurts just to think about it."
+msgstr "…Düşünmek bile acı veriyor."
+
+#: 桜ルート八日目-20.ks:380
+msgctxt "page45.2"
+msgid "My body is trembling, and my mind is about to lose against anger or fear."
+msgstr "Bedenim titriyor ve zihnim öfke ya da korku karşısında yenilmek üzere."
+
+#. ses: sak0820_shi_0220  (Shirou)
+#: 桜ルート八日目-20.ks:384
+msgctxt "page46.0"
+msgid "“[line4]What I have to fight against…”"
+msgstr "“[line4]Karşı savaşmam gereken şey…”"
+
+#: 桜ルート八日目-20.ks:386
+msgctxt "page46.1"
+msgid "It’s that shadow."
+msgstr "O gölge."
+
+#: 桜ルート八日目-20.ks:387
+msgctxt "page46.2"
+msgid "That “thing” that attacks people without discrimination."
+msgstr "İnsanlara ayrım gözetmeden saldıran o “şey”."
+
+#: 桜ルート八日目-20.ks:388
+msgctxt "page46.3"
+msgid "The black shadow that even Saber and Archer fear."
+msgstr "Saber’ın ve Archer’ın bile korktuğu siyah gölge."
+
+#: 桜ルート八日目-20.ks:391
+msgctxt "page47.0"
+msgid "…I know with certainty, even though I didn’t see it."
+msgstr "…Görmemiş olsam da kesin olarak biliyorum."
+
+#: 桜ルート八日目-20.ks:392
+msgctxt "page47.1"
+msgid "That is what defeated Saber."
+msgstr "Saber’ı yenen o."
+
+#: 桜ルート八日目-20.ks:393
+msgctxt "page47.2"
+msgid "Assassin cannot defeat Saber."
+msgstr "Assassin, Saber’ı yenemez."
+
+#: 桜ルート八日目-20.ks:394
+msgctxt "page47.3"
+msgid "So if there is something at the temple that can defeat her, it’s that shadow."
+msgstr "O halde tapınakta onu yenebilecek bir şey varsa o da şu gölge."
+
+#: 桜ルート八日目-20.ks:397
+msgctxt "page48.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 桜ルート八日目-20.ks:399
+msgctxt "page48.1"
+msgid "I have to beat the thing that beat Saber."
+msgstr "Saber’ı yenen şeyi yenmeliyim."
+
+#: 桜ルート八日目-20.ks:400
+msgctxt "page48.2"
+msgid "On top of that, I’ll have to deal with Matou Zouken and Assassin."
+msgstr "Üstüne Matou Zouken’le ve Assassin’le de uğraşmam gerekecek."
+
+#: 桜ルート八日目-20.ks:401
+msgctxt "page48.3"
+msgid "Zouken said there’s no more use for me now that I’m no longer a Master."
+msgstr "Zouken artık Efendi olmadığım için bana ihtiyacı kalmadığını söylemişti."
+
+#: 桜ルート八日目-20.ks:402
+msgctxt "page48.4"
+msgid "But so long as I stay in the Holy Grail War and search for the shadow, Zouken will continue to haunt me."
+msgstr "Ama Kutsal Kase Savaşı’nda kalıp gölgeyi aradığım sürece Zouken peşimi bırakmayacak."
+
+#: 桜ルート八日目-20.ks:412
+msgctxt "page49.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-20.ks:414
+msgctxt "page49.1"
+msgid "A shiver runs through my body."
+msgstr "Bedenimden bir ürperti geçiyor."
+
+#: 桜ルート八日目-20.ks:415
+msgctxt "page49.2"
+msgid "Saber’s not with me anymore."
+msgstr "Saber artık yanımda değil."
+
+#: 桜ルート八日目-20.ks:416
+msgctxt "page49.3"
+msgid "I have no miracle that heals my wounds, and the only weapon I have is magic as a half-ass magus."
+msgstr "Yaralarımı iyileştiren bir mucizem yok ve elimdeki tek silah yarım yamalak bir büyücü olarak sahip olduğum büyü."
+
+#: 桜ルート八日目-20.ks:417
+msgctxt "page49.4"
+msgid "I know this is a reckless, suicidal choice."
+msgstr "Bunun pervasız, intihara varan bir seçim olduğunu biliyorum."
+
+#. ses: sak0820_shi_0230  (Shirou)
+#: 桜ルート八日目-20.ks:421
+msgctxt "page50.0"
+msgid "“[line4]But I decided to fight. I said I’ll become a superhero.”"
+msgstr "“[line4]Ama savaşmaya karar verdim. Süper kahraman olacağımı söylemiştim.”"
+
+#: 桜ルート八日目-20.ks:423
+msgctxt "page50.1"
+msgid "I lost Saber because of that."
+msgstr "Bu yüzden Saber’ı kaybettim."
+
+#: 桜ルート八日目-20.ks:424
+msgctxt "page50.2"
+msgid "I’ve walked in Kiritsugu’s footsteps ever since the fire because of that."
+msgstr "Bu yüzden yangından beri Kiritsugu’nun ayak izlerinde yürüdüm."
+
+#: 桜ルート八日目-20.ks:427
+msgctxt "page51.0"
+msgid "My only option is to stop the war so such a disaster will not occur again."
+msgstr "Tek seçeneğim, böyle bir felaket bir daha yaşanmasın diye savaşı durdurmak."
+
+#: 桜ルート八日目-20.ks:429
+msgctxt "page51.1"
+msgid "…So this will be the only night that I’ll tremble in fear."
+msgstr "…O yüzden korkudan titreyeceğim tek gece bu olacak."
+
+#: 桜ルート八日目-20.ks:431
+msgctxt "page51.2"
+msgid "When my wound heals and morning comes…"
+msgstr "Yaram iyileşip sabah olduğunda…"
+
+#: 桜ルート八日目-20.ks:432
+msgctxt "page51.3"
+msgid "I have to act strong so the girl who disappeared can be proud of me."
+msgstr "Kaybolan kızın benimle gurur duyabilmesi için güçlü davranmalıyım."
+

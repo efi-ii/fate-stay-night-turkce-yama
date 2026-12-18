@@ -1,0 +1,455 @@
+# Fate/stay night Realta Nua - セイバールート九日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート九日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート九日目-00.ks:12
+msgctxt "page0.0"
+msgid "The sounds of the shinais echo."
+msgstr "Shinai sesleri yankılanıyor."
+
+#: セイバールート九日目-00.ks:13
+msgctxt "page0.1"
+msgid "The substance of the fight is the same as always."
+msgstr "Dövüşün özü her zamankiyle aynı."
+
+#: セイバールート九日目-00.ks:16
+msgctxt "page1.0"
+msgid "I attack desperately, while Saber blocks my blows easily and counters with an attack twice as sharp as mine."
+msgstr "Ben çaresizce saldırırken Saber darbelerimi kolayca engelliyor ve benimkinden iki kat keskin bir saldırıyla karşılık veriyor."
+
+#: セイバールート九日目-00.ks:17
+msgctxt "page1.1"
+msgid "I manage to block it, attack even stronger, and lose[line2]we are repeating the same match over and over."
+msgstr "Bir şekilde engelliyorum, daha da güçlü saldırıyorum ve kaybediyorum—aynı maçı tekrar tekrar yapıyoruz."
+
+#. ses: sav0900_shi_0000  (Shirou)
+#: セイバールート九日目-00.ks:21
+msgctxt "page2.0"
+msgid "“Ha[line2]Haa, haa, hah.”"
+msgstr "“Ha—Haa, haa, hah.”"
+
+#: セイバールート九日目-00.ks:23
+msgctxt "page2.1"
+msgid "I stand still and breathe deeply."
+msgstr "Durup derin nefes alıyorum."
+
+#: セイバールート九日目-00.ks:24
+msgctxt "page2.2"
+msgid "Wiping the sweat off my forehead with my arm, I calm my breathing."
+msgstr "Alnımdaki teri koluma silip nefesimi sakinleştiriyorum."
+
+#. ses: sav0900_sav_0000  (sav)
+#: セイバールート九日目-00.ks:32
+msgctxt "page3.0"
+msgid "“What are you resting for? You would not have given up at this point yesterday. Here, come attack me.”"
+msgstr "“Neden dinleniyorsun? Dün bu noktada pes etmezdin. Hadi, saldır bana.”"
+
+#. ses: sav0900_shi_0010  (Shirou)
+#: セイバールート九日目-00.ks:36
+msgctxt "page4.0"
+msgid "“No[line2]hold on. I need to catch my breath. Let’s rest a bit.”"
+msgstr "“Hayır—dur biraz. Nefes almam lazım. Biraz dinlenelim.”"
+
+#. ses: sav0900_sav_0010  (sav)
+#: セイバールート九日目-00.ks:41
+msgctxt "page5.0"
+msgid "“What are you saying? If you will not attack, I will just attack. You do not mind that?”"
+msgstr "“Ne diyorsun? Sen saldırmayacaksan ben saldırırım. Sakıncası yok, değil mi?”"
+
+#: セイバールート九日目-00.ks:42
+msgctxt "page5.1"
+msgid "Saber stares at her bad student."
+msgstr "Saber kötü öğrencisine dik dik bakıyor."
+
+#: セイバールート九日目-00.ks:43
+msgctxt "page5.2"
+msgid "But I cannot move my body to my satisfaction, even if she looks at me that way."
+msgstr "Ama böyle baksa da bedenimi tatmin edici şekilde oynatamıyorum."
+
+#. ses: sav0900_sav_0020  (sav)
+#: セイバールート九日目-00.ks:48
+msgctxt "page6.0"
+msgid "“…Sigh. What has gotten into you, Shirou? You are like a different person from yesterday."
+msgstr "“…Ah. Neyin var senin, Shirou? Dünden farklı biri gibisin."
+
+#. ses: sav0900_sav_0030  (sav)
+#: セイバールート九日目-00.ks:50
+msgctxt "page6.1"
+msgid "Your blows that came straight for me were the only thing that amazed me, but I do not feel any power from you this morning.”"
+msgstr "Doğrudan üstüme gelen darbelerin beni şaşırtan tek şeydi ama bu sabah senden hiç güç hissetmiyorum.”"
+
+#. ses: sav0900_shi_0020  (Shirou)
+#: セイバールート九日目-00.ks:54
+msgctxt "page7.0"
+msgid "“…I know that myself, but… I just can’t do too well.”"
+msgstr "“…Kendim de biliyorum ama… sadece pek iyi yapamıyorum.”"
+
+#: セイバールート九日目-00.ks:56
+msgctxt "page7.1"
+msgid "Well, uh, the situation is too different from yesterday."
+msgstr "Şey, yani, durum dünden çok farklı."
+
+#. ses: sav0900_sav_0040  (sav)
+#: セイバールート九日目-00.ks:61
+msgctxt "page8.0"
+msgid "“Is the heat in your body still present? But it is no good if your performance decreases just because of that. Please cool down a bit and calm your mind.”"
+msgstr "“Vücudundaki sıcaklık hâlâ duruyor mu? Ama sırf bu yüzden performansın düşerse olmaz. Lütfen biraz soğu ve zihnini sakinleştir.”"
+
+#. ses: sav0900_shi_0030  (Shirou)
+#: セイバールート九日目-00.ks:65
+msgctxt "page9.0"
+msgid "“[line2]No. Before that, do something about that thing.”"
+msgstr "“—Hayır. Ondan önce şu şey için bir şey yap.”"
+
+#: セイバールート九日目-00.ks:68
+msgctxt "page9.1"
+msgid "I point to the observer by the wall."
+msgstr "Duvarın yanındaki gözlemciyi işaret ediyorum."
+
+#. ses: sav0900_rin_0000  (Rin)
+#: セイバールート九日目-00.ks:73
+msgctxt "page10.0"
+msgid "“What? Don’t mind me and just continue your training.”"
+msgstr "“Ne? Beni boş ver ve antrenmanına devam et.”"
+
+#: セイバールート九日目-00.ks:76
+msgctxt "page11.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート九日目-00.ks:77
+msgctxt "page11.1"
+msgid "Tohsaka doesn’t understand at all."
+msgstr "Tohsaka hiçbir şey anlamıyor."
+
+#: セイバールート九日目-00.ks:78
+msgctxt "page11.2"
+msgid "When she’s staring at me like that, I can’t concentrate on fighting with Saber."
+msgstr "Bana öyle bakınca Saber'la dövüşmeye odaklanamıyorum."
+
+#. ses: sav0900_sav_0050  (sav)
+#: セイバールート九日目-00.ks:86
+msgctxt "page12.0"
+msgid "“You are worried about Rin? That proves even more of your lack of training."
+msgstr "“Rin'i mi dert ediyorsun? Bu, antrenmansızlığını daha da kanıtlıyor."
+
+#. ses: sav0900_sav_0060  (sav)
+#: セイバールート九日目-00.ks:89
+msgctxt "page12.1"
+msgid "…I understand. In that case, I will make it so that you will not worry about observers.”[wsay canskip=1]"
+msgstr "…Anlıyorum. Öyleyse gözlemcileri dert etmeyeceğin şekilde yapacağım.”[wsay canskip=1]"
+
+#: セイバールート九日目-00.ks:96
+msgctxt "page12.2"
+msgid "Saber grips her shinai hard."
+msgstr "Saber shinaisini sıkıca kavrıyor."
+
+#. ses: sav0900_shi_0040  (Shirou)
+#: セイバールート九日目-00.ks:101
+msgctxt "page13.0"
+msgid "“Whoa, hold on Saber, my breath isn’t[line2]”"
+msgstr "“Vay, dur Saber, nefesim hâlâ—”"
+
+#. ses: sav0900_sav_0070  (sav)
+#: セイバールート九日目-00.ks:103
+msgctxt "page13.1"
+msgid "“There is no problem. You should fix such a problem during battle.”"
+msgstr "“Sorun yok. Böyle bir sorunu savaş sırasında çözmelisin.”"
+
+#: セイバールート九日目-00.ks:105
+msgctxt "page13.2"
+msgid "Saber disappears from my view."
+msgstr "Saber gözümün önünden kayboluyor."
+
+#: セイバールート九日目-00.ks:109
+msgctxt "page14.0"
+msgid "“[line2]!”"
+msgstr "“—!”"
+
+#: セイバールート九日目-00.ks:115
+msgctxt "page14.1"
+msgid "The instant I realize this is bad and block my face, Saber’s shinai hits me right on my head."
+msgstr "Bunun kötü olduğunu fark edip yüzümü korumaya çalıştığım anda Saber'ın shinaisi tam kafama iniyor."
+
+#: セイバールート九日目-00.ks:124
+msgctxt "page15.0"
+msgid "…And so, the training this morning was severe."
+msgstr "…Ve böylece bu sabahki antrenman çok ağırdı."
+
+#: セイバールート九日目-00.ks:125
+msgctxt "page15.1"
+msgid "I wasn’t worried about Tohsaka watching after I got knocked out once. As I devoted myself to blocking Saber’s blows, it was lunchtime before I knew it."
+msgstr "Bir kez bayıldıktan sonra Tohsaka'nın izlemesini dert etmedim. Kendimi Saber'ın darbelerini engellemeye verince öğle yemeği vaktinin geldiğini fark etmedim bile."
+
+#. ses: sav0900_rin_0010  (Rin)
+#: セイバールート九日目-00.ks:130
+msgctxt "page16.0"
+msgid "“But man, Saber really is calm."
+msgstr "“Ama vay be, Saber gerçekten sakin."
+
+#. ses: sav0900_rin_0020  (Rin)
+#: セイバールート九日目-00.ks:132
+msgctxt "page16.1"
+msgid "You didn’t even twitch your brow during the whole three hours you fought with Shirou. You don’t talk much normally, but it’s even more true when you’re in a battle. It feels like you’re a machine or something.”"
+msgstr "Shirou'yla dövüştüğün üç saat boyunca kaşını bile oynatmadın. Normalde de az konuşuyorsun ama savaşta bu daha da belirgin. Sanki bir makine falansın.”"
+
+#: セイバールート九日目-00.ks:135
+msgctxt "page17.0"
+msgid "Tohsaka is in a good mood, I think because she saw me getting beat around a lot."
+msgstr "Tohsaka keyifli, sanırım beni epey dayak yerken gördüğü için."
+
+#: セイバールート九日目-00.ks:136
+msgctxt "page17.1"
+msgid "The two are in the living room, resting."
+msgstr "İkisi oturma odasında dinleniyor."
+
+#: セイバールート九日目-00.ks:137
+msgctxt "page17.2"
+msgid "As for me, I’m preparing lunch by myself as a punishment for not being serious this morning."
+msgstr "Bana gelince, bu sabah ciddi olmadığım için ceza olarak öğle yemeğini tek başıma hazırlıyorum."
+
+#: セイバールート九日目-00.ks:138
+msgctxt "page17.3"
+msgid "…Geez."
+msgstr "…Hay aksi."
+
+#: セイバールート九日目-00.ks:139
+msgctxt "page17.4"
+msgid "I want to cut corners and finish quickly by making something like white noodles."
+msgstr "Kestirmeden gidip somen gibi bir şeyler yaparak çabucak bitirmek istiyorum."
+
+#. ses: sav0900_sav_0080  (sav)
+#: セイバールート九日目-00.ks:148
+msgctxt "page18.0"
+msgid "“Machine-like…? I see, I have never been conscious of it, but I may be turning off my emotions while I wield the sword. It must be the same even in training.”"
+msgstr "“Makine gibi mi…? Anlıyorum, hiç farkında olmamıştım ama kılıç sallarken duygularımı kapatıyor olabilirim. Antrenmanda da aynı olmalı.”"
+
+#. ses: sav0900_rin_0030  (Rin)
+#: セイバールート九日目-00.ks:153
+msgctxt "page19.0"
+msgid "“Hmm. Could that be in preparation for holding a sword even though you’re a girl? Like, not losing in spirit because you’re inferior in physique?”"
+msgstr "“Hmm. Kız olduğun halde kılıç tutmaya hazırlık olabilir mi bu? Yani fizik olarak aşağı olduğun için ruhen kaybetmemek gibi?”"
+
+#. ses: sav0900_sav_0090  (sav)
+#: セイバールート九日目-00.ks:158
+msgctxt "page20.0"
+msgid "“That is incorrect, Rin. Being calm is part of readiness for battle, but that should be no different for a man or a woman."
+msgstr "“Yanlış, Rin. Sakin olmak savaşa hazırlığın bir parçası ama bu, erkek ya da kadın için fark etmez."
+
+#. ses: sav0900_sav_0100  (sav)
+#: セイバールート九日目-00.ks:160
+msgctxt "page20.1"
+msgid "Even you should shut down your emotions during battle. You are the kind who is able to.”"
+msgstr "Sen bile savaş sırasında duygularını kapatmalısın. Bunu yapabilen türdensin.”"
+
+#. ses: sav0900_rin_0040  (Rin)
+#: セイバールート九日目-00.ks:165
+msgctxt "page21.0"
+msgid "“Hm… you’re pretty direct. Well, it’s true, though."
+msgstr "“Hm… çok doğrudansın. Şey, doğru ama."
+
+#. ses: sav0900_rin_0050  (Rin)
+#: セイバールート九日目-00.ks:167
+msgctxt "page21.1"
+msgid "But yours is definitely different from mine. I only shut out my generosity. I can’t be as objective as you are.”"
+msgstr "Ama seninki kesinlikle benimkinden farklı. Ben sadece cömertliğimi kapatıyorum. Senin kadar nesnel olamam.”"
+
+#. ses: sav0900_sav_0110  (sav)
+#: セイバールート九日目-00.ks:172
+msgctxt "page22.0"
+msgid "“It seems so. That must be why you are so gorgeous."
+msgstr "“Öyle görünüyor. Bu yüzden bu kadar gösterişlisin."
+
+#. ses: sav0900_sav_0120  (sav)
+#: セイバールート九日目-00.ks:174
+msgctxt "page22.1"
+msgid "You keep the elegance of a woman even during battle.”"
+msgstr "Savaş sırasında bile bir kadının zarafetini koruyorsun.”"
+
+#. ses: sav0900_rin_0060  (Rin)
+#: セイバールート九日目-00.ks:179
+msgctxt "page23.0"
+msgid "“What, is that sarcasm? I can’t beat you in gorgeousness. …I’ll admit it since Shirou is way over there, but I was fascinated by your beauty when I first saw you.”"
+msgstr "“Ne, alay mı bu? Gösterişte seni yenemem. …Shirou çok uzakta olduğu için itiraf edeyim, seni ilk gördüğümde güzelliğine büyülenmiştim.”"
+
+#: セイバールート九日目-00.ks:180
+msgctxt "page23.1"
+msgid "…No, I can hear you, Tohsaka."
+msgstr "…Hayır, seni duyabiliyorum, Tohsaka."
+
+#. ses: sav0900_sav_0130  (sav)
+#: セイバールート九日目-00.ks:185
+msgctxt "page24.0"
+msgid "“[line2]You must have been misunderstanding. If my figure looked gorgeous, it must be that my class of Saber looked gorgeous.”"
+msgstr "“—Yanlış anlamış olmalısın. Görünüşüm gösterişli göründüyse, bu Saber sınıfımın gösterişli görünmesindendir.”"
+
+#. ses: sav0900_rin_0070  (Rin)
+#: セイバールート九日目-00.ks:190
+msgctxt "page25.0"
+msgid "“That’s not it. I just felt like I’ve lost as a woman. …I wouldn’t have been so shocked otherwise.”"
+msgstr "“Hayır, öyle değil. Sadece bir kadın olarak kaybetmiş gibi hissettim. …Yoksa bu kadar şoke olmazdım.”"
+
+#. ses: sav0900_sav_0140  (sav)
+#: セイバールート九日目-00.ks:195
+msgctxt "page26.0"
+msgid "“…I am saying that you are mistaken. I have never thought of myself as a woman, and I have never been treated as one."
+msgstr "“…Yanıldığını söylüyorum. Kendimi hiç bir kadın olarak düşünmedim ve bana hiçbir zaman öyle davranılmadı."
+
+#. ses: sav0900_sav_0150  (sav)
+#: セイバールート九日目-00.ks:197
+msgctxt "page26.1"
+msgid "It cannot be true that I am gorgeous.”"
+msgstr "Gösterişli olmam doğru olamaz.”"
+
+#: セイバールート九日目-00.ks:201
+msgctxt "page27.0"
+msgid "Saber’s comment stops the conversation."
+msgstr "Saber'ın yorumu konuşmayı kesiyor."
+
+#: セイバールート九日目-00.ks:203
+msgctxt "page27.1"
+msgid "“[line5]”"
+msgstr "“—————”"
+
+#: セイバールート九日目-00.ks:205
+msgctxt "page27.2"
+msgid "As I use the kitchen knife, I feel irritated by Saber’s comment."
+msgstr "Mutfak bıçağını kullanırken Saber'ın yorumundan rahatsız oluyorum."
+
+#. ses: sav0900_shi_0050  (Shirou)
+#: セイバールート九日目-00.ks:209
+msgctxt "page28.0"
+msgid "“…I’ve been wondering for a while, but just what does she think she is?”"
+msgstr "“…Bir süredir merak ediyorum ama kendini ne sanıyor o?”"
+
+#: セイバールート九日目-00.ks:212
+msgctxt "page28.1"
+msgid "I take a big swing at the chicken meat."
+msgstr "Tavuk etine büyük bir hamleyle indiriyorum."
+
+#: セイバールート九日目-00.ks:213
+msgctxt "page28.2"
+msgid "For some reason, I’m getting annoyed."
+msgstr "Nedense sinirlenmeye başlıyorum."
+
+#. ses: sav0900_sav_0160  (sav)
+#: セイバールート九日目-00.ks:223
+msgctxt "page29.0"
+msgid "[line2]I have never thought of myself as a woman"
+msgstr "—Kendimi hiç bir kadın olarak düşünmedim"
+
+#. ses: sav0900_shi_0060  (Shirou)
+#: セイバールート九日目-00.ks:228
+msgctxt "page30.0"
+msgid "“[line2]Heh. It’s none of my business…!”"
+msgstr "“—Heh. Beni ilgilendirmez…!”"
+
+#: セイバールート九日目-00.ks:232
+msgctxt "page30.1"
+msgid "I strike hard at the cutting board with my knife."
+msgstr "Bıçağımı kesme tahtasına sertçe indiriyorum."
+
+#: セイバールート九日目-00.ks:233
+msgctxt "page30.2"
+msgid "But doing so doesn’t make me feel even one bit better."
+msgstr "Ama bunu yapmak beni zerre kadar daha iyi hissettirmiyor."
+
+#. ses: sav0900_rin_0080  (Rin)
+#: セイバールート九日目-00.ks:245
+msgctxt "page31.0"
+msgid "“These are today’s task."
+msgstr "“Bunlar bugünün görevi."
+
+#. ses: sav0900_rin_0090  (Rin)
+#: セイバールート九日目-00.ks:247
+msgctxt "page31.1"
+msgid "We’ve got more than yesterday and you seem calmer today, so you should succeed.”"
+msgstr "Dünden daha fazlası var ve bugün daha sakin görünüyorsun, o yüzden başarmalısın.”"
+
+#: セイバールート九日目-00.ks:250
+msgctxt "page32.0"
+msgid "I don’t know how she brought them here, but Tohsaka brings out about forty lamps."
+msgstr "Buraya nasıl getirdiğini bilmiyorum ama Tohsaka yaklaşık kırk lamba çıkarıyor."
+
+#. ses: sav0900_rin_0100  (Rin)
+#: セイバールート九日目-00.ks:255
+msgctxt "page33.0"
+msgid "“I’m going outside. I’ll be back in a while, so finish up by then.”"
+msgstr "“Dışarı çıkıyorum. Birazdan döneceğim, o zamana kadar bitir.”"
+
+#: セイバールート九日目-00.ks:258
+msgctxt "page33.1"
+msgid "Saying goodbye, Tohsaka leaves the room."
+msgstr "Vedalaşıp Tohsaka odadan çıkıyor."
+
+#. ses: sav0900_shi_0070  (Shirou)
+#: セイバールート九日目-00.ks:262
+msgctxt "page34.0"
+msgid "“[line2]Sigh.”"
+msgstr "“—Ah.”"
+
+#: セイバールート九日目-00.ks:264
+msgctxt "page34.1"
+msgid "Well."
+msgstr "Şey."
+
+#: セイバールート九日目-00.ks:265
+msgctxt "page34.2"
+msgid "Yesterday night was bad, so I should at least succeed at one or two tonight."
+msgstr "Dün gece kötüydü, o yüzden bu gece en azından bir iki tanesini başarmalıyım."
+
+#. ses: sav0900_shi_0080  (Shirou)
+#: セイバールート九日目-00.ks:276
+msgctxt "page35.0"
+msgid "“…Phew. Half done, for now.”"
+msgstr "“…Ufff. Şimdilik yarısı bitti.”"
+
+#: セイバールート九日目-00.ks:278
+msgctxt "page35.1"
+msgid "It took me one hour to try “strengthening” on about twenty lamps."
+msgstr "Yaklaşık yirmi lamba üzerinde “güçlendirme” denemem bir saat sürdü."
+
+#: セイバールート九日目-00.ks:279
+msgctxt "page35.2"
+msgid "Half of them broke, and the other half showed no change."
+msgstr "Yarısı kırıldı, diğer yarısında hiçbir değişiklik olmadı."
+
+#: セイバールート九日目-00.ks:280
+msgctxt "page35.3"
+msgid "But out of the ones that didn’t break, five of them had magical energy successfully channeled into them. All I have to do now is to challenge the twenty that are left, but[line2]"
+msgstr "Ama kırılmayanlardan beşine büyü enerjisini başarıyla aktarmıştım. Şimdi yapmam gereken, kalan yirmisine meydan okumak ama—"
+
+#. ses: sav0900_shi_0090  (Shirou)
+#: セイバールート九日目-00.ks:284
+msgctxt "page36.0"
+msgid "“…… Hold on. Maybe five is enough as a test?”"
+msgstr "“…… Dur bir dakika. Belki test olarak beş yeter?”"
+
+#: セイバールート九日目-00.ks:285
+msgctxt "page36.1"
+msgid "It seems like all the lamps are antiques."
+msgstr "Lambaların hepsi antika gibi görünüyor."
+
+#: セイバールート九日目-00.ks:286
+msgctxt "page36.2"
+msgid "I feel bad about breaking any more of them."
+msgstr "Daha fazlasını kırmak içime sinmiyor."
+
+#. ses: sav0900_shi_0100  (Shirou)
+#: セイバールート九日目-00.ks:290
+msgctxt "page37.0"
+msgid "“…Hmm.”"
+msgstr "“…Hmm.”"
+
+#: セイバールート九日目-00.ks:292
+msgctxt "page37.1"
+msgid "Yeah, I should[line2]"
+msgstr "Evet, ben—"
+

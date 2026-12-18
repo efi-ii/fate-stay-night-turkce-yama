@@ -1,0 +1,98 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1201_shi_0000  (Shirou)
+#: 桜ルート十二日目-01.ks:10
+msgctxt "page0.0"
+msgid "“[line4]Okay. If that’s what it takes.”"
+msgstr "“[line4]Tamam. Gerekiyorsa yapılır.”"
+
+#: 桜ルート十二日目-01.ks:14
+msgctxt "page1.0"
+msgid "I muster all my resolve."
+msgstr "Bütün kararlılığımı topluyorum."
+
+#. ses: sak1201_shi_0010  (Shirou)
+#: 桜ルート十二日目-01.ks:18
+msgctxt "page2.0"
+msgid "“I’ll go with your plan. I need to take this cloth off, right?”"
+msgstr "“Planına uyacağım. Bu bezi çıkarmam gerekiyor, değil mi?”"
+
+#: 桜ルート十二日目-01.ks:22
+msgctxt "page3.0"
+msgid "And I manage to nod."
+msgstr "Ve başımla onaylamayı başarıyorum."
+
+#. ses: sak1201_rin_0000  (Rin)
+#: 桜ルート十二日目-01.ks:27
+msgctxt "page4.0"
+msgid "“……I see. So it’s as I expected.”"
+msgstr "“……Anlıyorum. Yani tahmin ettiğim gibi.”"
+
+#. ses: sak1201_shi_0020  (Shirou)
+#: 桜ルート十二日目-01.ks:29
+msgctxt "page4.1"
+msgid "“What is it, Tohsaka? Is my answer not good enough?”"
+msgstr "“Ne oldu, Tohsaka? Cevabım yeterince iyi değil miydi?”"
+
+#. ses: sak1201_rin_0010  (Rin)
+#: 桜ルート十二日目-01.ks:34
+msgctxt "page5.0"
+msgid "“No. I just reaffirmed that threatening you is meaningless."
+msgstr "“Hayır. Seni tehdit etmenin anlamsız olduğunu bir kez daha teyit ettim."
+
+#. ses: sak1201_rin_0020  (Rin)
+#: 桜ルート十二日目-01.ks:36
+msgctxt "page5.1"
+msgid "I didn’t think you’d be okay with taking the Shroud off, but your answer is satisfactory.”"
+msgstr "Kefeni çıkarmaya razı olacağını sanmıyordum ama cevabın tatmin edici.”"
+
+#: 桜ルート十二日目-01.ks:38
+msgctxt "page5.2"
+msgid "Tohsaka looks away, clearly displeased."
+msgstr "Tohsaka belli ki hoşnutsuz bir halde başını çeviriyor."
+
+#. ses: sak1201_shi_0030  (Shirou)
+#: 桜ルート十二日目-01.ks:42
+msgctxt "page6.0"
+msgid "“Hey, you’re acting strange, Tohsaka. It took a lot of effort to agree to that, and now it feels like I’m at fault here.”"
+msgstr "“Hey, tuhaf davranıyorsun, Tohsaka. Buna razı olmak büyük çaba istedi ve şimdi sanki suçlu olan benmişim gibi hissediyorum.”"
+
+#. ses: sak1201_rin_0030  (Rin)
+#: 桜ルート十二日目-01.ks:47
+msgctxt "page7.0"
+msgid "“Yes, I am the strange one."
+msgstr "“Evet, tuhaf olan benim."
+
+#. ses: sak1201_rin_0040  (Rin)
+#: 桜ルート十二日目-01.ks:49
+msgctxt "page7.1"
+msgid "Your response was exactly what I wanted, but actually hearing it made me mad.”"
+msgstr "Cevabın tam istediğim gibiydi ama gerçekten duyunca çıldırdım.”"
+
+#. ses: sak1201_rin_0050  (Rin)
+#: 桜ルート十二日目-01.ks:54
+msgctxt "page8.0"
+msgid "“But Shirou. I’ve already said this, but I won’t let you use Archer’s arm. That means never taking the Shroud off."
+msgstr "“Ama Shirou. Daha önce de söyledim, Archer'ın kolunu kullanmana izin vermeyeceğim. Bu, Kefeni asla çıkarmayacağın anlamına geliyor."
+
+#. ses: sak1201_rin_0060  (Rin)
+#: 桜ルート十二日目-01.ks:56
+msgctxt "page8.1"
+msgid "I’m not one to talk after testing your determination like that, but don’t ever say you’ll take the Shroud off."
+msgstr "Kararlılığını böyle sınadıktan sonra konuşacak halim yok ama sakın Kefeni çıkaracağını söyleme."
+
+#. ses: sak1201_rin_0070  (Rin)
+#: 桜ルート十二日目-01.ks:58
+msgctxt "page8.2"
+msgid "…If you do, there’ll be no turning back.”"
+msgstr "…Çıkarırsan, geri dönüş olmaz.”"
+

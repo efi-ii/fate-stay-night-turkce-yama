@@ -1,0 +1,303 @@
+# Fate/stay night Realta Nua - 凛ルート十三日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十三日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十三日目-02.ks:8
+msgctxt "page0.0"
+msgid "…It’ll just end up like today if we fight them head on."
+msgstr "…Onlarla kafa kafaya savaşırsak sonumuz bugünkü gibi olur."
+
+#: 凛ルート十三日目-02.ks:9
+msgctxt "page0.1"
+msgid "As we are inferior, we have to execute a surprise attack to catch them off guard."
+msgstr "Güçsüz olduğumuz için onları hazırlıksız yakalayacak bir baskın yapmak zorundayız."
+
+#. ses: rin1302_shi_0000  (Shirou)
+#: 凛ルート十三日目-02.ks:14
+msgctxt "page1.0"
+msgid "“Hey. You’re Kotomine’s student, right? Then don’t you know a lot about that church?”"
+msgstr "“Hey. Sen Kotomine’nin öğrencisisin, değil mi? O zaman o kilise hakkında çok şey biliyor olmalısın?”"
+
+#. ses: rin1302_rin_0000  (Rin)
+#: 凛ルート十三日目-02.ks:19
+msgctxt "page2.0"
+msgid "“…? Well, I have stayed over at the church a couple of times… Oh, I see."
+msgstr "“…? Şey, kilisede birkaç kez kaldım… Ha, anladım."
+
+#. ses: rin1302_rin_0010  (Rin)
+#: 凛ルート十三日目-02.ks:22
+msgctxt "page2.1"
+msgid "I’m sorry, but there aren’t any secret passages in that church. That was the first time I’ve seen the underground temple. Even if there is one, Kirei would be the only one that knows about it.”"
+msgstr "Üzgünüm ama o kilisede gizli geçit falan yok. Yeraltı tapınağını ilk kez ben de gördüm. Olsa bile bunu sadece Kirei bilir.”"
+
+#. ses: rin1302_shi_0010  (Shirou)
+#: 凛ルート十三日目-02.ks:26
+msgctxt "page3.0"
+msgid "“I give up. …Damn, I guess it won’t be that convenient. I thought it would be possible, considering that priest.”"
+msgstr "“Pes ediyorum. …Kahretsin, işler o kadar kolay olmayacak sanırım. O rahibi düşününce mümkün olur diye düşünmüştüm.”"
+
+#. ses: rin1302_rin_0020  (Rin)
+#: 凛ルート十三日目-02.ks:31
+msgctxt "page4.0"
+msgid "“Yeah. But as long as we can’t use it, we have to come up with something else. …Um, this is a what-if, so can you hear me out?”"
+msgstr "“Evet. Ama bunu kullanamıyorsak başka bir şey bulmalıyız. …Şey, bu sadece bir varsayım, beni dinler misin?”"
+
+#. ses: rin1302_shi_0020  (Shirou)
+#: 凛ルート十三日目-02.ks:33
+msgctxt "page4.1"
+msgid "“Sure… but do you have an idea?”"
+msgstr "“Tabii… ama bir fikrin mi var?”"
+
+#. ses: rin1302_rin_0040  (Rin)
+#: 凛ルート十三日目-02.ks:39
+msgctxt "page5.0"
+msgid "“Right."
+msgstr "“Evet."
+
+#. ses: rin1302_rin_0030  (Rin)
+#: 凛ルート十三日目-02.ks:42
+msgctxt "page5.1"
+msgid "“It’s not good enough to be called an idea."
+msgstr "Fikir denecek kadar iyi değil."
+
+#. ses: rin1302_rin_0040_b  (Rin)
+#: 凛ルート十三日目-02.ks:46
+msgctxt "page5.2"
+msgid "Look, it’s obvious that we can’t beat Caster by ourselves, right? So we have to increase our force."
+msgstr "Bak, Caster’ı kendi başımıza yenemeyeceğimiz ortada, değil mi? O yüzden gücümüzü artırmalıyız."
+
+#. ses: rin1302_rin_0050  (Rin)
+#: 凛ルート十三日目-02.ks:48
+msgctxt "page5.3"
+msgid "They have three Servants, so we should have at least one.”"
+msgstr "Onların üç Hizmetkarı var, bizim de en az bir tane olmalı.”"
+
+#. ses: rin1302_shi_0030  (Shirou)
+#: 凛ルート十三日目-02.ks:52
+msgctxt "page6.0"
+msgid "“Well, that’s true… but increase our force…?"
+msgstr "“Doğru, öyle… ama gücümüzü artırmak mı…?"
+
+#. ses: rin1302_shi_0040  (Shirou)
+#: 凛ルート十三日目-02.ks:54
+msgctxt "page6.1"
+msgid "Then we’re going to go ask other Masters for help?”"
+msgstr "Yani gidip diğer Efendilerden yardım mı isteyeceğiz?”"
+
+#. ses: rin1302_rin_0060  (Rin)
+#: 凛ルート十三日目-02.ks:57
+msgctxt "page6.2"
+msgid "“No, it’s more like cooperation. Caster is a powerful force now, so other Masters can’t just keep watching, right?"
+msgstr "“Hayır, daha çok iş birliği gibi. Caster artık güçlü bir güç, diğer Efendiler öylece izleyemez, değil mi?"
+
+#. ses: rin1302_rin_0070  (Rin)
+#: 凛ルート十三日目-02.ks:59
+msgctxt "page6.3"
+msgid "If they want the Holy Grail, we have to collaborate to defeat the most powerful force. We can break the collaboration after that."
+msgstr "Kutsal Kaseyi istiyorlarsa en güçlü gücü yenmek için iş birliği yapmalıyız. Ondan sonra iş birliğini bozabiliriz."
+
+#. ses: rin1302_rin_0080  (Rin)
+#: 凛ルート十三日目-02.ks:61
+msgctxt "page6.4"
+msgid "This is a basic tactic in battle royal, right?”"
+msgstr "Bu bir battle royale’de temel taktik, değil mi?”"
+
+#: 凛ルート十三日目-02.ks:65
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-02.ks:66
+msgctxt "page7.1"
+msgid "So we’ll make an alliance of the remaining Masters since Caster is so strong now, huh?"
+msgstr "Yani Caster şimdi bu kadar güçlü olduğuna göre geriye kalan Efendilerle ittifak kuracağız, ha?"
+
+#. ses: rin1302_shi_0050  (Shirou)
+#: 凛ルート十三日目-02.ks:70
+msgctxt "page8.0"
+msgid "“…I see. We might be able to cooperate depending on how the negotiations turn out."
+msgstr "“…Anlıyorum. Müzakerelerin nasıl gittiğine bağlı olarak iş birliği yapabiliriz."
+
+#. ses: rin1302_shi_0060  (Shirou)
+#: 凛ルート十三日目-02.ks:72
+msgctxt "page8.1"
+msgid "Then…”"
+msgstr "O zaman…”"
+
+#. ses: rin1302_rin_0090  (Rin)
+#: 凛ルート十三日目-02.ks:77
+msgctxt "page9.0"
+msgid "“Yes, there are two remaining Masters now. Lancer’s Master and Berserker’s Master."
+msgstr "“Evet, şu an geriye iki Efendi kaldı. Lancer’ın Efendisi ve Berserker’ın Efendisi."
+
+#. ses: rin1302_rin_0100  (Rin)
+#: 凛ルート十三日目-02.ks:79
+msgctxt "page9.1"
+msgid "There’s no way to negotiate with Lancer’s Master because his identity is unknown. But we might have a chance with Berserker’s Master, Illyasviel.”"
+msgstr "Lancer’ın Efendisiyle müzakere etmenin yolu yok, çünkü kimliği bilinmiyor. Ama Berserker’ın Efendisi Illyasviel’le bir şansımız olabilir.”"
+
+#: 凛ルート十三日目-02.ks:82
+msgctxt "page10.0"
+msgid "Berserker’s Master."
+msgstr "Berserker’ın Efendisi."
+
+#: 凛ルート十三日目-02.ks:89
+msgctxt "page10.1"
+msgid "The white girl and the statue-like giant I met on the night when it all began."
+msgstr "Her şeyin başladığı gece karşılaştığım beyaz kız ve heykel gibi dev."
+
+#: 凛ルート十三日目-02.ks:90
+msgctxt "page10.2"
+msgid "She sounded dangerous, but I don’t think she’s cruel."
+msgstr "Tehlikeli konuşuyordu ama zalim olduğunu sanmıyorum."
+
+#. ses: rin1302_shi_0070  (Shirou)
+#: 凛ルート十三日目-02.ks:94
+msgctxt "page11.0"
+msgid "“…Yeah. I think she would at least listen to us. I don’t think she’ll ask for much in return, either.”"
+msgstr "“…Evet. Bence en azından bizi dinler. Karşılığında çok şey isteyeceğini de sanmıyorum.”"
+
+#. ses: rin1302_rin_0110  (Rin)
+#: 凛ルート十三日目-02.ks:99
+msgctxt "page12.0"
+msgid "“[line3]You idiot. She’s the most dangerous for you."
+msgstr "“[line3]Aptal. Senin için en tehlikelisi o."
+
+#. ses: rin1302_rin_0120  (Rin)
+#: 凛ルート十三日目-02.ks:101
+msgctxt "page12.1"
+msgid "She was only looking at you, Shirou. I don’t know what she’ll do to you.”"
+msgstr "Sadece sana bakıyordu, Shirou. Sana ne yapacağını bilmiyorum.”"
+
+#. ses: rin1302_shi_0080  (Shirou)
+#: 凛ルート十三日目-02.ks:106
+msgctxt "page13.0"
+msgid "“W-What do you mean? I’ve only met her once, so that can’t be possible. Quit scaring me like that, Tohsaka.”"
+msgstr "“N-ne demek istiyorsun? Onunla yalnızca bir kez karşılaştım, bu mümkün değil. Beni böyle korkutma, Tohsaka.”"
+
+#. ses: rin1302_rin_0130  (Rin)
+#: 凛ルート十三日目-02.ks:111
+msgctxt "page14.0"
+msgid "“……Humph. We’ll stop the negotiation right then if that does happen.”"
+msgstr "“……Hmph. Öyle olursa müzakereyi hemen keseriz.”"
+
+#: 凛ルート十三日目-02.ks:113
+msgctxt "page14.1"
+msgid "Then…"
+msgstr "Ardından…"
+
+#: 凛ルート十三日目-02.ks:114
+msgctxt "page14.2"
+msgid "Tohsaka averts her gaze and gulps down her tea."
+msgstr "Tohsaka bakışlarını kaçırıp çayını kafasına dikiyor."
+
+#. ses: rin1302_rin_0140  (Rin)
+#: 凛ルート十三日目-02.ks:122
+msgctxt "page15.0"
+msgid "“…But we can only bet on Illyasviel for now. If Archer is right about Caster’s identity, Berserker would be her natural enemy."
+msgstr "“…Ama şimdilik tek umudumuz Illyasviel. Archer, Caster’ın kimliği konusunda haklıysa Berserker onun doğal düşmanı olur."
+
+#. ses: rin1302_rin_0150  (Rin)
+#: 凛ルート十三日目-02.ks:124
+msgctxt "page15.1"
+msgid "They knew each other when they were alive, so he should know Caster’s tricks. Berserker can handle Caster and Archer by himself. We can take care of Kuzuki while he does so.”"
+msgstr "Yaşarlarken birbirlerini tanıyorlardı, yani Berserker Caster’ın hilelerini bilmeli. Berserker, Caster ve Archer’ı tek başına idare edebilir. O bunu yaparken biz Kuzuki’yle ilgileniriz.”"
+
+#. ses: rin1302_shi_0090  (Shirou)
+#: 凛ルート十三日目-02.ks:128
+msgctxt "page16.0"
+msgid "“That’s an optimistic thought. But does Berserker really know Caster?”"
+msgstr "“Bu iyimser bir düşünce. Ama Berserker gerçekten Caster’ı tanıyor mu?”"
+
+#. ses: rin1302_rin_0160  (Rin)
+#: 凛ルート十三日目-02.ks:133
+msgctxt "page17.0"
+msgid "“Yes, Archer told me that Berserker’s true identity is Heracles."
+msgstr "“Evet, Archer bana Berserker’ın gerçek kimliğinin Herakles olduğunu söyledi."
+
+#. ses: rin1302_rin_0170  (Rin)
+#: 凛ルート十三日目-02.ks:135
+msgctxt "page17.1"
+msgid "If Caster really is that witch, Berserker might know her through the Argo Expedition."
+msgstr "Caster gerçekten o cadıysa, Berserker onu Argo Seferi’nden tanıyor olabilir."
+
+#. ses: rin1302_rin_0180  (Rin)
+#: 凛ルート十三日目-02.ks:137
+msgctxt "page17.2"
+msgid "It’s just like how I don’t get along with Kirei. Everyone has a natural enemy.”"
+msgstr "Tıpkı benim Kirei’yle geçinememem gibi. Herkesin bir doğal düşmanı vardır.”"
+
+#: 凛ルート十三日目-02.ks:140
+msgctxt "page18.0"
+msgid "…Okay."
+msgstr "…Pekâlâ."
+
+#: 凛ルート十三日目-02.ks:141
+msgctxt "page18.1"
+msgid "But I’m sure everyone would dislike that priest."
+msgstr "Ama eminim herkes o rahipten hoşlanmaz."
+
+#. ses: rin1302_shi_0100  (Shirou)
+#: 凛ルート十三日目-02.ks:145
+msgctxt "page19.0"
+msgid "“[line3]Then it’s decided."
+msgstr "“[line3]O zaman karar verildi."
+
+#. ses: rin1302_shi_0110  (Shirou)
+#: 凛ルート十三日目-02.ks:147
+msgctxt "page19.1"
+msgid "But how should we find her? She hasn’t appeared since that night. We should be able to find her because of her large magical energy, right?"
+msgstr "Peki onu nasıl bulacağız? O geceden beri ortaya çıkmadı. Büyük büyü enerjisi sayesinde onu bulabilmemiz gerekir, değil mi?"
+
+#. ses: rin1302_shi_0120  (Shirou)
+#: 凛ルート十三日目-02.ks:149
+msgctxt "page19.2"
+msgid "But we can’t find her in spite of that, so doesn’t that mean she’s not in this town?”"
+msgstr "Ama buna rağmen bulamıyoruz, yani bu kasabada olmadığı anlamına gelmiyor mu?”"
+
+#. ses: rin1302_rin_0190  (Rin)
+#: 凛ルート十三日目-02.ks:154
+msgctxt "page20.0"
+msgid "“I’d assume not. Illyasviel must be having fun, watching the Holy Grail War from a faraway place.”"
+msgstr "“Sanırım değil. Illyasviel Kutsal Kase Savaşı’nı uzak bir yerden izleyip eğleniyor olmalı.”"
+
+#. ses: rin1302_shi_0130  (Shirou)
+#: 凛ルート十三日目-02.ks:156
+msgctxt "page20.1"
+msgid "“…Faraway place? Is she keeping watch over the town like how Caster was doing at the Ryuudou Temple?”"
+msgstr "“…Uzak bir yer mi? Caster’ın Ryuudou Tapınağı’nda yaptığı gibi kasabayı gözetliyor mu?”"
+
+#. ses: rin1302_rin_0200  (Rin)
+#: 凛ルート十三日目-02.ks:161
+msgctxt "page21.0"
+msgid "“I don’t know. But I have an idea of where she might be."
+msgstr "“Bilmiyorum. Ama nerede olabileceği hakkında bir fikrim var."
+
+#. ses: rin1302_rin_0210  (Rin)
+#: 凛ルート十三日目-02.ks:163
+msgctxt "page21.1"
+msgid "…I heard from my dad that the Einzbern family has a villa in the forest on the outskirts of town.”"
+msgstr "…Babamdan Einzbern ailesinin kasabanın dışındaki ormanda bir köşkü olduğunu duymuştum.”"
+
+#: 凛ルート十三日目-02.ks:167
+msgctxt "page22.0"
+msgid "She says so with a tense voice."
+msgstr "Gergin bir sesle söylüyor."
+
+#: 凛ルート十三日目-02.ks:168
+msgctxt "page22.1"
+msgid "[line3]A villa inside the forest…"
+msgstr "[line3]Ormanın içinde bir köşk…"
+
+#: 凛ルート十三日目-02.ks:169
+msgctxt "page22.2"
+msgid "Tohsaka’s expression tells me how dangerous the place is."
+msgstr "Tohsaka’nın yüz ifadesi bana oranın ne kadar tehlikeli olduğunu söylüyor."
+

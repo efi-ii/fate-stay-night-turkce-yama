@@ -1,0 +1,1124 @@
+# Fate/stay night Realta Nua - セイバールート十二日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十二日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1203_rin_0000  (Rin)
+#: セイバールート十二日目-03.ks:12
+msgctxt "page0.0"
+msgid "“[line2]Then it’s my turn next."
+msgstr "“[line2]O zaman şimdi sıra bende."
+
+#. ses: sav1203_rin_0010  (Rin)
+#: セイバールート十二日目-03.ks:14
+msgctxt "page0.1"
+msgid "I’m sorry to say this right after you made Saber surrender, but I’m not convinced yet."
+msgstr "Saber’ı teslim olmaya ikna ettikten hemen sonra bunu söylediğim için üzgünüm ama ben henüz ikna olmadım."
+
+#. ses: sav1203_rin_0020  (Rin)
+#: セイバールート十二日目-03.ks:16
+msgctxt "page0.2"
+msgid "Look, Shirou. She’s still a Master. I told you that a Master is a Master until they lose their Command Spell, even if they happen to lose their Servant.”"
+msgstr "Bak, Shirou. O hâlâ bir Efendi. Sana Hizmetkarını kaybetmiş olsa bile, Komut Büyüsünü kaybetmediği sürece bir Efendinin yine Efendi olarak kaldığını söylemiştim.”"
+
+#: セイバールート十二日目-03.ks:21
+msgctxt "page1.0"
+msgid "…And thus,"
+msgstr "…Ve böylece,"
+
+#: セイバールート十二日目-03.ks:22
+msgctxt "page1.1"
+msgid "Drinking tea gracefully, Tohsaka interrupts[if exp=sf.gtext!='realta'] the conversation[endif]."
+msgstr "Çayını zarifçe yudumlayan Tohsaka[if exp=sf.gtext!='realta'] konuşmaya[endif] müdahale ediyor."
+
+#. ses: sav1203_shi_0000  (Shirou)
+#: セイバールート十二日目-03.ks:26
+msgctxt "page2.0"
+msgid "“Huh? Hey, what do you mean by that?”"
+msgstr "“Ha? Hey, bununla ne demek istiyorsun?”"
+
+#. ses: sav1203_rin_0030  (Rin)
+#: セイバールート十二日目-03.ks:31
+msgctxt "page3.0"
+msgid "“I’m saying that one can make a contract with as many Servants as they like as long as they have a Command Spell."
+msgstr "“Demek istediğim, bir Komut Büyüsüne sahip olduğu sürece kişi istediği kadar Hizmetkarla sözleşme yapabilir."
+
+#. ses: sav1203_rin_0040  (Rin)
+#: セイバールート十二日目-03.ks:33
+msgctxt "page3.1"
+msgid "If there is a ‘stray Servant’ that doesn’t have a Master, and if a Master has enough magical energy capacity to take in that ‘stray Servant’, he can make a contract with as many Servants as he wants.”"
+msgstr "Eğer Efendisi olmayan bir ‘başıboş Hizmetkar’ varsa ve bir Efendi o ‘başıboş Hizmetkarı’ yanına alabilecek kadar büyü enerjisi kapasitesine sahipse, istediği kadar Hizmetkarla sözleşme yapabilir.”"
+
+#. ses: sav1203_shi_0010  (Shirou)
+#: セイバールート十二日目-03.ks:37
+msgctxt "page4.0"
+msgid "“W-What’s with that?"
+msgstr "“N-Ne demek bu?"
+
+#. ses: sav1203_shi_0020  (Shirou)
+#: セイバールート十二日目-03.ks:39
+msgctxt "page4.1"
+msgid "Then a superior Master can form contracts with as many Servants as he wants?”"
+msgstr "O zaman üstün bir Efendi istediği kadar Hizmetkarla sözleşme yapabilir mi?”"
+
+#. ses: sav1203_rin_0050  (Rin)
+#: セイバールート十二日目-03.ks:44
+msgctxt "page5.0"
+msgid "“Not however many he wants. Seven is the maximum number of Servants that the Holy Grail can call on, so seven would be the maximum."
+msgstr "“İstediği kadar değil. Kutsal Kasenin çağırabileceği en fazla Hizmetkar sayısı yedidir, o yüzden üst sınır yedi olur."
+
+#. ses: sav1203_rin_0060  (Rin)
+#: セイバールート十二日目-03.ks:46
+msgctxt "page5.1"
+msgid "…But then, even an excellent magus wouldn’t have enough magical energy to materialize [if exp=sf.gtext=='realta']multiple Servants[else]more than one Servant[endif].”"
+msgstr "…Ama öte yandan, mükemmel bir büyücü bile [if exp=sf.gtext=='realta']birden çok Hizmetkarı[else]birden fazla Hizmetkarı[endif] maddeleştirecek kadar büyü enerjisine sahip değildir.”"
+
+#. ses: sav1203_rin_0070  (Rin)
+#: セイバールート十二日目-03.ks:50
+msgctxt "page6.0"
+msgid "“Even if they could, that would mean splitting a power of ten into two fives. So the abilities of the Servants would decrease, and the point of forming a contract with multiple Servants is defeated.”"
+msgstr "“Yapabilse bile bu, on birimlik gücü iki beşe bölmek anlamına gelir. Yani Hizmetkarların yetenekleri düşer ve birden fazla Hizmetkarla sözleşme yapmanın bir anlamı kalmaz.”"
+
+#: セイバールート十二日目-03.ks:54
+msgctxt "page7.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: セイバールート十二日目-03.ks:55
+msgctxt "page7.1"
+msgid "So if I formed a contract with Saber and Berserker, Saber and Berserker would both exist sharing my magical energy, so their abilities would considerably decrease."
+msgstr "Yani Saber ve Berserker’la sözleşme yapsaydım, Saber ve Berserker benim büyü enerjimi paylaşarak var olacaklardı, dolayısıyla yetenekleri ciddi ölçüde düşecekti."
+
+#: セイバールート十二日目-03.ks:56
+msgctxt "page7.2"
+msgid "So that means it’s more efficient to choose one Servant to give magical energy to."
+msgstr "Bu da büyü enerjisi vereceğin tek bir Hizmetkar seçmenin daha verimli olduğu anlamına geliyor."
+
+#. ses: sav1203_shi_0030  (Shirou)
+#: セイバールート十二日目-03.ks:61
+msgctxt "page8.0"
+msgid "“…Come to think of it, you said before that Servants can change their Masters. You were talking about this, right?”"
+msgstr "“…Düşününce, daha önce Hizmetkarların Efendilerini değiştirebileceğini söylemiştin. Bundan bahsediyordun, değil mi?”"
+
+#. ses: sav1203_rin_0080  (Rin)
+#: セイバールート十二日目-03.ks:66
+msgctxt "page9.0"
+msgid "“Oh, you’re pretty perceptive for once."
+msgstr "“Aa, bu seferlik bayağı kavrayışlısın."
+
+#. ses: sav1203_rin_0090  (Rin)
+#: セイバールート十二日目-03.ks:68
+msgctxt "page9.1"
+msgid "As you say, that’s what it means for Servants to change their Masters."
+msgstr "Dediğin gibi, Hizmetkarların Efendilerini değiştirmesi tam olarak bu anlama geliyor."
+
+#. ses: sav1203_rin_0100  (Rin)
+#: セイバールート十二日目-03.ks:70
+msgctxt "page9.2"
+msgid "A servant that loses their Master has some time before they disappear. So if they can find a Master looking for a Servant and form a contract with them, they’ll be back the same as before.”"
+msgstr "Efendisini kaybeden bir Hizmetkarın yok olmadan önce biraz vakti vardır. Yani Hizmetkar arayan bir Efendi bulup onunla sözleşme yapabilirse eskisi gibi geri döner.”"
+
+#. ses: sav1203_iri_0000  (Illya)
+#: セイバールート十二日目-03.ks:75
+msgctxt "page10.0"
+msgid "“Yeah, so watch out for Rin, Shirou. She’s still a Master, so she might kill you and take Saber or form another contract with a remaining Servant.”"
+msgstr "“Evet, o yüzden Rin’e dikkat et, Shirou. O hâlâ bir Efendi, yani seni öldürüp Saber’ı alabilir ya da geriye kalan Hizmetkarlardan biriyle yeni bir sözleşme yapabilir.”"
+
+#. ses: sav1203_rin_0110  (Rin)
+#: セイバールート十二日目-03.ks:80
+msgctxt "page11.0"
+msgid "“Yes. I’ll say the exact same back to you, Illya.”"
+msgstr "“Evet. Ben de sana aynısını söylüyorum, Illya.”"
+
+#. ses: sav1203_iri_0010  (Illya)
+#: セイバールート十二日目-03.ks:83
+msgctxt "page11.1"
+msgid "“Heh, that’s not true."
+msgstr "“Hıh, bu doğru değil."
+
+#. ses: sav1203_iri_0020  (Illya)
+#: セイバールート十二日目-03.ks:85
+msgctxt "page11.2"
+msgid "…I won’t be with another Servant. My Servant will always be Berserker…”"
+msgstr "…Ben başka bir Hizmetkarla olmayacağım. Benim Hizmetkarım her zaman Berserker olacak…”"
+
+#: セイバールート十二日目-03.ks:89
+msgctxt "page12.0"
+msgid "Hanging her head slightly, Illya murmurs."
+msgstr "Başını hafifçe eğen Illya mırıldanıyor."
+
+#: セイバールート十二日目-03.ks:93
+msgctxt "page12.1"
+msgid "…I can understand why the two gasped."
+msgstr "…İkisinin neden nefesinin kesildiğini anlayabiliyorum."
+
+#: セイバールート十二日目-03.ks:95
+msgctxt "page12.2"
+msgid "I don’t know what kind of relationship Illya and Berserker had."
+msgstr "Illya ile Berserker arasında nasıl bir ilişki olduğunu bilmiyorum."
+
+#: セイバールート十二日目-03.ks:96
+msgctxt "page12.3"
+msgid "But I can tell that for Illya, that Servant was special."
+msgstr "Ama Illya için o Hizmetkarın özel olduğunu anlayabiliyorum."
+
+#: セイバールート十二日目-03.ks:100
+msgctxt "page13.0"
+msgid "[line2]That’s a surprise, and a pleasant one."
+msgstr "[line2]Bu bir sürpriz, hem de hoş bir sürpriz."
+
+#: セイバールート十二日目-03.ks:101
+msgctxt "page13.1"
+msgid "Illya was cold-hearted as a Master, but she still valued her partner."
+msgstr "Illya bir Efendi olarak soğukkanlıydı ama yine de ortağını önemsiyordu."
+
+#. ses: sav1203_iri_0030  (Illya)
+#: セイバールート十二日目-03.ks:109
+msgctxt "page14.0"
+msgid "“Oh, but I’ll take Saber if Shirou loses."
+msgstr "“Aa, ama Shirou kaybederse Saber’ı ben alırım."
+
+#. ses: sav1203_iri_0040  (Illya)
+#: セイバールート十二日目-03.ks:111
+msgctxt "page14.1"
+msgid "I won’t let any Master other than Shirou win."
+msgstr "Shirou’dan başka hiçbir Efendinin kazanmasına izin vermeyeceğim."
+
+#. ses: sav1203_iri_0050  (Illya)
+#: セイバールート十二日目-03.ks:113
+msgctxt "page14.2"
+msgid "If Shirou loses, I’ll win for him.”"
+msgstr "Shirou kaybederse, onun yerine ben kazanacağım.”"
+
+#: セイバールート十二日目-03.ks:115
+msgctxt "page14.3"
+msgid "Illya says so to Saber and Tohsaka."
+msgstr "Illya bunu Saber ve Tohsaka’ya söylüyor."
+
+#. ses: sav1203_sav_0000  (sav)
+#: セイバールート十二日目-03.ks:120
+msgctxt "page15.0"
+msgid "“Do not say such ridiculous things. I am Shirou’s Servant. I have no intention of being yours.”"
+msgstr "“Böyle saçma şeyler söyleme. Ben Shirou’nun Hizmetkarıyım. Senin Hizmetkarın olmaya hiç niyetim yok.”"
+
+#. ses: sav1203_iri_0060  (Illya)
+#: セイバールート十二日目-03.ks:125
+msgctxt "page16.0"
+msgid "“Oh. Yeah, that’s okay."
+msgstr "“Aa. Evet, sorun değil."
+
+#. ses: sav1203_iri_0070  (Illya)
+#: セイバールート十二日目-03.ks:127
+msgctxt "page16.1"
+msgid "I just want Shirou to win. Me winning and you protecting Shirou, it would be the same in the end anyway.”"
+msgstr "Ben sadece Shirou’nun kazanmasını istiyorum. Benim kazanmamla senin Shirou’yu koruman, sonunda aynı kapıya çıkar zaten.”"
+
+#: セイバールート十二日目-03.ks:130
+msgctxt "page17.0"
+msgid "“[line2]?”"
+msgstr "“[line2]?”"
+
+#: セイバールート十二日目-03.ks:131
+msgctxt "page17.1"
+msgid "Illya says things in a strange way."
+msgstr "Illya tuhaf bir şekilde konuşuyor."
+
+#: セイバールート十二日目-03.ks:133
+msgctxt "page17.2"
+msgid "…Well, she wants for me to win, but why would she want that…?"
+msgstr "…Şey, benim kazanmamı istiyor ama neden böyle bir şey istesin ki…?"
+
+#: セイバールート十二日目-03.ks:135
+msgctxt "page17.3"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: セイバールート十二日目-03.ks:136
+msgctxt "page17.4"
+msgid "Tohsaka must have found it strange too as she starts to think."
+msgstr "Tohsaka da bunu tuhaf bulmuş olmalı ki düşünmeye başlıyor."
+
+#. ses: sav1203_sav_0010  (sav)
+#: セイバールート十二日目-03.ks:141
+msgctxt "page18.0"
+msgid "“I mind! I would not approve of that."
+msgstr "“Benim için sorun var! Buna onay vermem."
+
+#. ses: sav1203_sav_0020  (sav)
+#: セイバールート十二日目-03.ks:143
+msgctxt "page18.1"
+msgid "Rin, please warn Shirou about it.”"
+msgstr "Rin, lütfen bu konuda Shirou’yu uyar.”"
+
+#. ses: sav1203_rin_0120  (Rin)
+#: セイバールート十二日目-03.ks:146
+msgctxt "page18.2"
+msgid "“Huh? Sorry, I wasn’t listening. Can you say it again?”"
+msgstr "“Ha? Özür dilerim, dinlemiyordum. Tekrar söyler misin?”"
+
+#. ses: sav1203_sav_0030  (sav)
+#: セイバールート十二日目-03.ks:149
+msgctxt "page18.3"
+msgid "“We were objecting to protecting Illyasviel here.”"
+msgstr "“Illyasviel’i burada korumamıza karşı çıkıyorduk.”"
+
+#. ses: sav1203_rin_0130  (Rin)
+#: セイバールート十二日目-03.ks:154
+msgctxt "page19.0"
+msgid "“Oh, that? I think it’s fine to just keep her here.”"
+msgstr "“Aa, o mu? Bence onu burada tutmamızda bir sakınca yok.”"
+
+#. ses: sav1203_sav_0040  (sav)
+#: セイバールート十二日目-03.ks:157
+msgctxt "page19.1"
+msgid "“Huh[line2]?”"
+msgstr "“Ha[line2]?”"
+
+#: セイバールート十二日目-03.ks:158
+msgctxt "page19.2"
+msgid "Saber freezes."
+msgstr "Saber donup kalıyor."
+
+#: セイバールート十二日目-03.ks:159
+msgctxt "page19.3"
+msgid "I’m surprised as well, so it’s natural for the protesting Saber to freeze."
+msgstr "Ben de şaşırdım, dolayısıyla itiraz eden Saber’ın donakalması çok doğal."
+
+#. ses: sav1203_sav_0050  (sav)
+#: セイバールート十二日目-03.ks:163
+msgctxt "page20.0"
+msgid "“R-Rin…! Are you mad!?”"
+msgstr "“R-Rin…! Aklını mı kaçırdın!?”"
+
+#. ses: sav1203_rin_0140  (Rin)
+#: セイバールート十二日目-03.ks:168
+msgctxt "page21.0"
+msgid "“No. Thinking about it, the risks are the same. They won’t change whether we leave Illya by herself, keep her here, or let her be in the care of the church."
+msgstr "“Hayır. Düşününce riskler aynı. Illya’yı tek başına bıraksak da, burada tutsak da, kilisenin gözetimine versek de değişen bir şey olmaz."
+
+#. ses: sav1203_rin_0150  (Rin)
+#: セイバールート十二日目-03.ks:170
+msgctxt "page21.1"
+msgid "No, it’s actually better if other Masters come here after Illya.”"
+msgstr "Hayır, hatta diğer Efendiler Illya’nın peşinden buraya gelirse daha bile iyi olur.”"
+
+#. ses: sav1203_rin_0160  (Rin)
+#: セイバールート十二日目-03.ks:174
+msgctxt "page22.0"
+msgid "“In your current condition, you won’t lose against all the other Servants combined. That’ll be a fast way to end the Holy Grail War, and that’s what you want too, right Saber?"
+msgstr "“Senin şu anki durumunda, diğer tüm Hizmetkarlar birleşse bile onlara yenilmezsin. Bu, Kutsal Kase Savaşını bitirmenin hızlı bir yolu olur ve senin de istediğin bu, değil mi Saber?"
+
+#. ses: sav1203_rin_0170  (Rin)
+#: セイバールート十二日目-03.ks:176
+msgctxt "page22.1"
+msgid "Well, that’ll all change if you think you’ll lose to the other Servants.”"
+msgstr "Tabii diğer Hizmetkarlara yenileceğini düşünüyorsan her şey değişir.”"
+
+#. ses: sav1203_sav_0060  (sav)
+#: セイバールート十二日目-03.ks:184
+msgctxt "page23.0"
+msgid "“Of course not. You should understand my current state. As long as Shirou is my Master, I shall not know defeat.”"
+msgstr "“Elbette hayır. Şu anki durumumu anlıyor olmalısın. Shirou benim Efendim olduğu sürece yenilgi yüzü görmeyeceğim.”"
+
+#. ses: sav1203_rin_0180  (Rin)
+#: セイバールート十二日目-03.ks:189
+msgctxt "page24.0"
+msgid "“See. So there’s no problem with protecting Illya."
+msgstr "“Gördün mü? Yani Illya’yı korumakta hiçbir sorun yok."
+
+#. ses: sav1203_rin_0190  (Rin)
+#: セイバールート十二日目-03.ks:191
+msgctxt "page24.1"
+msgid "…And there’s something I’m worried about too. Shirou’s choice might have been a really smart one.”"
+msgstr "…Ayrıca benim de endişelendiğim bir şey var. Shirou’nun seçimi gerçekten çok akıllıca olmuş olabilir.”"
+
+#: セイバールート十二日目-03.ks:198
+msgctxt "page25.0"
+msgid "Tohsaka then falls silent."
+msgstr "Tohsaka bunun ardından sessizleşiyor."
+
+#: セイバールート十二日目-03.ks:203
+msgctxt "page25.1"
+msgid "Saber must have accepted that as she reluctantly moves away from Illya."
+msgstr "Saber bunu kabullenmiş olmalı ki gönülsüzce Illya’dan uzaklaşıyor."
+
+#: セイバールート十二日目-03.ks:214
+msgctxt "page26.0"
+msgid "Finishing breakfast, we go to the dojo."
+msgstr "Kahvaltıyı bitirip dojoya geçiyoruz."
+
+#: セイバールート十二日目-03.ks:215
+msgctxt "page26.1"
+msgid "Tohsaka is back in her room and Saber is with me."
+msgstr "Tohsaka odasına döndü ve Saber benimle birlikte."
+
+#: セイバールート十二日目-03.ks:218
+msgctxt "page27.0"
+msgid "As for Illya…"
+msgstr "Illya’ya gelince…"
+
+#. ses: sav1203_iri_0080  (Illya)
+#: セイバールート十二日目-03.ks:222
+msgctxt "page27.1"
+msgid "“Hey. Are you really going to be training?”"
+msgstr "“Hey. Gerçekten antrenman mı yapacaksın?”"
+
+#: セイバールート十二日目-03.ks:224
+msgctxt "page27.2"
+msgid "She is right beside me, following me to the dojo."
+msgstr "Hemen yanı başımda, beni dojoya kadar takip ediyor."
+
+#. ses: sav1203_iri_0090  (Illya)
+#: セイバールート十二日目-03.ks:233
+msgctxt "page28.0"
+msgid "“I thought I could play with you today and was looking forward to it. But Saber’s here, it’s cold here, and it’s boring.”"
+msgstr "“Bugün seninle oynayabileceğimi düşünüp dört gözle beklemiştim. Ama Saber burada, burası soğuk ve çok sıkıcı.”"
+
+#: セイバールート十二日目-03.ks:236
+msgctxt "page29.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十二日目-03.ks:237
+msgctxt "page29.1"
+msgid "Well, it’s naturally boring for Illya."
+msgstr "Eh, Illya için sıkıcı olması doğal."
+
+#: セイバールート十二日目-03.ks:238
+msgctxt "page29.2"
+msgid "After all, training isn’t a fun thing to watch."
+msgstr "Ne de olsa antrenman izlemesi eğlenceli bir şey değil."
+
+#. ses: sav1203_iri_0100  (Illya)
+#: セイバールート十二日目-03.ks:248
+msgctxt "page30.0"
+msgid "“Hey, let’s go back to the living room. If you want to be strong, I’ll help you.”"
+msgstr "“Hey, oturma odasına dönelim. Güçlü olmak istiyorsan sana ben yardım ederim.”"
+
+#: セイバールート十二日目-03.ks:251
+msgctxt "page31.0"
+msgid "Taking my hand with both of hers, Illya tries to leave the dojo."
+msgstr "İki eliyle elimi tutan Illya dojodan çıkmaya çalışıyor."
+
+#: セイバールート十二日目-03.ks:252
+msgctxt "page31.1"
+msgid "But I can’t compromise on this."
+msgstr "Ama bu konuda taviz veremem."
+
+#. ses: sav1203_shi_0040  (Shirou)
+#: セイバールート十二日目-03.ks:256
+msgctxt "page32.0"
+msgid "“No, I can’t, Illya. Training is my daily routine, so I’m going to do it. I’m inexperienced as a magus, so I have to be able to fight a little at least."
+msgstr "“Hayır, olmaz, Illya. Antrenman benim günlük rutinim, o yüzden yapacağım. Büyücü olarak deneyimsizim, dolayısıyla en azından biraz dövüşebilmem gerek."
+
+#. ses: sav1203_shi_0050  (Shirou)
+#: セイバールート十二日目-03.ks:259
+msgctxt "page32.1"
+msgid "And I’ll be able to protect you if I train, right?"
+msgstr "Hem antrenman yaparsam seni de koruyabilirim, değil mi?"
+
+#. ses: sav1203_shi_0060  (Shirou)
+#: セイバールート十二日目-03.ks:261
+msgctxt "page32.2"
+msgid "I’m the one who decided to protect you, so I have to at least do this much.”"
+msgstr "Seni korumaya karar veren benim, o yüzden en azından bu kadarını yapmak zorundayım.”"
+
+#. ses: sav1203_iri_0110  (Illya)
+#: セイバールート十二日目-03.ks:266
+msgctxt "page33.0"
+msgid "“Uh… yeah, that might be true."
+msgstr "“Ih… evet, bu doğru olabilir."
+
+#. ses: sav1203_iri_0120  (Illya)
+#: セイバールート十二日目-03.ks:268
+msgctxt "page33.1"
+msgid "But I don’t mind not being protected by you. You’re my Onii-chan, so all you have to do is be with me.”"
+msgstr "Ama senin tarafından korunmasam da umurumda değil. Sen benim Onii-chan’ımsın, tek yapman gereken yanımda olmak.”"
+
+#: セイバールート十二日目-03.ks:275
+msgctxt "page34.0"
+msgid "…Nope, my persuasion failed."
+msgstr "…Yok, ikna çabam başarısız oldu."
+
+#: セイバールート十二日目-03.ks:280
+msgctxt "page34.1"
+msgid "Illya pulls at my hand."
+msgstr "Illya elimi çekiştiriyor."
+
+#: セイバールート十二日目-03.ks:283
+msgctxt "page35.0"
+msgid "Saber is watching us silently."
+msgstr "Saber sessizce bizi izliyor."
+
+#: セイバールート十二日目-03.ks:284
+msgctxt "page35.1"
+msgid "Her stare is rather painful."
+msgstr "Bakışları epey can yakıcı."
+
+#: セイバールート十二日目-03.ks:285
+msgctxt "page35.2"
+msgid "She must not approve of Illya yet, and I think she’s acting too bluntly[line2]"
+msgstr "Illya’yı henüz onaylamamış olmalı ve bence fazla kaba davranıyor[line2]"
+
+#: セイバールート十二日目-03.ks:293
+msgctxt "page36.0"
+msgid "Our eyes meet."
+msgstr "Gözlerimiz buluşuyor."
+
+#: セイバールート十二日目-03.ks:294
+msgctxt "page36.1"
+msgid "Good, I’ll have Saber convince Illya."
+msgstr "Güzel, Illya’yı Saber’a ikna ettireceğim."
+
+#. ses: sav1203_shi_0070  (Shirou)
+#: セイバールート十二日目-03.ks:299
+msgctxt "page37.0"
+msgid "“I’m telling you no."
+msgstr "“Olmaz diyorum sana."
+
+#. ses: sav1203_shi_0080  (Shirou)
+#: セイバールート十二日目-03.ks:301
+msgctxt "page37.1"
+msgid "Tell her, Saber. Training with you is our daily routine.”"
+msgstr "Ona söyle, Saber. Seninle antrenman yapmak bizim günlük rutinimiz.”"
+
+#. ses: sav1203_sav_0070  (sav)
+#: セイバールート十二日目-03.ks:306
+msgctxt "page38.0"
+msgid "“There is nothing for me to say."
+msgstr "“Benim söyleyecek hiçbir şeyim yok."
+
+#. ses: sav1203_sav_0080  (sav)
+#: セイバールート十二日目-03.ks:308
+msgctxt "page38.1"
+msgid "It is you that brought Illyasviel here."
+msgstr "Illyasviel’i buraya getiren sensin."
+
+#. ses: sav1203_sav_0090  (sav)
+#: セイバールート十二日目-03.ks:310
+msgctxt "page38.2"
+msgid "It is your role to persuade her and it is not within my obligations.”"
+msgstr "Onu ikna etmek senin görevin, benim sorumluluğumda değil.”"
+
+#. ses: sav1203_shi_0090  (Shirou)
+#: セイバールート十二日目-03.ks:315
+msgctxt "page39.0"
+msgid "“[line2]Uh”"
+msgstr "“[line2]Ih”"
+
+#: セイバールート十二日目-03.ks:317
+msgctxt "page39.1"
+msgid "…Something’s wrong."
+msgstr "…Bir terslik var."
+
+#: セイバールート十二日目-03.ks:320
+msgctxt "page39.2"
+msgid "I don’t know why, but could it be that she’s really mad?"
+msgstr "Neden bilmiyorum ama gerçekten çok mu kızgın yoksa?"
+
+#. ses: sav1203_iri_0130  (Illya)
+#: セイバールート十二日目-03.ks:325
+msgctxt "page40.0"
+msgid "“Oh, so Saber understands."
+msgstr "“Aa, demek Saber anlıyor."
+
+#. ses: sav1203_iri_0140  (Illya)
+#: セイバールート十二日目-03.ks:327
+msgctxt "page40.1"
+msgid "You don’t have to train. There are only weak Servants left, so you don’t need to do this sort of thing."
+msgstr "Antrenman yapmak zorunda değilsin. Geriye sadece zayıf Hizmetkarlar kaldı, o yüzden böyle şeylerle uğraşmana gerek yok."
+
+#. ses: sav1203_iri_0150  (Illya)
+#: セイバールート十二日目-03.ks:329
+msgctxt "page40.2"
+msgid "Come on, Shirou. Let Saber take care of the other Masters and we can play outside.”"
+msgstr "Hadi, Shirou. Diğer Efendileri Saber’a bırak, biz de dışarıda oynayalım.”"
+
+#. ses: sav1203_shi_0100  (Shirou)
+#: セイバールート十二日目-03.ks:338
+msgctxt "page41.0"
+msgid "“Uwa, whoa.”"
+msgstr "“Uva, hop.”"
+
+#: セイバールート十二日目-03.ks:339
+msgctxt "page41.1"
+msgid "I lose my balance and take a step towards the exit."
+msgstr "Dengemi kaybedip çıkışa doğru bir adım atıyorum."
+
+#. ses: sav1203_shi_0110  (Shirou)
+#: セイバールート十二日目-03.ks:347
+msgctxt "page42.0"
+msgid "“Hold on[line2]no, let go of me, Illya! I won’t listen even if you complain to me. I won’t skip my training and I’m going to keep on training."
+msgstr "“Dur bir dakika[line2]hayır, bırak beni, Illya! Sızlansan da seni dinlemeyeceğim. Antrenmanımı aksatmayacağım, çalışmaya devam edeceğim."
+
+#. ses: sav1203_shi_0120  (Shirou)
+#: セイバールート十二日目-03.ks:349
+msgctxt "page42.1"
+msgid "…I know it’s boring for you, but I like it. If you don’t like it, stay in the living room.”"
+msgstr "…Senin için sıkıcı olduğunu biliyorum ama ben seviyorum. Hoşuna gitmiyorsa oturma odasında kal.”"
+
+#: セイバールート十二日目-03.ks:352
+msgctxt "page43.0"
+msgid "I shake her off violently."
+msgstr "Onu sertçe silkeleyip uzaklaştırıyorum."
+
+#. ses: sav1203_iri_0160  (Illya)
+#: セイバールート十二日目-03.ks:358
+msgctxt "page43.1"
+msgid "“Kya…!?”"
+msgstr "“Kya…!?”"
+
+#: セイバールート十二日目-03.ks:359
+msgctxt "page43.2"
+msgid "She must not have expected me to shake her off."
+msgstr "Onu böyle silkeleyeceğimi beklememiş olmalı."
+
+#: セイバールート十二日目-03.ks:360
+msgctxt "page43.3"
+msgid "Illya moves away and looks at me uneasily."
+msgstr "Illya uzaklaşıp bana tedirgin gözlerle bakıyor."
+
+#: セイバールート十二日目-03.ks:368
+msgctxt "page44.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十二日目-03.ks:369
+msgctxt "page44.1"
+msgid "Crap."
+msgstr "Eyvah."
+
+#: セイバールート十二日目-03.ks:370
+msgctxt "page44.2"
+msgid "Even if I had to get her off me, there must have been a kinder way to do so."
+msgstr "Onu üzerimden atmam gerekse bile bunun daha nazik bir yolu olmalıydı."
+
+#. ses: sav1203_shi_0130  (Shirou)
+#: セイバールート十二日目-03.ks:374
+msgctxt "page45.0"
+msgid "“…Sorry, Illya. That was too rough of me. But I can’t stop my training. I’m sorry to leave you alone, but can you stay in the living room for now?”"
+msgstr "“…Özür dilerim, Illya. Fazla kaba davrandım. Ama antrenmanımı bırakamam. Seni yalnız bıraktığım için üzgünüm ama şimdilik oturma odasında kalabilir misin?”"
+
+#: セイバールート十二日目-03.ks:378
+msgctxt "page46.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十二日目-03.ks:381
+msgctxt "page46.1"
+msgid "Illya starts to walk away without saying anything."
+msgstr "Illya hiçbir şey söylemeden yürümeye başlıyor."
+
+#: セイバールート十二日目-03.ks:383
+msgctxt "page46.2"
+msgid "[if exp=sf.gtext=='realta']Illya[else]She[endif] walks to the entrance and stops by the wall beside it."
+msgstr "[if exp=sf.gtext=='realta']Illya[else]Kız[endif] girişe doğru yürüyor ve yanındaki duvarın dibinde duruyor."
+
+#: セイバールート十二日目-03.ks:386
+msgctxt "page47.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#. ses: sav1203_iri_0170  (Illya)
+#: セイバールート十二日目-03.ks:389
+msgctxt "page47.1"
+msgid "“Fine, then I’ll watch from here."
+msgstr "“Pekâlâ, o zaman buradan izleyeceğim."
+
+#. ses: sav1203_iri_0180  (Illya)
+#: セイバールート十二日目-03.ks:391
+msgctxt "page47.2"
+msgid "That’s okay, right!?”"
+msgstr "Bunda bir sorun yok, değil mi!?”"
+
+#: セイバールート十二日目-03.ks:392
+msgctxt "page47.3"
+msgid "She screams and glares at me."
+msgstr "Bağırıyor ve bana dik dik bakıyor."
+
+#. ses: sav1203_shi_0140  (Shirou)
+#: セイバールート十二日目-03.ks:396
+msgctxt "page48.0"
+msgid "“Um[line2]well, I don’t mind, but it’s cold here. The living room has tea and snacks…”"
+msgstr "“Şey[line2]benim için sorun değil ama burası soğuk. Oturma odasında çay ve atıştırmalık var…”"
+
+#. ses: sav1203_iri_0190  (Illya)
+#: セイバールート十二日目-03.ks:401
+msgctxt "page49.0"
+msgid "“It’s fine because I said so! Heh, I won’t leave Saber and Shirou alone together!”"
+msgstr "“Sorun yok dediysem yoktur! Hıh, Saber’la Shirou’yu baş başa bırakmayacağım!”"
+
+#: セイバールート十二日目-03.ks:403
+msgctxt "page49.1"
+msgid "Saying something strange, Illya looks away."
+msgstr "Tuhaf bir şey söyleyip başını çeviriyor Illya."
+
+#. ses: sav1203_shi_0150  (Shirou)
+#: セイバールート十二日目-03.ks:409
+msgctxt "page50.0"
+msgid "“…Well, okay. You can go back to the living room if you get bored.”"
+msgstr "“…Peki, tamam. Sıkılırsan oturma odasına dönebilirsin.”"
+
+#: セイバールート十二日目-03.ks:412
+msgctxt "page50.1"
+msgid "I don’t understand Illya’s point."
+msgstr "Illya’nın ne demek istediğini anlamıyorum."
+
+#: セイバールート十二日目-03.ks:414
+msgctxt "page50.2"
+msgid "[if exp=sf.gtext!='realta']But [endif]I guess things are settled."
+msgstr "[if exp=sf.gtext!='realta']Ama… [endif]Sanırım mesele halloldu."
+
+#: セイバールート十二日目-03.ks:415
+msgctxt "page50.3"
+msgid "I take two shinais from the wall and turn to Saber."
+msgstr "Duvardan iki shinai alıp Saber’a dönüyorum."
+
+#. ses: sav1203_shi_0160  (Shirou)
+#: セイバールート十二日目-03.ks:419
+msgctxt "page51.0"
+msgid "“Then let’s start. I might be off since it’s been three days… hey, Saber? You seem a bit spaced out, are you sick or something?”"
+msgstr "“O hâlde başlayalım. Üç gün geçtiği için paslanmış olabilirim… hey, Saber? Biraz dalgın görünüyorsun, hasta falan mısın?”"
+
+#. ses: sav1203_sav_0100  (sav)
+#: セイバールート十二日目-03.ks:422
+msgctxt "page51.1"
+msgid "“Huh[line2]um, no, that is not it, but…”"
+msgstr "“Ha[line2]şey, hayır, öyle değil ama…”"
+
+#: セイバールート十二日目-03.ks:424
+msgctxt "page51.2"
+msgid "Saber looks away from Illya and shakes her head."
+msgstr "Saber gözlerini Illya’dan kaçırıp başını sallıyor."
+
+#. ses: sav1203_shi_0170  (Shirou)
+#: セイバールート十二日目-03.ks:428
+msgctxt "page52.0"
+msgid "“So you’re fine? Then let’s start. Here’s your shinai.”"
+msgstr "“Yani iyisin? O zaman başlayalım. Al, bu senin shinai’n.”"
+
+#. ses: sav1203_sav_0110  (sav)
+#: セイバールート十二日目-03.ks:431
+msgctxt "page52.1"
+msgid "“Uh… no, you can throw it to me! It will be a problem if you carelessly get too close to me. W-We are training!”"
+msgstr "“Ih… hayır, bana fırlatabilirsin! Dikkatsizce bana fazla yaklaşırsan sorun olur. A-Antrenman yapıyoruz!”"
+
+#. ses: sav1203_shi_0180  (Shirou)
+#: セイバールート十二日目-03.ks:437
+msgctxt "page53.0"
+msgid "“That’s what I’m saying. What are you talking about, Saber?”"
+msgstr "“Ben de onu diyorum ya. Neden bahsediyorsun, Saber?”"
+
+#: セイバールート十二日目-03.ks:438
+msgctxt "page53.1"
+msgid "I throw her the shinai."
+msgstr "Ona shinai’yi fırlatıyorum."
+
+#: セイバールート十二日目-03.ks:440
+msgctxt "page53.2"
+msgid "After all, I’ve never gotten Saber."
+msgstr "Ne de olsa Saber’a hiç dokunamadım bile."
+
+#: セイバールート十二日目-03.ks:441
+msgctxt "page53.3"
+msgid "I’ve never been able to close in on her, so she doesn’t need to tell me to not go near her carelessly."
+msgstr "Ona hiç yaklaşamadım, yani bana dikkatsizce yaklaşma demesine gerek yok."
+
+#. ses: sav1203_sav_0120  (sav)
+#: セイバールート十二日目-03.ks:446
+msgctxt "page54.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十二日目-03.ks:447
+msgctxt "page54.1"
+msgid "Saber catches the shinai awkwardly and takes an exaggeratedly deep breath."
+msgstr "Saber shinai’yi beceriksizce yakalıyor ve abartılı biçimde derin bir nefes alıyor."
+
+#. ses: sav1203_sav_0130  (sav)
+#: セイバールート十二日目-03.ks:456
+msgctxt "page55.0"
+msgid "“Then let us start. It will be different from before, but try to stay calm, Shirou.”"
+msgstr "“Öyleyse başlayalım. Öncekinden farklı olacak ama sakin kalmaya çalış, Shirou.”"
+
+#: セイバールート十二日目-03.ks:457
+msgctxt "page55.1"
+msgid "Looking at Illya, Saber says so."
+msgstr "Illya’ya bakarak söylüyor bunu Saber."
+
+#. ses: sav1203_shi_0190  (Shirou)
+#: セイバールート十二日目-03.ks:461
+msgctxt "page56.0"
+msgid "“It’s fine. I won’t mind who’s watching once we start.”"
+msgstr "“Sorun değil. Başladığımızda kimin izlediğini umursamam.”"
+
+#: セイバールート十二日目-03.ks:464
+msgctxt "page56.1"
+msgid "I ready my shinai and look at Saber."
+msgstr "Shinai’mi hazırlayıp Saber’a bakıyorum."
+
+#: セイバールート十二日目-03.ks:465
+msgctxt "page56.2"
+msgid "In front of me is the golden-haired girl with a shinai."
+msgstr "Karşımda elinde shinai’yle altın saçlı kız duruyor."
+
+#: セイバールート十二日目-03.ks:466
+msgctxt "page56.3"
+msgid "That fixes my attention only on her."
+msgstr "Bu, tüm dikkatimi yalnızca ona odaklamama yetiyor."
+
+#: セイバールート十二日目-03.ks:474
+msgctxt "page57.0"
+msgid "Finishing the training after two hours, we enter the usual break."
+msgstr "İki saat sonra antrenmanı bitirip her zamanki molamıza geçiyoruz."
+
+#: セイバールート十二日目-03.ks:477
+msgctxt "page57.1"
+msgid "Stopping, I place my shinai on the wall."
+msgstr "Durup shinai’mi duvara yaslıyorum."
+
+#. ses: sav1203_shi_0200  (Shirou)
+#: セイバールート十二日目-03.ks:482
+msgctxt "page58.0"
+msgid "“Phew[line2]haa[line2]That… shows me… again. You’re… really… amazing.”"
+msgstr "“Of[line2]haa[line2]Bu bana… yine… gösterdi. Gerçekten… harikasın.”"
+
+#: セイバールート十二日目-03.ks:484
+msgctxt "page58.1"
+msgid "Nodding, I drink water from a kettle."
+msgstr "Başımı sallayarak çaydanlıktan su içiyorum."
+
+#: セイバールート十二日目-03.ks:485
+msgctxt "page58.2"
+msgid "Quenching my thirst and wiping my sweaty neck, my body finally calms down."
+msgstr "Susuzluğumu giderip terli boynumu silince bedenim nihayet sakinleşiyor."
+
+#. ses: sav1203_iri_0200  (Illya)
+#: セイバールート十二日目-03.ks:493
+msgctxt "page59.0"
+msgid "“Hey, that was your training? It just looked like Shirou was getting beat on.”"
+msgstr "“Hey, antrenmanınız bu muydu? Bana daha çok Shirou dayak yiyormuş gibi göründü.”"
+
+#. ses: sav1203_shi_0210  (Shirou)
+#: セイバールート十二日目-03.ks:495
+msgctxt "page59.1"
+msgid "“Ugh[line2]”"
+msgstr "“Ugh[line2]”"
+
+#: セイバールート十二日目-03.ks:496
+msgctxt "page59.2"
+msgid "Illya says something unpleasant."
+msgstr "Illya hiç hoş olmayan bir laf ediyor."
+
+#. ses: sav1203_shi_0220  (Shirou)
+#: セイバールート十二日目-03.ks:500
+msgctxt "page60.0"
+msgid "“That’s wrong, Illya. I’m getting beat on now, but it was worse before."
+msgstr "“Yanlış, Illya. Şimdi de dayak yiyorum ama eskiden daha kötüydü."
+
+#. ses: sav1203_shi_0230  (Shirou)
+#: セイバールート十二日目-03.ks:502
+msgctxt "page60.1"
+msgid "Rather, you could say I did well today since I didn’t get knocked out.”"
+msgstr "Hatta bayılmadığım için bugün iyi iş çıkardığımı bile söyleyebilirsin.”"
+
+#. ses: sav1203_iri_0210  (Illya)
+#: セイバールート十二日目-03.ks:507
+msgctxt "page61.0"
+msgid "“I see. But is that really from your skill? You lost your balance lots of times, but it seemed like Saber was overlooking it on purpose…”"
+msgstr "“Anlıyorum. Ama bu gerçekten senin becerin sayesinde mi? Bir sürü kez dengeni kaybettin ama Saber bunu bilerek görmezden geliyor gibiydi…”"
+
+#: セイバールート十二日目-03.ks:510
+msgctxt "page62.0"
+msgid "Illya ponders."
+msgstr "Illya düşünceli bir hâlde konuşuyor."
+
+#: セイバールート十二日目-03.ks:511
+msgctxt "page62.1"
+msgid "…She’s sharp."
+msgstr "…Gözünden hiçbir şey kaçmıyor."
+
+#: セイバールート十二日目-03.ks:512
+msgctxt "page62.2"
+msgid "I noticed that too."
+msgstr "Bunu ben de fark ettim."
+
+#: セイバールート十二日目-03.ks:515
+msgctxt "page63.0"
+msgid "I don’t know whether she was showing consideration for my body or whether she’s not up to par."
+msgstr "Bedenime karşı düşünceli mi davranıyordu yoksa formunda mı değildi, bilmiyorum."
+
+#: セイバールート十二日目-03.ks:516
+msgctxt "page63.1"
+msgid "But either way, Saber wasn’t going full strength against me."
+msgstr "Ama her iki durumda da Saber bana karşı tüm gücüyle dövüşmüyordu."
+
+#: セイバールート十二日目-03.ks:517
+msgctxt "page63.2"
+msgid "Well, she never goes full strength, but she still mercilessly attacked me when I showed an opening."
+msgstr "Gerçi hiçbir zaman tüm gücüyle dövüşmez ama açık verdiğimde yine de acımasızca saldırırdı."
+
+#: セイバールート十二日目-03.ks:521
+msgctxt "page64.0"
+msgid "But today, Saber lacked that."
+msgstr "Ama bugün Saber’da o yoktu."
+
+#: セイバールート十二日目-03.ks:522
+msgctxt "page64.1"
+msgid "She did not perform any attacks that would have knocked me out even though she usually does."
+msgstr "Normalde yapmasına rağmen beni bayıltacak hiçbir saldırıda bulunmadı."
+
+#. ses: sav1203_shi_0240  (Shirou)
+#: セイバールート十二日目-03.ks:526
+msgctxt "page65.0"
+msgid "“…You think so too? So Saber let me off easy today?”"
+msgstr "“…Sen de mi öyle düşünüyorsun? Demek Saber bugün bana fazla acıdı?”"
+
+#. ses: sav1203_iri_0220  (Illya)
+#: セイバールート十二日目-03.ks:531
+msgctxt "page66.0"
+msgid "“Hmm, it didn’t really seem that way."
+msgstr "“Hım, pek öyle görünmüyordu."
+
+#. ses: sav1203_iri_0230  (Illya)
+#: セイバールート十二日目-03.ks:533
+msgctxt "page66.1"
+msgid "Saber would ready her shinai to deliver the final blow, but she kept pulling back at the last second."
+msgstr "Saber son darbeyi indirmek için shinai’sini kaldırıyordu ama hep son saniyede geri çekiliyordu."
+
+#. ses: sav1203_iri_0240  (Illya)
+#: セイバールート十二日目-03.ks:535
+msgctxt "page66.2"
+msgid "I wonder what that was all about. Rather than letting you go, it seemed more like she was scared of you or holding back.”"
+msgstr "O neydi acaba? Seni serbest bırakmaktan çok, senden korkuyor ya da kendini tutuyor gibiydi.”"
+
+#. ses: sav1203_shi_0250  (Shirou)
+#: セイバールート十二日目-03.ks:539
+msgctxt "page67.0"
+msgid "“Huh? Saber would never hold anything back."
+msgstr "“Ha? Saber asla kendini tutmaz."
+
+#. ses: sav1203_shi_0260  (Shirou)
+#: セイバールート十二日目-03.ks:541
+msgctxt "page67.1"
+msgid "If she had such compassion, I wouldn’t have been hurt so much on the first day.”"
+msgstr "Öyle bir merhameti olsaydı, ilk gün o kadar canım yanmazdı.”"
+
+#: セイバールート十二日目-03.ks:545
+msgctxt "page68.0"
+msgid "That’s right, Saber doesn’t hold back during training."
+msgstr "Doğru, Saber antrenmanda kendini tutmaz."
+
+#: セイバールート十二日目-03.ks:546
+msgctxt "page68.1"
+msgid "I could desperately concentrate on Saber because I knew that."
+msgstr "Bunu bildiğim için Saber’a var gücümle odaklanabiliyordum."
+
+#. ses: sav1203_shi_0270  (Shirou)
+#: セイバールート十二日目-03.ks:550
+msgctxt "page69.0"
+msgid "“…Geez. What’s wrong Saber? It won’t be training like this. You weren’t going easy on me, were you?”"
+msgstr "“…Of ya. Neyin var Saber? Böyle antrenman olmaz. Bana acıyor değildin, değil mi?”"
+
+#. ses: sav1203_sav_0140  (sav)
+#: セイバールート十二日目-03.ks:555
+msgctxt "page70.0"
+msgid "“No, I did not go easy on you."
+msgstr "“Hayır, sana acımadım."
+
+#. ses: sav1203_sav_0150  (sav)
+#: セイバールート十二日目-03.ks:557
+msgctxt "page70.1"
+msgid "I was assuming the role of a fighter one rank above you as always…”"
+msgstr "Her zamanki gibi senden bir seviye üstün bir dövüşçü rolünü üstleniyordum…”"
+
+#: セイバールート十二日目-03.ks:559
+msgctxt "page70.2"
+msgid "Saber must feel today’s training is strange as well."
+msgstr "Saber da bugünkü antrenmanın tuhaf olduğunu hissediyor olmalı."
+
+#. ses: sav1203_shi_0280  (Shirou)
+#: セイバールート十二日目-03.ks:563
+msgctxt "page71.0"
+msgid "“…Yeah. I can’t imagine you going easy on me, and I can tell you were serious."
+msgstr "“…Evet. Bana acıyacağını hayal bile edemiyorum, hem ciddi olduğunu anlayabiliyordum."
+
+#. ses: sav1203_shi_0290  (Shirou)
+#: セイバールート十二日目-03.ks:565
+msgctxt "page71.1"
+msgid "But weren’t you too conservative [if exp=sf.gtext=='realta']just now[else]today[endif]? It’s no good unless you come straight at me and smack me.”"
+msgstr "Ama [if exp=sf.gtext=='realta']az önce[else]bugün[endif] fazla temkinli değil miydin? Dosdoğru üstüme gelip vurmazsan olmaz ki.”"
+
+#. ses: sav1203_sav_0160  (sav)
+#: セイバールート十二日目-03.ks:570
+msgctxt "page72.0"
+msgid "“S-Straight on…? But that will cause me to come too close to you. Our bodies might touch depending on the circumstances…”"
+msgstr "“D-Dosdoğru mu…? Ama o zaman sana fazla yaklaşmış olurum. Koşullara bağlı olarak bedenlerimiz birbirine değebilir…”"
+
+#. ses: sav1203_shi_0300  (Shirou)
+#: セイバールート十二日目-03.ks:574
+msgctxt "page73.0"
+msgid "“…? We’re fighting, so of course our shoulders will hit. After all, you used to tackle me away when I got in too close. Aren’t you good at close range fighting?”"
+msgstr "“…? Dövüşüyoruz, tabii ki omuzlarımız çarpışacak. Ne de olsa eskiden fazla yaklaştığımda beni omuz darbesiyle savurup atardın. Yakın mesafe dövüşünde iyi değil misin?”"
+
+#. ses: sav1203_sav_0170  (sav)
+#: セイバールート十二日目-03.ks:582
+msgctxt "page74.0"
+msgid "“Eh[line2]I did that…!?”"
+msgstr "“Ha[line2]öyle bir şey mi yaptım…!?”"
+
+#. ses: sav1203_shi_0310  (Shirou)
+#: セイバールート十二日目-03.ks:586
+msgctxt "page75.0"
+msgid "“What are you saying…? Well, you did it quite often."
+msgstr "“Ne diyorsun sen…? Şey, bunu oldukça sık yapardın."
+
+#. ses: sav1203_shi_0320  (Shirou)
+#: セイバールート十二日目-03.ks:588
+msgctxt "page75.1"
+msgid "Remember when we first trained? You drove me up against the wall."
+msgstr "İlk antrenman yaptığımız zamanı hatırlıyor musun? Beni duvara yapıştırmıştın."
+
+#. ses: sav1203_shi_0330  (Shirou)
+#: セイバールート十二日目-03.ks:590
+msgctxt "page75.2"
+msgid "When I said you were rather powerful for a girl, you said it was only natural for a swordsman.”"
+msgstr "Bir kıza göre epey güçlü olduğunu söylediğimde, bunun bir kılıç ustası için son derece doğal olduğunu söylemiştin.”"
+
+#. ses: sav1203_sav_0180  (sav)
+#: セイバールート十二日目-03.ks:598
+msgctxt "page76.0"
+msgid "“Oh[line5]”"
+msgstr "“Ah[line5]”"
+
+#: セイバールート十二日目-03.ks:600
+msgctxt "page76.1"
+msgid "Saber is standing there dumbfounded."
+msgstr "Saber şaşkınlıktan donakalmış hâlde orada dikiliyor."
+
+#: セイバールート十二日目-03.ks:603
+msgctxt "page77.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十二日目-03.ks:604
+msgctxt "page77.1"
+msgid "Saber really is acting weird today."
+msgstr "Saber bugün gerçekten çok tuhaf davranıyor."
+
+#: セイバールート十二日目-03.ks:606
+msgctxt "page77.2"
+msgid "But I have no idea why."
+msgstr "Ama nedenini hiç bilmiyorum."
+
+#: セイバールート十二日目-03.ks:609
+msgctxt "page77.3"
+msgid "It’ll be a problem if Saber’s sick or something, so maybe I should talk to Tohsaka about it later on[line2]"
+msgstr "Saber hasta falan olursa sorun olur, o yüzden belki daha sonra bunu Tohsaka’yla konuşmalıyım[line2]"
+
+#: セイバールート十二日目-03.ks:617
+msgctxt "page78.0"
+msgid "We resume our training, still different from how it was before."
+msgstr "Hâlâ eskisinden farklı bir hâlde antrenmanımıza devam ediyoruz."
+
+#: セイバールート十二日目-03.ks:618
+msgctxt "page78.1"
+msgid "We resume… but Saber backs off after only a few matches."
+msgstr "Devam ediyoruz… ama Saber yalnızca birkaç karşılaşmadan sonra geri çekiliyor."
+
+#: セイバールート十二日目-03.ks:621
+msgctxt "page79.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十二日目-03.ks:622
+msgctxt "page79.1"
+msgid "Is this a new training method?"
+msgstr "Bu yeni bir antrenman yöntemi mi?"
+
+#: セイバールート十二日目-03.ks:623
+msgctxt "page79.2"
+msgid "She might counter-attack when I let my guard down."
+msgstr "Gardımı indirdiğimde karşı saldırıya geçebilir."
+
+#. ses: sav1203_shi_0340  (Shirou)
+#: セイバールート十二日目-03.ks:628
+msgctxt "page80.0"
+msgid "“Haa, haa, haa…”"
+msgstr "“Haa, haa, haa…”"
+
+#: セイバールート十二日目-03.ks:629
+msgctxt "page80.1"
+msgid "I watch Saber closely."
+msgstr "Saber’ı dikkatle izliyorum."
+
+#: セイバールート十二日目-03.ks:630
+msgctxt "page80.2"
+msgid "Saber narrows her eyes seriously and taking a step towards me,"
+msgstr "Saber gözlerini ciddiyetle kısıp bana doğru bir adım atarak,"
+
+#. ses: sav1203_sav_0190  (sav)
+#: セイバールート十二日目-03.ks:639
+msgctxt "page81.0"
+msgid "“Shirou, let us have lunch.”"
+msgstr "“Shirou, öğle yemeği yiyelim.”"
+
+#: セイバールート十二日目-03.ks:641
+msgctxt "page81.1"
+msgid "…Says something rather unlike her."
+msgstr "…Kendisinden hiç beklenmeyecek bir şey söylüyor."
+
+#. ses: sav1203_shi_0350  (Shirou)
+#: セイバールート十二日目-03.ks:645
+msgctxt "page82.0"
+msgid "“Huh[line2]?”"
+msgstr "“Ha[line2]?”"
+
+#: セイバールート十二日目-03.ks:646
+msgctxt "page82.1"
+msgid "I lower my shinai."
+msgstr "Shinai’mi indiriyorum."
+
+#. ses: sav1203_shi_0360  (Shirou)
+#: セイバールート十二日目-03.ks:648
+msgctxt "page82.2"
+msgid "“Lunch? Is it time already?”"
+msgstr "“Öğle yemeği mi? Saat şimdiden geldi mi?”"
+
+#: セイバールート十二日目-03.ks:651
+msgctxt "page83.0"
+msgid "The clock says it’s a bit before twelve."
+msgstr "Saat on ikiye biraz kalayı gösteriyor."
+
+#: セイバールート十二日目-03.ks:652
+msgctxt "page83.1"
+msgid "She’s right that it’s time for lunch, but this is the first time Saber has suggested it."
+msgstr "Öğle yemeği vaktinin geldiği konusunda haklı ama Saber bunu ilk kez teklif ediyor."
+
+#: セイバールート十二日目-03.ks:653
+msgctxt "page83.2"
+msgid "We never noticed the time when we were training in the dojo."
+msgstr "Dojoda antrenman yaparken zamanın nasıl geçtiğini hiç fark etmezdik."
+
+#: セイバールート十二日目-03.ks:654
+msgctxt "page83.3"
+msgid "It was the routine for us to take a break, and only notice that it was lunchtime when we felt hungry and looked up at the clock."
+msgstr "Mola verip acıktığımızı hissettiğimizde saate bakmak ve öğle yemeği vaktinin geldiğini ancak o zaman fark etmek bizim rutinimizdi."
+
+#. ses: sav1203_shi_0370  (Shirou)
+#: セイバールート十二日目-03.ks:658
+msgctxt "page84.0"
+msgid "“[line2]Hm.”"
+msgstr "“[line2]Hm.”"
+
+#: セイバールート十二日目-03.ks:659
+msgctxt "page84.1"
+msgid "It’s a reasonable proposal, so I can nod, but[line2]"
+msgstr "Mantıklı bir teklif, başımı sallayıp kabul edebilirim ama[line2]"
+

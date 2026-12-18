@@ -1,0 +1,2700 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十五日目-10.ks:10
+msgctxt "page0.0"
+msgid "Time is stalled."
+msgstr "Zaman duruyor."
+
+#. ses: sak1510_iri_0000  (Illya)
+#: 桜ルート十五日目-10.ks:13
+msgctxt "page0.1"
+msgid "“[line4]No."
+msgstr "“[line4]Hayır."
+
+#. ses: sak1510_iri_0010  (Illya)
+#: 桜ルート十五日目-10.ks:15
+msgctxt "page0.2"
+msgid "I don’t want this, Berserker…!!!”"
+msgstr "Bunu istemiyorum, Berserker…!!!”"
+
+#: 桜ルート十五日目-10.ks:17
+msgctxt "page0.3"
+msgid "Illya pleads to the giant."
+msgstr "Illya deve yalvarıyor."
+
+#: 桜ルート十五日目-10.ks:23
+msgctxt "page0.4"
+msgid "But he doesn’t even try to figure out who is talking before he swings his sword[line4]"
+msgstr "Ama dev, kimin konuştuğunu anlamaya bile çalışmadan kılıcını savuruyor[line4]"
+
+#. ses: sak1510_shi_0000  (Shirou)
+#: 桜ルート十五日目-10.ks:35
+msgctxt "page1.0"
+msgid "“ILLYAAAAAAAAAAAAA!!!”"
+msgstr "“ILLYAAAAAAAAAAAAA!!!”"
+
+#: 桜ルート十五日目-10.ks:37
+msgctxt "page1.1"
+msgid "I run."
+msgstr "Koşuyorum."
+
+#: 桜ルート十五日目-10.ks:38
+msgctxt "page1.2"
+msgid "I was flung about ten meters."
+msgstr "Yaklaşık on metre uzağa savruldum."
+
+#: 桜ルート十五日目-10.ks:39
+msgctxt "page1.3"
+msgid "This distance is nothing. I’ll definitely make it if I run."
+msgstr "Bu mesafe hiçbir şey değil. Koşarsam kesinlikle yetişirim."
+
+#: 桜ルート十五日目-10.ks:40
+msgctxt "page1.4"
+msgid "One breath. The blood, drugs, and propellant running about my body are like a jet stream, and the igniting thought is like a flash of lightning[line4]!"
+msgstr "Tek bir nefes. Bedenimde dolaşan kan, ilaçlar ve itici güç bir jet akımı gibi; tutuşan düşünceyse bir şimşek çakması gibi[line4]!"
+
+#: 桜ルート十五日目-10.ks:50
+msgctxt "page2.0"
+msgid "[line3]I step in."
+msgstr "[line3]İleri atılıyorum."
+
+#: 桜ルート十五日目-10.ks:51
+msgctxt "page2.1"
+msgid "My body feels light. Time seems to stand still."
+msgstr "Bedenim hafif hissediyor. Zaman durmuş gibi."
+
+#: 桜ルート十五日目-10.ks:62
+msgctxt "page3.0"
+msgid "[line3]I’ll make it."
+msgstr "[line3]Yetişeceğim."
+
+#: 桜ルート十五日目-10.ks:63
+msgctxt "page3.1"
+msgid "I’ll definitely make it. But even if I do…"
+msgstr "Kesinlikle yetişeceğim. Ama yetişsem bile…"
+
+#: 桜ルート十五日目-10.ks:75
+msgctxt "page4.0"
+msgid "[line3]I couldn’t do anything with the Black Key. I couldn’t match him."
+msgstr "[line3]Kara Anahtarla hiçbir şey yapamadım. Ona denk olamadım."
+
+#: 桜ルート十五日目-10.ks:76
+msgctxt "page4.1"
+msgid "So…"
+msgstr "Yani…"
+
+#: 桜ルート十五日目-10.ks:87
+msgctxt "page5.0"
+msgid "[line3][indent]I search, retrieve, and create it."
+msgstr "[line3][indent]Arıyorum, çekip çıkarıyorum ve onu yaratıyorum."
+
+#: 桜ルート十五日目-10.ks:88
+msgctxt "page5.1"
+msgid "What can beat him."
+msgstr "Onu ne yenebilir."
+
+#: 桜ルート十五日目-10.ks:89
+msgctxt "page5.2"
+msgid "What can match him."
+msgstr "Ona ne denk olabilir."
+
+#: 桜ルート十五日目-10.ks:103
+msgctxt "page6.0"
+msgid "[line3][indent]It’s clear."
+msgstr "[line3][indent]Çok açık."
+
+#: 桜ルート十五日目-10.ks:104
+msgctxt "page6.1"
+msgid "It can be nothing less than the sword he carries[line3]!"
+msgstr "Taşıdığı kılıçtan aşağısı olamaz[line3]!"
+
+#: 桜ルート十五日目-10.ks:131
+msgctxt "page7.0"
+msgid "[line4]I block it."
+msgstr "[line4]Karşılıyorum."
+
+#: 桜ルート十五日目-10.ks:133
+msgctxt "page7.1"
+msgid "Projection succeeds as a matter of course."
+msgstr "Yansıtma kendiliğinden başarıya ulaşıyor."
+
+#: 桜ルート十五日目-10.ks:144
+msgctxt "page8.0"
+msgid "[if exp=sf.gtext!='mixed'][say storage=sak1510_shi_0010][endif]“                 [if exp=sf.gtext=='mixed'][say storage=sak1510_shi_0010][endif]Ah.”"
+msgstr "[if exp=sf.gtext!='mixed'][say storage=sak1510_shi_0010][endif]“                 [if exp=sf.gtext=='mixed'][say storage=sak1510_shi_0010][endif]Ah.”"
+
+#: 桜ルート十五日目-10.ks:146
+msgctxt "page8.1"
+msgid "A crack."
+msgstr "Bir çatlak."
+
+#: 桜ルート十五日目-10.ks:147
+msgctxt "page8.2"
+msgid "A crack runs through the axe-sword I projected."
+msgstr "Yansıttığım balta-kılıcın boyunca bir çatlak ilerliyor."
+
+#: 桜ルート十五日目-10.ks:148
+msgctxt "page8.3"
+msgid "At the same time…"
+msgstr "Aynı anda…"
+
+#: 桜ルート十五日目-10.ks:154
+msgctxt "page9.0"
+msgid "“[wacky len=15]!”"
+msgstr "“[wacky len=15]!”"
+
+#. ses: sak1510_shi_0020  (Shirou)
+#: 桜ルート十五日目-10.ks:157
+msgctxt "page9.1"
+msgid "“Ahhhhhhhhhhhhhhhh!!”"
+msgstr "“Ahhhhhhhhhhhhhhhh!!”"
+
+#: 桜ルート十五日目-10.ks:173
+msgctxt "page9.2"
+msgid "I’m hit with feedback that’s almost strong enough to kill me, punishing me for using something forbidden."
+msgstr "Yasak bir şeyi kullandığım için beni cezalandıran, neredeyse öldürecek kadar güçlü bir geri tepmeye maruz kalıyorum."
+
+#: 桜ルート十五日目-10.ks:207
+msgctxt "page10.0"
+msgid "I’m flung away."
+msgstr "Savruluyorum."
+
+#: 桜ルート十五日目-10.ks:208
+msgctxt "page10.1"
+msgid "My axe-sword shatters beneath his second attack, and my body slides across the ground like trash."
+msgstr "Balta-kılıcım ikinci saldırısının altında paramparça oluyor ve bedenim çöp gibi yerde sürükleniyor."
+
+#: 桜ルート十五日目-10.ks:220
+msgctxt "page11.0"
+msgid "[line4]Fading."
+msgstr "[line4]Kararıyor."
+
+#: 桜ルート十五日目-10.ks:221
+msgctxt "page11.1"
+msgid "My consciousness is fading."
+msgstr "Bilincim kararıyor."
+
+#: 桜ルート十五日目-10.ks:229
+msgctxt "page11.2"
+msgid "I can’t think."
+msgstr "Düşünemiyorum."
+
+#: 桜ルート十五日目-10.ks:230
+msgctxt "page11.3"
+msgid "I can’t think even if I gather up everything."
+msgstr "Her şeyimi toplasam bile düşünemiyorum."
+
+#: 桜ルート十五日目-10.ks:239
+msgctxt "page11.4"
+msgid "My left arm revolts."
+msgstr "Sol kolum isyan ediyor."
+
+#: 桜ルート十五日目-10.ks:240
+msgctxt "page11.5"
+msgid "My blood overflows."
+msgstr "Kanım taşıyor."
+
+#: 桜ルート十五日目-10.ks:241
+msgctxt "page11.6"
+msgid "The restraint is still on my left arm, but my intelligence is half lost, and I feel a chill as though it’ll never return… The ominous feeling will turn out to be true, and I’ll start losing what I value the most."
+msgstr "Sol kolumdaki mühürlü bağ hâlâ yerinde ama aklım yarı yarıya yitmiş durumda ve bir daha hiç geri dönmeyecekmiş gibi bir ürperti hissediyorum… Bu uğursuz his gerçeğe dönüşecek ve en çok değer verdiğim şeyi kaybetmeye başlayacağım."
+
+#. ses: sak1510_shi_0010  (Shirou)
+#: 桜ルート十五日目-10.ks:249
+msgctxt "page12.0"
+msgid "“Ah, [line4]”"
+msgstr "“Ah, [line4]”"
+
+#: 桜ルート十五日目-10.ks:251
+msgctxt "page12.1"
+msgid "I’m enveloped by a rushing wind."
+msgstr "Şiddetli bir rüzgârla sarılıyorum."
+
+#: 桜ルート十五日目-10.ks:252
+msgctxt "page12.2"
+msgid "I’m enveloped by intense light."
+msgstr "Yoğun bir ışıkla sarılıyorum."
+
+#: 桜ルート十五日目-10.ks:253
+msgctxt "page12.3"
+msgid "I lost it, I lost it."
+msgstr "Kaybettim, kaybettim."
+
+#: 桜ルート十五日目-10.ks:254
+msgctxt "page12.4"
+msgid "I lost it amidst the agony."
+msgstr "Istırabın ortasında kaybettim."
+
+#: 桜ルート十五日目-10.ks:255
+msgctxt "page12.5"
+msgid "I can’t find it, even though I search."
+msgstr "Arasam da bulamıyorum."
+
+#: 桜ルート十五日目-10.ks:256
+msgctxt "page12.6"
+msgid "My mind turns into a grain of sand within a desert, lost to everyone, drying up, drying up, drying up, drying up[line4]"
+msgstr "Zihnim çölün ortasında bir kum tanesine dönüşüyor, herkes için yitip gidiyor; kuruyor, kuruyor, kuruyor, kuruyor[line4]"
+
+#. ses: sak1510_iri_0020  (Illya)
+#: 桜ルート十五日目-10.ks:273
+msgctxt "page13.0"
+msgid "“Shirou! Get yourself together and find yourself…!”"
+msgstr "“Shirou! Kendine gel ve kendini bul…!”"
+
+#: 桜ルート十五日目-10.ks:276
+msgctxt "page13.1"
+msgid "There’s Illya."
+msgstr "Illya orada."
+
+#: 桜ルート十五日目-10.ks:277
+msgctxt "page13.2"
+msgid "I’m on the ground."
+msgstr "Yerdeydim."
+
+#: 桜ルート十五日目-10.ks:283
+msgctxt "page13.3"
+msgid "I’m about ten meters away from the black giant."
+msgstr "Siyah devden yaklaşık on metre uzaktayım."
+
+#: 桜ルート十五日目-10.ks:284
+msgctxt "page13.4"
+msgid "His red, glaring eyes are looking around, as if trying to find me."
+msgstr "Kırmızı, parlayan gözleri beni bulmaya çalışır gibi etrafa bakınıyor."
+
+#. ses: sak1510_shi_0030  (Shirou)
+#: 桜ルート十五日目-10.ks:301
+msgctxt "page14.0"
+msgid "“[line6]!”"
+msgstr "“[line6]!”"
+
+#: 桜ルート十五日目-10.ks:303
+msgctxt "page14.1"
+msgid "My consciousness returns."
+msgstr "Bilincim geri geliyor."
+
+#: 桜ルート十五日目-10.ks:304
+msgctxt "page14.2"
+msgid "This is no time to be on the ground."
+msgstr "Yerde yatmanın zamanı değil."
+
+#: 桜ルート十五日目-10.ks:305
+msgctxt "page14.3"
+msgid "My body still moves."
+msgstr "Bedenim hala hareket ediyor."
+
+#: 桜ルート十五日目-10.ks:306
+msgctxt "page14.4"
+msgid "The only external wounds are scratches from tree branches."
+msgstr "Dıştaki tek yaralar ağaç dallarının çizikleri."
+
+#: 桜ルート十五日目-10.ks:307
+msgctxt "page14.5"
+msgid "It’s just pain. My tongue tries to gasp for air. There isn’t any oxygen in my body from all the running, so I want air."
+msgstr "Sadece acı. Dilim hava için solumaya çalışıyor. Bunca koşudan sonra bedenimde hiç oksijen kalmadı, bu yüzden hava istiyorum."
+
+#: 桜ルート十五日目-10.ks:310
+msgctxt "page15.0"
+msgid "That’s all."
+msgstr "Hepsi bu."
+
+#: 桜ルート十五日目-10.ks:311
+msgctxt "page15.1"
+msgid "What’s important is inside my body[line4]I don’t really want to know what condition it’s in, but I can still fight[line4]!"
+msgstr "Önemli olan bedenimin içi[line4]ne durumda olduğunu pek bilmek istemiyorum ama hâlâ savaşabilirim[line4]!"
+
+#. ses: sak1510_shi_0040  (Shirou)
+#: 桜ルート十五日目-10.ks:321
+msgctxt "page16.0"
+msgid "“Let’s get away from here, Illya…!”"
+msgstr "“Buradan uzaklaşalım, Illya…!”"
+
+#: 桜ルート十五日目-10.ks:323
+msgctxt "page16.1"
+msgid "I grab Illya’s hand and stand up."
+msgstr "Illya'nın elini tutup ayağa kalkıyorum."
+
+#: 桜ルート十五日目-10.ks:324
+msgctxt "page16.2"
+msgid "My body’s all right, but I need air."
+msgstr "Bedenim iyi ama havaya ihtiyacım var."
+
+#: 桜ルート十五日目-10.ks:325
+msgctxt "page16.3"
+msgid "I have to get out of his range to regain my breath[line4]!"
+msgstr "Nefesimi toparlamak için onun menzilinden çıkmam gerek[line4]!"
+
+#: 桜ルート十五日目-10.ks:328
+msgctxt "page17.0"
+msgid "But."
+msgstr "Ama."
+
+#. ses: sak1510_iri_0030  (Illya)
+#: 桜ルート十五日目-10.ks:334
+msgctxt "page17.1"
+msgid "“…Why? Shirou, do you even understand what’s happening to you?”"
+msgstr "“…Neden? Shirou, sana neler olduğunun farkında mısın sen?”"
+
+#: 桜ルート十五日目-10.ks:336
+msgctxt "page17.2"
+msgid "Illya pulls away, as if denying my assistance."
+msgstr "Illya, yardımımı reddedercesine geri çekiliyor."
+
+#: 桜ルート十五日目-10.ks:339
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:340
+msgctxt "page18.1"
+msgid "Something’s wrong."
+msgstr "Bir şey ters."
+
+#: 桜ルート十五日目-10.ks:341
+msgctxt "page18.2"
+msgid "Berserker is right behind her."
+msgstr "Berserker hemen arkasında."
+
+#: 桜ルート十五日目-10.ks:342
+msgctxt "page18.3"
+msgid "I’m myself, my head’s not working due to oxygen deprivation, and I can’t think why Illya might say such a thing."
+msgstr "Ben kendimdeyim, oksijen yetersizliğinden kafam çalışmıyor ve Illya'nın neden böyle bir şey söylediğini anlayamıyorum."
+
+#. ses: sak1510_shi_0050  (Shirou)
+#: 桜ルート十五日目-10.ks:346
+msgctxt "page19.0"
+msgid "“Illya?”"
+msgstr "“Illya?”"
+
+#. ses: sak1510_iri_0040  (Illya)
+#: 桜ルート十五日目-10.ks:349
+msgctxt "page19.1"
+msgid "“……I’m sorry. But it’s fine now. Run away by yourself.”"
+msgstr "“……Özür dilerim. Ama artık yeter. Tek başına kaç.”"
+
+#: 桜ルート十五日目-10.ks:350
+msgctxt "page19.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:351
+msgctxt "page19.3"
+msgid "Illya hangs her head."
+msgstr "Illya başını öne eğiyor."
+
+#: 桜ルート十五日目-10.ks:352
+msgctxt "page19.4"
+msgid "I can’t think straight."
+msgstr "Düzgün düşünemiyorum."
+
+#: 桜ルート十五日目-10.ks:353
+msgctxt "page19.5"
+msgid "I can’t, so I get pissed off instead."
+msgstr "Düşünemediğim için de bunun yerine tepem atıyor."
+
+#. ses: sak1510_shi_0060  (Shirou)
+#: 桜ルート十五日目-10.ks:357
+msgctxt "page20.0"
+msgid "“Man, don’t throw a tantrum now! Let’s go, Illya! Now’s not the time for that!”"
+msgstr "“Yahu, şimdi mızmızlanma! Gidelim, Illya! Şimdi bunun sırası değil!”"
+
+#. ses: sak1510_iri_0050  (Illya)
+#: 桜ルート十五日目-10.ks:361
+msgctxt "page20.1"
+msgid "“Ah…!?”"
+msgstr "“Ah…!?”"
+
+#: 桜ルート十五日目-10.ks:364
+msgctxt "page21.0"
+msgid "I pull her arm."
+msgstr "Kolundan çekiyorum."
+
+#: 桜ルート十五日目-10.ks:365
+msgctxt "page21.1"
+msgid "Her small body. Her desire to help me with that tiny body feels sacred."
+msgstr "Küçücük bedeni. O minicik bedeniyle bana yardım etme arzusu kutsal gibi hissettiriyor."
+
+#. ses: sak1510_iri_0060  (Illya)
+#: 桜ルート十五日目-10.ks:371
+msgctxt "page22.0"
+msgid "“Hey, what are you doing, Shirou!? I said you’ve done enough…! You can still make it alone, so run…!”"
+msgstr "“Hey, ne yapıyorsun, Shirou!? Yeterince şey yaptığını söyledim…! Tek başına hâlâ kurtulabilirsin, o yüzden kaç…!”"
+
+#: 桜ルート十五日目-10.ks:372
+msgctxt "page22.1"
+msgid "She hits my head."
+msgstr "Kafama vuruyor."
+
+#: 桜ルート十五日目-10.ks:373
+msgctxt "page22.2"
+msgid "I ignore her."
+msgstr "Aldırmıyorum."
+
+#. ses: sak1510_shi_0070  (Shirou)
+#: 桜ルート十五日目-10.ks:377
+msgctxt "page23.0"
+msgid "“Shut up…! I wouldn’t be here if I could do that…!”"
+msgstr "“Kapa çeneni…! Bunu yapabilseydim zaten burada olmazdım…!”"
+
+#: 桜ルート十五日目-10.ks:380
+msgctxt "page23.1"
+msgid "And I pull her close."
+msgstr "Ve onu kendime çekiyorum."
+
+#. ses: sak1510_iri_0070  (Illya)
+#: 桜ルート十五日目-10.ks:385
+msgctxt "page24.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十五日目-10.ks:386
+msgctxt "page24.1"
+msgid "Illya’s eyes ask me why."
+msgstr "Illya'nın gözleri bana neden diye soruyor."
+
+#: 桜ルート十五日目-10.ks:387
+msgctxt "page24.2"
+msgid "She’s got to be kidding me."
+msgstr "Şaka yapıyor olmalı."
+
+#: 桜ルート十五日目-10.ks:388
+msgctxt "page24.3"
+msgid "I don’t even need to explain myself[line4]!"
+msgstr "Kendimi açıklamama bile gerek yok[line4]!"
+
+#. ses: sak1510_shi_0080  (Shirou)
+#: 桜ルート十五日目-10.ks:392
+msgctxt "page25.0"
+msgid "“I don’t have a reason! I’m just selfishly protecting you! Look, an older brother protects his younger sister!”"
+msgstr "“Bir sebebim yok! Sadece bencilce seni koruyorum! Bak, ağabeyler küçük kız kardeşlerini korur!”"
+
+#. ses: sak1510_iri_0080  (Illya)
+#: 桜ルート十五日目-10.ks:395
+msgctxt "page25.1"
+msgid "“What!? Are you stupid? I’m not your younger sister!”"
+msgstr "“Ne!? Aptal mısın sen? Ben senin küçük kız kardeşin değilim!”"
+
+#. ses: sak1510_shi_0090  (Shirou)
+#: 桜ルート十五日目-10.ks:397
+msgctxt "page25.2"
+msgid "“It’s fine! I’m an older brother since you called me Onii-chan! Even if we’re not blood-related, you’re still my younger sister!”"
+msgstr "“Sorun değil! Bana Onii-chan dediğin için ben ağabeyim! Kan bağımız olmasa bile sen hâlâ benim küçük kız kardeşimsin!”"
+
+#. ses: sak1510_iri_0090  (Illya)
+#: 桜ルート十五日目-10.ks:402
+msgctxt "page26.0"
+msgid "“[line6]Shirou.”"
+msgstr "“[line6]Shirou.”"
+
+#: 桜ルート十五日目-10.ks:408
+msgctxt "page26.1"
+msgid "The black giant turns to us."
+msgstr "Siyah dev bize doğru dönüyor."
+
+#. ses: sak1510_shi_0100  (Shirou)
+#: 桜ルート十五日目-10.ks:415
+msgctxt "page26.2"
+msgid "“Run, he’s coming…!”"
+msgstr "“Koş, geliyor…!”"
+
+#: 桜ルート十五日目-10.ks:417
+msgctxt "page26.3"
+msgid "I can think later."
+msgstr "Sonra düşünebilirim."
+
+#: 桜ルート十五日目-10.ks:418
+msgctxt "page26.4"
+msgid "For now, I have to get away from him as fast as possible…!"
+msgstr "Şimdilik ondan olabildiğince hızlı uzaklaşmalıyım…!"
+
+#: 桜ルート十五日目-10.ks:429
+msgctxt "page27.0"
+msgid "[line4]It’s a bit strange."
+msgstr "[line4]Biraz tuhaf."
+
+#: 桜ルート十五日目-10.ks:431
+msgctxt "page27.1"
+msgid "I’m pulling Illya and running at a speed far beyond Emiya Shirou’s capabilities."
+msgstr "Illya'yı çekerek Emiya Shirou'nun sınırlarının çok ötesinde bir hızla koşuyorum."
+
+#: 桜ルート十五日目-10.ks:439
+msgctxt "page28.0"
+msgid "I come out into a familiar clearing."
+msgstr "Tanıdık bir açıklığa çıkıyorum."
+
+#. ses: sak1510_iri_0100  (Illya)
+#: 桜ルート十五日目-10.ks:442
+msgctxt "page28.1"
+msgid "“Ah, haa, ha, ha[line4]!”"
+msgstr "“Ah, haa, ha, ha[line4]!”"
+
+#: 桜ルート十五日目-10.ks:444
+msgctxt "page28.2"
+msgid "Illya’s the one breathing hard."
+msgstr "Nefes nefese kalan Illya."
+
+#: 桜ルート十五日目-10.ks:445
+msgctxt "page28.3"
+msgid "I’m not out of breath, maybe because my body’s numb."
+msgstr "Ben nefes nefese değilim, belki de bedenim uyuştuğu içindir."
+
+#: 桜ルート十五日目-10.ks:446
+msgctxt "page28.4"
+msgid "My lungs are burning from lack of air, but I’m not breathing."
+msgstr "Ciğerlerim havasızlıktan yanıyor ama nefes almıyorum."
+
+#: 桜ルート十五日目-10.ks:447
+msgctxt "page28.5"
+msgid "I’m just like a corpse."
+msgstr "Tıpkı bir ceset gibiyim."
+
+#: 桜ルート十五日目-10.ks:448
+msgctxt "page28.6"
+msgid "My heart’s gone on strike."
+msgstr "Kalbim greve gitmiş."
+
+#. ses: sak1510_iri_0110  (Illya)
+#: 桜ルート十五日目-10.ks:458
+msgctxt "page29.0"
+msgid "“Oh… I’m… fine… I can… run…!”"
+msgstr "“Ah… Ben… iyiyim… Koş… abilirim…!”"
+
+#: 桜ルート十五日目-10.ks:460
+msgctxt "page29.1"
+msgid "Illya’s fingers are unnaturally hot."
+msgstr "Illya'nın parmakları doğal olmayan bir şekilde sıcak."
+
+#: 桜ルート十五日目-10.ks:461
+msgctxt "page29.2"
+msgid "She’s never had the energy necessary to run."
+msgstr "Koşmak için gereken enerjiye hiçbir zaman sahip olmadı."
+
+#: 桜ルート十五日目-10.ks:462
+msgctxt "page29.3"
+msgid "Her design didn’t account for ordinary human exercise."
+msgstr "Tasarımı sıradan insan egzersizlerini hesaba katmıyordu."
+
+#: 桜ルート十五日目-10.ks:471
+msgctxt "page30.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:475
+msgctxt "page30.1"
+msgid "I have a headache."
+msgstr "Başım ağrıyor."
+
+#: 桜ルート十五日目-10.ks:478
+msgctxt "page30.2"
+msgid "Knowledge I never knew flows into my mind."
+msgstr "Hiç bilmediğim bilgiler zihnime akıyor."
+
+#: 桜ルート十五日目-10.ks:479
+msgctxt "page30.3"
+msgid "Thoughts are useless."
+msgstr "Düşünmek faydasız."
+
+#: 桜ルート十五日目-10.ks:480
+msgctxt "page30.4"
+msgid "I have to get away for now."
+msgstr "Şimdilik kaçmalıyım."
+
+#: 桜ルート十五日目-10.ks:481
+msgctxt "page30.5"
+msgid "The mad, senseless giant is close on our heels."
+msgstr "Delirmiş, şuursuz dev hemen peşimizde."
+
+#: 桜ルート十五日目-10.ks:488
+msgctxt "page31.0"
+msgid "I somehow widened the gap between us, but I can’t hope for that speed again."
+msgstr "Bir şekilde aramızdaki mesafeyi açtım ama bir daha o hıza ulaşmayı umamam."
+
+#: 桜ルート十五日目-10.ks:489
+msgctxt "page31.1"
+msgid "My legs are shaking, and I calmly analyze that I can only run for about ten more meters."
+msgstr "Bacaklarım titriyor ve sadece on metre kadar daha koşabileceğimi sakince analiz ediyorum."
+
+#: 桜ルート十五日目-10.ks:492
+msgctxt "page32.0"
+msgid "Illya can’t keep this up either."
+msgstr "Illya da bunu sürdüremez."
+
+#: 桜ルート十五日目-10.ks:493
+msgctxt "page32.1"
+msgid "There’s nothing here for us to hide behind, even if we wanted to."
+msgstr "İstesek bile arkasına saklanabileceğimiz hiçbir şey yok burada."
+
+#: 桜ルート十五日目-10.ks:494
+msgctxt "page32.2"
+msgid "Well[line4]hiding wouldn’t accomplish much, since he can’t see anything."
+msgstr "Gerçi[line4]hiçbir şey göremediği için saklanmak da pek işe yaramazdı."
+
+#. ses: sak1510_shi_0110  (Shirou)
+#: 桜ルート十五日目-10.ks:501
+msgctxt "page33.0"
+msgid "“[line4]Perfect.”"
+msgstr "“[line4]Mükemmel.”"
+
+#: 桜ルート十五日目-10.ks:503
+msgctxt "page33.1"
+msgid "But we’re fortunate."
+msgstr "Ama şanslıyız."
+
+#: 桜ルート十五日目-10.ks:504
+msgctxt "page33.2"
+msgid "There’s a crater."
+msgstr "Bir krater var."
+
+#: 桜ルート十五日目-10.ks:505
+msgctxt "page33.3"
+msgid "It’s a scar on the earth made by Saber’s Noble Phantasm."
+msgstr "Saber'ın Asil İmgesinin yeryüzünde açtığı bir yara izi."
+
+#. ses: sak1510_shi_0120  (Shirou)
+#: 桜ルート十五日目-10.ks:513
+msgctxt "page34.0"
+msgid "“This way, Illya[line4]!”"
+msgstr "“Bu taraftan, Illya[line4]!”"
+
+#: 桜ルート十五日目-10.ks:515
+msgctxt "page34.1"
+msgid "I take Illya’s hand and jump into the crater."
+msgstr "Illya'nın elini tutup kraterin içine atlıyorum."
+
+#: 桜ルート十五日目-10.ks:523
+msgctxt "page35.0"
+msgid "The trench easily holds two people."
+msgstr "Çukur iki kişiyi rahatça alıyor."
+
+#. ses: sak1510_shi_0130  (Shirou)
+#: 桜ルート十五日目-10.ks:526
+msgctxt "page35.1"
+msgid "“Haa[line4]”"
+msgstr "“Haa[line4]”"
+
+#: 桜ルート十五日目-10.ks:528
+msgctxt "page35.2"
+msgid "I lean against the dirt."
+msgstr "Toprağa yaslanıyorum."
+
+#: 桜ルート十五日目-10.ks:529
+msgctxt "page35.3"
+msgid "Raising my head for air, I see the sky."
+msgstr "Hava almak için başımı kaldırdığımda gökyüzünü görüyorum."
+
+#: 桜ルート十五日目-10.ks:530
+msgctxt "page35.4"
+msgid "A small cut-out patch of sky, as if I’m looking up from underground."
+msgstr "Sanki yerin altından yukarı bakıyormuşum gibi, kesilip çıkarılmış küçücük bir gökyüzü parçası."
+
+#. ses: sak1510_shi_0140  (Shirou)
+#: 桜ルート十五日目-10.ks:534
+msgctxt "page36.0"
+msgid "“Haa[line4]ah, ah[line4]”"
+msgstr "“Haa[line4]ah, ah[line4]”"
+
+#: 桜ルート十五日目-10.ks:536
+msgctxt "page36.1"
+msgid "I just focus on breathing."
+msgstr "Sadece nefes almaya odaklanıyorum."
+
+#: 桜ルート十五日目-10.ks:537
+msgctxt "page36.2"
+msgid "For a bit, I relax and rest my body."
+msgstr "Bir süreliğine gevşeyip bedenimi dinlendiriyorum."
+
+#. ses: sak1510_shi_0150  (Shirou)
+#: 桜ルート十五日目-10.ks:543
+msgctxt "page37.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十五日目-10.ks:544
+msgctxt "page37.1"
+msgid "But it’s only for an instant."
+msgstr "Ama bu yalnızca bir anlığına."
+
+#: 桜ルート十五日目-10.ks:545
+msgctxt "page37.2"
+msgid "The giant will not lose its prey."
+msgstr "Dev avını kaybetmeyecektir."
+
+#: 桜ルート十五日目-10.ks:546
+msgctxt "page37.3"
+msgid "No matter where we run, he’ll track us down and kill us."
+msgstr "Nereye kaçarsak kaçalım, izimizi sürüp bizi öldürecek."
+
+#. ses: sak1510_iri_0120  (Illya)
+#: 桜ルート十五日目-10.ks:550
+msgctxt "page38.0"
+msgid "“……Ah………! ………!”"
+msgstr "“……Ah………! ………!”"
+
+#: 桜ルート十五日目-10.ks:552
+msgctxt "page38.1"
+msgid "The suppressed voice is from the girl beside me."
+msgstr "O bastırılmış ses yanımdaki kızdan geliyor."
+
+#: 桜ルート十五日目-10.ks:553
+msgctxt "page38.2"
+msgid "Illya’s frantically hugging herself so she won’t be a burden on me."
+msgstr "Illya bana yük olmamak için telaşla kendine sarılıyor."
+
+#: 桜ルート十五日目-10.ks:556
+msgctxt "page39.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:558
+msgctxt "page39.1"
+msgid "This is the end."
+msgstr "Bu son."
+
+#: 桜ルート十五日目-10.ks:559
+msgctxt "page39.2"
+msgid "We can’t run away, and we can’t take much more of this."
+msgstr "Kaçamayız ve buna daha fazla dayanamayız."
+
+#: 桜ルート十五日目-10.ks:560
+msgctxt "page39.3"
+msgid "I look down at my left arm."
+msgstr "Sol koluma bakıyorum."
+
+#: 桜ルート十五日目-10.ks:561
+msgctxt "page39.4"
+msgid "The sole weapon to overcome this situation is waiting for its release."
+msgstr "Bu durumun üstesinden gelecek tek silah serbest bırakılmayı bekliyor."
+
+#: 桜ルート十五日目-10.ks:574
+msgctxt "page40.0"
+msgid "I’ll die."
+msgstr "Öleceğim."
+
+#: 桜ルート十五日目-10.ks:575
+msgctxt "page40.1"
+msgid "Kotomine said this is the switch of a time bomb."
+msgstr "Kotomine bunun saatli bir bombanın düğmesi olduğunu söylemişti."
+
+#: 桜ルート十五日目-10.ks:576
+msgctxt "page40.2"
+msgid "I recall the pain."
+msgstr "Acıyı hatırlıyorum."
+
+#: 桜ルート十五日目-10.ks:577
+msgctxt "page40.3"
+msgid "Using projection nearly broke me."
+msgstr "Yansıtma kullanmak neredeyse beni parçalayacaktı."
+
+#: 桜ルート十五日目-10.ks:578
+msgctxt "page40.4"
+msgid "I can’t imagine what the pain would be like if I released my arm."
+msgstr "Kolumu serbest bırakırsam acının nasıl olacağını hayal bile edemiyorum."
+
+#: 桜ルート十五日目-10.ks:582
+msgctxt "page41.0"
+msgid "The firing hammer is always in my head."
+msgstr "Silahın horozu hep kafamın içinde."
+
+#: 桜ルート十五日目-10.ks:583
+msgctxt "page41.1"
+msgid "Untying the red cloth is the same as putting a gun in my mouth and pulling the trigger."
+msgstr "Kırmızı bezi çözmek, ağzıma bir silah dayayıp tetiği çekmekle aynı şey."
+
+#: 桜ルート十五日目-10.ks:584
+msgctxt "page41.2"
+msgid "Once I remove the cloth, the firing hammer will go down."
+msgstr "Bezi çıkardığım an horoz inecek."
+
+#: 桜ルート十五日目-10.ks:585
+msgctxt "page41.3"
+msgid "My brain will splatter out the back of my head, and everything will end there."
+msgstr "Beynim kafamın arkasından dışarı saçılacak ve her şey orada bitecek."
+
+#: 桜ルート十五日目-10.ks:592
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:594
+msgctxt "page42.1"
+msgid "I have to be determined."
+msgstr "Kararlı olmalıyım."
+
+#: 桜ルート十五日目-10.ks:595
+msgctxt "page42.2"
+msgid "The answer’s already there."
+msgstr "Cevap zaten ortada."
+
+#: 桜ルート十五日目-10.ks:596
+msgctxt "page42.3"
+msgid "I need to bring Illya back and save Sakura."
+msgstr "Illya'yı geri götürmem ve Sakura'yı kurtarmam gerek."
+
+#: 桜ルート十五日目-10.ks:597
+msgctxt "page42.4"
+msgid "I know what that means."
+msgstr "Bunun ne anlama geldiğini biliyorum."
+
+#: 桜ルート十五日目-10.ks:598
+msgctxt "page42.5"
+msgid "I have to protect Illya, defeat the shadow, and remove it from Sakura."
+msgstr "Illya'yı korumalı, gölgeyi yenmeli ve onu Sakura'dan çıkarmalıyım."
+
+#: 桜ルート十五日目-10.ks:602
+msgctxt "page43.0"
+msgid "I wished for a miracle that I can’t hope to accomplish."
+msgstr "Gerçekleştirmeyi umamayacağım bir mucize diledim."
+
+#: 桜ルート十五日目-10.ks:603
+msgctxt "page43.1"
+msgid "I’m still wishing with all my might."
+msgstr "Hâlâ tüm gücümle diliyorum."
+
+#: 桜ルート十五日目-10.ks:604
+msgctxt "page43.2"
+msgid "I know it’s a dream that I can’t make come true, but I’ve never even thought about giving up."
+msgstr "Gerçekleştiremeyeceğim bir hayal olduğunu biliyorum ama vazgeçmeyi bir an bile düşünmedim."
+
+#: 桜ルート十五日目-10.ks:609
+msgctxt "page44.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:611
+msgctxt "page44.1"
+msgid "Then I have to go."
+msgstr "O hâlde gitmeliyim."
+
+#: 桜ルート十五日目-10.ks:612
+msgctxt "page44.2"
+msgid "I have to save Sakura and Illya."
+msgstr "Sakura'yı ve Illya'yı kurtarmalıyım."
+
+#: 桜ルート十五日目-10.ks:613
+msgctxt "page44.3"
+msgid "It’s impossible."
+msgstr "İmkânsız."
+
+#: 桜ルート十五日目-10.ks:614
+msgctxt "page44.4"
+msgid "Sakura’s facing death, and only destruction awaits her."
+msgstr "Sakura ölümle yüz yüze ve onu yalnızca yıkım bekliyor."
+
+#: 桜ルート十五日目-10.ks:615
+msgctxt "page44.5"
+msgid "Someone said it’ll take a miracle to save her."
+msgstr "Biri onu kurtarmak için bir mucize gerekeceğini söylemişti."
+
+#: 桜ルート十五日目-10.ks:619
+msgctxt "page45.0"
+msgid "[line4]That’s right."
+msgstr "[line4]Doğru."
+
+#: 桜ルート十五日目-10.ks:620
+msgctxt "page45.1"
+msgid "Aid that’s impossible with human powers."
+msgstr "İnsan gücüyle imkânsız olan bir yardım."
+
+#: 桜ルート十五日目-10.ks:621
+msgctxt "page45.2"
+msgid "If I’m to perform a miracle that exceeds human capabilities, I’ll need an appropriate compensation."
+msgstr "İnsan sınırlarını aşan bir mucize gerçekleştireceksem, buna uygun bir bedel gerekecek."
+
+#: 桜ルート十五日目-10.ks:622
+msgctxt "page45.3"
+msgid "I can’t protect myself and someone else."
+msgstr "Hem kendimi hem de bir başkasını koruyamam."
+
+#: 桜ルート十五日目-10.ks:623
+msgctxt "page45.4"
+msgid "If someone has to take Sakura’s place in order to save her…"
+msgstr "Eğer Sakura'yı kurtarmak için birinin onun yerini alması gerekiyorsa…"
+
+#: 桜ルート十五日目-10.ks:631
+msgctxt "page46.0"
+msgid "The ground’s trembling."
+msgstr "Yer sarsılıyor."
+
+#: 桜ルート十五日目-10.ks:632
+msgctxt "page46.1"
+msgid "The embodiment of the storm is closing in."
+msgstr "Fırtınanın vücut bulmuş hâli yaklaşıyor."
+
+#. ses: sak1510_shi_0160  (Shirou)
+#: 桜ルート十五日目-10.ks:636
+msgctxt "page47.0"
+msgid "“[line3]I’m going. I’m going to defeat him, Illya.”"
+msgstr "“[line3]Gidiyorum. Onu yeneceğim, Illya.”"
+
+#. ses: sak1510_iri_0130  (Illya)
+#: 桜ルート十五日目-10.ks:642
+msgctxt "page47.1"
+msgid "“Eh…?”"
+msgstr "“Ha…?”"
+
+#: 桜ルート十五日目-10.ks:643
+msgctxt "page47.2"
+msgid "She looks up in surprise."
+msgstr "Şaşkınlıkla başını kaldırıyor."
+
+#: 桜ルート十五日目-10.ks:644
+msgctxt "page47.3"
+msgid "Illya notices that my right hand is on my left arm."
+msgstr "Illya sağ elimin sol kolumun üzerinde olduğunu fark ediyor."
+
+#. ses: sak1510_iri_0140  (Illya)
+#: 桜ルート十五日目-10.ks:650
+msgctxt "page48.0"
+msgid "“No…! You can’t do that! You won’t come back once you use Archer’s arm…! You’ll die. No, you’ll be killed first! [chgfg storage=イリヤ06i(近) textoff=0 time=300]You haven’t done anything wrong, so you don’t have to go that far…!”"
+msgstr "“Hayır…! Bunu yapamazsın! Archer'ın kolunu bir kez kullandın mı geri dönemezsin…! Öleceksin. Hayır, önce öldürüleceksin! [chgfg storage=イリヤ06i(近) textoff=0 time=300]Sen yanlış hiçbir şey yapmadın, bu kadar ileri gitmek zorunda değilsin…!”"
+
+#. ses: sak1510_shi_0170  (Shirou)
+#: 桜ルート十五日目-10.ks:658
+msgctxt "page49.0"
+msgid "“I’ll bear it. I’ll somehow bear it even if I almost die, so you don’t have to worry about me."
+msgstr "“Dayanacağım. Neredeyse ölsem bile bir şekilde dayanacağım, o yüzden benim için endişelenmene gerek yok."
+
+#. ses: sak1510_shi_0180  (Shirou)
+#: 桜ルート十五日目-10.ks:666
+msgctxt "page49.1"
+msgid "Oh, and let me correct you. I’ve done bad things too.”"
+msgstr "Ha, bir de seni düzelteyim. Ben de kötü şeyler yaptım.”"
+
+#. ses: sak1510_iri_0150  (Illya)
+#: 桜ルート十五日目-10.ks:672
+msgctxt "page50.0"
+msgid "“Eh[line4]Shirou…?”"
+msgstr "“Ha[line4]Shirou…?”"
+
+#. ses: sak1510_shi_0190  (Shirou)
+#: 桜ルート十五日目-10.ks:676
+msgctxt "page50.1"
+msgid "“Then I’m going. Wait here, Illya.”"
+msgstr "“O hâlde gidiyorum. Burada bekle, Illya.”"
+
+#: 桜ルート十五日目-10.ks:678
+msgctxt "page50.2"
+msgid "I pat her head and walk away."
+msgstr "Başını okşayıp uzaklaşıyorum."
+
+#: 桜ルート十五日目-10.ks:683
+msgctxt "page51.0"
+msgid "I get away from Illya."
+msgstr "Illya'dan uzaklaşıyorum."
+
+#: 桜ルート十五日目-10.ks:684
+msgctxt "page51.1"
+msgid "I’m going to attract his attention and fight him head-on."
+msgstr "Onun dikkatini çekip kafa kafaya dövüşeceğim."
+
+#: 桜ルート十五日目-10.ks:685
+msgctxt "page51.2"
+msgid "I have to get away from Illya so she doesn’t get involved in the fight."
+msgstr "Dövüşe karışmaması için Illya'dan uzaklaşmam gerek."
+
+#. ses: sak1510_shi_0200  (Shirou)
+#: 桜ルート十五日目-10.ks:692
+msgctxt "page52.0"
+msgid "“[line4]It’s time.”"
+msgstr "“[line4]Zamanı geldi.”"
+
+#: 桜ルート十五日目-10.ks:694
+msgctxt "page52.1"
+msgid "I place my hand on the knot by my shoulder."
+msgstr "Elimi omzumun yanındaki düğüme koyuyorum."
+
+#: 桜ルート十五日目-10.ks:695
+msgctxt "page52.2"
+msgid "The knot by my wrist is tight, so if I’m going to take the cloth off, it’ll have to be from up here."
+msgstr "Bileğimdeki düğüm sıkı, bu yüzden bezi çıkaracaksam buradan başlamam gerekecek."
+
+#: 桜ルート十五日目-10.ks:696
+msgctxt "page52.3"
+msgid "I just need to pull it all off after that."
+msgstr "Ondan sonra tek yapmam gereken hepsini çekip çıkarmak."
+
+#: 桜ルート十五日目-10.ks:697
+msgctxt "page52.4"
+msgid "Then I’ll be assailed by pain that’s ten times worse than all I’ve suffered until now."
+msgstr "O zaman şimdiye dek çektiğim bütün acılardan on kat daha beter bir acıya maruz kalacağım."
+
+#: 桜ルート十五日目-10.ks:702
+msgctxt "page53.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:704
+msgctxt "page53.1"
+msgid "Kotomine said it’s the switch of a time bomb."
+msgstr "Kotomine bunun saatli bir bombanın düğmesi olduğunu söylemişti."
+
+#: 桜ルート十五日目-10.ks:705
+msgctxt "page53.2"
+msgid "The fuse will be lit once I take it off."
+msgstr "Onu çıkardığım an fitil ateşlenecek."
+
+#: 桜ルート十五日目-10.ks:706
+msgctxt "page53.3"
+msgid "I don’t know if it’ll explode in the next minute or the next day."
+msgstr "Bir dakika sonra mı yoksa ertesi gün mü patlayacağını bilmiyorum."
+
+#: 桜ルート十五日目-10.ks:707
+msgctxt "page53.4"
+msgid "All I know is that I can’t put out the fire once it’s lit."
+msgstr "Bildiğim tek şey, ateş bir kez yandı mı onu söndüremeyeceğim."
+
+#: 桜ルート十五日目-10.ks:710
+msgctxt "page54.0"
+msgid "[line3]My mouth goes dry."
+msgstr "[line3]Ağzım kuruyor."
+
+#: 桜ルート十五日目-10.ks:712
+msgctxt "page54.1"
+msgid "Fear doesn’t go away with determination."
+msgstr "Kararlı olmakla korku geçmiyor."
+
+#: 桜ルート十五日目-10.ks:713
+msgctxt "page54.2"
+msgid "I want to scream out of sheer dread."
+msgstr "Katıksız dehşetten çığlık atmak istiyorum."
+
+#: 桜ルート十五日目-10.ks:716
+msgctxt "page54.3"
+msgid "[line3]If I’ll be sane or not."
+msgstr "[line3]Aklım başımda kalacak mı, kalmayacak mı."
+
+#: 桜ルート十五日目-10.ks:718
+msgctxt "page54.4"
+msgid "I’m scared of myself."
+msgstr "Kendimden korkuyorum."
+
+#: 桜ルート十五日目-10.ks:722
+msgctxt "page55.0"
+msgid "My death is only natural."
+msgstr "Ölmem gayet doğal."
+
+#: 桜ルート十五日目-10.ks:723
+msgctxt "page55.1"
+msgid "I’ll be killed even if I stay here."
+msgstr "Burada kalsam da öldürüleceğim."
+
+#: 桜ルート十五日目-10.ks:724
+msgctxt "page55.2"
+msgid "If I’m going to die either way, I’ll choose the method that’ll keep me alive longer."
+msgstr "Her halükârda öleceksem, beni daha uzun süre hayatta tutacak yöntemi seçeceğim."
+
+#: 桜ルート十五日目-10.ks:731
+msgctxt "page56.0"
+msgid "So there’s only one thing I’m scared of."
+msgstr "Bu yüzden korktuğum tek bir şey var."
+
+#: 桜ルート十五日目-10.ks:732
+msgctxt "page56.1"
+msgid "And that is the possibility of losing my mind before my body dies."
+msgstr "O da bedenim ölmeden önce aklımı yitirme ihtimali."
+
+#. ses: sak1510_shi_0210  (Shirou)
+#: 桜ルート十五日目-10.ks:739
+msgctxt "page57.0"
+msgid "“Ha[line7]aa.”"
+msgstr "“Ha[line7]aa.”"
+
+#: 桜ルート十五日目-10.ks:741
+msgctxt "page57.1"
+msgid "Will I be able to bear the pain?"
+msgstr "Acıya dayanabilecek miyim?"
+
+#: 桜ルート十五日目-10.ks:742
+msgctxt "page57.2"
+msgid "I might lose my sanity and forget about Illya and Sakura."
+msgstr "Aklımı yitirip Illya ile Sakura'yı unutabilirim."
+
+#: 桜ルート十五日目-10.ks:743
+msgctxt "page57.3"
+msgid "I might even forget the promise to protect them."
+msgstr "Onları koruma sözümü bile unutabilirim."
+
+#: 桜ルート十五日目-10.ks:747
+msgctxt "page58.0"
+msgid "That’s what I’m scared of."
+msgstr "Korktuğum şey bu."
+
+#: 桜ルート十五日目-10.ks:748
+msgctxt "page58.1"
+msgid "That’s the only thing I’m scared of."
+msgstr "Korktuğum tek şey bu."
+
+#: 桜ルート十五日目-10.ks:749
+msgctxt "page58.2"
+msgid "That’s why I sealed it."
+msgstr "Bu yüzden onu mühürledim."
+
+#: 桜ルート十五日目-10.ks:750
+msgctxt "page58.3"
+msgid "I know I can’t use this arm even if my life’s at stake."
+msgstr "Hayatım tehlikede olsa bile bu kolu kullanamayacağımı biliyorum."
+
+#: 桜ルート十五日目-10.ks:758
+msgctxt "page59.0"
+msgid "…Berserker’s appearance isn’t somebody else’s business."
+msgstr "…Berserker'ın bu hâli başkasının meselesi değil."
+
+#: 桜ルート十五日目-10.ks:759
+msgctxt "page59.1"
+msgid "I’ll be like him if I give in to the pain and lose my mind."
+msgstr "Acıya yenik düşüp aklımı yitirirsem ben de onun gibi olacağım."
+
+#: 桜ルート十五日目-10.ks:760
+msgctxt "page59.2"
+msgid "No, the fear will always be with me so long as this arm exists."
+msgstr "Hayır, bu kol var olduğu sürece korku hep benimle olacak."
+
+#: 桜ルート十五日目-10.ks:761
+msgctxt "page59.3"
+msgid "This arm’s the embodiment of a nightmare that seeks to kill me."
+msgstr "Bu kol, beni öldürmeye çalışan bir kâbusun vücut bulmuş hâli."
+
+#: 桜ルート十五日目-10.ks:765
+msgctxt "page59.4"
+msgid "But."
+msgstr "Ama."
+
+#: 桜ルート十五日目-10.ks:766
+msgctxt "page59.5"
+msgid "Why did I keep this arm in spite of that?"
+msgstr "Buna rağmen bu kolu neden sakladım?"
+
+#: 桜ルート十五日目-10.ks:770
+msgctxt "page60.0"
+msgid "[line4]Then cut it off."
+msgstr "[line4]Öyleyse kesip at."
+
+#: 桜ルート十五日目-10.ks:772
+msgctxt "page60.1"
+msgid "There’s only one reason."
+msgstr "Tek bir sebebi var."
+
+#: 桜ルート十五日目-10.ks:773
+msgctxt "page60.2"
+msgid "This arm exists to be used, and he entrusted me with it because it will be needed."
+msgstr "Bu kol kullanılmak için var ve o, gerekeceği için bunu bana emanet etti."
+
+#: 桜ルート十五日目-10.ks:787
+msgctxt "page61.0"
+msgid "He said I’ll be judged by myself."
+msgstr "Kendi kendimi yargılayacağımı söylemişti."
+
+#: 桜ルート十五日目-10.ks:797
+msgctxt "page61.1"
+msgid "Illya said I haven’t done anything bad."
+msgstr "Illya yanlış bir şey yapmadığımı söyledi."
+
+#. ses: sak1510_shi_0220  (Shirou)
+#: 桜ルート十五日目-10.ks:811
+msgctxt "page62.0"
+msgid "“Yeah[line4]that’s good enough.”"
+msgstr "“Evet[line4]bu kadarı yeter.”"
+
+#: 桜ルート十五日目-10.ks:813
+msgctxt "page62.1"
+msgid "The atonement lies here."
+msgstr "Kefaret burada yatıyor."
+
+#: 桜ルート十五日目-10.ks:814
+msgctxt "page62.2"
+msgid "I betrayed myself and sacrificed many lives."
+msgstr "Kendime ihanet ettim ve pek çok canı feda ettim."
+
+#: 桜ルート十五日目-10.ks:815
+msgctxt "page62.3"
+msgid "There’s something I can’t give up, and that’s why I continue to live."
+msgstr "Vazgeçemeyeceğim bir şey var ve yaşamaya devam etmemin sebebi bu."
+
+#: 桜ルート十五日目-10.ks:822
+msgctxt "page63.0"
+msgid "I put my hand on the red penalty."
+msgstr "Elimi o kırmızı cezanın üzerine koyuyorum."
+
+#: 桜ルート十五日目-10.ks:823
+msgctxt "page63.1"
+msgid "Live or die."
+msgstr "Yaşa ya da öl."
+
+#: 桜ルート十五日目-10.ks:824
+msgctxt "page63.2"
+msgid "I take a deep breath and rip the clot[line4]"
+msgstr "Derin bir nefes alıp bezi yırt[line4]"
+
+#: 桜ルート十五日目-10.ks:862
+msgctxt "page64.0"
+msgid "[align anchor=center text=\"At that instant.\"]"
+msgstr "[align anchor=center text=\"Tam o anda.\"]"
+
+#: 桜ルート十五日目-10.ks:863
+msgctxt "page64.1"
+msgid "[align anchor=center text=\"The world crumbles apart.\"][rf]"
+msgstr "[align anchor=center text=\"Dünya paramparça oluyor.\"][rf]"
+
+#: 桜ルート十五日目-10.ks:867
+msgctxt "page65.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line22], [say storage=sak1510_shi_0230]Ah.”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line22], [say storage=sak1510_shi_0230]Ah.”"
+
+#: 桜ルート十五日目-10.ks:871
+msgctxt "page66.0"
+msgid "Blowing despair."
+msgstr "Esen umutsuzluk."
+
+#: 桜ルート十五日目-10.ks:872
+msgctxt "page66.1"
+msgid "A strong wind that’s going faster than a hundred meters per second."
+msgstr "Saniyede yüz metreden hızlı esen güçlü bir rüzgâr."
+
+#: 桜ルート十五日目-10.ks:873
+msgctxt "page66.2"
+msgid "A fierce wind that doesn’t allow the existence of living things, let alone allow one to stand up."
+msgstr "Ayakta durmaya bırakın, canlıların var olmasına bile izin vermeyen şiddetli bir rüzgâr."
+
+#: 桜ルート十五日目-10.ks:875
+msgctxt "page66.3"
+msgid "Therefore, it’s not a wind."
+msgstr "Dolayısıyla bu bir rüzgâr değil."
+
+#: 桜ルート十五日目-10.ks:876
+msgctxt "page66.4"
+msgid "It’s steel, and my body’s crushed by the pressure."
+msgstr "Bu çelik ve bedenim basıncın altında eziliyor."
+
+#: 桜ルート十五日目-10.ks:880
+msgctxt "page67.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line22], [say storage=sak1510_shi_0240]Gah.”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line22], [say storage=sak1510_shi_0240]Gah.”"
+
+#: 桜ルート十五日目-10.ks:884
+msgctxt "page68.0"
+msgid "My eyeballs are squashed."
+msgstr "Göz kürelerim eziliyor."
+
+#: 桜ルート十五日目-10.ks:885
+msgctxt "page68.1"
+msgid "My back sinks into the wall."
+msgstr "Sırtım duvara gömülüyor."
+
+#: 桜ルート十五日目-10.ks:886
+msgctxt "page68.2"
+msgid "I can’t lift my hand or fingers."
+msgstr "Elimi ya da parmaklarımı kaldıramıyorum."
+
+#: 桜ルート十五日目-10.ks:887
+msgctxt "page68.3"
+msgid "My blood flows backward."
+msgstr "Kanım tersine akıyor."
+
+#: 桜ルート十五日目-10.ks:888
+msgctxt "page68.4"
+msgid "My mind is bleached white."
+msgstr "Zihnim bembeyaz ağarıyor."
+
+#: 桜ルート十五日目-10.ks:889
+msgctxt "page68.5"
+msgid "There’s no pain."
+msgstr "Hiç acı yok."
+
+#: 桜ルート十五日目-10.ks:890
+msgctxt "page68.6"
+msgid "Feeling pain and enduring it are too human-like to happen here."
+msgstr "Acı hissetmek ve ona dayanmak, burada yaşanmak için fazla insanca."
+
+#: 桜ルート十五日目-10.ks:894
+msgctxt "page69.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line22][say storage=sak1510_shi_0250]Ah, ah.”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line22][say storage=sak1510_shi_0250]Ah, ah.”"
+
+#: 桜ルート十五日目-10.ks:898
+msgctxt "page70.0"
+msgid "I’m melting."
+msgstr "Eriyorum."
+
+#: 桜ルート十五日目-10.ks:899
+msgctxt "page70.1"
+msgid "I can’t even groan in protest."
+msgstr "İtiraz ederek inleyemiyorum bile."
+
+#: 桜ルート十五日目-10.ks:900
+msgctxt "page70.2"
+msgid "There’s nothing."
+msgstr "Hiçbir şey yok."
+
+#: 桜ルート十五日目-10.ks:901
+msgctxt "page70.3"
+msgid "I have no way to fight it off."
+msgstr "Buna karşı koyacak hiçbir yolum yok."
+
+#: 桜ルート十五日目-10.ks:902
+msgctxt "page70.4"
+msgid "I have to move forward, but I can’t move a finger."
+msgstr "İleri gitmem gerek ama bir parmağımı bile kıpırdatamıyorum."
+
+#: 桜ルート十五日目-10.ks:906
+msgctxt "page71.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line20][say storage=sak1510_shi_0260]Ahh, ah.”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line20][say storage=sak1510_shi_0260]Ahh, ah.”"
+
+#: 桜ルート十五日目-10.ks:910
+msgctxt "page72.0"
+msgid "I’m melting into whiteness."
+msgstr "Beyazlığın içinde eriyorum."
+
+#: 桜ルート十五日目-10.ks:911
+msgctxt "page72.1"
+msgid "My body and mind impassively crumble apart."
+msgstr "Bedenim ve zihnim tepkisizce dağılıp gidiyor."
+
+#: 桜ルート十五日目-10.ks:912
+msgctxt "page72.2"
+msgid "[align anchor=right text=\"Go forward.\"]"
+msgstr "[align anchor=right text=\"İleri git.\"]"
+
+#: 桜ルート十五日目-10.ks:913
+msgctxt "page72.3"
+msgid "Why am I here?"
+msgstr "Neden buradayım?"
+
+#: 桜ルート十五日目-10.ks:914
+msgctxt "page72.4"
+msgid "[align anchor=right text=\"Keep going forward.\"]"
+msgstr "[align anchor=right text=\"İlerlemeye devam et.\"]"
+
+#: 桜ルート十五日目-10.ks:915
+msgctxt "page72.5"
+msgid "For what am I here?"
+msgstr "Ne için buradayım?"
+
+#: 桜ルート十五日目-10.ks:916
+msgctxt "page72.6"
+msgid "[align anchor=right text=\"Go to the other side.\"]"
+msgstr "[align anchor=right text=\"Karşı tarafa geç.\"]"
+
+#: 桜ルート十五日目-10.ks:917
+msgctxt "page72.7"
+msgid "Why am I fighting?"
+msgstr "Neden savaşıyorum?"
+
+#. ortali metin (@align)
+#: 桜ルート十五日目-10.ks:918
+msgctxt "page72.8"
+msgid "Pass through the wind and move forward."
+msgstr "Rüzgârı yarıp ileri git."
+
+#. ses: sak1510_shi_0270  (Shirou)
+#: 桜ルート十五日目-10.ks:922
+msgctxt "page73.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line24]”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line24]”"
+
+#: 桜ルート十五日目-10.ks:938
+msgctxt "page74.0"
+msgid "[line4]I’m disappearing."
+msgstr "[line4]Yok oluyorum."
+
+#: 桜ルート十五日目-10.ks:940
+msgctxt "page74.1"
+msgid "My body lost already, but I clench my teeth, not letting my mind lose… but my mind is disappearing."
+msgstr "Bedenim çoktan yenildi ama zihnimin yenilmemesi için dişlerimi sıkıyorum… fakat zihnim yok oluyor."
+
+#: 桜ルート十五日目-10.ks:945
+msgctxt "page75.0"
+msgid "I won’t make it."
+msgstr "Başaramayacağım."
+
+#: 桜ルート十五日目-10.ks:946
+msgctxt "page75.1"
+msgid "I can’t move, no matter how hard I try."
+msgstr "Ne kadar çabalarsam çabalayayım kıpırdayamıyorum."
+
+#: 桜ルート十五日目-10.ks:947
+msgctxt "page75.2"
+msgid "I can’t stay, no matter how determined I am."
+msgstr "Ne kadar kararlı olursam olayım dayanamıyorum."
+
+#: 桜ルート十五日目-10.ks:948
+msgctxt "page75.3"
+msgid "I try to clench my right fist with my whole existence on the line."
+msgstr "Tüm varlığımı ortaya koyarak sağ yumruğumu sıkmaya çalışıyorum."
+
+#: 桜ルート十五日目-10.ks:949
+msgctxt "page75.4"
+msgid "If I can, I’ll be able to hang in here."
+msgstr "Bunu yapabilirsem burada tutunabilirim."
+
+#: 桜ルート十五日目-10.ks:950
+msgctxt "page75.5"
+msgid "If I can move any part of my body, I can use that to move forward."
+msgstr "Bedenimin herhangi bir parçasını kıpırdatabilirsem, ileri gitmek için onu kullanabilirim."
+
+#: 桜ルート十五日目-10.ks:955
+msgctxt "page76.0"
+msgid "I can’t move a finger, let alone make a fist."
+msgstr "Yumruk sıkmayı bırak, bir parmağımı bile kıpırdatamıyorum."
+
+#: 桜ルート十五日目-10.ks:962
+msgctxt "page76.1"
+msgid "My left eyeball is crushed."
+msgstr "Sol göz kürem eziliyor."
+
+#: 桜ルート十五日目-10.ks:963
+msgctxt "page76.2"
+msgid "The rush of the wind ruptures my eardrums."
+msgstr "Rüzgârın uğultusu kulak zarlarımı patlatıyor."
+
+#: 桜ルート十五日目-10.ks:964
+msgctxt "page76.3"
+msgid "My vision fades away."
+msgstr "Görüşüm kararıyor."
+
+#: 桜ルート十五日目-10.ks:965
+msgctxt "page76.4"
+msgid "Within it…"
+msgstr "O karanlığın içinde…"
+
+#: 桜ルート十五日目-10.ks:971
+msgctxt "page76.5"
+msgid "I see an unbelievable image."
+msgstr "İnanılmaz bir görüntü görüyorum."
+
+#: 桜ルート十五日目-10.ks:978
+msgctxt "page77.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line23][say storage=sak1510_shi_0280]Ah.”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line23][say storage=sak1510_shi_0280]Ah.”"
+
+#: 桜ルート十五日目-10.ks:989
+msgctxt "page78.0"
+msgid "He’s standing."
+msgstr "Ayakta duruyor."
+
+#: 桜ルート十五日目-10.ks:990
+msgctxt "page78.1"
+msgid "He’s standing in this wind."
+msgstr "Bu rüzgârın içinde ayakta duruyor."
+
+#: 桜ルート十五日目-10.ks:991
+msgctxt "page78.2"
+msgid "He’s standing, walking to the other side."
+msgstr "Ayakta duruyor, karşı tarafa doğru yürüyor."
+
+#: 桜ルート十五日目-10.ks:994
+msgctxt "page78.3"
+msgid "[line3]As if it’s a matter of course."
+msgstr "[line3]Sanki bu en doğal şeymiş gibi."
+
+#: 桜ルート十五日目-10.ks:995
+msgctxt "page78.4"
+msgid "The wind of steel has no effect on him. He walks forward, his red coat billowing behind him."
+msgstr "Çelikten rüzgârın ona hiçbir etkisi yok. Kırmızı paltosu arkasında dalgalanarak ileri yürüyor."
+
+#: 桜ルート十五日目-10.ks:999
+msgctxt "page79.0"
+msgid "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line20][say storage=sak1510_shi_0290]Ahh, ah.”"
+msgstr "“[line24][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line25][nolr][br][line20][say storage=sak1510_shi_0290]Ahh, ah.”"
+
+#: 桜ルート十五日目-10.ks:1004
+msgctxt "page80.0"
+msgid "Strength is back in my jaws."
+msgstr "Çeneme güç geri dönüyor."
+
+#: 桜ルート十五日目-10.ks:1005
+msgctxt "page80.1"
+msgid "I grit my teeth."
+msgstr "Dişlerimi sıktım."
+
+#: 桜ルート十五日目-10.ks:1006
+msgctxt "page80.2"
+msgid "My right hand is already in a fist."
+msgstr "Sağ elim çoktan yumruk olmuş."
+
+#: 桜ルート十五日目-10.ks:1020
+msgctxt "page81.0"
+msgid "The red knight takes no notice of me."
+msgstr "Kırmızı şövalye beni hiç fark etmiyor."
+
+#: 桜ルート十五日目-10.ks:1021
+msgctxt "page81.1"
+msgid "Set in a stern expression, his face is slightly turned away, showing no interest in me as the wind rushes to engulf me."
+msgstr "Sert bir ifadeye bürünmüş yüzü hafifçe yana dönük; rüzgâr beni yutmak için hücum ederken bana hiçbir ilgi göstermiyor."
+
+#: 桜ルート十五日目-10.ks:1025
+msgctxt "page82.0"
+msgid "For him, this result was expected."
+msgstr "Onun için bu sonuç beklenendi."
+
+#: 桜ルート十五日目-10.ks:1026
+msgctxt "page82.1"
+msgid "Emiya Shirou cannot stand against this wind."
+msgstr "Emiya Shirou bu rüzgâra karşı duramaz."
+
+#: 桜ルート十五日目-10.ks:1027
+msgctxt "page82.2"
+msgid "He knew there’s no future for the man who betrayed himself and wished for something out of his reach."
+msgstr "Kendine ihanet eden ve erişemeyeceği bir şeyi dileyen adamın geleceği olmadığını biliyordu."
+
+#: 桜ルート十五日目-10.ks:1031
+msgctxt "page83.0"
+msgid "He’s right."
+msgstr "Haklı."
+
+#: 桜ルート十五日目-10.ks:1032
+msgctxt "page83.1"
+msgid "The crimes I’ve accumulated will judge me."
+msgstr "Biriktirdiğim suçlar beni yargılayacak."
+
+#: 桜ルート十五日目-10.ks:1033
+msgctxt "page83.2"
+msgid "But he…"
+msgstr "Ama o…"
+
+#. ses: sak1510_arc_0000  (Archer)
+#. ortali metin (@align)
+#: 桜ルート十五日目-10.ks:1052
+msgctxt "page84.0"
+msgid "‘[line4]Can you keep up with me?’"
+msgstr "‘[line4]Bana yetişebilir misin?’"
+
+#: 桜ルート十五日目-10.ks:1056
+msgctxt "page85.0"
+msgid "As if to scorn me, as if to believe in me."
+msgstr "Beni küçümser gibi, bana inanır gibi."
+
+#: 桜ルート十五日目-10.ks:1058
+msgctxt "page85.1"
+msgid "He’s waiting for me to get there."
+msgstr "Oraya ulaşmamı bekliyor."
+
+#. ses: sak1510_shi_0300  (Shirou)
+#: 桜ルート十五日目-10.ks:1083
+msgctxt "page86.0"
+msgid "“[align anchor=right text=\"[line4]It’s not ‘can you keep up with me’.”\"]"
+msgstr "“[align anchor=right text=\"[line4]‘Bana yetişebilir misin’ değil.”\"]"
+
+#: 桜ルート十五日目-10.ks:1088
+msgctxt "page87.0"
+msgid "My vision fires up."
+msgstr "Görüşüm alevleniyor."
+
+#: 桜ルート十五日目-10.ks:1089
+msgctxt "page87.1"
+msgid "I force as much heat as I can into my body."
+msgstr "Bedenime olabildiğince çok ısı yüklüyorum."
+
+#: 桜ルート十五日目-10.ks:1091
+msgctxt "page87.2"
+msgid "My limbs cut through the wind like giant swords."
+msgstr "Uzuvlarım dev kılıçlar gibi rüzgârı yarıp geçiyor."
+
+#. ses: sak1510_shi_0310  (Shirou)
+#: 桜ルート十五日目-10.ks:1114
+msgctxt "page88.0"
+msgid "“You keep up with me[line4]!”"
+msgstr "“Sen bana yetiş[line4]!”"
+
+#: 桜ルート十五日目-10.ks:1119
+msgctxt "page89.0"
+msgid "I pass the red figure with all my might."
+msgstr "Tüm gücümle o kırmızı silüeti geçiyorum."
+
+#: 桜ルート十五日目-10.ks:1155
+msgctxt "page90.0"
+msgid "“[wacky len=14]”"
+msgstr "“[wacky len=14]”"
+
+#: 桜ルート十五日目-10.ks:1158
+msgctxt "page90.1"
+msgid "I step up onto the ground."
+msgstr "Yere adımımı atıyorum."
+
+#: 桜ルート十五日目-10.ks:1159
+msgctxt "page90.2"
+msgid "The wind’s died down."
+msgstr "Rüzgâr dindi."
+
+#: 桜ルート十五日目-10.ks:1164
+msgctxt "page90.3"
+msgid "There’s about thirty meters to the black giant."
+msgstr "Siyah deve yaklaşık otuz metre var."
+
+#: 桜ルート十五日目-10.ks:1165
+msgctxt "page90.4"
+msgid "It’ll take him less than three seconds to close this distance."
+msgstr "Bu mesafeyi kapatması üç saniyeden az sürecek."
+
+#: 桜ルート十五日目-10.ks:1168
+msgctxt "page90.5"
+msgid "[line3]Therefore."
+msgstr "[line3]Dolayısıyla."
+
+#: 桜ルート十五日目-10.ks:1172
+msgctxt "page90.6"
+msgid "The outcome of this battle will be decided in the next three seconds."
+msgstr "Bu savaşın sonucu önümüzdeki üç saniyede belirlenecek."
+
+#: 桜ルート十五日目-10.ks:1185
+msgctxt "page91.0"
+msgid "My mind’s clear."
+msgstr "Zihnim berrak."
+
+#: 桜ルート十五日目-10.ks:1186
+msgctxt "page91.1"
+msgid "I know the scope of my power."
+msgstr "Gücümün kapsamını biliyorum."
+
+#: 桜ルート十五日目-10.ks:1187
+msgctxt "page91.2"
+msgid "Projection using creation concept, basic structure, composition, production technique, growth experience, and accumulated years."
+msgstr "Yaratım kavramı, temel yapı, bileşim, üretim tekniği, gelişim deneyimi ve birikmiş yılları kullanan Yansıtma."
+
+#: 桜ルート十五日目-10.ks:1188
+msgctxt "page91.3"
+msgid "A Reality Marble that inverts the world engraved on your soul, the embodiment of the mental world using theory of magic, the world egg."
+msgstr "Ruhuna kazınmış dünyayı ters yüz eden bir Gerçeklik Küresi; büyü teorisini kullanarak zihinsel dünyanın somutlaşması, dünya yumurtası."
+
+#: 桜ルート十五日目-10.ks:1189
+msgctxt "page91.4"
+msgid "Inheritance of battle technique, experience, and physical strength from Archer. Correction. Failed to read physical strength. I’ll still be killed in one blow."
+msgstr "Archer'dan savaş tekniği, deneyim ve fiziksel gücün devralınması. Düzeltme. Fiziksel güç okunamadı. Tek darbede yine ölürüm."
+
+#: 桜ルート十五日目-10.ks:1199
+msgctxt "page92.0"
+msgid "Reality Marble, “Unlimited Blade Works”, isn’t usable."
+msgstr "Gerçeklik Küresi, “Sonsuz Kılıç Zanaatkarlığı” kullanılamaz."
+
+#: 桜ルート十五日目-10.ks:1200
+msgctxt "page92.1"
+msgid "Archer’s world and mine are different. I can’t reproduce it."
+msgstr "Archer'ın dünyası ile benimki farklı. Onu yeniden üretemem."
+
+#: 桜ルート十五日目-10.ks:1201
+msgctxt "page92.2"
+msgid "I can only reproduce what Emiya Shirou has learned, or the Noble Phantasms he has recorded."
+msgstr "Yalnızca Emiya Shirou'nun öğrendiklerini ya da onun kaydettiği Asil İmgeleri yeniden üretebilirim."
+
+#: 桜ルート十五日目-10.ks:1202
+msgctxt "page92.3"
+msgid "If I’m to use a Noble Phantasm from my left arm, I have to search within “Unlimited Blade Works” for the Noble Phantasm best suited for the situation and reproduce it."
+msgstr "Sol kolumdan bir Asil İmge kullanacaksam, “Sonsuz Kılıç Zanaatkarlığı” içinde duruma en uygun Asil İmgeyi arayıp onu yeniden üretmeliyim."
+
+#: 桜ルート十五日目-10.ks:1212
+msgctxt "page93.0"
+msgid "But be warned."
+msgstr "Ama dikkatli ol."
+
+#: 桜ルート十五日目-10.ks:1213
+msgctxt "page93.1"
+msgid "Projection is a two-edged sword."
+msgstr "Yansıtma iki ucu keskin bir kılıçtır."
+
+#: 桜ルート十五日目-10.ks:1214
+msgctxt "page93.2"
+msgid "If you use it once, it will[line4]"
+msgstr "Bir kez kullanırsan[line4]"
+
+#: 桜ルート十五日目-10.ks:1226
+msgctxt "page94.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:1228
+msgctxt "page94.1"
+msgid "I hold my breath and put all my magical energy into my left arm."
+msgstr "Nefesimi tutup tüm Büyü Enerjimi sol koluma yüklüyorum."
+
+#: 桜ルート十五日目-10.ks:1229
+msgctxt "page94.2"
+msgid "I only need to understand the weapons I can use."
+msgstr "Sadece kullanabileceğim silahları anlamam yeterli."
+
+#: 桜ルート十五日目-10.ks:1230
+msgctxt "page94.3"
+msgid "I already know the precautions."
+msgstr "Uyarıları zaten biliyorum."
+
+#: 桜ルート十五日目-10.ks:1232
+msgctxt "page94.4"
+msgid "I have to move forward."
+msgstr "İleri gitmeliyim."
+
+#: 桜ルート十五日目-10.ks:1233
+msgctxt "page94.5"
+msgid "I have to go beyond that wind and defeat myself[line4]"
+msgstr "O rüzgârın ötesine geçip kendimi yenmeliyim[line4]"
+
+#. ses: sak1510_shi_0320  (Shirou)
+#: 桜ルート十五日目-10.ks:1272
+msgctxt "page95.0"
+msgid "“[line4]Trace, on.”"
+msgstr "“[line4]İz sür.”"
+
+#: 桜ルート十五日目-10.ks:1274
+msgctxt "page95.1"
+msgid "I stare at it."
+msgstr "Ona gözlerimi dikiyorum."
+
+#: 桜ルート十五日目-10.ks:1275
+msgctxt "page95.2"
+msgid "I see through his giant sword."
+msgstr "Dev kılıcının yapısını görüp çözüyorum."
+
+#: 桜ルート十五日目-10.ks:1276
+msgctxt "page95.3"
+msgid "I open my left hand and grasp the imaginary handle of the weapon that has yet to exist."
+msgstr "Sol elimi açıp henüz var olmayan silahın hayali kabzasını kavrıyorum."
+
+#: 桜ルート十五日目-10.ks:1277
+msgctxt "page95.4"
+msgid "An extraordinary weight."
+msgstr "Olağanüstü bir ağırlık."
+
+#: 桜ルート十五日目-10.ks:1278
+msgctxt "page95.5"
+msgid "Emiya Shirou cannot handle this giant sword."
+msgstr "Emiya Shirou bu dev kılıcı kaldıramaz."
+
+#: 桜ルート十五日目-10.ks:1280
+msgctxt "page95.6"
+msgid "But[line3]my left arm will definitely reproduce the strength of my enemy."
+msgstr "Ama[line3]sol kolum düşmanımın gücünü kesinlikle yeniden üretecek."
+
+#. ses: sak1510_shi_0330  (Shirou)
+#: 桜ルート十五日目-10.ks:1344
+msgctxt "page96.0"
+msgid "“Ah[line8]”"
+msgstr "“Ah[line8]”"
+
+#: 桜ルート十五日目-10.ks:1346
+msgctxt "page96.1"
+msgid "It breaks."
+msgstr "Kırılıyor."
+
+#: 桜ルート十五日目-10.ks:1347
+msgctxt "page96.2"
+msgid "A part of my brain explodes."
+msgstr "Beynimin bir kısmı patlıyor."
+
+#: 桜ルート十五日目-10.ks:1348
+msgctxt "page96.3"
+msgid "My bones break, not being able to withstand the overflowing magical energy. It’s unsightly like apple skin."
+msgstr "Taşan Büyü Enerjisine dayanamayan kemiklerim kırılıyor. Elma kabuğu gibi çirkin bir görüntü."
+
+#. ses: sak1510_shi_0340  (Shirou)
+#: 桜ルート十五日目-10.ks:1359
+msgctxt "page97.0"
+msgid "“Here I come[line8]”"
+msgstr "“İşte geliyorum[line8]”"
+
+#: 桜ルート十五日目-10.ks:1361
+msgctxt "page97.1"
+msgid "There’s no need to worry."
+msgstr "Endişelenmeye gerek yok."
+
+#: 桜ルート十五日目-10.ks:1362
+msgctxt "page97.2"
+msgid "The arm will reinforce the broken parts."
+msgstr "Kol, kırılan kısımları güçlendirecek."
+
+#: 桜ルート十五日目-10.ks:1363
+msgctxt "page97.3"
+msgid "I will give my undivided attention to killing him for certain."
+msgstr "Onu kesin olarak öldürmeye tüm dikkatimi vereceğim."
+
+#: 桜ルート十五日目-10.ks:1374
+msgctxt "page98.0"
+msgid "“[wacky len=12]!”"
+msgstr "“[wacky len=12]!”"
+
+#: 桜ルート十五日目-10.ks:1377
+msgctxt "page98.1"
+msgid "He notices me."
+msgstr "Beni fark ediyor."
+
+#: 桜ルート十五日目-10.ks:1378
+msgctxt "page98.2"
+msgid "His hostility now has a focus."
+msgstr "Düşmanlığının artık bir odağı var."
+
+#: 桜ルート十五日目-10.ks:1379
+msgctxt "page98.3"
+msgid "Recognizing my use of magic as a threat, his eyes move."
+msgstr "Büyü kullanmamı tehdit olarak algılayan gözleri hareket ediyor."
+
+#: 桜ルート十五日目-10.ks:1389
+msgctxt "page99.0"
+msgid "They’re like ominous stars."
+msgstr "Uğursuz yıldızlar gibiler."
+
+#: 桜ルート十五日目-10.ks:1391
+msgctxt "page99.1"
+msgid "The giant gives a death cry and runs to kill his enemy."
+msgstr "Dev, bir ölüm çığlığı atıp düşmanını öldürmek için koşmaya başlıyor."
+
+#: 桜ルート十五日目-10.ks:1405
+msgctxt "page100.0"
+msgid "[line3]Mad warrior."
+msgstr "[line3]Çılgın savaşçı."
+
+#: 桜ルート十五日目-10.ks:1407
+msgctxt "page100.1"
+msgid "The giant is insane, but still the same."
+msgstr "Dev aklını yitirmiş ama hâlâ aynı."
+
+#: 桜ルート十五日目-10.ks:1408
+msgctxt "page100.2"
+msgid "He’s still fighting his battle against Saber."
+msgstr "Hâlâ Saber'a karşı olan savaşını sürdürüyor."
+
+#: 桜ルート十五日目-10.ks:1409
+msgctxt "page100.3"
+msgid "He is blind and insane, his life has ended twice over, and his body is rotting, but he’s still fighting to protect Illya."
+msgstr "Kör olmuş ve deliye dönmüş, hayatı iki kez son bulmuş ve bedeni çürüyor ama hâlâ Illya'yı korumak için savaşıyor."
+
+#: 桜ルート十五日目-10.ks:1418
+msgctxt "page101.0"
+msgid "[line10]One second."
+msgstr "[line10]Bir saniye."
+
+#: 桜ルート十五日目-10.ks:1427
+msgctxt "page102.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:1428
+msgctxt "page102.1"
+msgid "The running giant won’t stop with one blow, and normal projection is useless against him."
+msgstr "Koşan dev tek darbeyle durmaz ve normal Yansıtma ona karşı işe yaramaz."
+
+#: 桜ルート十五日目-10.ks:1429
+msgctxt "page102.2"
+msgid "Tracing won’t do the trick."
+msgstr "İz sürmek yeterli olmayacak."
+
+#: 桜ルート十五日目-10.ks:1430
+msgctxt "page102.3"
+msgid "I can’t beat that giant unless I use projection past my limits."
+msgstr "Sınırlarımı aşan bir Yansıtma kullanmadıkça o devi yenemem."
+
+#: 桜ルート十五日目-10.ks:1431
+msgctxt "page102.4"
+msgid "Therefore[line3]"
+msgstr "Dolayısıyla[line3]"
+
+#. ses: sak1510_shi_0350  (Shirou)
+#. ortali metin (@align)
+#: 桜ルート十五日目-10.ks:1446
+msgctxt "page103.0"
+msgid "“[line4]Trigger, off.”"
+msgstr "“[line4]Tetik, serbest.”"
+
+#: 桜ルート十五日目-10.ks:1453
+msgctxt "page104.0"
+msgid "Nine in my head."
+msgstr "Kafamın içinde dokuz."
+
+#: 桜ルート十五日目-10.ks:1454
+msgctxt "page104.1"
+msgid "I use all twenty-seven Magic Circuits in my head and smash it in one blow[line4]"
+msgstr "Kafamdaki yirmi yedi Büyü Devresinin tamamını kullanıp onu tek darbede parçalıyorum[line4]"
+
+#: 桜ルート十五日目-10.ks:1465
+msgctxt "page105.0"
+msgid "[line10]Two seconds."
+msgstr "[line10]İki saniye."
+
+#: 桜ルート十五日目-10.ks:1474
+msgctxt "page106.0"
+msgid "He’s right before me. His massive sword is upraised."
+msgstr "Tam önümde. Devasa kılıcı havaya kalkmış."
+
+#: 桜ルート十五日目-10.ks:1486
+msgctxt "page106.1"
+msgid "Torrent and swirling vigor."
+msgstr "Coşkun ve girdap gibi dönen bir yaşam gücü."
+
+#: 桜ルート十五日目-10.ks:1498
+msgctxt "page106.2"
+msgid "He steps forward, and I confront him by also stepping forward."
+msgstr "İleri adım atıyor, ben de ileri adım atarak ona karşılık veriyorum."
+
+#: 桜ルート十五日目-10.ks:1511
+msgctxt "page106.3"
+msgid "Upper arm, collarbone, windpipe, temple, diaphragm, rib, testicles, and thigh."
+msgstr "Üst kol, köprücük kemiği, nefes borusu, şakak, diyafram, kaburga, testisler ve uyluk."
+
+#: 桜ルート十五日目-10.ks:1513
+msgctxt "page106.4"
+msgid "[if exp=sf.gmature]I take aim at the eight targets.[else]I take aim at the eight vital spots.[endif]"
+msgstr "[if exp=sf.gmature]Sekiz hedefi nişan alıyorum.[else]Sekiz hayati noktayı nişan alıyorum.[endif]"
+
+#. ses: sak1510_shi_0360  (Shirou)
+#: 桜ルート十五日目-10.ks:1543
+msgctxt "page106.5"
+msgid "“Set[line4]Nine Lives Blade Works.”"
+msgstr "“Hazır[line4]Nine Lives Blade Works.”"
+
+#: 桜ルート十五日目-10.ks:1555
+msgctxt "page107.0"
+msgid "I surpass the crashing speed of sound using godspeed[line3]!"
+msgstr "Tanrısal bir hızla yıkıcı ses hızını aşıyorum[line3]!"
+
+#: 桜ルート十五日目-10.ks:1605
+msgctxt "page108.0"
+msgid "“[wacky len=5][line3]……!”"
+msgstr "“[wacky len=5][line3]……!”"
+
+#: 桜ルート十五日目-10.ks:1614
+msgctxt "page108.1"
+msgid "He doesn’t fall."
+msgstr "Düşmüyor."
+
+#: 桜ルート十五日目-10.ks:1615
+msgctxt "page108.2"
+msgid "His entire body has been torn through by his own weapon, but Berserker’s still alive."
+msgstr "Bütün bedeni kendi silahıyla parçalanmış olsa da Berserker hâlâ hayatta."
+
+#. ses: sak1510_shi_0370  (Shirou)
+#: 桜ルート十五日目-10.ks:1624
+msgctxt "page109.0"
+msgid "“Haa[line4]ah[line4]……!!!!”"
+msgstr "“Haa[line4]ah[line4]……!!!!”"
+
+#: 桜ルート十五日目-10.ks:1631
+msgctxt "page109.1"
+msgid "I step forward."
+msgstr "İleri adım atıyorum."
+
+#: 桜ルート十五日目-10.ks:1632
+msgctxt "page109.2"
+msgid "His weapon is in my left hand."
+msgstr "Silahı sol elimde."
+
+#: 桜ルート十五日目-10.ks:1633
+msgctxt "page109.3"
+msgid "I’m faster."
+msgstr "Ben daha hızlıyım."
+
+#: 桜ルート十五日目-10.ks:1634
+msgctxt "page109.4"
+msgid "I can land a finishing blow before Berserker, who’s missing an eighth of his body."
+msgstr "Bedeninin sekizde birini kaybetmiş olan Berserker'dan önce bitirici darbeyi indirebilirim."
+
+#: 桜ルート十五日目-10.ks:1635
+msgctxt "page109.5"
+msgid "I raise the giant sword up to his chest and thrust it like a lance."
+msgstr "Dev kılıcı göğsüne doğru kaldırıp bir mızrak gibi saplıyorum."
+
+#: 桜ルート十五日目-10.ks:1646
+msgctxt "page110.0"
+msgid "“[wacky len=16][line4]!!!!”"
+msgstr "“[wacky len=16][line4]!!!!”"
+
+#: 桜ルート十五日目-10.ks:1653
+msgctxt "page110.1"
+msgid "But I lost."
+msgstr "Ama kaybettim."
+
+#: 桜ルート十五日目-10.ks:1654
+msgctxt "page110.2"
+msgid "I put all I had into it."
+msgstr "Sahip olduğum her şeyi ortaya koydum."
+
+#: 桜ルート十五日目-10.ks:1655
+msgctxt "page110.3"
+msgid "I used every ounce of the unfair advantage I have, but it still wasn’t enough."
+msgstr "Elimdeki haksız avantajın her zerresini kullandım ama yine de yetmedi."
+
+#: 桜ルート十五日目-10.ks:1656
+msgctxt "page110.4"
+msgid "Berserker’s attack draws near."
+msgstr "Berserker'ın saldırısı yaklaşıyor."
+
+#: 桜ルート十五日目-10.ks:1657
+msgctxt "page110.5"
+msgid "It’s swung down with hurricane force."
+msgstr "Kasırga gücüyle aşağı iniyor."
+
+#: 桜ルート十五日目-10.ks:1664
+msgctxt "page111.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:1666
+msgctxt "page111.1"
+msgid "I twist my body."
+msgstr "Bedenimi büküyorum."
+
+#: 桜ルート十五日目-10.ks:1667
+msgctxt "page111.2"
+msgid "I use all my abilities to evade his attack."
+msgstr "Saldırısından kaçınmak için tüm yeteneklerimi kullanıyorum."
+
+#: 桜ルート十五日目-10.ks:1668
+msgctxt "page111.3"
+msgid "I saw it coming."
+msgstr "Geldiğini gördüm."
+
+#: 桜ルート十五日目-10.ks:1669
+msgctxt "page111.4"
+msgid "So I can dodge it."
+msgstr "Öyleyse sıyrılabilirim."
+
+#: 桜ルート十五日目-10.ks:1670
+msgctxt "page111.5"
+msgid "Berserker’s attack will only graze my head."
+msgstr "Berserker'ın saldırısı başımı yalnızca sıyıracak."
+
+#: 桜ルート十五日目-10.ks:1676
+msgctxt "page112.0"
+msgid "[line4]That will still kill me instantly."
+msgstr "[line4]Bu bile beni anında öldürecektir."
+
+#: 桜ルート十五日目-10.ks:1678
+msgctxt "page112.1"
+msgid "Even a grazing blow from that monstrous blade will be the end."
+msgstr "O canavarca kılıcın sıyıran bir darbesi bile sonum olacak."
+
+#: 桜ルート十五日目-10.ks:1679
+msgctxt "page112.2"
+msgid "A direct hit can even destroy the ground."
+msgstr "Doğrudan bir isabet toprağı bile parçalayabilir."
+
+#: 桜ルート十五日目-10.ks:1680
+msgctxt "page112.3"
+msgid "Even a brush with the tip of his sword will scatter my head like tofu."
+msgstr "Kılıcının ucunun hafifçe değmesi bile kafamı tofu gibi dağıtır."
+
+#: 桜ルート十五日目-10.ks:1685
+msgctxt "page113.0"
+msgid "The giant sword comes crashing down."
+msgstr "Dev kılıç gümbürtüyle aşağı iniyor."
+
+#: 桜ルート十五日目-10.ks:1686
+msgctxt "page113.1"
+msgid "My vision freezes the instant my head is blown away."
+msgstr "Kafamın uçup gittiği an görüşüm donuyor."
+
+#: 桜ルート十五日目-10.ks:1688
+msgctxt "page113.2"
+msgid "[line3]But."
+msgstr "[line3]Ama."
+
+#: 桜ルート十五日目-10.ks:1690
+msgctxt "page113.3"
+msgid "The sword swung with blinding speed…"
+msgstr "Göz kamaştıran bir hızla savrulan kılıç…"
+
+#: 桜ルート十五日目-10.ks:1691
+msgctxt "page113.4"
+msgid "…Is stopped with blinding speed."
+msgstr "…Göz kamaştıran bir hızla duruyor."
+
+#. ses: sak1510_shi_0380  (Shirou)
+#: 桜ルート十五日目-10.ks:1705
+msgctxt "page114.0"
+msgid "“[line8]Eh?”"
+msgstr "“[line8]Ha?”"
+
+#: 桜ルート十五日目-10.ks:1707
+msgctxt "page114.1"
+msgid "The deathblow never comes."
+msgstr "Ölüm darbesi asla inmiyor."
+
+#: 桜ルート十五日目-10.ks:1714
+msgctxt "page114.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:1716
+msgctxt "page114.3"
+msgid "The black giant is looking forward."
+msgstr "Siyah dev ileriye bakıyor."
+
+#: 桜ルート十五日目-10.ks:1717
+msgctxt "page114.4"
+msgid "Not at me, who’s under him."
+msgstr "Altında duran bana değil."
+
+#: 桜ルート十五日目-10.ks:1718
+msgctxt "page114.5"
+msgid "He’s staring at the white girl who emerged from her cover."
+msgstr "Siperinden çıkan beyaz kıza gözlerini dikmiş."
+
+#: 桜ルート十五日目-10.ks:1733
+msgctxt "page115.0"
+msgid "I pierce him."
+msgstr "Onu delip geçiyorum."
+
+#: 桜ルート十五日目-10.ks:1734
+msgctxt "page115.1"
+msgid "Without hesitation or mercy, I drive the giant sword into his heart."
+msgstr "Tereddüt etmeden, merhamet göstermeden dev kılıcı kalbine saplıyorum."
+
+#: 桜ルート十五日目-10.ks:1743
+msgctxt "page116.0"
+msgid "There’s no counter-attack."
+msgstr "Karşı saldırı gelmiyor."
+
+#: 桜ルート十五日目-10.ks:1744
+msgctxt "page116.1"
+msgid "Berserker exhausts the last of his life force and crumbles to dust, for good this time."
+msgstr "Berserker yaşam gücünün son kırıntısını da tüketiyor ve bu kez sonsuza dek toza dönüşüp dağılıyor."
+
+#: 桜ルート十五日目-10.ks:1748
+msgctxt "page117.0"
+msgid "…And at that moment."
+msgstr "…Ve tam o anda."
+
+#: 桜ルート十五日目-10.ks:1749
+msgctxt "page117.1"
+msgid "As his red eyes fade away, they remain focused on the girl, telling me to protect her."
+msgstr "Kırmızı gözleri sönüp giderken kıza odaklanmış hâlde kalıyor; bana onu korumamı söylüyor."
+
+#: 桜ルート十五日目-10.ks:1767
+msgctxt "page118.0"
+msgid "[line4][indent]The battle ends in an instant."
+msgstr "[line4][indent]Savaş bir anda sona eriyor."
+
+#: 桜ルート十五日目-10.ks:1768
+msgctxt "page118.1"
+msgid "It really does end in one breath."
+msgstr "Gerçekten de tek bir nefeste bitiyor."
+
+#: 桜ルート十五日目-10.ks:1777
+msgctxt "page119.0"
+msgid "The boy, with trembling lips, said he was going."
+msgstr "Titreyen dudaklarla gideceğini söyleyen çocuk."
+
+#: 桜ルート十五日目-10.ks:1778
+msgctxt "page119.1"
+msgid "He suppressed his fatigue and fear, put his hand on the red restraint, and walked away from the girl."
+msgstr "Yorgunluğunu ve korkusunu bastırmış, elini kırmızı bağın üzerine koymuş ve kızdan uzaklaşmıştı."
+
+#: 桜ルート十五日目-10.ks:1787
+msgctxt "page120.0"
+msgid "She went out to stop him."
+msgstr "Kız onu durdurmak için dışarı çıktı."
+
+#: 桜ルート十五日目-10.ks:1788
+msgctxt "page120.1"
+msgid "She hesitated for a second, wondering what she could say. She couldn’t come up with anything, yet still followed after him."
+msgstr "Ne söyleyebileceğini düşünerek bir saniye tereddüt etti. Aklına hiçbir şey gelmedi, yine de onun peşinden gitti."
+
+#: 桜ルート十五日目-10.ks:1790
+msgctxt "page120.2"
+msgid "It wasn’t even ten seconds."
+msgstr "On saniye bile sürmemişti."
+
+#: 桜ルート十五日目-10.ks:1792
+msgctxt "page120.3"
+msgid "But that slight hesitation determined the outcome."
+msgstr "Ama o ufacık tereddüt sonucu belirledi."
+
+#. ses: sak1510_iri_0160  (Illya)
+#: 桜ルート十五日目-10.ks:1798
+msgctxt "page121.0"
+msgid "“Shir[line8]”"
+msgstr "“Shir[line8]”"
+
+#: 桜ルート十五日目-10.ks:1801
+msgctxt "page121.1"
+msgid "She emerges, following the boy."
+msgstr "Çocuğu takip ederek ortaya çıkıyor."
+
+#: 桜ルート十五日目-10.ks:1802
+msgctxt "page121.2"
+msgid "The battle has already ended."
+msgstr "Savaş çoktan sona ermiş."
+
+#: 桜ルート十五日目-10.ks:1803
+msgctxt "page121.3"
+msgid "The giant who once protected her disappeared, his eyes fixed on her."
+msgstr "Bir zamanlar onu koruyan dev, gözleri ona kilitlenmiş hâlde yok olup gitti."
+
+#: 桜ルート十五日目-10.ks:1804
+msgctxt "page121.4"
+msgid "Wind blows through the clearing, as if signaling that the conflict has ended."
+msgstr "Çatışmanın bittiğini haber verircesine açıklıkta rüzgâr esiyor."
+
+#: 桜ルート十五日目-10.ks:1827
+msgctxt "page121.5"
+msgid "The figure is all that’s left in her vision."
+msgstr "Görüşünde kalan tek şey o silüet."
+
+#: 桜ルート十五日目-10.ks:1831
+msgctxt "page122.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:1833
+msgctxt "page122.1"
+msgid "The battle has ended."
+msgstr "Savaş sona erdi."
+
+#: 桜ルート十五日目-10.ks:1834
+msgctxt "page122.2"
+msgid "It’s not the power of the heroic spirit’s arm."
+msgstr "Bu, Kahraman Ruhun kolunun gücü değil."
+
+#: 桜ルート十五日目-10.ks:1835
+msgctxt "page122.3"
+msgid "Using his own power, the boy fought against his death and won."
+msgstr "Çocuk kendi gücünü kullanarak ölümüyle savaştı ve kazandı."
+
+#: 桜ルート十五日目-10.ks:1836
+msgctxt "page122.4"
+msgid "The girl keeps staring at his back."
+msgstr "Kız gözlerini onun sırtından ayırmıyor."
+
+#: 桜ルート十五日目-10.ks:1838
+msgctxt "page122.5"
+msgid "He will never turn around and look back again."
+msgstr "Bir daha asla arkasını dönüp geriye bakmayacak."
+
+#: 桜ルート十五日目-10.ks:1846
+msgctxt "page123.0"
+msgid "He has released the Shroud and defeated the giant. His figure looks heroic[if exp=sf.gtext=='realta'] and powerful[endif]."
+msgstr "Kefeni serbest bırakıp devi yendi. Duruşu kahramanca[if exp=sf.gtext=='realta'] ve güçlü[endif] görünüyor."
+
+#: 桜ルート十五日目-10.ks:1847
+msgctxt "page123.1"
+msgid "There’s no doubt left in him now."
+msgstr "İçinde artık hiçbir şüphe kalmadı."
+
+#: 桜ルート十五日目-10.ks:1848
+msgctxt "page123.2"
+msgid "He cast away all agonies when he released the cloth and used projection."
+msgstr "Bezi serbest bırakıp Yansıtma kullandığında bütün ıstıraplarını bir kenara attı."
+
+#. ses: sak1510_iri_0170  (Illya)
+#: 桜ルート十五日目-10.ks:1853
+msgctxt "page124.0"
+msgid "“[line9]Shirou.”"
+msgstr "“[line9]Shirou.”"
+
+#: 桜ルート十五日目-10.ks:1855
+msgctxt "page124.1"
+msgid "The girl keeps watching him, filled with sorrow."
+msgstr "Kız kederle dolmuş hâlde onu izlemeye devam ediyor."
+
+#: 桜ルート十五日目-10.ks:1856
+msgctxt "page124.2"
+msgid "His body looks like someone else’s now."
+msgstr "Onun bedeni artık bir başkasınınki gibi görünüyor."
+
+#: 桜ルート十五日目-10.ks:1858
+msgctxt "page124.3"
+msgid "[line3]It’s a foolish and sacred end with no return."
+msgstr "[line3]Geri dönüşü olmayan, aptalca ve kutsal bir son."
+
+#. ses: sak1510_shi_0390  (Shirou)
+#: 桜ルート十五日目-10.ks:1871
+msgctxt "page125.0"
+msgid "“[line8]Haa.”"
+msgstr "“[line8]Haa.”"
+
+#: 桜ルート十五日目-10.ks:1873
+msgctxt "page125.1"
+msgid "I resume breathing."
+msgstr "Yeniden nefes almaya başlıyorum."
+
+#: 桜ルート十五日目-10.ks:1875
+msgctxt "page125.2"
+msgid "My left arm burns, and I ache all over."
+msgstr "Sol kolum yanıyor ve her yanım sızlıyor."
+
+#: 桜ルート十五日目-10.ks:1877
+msgctxt "page125.3"
+msgid "Snakes with electricity are in my body, wriggling around like mad."
+msgstr "Elektrik yüklü yılanlar bedenimin içinde deli gibi kıvranıyor."
+
+#. ses: sak1510_shi_0400  (Shirou)
+#: 桜ルート十五日目-10.ks:1881
+msgctxt "page126.0"
+msgid "“Ah[line4]guh[line4]”"
+msgstr "“Ah[line4]guh[line4]”"
+
+#: 桜ルート十五日目-10.ks:1883
+msgctxt "page126.1"
+msgid "I can’t stay standing."
+msgstr "Ayakta duramıyorum."
+
+#: 桜ルート十五日目-10.ks:1885
+msgctxt "page126.2"
+msgid "Quickly."
+msgstr "Çabuk."
+
+#: 桜ルート十五日目-10.ks:1886
+msgctxt "page126.3"
+msgid "I have to quickly cover my left arm with the cloth [stopnoise]and escape this pain, or the time limit will come."
+msgstr "Sol kolumu hemen bezle örtüp [stopnoise]bu acıdan kurtulmalıyım, yoksa süre dolacak."
+
+#. ses: sak1510_shi_0410  (Shirou)
+#: 桜ルート十五日目-10.ks:1890
+msgctxt "page127.0"
+msgid "“Haa[line4]Haa[line4]”"
+msgstr "“Haa—Haa—”"
+
+#: 桜ルート十五日目-10.ks:1892
+msgctxt "page127.1"
+msgid "But I can’t do that."
+msgstr "Ama bunu yapamam."
+
+#: 桜ルート十五日目-10.ks:1893
+msgctxt "page127.2"
+msgid "Suppressing my left arm and resting…"
+msgstr "Sol kolumu bastırmak ve dinlenmek…"
+
+#: 桜ルート十五日目-10.ks:1902
+msgctxt "page127.3"
+msgid "…Comes after defeating her."
+msgstr "…Onu yendikten sonra gelecek."
+
+#. ses: sak1510_shi_0420  (Shirou)
+#: 桜ルート十五日目-10.ks:1912
+msgctxt "page128.0"
+msgid "“[line4]Saber.”"
+msgstr "“[line4]Saber.”"
+
+#: 桜ルート十五日目-10.ks:1913
+msgctxt "page128.1"
+msgid "I endure my pain and stare at her so I won’t lose spirit."
+msgstr "Ruhumu kaybetmemek için acıma katlanıp ona gözlerimi dikiyorum."
+
+#: 桜ルート十五日目-10.ks:1914
+msgctxt "page128.2"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十五日目-10.ks:1916
+msgctxt "page128.3"
+msgid "Maybe she’s been following Berserker all along. She slowly comes closer to me, as if resuming the giant’s task."
+msgstr "Belki de en başından beri Berserker'ı takip ediyordu. Devin görevini devralır gibi yavaşça bana yaklaşıyor."
+
+#: 桜ルート十五日目-10.ks:1920
+msgctxt "page129.0"
+msgid "……Seven meters."
+msgstr "……Yedi metre."
+
+#: 桜ルート十五日目-10.ks:1921
+msgctxt "page129.1"
+msgid "Saber stops once I am within range."
+msgstr "Saber menziline girdiğim an duruyor."
+
+#: 桜ルート十五日目-10.ks:1924
+msgctxt "page130.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:1926
+msgctxt "page130.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十五日目-10.ks:1927
+msgctxt "page130.2"
+msgid "We face each other straight-on."
+msgstr "Dosdoğru yüz yüze geliyoruz."
+
+#: 桜ルート十五日目-10.ks:1932
+msgctxt "page131.0"
+msgid "[line3]I’ll be killed."
+msgstr "[line3]Öldürüleceğim."
+
+#: 桜ルート十五日目-10.ks:1933
+msgctxt "page131.1"
+msgid "After my fight with Berserker, I can’t move anymore."
+msgstr "Berserker'la dövüşümden sonra artık kıpırdayamıyorum."
+
+#: 桜ルート十五日目-10.ks:1934
+msgctxt "page131.2"
+msgid "I’ll be cut in two without being able to fight back."
+msgstr "Karşılık bile veremeden ikiye bölüneceğim."
+
+#: 桜ルート十五日目-10.ks:1942
+msgctxt "page132.0"
+msgid "No."
+msgstr "Hayır."
+
+#: 桜ルート十五日目-10.ks:1943
+msgctxt "page132.1"
+msgid "Even if I were in perfect shape, I wouldn’t be able to beat Saber."
+msgstr "Mükemmel durumda olsam bile Saber'ı yenemezdim."
+
+#: 桜ルート十五日目-10.ks:1944
+msgctxt "page132.2"
+msgid "I can’t project anything stronger than her Noble Phantasm."
+msgstr "Onun Asil İmgesinden daha güçlü bir şey yansıtamam."
+
+#: 桜ルート十五日目-10.ks:1945
+msgctxt "page132.3"
+msgid "So there’s no competition."
+msgstr "Yani ortada bir rekabet bile yok."
+
+#: 桜ルート十五日目-10.ks:1946
+msgctxt "page132.4"
+msgid "To beat Saber, I need an appropriate user to use his Noble Phantasm that equals her Noble Phantasm."
+msgstr "Saber'ı yenmek için, onun Asil İmgesine denk kendi Asil İmgesini kullanabilecek uygun bir kullanıcıya ihtiyacım var."
+
+#. ses: sak1510_shi_0430  (Shirou)
+#: 桜ルート十五日目-10.ks:1950
+msgctxt "page133.0"
+msgid "“Ha[line8]”"
+msgstr "“Ha[line8]”"
+
+#: 桜ルート十五日目-10.ks:1954
+msgctxt "page133.1"
+msgid "There’s a contradiction already."
+msgstr "Daha şimdiden bir çelişki var."
+
+#: 桜ルート十五日目-10.ks:1955
+msgctxt "page133.2"
+msgid "Saber’s Noble Phantasm is the strongest."
+msgstr "Saber'ın Asil İmgesi en güçlüsüdür."
+
+#: 桜ルート十五日目-10.ks:1956
+msgctxt "page133.3"
+msgid "There may be heroic spirits whose Noble Phantasms exceed hers, but there are no such people in this Holy Grail War."
+msgstr "Asil İmgeleri onunkini aşan Kahraman Ruhlar olabilir ama bu Kutsal Kase Savaşında öyle kimse yok."
+
+#: 桜ルート十五日目-10.ks:1957
+msgctxt "page133.4"
+msgid "If anything can beat Saber, it’ll be her own sword."
+msgstr "Saber'ı yenebilecek bir şey varsa, o da kendi kılıcı olur."
+
+#: 桜ルート十五日目-10.ks:1965
+msgctxt "page134.0"
+msgid "Therefore, a contradiction."
+msgstr "Dolayısıyla, bir çelişki."
+
+#: 桜ルート十五日目-10.ks:1966
+msgctxt "page134.1"
+msgid "Saber’s the strongest Servant in battle."
+msgstr "Saber savaşta en güçlü Hizmetkardır."
+
+#: 桜ルート十五日目-10.ks:1967
+msgctxt "page134.2"
+msgid "…Sakura did have an extraordinary amount of magical energy."
+msgstr "…Sakura olağanüstü miktarda Büyü Enerjisine sahipti."
+
+#: 桜ルート十五日目-10.ks:1968
+msgctxt "page134.3"
+msgid "But even Sakura wouldn’t be able to defeat Saber."
+msgstr "Ama Sakura bile Saber'ı yenemezdi."
+
+#: 桜ルート十五日目-10.ks:1969
+msgctxt "page134.4"
+msgid "Saber is literally invincible now that she’s released from me and has a great source of magical energy."
+msgstr "Benden kurtulduğu ve muazzam bir Büyü Enerjisi kaynağına sahip olduğu için Saber kelimenin tam anlamıyla yenilmez."
+
+#. ses: sak1510_sao_0000  (sao)
+#: 桜ルート十五日目-10.ks:1976
+msgctxt "page135.0"
+msgid "“[line3]What a futile effort. I warned you that you cannot save Sakura, and this is the result?”"
+msgstr "“[line3]Ne boşuna bir çaba. Sakura'yı kurtaramayacağın konusunda seni uyarmıştım, sonuç bu mu?”"
+
+#: 桜ルート十五日目-10.ks:1977
+msgctxt "page135.1"
+msgid "There’s no emotion in her voice."
+msgstr "Sesinde hiçbir duygu yok."
+
+#: 桜ルート十五日目-10.ks:1978
+msgctxt "page135.2"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: 桜ルート十五日目-10.ks:1979
+msgctxt "page135.3"
+msgid "That’s the signal."
+msgstr "İşaret bu."
+
+#: 桜ルート十五日目-10.ks:1980
+msgctxt "page135.4"
+msgid "She mercilessly comes to take my life."
+msgstr "Canımı almak için acımasızca yaklaşıyor."
+
+#. ses: sak1510_shi_0440  (Shirou)
+#: 桜ルート十五日目-10.ks:1984
+msgctxt "page136.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十五日目-10.ks:1986
+msgctxt "page136.1"
+msgid "So what?"
+msgstr "Ne olmuş yani?"
+
+#: 桜ルート十五日目-10.ks:1987
+msgctxt "page136.2"
+msgid "I can’t be killed here."
+msgstr "Burada öldürülemem."
+
+#: 桜ルート十五日目-10.ks:1988
+msgctxt "page136.3"
+msgid "I can’t lose, even against Saber."
+msgstr "Saber'a karşı bile olsa kaybedemem."
+
+#: 桜ルート十五日目-10.ks:1989
+msgctxt "page136.4"
+msgid "I may not be able to beat her, but I should be able to escape with Illya[line4]"
+msgstr "Onu yenemeyebilirim ama Illya'yla kaçabilmeliyim[line4]"
+
+#. ses: sak1510_sao_0010  (sao)
+#: 桜ルート十五日目-10.ks:1994
+msgctxt "page137.0"
+msgid "“But you are fortunate. I have no time to spare for someone who will soon die in any case. Sakura is calling for me.”"
+msgstr "“Ama şanslısın. Her halükârda yakında ölecek biri için harcayacak vaktim yok. Sakura beni çağırıyor.”"
+
+#. ses: sak1510_shi_0450  (Shirou)
+#: 桜ルート十五日目-10.ks:1997
+msgctxt "page137.1"
+msgid "“Eh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 桜ルート十五日目-10.ks:1998
+msgctxt "page137.2"
+msgid "Saber turns around and walks off."
+msgstr "Saber arkasını dönüp uzaklaşıyor."
+
+#. ses: sak1510_sao_0020  (sao)
+#: 桜ルート十五日目-10.ks:2002
+msgctxt "page138.0"
+msgid "“…No. It is not merely luck. You earned your life with your own hands. You defeated Berserker. Your determination yielded this result.”"
+msgstr "“…Hayır. Bu yalnızca şans değil. Hayatını kendi ellerinle kazandın. Berserker'ı yendin. Kararlılığın bu sonucu doğurdu.”"
+
+#: 桜ルート十五日目-10.ks:2004
+msgctxt "page138.1"
+msgid "Saber leaves without turning around."
+msgstr "Saber arkasına dönmeden çekip gidiyor."
+
+#: 桜ルート十五日目-10.ks:2011
+msgctxt "page139.0"
+msgid "…I can’t call out to her."
+msgstr "…Ona seslenemiyorum."
+
+#: 桜ルート十五日目-10.ks:2012
+msgctxt "page139.1"
+msgid "She’s my enemy."
+msgstr "O benim düşmanım."
+
+#: 桜ルート十五日目-10.ks:2013
+msgctxt "page139.2"
+msgid "No matter the reason, I’ll thankfully accept the fact that she spared my life."
+msgstr "Sebebi ne olursa olsun, canımı bağışlamış olmasını minnetle kabul edeceğim."
+
+#: 桜ルート十五日目-10.ks:2014
+msgctxt "page139.3"
+msgid "I’m covered in wounds, leaving me nothing to spare."
+msgstr "Yaralarla kaplıyım, harcayacak hiçbir gücüm kalmadı."
+
+#: 桜ルート十五日目-10.ks:2022
+msgctxt "page140.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-10.ks:2023
+msgctxt "page140.1"
+msgid "I stifle my pain and turn my back to Saber."
+msgstr "Acımı bastırıp Saber'a sırtımı dönüyorum."
+
+#: 桜ルート十五日目-10.ks:2025
+msgctxt "page140.2"
+msgid "I have to leave the forest with Illya."
+msgstr "Illya'yla birlikte ormandan çıkmalıyım."
+
+#: 桜ルート十五日目-10.ks:2026
+msgctxt "page140.3"
+msgid "…Saber’s not my only enemy."
+msgstr "…Tek düşmanım Saber değil."
+
+#: 桜ルート十五日目-10.ks:2027
+msgctxt "page140.4"
+msgid "Even if I do separate Sakura from the shadow, Zouken will get in our way."
+msgstr "Sakura'yı gölgeden ayırsam bile Zouken yolumuza çıkacak."
+
+#. ses: sak1510_shi_0460  (Shirou)
+#: 桜ルート十五日目-10.ks:2054
+msgctxt "page141.0"
+msgid "“Guh[line4]”"
+msgstr "“Guh[line4]”"
+
+#: 桜ルート十五日目-10.ks:2056
+msgctxt "page141.1"
+msgid "I know what happened and what’s going to happen to my body."
+msgstr "Bedenime ne olduğunu ve ne olacağını biliyorum."
+
+#: 桜ルート十五日目-10.ks:2057
+msgctxt "page141.2"
+msgid "I can project three more times at most."
+msgstr "En fazla üç kez daha Yansıtma yapabilirim."
+
+#: 桜ルート十五日目-10.ks:2059
+msgctxt "page141.3"
+msgid "…No, even projecting once is dangerous if I don’t want any physical defects."
+msgstr "…Hayır, fiziksel bir kusur kalmasını istemiyorsam bir kez bile Yansıtma yapmak tehlikeli."
+
+#: 桜ルート十五日目-10.ks:2062
+msgctxt "page142.0"
+msgid "I can’t fight Zouken and Assassin in this condition."
+msgstr "Bu durumda Zouken ve Assassin'le savaşamam."
+
+#: 桜ルート十五日目-10.ks:2063
+msgctxt "page142.1"
+msgid "There’ll be no point if my body explodes after I beat them."
+msgstr "Onları yendikten sonra bedenim patlayacaksa bunun bir anlamı kalmaz."
+
+#: 桜ルート十五日目-10.ks:2064
+msgctxt "page142.2"
+msgid "Then I should keep my last projection to keep my promise with Tohsaka."
+msgstr "Öyleyse son Yansıtmamı Tohsaka'ya verdiğim sözü tutmak için saklamalıyım."
+
+#: 桜ルート十五日目-10.ks:2066
+msgctxt "page142.3"
+msgid "Then there’s still hope, even after I die."
+msgstr "O zaman ben öldükten sonra bile hâlâ bir umut olur."
+
+#. ses: sak1510_iri_0180  (Illya)
+#: 桜ルート十五日目-10.ks:2071
+msgctxt "page143.0"
+msgid "“Shirou…?”"
+msgstr "“Shirou…?”"
+
+#: 桜ルート十五日目-10.ks:2072
+msgctxt "page143.1"
+msgid "I hear Illya’s voice from somewhere."
+msgstr "Bir yerlerden Illya'nın sesini duyuyorum."
+
+#. ses: sak1510_shi_0470  (Shirou)
+#: 桜ルート十五日目-10.ks:2080
+msgctxt "page144.0"
+msgid "“…Yeah. Let’s get out of this forest as quickly as we can."
+msgstr "“…Evet. Bu ormandan olabildiğince çabuk çıkalım."
+
+#. ses: sak1510_shi_0480  (Shirou)
+#: 桜ルート十五日目-10.ks:2082
+msgctxt "page144.1"
+msgid "We won’t be able to get away if Saber[line3]no, if Sakura changes her mind.”"
+msgstr "Saber[line3]hayır, Sakura fikrini değiştirirse kaçamayız.”"
+
+#: 桜ルート十五日目-10.ks:2084
+msgctxt "page144.2"
+msgid "I can’t see Illya."
+msgstr "Illya'yı göremiyorum."
+
+#: 桜ルート十五日目-10.ks:2085
+msgctxt "page144.3"
+msgid "My heart’s thumping loudly, jumping around inside my skull."
+msgstr "Kalbim gürültüyle çarpıyor, kafatasımın içinde zıplıyor."
+

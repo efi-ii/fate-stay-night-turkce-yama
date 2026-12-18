@@ -1,0 +1,170 @@
+# Fate/stay night Realta Nua - 凛ルート六日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート六日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート六日目-05.ks:14
+msgctxt "page0.0"
+msgid "Dinner’s over."
+msgstr "Akşam yemeği bitti."
+
+#: 凛ルート六日目-05.ks:15
+msgctxt "page0.1"
+msgid "I finish cleaning up after dinner and face Saber in the dojo."
+msgstr "Yemekten sonra ortalığı toplamayı bitirip dojoda Saber’ın karşısına geçiyorum."
+
+#: 凛ルート六日目-05.ks:16
+msgctxt "page0.2"
+msgid "I tell her what happened today[line4]about how we eliminated the boundary field at school, and how Tohsaka is expecting a counterattack tomorrow."
+msgstr "Ona bugün olanları anlatıyorum[line4]okuldaki Sınır Alanını nasıl ortadan kaldırdığımızı ve Tohsaka’nın yarın bir karşı saldırı beklediğini."
+
+#: 凛ルート六日目-05.ks:19
+msgctxt "page1.0"
+msgid "…I don’t tell her about Shinji."
+msgstr "…Ona Shinji’den bahsetmiyorum."
+
+#: 凛ルート六日目-05.ks:20
+msgctxt "page1.1"
+msgid "I don’t want her to consider him as an enemy until I figure out his true intentions."
+msgstr "Gerçek niyetini anlayana kadar onu bir düşman olarak görmesini istemiyorum."
+
+#. ses: rin0605_sav_0000  (sav)
+#: 凛ルート六日目-05.ks:25
+msgctxt "page2.0"
+msgid "“Then we will not be going out tonight?”"
+msgstr "“O halde bu gece dışarı çıkmayacak mıyız?”"
+
+#. ses: rin0605_shi_0000  (Shirou)
+#: 凛ルート六日目-05.ks:27
+msgctxt "page2.1"
+msgid "“No. It might be vexing for you, but sit tight for tonight. I don’t intend to fight needless battles, and also, we’re not in a condition to be fighting freely.”"
+msgstr "“Hayır. Senin için can sıkıcı olabilir ama bu gece yerimizde duralım. Gereksiz savaşlara girmeye niyetim yok, ayrıca serbestçe savaşabilecek durumda da değiliz.”"
+
+#: 凛ルート六日目-05.ks:30
+msgctxt "page3.0"
+msgid "I’m inexperienced as a Master, and Saber has a limit to how many times she can fight since I’m not giving her any magical energy."
+msgstr "Bir Efendi olarak deneyimsizim ve ona hiç Büyü Enerjisi vermediğim için Saber’ın kaç kez savaşabileceğinin bir sınırı var."
+
+#: 凛ルート六日目-05.ks:31
+msgctxt "page3.1"
+msgid "We can’t be leisurely looking for Masters in our situation."
+msgstr "Bu durumdayken rahat rahat Efendi arayamayız."
+
+#. ses: rin0605_sav_0010  (sav)
+#: 凛ルート六日目-05.ks:36
+msgctxt "page4.0"
+msgid "“…I understand. You certainly do have a point. It is not proactive, but we do need the utmost care for victory.”"
+msgstr "“…Anlıyorum. Kesinlikle haklısın. Atılgan bir yaklaşım değil ama zafer için azami özeni göstermemiz gerekiyor.”"
+
+#. ses: rin0605_sav_0020  (sav)
+#: 凛ルート六日目-05.ks:39
+msgctxt "page4.1"
+msgid "“[line3]But. If you have a will to fight, we cannot spend time leisurely. If we are to stay here tonight, we should use this time to train.”"
+msgstr "“[line3]Fakat. Eğer savaşma iraden varsa zamanı boş yere harcayamayız. Bu gece burada kalacaksak, bu zamanı antrenman yapmak için kullanmalıyız.”"
+
+#: 凛ルート六日目-05.ks:42
+msgctxt "page5.0"
+msgid "Saber stares at me."
+msgstr "Saber gözlerini bana dikiyor."
+
+#: 凛ルート六日目-05.ks:43
+msgctxt "page5.1"
+msgid "She doesn’t even need to tell me."
+msgstr "Bunu bana söylemesine bile gerek yok."
+
+#: 凛ルート六日目-05.ks:44
+msgctxt "page5.2"
+msgid "I brought Saber to this dojo with that in mind."
+msgstr "Saber’ı bu dojoya zaten bunu düşünerek getirdim."
+
+#. ses: rin0605_shi_0010  (Shirou)
+#: 凛ルート六日目-05.ks:49
+msgctxt "page6.0"
+msgid "“I know. Do you remember what happened last night?"
+msgstr "“Biliyorum. Dün gece ne olduğunu hatırlıyor musun?"
+
+#. ses: rin0605_shi_0020  (Shirou)
+#: 凛ルート六日目-05.ks:51
+msgctxt "page6.1"
+msgid "We trained a bit since you told me I was slacking off for coming home late last night. …Well, it was more like you were beating me up.”"
+msgstr "Dün gece eve geç geldiğim için kaytardığımı söylemiştin, bu yüzden biraz antrenman yapmıştık. …Gerçi daha çok senin beni bir güzel dövmen gibiydi.”"
+
+#. ses: rin0605_sav_0030  (sav)
+#: 凛ルート六日目-05.ks:56
+msgctxt "page7.0"
+msgid "“……! That is because Taiga told me that I had to go hard on you or you would not listen to me. It is not because I was angry yesterday[line4]”"
+msgstr "“……! Bunun sebebi Taiga’nın, sana sert davranmazsam beni dinlemeyeceğini söylemesiydi. Dün öfkeli olduğum için değildi[line4]”"
+
+#: 凛ルート六日目-05.ks:59
+msgctxt "page7.1"
+msgid "Saber says so in a panic."
+msgstr "Saber bunu panikle söylüyor."
+
+#. ses: rin0605_shi_0030  (Shirou)
+#: 凛ルート六日目-05.ks:64
+msgctxt "page8.0"
+msgid "“No, it’s fine. …That was a good lesson for me."
+msgstr "“Hayır, sorun değil. …Benim için iyi bir ders oldu."
+
+#. ses: rin0605_shi_0040  (Shirou)
+#: 凛ルート六日目-05.ks:66
+msgctxt "page8.1"
+msgid "No matter what I do, I can’t beat someone I can’t beat."
+msgstr "Ne yaparsam yapayım, yenemeyeceğim birini yenemem."
+
+#. ses: rin0605_shi_0050  (Shirou)
+#: 凛ルート六日目-05.ks:68
+msgctxt "page8.2"
+msgid "I couldn’t realize such a simple thing until I fought you.”"
+msgstr "Seninle dövüşene kadar böylesine basit bir şeyi bile fark edememiştim.”"
+
+#: 凛ルート六日目-05.ks:72
+msgctxt "page9.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#. ses: rin0605_shi_0060  (Shirou)
+#: 凛ルート六日目-05.ks:74
+msgctxt "page9.1"
+msgid "“With that in mind, I think it’s important to train with you. I don’t know how effective it’ll be, but I should be able to survive longer in battles if you train me hard.”"
+msgstr "“Bunu göz önünde bulundurunca seninle antrenman yapmanın önemli olduğunu düşünüyorum. Ne kadar etkili olur bilmem ama beni sıkı çalıştırırsan savaşlarda daha uzun süre hayatta kalabilirim.”"
+
+#. ses: rin0605_sav_0040  (sav)
+#: 凛ルート六日目-05.ks:79
+msgctxt "page10.0"
+msgid "“Then Shirou…”"
+msgstr "“O halde Shirou…”"
+
+#. ses: rin0605_shi_0070  (Shirou)
+#: 凛ルート六日目-05.ks:81
+msgctxt "page10.1"
+msgid "“Yeah. Can you train me whenever we have the time?"
+msgstr "“Evet. Ne zaman vaktimiz olursa beni çalıştırabilir misin?"
+
+#. ses: rin0605_shi_0080  (Shirou)
+#: 凛ルート六日目-05.ks:83
+msgctxt "page10.2"
+msgid "For today, that’ll be until we go to bed.”"
+msgstr "Bugünlük yatma vaktimize kadar.”"
+
+#: 凛ルート六日目-05.ks:87
+msgctxt "page11.0"
+msgid "I take the shinai on the wall."
+msgstr "Duvardaki shinai’yi alıyorum."
+
+#: 凛ルート六日目-05.ks:88
+msgctxt "page11.1"
+msgid "…It’s still eight o’clock."
+msgstr "…Saat henüz sekiz."
+
+#: 凛ルート六日目-05.ks:89
+msgctxt "page11.2"
+msgid "There’s still four hours until bedtime, so I’ll train my heart out."
+msgstr "Yatma vaktine daha dört saat var, o yüzden var gücümle antrenman yapacağım."
+

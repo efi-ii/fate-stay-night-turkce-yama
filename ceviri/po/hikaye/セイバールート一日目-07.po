@@ -1,0 +1,483 @@
+# Fate/stay night Realta Nua - セイバールート一日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート一日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート一日目-07.ks:11
+msgctxt "page0.0"
+msgid "I walk through the moonlit town."
+msgstr "Ay ışığıyla aydınlanmış kasabanın içinden yürüyorum."
+
+#: セイバールート一日目-07.ks:13
+msgctxt "page0.1"
+msgid "Walking up the road, I notice that there aren’t any people around."
+msgstr "Yolda yürürken etrafta hiç insan olmadığını fark ediyorum."
+
+#: セイバールート一日目-07.ks:17
+msgctxt "page1.0"
+msgid "The time is around seven-thirty."
+msgstr "Saat yedi buçuk civarı."
+
+#: セイバールート一日目-07.ks:18
+msgctxt "page1.1"
+msgid "There should be people around at this time, but there’s no sign of anyone."
+msgstr "Bu saatte etrafta insanlar olması gerekirdi ama kimseden eser yok."
+
+#. ses: sav0107_shi_0000  (Shirou)
+#: セイバールート一日目-07.ks:22
+msgctxt "page2.0"
+msgid "“…Oh yeah.”"
+msgstr "“…Ha doğru.”"
+
+#: セイバールート一日目-07.ks:23
+msgctxt "page2.1"
+msgid "There was some crime here in Miyama City a few days ago."
+msgstr "Birkaç gün önce Miyama Şehri'nde bir suç işlenmişti."
+
+#: セイバールート一日目-07.ks:24
+msgctxt "page2.2"
+msgid "A burglar murdered someone, I think."
+msgstr "Bir hırsız birini öldürmüştü sanırım."
+
+#: セイバールート一日目-07.ks:25
+msgctxt "page2.3"
+msgid "That must be why there’s no one around and why the school curfew became six o’clock."
+msgstr "Etrafta kimsenin olmaması ve okulun sokağa çıkma saatinin altıya çekilmesinin nedeni muhtemelen bu."
+
+#. ses: sav0107_shi_0010  (Shirou)
+#: セイバールート一日目-07.ks:29
+msgctxt "page3.0"
+msgid "“…Gas leaks and murder, huh? It’s been getting dangerous lately.”"
+msgstr "“…Gaz kaçakları ve cinayet, ha? Son zamanlarda tehlikeli hâle geliyor.”"
+
+#: セイバールート一日目-07.ks:30
+msgctxt "page3.1"
+msgid "No wonder there are fewer people walking around at night."
+msgstr "Geceleri yürüyen insanların azalmasına şaşmamalı."
+
+#: セイバールート一日目-07.ks:31
+msgctxt "page3.2"
+msgid "It’s getting too dangerous to let Sakura go home on her own."
+msgstr "Sakura'nın tek başına eve gitmesine izin vermek giderek fazla tehlikeli oluyor."
+
+#: セイバールート一日目-07.ks:32
+msgctxt "page3.3"
+msgid "Sakura’s house is in the residential area on the other side of town."
+msgstr "Sakura'nın evi kasabanın öbür tarafındaki konut bölgesinde."
+
+#: セイバールート一日目-07.ks:33
+msgctxt "page3.4"
+msgid "Starting tonight, I should walk her hom[line3]"
+msgstr "Bu geceden başlayarak onu eve kadar götürmeli[line3]"
+
+#. ses: sav0107_shi_0020  (Shirou)
+#: セイバールート一日目-07.ks:37
+msgctxt "page4.0"
+msgid "“…Huh?”"
+msgstr "“…Hı?”"
+
+#: セイバールート一日目-07.ks:38
+msgctxt "page4.1"
+msgid "For a moment, I can’t believe my eyes."
+msgstr "Bir an gözlerime inanamadım."
+
+#: セイバールート一日目-07.ks:39
+msgctxt "page4.2"
+msgid "There is someone on the road which I thought was empty."
+msgstr "Boş sandığım yolda biri var."
+
+#: セイバールート一日目-07.ks:40
+msgctxt "page4.3"
+msgid "The person is standing above me as if looking down at me."
+msgstr "Kişi, sanki bana tepeden bakıyormuş gibi yukarımda duruyor."
+
+#. ses: sav0107_shi_0030  (Shirou)
+#: セイバールート一日目-07.ks:45
+msgctxt "page5.0"
+msgid "“[line7]”"
+msgstr "“[line7]”"
+
+#: セイバールート一日目-07.ks:46
+msgctxt "page5.1"
+msgid "Without realizing it, I hold my breath."
+msgstr "Farkında olmadan nefesimi tutuyorum."
+
+#: セイバールート一日目-07.ks:48
+msgctxt "page5.2"
+msgid "The silver-haired girl smiles and descends the hill without a sound."
+msgstr "Gümüş saçlı kız gülümseyip tepeden sessizce iniyor."
+
+#: セイバールート一日目-07.ks:51
+msgctxt "page6.0"
+msgid "As she passes…"
+msgstr "Yanımdan geçerken…"
+
+#. ses: sav0107_iri_0000  (Illya)
+#: セイバールート一日目-07.ks:61
+msgctxt "page7.0"
+msgid "“You’ll die if you don’t summon it soon, Onii-chan.”"
+msgstr "“Yakında çağırmazsan öleceksin, Onii-chan.”"
+
+#: セイバールート一日目-07.ks:65
+msgctxt "page8.0"
+msgid "She says something strange."
+msgstr "Tuhaf bir şey söylüyor."
+
+#: セイバールート一日目-07.ks:72
+msgctxt "page9.0"
+msgid "I go up the hill and reach my house."
+msgstr "Tepeyi çıkıp evime ulaşıyorum."
+
+#: セイバールート一日目-07.ks:73
+msgctxt "page9.1"
+msgid "As the lights are on, Sakura and Fuji-nee must be home already."
+msgstr "Işıklar açık olduğuna göre Sakura ile Fuji-nee çoktan eve gelmiş olmalı."
+
+#: セイバールート一日目-07.ks:83
+msgctxt "page10.0"
+msgid "I smell dinner the moment I enter the living room."
+msgstr "Oturma odasına girdiğim anda akşam yemeği kokusu alıyorum."
+
+#: セイバールート一日目-07.ks:84
+msgctxt "page10.1"
+msgid "At the table are Sakura and Fuji-nee, in the middle of dinner."
+msgstr "Masada Sakura ile Fuji-nee, yemeğin ortasında."
+
+#: セイバールート一日目-07.ks:85
+msgctxt "page10.2"
+msgid "It seems the main dish tonight is chicken in cream, and Fuji-nee, who loves white sauce, is in a good mood."
+msgstr "Görünüşe göre bu akşamın ana yemeği kremalı tavuk ve beyaz sosa bayılan Fuji-nee keyifli."
+
+#. ses: sav0107_sak_0000  (Sakura)
+#: セイバールート一日目-07.ks:90
+msgctxt "page11.0"
+msgid "“Welcome home, Senpai. We’re sorry for starting without you.”"
+msgstr "“Hoş geldin, Senpai. Sensiz başladığımız için kusura bakma.”"
+
+#. ses: sav0107_shi_0040  (Shirou)
+#: セイバールート一日目-07.ks:92
+msgctxt "page11.1"
+msgid "“Sorry I’m late. I wish I could have come home earlier.”"
+msgstr "“Geç kaldığım için kusura bakmayın. Keşke daha erken gelebilseydim.”"
+
+#. ses: sav0107_sak_0010  (Sakura)
+#: セイバールート一日目-07.ks:95
+msgctxt "page11.2"
+msgid "“No, you made it. Could you wait a bit? I’ll get your dinner ready right away.”"
+msgstr "“Hayır, yetiştin. Biraz bekler misin? Yemeğini hemen hazırlayacağım.”"
+
+#. ses: sav0107_shi_0050  (Shirou)
+#: セイバールート一日目-07.ks:97
+msgctxt "page11.3"
+msgid "“Yeah, all right. I’ll go and wash my hands, so make sure Fuji-nee doesn’t eat my food.”"
+msgstr "“Evet, tamam. Ben ellerimi yıkamaya gidiyorum, Fuji-nee'nin yemeğimi yememesine dikkat et.”"
+
+#. ses: sav0107_sak_0020  (Sakura)
+#: セイバールート一日目-07.ks:100
+msgctxt "page11.4"
+msgid "“Yes, I will.”"
+msgstr "“Evet, edeceğim.”"
+
+#: セイバールート一日目-07.ks:105
+msgctxt "page12.0"
+msgid "I return to my room."
+msgstr "Odama döndüm."
+
+#: セイバールート一日目-07.ks:106
+msgctxt "page12.1"
+msgid "It’s a fairly empty room compared to the shed, but since I don’t have any hobbies, I think it’s quite decorated."
+msgstr "Depoya kıyasla oldukça boş bir oda ama hiçbir hobim olmadığından gayet süslü sayılır."
+
+#: セイバールート一日目-07.ks:107
+msgctxt "page12.2"
+msgid "Most of them are random things Fuji-nee has left here, though."
+msgstr "Gerçi çoğu, Fuji-nee'nin buraya bıraktığı rastgele şeyler."
+
+#: セイバールート一日目-07.ks:112
+msgctxt "page13.0"
+msgid "I wash my hands, change, and return to the living room to find my dinner ready."
+msgstr "Ellerimi yıkayıp üstümü değiştirdim ve oturma odasına dönünce yemeğimin hazır olduğunu gördüm."
+
+#. ses: sav0107_shi_0060  (Shirou)
+#: セイバールート一日目-07.ks:116
+msgctxt "page14.0"
+msgid "“Itadakimasu.”"
+msgstr "“Itadakimasu.”"
+
+#. ses: sav0107_sak_0030  (Sakura)
+#: セイバールート一日目-07.ks:119
+msgctxt "page14.1"
+msgid "“I hope it is to your liking…”"
+msgstr "“Umarım beğenirsin…”"
+
+#: セイバールート一日目-07.ks:120
+msgctxt "page14.2"
+msgid "Sakura is terribly modest."
+msgstr "Sakura çok alçakgönüllü."
+
+#: セイバールート一日目-07.ks:124
+msgctxt "page15.0"
+msgid "Her cooking skills have vastly improved in the past year."
+msgstr "Yemek yapma becerisi son bir yılda çok gelişti."
+
+#: セイバールート一日目-07.ks:125
+msgctxt "page15.1"
+msgid "She has me completely beaten at Western-style foods, and I can barely beat her at Japanese food. Neither of us have touched Chinese."
+msgstr "Batı usulü yemeklerde beni tamamen geçti, Japon yemeklerinde ise onu zar zor geçebiliyorum. İkimiz de Çin yemeğine el sürmedik."
+
+#: セイバールート一日目-07.ks:126
+msgctxt "page15.2"
+msgid "I’m pleased my pupil is getting better, but it’s kind of depressing when the teacher is defeated by the student."
+msgstr "Öğrencimin gelişmesine memnunum ama öğretmenin öğrenciye yenilmesi biraz moral bozucu."
+
+#. ses: sav0107_shi_0070  (Shirou)
+#: セイバールート一日目-07.ks:131
+msgctxt "page16.0"
+msgid "“[line3]Mmm.”"
+msgstr "“[line3]Mmm.”"
+
+#: セイバールート一日目-07.ks:132
+msgctxt "page16.1"
+msgid "It’s as good as I expected."
+msgstr "Beklediğim kadar güzel."
+
+#: セイバールート一日目-07.ks:133
+msgctxt "page16.2"
+msgid "Chicken becomes harder the longer you cook it, so it’s juicier and tastier if you roast it before cooking it even though it’s tedious."
+msgstr "Tavuk ne kadar uzun pişerse o kadar sertleşir; o yüzden sıkıcı olsa da pişirmeden önce kızartırsanız daha sulu ve lezzetli olur."
+
+#: セイバールート一日目-07.ks:134
+msgctxt "page16.3"
+msgid "That’s done perfectly here. It’s a master’s skill, forever beyond the clumsy Fuji-nee."
+msgstr "Burada bu kusursuz yapılmış. Beceriksiz Fuji-nee'nin asla ulaşamayacağı bir ustanın becerisi."
+
+#. ses: sav0107_sak_0040  (Sakura)
+#: セイバールート一日目-07.ks:139
+msgctxt "page17.0"
+msgid "“How is it, Senpai…? Um, I think I did quite well today…”"
+msgstr "“Nasıl, Senpai…? Şey, bence bugün oldukça iyi yaptım…”"
+
+#. ses: sav0107_shi_0080  (Shirou)
+#: セイバールート一日目-07.ks:141
+msgctxt "page17.1"
+msgid "“It’s perfect. The sauce is great too. I guess you have me completely beat when it comes to Western food.”"
+msgstr "“Kusursuz. Sos da harika. Batı yemeğinde beni tamamen geçtin sanırım.”"
+
+#. ses: sav0107_tig_0000  (Taiga)
+#: セイバールート一日目-07.ks:146
+msgctxt "page18.0"
+msgid "“Yeah, meaty food is much better since Sakura-chan started cooking.”"
+msgstr "“Evet, Sakura-chan yemek yapmaya başladığından beri etli yemekler çok daha güzel.”"
+
+#: セイバールート一日目-07.ks:147
+msgctxt "page18.1"
+msgid "With that."
+msgstr "Bunun üzerine."
+
+#: セイバールート一日目-07.ks:149
+msgctxt "page18.2"
+msgid "Fuji-nee, who had been preoccupied with her food, lifts up her head."
+msgstr "Yemeğine dalmış olan Fuji-nee başını kaldırıyor."
+
+#. ses: sav0107_tig_0010  (Taiga)
+#: セイバールート一日目-07.ks:154
+msgctxt "page19.0"
+msgid "“Oh, Shirou. A student mustn’t come home this late.”"
+msgstr "“Ah, Shirou. Bir öğrenci bu kadar geç eve gelmemeli.”"
+
+#: セイバールート一日目-07.ks:156
+msgctxt "page19.1"
+msgid "…Ack."
+msgstr "…Eyvah."
+
+#: セイバールート一日目-07.ks:157
+msgctxt "page19.2"
+msgid "It seems she’s in a bad mood now that she’s seen my face, even though she was happy because of dinner."
+msgstr "Yemek yüzünden mutlu olmasına rağmen yüzümü görünce keyfi kaçmış gibi görünüyor."
+
+#. ses: sav0107_tig_0020  (Taiga)
+#: セイバールート一日目-07.ks:162
+msgctxt "page20.0"
+msgid "“Geez, I bet you were helping someone again. That’s good, but at least come home early at times like this. I even told you it was dangerous in homeroom."
+msgstr "“Off, yine birine yardım ediyordun, bahse girerim. Güzel ama en azından böyle zamanlarda erken gel. Ders başında bile tehlikeli olduğunu söyledim."
+
+#. ses: sav0107_tig_0030  (Taiga)
+#: セイバールート一日目-07.ks:164
+msgctxt "page20.1"
+msgid "I said it for your sake, you know?”"
+msgstr "Senin iyiliğin için söyledim, biliyor musun?”"
+
+#. ses: sav0107_shi_0090  (Shirou)
+#: セイバールート一日目-07.ks:168
+msgctxt "page21.0"
+msgid "“…Uh, can’t you tell me that at home instead of in homeroom?”"
+msgstr "“…Şey, bunu bana ders başında değil de evde söyleyemez misin?”"
+
+#. ses: sav0107_tig_0040  (Taiga)
+#: セイバールート一日目-07.ks:170
+msgctxt "page21.1"
+msgid "“You wouldn’t listen if I told you here. It’s more effective if I tell you at school.”"
+msgstr "“Burada söylesem dinlemezsin. Okulda söylersem daha etkili oluyor.”"
+
+#. ses: sav0107_sak_0050  (Sakura)
+#: セイバールート一日目-07.ks:173
+msgctxt "page21.2"
+msgid "“…Sensei, I think that’s abusing your authority. You shouldn’t mix work and private life.”"
+msgstr "“…Sensei, bence bu yetkiyi kötüye kullanmak. İş ile özel hayatı karıştırmamalısınız.”"
+
+#. ses: sav0107_tig_0050  (Taiga)
+#: セイバールート一日目-07.ks:178
+msgctxt "page22.0"
+msgid "“No, it’s not enough for Shirou unless I go that far."
+msgstr "“Hayır, Shirou için o kadar ileri gitmezsem yetmiyor."
+
+#. ses: sav0107_tig_0060  (Taiga)
+#: セイバールート一日目-07.ks:180
+msgctxt "page22.1"
+msgid "He’s always on the losing side because he’s the one helping everyone else. He should at least come straight home and relax sometimes, that idiot.”"
+msgstr "Herkese yardım eden kendisi olduğu için hep kaybeden taraf oluyor. En azından bazen doğrudan eve gelip dinlenmeli, şu aptal.”"
+
+#. ses: sav0107_shi_0100  (Shirou)
+#: セイバールート一日目-07.ks:182
+msgctxt "page22.2"
+msgid "“Hey, what do you mean by idiot? I’m not on the losing side if I help someone and they’re helped by it.”"
+msgstr "“Hey, aptal da ne demek? Birine yardım edip o kişi bundan faydalanıyorsa kaybeden taraf değilim.”"
+
+#. ses: sav0107_tig_0070  (Taiga)
+#: セイバールート一日目-07.ks:187
+msgctxt "page23.0"
+msgid "“…Man. I wonder if you got that from Kiritsugu-san. I worry because you’re like that.”"
+msgstr "“…Off. Bunu Kiritsugu-san'dan mı aldın acaba? Böyle olduğun için endişeleniyorum.”"
+
+#: セイバールート一日目-07.ks:189
+msgctxt "page23.1"
+msgid "I don’t exactly know how she’s worried, as she’s energetically munching down her dinner."
+msgstr "Ne şekilde endişelendiğini tam bilmiyorum, çünkü yemeğini hevesle çiğniyor."
+
+#. ses: sav0107_sak_0060  (Sakura)
+#: セイバールート一日目-07.ks:194
+msgctxt "page24.0"
+msgid "“…Um, Fujimura-sensei. From what you said, has Senpai been like this since he was small?”"
+msgstr "“…Şey, Fujimura-sensei. Söylediklerinize göre Senpai küçüklüğünden beri böyle miydi?”"
+
+#. ses: sav0107_tig_0080  (Taiga)
+#: セイバールート一日目-07.ks:197
+msgctxt "page24.1"
+msgid "“Yup, he’s always been like that. He’s the type that goes to help people in trouble. But he’s not meddlesome, he’s just a bit precocious.”"
+msgstr "“Evet, hep böyleydi. Zor durumdaki insanlara yardıma giden tipte. Ama işine karışan biri değil, sadece biraz erken olgunlaşmış.”"
+
+#: セイバールート一日目-07.ks:201
+msgctxt "page25.0"
+msgid "Fuji-nee laughs dangerously."
+msgstr "Fuji-nee tehlikeli bir şekilde gülüyor."
+
+#. ses: sav0107_shi_0110  (Shirou)
+#: セイバールート一日目-07.ks:203
+msgctxt "page25.1"
+msgid "“Fuji-nee, I’ll get mad if you say too much. You too, Sakura. Don’t ask such boring questions.”"
+msgstr "“Fuji-nee, çok konuşursan kızarım. Sen de Sakura. Böyle sıkıcı sorular sorma.”"
+
+#: セイバールート一日目-07.ks:206
+msgctxt "page26.0"
+msgid "I glare at them."
+msgstr "Onlara dik dik baktım."
+
+#: セイバールート一日目-07.ks:207
+msgctxt "page26.1"
+msgid "Fuji-nee clicks her tongue and backs down, but…"
+msgstr "Fuji-nee dilini şaklatıp geri çekiliyor ama…"
+
+#. ses: sav0107_sak_0070  (Sakura)
+#: セイバールート一日目-07.ks:210
+msgctxt "page26.2"
+msgid "“Fujimura-sensei, please continue.”"
+msgstr "“Fujimura-sensei, lütfen devam edin.”"
+
+#: セイバールート一日目-07.ks:211
+msgctxt "page26.3"
+msgid "Sakura is taking the lesson seriously."
+msgstr "Sakura dersi ciddiye alıyor."
+
+#. ses: sav0107_tig_0090  (Taiga)
+#: セイバールート一日目-07.ks:216
+msgctxt "page27.0"
+msgid "“Then I shall. See, Shirou is a person who can’t ignore someone in trouble. It’s like helping the weak and defeating the strong. In the essay he wrote as a child, he said ‘My dream is to become a superhero’.”"
+msgstr "“O zaman devam ediyorum. Bak, Shirou zor durumdaki birini görmezden gelemeyen biri. Zayıflara yardım edip güçlüleri yenmek gibi. Çocukken yazdığı kompozisyonda ‘Hayalim süper kahraman olmak’ demişti.”"
+
+#: セイバールート一日目-07.ks:220
+msgctxt "page28.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート一日目-07.ks:221
+msgctxt "page28.1"
+msgid "…She’s talking about things from so long ago."
+msgstr "…Bu kadar eski şeylerden söz ediyor."
+
+#: セイバールート一日目-07.ks:222
+msgctxt "page28.2"
+msgid "But it’s all true, so I don’t interrupt."
+msgstr "Ama hepsi doğru, o yüzden sözünü kesmiyorum."
+
+#: セイバールート一日目-07.ks:223
+msgctxt "page28.3"
+msgid "Anyways, becoming a superhero is a goal I must not stray from even now."
+msgstr "Neyse, süper kahraman olmak, şimdi bile sapmamam gereken bir hedef."
+
+#. ses: sav0107_sak_0080  (Sakura)
+#: セイバールート一日目-07.ks:228
+msgctxt "page29.0"
+msgid "“Wow. Senpai was a real kid.”"
+msgstr "“Vay. Senpai gerçek bir çocukmuş.”"
+
+#. ses: sav0107_tig_0100  (Taiga)
+#: セイバールート一日目-07.ks:231
+msgctxt "page29.1"
+msgid "“Yeah, he was some kid. He would go and help girls being picked on by much older kids, and he’d do the chores around the house because Kiritsugu-san wouldn’t."
+msgstr "“Evet, hayli bir çocuktu. Kendinden çok büyük çocukların zorbalık ettiği kızlara yardıma giderdi, Kiritsugu-san yapmadığı için evdeki işleri de o yapardı."
+
+#. ses: sav0107_tig_0110  (Taiga)
+#: セイバールート一日目-07.ks:236
+msgctxt "page30.0"
+msgid "Man, he was so cute and innocent back then, so why did he grow up so crooked?”"
+msgstr "Off, o zamanlar çok sevimli ve masumdu, peki neden bu kadar eğri büğrü büyüdü?”"
+
+#. ses: sav0107_shi_0120  (Shirou)
+#: セイバールート一日目-07.ks:240
+msgctxt "page31.0"
+msgid "“Probably because of you. Kids think a lot when they see bad adults. Learn to make your own dinner before you say anything like that.”"
+msgstr "“Muhtemelen senin yüzünden. Çocuklar kötü yetişkinleri görünce çok şey düşünür. Böyle bir şey söylemeden önce kendi akşam yemeğini yapmayı öğren.”"
+
+#. ses: sav0107_tig_0120  (Taiga)
+#: セイバールート一日目-07.ks:242
+msgctxt "page31.1"
+msgid "“[line4]Wha…”"
+msgstr "“[line4]Ne…”"
+
+#: セイバールート一日目-07.ks:244
+msgctxt "page31.2"
+msgid "Fuji-nee crumbles."
+msgstr "Fuji-nee çöküyor."
+
+#: セイバールート一日目-07.ks:245
+msgctxt "page31.3"
+msgid "I thought she might drop her head and repent, but…"
+msgstr "Başını eğip pişmanlık duyacağını sandım ama…"
+
+#. ses: sav0107_tig_0130  (Taiga)
+#: セイバールート一日目-07.ks:249
+msgctxt "page32.0"
+msgid "“Uhh, Onee-chan is sad. Sakura-chan, can I have another bowl?”"
+msgstr "“Uhh, Onee-chan üzgün. Sakura-chan, bir kase daha alabilir miyim?”"
+
+#: セイバールート一日目-07.ks:251
+msgctxt "page32.1"
+msgid "Fuji-nee asks for her third bowl."
+msgstr "Fuji-nee üçüncü kasesini istiyor."
+

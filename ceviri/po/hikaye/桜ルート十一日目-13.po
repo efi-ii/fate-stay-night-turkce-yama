@@ -1,0 +1,919 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十一日目-13.ks:15
+msgctxt "page0.0"
+msgid "It’s past ten o’clock."
+msgstr "Saat ondan geçiyor."
+
+#. ses: sak1113_rin_0000  (Rin)
+#: 桜ルート十一日目-13.ks:18
+msgctxt "page0.1"
+msgid "“It’s about time. Let’s get going, Shirou.”"
+msgstr "“Vakit geldi. Gidelim, Shirou.”"
+
+#: 桜ルート十一日目-13.ks:19
+msgctxt "page0.2"
+msgid "Tohsaka finishes preparing and appears."
+msgstr "Tohsaka hazırlığını bitirip ortaya çıkıyor."
+
+#. ses: sak1113_shi_0000  (Shirou)
+#: 桜ルート十一日目-13.ks:21
+msgctxt "page0.3"
+msgid "“[line4]I know. Please watch the house while we’re gone, Sakura.”"
+msgstr "“[line4]Biliyorum. Biz yokken eve göz kulak ol, Sakura.”"
+
+#: 桜ルート十一日目-13.ks:29
+msgctxt "page1.0"
+msgid "Tohsaka and I head out to patrol the town as planned."
+msgstr "Tohsaka ile ben, planladığımız gibi şehirde devriye gezmeye çıkıyoruz."
+
+#: 桜ルート十一日目-13.ks:30
+msgctxt "page1.1"
+msgid "…It’s stupid that this is our only measure against Zouken, but it’s all we can do for now."
+msgstr "…Zouken’e karşı tek önlemimizin bu olması saçma ama şimdilik elimizden gelen bu."
+
+#: 桜ルート十一日目-13.ks:33
+msgctxt "page2.0"
+msgid "We need to defeat Zouken, Assassin, Saber, and the black shadow."
+msgstr "Zouken’i, Assassin’i, Saber’ı ve kara gölgeyi yenmemiz gerekiyor."
+
+#: 桜ルート十一日目-13.ks:34
+msgctxt "page2.1"
+msgid "…They aren’t ones we can defeat head on."
+msgstr "…Onlar kafa kafaya yenebileceğimiz kişiler değil."
+
+#: 桜ルート十一日目-13.ks:35
+msgctxt "page2.2"
+msgid "We have to sit tight until the countermeasure Tohsaka is preparing is completed."
+msgstr "Tohsaka’nın hazırladığı karşı önlem tamamlanana kadar sabırla beklemeliyiz."
+
+#: 桜ルート十一日目-13.ks:38
+msgctxt "page3.0"
+msgid "But we can’t just stay at my house."
+msgstr "Ama evde öylece oturamayız."
+
+#: 桜ルート十一日目-13.ks:39
+msgctxt "page3.1"
+msgid "According to the news this morning, Matou Zouken has started to attack ordinary people."
+msgstr "Bu sabahki habere göre Matou Zouken sıradan insanlara saldırmaya başlamış."
+
+#: 桜ルート十一日目-13.ks:40
+msgctxt "page3.2"
+msgid "We can’t match them right now, but we should at least patrol the town so that there won’t be more victims."
+msgstr "Şu an onlara denk değiliz ama en azından yeni kurbanlar olmasın diye şehirde devriye gezmeliyiz."
+
+#: 桜ルート十一日目-13.ks:45
+msgctxt "page4.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十一日目-13.ks:46
+msgctxt "page4.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十一日目-13.ks:47
+msgctxt "page4.2"
+msgid "We put our shoes on silently."
+msgstr "Ayakkabılarımızı sessizce giyiyoruz."
+
+#: 桜ルート十一日目-13.ks:48
+msgctxt "page4.3"
+msgid "We know how dangerous it is to go out into town at night."
+msgstr "Geceleyin şehre çıkmanın ne kadar tehlikeli olduğunu biliyoruz."
+
+#: 桜ルート十一日目-13.ks:49
+msgctxt "page4.4"
+msgid "Zouken is only after Sakura, but we should get in his way if we’re walking about."
+msgstr "Zouken sadece Sakura’nın peşinde ama etrafta dolaşırsak yoluna çıkarız."
+
+#: 桜ルート十一日目-13.ks:50
+msgctxt "page4.5"
+msgid "…In the worst case, it’ll be a repeat of our encounter in the forest."
+msgstr "…En kötü ihtimalle ormandaki karşılaşmamızın tekrarı olur."
+
+#: 桜ルート十一日目-13.ks:51
+msgctxt "page4.6"
+msgid "Considering that, we can’t be talking lightheartedly."
+msgstr "Bunu düşününce hafif hafif konuşamayız."
+
+#. ses: sak1113_rin_0010  (Rin)
+#: 桜ルート十一日目-13.ks:59
+msgctxt "page5.0"
+msgid "“…Hey. What are you doing?”"
+msgstr "“…Hey. Ne yapıyorsun?”"
+
+#: 桜ルート十一日目-13.ks:60
+msgctxt "page5.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート十一日目-13.ks:61
+msgctxt "page5.2"
+msgid "We don’t have anything to spare, but Tohsaka glares at me and[line4]"
+msgstr "Elimizde harcayacak zaman yok ama Tohsaka bana dik dik bakıyor ve[line4]"
+
+#. ses: sak1113_rin_0020  (Rin)
+#: 桜ルート十一日目-13.ks:65
+msgctxt "page6.0"
+msgid "“You don’t need to see us off. Go back to your room, Sakura.”"
+msgstr "“Bizi uğurlamana gerek yok. Odana dön, Sakura.”"
+
+#: 桜ルート十一日目-13.ks:67
+msgctxt "page6.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十一日目-13.ks:68
+msgctxt "page6.2"
+msgid "[line4]No, she’s not glaring at me."
+msgstr "[line4]Hayır, bana bakmıyor."
+
+#: 桜ルート十一日目-13.ks:69
+msgctxt "page6.3"
+msgid "She’s glaring at Sakura, who is standing in the hallway."
+msgstr "Koridorda duran Sakura’ya dik dik bakıyor."
+
+#. ses: sak1113_sak_0000  (Sakura)
+#: 桜ルート十一日目-13.ks:77
+msgctxt "page7.0"
+msgid "“Nee-san. I’ll go too. It’s dangerous for you two to go out alone, so…”"
+msgstr "“Nee-san. Ben de geleceğim. İkinizin tek başına çıkması tehlikeli, o yüzden…”"
+
+#. ses: sak1113_shi_0001  (Shirou)
+#: 桜ルート十一日目-13.ks:79
+msgctxt "page7.1"
+msgid "“[line4]Sakura.”"
+msgstr "“[line4]Sakura.”"
+
+#: 桜ルート十一日目-13.ks:80
+msgctxt "page7.2"
+msgid "…That must be why she’s here."
+msgstr "…Demek bu yüzden buradaymış."
+
+#: 桜ルート十一日目-13.ks:81
+msgctxt "page7.3"
+msgid "I appreciate her concern. but our plan is already determined."
+msgstr "Endişesini takdir ediyorum ama planımız çoktan belli."
+
+#. ses: sak1113_shi_0010  (Shirou)
+#: 桜ルート十一日目-13.ks:85
+msgctxt "page8.0"
+msgid "“No. You should know you’re Zouken’s target. Please stay here with Illya and protect yourself.”"
+msgstr "“Hayır. Zouken’in hedefi olduğunu bilmelisin. Lütfen Illya ile burada kal ve kendini koru.”"
+
+#. ses: sak1113_sak_0010  (Sakura)
+#: 桜ルート十一日目-13.ks:90
+msgctxt "page9.0"
+msgid "“I know. But you can only use one arm, Senpai. And Nee-san doesn’t have a Servant, so…”"
+msgstr "“Biliyorum. Ama sen sadece tek kolunu kullanabiliyorsun, Senpai. Nee-san’ın da Hizmetkarı yok, o yüzden…”"
+
+#. ses: sak1113_rin_0040  (Rin)
+#: 桜ルート十一日目-13.ks:93
+msgctxt "page9.1"
+msgid "“Don’t be ridiculous, Sakura. It doesn’t change the fact that you’re our enemy. I can’t trust you with my back when I don’t know when you’ll turn into Zouken’s puppet.”"
+msgstr "“Saçmalama, Sakura. Düşmanımız olduğun gerçeğini değiştirmez. Ne zaman Zouken’in kuklasına dönüşeceğini bilmezken sırtımı sana güvenemem.”"
+
+#. ses: sak1113_sak_0020  (Sakura)
+#: 桜ルート十一日目-13.ks:98
+msgctxt "page10.0"
+msgid "“…But, Nee-san.”"
+msgstr "“…Ama, Nee-san.”"
+
+#. ses: sak1113_rin_0050  (Rin)
+#: 桜ルート十一日目-13.ks:101
+msgctxt "page10.1"
+msgid "“You just concentrate on protecting yourself. If you feel sorry for us, please don’t trouble us about this. Just let Rider protect you and Illya.”"
+msgstr "“Sen sadece kendini korumaya odaklan. Bizim için üzülüyorsan lütfen bu konuda bizi uğraştırma. Rider’ın seni ve Illya’yı korumasına izin ver.”"
+
+#. ses: sak1113_shi_0020  (Shirou)
+#: 桜ルート十一日目-13.ks:106
+msgctxt "page11.0"
+msgid "“Tohsaka, you[line4]whoa, hey…!”"
+msgstr "“Tohsaka, sen[line4]vay, hey…!”"
+
+#. ses: sak1113_rin_0060  (Rin)
+#: 桜ルート十一日目-13.ks:109
+msgctxt "page11.1"
+msgid "“Hey, don’t just stand there. Let’s get going. While we stand around, he could be out there attacking somebody else.”"
+msgstr "“Hey, öylece durma. Gidelim. Biz burada dikilirken o başka birine saldırıyor olabilir.”"
+
+#: 桜ルート十一日目-13.ks:114
+msgctxt "page11.2"
+msgid "Tohsaka grabs my hand and drags me outside."
+msgstr "Tohsaka elimi kavrayıp beni dışarı sürüklüyor."
+
+#. ses: sak1113_shi_0030  (Shirou)
+#: 桜ルート十一日目-13.ks:119
+msgctxt "page12.0"
+msgid "“Oh[line4]just be careful and watch the house, Sakura…! I’ll leave Illya to you…!”"
+msgstr "“Oh[line4]sadece dikkatli ol ve eve göz kulak ol, Sakura…! Illya’yı sana emanet ediyorum…!”"
+
+#: 桜ルート十一日目-13.ks:122
+msgctxt "page12.1"
+msgid "I leave with Tohsaka pulling at me."
+msgstr "Tohsaka beni çekiştirirken evden ayrılıyorum."
+
+#: 桜ルート十一日目-13.ks:127
+msgctxt "page13.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十一日目-13.ks:130
+msgctxt "page13.1"
+msgid "Sakura doesn’t say anything and stands at the entrance, lonely."
+msgstr "Sakura tek kelime etmeden, yalnız başına girişte duruyor."
+
+#. ses: sak1113_shi_0040  (Shirou)
+#: 桜ルート十一日目-13.ks:141
+msgctxt "page14.0"
+msgid "“Hey, wait, Tohsaka! I’ll follow you, so let go of me already!”"
+msgstr "“Hey, dur, Tohsaka! Seni takip edeceğim, bırak artık beni!”"
+
+#. ses: sak1113_rin_0070  (Rin)
+#: 桜ルート十一日目-13.ks:144
+msgctxt "page14.1"
+msgid "“Humph. It’s your fault for being slow.”"
+msgstr "“Hmph. Yavaş olman senin suçun.”"
+
+#: 桜ルート十一日目-13.ks:146
+msgctxt "page14.2"
+msgid "Tohsaka lets go and comes to a halt."
+msgstr "Tohsaka bırakıp duruyor."
+
+#. ses: sak1113_rin_0080  (Rin)
+#: 桜ルート十一日目-13.ks:151
+msgctxt "page15.0"
+msgid "“…What’s with that face? If you have something to say, then spit it out.”"
+msgstr "“…Ne bu surat? Söyleyecek bir şeyin varsa söyle şunu.”"
+
+#: 桜ルート十一日目-13.ks:152
+msgctxt "page15.1"
+msgid "And it’s like this all of a sudden."
+msgstr "Ve birdenbire böyle oluyor."
+
+#: 桜ルート十一日目-13.ks:153
+msgctxt "page15.2"
+msgid "Tohsaka is acting defiantly."
+msgstr "Tohsaka meydan okurcasına davranıyor."
+
+#: 桜ルート十一日目-13.ks:154
+msgctxt "page15.3"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 桜ルート十一日目-13.ks:155
+msgctxt "page15.4"
+msgid "If it bothers her that much, she shouldn’t have said it in the first place."
+msgstr "Onu bu kadar rahatsız ediyorsa en başta söylememeliydi."
+
+#. ses: sak1113_shi_0050  (Shirou)
+#: 桜ルート十一日目-13.ks:159
+msgctxt "page16.0"
+msgid "“…Man. Then I’m saying it, Tohsaka. It’s about what happened now, but don’t say such things to Sakura. Sakura isn’t like that because she wants to be.”"
+msgstr "“…Off. O zaman söylüyorum, Tohsaka. Az önce olanla ilgili ama Sakura’ya böyle şeyler söyleme. Sakura öyle olmak istediği için öyle değil.”"
+
+#. ses: sak1113_rin_0090  (Rin)
+#: 桜ルート十一日目-13.ks:164
+msgctxt "page17.0"
+msgid "“I know. But that’s why I have to be firm with her. If we aren’t, Zouken will be sure to take advantage.”"
+msgstr "“Biliyorum. Ama bu yüzden ona karşı sert olmalıyım. Olmazsak Zouken bundan mutlaka faydalanır.”"
+
+#. ses: sak1113_rin_0100  (Rin)
+#: 桜ルート十一日目-13.ks:169
+msgctxt "page18.0"
+msgid "[if exp=sf.gtext=='classic']“…This is a good opportunity, so let me straighten this out. I don’t feel any sympathy towards Sakura.[else]“…I don’t feel any sympathy towards Sakura.[endif]"
+msgstr "[if exp=sf.gtext=='classic']“…Bu iyi bir fırsat, o yüzden şunu netleştireyim. Sakura’ya karşı hiçbir acıma hissetmiyorum.[else]“…Sakura’ya karşı hiçbir acıma hissetmiyorum.[endif]"
+
+#. ses: sak1113_rin_0110  (Rin)
+#: 桜ルート十一日目-13.ks:171
+msgctxt "page18.1"
+msgid "It doesn’t concern me if she’s Zouken’s puppet, and I have nothing to do with what happened to her after she was adopted to the Matou family. It does no good for me to say anything about her problem.”"
+msgstr "Zouken’in kuklası olması beni ilgilendirmez, Matou ailesine evlatlık verildikten sonra başına gelenlerle de bir ilgim yok. Onun sorunu hakkında bir şey söylemem hiçbir işe yaramaz.”"
+
+#. ses: sak1113_shi_0060  (Shirou)
+#: 桜ルート十一日目-13.ks:175
+msgctxt "page19.0"
+msgid "“[line4]Tohsaka.”"
+msgstr "“[line4]Tohsaka.”"
+
+#. ses: sak1113_rin_0120  (Rin)
+#: 桜ルート十一日目-13.ks:178
+msgctxt "page19.1"
+msgid "“Look. I’m at your house not because Sakura is there, but because you’re there."
+msgstr "“Bak. Senin evindeyim, Sakura orada olduğu için değil, sen orada olduğun için."
+
+#. ses: sak1113_rin_0130  (Rin)
+#: 桜ルート十一日目-13.ks:180
+msgctxt "page19.2"
+msgid "My goal is not to save Sakura, but to obtain the Holy Grail."
+msgstr "Amacım Sakura’yı kurtarmak değil, Kutsal Kaseyi elde etmek."
+
+#. ses: sak1113_rin_0140  (Rin)
+#: 桜ルート十一日目-13.ks:182
+msgctxt "page19.3"
+msgid "I’ll keep watch on Sakura for that goal, and I don’t care even if she hates me for it. That’s why I’ll say things like that, and I’m going to keep treating her as my enemy.”"
+msgstr "Bu amaç için Sakura’yı gözetleyeceğim ve bu yüzden benden nefret etse umurumda değil. O yüzden böyle şeyler söylerim ve ona düşmanım gibi davranmaya devam edeceğim.”"
+
+#. ses: sak1113_shi_0070  (Shirou)
+#: 桜ルート十一日目-13.ks:186
+msgctxt "page20.0"
+msgid "“…So it won’t bother you at all if she hates you? Her feelings don’t matter because she’s a complete stranger?”"
+msgstr "“…Yani senden nefret etmesi seni hiç rahatsız etmeyecek mi? Tamamen yabancı olduğu için duyguları önemli değil mi?”"
+
+#. ses: sak1113_rin_0150  (Rin)
+#: 桜ルート十一日目-13.ks:189
+msgctxt "page20.1"
+msgid "“That’s right. Do you have any complaints?”"
+msgstr "“Aynen öyle. Bir itirazın mı var?”"
+
+#. ses: sak1113_shi_0080  (Shirou)
+#: 桜ルート十一日目-13.ks:191
+msgctxt "page20.2"
+msgid "“You idiot. Of course I do.”"
+msgstr "“Aptal. Tabii ki var.”"
+
+#: 桜ルート十一日目-13.ks:195
+msgctxt "page21.0"
+msgid "…Man, this is not like Tohsaka."
+msgstr "…Off, bu hiç Tohsaka’ya yakışmıyor."
+
+#: 桜ルート十一日目-13.ks:196
+msgctxt "page21.1"
+msgid "She should be able to say it like it’s nothing. Instead, she’s clenching her fists like she’s trying to convince herself."
+msgstr "Bunu hiç önemsemiyormuş gibi söyleyebilmeliydi. Onun yerine, kendini ikna etmeye çalışır gibi yumruklarını sıkıyor."
+
+#. ses: sak1113_shi_0090  (Shirou)
+#: 桜ルート十一日目-13.ks:200
+msgctxt "page22.0"
+msgid "“All right. If you want to act that way, then go ahead."
+msgstr "“Pekâlâ. Öyle davranmak istiyorsan buyur."
+
+#. ses: sak1113_shi_0100  (Shirou)
+#: 桜ルート十一日目-13.ks:202
+msgctxt "page22.1"
+msgid "Sakura knows how you feel, no matter what kind of attitude you take towards her.”"
+msgstr "Ona nasıl bir tavır takınırsan tak, Sakura senin ne hissettiğini biliyor.”"
+
+#. ses: sak1113_rin_0160  (Rin)
+#: 桜ルート十一日目-13.ks:211
+msgctxt "page23.0"
+msgid "“Huh[line3]what do you mean by that!?”"
+msgstr "“Ha[line3]bununla ne demek istiyorsun!?”"
+
+#. ses: sak1113_shi_0110  (Shirou)
+#: 桜ルート十一日目-13.ks:213
+msgctxt "page23.1"
+msgid "“I’m talking about how important Sakura is to you. I’m an outsider and I notice it, so it should be obvious to her.”"
+msgstr "“Sakura’nın senin için ne kadar önemli olduğundan bahsediyorum. Ben yabancıyım ve bunu fark ediyorum, o hâlde onun için de apaçık olmalı.”"
+
+#. ses: sak1113_rin_0170  (Rin)
+#: 桜ルート十一日目-13.ks:218
+msgctxt "page24.0"
+msgid "“[line4]That’s a misunderstanding. I just…”"
+msgstr "“[line4]Yanlış anlıyorsun. Ben sadece…”"
+
+#. ses: sak1113_shi_0120  (Shirou)
+#: 桜ルート十一日目-13.ks:220
+msgctxt "page24.1"
+msgid "“There’s nothing to misunderstand. People can’t get seriously mad about things they don’t care about. You’re strict to Sakura for a reason. You don’t say it, but she’s still your precious sister.”"
+msgstr "“Yanlış anlayacak bir şey yok. İnsanlar umursamadıkları şeylere gerçekten kızamaz. Sakura’ya sert davranmanın bir sebebi var. Söylemesen de o hâlâ senin değerli kız kardeşin.”"
+
+#. ses: sak1113_rin_0180  (Rin)
+#: 桜ルート十一日目-13.ks:226
+msgctxt "page24.2"
+msgid "“W[line4]What are you saying, you idiot!!? Stop saying such snobby things!!!!”"
+msgstr "“N[line4]Ne diyorsun sen, aptal!!? Böyle züppece şeyler söylemeyi kes!!!!”"
+
+#: 桜ルート十一日目-13.ks:229
+msgctxt "page25.0"
+msgid "Tohsaka’s face turns red with anger."
+msgstr "Tohsaka’nın yüzü öfkeden kızarıyor."
+
+#: 桜ルート十一日目-13.ks:230
+msgctxt "page25.1"
+msgid "But I don’t feel the usual intensity, and I know why."
+msgstr "Ama her zamanki şiddeti hissetmiyorum ve nedenini biliyorum."
+
+#. ses: sak1113_shi_0130  (Shirou)
+#: 桜ルート十一日目-13.ks:234
+msgctxt "page26.0"
+msgid "“Oh? Was it a bother?”"
+msgstr "“Oh? Rahatsız mı etti?”"
+
+#. ses: sak1113_rin_0190  (Rin)
+#: 桜ルート十一日目-13.ks:237
+msgctxt "page26.1"
+msgid "“It is a bother. Isn’t it obvious?”"
+msgstr "“Rahatsız etti. Belli değil mi?”"
+
+#. ses: sak1113_shi_0140  (Shirou)
+#: 桜ルート十一日目-13.ks:241
+msgctxt "page27.0"
+msgid "“I see. Then while I’m at it, I have something else to say. I want you and Sakura to get along. She likes you, and you like her. So I don’t like it when it’s this awkward between you two.”"
+msgstr "“Anlıyorum. O zaman madem başlamışken söyleyeyim bir şey daha var. Senin ve Sakura’nın anlaşmasını istiyorum. O seni seviyor, sen de onu seviyorsun. O yüzden ikiniz arasındaki bu tuhaflıktan hoşlanmıyorum.”"
+
+#. ses: sak1113_rin_0200  (Rin)
+#: 桜ルート十一日目-13.ks:246
+msgctxt "page28.0"
+msgid "“…Hey now. She has to be my enemy. Making friends with her now won’t do any good. I wouldn’t even know where to start.”"
+msgstr "“…Hey ama. O benim düşmanım olmak zorunda. Şimdi onunla arkadaş olmak hiçbir işe yaramaz. Nereden başlayacağımı bile bilmiyorum.”"
+
+#. ses: sak1113_shi_0150  (Shirou)
+#: 桜ルート十一日目-13.ks:248
+msgctxt "page28.1"
+msgid "“Isn’t it fine as is? Have confidence in yourself, Tohsaka. Even I can tell that you’re being a good big sister.”"
+msgstr "“Bu hâliyle iyi değil mi? Kendine güven, Tohsaka. Ben bile iyi bir abla olduğunu görebiliyorum.”"
+
+#. ses: sak1113_rin_0210  (Rin)
+#: 桜ルート十一日目-13.ks:257
+msgctxt "page29.0"
+msgid "“[line4]E-Enough with the chatting! We’re going to the place they showed in the news this morning!”"
+msgstr "“[line4]S-Sohbet yeter! Bu sabah haberlerde gösterilen yere gidiyoruz!”"
+
+#: 桜ルート十一日目-13.ks:258
+msgctxt "page29.1"
+msgid "Tohsaka looks away and starts to walk."
+msgstr "Tohsaka başını çevirip yürümeye başlıyor."
+
+#: 桜ルート十一日目-13.ks:259
+msgctxt "page29.2"
+msgid "I reply to her absent-mindedly and follow."
+msgstr "Dalgın dalgın cevap verip peşinden gidiyorum."
+
+#: 桜ルート十一日目-13.ks:260
+msgctxt "page29.3"
+msgid "[line4]Then."
+msgstr "[line4]Derken."
+
+#. ses: sak1113_rin_0220  (Rin)
+#: 桜ルート十一日目-13.ks:264
+msgctxt "page30.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#: 桜ルート十一日目-13.ks:265
+msgctxt "page30.1"
+msgid "She calls my name without looking at me and…"
+msgstr "Bana bakmadan ismimi söylüyor ve…"
+
+#. ses: sak1113_rin_0230  (Rin)
+#: 桜ルート十一日目-13.ks:268
+msgctxt "page30.2"
+msgid "“Um, thanks. That made me, um… happy.”"
+msgstr "“Şey, teşekkürler. Bu beni, şey… mutlu etti.”"
+
+#: 桜ルート十一日目-13.ks:269
+msgctxt "page30.3"
+msgid "Tohsaka grumbles, embarrassed."
+msgstr "Tohsaka utanarak homurdanıyor."
+
+#: 桜ルート十一日目-13.ks:279
+msgctxt "page31.0"
+msgid "…There’s nobody at the central park."
+msgstr "…Merkez parkta kimse yok."
+
+#: 桜ルート十一日目-13.ks:280
+msgctxt "page31.1"
+msgid "The park that’s deserted even during the day is even quieter after the murder yesterday."
+msgstr "Gündüz bile ıssız olan park, dünkü cinayetten sonra daha da sessiz."
+
+#: 桜ルート十一日目-13.ks:281
+msgctxt "page31.2"
+msgid "The park is not a place for relaxation within the business district, and it is no different from a desert in an uncultivated land."
+msgstr "Park, iş bölgesinin içinde dinlenme yeri değil ve ekilmemiş bir arazideki çölden farkı yok."
+
+#. ses: sak1113_rin_0240  (Rin)
+#: 桜ルート十一日目-13.ks:286
+msgctxt "page32.0"
+msgid "“…A murder, huh? It seems people are treating it as an accident rather than a murder case. Well, I guess you really can’t call it murder when you can’t tell who died and what the missing body parts are.”"
+msgstr "“…Cinayet, ha? Görünüşe göre insanlar bunu bir cinayet davasından çok bir kaza olarak görüyor. Şey, kimin öldüğünü ve eksik vücut parçalarının ne olduğunu bilemediğin zaman gerçekten cinayet diyemezsin sanırım.”"
+
+#: 桜ルート十一日目-13.ks:290
+msgctxt "page33.0"
+msgid "I still see traces of blood on the grass."
+msgstr "Çimlerde hâlâ kan izleri görüyorum."
+
+#: 桜ルート十一日目-13.ks:291
+msgctxt "page33.1"
+msgid "…It looks like a [if exp=sf.gmature]bucketful[else]large amount[endif] was spilled in four separate areas."
+msgstr "…Dört ayrı noktaya [if exp=sf.gmature]kova dolusu[else]büyük miktarda[endif] dökülmüş gibi görünüyor."
+
+#: 桜ルート十一日目-13.ks:292
+msgctxt "page33.2"
+msgid "The darkened patches have some distance between them, probably because the victims frantically tried to escape."
+msgstr "Kararmış lekeler arasında biraz mesafe var, muhtemelen kurbanlar çılgınca kaçmaya çalıştığı için."
+
+#. ses: sak1113_shi_0160  (Shirou)
+#: 桜ルート十一日目-13.ks:296
+msgctxt "page34.0"
+msgid "“Tohsaka. You said this might be Zouken’s doing, but what do you think now? Do you still think so after coming here?”"
+msgstr "“Tohsaka. Bunun Zouken’in işi olabileceğini söyledin, şimdi ne düşünüyorsun? Buraya geldikten sonra hâlâ öyle mi düşünüyorsun?”"
+
+#. ses: sak1113_rin_0250  (Rin)
+#: 桜ルート十一日目-13.ks:305
+msgctxt "page35.0"
+msgid "“……Let’s see. I thought it might be the black shadow’s doing, but it doesn’t seem that way."
+msgstr "“……Bakalım. Kara gölgenin işi olabileceğini düşünmüştüm ama öyle görünmüyor."
+
+#. ses: sak1113_rin_0260  (Rin)
+#: 桜ルート十一日目-13.ks:307
+msgctxt "page35.1"
+msgid "All the mana in the area would be swallowed if that thing had appeared. But the magical energy here isn’t exhausted. …Well, I still think the incident here was an unexpected meal.”"
+msgstr "O şey ortaya çıksaydı bölgedeki bütün mana yutulurdu. Ama buradaki büyü enerjisi tükenmemiş. …Yine de buradaki olayın beklenmedik bir öğün olduğunu düşünüyorum.”"
+
+#: 桜ルート十一日目-13.ks:311
+msgctxt "page36.0"
+msgid "That’s all the information we can get out of this place."
+msgstr "Bu yerden çıkarabileceğimiz bilgi bu kadar."
+
+#: 桜ルート十一日目-13.ks:312
+msgctxt "page36.1"
+msgid "Tohsaka and I leave the site of the tragedy behind us."
+msgstr "Tohsaka ile ben trajedinin yaşandığı yeri geride bırakıyoruz."
+
+#: 桜ルート十一日目-13.ks:323
+msgctxt "page37.0"
+msgid "…We didn’t find anything in Shinto."
+msgstr "…Shinto’da hiçbir şey bulamadık."
+
+#: 桜ルート十一日目-13.ks:324
+msgctxt "page37.1"
+msgid "Maybe Zouken is not active tonight, probably because the incident yesterday was so vivid."
+msgstr "Belki Zouken bu gece aktif değildir, muhtemelen dünkü olay çok çarpıcı olduğu için."
+
+#: 桜ルート十一日目-13.ks:327
+msgctxt "page38.0"
+msgid "The date’s about to change."
+msgstr "Tarih değişmek üzere."
+
+#: 桜ルート十一日目-13.ks:328
+msgctxt "page38.1"
+msgid "A riverside breeze blows as we trudge home."
+msgstr "Eve doğru ağır ağır yürürken nehir kıyısından bir esinti esiyor."
+
+#: 桜ルート十一日目-13.ks:329
+msgctxt "page38.2"
+msgid "And…"
+msgstr "Ve…"
+
+#. ses: sak1113_shi_0170  (Shirou)
+#: 桜ルート十一日目-13.ks:331
+msgctxt "page38.3"
+msgid "“Tohsaka. Sakura is the successor of Matou, right?”"
+msgstr "“Tohsaka. Sakura, Matou’nun varisi, değil mi?”"
+
+#: 桜ルート十一日目-13.ks:332
+msgctxt "page38.4"
+msgid "I suddenly feel like asking the question that was on my mind for a while."
+msgstr "Bir süredir aklımdaki soruyu birdenbire sormak istiyorum."
+
+#. ses: sak1113_rin_0270  (Rin)
+#: 桜ルート十一日目-13.ks:337
+msgctxt "page39.0"
+msgid "“Why are you asking that now? I have nothing to hide.”"
+msgstr "“Neden şimdi soruyorsun? Saklayacak bir şeyim yok.”"
+
+#. ses: sak1113_shi_0180  (Shirou)
+#: 桜ルート十一日目-13.ks:339
+msgctxt "page39.1"
+msgid "“No, that’s not what I meant. If she’s the successor, that means she’s a magus, right? So I’m wondering what kind of magic she uses.”"
+msgstr "“Hayır, onu kastetmedim. Varisse büyücü demek, değil mi? Ne tür bir büyü kullandığını merak ediyorum.”"
+
+#. ses: sak1113_rin_0280  (Rin)
+#: 桜ルート十一日目-13.ks:342
+msgctxt "page39.2"
+msgid "“Oh, I see now.”"
+msgstr "“Oh, şimdi anladım.”"
+
+#. ses: sak1113_rin_0290  (Rin)
+#: 桜ルート十一日目-13.ks:347
+msgctxt "page40.0"
+msgid "“…Yeah, I hear Matou’s magic is in bindings and coercions. I also hear that the Command Spell wouldn’t have been possible without Matou.”"
+msgstr "“…Evet, Matou’nun büyüsünün bağlama ve zorlama üzerine olduğunu duydum. Komut Büyüsünün Matou olmadan mümkün olmayacağını da duydum.”"
+
+#. ses: sak1113_shi_0190  (Shirou)
+#: 桜ルート十一日目-13.ks:351
+msgctxt "page41.0"
+msgid "“Oh. So Sakura’s magic is restriction? But then…”"
+msgstr "“Oh. Yani Sakura’nın büyüsü kısıtlama mı? Ama o zaman…”"
+
+#: 桜ルート十一日目-13.ks:352
+msgctxt "page41.1"
+msgid "On that day…"
+msgstr "O gün…"
+
+#: 桜ルート十一日目-13.ks:353
+msgctxt "page41.2"
+msgid "The magic Sakura used when the crest worm tortured her must have been Rider’s power."
+msgstr "Mühür Kurdu ona işkence ederken Sakura’nın kullandığı büyü, Rider’ın gücü olmalı."
+
+#. ses: sak1113_rin_0300  (Rin)
+#: 桜ルート十一日目-13.ks:357
+msgctxt "page42.0"
+msgid "“……I don’t think it’s restriction. That’s the Makiri’s forbidden magic, and it’s not their strong point."
+msgstr "“……Bence kısıtlama değil. O Makiri’nin yasak büyüsü ve onların güçlü yanı değil."
+
+#. ses: sak1113_rin_0310  (Rin)
+#: 桜ルート十一日目-13.ks:360
+msgctxt "page42.1"
+msgid "But it’s meaningless to think about it. Sakura doesn’t have the magical energy to use magic. The crest worm will feed on such excess energy first, so she shouldn’t be able to use magic.”"
+msgstr "Ama bunu düşünmenin anlamı yok. Sakura’nın büyü kullanacak büyü enerjisi yok. Mühür Kurdu böyle fazla enerjiyi ilk önce yer, o yüzden büyü kullanamaması gerekir.”"
+
+#. ses: sak1113_shi_0200  (Shirou)
+#: 桜ルート十一日目-13.ks:364
+msgctxt "page43.0"
+msgid "“…I see, that’s good. So, how good is Sakura in your eyes? Is she about as good as you, considering she’s the Matou successor?”"
+msgstr "“…Anlıyorum, iyi. Peki senin gözünde Sakura ne kadar iyi? Matou’nun varisi olduğuna göre senin kadar iyi mi?”"
+
+#. ses: sak1113_rin_0320  (Rin)
+#: 桜ルート十一日目-13.ks:367
+msgctxt "page43.1"
+msgid "“We have about the same number of Magic Circuits."
+msgstr "“Büyü Devrelerimizin sayısı aşağı yukarı aynı."
+
+#. ses: sak1113_rin_0330  (Rin)
+#: 桜ルート十一日目-13.ks:369
+msgctxt "page43.2"
+msgid "Did you forget that we’re sisters?”"
+msgstr "Kardeş olduğumuzu unuttun mu?”"
+
+#. ses: sak1113_shi_0210  (Shirou)
+#: 桜ルート十一日目-13.ks:373
+msgctxt "page44.0"
+msgid "“Oh.”"
+msgstr "“Ah.”"
+
+#: 桜ルート十一日目-13.ks:374
+msgctxt "page44.1"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 桜ルート十一日目-13.ks:375
+msgctxt "page44.2"
+msgid "That’s why they wanted to adopt her in the first place."
+msgstr "Zaten bu yüzden onu evlat edinmek istemişlerdi."
+
+#. ses: sak1113_shi_0220  (Shirou)
+#: 桜ルート十一日目-13.ks:379
+msgctxt "page45.0"
+msgid "“Oh, so she’s about as good as you?”"
+msgstr "“Oh, yani senin kadar iyi?”"
+
+#. ses: sak1113_rin_0340  (Rin)
+#: 桜ルート十一日目-13.ks:382
+msgctxt "page45.1"
+msgid "“I don’t think so. My attribute is ‘five elements’, and hers is ‘imaginary element’. But the Matou family has a water attribute, so they changed her by force. What do you think would happen to a bird that has a potential to fly if it’s put in water?”"
+msgstr "“Öyle düşünmüyorum. Benim niteliğim ‘beş element’, onunki ise ‘hayali element’. Ama Matou ailesi su niteliğine sahip, o yüzden onu zorla değiştirdiler. Uçma potansiyeli olan bir kuşu suya koyarsan ne olur sence?”"
+
+#. ses: sak1113_shi_0230  (Shirou)
+#: 桜ルート十一日目-13.ks:386
+msgctxt "page46.0"
+msgid "“It’ll die, or…”"
+msgstr "“Ölür ya da…”"
+
+#. ses: sak1113_rin_0350  (Rin)
+#: 桜ルート十一日目-13.ks:389
+msgctxt "page46.1"
+msgid "“Yes. Adapting to the water would be all it could do."
+msgstr "“Evet. Yapabileceği tek şey suya uyum sağlamak olurdu."
+
+#. ses: sak1113_rin_0360  (Rin)
+#: 桜ルート十一日目-13.ks:391
+msgctxt "page46.2"
+msgid "She would’ve had great success as a[if exp=sf.gtext!='realta'] magus of[endif] Tohsaka, but she’s no different from you because she was forced to change into a[if exp=sf.gtext!='realta'] magus of[endif] Matou."
+msgstr "Bir Tohsaka[if exp=sf.gtext!='realta'] büyücüsü[endif] olarak çok başarılı olurdu ama bir Matou[if exp=sf.gtext!='realta'] büyücüsü[endif] olmaya zorlandığı için senden farkı yok."
+
+#. ses: sak1113_rin_0370  (Rin)
+#: 桜ルート十一日目-13.ks:393
+msgctxt "page46.3"
+msgid "No, you’re much stronger than her because you train your body.”"
+msgstr "Hayır, bedenini çalıştırdığın için ondan çok daha güçlüsün.”"
+
+#. ses: sak1113_shi_0240  (Shirou)
+#: 桜ルート十一日目-13.ks:397
+msgctxt "page47.0"
+msgid "“Then let’s say you and Sakura fought using magic…”"
+msgstr "“O zaman diyelim ki sen ve Sakura büyüyle dövüştünüz…”"
+
+#. ses: sak1113_rin_0380  (Rin)
+#: 桜ルート十一日目-13.ks:399
+msgctxt "page47.1"
+msgid "“I’d win ten times out of ten. With her magical energy capacity, Sakura would never get past my barrier.”"
+msgstr "“On seferin onunu da ben kazanırım. O büyü enerjisi kapasitesiyle Sakura bariyerimi asla geçemez.”"
+
+#: 桜ルート十一日目-13.ks:403
+msgctxt "page48.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 桜ルート十一日目-13.ks:404
+msgctxt "page48.1"
+msgid "I couldn’t figure out what kind of magus Sakura is, but I got to know their power balance."
+msgstr "Sakura’nın ne tür bir büyücü olduğunu çözemedim ama aralarındaki güç dengesini öğrendim."
+
+#: 桜ルート十一日目-13.ks:405
+msgctxt "page48.2"
+msgid "Tohsaka isn’t one to bluff, so she must be speaking the truth."
+msgstr "Tohsaka blöf yapan biri değil, o yüzden doğruyu söylüyor olmalı."
+
+#. ses: sak1113_shi_0250  (Shirou)
+#: 桜ルート十一日目-13.ks:409
+msgctxt "page49.0"
+msgid "“…But I’m embarrassed. I never knew Sakura was a magus, and I don’t know how good she is. I’m a dumbass for pretending to be her guardian all this time.”"
+msgstr "“…Ama utanıyorum. Sakura’nın büyücü olduğunu hiç bilmiyordum ve ne kadar iyi olduğunu da bilmiyorum. Bunca zamandır onun koruyucusuymuş gibi davranan ben bir salağım.”"
+
+#. ses: sak1113_rin_0390  (Rin)
+#: 桜ルート十一日目-13.ks:412
+msgctxt "page49.1"
+msgid "“Hey now. The crest worm eats the magical energy in her, so you’d never know she’s a magus even if you’re by her all the time.”"
+msgstr "“Hey ama. Mühür Kurdu içindeki büyü enerjisini yiyor, o yüzden her zaman yanında olsan bile büyücü olduğunu asla anlayamazdın.”"
+
+#. ses: sak1113_rin_0400  (Rin)
+#: 桜ルート十一日目-13.ks:417
+msgctxt "page50.0"
+msgid "“…And she did her best not to let you know. So don’t say such a thing in front of her, okay?”"
+msgstr "“…Üstelik senin öğrenmemen için elinden geleni yaptı. O yüzden onun önünde böyle bir şey söyleme, tamam mı?”"
+
+#: 桜ルート十一日目-13.ks:420
+msgctxt "page51.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-13.ks:421
+msgctxt "page51.1"
+msgid "She doesn’t even need to tell me."
+msgstr "Bunu bana söylemesine bile gerek yok."
+
+#: 桜ルート十一日目-13.ks:422
+msgctxt "page51.2"
+msgid "Sakura is Sakura, even if she is a magus."
+msgstr "Büyücü olsa da Sakura, Sakura’dır."
+
+#: 桜ルート十一日目-13.ks:423
+msgctxt "page51.3"
+msgid "First of all, I’m not that skillful."
+msgstr "Her şeyden önce, o kadar becerikli değilim."
+
+#: 桜ルート十一日目-13.ks:424
+msgctxt "page51.4"
+msgid "No matter who Sakura may really be, I can only treat her like I always have."
+msgstr "Sakura gerçekte kim olursa olsun, ona her zaman yaptığım gibi davranmaktan başka bir şey yapamam."
+
+#. ses: sak1113_shi_0260  (Shirou)
+#: 桜ルート十一日目-13.ks:428
+msgctxt "page52.0"
+msgid "“You’re right. If you say so, I’ll just treat her the same as always."
+msgstr "“Haklısın. Sen öyle diyorsan ona hep olduğu gibi davranırım."
+
+#. ses: sak1113_shi_0270  (Shirou)
+#: 桜ルート十一日目-13.ks:430
+msgctxt "page52.1"
+msgid "I won’t even think about asking for her help as a magus. That’s fine with you, right?”"
+msgstr "Ondan büyücü olarak yardım istemeyi aklımdan bile geçirmeyeceğim. Bu sana uyar, değil mi?”"
+
+#. ses: sak1113_rin_0410  (Rin)
+#: 桜ルート十一日目-13.ks:435
+msgctxt "page53.0"
+msgid "“Of course. If you were going to rely on Sakura, I would’ve taken her to my house.”"
+msgstr "“Tabii ki. Sakura’ya güvenecek olsaydın onu kendi evime götürürdüm.”"
+
+#: 桜ルート十一日目-13.ks:439
+msgctxt "page54.0"
+msgid "Tohsaka’s kindness makes my heart jump."
+msgstr "Tohsaka’nın nezaketi kalbimi hoplatıyor."
+
+#: 桜ルート十一日目-13.ks:440
+msgctxt "page54.1"
+msgid "…See."
+msgstr "…Bak."
+
+#: 桜ルート十一日目-13.ks:441
+msgctxt "page54.2"
+msgid "Tohsaka really is a good sister."
+msgstr "Tohsaka gerçekten iyi bir abla."
+
+#. ses: sak1113_rin_0420  (Rin)
+#: 桜ルート十一日目-13.ks:446
+msgctxt "page55.0"
+msgid "“But I don’t think that’s possible. Sakura smiles when she’s at your house. If you talk about surprising, that’s what surprised me the most.”"
+msgstr "“Ama bunun mümkün olduğunu sanmıyorum. Sakura senin evindeyken gülümsüyor. Şaşırtıcı olandan bahsedeceksek beni en çok şaşırtan buydu.”"
+
+#: 桜ルート十一日目-13.ks:447
+msgctxt "page55.1"
+msgid "[line3]Then."
+msgstr "—O halde."
+
+#: 桜ルート十一日目-13.ks:448
+msgctxt "page55.2"
+msgid "A look of happiness on her face, she says something odd."
+msgstr "Yüzünde mutlu bir ifadeyle tuhaf bir şey söylüyor."
+
+#. ses: sak1113_shi_0280  (Shirou)
+#: 桜ルート十一日目-13.ks:452
+msgctxt "page56.0"
+msgid "“Smile? But Sakura, is, um…”"
+msgstr "“Gülümsemek mi? Ama Sakura, şey…”"
+
+#: 桜ルート十一日目-13.ks:454
+msgctxt "page56.1"
+msgid "She’s always like that."
+msgstr "O hep böyle."
+
+#. ses: sak1113_rin_0430  (Rin)
+#: 桜ルート十一日目-13.ks:459
+msgctxt "page57.0"
+msgid "“Yeah, it was needless worry on my part."
+msgstr "“Evet, boş yere endişelenmişim."
+
+#. ses: sak1113_rin_0440  (Rin)
+#: 桜ルート十一日目-13.ks:462
+msgctxt "page57.1"
+msgid "I can’t talk to her that much, so I watched her. I went to the archery club every day after she started coming to our school.”"
+msgstr "Onunla o kadar konuşamıyordum, o yüzden onu izledim. Okulumuza gelmeye başladığından beri her gün okçuluk kulübüne gittim.”"
+
+#. ses: sak1113_shi_0290  (Shirou)
+#: 桜ルート十一日目-13.ks:466
+msgctxt "page58.0"
+msgid "“[line5]Yeah, I know that, but…”"
+msgstr "“[line5]Evet, bunu biliyorum ama…”"
+
+#. ses: sak1113_rin_0450  (Rin)
+#: 桜ルート十一日目-13.ks:469
+msgctxt "page58.1"
+msgid "“…Yeah. And I realized after a while that she never smiled.”"
+msgstr "“…Evet. Ve bir süre sonra onun hiç gülümsemediğini fark ettim.”"
+
+#: 桜ルート十一日目-13.ks:478
+msgctxt "page59.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-13.ks:479
+msgctxt "page59.1"
+msgid "That’s…"
+msgstr "Şu…"
+
+#: 桜ルート十一日目-13.ks:480
+msgctxt "page59.2"
+msgid "…Something I’m hearing for the first time, but I can’t deny what she’s saying."
+msgstr "…İlk kez duyduğum bir şey ama söylediğini yalanlayamıyorum."
+
+#: 桜ルート十一日目-13.ks:481
+msgctxt "page59.3"
+msgid "Come to think of it, Sakura always looked gloomy at school."
+msgstr "Düşününce, Sakura okulda hep kasvetli görünürdü."
+
+#. ses: sak1113_rin_0460  (Rin)
+#: 桜ルート十一日目-13.ks:486
+msgctxt "page60.0"
+msgid "“Well, the only exception was when you were there."
+msgstr "“Şey, tek istisna sen oradayken oldu."
+
+#. ses: sak1113_rin_0470  (Rin)
+#: 桜ルート十一日目-13.ks:488
+msgctxt "page60.1"
+msgid "She smiled whenever you came to the archery club."
+msgstr "Okçuluk kulübüne ne zaman gelsen gülümserdi."
+
+#. ses: sak1113_rin_0480  (Rin)
+#: 桜ルート十一日目-13.ks:490
+msgctxt "page60.2"
+msgid "In short, Sakura’s only cheerful when you’re in front of her.”"
+msgstr "Kısacası, Sakura yalnızca sen karşısındayken neşeli.”"
+
+#: 桜ルート十一日目-13.ks:497
+msgctxt "page61.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十一日目-13.ks:498
+msgctxt "page61.1"
+msgid "Her words should make me happy."
+msgstr "Bu sözler beni mutlu etmeli."
+
+#: 桜ルート十一日目-13.ks:499
+msgctxt "page61.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak1113_shi_0300  (Shirou)
+#: 桜ルート十一日目-13.ks:502
+msgctxt "page61.3"
+msgid "“…Sakura doesn’t smile in front of people?”"
+msgstr "“…Sakura insanların önünde gülümsemez mi?”"
+
+#: 桜ルート十一日目-13.ks:504
+msgctxt "page61.4"
+msgid "…They seem to hide a dangerous truth."
+msgstr "…Tehlikeli bir gerçeği gizliyor gibiler."
+

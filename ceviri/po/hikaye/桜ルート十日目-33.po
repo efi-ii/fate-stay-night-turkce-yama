@@ -1,0 +1,290 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-33.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-33.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-33.ks:16
+msgctxt "page0.0"
+msgid "I see a dream inside the breeding box."
+msgstr "Üreme kutusunun içinde bir rüya görüyorum."
+
+#: 桜ルート十日目-33.ks:17
+msgctxt "page0.1"
+msgid "[if exp=sf.gmature]Egg’s shell.[else]Abandoned nest.[endif]"
+msgstr "[if exp=sf.gmature]Yumurtanın kabuğu.[else]Terk edilmiş yuva.[endif]"
+
+#: 桜ルート十日目-33.ks:18
+msgctxt "page0.2"
+msgid "[if exp=sf.gmature]Black yolk.[else]Black pupa.[endif]"
+msgstr "[if exp=sf.gmature]Kara yumurta sarısı.[else]Kara krizalit.[endif]"
+
+#: 桜ルート十日目-33.ks:19
+msgctxt "page0.3"
+msgid "[if exp=sf.gmature]There’s no memory of the sea of love.[else]There’s no memory of the birth.[endif]"
+msgstr "[if exp=sf.gmature]Aşk denizinden hiçbir anı yok.[else]Doğumdan hiçbir anı yok.[endif]"
+
+#: 桜ルート十日目-33.ks:23
+msgctxt "page0.4"
+msgid "[if exp=sf.gmature]Reaching the placenta.[else]Flourishing.[endif]"
+msgstr "[if exp=sf.gmature]Plasentaya ulaşıyor.[else]Gürlüyor, çiçek açıyor.[endif]"
+
+#: 桜ルート十日目-33.ks:24
+msgctxt "page0.5"
+msgid "[if exp=sf.gmature]The line does not exist from the beginning.[else]The roots are unknown from the beginning.[endif]"
+msgstr "[if exp=sf.gmature]Soy en başından beri yok.[else]Kökler en başından beri meçhul.[endif]"
+
+#: 桜ルート十日目-33.ks:25
+msgctxt "page0.6"
+msgid "[if exp=sf.gmature]Labor expulsion is not allowed, and is melted into love.[else]There’s no memory of the day of destruction.[endif]"
+msgstr "[if exp=sf.gmature]Doğum sancısıyla atılmaya izin yok, aşkın içinde eriyip gidiyor.[else]Yıkım gününden hiçbir anı yok.[endif]"
+
+#: 桜ルート十日目-33.ks:29
+msgctxt "page0.7"
+msgid "There’s no memory of miscarriage."
+msgstr "Düşükten hiçbir anı yok."
+
+#. ses: sak1033_sak_0000  (Sakura)
+#: 桜ルート十日目-33.ks:49
+msgctxt "page1.0"
+msgid "[align anchor=center text=\"Swaying as I walk.\" textforlength=\"and the grinding intention is forgotten.\"]"
+msgstr "[align anchor=center text=\"Yürürken sallanıyorum.\" textforlength=\"ve öğüten niyet unutuluyor.\"]"
+
+#. ses: sak1033_sak_0010  (Sakura)
+#: 桜ルート十日目-33.ks:53
+msgctxt "page1.1"
+msgid "[align anchor=center text=\"Wavering brain is empty,\" textforlength=\"and the grinding intention is forgotten.\"]"
+msgstr "[align anchor=center text=\"Sendeleyen beyin boş,\" textforlength=\"ve öğüten niyet unutuluyor.\"]"
+
+#. ses: sak1033_sak_0020  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十日目-33.ks:57
+msgctxt "page1.2"
+msgid "and the grinding intention is forgotten."
+msgstr "ve öğüten niyet unutuluyor."
+
+#. ses: sak1033_sak_0030  (Sakura)
+#: 桜ルート十日目-33.ks:73
+msgctxt "page1.3"
+msgid "[align anchor=center text=\"Shivering and trembling.\" textforlength=\"The dried limbs are like paper balloons.\"]"
+msgstr "[align anchor=center text=\"Titreyip duruyorum.\" textforlength=\"Kurumuş uzuvlar kâğıt balonlar gibi.\"]"
+
+#. ses: sak1033_sak_0040  (Sakura)
+#: 桜ルート十日目-33.ks:77
+msgctxt "page1.4"
+msgid "[align anchor=center text=\"The dried limbs are like paper balloons.\"]"
+msgstr "[align anchor=center text=\"Kurumuş uzuvlar kâğıt balonlar gibi.\"]"
+
+#. ses: sak1033_sak_0050  (Sakura)
+#: 桜ルート十日目-33.ks:81
+msgctxt "page1.5"
+msgid "[align anchor=center text=\"Rolling across the ground.\" textforlength=\"The dried limbs are like paper balloons.\"]"
+msgstr "[align anchor=center text=\"Yerde yuvarlanıyorum.\" textforlength=\"Kurumuş uzuvlar kâğıt balonlar gibi.\"]"
+
+#. ses: sak1033_sak_0060  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十日目-33.ks:86
+msgctxt "page1.6"
+msgid "Floating comes after maturing."
+msgstr "Olgunlaşmanın ardından süzülmek gelir."
+
+#. ses: sak1033_sak_0070  (Sakura)
+#: 桜ルート十日目-33.ks:104
+msgctxt "page1.7"
+msgid "[align anchor=center text=Roaring.]"
+msgstr "[align anchor=center text=Kükreme.]"
+
+#. ses: sak1033_sak_0080  (Sakura)
+#: 桜ルート十日目-33.ks:108
+msgctxt "page1.8"
+msgid "[align anchor=center text=Roaring.]"
+msgstr "[align anchor=center text=Kükreme.]"
+
+#. ses: sak1033_sak_0090  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十日目-33.ks:112
+msgctxt "page1.9"
+msgid "Roaring."
+msgstr "Kükreme."
+
+#. ses: sak1033_otp_0000  (otp)
+#: 桜ルート十日目-33.ks:122
+msgctxt "page1.10"
+msgid "“Hey, look[block len=2]that[block len=1]gi[block len=1], is[block len=1][if exp=sf.gmature]wet[else]wear[endif][block len=1]?”"
+msgstr "“Hey, şu[block len=2]kıza[block len=1]bak[block len=1], şu[block len=1][if exp=sf.gmature]ıslak[else]giyiyor[endif][block len=1]mu?”"
+
+#. ses: sak1033_sak_0100  (Sakura)
+#: 桜ルート十日目-33.ks:128
+msgctxt "page1.11"
+msgid "[align anchor=center text=\"Someone approaches with squeaking.\"]"
+msgstr "[align anchor=center text=\"Biri gıcırdayarak yaklaşıyor.\"]"
+
+#. ses: sak1033_otp_0010  (otp)
+#: 桜ルート十日目-33.ks:132
+msgctxt "page1.12"
+msgid "“Hey, it’s a pretty good-looking woman. [block len=3]barefeet? Damn[block len=3]she looks[block len=3]”"
+msgstr "“Hey, hayli güzel bir kadın bu. [block len=3]yalınayak? Lanet olsun[block len=3]görünüşe göre[block len=3]”"
+
+#. ses: sak1033_sak_0110  (Sakura)
+#: 桜ルート十日目-33.ks:138
+msgctxt "page1.13"
+msgid "[align anchor=center text=\"People approach me.\" textforlength=\"Someone approaches with squeaking.\"]"
+msgstr "[align anchor=center text=\"İnsanlar bana yaklaşıyor.\" textforlength=\"Biri gıcırdayarak yaklaşıyor.\"]"
+
+#. ses: sak1033_otp_0020  (otp)
+#: 桜ルート十日目-33.ks:142
+msgctxt "page1.14"
+msgid "“It’s [block len=4]. [block len=2]bored[block len=3]want to[block len=2]with us?”"
+msgstr "“Şu [block len=4]. [block len=2]sıkıldın[block len=3]istersen[block len=2]bizimle?”"
+
+#. ses: sak1033_sak_0120  (Sakura)
+#: 桜ルート十日目-33.ks:152
+msgctxt "page1.15"
+msgid "[align anchor=center text=\"Dried up laughing voices.\" textforlength=\"I am scared, so I should go home.\"]"
+msgstr "[align anchor=center text=\"Kurumuş gülüşme sesleri.\" textforlength=\"Korkuyorum, eve gitsem iyi olur.\"]"
+
+#. ses: sak1033_sak_0130  (Sakura)
+#: 桜ルート十日目-33.ks:157
+msgctxt "page1.16"
+msgid "[align anchor=center text=\"I do not remember tempting them.\" textforlength=\"I am scared, so I should go home.\"]"
+msgstr "[align anchor=center text=\"Onları baştan çıkardığımı hatırlamıyorum.\" textforlength=\"Korkuyorum, eve gitsem iyi olur.\"]"
+
+#. ses: sak1033_sak_0140  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十日目-33.ks:161
+msgctxt "page1.17"
+msgid "I am scared, so I should go home."
+msgstr "Korkuyorum, eve gitsem iyi olur."
+
+#. ses: sak1033_otp_0030  (otp)
+#: 桜ルート十日目-33.ks:172
+msgctxt "page1.18"
+msgid "“Hey[block len=2]why[block len=2]running[block len=2]”"
+msgstr "“Hey[block len=2]neden[block len=2]kaçıyorsun[block len=2]”"
+
+#. ses: sak1033_otp_0040  (otp)
+#: 桜ルート十日目-33.ks:174
+msgctxt "page1.19"
+msgid "“Hold on[block len=6]? Hey[block len=2]she re[block len=1][block len=1]!”"
+msgstr "“Dur bakalım[block len=6]? Hey[block len=2]kız ka[block len=1][block len=1]!”"
+
+#. ses: sak1033_otp_0050  (otp)
+#: 桜ルート十日目-33.ks:176
+msgctxt "page1.20"
+msgid "“I bet[block len=2]is. You won’t wal[if exp=sf.gmature]k na[endif][block len=1]in[block len=2]town[block len=2]”"
+msgstr "“Bahse girerim[block len=2]öyledir. Şehirde[block len=2]yürü[if exp=sf.gmature]yemez[endif]sin[block len=1][block len=2]”"
+
+#. ses: sak1033_otp_0060  (otp)
+#: 桜ルート十日目-33.ks:178
+msgctxt "page1.21"
+msgid "“Haha[block len=2]ha! Yeah[block len=2]that’s[block len=2]we need to protect[block len=2]or[block len=2]?”"
+msgstr "“Haha[block len=2]ha! Evet[block len=2]o[block len=2]korumamız gerek[block len=2]ya da[block len=2]?”"
+
+#. ses: sak1033_otp_0070  (otp)
+#: 桜ルート十日目-33.ks:180
+msgctxt "page1.22"
+msgid "“Agreed! I[block len=2]to protect[block len=2]people i[block len=2]trou[block len=2]!”"
+msgstr "“Kabul! Be[block len=2]korumak[block len=2]insanları s[block len=2]belada[block len=2]!”"
+
+#. ses: sak1033_otp_0080  (otp)
+#: 桜ルート十日目-33.ks:192
+msgctxt "page1.23"
+msgid "[align anchor=center text=\"“[block len=4]Ha[block len=4]ha[block len=5]ha[block len=2]!”\"]"
+msgstr "[align anchor=center text=\"“[block len=4]Ha[block len=4]ha[block len=5]ha[block len=2]!”\"]"
+
+#. ses: sak1033_otp_0090  (otp)
+#: 桜ルート十日目-33.ks:194
+msgctxt "page1.24"
+msgid "[align anchor=center text=\"“Ah[block len=4]ha[block len=3]hahaha[block len=6]!”\" textforlength=\"“[block len=4]Ha[block len=4]ha[block len=5]ha[block len=2]!”\"]"
+msgstr "[align anchor=center text=\"“Ah[block len=4]ha[block len=3]hahaha[block len=6]!”\" textforlength=\"“[block len=4]Ha[block len=4]ha[block len=5]ha[block len=2]!”\"]"
+
+#. ses: sak1033_otp_0100  (otp)
+#: 桜ルート十日目-33.ks:196
+msgctxt "page1.25"
+msgid "[align anchor=center text=\"“Ahahaha[block len=2]hahaha[block len=1]hahaha[block len=2]”\" textforlength=\"“[block len=4]Ha[block len=4]ha[block len=5]ha[block len=2]!”\"]"
+msgstr "[align anchor=center text=\"“Ahahaha[block len=2]hahaha[block len=1]hahaha[block len=2]”\" textforlength=\"“[block len=4]Ha[block len=4]ha[block len=5]ha[block len=2]!”\"]"
+
+#. ses: sak1033_otp_0110  (otp)
+#. ortali metin (@align)
+#: 桜ルート十日目-33.ks:198
+msgctxt "page1.26"
+msgid "“Ahahahahahahahahahaha!”"
+msgstr "“Ahahahahahahahahahaha!”"
+
+#. ses: sak1033_sak_0150  (Sakura)
+#: 桜ルート十日目-33.ks:209
+msgctxt "page1.27"
+msgid "[align anchor=center text=\"They follow me.\" textforlength=\"They echo loudly in my head,\"]"
+msgstr "[align anchor=center text=\"Beni takip ediyorlar.\" textforlength=\"Kafamın içinde yankılanıyorlar,\"]"
+
+#. ses: sak1033_sak_0160  (Sakura)
+#: 桜ルート十日目-33.ks:213
+msgctxt "page1.28"
+msgid "[align anchor=center text=\"They echo loudly in my head,\"]"
+msgstr "[align anchor=center text=\"Kafamın içinde yankılanıyorlar,\"]"
+
+#. ses: sak1033_sak_0170  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十日目-33.ks:218
+msgctxt "page1.29"
+msgid "so my stomach growls."
+msgstr "bu yüzden midem guruldıyor."
+
+#. ses: sak1033_otp_0120  (otp)
+#: 桜ルート十日目-33.ks:255
+msgctxt "page1.30"
+msgid "“[block len=15]!!!!????”"
+msgstr "“[block len=15]!!!!????”"
+
+#. ses: sak1033_otp_0130  (otp)
+#: 桜ルート十日目-33.ks:257
+msgctxt "page1.31"
+msgid "“Hey[block len=4]wha[block len=3], w[block len=3]gih[block len=1]!?”"
+msgstr "“Hey[block len=4]ne[block len=3], n[block len=3]gih[block len=1]!?”"
+
+#. ses: sak1033_otp_0140  (otp)
+#: 桜ルート十日目-33.ks:259
+msgctxt "page1.32"
+msgid "“A-Ah[block len=4]don’t run, help[block len=2]ehhh!”"
+msgstr "“A-Ah[block len=4]kaçma, yardım[block len=2]ehhh!”"
+
+#. ses: sak1033_otp_0150  (otp)
+#: 桜ルート十日目-33.ks:261
+msgctxt "page1.33"
+msgid "“Ha, ha, ha, where are you gu[line4]"
+msgstr "“Ha, ha, ha, nereye gidi[line4]"
+
+#: 桜ルート十日目-33.ks:262
+msgctxt "page1.34"
+msgid "Giiiiiiiiiiiiii!”"
+msgstr "Giiiiiiiiiiiiii!”"
+
+#. ses: sak1033_otp_0160  (otp)
+#: 桜ルート十日目-33.ks:264
+msgctxt "page1.35"
+msgid "“N-no, no, I-I’m sorry, i, hiaaaaaaaaaaaaaaaaa!!?”"
+msgstr "“H-hayır, hayır, ö-özür dilerim, i, hiaaaaaaaaaaaaaaaaa!!?”"
+
+#. ses: sak1033_sak_0180  (Sakura)
+#: 桜ルート十日目-33.ks:275
+msgctxt "page2.0"
+msgid "I see a dream of a breeding box."
+msgstr "Bir üreme kutusunun rüyasını görüyorum."
+
+#. ses: sak1033_sak_0190  (Sakura)
+#: 桜ルート十日目-33.ks:297
+msgctxt "page3.0"
+msgid "Tonight."
+msgstr "Bu gece."
+
+#. ses: sak1033_sak_0200  (Sakura)
+#: 桜ルート十日目-33.ks:303
+msgctxt "page3.1"
+msgid "I squashed a bug."
+msgstr "Bir böceği ezdim."
+

@@ -1,0 +1,885 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-33.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-33.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十四日目-33.ks:15
+msgctxt "page0.0"
+msgid "[line3]The mountaintop is near."
+msgstr "[line3]Dağın zirvesi yakın."
+
+#: 凛ルート十四日目-33.ks:17
+msgctxt "page0.1"
+msgid "We’ll reach the back of the temple once we climb up this mountain."
+msgstr "Bu dağa tırmandığımızda tapınağın arkasına varacağız."
+
+#: 凛ルート十四日目-33.ks:18
+msgctxt "page0.2"
+msgid "I think there’s a big lake there."
+msgstr "Orada büyük bir göl olduğunu sanıyorum."
+
+#. ses: rin1433_rin_0000  (Rin)
+#: 凛ルート十四日目-33.ks:22
+msgctxt "page1.0"
+msgid "“I see it. We’re almost there…!”"
+msgstr "“Görüyorum. Neredeyse geldik…!”"
+
+#: 凛ルート十四日目-33.ks:25
+msgctxt "page1.1"
+msgid "Tohsaka pushes her way through the branches and runs up the hill."
+msgstr "Tohsaka dalları iterek yolunu açıp tepeye doğru koşuyor."
+
+#: 凛ルート十四日目-33.ks:26
+msgctxt "page1.2"
+msgid "I keep watch on our surroundings as I follow behind Tohsaka."
+msgstr "Tohsaka'nın ardından giderken etrafımızı gözetliyorum."
+
+#: 凛ルート十四日目-33.ks:28
+msgctxt "page1.3"
+msgid "And so…"
+msgstr "Ve sonra…"
+
+#: 凛ルート十四日目-33.ks:29
+msgctxt "page1.4"
+msgid "“It” greets us the instant we make our way from the hill onto level ground."
+msgstr "Tepeden düzlüğe çıktığımız anda “o” bizi karşılıyor."
+
+#. ses: rin1433_shi_0000  (Shirou)
+#: 凛ルート十四日目-33.ks:55
+msgctxt "page2.0"
+msgid "“[line11]What… is this?”"
+msgstr "“[line11]Bu… ne?”"
+
+#: 凛ルート十四日目-33.ks:57
+msgctxt "page2.1"
+msgid "A lump of meat is wriggling around."
+msgstr "Bir et yığını kıvranıyor."
+
+#: 凛ルート十四日目-33.ks:58
+msgctxt "page2.2"
+msgid "The thing in the middle of the lake spews out [if exp=sf.gmature]black blood[else]a rotten liquid like a black fountain,[endif] and shakes as if asking for help."
+msgstr "Gölün ortasındaki şey, [if exp=sf.gmature]siyah kan[else]kara bir fıskiye gibi çürümüş bir sıvı[endif] püskürtüyor ve yardım istermiş gibi sarsılıyor."
+
+#: 凛ルート十四日目-33.ks:61
+msgctxt "page2.3"
+msgid "How big is that thing?"
+msgstr "O şey ne kadar büyük?"
+
+#: 凛ルート十四日目-33.ks:62
+msgctxt "page2.4"
+msgid "Already as big as an island, the pile of flesh is slowly expanding."
+msgstr "Şimdiden bir ada kadar büyük olan et yığını yavaş yavaş genişliyor."
+
+#: 凛ルート十四日目-33.ks:63
+msgctxt "page2.5"
+msgid "The clear water is now dirty and sticky like coal tar."
+msgstr "Berrak su artık kömür katranı gibi kirli ve yapış yapış."
+
+#. ses: rin1433_shi_0010  (Shirou)
+#: 凛ルート十四日目-33.ks:66
+msgctxt "page2.6"
+msgid "“No way[line4]is that the Holy Grail?”"
+msgstr "“Olamaz[line4]bu Kutsal Kase mi?”"
+
+#: 凛ルート十四日目-33.ks:70
+msgctxt "page2.7"
+msgid "I avert my gaze, unable to stare directly at it."
+msgstr "Doğrudan bakamayıp bakışlarımı kaçırıyorum."
+
+#: 凛ルート十四日目-33.ks:71
+msgctxt "page2.8"
+msgid "The air on this mountain is that thing’s breath."
+msgstr "Bu dağdaki hava o şeyin nefesi."
+
+#: 凛ルート十四日目-33.ks:72
+msgctxt "page2.9"
+msgid "The infinitely flowing magical energy is making [if exp=sf.gmature]that lump of meat explode[else]it split open[endif], and the black blood is polluting the lake."
+msgstr "Sonsuzca akan büyü enerjisi [if exp=sf.gmature]o et yığınını patlatıyor[else]onu yarıp açıyor[endif] ve siyah kan gölü kirletiyor."
+
+#: 凛ルート十四日目-33.ks:73
+msgctxt "page2.10"
+msgid "The blood isn’t just colorless energy."
+msgstr "Kan sadece renksiz bir enerji değil."
+
+#: 凛ルート十四日目-33.ks:74
+msgctxt "page2.11"
+msgid "The black thing is a visible curse."
+msgstr "Siyah şey, görünür bir lanet."
+
+#. ses: rin1433_shi_0020  (Shirou)
+#: 凛ルート十四日目-33.ks:88
+msgctxt "page3.0"
+msgid "“Kuh[line4]!”"
+msgstr "“Kuh[line4]!”"
+
+#: 凛ルート十四日目-33.ks:89
+msgctxt "page3.1"
+msgid "Just looking at the black mud gives me chills."
+msgstr "Siyah çamura bakmak bile tüylerimi diken diken ediyor."
+
+#: 凛ルート十四日目-33.ks:90
+msgctxt "page3.2"
+msgid "The curse seeps into my brain through my eyes, ordering me to…"
+msgstr "Lanet gözlerimden beynime sızıp bana şunu emrediyor…"
+
+#: 凛ルート十四日目-33.ks:94
+msgctxt "page3.3"
+msgid "And that is all."
+msgstr "Ve hepsi bu."
+
+#. ses: rin1433_shi_0030  (Shirou)
+#: 凛ルート十四日目-33.ks:109
+msgctxt "page4.0"
+msgid "“[line4]What the… How can we[line3]”"
+msgstr "“[line4]Ne… Böyle bir şeyi nasıl[line3]”"
+
+#: 凛ルート十四日目-33.ks:111
+msgctxt "page4.1"
+msgid "Stop such a thing?"
+msgstr "Durdurabiliriz?"
+
+#: 凛ルート十四日目-33.ks:112
+msgctxt "page4.2"
+msgid "The distance is about thirty meters."
+msgstr "Mesafe yaklaşık otuz metre."
+
+#: 凛ルート十四日目-33.ks:113
+msgctxt "page4.3"
+msgid "The lake is shallow, and it’d be easy to walk in it."
+msgstr "Göl sığ ve içinde yürümek kolay olurdu."
+
+#: 凛ルート十四日目-33.ks:114
+msgctxt "page4.4"
+msgid "But[line3]it’s suicidal to go into that mud."
+msgstr "Ama[line3]o çamura girmek intihar olur."
+
+#: 凛ルート十四日目-33.ks:117
+msgctxt "page5.0"
+msgid "Just looking at the curse is almost enough to knock one unconscious."
+msgstr "Lanete bakmak bile insanı bayıltmaya yetecek gibi."
+
+#: 凛ルート十四日目-33.ks:118
+msgctxt "page5.1"
+msgid "I’ll weaken and sink into the mud if I walk a meter into it."
+msgstr "İçine bir metre yürürsem zayıflayıp çamura gömülürüm."
+
+#. ses: rin1433_rin_0010  (Rin)
+#: 凛ルート十四日目-33.ks:123
+msgctxt "page6.0"
+msgid "“[line3]That thing is about to explode."
+msgstr "“[line3]O şey patlamak üzere."
+
+#. ses: rin1433_rin_0020  (Rin)
+#: 凛ルート十四日目-33.ks:125
+msgctxt "page6.1"
+msgid "I don’t know if it was shaped like that from the start, but I bet the original vessel was too small. It can’t contain the thing in it and it’s about to break the vessel.”"
+msgstr "Baştan beri o şekilde miydi bilmiyorum ama bence asıl kap fazla küçüktü. İçindekini alamıyor ve kabı kırmak üzere.”"
+
+#. ses: rin1433_shi_0040  (Shirou)
+#: 凛ルート十四日目-33.ks:129
+msgctxt "page7.0"
+msgid "“‘Break the vessel’… You mean…”"
+msgstr "“‘Kabı kırmak’… Yani…”"
+
+#. ses: rin1433_rin_0030  (Rin)
+#: 凛ルート十四日目-33.ks:132
+msgctxt "page7.1"
+msgid "“If Shinji’s the Holy Grail, it would mean he would be destroyed. Can you see it? There’s something that’s shaped like a human in it, right? I think you’ll be able to see it.”"
+msgstr "“Shinji Kutsal Kaseyse, yok olacak demektir. Görebiliyor musun? İçinde insan biçiminde bir şey var, değil mi? Bence görebilirsin.”"
+
+#. ses: rin1433_shi_0050  (Shirou)
+#: 凛ルート十四日目-33.ks:136
+msgctxt "page8.0"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: 凛ルート十四日目-33.ks:138
+msgctxt "page8.1"
+msgid "I look where Tohsaka is looking."
+msgstr "Tohsaka'nın baktığı yere bakıyorum."
+
+#: 凛ルート十四日目-33.ks:139
+msgctxt "page8.2"
+msgid "Within the expanding pile of flesh…"
+msgstr "Genişleyen et yığınının içinde…"
+
+#: 凛ルート十四日目-33.ks:140
+msgctxt "page8.3"
+msgid "I certainly see something shaped like a human."
+msgstr "Gerçekten de insan biçiminde bir şey görüyorum."
+
+#: 凛ルート十四日目-33.ks:143
+msgctxt "page9.0"
+msgid "…He looks like he’s been crucified."
+msgstr "…Çarmıha gerilmiş gibi duruyor."
+
+#: 凛ルート十四日目-33.ks:144
+msgctxt "page9.1"
+msgid "His clothes have been torn off, leaving him naked. [if exp=sf.gmature]Visible against his skin, the blood vessels writhe like centipedes, connecting him[else]Hideous lines run across his skin, connecting his body[endif] to the meat."
+msgstr "Giysileri yırtılıp atılmış, çırılçıplak. [if exp=sf.gmature]Teninde görünen damarlar, kırkayaklar gibi kıvranıp onu[else]Teninde çirkin çizgiler uzanıp bedenini[endif] ete bağlıyor."
+
+#: 凛ルート十四日目-33.ks:145
+msgctxt "page9.2"
+msgid "…It looks bizarre, as if grapevines took a human form."
+msgstr "…Asma sarmaşıkları insan biçimi almış gibi, tuhaf görünüyor."
+
+#. ses: rin1433_shi_0060  (Shirou)
+#: 凛ルート十四日目-33.ks:149
+msgctxt "page10.0"
+msgid "“[line3]Shinji. I can’t see his face, but I’m sure of that physique[line3]”"
+msgstr "“[line3]Shinji. Yüzünü göremiyorum ama o cüsseden eminim[line3]”"
+
+#. ses: rin1433_rin_0040  (Rin)
+#: 凛ルート十四日目-33.ks:151
+msgctxt "page10.1"
+msgid "“I see. So, is he alive?”"
+msgstr "“Anlıyorum. Peki, yaşıyor mu?”"
+
+#: 凛ルート十四日目-33.ks:152
+msgctxt "page10.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-33.ks:155
+msgctxt "page11.0"
+msgid "…I can’t tell."
+msgstr "…Anlayamıyorum."
+
+#: 凛ルート十四日目-33.ks:156
+msgctxt "page11.1"
+msgid "He’s not dead. But I’m not optimistic enough to say that he’s alive in that condition."
+msgstr "Ölü değil. Ama o hâlde yaşıyor diyecek kadar iyimser değilim."
+
+#. ses: rin1433_shi_0070  (Shirou)
+#: 凛ルート十四日目-33.ks:159
+msgctxt "page11.2"
+msgid "“…He’s breathing. His body is…”"
+msgstr "“…Nefes alıyor. Vücudu…”"
+
+#: 凛ルート十四日目-33.ks:161
+msgctxt "page11.3"
+msgid "I can’t even say that he has human limbs in a way."
+msgstr "Bir bakıma insan uzuvları olduğunu bile söyleyemem."
+
+#. ses: rin1433_rin_0050  (Rin)
+#: 凛ルート十四日目-33.ks:166
+msgctxt "page12.0"
+msgid "“I thought so. The Holy Grail this time is in human form. So it means it’s operated using a person, right?"
+msgstr "“Tahmin etmiştim. Bu seferki Kutsal Kase insan biçiminde. Yani bir insan kullanılarak çalıştırılıyor, değil mi?"
+
+#. ses: rin1433_rin_0060  (Rin)
+#: 凛ルート十四日目-33.ks:168
+msgctxt "page12.1"
+msgid "I guess Shinji turned out that way because he’s incompatible, but the Holy Grail won’t function unless the host is alive.”"
+msgstr "Sanırım Shinji uyumsuz olduğu için öyle oldu ama konak yaşamazsa Kutsal Kase işlemez.”"
+
+#. ses: rin1433_shi_0080  (Shirou)
+#: 凛ルート十四日目-33.ks:172
+msgctxt "page13.0"
+msgid "“[line3]But that thing is about to explode. It’s going to destroy Shinji, right?”"
+msgstr "“[line3]Ama o şey patlamak üzere. Shinji'yi yok edecek, değil mi?”"
+
+#. ses: rin1433_rin_0070  (Rin)
+#: 凛ルート十四日目-33.ks:177
+msgctxt "page14.0"
+msgid "“That’s because it can’t be helped. …The Holy Grail will not exist anymore if that happens. That strange thing will flow out from a gate the Holy Grail opens.”"
+msgstr "“Çünkü elden bir şey gelmez. …Bu olursa Kutsal Kase artık var olmayacak. O tuhaf şey, Kutsal Kasenin açtığı bir kapıdan dışarı akacak.”"
+
+#. ses: rin1433_rin_0080  (Rin)
+#: 凛ルート十四日目-33.ks:182
+msgctxt "page15.0"
+msgid "“But we can still make it in time."
+msgstr "“Ama hâlâ yetişebiliriz."
+
+#. ses: rin1433_rin_0090  (Rin)
+#: 凛ルート十四日目-33.ks:184
+msgctxt "page15.1"
+msgid "The Holy Grail has been activated, but it’s not in its true form, nor is it broken."
+msgstr "Kutsal Kase etkinleştirildi ama gerçek hâlinde değil, kırılmış da değil."
+
+#. ses: rin1433_rin_0100  (Rin)
+#: 凛ルート十四日目-33.ks:186
+msgctxt "page15.2"
+msgid "That goldie just wants to open the gate."
+msgstr "O Altın Çocuk sadece kapıyı açmak istiyor."
+
+#. ses: rin1433_rin_0110  (Rin)
+#: 凛ルート十四日目-33.ks:188
+msgctxt "page15.3"
+msgid "His objective is to activate the Holy Grail and to destroy the vessel. If he does that[line4]”"
+msgstr "Amacı Kutsal Kaseyi etkinleştirip kabı yok etmek. Bunu başarırsa[line4]”"
+
+#. ses: rin1433_shi_0090  (Shirou)
+#: 凛ルート十四日目-33.ks:192
+msgctxt "page16.0"
+msgid "“That mysterious mud will flow out infinitely[line4]”"
+msgstr "“O gizemli çamur sonsuzca akacak[line4]”"
+
+#: 凛ルート十四日目-33.ks:196
+msgctxt "page17.0"
+msgid "[line4]There’s no time to think."
+msgstr "[line4]Düşünecek vakit yok."
+
+#: 凛ルート十四日目-33.ks:197
+msgctxt "page17.1"
+msgid "We have to pull Shinji out of that thing and stop the Holy Grail…!"
+msgstr "Shinji'yi o şeyin içinden çıkarıp Kutsal Kaseyi durdurmalıyız…!"
+
+#. ses: rin1433_shi_0100  (Shirou)
+#: 凛ルート十四日目-33.ks:201
+msgctxt "page18.0"
+msgid "“Tohsaka. Can you do something about that mud? It looks like we can walk on it if we freeze it.”"
+msgstr "“Tohsaka. O çamur için bir şey yapabilir misin? Dondurursak üzerinde yürüyebiliriz gibi görünüyor.”"
+
+#. ses: rin1433_rin_0120  (Rin)
+#: 凛ルート十四日目-33.ks:206
+msgctxt "page19.0"
+msgid "“That’s impossible. I can do it if it’s just water, but that thing is a curse made up of magical energy. Even a magus specialized in freezing would have a hard time freezing a magical energy that took physical form.”"
+msgstr "“İmkânsız. Sadece su olsaydı yapardım ama o şey büyü enerjisinden oluşan bir lanet. Dondurmada uzmanlaşmış bir büyücü bile fiziksel biçim almış bir büyü enerjisini dondurmakta zorlanır.”"
+
+#. ses: rin1433_shi_0110  (Shirou)
+#: 凛ルート十四日目-33.ks:210
+msgctxt "page20.0"
+msgid "“[line4]I see. Then…”"
+msgstr "“[line4]Anlıyorum. O zaman…”"
+
+#: 凛ルート十四日目-33.ks:212
+msgctxt "page20.1"
+msgid "I guess I’ll just have to pray and run through it."
+msgstr "Sanırım dua edip içinden koşmaktan başka çare yok."
+
+#: 凛ルート十四日目-33.ks:213
+msgctxt "page20.2"
+msgid "I’ll cross the lake before I get cursed and bring back Shinji."
+msgstr "Lanetlenmeden gölü geçip Shinji'yi geri getireceğim."
+
+#. ses: rin1433_rin_0130  (Rin)
+#: 凛ルート十四日目-33.ks:218
+msgctxt "page21.0"
+msgid "“Hey, are you going to go like that!? It’s impossible! It’ll swallow you!”"
+msgstr "“Hey, öyle mi gideceksin!? İmkânsız! Seni yutar!”"
+
+#. ses: rin1433_shi_0120  (Shirou)
+#: 凛ルート十四日目-33.ks:222
+msgctxt "page22.0"
+msgid "“You never know unless you try. We don’t have time. Saber should be fighting right now. We can’t hesitate here[line4]!?”"
+msgstr "“Denemeden bilemezsin. Vaktimiz yok. Saber şu an savaşıyor olmalı. Burada tereddüt edemeyiz[line4]!?”"
+
+#: 凛ルート十四日目-33.ks:225
+msgctxt "page22.1"
+msgid "I quickly turn, moving to protect Tohsaka."
+msgstr "Hızla dönüp Tohsaka'yı korumak için hamle yapıyorum."
+
+#. ses: rin1433_gil_0000  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:238
+msgctxt "page23.0"
+msgid "“This is surprising."
+msgstr "“Bu şaşırtıcı."
+
+#. ses: rin1433_gil_0010  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:240
+msgctxt "page23.1"
+msgid "I did not think I would see your face for the third time, you mongrel.”"
+msgstr "Seni üçüncü kez göreceğimi hiç düşünmemiştim, melez.”"
+
+#: 凛ルート十四日目-33.ks:245
+msgctxt "page24.0"
+msgid "A laugh."
+msgstr "Bir kahkaha."
+
+#: 凛ルート十四日目-33.ks:248
+msgctxt "page24.1"
+msgid "He appears here as if he knows of our plan."
+msgstr "Planımızı biliyormuş gibi tam burada beliriyor."
+
+#. ses: rin1433_rin_0140  (Rin)
+#: 凛ルート十四日目-33.ks:252
+msgctxt "page25.0"
+msgid "“Gilgamesh[line4]!? No way! Then who is Saber fighting…!?”"
+msgstr "“Gilgamesh[line4]!? Olamaz! O zaman Saber kiminle savaşıyor…!?”"
+
+#: 凛ルート十四日目-33.ks:256
+msgctxt "page26.0"
+msgid "It seems Saber is fighting someone from what Tohsaka is saying."
+msgstr "Tohsaka'nın söylediğine göre Saber birileriyle savaşıyor."
+
+#: 凛ルート十四日目-33.ks:257
+msgctxt "page26.1"
+msgid "But I can’t tell who she’s fighting, nor how she’s faring."
+msgstr "Ama kiminle savaştığını da nasıl durumda olduğunu da anlayamıyorum."
+
+#: 凛ルート十四日目-33.ks:261
+msgctxt "page27.0"
+msgid "No[line3]this isn’t the time to be thinking about such things."
+msgstr "Hayır[line3]şimdi böyle şeyler düşünmenin sırası değil."
+
+#: 凛ルート十四日目-33.ks:262
+msgctxt "page27.1"
+msgid "The one before us is the worst possible enemy."
+msgstr "Karşımızdaki, olabilecek en kötü düşman."
+
+#: 凛ルート十四日目-33.ks:263
+msgctxt "page27.2"
+msgid "He’s the strongest Servant, the one the three of us had planned to beat together."
+msgstr "En güçlü Hizmetkar, üçümüzün birlikte yenmeyi planladığı kişi."
+
+#: 凛ルート十四日目-33.ks:264
+msgctxt "page27.3"
+msgid "But only Tohsaka and I face him now."
+msgstr "Ama şimdi onunla yalnızca Tohsaka ve ben yüz yüzeyiz."
+
+#. ses: rin1433_gil_0020  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:268
+msgctxt "page28.0"
+msgid "“Oh, Saber is not here? …How dull. In that case, I guess I will settle for killing just the two of you.”"
+msgstr "“Ah, Saber burada değil mi? …Sıkıcı. Öyleyse sanırım yalnızca ikinizi öldürmekle yetineceğim.”"
+
+#: 凛ルート十四日目-33.ks:270
+msgctxt "page28.1"
+msgid "Coldness emanates from the sea of mud, and the man before me gives off a murderous intent."
+msgstr "Çamur denizinden bir soğukluk yayılıyor ve karşımdaki adam öldürme niyeti saçıyor."
+
+#: 凛ルート十四日目-33.ks:271
+msgctxt "page28.2"
+msgid "He already has the Noble Phantasms ready behind him."
+msgstr "Arkasında Asil İmgeleri çoktan hazır."
+
+#: 凛ルート十四日目-33.ks:272
+msgctxt "page28.3"
+msgid "I’ll be skewered the instant I carelessly take a step forward."
+msgstr "Dikkatsizce bir adım atarsam anında şişlenirim."
+
+#. ses: rin1433_gil_0030  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:276
+msgctxt "page29.0"
+msgid "“Hm[line3]no, that will be too boring."
+msgstr "“Hm[line3]hayır, bu fazla sıkıcı olur."
+
+#. ses: rin1433_gil_0040  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:278
+msgctxt "page29.1"
+msgid "I normally do not allow such a thing, but I shall make an exception for the two of you, just this once. You two are special guests. I shall give you two a brief grace period.”"
+msgstr "Normalde buna izin vermem ama ikiniz için, sadece bu seferlik, bir istisna yapacağım. İkiniz özel konuklarsınız. İkinize kısa bir mühlet vereceğim.”"
+
+#. ses: rin1433_shi_0130  (Shirou)
+#: 凛ルート十四日目-33.ks:282
+msgctxt "page30.0"
+msgid "“……Grace period?”"
+msgstr "“……Mühlet mi?”"
+
+#: 凛ルート十四日目-33.ks:283
+msgctxt "page30.1"
+msgid "I clench my fist as I glare at the enemy."
+msgstr "Yumruğumu sıkıp düşmana öfkeyle bakıyorum."
+
+#: 凛ルート十四日目-33.ks:284
+msgctxt "page30.2"
+msgid "[line3]My Magic Circuit is open."
+msgstr "[line3]Büyü Devrem açık."
+
+#: 凛ルート十四日目-33.ks:286
+msgctxt "page30.3"
+msgid "I manage to form 14 blueprints in my head."
+msgstr "Kafamda 14 plan oluşturmayı başarıyorum."
+
+#: 凛ルート十四日目-33.ks:287
+msgctxt "page30.4"
+msgid "I’ll reproduce his swords once he clicks his fingers."
+msgstr "Parmaklarını şıklatır şıklatmaz kılıçlarını yeniden yaratacağım."
+
+#: 凛ルート十四日目-33.ks:289
+msgctxt "page30.5"
+msgid "I should be able to let Tohsaka escape[line3]"
+msgstr "Tohsaka'nın kaçmasını sağlayabilmeliyim[line3]"
+
+#. ses: rin1433_gil_0050  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:299
+msgctxt "page31.0"
+msgid "“What, do I have to tell you?"
+msgstr "“Ne, bunu da mı söylemem gerek?"
+
+#. ses: rin1433_gil_0060  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:301
+msgctxt "page31.1"
+msgid "I am telling you two to stand there until the cocoon hatches. It would be too lonesome if I were the only one to witness it."
+msgstr "Koza çatlayana kadar orada durmanızı söylüyorum. Bunu yalnızca benim izlemem fazla yalnız olurdu."
+
+#. ses: rin1433_gil_0070  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:303
+msgctxt "page31.2"
+msgid "Seeing this through will give meaning to your lives.”"
+msgstr "Bunu sonuna kadar görmek, hayatlarınıza anlam katacak.”"
+
+#. ses: rin1433_shi_0140  (Shirou)
+#: 凛ルート十四日目-33.ks:306
+msgctxt "page31.3"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 凛ルート十四日目-33.ks:307
+msgctxt "page31.4"
+msgid "I can’t listen to him."
+msgstr "Onu dinleyemem."
+
+#: 凛ルート十四日目-33.ks:308
+msgctxt "page31.5"
+msgid "Our goal is to stop the Holy Grail."
+msgstr "Amacımız Kutsal Kaseyi durdurmak."
+
+#: 凛ルート十四日目-33.ks:309
+msgctxt "page31.6"
+msgid "If we can still make it, we have to get Shinji back[line4]!"
+msgstr "Hâlâ yetişebiliyorsak Shinji'yi geri almalıyız[line4]!"
+
+#. ses: rin1433_shi_0150  (Shirou)
+#: 凛ルート十四日目-33.ks:312
+msgctxt "page31.7"
+msgid "“I see. I’m sorry, but[line4]”"
+msgstr "“Anlıyorum. Üzgünüm ama[line4]”"
+
+#. ses: rin1433_rin_0150  (Rin)
+#: 凛ルート十四日目-33.ks:320
+msgctxt "page31.8"
+msgid "“I won’t do as you say. I’m going to go there and stop your Holy Grail right away.”"
+msgstr "“Dediğini yapmayacağım. Oraya gidip Kutsal Kaseni hemen durduracağım.”"
+
+#: 凛ルート十四日目-33.ks:322
+msgctxt "page31.9"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート十四日目-33.ks:323
+msgctxt "page31.10"
+msgid "Tohsaka glares at Gilgamesh from behind me."
+msgstr "Tohsaka arkamdan Gilgamesh'e öfkeyle bakıyor."
+
+#. ses: rin1433_gil_0080  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:330
+msgctxt "page31.11"
+msgid "“[line4]Oh?”"
+msgstr "“[line4]Oh?”"
+
+#: 凛ルート十四日目-33.ks:332
+msgctxt "page31.12"
+msgid "He grins."
+msgstr "Sırıtıyor."
+
+#: 凛ルート十四日目-33.ks:333
+msgctxt "page31.13"
+msgid "He smiles like that when he decides to kill the one in front of him."
+msgstr "Karşısındakini öldürmeye karar verdiğinde böyle gülümser."
+
+#. ses: rin1433_shi_0160  (Shirou)
+#: 凛ルート十四日目-33.ks:340
+msgctxt "page31.14"
+msgid "“H-Hold on, Tohsaka. That’s[line4]!”"
+msgstr "“B-Bekle, Tohsaka. Bu[line4]!”"
+
+#. ses: rin1433_rin_0160  (Rin)
+#: 凛ルート十四日目-33.ks:346
+msgctxt "page31.15"
+msgid "“Can you stop him here, Shirou?"
+msgstr "“Onu burada durdurabilir misin, Shirou?"
+
+#. ses: rin1433_rin_0170  (Rin)
+#: 凛ルート十四日目-33.ks:348
+msgctxt "page31.16"
+msgid "…I know it’s unreasonable, but please hold on until Saber makes it here. I’m going to go pull Shinji out.”"
+msgstr "…Mantıksız olduğunu biliyorum ama Saber buraya gelene kadar dayan lütfen. Ben gidip Shinji'yi çıkaracağım.”"
+
+#. ses: rin1433_shi_0170  (Shirou)
+#: 凛ルート十四日目-33.ks:351
+msgctxt "page31.17"
+msgid "“What[line4]pull Shinji out?”"
+msgstr "“Ne[line4]Shinji'yi çıkaracak mısın?”"
+
+#. ses: rin1433_rin_0180  (Rin)
+#: 凛ルート十四日目-33.ks:357
+msgctxt "page31.18"
+msgid "“I know. He’s still Sakura’s brother, and I can’t just let him die in front of me. …And you believe in saving anyone that can be saved, right?”"
+msgstr "“Biliyorum. Sonuçta hâlâ Sakura'nın ağabeyi ve gözümün önünde ölmesine izin veremem. …Ve sen de kurtarılabilecek herkesi kurtarmaya inanıyorsun, değil mi?”"
+
+#: 凛ルート十四日目-33.ks:365
+msgctxt "page31.19"
+msgid "Tohsaka runs to the black lake."
+msgstr "Tohsaka siyah göle koşuyor."
+
+#: 凛ルート十四日目-33.ks:366
+msgctxt "page31.20"
+msgid "Is she going to go into that mud[line3]!?"
+msgstr "O çamura mı girecek[line3]!?"
+
+#. ses: rin1433_gil_0090  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:374
+msgctxt "page31.21"
+msgid "“Kuh[line4]haha, hahahahahahaha!!!!"
+msgstr "“Kuh[line4]haha, hahahahahahaha!!!!"
+
+#. ses: rin1433_gil_0100  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:376
+msgctxt "page31.22"
+msgid "How ridiculous! Are you trying to make me die of laughter!?”"
+msgstr "Ne saçma! Beni gülmekten öldürmeye mi çalışıyorsun!?”"
+
+#: 凛ルート十四日目-33.ks:378
+msgctxt "page31.23"
+msgid "He laughs, as if to look down at Tohsaka’s determination."
+msgstr "Tohsaka'nın kararlılığını küçümsercesine gülüyor."
+
+#. ses: rin1433_shi_0180  (Shirou)
+#: 凛ルート十四日目-33.ks:381
+msgctxt "page31.24"
+msgid "“What’s so funny…!?”"
+msgstr "“Neye gülüyorsun…!?”"
+
+#. ses: rin1433_gil_0110  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:387
+msgctxt "page31.25"
+msgid "“Oh, is it not comical for you, mongrel?"
+msgstr "“Oh, sana komik gelmiyor mu, melez?"
+
+#. ses: rin1433_gil_0120  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:389
+msgctxt "page31.26"
+msgid "Go through that curse? Do you think that a mere human can go through what even a Servant cannot bear!?”"
+msgstr "O lanetin içinden geçmek mi? Bir Hizmetkarın bile dayanamadığına sıradan bir insanın dayanabileceğini mi sanıyorsun!?”"
+
+#. ses: rin1433_rin_0190  (Rin)
+#: 凛ルート十四日目-33.ks:398
+msgctxt "page31.27"
+msgid "“[line3]Heh, don’t take me too lightly. I’m not so weak as to be tainted by this curse."
+msgstr "“[line3]Heh, beni hafife alma. Bu lanetle lekelenecek kadar zayıf değilim."
+
+#. ses: rin1433_rin_0200  (Rin)
+#: 凛ルート十四日目-33.ks:400
+msgctxt "page31.28"
+msgid "And I’m not a half-spirit like you guys. I’m fully human, so I won’t let that curse drown me…!”"
+msgstr "Üstelik ben sizin gibi yarı ruh değilim. Tamamen insanım, bu yüzden o lanet beni boğamaz…!”"
+
+#: 凛ルート十四日目-33.ks:406
+msgctxt "page31.29"
+msgid "It’s an obvious bluff, but I’m sure that Tohsaka will make it across."
+msgstr "Bariz bir blöf ama Tohsaka'nın karşıya geçeceğinden eminim."
+
+#: 凛ルート十四日目-33.ks:407
+msgctxt "page31.30"
+msgid "As she says, Tohsaka Rin isn’t so weak as to lose to that curse."
+msgstr "Dediği gibi, Tohsaka Rin o laneti yenilemeyecek kadar zayıf değil."
+
+#. ses: rin1433_gil_0130  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:414
+msgctxt "page31.31"
+msgid "“I see. Then do as you wish."
+msgstr "“Anlıyorum. O hâlde istediğini yap."
+
+#. ses: rin1433_gil_0140  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:416
+msgctxt "page31.32"
+msgid "[line3]But I will not allow such a thing.”"
+msgstr "[line3]Ama buna izin vermeyeceğim.”"
+
+#. ses: rin1433_shi_0190  (Shirou)
+#: 凛ルート十四日目-33.ks:419
+msgctxt "page31.33"
+msgid "“[line4]Trace-”"
+msgstr "“[line4]İz-”"
+
+#: 凛ルート十四日目-33.ks:427
+msgctxt "page31.34"
+msgid "A sword shoots forward."
+msgstr "Bir kılıç ileri fırlıyor."
+
+#: 凛ルート十四日目-33.ks:428
+msgctxt "page31.35"
+msgid "The sword flies through the air to pierce Tohsaka’s defenseless back[line4]"
+msgstr "Kılıç havada uçarak Tohsaka'nın savunmasız sırtını delmek üzere[line4]"
+
+#. ses: rin1433_shi_0200  (Shirou)
+#: 凛ルート十四日目-33.ks:446
+msgctxt "page32.0"
+msgid "“[line4]Off…!”"
+msgstr "“[line4]Bitti…!”"
+
+#: 凛ルート十四日目-33.ks:451
+msgctxt "page32.1"
+msgid "And it is slashed down by Kanshou."
+msgstr "Ve Kanshou tarafından kesilip düşürülüyor."
+
+#. ses: rin1433_shi_0210  (Shirou)
+#: 凛ルート十四日目-33.ks:455
+msgctxt "page32.2"
+msgid "“Hah, ha[line4]!”"
+msgstr "“Hah, ha[line4]!”"
+
+#: 凛ルート十四日目-33.ks:457
+msgctxt "page32.3"
+msgid "I breathe hard."
+msgstr "Güçlükle soluyorum."
+
+#: 凛ルート十四日目-33.ks:458
+msgctxt "page32.4"
+msgid "I made it[line3]even though I was prepared, this is the fastest projection I have ever done."
+msgstr "Başardım[line3]hazırlıklı olmama rağmen, bu şimdiye kadarki en hızlı yansıtmam."
+
+#: 凛ルート十四日目-33.ks:459
+msgctxt "page32.5"
+msgid "It’s probably thanks to Tohsaka’s magical energy."
+msgstr "Muhtemelen Tohsaka'nın büyü enerjisi sayesinde."
+
+#: 凛ルート十四日目-33.ks:460
+msgctxt "page32.6"
+msgid "With this, I might be able to[line4]"
+msgstr "Bununla belki de[line4]"
+
+#. ses: rin1433_gil_0150  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:467
+msgctxt "page32.7"
+msgid "“[line4]You.”"
+msgstr "“[line4]Sen.”"
+
+#: 凛ルート十四日目-33.ks:469
+msgctxt "page32.8"
+msgid "Murderous rage fills his red eyes."
+msgstr "Kırmızı gözleri öldürücü bir öfkeyle doluyor."
+
+#: 凛ルート十四日目-33.ks:470
+msgctxt "page32.9"
+msgid "…The projection made him serious."
+msgstr "…Yansıtma onu ciddileştirdi."
+
+#: 凛ルート十四日目-33.ks:471
+msgctxt "page32.10"
+msgid "The Noble Phantasms behind his back increase in number."
+msgstr "Arkasındaki Asil İmgelerin sayısı artıyor."
+
+#. ses: rin1433_rin_0210  (Rin)
+#: 凛ルート十四日目-33.ks:474
+msgctxt "page32.11"
+msgid "“[line4]Shirou.”"
+msgstr "“[line4]Shirou.”"
+
+#: 凛ルート十四日目-33.ks:475
+msgctxt "page32.12"
+msgid "I hear Tohsaka’s worried voice."
+msgstr "Tohsaka'nın endişeli sesini duyuyorum."
+
+#: 凛ルート十四日目-33.ks:476
+msgctxt "page32.13"
+msgid "I don’t turn around, but stare at my enemy with Kanshou in hand."
+msgstr "Dönüp bakmıyorum, elimde Kanshou ile düşmanıma bakıyorum."
+
+#. ses: rin1433_shi_0220  (Shirou)
+#: 凛ルート十四日目-33.ks:479
+msgctxt "page32.14"
+msgid "“Tohsaka. I’m leaving Shinji up to you.”"
+msgstr "“Tohsaka. Shinji'yi sana bırakıyorum.”"
+
+#: 凛ルート十四日目-33.ks:481
+msgctxt "page32.15"
+msgid "That’s all I say."
+msgstr "Tek söylediğim bu."
+
+#. ses: rin1433_rin_0220  (Rin)
+#: 凛ルート十四日目-33.ks:484
+msgctxt "page32.16"
+msgid "“[line3]All right. I’ll bring him back right away!”"
+msgstr "“[line3]Tamam. Hemen geri getireceğim!”"
+
+#: 凛ルート十四日目-33.ks:487
+msgctxt "page32.17"
+msgid "I hear a splashing sound."
+msgstr "Bir şapırtı sesi duyuyorum."
+
+#: 凛ルート十四日目-33.ks:488
+msgctxt "page32.18"
+msgid "Tohsaka goes into that mud without any hesitation."
+msgstr "Tohsaka hiç tereddüt etmeden o çamura giriyor."
+
+#. ses: rin1433_shi_0230  (Shirou)
+#: 凛ルート十四日目-33.ks:491
+msgctxt "page32.19"
+msgid "“[line8]Phew.”"
+msgstr "“[line8]Ouf.”"
+
+#: 凛ルート十四日目-33.ks:493
+msgctxt "page32.20"
+msgid "Then I’ll protect her."
+msgstr "O hâlde onu ben koruyacağım."
+
+#: 凛ルート十四日目-33.ks:494
+msgctxt "page32.21"
+msgid "I won’t allow a single Noble Phantasm to get past me."
+msgstr "Tek bir Asil İmgenin bile yanımdan geçmesine izin vermeyeceğim."
+
+#. ses: rin1433_shi_0231  (Shirou)
+#: 凛ルート十四日目-33.ks:497
+msgctxt "page32.22"
+msgid "“I’m your opponent. Beat me if you want to attack Tohsaka.”"
+msgstr "“Rakibin benim. Tohsaka'ya saldırmak istiyorsan önce beni yen.”"
+
+#: 凛ルート十四日目-33.ks:499
+msgctxt "page32.23"
+msgid "I take a step forward."
+msgstr "Bir adım öne çıkıyorum."
+
+#: 凛ルート十四日目-33.ks:500
+msgctxt "page32.24"
+msgid "That must have gotten on his nerves."
+msgstr "Bu sinirine dokunmuş olmalı."
+
+#: 凛ルート十四日目-33.ks:501
+msgctxt "page32.25"
+msgid "The golden Servant takes his eyes off Tohsaka and looks at me."
+msgstr "Altın Hizmetkar gözlerini Tohsaka'dan ayırıp bana bakıyor."
+
+#. ses: rin1433_gil_0170  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:509
+msgctxt "page32.26"
+msgid "“[line3]Ha, that girl will die anyway."
+msgstr "“[line3]Ha, o kız nasılsa ölecek."
+
+#. ses: rin1433_gil_0180  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:511
+msgctxt "page32.27"
+msgid "It was out of compassion that I tried to kill her[line3]”"
+msgstr "Onu öldürmeye çalışmam merhametten dolayıydı[line3]”"
+
+#: 凛ルート十四日目-33.ks:519
+msgctxt "page32.28"
+msgid "The Noble Phantasms point at me."
+msgstr "Asil İmgeler bana yöneliyor."
+
+#: 凛ルート十四日目-33.ks:520
+msgctxt "page32.29"
+msgid "He lets out a sharp murderous intent."
+msgstr "Keskin bir öldürme niyeti saçıyor."
+
+#. ses: rin1433_gil_0190  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:531
+msgctxt "page32.30"
+msgid "“But it seems I need to teach you a lesson before that."
+msgstr "“Ama görünüşe göre ondan önce sana bir ders vermem gerekiyor."
+
+#. ses: rin1433_gil_0200  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:533
+msgctxt "page32.31"
+msgid "[line3]You miserable fraud."
+msgstr "[line3]Seni sefil sahtekâr."
+
+#. ses: rin1433_gil_0210  (Gilgamesh)
+#: 凛ルート十四日目-33.ks:535
+msgctxt "page32.32"
+msgid "I shall teach you the difference between the fake and the real[line4]!”"
+msgstr "Sahte ile gerçek arasındaki farkı sana öğreteceğim[line4]!”"
+
+#: 凛ルート十四日目-33.ks:538
+msgctxt "page32.33"
+msgid "He releases his treasures unsparingly."
+msgstr "Hazinelerini esirgemeden serbest bırakıyor."
+

@@ -1,0 +1,802 @@
+# Fate/stay night Realta Nua - 桜ルート十四日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十四日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十四日目-00.ks:16
+msgctxt "page0.0"
+msgid "I wake up at the same time as usual."
+msgstr "Her zamanki saatte uyanıyorum."
+
+#: 桜ルート十四日目-00.ks:17
+msgctxt "page0.1"
+msgid "It’s before six o’clock."
+msgstr "Saat altıdan önce."
+
+#: 桜ルート十四日目-00.ks:18
+msgctxt "page0.2"
+msgid "The day is dawning, and the sky is filled with gray clouds again."
+msgstr "Gün ağarıyor ve gökyüzü yine gri bulutlarla dolu."
+
+#: 桜ルート十四日目-00.ks:24
+msgctxt "page1.0"
+msgid "I don’t feel any pain from my left arm."
+msgstr "Sol kolumdan hiçbir ağrı hissetmiyorum."
+
+#: 桜ルート十四日目-00.ks:30
+msgctxt "page2.0"
+msgid "There’s no one in the living room."
+msgstr "Oturma odasında kimse yok."
+
+#: 桜ルート十四日目-00.ks:31
+msgctxt "page2.1"
+msgid "I should make breakfast before Tohsaka wakes up."
+msgstr "Tohsaka uyanmadan kahvaltıyı hazırlamalıyım."
+
+#: 桜ルート十四日目-00.ks:41
+msgctxt "page3.0"
+msgid "The news is on."
+msgstr "Haberler açık."
+
+#: 桜ルート十四日目-00.ks:42
+msgctxt "page3.1"
+msgid "It’s becoming my daily routine to check the news in the morning."
+msgstr "Sabahları haberlere bakmak günlük rutinim olmaya başladı."
+
+#. ses: sak1400_rin_0000  (Rin)
+#: 桜ルート十四日目-00.ks:47
+msgctxt "page4.0"
+msgid "“There aren’t any big stories. I guess it didn’t appear last night.”"
+msgstr "“Büyük bir haber yok. Sanırım dün gece ortaya çıkmadı.”"
+
+#: 桜ルート十四日目-00.ks:48
+msgctxt "page4.1"
+msgid "She must mean the black shadow."
+msgstr "Kara gölgeyi kastediyor olmalı."
+
+#. ses: sak1400_shi_0000  (Shirou)
+#: 桜ルート十四日目-00.ks:50
+msgctxt "page4.2"
+msgid "“[line3]Yeah. I guess it doesn’t come out every day.”"
+msgstr "“[line3]Evet. Sanırım her gün çıkmıyor.”"
+
+#: 桜ルート十四日目-00.ks:51
+msgctxt "page4.3"
+msgid "I answer, careful not to let my relief show."
+msgstr "Rahatlamamı belli etmemeye dikkat ederek cevap veriyorum."
+
+#. ses: sak1400_rin_0010  (Rin)
+#: 桜ルート十四日目-00.ks:60
+msgctxt "page5.0"
+msgid "“Yeah. I wouldn’t be able to bear hundreds of people getting hurt two days in a row.”"
+msgstr "“Evet. Arka arkaya iki gün yüzlerce kişinin yaralanmasına dayanamazdım.”"
+
+#: 桜ルート十四日目-00.ks:64
+msgctxt "page6.0"
+msgid "It’s past seven."
+msgstr "Yediyi geçti."
+
+#: 桜ルート十四日目-00.ks:65
+msgctxt "page6.1"
+msgid "Tohsaka and I are the only ones in the living room."
+msgstr "Oturma odasında yalnızca Tohsaka ve ben varız."
+
+#: 桜ルート十四日目-00.ks:66
+msgctxt "page6.2"
+msgid "Sakura and Illya are both sleeping."
+msgstr "Sakura ve Illya ikisi de uyuyor."
+
+#: 桜ルート十四日目-00.ks:67
+msgctxt "page6.3"
+msgid "I wanted Illya to wake up and come, but Tohsaka told me that she’s tired and I should let her rest."
+msgstr "Illya'nın uyanıp gelmesini istemiştim ama Tohsaka yorgun olduğunu, dinlenmesine izin vermem gerektiğini söyledi."
+
+#. ses: sak1400_rin_0020  (Rin)
+#: 桜ルート十四日目-00.ks:72
+msgctxt "page7.0"
+msgid "“[line4]So you should rest too, in preparation for tonight.”"
+msgstr "“[line4]O yüzden sen de bu geceye hazırlık olarak dinlenmelisin.”"
+
+#: 桜ルート十四日目-00.ks:73
+msgctxt "page7.1"
+msgid "Tohsaka says this out of the blue."
+msgstr "Tohsaka bunu birdenbire söylüyor."
+
+#. ses: sak1400_shi_0010  (Shirou)
+#: 桜ルート十四日目-00.ks:75
+msgctxt "page7.2"
+msgid "“…Why?”"
+msgstr "“…Neden?”"
+
+#. ses: sak1400_rin_0030  (Rin)
+#: 桜ルート十四日目-00.ks:80
+msgctxt "page8.0"
+msgid "“It’s the creation of our secret weapon. We’ll complete the framework today, so we’ll do the projection tonight."
+msgstr "“Gizli silahımızı yaratacağız. Bugün çerçeveyi tamamlayacağız, o yüzden yansıtmayı bu gece yapacağız."
+
+#. ses: sak1400_rin_0040  (Rin)
+#: 桜ルート十四日目-00.ks:82
+msgctxt "page8.1"
+msgid "We’ll go settle our match with Zouken as soon as we succeed. We can’t allow any more victims. No matter what that shadow may be, the Holy Grail War will end once we defeat Zouken. The mysterious shadow should disappear then.”"
+msgstr "Başarır başarmaz Zouken'le hesaplaşmaya gideceğiz. Daha fazla kurban veremeyiz. O gölge her ne olursa olsun, Zouken'i yenince Kutsal Kase Savaşı sona erecek. Gizemli gölge de o zaman kaybolmalı.”"
+
+#. ses: sak1400_shi_0020  (Shirou)
+#: 桜ルート十四日目-00.ks:86
+msgctxt "page9.0"
+msgid "“[line4]Tohsaka. You really think the shadow will disappear once the war is over?”"
+msgstr "“[line4]Tohsaka. Savaş bitince gölgenin gerçekten kaybolacağını mı düşünüyorsun?”"
+
+#. ses: sak1400_rin_0050  (Rin)
+#: 桜ルート十四日目-00.ks:94
+msgctxt "page10.0"
+msgid "“It will. Whatever it is, I’m sure it appeared because of the Holy Grail."
+msgstr "“Kaybolacak. Her neyse, eminim Kutsal Kase yüzünden ortaya çıktı."
+
+#. ses: sak1400_rin_0060  (Rin)
+#: 桜ルート十四日目-00.ks:96
+msgctxt "page10.1"
+msgid "I don’t know if it wants the Holy Grail, or if the Holy Grail summoned it. But either way, it’s here because of the Holy Grail, so it’ll disappear once the Holy Grail is gone."
+msgstr "Kutsal Kaseyi mi istiyor yoksa Kutsal Kase onu mu çağırdı bilmiyorum. Ama ne olursa olsun Kutsal Kase yüzünden burada, o yüzden Kutsal Kase gidince kaybolacak."
+
+#. ses: sak1400_rin_0070  (Rin)
+#: 桜ルート十四日目-00.ks:99
+msgctxt "page10.2"
+msgid "In short, the shadow will disappear once the war ends."
+msgstr "Kısacası savaş bitince gölge kaybolacak."
+
+#. ses: sak1400_rin_0080  (Rin)
+#: 桜ルート十四日目-00.ks:102
+msgctxt "page10.3"
+msgid "That will happen when the time limit expires, when only one Master remains, or[line3]when the Holy Grail’s vessel dies.”"
+msgstr "Bu, süre dolunca, yalnızca bir Efendi kalınca ya da[line3]Kutsal Kasenin kabı ölünce olacak.”"
+
+#. ses: sak1400_shi_0030  (Shirou)
+#: 桜ルート十四日目-00.ks:107
+msgctxt "page11.0"
+msgid "“Tohsaka, you[line5]”"
+msgstr "“Tohsaka, sen[line5]”"
+
+#: 桜ルート十四日目-00.ks:108
+msgctxt "page11.1"
+msgid "…Already…"
+msgstr "…Zaten…"
+
+#: 桜ルート十四日目-00.ks:109
+msgctxt "page11.2"
+msgid "Knew what that shadow is?"
+msgstr "O gölgenin ne olduğunu biliyor muydu?"
+
+#. ses: sak1400_rin_0090  (Rin)
+#: 桜ルート十四日目-00.ks:118
+msgctxt "page12.0"
+msgid "“I’m just guessing."
+msgstr "“Sadece tahmin ediyorum."
+
+#. ses: sak1400_rin_0100  (Rin)
+#: 桜ルート十四日目-00.ks:120
+msgctxt "page12.1"
+msgid "It might not disappear even if we defeat Zouken."
+msgstr "Zouken'i yensek bile kaybolmayabilir."
+
+#. ses: sak1400_rin_0110  (Rin)
+#: 桜ルート十四日目-00.ks:122
+msgctxt "page12.2"
+msgid "It might not disappear even when the war ends."
+msgstr "Savaş bitince bile kaybolmayabilir."
+
+#. ses: sak1400_rin_0120  (Rin)
+#: 桜ルート十四日目-00.ks:124
+msgctxt "page12.3"
+msgid "So I’m going to take the surest method. We can’t rely on uncertainties like obtaining the Holy Grail ourselves. We have to take down both Zouken and the shadow with our own powers.”"
+msgstr "O yüzden en kesin yöntemi izleyeceğim. Kutsal Kaseyi kendimiz elde etmek gibi belirsizliklere güvenemeyiz. Hem Zouken'i hem de gölgeyi kendi güçlerimizle indirmeliyiz.”"
+
+#: 桜ルート十四日目-00.ks:128
+msgctxt "page13.0"
+msgid "Tohsaka gets up."
+msgstr "Tohsaka kalkıyor."
+
+#: 桜ルート十四日目-00.ks:129
+msgctxt "page13.1"
+msgid "I don’t know why, but she takes the water jug and pajamas I prepared for Sakura."
+msgstr "Nedenini bilmiyorum ama Sakura için hazırladığım su sürahisini ve pijamaları alıyor."
+
+#. ses: sak1400_shi_0040  (Shirou)
+#: 桜ルート十四日目-00.ks:133
+msgctxt "page14.0"
+msgid "“Hey, what are you doing?”"
+msgstr "“Hey, ne yapıyorsun?”"
+
+#. ses: sak1400_rin_0130  (Rin)
+#: 桜ルート十四日目-00.ks:136
+msgctxt "page14.1"
+msgid "“I’ll go see how Sakura’s doing. Her room is next to mine, so I’m in a better position to look after her.”"
+msgstr "“Sakura'nın nasıl olduğuna bakacağım. Odası benimkinin yanında, ona bakmak için daha uygun yerdeyim.”"
+
+#. ses: sak1400_shi_0050  (Shirou)
+#: 桜ルート十四日目-00.ks:138
+msgctxt "page14.2"
+msgid "“Hey[line4]no, I’ll take care of Sakura.”"
+msgstr "“Hey[line4]hayır, Sakura'ya ben bakarım.”"
+
+#. ses: sak1400_rin_0140  (Rin)
+#: 桜ルート十四日目-00.ks:143
+msgctxt "page15.0"
+msgid "“Don’t be stupid. You didn’t get any sleep last night, did you? Can’t you tell that you’ll be a liability in your condition?”"
+msgstr "“Saçmalama. Dün gece hiç uyumadın, değil mi? Bu halinle başımıza bela olacağını anlamıyor musun?”"
+
+#: 桜ルート十四日目-00.ks:144
+msgctxt "page15.1"
+msgid "…?"
+msgstr "…?"
+
+#: 桜ルート十四日目-00.ks:145
+msgctxt "page15.2"
+msgid "I didn’t get any sleep?"
+msgstr "Hiç uyumadım mı?"
+
+#. ses: sak1400_shi_0060  (Shirou)
+#: 桜ルート十四日目-00.ks:149
+msgctxt "page16.0"
+msgid "“Don’t be stupid. I slept last night.”"
+msgstr "“Saçmalama. Dün gece uyudum.”"
+
+#. ses: sak1400_rin_0150  (Rin)
+#: 桜ルート十四日目-00.ks:152
+msgctxt "page16.1"
+msgid "“I don’t believe this. You’re so tired that you don’t even notice it?"
+msgstr "“İnanamıyorum. O kadar yorgunsun ki fark bile etmiyorsun?"
+
+#. ses: sak1400_rin_0160  (Rin)
+#: 桜ルート十四日目-00.ks:154
+msgctxt "page16.2"
+msgid "…Geez, go look at the mirror if you think I’m lying. If you went to nurse Sakura with dark circles around your eyes and looking pale, it’d just make her worried.”"
+msgstr "…Tüh, yalan söylediğimi düşünüyorsan aynaya bak. Gözlerinin altı mor, yüzün solgun halde Sakura'ya bakmaya gidersen onu sadece endişelendirirsin.”"
+
+#. ses: sak1400_shi_0070  (Shirou)
+#: 桜ルート十四日目-00.ks:156
+msgctxt "page16.3"
+msgid "“What[line4]are you serious?”"
+msgstr "“Ne[line4]ciddi misin?”"
+
+#. ses: sak1400_rin_0170  (Rin)
+#: 桜ルート十四日目-00.ks:161
+msgctxt "page17.0"
+msgid "“Why would I lie? Geez, just go to your room and rest. I’ll go get you in the afternoon."
+msgstr "“Neden yalan söyleyeyim? Tüh, odana git ve dinlen. Öğleden sonra seni almaya gelirim."
+
+#. ses: sak1400_rin_0180  (Rin)
+#: 桜ルート十四日目-00.ks:164
+msgctxt "page17.1"
+msgid "Oh, and if you can’t go to sleep, I can help you. If you don’t mind me copying Rider, I can put you under for about a day.”"
+msgstr "Ha, bir de uyuyamıyorsan sana yardım edebilirim. Rider'ı kopyalamama aldırmazsan seni yaklaşık bir gün uyutabilirim.”"
+
+#: 桜ルート十四日目-00.ks:167
+msgctxt "page18.0"
+msgid "Copying Rider means copying her mystic eyes. But as far as I know, Tohsaka doesn’t have mystic eyes."
+msgstr "Rider'ı kopyalamak onun mistik gözlerini kopyalamak demek. Ama bildiğim kadarıyla Tohsaka'nın mistik gözleri yok."
+
+#: 桜ルート十四日目-00.ks:168
+msgctxt "page18.1"
+msgid "In short, she’s…"
+msgstr "Kısacası o…"
+
+#. ses: sak1400_shi_0080  (Shirou)
+#: 桜ルート十四日目-00.ks:172
+msgctxt "page19.0"
+msgid "“Are you telling me to be your guinea pig?”"
+msgstr "“Deney faresi olmamı mı söylüyorsun?”"
+
+#. ses: sak1400_rin_0190  (Rin)
+#: 桜ルート十四日目-00.ks:175
+msgctxt "page19.1"
+msgid "“Exactly. I wasn’t interested before, but mystic eyes might not be that bad. I can’t do anything on that scale, but I might be able to do something like sleep suggestion.”"
+msgstr "“Aynen. Daha önce ilgilenmiyordum ama mistik gözler o kadar da kötü olmayabilir. O ölçekte bir şey yapamam ama uyku telkini gibi bir şey yapabilirim belki.”"
+
+#. ses: sak1400_shi_0090  (Shirou)
+#: 桜ルート十四日目-00.ks:179
+msgctxt "page20.0"
+msgid "“[line4]Don’t lie. What was that about them not being bad?"
+msgstr "“[line4]Yalan söyleme. Kötü olmayabilir de ne demek?"
+
+#. ses: sak1400_shi_0100  (Shirou)
+#: 桜ルート十四日目-00.ks:181
+msgctxt "page20.1"
+msgid "You just don’t want to stay defeated, so you want to learn it too, right?”"
+msgstr "Sadece yenik kalmak istemiyorsun, o yüzden sen de öğrenmek istiyorsun, değil mi?”"
+
+#. ses: sak1400_rin_0200  (Rin)
+#: 桜ルート十四日目-00.ks:186
+msgctxt "page21.0"
+msgid "“J-Just be quiet! So, what about it?"
+msgstr "“S-Sus! Eee, ne diyorsun?"
+
+#. ses: sak1400_rin_0210  (Rin)
+#: 桜ルート十四日目-00.ks:188
+msgctxt "page21.1"
+msgid "Do you want to try it or not?”"
+msgstr "Denemek istiyor musun, istemiyor musun?”"
+
+#. ses: sak1400_shi_0110  (Shirou)
+#: 桜ルート十四日目-00.ks:191
+msgctxt "page21.2"
+msgid "“No, you idiot! I’m having nothing to do with such a dangerous experiment. First of all, if I sleep for a day, I can’t wake up until tomorrow morning.”"
+msgstr "“Hayır, aptal! Böyle tehlikeli bir deneyle işim olmaz. Hem bir gün uyursam yarın sabaha kadar uyanamam.”"
+
+#. ses: sak1400_rin_0220  (Rin)
+#: 桜ルート十四日目-00.ks:196
+msgctxt "page22.0"
+msgid "“Oh, right. It’ll be paralysis instead of sleep if it works too well. I think it’ll work well on you since you’re simple-minded.”"
+msgstr "“Ah, doğru. Fazla iyi işlerse uyku yerine felç olur. Basit düşünceli olduğun için sende iyi işleyeceğini düşünüyorum.”"
+
+#: 桜ルート十四日目-00.ks:197
+msgctxt "page22.1"
+msgid "Tohsaka seems to be convinced."
+msgstr "Tohsaka ikna olmuş gibi."
+
+#: 桜ルート十四日目-00.ks:198
+msgctxt "page22.2"
+msgid "I want to object, but I stay quiet since she might test it on me if I do object."
+msgstr "İtiraz etmek istiyorum ama itiraz edersem beni test edebileceği için susuyorum."
+
+#. ses: sak1400_shi_0120  (Shirou)
+#: 桜ルート十四日目-00.ks:202
+msgctxt "page23.0"
+msgid "“Well, I’m not that sensitive, so I can sleep if I want. You don’t have to worry about me.”"
+msgstr "“Ben o kadar hassas değilim, istersem uyuyabilirim. Benim için endişelenmene gerek yok.”"
+
+#. ses: sak1400_rin_0230  (Rin)
+#: 桜ルート十四日目-00.ks:205
+msgctxt "page23.1"
+msgid "“Really? Then can you rest in your room and let me handle Sakura’s care?”"
+msgstr "“Gerçekten mi? O zaman odanda dinlenip Sakura'nın bakımını bana bırakabilir misin?”"
+
+#: 桜ルート十四日目-00.ks:206
+msgctxt "page23.2"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 桜ルート十四日目-00.ks:207
+msgctxt "page23.3"
+msgid "Tohsaka drops her joking manner and asks me with serious eyes."
+msgstr "Tohsaka şakacı tavrını bırakıp ciddi gözlerle soruyor."
+
+#: 桜ルート十四日目-00.ks:210
+msgctxt "page24.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-00.ks:212
+msgctxt "page24.1"
+msgid "I can’t answer right away."
+msgstr "Hemen cevap veremiyorum."
+
+#: 桜ルート十四日目-00.ks:214
+msgctxt "page24.2"
+msgid "…I want to be with Sakura."
+msgstr "…Sakura'nın yanında olmak istiyorum."
+
+#: 桜ルート十四日目-00.ks:215
+msgctxt "page24.3"
+msgid "But I have other things to do, and I can’t let Sakura see me if I look as terrible as Tohsaka says."
+msgstr "Ama yapacak başka işlerim var ve Tohsaka'nın dediği kadar berbat görünüyorsam Sakura'nın beni görmesine izin veremem."
+
+#: 桜ルート十四日目-00.ks:216
+msgctxt "page24.4"
+msgid "I can trust Tohsaka with Sakura’s care, so I’ll take her offer."
+msgstr "Sakura'nın bakımını Tohsaka'ya emanet edebilirim, o yüzden teklifini kabul ediyorum."
+
+#. ses: sak1400_shi_0130  (Shirou)
+#: 桜ルート十四日目-00.ks:220
+msgctxt "page25.0"
+msgid "“…You’re right. Then I’ll be in my room."
+msgstr "“…Haklısın. O zaman odamda olacağım."
+
+#. ses: sak1400_shi_0140  (Shirou)
+#: 桜ルート十四日目-00.ks:222
+msgctxt "page25.1"
+msgid "I’ll bring her lunch and dinner, so can you take care of her the rest of the time?”"
+msgstr "Öğle ve akşam yemeklerini ben getiririm, diğer zamanlarda ona sen bakabilir misin?”"
+
+#. ses: sak1400_rin_0240  (Rin)
+#: 桜ルート十四日目-00.ks:225
+msgctxt "page25.2"
+msgid "“Yeah, you can leave her to me. I’ll scold her and put her back in bed if she tries to get up."
+msgstr "“Evet, ona ben bakarım. Kalkmaya çalışırsa azarlayıp yatağa geri koyarım."
+
+#. ses: sak1400_rin_0250  (Rin)
+#: 桜ルート十四日目-00.ks:228
+msgctxt "page25.3"
+msgid "So, can you really sleep by yourself? Don’t you want to try it out once?”"
+msgstr "Peki gerçekten tek başına uyuyabilir misin? Bir kez denemek istemez misin?”"
+
+#. ses: sak1400_shi_0150  (Shirou)
+#: 桜ルート十四日目-00.ks:232
+msgctxt "page26.0"
+msgid "“You’re persistent. I don’t want anything dangerous."
+msgstr "“Israrcısın. Tehlikeli bir şey istemiyorum."
+
+#. ses: sak1400_shi_0160  (Shirou)
+#: 桜ルート十四日目-00.ks:234
+msgctxt "page26.1"
+msgid "But thanks, Tohsaka. I’m sorry for making you look out for me.”"
+msgstr "Ama sağ ol, Tohsaka. Beni kollamak zorunda bıraktığım için üzgünüm.”"
+
+#. ses: sak1400_rin_0260  (Rin)
+#: 桜ルート十四日目-00.ks:241
+msgctxt "page26.2"
+msgid "“I-I’m not looking out for you. I-I’m going, so you go sleep, okay!?”"
+msgstr "“B-Seni kollamıyorum. G-Gidiyorum, sen git uyu, tamam mı!?”"
+
+#: 桜ルート十四日目-00.ks:248
+msgctxt "page27.0"
+msgid "Tohsaka leaves in a hurry."
+msgstr "Tohsaka aceleyle çıkıyor."
+
+#: 桜ルート十四日目-00.ks:250
+msgctxt "page27.1"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 桜ルート十四日目-00.ks:251
+msgctxt "page27.2"
+msgid "I don’t know if she’s perceptive or not, nor if she’s a good person or a cold person."
+msgstr "Ne sezgili biri ne de iyi biri mi yoksa soğuk biri mi, bilmiyorum."
+
+#: 桜ルート十四日目-00.ks:252
+msgctxt "page27.3"
+msgid "I hear geniuses tend to leave everyone else behind them, and I’m guessing that’s Tohsaka’s type."
+msgstr "Dahiler herkesi arkalarında bırakma eğilimindeymiş, sanırım Tohsaka da o tipte."
+
+#: 桜ルート十四日目-00.ks:253
+msgctxt "page27.4"
+msgid "Sakura has it tough. I’d never have peace of mind if Tohsaka were my older sister."
+msgstr "Sakura'nın işi zor. Tohsaka benim ablam olsaydı asla huzur bulamazdım."
+
+#. ses: sak1400_shi_0170  (Shirou)
+#: 桜ルート十四日目-00.ks:257
+msgctxt "page28.0"
+msgid "“[line3]Well, I bet every day would be fun, though.”"
+msgstr "“[line3]Gerçi her günün eğlenceli geçeceğine eminim.”"
+
+#: 桜ルート十四日目-00.ks:258
+msgctxt "page28.1"
+msgid "…Right."
+msgstr "…Haklıyım."
+
+#: 桜ルート十四日目-00.ks:259
+msgctxt "page28.2"
+msgid "That’s why I want them back to being sisters as quickly as possible."
+msgstr "Bu yüzden onların bir an önce yeniden kardeş olmasını istiyorum."
+
+#: 桜ルート十四日目-00.ks:262
+msgctxt "page29.0"
+msgid "Sakura and Tohsaka can be together again once the war ends, and the promise between their families goes away."
+msgstr "Savaş bitip aileleri arasındaki söz ortadan kalkınca Sakura ve Tohsaka yeniden birlikte olabilir."
+
+#: 桜ルート十四日目-00.ks:263
+msgctxt "page29.1"
+msgid "The eleven-year gap won’t be bridged that easily, but I want them to get close enough to laugh together over trivial matters."
+msgstr "On bir yıllık boşluk o kadar kolay kapanmaz ama önemsiz şeylere birlikte gülecek kadar yakınlaşmalarını istiyorum."
+
+#: 桜ルート十四日目-00.ks:266
+msgctxt "page30.0"
+msgid "I’ll do anything to help."
+msgstr "Yardım etmek için her şeyi yaparım."
+
+#: 桜ルート十四日目-00.ks:267
+msgctxt "page30.1"
+msgid "I think this is the most I can do for Sakura."
+msgstr "Sakura için yapabileceğimin en fazlası bu sanırım."
+
+#. ses: sak1400_shi_0180  (Shirou)
+#: 桜ルート十四日目-00.ks:271
+msgctxt "page31.0"
+msgid "“Oh, and for Tohsaka too. Sakura is like the only one who can make her look troubled.”"
+msgstr "“Ah, Tohsaka için de. Sakura, onu sıkıntılı gösterebilen tek kişi gibi.”"
+
+#: 桜ルート十四日目-00.ks:272
+msgctxt "page31.1"
+msgid "Oh, crap."
+msgstr "Ah, tüh."
+
+#: 桜ルート十四日目-00.ks:273
+msgctxt "page31.2"
+msgid "I just imagined Tohsaka smiling happily."
+msgstr "Tohsaka'nın mutlu mutlu gülümsediğini hayal ettim."
+
+#: 桜ルート十四日目-00.ks:274
+msgctxt "page31.3"
+msgid "I’m sorry, Sakura. Wait, does this count as being unfaithful?"
+msgstr "Üzgünüm, Sakura. Dur, bu aldatmak sayılır mı?"
+
+#. ses: sak1400_shi_0190  (Shirou)
+#: 桜ルート十四日目-00.ks:278
+msgctxt "page32.0"
+msgid "“[line4]No, more importantly…”"
+msgstr "“[line4]Hayır, daha önemlisi…”"
+
+#: 桜ルート十四日目-00.ks:279
+msgctxt "page32.1"
+msgid "I can’t take it easy forever."
+msgstr "Sonsuza dek rahat olamam."
+
+#: 桜ルート十四日目-00.ks:280
+msgctxt "page32.2"
+msgid "Tohsaka said she’ll challenge Zouken tonight."
+msgstr "Tohsaka bu gece Zouken'e meydan okuyacağını söyledi."
+
+#: 桜ルート十四日目-00.ks:281
+msgctxt "page32.3"
+msgid "…That’s bad."
+msgstr "…Bu kötü."
+
+#: 桜ルート十四日目-00.ks:282
+msgctxt "page32.4"
+msgid "The war will end if we defeat Zouken."
+msgstr "Zouken'i yenersek savaş biter."
+
+#: 桜ルート十四日目-00.ks:283
+msgctxt "page32.5"
+msgid "The Holy Grail will appear once the war ends."
+msgstr "Savaş bitince Kutsal Kase ortaya çıkacak."
+
+#: 桜ルート十四日目-00.ks:284
+msgctxt "page32.6"
+msgid "No, rather, the Holy Grail will be opened."
+msgstr "Hayır, daha doğrusu Kutsal Kase açılacak."
+
+#: 桜ルート十四日目-00.ks:287
+msgctxt "page33.0"
+msgid "Zouken said the Holy Grail is a gate."
+msgstr "Zouken, Kutsal Kasenin bir kapı olduğunu söyledi."
+
+#: 桜ルート十四日目-00.ks:288
+msgctxt "page33.1"
+msgid "What grants the wishes is not the Holy Grail, but what’s inside of it."
+msgstr "Dilekleri gerçekleştiren Kutsal Kase değil, içindeki şey."
+
+#: 桜ルート十四日目-00.ks:289
+msgctxt "page33.2"
+msgid "…If that’s true, what will happen to Sakura, who is the Holy Grail?"
+msgstr "…Bu doğruysa, Kutsal Kase olan Sakura'ya ne olacak?"
+
+#: 桜ルート十四日目-00.ks:290
+msgctxt "page33.3"
+msgid "Illya said that…"
+msgstr "Illya şunu söylemişti…"
+
+#: 桜ルート十四日目-00.ks:291
+msgctxt "page33.4"
+msgid "Sakura loses her human functions as she nears completion as a Holy Grail."
+msgstr "Sakura, bir Kutsal Kase olarak tamamlanmaya yaklaştıkça insani işlevlerini kaybediyor."
+
+#. ses: sak1400_shi_0200  (Shirou)
+#: 桜ルート十四日目-00.ks:295
+msgctxt "page34.0"
+msgid "“[line9]!”"
+msgstr "“[line9]!”"
+
+#: 桜ルート十四日目-00.ks:296
+msgctxt "page34.1"
+msgid "…So there’s only one way to save Sakura."
+msgstr "…Yani Sakura'yı kurtarmanın tek yolu var."
+
+#: 桜ルート十四日目-00.ks:297
+msgctxt "page34.2"
+msgid "Protect her until the Holy Grail War ends."
+msgstr "Kutsal Kase Savaşı bitene kadar onu korumak."
+
+#: 桜ルート十四日目-00.ks:298
+msgctxt "page34.3"
+msgid "I don’t know how the Holy Grail will appear."
+msgstr "Kutsal Kasenin nasıl ortaya çıkacağını bilmiyorum."
+
+#: 桜ルート十四日目-00.ks:299
+msgctxt "page34.4"
+msgid "I don’t know if it appears when there’s only one Master left, or if the last Master summons it."
+msgstr "Yalnızca bir Efendi kaldığında mı çıkıyor yoksa son Efendi mi çağırıyor, bilmiyorum."
+
+#: 桜ルート十四日目-00.ks:302
+msgctxt "page35.0"
+msgid "…There’s no problem if it’s the latter."
+msgstr "…İkincisiyse sorun yok."
+
+#: 桜ルート十四日目-00.ks:303
+msgctxt "page35.1"
+msgid "I just have to defeat Zouken, eliminate what’s threatening Sakura, and wait for the duration of the war."
+msgstr "Sadece Zouken'i yenmem, Sakura'yı tehdit eden şeyi ortadan kaldırmam ve savaşın süresi boyunca beklemem gerek."
+
+#: 桜ルート十四日目-00.ks:306
+msgctxt "page36.0"
+msgid "Tohsaka said we’ll challenge Zouken tonight."
+msgstr "Tohsaka bu gece Zouken'e meydan okuyacağımızı söyledi."
+
+#: 桜ルート十四日目-00.ks:307
+msgctxt "page36.1"
+msgid "Then we can beat Zouken."
+msgstr "O halde Zouken'i yenebiliriz."
+
+#: 桜ルート十四日目-00.ks:308
+msgctxt "page36.2"
+msgid "If she says we’re fighting, that means we have a high chance of winning."
+msgstr "Savaşacağız diyorsa kazanma ihtimalimiz yüksek demek."
+
+#. ses: sak1400_shi_0210  (Shirou)
+#: 桜ルート十四日目-00.ks:312
+msgctxt "page37.0"
+msgid "“…Then there’s only one problem.”"
+msgstr "“…O halde tek bir sorun kalıyor.”"
+
+#: 桜ルート十四日目-00.ks:313
+msgctxt "page37.1"
+msgid "…The black shadow."
+msgstr "…Kara gölge."
+
+#: 桜ルート十四日目-00.ks:314
+msgctxt "page37.2"
+msgid "Beating Zouken won’t make it disappear."
+msgstr "Zouken'i yenmek onu ortadan kaldırmaz."
+
+#: 桜ルート十四日目-00.ks:315
+msgctxt "page37.3"
+msgid "It will continue to surface as long as the Holy Grail, Sakura, exists."
+msgstr "Kutsal Kase olan Sakura var olduğu sürece ortaya çıkmaya devam edecek."
+
+#: 桜ルート十四日目-00.ks:316
+msgctxt "page37.4"
+msgid "And it will take many lives every time."
+msgstr "Ve her seferinde çok can alacak."
+
+#: 桜ルート十四日目-00.ks:317
+msgctxt "page37.5"
+msgid "Waiting for the deadline means doing nothing about that shadow."
+msgstr "Son tarihi beklemek, o gölge hakkında hiçbir şey yapmamak demek."
+
+#. ses: sak1400_shi_0220  (Shirou)
+#: 桜ルート十四日目-00.ks:321
+msgctxt "page38.0"
+msgid "“…I have to defeat it. I have to defeat the shadow myself.”"
+msgstr "“…Onu yenmeliyim. Gölgeyi kendim yenmeliyim.”"
+
+#: 桜ルート十四日目-00.ks:322
+msgctxt "page38.1"
+msgid "…That’s the only possible choice."
+msgstr "…Mümkün olan tek seçenek bu."
+
+#: 桜ルート十四日目-00.ks:323
+msgctxt "page38.2"
+msgid "But can I beat it?"
+msgstr "Ama onu yenebilir miyim?"
+
+#: 桜ルート十四日目-00.ks:324
+msgctxt "page38.3"
+msgid "If that thing came from the Holy Grail, the shadow should not have a concept of death."
+msgstr "O şey Kutsal Kaseden geldiyse gölgenin ölüm kavramı olmamalı."
+
+#: 桜ルート十四日目-00.ks:325
+msgctxt "page38.4"
+msgid "If I’m to eliminate it, I have to eliminate the projector, Sakura herself, or destroy the main body that’s sending magical energy to the projector."
+msgstr "Onu ortadan kaldıracaksam ya yansıtıcıyı, yani Sakura'nın kendisini ortadan kaldırmalıyım ya da yansıtıcıya büyü enerjisi gönderen ana gövdeyi yok etmeliyim."
+
+#. ses: sak1400_shi_0230  (Shirou)
+#: 桜ルート十四日目-00.ks:329
+msgctxt "page39.0"
+msgid "“…Main body, huh…?”"
+msgstr "“…Ana gövde, ha…?”"
+
+#: 桜ルート十四日目-00.ks:331
+msgctxt "page39.1"
+msgid "…I don’t think such a thing exists."
+msgstr "…Böyle bir şeyin var olduğunu sanmıyorum."
+
+#: 桜ルート十四日目-00.ks:332
+msgctxt "page39.2"
+msgid "But I can’t come up with any effective plans unless I assume so."
+msgstr "Ama öyle varsaymadan etkili bir plan bulamıyorum."
+
+#. ses: sak1400_shi_0240  (Shirou)
+#: 桜ルート十四日目-00.ks:336
+msgctxt "page40.0"
+msgid "“[line4]The content of the Holy Grail."
+msgstr "“[line4]Kutsal Kasenin içeriği."
+
+#. ses: sak1400_shi_0250  (Shirou)
+#: 桜ルート十四日目-00.ks:338
+msgctxt "page40.1"
+msgid "Zouken implanted within Sakura a piece of the Holy Grail that was shattered in the previous war. Did it contain anything back then?”"
+msgstr "Zouken, önceki savaşta parçalanan Kutsal Kasenin bir parçasını Sakura'nın içine yerleştirdi. O zaman içinde bir şey var mıydı?”"
+
+#: 桜ルート十四日目-00.ks:341
+msgctxt "page40.2"
+msgid "[line4]Oh."
+msgstr "[line4]Ah."
+
+#: 桜ルート十四日目-00.ks:342
+msgctxt "page40.3"
+msgid "Wait a minute."
+msgstr "Bir dakika."
+
+#: 桜ルート十四日目-00.ks:343
+msgctxt "page40.4"
+msgid "Zouken said he made the crest worm from a piece of the Holy Grail[line4]"
+msgstr "Zouken Mühür Kurdunu Kutsal Kasenin bir parçasından yaptığını söyledi[line4]"
+
+#. ses: sak1400_shi_0260  (Shirou)
+#: 桜ルート十四日目-00.ks:347
+msgctxt "page41.0"
+msgid "“[line4]Kotomine. He didn’t notice that…!?”"
+msgstr "“[line4]Kotomine. Bunu fark etmedi mi…!?”"
+
+#: 桜ルート十四日目-00.ks:355
+msgctxt "page41.1"
+msgid "No way…!"
+msgstr "Olamaz…!"
+
+#: 桜ルート十四日目-00.ks:356
+msgctxt "page41.2"
+msgid "He extracted some crest worm from Sakura."
+msgstr "Sakura'dan biraz Mühür Kurdu çıkardı."
+
+#: 桜ルート十四日目-00.ks:357
+msgctxt "page41.3"
+msgid "He removed just a small quantity, but he treated Sakura’s body."
+msgstr "Yalnızca az bir miktarını çıkardı ama Sakura'nın bedenini tedavi etti."
+
+#: 桜ルート十四日目-00.ks:361
+msgctxt "page42.0"
+msgid "There’s no way he wouldn’t notice."
+msgstr "Fark etmemesi mümkün değil."
+
+#: 桜ルート十四日目-00.ks:362
+msgctxt "page42.1"
+msgid "He’s the supervisor of the Holy Grail War, and he was one of the last surviving Masters in the previous war."
+msgstr "Kutsal Kase Savaşı'nın gözetmeni ve önceki savaşta hayatta kalan son Efendilerden biriydi."
+
+#: 桜ルート十四日目-00.ks:363
+msgctxt "page42.2"
+msgid "Then he should know what’s wrong with her body…!"
+msgstr "O halde bedeninin neresinin bozuk olduğunu bilmeli…!"
+
+#. ses: sak1400_shi_0270  (Shirou)
+#: 桜ルート十四日目-00.ks:368
+msgctxt "page43.0"
+msgid "“Haa[line4]!”"
+msgstr "“Haa[line4]!”"
+
+#: 桜ルート十四日目-00.ks:369
+msgctxt "page43.1"
+msgid "I run out the door."
+msgstr "Kapıdan dışarı fırlıyorum."
+
+#: 桜ルート十四日目-00.ks:370
+msgctxt "page43.2"
+msgid "Compelled by the sudden insight, I can only think about the priest."
+msgstr "Ani kavrayışın etkisiyle yalnızca rahibi düşünebiliyorum."
+
+#. ses: sak1400_shi_0280  (Shirou)
+#: 桜ルート十四日目-00.ks:374
+msgctxt "page44.0"
+msgid "“Damn, why didn’t I realize earlier…!?”"
+msgstr "“Lanet olsun, neden daha önce fark etmedim…!?”"
+
+#: 桜ルート十四日目-00.ks:376
+msgctxt "page44.1"
+msgid "If I’d just thought about it, I would’ve seen it right away."
+msgstr "Biraz düşünseydim hemen görürdüm."
+
+#: 桜ルート十四日目-00.ks:377
+msgctxt "page44.2"
+msgid "The shadow that appears as Sakura’s subconscious form."
+msgstr "Sakura'nın bilinçaltı biçimi olarak ortaya çıkan gölge."
+
+#: 桜ルート十四日目-00.ks:378
+msgctxt "page44.3"
+msgid "That man should know what’s inside the Holy Grail[line4]!"
+msgstr "O adam Kutsal Kasenin içinde ne olduğunu bilmeli[line4]!"
+

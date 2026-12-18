@@ -1,0 +1,4479 @@
+# Fate/stay night Realta Nua - 体験版プロローグ3日目.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 体験版プロローグ3日目.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 体験版プロローグ3日目.ks:14
+msgctxt "page0.0"
+msgid "And so."
+msgstr "Ve işte."
+
+#: 体験版プロローグ3日目.ks:15
+msgctxt "page0.1"
+msgid "After breakfast, we talk about our next move."
+msgstr "Kahvaltıdan sonra bir sonraki hamlemizi konuşuyoruz."
+
+#. ses: prg03_arc_0000  (Archer)
+#: 体験版プロローグ3日目.ks:20
+msgctxt "page1.0"
+msgid "“What, you have to go to school?”"
+msgstr "“Ne, okula gitmek zorunda mısın?”"
+
+#. ses: prg03_rin_0000  (Rin)
+#: 体験版プロローグ3日目.ks:23
+msgctxt "page1.1"
+msgid "“Yes. Do you have a problem with that, Archer?”"
+msgstr "“Evet. Bir sorun mu var, Archer?”"
+
+#. ses: prg03_arc_0010  (Archer)
+#: 体験版プロローグ3日目.ks:25
+msgctxt "page1.2"
+msgid "“……no, I don’t have a problem, but that’s……”"
+msgstr "“……hayır, benim için bir sorun yok ama bu……”"
+
+#: 体験版プロローグ3日目.ks:27
+msgctxt "page1.3"
+msgid "Archer seems on the brink of saying something, but he raises no objection."
+msgstr "Archer bir şey söylemek üzereymiş gibi görünüyor ama itiraz etmiyor."
+
+#: 体験版プロローグ3日目.ks:28
+msgctxt "page1.4"
+msgid "And that’s probably because he learned yesterday that the person called Rin Tohsaka can’t be derailed when she’s made up her mind."
+msgstr "Bunun nedeni muhtemelen dün, Rin Tohsaka denen kişinin bir kez karar verdi mi yolundan döndürülemeyeceğini öğrenmiş olması."
+
+#: 体験版プロローグ3日目.ks:29
+msgctxt "page1.5"
+msgid "Or maybe it goes without saying; Archer is sarcastic but unusually obedient, so it looks like he’s not going to object to an already-decided matter."
+msgstr "Ya da belki söylemeye bile gerek yok; Archer alaycı ama alışılmadık derecede itaatkar, bu yüzden zaten karara bağlanmış bir meseleye itiraz etmeyecek gibi duruyor."
+
+#: 体験版プロローグ3日目.ks:32
+msgctxt "page2.0"
+msgid "In short, he’s an awkward devotee to have around."
+msgstr "Kısacası, insanın yanında bulunması tuhaf bir sadık yardımcı."
+
+#: 体験版プロローグ3日目.ks:33
+msgctxt "page2.1"
+msgid "That’s the conclusion [line1] more like a hunch, really [line1] I’ve reached based on my observations of Archer yesterday."
+msgstr "Dün Archer üzerine yaptığım gözlemlerden çıkardığım sonuç [line1] aslında daha çok bir sezgi [line1] bu."
+
+#. ses: prg03_arc_0020  (Archer)
+#: 体験版プロローグ3日目.ks:38
+msgctxt "page3.0"
+msgid "“Rin. Because you have become a Master, you must always be vigilant against rival Masters. It is difficult to guard against surprise attacks at school, is it not?”"
+msgstr "“Rin. Bir Efendi olduğun için rakip Efendilere karşı her zaman tetikte olmalısın. Okulda sürpriz saldırılara karşı korunmak zor değil midir?”"
+
+#. ses: prg03_rin_0010  (Rin)
+#: 体験版プロローグ3日目.ks:41
+msgctxt "page3.1"
+msgid "“No, that’s not true. Listen, Archer. I’m in no mood to change my entire life just because I’ve become a Master. And battles between Masters happen away from public notice, do they not? That being the case, I don’t think that we’re going to get ambushed at school.”"
+msgstr "“Hayır, öyle değil. Dinle, Archer. Sırf Efendi oldum diye tüm hayatımı değiştirecek havada değilim. Hem Efendiler arasındaki savaşlar halkın gözünden uzakta yaşanır, değil mi? Durum böyleyken okulda pusuya düşürüleceğimizi sanmıyorum.”"
+
+#. ses: prg03_arc_0030  (Archer)
+#: 体験版プロローグ3日目.ks:46
+msgctxt "page4.0"
+msgid "“……is that so? Well, if that’s what you’ve decided, I can only go along with it."
+msgstr "“……öyle mi? Pekala, kararın buysa bana sadece uymak düşer."
+
+#. ses: prg03_arc_0040  (Archer)
+#: 体験版プロローグ3日目.ks:48
+msgctxt "page4.1"
+msgid "In that case, I’ll change to spirit form and be your sentry. You’re not going to tell me, of all things, to stay here while you go to school, are you now?”"
+msgstr "Bu durumda ruh formuna geçip gözcülüğünü yapacağım. Her şeyden önce, sen okula giderken bana burada kalmamı söylemeyeceksin, değil mi?”"
+
+#. ses: prg03_rin_0020  (Rin)
+#: 体験版プロローグ3日目.ks:51
+msgctxt "page4.2"
+msgid "“Oh, come on now. You’ll be at my side not only at school, but no matter where I go. As it is a Servant’s duty to protect his Master, I’ll be depending on you.”"
+msgstr "“Yok artık. Sadece okulda değil, nereye gidersem gideyim yanımda olacaksın. Efendisini korumak bir Hizmetkarın görevi olduğuna göre sana güveniyorum.”"
+
+#. ses: prg03_arc_0050  (Archer)
+#: 体験版プロローグ3日目.ks:54
+msgctxt "page4.3"
+msgid "“Glad to hear it. As it is a knight’s duty to answer such a call to duty, I will fulfill your expectations.”"
+msgstr "“Bunu duyduğuma sevindim. Böyle bir görev çağrısına yanıt vermek bir şövalyenin vazifesi olduğundan beklentilerini karşılayacağım.”"
+
+#. ses: prg03_arc_0060  (Archer)
+#: 体験版プロローグ3日目.ks:59
+msgctxt "page5.0"
+msgid "“But Rin. This is just hypothetical, but what are you going to do if there IS an enemy in that supposedly-safe place?”"
+msgstr "“Ama Rin. Bu sadece varsayımsal bir durum, peki ya o güya güvenli yerde bir düşman VARSA ne yapacaksın?”"
+
+#. ses: prg03_rin_0030  (Rin)
+#: 体験版プロローグ3日目.ks:62
+msgctxt "page5.1"
+msgid "“? Oh, so your hypothesis is that there may be another Master at school?”"
+msgstr "“? Oh, demek varsayımın okulda başka bir Efendi olabileceği yönünde?”"
+
+#. ses: prg03_arc_0070  (Archer)
+#: 体験版プロローグ3日目.ks:64
+msgctxt "page5.2"
+msgid "“That’s right. While it’s certainly true that it is difficult to enter a house of learning if one is not either a student or a teacher, it would be bothersome if one among that number were to be a Master, would it not?”"
+msgstr "“Doğru. Bir öğrenci ya da öğretmen değilse bir eğitim kurumuna girmek gerçekten de zordur, ancak onların arasından birinin Efendi çıkması can sıkıcı olmaz mıydı?”"
+
+#. ses: prg03_rin_0040  (Rin)
+#: 体験版プロローグ3日目.ks:69
+msgctxt "page6.0"
+msgid "“I really don’t think that would be the case. There is only one other lineage of Magi in this town other than House Tohsaka. That other lineage has become so weak that there’s no way a Master could arise from it.”"
+msgstr "“Böyle bir şey olacağını hiç sanmıyorum. Bu şehirde Tohsaka Hanesi dışında sadece tek bir büyücü soyu daha var. O diğer soy o kadar zayıfladı ki içlerinden bir Efendi çıkmasına imkan yok.”"
+
+#. ses: prg03_arc_0080  (Archer)
+#: 体験版プロローグ3日目.ks:72
+msgctxt "page6.1"
+msgid "“How do you know that a Master couldn’t arise from that lineage?”"
+msgstr "“O soydan bir Efendi çıkamayacağını nereden biliyorsun?”"
+
+#. ses: prg03_rin_0050  (Rin)
+#: 体験版プロローグ3日目.ks:75
+msgctxt "page6.2"
+msgid "“Look. Since there exists another line of Magi in town, obviously I would know all about them."
+msgstr "“Bak. Şehirde başka bir büyücü soyu varsa onlar hakkında her şeyi bilmem gayet doğal."
+
+#. ses: prg03_rin_0060  (Rin)
+#: 体験版プロローグ3日目.ks:77
+msgctxt "page6.3"
+msgid "The master of that lineage hasn’t become a Master, and his heir doesn’t have the necessary Mana to become a Master, so we can disregard them completely.”"
+msgstr "O soyun reisi Efendi olmadı, varisi ise Efendi olmak için gereken Büyü Enerjisine sahip değil, yani onları tamamen göz ardı edebiliriz.”"
+
+#. ses: prg03_arc_0090  (Archer)
+#: 体験版プロローグ3日目.ks:81
+msgctxt "page7.0"
+msgid "“I see. In other words, there’s another Magus in the school that you go to. But you say that he doesn’t possess the Mana to become a Master?”"
+msgstr "“Anlıyorum. Başka bir deyişle, gittiğin okulda başka bir büyücü var. Ama Efendi olacak Büyü Enerjisine sahip olmadığını söylüyorsun?”"
+
+#. ses: prg03_rin_0070  (Rin)
+#: 体験版プロローグ3日目.ks:84
+msgctxt "page7.1"
+msgid "“That’s right. So the other six Masters will have to come from elsewhere. And they’re not going to be coming all the way to my school.”"
+msgstr "“Aynen öyle. Yani diğer altı Efendi başka yerlerden gelmek zorunda. Ve kalkıp da benim okuluma kadar gelmeyecekler.”"
+
+#. ses: prg03_arc_0100  (Archer)
+#: 体験版プロローグ3日目.ks:87
+msgctxt "page7.2"
+msgid "“……well, no, not at the present stage."
+msgstr "“……eh, hayır, şimdiki aşamada gelmezler."
+
+#. ses: prg03_arc_0110  (Archer)
+#: 体験版プロローグ3日目.ks:89
+msgctxt "page7.3"
+msgid "But Rin, there are exceptions to every rule. What are you going to do if there happens to be a Magus at school that you do not know about?”"
+msgstr "Ama Rin, her kuralın istisnaları vardır. Ya okulda haberinin olmadığı bir büyücü çıkarsa ne yapacaksın?”"
+
+#. ses: prg03_rin_0080  (Rin)
+#: 体験版プロローグ3日目.ks:94
+msgctxt "page8.0"
+msgid "“Look, I said that there aren’t any. Magi are well-attuned to the presence of other Magi. If another Magus attended the same school as me for even one year, no matter how well he hid it I would be able to feel his existence."
+msgstr "“Bak, yok dedim. Büyücüler diğer büyücülerin varlığına karşı son derece duyarlıdır. Benimle aynı okula bir yıl bile olsa başka bir büyücü gitseydi, ne kadar iyi saklanırsa saklansın varlığını hissederdim."
+
+#. ses: prg03_rin_0090  (Rin)
+#: 体験版プロローグ3日目.ks:97
+msgctxt "page8.1"
+msgid "Trust me. There are only two Magi at my school. I’m one of them, and the other but is an apprentice who isn’t skilled enough to become a Master."
+msgstr "Güven bana. Okulumda sadece iki büyücü var. Biri benim, diğeri ise Efendi olacak kadar yetenekli olmayan bir çırak."
+
+#. ses: prg03_rin_0100  (Rin)
+#: 体験版プロローグ3日目.ks:99
+msgctxt "page8.2"
+msgid "Get it? Your caution is needless. Because there are NO other Masters at school.”"
+msgstr "Anladın mı? Tedbirin gereksiz. Çünkü okulda başka Efendi YOK.”"
+
+#. ses: prg03_arc_0120  (Archer)
+#: 体験版プロローグ3日目.ks:104
+msgctxt "page9.0"
+msgid "“As I said, this is all just hypothetical. Remember Murphy’s Law."
+msgstr "“Dediğim gibi, bunların hepsi sadece varsayım. Murphy Yasası'nı unutma."
+
+#. ses: prg03_arc_0130  (Archer)
+#: 体験版プロローグ3日目.ks:106
+msgctxt "page9.1"
+msgid "When things go awry, that can be fate as well."
+msgstr "İşler ters gittiğinde bu da kader olabilir."
+
+#. ses: prg03_arc_0140  (Archer)
+#: 体験版プロローグ3日目.ks:108
+msgctxt "page9.2"
+msgid "All I’m saying is that I don’t want you to burst out in rage at me if something bad happens.”"
+msgstr "Tek söylediğim, kötü bir şey olursa bana öfkeyle patlamanı istemiyorum.”"
+
+#: 体験版プロローグ3日目.ks:109
+msgctxt "page9.3"
+msgid "Archer smiles dryly."
+msgstr "Archer kuru bir şekilde gülümsedi."
+
+#: 体験版プロローグ3日目.ks:110
+msgctxt "page9.4"
+msgid "……although I want to burst out in rage just at that attitude of his, if I do that I’m going to be late for school."
+msgstr "……sırf bu tavrı yüzünden bile ona öfkeyle patlamak istiyorum ama bunu yaparsam okula geç kalacağım."
+
+#. ses: prg03_rin_0110  (Rin)
+#: 体験版プロローグ3日目.ks:115
+msgctxt "page10.0"
+msgid "“I tell you, such things won’t happen. Hypothetical situations are called that because they don’t come to pass. And if something like that does arise, then that will be because I was lax in my vigilance.”"
+msgstr "“Sana öyle şeyler olmayacak diyorum. Varsayımsal durumlara bu adın verilmesinin sebebi gerçekleşmemeleridir. Eğer öyle bir şey çıkarsa da bu benim tedbiri elden bırakmamdan kaynaklanır.”"
+
+#. ses: prg03_arc_0150  (Archer)
+#: 体験版プロローグ3日目.ks:118
+msgctxt "page10.1"
+msgid "“All right, I get you loud and clear, Rin. Then let’s go."
+msgstr "“Pekala, seni gayet net anladım, Rin. O zaman gidelim."
+
+#. ses: prg03_arc_0160  (Archer)
+#: 体験版プロローグ3日目.ks:120
+msgctxt "page10.2"
+msgid "It takes thirty minutes to get to your house of learning, so if we don’t depart soon you won’t get there on time.”"
+msgstr "Eğitim kurumuna gitmek otuz dakika sürüyor, yani yakında çıkmazsak zamanında varamazsın.”"
+
+#. ses: prg03_rin_0120  (Rin)
+#: 体験版プロローグ3日目.ks:132
+msgctxt "page11.0"
+msgid "“I’m surprised. You think up a lot of hypothetical situations.”"
+msgstr "“Şaşırdım. Bayağı çok varsayımsal durum düşünüyorsun.”"
+
+#. ses: prg03_arc_0170  (Archer)
+#: 体験版プロローグ3日目.ks:134
+msgctxt "page11.1"
+msgid "“Yes, I’m surprised too. Actually, no, I’m just in the habit of trying to catch everything. It comes in handy in the most unexpected places.”"
+msgstr "“Evet, ben de şaşırdım. Aslında hayır, sadece her şeyi yakalamaya çalışmak gibi bir alışkanlığım var. En beklenmedik yerlerde işe yarıyor.”"
+
+#: 体験版プロローグ3日目.ks:137
+msgctxt "page12.0"
+msgid "As we walk out the door, the two of us engage in that kind of casual talk."
+msgstr "Kapıdan çıkarken ikimiz böyle gündelik bir sohbete dalıyoruz."
+
+#: 体験版プロローグ3日目.ks:138
+msgctxt "page12.1"
+msgid "Students all around us are heading to class,"
+msgstr "Etrafımızdaki öğrenciler derslere doğru ilerliyor,"
+
+#: 体験版プロローグ3日目.ks:139
+msgctxt "page12.2"
+msgid "and the clock tells me that homeroom will be starting soon."
+msgstr "saat de sınıf toplantısının az sonra başlayacağını gösteriyor."
+
+#: 体験版プロローグ3日目.ks:140
+msgctxt "page12.3"
+msgid "Archer and I stand stock-still in the middle of this wave of humanity that is scrambling toward the school building."
+msgstr "Archer ve ben, okul binasına doğru akın eden bu insan selinin ortasında kaskatı kesilip duruyoruz."
+
+#. ses: prg03_rin_0130  (Rin)
+#: 体験版プロローグ3日目.ks:144
+msgctxt "page13.0"
+msgid "“This isn’t mere stagnation of the air. Someone’s already deployed a boundary field here.”"
+msgstr "“Bu sadece havanın durgunlaşması değil. Biri buraya şimdiden bir Sınır Alanı kurmuş.”"
+
+#. ses: prg03_arc_0180  (Archer)
+#: 体験版プロローグ3日目.ks:146
+msgctxt "page13.1"
+msgid "“It’s not complete yet, but it seems that its foundations have already been laid."
+msgstr "“Henüz tamamlanmamış ama temelleri çoktan atılmış gibi görünüyor."
+
+#. ses: prg03_arc_0190  (Archer)
+#: 体験版プロローグ3日目.ks:148
+msgctxt "page13.2"
+msgid "Given the showy deployment, could this be a big-shot that we’re up against……?”"
+msgstr "Bu gösterişli kuruluma bakılırsa karşımızdaki büyük bir isim olabilir mi……?”"
+
+#. ses: prg03_rin_0140  (Rin)
+#: 体験版プロローグ3日目.ks:150
+msgctxt "page13.3"
+msgid "“No, an outrageous amateur. Only a third-rate Magus would cast a boundary field that could be felt by someone else as an abnormality. A first-rate Magus would cast a boundary field that is completely undetectable until it is activated.”"
+msgstr "“Hayır, rezalet bir amatör. Başka birinin anormallik olarak hissedebileceği bir Sınır Alanını ancak üçüncü sınıf bir büyücü kurar. Birinci sınıf bir büyücü, etkinleştirilene kadar kesinlikle fark edilemeyecek bir Sınır Alanı kurar.”"
+
+#. ses: prg03_arc_0200  (Archer)
+#: 体験版プロローグ3日目.ks:154
+msgctxt "page14.0"
+msgid "“[line3]and which do you regard yourself as, Rin?”"
+msgstr "“[line3]peki sen kendini hangisi olarak görüyorsun, Rin?”"
+
+#. ses: prg03_rin_0150  (Rin)
+#: 体験版プロローグ3日目.ks:156
+msgctxt "page14.1"
+msgid "“Who knows? It’s impossible to tell whether one is first-rate or third-rate."
+msgstr "“Kim bilir? Kimin birinci sınıf kimin üçüncü sınıf olduğunu söylemek imkansız."
+
+#. ses: prg03_rin_0160  (Rin)
+#: 体験版プロローグ3日目.ks:158
+msgctxt "page14.2"
+msgid "All I know is that I can defeat anyone who deploys such a basic thing in my territory with my hands tied behind my back.”"
+msgstr "Tek bildiğim, benim bölgemde böylesine basit bir şey kuran herkesi ellerim arkadan bağlıyken bile yenebileceğim.”"
+
+#: 体験版プロローグ3日目.ks:159
+msgctxt "page14.3"
+msgid "I snort with displeasure and cut through campus."
+msgstr "Hoşnutsuzlukla homurdanıp kampüsü boydan boya geçiyorum."
+
+#: 体験版プロローグ3日目.ks:160
+msgctxt "page14.4"
+msgid "Although if it’s another Magus at all, I’m of no mind to gloss over this intrusion. I will not be satisfied until I have given the caster of this boundary field his due punishment."
+msgstr "Gerçi başka bir büyücü olsa bile bu ihlali görmezden gelmeye hiç niyetim yok. Bu Sınır Alanını kuran kişiye hak ettiği cezayı vermeden rahat etmeyeceğim."
+
+#: 体験版プロローグ3日目.ks:170
+msgctxt "page15.0"
+msgid "After the end of second period, on my way back from the music room."
+msgstr "İkinci dersin bitiminden sonra, müzik odasından dönerken."
+
+#: 体験版プロローグ3日目.ks:171
+msgctxt "page15.1"
+msgid "I notice the figure of a first-year student walking unsteadily down the corridor."
+msgstr "Koridorda sendeleyerek yürüyen bir birinci sınıf öğrencisinin silüetini fark ediyorum."
+
+#: 体験版プロローグ3日目.ks:172
+msgctxt "page15.2"
+msgid "I have no idea what she’s carrying, but it’s obvious just from looking at her that she’s in trouble."
+msgstr "Ne taşıdığına dair hiçbir fikrim yok ama sırf ona bakarak bile zorlandığı belli."
+
+#. ses: prg03_rin_0170  (Rin)
+#: 体験版プロローグ3日目.ks:176
+msgctxt "page16.0"
+msgid "“Let me help you, Sakura.”"
+msgstr "“Sana yardım edeyim, Sakura.”"
+
+#. ses: prg03_sak_0000  (Sakura)
+#: 体験版プロローグ3日目.ks:180
+msgctxt "page16.1"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#. ses: prg03_sak_0010  (Sakura)
+#: 体験版プロローグ3日目.ks:186
+msgctxt "page16.2"
+msgid "“Hi……Tohsaka……Senpai[line4]”"
+msgstr "“Merhaba……Tohsaka……Senpai[line4]”"
+
+#. ses: prg03_rin_0180  (Rin)
+#: 体験版プロローグ3日目.ks:189
+msgctxt "page16.3"
+msgid "“What, handouts for World History? That’s my homeroom teacher’s subject. What’s Kuzuki thinking, making a girl do this? Here, I’ll take half.”"
+msgstr "“Ne, Dünya Tarihi ders notları mı? O benim sınıf öğretmenimin dersi. Kuzuki bir kıza bunu yaptırırken ne düşünüyor acaba? Ver, yarısını ben alayım.”"
+
+#. ses: prg03_sak_0020  (Sakura)
+#: 体験版プロローグ3日目.ks:192
+msgctxt "page16.4"
+msgid "“Oh…………okay. Thank you very much, Senpai.”"
+msgstr "“Ah…………tamam. Çok teşekkür ederim, Senpai.”"
+
+#. ses: prg03_rin_0190  (Rin)
+#: 体験版プロローグ3日目.ks:195
+msgctxt "page16.5"
+msgid "“Oh, no problem. Are we taking these to your classroom, Sakura?”"
+msgstr "“Önemli değil. Bunları senin sınıfına mı götürüyoruz, Sakura?”"
+
+#. ses: prg03_sak_0030  (Sakura)
+#: 体験版プロローグ3日目.ks:198
+msgctxt "page16.6"
+msgid "“……no, to Kuzuki-sensei. He told me to collect them for him because there was a misprint.”"
+msgstr "“……hayır, Kuzuki-sensei'ye. Basım hatası olduğu için onları toplamamı söyledi.”"
+
+#. ses: prg03_rin_0200  (Rin)
+#: 体験版プロローグ3日目.ks:203
+msgctxt "page17.0"
+msgid "“……I see. Kuzuki is so inflexible, isn’t he? He’s the kind of guy who would suspend a test because there was one misprint in the test booklet.”"
+msgstr "“……Anlıyorum. Kuzuki ne kadar da katı, değil mi? Sınav kitapçığında tek bir basım hatası var diye sınavı iptal edecek tipte biri.”"
+
+#. ses: prg03_sak_0040  (Sakura)
+#: 体験版プロローグ3日目.ks:206
+msgctxt "page17.1"
+msgid "“……? He would stop an academic examination?”"
+msgstr "“……? Bir okul sınavını mı durdurur?”"
+
+#. ses: prg03_rin_0210  (Rin)
+#: 体験版プロローグ3日目.ks:209
+msgctxt "page17.2"
+msgid "“Yes, last year’s midterms, as a matter of fact. Just as everyone was filling in their answer sheets, he came in and told us flatly that due to a misprint, a question was unclear, and so he was going to suspend the test, correct the error, and readminister the test later. We were astonished, as were the other teachers, and so it’s still talked about even now.”"
+msgstr "“Evet, aslında geçen yılki ara sınavlarda yaptı bunu. Tam herkes cevap kağıtlarını doldururken içeri girdi ve bir basım hatası yüzünden bir sorunun belirsiz olduğunu, bu yüzden sınavı iptal edip hatayı düzelteceğini ve sınavı daha sonra tekrar yapacağını soğukkanlılıkla söyledi. Biz de diğer öğretmenler de şaşkına döndük, hâlâ konuşuluyor.”"
+
+#. ses: prg03_sak_0050  (Sakura)
+#: 体験版プロローグ3日目.ks:214
+msgctxt "page18.0"
+msgid "“That’s just like Kuzuki-sensei, somehow. He seems like the kind of person who wouldn’t permit a single error in his instruction.”"
+msgstr "“Bir bakıma tam Kuzuki-sensei'ye yakışır bir hareket. Ders anlatımında tek bir hataya bile izin vermeyecek biri gibi görünüyor.”"
+
+#. ses: prg03_rin_0220  (Rin)
+#: 体験版プロローグ3日目.ks:217
+msgctxt "page18.1"
+msgid "“He takes it too far. You’ll eventually realize too, Sakura, that Kuzuki is as stubborn as a boulder or a mountain.”"
+msgstr "“Fazla abartıyor. Sen de zamanla fark edeceksin Sakura, Kuzuki bir kaya ya da dağ kadar inatçıdır.”"
+
+#. ses: prg03_sak_0060  (Sakura)
+#: 体験版プロローグ3日目.ks:220
+msgctxt "page18.2"
+msgid "“Haha! Tohsaka-senpai, you like Kuzuki-sensei, don’t you? It’s rare for you to be talking about someone this way.”"
+msgstr "“Haha! Tohsaka-senpai, Kuzuki-sensei'yi seviyorsun, değil mi? Biri hakkında böyle konuşman nadirdir.”"
+
+#. ses: prg03_rin_0230  (Rin)
+#: 体験版プロローグ3日目.ks:223
+msgctxt "page18.3"
+msgid "“Really?……well, I agree that it would certainly be the case if only he lightened up a little……”"
+msgstr "“Öyle mi?……eh, biraz daha yumuşasa kesinlikle öyle olurdu diyebilirim……”"
+
+#: 体験版プロローグ3日目.ks:224
+msgctxt "page18.4"
+msgid "……on the other hand, he’s fine the way he is."
+msgstr "……öte yandan, olduğu gibi de iyi."
+
+#: 体験版プロローグ3日目.ks:228
+msgctxt "page19.0"
+msgid "There are some teachers in our school who are very friendly to their pupils, and still others who strike fear into their pupils’ hearts."
+msgstr "Okulumuzda öğrencilerine çok samimi davranan öğretmenler de var, öğrencilerin yüreğine korku salanlar da."
+
+#: 体験版プロローグ3日目.ks:229
+msgctxt "page19.1"
+msgid "Since he navigates that balance so miraculously, I think Kuzuki-sensei is in good order. He’s the stick of the carrot-and-stick policy, so to speak."
+msgstr "Bu dengeyi mucizevi bir şekilde tutturduğu için Kuzuki-sensei'nin yerinde biri olduğunu düşünüyorum. Tabiri caizse havuç-sopa politikasının sopası o."
+
+#. ses: prg03_rin_0240  (Rin)
+#: 体験版プロローグ3日目.ks:234
+msgctxt "page20.0"
+msgid "“Well, when you become a second-year you’ll see more of him. He teaches Ethics, too, you see."
+msgstr "“Eh, ikinci sınıf olduğunda onu daha sık göreceksin. Etik dersine de giriyor çünkü."
+
+#. ses: prg03_rin_0250  (Rin)
+#: 体験版プロローグ3日目.ks:236
+msgctxt "page20.1"
+msgid "……more importantly, Sakura. There’s something I want to ask you.”"
+msgstr "……daha da önemlisi, Sakura. Sana sormak istediğim bir şey var.”"
+
+#. ses: prg03_sak_0070  (Sakura)
+#: 体験版プロローグ3日目.ks:239
+msgctxt "page20.2"
+msgid "“Huh? What is it, Senpai?”"
+msgstr "“Ha? Nedir, Senpai?”"
+
+#. ses: prg03_rin_0260  (Rin)
+#: 体験版プロローグ3日目.ks:242
+msgctxt "page20.3"
+msgid "“About yesterday. Did you speak with an unknown foreigner?”"
+msgstr "“Dünle ilgili. Tanımadığın bir yabancıyla konuştun mu?”"
+
+#. ses: prg03_sak_0080  (Sakura)
+#: 体験版プロローグ3日目.ks:247
+msgctxt "page21.0"
+msgid "“Um……d-did you see me, Senpai?”"
+msgstr "“Şey……b-beni gördün mü, Senpai?”"
+
+#. ses: prg03_rin_0270  (Rin)
+#: 体験版プロローグ3日目.ks:250
+msgctxt "page21.1"
+msgid "“By chance. So, who is he? An acquaintance?”"
+msgstr "“Tesadüfen. Peki, kimdi o? Bir tanıdık mı?”"
+
+#. ses: prg03_sak_0090  (Sakura)
+#: 体験版プロローグ3日目.ks:253
+msgctxt "page21.2"
+msgid "“……no. That was, well, someone I’d never seen before. He seemed to be lost. He asked about lots of things, but I didn’t really get what he was saying, and, um……”"
+msgstr "“……hayır. O, şey, daha önce hiç görmediğim biriydi. Kaybolmuş gibiydi. Bir sürü şey sordu ama ne dediğini pek anlayamadım ve, şey……”"
+
+#: 体験版プロローグ3日目.ks:255
+msgctxt "page21.3"
+msgid "Yeah, and so he walked away, huh? "
+msgstr "Evet, sonra da yürüyüp gitti, öyle mi? "
+
+#. ses: prg03_rin_0280  (Rin)
+#: 体験版プロローグ3日目.ks:260
+msgctxt "page22.0"
+msgid "“I see. I’m sorry, I was just a little worried about you.”"
+msgstr "“Anlıyorum. Kusura bakma, sadece senin için biraz endişelendim.”"
+
+#. ses: prg03_sak_0100  (Sakura)
+#: 体験版プロローグ3日目.ks:263
+msgctxt "page22.1"
+msgid "“No, it’s okay……um, I’ll take it from here, Senpai. All I have to do is deliver these now.”"
+msgstr "“Hayır, sorun değil……şey, buradan sonrasını ben alırım, Senpai. Artık tek yapmam gereken bunları teslim etmek.”"
+
+#. ses: prg03_rin_0290  (Rin)
+#: 体験版プロローグ3日目.ks:266
+msgctxt "page22.2"
+msgid "“Very well. See you later.”"
+msgstr "“Pekala. Sonra görüşürüz.”"
+
+#: 体験版プロローグ3日目.ks:268
+msgctxt "page22.3"
+msgid "I return the sheaf of handouts to Sakura."
+msgstr "Ders notu destesini Sakura'ya geri veriyorum."
+
+#: 体験版プロローグ3日目.ks:269
+msgctxt "page22.4"
+msgid "As I turn just like that to go back to my classroom, I pause a little."
+msgstr "Sınıfıma dönmek için tam arkamı dönecekken biraz duraklıyorum."
+
+#. ses: prg03_rin_0300  (Rin)
+#: 体験版プロローグ3日目.ks:274
+msgctxt "page23.0"
+msgid "“Sakura, how are you these days?”"
+msgstr "“Sakura, bu aralar nasılsın?”"
+
+#. ses: prg03_sak_0110  (Sakura)
+#: 体験版プロローグ3日目.ks:277
+msgctxt "page23.1"
+msgid "“Um……yes, I’m fine. I’m feeling well.”"
+msgstr "“Şey……evet, iyiyim. Kendimi iyi hissediyorum.”"
+
+#. ses: prg03_rin_0310  (Rin)
+#: 体験版プロローグ3日目.ks:279
+msgctxt "page23.2"
+msgid "“……I see. If Shinji is doing something to you, let me know. Since he doesn’t know when to stop, if you just stay silent things will grow worse for you.”"
+msgstr "“……Anlıyorum. Shinji sana bir şey yapıyorsa bana haber ver. Ne zaman duracağını bilmediği için sessiz kalırsan işler senin için daha da kötüleşir.”"
+
+#. ses: prg03_sak_0120  (Sakura)
+#: 体験版プロローグ3日目.ks:282
+msgctxt "page23.3"
+msgid "“It’s okay, don’t worry about it, Senpai. My older brother is being nice to me right now.”"
+msgstr "“Sorun değil, endişelenme Senpai. Abim şu sıralar bana iyi davranıyor.”"
+
+#: 体験版プロローグ3日目.ks:283
+msgctxt "page23.4"
+msgid "……what she’s saying, smiling like that, doesn’t say anything at all."
+msgstr "……öyle gülümseyerek söyledikleri hiçbir şey ifade etmiyor."
+
+#: 体験版プロローグ3日目.ks:284
+msgctxt "page23.5"
+msgid "After saying goodbye to her once more, I turn my back on the underclassman."
+msgstr "Ona bir kez daha hoşça kal dedikten sonra alt sınıfa sırtımı dönüyorum."
+
+#: 体験版プロローグ3日目.ks:294
+msgctxt "page24.0"
+msgid "The day is over."
+msgstr "Gün sona eriyor."
+
+#: 体験版プロローグ3日目.ks:295
+msgctxt "page24.1"
+msgid "As the number of pupils in the classrooms decreases, the school building is being plunged into darkness, second by second."
+msgstr "Sınıflardaki öğrenci sayısı azaldıkça okul binası saniye saniye karanlığa gömülüyor."
+
+#: 体験版プロローグ3日目.ks:296
+msgctxt "page24.2"
+msgid "The sun will set soon."
+msgstr "Güneş yakında batacaktı."
+
+#: 体験版プロローグ3日目.ks:297
+msgctxt "page24.3"
+msgid "When the red evening sun sets and night falls, there will be no one remaining at school anymore."
+msgstr "Kızıl akşam güneşi batıp gece çöktüğünde artık okulda kimse kalmayacak."
+
+#. ses: prg03_rin_0320  (Rin)
+#: 体験版プロローグ3日目.ks:301
+msgctxt "page25.0"
+msgid "“Let’s begin, Archer. First, we need to investigate that boundary field. Once we figure out what kind of a boundary field it is, we’ll decide whether to erase it or to leave it as is.”"
+msgstr "“Başlayalım, Archer. Önce şu Sınır Alanını incelememiz gerekiyor. Ne tür bir Sınır Alanı olduğunu çözdükten sonra onu silip silmeyeceğimize ya da olduğu gibi bırakıp bırakmayacağımıza karar veririz.”"
+
+#: 体験版プロローグ3日目.ks:302
+msgctxt "page25.1"
+msgid "I say to my unseen partner."
+msgstr "Görünmeyen ortağıma sesleniyorum."
+
+#: 体験版プロローグ3日目.ks:303
+msgctxt "page25.2"
+msgid "Archer sends back an indication as if he’s nodding his head in assent."
+msgstr "Archer onaylayarak başını sallıyormuş gibi bir işaret gönderiyor."
+
+#: 体験版プロローグ3日目.ks:308
+msgctxt "page26.0"
+msgid "The term “boundary field” refers to something that protects its caster."
+msgstr "“Sınır Alanı” terimi, onu kuran kişiyi koruyan bir şeyi ifade eder."
+
+#: 体験版プロローグ3日目.ks:309
+msgctxt "page26.1"
+msgid "It could be said to be a kind of topographical Magecraft in which one knits together ropes of Mana, deploys them to delineate a plot of land, and then subverts the interior of the plot to one’s purposes."
+msgstr "Büyü Enerjisi iplerini birbirine örüp bir arazi parçasını çevreleyecek şekilde yerleştirdiğiniz ve ardından o alanın içini kendi amaçlarınıza göre dönüştürdüğünüz bir tür topografik büyücülük olduğu söylenebilir."
+
+#: 体験版プロローグ3日目.ks:312
+msgctxt "page27.0"
+msgid "There are an infinite variety of uses for the interior of a boundary field."
+msgstr "Bir Sınır Alanının içinin sonsuz çeşitlilikte kullanım alanı vardır."
+
+#: 体験版プロローグ3日目.ks:313
+msgctxt "page27.1"
+msgid "Since a boundary field quarantines the area within it away from public notice, the variety of Magecraft that one can deploy within a boundary field is limited only by one’s own limits as a Magus."
+msgstr "Bir Sınır Alanı içindeki bölgeyi halkın gözünden izole ettiği için, onun içinde kullanılabilecek büyücülüğün çeşitliliği yalnızca kişinin bir büyücü olarak sınırlarıyla kısıtlıdır."
+
+#: 体験版プロローグ3日目.ks:314
+msgctxt "page27.2"
+msgid "One of the most aggressive things one can do is to drain the life that exists within the boundary field."
+msgstr "Yapılabilecek en saldırgan şeylerden biri, Sınır Alanının içinde bulunan yaşamı tüketmektir."
+
+#: 体験版プロローグ3日目.ks:317
+msgctxt "page28.0"
+msgid "The boundary field deployed at school does just that."
+msgstr "Okulda kurulan Sınır Alanı tam olarak bunu yapıyor."
+
+#: 体験版プロローグ3日目.ks:318
+msgctxt "page28.1"
+msgid "It’s not complete right now, but once activated, it will probably cause all the people inside the school to fall into a coma."
+msgstr "Şu an tamamlanmamış durumda ama bir kez etkinleştirildiğinde muhtemelen okulun içindeki tüm insanların komaya girmesine yol açacak."
+
+#: 体験版プロローグ3日目.ks:321
+msgctxt "page29.0"
+msgid "But it doesn’t have any effect on me."
+msgstr "Ama benim üzerimde hiçbir etkisi yok."
+
+#: 体験版プロローグ3日目.ks:322
+msgctxt "page29.1"
+msgid "After all, the boundary field is targeted not against me, but against the place that I happen to be at right now."
+msgstr "Sonuçta Sınır Alanı beni değil, şu an tesadüfen bulunduğum yeri hedef alıyor."
+
+#: 体験版プロローグ3日目.ks:323
+msgctxt "page29.2"
+msgid "A Mana siphon this indirect has no effect against a Magus like me, who can generate Mana within her own body."
+msgstr "Bu kadar dolaylı bir Büyü Enerjisi emiliminin, kendi bedeninde Büyü Enerjisi üretebilen benim gibi bir büyücü üzerinde hiçbir etkisi olmaz."
+
+#: 体験版プロローグ3日目.ks:324
+msgctxt "page29.3"
+msgid "Because that weak current, floating in the air, would probably short out if it were to draw near to the powerful current that is me."
+msgstr "Çünkü havada süzülen o zayıf akım, benim gibi güçlü bir akıma yaklaşacak olursa muhtemelen kısa devre yapar."
+
+#: 体験版プロローグ3日目.ks:327
+msgctxt "page30.0"
+msgid "Thus, this boundary field has some other purpose."
+msgstr "Dolayısıyla bu Sınır Alanının başka bir amacı var."
+
+#: 体験版プロローグ3日目.ks:328
+msgctxt "page30.1"
+msgid "I don’t know what kind of person would deploy a boundary field at school, but his aim is obviously not to defeat a Master."
+msgstr "Okulda böyle bir Sınır Alanı kuran nasıl bir insandır bilmiyorum ama amacının bir Efendiyi yenmek olmadığı aşikar."
+
+#: 体験版プロローグ3日目.ks:329
+msgctxt "page30.2"
+msgid "It’s hard to fathom, but he’s targeting every single person in this school."
+msgstr "Akıl sır erdirmek zor ama bu okuldaki her bir insanı hedef alıyor."
+
+#: 体験版プロローグ3日目.ks:330
+msgctxt "page30.3"
+msgid "……there’s only one reason why anyone would do such a thing."
+msgstr "……birinin böyle bir şey yapmasının tek bir nedeni olabilir."
+
+#: 体験版プロローグ3日目.ks:331
+msgctxt "page30.4"
+msgid "I think it’s really unbelievable, but that person is[line4]"
+msgstr "Gerçekten inanılmaz olduğunu düşünüyorum ama o kişi[line4]"
+
+#: 体験版プロローグ3日目.ks:336
+msgctxt "page31.0"
+msgid "After we conduct a door-to-door search through the school building, we finally emerge at the rooftop."
+msgstr "Okul binasında kapı kapı arama yaptıktan sonra nihayet çatı katına çıkıyoruz."
+
+#: 体験版プロローグ3日目.ks:337
+msgctxt "page31.1"
+msgid "Complete darkness has fallen outside."
+msgstr "Dışarıya zifiri karanlık çökmüş."
+
+#: 体験版プロローグ3日目.ks:338
+msgctxt "page31.2"
+msgid "It is now 8:00PM, well past lockup time, which is 7:00PM."
+msgstr "Saat şu an akşam sekiz, kilitlenme saati olan yediyi çoktan geçmiş."
+
+#: 体験版プロローグ3日目.ks:339
+msgctxt "page31.3"
+msgid "The only people remaining in school are me, and next to me in his spirit form, Archer."
+msgstr "Okulda kalan tek kişiler benim ve hemen yanımda ruh formundaki Archer."
+
+#. ses: prg03_rin_0330  (Rin)
+#: 体験版プロローグ3日目.ks:343
+msgctxt "page32.0"
+msgid "“[line3]so this is the seventh one already, is it? Anyway, it looks like this one’s the source.”"
+msgstr "“[line3]demek bu şimdiden yedincisi, öyle mi? Her neyse, kaynak bu gibi görünüyor.”"
+
+#: 体験版プロローグ3日目.ks:344
+msgctxt "page32.1"
+msgid "A seven-stroke sigil is engraved defiantly on the rooftop."
+msgstr "Çatıya meydan okurcasına yedi çizgili bir mühür kazınmış."
+
+#: 体験版プロローグ3日目.ks:345
+msgctxt "page32.2"
+msgid "Purplish-red glyphs that I’ve never seen or heard of before have been etched here."
+msgstr "Daha önce hiç görmediğim ve duymadığım morumsu kırmızı rünler işlenmiş buraya."
+
+#. ses: prg03_rin_0340  (Rin)
+#: 体験版プロローグ3日目.ks:349
+msgctxt "page33.0"
+msgid "“……I’m beaten. This isn’t something that I can create.”"
+msgstr "“……pes ediyorum. Bu benim yaratabileceğim bir şey değil.”"
+
+#: 体験版プロローグ3日目.ks:350
+msgctxt "page33.1"
+msgid "The one who deployed this boundary field wasn’t thinking about anything at all."
+msgstr "Bu Sınır Alanını kuran kişi hiçbir şeyi düşünmemiş."
+
+#: 体験版プロローグ3日目.ks:351
+msgctxt "page33.2"
+msgid "He wasn’t thinking, all right, but this boundary field itself has been constructed with incomparable skill."
+msgstr "Düşünmemiş, orası kesin ama bu Sınır Alanının kendisi eşsiz bir ustalıkla inşa edilmiş."
+
+#: 体験版プロローグ3日目.ks:352
+msgctxt "page33.3"
+msgid "Although I can temporarily shut down the Mana that powers the boundary field, I cannot dispel the boundary field itself."
+msgstr "Sınır Alanına güç veren Büyü Enerjisini geçici olarak kesebilirim ama Sınır Alanının kendisini ortadan kaldıramam."
+
+#: 体験版プロローグ3日目.ks:353
+msgctxt "page33.4"
+msgid "If the caster were simply to come back here and restore the flow of Mana, the boundary field would come back to life just like that."
+msgstr "Bunu kuran kişi buraya dönüp Büyü Enerjisi akışını yeniden sağlasa, Sınır Alanı anında hayata döner."
+
+#: 体験版プロローグ3日目.ks:356
+msgctxt "page34.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:357
+msgctxt "page34.1"
+msgid "Archer says nothing."
+msgstr "Archer hiçbir şey söylemiyor."
+
+#: 体験版プロローグ3日目.ks:358
+msgctxt "page34.2"
+msgid "……the very fact that he hasn’t said a word ever since we encountered this sigil on the rooftop must mean that he, too, has perceived the true nature of this boundary field."
+msgstr "……çatıda bu mühürle karşılaştığımızdan beri tek kelime etmemiş olması, onun da bu Sınır Alanının gerçek doğasını kavradığı anlamına geliyor olmalı."
+
+#: 体験版プロローグ3日目.ks:359
+msgctxt "page34.3"
+msgid "This boundary field doesn’t just sap one’s strength."
+msgstr "Bu Sınır Alanı sadece insanın gücünü emmiyor."
+
+#: 体験版プロローグ3日目.ks:360
+msgctxt "page34.4"
+msgid "The moment it is activated, it will literally “dissolve” all the people trapped within it."
+msgstr "Etkinleştirildiği an, içinde hapsolan tüm insanları kelimenin tam anlamıyla “eritecek”."
+
+#: 体験版プロローグ3日目.ks:363
+msgctxt "page35.0"
+msgid "There certainly exist Matrices that can snatch away both emotional and physical strength from people."
+msgstr "İnsanlardan hem duygusal hem de fiziksel gücü çekip alabilen Matrisler elbette mevcut."
+
+#: 体験版プロローグ3日目.ks:364
+msgctxt "page35.1"
+msgid "But this one deployed here at school is at a completely different level."
+msgstr "Ama burada, okulda kurulan bu yapı tamamen farklı bir seviyede."
+
+#: 体験版プロローグ3日目.ks:365
+msgctxt "page35.2"
+msgid "This is a very devourer of souls [line1] none other than a Stronghold of Blood that dissolves the bodies of the people within it and forcibly collects the souls that are extruded in the process."
+msgstr "Bu tam anlamıyla bir ruh yiyici [line1] içindeki insanların bedenlerini eriten ve bu süreçte dışarı çıkan ruhları zorla toplayan bir Kan Kalesi'nden başka bir şey değil."
+
+#: 体験版プロローグ3日目.ks:368
+msgctxt "page36.0"
+msgid "From beyond time immemorial, the subject of souls has been a difficult one."
+msgstr "Ezelden beri ruhlar konusu çetin bir mesele olmuştur."
+
+#: 体験版プロローグ3日目.ks:369
+msgctxt "page36.1"
+msgid "Although they are supposedly indispensable elements for Magecraft, only one Magus in all history has been able to establish them."
+msgstr "Büyücülük için vazgeçilmez unsurlar oldukları söylense de tüm tarihte onları tam olarak çözümleyebilen yalnızca tek bir büyücü çıkmıştır."
+
+#: 体験版プロローグ3日目.ks:372
+msgctxt "page37.0"
+msgid "Souls have remained, until the last, “subjects to be investigated” or “things to shift into vessels”."
+msgstr "Ruhlar en sonuna kadar “incelenecek konular” ya da “kaplara aktarılacak şeyler” olarak kalmıştır."
+
+#: 体験版プロローグ3日目.ks:373
+msgctxt "page37.1"
+msgid "It’s tiresome enough just to start to extract them; to collect them all in one place as this boundary field does is incomprehensible."
+msgstr "Onları çıkarmaya başlamak bile yeterince zahmetliyken, bu Sınır Alanının yaptığı gibi hepsini tek bir yerde toplamak akıl alır gibi değil."
+
+#: 体験版プロローグ3日目.ks:374
+msgctxt "page37.2"
+msgid "Because it’s futile for a Magus to collect such energy that cannot be converted for use in one place."
+msgstr "Çünkü bir büyücünün, kullanıma dönüştürülemeyen böyle bir enerjiyi tek bir yerde toplamasının hiçbir faydası yoktur."
+
+#: 体験版プロローグ3日目.ks:375
+msgctxt "page37.3"
+msgid "And that can mean only one thing."
+msgstr "Ve bu sadece tek bir anlama gelebilir."
+
+#. ses: prg03_rin_0350  (Rin)
+#: 体験版プロローグ3日目.ks:379
+msgctxt "page38.0"
+msgid "“Archer. Is THIS what you Servants are all about?”"
+msgstr "“Archer. Siz Hizmetkarlar hep BÖYLE misiniz?”"
+
+#: 体験版プロローグ3日目.ks:380
+msgctxt "page38.1"
+msgid "I ask involuntarily with a cold voice."
+msgstr "İstemsizce soğuk bir sesle soruyorum."
+
+#. ses: prg03_arc_0210  (Archer)
+#: 体験版プロローグ3日目.ks:382
+msgctxt "page38.2"
+msgid "“……it is as you have guessed. I already told you that we are basically spirit beings. Therefore, meals serve as a second- or third-line nourishment at best."
+msgstr "“……tahmin ettiğin gibi. Temelde ruhani varlıklar olduğumuzu sana zaten söylemiştim. Dolayısıyla yemekler en fazla ikinci ya da üçüncü dereceden besin işlevi görür."
+
+#. ses: prg03_arc_0220  (Archer)
+#: 体験版プロローグ3日目.ks:384
+msgctxt "page38.3"
+msgid "Just as you people must nourish the flesh, we Servants must nourish our souls."
+msgstr "Siz insanlar nasıl bedeninizi beslemek zorundaysanız, biz Hizmetkarlar da ruhlarımızı beslemek zorundayız."
+
+#. ses: prg03_arc_0230  (Archer)
+#: 体験版プロローグ3日目.ks:386
+msgctxt "page38.4"
+msgid "When we take in nourishment, our fundamental abilities do not change, but we become accordingly tougher[line3]in proportion to the amount of Mana taken in, in other words."
+msgstr "Besin aldığımızda temel yeteneklerimiz değişmez ama buna paralel olarak daha dayanıklı hale geliriz[line3]başka bir deyişle, alınan Büyü Enerjisi miktarıyla orantılı olarak."
+
+#: 体験版プロローグ3日目.ks:389
+msgctxt "page39.0"
+msgid "……I see."
+msgstr "……Anlıyorum."
+
+#: 体験版プロローグ3日目.ks:390
+msgctxt "page39.1"
+msgid "So a way to make one’s Servant powerful is to attack other people without discrimination."
+msgstr "Yani bir Hizmetkarı güçlü kılmanın yolu, ayrım gözetmeksizin diğer insanlara saldırmaktan geçiyor."
+
+#. ses: prg03_rin_0360  (Rin)
+#: 体験版プロローグ3日目.ks:394
+msgctxt "page40.0"
+msgid "“[line3]so you’re saying that the Mana that the Master provides isn’t enough?”"
+msgstr "“[line3]yani Efendinin sağladığı Büyü Enerjisi yeterli değil mi diyorsun?”"
+
+#. ses: prg03_arc_0240  (Archer)
+#: 体験版プロローグ3日目.ks:396
+msgctxt "page40.1"
+msgid "“It’s not insufficient, but it’s not exactly an overabundant supply, either. In war, if one is lacking in force, one must make up for it with numbers."
+msgstr "“Yetersiz değil ama tam olarak bol bir kaynak da sayılmaz. Savaşta gücü eksik olan kişi bunu sayıyla telafi etmek zorundadır."
+
+#. ses: prg03_arc_0250  (Archer)
+#: 体験版プロローグ3日目.ks:398
+msgctxt "page40.2"
+msgid "It is a standard tactic for Masters to snatch away energy from other people. In that respect, this boundary field’s efficiency is quite good.”"
+msgstr "Başka insanlardan enerji koparmak Efendiler için standart bir taktiktir. Bu açıdan bakıldığında bu Sınır Alanının verimliliği oldukça iyi.”"
+
+#: 体験版プロローグ3日目.ks:401
+msgctxt "page41.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:402
+msgctxt "page41.1"
+msgid "Archer is saying that if I want to win, then I’d better kill people and take their strength."
+msgstr "Archer, kazanmak istiyorsam insanları öldürüp güçlerini almamın daha iyi olacağını söylüyor."
+
+#: 体験版プロローグ3日目.ks:403
+msgctxt "page41.2"
+msgid "Very simple."
+msgstr "Çok basit."
+
+#: 体験版プロローグ3日目.ks:404
+msgctxt "page41.3"
+msgid "I already knew about this."
+msgstr "Bunu zaten biliyordum."
+
+#: 体験版プロローグ3日目.ks:405
+msgctxt "page41.4"
+msgid "Therefore, I think it’s perfectly obvious what path I should take from this point on."
+msgstr "Bu yüzden bundan sonra hangi yolu seçmem gerektiği son derece açık."
+
+#. ses: prg03_rin_0370  (Rin)
+#: 体験版プロローグ3日目.ks:409
+msgctxt "page42.0"
+msgid "“That’s just not right. Don’t ever speak of it again, Archer.”"
+msgstr "“Bu hiç doğru değil. Bir daha bundan asla söz etme, Archer.”"
+
+#: 体験版プロローグ3日目.ks:410
+msgctxt "page42.1"
+msgid "Archer, sounding encouraged for some reason……"
+msgstr "Archer nedense cesaretlenmiş gibi bir sesle……"
+
+#. ses: prg03_arc_0260  (Archer)
+#: 体験版プロローグ3日目.ks:412
+msgctxt "page42.2"
+msgid "“I agree. I have no intention of pursuing such behavior either.”"
+msgstr "“Katılıyorum. Benim de böyle bir davranışa yönelmek gibi bir niyetim yok.”"
+
+#: 体験版プロローグ3日目.ks:413
+msgctxt "page42.3"
+msgid "……thus gives a very forthright reply."
+msgstr "……diyerek son derece açık sözlü bir yanıt veriyor."
+
+#. ses: prg03_rin_0380  (Rin)
+#: 体験版プロローグ3日目.ks:417
+msgctxt "page43.0"
+msgid "“……well then. Shall we erase this thing? It’s probably futile to try, but at least we can hinder its operation.”"
+msgstr "“……pekala o zaman. Şu şeyi silelim mi? Denemek muhtemelen boşuna ama en azından çalışmasını sekteye uğratabiliriz.”"
+
+#: 体験版プロローグ3日目.ks:418
+msgctxt "page43.1"
+msgid "I approach the sigil engraved on the ground, and stretch forth my left arm."
+msgstr "Yere kazınmış mühre yaklaşıyor ve sol kolumu uzatıyorum."
+
+#: 体験版プロローグ3日目.ks:419
+msgctxt "page43.2"
+msgid "My Magecraft Seal, engraved on my left arm, is the “road of heresy” that House Tohsaka walks along."
+msgstr "Sol koluma işlenmiş Büyü Mührüm, Tohsaka Hanesi'nin yürüdüğü “sapkınlık yolu”dur."
+
+#: 体験版プロローグ3日目.ks:428
+msgctxt "page44.0"
+msgid "I switch on my senses sharply."
+msgstr "Duyularımı keskin bir şekilde açıyorum."
+
+#: 体験版プロローグ3日目.ks:429
+msgctxt "page44.1"
+msgid "I convey Mana to my Magecraft Seal, prepare an incantation for the dissolution of Matrices, and now all I have to do is invoke it in a single breath."
+msgstr "Büyü Mührüme Büyü Enerjisi aktarıyor, Matrisleri çözmek için bir büyü sözü hazırlıyorum ve şimdi tek yapmam gereken bunu tek nefeste okumak."
+
+#. ses: prg03_rin_0390  (Rin)
+#: 体験版プロローグ3日目.ks:441
+msgctxt "page45.0"
+msgid "“Ab[ruby text=Eliminate.]zug Bedi[ruby text=Matrectomy]enung Mitte[ruby text=\"Section 2\"]lstand”"
+msgstr "“Ab[ruby text=\"Yok et.\"]zug Bedi[ruby text=\"Matris sökümü\"]enung Mitte[ruby text=\"2. Bölüm\"]lstand”"
+
+#: 体験版プロローグ3日目.ks:442
+msgctxt "page45.1"
+msgid "I place my left hand on the ground, and at once my Mana is washed away."
+msgstr "Sol elimi yere koyuyorum ve Büyü Enerjim bir anda akıp gidiyor."
+
+#: 体験版プロローグ3日目.ks:443
+msgctxt "page45.2"
+msgid "And with that, for now the colors of the sigil begin fading away, but[line3]"
+msgstr "Ve bununla birlikte, şimdilik mührün renkleri solmaya başlıyor ama[line3]"
+
+#. ses: prg03_ran_0000  (ran)
+#: 体験版プロローグ3日目.ks:446
+msgctxt "page45.3"
+msgid "“Come now. This is too good for you to erase.”"
+msgstr "“Hadi ama. Bu, senin silmen için fazla iyi.”"
+
+#: 体験版プロローグ3日目.ks:448
+msgctxt "page45.4"
+msgid "Suddenly,"
+msgstr "Aniden,"
+
+#: 体験版プロローグ3日目.ks:449
+msgctxt "page45.5"
+msgid "the voice of an interloper resounds as if to keep me from dispelling the boundary field."
+msgstr "sanki Sınır Alanını bozmama engel olmak istermiş gibi bir davetsiz misafirin sesi yankılanıyor."
+
+#. ses: prg03_rin_0400  (Rin)
+#: 体験版プロローグ3日目.ks:460
+msgctxt "page46.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 体験版プロローグ3日目.ks:461
+msgctxt "page46.1"
+msgid "I stand up in an instant and whirl around."
+msgstr "Anında ayağa kalkıp hızla arkama dönüyorum."
+
+#: 体験版プロローグ3日目.ks:470
+msgctxt "page46.2"
+msgid "On top of the water tower."
+msgstr "Su tankının tepesinde."
+
+#: 体験版プロローグ3日目.ks:471
+msgctxt "page46.3"
+msgid "From that vantage point ten meters above me, the guy is looking down on me."
+msgstr "Benden on metre yukarıdaki o yüksek noktadan adam bana tepeden bakıyor."
+
+#: 体験版プロローグ3日目.ks:475
+msgctxt "page47.0"
+msgid "A deep indigo that melts into the night."
+msgstr "Gecenin içine karışan koyu bir çivit mavisi."
+
+#: 体験版プロローグ3日目.ks:476
+msgctxt "page47.1"
+msgid "Then, with a wild turn of upraised lips, he hurtles toward me with the air of a beast, riding upon the winds."
+msgstr "Sonra, yukarı kıvrılmış dudaklarındaki vahşi bir gülüşle, rüzgarı arkasına alıp bir yırtıcı edasıyla üzerime atılıyor."
+
+#: 体験版プロローグ3日目.ks:477
+msgctxt "page47.2"
+msgid "……the brute’s eyes are cool and dispassionate."
+msgstr "……bu vahşinin gözleri soğuk ve duygusuz."
+
+#: 体験版プロローグ3日目.ks:478
+msgctxt "page47.3"
+msgid "In this strange situation, the man in blue is staring at me as if we’ve been friends for over ten years[line3]"
+msgstr "Bu tuhaf durumda, mavili adam sanki on yılı aşkın süredir arkadaşmışız gibi bana bakıyor[line3]"
+
+#. ses: prg03_rin_0410  (Rin)
+#: 体験版プロローグ3日目.ks:482
+msgctxt "page48.0"
+msgid "“[line3]is this your handiwork?”"
+msgstr "“[line3]bu senin eserin mi?”"
+
+#: 体験版プロローグ3日目.ks:483
+msgctxt "page48.1"
+msgid "I still my quivering throat and struggle with all my might to regain my composure."
+msgstr "Titreyen boğazımı yatıştırıyor ve soğukkanlılığımı geri kazanmak için tüm gücümle çabalıyorum."
+
+#. ses: prg03_ran_0010  (ran)
+#: 体験版プロローグ3日目.ks:487
+msgctxt "page49.0"
+msgid "“No. It is the part of you Magi to play silly pranks like this one. We merely fight as we are commanded. Hey, Mister, you over there, isn’t that right?”"
+msgstr "“Hayır. Bunun gibi aptalca numaralar çevirmek siz büyücülerin işi. Biz yalnızca emredildiği gibi savaşırız. Hey, bayım, oradaki, öyle değil mi?”"
+
+#. ses: prg03_rin_0420  (Rin)
+#: 体験版プロローグ3日目.ks:491
+msgctxt "page50.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 体験版プロローグ3日目.ks:492
+msgctxt "page50.1"
+msgid "That voice, so casual yet so filled with murderous intent."
+msgstr "O ses, bu kadar rahat ama bir o kadar da öldürme niyetiyle dolu."
+
+#: 体験版プロローグ3日目.ks:493
+msgctxt "page50.2"
+msgid "This man can see Archer……! "
+msgstr "Bu adam Archer'ı görebiliyor……! "
+
+#. ses: prg03_rin_0430  (Rin)
+#: 体験版プロローグ3日目.ks:497
+msgctxt "page51.0"
+msgid "“So you’re a Servant……!”"
+msgstr "“Demek bir Hizmetkarsın……!”"
+
+#. ses: prg03_ran_0020  (ran)
+#: 体験版プロローグ3日目.ks:499
+msgctxt "page51.1"
+msgid "“That’s right. Now that you know that, missy, do you still think you can be my match?”"
+msgstr "“Aynen öyle. Bunu öğrendiğine göre, küçük hanım, hâlâ bana denk olabileceğini mi sanıyorsun?”"
+
+#. ses: prg03_rin_0440  (Rin)
+#: 体験版プロローグ3日目.ks:502
+msgctxt "page51.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: 体験版プロローグ3日目.ks:503
+msgctxt "page51.3"
+msgid "My spine freezes."
+msgstr "Omurgam dondu."
+
+#: 体験版プロローグ3日目.ks:504
+msgctxt "page51.4"
+msgid "That man’s voice, aloof from the world as if he has said nothing at all."
+msgstr "O adamın sesi, sanki hiçbir şey söylememiş gibi dünyadan kopuk."
+
+#: 体験版プロローグ3日目.ks:505
+msgctxt "page51.5"
+msgid "It is colder than anything I have heard up until now, and is terrible enough to make me sick to the stomach[line3]"
+msgstr "Şimdiye kadar duyduğum her şeyden daha soğuk ve midemi bulandıracak kadar korkunç[line3]"
+
+#: 体験版プロローグ3日目.ks:512
+msgctxt "page52.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:513
+msgctxt "page52.1"
+msgid "My thoughts stop in their tracks."
+msgstr "Düşüncelerim olduğu yerde donup kalıyor."
+
+#: 体験版プロローグ3日目.ks:514
+msgctxt "page52.2"
+msgid "I don’t know what the best thing to do now would be."
+msgstr "Şimdi yapılacak en iyi şeyin ne olduğunu bilmiyorum."
+
+#: 体験版プロローグ3日目.ks:515
+msgctxt "page52.3"
+msgid "The only thing that I know is that I’m going to have to fight this man here and now[line4]!"
+msgstr "Bildiğim tek şey, bu adamla burada ve şimdi savaşmak zorunda olduğum[line4]!"
+
+#. ses: prg03_ran_0030  (ran)
+#: 体験版プロローグ3日目.ks:524
+msgctxt "page53.0"
+msgid "“……oho. This is serious. I’ll have to make my point with a little bit more force, then."
+msgstr "“……oho. Bu ciddi. O zaman derdimi biraz daha sert anlatmam gerekecek."
+
+#. ses: prg03_ran_0040  (ran)
+#: 体験版プロローグ3日目.ks:526
+msgctxt "page53.1"
+msgid "Oh well, it’s your funeral. I didn’t call out to you just for my own amusement.”"
+msgstr "Neyse, kendi cenazen. Sana sırf kendi eğlencem için seslenmedim.”"
+
+#: 体験版プロローグ3日目.ks:527
+msgctxt "page53.2"
+msgid "The man raises his arm."
+msgstr "Adam kolunu kaldırdı."
+
+#: 体験版プロローグ3日目.ks:528
+msgctxt "page53.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:530
+msgctxt "page53.4"
+msgid "In an instant,"
+msgstr "Bir anda,"
+
+#: 体験版プロローグ3日目.ks:531
+msgctxt "page53.5"
+msgid "in his hand, which hitherto had nothing in it,"
+msgstr "az öncesine kadar bomboş olan elinde,"
+
+#: 体験版プロローグ3日目.ks:543
+msgctxt "page53.6"
+msgid "a crimson weapon, fully two meters long, appears."
+msgstr "tam iki metre uzunluğunda kızıl bir silah beliriyor."
+
+#. ses: prg03_rin_0450  (Rin)
+#: 体験版プロローグ3日目.ks:554
+msgctxt "page54.0"
+msgid "“Agh[line8]!”"
+msgstr "“Ah[line8]!”"
+
+#: 体験版プロローグ3日目.ks:555
+msgctxt "page54.1"
+msgid "Before I even have the chance to think, he hurtles toward me."
+msgstr "Düşünmeye bile fırsatım olmadan üzerime atılıyor."
+
+#: 体験版プロローグ3日目.ks:556
+msgctxt "page54.2"
+msgid "Because this is a rooftop, there isn’t the space to maneuver about freely."
+msgstr "Burası çatı olduğu için rahatça manevra yapacak alan yok."
+
+#: 体験版プロローグ3日目.ks:557
+msgctxt "page54.3"
+msgid "And yet he’s leaping toward me, with all his power, to the limits of his ability, as if he wants to ram me through the fence……!"
+msgstr "Yine de tüm gücüyle, sınırlarını zorlayarak, sanki beni çitlerden geçirip fırlatmak istermiş gibi üzerime sıçrıyor……!"
+
+#: 体験版プロローグ3日目.ks:577
+msgctxt "page55.0"
+msgid "A whirlwind that tosses my hair about."
+msgstr "Saçlarımı savuran bir kasırga."
+
+#: 体験版プロローグ3日目.ks:578
+msgctxt "page55.1"
+msgid "[line3]a hair’s breadth now."
+msgstr "[line3]kıl payı kaldı."
+
+#: 体験版プロローグ3日目.ks:581
+msgctxt "page55.2"
+msgid "In the time that it takes for a star to twinkle, he has already reached the fence, slashing at the space where I stood a moment ago."
+msgstr "Bir yıldızın göz kırpacağı kadar kısa bir sürede çoktan çite ulaşmış, bir an önce durduğum boşluğu yarıyor."
+
+#. ses: prg03_ran_0050  (ran)
+#: 体験版プロローグ3日目.ks:585
+msgctxt "page56.0"
+msgid "“Hey, you’ve got good legs there, missy……!”"
+msgstr "“Hey, bacakların bayağı sağlammış, küçük hanım……!”"
+
+#: 体験版プロローグ3日目.ks:586
+msgctxt "page56.1"
+msgid "[line3]the blue whirlwind chases after me."
+msgstr "[line3]mavi kasırga peşimden geliyor."
+
+#: 体験版プロローグ3日目.ks:595
+msgctxt "page56.2"
+msgid "There’s no escape now."
+msgstr "Artık kaçış yok."
+
+#: 体験版プロローグ3日目.ks:596
+msgctxt "page56.3"
+msgid "The fence is to my back, and to the left and the right of me are[line3]it’s no good, I’m out of time now……!"
+msgstr "Arkamda çit var, sağımda ve solumda ise[line3]olmaz, artık zamanım kalmadı……!"
+
+#. ses: prg03_rin_0460  (Rin)
+#: 体験版プロローグ3日目.ks:610
+msgctxt "page57.0"
+msgid "“Es ist[ruby text=\"O heaviness,\"] gro[szlig], Es ist[ruby text=\"become light\"] klein…………!!”"
+msgstr "“Es ist[ruby text=\"Ey ağırlık,\"] gro[szlig], Es ist[ruby text=\"hafifle\"] klein…………!!”"
+
+#: 体験版プロローグ3日目.ks:611
+msgctxt "page57.1"
+msgid "The response is instantaneous."
+msgstr "Tepki anında geliyor."
+
+#: 体験版プロローグ3日目.ks:612
+msgctxt "page57.2"
+msgid "Power runs to the Magecraft seal on my left arm, and with a single trill the Magecraft comes together."
+msgstr "Güç sol kolumdaki Büyü Mührüne akıyor ve tek bir tınıyla büyücülük şekilleniyor."
+
+#: 体験版プロローグ3日目.ks:613
+msgctxt "page57.3"
+msgid "It allows my body to become light and for thrust vectoring in flight."
+msgstr "Bedenimin hafiflemesini ve havada yön değiştirmemi sağlıyor."
+
+#: 体験版プロローグ3日目.ks:614
+msgctxt "page57.4"
+msgid "With my body reduced to a feather’s weight now, I leap up in the air[line4]"
+msgstr "Bedenim artık bir tüy kadar hafiflemişken havaya sıçrıyorum[line4]"
+
+#. ses: prg03_arc_0270  (Archer)
+#: 体験版プロローグ3日目.ks:616
+msgctxt "page57.5"
+msgid "“Rin……!”"
+msgstr "“Rin……!”"
+
+#. ses: prg03_rin_0470  (Rin)
+#: 体験版プロローグ3日目.ks:618
+msgctxt "page57.6"
+msgid "“I know! Let me handle this……!”"
+msgstr "“Biliyorum! Burasını bana bırak……!”"
+
+#: 体験版プロローグ3日目.ks:619
+msgctxt "page57.7"
+msgid "I jump over the fence and fall from the roof."
+msgstr "Çitin üzerinden atlayıp çatıdan aşağı düşüyorum."
+
+#. ses: prg03_rin_0480  (Rin)
+#: 体験版プロローグ3日目.ks:637
+msgctxt "page58.0"
+msgid "“agh[line4]”"
+msgstr "“ah[line4]”"
+
+#: 体験版プロローグ3日目.ks:638
+msgctxt "page58.1"
+msgid "The wind pressure buffets my body."
+msgstr "Rüzgar basıncı bedenimi dövüyor."
+
+#: 体験版プロローグ3日目.ks:639
+msgctxt "page58.2"
+msgid "Approximately 20 meters to the ground; I’ll touch down in 2.8 seconds[line4]"
+msgstr "Yere yaklaşık yirmi metre; 2,8 saniye içinde yere ineceğim[line4]"
+
+#: 体験版プロローグ3日目.ks:640
+msgctxt "page58.3"
+msgid "Too slow; at this rate he’ll catch up to me……! "
+msgstr "Çok yavaş; bu gidişle bana yetişecek……! "
+
+#. ses: prg03_rin_0490  (Rin)
+#: 体験版プロローグ3日目.ks:645
+msgctxt "page59.0"
+msgid "“vox Gott Es [ruby text=\" Voice of God, restore unto earth the quietus of the tomb……!\"]Atlas[line4]!"
+msgstr "“vox Gott Es [ruby text=\"Tanrı'nın Sesi, yeryüzüne mezarın sükunetini geri getir……!\"]Atlas[line4]!"
+
+#. ses: prg03_rin_0500  (Rin)
+#: 体験版プロローグ3日目.ks:647
+msgctxt "page59.1"
+msgid "Archer, I’m leaving our landing to you……!”"
+msgstr "Archer, inişimizi sana bırakıyorum……!”"
+
+#. ses: prg03_rin_0510  (Rin)
+#: 体験版プロローグ3日目.ks:666
+msgctxt "page60.0"
+msgid "“[line4], ah[line4]!”"
+msgstr "“[line4], ah[line4]!”"
+
+#: 体験版プロローグ3日目.ks:669
+msgctxt "page60.1"
+msgid "I have Archer absorb the shock of our landing, and then I hit the ground running."
+msgstr "İnişimizin darbesini Archer'a emdiriyor, ardından yere değer değmez koşmaya başlıyorum."
+
+#: 体験版プロローグ3日目.ks:670
+msgctxt "page60.2"
+msgid "[line3]we have to change the battleground!"
+msgstr "[line3]savaş alanını değiştirmeliyiz!"
+
+#: 体験版プロローグ3日目.ks:671
+msgctxt "page60.3"
+msgid "Not the narrow confines of the rooftop, but somewhere where we can maneuver more freely."
+msgstr "Çatının daracık sınırları değil, daha özgürce manevra yapabileceğimiz bir yer."
+
+#: 体験版プロローグ3日目.ks:672
+msgctxt "page60.4"
+msgid "We have to get to the open field where there is no cover, so that Archer and I can make use of our skills……!"
+msgstr "Archer ve benim yeteneklerimizi kullanabileceğimiz, siper olmayan açık alana ulaşmalıyız……!"
+
+#. ses: prg03_rin_0520  (Rin)
+#: 体験版プロローグ3日目.ks:681
+msgctxt "page61.0"
+msgid "“*huff*puff*[line4]!”"
+msgstr "“Hah… hah…[line4]!”"
+
+#: 体験版プロローグ3日目.ks:682
+msgctxt "page61.1"
+msgid "I run from the rooftop to the schoolyard in less than seven seconds flat."
+msgstr "Çatıdan okul bahçesine yedi saniyeden kısa bir sürede koşuyorum."
+
+#: 体験版プロローグ3日目.ks:683
+msgctxt "page61.2"
+msgid "That’s a distance of a hundred meters at a speed so fast that an ordinary person would only see afterimages of me."
+msgstr "Sıradan bir insanın yalnızca ardımda bıraktığım gölgeleri görebileceği bir hızla yüz metrelik bir mesafe."
+
+#: 体験版プロローグ3日目.ks:686
+msgctxt "page62.0"
+msgid "But the problem is……"
+msgstr "Ama sorun şu ki……"
+
+#. ses: prg03_ran_0060  (ran)
+#: 体験版プロローグ3日目.ks:690
+msgctxt "page62.1"
+msgid "“Wow, those are some seriously good legs. But still, it’s pointless to shoot down here like that.”"
+msgstr "“Vay be, gerçekten bayağı sağlam bacakların varmış. Ama yine de böyle aşağı fırlamanın bir anlamı yok.”"
+
+#: 体験版プロローグ3日目.ks:692
+msgctxt "page62.2"
+msgid "……that doesn’t mean anything to a Servant."
+msgstr "……bir Hizmetkar için bunun hiçbir anlamı yok."
+
+#. ses: prg03_rin_0530  (Rin)
+#: 体験版プロローグ3日目.ks:696
+msgctxt "page63.0"
+msgid "“Archer[line4]!”"
+msgstr "“Archer——!”"
+
+#: 体験版プロローグ3日目.ks:699
+msgctxt "page63.1"
+msgid "I pull back, and at the same time Archer advances forward, materializing before me."
+msgstr "Geri çekiliyorum ve aynı anda Archer öne çıkıp önümde cisimleniyor."
+
+#: 体験版プロローグ3日目.ks:700
+msgctxt "page63.2"
+msgid "A night of clouded skies."
+msgstr "Bulutlu gökyüzlü bir gece."
+
+#: 体験版プロローグ3日目.ks:701
+msgctxt "page63.3"
+msgid "There’s a shortsword, its edge dimly reflecting the moonlight, in Archer’s hand."
+msgstr "Archer'ın elinde, keskin ağzı ay ışığını loşça yansıtan kısa bir kılıç var."
+
+#: 体験版プロローグ3日目.ks:703
+msgctxt "page63.4"
+msgid "It is a heavy single-handed weapon, like a sturdy axe converted into a straightsword."
+msgstr "Sağlam bir baltanın düz kılıca dönüştürülmüş haline benzeyen, ağır, tek ellik bir silah."
+
+#. ses: prg03_ran_0070  (ran)
+#: 体験版プロローグ3日目.ks:708
+msgctxt "page64.0"
+msgid "“[line3]heh!”"
+msgstr "“[line3]heh!”"
+
+#: 体験版プロローグ3日目.ks:709
+msgctxt "page64.1"
+msgid "The man twists his mouth eerily."
+msgstr "Adam ağzını ürkütücü bir şekilde büküyor."
+
+#. ses: prg03_ran_0080  (ran)
+#: 体験版プロローグ3日目.ks:711
+msgctxt "page64.2"
+msgid "“……fine, if that’s the way you want it. I don’t like talkers much anyway.”"
+msgstr "“……pekala, madem öyle istiyorsun. Zaten çok konuşanları pek sevmem.”"
+
+#: 体験版プロローグ3日目.ks:713
+msgctxt "page64.3"
+msgid "The whirlwind rages."
+msgstr "Kasırga şiddetleniyor."
+
+#: 体験版プロローグ3日目.ks:714
+msgctxt "page64.4"
+msgid "……and in its midst, the deadly weapon revealed on the rooftop, swung at me without mercy, that spear as red as blood[line3]"
+msgstr "……ve ortasında, çatıda ortaya çıkan, bana acımasızca savrulan o ölümcül silah, kan kadar kırmızı o mızrak[line3]"
+
+#. ses: prg03_rin_0540  (Rin)
+#: 体験版プロローグ3日目.ks:719
+msgctxt "page65.0"
+msgid "“The Servant Lancer[line4]”"
+msgstr "“Hizmetkar Lancer[line4]”"
+
+#. ses: prg03_ran_0090  (ran)
+#: 体験版プロローグ3日目.ks:722
+msgctxt "page65.1"
+msgid "“The very same. And your Servant is Saber "
+msgstr "“Ta kendisi. Senin Hizmetkarın da Saber "
+
+#. ses: prg03_ran_0100  (ran)
+#: 体験版プロローグ3日目.ks:726
+msgctxt "page65.2"
+msgid "……no, I don’t think so. Just who are you, man?”"
+msgstr "……hayır, sanmıyorum. Kimsin sen be adam?”"
+
+#: 体験版プロローグ3日目.ks:727
+msgctxt "page65.3"
+msgid "There’s not even a trace of his previous lightheartedness left."
+msgstr "Az önceki neşeli halinden eser kalmamış."
+
+#: 体験版プロローグ3日目.ks:728
+msgctxt "page65.4"
+msgid "Archer stubbornly remains silent in response to Lancer, who has become as a bundle of concentrated bloodlust."
+msgstr "Archer, yoğunlaşmış bir kan arzusuna dönüşen Lancer'a karşı inatla sessiz kalıyor."
+
+#: 体験版プロローグ3日目.ks:731
+msgctxt "page66.0"
+msgid "……the distance between the two is less than five meters."
+msgstr "……ikisinin arasındaki mesafe beş metreden az."
+
+#: 体験版プロローグ3日目.ks:732
+msgctxt "page66.1"
+msgid "And the deadly weapon in Lancer’s hand is nearly two meters long."
+msgstr "Ve Lancer'ın elindeki ölümcül silah neredeyse iki metre uzunluğunda."
+
+#: 体験版プロローグ3日目.ks:733
+msgctxt "page66.2"
+msgid "For that man with the aura of a beast, I don’t think there’s much meaning to the remaining three meters, either."
+msgstr "Bir yırtıcı aurasına sahip o adam için kalan üç metrenin de pek bir anlamı olduğunu sanmıyorum."
+
+#. ses: prg03_ran_0110  (ran)
+#: 体験版プロローグ3日目.ks:737
+msgctxt "page67.0"
+msgid "“……hah. You’re not of a type to be engaging in hand-to-hand combat. So that means you must be Archer.”"
+msgstr "“……hah. Yakın dövüşe girecek türden biri değilsin. O halde Archer olmalısın.”"
+
+#: 体験版プロローグ3日目.ks:738
+msgctxt "page67.1"
+msgid "Archer doesn’t reply to this scoff, either."
+msgstr "Archer bu alaycı söze de yanıt vermiyor."
+
+#: 体験版プロローグ3日目.ks:739
+msgctxt "page67.2"
+msgid "A mystical confrontation between blue and red."
+msgstr "Mavi ile kırmızı arasında mistik bir yüzleşme."
+
+#: 体験版プロローグ3日目.ks:740
+msgctxt "page67.3"
+msgid "The two knights, oppositely colored, are without a doubt planning on completely annihilating one another."
+msgstr "Zıt renklere bürünmüş iki şövalye, hiç şüphesiz birbirlerini tamamen yok etmeyi planlıyor."
+
+#. ses: prg03_ran_0120  (ran)
+#: 体験版プロローグ3日目.ks:744
+msgctxt "page68.0"
+msgid "“……fine, if you don’t want to say anything, then let’s do it. Come, bring out your bow, Archer."
+msgstr "“……pekala, hiçbir şey söylemek istemiyorsan öyle olsun. Haydi, yayını çıkar, Archer."
+
+#. ses: prg03_ran_0130  (ran)
+#: 体験版プロローグ3日目.ks:746
+msgctxt "page68.1"
+msgid "I’ve got the courtesy to follow the rules of engagement no matter how I appear, so I’ll at least wait until you’re ready.”"
+msgstr "Nasıl görünürsem görüneyim dövüş kurallarına uyacak nezakete sahibim, o yüzden en azından hazır olmanı bekleyeceğim.”"
+
+#: 体験版プロローグ3日目.ks:748
+msgctxt "page68.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:749
+msgctxt "page68.3"
+msgid "Archer does not reply."
+msgstr "Archer yanıt vermiyor."
+
+#: 体験版プロローグ3日目.ks:750
+msgctxt "page68.4"
+msgid "As if to declare that he has nothing to say to a foe whom he must annihilate."
+msgstr "Yok etmek zorunda olduğu bir düşmana söyleyecek hiçbir şeyi olmadığını ilan edercesine."
+
+#: 体験版プロローグ3日目.ks:751
+msgctxt "page68.5"
+msgid "No, that blade-like stance of his is doing all the talking for him."
+msgstr "Hayır, o kılıç gibi duruşu zaten her şeyi anlatıyor."
+
+#: 体験版プロローグ3日目.ks:754
+msgctxt "page69.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:755
+msgctxt "page69.1"
+msgid "Then, I notice."
+msgstr "Sonra fark ediyorum."
+
+#: 体験版プロローグ3日目.ks:756
+msgctxt "page69.2"
+msgid "……I’m an idiot. Archer is just waiting for a single word from me."
+msgstr "……aptalım ben. Archer sadece benden tek bir söz bekliyor."
+
+#. ses: prg03_rin_0550  (Rin)
+#: 体験版プロローグ3日目.ks:761
+msgctxt "page70.0"
+msgid "“Archer.”"
+msgstr "“Archer.”"
+
+#: 体験版プロローグ3日目.ks:762
+msgctxt "page70.1"
+msgid "As he does not turn, I address him from behind."
+msgstr "Arkasını dönmediği için sırtına doğru sesleniyorum."
+
+#. ses: prg03_rin_0560  (Rin)
+#: 体験版プロローグ3日目.ks:764
+msgctxt "page70.2"
+msgid "“I won’t try to aid you. Show me how powerful you are right now!”"
+msgstr "“Sana yardım etmeye çalışmayacağım. Ne kadar güçlü olduğunu bana şu an göster!”"
+
+#. ses: prg03_arc_0280  (Archer)
+#: 体験版プロローグ3日目.ks:767
+msgctxt "page70.3"
+msgid "“[line4]mm.”"
+msgstr "“[line4]hm.”"
+
+#: 体験版プロローグ3日目.ks:769
+msgctxt "page70.4"
+msgid "Was that a laugh just now?"
+msgstr "Az önceki bir gülüş müydü?"
+
+#: 体験版プロローグ3日目.ks:770
+msgctxt "page70.5"
+msgid "Quirking his lips as if in response to my words, the red knight explodes into incredibly fast movement."
+msgstr "Sözlerime karşılık verirmiş gibi dudaklarını kıvıran kızıl şövalye, inanılmaz bir hızla harekete geçiyor."
+
+#: 体験版プロローグ3日目.ks:776
+msgctxt "page71.0"
+msgid "A whirling sudden gust."
+msgstr "Girdap gibi kopan ani bir rüzgar."
+
+#: 体験版プロローグ3日目.ks:780
+msgctxt "page71.1"
+msgid "A red bullet hurtles toward its target, shortsword in hand."
+msgstr "Elinde kısa kılıcıyla kızıl bir kurşun hedefine doğru fırlıyor."
+
+#. ses: prg03_ran_0140  (ran)
+#: 体験版プロローグ3日目.ks:786
+msgctxt "page71.2"
+msgid "“[line4]you fool!”"
+msgstr "“[line4]seni aptal!”"
+
+#: 体験版プロローグ3日目.ks:788
+msgctxt "page71.3"
+msgid "The blue spearman meets him head-on with a piercing thrust."
+msgstr "Mavi mızrakçı onu delici bir saplamayla doğrudan karşılıyor."
+
+#: 体験版プロローグ3日目.ks:789
+msgctxt "page71.4"
+msgid "If the fast-moving Archer is a gale in motion, then that sudden spear thrust must be the divine wind itself."
+msgstr "Hızla atılan Archer esen bir fırtınaysa, o ani mızrak darbesi ilahi rüzgarın ta kendisi olmalı."
+
+#: 体験版プロローグ3日目.ks:804
+msgctxt "page72.0"
+msgid "The flying edges, a shower of blows."
+msgstr "Uçuşan keskin ağızlar, bir darbe sağanağı."
+
+#: 体験版プロローグ3日目.ks:805
+msgctxt "page72.1"
+msgid "Archer has already parried the high-speed spear thrust with his shortsword."
+msgstr "Archer, o yüksek hızlı mızrak darbesini kısa kılıcıyla çoktan savuşturmuş bile."
+
+#. ses: prg03_arc_0290  (Archer)
+#: 体験版プロローグ3日目.ks:810
+msgctxt "page73.0"
+msgid "“agh[line8]!”"
+msgstr "“Ah[line8]!”"
+
+#: 体験版プロローグ3日目.ks:811
+msgctxt "page73.1"
+msgid "The red greatcoat comes to a halt."
+msgstr "Kızıl palto olduğu yerde duruyor."
+
+#: 体験版プロローグ3日目.ks:812
+msgctxt "page73.2"
+msgid "The enemy has stopped Archer’s forward charge."
+msgstr "Düşman, Archer'ın ileri hücumunu durdurdu."
+
+#: 体験版プロローグ3日目.ks:813
+msgctxt "page73.3"
+msgid "Archer has been unable to draw closer than two meters [line1] the length of the spear [line1] to his opponent."
+msgstr "Archer rakibine iki metreden [line1] mızrağın uzunluğundan [line1] daha fazla yaklaşamadı."
+
+#: 体験版プロローグ3日目.ks:814
+msgctxt "page73.4"
+msgid "Polearms are things that always keep the opponent at range."
+msgstr "Sırıklı silahlar, rakibi her zaman mesafede tutan silahlardır."
+
+#: 体験版プロローグ3日目.ks:815
+msgctxt "page73.5"
+msgid "All Lancer, who holds a weapon that is close to two meters long, has to do is to strike at an enemy who is foolish enough to enter his range."
+msgstr "İki metreye yakın bir silah tutan Lancer'ın tek yapması gereken, menziline girecek kadar aptal bir düşmana saldırmaktır."
+
+#: 体験版プロローグ3日目.ks:816
+msgctxt "page73.6"
+msgid "After all, impaling an attacking enemy as he steps into range is easier than initiating the attack first."
+msgstr "Sonuçta menzile adım atan saldıran bir düşmanı şişlemek, ilk saldırıyı başlatmaktan daha kolaydır."
+
+#: 体験版プロローグ3日目.ks:819
+msgctxt "page74.0"
+msgid "That said,"
+msgstr "Buna rağmen,"
+
+#: 体験版プロローグ3日目.ks:820
+msgctxt "page74.1"
+msgid "Lancer just closed the distance himself and did not permit Archer to advance any further."
+msgstr "Lancer mesafeyi bizzat kendisi kapattı ve Archer'ın daha fazla ilerlemesine izin vermedi."
+
+#. ses: prg03_ran_0150  (ran)
+#: 体験版プロローグ3日目.ks:824
+msgctxt "page75.0"
+msgid "“What? You, a bowman, are challenging me to close combat[line4]?!”"
+msgstr "“Ne? Bir okçu olarak bana yakın dövüşte meydan mı okuyorsun[line4]?!”"
+
+#: 体験版プロローグ3日目.ks:852
+msgctxt "page75.1"
+msgid "His temperament is like a raging fire."
+msgstr "Mizacı azgın bir ateş gibi."
+
+#: 体験版プロローグ3日目.ks:853
+msgctxt "page75.2"
+msgid "Lancer hurtles closer, striking a flurry of blows without thought of stopping."
+msgstr "Lancer durmayı hiç düşünmeden bir darbe yağmuru indirerek daha da yaklaşıyor."
+
+#: 体験版プロローグ3日目.ks:857
+msgctxt "page76.0"
+msgid "……it’s suicide for someone with a polearm to close the gap between himself and his opponent like that."
+msgstr "……sırıklı silah kullanan birinin rakibiyle arasındaki mesafeyi böyle kapatması intihardır."
+
+#: 体験版プロローグ3日目.ks:858
+msgctxt "page76.1"
+msgid "It is an established tactic for a spearman to control the battle by keeping his opponent at long range."
+msgstr "Bir mızrakçının rakibini uzun menzilde tutarak savaşı kontrol etmesi yerleşik bir taktiktir."
+
+#: 体験版プロローグ3日目.ks:859
+msgctxt "page76.2"
+msgid "Therefore, as he is not stopping his charge, there’s no way for Lancer to win."
+msgstr "Dolayısıyla hücumunu durdurmadığına göre Lancer'ın kazanmasına imkan yok."
+
+#. ses: prg03_rin_0570  (Rin)
+#: 体験版プロローグ3日目.ks:863
+msgctxt "page77.0"
+msgid "“[line4]no way!”"
+msgstr "“[line4]imkansız!”"
+
+#: 体験版プロローグ3日目.ks:864
+msgctxt "page77.1"
+msgid "However, that’s just an established tactic."
+msgstr "Ancak o sadece yerleşik bir taktik."
+
+#: 体験版プロローグ3日目.ks:865
+msgctxt "page77.2"
+msgid "Lancer relentlessly thrusts his spear at Archer’s throat, shoulders, brow, and heart, leaving no space for a counterattack."
+msgstr "Lancer, karşı saldırıya hiç boşluk bırakmadan mızrağını acımasızca Archer'ın boğazına, omuzlarına, alnına ve kalbine saplıyor."
+
+#: 体験版プロローグ3日目.ks:870
+msgctxt "page78.0"
+msgid "Those high-speed strikes, as blurred as afterimages."
+msgstr "Ardında izler bırakacak kadar bulanık o yüksek hızlı darbeler."
+
+#: 体験版プロローグ3日目.ks:871
+msgctxt "page78.1"
+msgid "Lancer’s spear, which has with one blow repelled Archer, stopped him, and made him retreat, deserves to be called a thorn of certain death."
+msgstr "Tek bir hamleyle Archer'ı püskürten, durduran ve geri çekilmeye zorlayan Lancer'ın mızrağı, kesin ölüm dikeni olarak adlandırılmayı hak ediyor."
+
+#: 体験版プロローグ3日目.ks:874
+msgctxt "page78.2"
+msgid "[line3]or at least, that’s if it were targeted against humans."
+msgstr "[line3]ya da en azından insanlara yönelik olsaydı."
+
+#: 体験版プロローグ3日目.ks:876
+msgctxt "page78.3"
+msgid "Even if he is a bowman, Archer is a Servant."
+msgstr "Bir okçu olsa bile Archer bir Hizmetkar."
+
+#: 体験版プロローグ3日目.ks:877
+msgctxt "page78.4"
+msgid "No ordinary attack could ever inflict certain death on him……! "
+msgstr "Sıradan hiçbir saldırı ona kesin ölüm getiremez……! "
+
+#. ses: prg03_arc_0300  (Archer)
+#: 体験版プロローグ3日目.ks:899
+msgctxt "page79.0"
+msgid "“Hah[line4]!”"
+msgstr "“Hah[line4]!”"
+
+#: 体験版プロローグ3日目.ks:900
+msgctxt "page79.1"
+msgid "Already having turned aside the spear thrust to his brow, Archer rushes into the radius of Lancer’s spear."
+msgstr "Alnına gelen mızrak darbesini çoktan yana savuşturmuş olan Archer, Lancer'ın mızrak menzilinin içine dalıyor."
+
+#: 体験版プロローグ3日目.ks:909
+msgctxt "page80.0"
+msgid "[line3]one would think that those piercing thrusts from Lancer’s vantage would be the order of the day, but then there again one must take into account basic spear tactics."
+msgstr "[line3]Lancer'ın konumundan o delici saplamaların belirleyici olacağı düşünülebilir ama öte yandan temel mızrak taktiklerini de hesaba katmak gerekir."
+
+#: 体験版プロローグ3日目.ks:910
+msgctxt "page80.1"
+msgid "As discussed at length before, a long-range spear strike does not permit for any other defense than a retreat to dodge the blow."
+msgstr "Daha önce uzun uzadıya değinildiği gibi, uzun menzilli bir mızrak darbesi, darbeden kaçınmak için geri çekilmek dışında başka bir savunmaya izin vermez."
+
+#: 体験版プロローグ3日目.ks:916
+msgctxt "page81.0"
+msgid "Those who retreat incompletely, still within the range of the spear, and have the audacity to attempt a counterattack will find their bellies being torn open."
+msgstr "Eksik geri çekilip hâlâ mızrağın menzilinde kalan ve karşı saldırı cüretini gösterenler, karınlarının deşildiğini görür."
+
+#: 体験版プロローグ3日目.ks:917
+msgctxt "page81.1"
+msgid "On the other hand, those who simply charge forward will find their ribs pulverized with a simple flip of the spear’s long shaft."
+msgstr "Öte yandan dümdüz ileri atılanların kaburgaları, mızrağın uzun sapının basit bir savruluşuyla un ufak olur."
+
+#: 体験版プロローグ3日目.ks:918
+msgctxt "page81.2"
+msgid "Archer and Lancer have pretty similar builds."
+msgstr "Archer ve Lancer oldukça benzer vücut yapılarına sahip."
+
+#: 体験版プロローグ3日目.ks:919
+msgctxt "page81.3"
+msgid "In summary, for Archer, who isn’t heavily armored, the range of that spear[line3]the fusillade of attacks like a whirlwind will make it difficult for him to get into striking range."
+msgstr "Özetle, ağır zırhı olmayan Archer için o mızrağın menzili[line3]kasırga gibi yağan o saldırı sağanağı, vuruş mesafesine girmesini zorlaştıracaktır."
+
+#: 体験版プロローグ3日目.ks:925
+msgctxt "page82.0"
+msgid "[line3]but if those are piercing thrusts, that’s another story."
+msgstr "[line3]ama bunlar delici saplamalarsa iş değişir."
+
+#: 体験版プロローグ3日目.ks:927
+msgctxt "page82.1"
+msgid "Those high-speed thrusts, each guaranteed to impale the foe’s vitals, are certainly dreadful."
+msgstr "Her biri düşmanın hayati noktalarını delmesi garanti olan o yüksek hızlı saplamalar kuşkusuz korkutucu."
+
+#: 体験版プロローグ3日目.ks:928
+msgctxt "page82.2"
+msgid "But so long as they are pinpoint attacks, if you can see them there exists a way to evade them."
+msgstr "Ama nokta atışı saldırılar oldukları sürece, onları görebiliyorsan kaçınmanın bir yolu vardır."
+
+#: 体験版プロローグ3日目.ks:929
+msgctxt "page82.3"
+msgid "If, like Archer, one strikes at the spear shaft as it comes to pierce one’s vitals, then the spear will stray from its trajectory, and just like that an opportunity opens up."
+msgstr "Archer gibi, hayati noktalarına saplanmaya gelen mızrak sapına vurursan mızrak yörüngesinden sapar ve anında bir fırsat doğar."
+
+#: 体験版プロローグ3日目.ks:933
+msgctxt "page83.0"
+msgid "This has to be the unpreparedness of someone who has underestimated this bowman."
+msgstr "Bu, okçuyu hafife alan birinin hazırlıksızlığı olmalı."
+
+#: 体験版プロローグ3日目.ks:934
+msgctxt "page83.1"
+msgid "The advantages of the long-shafted spear are its high degree of freedom and its long range. Since he’s allowing both of those to be restricted, Lancer’s defeat is[line4]"
+msgstr "Uzun saplı mızrağın avantajları yüksek hareket özgürlüğü ve uzun menzilidir. İkisinin de kısıtlanmasına izin verdiğine göre Lancer'ın yenilgisi[line4]"
+
+#: 体験版プロローグ3日目.ks:947
+msgctxt "page84.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#. ses: prg03_arc_0310  (Archer)
+#: 体験版プロローグ3日目.ks:970
+msgctxt "page84.1"
+msgid "“Wha[line4]?!”"
+msgstr "“Ne[line4]?!”"
+
+#: 体験版プロローグ3日目.ks:971
+msgctxt "page84.2"
+msgid "The red greatcoat comes to a standstill."
+msgstr "Kızıl palto olduğu yerde donakalıyor."
+
+#: 体験版プロローグ3日目.ks:973
+msgctxt "page84.3"
+msgid "[line3]a nightmare as if time is going backward."
+msgstr "[line3]sanki zaman geriye akıyormuş gibi bir kabus."
+
+#: 体験版プロローグ3日目.ks:975
+msgctxt "page84.4"
+msgid "That thrust just now is even faster than any of the piercing thrust that preceded it……!"
+msgstr "Az önceki o saplama, öncekilerin hepsinden bile daha hızlı……!"
+
+#. ses: prg03_arc_0320  (Archer)
+#: 体験版プロローグ3日目.ks:995
+msgctxt "page85.0"
+msgid "“Aggh[line4]!”"
+msgstr "“Ah[line4]!”"
+
+#: 体験版プロローグ3日目.ks:996
+msgctxt "page85.1"
+msgid "Archer, in order to parry the blow, sweeps his shortsword forward."
+msgstr "Archer darbeyi savuşturmak için kısa kılıcını öne doğru savuruyor."
+
+#: 体験版プロローグ3日目.ks:997
+msgctxt "page85.2"
+msgid "But there’s no time for him to react to Lancer’s spear."
+msgstr "Ama Lancer'ın mızrağına tepki verecek zamanı yok."
+
+#: 体験版プロローグ3日目.ks:998
+msgctxt "page85.3"
+msgid "No, not only that, but that piercing thrust of endlessly heightening accuracy and power has to spell out certain death even for a Servant……!"
+msgstr "Hayır, sadece bu da değil; isabeti ve gücü durmaksızın artan o delici saplama, bir Hizmetkar için bile kesin ölüm anlamına geliyor olmalı……!"
+
+#. ses: prg03_rin_0580  (Rin)
+#: 体験版プロローグ3日目.ks:1003
+msgctxt "page86.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:1004
+msgctxt "page86.1"
+msgid "No, we’re the ones who underestimated him."
+msgstr "Hayır, onu hafife alan biziz."
+
+#: 体験版プロローグ3日目.ks:1005
+msgctxt "page86.2"
+msgid "There exists no such thing as an ordinary spear tactic in that Servant’s[line3]in Lancer’s spear."
+msgstr "O Hizmetkarın[line3]Lancer'ın mızrağında sıradan mızrak taktiği diye bir şey yok."
+
+#: 体験版プロローグ3日目.ks:1010
+msgctxt "page87.0"
+msgid "Who could handle those clustered attacks that do not even allow a breath?"
+msgstr "Nefes almaya bile fırsat vermeyen o sıkışık saldırı dizisiyle kim baş edebilir?"
+
+#: 体験版プロローグ3日目.ks:1011
+msgctxt "page87.1"
+msgid "Archer narrowly manages a retreat and a parry, and as a result, a small distance opens between the two."
+msgstr "Archer kıl payı geri çekilip savuşturmayı başarıyor ve bunun sonucunda ikisinin arasında küçük bir mesafe açılıyor."
+
+#: 体験版プロローグ3日目.ks:1012
+msgctxt "page87.2"
+msgid "That gap."
+msgstr "O boşluk."
+
+#: 体験版プロローグ3日目.ks:1013
+msgctxt "page87.3"
+msgid "Lancer obliterates it with a charge, and lets loose with even stronger attacks."
+msgstr "Lancer bir hücumla o boşluğu yok ediyor ve daha da güçlü saldırılar savuruyor."
+
+#: 体験版プロローグ3日目.ks:1032
+msgctxt "page88.0"
+msgid "Those tempest-like clustered strikes are nothing more than simple repetition."
+msgstr "Fırtınayı andıran o art arda darbeler basit bir tekrardan ibaret."
+
+#: 体験版プロローグ3日目.ks:1033
+msgctxt "page88.1"
+msgid "However, that being the case they also comprise a godlike technique."
+msgstr "Ancak durum böyleyken bile tanrısal bir teknik oluşturuyorlar."
+
+#: 体験版プロローグ3日目.ks:1034
+msgctxt "page88.2"
+msgid "Already ten times."
+msgstr "Şimdiden on kez."
+
+#: 体験版プロローグ3日目.ks:1035
+msgctxt "page88.3"
+msgid "No, in actuality it’s exponentially greater than that."
+msgstr "Hayır, gerçekte bundan katbekat fazla."
+
+#: 体験版プロローグ3日目.ks:1036
+msgctxt "page88.4"
+msgid "This linear cloudburst of spear strikes increases even further in force, pelting Archer with a thousand killing blows."
+msgstr "Doğrusal bir sağanak gibi yağan bu mızrak darbeleri gücünü daha da artırıyor, Archer'ı binlerce öldürücü darbeyle dövüyor."
+
+#: 体験版プロローグ3日目.ks:1039
+msgctxt "page89.0"
+msgid "……that’s not speed, that’s skill, plain and simple."
+msgstr "……bu hız değil, düpedüz ustalık."
+
+#: 体験版プロローグ3日目.ks:1040
+msgctxt "page89.1"
+msgid "Lancer’s spear continues to strike like a waterfall, without even any variation in speed."
+msgstr "Lancer'ın mızrağı, hızında en ufak bir değişiklik olmadan bir şelale gibi inmeye devam ediyor."
+
+#: 体験版プロローグ3日目.ks:1041
+msgctxt "page89.2"
+msgid "What can Archer, who is now reduced to defending himself, do now?"
+msgstr "Artık sadece kendini savunmaya indirgenmiş olan Archer şimdi ne yapabilir?"
+
+#: 体験版プロローグ3日目.ks:1042
+msgctxt "page89.3"
+msgid "He has no hope of turning aside a spear with a sword that short."
+msgstr "O kadar kısa bir kılıçla bir mızrağı bertaraf etme umudu yok."
+
+#: 体験版プロローグ3日目.ks:1043
+msgctxt "page89.4"
+msgid "And there’s no way for the constantly-retreating Archer to get within striking range of Lancer, either."
+msgstr "Sürekli geri çekilen Archer'ın, Lancer'ın vuruş menziline girmesinin de hiçbir yolu yok."
+
+#: 体験版プロローグ3日目.ks:1046
+msgctxt "page90.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 体験版プロローグ3日目.ks:1047
+msgctxt "page90.1"
+msgid "The unfolding vacuum of steel."
+msgstr "Giderek genişleyen çelikten bir boşluk."
+
+#: 体験版プロローグ3日目.ks:1048
+msgctxt "page90.2"
+msgid "I’ve got to help[line3]but although I know that I have to back Archer up, my throat will not move."
+msgstr "Yardım etmeliyim[line3]ama Archer'ı desteklemem gerektiğini bilsem de boğazım kımıldamıyor."
+
+#: 体験版プロローグ3日目.ks:1049
+msgctxt "page90.3"
+msgid "My Magecraft has an area effect."
+msgstr "Benim büyücülüğüm alan etkili."
+
+#: 体験版プロローグ3日目.ks:1050
+msgctxt "page90.4"
+msgid "If Archer doesn’t put some great distance between himself and Lancer, he’ll just get hit by the Magecraft as well."
+msgstr "Archer kendisiyle Lancer arasına büyük bir mesafe koymazsa büyüden o da etkilenecek."
+
+#: 体験版プロローグ3日目.ks:1051
+msgctxt "page90.5"
+msgid "And if that happens, it will just make Lancer’s position that much more advantageous."
+msgstr "Ve bu olursa Lancer'ın konumu çok daha avantajlı hale gelir."
+
+#: 体験版プロローグ3日目.ks:1057
+msgctxt "page91.0"
+msgid "……besides, it’s true."
+msgstr "……hem doğrusu bu."
+
+#: 体験版プロローグ3日目.ks:1058
+msgctxt "page91.1"
+msgid "I am utterly transfixed."
+msgstr "Tamamen büyülenmiş durumdayım."
+
+#: 体験版プロローグ3日目.ks:1059
+msgctxt "page91.2"
+msgid "This is a battle of Servants."
+msgstr "Bu, Hizmetkarların savaşı."
+
+#: 体験版プロローグ3日目.ks:1060
+msgctxt "page91.3"
+msgid "That we Magi can bind the highest-ranked familiars that are normally beyond our reach to serve us is the very essence of the Grail War."
+msgstr "Biz büyücülerin normalde ulaşamayacağımız en yüksek rütbeli Yoldaşları kendimize hizmet etmeleri için bağlayabilmemiz, Kase Savaşının ta özüdür."
+
+#: 体験版プロローグ3日目.ks:1068
+msgctxt "page92.0"
+msgid "Servants."
+msgstr "Hizmetkarlar."
+
+#: 体験版プロローグ3日目.ks:1069
+msgctxt "page92.1"
+msgid "Those familiars, each of a different class, who are bound to the service of one of the seven Masters."
+msgstr "Her biri farklı bir sınıftan olan, yedi Efendiden birinin hizmetine bağlanmış o Yoldaşlar."
+
+#: 体験版プロローグ3日目.ks:1070
+msgctxt "page92.2"
+msgid "Called and summoned only by the Holy Grail itself, they are highest-ranked of all familiars."
+msgstr "Yalnızca Kutsal Kasenin kendisi tarafından çağrılan, tüm Yoldaşların en üstünüdürler."
+
+#: 体験版プロローグ3日目.ks:1074
+msgctxt "page93.0"
+msgid "[line3]but it isn’t exactly right to call them familiars."
+msgstr "[line3]ama onlara Yoldaş demek tam olarak doğru değil."
+
+#: 体験版プロローグ3日目.ks:1076
+msgctxt "page93.1"
+msgid "Because familiars are essentially beings that are only at a level of running errands in place of their Magus."
+msgstr "Çünkü Yoldaşlar esasen yalnızca büyücülerinin yerine getir-götür işleri yapacak düzeyde varlıklardır."
+
+#: 体験版プロローグ3日目.ks:1077
+msgctxt "page93.2"
+msgid "Typically they look like a Puss-in-Boots,"
+msgstr "Genellikle Çizmeli Kedi gibi,"
+
+#: 体験版プロローグ3日目.ks:1078
+msgctxt "page93.3"
+msgid "or a cute white little bird,"
+msgstr "ya da sevimli beyaz küçük bir kuş gibi,"
+
+#: 体験版プロローグ3日目.ks:1079
+msgctxt "page93.4"
+msgid "or a black-coated dog who doesn’t listen to what his master says, et cetera."
+msgstr "veya efendisinin sözünü dinlemeyen siyah tüylü bir köpek gibi görünürler, vesaire."
+
+#: 体験版プロローグ3日目.ks:1082
+msgctxt "page94.0"
+msgid "That’s the extent of usefulness of the familiars that Magi can summon."
+msgstr "Büyücülerin çağırabileceği Yoldaşların faydası işte bu kadardır."
+
+#: 体験版プロローグ3日目.ks:1083
+msgctxt "page94.1"
+msgid "To the last, familiars are familiars."
+msgstr "En nihayetinde Yoldaşlar, Yoldaştır."
+
+#: 体験版プロローグ3日目.ks:1084
+msgctxt "page94.2"
+msgid "Because they are merely mascots that do odd jobs in place of their masters, they cannot ever be beings that are more powerful than the Magus who binds them."
+msgstr "Efendilerinin yerine ufak tefek işler yapan maskotlardan ibaret oldukları için, kendilerini bağlayan büyücüden asla daha güçlü varlıklar olamazlar."
+
+#: 体験版プロローグ3日目.ks:1086
+msgctxt "page94.3"
+msgid "But Servants are different."
+msgstr "Ama Hizmetkarlar farklı."
+
+#: 体験版プロローグ3日目.ks:1087
+msgctxt "page94.4"
+msgid "Their existences are close to the spirits of the deceased."
+msgstr "Varoluşları ölmüşlerin ruhlarına yakındır."
+
+#: 体験版プロローグ3日目.ks:1088
+msgctxt "page94.5"
+msgid "Perhaps it would be impossible for even one of the five Magicians in this world to bind a Servant."
+msgstr "Belki de bu dünyadaki beş Gerçek Büyücüden biri için bile bir Hizmetkarı bağlamak imkansız olurdu."
+
+#: 体験版プロローグ3日目.ks:1091
+msgctxt "page95.0"
+msgid "And it’s not just that it is difficult to summon them, or that their powers exceed those of the summoning Magi."
+msgstr "Üstelik mesele sadece onları çağırmanın zor olması ya da güçlerinin onları çağıran büyücüleri aşması değil."
+
+#: 体験版プロローグ3日目.ks:1093
+msgctxt "page95.1"
+msgid "Servants are beings that exist beyond the ken of any Magecraft to begin with."
+msgstr "Hizmetkarlar en başından beri herhangi bir büyücülüğün kavrayışının ötesinde var olan varlıklardır."
+
+#: 体験版プロローグ3日目.ks:1097
+msgctxt "page96.0"
+msgid "However, the Holy Grail makes that impossible thing possible."
+msgstr "Ancak Kutsal Kase o imkansızı mümkün kılar."
+
+#: 体験版プロローグ3日目.ks:1098
+msgctxt "page96.1"
+msgid "It calls those who are by nature too superior to be ruled by human hands, and then binds them as familiars to their Masters."
+msgstr "Doğaları gereği insan eliyle yönetilemeyecek kadar üstün olanları çağırır ve onları Efendilerine Yoldaş olarak bağlar."
+
+#: 体験版プロローグ3日目.ks:1099
+msgctxt "page96.2"
+msgid "That paradox is simple proof that the Holy Grail is omnipotent."
+msgstr "Bu paradoks, Kutsal Kasenin her şeye kadir olduğunun basit bir kanıtıdır."
+
+#: 体験版プロローグ3日目.ks:1119
+msgctxt "page97.0"
+msgid "……but then, it seems that the Holy Grail, too, has its limits."
+msgstr "……ama öte yandan, görünüşe göre Kutsal Kasenin de sınırları var."
+
+#: 体験版プロローグ3日目.ks:1120
+msgctxt "page97.1"
+msgid "Even though it is called the Holy Grail, it is unable to indiscriminately summon the spirits of the deceased."
+msgstr "Adı Kutsal Kase olsa bile ölmüşlerin ruhlarını gelişigüzel çağıramaz."
+
+#: 体験版プロローグ3日目.ks:1124
+msgctxt "page98.0"
+msgid "The Holy Grail creates the “vessel” through which a Servant can be made manifest."
+msgstr "Kutsal Kase, bir Hizmetkarın tezahür edebileceği “kabı” yaratır."
+
+#: 体験版プロローグ3日目.ks:1125
+msgctxt "page98.1"
+msgid "Well in advance, it prepares Servants for their roles as familiars, and then makes possible their temporary substantiation."
+msgstr "Önceden Hizmetkarları Yoldaş olarak üstlenecekleri rollere hazırlar ve ardından geçici olarak cisimlenmelerini mümkün kılar."
+
+#: 体験版プロローグ3日目.ks:1128
+msgctxt "page99.0"
+msgid "Since seven Masters are selected by the Holy Grail, seven Servants are also chosen, one to serve each Master."
+msgstr "Kutsal Kase tarafından yedi Efendi seçildiğinden, her bir Efendiye hizmet etmek üzere yedi Hizmetkar da seçilir."
+
+#: 体験版プロローグ3日目.ks:1131
+msgctxt "page100.0"
+msgid "One of each of the seven different classes is drawn."
+msgstr "Yedi farklı sınıfın her birinden birer tane çekilir."
+
+#: 体験版プロローグ3日目.ks:1133
+msgctxt "page100.1"
+msgid "The knight of swords, Saber."
+msgstr "Kılıç şövalyesi, Saber."
+
+#: 体験版プロローグ3日目.ks:1139
+msgctxt "page100.2"
+msgid "The knight of spears, Lancer."
+msgstr "Mızrak şövalyesi, Lancer."
+
+#: 体験版プロローグ3日目.ks:1145
+msgctxt "page100.3"
+msgid "The knight of bows, Archer."
+msgstr "Yay şövalyesi, Archer."
+
+#: 体験版プロローグ3日目.ks:1151
+msgctxt "page100.4"
+msgid "The mounted warrior, Rider."
+msgstr "Atlı savaşçı, Rider."
+
+#: 体験版プロローグ3日目.ks:1157
+msgctxt "page100.5"
+msgid "The Magus, Caster."
+msgstr "Büyücü, Caster."
+
+#: 体験版プロローグ3日目.ks:1163
+msgctxt "page100.6"
+msgid "The mercenary, Assassin."
+msgstr "Paralı asker, Assassin."
+
+#: 体験版プロローグ3日目.ks:1169
+msgctxt "page100.7"
+msgid "The insane warrior, Berserker."
+msgstr "Çılgın savaşçı, Berserker."
+
+#: 体験版プロローグ3日目.ks:1171
+msgctxt "page100.8"
+msgid "One member of each of the seven classes is summoned by the Holy Grail, and becomes a familiar[line3]a Servant of a Master."
+msgstr "Yedi sınıfın her birinden bir üye Kutsal Kase tarafından çağrılır ve bir Efendinin Yoldaşı[line3]Hizmetkarı olur."
+
+#: 体験版プロローグ3日目.ks:1175
+msgctxt "page101.0"
+msgid "That is the Servant System[line3]"
+msgstr "İşte Hizmetkar Sistemi bu—"
+
+#: 体験版プロローグ3日目.ks:1176
+msgctxt "page101.1"
+msgid "A summoning and a subsequent Contract that lies beyond the reach of human hands, given for the sake of attainment of a “Holy Grail” that likewise lies beyond the reach of human hands."
+msgstr "Aynı şekilde insan elinin ulaşamayacağı bir “Kutsal Kase”yi elde etmek uğruna verilen, insan elinin ötesinde bir çağırma ve ardından gelen bir Sözleşme."
+
+#: 体験版プロローグ3日目.ks:1178
+msgctxt "page101.2"
+msgid "There is but one Grail War; it is only fought on this soil, and it is a battle of only the strongest[line4]!"
+msgstr "Tek bir Kase Savaşı vardır; yalnızca bu topraklarda verilir ve yalnızca en güçlülerin savaşıdır[line4]!"
+
+#. ses: prg03_arc_0330  (Archer)
+#: 体験版プロローグ3日目.ks:1213
+msgctxt "page102.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 体験版プロローグ3日目.ks:1214
+msgctxt "page102.1"
+msgid "An even higher clash of blades."
+msgstr "Daha da tiz bir kılıç çarpışması."
+
+#: 体験版プロローグ3日目.ks:1215
+msgctxt "page102.2"
+msgid "The shortsword, deflected by Lancer’s spear, flies from Archer’s hand just like that."
+msgstr "Lancer'ın mızrağı tarafından savrulan kısa kılıç, Archer'ın elinden öylece uçup gidiyor."
+
+#: 体験版プロローグ3日目.ks:1216
+msgctxt "page102.3"
+msgid "This must be one of Lancer’s techniques."
+msgstr "Bu, Lancer'ın tekniklerinden biri olmalı."
+
+#: 体験版プロローグ3日目.ks:1217
+msgctxt "page102.4"
+msgid "A straightforward piercing thrust with a sharp turn at the end that swipes against Archer’s wrist."
+msgstr "Ucunda keskin bir dönüşle Archer'ın bileğine süpüren dosdoğru bir delici saplama."
+
+#: 体験版プロローグ3日目.ks:1218
+msgctxt "page102.5"
+msgid "Even if Archer saw it coming, there’s no way that he could have avoided the blow."
+msgstr "Archer geldiğini görse bile o darbeden kaçınmasına imkan yoktu."
+
+#: 体験版プロローグ3日目.ks:1222
+msgctxt "page103.0"
+msgid "There is no effective way of parrying a spear with a sword."
+msgstr "Bir mızrağı kılıçla savuşturmanın etkili bir yolu yoktur."
+
+#: 体験版プロローグ3日目.ks:1223
+msgctxt "page103.1"
+msgid "If one ripostes strongly, then the spearman can just counterattack with even stronger force, and if one parries with the minimum power then one cannot generate any opportunities, either."
+msgstr "Sert bir karşılık verirsen mızrakçı daha da güçlü bir karşı saldırı yapabilir; asgari güçle savuşturursan da hiçbir fırsat yaratamazsın."
+
+#: 体験版プロローグ3日目.ks:1225
+msgctxt "page103.2"
+msgid "In short, the crucial point in a battle between a sword and a spear is at what distance one can defeat one’s enemy[line4]"
+msgstr "Kısacası, bir kılıç ile mızrak arasındaki savaşta kilit nokta, düşmanını hangi mesafeden alt edebileceğindir[line4]"
+
+#. ses: prg03_ran_0160  (ran)
+#: 体験版プロローグ3日目.ks:1232
+msgctxt "page104.0"
+msgid "“[line3]fool!”"
+msgstr "“[line3]aptal!”"
+
+#: 体験版プロローグ3日目.ks:1233
+msgctxt "page104.1"
+msgid "There is no hesitation in Lancer, not even in his abusive language."
+msgstr "Lancer'da en ufak bir tereddüt yok, hakaret ederken bile."
+
+#: 体験版プロローグ3日目.ks:1234
+msgctxt "page104.2"
+msgid "As if to corner Archer, Lancer’s forward leg stays in place."
+msgstr "Archer'ı köşeye sıkıştırmak istercesine Lancer'ın öndeki bacağı yerinde sabit kalıyor."
+
+#: 体験版プロローグ3日目.ks:1235
+msgctxt "page104.3"
+msgid "[line3]does he plan to bring an end to this in one fell blow?"
+msgstr "[line3]bunu tek bir amansız darbeyle bitirmeyi mi planlıyor?"
+
+#: 体験版プロローグ3日目.ks:1236
+msgctxt "page104.4"
+msgid "Sparks fly as Lancer, who has planted his feet firmly on the ground,"
+msgstr "Ayaklarını yere sağlamca basan Lancer ile"
+
+#: 体験版プロローグ3日目.ks:1237
+msgctxt "page104.5"
+msgid "and Archer, who is now bladeless, lock gazes."
+msgstr "artık silahsız kalan Archer bakışlarını kilitlerken kıvılcımlar uçuşuyor."
+
+#: 体験版プロローグ3日目.ks:1255
+msgctxt "page105.0"
+msgid "That second,"
+msgstr "O saniye,"
+
+#: 体験版プロローグ3日目.ks:1256
+msgctxt "page105.1"
+msgid "Lancer’s spear, launched in a heartbeat, flashes through the air."
+msgstr "bir kalp atışı süresinde fırlatılan Lancer'ın mızrağı havayı yarıp parlıyor."
+
+#: 体験版プロローグ3日目.ks:1257
+msgctxt "page105.2"
+msgid "It can’t even be seen."
+msgstr "Görünmüyor bile."
+
+#: 体験版プロローグ3日目.ks:1258
+msgctxt "page105.3"
+msgid "The brow, the neck, and then the heart."
+msgstr "Alın, boyun ve ardından kalp."
+
+#: 体験版プロローグ3日目.ks:1260
+msgctxt "page105.4"
+msgid "A three-pronged impalement, hitting all the vital points in one shot[line6]!! "
+msgstr "Tek seferde tüm hayati noktaları vuran üç uçlu bir delip geçme[line6]!! "
+
+#: 体験版プロローグ3日目.ks:1276
+msgctxt "page106.0"
+msgid "But."
+msgstr "Ama."
+
+#: 体験版プロローグ3日目.ks:1290
+msgctxt "page106.1"
+msgid "A blade edge glowing like the sun repels and parries that flash that cannot be seen……!"
+msgstr "Güneş gibi parlayan bir kılıç ağzı, gözle görülemeyen o parıltıyı püskürtüp savuşturuyor……!"
+
+#. ses: prg03_ran_0170  (ran)
+#: 体験版プロローグ3日目.ks:1296
+msgctxt "page107.0"
+msgid "“[line4]?!”"
+msgstr "“[line4]?!”"
+
+#: 体験版プロローグ3日目.ks:1297
+msgctxt "page107.1"
+msgid "It looks like Lancer is as surprised as I am."
+msgstr "Görünüşe göre Lancer da en az benim kadar şaşırmış."
+
+#: 体験版プロローグ3日目.ks:1298
+msgctxt "page107.2"
+msgid "Archer once again grasps a shortsword in his hand."
+msgstr "Archer bir kez daha elinde kısa bir kılıç tutuyor."
+
+#: 体験版プロローグ3日目.ks:1299
+msgctxt "page107.3"
+msgid "Just like the last blade, it is a Chinese-style sword reminiscent of a battle axe."
+msgstr "Tıpkı önceki kılıç gibi, bir savaş baltasını andıran Çin tarzı bir kılıç."
+
+#: 体験版プロローグ3日目.ks:1300
+msgctxt "page107.4"
+msgid "But the biggest difference is[line4]"
+msgstr "Ama en büyük fark[line4]"
+
+#. ses: prg03_ran_0180  (ran)
+#: 体験版プロローグ3日目.ks:1312
+msgctxt "page107.5"
+msgid "“Hah, a dual-wielder, are you……?!”"
+msgstr "“Hah, çift kılıç kullanıcısısın demek……?!”"
+
+#: 体験版プロローグ3日目.ks:1314
+msgctxt "page107.6"
+msgid "It’s a pair of swords,"
+msgstr "Bir çift kılıç bu,"
+
+#: 体験版プロローグ3日目.ks:1315
+msgctxt "page107.7"
+msgid "a matched set of twinned blades, one held in each hand."
+msgstr "her elinde birer tane tuttuğu, eşleştirilmiş ikiz kılıçlar."
+
+#. ses: prg03_ran_0190  (ran)
+#: 体験版プロローグ3日目.ks:1320
+msgctxt "page108.0"
+msgid "“Hah, your appearance as a bowman makes you a sham of a swordsman[line3]!”"
+msgstr "“Hah, okçu kılığın seni kılıç ustası bozuntusuna çeviriyor[line3]!”"
+
+#: 体験版プロローグ3日目.ks:1329
+msgctxt "page108.1"
+msgid "Lancer’s spear rushes forward."
+msgstr "Lancer'ın mızrağı ileri atılıyor."
+
+#: 体験版プロローグ3日目.ks:1345
+msgctxt "page108.2"
+msgid "The already unbearably fast spear becomes even faster still."
+msgstr "Zaten dayanılmaz derecede hızlı olan mızrak daha da hızlanıyor."
+
+#: 体験版プロローグ3日目.ks:1346
+msgctxt "page108.3"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 体験版プロローグ3日目.ks:1364
+msgctxt "page109.0"
+msgid "Archer fights on with the vigor of a raging fire."
+msgstr "Archer azgın bir ateşin şevkiyle savaşmaya devam ediyor."
+
+#: 体験版プロローグ3日目.ks:1365
+msgctxt "page109.1"
+msgid "This has to be the limit[line3]no, those hawk-like eyes of his are informing me that he can go much farther than this."
+msgstr "Bu sınır olmalı[line3]hayır, o şahin gibi gözleri bana bundan çok daha ileri gidebileceğini söylüyor."
+
+#: 体験版プロローグ3日目.ks:1368
+msgctxt "page110.0"
+msgid "The weapons, hammering at my sense of hearing, are as a vast symphony."
+msgstr "İşitme duyumu döven silahlar, devasa bir senfoni gibi."
+
+#: 体験版プロローグ3日目.ks:1375
+msgctxt "page110.1"
+msgid "The two blades, echoing off each other."
+msgstr "Birbirinden yankılanan iki kılıç."
+
+#: 体験版プロローグ3日目.ks:1376
+msgctxt "page110.2"
+msgid "As sparks fly, the blade clashes without end give rise to an infinite rhythm."
+msgstr "Kıvılcımlar uçuşurken sonu gelmeyen kılıç çarpışmaları sonsuz bir ritim doğuruyor."
+
+#: 体験版プロローグ3日目.ks:1380
+msgctxt "page111.0"
+msgid "The fight between the two is close to a vacuum."
+msgstr "İkisinin arasındaki dövüş bir vakuma yakın."
+
+#: 体験版プロローグ3日目.ks:1381
+msgctxt "page111.1"
+msgid "It seems to suck in the surrounding air, mincing to pieces anything that comes close, just like that."
+msgstr "Etraftaki havayı içine çekiyor, yaklaşan her şeyi öylece paramparça ediyormuş gibi görünüyor."
+
+#: 体験版プロローグ3日目.ks:1382
+msgctxt "page111.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1383
+msgctxt "page111.3"
+msgid "This is really all happening in an instant."
+msgstr "Bütün bunlar gerçekten de bir anda olup bitiyor."
+
+#: 体験版プロローグ3日目.ks:1384
+msgctxt "page111.4"
+msgid "But to me, as I stand watching, even each breath I take seems to comprise a very long time."
+msgstr "Ama kenarda durup izleyen bana, aldığım her nefes bile çok uzun bir zamanmış gibi geliyor."
+
+#: 体験版プロローグ3日目.ks:1396
+msgctxt "page112.0"
+msgid "Lancer, whose chest is still,"
+msgstr "Göğsü kıpırtısız duran Lancer"
+
+#: 体験版プロローグ3日目.ks:1397
+msgctxt "page112.1"
+msgid "and Archer, who is dual-wielding defensively."
+msgstr "ve savunmada çift kılıç kullanan Archer."
+
+#: 体験版プロローグ3日目.ks:1398
+msgctxt "page112.2"
+msgid "Amidst the flurry of blows, Archer loses a weapon again."
+msgstr "Darbe sağanağının ortasında Archer bir silahını daha kaybediyor."
+
+#: 体験版プロローグ3日目.ks:1399
+msgctxt "page112.3"
+msgid "A split second later Archer once again has a sword in his hand, at which point Lancer retreats a little."
+msgstr "Saniyenin kesri kadar sonra Archer'ın elinde yeniden bir kılıç beliriyor ve tam o anda Lancer biraz geri çekiliyor."
+
+#: 体験版プロローグ3日目.ks:1401
+msgctxt "page112.4"
+msgid "Lancer is being forced to admit his own unpreparedness."
+msgstr "Lancer kendi hazırlıksızlığını kabul etmek zorunda kalıyor."
+
+#: 体験版プロローグ3日目.ks:1403
+msgctxt "page112.5"
+msgid "He didn’t know who his opponent was,"
+msgstr "Rakibinin kim olduğunu bilmiyordu,"
+
+#: 体験版プロローグ3日目.ks:1404
+msgctxt "page112.6"
+msgid "but still, he who disdains his opponent as a bowman will be the one to know defeat."
+msgstr "ama yine de rakibini okçu diye küçümseyen kişi yenilgiyi tadacak olandır."
+
+#: 体験版プロローグ3日目.ks:1433
+msgctxt "page113.0"
+msgid "A large gap opens up."
+msgstr "Büyük bir boşluk açılıyor."
+
+#: 体験版プロローグ3日目.ks:1434
+msgctxt "page113.1"
+msgid "Probably in order to start over again, Lancer has retreated a good distance."
+msgstr "Muhtemelen baştan başlamak için Lancer epeyce bir mesafe geri çekildi."
+
+#: 体験版プロローグ3日目.ks:1435
+msgctxt "page113.2"
+msgid "……his speed is no ordinary thing."
+msgstr "……hızı sıradan bir şey değil."
+
+#: 体験版プロローグ3日目.ks:1436
+msgctxt "page113.3"
+msgid "Archer’s charge was likewise supernatural, but compared to Lancer, he’s still slow."
+msgstr "Archer'ın hücumu da aynı şekilde doğaüstüydü ama Lancer'la kıyaslandığında hâlâ yavaş kalıyor."
+
+#: 体験版プロローグ3日目.ks:1437
+msgctxt "page113.4"
+msgid "Because the movements of Lancer, who created such a large gap in the blink of an eye, have all the speed and grace of a panther itself."
+msgstr "Çünkü göz açıp kapayıncaya kadar böylesine büyük bir boşluk yaratan Lancer'ın hareketleri, bizzat bir panterin tüm hızına ve zarafetine sahip."
+
+#. ses: prg03_ran_0200  (ran)
+#: 体験版プロローグ3日目.ks:1446
+msgctxt "page114.0"
+msgid "“……twenty-seven. You’ve lost your weapon that many times and yet you’ve got more.”"
+msgstr "“……yirmi yedi. Silahını o kadar kez kaybettin ama hâlâ daha fazlası var.”"
+
+#: 体験版プロローグ3日目.ks:1447
+msgctxt "page114.1"
+msgid "Lancer mutters with irritation."
+msgstr "Lancer sinirle mırıldanıyor."
+
+#: 体験版プロローグ3日目.ks:1448
+msgctxt "page114.2"
+msgid "No, that’s more than irritation; that’s bewilderment."
+msgstr "Hayır, bu sinirden fazlası; bu şaşkınlık."
+
+#: 体験版プロローグ3日目.ks:1452
+msgctxt "page115.0"
+msgid "……and I feel the same way."
+msgstr "……ben de aynı şekilde hissediyorum."
+
+#: 体験版プロローグ3日目.ks:1453
+msgctxt "page115.1"
+msgid "According to my father, each Servant carries only one weapon."
+msgstr "Babama göre her Hizmetkar yalnızca tek bir silah taşır."
+
+#: 体験版プロローグ3日目.ks:1454
+msgctxt "page115.2"
+msgid "One can’t just materialize these weapons, each one of which imbued with incredible Mana, in rapid succession as Archer has been doing."
+msgstr "Her biri inanılmaz bir Büyü Enerjisiyle yüklü bu silahları Archer'ın yaptığı gibi art arda cisimlendirmek öyle kolay bir şey değildir."
+
+#: 体験版プロローグ3日目.ks:1459
+msgctxt "page116.0"
+msgid "Although Servants are powerful familiars in and of themselves, their most powerful weapons are Magecraft items called “Noble Phantasms”."
+msgstr "Hizmetkarlar kendi başlarına güçlü Yoldaşlar olsalar da en güçlü silahları “Asil İmge” denen büyücülük eşyalarıdır."
+
+#: 体験版プロローグ3日目.ks:1460
+msgctxt "page116.1"
+msgid "These “Noble Phantasms” are the trademark of each individual Servant, and are to be treated as their literal weapons of “last resort”."
+msgstr "Bu “Asil İmgeler” her bir Hizmetkarın alametifarikasıdır ve kelimenin tam anlamıyla “son çare” silahları olarak görülür."
+
+#: 体験版プロローグ3日目.ks:1461
+msgctxt "page116.2"
+msgid "In other words, a Servant’s “Noble Phantasm” is his one and only weapon."
+msgstr "Başka bir deyişle, bir Hizmetkarın “Asil İmgesi” onun tek ve yegane silahıdır."
+
+#: 体験版プロローグ3日目.ks:1462
+msgctxt "page116.3"
+msgid "And that’s because the Noble Phantasms themselves are ultimate weapons, without equal or substitute."
+msgstr "Çünkü Asil İmgelerin kendileri eşsiz ve ikamesiz nihai silahlardır."
+
+#: 体験版プロローグ3日目.ks:1467
+msgctxt "page117.0"
+msgid "……that spear that Lancer carries, for instance, will display its ability to become a “Noble Phantasm” when Lancer feels so inclined."
+msgstr "……örneğin Lancer'ın taşıdığı o mızrak, Lancer istediği zaman bir “Asil İmgeye” dönüşme yeteneğini sergileyecektir."
+
+#: 体験版プロローグ3日目.ks:1468
+msgctxt "page117.1"
+msgid "Although the Noble Phantasms are weapons that surpass all others, their proper function lies in the unleashing of power brought about through their “true names”."
+msgstr "Asil İmgeler diğer tüm silahları aşan silahlar olsalar da asıl işlevleri “Gerçek İsimleri” aracılığıyla güçlerinin serbest bırakılmasında yatar."
+
+#: 体験版プロローグ3日目.ks:1469
+msgctxt "page117.2"
+msgid "Noble Phantasms are nothing other than miracles incarnate."
+msgstr "Asil İmgeler vücut bulmuş mucizelerden başka bir şey değildir."
+
+#: 体験版プロローグ3日目.ks:1470
+msgctxt "page117.3"
+msgid "They, unleashed via their true names, can give rise to destruction that far surpasses our Magecraft."
+msgstr "Gerçek İsimleriyle serbest bırakıldıklarında, bizim büyücülüğümüzü çok aşan bir yıkım yaratabilirler."
+
+#: 体験版プロローグ3日目.ks:1476
+msgctxt "page118.0"
+msgid "Those weapons are never things that could be thrown away."
+msgstr "O silahlar asla fırlatılıp atılabilecek şeyler değildir."
+
+#: 体験版プロローグ3日目.ks:1477
+msgctxt "page118.1"
+msgid "So while the swords that Archer has materialized by the dozens must certainly be distinguished blades in their own right, none of them could be his Noble Phantasm."
+msgstr "Yani Archer'ın onlarcasını cisimlendirdiği kılıçlar kendi başlarına kesinlikle seçkin silahlar olsa da hiçbiri onun Asil İmgesi olamaz."
+
+#: 体験版プロローグ3日目.ks:1478
+msgctxt "page118.2"
+msgid "He is the Servant Archer."
+msgstr "O, Archer Hizmetkarı."
+
+#: 体験版プロローグ3日目.ks:1479
+msgctxt "page118.3"
+msgid "Therefore, the Noble Phantasm that he possesses would have to be a bow of some sort."
+msgstr "Dolayısıyla sahip olduğu Asil İmge bir tür yay olmak zorunda."
+
+#. ses: prg03_arc_0340  (Archer)
+#: 体験版プロローグ3日目.ks:1484
+msgctxt "page119.0"
+msgid "“What’s wrong, Lancer? This isn’t like you from what I’ve seen. Where’s that fire of yours from before?”"
+msgstr "“Ne oldu, Lancer? Gördüğüm kadarıyla bu hiç sana göre değil. Az önceki o ateşin nerede?”"
+
+#. ses: prg03_ran_0210  (ran)
+#: 体験版プロローグ3日目.ks:1491
+msgctxt "page119.1"
+msgid "“……feh, pipe down, you raccoon dog.”"
+msgstr "“……peh, kapa çeneni, seni rakun köpeği.”"
+
+#: 体験版プロローグ3日目.ks:1492
+msgctxt "page119.2"
+msgid "It’s reasonable that Lancer would be irritated."
+msgstr "Lancer'ın sinirlenmesi gayet makul."
+
+#: 体験版プロローグ3日目.ks:1493
+msgctxt "page119.3"
+msgid "While Lancer has fought as a spearman, Archer has fought as a swordsman, and has staved Lancer off regardless."
+msgstr "Lancer bir mızrakçı olarak savaşırken, Archer bir kılıç ustası olarak savaştı ve buna rağmen Lancer'ı püskürttü."
+
+#: 体験版プロローグ3日目.ks:1494
+msgctxt "page119.4"
+msgid "Thus, so to speak, at current state Archer hasn’t shown off the full extent of his power yet."
+msgstr "Yani tabiri caizse, şu anki durumda Archer henüz gücünün tamamını göstermedi bile."
+
+#: 体験版プロローグ3日目.ks:1495
+msgctxt "page119.5"
+msgid "So naturally, Lancer would start feeling something close to fear."
+msgstr "Dolayısıyla Lancer'ın korkuya yakın bir şey hissetmeye başlaması doğal."
+
+#. ses: prg03_ran_0220  (ran)
+#: 体験版プロローグ3日目.ks:1500
+msgctxt "page120.0"
+msgid "“……fine, I’ll ask you straight out. What kind of Servant are you?"
+msgstr "“……pekala, sana doğrudan soracağım. Ne tür bir Hizmetkarsın sen?"
+
+#. ses: prg03_ran_0230  (ran)
+#: 体験版プロローグ3日目.ks:1502
+msgctxt "page120.1"
+msgid "I’ve never heard of a dual-wielding bowman before.”"
+msgstr "Daha önce çift kılıç kullanan bir okçu hiç duymamıştım.”"
+
+#. ses: prg03_arc_0350  (Archer)
+#: 体験版プロローグ3日目.ks:1506
+msgctxt "page120.2"
+msgid "“You may not be able to figure me out, but it’s easy enough to figure out who you are. It is said that only the fastest are chosen as spearmen, but even in that number, you stand alone."
+msgstr "“Sen beni çözemiyor olabilirsin ama senin kim olduğunu çözmek yeterince kolay. Mızrakçı olarak yalnızca en hızlıların seçildiği söylenir ama onların arasında bile sen tek başınasın."
+
+#. ses: prg03_arc_0360  (Archer)
+#: 体験版プロローグ3日目.ks:1508
+msgctxt "page120.3"
+msgid "Even if one were to collect all the spearmen ever, only three people were ever of this level. And of them, perhaps only one has such beast-like agility.”"
+msgstr "Gelmiş geçmiş tüm mızrakçıları toplasan bile bu seviyede yalnızca üç kişi vardı. Ve onların içinden böylesine yırtıcı bir çevikliğe sahip olan belki de sadece tek bir kişi var.”"
+
+#. ses: prg03_ran_0240  (ran)
+#: 体験版プロローグ3日目.ks:1516
+msgctxt "page121.0"
+msgid "“[line3]heh. You’ve said enough, Archer.”"
+msgstr "“[line3]heh. Yeterince konuştun, Archer.”"
+
+#: 体験版プロローグ3日目.ks:1517
+msgctxt "page121.1"
+msgid "That moment."
+msgstr "O an."
+
+#: 体験版プロローグ3日目.ks:1518
+msgctxt "page121.2"
+msgid "In his overpowering bloodlust, he forgets even to breathe."
+msgstr "Ezici kan arzusunun içinde nefes almayı bile unutuyor."
+
+#: 体験版プロローグ3日目.ks:1528
+msgctxt "page122.0"
+msgid "Lancer’s arm moves."
+msgstr "Lancer'ın kolu kıpırdadı."
+
+#: 体験版プロローグ3日目.ks:1529
+msgctxt "page122.1"
+msgid "This is different from before; there’s not even a scrap of scorn in him now."
+msgstr "Bu az öncekinden farklı; içinde artık zerre kadar küçümseme kalmamış."
+
+#: 体験版プロローグ3日目.ks:1530
+msgctxt "page122.2"
+msgid "As Lancer angles his spear downward as if to drill through the ground, his eyes alone pierce through Archer[line3]"
+msgstr "Lancer mızrağını yeri delip geçecekmiş gibi aşağı doğru eğerken, yalnızca gözleri Archer'ı delip geçiyor[line3]"
+
+#. ses: prg03_ran_0250  (ran)
+#: 体験版プロローグ3日目.ks:1533
+msgctxt "page122.3"
+msgid "“[line3]then prepare yourself for my strike of certain death.”"
+msgstr "“[line3]o halde kesin ölüm darbeme hazırlan.”"
+
+#. ses: prg03_arc_0370  (Archer)
+#: 体験版プロローグ3日目.ks:1536
+msgctxt "page122.4"
+msgid "“I won’t back down. You are the foe that I must defeat.”"
+msgstr "“Geri adım atmayacağım. Yenmek zorunda olduğum düşman sensin.”"
+
+#: 体験版プロローグ3日目.ks:1541
+msgctxt "page123.0"
+msgid "Lancer’s body sinks in its posture."
+msgstr "Lancer'ın bedeni duruşunda yere doğru alçalıyor."
+
+#: 体験版プロローグ3日目.ks:1542
+msgctxt "page123.1"
+msgid "At the same time,"
+msgstr "Aynı anda,"
+
+#: 体験版プロローグ3日目.ks:1543
+msgctxt "page123.2"
+msgid "a chill like a thorn intrudes into the campus."
+msgstr "diken gibi bir ürperti kampüsün içine sızıyor."
+
+#: 体験版プロローグ3日目.ks:1552
+msgctxt "page124.0"
+msgid "……the air is freezing."
+msgstr "……hava donuyor."
+
+#: 体験版プロローグ3日目.ks:1553
+msgctxt "page124.1"
+msgid "This is no metaphor; it really is freezing."
+msgstr "Bu bir mecaz değil; gerçekten de donuyor."
+
+#: 体験版プロローグ3日目.ks:1554
+msgctxt "page124.2"
+msgid "All the Mana that suffuses the air is freezing."
+msgstr "Havayı dolduran tüm Büyü Enerjisi donuyor."
+
+#: 体験版プロローグ3日目.ks:1555
+msgctxt "page124.3"
+msgid "The only thing that’s permitting us to breathe right now is that warrior known as Lancer."
+msgstr "Şu an nefes almamıza izin veren tek şey, Lancer denen o savaşçı."
+
+#: 体験版プロローグ3日目.ks:1557
+msgctxt "page124.4"
+msgid "There’s no mistaking it; that spear that Lancer holds in his hand is akin to a demon lance."
+msgstr "Hiç şüphe yok; Lancer'ın elinde tuttuğu o mızrak adeta bir iblis mızrağı."
+
+#: 体験版プロローグ3日目.ks:1558
+msgctxt "page124.5"
+msgid "And it is now simply awaiting for the moment when it will surge forth in its true form[line3]"
+msgstr "Ve şimdi yalnızca gerçek formunda ileri atılacağı anı bekliyor[line3]"
+
+#. ses: prg03_rin_0590  (Rin)
+#: 体験版プロローグ3日目.ks:1563
+msgctxt "page125.0"
+msgid "“[line4]this is bad.”"
+msgstr "“[line4]bu kötü.”"
+
+#: 体験版プロローグ3日目.ks:1565
+msgctxt "page125.1"
+msgid "He’s taken some damage."
+msgstr "Biraz hasar almış."
+
+#: 体験版プロローグ3日目.ks:1566
+msgctxt "page125.2"
+msgid "I don’t know what kind of “Noble Phantasm” this is, but Archer’s taken some damage."
+msgstr "Bunun nasıl bir “Asil İmge” olduğunu bilmiyorum ama Archer biraz hasar almış."
+
+#: 体験版プロローグ3日目.ks:1567
+msgctxt "page125.3"
+msgid "This is the first time I’ve felt this hunch, but there’s no mistake about it."
+msgstr "Bu sezgiyi ilk kez hissediyorum ama bunda hiç yanılma payı yok."
+
+#: 体験版プロローグ3日目.ks:1571
+msgctxt "page126.0"
+msgid "If that spear springs forth, then Archer will die."
+msgstr "O mızrak ileri fırlarsa Archer ölecek."
+
+#: 体験版プロローグ3日目.ks:1572
+msgctxt "page126.1"
+msgid "That is unconditional."
+msgstr "Bu koşulsuz bir gerçek."
+
+#: 体験版プロローグ3日目.ks:1573
+msgctxt "page126.2"
+msgid "Lancer’s spear bears the literal “meaning” of certain death[line4]"
+msgstr "Lancer'ın mızrağı kelimenin tam anlamıyla kesin ölüm “anlamını” taşıyor[line4]"
+
+#. ses: prg03_rin_0600  (Rin)
+#: 体験版プロローグ3日目.ks:1578
+msgctxt "page127.0"
+msgid "“[line4]ah!”"
+msgstr "“[line4]ah!”"
+
+#: 体験版プロローグ3日目.ks:1580
+msgctxt "page127.1"
+msgid "Archer is going to be defeated."
+msgstr "Archer yenilecek."
+
+#: 体験版プロローグ3日目.ks:1581
+msgctxt "page127.2"
+msgid "If pierced through the heart by Lancer, then Archer will die."
+msgstr "Lancer tarafından kalbinden delinirse Archer ölecek."
+
+#: 体験版プロローグ3日目.ks:1586
+msgctxt "page128.0"
+msgid "[line3]so this is it."
+msgstr "[line3]demek buraya kadarmış."
+
+#: 体験版プロローグ3日目.ks:1587
+msgctxt "page128.1"
+msgid "In spite of this kind of foreknowledge, I cannot help Archer at all."
+msgstr "Böyle bir öngörüye rağmen Archer'a hiç yardım edemiyorum."
+
+#: 体験版プロローグ3日目.ks:1588
+msgctxt "page128.2"
+msgid "That’s because if I even move a single finger, my moves will be telegraphed."
+msgstr "Çünkü tek bir parmağımı bile oynatsam hamlelerim önceden belli olacak."
+
+#: 体験版プロローグ3日目.ks:1592
+msgctxt "page129.0"
+msgid "……so when this battle ends with the defeat of Archer, that means[line3]"
+msgstr "……yani bu savaş Archer'ın yenilgisiyle sona erdiğinde, bu demek oluyor ki[line3]"
+
+#. ses: prg03_ran_0260  (ran)
+#: 体験版プロローグ3日目.ks:1598
+msgctxt "page129.1"
+msgid "“[line6]who’s there…………!!!!”"
+msgstr "“[line6]kim var orada…………!!!!”"
+
+#: 体験版プロローグ3日目.ks:1601
+msgctxt "page129.2"
+msgid "And so an unfortunate interloper, whom we had all overlooked, makes his appearance."
+msgstr "Ve böylece hepimizin gözden kaçırdığı talihsiz bir davetsiz misafir ortaya çıkıyor."
+
+#. ses: prg03_rin_0610  (Rin)
+#: 体験版プロローグ3日目.ks:1606
+msgctxt "page130.0"
+msgid "“……huh?”"
+msgstr "“……ha?”"
+
+#: 体験版プロローグ3日目.ks:1607
+msgctxt "page130.1"
+msgid "The dread aura coming from Lancer disappears."
+msgstr "Lancer'dan yayılan o dehşet verici aura kayboluyor."
+
+#: 体験版プロローグ3日目.ks:1608
+msgctxt "page130.2"
+msgid "The sound of footsteps running away."
+msgstr "Uzaklaşan ayak sesleri."
+
+#: 体験版プロローグ3日目.ks:1609
+msgctxt "page130.3"
+msgid "……that retreating figure is unmistakably wearing a school uniform."
+msgstr "……o uzaklaşan silüet şüphesiz bir okul üniforması giyiyor."
+
+#. ses: prg03_rin_0620  (Rin)
+#: 体験版プロローグ3日目.ks:1613
+msgctxt "page131.0"
+msgid "“A student……?! There’s still someone remaining at school……?!”"
+msgstr "“Bir öğrenci mi……?! Okulda hâlâ kalan biri mi var……?!”"
+
+#. ses: prg03_arc_0380  (Archer)
+#: 体験版プロローグ3日目.ks:1615
+msgctxt "page131.1"
+msgid "“Looks like it. Although thanks to him, we escaped death by a hair’s breadth.”"
+msgstr "“Öyle görünüyor. Gerçi onun sayesinde ölümden kıl payı kurtulduk.”"
+
+#: 体験版プロローグ3日目.ks:1617
+msgctxt "page131.2"
+msgid "Archer says calmly."
+msgstr "Archer sakin bir şekilde söyledi."
+
+#: 体験版プロローグ3日目.ks:1618
+msgctxt "page131.3"
+msgid "……well, that’s certainly true, but……"
+msgstr "……eh, orası kesinlikle doğru ama……"
+
+#. ses: prg03_rin_0630  (Rin)
+#: 体験版プロローグ3日目.ks:1623
+msgctxt "page132.0"
+msgid "“……that was a mistake; I was so taken aback by Lancer that I didn’t survey our surroundings properly……hey, Archer! What do you think you’re doing?!”"
+msgstr "“……bu bir hataydı; Lancer yüzünden o kadar şaşkına döndüm ki etrafımızı düzgünce taramadım……hey, Archer! Ne yaptığını sanıyorsun?!”"
+
+#. ses: prg03_arc_0390  (Archer)
+#: 体験版プロローグ3日目.ks:1626
+msgctxt "page132.1"
+msgid "“Can’t you see? Since I’m not otherwise occupied, I’m resting.”"
+msgstr "“Görmüyor musun? Şu an meşgul olmadığıma göre dinleniyorum.”"
+
+#. ses: prg03_rin_0640  (Rin)
+#: 体験版プロローグ3日目.ks:1629
+msgctxt "page132.2"
+msgid "“Don’t be so lazy! What about Lancer?!”"
+msgstr "“Bu kadar tembel olma! Peki ya Lancer?!”"
+
+#. ses: prg03_arc_0400  (Archer)
+#: 体験版プロローグ3日目.ks:1631
+msgctxt "page132.3"
+msgid "“He’s chasing after that interloper. Since the guy witnessed us, Lancer’s probably going to erase him.”"
+msgstr "“O davetsiz misafirin peşinden gidiyor. Adam bize tanık olduğuna göre Lancer muhtemelen onu ortadan kaldıracaktır.”"
+
+#: 体験版プロローグ3日目.ks:1636
+msgctxt "page132.4"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1637
+msgctxt "page132.5"
+msgid "That moment."
+msgstr "O an."
+
+#: 体験版プロローグ3日目.ks:1638
+msgctxt "page132.6"
+msgid "All my thoughts stop in their tracks."
+msgstr "Tüm düşüncelerim olduğu yerde donup kalıyor."
+
+#. ses: prg03_rin_0650  (Rin)
+#: 体験版プロローグ3日目.ks:1647
+msgctxt "page133.0"
+msgid "“……chase him, Archer! I’ll catch up with you, so go……!”"
+msgstr "“……peşinden git, Archer! Ben de sana yetişeceğim, o yüzden git……!”"
+
+#: 体験版プロローグ3日目.ks:1649
+msgctxt "page133.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:1652
+msgctxt "page133.2"
+msgid "Archer chases after Lancer immediately."
+msgstr "Archer derhal Lancer'ın peşine düşüyor."
+
+#. ses: prg03_rin_0660  (Rin)
+#: 体験版プロローグ3日目.ks:1658
+msgctxt "page134.0"
+msgid "“……damn it, why am I such a fool……?!”"
+msgstr "“……kahretsin, neden bu kadar aptalım ben……?!”"
+
+#: 体験版プロローグ3日目.ks:1659
+msgctxt "page134.1"
+msgid "I curse my carelessness."
+msgstr "Dikkatsizliğime lanet ettim."
+
+#: 体験版プロローグ3日目.ks:1660
+msgctxt "page134.2"
+msgid "It is a governing rule for Magi to erase all witnesses."
+msgstr "Tüm tanıkları ortadan kaldırmak büyücüler için temel bir kuraldır."
+
+#: 体験版プロローグ3日目.ks:1661
+msgctxt "page134.3"
+msgid "……that’s why if one doesn’t find that agreeable, one must always make sure that there are no witnesses; I’ve kept that rule up until now, so why on this day of all days did I fail to do so……?!"
+msgstr "……işte bu yüzden bunu hoş karşılamayan biri her zaman etrafta tanık olmadığından emin olmalıdır; şimdiye kadar bu kurala hep uydum, peki neden bunca gün içinde tam da bugün bunu başaramadım……?!"
+
+#: 体験版プロローグ3日目.ks:1667
+msgctxt "page135.0"
+msgid "A night that shuts out even the moonlight."
+msgstr "Ay ışığını bile dışarıda bırakan bir gece."
+
+#: 体験版プロローグ3日目.ks:1668
+msgctxt "page135.1"
+msgid "On the floor of the cruelly cold corridor, I can see a student collapsed on the ground and Archer, who is standing stock still."
+msgstr "Acımasızca soğuk koridorun zemininde, yere yığılmış bir öğrenci ve kaskatı kesilmiş halde duran Archer'ı görebiliyorum."
+
+#: 体験版プロローグ3日目.ks:1672
+msgctxt "page136.0"
+msgid "“………………”"
+msgstr "“………………”"
+
+#: 体験版プロローグ3日目.ks:1673
+msgctxt "page136.1"
+msgid "Archer just looks down at that student in blank amazement."
+msgstr "Archer sadece boş bir şaşkınlıkla o öğrenciye bakıyor."
+
+#: 体験版プロローグ3日目.ks:1682
+msgctxt "page136.2"
+msgid "……a stench assaults my nostrils."
+msgstr "……keskin bir koku burnuma çarpıyor."
+
+#: 体験版プロローグ3日目.ks:1683
+msgctxt "page136.3"
+msgid "I am made to realize, as I look down at the blood streaming on the floor, that this is the smell of death."
+msgstr "Zemine akan kana baktığımda bunun ölüm kokusu olduğunu fark ediyorum."
+
+#. ses: prg03_rin_0670  (Rin)
+#: 体験版プロローグ3日目.ks:1688
+msgctxt "page137.0"
+msgid "“……after him, Archer. Lancer should be going back to his Master’s place. Unless we catch a glimpse of our opponent’s face, we’ll have profited nothing.”"
+msgstr "“……peşinden git, Archer. Lancer Efendisinin yanına dönüyor olmalı. Rakibimizin yüzünü bir an olsun göremezsek elimize hiçbir şey geçmemiş olur.”"
+
+#: 体験版プロローグ3日目.ks:1690
+msgctxt "page137.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:1693
+msgctxt "page137.2"
+msgid "Archer runs after Lancer."
+msgstr "Archer, Lancer'ın peşinden koşuyor."
+
+#: 体験版プロローグ3日目.ks:1694
+msgctxt "page137.3"
+msgid "He leaves me behind, along with the student who is lying on the floor."
+msgstr "Beni, yerde yatan öğrenciyle birlikte geride bırakıyor."
+
+#: 体験版プロローグ3日目.ks:1697
+msgctxt "page138.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 体験版プロローグ3日目.ks:1703
+msgctxt "page138.1"
+msgid "I can’t look straight at him."
+msgstr "Ona doğrudan bakamıyorum."
+
+#: 体験版プロローグ3日目.ks:1704
+msgctxt "page138.2"
+msgid "But if I don’t look straight at him……"
+msgstr "Ama ona dosdoğru bakmazsam……"
+
+#: 体験版プロローグ3日目.ks:1705
+msgctxt "page138.3"
+msgid "This is my fault."
+msgstr "Bu benim hatam."
+
+#: 体験版プロローグ3日目.ks:1706
+msgctxt "page138.4"
+msgid "This is my fault."
+msgstr "Bu benim hatam."
+
+#: 体験版プロローグ3日目.ks:1707
+msgctxt "page138.5"
+msgid "This is my fault."
+msgstr "Bu benim hatam."
+
+#: 体験版プロローグ3日目.ks:1710
+msgctxt "page139.0"
+msgid "[line3]when I was very young."
+msgstr "[line3]henüz çok küçükken."
+
+#: 体験版プロローグ3日目.ks:1711
+msgctxt "page139.1"
+msgid "Ever since I was designated as the heir of House Tohsaka, I’ve been resolved about this."
+msgstr "Tohsaka Hanesi'nin varisi olarak belirlendiğimden beri buna kararlıydım."
+
+#: 体験版プロローグ3日目.ks:1712
+msgctxt "page139.2"
+msgid "There is no such thing as good or evil for a Magus."
+msgstr "Bir büyücü için iyi ya da kötü diye bir şey yoktur."
+
+#: 体験版プロローグ3日目.ks:1713
+msgctxt "page139.3"
+msgid "Because I resigned myself long ago to the fact that the only thing that exists upon this road is blood [line1] my own, and that of other people[line4]!"
+msgstr "Çünkü bu yolda var olan tek şeyin kan [line1] benim kendi kanım ve diğer insanların kanı [line1] olduğu gerçeğini uzun zaman önce kabullendim[line4]!"
+
+#. ses: prg03_rin_0680  (Rin)
+#: 体験版プロローグ3日目.ks:1721
+msgctxt "page140.0"
+msgid "“……a single thrust from Lancer’s spear, is it? If his heart was pierced there’s no way he could survive.”"
+msgstr "“……Lancer'ın mızrağından tek bir darbe, öyle mi? Kalbi delindiyse hayatta kalmasına imkan yok.”"
+
+#: 体験版プロローグ3日目.ks:1722
+msgctxt "page140.1"
+msgid "I do not know how many seconds ago Lancer killed this guy."
+msgstr "Lancer'ın bu çocuğu kaç saniye önce öldürdüğünü bilmiyorum."
+
+#: 体験版プロローグ3日目.ks:1723
+msgctxt "page140.2"
+msgid "The only thing I do know is that luckily or unluckily, he was pierced through the heart."
+msgstr "Tek bildiğim, şanslı ya da şanssız, kalbinden delinmiş olduğu."
+
+#: 体験版プロローグ3日目.ks:1724
+msgctxt "page140.3"
+msgid "Lancer’s strike must not be a simple piercing wound, as the spray of blood due to the rupture of the heart wasn’t that pronounced."
+msgstr "Kalbin parçalanmasıyla oluşan kan fışkırması o kadar belirgin olmadığına göre, Lancer'ın darbesi basit bir delme yarası olmamalı."
+
+#: 体験版プロローグ3日目.ks:1727
+msgctxt "page141.0"
+msgid "It may not be pronounced, but once the brain is starved of blood, then that’s the end."
+msgstr "Belirgin olmayabilir ama beyin kansız kaldığı an iş biter."
+
+#: 体験版プロローグ3日目.ks:1728
+msgctxt "page141.1"
+msgid "No, if the heart is ruptured in the first place, then there’s no mistake that instant death will follow."
+msgstr "Hayır, en başından kalp parçalanmışsa anında ölümün geleceğine şüphe yok."
+
+#. ses: prg03_rin_0690  (Rin)
+#: 体験版プロローグ3日目.ks:1732
+msgctxt "page142.0"
+msgid "“……it’s incredible that in spite of all that, he’s still not dead.”"
+msgstr "“……bunca şeye rağmen hâlâ ölmemiş olması inanılmaz.”"
+
+#: 体験版プロローグ3日目.ks:1733
+msgctxt "page142.1"
+msgid "……that’s right."
+msgstr "……doğru."
+
+#: 体験版プロローグ3日目.ks:1734
+msgctxt "page142.2"
+msgid "He’s still breathing faintly, as if in the throes of a death agony."
+msgstr "Can çekişir gibi hâlâ zayıfça nefes alıyor."
+
+#: 体験版プロローグ3日目.ks:1735
+msgctxt "page142.3"
+msgid "But that will be only for the next few seconds."
+msgstr "Ama bu sadece önümüzdeki birkaç saniye sürecek."
+
+#: 体験版プロローグ3日目.ks:1736
+msgctxt "page142.4"
+msgid "This guy doesn’t have the power to heal his own wound, and I don’t have the power to save him either."
+msgstr "Bu çocuğun kendi yarasını iyileştirecek gücü yok, benim de onu kurtaracak gücüm yok."
+
+#. ses: prg03_rin_0700  (Rin)
+#: 体験版プロローグ3日目.ks:1740
+msgctxt "page143.0"
+msgid "“I’ve got to take a look at his face. I owe him at least that much.”"
+msgstr "“Yüzüne bakmalıyım. Ona en azından bu kadarını borçluyum.”"
+
+#: 体験版プロローグ3日目.ks:1741
+msgctxt "page143.1"
+msgid "As I try to reach to touch his face-down head, I realize that my fingertips won’t move."
+msgstr "Yüzüstü yatan başına dokunmak için elimi uzatmaya çalışırken parmak uçlarımın kıpırdamadığını fark ediyorum."
+
+#: 体験版プロローグ3日目.ks:1742
+msgctxt "page143.2"
+msgid "……they’re trembling."
+msgstr "……titriyorlar."
+
+#: 体験版プロローグ3日目.ks:1743
+msgctxt "page143.3"
+msgid "Why is that, I wonder?"
+msgstr "Neden acaba?"
+
+#: 体験版プロローグ3日目.ks:1744
+msgctxt "page143.4"
+msgid "I’m used to this kind of thing."
+msgstr "Bu tür şeylere alışkınım."
+
+#: 体験版プロローグ3日目.ks:1745
+msgctxt "page143.5"
+msgid "I’ve made this kind of choice many times before."
+msgstr "Bunun gibi seçimleri daha önce defalarca yaptım."
+
+#: 体験版プロローグ3日目.ks:1748
+msgctxt "page144.0"
+msgid "I have lost many things due to my own mistakes, my own selfishness."
+msgstr "Kendi hatalarım, kendi bencilliğim yüzünden pek çok şey kaybettim."
+
+#: 体験版プロローグ3日目.ks:1749
+msgctxt "page144.1"
+msgid "That’s why[line3]I’ve always been prepared for the eventuality that a day like this would come."
+msgstr "İşte bu yüzden[line3]böyle bir günün geleceği ihtimaline karşı her zaman hazırdım."
+
+#: 体験版プロローグ3日目.ks:1750
+msgctxt "page144.2"
+msgid "So why[line3]am I becoming this angry at myself? "
+msgstr "Öyleyse neden[line3]kendime bu kadar öfkeleniyorum? "
+
+#. ses: prg03_rin_0710  (Rin)
+#: 体験版プロローグ3日目.ks:1754
+msgctxt "page145.0"
+msgid "“……I’m sorry. It’s the least I can do to tend to you.”"
+msgstr "“……özür dilerim. Seninle ilgilenmek yapabileceğim en az şey.”"
+
+#: 体験版プロローグ3日目.ks:1755
+msgctxt "page145.1"
+msgid "I still my trembling fingers and my knees that feel like they’re going to collapse any second, and I look down on the face of the collapsed student."
+msgstr "Titreyen parmaklarımı ve her an çökecekmiş gibi hissettiren dizlerimi zapt edip yere yığılmış öğrencinin yüzüne bakıyorum."
+
+#. ses: prg03_rin_0720  (Rin)
+#: 体験版プロローグ3日目.ks:1760
+msgctxt "page145.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1762
+msgctxt "page145.3"
+msgid "I am thunderstruck."
+msgstr "Yıldırım çarpmışa dönüyorum."
+
+#: 体験版プロローグ3日目.ks:1764
+msgctxt "page145.4"
+msgid "Truly, I feel as if I’ve been hit in the head with a sledgehammer."
+msgstr "Gerçekten de başıma bir balyozla vurulmuş gibi hissediyorum."
+
+#. ses: prg03_rin_0730  (Rin)
+#: 体験版プロローグ3日目.ks:1768
+msgctxt "page146.0"
+msgid "“……stop it. Why did it have to be you?”"
+msgstr "“……yeter artık. Neden sen olmak zorundaydın?”"
+
+#: 体験版プロローグ3日目.ks:1769
+msgctxt "page146.1"
+msgid "I gnash my teeth."
+msgstr "Dişlerimi gıcırdatıyorum."
+
+#: 体験版プロローグ3日目.ks:1770
+msgctxt "page146.2"
+msgid "And it’s not for the sake of stopping my trembling."
+msgstr "Üstelik titrememi durdurmak için değil."
+
+#: 体験版プロローグ3日目.ks:1771
+msgctxt "page146.3"
+msgid "I am REALLY getting angry."
+msgstr "GERÇEKTEN öfkeleniyorum."
+
+#: 体験版プロローグ3日目.ks:1772
+msgctxt "page146.4"
+msgid "Why did it have to be him?"
+msgstr "Neden o olmak zorundaydı?"
+
+#: 体験版プロローグ3日目.ks:1773
+msgctxt "page146.5"
+msgid "Of all people, why him?"
+msgstr "Bunca insan varken neden o?"
+
+#: 体験版プロローグ3日目.ks:1774
+msgctxt "page146.6"
+msgid "I really, completely cannot stomach Lancer, who so brilliantly executed the witness, just as a Servant should."
+msgstr "Bir Hizmetkarın yapması gerektiği gibi tanığı ustalıkla infaz eden Lancer'ı gerçekten, zerre kadar hazmedemiyorum."
+
+#: 体験版プロローグ3日目.ks:1775
+msgctxt "page146.7"
+msgid "It’s just that, God, I can’t help but hate this guy for having been in school on this day, at this time……!"
+msgstr "Sadece, Tanrım, bu çocuktan tam da bugün, bu saatte okulda olduğu için nefret etmekten kendimi alamıyorum……!"
+
+#: 体験版プロローグ3日目.ks:1779
+msgctxt "page147.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1780
+msgctxt "page147.1"
+msgid "This brings Sakura’s face to mind."
+msgstr "Bu aklıma Sakura'nın yüzünü getiriyor."
+
+#: 体験版プロローグ3日目.ks:1781
+msgctxt "page147.2"
+msgid "That girl’s surely going to cry."
+msgstr "O kız kesinlikle ağlayacak."
+
+#: 体験版プロローグ3日目.ks:1782
+msgctxt "page147.3"
+msgid "And in passing, I think back upon another after-school time filled with red, from so long ago."
+msgstr "Ve bir anlığına, çok uzun zaman önce kızıllığa bürünmüş başka bir okul çıkışını anımsıyorum."
+
+#: 体験版プロローグ3日目.ks:1783
+msgctxt "page147.4"
+msgid "……a distant sunset."
+msgstr "……uzak bir gün batımı."
+
+#: 体験版プロローグ3日目.ks:1784
+msgctxt "page147.5"
+msgid "That someone who was forever running alone."
+msgstr "Sonsuza dek tek başına koşan o kişi."
+
+#: 体験版プロローグ3日目.ks:1785
+msgctxt "page147.6"
+msgid "That insignificant girl, whom I watched faintly from far away."
+msgstr "Uzaklardan hayal meyal izlediğim o önemsiz kız."
+
+#: 体験版プロローグ3日目.ks:1787
+msgctxt "page147.7"
+msgid "[line3]and then, that someone’s corpse, lying right before my eyes."
+msgstr "[line3]ve sonra, tam gözlerimin önünde yatan o kişinin cesedi."
+
+#: 体験版プロローグ3日目.ks:1790
+msgctxt "page148.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1791
+msgctxt "page148.1"
+msgid "……there’s something I can do."
+msgstr "……yapabileceğim bir şey var."
+
+#: 体験版プロローグ3日目.ks:1792
+msgctxt "page148.2"
+msgid "Although it may fail and I may lose my trump card, there’s something I can do."
+msgstr "Başarısız olabilse ve kozumu kaybedebilsem de yapabileceğim bir şey var."
+
+#: 体験版プロローグ3日目.ks:1793
+msgctxt "page148.3"
+msgid "Oh, hell with it, whether I fail or whether I succeed my trump card will be lost regardless, so for me the consequences do not change."
+msgstr "Ah, canı cehenneme, başarısız da olsam başarsam da kozum her halükarda gidecek, yani benim için sonuç değişmiyor."
+
+#: 体験版プロローグ3日目.ks:1796
+msgctxt "page149.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1797
+msgctxt "page149.1"
+msgid "This is wrong."
+msgstr "Bu yanlış."
+
+#: 体験版プロローグ3日目.ks:1798
+msgctxt "page149.2"
+msgid "The fact that this guy is going to die is a case that is already closed."
+msgstr "Bu çocuğun öleceği gerçeği çoktan kapanmış bir dosya."
+
+#: 体験版プロローグ3日目.ks:1799
+msgctxt "page149.3"
+msgid "It’s my fault for not having paid attention to my surroundings,"
+msgstr "Çevreme dikkat etmediğim için benim suçum,"
+
+#: 体験版プロローグ3日目.ks:1800
+msgctxt "page149.4"
+msgid "and it’s his fault for being so unlucky as to be at school this late."
+msgstr "ve bu kadar geç saatte okulda olacak kadar şanssız olduğu için onun suçu."
+
+#: 体験版プロローグ3日目.ks:1804
+msgctxt "page150.0"
+msgid "Therefore, there’s no need for me to go that far."
+msgstr "Bu yüzden o kadar ileri gitmeme hiç gerek yok."
+
+#: 体験版プロローグ3日目.ks:1805
+msgctxt "page150.1"
+msgid "Because, that’s right, from the start this was something that my father [line1] my one and only father [line1] left behind for me to use to my advantage."
+msgstr "Çünkü, doğru ya, bu en başından beri babamın [line1] tek ve biricik babamın [line1] kendi avantajıma kullanmam için bana bıraktığı bir şeydi."
+
+#: 体験版プロローグ3日目.ks:1806
+msgctxt "page150.2"
+msgid "It’s a powerful bundle of Mana become an absolute trump card so I could win this War."
+msgstr "Bu Savaşı kazanabilmem için mutlak bir koza dönüşmüş güçlü bir Büyü Enerjisi yığını."
+
+#: 体験版プロローグ3日目.ks:1807
+msgctxt "page150.3"
+msgid "This is[line3]just for my advantage, this precious, precious[line4]"
+msgstr "Bu[line3]sadece benim avantajım için, bu değerli, çok değerli[line4]"
+
+#. ses: prg03_rin_0740  (Rin)
+#: 体験版プロローグ3日目.ks:1813
+msgctxt "page151.0"
+msgid "“[line3]so what about it? Idiot.”"
+msgstr "“[line3]ne olmuş yani? Aptal.”"
+
+#: 体験版プロローグ3日目.ks:1814
+msgctxt "page151.1"
+msgid "I shake myself, and then I kneel in front of this guy who seems one second away from becoming a corpse."
+msgstr "Kendimi silkeliyor ve ardından bir saniye sonra cesede dönüşecek gibi duran bu çocuğun önünde diz çöküyorum."
+
+#. ses: prg03_rin_0750  (Rin)
+#: 体験版プロローグ3日目.ks:1820
+msgctxt "page152.0"
+msgid "“……well, here goes.”"
+msgstr "“……eh, başlıyoruz.”"
+
+#: 体験版プロローグ3日目.ks:1821
+msgctxt "page152.1"
+msgid "The pendant in my hand grows light."
+msgstr "Elimdeki kolye hafifliyor."
+
+#: 体験版プロローグ3日目.ks:1827
+msgctxt "page152.2"
+msgid "My father’s memento pendant, now almost completely spent, drops down on top of the guy who was one second away from becoming a corpse."
+msgstr "Babamın hatırası olan, artık neredeyse tamamen tükenmiş kolye, bir saniye önce ceset olmak üzere olan çocuğun üzerine düşüyor."
+
+#. ses: prg03_rin_0760  (Rin)
+#: 体験版プロローグ3日目.ks:1832
+msgctxt "page153.0"
+msgid "“[line4]well, no use crying over spilled milk.”"
+msgstr "“[line4]eh, dökülen sütün arkasından ağlamanın faydası yok.”"
+
+#: 体験版プロローグ3日目.ks:1833
+msgctxt "page153.1"
+msgid "That’s right, there’s no use at all."
+msgstr "Doğru, hiç faydası yok."
+
+#: 体験版プロローグ3日目.ks:1834
+msgctxt "page153.2"
+msgid "I did not possess the power or the skill to resuscitate a man whose heart was torn open, whose major blood vessels were flayed apart, and on top of that who was on the verge of brain death."
+msgstr "Kalbi parçalanmış, ana kan damarları yarılmış ve üstüne üstlük beyin ölümünün eşiğinde olan bir adamı hayata döndürecek güce ya da beceriye sahip değildim."
+
+#: 体験版プロローグ3日目.ks:1835
+msgctxt "page153.3"
+msgid "Therefore I had no choice but to do this if I wanted to patch him up."
+msgstr "Bu yüzden onu yamamak istiyorsam bunu yapmaktan başka çarem yoktu."
+
+#. ses: prg03_rin_0770  (Rin)
+#: 体験版プロローグ3日目.ks:1839
+msgctxt "page154.0"
+msgid "“He was incredibly lucky to be still breathing. If he were completely dead, no amount of Mana could bring him back.”"
+msgstr "“Hâlâ nefes alıyor olması inanılmaz bir şanstı. Tamamen ölmüş olsaydı hiçbir Büyü Enerjisi onu geri getiremezdi.”"
+
+#: 体験版プロローグ3日目.ks:1840
+msgctxt "page154.1"
+msgid "But, because he was still alive."
+msgstr "Ama hâlâ hayatta olduğu için."
+
+#: 体験版プロローグ3日目.ks:1841
+msgctxt "page154.2"
+msgid "Since there was something I could do to help him, I did just that."
+msgstr "Ona yardım etmek için yapabileceğim bir şey olduğundan, ben de tam olarak onu yaptım."
+
+#. ses: prg03_rin_0780  (Rin)
+#: 体験版プロローグ3日目.ks:1845
+msgctxt "page155.0"
+msgid "“……although I wouldn’t be able to hold my head up straight had I failed, it looks like I’ve succeeded……well, in all honesty, it’s not such a bad thing to have an experience like this.”"
+msgstr "“……başarısız olsaydım başımı dik tutamazdım ama görünüşe göre başardım……eh, dürüst olmak gerekirse böyle bir deneyim yaşamak o kadar da kötü bir şey değil.”"
+
+#: 体験版プロローグ3日目.ks:1846
+msgctxt "page155.1"
+msgid "And so, I bluff to heart’s content."
+msgstr "Ve böylece, gönlümce blöf yapıyorum."
+
+#. ses: prg03_rin_0790  (Rin)
+#: 体験版プロローグ3日目.ks:1850
+msgctxt "page156.0"
+msgid "“……let’s go. What’s done is done. I have to get back home before this guy wakes back up.”"
+msgstr "“……gidelim. Olan oldu. Bu çocuk uyanmadan önce eve dönmem gerek.”"
+
+#: 体験版プロローグ3日目.ks:1851
+msgctxt "page156.1"
+msgid "That’s right that’s right, it’s useless for me to stay here at a time like this."
+msgstr "Doğru doğru, böyle bir zamanda burada kalmamın hiçbir faydası yok."
+
+#: 体験版プロローグ3日目.ks:1852
+msgctxt "page156.2"
+msgid "Archer’s out tailing Lancer, so I’ll have to go back home alone."
+msgstr "Archer, Lancer'ı takip etmeye gitti, yani eve tek başıma dönmek zorunda kalacağım."
+
+#: 体験版プロローグ3日目.ks:1857
+msgctxt "page157.0"
+msgid "[line4]then, on my way home, I remember."
+msgstr "[line4]sonra, eve giderken hatırlıyorum."
+
+#: 体験版プロローグ3日目.ks:1859
+msgctxt "page157.1"
+msgid "That I left that thing, which is now bereft of Mana and thus become just a simple pendant, at school."
+msgstr "Artık Büyü Enerjisinden yoksun kalıp sıradan bir kolyeye dönüşen o şeyi okulda bıraktığımı."
+
+#. ses: prg03_rin_0800  (Rin)
+#: 体験版プロローグ3日目.ks:1863
+msgctxt "page158.0"
+msgid "“……eh, it’s all good.”"
+msgstr "“……eh, neyse ne.”"
+
+#: 体験版プロローグ3日目.ks:1864
+msgctxt "page158.1"
+msgid "That pendant has no use anymore."
+msgstr "O kolyenin artık hiçbir faydası yok."
+
+#: 体験版プロローグ3日目.ks:1865
+msgctxt "page158.2"
+msgid "Well, yes, it’s possible that there’s a little Mana left in it, but if there is, it’s well below the amount stored in any one of the ten jewels that I possess."
+msgstr "Eh, evet, içinde biraz Büyü Enerjisi kalmış olması mümkün ama kaldıysa bile elimdeki on mücevherden herhangi birinde depolanan miktarın çok altındadır."
+
+#: 体験版プロローグ3日目.ks:1866
+msgctxt "page158.3"
+msgid "The thing that my father left behind for me was a store of Mana meant to help me win the Grail War."
+msgstr "Babamın bana bıraktığı şey, Kase Savaşını kazanmama yardımcı olması için hazırlanmış bir Büyü Enerjisi deposuydu."
+
+#: 体験版プロローグ3日目.ks:1867
+msgctxt "page158.4"
+msgid "Now, depleted of Mana, it has become an object without significance."
+msgstr "Şimdi, Büyü Enerjisi tükenmiş halde, anlamını yitirmiş bir nesneye dönüştü."
+
+#: 体験版プロローグ3日目.ks:1876
+msgctxt "page159.0"
+msgid "Without even saying “I’m home”, I walk into my house and flop down on the couch."
+msgstr "“Ben geldim” bile demeden eve girip koltuğa yığılıyorum."
+
+#: 体験版プロローグ3日目.ks:1877
+msgctxt "page159.1"
+msgid "Archer still hasn’t come back home yet."
+msgstr "Archer hâlâ eve dönmemiş."
+
+#: 体験版プロローグ3日目.ks:1878
+msgctxt "page159.2"
+msgid "After sighing dispiritedly, I absentmindedly listen to the sound of the clock for a few minutes."
+msgstr "Keyifsizce iç çektikten sonra birkaç dakika boyunca dalgın dalgın saatin sesini dinliyorum."
+
+#. ses: prg03_rin_0810  (Rin)
+#: 体験版プロローグ3日目.ks:1882
+msgctxt "page160.0"
+msgid "“[line3]I’ve really got to screw my head on straight."
+msgstr "“[line3]Gerçekten aklımı başıma toplamam gerek."
+
+#. ses: prg03_rin_0820  (Rin)
+#: 体験版プロローグ3日目.ks:1884
+msgctxt "page160.1"
+msgid "Why am I so shell-shocked after just that one battle?”"
+msgstr "Sadece o tek savaştan sonra neden bu kadar sarsıldım ki?”"
+
+#: 体験版プロローグ3日目.ks:1885
+msgctxt "page160.2"
+msgid "I come to with a start, and I begin brewing some black tea."
+msgstr "İrkilerek kendime geliyor ve siyah çay demlemeye başlıyorum."
+
+#: 体験版プロローグ3日目.ks:1886
+msgctxt "page160.3"
+msgid "There’s a mountain of thoughts that I can’t help but ponder about."
+msgstr "Üzerinde kafa yormadan edemediğim dağ gibi düşünce var."
+
+#: 体験版プロローグ3日目.ks:1887
+msgctxt "page160.4"
+msgid "If as Archer’s Master I don’t analyze the lessons learned from that battle just now[line4]"
+msgstr "Archer'ın Efendisi olarak az önceki o savaştan çıkarılacak dersleri analiz etmezsem[line4]"
+
+#: 体験版プロローグ3日目.ks:1897
+msgctxt "page161.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1898
+msgctxt "page161.1"
+msgid "Worrying all by myself, I start drawing up tactics to be used from now on."
+msgstr "Tek başıma endişelenerek bundan sonra kullanılacak taktikleri çizmeye başlıyorum."
+
+#: 体験版プロローグ3日目.ks:1899
+msgctxt "page161.2"
+msgid "And as I do this, it thus becomes 10:00PM……of course, the clocks are now set to the right time……and Archer comes back home."
+msgstr "Ve bunu yaparken saat akşam on oluyor……tabii ki saatler artık doğru zamana ayarlı……ve Archer eve dönüyor."
+
+#. ses: prg03_rin_0840  (Rin)
+#: 体験版プロローグ3日目.ks:1904
+msgctxt "page162.0"
+msgid "“Welcome home. What do you have to report?”"
+msgstr "“Hoş geldin. Ne raporun var?”"
+
+#. ses: prg03_arc_0410  (Archer)
+#: 体験版プロローグ3日目.ks:1907
+msgctxt "page162.1"
+msgid "“……I’m sorry; I have failed. That’s one cautious Master we’re up against. I can at least say that Lancer’s Master isn’t in this side of town.”"
+msgstr "“……Üzgünüm; başarısız oldum. Karşımızda oldukça temkinli bir Efendi var. En azından Lancer'ın Efendisinin şehrin bu yakasında olmadığını söyleyebilirim.”"
+
+#: 体験版プロローグ3日目.ks:1910
+msgctxt "page163.0"
+msgid "Just as I thought."
+msgstr "Tam da düşündüğüm gibi."
+
+#: 体験版プロローグ3日目.ks:1911
+msgctxt "page163.1"
+msgid "Lancer was alone, so it looks like his Master isn’t the type to personally participate in battles."
+msgstr "Lancer yalnızdı, yani görünüşe göre Efendisi savaşlara bizzat katılan türden biri değil."
+
+#. ses: prg03_rin_0850  (Rin)
+#: 体験版プロローグ3日目.ks:1916
+msgctxt "page164.0"
+msgid "“I see. Well, I guess it’s really not that simple, huh?”"
+msgstr "“Anlıyorum. Eh, sanırım gerçekten de o kadar basit değil, ha?”"
+
+#: 体験版プロローグ3日目.ks:1917
+msgctxt "page164.1"
+msgid "That’s right; it is impossible for everything to happen according to plan."
+msgstr "Doğru; her şeyin plana göre gitmesi imkansız."
+
+#: 体験版プロローグ3日目.ks:1918
+msgctxt "page164.2"
+msgid "And so it can’t be helped."
+msgstr "Dolayısıyla elde olan bir şey yok."
+
+#: 体験版プロローグ3日目.ks:1919
+msgctxt "page164.3"
+msgid "Let’s consider tonight’s events as paying the tuition and leave them at that."
+msgstr "Bu geceki olayları tecrübe bedeli olarak görüp orada bırakalım."
+
+#. ses: prg03_arc_0420  (Archer)
+#: 体験版プロローグ3日目.ks:1924
+msgctxt "page165.0"
+msgid "“You have no ambition, Master. Where’s that usual power of yours? Don’t tell you were frightened off by that last battle. If you command it, then we can go right now and have a rematch with Lancer.”"
+msgstr "“Hiç hırsın yok, Efendi. O her zamanki gücün nerede? Sakın o son savaştan korkup sindiğini söyleme. Emredersen hemen şimdi gidip Lancer'la rövanş yapabiliriz.”"
+
+#: 体験版プロローグ3日目.ks:1925
+msgctxt "page165.1"
+msgid "No, rather, that’s what he WOULD be saying[line3]but instead, Archer protests in silence."
+msgstr "Hayır, daha doğrusu, SÖYLEYECEĞİ şey bu olurdu[line3]ama bunun yerine Archer sessizce itiraz ediyor."
+
+#: 体験版プロローグ3日目.ks:1927
+msgctxt "page165.2"
+msgid "……I see."
+msgstr "……Anlıyorum."
+
+#: 体験版プロローグ3日目.ks:1928
+msgctxt "page165.3"
+msgid "Do I really look that down right now? "
+msgstr "Şu an gerçekten o kadar çökmüş mü görünüyorum? "
+
+#. ses: prg03_rin_0860  (Rin)
+#: 体験版プロローグ3日目.ks:1933
+msgctxt "page166.0"
+msgid "“It’s not that simple. The reason I’m not acting right now is because I don’t want to waste any more time on futile labor.”"
+msgstr "“O kadar basit değil. Şu an harekete geçmememin sebebi, beyhude çabalarla daha fazla zaman kaybetmek istememem.”"
+
+#. ses: prg03_arc_0430  (Archer)
+#: 体験版プロローグ3日目.ks:1936
+msgctxt "page166.1"
+msgid "“Huh? Futile labor……?”"
+msgstr "“Ha? Beyhude çabalar mı……?”"
+
+#. ses: prg03_rin_0870  (Rin)
+#: 体験版プロローグ3日目.ks:1939
+msgctxt "page166.2"
+msgid "“Because the tally of Masters isn’t complete yet, is it now? I’m not dismissing the events of tonight, but I will not fight until the signal to start the War is given. My father did say that this was one of the rules of the Grail War.”"
+msgstr "“Çünkü Efendilerin sayısı henüz tamamlanmadı, değil mi? Bu geceki olayları görmezden gelmiyorum ama Savaşın başlama işareti verilene kadar savaşmayacağım. Babam bunun Kase Savaşının kurallarından biri olduğunu söylemişti.”"
+
+#. ses: prg03_arc_0440  (Archer)
+#: 体験版プロローグ3日目.ks:1941
+msgctxt "page166.3"
+msgid "“……I see. So your father was also a Master too.”"
+msgstr "“……Anlıyorum. Demek baban da bir Efendiydi.”"
+
+#: 体験版プロローグ3日目.ks:1942
+msgctxt "page166.4"
+msgid "Archer nods as if to say that he gets it."
+msgstr "Archer anladığını belirtircesine başını sallıyor."
+
+#: 体験版プロローグ3日目.ks:1943
+msgctxt "page166.5"
+msgid "[line3]And then."
+msgstr "[line3]Ve sonra."
+
+#: 体験版プロローグ3日目.ks:1946
+msgctxt "page166.6"
+msgid "Archer looks troubled by something."
+msgstr "Archer bir şeyden rahatsız görünüyor."
+
+#. ses: prg03_rin_0880  (Rin)
+#: 体験版プロローグ3日目.ks:1951
+msgctxt "page167.0"
+msgid "“What is it? Is there something you want to say?”"
+msgstr "“Ne oldu? Söylemek istediğin bir şey mi var?”"
+
+#. ses: prg03_arc_0450  (Archer)
+#: 体験版プロローグ3日目.ks:1954
+msgctxt "page167.1"
+msgid "“Yes, there is one thing that I’d forgotten."
+msgstr "“Evet, unuttuğum bir şey var."
+
+#. ses: prg03_arc_0460  (Archer)
+#: 体験版プロローグ3日目.ks:1956
+msgctxt "page167.2"
+msgid "Rin, you’ve been brought up from a very early age to accept the mantle of Masterhood, right? In other words, it was expected from the very beginning that you would become a Master.”"
+msgstr "Rin, çok küçük yaşlardan itibaren Efendilik sorumluluğunu üstlenmek üzere yetiştirildin, değil mi? Başka bir deyişle, en başından beri Efendi olman bekleniyordu.”"
+
+#. ses: prg03_rin_0890  (Rin)
+#: 体験版プロローグ3日目.ks:1961
+msgctxt "page168.0"
+msgid "“Obviously. Well, there certainly are some Magi who are abruptly ordained as Masters, but I’m different. Because for generations on end, the Grail War has been the chief interest of the people of House Tohsaka.”"
+msgstr "“Elbette. Eh, aniden Efendi olarak seçilen bazı büyücüler elbette vardır ama ben farklıyım. Çünkü nesiller boyu Kase Savaşı, Tohsaka Hanesi insanlarının başlıca meselesi olmuştur.”"
+
+#. ses: prg03_arc_0470  (Archer)
+#: 体験版プロローグ3日目.ks:1965
+msgctxt "page169.0"
+msgid "“So I guessed. So for someone like you, who was raised from birth to become a Master, there has to have been some kind of purpose."
+msgstr "“Öyle tahmin etmiştim. O halde doğuştan Efendi olmak üzere yetiştirilen senin gibi birinin bir tür amacı olmalı."
+
+#. ses: prg03_arc_0480  (Archer)
+#: 体験版プロローグ3日目.ks:1967
+msgctxt "page169.1"
+msgid "I had forgot to ask what that purpose was. If I don’t know what your main wish is, then I, too, cannot very well swear my sword to your service."
+msgstr "O amacın ne olduğunu sormayı unutmuşum. Asıl dileğinin ne olduğunu bilmezsem ben de kılıcımı senin hizmetine pek adayamam."
+
+#. ses: prg03_arc_0490  (Archer)
+#: 体験版プロローグ3日目.ks:1969
+msgctxt "page169.2"
+msgid "[line3]so Rin. What is it that you wish for?”"
+msgstr "[line3]öyleyse Rin. Dilediğin şey nedir?”"
+
+#. ses: prg03_rin_0900  (Rin)
+#: 体験版プロローグ3日目.ks:1972
+msgctxt "page169.3"
+msgid "“Wish? I don’t particularly want anything.”"
+msgstr "“Dilek mi? Özellikle istediğim bir şey yok.”"
+
+#. ses: prg03_arc_0500  (Archer)
+#: 体験版プロローグ3日目.ks:1975
+msgctxt "page169.4"
+msgid "“[line4]what?”"
+msgstr "“[line4]ne?”"
+
+#: 体験版プロローグ3日目.ks:1976
+msgctxt "page169.5"
+msgid "Ah, Archer’s making an interesting face."
+msgstr "Ah, Archer ilginç bir yüz ifadesi takınıyor."
+
+#. ses: prg03_arc_0510  (Archer)
+#: 体験版プロローグ3日目.ks:1980
+msgctxt "page170.0"
+msgid "“Th-that’s ridiculous! The Holy Grail is an omnipotent artifact that can make any wish come true. To become a Master is to vie for the possession of the Holy Grail. And in spite of that, you’re saying that you have no wish you want granted……?!”"
+msgstr "“B-bu saçmalık! Kutsal Kase, her dileği gerçekleştirebilen her şeye kadir bir artefakttır. Efendi olmak, Kutsal Kaseye sahip olmak için yarışmak demektir. Buna rağmen gerçekleşmesini istediğin hiçbir dileğin olmadığını mı söylüyorsun……?!”"
+
+#: 体験版プロローグ3日目.ks:1981
+msgctxt "page170.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:1982
+msgctxt "page170.2"
+msgid "Archer questions me with a serious expression on his face."
+msgstr "Archer yüzünde ciddi bir ifadeyle beni sorguluyor."
+
+#: 体験版プロローグ3日目.ks:1986
+msgctxt "page171.0"
+msgid "……oh, I get it."
+msgstr "……oh, anladım."
+
+#: 体験版プロローグ3日目.ks:1987
+msgctxt "page171.1"
+msgid "When a Master obtains the Holy Grail, the thing that he wishes for is not of no concern to the Servant."
+msgstr "Bir Efendi Kutsal Kaseyi elde ettiğinde, dilediği şey Hizmetkarı ilgilendirmeyen bir mesele değildir."
+
+#: 体験版プロローグ3日目.ks:1988
+msgctxt "page171.2"
+msgid "But that’s strange. My father did say that Servants, too, have their wishes, but those are the wishes of the Servants to the last."
+msgstr "Ama bu tuhaf. Babam Hizmetkarların da dilekleri olduğunu söylemişti ama onlar en nihayetinde Hizmetkarların dilekleridir."
+
+#: 体験版プロローグ3日目.ks:1989
+msgctxt "page171.3"
+msgid "Archer shouldn’t mind about the fact that I don’t have a wish I want granted."
+msgstr "Archer'ın benim gerçekleşmesini istediğim bir dileğim olmamasını dert etmemesi gerekir."
+
+#. ses: prg03_arc_0520  (Archer)
+#: 体験版プロローグ3日目.ks:1994
+msgctxt "page172.0"
+msgid "“Fine, then if you don’t have a precise wish, then how about a vague one? For example, a desire to rule over all the world.”"
+msgstr "“Pekala, o zaman kesin bir dileğin yoksa belirsiz bir tane ne dersin? Örneğin, tüm dünyaya hükmetme arzusu.”"
+
+#. ses: prg03_rin_0910  (Rin)
+#: 体験版プロローグ3日目.ks:1997
+msgctxt "page172.1"
+msgid "“Why? The world is mine to do with as I please already.”"
+msgstr "“Neden? Dünya zaten dilediğim gibi yönlendirebileceğim şekilde benim.”"
+
+#: 体験版プロローグ3日目.ks:1999
+msgctxt "page172.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: prg03_rin_0920  (Rin)
+#: 体験版プロローグ3日目.ks:2002
+msgctxt "page172.3"
+msgid "“Look, Archer. The thing that we call the world is actually the set of core values that we center ourselves around, is it not? So if you’re asking me whether I want to rule such a world, I’m telling you that I already rule the world.”"
+msgstr "“Bak, Archer. Dünya dediğimiz şey aslında kendimizi etrafında merkezlediğimiz temel değerler bütünüdür, değil mi? Yani bana böyle bir dünyaya hükmetmek isteyip istemediğimi soruyorsan, sana zaten dünyaya hükmettiğimi söylüyorum.”"
+
+#: 体験版プロローグ3日目.ks:2006
+msgctxt "page173.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:2007
+msgctxt "page173.1"
+msgid "Archer looks at me with a difficult expression on his face."
+msgstr "Archer bana zorlu bir ifadeyle bakıyor."
+
+#: 体験版プロローグ3日目.ks:2008
+msgctxt "page173.2"
+msgid "I’m amazed. This guy has a hard head."
+msgstr "Şaşırdım. Bu adamın kafası kalın."
+
+#. ses: prg03_arc_0530  (Archer)
+#: 体験版プロローグ3日目.ks:2013
+msgctxt "page174.0"
+msgid "“That’s idiocy. The Holy Grail has power to make wishes come true, the power to take this world of reality in hand. And in spite of that you’re saying that you have nothing that you wish for.”"
+msgstr "“Bu aptallık. Kutsal Kase dilekleri gerçekleştirme gücüne, bu gerçeklik dünyasını avucunun içine alma gücüne sahiptir. Buna rağmen dilediğin hiçbir şey olmadığını söylüyorsun.”"
+
+#. ses: prg03_rin_0930  (Rin)
+#: 体験版プロローグ3日目.ks:2016
+msgctxt "page174.1"
+msgid "“But it’s troublesome to subjugate the world; thus, it’s useless to wish for such a futile thing. You really lack imagination, don’t you?”"
+msgstr "“Ama dünyayı boyunduruk altına almak zahmetli bir iş; dolayısıyla böyle boş bir şey dilemek anlamsız. Gerçekten hiç hayal gücün yok, değil mi?”"
+
+#. ses: prg03_arc_0540  (Archer)
+#: 体験版プロローグ3日目.ks:2018
+msgctxt "page174.2"
+msgid "“……I just don’t get it. Then why do you fight?”"
+msgstr "“……hiç anlamıyorum. O zaman neden savaşıyorsun?”"
+
+#. ses: prg03_rin_0940  (Rin)
+#: 体験版プロローグ3日目.ks:2023
+msgctxt "page175.0"
+msgid "“Because there exists a War here, Archer. Sure, I’ll take whatever I receive along the way. I don’t know what kind of thing the Holy Grail is, but it’s an artifact that would be nice to use if I suddenly wanted something, right? Because as long as they are alive, people have unending wishes.”"
+msgstr "“Çünkü burada bir Savaş var, Archer. Elbette yol boyunca elime ne geçerse alırım. Kutsal Kasenin nasıl bir şey olduğunu bilmiyorum ama aniden bir şey istersem kullanması hoş olacak bir artefakt, değil mi? Çünkü insanlar yaşadıkları sürece bitmeyen dileklere sahiptir.”"
+
+#. ses: prg03_arc_0550  (Archer)
+#: 体験版プロローグ3日目.ks:2026
+msgctxt "page175.1"
+msgid "“[line3]in other words, you are……”"
+msgstr "“[line3]başka bir deyişle, sen……”"
+
+#. ses: prg03_rin_0950  (Rin)
+#: 体験版プロローグ3日目.ks:2029
+msgctxt "page175.2"
+msgid "“That’s right, Archer. I’m fighting for the sake of winning.”"
+msgstr "“Aynen öyle, Archer. Kazanmak uğruna savaşıyorum.”"
+
+#. ses: prg03_arc_0560  (Archer)
+#: 体験版プロローグ3日目.ks:2034
+msgctxt "page176.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:2035
+msgctxt "page176.1"
+msgid "Archer lets his shoulders slump in amazement."
+msgstr "Archer hayretle omuzlarını düşürüyor."
+
+#: 体験版プロローグ3日目.ks:2036
+msgctxt "page176.2"
+msgid "I wonder if he was shocked by what I just said, given how slowly strength is returning to his shoulders."
+msgstr "Omuzlarına gücün ne kadar yavaş geri döndüğüne bakılırsa, az önce söylediklerimle şoka mı girdi acaba?"
+
+#. ses: prg03_arc_0570  (Archer)
+#: 体験版プロローグ3日目.ks:2040
+msgctxt "page177.0"
+msgid "“……I give up. You really ARE an appropriate Master for me.”"
+msgstr "“……pes ediyorum. Sen benim için gerçekten de uygun bir Efendisin.”"
+
+#: 体験版プロローグ3日目.ks:2042
+msgctxt "page177.1"
+msgid "[line3]ow."
+msgstr "[line3]of."
+
+#: 体験版プロローグ3日目.ks:2043
+msgctxt "page177.2"
+msgid "……um, expressions like that are hard to deal with, so can’t he stop using them……?"
+msgstr "……şey, böyle ifadelerle başa çıkmak zor, bunları kullanmayı bırakamaz mı……?"
+
+#. ses: prg03_rin_0960  (Rin)
+#: 体験版プロローグ3日目.ks:2048
+msgctxt "page178.0"
+msgid "“……hmph. Servants are not given the right to choose their Master, but let’s say that you did have that right. Then why would you say that I am an appropriate Master for you?”"
+msgstr "“……hıh. Hizmetkarlara Efendilerini seçme hakkı verilmez ama diyelim ki o hakka sahip olsaydın. O zaman neden senin için uygun bir Efendi olduğumu söylersin?”"
+
+#. ses: prg03_arc_0580  (Archer)
+#: 体験版プロローグ3日目.ks:2051
+msgctxt "page178.1"
+msgid "“It goes without saying. You are without a doubt the strongest Master."
+msgstr "“Söylemeye bile gerek yok. Sen hiç şüphesiz en güçlü Efendisin."
+
+#. ses: prg03_arc_0590  (Archer)
+#: 体験版プロローグ3日目.ks:2053
+msgctxt "page178.2"
+msgid "There’s no other person whom I’d rather serve.”"
+msgstr "Hizmet etmeyi tercih edeceğim başka kimse yok.”"
+
+#. ses: prg03_rin_0970  (Rin)
+#: 体験版プロローグ3日目.ks:2055
+msgctxt "page178.3"
+msgid "“O-oh, thank you. Coming from you, I doubt that’s flattery.”"
+msgstr "“Ş-şey, teşekkürler. Senden geldiğine göre bunun dalkavukluk olduğundan şüpheliyim.”"
+
+#: 体験版プロローグ3日目.ks:2057
+msgctxt "page178.4"
+msgid "……feeling shy, I turn away."
+msgstr "……utanarak başımı çeviriyorum."
+
+#: 体験版プロローグ3日目.ks:2060
+msgctxt "page179.0"
+msgid "Since Archer is full of sarcasm, when he’s straightforward like this, I’m weak against him."
+msgstr "Archer alaycılıkla dolu olduğu için, böyle dobra konuştuğunda ona karşı zayıf kalıyorum."
+
+#: 体験版プロローグ3日目.ks:2061
+msgctxt "page179.1"
+msgid "……although hey, I’m frankly glad that he trusts me to that extent."
+msgstr "……gerçi hey, bana bu derece güvenmesine açıkçası sevindim."
+
+#: 体験版プロローグ3日目.ks:2062
+msgctxt "page179.2"
+msgid "I’m relying on Archer, and Archer’s relying on me."
+msgstr "Ben Archer'a güveniyorum, Archer da bana güveniyor."
+
+#: 体験版プロローグ3日目.ks:2063
+msgctxt "page179.3"
+msgid "I think this feeling of solidarity is not a bad thing at all."
+msgstr "Bence bu dayanışma duygusu hiç de fena bir şey değil."
+
+#. ses: prg03_arc_0600  (Archer)
+#: 体験版プロローグ3日目.ks:2068
+msgctxt "page180.0"
+msgid "“Well then, shall we catch our breaths? The seventh Master should be making his appearance pretty soon anyway……hey, wait, Rin. What happened to that trinket of yours?”"
+msgstr "“Pekala o zaman, biraz soluklanalım mı? Yedinci Efendi de zaten pek yakında ortaya çıkacaktır……hey, dur bir dakika, Rin. Senin şu ıvır zıvırına ne oldu?”"
+
+#. ses: prg03_rin_0980  (Rin)
+#: 体験版プロローグ3日目.ks:2071
+msgctxt "page180.1"
+msgid "“Trinket? Oh, you mean my pendant……I forgot it somewhere. It’s drained of its power, so it’s not necessary anymore, right?”"
+msgstr "“Ivır zıvır mı? Oh, kolyemi kastediyorsun……bir yerde unuttum. Gücü tükendi, yani artık gerekli değil, değil mi?”"
+
+#. ses: prg03_arc_0610  (Archer)
+#: 体験版プロローグ3日目.ks:2075
+msgctxt "page181.0"
+msgid "“That’s true, but……well, whatever, if you say so.”"
+msgstr "“Doğru ama……eh, neyse, sen öyle diyorsan.”"
+
+#. ses: prg03_rin_0990  (Rin)
+#: 体験版プロローグ3日目.ks:2078
+msgctxt "page181.1"
+msgid "“Yes. It’s a memento from my father, but it’s not as if my memories of him are dependent on it[line4]”"
+msgstr "“Evet. Babamdan kalma bir hatıra ama ona dair anılarım buna bağlı değil ki[line4]”"
+
+#. ses: prg03_arc_0620  (Archer)
+#: 体験版プロローグ3日目.ks:2081
+msgctxt "page181.2"
+msgid "“[line3]obviously not. There’s nothing that strong in the world, Rin.”"
+msgstr "“[line3]elbette değil. Dünyada o kadar güçlü hiçbir şey yok, Rin.”"
+
+#: 体験版プロローグ3日目.ks:2082
+msgctxt "page181.3"
+msgid "And after he says this as if he’s glaring,"
+msgstr "Ve bunu sanki ters ters bakıyormuş gibi söyledikten sonra,"
+
+#: 体験版プロローグ3日目.ks:2083
+msgctxt "page181.4"
+msgid "Archer brings out the pendant that I left back at school."
+msgstr "Archer okulda bıraktığım kolyeyi çıkarıyor."
+
+#. ses: prg03_rin_1000  (Rin)
+#: 体験版プロローグ3日目.ks:2095
+msgctxt "page182.0"
+msgid "“Oh……so you found it, Archer.”"
+msgstr "“Oh……demek onu sen buldun, Archer.”"
+
+#. ses: prg03_arc_0630  (Archer)
+#: 体験版プロローグ3日目.ks:2098
+msgctxt "page182.1"
+msgid "“……don’t lose it again. It suits you well, Rin.”"
+msgstr "“……bir daha kaybetme. Sana çok yakışıyor, Rin.”"
+
+#: 体験版プロローグ3日目.ks:2099
+msgctxt "page182.2"
+msgid "As if he’s blushing, Archer averts his eyes as he hands over the pendant."
+msgstr "Archer sanki kızarıyormuş gibi gözlerini kaçırarak kolyeyi bana uzatıyor."
+
+#. ses: prg03_rin_1010  (Rin)
+#: 体験版プロローグ3日目.ks:2104
+msgctxt "page183.0"
+msgid "“[line4]I see. Well, thank you.”"
+msgstr "“[line4]Anlıyorum. Pekala, teşekkür ederim.”"
+
+#: 体験版プロローグ3日目.ks:2105
+msgctxt "page183.1"
+msgid "I receive it without saying anything more."
+msgstr "Başka bir şey söylemeden onu alıyorum."
+
+#: 体験版プロローグ3日目.ks:2106
+msgctxt "page183.2"
+msgid "Honestly, I don’t know whether I should be shy or whether I should play it cool."
+msgstr "Dürüst olmak gerekirse utanmalı mıyım yoksa soğukkanlı mı davranmalıyım bilemiyorum."
+
+#: 体験版プロローグ3日目.ks:2110
+msgctxt "page184.0"
+msgid "The pendant is just as it was."
+msgstr "Kolye tıpkı bıraktığım gibi."
+
+#: 体験版プロローグ3日目.ks:2111
+msgctxt "page184.1"
+msgid "……just as I thought, there’s no Mana left in it."
+msgstr "……tam da düşündüğüm gibi, içinde hiç Büyü Enerjisi kalmamış."
+
+#: 体験版プロローグ3日目.ks:2112
+msgctxt "page184.2"
+msgid "Now empty, it’s just a normal, if high-priced, gemstone, without any other ability at all."
+msgstr "Artık boş olduğuna göre, başka hiçbir özelliği olmayan, sadece pahalı, sıradan bir değerli taş."
+
+#: 体験版プロローグ3日目.ks:2114
+msgctxt "page184.3"
+msgid "But, as I said to Archer,"
+msgstr "Ama Archer'a söylediğim gibi,"
+
+#: 体験版プロローグ3日目.ks:2115
+msgctxt "page184.4"
+msgid "even if this pendant has become devoid of power, it still has the significance of being something that my father left for me."
+msgstr "bu kolye gücünden yoksun kalmış olsa bile, babamın bana bıraktığı bir şey olma anlamını hâlâ taşıyor."
+
+#: 体験版プロローグ3日目.ks:2116
+msgctxt "page184.5"
+msgid "That being the case[line3]I might be able to smile about the fact that I used my trump card to save that guy, as it was something my father would have approved of."
+msgstr "Durum böyleyken[line3]babamın da onaylayacağı bir şey olduğu için, o çocuğu kurtarmak adına kozumu kullandığım gerçeğine belki de gülümseyebilirim."
+
+#. ses: prg03_rin_1020  (Rin)
+#: 体験版プロローグ3日目.ks:2123
+msgctxt "page185.0"
+msgid "“[line3]hey, wait.”"
+msgstr "“[line3]hey, dur bir dakika.”"
+
+#: 体験版プロローグ3日目.ks:2124
+msgctxt "page185.1"
+msgid "I catch myself for just a second."
+msgstr "Bir saniyeliğine duraksıyorum."
+
+#: 体験版プロローグ3日目.ks:2125
+msgctxt "page185.2"
+msgid "I’m not coming around because I regret what I’ve done, but now that I think about it, it’s unfair."
+msgstr "Yaptığımdan pişman olduğum için değil ama şimdi düşününce bu haksızlık."
+
+#: 体験版プロローグ3日目.ks:2128
+msgctxt "page186.0"
+msgid "Since that guy saw us, if I don’t tamper with his memory it will be dangerous."
+msgstr "O çocuk bizi gördüğüne göre, hafızasıyla oynamazsam tehlikeli olacak."
+
+#: 体験版プロローグ3日目.ks:2129
+msgctxt "page186.1"
+msgid "For Lancer, it was of higher priority to eliminate all witnesses than to fight with us."
+msgstr "Lancer için tüm tanıkları ortadan kaldırmak bizimle savaşmaktan daha yüksek bir öncelikti."
+
+#: 体験版プロローグ3日目.ks:2130
+msgctxt "page186.2"
+msgid "Lancer is probably thinking the way that his Master thinks."
+msgstr "Lancer muhtemelen Efendisinin düşündüğü gibi düşünüyor."
+
+#: 体験版プロローグ3日目.ks:2131
+msgctxt "page186.3"
+msgid "Then[line3]what will the Master of Lancer, who would go that far to begin with, do when he found that that guy failed to die?"
+msgstr "Öyleyse[line3]en başından o kadar ileri giden Lancer'ın Efendisi, o çocuğun ölmediğini öğrendiğinde ne yapacak?"
+
+#. ses: prg03_rin_1030  (Rin)
+#: 体験版プロローグ3日目.ks:2136
+msgctxt "page187.0"
+msgid "“[line3]I never should have resuscitated such a guy[line3]”"
+msgstr "“[line3]Öyle bir çocuğu hiç hayata döndürmemeliydim[line3]”"
+
+#: 体験版プロローグ3日目.ks:2138
+msgctxt "page187.1"
+msgid "I stand up from the couch."
+msgstr "Koltuktan kalkıyorum."
+
+#: 体験版プロローグ3日目.ks:2139
+msgctxt "page187.2"
+msgid "……it’s been three hours since then."
+msgstr "……o zamandan beri üç saat geçti."
+
+#: 体験版プロローグ3日目.ks:2140
+msgctxt "page187.3"
+msgid "I don’t know if I’ll be in time,"
+msgstr "Zamanında yetişebilir miyim bilmiyorum,"
+
+#: 体験版プロローグ3日目.ks:2141
+msgctxt "page187.4"
+msgid "but if I don’t go out to help him, then my prior actions will have no meaning[line3]!"
+msgstr "ama gidip ona yardım etmezsem önceki yaptıklarımın hiçbir anlamı kalmayacak[line3]!"
+
+#: 体験版プロローグ3日目.ks:2149
+msgctxt "page188.0"
+msgid "I run through the night."
+msgstr "Geceyi koşarak geçtim."
+
+#: 体験版プロローグ3日目.ks:2150
+msgctxt "page188.1"
+msgid "Fortunately, I know where his house is."
+msgstr "Neyse ki evinin nerede olduğunu biliyorum."
+
+#: 体験版プロローグ3日目.ks:2151
+msgctxt "page188.2"
+msgid "No, it’s not because I investigated it, but it happens to be a house that an acquaintance of mine visits all the time; so I know where it is, but I myself have never even been there once before."
+msgstr "Hayır, araştırdığım için değil, sadece bir tanıdığımın her zaman gittiği bir ev; yani nerede olduğunu biliyorum ama kendim daha önce oraya hiç gitmedim."
+
+#. ses: prg03_arc_0640  (Archer)
+#: 体験版プロローグ3日目.ks:2155
+msgctxt "page189.0"
+msgid "“……for crying out loud. Now you’re just doing the unnecessary.”"
+msgstr "“……pes doğrusu. Şimdi de tamamen gereksiz işler yapıyorsun.”"
+
+#: 体験版プロローグ3日目.ks:2156
+msgctxt "page189.1"
+msgid "Archer is in no mood to help."
+msgstr "Archer'ın yardım etmeye hiç niyeti yok."
+
+#: 体験版プロローグ3日目.ks:2157
+msgctxt "page189.2"
+msgid "He’s criticizing me for not only saving a guy whom I caused to be killed in the first place, but also for going to help him again."
+msgstr "Sadece en başından ölmesine sebep olduğum bir çocuğu kurtardığım için değil, aynı zamanda ona tekrar yardım etmeye gittiğim için de beni eleştiriyor."
+
+#: 体験版プロローグ3日目.ks:2162
+msgctxt "page190.0"
+msgid "[line4]midnight."
+msgstr "[line4]gece yarısı."
+
+#: 体験版プロローグ3日目.ks:2164
+msgctxt "page190.1"
+msgid "Under the cloud-covered night sky, we stumble our way to the Japanese-style residential district."
+msgstr "Bulutlarla kaplı gece göğünün altında, Japon tarzı yerleşim bölgesine doğru ilerliyoruz."
+
+#: 体験版プロローグ3日目.ks:2167
+msgctxt "page191.0"
+msgid "This mansion, situated at the edge of the residential district, near to the suburbs, is not a popular place."
+msgstr "Yerleşim bölgesinin kenarında, banliyölere yakın konumlanan bu konak pek işlek bir yer değil."
+
+#: 体験版プロローグ3日目.ks:2168
+msgctxt "page191.1"
+msgid "There are few adjoining houses, so even if something happened, probably no one would come running."
+msgstr "Bitişikte çok az ev var, yani bir şey olsa bile muhtemelen kimse koşup gelmeyecektir."
+
+#. ses: prg03_rin_1040  (Rin)
+#: 体験版プロローグ3日目.ks:2172
+msgctxt "page192.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:2173
+msgctxt "page192.1"
+msgid "My breath is white."
+msgstr "Nefesim buğulanıyor."
+
+#: 体験版プロローグ3日目.ks:2174
+msgctxt "page192.2"
+msgid "The wind kicks up."
+msgstr "Rüzgar şiddetleniyor."
+
+#: 体験版プロローグ3日目.ks:2175
+msgctxt "page192.3"
+msgid "It must be quite strong, as the clouds are flowing rapidly across the sky."
+msgstr "Bulutlar gökyüzünde hızla aktığına göre epey kuvvetli olmalı."
+
+#: 体験版プロローグ3日目.ks:2176
+msgctxt "page192.4"
+msgid "The supposedly-warm winds of Fuyuki send tremors down my spine, and then through my whole body."
+msgstr "Fuyuki'nin sözde ılık rüzgarları sırtımdan aşağı ve ardından tüm bedenimden ürpertiler geçiriyor."
+
+#: 体験版プロローグ3日目.ks:2179
+msgctxt "page193.0"
+msgid "We say that Fuyuki City enjoys mild weather, but here on top of the hill winter temperatures still prevail."
+msgstr "Fuyuki Şehri'nin ılıman bir havası olduğunu söyleriz ama buradaki tepenin üstünde hâlâ kış sıcaklıkları hakim."
+
+#: 体験版プロローグ3日目.ks:2180
+msgctxt "page193.1"
+msgid "Compared to the mountain slopes upon which the Western-style houses are clustered, this side of the mountain has much colder temperature."
+msgstr "Batı tarzı evlerin toplandığı dağ yamaçlarıyla kıyaslandığında, dağın bu tarafı çok daha soğuk."
+
+#: 体験版プロローグ3日目.ks:2183
+msgctxt "page194.0"
+msgid "The atmosphere is veritably frozen."
+msgstr "Atmosfer kelimenin tam anlamıyla donmuş durumda."
+
+#: 体験版プロローグ3日目.ks:2184
+msgctxt "page194.1"
+msgid "I strain my ears in that excessively cold atmosphere."
+msgstr "Bu aşırı soğuk atmosferde kulaklarımı kabartıyorum."
+
+#: 体験版プロローグ3日目.ks:2185
+msgctxt "page194.2"
+msgid "As everything gives the appearance of being frozen over, that’s a certain indication that my enemy is nearby."
+msgstr "Her şey donmuş gibi göründüğüne göre bu, düşmanımın yakında olduğunun kesin bir işareti."
+
+#. ses: prg03_rin_1050  (Rin)
+#: 体験版プロローグ3日目.ks:2189
+msgctxt "page195.0"
+msgid "“……he’s here. That Servant Lancer from before……!”"
+msgstr "“……burada. Az önceki o Hizmetkar Lancer……!”"
+
+#: 体験版プロローグ3日目.ks:2190
+msgctxt "page195.1"
+msgid "I bite my lips."
+msgstr "Dudaklarımı ısırıyorum."
+
+#: 体験版プロローグ3日目.ks:2191
+msgctxt "page195.2"
+msgid "That’s because the indication is coming from the other side of that wall."
+msgstr "Çünkü o belirti şu duvarın diğer tarafından geliyor."
+
+#: 体験版プロローグ3日目.ks:2192
+msgctxt "page195.3"
+msgid "Lancer already infiltrated his way into the mansion long ago, and without knowing this, that guy went home, only to be killed for a second time."
+msgstr "Lancer konağa çoktan sızmış ve bundan habersiz olan o çocuk da eve dönmüş, sırf ikinci kez öldürülmek için."
+
+#. ses: prg03_rin_1060  (Rin)
+#: 体験版プロローグ3日目.ks:2196
+msgctxt "page196.0"
+msgid "“……I’m going to have to jump in and defeat him. I’ll worry about what happens afterwards afterwards[line4]!”"
+msgstr "“……içeri dalıp onu yenmek zorunda kalacağım. Sonrasında ne olacağını sonra düşünürüm[line4]!”"
+
+#: 体験版プロローグ3日目.ks:2197
+msgctxt "page196.1"
+msgid "Just as I send instructions for Archer to charge in,"
+msgstr "Tam Archer'a içeri hücum etmesi için talimat gönderdiğim sırada,"
+
+#: 体験版プロローグ3日目.ks:2212
+msgctxt "page196.2"
+msgid "with an incredible sound,"
+msgstr "inanılmaz bir sesle birlikte,"
+
+#: 体験版プロローグ3日目.ks:2213
+msgctxt "page196.3"
+msgid "a white light like a solar flare surges up from within the mansion."
+msgstr "güneş patlamasını andıran beyaz bir ışık konağın içinden göğe yükseliyor."
+
+#: 体験版プロローグ3日目.ks:2216
+msgctxt "page197.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:2217
+msgctxt "page197.1"
+msgid "The indication is consumed by this new indication from within the mansion."
+msgstr "Önceki belirti, konağın içinden gelen bu yeni belirti tarafından yutuluyor."
+
+#: 体験版プロローグ3日目.ks:2218
+msgctxt "page197.2"
+msgid "The wave of power corresponding to the Servant Lancer has been negated by an even stronger wave of power."
+msgstr "Hizmetkar Lancer'a ait güç dalgası, ondan bile daha güçlü bir güç dalgası tarafından bastırıldı."
+
+#: 体験版プロローグ3日目.ks:2219
+msgctxt "page197.3"
+msgid "……the instantaneously exploding ether has given the gift of nourishment to a certain ethereal body,"
+msgstr "……aniden patlayan eter belirli bir ruhani bedene besin sunmuş,"
+
+#: 体験版プロローグ3日目.ks:2220
+msgctxt "page197.4"
+msgid "and when said body materialized, it was summoned as a thing that overwhelmed Lancer."
+msgstr "ve söz konusu beden cisimlendiğinde Lancer'ı alt eden bir varlık olarak çağrılmış."
+
+#. ses: prg03_rin_1070  (Rin)
+#: 体験版プロローグ3日目.ks:2224
+msgctxt "page198.0"
+msgid "“It can’t be[line4]”"
+msgstr "“Olamaz[line4]”"
+
+#: 体験版プロローグ3日目.ks:2225
+msgctxt "page198.1"
+msgid "I only find myself able to mutter."
+msgstr "Sadece mırıldanabiliyorum."
+
+#: 体験版プロローグ3日目.ks:2226
+msgctxt "page198.2"
+msgid "But there’s no mistake about it, either."
+msgstr "Ama bunda da hiç yanılma payı yok."
+
+#: 体験版プロローグ3日目.ks:2227
+msgctxt "page198.3"
+msgid "As evidence of that, here[line3]Lancer appears and hurdles over the wall, bounding away from the mansion as fast as he can."
+msgstr "Bunun kanıtı olarak, işte[line3]Lancer beliriyor ve duvarın üzerinden atlayıp olabildiğince hızlı bir şekilde konaktan uzaklaşıyor."
+
+#. ses: prg03_rin_1080  (Rin)
+#: 体験版プロローグ3日目.ks:2231
+msgctxt "page199.0"
+msgid "“……hey, Archer. Is this also among your hypothetical situations?”"
+msgstr "“……hey, Archer. Bu da senin varsayımsal durumlarının arasında mıydı?”"
+
+#. ses: prg03_arc_0650  (Archer)
+#: 体験版プロローグ3日目.ks:2233
+msgctxt "page199.1"
+msgid "“Who knows? But that’s seven people now. Now all are present and accounted for, Rin.”"
+msgstr "“Kim bilir? Ama artık yedi kişi oldu. Artık herkes eksiksiz burada, Rin.”"
+
+#: 体験版プロローグ3日目.ks:2234
+msgctxt "page199.2"
+msgid "Archer answers calmly."
+msgstr "Archer sakin bir şekilde cevap verdi."
+
+#: 体験版プロローグ3日目.ks:2235
+msgctxt "page199.3"
+msgid "I’ve lost my normal sense of judgment."
+msgstr "Normal muhakeme yeteneğimi kaybettim."
+
+#: 体験版プロローグ3日目.ks:2236
+msgctxt "page199.4"
+msgid "That’s why I didn’t really take into account what the next obvious development would be."
+msgstr "İşte bu yüzden bir sonraki bariz gelişmenin ne olacağını pek hesaba katmadım."
+
+#: 体験版プロローグ3日目.ks:2242
+msgctxt "page200.0"
+msgid "Conspicuously strong now, the wind picks up."
+msgstr "Artık belirgin biçimde güçlenen rüzgar hızlanıyor."
+
+#: 体験版プロローグ3日目.ks:2243
+msgctxt "page200.1"
+msgid "The clouds like a vast umbrella conceal the sky."
+msgstr "Devasa bir şemsiye gibi duran bulutlar gökyüzünü gizliyor."
+
+#: 体験版プロローグ3日目.ks:2244
+msgctxt "page200.2"
+msgid "The suburbs, having no streetlights, are plunged into darkness."
+msgstr "Sokak lambası olmayan banliyöler karanlığa gömülüyor."
+
+#: 体験版プロローグ3日目.ks:2250
+msgctxt "page200.3"
+msgid "That Servant hurdles over the wall, and swoops down like a demon bird[line3]"
+msgstr "O Hizmetkar duvarın üzerinden atlıyor ve bir iblis kuşu gibi aşağı süzülüyor[line3]"
+
+#. ses: prg03_arc_0660  (Archer)
+#: 体験版プロローグ3日目.ks:2255
+msgctxt "page201.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 体験版プロローグ3日目.ks:2256
+msgctxt "page201.1"
+msgid "Archer reacts to this."
+msgstr "Archer buna tepki veriyor."
+
+#: 体験版プロローグ3日目.ks:2257
+msgctxt "page201.2"
+msgid "But I find myself unable to react."
+msgstr "Ama ben kendimi tepki veremez halde buluyorum."
+
+#: 体験版プロローグ3日目.ks:2258
+msgctxt "page201.3"
+msgid "And that is the end."
+msgstr "Ve son bu."
+
+#: 体験版プロローグ3日目.ks:2259
+msgctxt "page201.4"
+msgid "In the space of that second, the battle is already lost."
+msgstr "O saniyenin içinde savaş çoktan kaybedildi."
+
+#: 体験版プロローグ3日目.ks:2261
+msgctxt "page201.5"
+msgid "It might have been one second for me,"
+msgstr "Benim için tek bir saniye olabilirdi,"
+
+#: 体験版プロローグ3日目.ks:2262
+msgctxt "page201.6"
+msgid "but to that Servant it was an eternity of opportunity."
+msgstr "ama o Hizmetkar için sonsuz bir fırsat süresiydi."
+
+#: 体験版プロローグ3日目.ks:2265
+msgctxt "page202.0"
+msgid "The sword gale comes at me."
+msgstr "Kılıç fırtınası üzerime geliyor."
+
+#. ses: prg03_rin_1090  (Rin)
+#: 体験版プロローグ3日目.ks:2274
+msgctxt "page202.1"
+msgid "“Oh, Archer……?”"
+msgstr "“Oh, Archer……?”"
+
+#: 体験版プロローグ3日目.ks:2275
+msgctxt "page202.2"
+msgid "Archer pushes me to the side,"
+msgstr "Archer beni kenara itiyor,"
+
+#: 体験版プロローグ3日目.ks:2276
+msgctxt "page202.3"
+msgid "and the Servant cuts Archer down."
+msgstr "ve Hizmetkar Archer'ı biçip geçiyor."
+
+#: 体験版プロローグ3日目.ks:2278
+msgctxt "page202.4"
+msgid "It really was an instant."
+msgstr "Gerçekten de bir anlıktı."
+
+#: 体験版プロローグ3日目.ks:2279
+msgctxt "page202.5"
+msgid "Has Archer, who handled with magnificence every fierce attack that Lancer threw his way, been defeated with a single blow[line3]?"
+msgstr "Lancer'ın savurduğu her şiddetli saldırıyı muhteşem bir şekilde karşılayan Archer, tek bir darbeyle mi yenildi[line3]?"
+
+#. ses: prg03_rin_1100  (Rin)
+#: 体験版プロローグ3日目.ks:2283
+msgctxt "page203.0"
+msgid "“[line3]Archer, dematerialize……!”"
+msgstr "“[line3]Archer, ruh formuna geç……!”"
+
+#: 体験版プロローグ3日目.ks:2287
+msgctxt "page203.1"
+msgid "But this time, I react in time."
+msgstr "Ama bu kez zamanında tepki veriyorum."
+
+#: 体験版プロローグ3日目.ks:2288
+msgctxt "page203.2"
+msgid "Just as the enemy Servant swings her sword to sever Archer’s neck, I manage to dematerialize Archer."
+msgstr "Düşman Hizmetkar tam Archer'ın boynunu kesmek için kılıcını savururken Archer'ı maddesizleştirmeyi başarıyorum."
+
+#: 体験版プロローグ3日目.ks:2294
+msgctxt "page203.3"
+msgid "My right arm throbs with soreness."
+msgstr "Sağ kolum acıyla zonkluyor."
+
+#: 体験版プロローグ3日目.ks:2295
+msgctxt "page203.4"
+msgid "I guess it must be because I issued another ludicrous Commandment; and so the Command Spell on my right arm decreases by one again."
+msgstr "Sanırım yine akıl almaz bir Emir verdiğim için; ve böylece sağ kolumdaki Komut Büyüsü bir kez daha eksiliyor."
+
+#: 体験版プロローグ3日目.ks:2298
+msgctxt "page204.0"
+msgid "……now I only have one Command Spell left."
+msgstr "……şimdi sadece tek bir Komut Büyüm kaldı."
+
+#: 体験版プロローグ3日目.ks:2299
+msgctxt "page204.1"
+msgid "But that’s for the best."
+msgstr "Ama en iyisi bu."
+
+#: 体験版プロローグ3日目.ks:2300
+msgctxt "page204.2"
+msgid "If it will save Archer from dying, then it would be worth it even at the cost of two Command Spells[line4]"
+msgstr "Archer'ı ölmekten kurtaracaksa iki Komut Büyüsüne mal olsa bile buna değer[line4]"
+
+#: 体験版プロローグ3日目.ks:2309
+msgctxt "page205.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 体験版プロローグ3日目.ks:2310
+msgctxt "page205.1"
+msgid "Without so much as flinching from Archer’s sudden disappearance, the Servant pounces at me."
+msgstr "Archer'ın aniden kayboluşundan en ufak bir şekilde irkilmeyen Hizmetkar üzerime atılıyor."
+
+#. ses: prg03_rin_1110  (Rin)
+#: 体験版プロローグ3日目.ks:2312
+msgctxt "page205.2"
+msgid "“[line4]don’t mock me!”"
+msgstr "“[line4]benimle alay etme!”"
+
+#: 体験版プロローグ3日目.ks:2329
+msgctxt "page205.3"
+msgid "I take out a topaz with a wind spell incorporated into it from my pocket, and just like that, without any hesitation, I activate the Magecraft[line3]!"
+msgstr "Cebimden içine rüzgar büyüsü yerleştirilmiş bir topaz çıkarıyor ve öylece, hiç tereddüt etmeden büyücülüğü etkinleştiriyorum[line3]!"
+
+#: 体験版プロローグ3日目.ks:2334
+msgctxt "page206.0"
+msgid "This gem, which could blow away one or two rows of houses, is a bundle of wind spells that I have been storing little by little for a long time."
+msgstr "Bir ya da iki sıra evi uçurabilecek bu değerli taş, uzun zamandır azar azar biriktirdiğim bir rüzgar büyüsü demeti."
+
+#: 体験版プロローグ3日目.ks:2335
+msgctxt "page206.1"
+msgid "It is one of the ten jewels that I have been pouring Mana into for the last seventeen years, without missing a single day."
+msgstr "Son on yedi yıldır tek bir gün bile aksatmadan içine Büyü Enerjisi aktardığım on mücevherden biri."
+
+#: 体験版プロローグ3日目.ks:2336
+msgctxt "page206.2"
+msgid "Now that I’ve used it all at once, if it doesn’t fell that Servant, it should at least confine[line4]"
+msgstr "Hepsini bir kerede kullandığıma göre, o Hizmetkarı yere sermese bile en azından durdurmalı[line4]"
+
+#: 体験版プロローグ3日目.ks:2348
+msgctxt "page207.0"
+msgid "……no, not even that."
+msgstr "……hayır, o bile olmuyor."
+
+#: 体験版プロローグ3日目.ks:2349
+msgctxt "page207.1"
+msgid "It does nothing at all to her."
+msgstr "Ona zerre kadar etki etmiyor."
+
+#: 体験版プロローグ3日目.ks:2350
+msgctxt "page207.2"
+msgid "That vortex of winds that could tear anything apart in an instant disperses and fades like some cheap sleight-of-hand as it touches that Servant."
+msgstr "Her şeyi bir anda parçalayabilecek o rüzgar girdabı, o Hizmetkara dokunduğu an ucuz bir el çabukluğu numarası gibi dağılıp sönüyor."
+
+#: 体験版プロローグ3日目.ks:2353
+msgctxt "page207.3"
+msgid "[line4]a most powerful Magecraft defense."
+msgstr "[line4]son derece güçlü bir büyücülük savunması."
+
+#: 体験版プロローグ3日目.ks:2355
+msgctxt "page207.4"
+msgid "Could this Servant even be wounded by any given Magus……?!"
+msgstr "Herhangi bir büyücü bu Hizmetkarı yaralayabilir mi ki……?!"
+
+#: 体験版プロローグ3日目.ks:2369
+msgctxt "page208.0"
+msgid "[line3]oh, this is hopeless."
+msgstr "[line3]ah, bu umutsuz."
+
+#: 体験版プロローグ3日目.ks:2370
+msgctxt "page208.1"
+msgid "My Magecraft has been negated, I’ve lost the protection of Archer, and now there’s no way I can stop that Servant."
+msgstr "Büyücülüğüm etkisiz kılındı, Archer'ın korumasını kaybettim ve artık o Hizmetkarı durdurmamın hiçbir yolu yok."
+
+#: 体験版プロローグ3日目.ks:2372
+msgctxt "page208.2"
+msgid "I narrowly dodge a blow, but it ends there."
+msgstr "Bir darbeden kıl payı kaçıyorum ama orada bitiyor."
+
+#: 体験版プロローグ3日目.ks:2374
+msgctxt "page208.3"
+msgid "I look up at the night sky."
+msgstr "Gece gökyüzüne baktım."
+
+#: 体験版プロローグ3日目.ks:2375
+msgctxt "page208.4"
+msgid "There, as if holding out her hand to me because I’ve fallen, stands the glacial figure of a veritable goddess of death[line4]"
+msgstr "Orada, düştüğüm için sanki bana elini uzatıyormuş gibi, gerçek bir ölüm tanrıçasının buz gibi silüeti duruyor[line4]"
+
+#. ses: prg03_rin_1120  (Rin)
+#: 体験版プロローグ3日目.ks:2395
+msgctxt "page209.0"
+msgid "“[line4]ah.”"
+msgstr "“[line4]ah.”"
+
+#: 体験版プロローグ3日目.ks:2397
+msgctxt "page209.1"
+msgid "The wind blows."
+msgstr "Rüzgâr esiyor."
+
+#: 体験版プロローグ3日目.ks:2398
+msgctxt "page209.2"
+msgid "From a rift in the dark clouds, the moon looks in from the spiralling heavens."
+msgstr "Kara bulutlardaki bir yarıktan ay, dönen göklerden aşağı bakıyor."
+
+#: 体験版プロローグ3日目.ks:2399
+msgctxt "page209.3"
+msgid "Moonlight pours down on an incredibly lovely face."
+msgstr "Ay ışığı inanılmaz derecede zarif bir yüzün üzerine dökülüyor."
+
+#: 体験版プロローグ3日目.ks:2400
+msgctxt "page209.4"
+msgid "This is the form of the Servant that caused Lancer to scurry home,"
+msgstr "Lancer'ı apar topar kaçıran,"
+
+#: 体験版プロローグ3日目.ks:2401
+msgctxt "page209.5"
+msgid "that defeated my Archer,"
+msgstr "benim Archer'ımı yenen"
+
+#: 体験版プロローグ3日目.ks:2402
+msgctxt "page209.6"
+msgid "and that completely negated my Magecraft."
+msgstr "ve büyücülüğümü tamamen etkisiz kılan Hizmetkarın sureti bu."
+
+#. ses: prg03_sav_0000  (sav)
+#. ortali metin (@align)
+#: 体験版プロローグ3日目.ks:2415
+msgctxt "page210.0"
+msgid "“That Magecraft just now was splendid, Magus.”"
+msgstr "“Az önceki büyücülük harikaydı, büyücü.”"
+
+#: 体験版プロローグ3日目.ks:2420
+msgctxt "page211.0"
+msgid "A girl’s voice, as clear as bell."
+msgstr "Çan kadar berrak bir kız sesi."
+
+#: 体験版プロローグ3日目.ks:2421
+msgctxt "page211.1"
+msgid "Ah, it’s just like a voice in a nightmare."
+msgstr "Ah, tıpkı bir kabustaki ses gibi."
+
+#: 体験版プロローグ3日目.ks:2422
+msgctxt "page211.2"
+msgid "And that’s a matter of course."
+msgstr "Ve bu çok doğal."
+
+#: 体験版プロローグ3日目.ks:2423
+msgctxt "page211.3"
+msgid "My adversary’s loveliness is beyond lovely; the paradox of such beauty and such brutal skill in arms in the same package makes this all seem like an incomprehensible nightmare."
+msgstr "Rakibimin zarafeti zarafetin de ötesinde; böylesine bir güzelliğin ve böylesine acımasız bir silah ustalığının aynı bedende birleşmesi paradoksu, tüm bunları akıl almaz bir kabus gibi gösteriyor."
+
+#. ses: prg03_sav_0010  (sav)
+#. ortali metin (@align)
+#: 体験版プロローグ3日目.ks:2432
+msgctxt "page212.0"
+msgid "“But this is your last, Master of Archer.”"
+msgstr "“Ama bu senin sonun, Archer'ın Efendisi.”"
+
+#: 体験版プロローグ3日目.ks:2440
+msgctxt "page213.0"
+msgid "The sword she’s pointing at me glitters."
+msgstr "Bana doğrulttuğu kılıç parıldıyor."
+
+#: 体験版プロローグ3日目.ks:2448
+msgctxt "page214.0"
+msgid "[line4][indent]and at this verge of death, I finally understand."
+msgstr "[line4][indent]ve ölümün bu eşiğinde, sonunda anlıyorum."
+
+#: 体験版プロローグ3日目.ks:2449
+msgctxt "page214.1"
+msgid "Without needing proof, I understand everything in one glance."
+msgstr "Kanıta ihtiyaç duymadan, tek bir bakışta her şeyi anlıyorum."
+
+#: 体験版プロローグ3日目.ks:2457
+msgctxt "page215.0"
+msgid "This is the card that I desired to draw,"
+msgstr "Çekmeyi arzuladığım kart bu,"
+
+#: 体験版プロローグ3日目.ks:2458
+msgctxt "page215.1"
+msgid "the one who is said to be the strongest among the Servants, the knight of swords."
+msgstr "Hizmetkarlar arasında en güçlü olduğu söylenen, kılıç şövalyesi."
+
+#: 体験版プロローグ3日目.ks:2471
+msgctxt "page216.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 体験版プロローグ3日目.ks:2472
+msgctxt "page216.1"
+msgid "Resigned to my death, I look up and admire the moon."
+msgstr "Ölümümü kabullenmiş halde başımı kaldırıp aya hayranlıkla bakıyorum."
+
+#: 体験版プロローグ3日目.ks:2473
+msgctxt "page216.2"
+msgid "I have no inclination to beg for my life, nor do I have the chance to escape."
+msgstr "Hayatım için yalvarmaya hiç niyetim yok, kaçma şansım da yok."
+
+#: 体験版プロローグ3日目.ks:2474
+msgctxt "page216.3"
+msgid "I will die here, and the tale of Rin Tohsaka’s part in the Grail War will end only three days in."
+msgstr "Burada öleceğim ve Rin Tohsaka'nın Kase Savaşındaki hikayesi henüz üçüncü günde sona erecek."
+
+#: 体験版プロローグ3日目.ks:2475
+msgctxt "page216.4"
+msgid "I will probably vanish here simply hating my opponent, without humiliation or regret."
+msgstr "Muhtemelen burada, aşağılanma ya da pişmanlık duymadan, yalnızca rakibimden nefret ederek yok olacağım."
+
+#: 体験版プロローグ3日目.ks:2481
+msgctxt "page217.0"
+msgid "[line3]so I say, but actually I don’t feel anything."
+msgstr "[line3]öyle diyorum ama aslında hiçbir şey hissetmiyorum."
+
+#: 体験版プロローグ3日目.ks:2482
+msgctxt "page217.1"
+msgid "I really wonder what’s going to happen now."
+msgstr "Şimdi ne olacağını gerçekten merak ediyorum."
+
+#: 体験版プロローグ3日目.ks:2483
+msgctxt "page217.2"
+msgid "In spite of the fact that I’m certainly going to be killed in the twinkle of a star, I still look on in fascination."
+msgstr "Bir yıldızın göz kırpışı kadar kısa sürede kesinlikle öldürülecek olmama rağmen hâlâ büyülenmiş halde bakıyorum."
+
+#: 体験版プロローグ3日目.ks:2484
+msgctxt "page217.3"
+msgid "……that’s right."
+msgstr "……doğru."
+
+#: 体験版プロローグ3日目.ks:2485
+msgctxt "page217.4"
+msgid "This is more regrettable than regrettable."
+msgstr "Bu, pişmanlık verici olmaktan da öte."
+
+#: 体験版プロローグ3日目.ks:2491
+msgctxt "page218.0"
+msgid "But I think it can’t be helped. "
+msgstr "Ama elde olan bir şey yok sanırım. "
+
+#: 体験版プロローグ3日目.ks:2493
+msgctxt "page218.1"
+msgid "[line3]the strongest Servant, who will kill me."
+msgstr "[line3]beni öldürecek olan en güçlü Hizmetkar."
+
+#: 体験版プロローグ3日目.ks:2495
+msgctxt "page218.2"
+msgid "Because that figure may be ruthless, and endlessly imposing, but the most regrettable thing is how lovely she is[line4]"
+msgstr "Çünkü o silüet acımasız ve sonsuz derecede heybetli olabilir, ama en üzücü olanı ne kadar zarif olduğu[line4]"
+

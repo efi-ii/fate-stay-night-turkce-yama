@@ -1,0 +1,614 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1409_sav_0000  (sav)
+#: 凛ルート十四日目-09.ks:18
+msgctxt "page0.0"
+msgid "“What is that[line4]?”"
+msgstr "“Bu da ne[line4]?”"
+
+#: 凛ルート十四日目-09.ks:20
+msgctxt "page0.1"
+msgid "The first thing Saber sees after getting to the lake is a giant mountain of meat."
+msgstr "Saber’ın gölün kıyısına varınca gördüğü ilk şey, dev bir et dağı."
+
+#: 凛ルート十四日目-09.ks:24
+msgctxt "page1.0"
+msgid "She is not a normal knight."
+msgstr "O sıradan bir şövalye değil."
+
+#: 凛ルート十四日目-09.ks:25
+msgctxt "page1.1"
+msgid "She fought many monsters back when she was called a hero."
+msgstr "Kahraman diye anıldığı zamanlarda birçok canavarla savaştı."
+
+#: 凛ルート十四日目-09.ks:26
+msgctxt "page1.2"
+msgid "She has even fought “dragons”, considered the strongest of the fantasy races."
+msgstr "Fantastik ırkların en güçlüsü sayılan “ejderhalarla” bile savaştı."
+
+#: 凛ルート十四日目-09.ks:28
+msgctxt "page1.3"
+msgid "But even Saber falters against the mountain of meat."
+msgstr "Ama Saber bile bu et dağının karşısında sendeliyor."
+
+#: 凛ルート十四日目-09.ks:29
+msgctxt "page1.4"
+msgid "It is not because of its ugliness."
+msgstr "Bunun sebebi çirkinliği değil."
+
+#: 凛ルート十四日目-09.ks:30
+msgctxt "page1.5"
+msgid "It is because she can tell that the lump of meat and the curse flowing out of it are the same as her."
+msgstr "Et yığınının ve ondan akan lanetin kendisiyle aynı olduğunu anlayabiliyor."
+
+#. ses: rin1409_sav_0010  (sav)
+#: 凛ルート十四日目-09.ks:35
+msgctxt "page2.0"
+msgid "“A Servant[line3]can a Servant turn out to be that different if the summoning is done in the wrong way?”"
+msgstr "“Bir Hizmetkar[line3]çağırma yanlış yapılırsa bir Hizmetkar bu kadar farklı çıkabilir mi?”"
+
+#: 凛ルート十四日目-09.ks:37
+msgctxt "page2.1"
+msgid "Or is that the power of the Holy Grail?"
+msgstr "Yoksa bu Kutsal Kasenin gücü mü?"
+
+#: 凛ルート十四日目-09.ks:38
+msgctxt "page2.2"
+msgid "She stares at it and shakes her head."
+msgstr "Ona bakıp başını sallıyor."
+
+#. ses: rin1409_sav_0020  (sav)
+#: 凛ルート十四日目-09.ks:43
+msgctxt "page3.0"
+msgid "“Rin…! Where are you, Rin…!?”"
+msgstr "“Rin…! Neredesin, Rin…!?”"
+
+#: 凛ルート十四日目-09.ks:45
+msgctxt "page3.1"
+msgid "She runs to the lake and yells to the other side."
+msgstr "Göle koşup karşı tarafa bağırıyor."
+
+#: 凛ルート十四日目-09.ks:52
+msgctxt "page3.2"
+msgid "She is hesitant to enter the black mud."
+msgstr "Siyah çamura girmekte tereddüt ediyor."
+
+#: 凛ルート十四日目-09.ks:53
+msgctxt "page3.3"
+msgid "It is not because it would be unpleasant."
+msgstr "Bunun sebebi tatsız olması değil."
+
+#: 凛ルート十四日目-09.ks:54
+msgctxt "page3.4"
+msgid "Her instincts tell her that as a half-spirit, she cannot touch it."
+msgstr "İçgüdüleri ona, yarı ruh olarak ona dokunamayacağını söylüyor."
+
+#. ses: rin1409_sav_0030  (sav)
+#: 凛ルート十四日目-09.ks:59
+msgctxt "page4.0"
+msgid "“[line4]!?”"
+msgstr "“——!?”"
+
+#: 凛ルート十四日目-09.ks:61
+msgctxt "page4.1"
+msgid "She hears a voice."
+msgstr "Bir ses duyuyor."
+
+#: 凛ルート十四日目-09.ks:62
+msgctxt "page4.2"
+msgid "It is weak, but she hears her Master."
+msgstr "Zayıf ama Efendisini duyuyor."
+
+#: 凛ルート十四日目-09.ks:63
+msgctxt "page4.3"
+msgid "She looks at the mountain of meat and[line4]"
+msgstr "Et dağına bakıp[line4]"
+
+#. ses: rin1409_sav_0040  (sav)
+#: 凛ルート十四日目-09.ks:66
+msgctxt "page4.4"
+msgid "“Rin……!?”"
+msgstr "“Rin……!?”"
+
+#: 凛ルート十四日目-09.ks:69
+msgctxt "page4.5"
+msgid "She steps forward without hesitation."
+msgstr "Tereddütsüz ileri adım atıyor."
+
+#. ses: rin1409_rin_0000  (Rin)
+#: 凛ルート十四日目-09.ks:74
+msgctxt "page5.0"
+msgid "‘[line3]Hold on…! No, don’t come in, Saber…!’"
+msgstr "‘[line3]Dur…! Hayır, girme, Saber…!’"
+
+#. ses: rin1409_sav_0050  (sav)
+#: 凛ルート十四日目-09.ks:79
+msgctxt "page5.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 凛ルート十四日目-09.ks:80
+msgctxt "page5.2"
+msgid "Saber stops."
+msgstr "Saber duruyor."
+
+#: 凛ルート十四日目-09.ks:81
+msgctxt "page5.3"
+msgid "She stops her feet and glares at the mountain of meat while holding up her sword."
+msgstr "Ayaklarını durdurup kılıcını kaldırarak et dağına ters ters bakıyor."
+
+#. ses: rin1409_sav_0060  (sav)
+#: 凛ルート十四日目-09.ks:86
+msgctxt "page6.0"
+msgid "“But Rin…!”"
+msgstr "“Ama Rin…!”"
+
+#. ses: rin1409_rin_0010  (Rin)
+#: 凛ルート十四日目-09.ks:89
+msgctxt "page6.1"
+msgid "‘Just don’t…! You’ll turn into this if you touch the mud. Please stay there and get ready to use your Noble Phantasm. This thing will explode soon. Use your Noble Phantasm on this before that…!’[r][wsay canskip=1]"
+msgstr "‘Sadece girme…! Çamura dokunursan buna dönüşürsün. Lütfen orada kal ve Asil İmgeni kullanmaya hazırlan. Bu şey yakında patlayacak. Ondan önce Asil İmgeni buna karşı kullan…!’[r][wsay canskip=1]"
+
+#: 凛ルート十四日目-09.ks:91
+msgctxt "page6.2"
+msgid "Saber cannot nod to her master’s words."
+msgstr "Saber, Efendisinin sözlerine başını sallayamıyor."
+
+#: 凛ルート十四日目-09.ks:92
+msgctxt "page6.3"
+msgid "…She can tell that the lump of meat is about to hatch."
+msgstr "…Et yığınının çatlayıp açılmak üzere olduğunu anlayabiliyor."
+
+#: 凛ルート十四日目-09.ks:93
+msgctxt "page6.4"
+msgid "The squirms are turning into throbs and the mud is spreading ever further."
+msgstr "Kıpırdanmalar zonklamalara dönüşüyor ve çamur giderek daha da yayılıyor."
+
+#: 凛ルート十四日目-09.ks:97
+msgctxt "page7.0"
+msgid "The lake has turned black, and the mud is spilling onto the ground."
+msgstr "Göl kararmış ve çamur yere taşıyor."
+
+#: 凛ルート十四日目-09.ks:99
+msgctxt "page7.1"
+msgid "…That thing is growing."
+msgstr "…O şey büyüyor."
+
+#: 凛ルート十四日目-09.ks:101
+msgctxt "page7.2"
+msgid "The world’s restraining power will be activated if that thing is left alone."
+msgstr "O şey kendi hâline bırakılırsa dünyanın kısıtlayıcı gücü devreye girecek."
+
+#: 凛ルート十四日目-09.ks:102
+msgctxt "page7.3"
+msgid "It is natural for her to destroy it with her holy sword."
+msgstr "Onu kutsal kılıcıyla yok etmesi doğal."
+
+#: 凛ルート十四日目-09.ks:103
+msgctxt "page7.4"
+msgid "But to do that[line3]"
+msgstr "Ama bunu yapmak için[line3]"
+
+#. ses: rin1409_sav_0070  (sav)
+#: 凛ルート十四日目-09.ks:106
+msgctxt "page7.5"
+msgid "“Please get out, Rin…! I can do it once you get out[line2]!”"
+msgstr "“Lütfen dışarı çık, Rin…! Sen çıkınca yapabilirim[line2]!”"
+
+#. ses: rin1409_rin_0020  (Rin)
+#: 凛ルート十四日目-09.ks:111
+msgctxt "page8.0"
+msgid "‘…Yeah. All right, I’ll leave it to you. But go ahead and use it if I don’t make it out on time."
+msgstr "‘…Evet. Pekâlâ, sana bırakıyorum. Ama zamanında çıkamazsam yine de kullan."
+
+#. ses: rin1409_rin_0030  (Rin)
+#: 凛ルート十四日目-09.ks:113
+msgctxt "page8.1"
+msgid "…The contract between us will go away, but you should be fine if Shirou is alive.’[r][wsay canskip=1]"
+msgstr "…Aramızdaki sözleşme ortadan kalkacak ama Shirou hayattaysa sorun olmaz.’[r][wsay canskip=1]"
+
+#. ses: rin1409_sav_0080  (sav)
+#: 凛ルート十四日目-09.ks:116
+msgctxt "page8.2"
+msgid "“Do not say such a thing…! I do not care. I can handle this curse[line4]”"
+msgstr "“Öyle şeyler söyleme…! Umurumda değil. Bu laneti idare edebilirim[line4]”"
+
+#: 凛ルート十四日目-09.ks:118
+msgctxt "page8.3"
+msgid "Saber runs to the black mud so she can get to that lump of meat."
+msgstr "Saber, o et yığınına ulaşabilmek için siyah çamura doğru koşuyor."
+
+#: 凛ルート十四日目-09.ks:125
+msgctxt "page8.4"
+msgid "But her body does not move."
+msgstr "Ama bedeni kıpırdamıyor."
+
+#: 凛ルート十四日目-09.ks:126
+msgctxt "page8.5"
+msgid "Her body stops when she tries to go near the lake."
+msgstr "Göle yaklaşmaya çalıştığında bedeni duruyor."
+
+#. ses: rin1409_sav_0090  (sav)
+#: 凛ルート十四日目-09.ks:131
+msgctxt "page9.0"
+msgid "“Rin, did you use the Command Spell[line4]?”"
+msgstr "“Rin, Komut Büyüsünü mü kullandın[line4]?”"
+
+#. ses: rin1409_rin_0040  (Rin)
+#: 凛ルート十四日目-09.ks:134
+msgctxt "page9.1"
+msgid "‘…Of course. I can’t let the only one who can destroy the Holy Grail die."
+msgstr "‘…Tabii ki. Kutsal Kaseyi yok edebilecek tek kişinin ölmesine izin veremem."
+
+#. ses: rin1409_rin_0050  (Rin)
+#: 凛ルート十四日目-09.ks:136
+msgctxt "page9.2"
+msgid "I told you it’s all good. I’ll easily get out from here. You can rest assured and stand by with your Noble Phantasm.’"
+msgstr "Sana sorun yok dedim. Buradan kolayca çıkarım. Gönül rahatlığıyla Asil İmgenle hazır bekleyebilirsin.’"
+
+#: 凛ルート十四日目-09.ks:140
+msgctxt "page10.0"
+msgid "She sounds calm and composed, like always."
+msgstr "Her zamanki gibi sakin ve soğukkanlı konuşuyor."
+
+#. ses: rin1409_sav_0100  (sav)
+#: 凛ルート十四日目-09.ks:143
+msgctxt "page10.1"
+msgid "“[line4]Rin.”"
+msgstr "“[line4]Rin.”"
+
+#: 凛ルート十四日目-09.ks:145
+msgctxt "page10.2"
+msgid "But it does not need to be said that it is just a bluff."
+msgstr "Ama bunun sadece blöf olduğunu söylemeye gerek yok."
+
+#: 凛ルート十四日目-09.ks:146
+msgctxt "page10.3"
+msgid "[line3]The island of meat on the other side…"
+msgstr "[line3]Karşı taraftaki et adası…"
+
+#: 凛ルート十四日目-09.ks:147
+msgctxt "page10.4"
+msgid "There is nowhere for her Master to run."
+msgstr "Efendisinin kaçabileceği hiçbir yer yok."
+
+#. ses: rin1409_rin_0060  (Rin)
+#: 凛ルート十四日目-09.ks:158
+msgctxt "page11.0"
+msgid "“[line3]Yeah, right. Well, talk is cheap.”"
+msgstr "“[line3]Evet, tabii. Neyse, lafla peynir gemisi yürümez.”"
+
+#: 凛ルート十四日目-09.ks:161
+msgctxt "page11.1"
+msgid "She murmurs while being surrounded by arms made out of the meat."
+msgstr "Etten yapılmış kollarla çevrelenirken mırıldanıyor."
+
+#: 凛ルート十四日目-09.ks:162
+msgctxt "page11.2"
+msgid "[line3]The situation is hopeless."
+msgstr "[line3]Durum umutsuz."
+
+#: 凛ルート十四日目-09.ks:163
+msgctxt "page11.3"
+msgid "Matou Shinji was saved."
+msgstr "Matou Shinji kurtarıldı."
+
+#: 凛ルート十四日目-09.ks:164
+msgctxt "page11.4"
+msgid "…She ripped off the blood vessels and nerves connected to the meat to let Shinji out."
+msgstr "…Shinji’yi çıkarmak için ete bağlı damarları ve sinirleri kopardı."
+
+#: 凛ルート十四日目-09.ks:165
+msgctxt "page11.5"
+msgid "One can say he’s “alive”, ignoring all the after-effects he may have."
+msgstr "Olası bütün yan etkileri göz ardı edersek “hayatta” diyebiliriz."
+
+#: 凛ルート十四日目-09.ks:166
+msgctxt "page11.6"
+msgid "No, he looks like he is just unconscious, so one could say that he is healthier than the girl carrying him."
+msgstr "Hayır, sadece bilincini kaybetmiş gibi görünüyor, yani onu taşıyan kızdan daha sağlıklı denebilir."
+
+#. ses: rin1409_rin_0070  (Rin)
+#: 凛ルート十四日目-09.ks:179
+msgctxt "page12.0"
+msgid "“…The problem is after that. I guess it would be desperate if it gets its heart taken away. Will it let me go if I give Shinji back?”"
+msgstr "“…Sorun bundan sonrası. Kalbi alınırsa çaresiz kalacağını sanıyorum. Shinji’yi geri verirsem beni bırakır mı?”"
+
+#: 凛ルート十四日目-09.ks:181
+msgctxt "page12.1"
+msgid "She slowly moves while she stares at the tentacles blocking her way."
+msgstr "Yolunu kapatan dokunaçlara bakarken yavaşça hareket ediyor."
+
+#: 凛ルート十四日目-09.ks:188
+msgctxt "page12.2"
+msgid "But there is no exit."
+msgstr "Ama çıkış yok."
+
+#: 凛ルート十四日目-09.ks:189
+msgctxt "page12.3"
+msgid "The tentacles are blocking the way out to the lake."
+msgstr "Dokunaçlar göle çıkan yolu kapatıyor."
+
+#: 凛ルート十四日目-09.ks:190
+msgctxt "page12.4"
+msgid "Even if she escapes the tentacles trying to swallow her, she will not be able to get past that wall."
+msgstr "Onu yutmaya çalışan dokunaçlardan kaçsa bile o duvarı aşamayacak."
+
+#. ses: rin1409_rin_0080  (Rin)
+#: 凛ルート十四日目-09.ks:196
+msgctxt "page13.0"
+msgid "“……Crap, my powers…”"
+msgstr "“……Kahretsin, gücüm…”"
+
+#: 凛ルート十四日目-09.ks:198
+msgctxt "page13.1"
+msgid "She almost falls along with Shinji, but she desperately keeps herself up."
+msgstr "Shinji’yle birlikte düşecek gibi oluyor ama çaresizce ayakta kalıyor."
+
+#: 凛ルート十四日目-09.ks:199
+msgctxt "page13.2"
+msgid "She went through the cursed sea and even performed neurosurgery to separate Matou Shinji from the mountain of meat."
+msgstr "Lanetli denizden geçti ve Matou Shinji’yi et dağından ayırmak için sinir cerrahisi bile yaptı."
+
+#: 凛ルート十四日目-09.ks:200
+msgctxt "page13.3"
+msgid "She went as far as using her reserve magical energy that she hadn’t used for ages, but[line4]"
+msgstr "Yıllardır kullanmadığı yedek büyü enerjisini bile kullanacak kadar ileri gitti ama[line4]"
+
+#. ses: rin1409_rin_0090  (Rin)
+#: 凛ルート十四日目-09.ks:205
+msgctxt "page14.0"
+msgid "“…Guh… That idiot. He took too much of my magical energy without any reserve. …I’m all empty now thanks to him…”"
+msgstr "“…Guh… Şu aptal. Hiç yedek bırakmadan çok fazla büyü enerjimi aldı. …Onun yüzünden bomboşum şimdi…”"
+
+#: 凛ルート十四日目-09.ks:207
+msgctxt "page14.1"
+msgid "She bears the dizziness as she complains."
+msgstr "Şikâyet ederken baş dönmesine katlanıyor."
+
+#: 凛ルート十四日目-09.ks:208
+msgctxt "page14.2"
+msgid "But she’s not serious."
+msgstr "Ama ciddi değil."
+
+#: 凛ルート十四日目-09.ks:212
+msgctxt "page15.0"
+msgid "And it wouldn’t matter even if she did have more power."
+msgstr "Daha fazla gücü olsa bile fark etmezdi."
+
+#: 凛ルート十四日目-09.ks:213
+msgctxt "page15.1"
+msgid "The tentacles around her are not moving because their target is standing still."
+msgstr "Etrafındaki dokunaçlar, hedefleri hareketsiz durduğu için kıpırdamıyor."
+
+#: 凛ルート十四日目-09.ks:214
+msgctxt "page15.2"
+msgid "They should react right away once they find out that the thing in their body is poison."
+msgstr "Bedenlerindeki şeyin zehir olduğunu anladıklarında hemen tepki vermeleri gerekir."
+
+#: 凛ルート十四日目-09.ks:216
+msgctxt "page15.3"
+msgid "Tohsaka Rin and Matou Shinji are alive because they do not have magical energy to be consumed."
+msgstr "Tohsaka Rin ve Matou Shinji, tüketilecek büyü enerjileri olmadığı için hayatta."
+
+#. ses: rin1409_rin_0100  (Rin)
+#: 凛ルート十四日目-09.ks:228
+msgctxt "page16.0"
+msgid "“……! …But I guess this is it… It’s getting hard for me to stay standing[line4]”"
+msgstr "“……! …Ama sanırım bu kadar… Ayakta durmak zorlaşıyor[line4]”"
+
+#: 凛ルート十四日目-09.ks:236
+msgctxt "page16.1"
+msgid "Her vision becomes hazy."
+msgstr "Görüşü bulanıklaşıyor."
+
+#: 凛ルート十四日目-09.ks:237
+msgctxt "page16.2"
+msgid "Even though she has a foothold, she is still on the mud."
+msgstr "Bir basamağı olsa bile hâlâ çamurun üstünde."
+
+#: 凛ルート十四日目-09.ks:243
+msgctxt "page16.3"
+msgid "Her nerves are getting further infiltrated with each passing second."
+msgstr "Sinirleri her geçen saniye daha da istila ediliyor."
+
+#: 凛ルート十四日目-09.ks:244
+msgctxt "page16.4"
+msgid "She will become the new core of the Holy Grail if she falls down onto the meat."
+msgstr "Ete düşerse Kutsal Kasenin yeni çekirdeği olacak."
+
+#: 凛ルート十四日目-09.ks:256
+msgctxt "page17.0"
+msgid "[line4]But before that…"
+msgstr "[line4]Ama ondan önce…"
+
+#. ses: rin1409_rin_0110  (Rin)
+#: 凛ルート十四日目-09.ks:259
+msgctxt "page17.1"
+msgid "“…I’m sorry, Saber. You probably won’t obey me, so I’ll force you to do it.”"
+msgstr "“…Üzgünüm, Saber. Muhtemelen bana itaat etmeyeceksin, o yüzden seni buna zorlayacağım.”"
+
+#: 凛ルート十四日目-09.ks:261
+msgctxt "page17.2"
+msgid "She has one more Command Spell."
+msgstr "Bir Komut Büyüsü daha var."
+
+#: 凛ルート十四日目-09.ks:262
+msgctxt "page17.3"
+msgid "That’s enough for her to order Saber to use her holy sword."
+msgstr "Saber’a kutsal kılıcını kullanmasını emretmeye yeter."
+
+#. ses: rin1409_rin_0120  (Rin)
+#: 凛ルート十四日目-09.ks:267
+msgctxt "page18.0"
+msgid "“……And I have to apologize to you too."
+msgstr "“……Ve sana da özür borçluyum."
+
+#. ses: rin1409_rin_0130  (Rin)
+#: 凛ルート十四日目-09.ks:269
+msgctxt "page18.1"
+msgid "I couldn’t… save… Shinji[line4]”"
+msgstr "Shinji’yi… kurtaramadım[line4]”"
+
+#. ses: rin1409_arc_0000  (Archer)
+#: 凛ルート十四日目-09.ks:283
+msgctxt "page19.0"
+msgid "‘Just run. I do not want to hear such whining.’"
+msgstr "‘Sadece kaç. Böyle sızlanmalar duymak istemiyorum.’"
+
+#. ses: rin1409_rin_0140  (Rin)
+#: 凛ルート十四日目-09.ks:288
+msgctxt "page20.0"
+msgid "“[line4]What?”"
+msgstr "“[line4]Ne?”"
+
+#: 凛ルート十四日目-09.ks:293
+msgctxt "page20.1"
+msgid "She stops her collapsing body."
+msgstr "Çöken bedenini durduruyor."
+
+#: 凛ルート十四日目-09.ks:294
+msgctxt "page20.2"
+msgid "That voice."
+msgstr "O ses."
+
+#: 凛ルート十四日目-09.ks:295
+msgctxt "page20.3"
+msgid "The voice coming into her head is definitely that of the Servant she has made a contract with."
+msgstr "Kafasına gelen ses, sözleşme yaptığı Hizmetkarın sesi, hiç şüphesiz."
+
+#. ses: rin1409_rin_0150  (Rin)
+#: 凛ルート十四日目-09.ks:300
+msgctxt "page21.0"
+msgid "“Wai[line4]”"
+msgstr "“Bekle[line4]”"
+
+#: 凛ルート十四日目-09.ks:309
+msgctxt "page21.1"
+msgid "There’s no time to waste."
+msgstr "Kaybedecek zaman yok."
+
+#: 凛ルート十四日目-09.ks:310
+msgctxt "page21.2"
+msgid "She knows his personality all too well."
+msgstr "Onun kişiliğini çok iyi biliyor."
+
+#: 凛ルート十四日目-09.ks:311
+msgctxt "page21.3"
+msgid "He told her to run, so he must have done something that she won’t escape unless she does as she’s told[line3]!"
+msgstr "Ona kaçmasını söylediğine göre, söyleneni yapmazsa kaçamayacağı bir şey yapmış olmalı[line3]!"
+
+#. ses: rin1409_rin_0160  (Rin)
+#: 凛ルート十四日目-09.ks:346
+msgctxt "page22.0"
+msgid "“……!!!!!!”"
+msgstr "“……!!!!!!”"
+
+#: 凛ルート十四日目-09.ks:360
+msgctxt "page22.1"
+msgid "She runs."
+msgstr "Koşuyor."
+
+#: 凛ルート十四日目-09.ks:361
+msgctxt "page22.2"
+msgid "The arrows coming down from the sky are literally a heavy rain."
+msgstr "Gökten yağan oklar kelimenin tam anlamıyla sağanak yağmur."
+
+#: 凛ルート十四日目-09.ks:362
+msgctxt "page22.3"
+msgid "They destroy the tentacles, the ground, and everything in her path[line4]!"
+msgstr "Dokunaçları, zemini, önündeki her şeyi yok ediyorlar[line4]!"
+
+#. ses: rin1409_rin_0170  (Rin)
+#: 凛ルート十四日目-09.ks:377
+msgctxt "page23.0"
+msgid "“Ah, ku[line4]!”"
+msgstr "“Ah, ku[line4]!”"
+
+#: 凛ルート十四日目-09.ks:379
+msgctxt "page23.1"
+msgid "There is no time to turn back."
+msgstr "Geri dönmeye zaman yok."
+
+#: 凛ルート十四日目-09.ks:380
+msgctxt "page23.2"
+msgid "She runs full-speed while carrying Shinji."
+msgstr "Shinji’yi taşıyarak son hızla koşuyor."
+
+#. ses: rin1409_rin_0180  (Rin)
+#: 凛ルート十四日目-09.ks:391
+msgctxt "page24.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十四日目-09.ks:394
+msgctxt "page24.1"
+msgid "She jumps into the lake."
+msgstr "Göle atlıyor."
+
+#: 凛ルート十四日目-09.ks:395
+msgctxt "page24.2"
+msgid "The arrows have swept the black mud away to make her an escape route."
+msgstr "Oklar siyah çamuru süpürüp ona bir kaçış yolu açmış."
+
+#: 凛ルート十四日目-09.ks:396
+msgctxt "page24.3"
+msgid "It is only for a short while, but there is only dirty water between her and the opposite shore."
+msgstr "Yalnızca kısa bir süre için ama onunla karşı kıyı arasında yalnızca kirli su var."
+
+#. ses: rin1409_rin_0190  (Rin)
+#: 凛ルート十四日目-09.ks:406
+msgctxt "page25.0"
+msgid "“Hah, hah[line4]!”"
+msgstr "“Hah, hah[line4]!”"
+
+#: 凛ルート十四日目-09.ks:408
+msgctxt "page25.1"
+msgid "She runs across the lake while carrying Matou Shinji."
+msgstr "Matou Shinji’yi taşıyarak gölü boydan boya koşuyor."
+
+#: 凛ルート十四日目-09.ks:409
+msgctxt "page25.2"
+msgid "She runs with all her might, mud splashing around her."
+msgstr "Çamurlar etrafına sıçrarken var gücüyle koşuyor."
+
+#. ses: rin1409_rin_0200  (Rin)
+#: 凛ルート十四日目-09.ks:415
+msgctxt "page26.0"
+msgid "“Please, Saber…!”"
+msgstr "“Lütfen, Saber…!”"
+
+#: 凛ルート十四日目-09.ks:426
+msgctxt "page26.1"
+msgid "Her magical energy replies to the yelling voice."
+msgstr "Büyü enerjisi, bağıran sese karşılık veriyor."
+
+#: 凛ルート十四日目-09.ks:429
+msgctxt "page26.2"
+msgid "There is no need to check."
+msgstr "Kontrol etmeye gerek yok."
+
+#: 凛ルート十四日目-09.ks:440
+msgctxt "page26.3"
+msgid "The golden sword mows down everything in its path with its overwhelming power."
+msgstr "Altın kılıç, ezici gücüyle yoluna çıkan her şeyi biçiyor."
+
+#: 凛ルート十四日目-09.ks:443
+msgctxt "page26.4"
+msgid "The mountain of meat is cut in half and breaks down."
+msgstr "Et dağı ikiye bölünüp çöküyor."
+
+#: 凛ルート十四日目-09.ks:445
+msgctxt "page26.5"
+msgid "The black mud evaporates, and the light turns the lake into a flat field."
+msgstr "Siyah çamur buharlaşıyor ve ışık gölü düz bir arazi hâline getiriyor."
+

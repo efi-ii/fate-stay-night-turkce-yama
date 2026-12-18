@@ -1,0 +1,105 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-02.ks:10
+msgctxt "page0.0"
+msgid "[line3]I can’t do that."
+msgstr "[line3]Bunu yapamam."
+
+#: 桜ルート十二日目-02.ks:12
+msgctxt "page0.1"
+msgid "I recall the pain from last night."
+msgstr "Dün geceki acıyı hatırlıyorum."
+
+#: 桜ルート十二日目-02.ks:13
+msgctxt "page0.2"
+msgid "The indescribable agony and the certainty of impending doom frighten me to the core."
+msgstr "Tarif edilemez ıstırap ve yaklaşan sonun kesinliği beni iliklerime kadar korkutuyor."
+
+#: 桜ルート十二日目-02.ks:14
+msgctxt "page0.3"
+msgid "But more than that…"
+msgstr "Fakat bundan da öte…"
+
+#: 桜ルート十二日目-02.ks:15
+msgctxt "page0.4"
+msgid "I’m scared of what I’ll do when I free this arm."
+msgstr "Bu kolu serbest bırakınca ne yapacağımdan korkuyorum."
+
+#. ses: sak1202_shi_0000  (Shirou)
+#: 桜ルート十二日目-02.ks:19
+msgctxt "page1.0"
+msgid "“…No. I can’t take this off. Once I do, it can’t be undone.”"
+msgstr "“…Hayır. Bunu çıkaramam. Bir kez çıkarırsam geri dönüşü yok.”"
+
+#: 桜ルート十二日目-02.ks:20
+msgctxt "page1.1"
+msgid "Forcing down the fear, I make my decision."
+msgstr "Korkuyu bastırarak kararımı veriyorum."
+
+#: 桜ルート十二日目-02.ks:21
+msgctxt "page1.2"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: sak1202_rin_0000  (Rin)
+#: 桜ルート十二日目-02.ks:26
+msgctxt "page2.0"
+msgid "“Good. It’s troubling if you take that cloth off so easily.”"
+msgstr "“İyi. O bezi bu kadar kolay çıkarırsan sorun olurdu.”"
+
+#: 桜ルート十二日目-02.ks:28
+msgctxt "page2.1"
+msgid "Tohsaka is pleased, even though I refused."
+msgstr "Reddettiğim halde Tohsaka memnun."
+
+#. ses: sak1202_shi_0010  (Shirou)
+#: 桜ルート十二日目-02.ks:32
+msgctxt "page3.0"
+msgid "“……? Tohsaka, I said I can’t do it.”"
+msgstr "“……? Tohsaka, yapamam dedim.”"
+
+#. ses: sak1202_rin_0010  (Rin)
+#: 桜ルート十二日目-02.ks:35
+msgctxt "page3.1"
+msgid "“I know. I’m sorry, but that was just a test."
+msgstr "“Biliyorum. Üzgünüm ama bu sadece bir testti."
+
+#. ses: sak1202_rin_0020  (Rin)
+#: 桜ルート十二日目-02.ks:37
+msgctxt "page3.2"
+msgid "I thought I’d warn you ahead of time since you have a dangerous side to you. I would’ve tied you down if you agreed.”"
+msgstr "Tehlikeli bir yanın olduğu için seni önceden uyarmak istedim. Kabul etseydin seni bağlardım.”"
+
+#. ses: sak1202_shi_0020  (Shirou)
+#: 桜ルート十二日目-02.ks:41
+msgctxt "page4.0"
+msgid "“…Test? …You tested me, Tohsaka?”"
+msgstr "“…Test mi? …Beni sınadın mı, Tohsaka?”"
+
+#. ses: sak1202_rin_0030  (Rin)
+#: 桜ルート十二日目-02.ks:48
+msgctxt "page4.1"
+msgid "“Oh… Yeah, I wanted to know what you thought."
+msgstr "“Ah… Evet, ne düşündüğünü bilmek istedim."
+
+#. ses: sak1202_rin_0040  (Rin)
+#: 桜ルート十二日目-02.ks:50
+msgctxt "page4.2"
+msgid "Look, I’ve already said this, but I won’t let you use Archer’s arm. That means never taking the Shroud off.”"
+msgstr "Bak, daha önce de söyledim, Archer'ın kolunu kullanmana izin vermeyeceğim. Bu, Kefeni asla çıkarmayacağın anlamına geliyor.”"
+
+#. ses: sak1202_rin_0050  (Rin)
+#: 桜ルート十二日目-02.ks:55
+msgctxt "page5.0"
+msgid "“I’m not one to talk after testing your determination like that, but don’t ever say you’ll take the Shroud off. If you do, there’ll be no turning back.”"
+msgstr "“Kararlılığını böyle sınadıktan sonra konuşacak halim yok ama sakın Kefeni çıkaracağını söyleme. Çıkarırsan, geri dönüş olmaz.”"
+

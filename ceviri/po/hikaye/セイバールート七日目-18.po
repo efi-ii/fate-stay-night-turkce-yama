@@ -1,0 +1,130 @@
+# Fate/stay night Realta Nua - セイバールート七日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート七日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート七日目-18.ks:11
+msgctxt "page0.0"
+msgid "Before I realize it, it’s noon."
+msgstr "Fark etmeden öğle oluyor."
+
+#. ses: sav0718_sav_0000  (sav)
+#: セイバールート七日目-18.ks:14
+msgctxt "page0.1"
+msgid "“It is lunchtime, Shirou.”"
+msgstr "“Öğle yemeği vakti, Shirou.”"
+
+#. ses: sav0718_shi_0000  (Shirou)
+#: セイバールート七日目-18.ks:16
+msgctxt "page0.2"
+msgid "“Yeah, it’s lunchtime.”"
+msgstr "“Evet, öğle yemeği vakti.”"
+
+#: セイバールート七日目-18.ks:17
+msgctxt "page0.3"
+msgid "We confirm this to each other as both our stomachs growl."
+msgstr "Karınlarımız guruldarken bunu birbirimize doğruluyoruz."
+
+#. ses: sav0718_shi_0010  (Shirou)
+#: セイバールート七日目-18.ks:21
+msgctxt "page1.0"
+msgid "“[line2]Let’s eat. Is there something you’d like, Saber?”"
+msgstr "“[line2]Yiyelim. İstediğin bir şey var mı, Saber?”"
+
+#. ses: sav0718_sav_0010  (sav)
+#: セイバールート七日目-18.ks:24
+msgctxt "page1.1"
+msgid "“Nothing in particular. I am mostly satisfied with the food you prepare.”"
+msgstr "“Özel bir şey yok. Hazırladığın yemeklerden büyük ölçüde memnunum.”"
+
+#: セイバールート七日目-18.ks:27
+msgctxt "page2.0"
+msgid "Saber’s expression is a bit strange."
+msgstr "Saber’ın ifadesi biraz tuhaf."
+
+#: セイバールート七日目-18.ks:28
+msgctxt "page2.1"
+msgid "…Well, it helps that she’s not nagging like Tohsaka."
+msgstr "…Neyse, Tohsaka gibi söylenmemesi işime geliyor."
+
+#. ses: sav0718_shi_0020  (Shirou)
+#: セイバールート七日目-18.ks:32
+msgctxt "page3.0"
+msgid "“Then I’ll go to get some groceries. I’ll come home around the same time as yesterday, so go on ahead to the living room.”"
+msgstr "“O zaman ben market alışverişine gidiyorum. Dünkü saatlerde dönerim, sen önden oturma odasına geç.”"
+
+#. ses: sav0718_sav_0020  (sav)
+#: セイバールート七日目-18.ks:35
+msgctxt "page3.1"
+msgid "“Yes. I’ll be waiting, Shirou.”"
+msgstr "“Evet. Bekliyor olacağım, Shirou.”"
+
+#: セイバールート七日目-18.ks:43
+msgctxt "page4.0"
+msgid "I decide to try making shrimp dumpling, which I have wanted to try making for a while."
+msgstr "Bir süredir denemek istediğim karides köftesini yapmayı deniyorum."
+
+#: セイバールート七日目-18.ks:44
+msgctxt "page4.1"
+msgid "It’s a dish that’s a bit larger than takoyaki, and it’s really hot and tasty."
+msgstr "Takoyaki’den biraz daha büyük bir yemek, gerçekten sıcak ve lezzetli."
+
+#. ses: sav0718_shi_0030  (Shirou)
+#: セイバールート七日目-18.ks:48
+msgctxt "page5.0"
+msgid "“…I bought some mustard, and also the snacks for the three o’clock tea…”"
+msgstr "“…Hardal aldım, bir de saat üç çayı için atıştırmalıklar…”"
+
+#: セイバールート七日目-18.ks:49
+msgctxt "page5.1"
+msgid "I put the groceries into the bicycle cart."
+msgstr "Alışverişleri bisikletin sepetine koyuyorum."
+
+#: セイバールート七日目-18.ks:51
+msgctxt "page5.2"
+msgid "[line2]Oh yeah."
+msgstr "[line2]Ah doğru."
+
+#: セイバールート七日目-18.ks:52
+msgctxt "page5.3"
+msgid "I met Illya here yesterday."
+msgstr "Dün Illya’yla burada karşılaşmıştım."
+
+#. ses: sav0718_shi_0040  (Shirou)
+#: セイバールート七日目-18.ks:56
+msgctxt "page6.0"
+msgid "“[line2]She’s not here.”"
+msgstr "“[line2]Burada değil.”"
+
+#: セイバールート七日目-18.ks:57
+msgctxt "page6.1"
+msgid "No, it would be a problem if she was here every day, but not having her here is rather disappointing."
+msgstr "Hayır, her gün burada olsa sorun olurdu ama olmaması da biraz hayal kırıklığı."
+
+#: セイバールート七日目-18.ks:58
+msgctxt "page6.2"
+msgid "…I haven’t told Saber or Tohsaka that I met Illya yesterday."
+msgstr "…Dün Illya’yla karşılaştığımı Saber’a da Tohsaka’ya da söylemedim."
+
+#: セイバールート七日目-18.ks:59
+msgctxt "page6.3"
+msgid "Because Illya didn’t seem like an enemy, I was hesitant to tell them about her."
+msgstr "Illya düşman gibi görünmediği için ona dair bir şey söylemekte tereddüt ettim."
+
+#. ses: sav0718_shi_0050  (Shirou)
+#: セイバールート七日目-18.ks:63
+msgctxt "page7.0"
+msgid "“…No way. Just because she was here yesterday doesn’t mean she’ll be here today.”"
+msgstr "“…Olamaz. Dün burada olması bugün de olacağı anlamına gelmez.”"
+
+#: セイバールート七日目-18.ks:64
+msgctxt "page7.1"
+msgid "So, I get on the bike and[line2]"
+msgstr "Böylece bisiklete binip[line2]"
+

@@ -1,0 +1,408 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-10.ks:10
+msgctxt "page0.0"
+msgid "…I can’t act carelessly."
+msgstr "…Pervasızca davranamam."
+
+#: 桜ルート十日目-10.ks:12
+msgctxt "page0.1"
+msgid "It’s dangerous to make a move before I know what I’m getting into."
+msgstr "Neyle karşı karşıya olduğumu bilmeden hamle yapmak tehlikeli."
+
+#. ses: sak1010_shi_0000  (Shirou)
+#: 桜ルート十日目-10.ks:16
+msgctxt "page1.0"
+msgid "“I’ll stay here. Are you really going to go, Tohsaka…?”"
+msgstr "“Ben burada kalıyorum. Gerçekten gidecek misin, Tohsaka…?”"
+
+#. ses: sak1010_rin_0000  (Rin)
+#: 桜ルート十日目-10.ks:19
+msgctxt "page1.1"
+msgid "“Yeah. But you’re making the right choice. I have Archer, but you’re alone."
+msgstr "“Evet. Ama doğru seçimi yapıyorsun. Archer yanımda ama sen yalnızsın."
+
+#. ses: sak1010_rin_0010  (Rin)
+#: 桜ルート十日目-10.ks:21
+msgctxt "page1.2"
+msgid "It’s good to be careful.”"
+msgstr "Dikkatli olmak iyi.”"
+
+#. ses: sak1010_shi_0010  (Shirou)
+#: 桜ルート十日目-10.ks:25
+msgctxt "page2.0"
+msgid "“…All right. Don’t let your guard down, even with Archer, okay?”"
+msgstr "“…Pekâlâ. Archer yanında olsa bile gardını indirme, tamam mı?”"
+
+#. ses: sak1010_rin_0020  (Rin)
+#: 桜ルート十日目-10.ks:28
+msgctxt "page2.1"
+msgid "“Of course. I’ll come back right away if I think it’s dangerous.”"
+msgstr "“Tabii. Tehlikeli olduğunu düşünürsem hemen dönerim.”"
+
+#: 桜ルート十日目-10.ks:35
+msgctxt "page3.0"
+msgid "Tohsaka starts running without turning around."
+msgstr "Tohsaka arkasına bakmadan koşmaya başlıyor."
+
+#: 桜ルート十日目-10.ks:37
+msgctxt "page3.1"
+msgid "…The tremors continue."
+msgstr "…Sarsıntılar sürüyor."
+
+#: 桜ルート十日目-10.ks:38
+msgctxt "page3.2"
+msgid "Tohsaka said Berserker is fighting."
+msgstr "Tohsaka Berserker’ın savaştığını söylemişti."
+
+#: 桜ルート十日目-10.ks:39
+msgctxt "page3.3"
+msgid "Zouken and Assassin are the only other enemies."
+msgstr "Diğer düşmanlar yalnızca Zouken ve Assassin."
+
+#: 桜ルート十日目-10.ks:40
+msgctxt "page3.4"
+msgid "Berserker will not lose in pure fighting ability."
+msgstr "Berserker saf dövüş gücünde kaybetmez."
+
+#: 桜ルート十日目-10.ks:41
+msgctxt "page3.5"
+msgid "Those two cannot beat him, no matter what tricks they pull."
+msgstr "O ikisi, ne numara çevirirlerse çevirsinler onu yenemez."
+
+#: 桜ルート十日目-10.ks:42
+msgctxt "page3.6"
+msgid "But[line3]wasn’t that the case against Saber as well?"
+msgstr "Ama[line3]Saber karşısında da durum böyle değil miydi?"
+
+#: 桜ルート十日目-10.ks:46
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-10.ks:47
+msgctxt "page4.1"
+msgid "…I have a bad feeling. I feel like I’m making the same mistake again[line3]"
+msgstr "…İçimde kötü bir his var. Aynı hatayı yeniden yapıyormuşum gibi hissediyorum[line3]"
+
+#: 桜ルート十日目-10.ks:55
+msgctxt "page5.0"
+msgid "“[line4]!?”"
+msgstr "“——!?”"
+
+#: 桜ルート十日目-10.ks:57
+msgctxt "page5.1"
+msgid "Darkness falls."
+msgstr "Karanlık çöküyor."
+
+#: 桜ルート十日目-10.ks:58
+msgctxt "page5.2"
+msgid "It’s not because the light has been blocked."
+msgstr "Işığın kesilmesinden değil."
+
+#: 桜ルート十日目-10.ks:59
+msgctxt "page5.3"
+msgid "My retinas are seared by black light, as if I’ve looked directly into the sun."
+msgstr "Retinalarım, doğrudan güneşe bakmışım gibi kara bir ışıkla yanıyor."
+
+#. ses: sak1010_shi_0020  (Shirou)
+#: 桜ルート十日目-10.ks:63
+msgctxt "page6.0"
+msgid "“[line4]What?”"
+msgstr "“[line4]Ne?”"
+
+#: 桜ルート十日目-10.ks:65
+msgctxt "page6.1"
+msgid "My mind, filled with ominous presentiment, is filled with a different kind of uneasiness."
+msgstr "Uğursuz bir önsezi dolu zihnim farklı bir tedirginlikle doluyor."
+
+#: 桜ルート十日目-10.ks:67
+msgctxt "page6.2"
+msgid "[line3]A complete darkness in which I have no sense of direction."
+msgstr "[line3]Yön duygumun kalmadığı tam bir karanlık."
+
+#: 桜ルート十日目-10.ks:69
+msgctxt "page6.3"
+msgid "It feels as if I’m swallowed into “nothingness”."
+msgstr "Sanki “hiçlik”in içine yutuluyormuşum gibi hissediyorum."
+
+#. ses: sak1010_shi_0030  (Shirou)
+#: 桜ルート十日目-10.ks:75
+msgctxt "page7.0"
+msgid "“……No way……!”"
+msgstr "“……Olamaz……!”"
+
+#: 桜ルート十日目-10.ks:77
+msgctxt "page7.1"
+msgid "I fumble my way through the dark forest with my smashed vision."
+msgstr "Parçalanmış görüşümle karanlık ormanda yolumu elde yokluyorum."
+
+#: 桜ルート十日目-10.ks:80
+msgctxt "page7.2"
+msgid "Bam, crash."
+msgstr "Güm, çatır."
+
+#: 桜ルート十日目-10.ks:82
+msgctxt "page7.3"
+msgid "I hit trees as I randomly walk on."
+msgstr "Gelişigüzel yürürken ağaçlara çarpıyorum."
+
+#. ses: sak1010_shi_0040  (Shirou)
+#: 桜ルート十日目-10.ks:87
+msgctxt "page8.0"
+msgid "“Haa… Haa, haa, ha, ah[line2]……!”"
+msgstr "“Haa… Haa, haa, ha, ah[line2]……!”"
+
+#: 桜ルート十日目-10.ks:90
+msgctxt "page8.1"
+msgid "I clumsily charge forward."
+msgstr "Beceriksizce ileri atılıyorum."
+
+#: 桜ルート十日目-10.ks:91
+msgctxt "page8.2"
+msgid "I feel blood on my shoulder."
+msgstr "Omzumda kan hissediyorum."
+
+#: 桜ルート十日目-10.ks:92
+msgctxt "page8.3"
+msgid "My forehead’s [if exp=sf.gmature]been gashed open[else]in severe pain[endif] where I hit it."
+msgstr "Çarptığım yerde alnım [if exp=sf.gmature]yarılmış[else]çok acıyor[endif]."
+
+#: 桜ルート十日目-10.ks:94
+msgctxt "page8.4"
+msgid "[line3]But I still want something definite."
+msgstr "[line3]Ama yine de kesin bir şey istiyorum."
+
+#: 桜ルート十日目-10.ks:96
+msgctxt "page8.5"
+msgid "Running into things and injuring myself is vastly preferable to having “nothing”."
+msgstr "Bir şeylere çarpıp kendimi yaralamak “hiçbir şey”e sahip olmaktan çok daha iyi."
+
+#. ses: sak1010_shi_0050  (Shirou)
+#: 桜ルート十日目-10.ks:101
+msgctxt "page9.0"
+msgid "“Ha[line4]Haa, ha, ha.”"
+msgstr "“Ha[line4]Haa, ha, ha.”"
+
+#: 桜ルート十日目-10.ks:103
+msgctxt "page9.1"
+msgid "It’s fine."
+msgstr "Sorun yok."
+
+#: 桜ルート十日目-10.ks:104
+msgctxt "page9.2"
+msgid "It’s fine. My eyes just broke down temporarily because of the sudden light."
+msgstr "Sorun yok. Gözlerim ani ışıktan dolayı geçici olarak bozuldu."
+
+#: 桜ルート十日目-10.ks:105
+msgctxt "page9.3"
+msgid "The forest is still there, and I still feel the ground beneath my feet."
+msgstr "Orman hâlâ orada ve ayaklarımın altındaki zemini hâlâ hissediyorum."
+
+#: 桜ルート十日目-10.ks:106
+msgctxt "page9.4"
+msgid "It’s just that my vision has gone black."
+msgstr "Sadece görüşüm karardı."
+
+#: 桜ルート十日目-10.ks:107
+msgctxt "page9.5"
+msgid "But it should go away in time."
+msgstr "Ama zamanla geçmeli."
+
+#: 桜ルート十日目-10.ks:116
+msgctxt "page10.0"
+msgid "…Only a bit longer until my vision returns."
+msgstr "…Görüşüm gelene kadar biraz daha var."
+
+#: 桜ルート十日目-10.ks:117
+msgctxt "page10.1"
+msgid "I’m worried what that light was and if Tohsaka’s all right, but I’m only going to pull her leg if I go to her with my eyes like this."
+msgstr "O ışığın ne olduğunu ve Tohsaka’nın iyi olup olmadığını merak ediyorum ama gözlerim bu halde yanına gidersem sadece ayak bağı olurum."
+
+#: 桜ルート十日目-10.ks:119
+msgctxt "page10.2"
+msgid "I have to concentrate on getting my vision back and escaping this darkness."
+msgstr "Görüşümü geri kazanmaya ve bu karanlıktan kaçmaya odaklanmalıyım."
+
+#: 桜ルート十日目-10.ks:123
+msgctxt "page11.0"
+msgid "……"
+msgstr "……"
+
+#: 桜ルート十日目-10.ks:125
+msgctxt "page11.1"
+msgid "…………"
+msgstr "…………"
+
+#: 桜ルート十日目-10.ks:127
+msgctxt "page11.2"
+msgid "………………"
+msgstr "………………"
+
+#: 桜ルート十日目-10.ks:129
+msgctxt "page11.3"
+msgid "……………………"
+msgstr "……………………"
+
+#: 桜ルート十日目-10.ks:131
+msgctxt "page11.4"
+msgid "…………………………Just a bit longer."
+msgstr "…………………………Biraz daha."
+
+#: 桜ルート十日目-10.ks:133
+msgctxt "page11.5"
+msgid "My vision should return soon."
+msgstr "Görüşüm yakında geri gelmeli."
+
+#: 桜ルート十日目-10.ks:134
+msgctxt "page11.6"
+msgid "I’m not worried about that."
+msgstr "Bundan endişe etmiyorum."
+
+#: 桜ルート十日目-10.ks:135
+msgctxt "page11.7"
+msgid "My vision will return. That’s a definite fact."
+msgstr "Görüşüm geri gelecek. Bu kesin bir gerçek."
+
+#: 桜ルート十日目-10.ks:138
+msgctxt "page12.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-10.ks:140
+msgctxt "page12.1"
+msgid "I’m just worried about the sounds around me."
+msgstr "Sadece etrafımdaki seslerden endişeleniyorum."
+
+#: 桜ルート十日目-10.ks:141
+msgctxt "page12.2"
+msgid "The storm has stopped before I knew it."
+msgstr "Fırtına ben fark etmeden dindi."
+
+#: 桜ルート十日目-10.ks:142
+msgctxt "page12.3"
+msgid "I don’t hear any crashing sounds, either."
+msgstr "Çarpma sesleri de duymuyorum."
+
+#: 桜ルート十日目-10.ks:143
+msgctxt "page12.4"
+msgid "Is there a reason that I’m not hitting trees anymore…?"
+msgstr "Artık ağaçlara çarpmamamın bir sebebi mi var…?"
+
+#. ses: sak1010_shi_0060  (Shirou)
+#: 桜ルート十日目-10.ks:147
+msgctxt "page13.0"
+msgid "“[line5]Just a bit more. Just a bit more.”"
+msgstr "“[line5]Biraz daha. Biraz daha.”"
+
+#: 桜ルート十日目-10.ks:149
+msgctxt "page13.1"
+msgid "The darkness will disappear soon."
+msgstr "Karanlık yakında kaybolacak."
+
+#: 桜ルート十日目-10.ks:150
+msgctxt "page13.2"
+msgid "I have to wait in this darkness until then."
+msgstr "O zamana kadar bu karanlıkta beklemeliyim."
+
+#: 桜ルート十日目-10.ks:151
+msgctxt "page13.3"
+msgid "I’ll concentrate on that for now."
+msgstr "Şimdilik buna odaklanacağım."
+
+#: 桜ルート十日目-10.ks:152
+msgctxt "page13.4"
+msgid "I can think later about why the sensation of the forest is gone."
+msgstr "Orman hissinin neden gittiğini sonra düşünebilirim."
+
+#: 桜ルート十日目-10.ks:153
+msgctxt "page13.5"
+msgid "I can also think later about the fact that my vision has already returned."
+msgstr "Görüşümün çoktan geri gelmiş olduğunu da sonra düşünebilirim."
+
+#. ses: sak1010_shi_0070  (Shirou)
+#: 桜ルート十日目-10.ks:157
+msgctxt "page14.0"
+msgid "“……That’s right. I have to escape this darkness[line4]”"
+msgstr "“……Doğru. Bu karanlıktan kaçmalıyım[line4]”"
+
+#: 桜ルート十日目-10.ks:159
+msgctxt "page14.1"
+msgid "I walk through the darkness, feeling nothing."
+msgstr "Hiçbir şey hissetmeden karanlığın içinde yürüyorum."
+
+#: 桜ルート十日目-10.ks:160
+msgctxt "page14.2"
+msgid "…Even though I know I’m in a forest, when it’s this dark, I start to get bad ideas."
+msgstr "…Bir ormanda olduğumu bilsem de, bu kadar karanlıkken kötü fikirler gelmeye başlıyor."
+
+#: 桜ルート十日目-10.ks:167
+msgctxt "page15.0"
+msgid "For example…"
+msgstr "Örneğin…"
+
+#: 桜ルート十日目-10.ks:168
+msgctxt "page15.1"
+msgid "Like a ridiculous joke that…"
+msgstr "Saçma bir şaka gibi…"
+
+#: 桜ルート十日目-10.ks:169
+msgctxt "page15.2"
+msgid "I’m trapped in a world of shadows without an exit."
+msgstr "Çıkışı olmayan bir gölgeler dünyasında hapsolmuşum."
+
+#. ses: sak1010_shi_0080  (Shirou)
+#: 桜ルート十日目-10.ks:178
+msgctxt "page16.0"
+msgid "“Ha[line4]Haha, ha[line4]”"
+msgstr "“Ha[line4]Haha, ha[line4]”"
+
+#: 桜ルート十日目-10.ks:182
+msgctxt "page17.0"
+msgid "I keep walking, bitterly laughing at my stupid thought."
+msgstr "Aptal düşünceme acı acı gülerek yürümeye devam ediyorum."
+
+#: 桜ルート十日目-10.ks:183
+msgctxt "page17.1"
+msgid "I feel nothing."
+msgstr "Hiçbir şey hissetmiyorum."
+
+#: 桜ルート十日目-10.ks:184
+msgctxt "page17.2"
+msgid "But it’s just a bit longer."
+msgstr "Ama sadece biraz daha."
+
+#: 桜ルート十日目-10.ks:185
+msgctxt "page17.3"
+msgid "A bit longer."
+msgstr "Biraz daha."
+
+#: 桜ルート十日目-10.ks:186
+msgctxt "page17.4"
+msgid "A bit longer."
+msgstr "Biraz daha."
+
+#: 桜ルート十日目-10.ks:187
+msgctxt "page17.5"
+msgid "A bit longer."
+msgstr "Biraz daha."
+
+#: 桜ルート十日目-10.ks:188
+msgctxt "page17.6"
+msgid "A bit longer, and my vision should return,"
+msgstr "Biraz daha ve görüşüm geri gelmeli,"
+
+#: 桜ルート十日目-10.ks:190
+msgctxt "page17.7"
+msgid "and the original scene will be back in front of me[line4]"
+msgstr "ve asıl manzara yeniden önümde olacak[line4]"
+

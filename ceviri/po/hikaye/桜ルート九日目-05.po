@@ -1,0 +1,898 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート九日目-05.ks:10
+msgctxt "page0.0"
+msgid "…No, I have nothing to say to her."
+msgstr "…Hayır, ona söyleyecek bir şeyim yok."
+
+#: 桜ルート九日目-05.ks:11
+msgctxt "page0.1"
+msgid "This is my problem."
+msgstr "Bu benim sorunum."
+
+#: 桜ルート九日目-05.ks:12
+msgctxt "page0.2"
+msgid "I chose to keep fighting."
+msgstr "Savaşmaya devam etmeyi ben seçtim."
+
+#: 桜ルート九日目-05.ks:16
+msgctxt "page1.0"
+msgid "Matou Zouken and Assassin."
+msgstr "Matou Zouken ve Assassin."
+
+#: 桜ルート九日目-05.ks:17
+msgctxt "page1.1"
+msgid "The black shadow wandering around town."
+msgstr "Kasabada dolaşan kara gölge."
+
+#: 桜ルート九日目-05.ks:18
+msgctxt "page1.2"
+msgid "The battle between Masters over the Holy Grail."
+msgstr "Kutsal Kase uğruna Efendiler arasındaki savaş."
+
+#: 桜ルート九日目-05.ks:19
+msgctxt "page1.3"
+msgid "I chose to fight to stop it, and sacrificed Saber."
+msgstr "Bunu durdurmak için savaşmayı seçtim ve Saber'ı feda ettim."
+
+#: 桜ルート九日目-05.ks:20
+msgctxt "page1.4"
+msgid "…Then I can’t sacrifice anyone else."
+msgstr "…O zaman bir başkasını daha feda edemem."
+
+#: 桜ルート九日目-05.ks:22
+msgctxt "page1.5"
+msgid "I have to fight by myself from now on."
+msgstr "Bundan sonra tek başıma savaşmalıyım."
+
+#. ses: sak0905_rin_0000  (Rin)
+#: 桜ルート九日目-05.ks:27
+msgctxt "page2.0"
+msgid "“Emiya-kun…? Why are you so quiet?"
+msgstr "“Emiya-kun…? Neden bu kadar sessizsin?"
+
+#. ses: sak0905_rin_0010  (Rin)
+#: 桜ルート九日目-05.ks:29
+msgctxt "page2.1"
+msgid "Is there something you haven’t told me yet?”"
+msgstr "Bana henüz söylemediğin bir şey mi var?”"
+
+#. ses: sak0905_shi_0000  (Shirou)
+#: 桜ルート九日目-05.ks:33
+msgctxt "page3.0"
+msgid "“No, that’s all. I lost Saber, and I’m not a Master anymore. There’s no reason for me to fight you anymore.”"
+msgstr "“Hayır, hepsi bu. Saber'ı kaybettim ve artık Efendi değilim. Artık seninle savaşmam için bir sebep yok.”"
+
+#. ses: sak0905_rin_0020  (Rin)
+#: 桜ルート九日目-05.ks:42
+msgctxt "page4.0"
+msgid "“Yeah. If you’re out of the Holy Grail War, both our truce and our promise to eventually fight are nullified. So, Emiya-kun…”"
+msgstr "“Evet. Kutsal Kase Savaşından çıktıysan hem ateşkesimiz hem de eninde sonunda savaşacağımıza dair sözümüz geçersiz. Yani, Emiya-kun…”"
+
+#. ses: sak0905_shi_0010  (Shirou)
+#: 桜ルート九日目-05.ks:44
+msgctxt "page4.1"
+msgid "“Yeah. I’m out of the war. An amateur like me has no chance of winning without Saber’s help.”"
+msgstr "“Evet. Savaştan çıktım. Benim gibi bir amatörün Saber'ın yardımı olmadan kazanma şansı yok.”"
+
+#: 桜ルート九日目-05.ks:48
+msgctxt "page5.0"
+msgid "I stand up."
+msgstr "Ayağa kalkıyorum."
+
+#: 桜ルート九日目-05.ks:49
+msgctxt "page5.1"
+msgid "Leaving Tohsaka behind me, I head for the door."
+msgstr "Tohsaka'yı arkamda bırakıp kapıya yöneliyorum."
+
+#. ses: sak0905_shi_0020  (Shirou)
+#: 桜ルート九日目-05.ks:53
+msgctxt "page6.0"
+msgid "“Bye, Tohsaka. Watch out for Zouken.”"
+msgstr "“Hoşça kal, Tohsaka. Zouken'e dikkat et.”"
+
+#. ses: sak0905_rin_0030  (Rin)
+#: 桜ルート九日目-05.ks:56
+msgctxt "page6.1"
+msgid "“Hey, Emiya-kun[line4]”"
+msgstr "“Hey, Emiya-kun—”"
+
+#: 桜ルート九日目-05.ks:57
+msgctxt "page6.2"
+msgid "I open the door without turning around."
+msgstr "Arkama dönmeden kapıyı açıyorum."
+
+#: 桜ルート九日目-05.ks:58
+msgctxt "page6.3"
+msgid "I leave the rooftop as if to cut off my regret."
+msgstr "Pişmanlığımı kesip atmak istercesine çatıdan ayrılıyorum."
+
+#: 桜ルート九日目-05.ks:69
+msgctxt "page7.0"
+msgid "[line3]The day ends."
+msgstr "[line3]Gün biter."
+
+#: 桜ルート九日目-05.ks:70
+msgctxt "page7.1"
+msgid "I have to wait until night even if I am to go after the shadow and Zouken."
+msgstr "Gölgenin ve Zouken'in peşine düşeceksem bile geceyi beklemem gerek."
+
+#: 桜ルート九日目-05.ks:71
+msgctxt "page7.2"
+msgid "As I am much weaker, I will need useful information and a weapon."
+msgstr "Çok daha zayıf olduğum için faydalı bilgilere ve bir silaha ihtiyacım olacak."
+
+#: 桜ルート九日目-05.ks:72
+msgctxt "page7.3"
+msgid "…I’ll wait until night, sneak into the Ryuudou Temple, and try to obtain some information."
+msgstr "…Geceyi bekleyeceğim, Ryuudou Tapınağı'na gizlice girip biraz bilgi edinmeye çalışacağım."
+
+#. ses: sak0905_shi_0030  (Shirou)
+#: 桜ルート九日目-05.ks:76
+msgctxt "page8.0"
+msgid "“[line3]I have to look after Sakura, too. I’ll wait until night for now.”"
+msgstr "“—Sakura'ya da göz kulak olmam gerek. Şimdilik geceyi bekleyeceğim.”"
+
+#: 桜ルート九日目-05.ks:77
+msgctxt "page8.1"
+msgid "Battles can wait."
+msgstr "Savaşlar bekleyebilir."
+
+#: 桜ルート九日目-05.ks:78
+msgctxt "page8.2"
+msgid "I want to concentrate on nursing Sakura until then."
+msgstr "O zamana kadar Sakura'ya bakmaya odaklanmak istiyorum."
+
+#: 桜ルート九日目-05.ks:79
+msgctxt "page8.3"
+msgid "…I have some time, so I’ll go to the shopping district and buy a few days’ worth of groceries."
+msgstr "…Biraz vaktim var, alışveriş bölgesine gidip birkaç günlük market alışverişi yapacağım."
+
+#. ses: sak0905_shi_0040  (Shirou)
+#: 桜ルート九日目-05.ks:90
+msgctxt "page9.0"
+msgid "“I’m home.”"
+msgstr "“Döndüm.”"
+
+#: 桜ルート九日目-05.ks:91
+msgctxt "page9.1"
+msgid "I call out as I go into my house."
+msgstr "Eve girerken seslenerek giriyorum."
+
+#: 桜ルート九日目-05.ks:95
+msgctxt "page10.0"
+msgid "“[line6]?”"
+msgstr "“——————?”"
+
+#: 桜ルート九日目-05.ks:96
+msgctxt "page10.1"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 桜ルート九日目-05.ks:97
+msgctxt "page10.2"
+msgid "I feel something strange as soon as I enter."
+msgstr "İçeri girer girmez tuhaf bir şey hissediyorum."
+
+#. ses: sak0905_shi_0050  (Shirou)
+#: 桜ルート九日目-05.ks:101
+msgctxt "page11.0"
+msgid "“[line3]Footprints…?”"
+msgstr "“—Ayak izleri…?”"
+
+#: 桜ルート九日目-05.ks:103
+msgctxt "page11.1"
+msgid "I see something like footprints on the floor."
+msgstr "Zeminde ayak izine benzer bir şey görüyorum."
+
+#: 桜ルート九日目-05.ks:104
+msgctxt "page11.2"
+msgid "It’s a trace of someone coming in with shoes on, and the house is free of any human presence."
+msgstr "Biri ayakkabılarıyla içeri girmiş, evde de insan varlığı yok."
+
+#: 桜ルート九日目-05.ks:105
+msgctxt "page11.3"
+msgid "The only shoes I see are Sakura’s, and it seems the housekeeper I asked for has gone home."
+msgstr "Gördüğüm tek ayakkabı Sakura'nınki ve rica ettiğim ev yardımcısı eve gitmiş gibi."
+
+#. ses: sak0905_shi_0060  (Shirou)
+#: 桜ルート九日目-05.ks:114
+msgctxt "page12.0"
+msgid "“Sakura.”"
+msgstr "“Sakura.”"
+
+#: 桜ルート九日目-05.ks:115
+msgctxt "page12.1"
+msgid "I go into the guest room."
+msgstr "Misafir odasına giriyorum."
+
+#: 桜ルート九日目-05.ks:116
+msgctxt "page12.2"
+msgid "It’s empty."
+msgstr "Boş."
+
+#: 桜ルート九日目-05.ks:117
+msgctxt "page12.3"
+msgid "The strange feeling turns into an ominous conviction."
+msgstr "Tuhaf his uğursuz bir kanıya dönüşüyor."
+
+#: 桜ルート九日目-05.ks:124
+msgctxt "page13.0"
+msgid "I return to the living room."
+msgstr "Oturma odasına dönüyorum."
+
+#: 桜ルート九日目-05.ks:125
+msgctxt "page13.1"
+msgid "Sakura isn’t here either."
+msgstr "Sakura burada da yok."
+
+#: 桜ルート九日目-05.ks:126
+msgctxt "page13.2"
+msgid "The footprints end here in the living room."
+msgstr "Ayak izleri burada, oturma odasında bitiyor."
+
+#: 桜ルート九日目-05.ks:127
+msgctxt "page13.3"
+msgid "Whoever the intruder was, he came in, did something here, and went back outside."
+msgstr "Davetsiz misafir her kimse, içeri girip burada bir şey yapmış ve tekrar dışarı çıkmış."
+
+#: 桜ルート九日目-05.ks:131
+msgctxt "page14.0"
+msgid "…There’s blood."
+msgstr "…Kan var."
+
+#: 桜ルート九日目-05.ks:132
+msgctxt "page14.1"
+msgid "There’s a small trace of blood on the floor, as if someone coughed up blood here."
+msgstr "Zeminde, sanki biri burada kan kusmuş gibi küçük bir kan izi var."
+
+#: 桜ルート九日目-05.ks:134
+msgctxt "page14.2"
+msgid "[line3]I get an intuition."
+msgstr "—İçime bir sezgi doğuyor."
+
+#: 桜ルート九日目-05.ks:135
+msgctxt "page14.3"
+msgid "Sakura was here a while ago."
+msgstr "Sakura bir süre önce buradaydı."
+
+#: 桜ルート九日目-05.ks:136
+msgctxt "page14.4"
+msgid "Sakura was in the living room, waiting for my return."
+msgstr "Sakura oturma odasındaydı, dönüşümü bekliyordu."
+
+#: 桜ルート九日目-05.ks:139
+msgctxt "page15.0"
+msgid "Traces of an intruder[if exp=sf.gmature]. Traces of blood.[else] who came in with shoes on.[endif]"
+msgstr "Bir davetsiz misafirin izleri[if exp=sf.gmature]. Kan izleri.[else], ayakkabılarıyla içeri girmiş biri.[endif]"
+
+#: 桜ルート九日目-05.ks:140
+msgctxt "page15.1"
+msgid "The absence of Sakura, who should be sleeping sick."
+msgstr "Hasta hasta uyuyor olması gereken Sakura'nın yokluğu."
+
+#: 桜ルート九日目-05.ks:143
+msgctxt "page16.0"
+msgid "That’s all."
+msgstr "Hepsi bu."
+
+#: 桜ルート九日目-05.ks:144
+msgctxt "page16.1"
+msgid "It’s more strange not to draw a conclusion."
+msgstr "Bir sonuca varmamak daha da tuhaf."
+
+#: 桜ルート九日目-05.ks:145
+msgctxt "page16.2"
+msgid "The answer is clear if I think about it just a bit."
+msgstr "Biraz düşünsem cevap açık."
+
+#: 桜ルート九日目-05.ks:146
+msgctxt "page16.3"
+msgid "Calmly."
+msgstr "Sakin bir sesle."
+
+#: 桜ルート九日目-05.ks:147
+msgctxt "page16.4"
+msgid "Calmly."
+msgstr "Sakin bir sesle."
+
+#: 桜ルート九日目-05.ks:148
+msgctxt "page16.5"
+msgid "Calmly."
+msgstr "Sakin bir sesle."
+
+#: 桜ルート九日目-05.ks:149
+msgctxt "page16.6"
+msgid "Calmly think, and I can tell what happened here."
+msgstr "Sakince düşünürsem burada ne olduğunu anlayabilirim."
+
+#: 桜ルート九日目-05.ks:152
+msgctxt "page17.0"
+msgid "So, why[line4]"
+msgstr "Peki, neden—"
+
+#: 桜ルート九日目-05.ks:156
+msgctxt "page17.1"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 桜ルート九日目-05.ks:158
+msgctxt "page17.2"
+msgid "Why is my head not working at all?"
+msgstr "Neden kafam hiç çalışmıyor?"
+
+#: 桜ルート九日目-05.ks:162
+msgctxt "page18.0"
+msgid "I should’ve come home earlier."
+msgstr "Eve daha erken gelmeliydim."
+
+#: 桜ルート九日目-05.ks:163
+msgctxt "page18.1"
+msgid "I should’ve thought about it more seriously."
+msgstr "Bunu daha ciddi düşünmeliydim."
+
+#: 桜ルート九日目-05.ks:164
+msgctxt "page18.2"
+msgid "Didn’t I have Sakura stay over for fear that something like this would happen?"
+msgstr "Böyle bir şey olmasından korktuğum için Sakura'yı evimde kalmaya ikna etmedim mi?"
+
+#: 桜ルート九日目-05.ks:167
+msgctxt "page19.0"
+msgid "Matou Zouken said Sakura is unrelated."
+msgstr "Matou Zouken, Sakura'nın ilgisiz olduğunu söyledi."
+
+#: 桜ルート九日目-05.ks:168
+msgctxt "page19.1"
+msgid "Why did I believe his words?"
+msgstr "Neden onun sözlerine inandım?"
+
+#: 桜ルート九日目-05.ks:169
+msgctxt "page19.2"
+msgid "There’s no way she’s unrelated when she’s part of the Matou family."
+msgstr "Matou ailesinin bir parçasıyken ilgisiz olması mümkün değil."
+
+#: 桜ルート九日目-05.ks:172
+msgctxt "page20.0"
+msgid "So why?"
+msgstr "Peki neden?"
+
+#: 桜ルート九日目-05.ks:173
+msgctxt "page20.1"
+msgid "Why did I believe such a convenient story[line4]!?"
+msgstr "Neden böyle elverişli bir hikâyeye inandım—!?"
+
+#: 桜ルート九日目-05.ks:178
+msgctxt "page21.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: 桜ルート九日目-05.ks:179
+msgctxt "page21.1"
+msgid "The phone rings."
+msgstr "Telefon çalıyor."
+
+#: 桜ルート九日目-05.ks:180
+msgctxt "page21.2"
+msgid "My head blank, I pick up the phone with mechanical movements."
+msgstr "Kafam boşken mekanik hareketlerle telefonu açıyorum."
+
+#. ses: sak0905_sin_0000  (sin)
+#: 桜ルート九日目-05.ks:189
+msgctxt "page21.3"
+msgid "“Hello? Are you finally home, Emiya?”[r][wsay canskip=1]"
+msgstr "“Alo? Sonunda eve geldin mi, Emiya?”[r][wsay canskip=1]"
+
+#: 桜ルート九日目-05.ks:191
+msgctxt "page21.4"
+msgid "The cheerful voice is that of Matou Shinji."
+msgstr "Neşeli ses Matou Shinji'nin."
+
+#. ses: sak0905_shi_0070  (Shirou)
+#: 桜ルート九日目-05.ks:195
+msgctxt "page22.0"
+msgid "“[line4]What did you do with Sakura?”"
+msgstr "“—Sakura'ya ne yaptın?”"
+
+#. ses: sak0905_sin_0010  (sin)
+#: 桜ルート九日目-05.ks:198
+msgctxt "page22.1"
+msgid "“Huh? Oh, I called you because I thought you’d be sad about Sakura not being there, but it seems you’re more perceptive than that. That’s amazing. You know what’s going on before I’ve told you anything.”"
+msgstr "“Ha? Ah, Sakura'nın olmamasına üzüleceğini düşünüp aradım ama sandığımdan daha anlayışlı çıkmışsın. Harika. Sana bir şey söylemeden olan biteni biliyorsun.”"
+
+#. ses: sak0905_shi_0080  (Shirou)
+#: 桜ルート九日目-05.ks:202
+msgctxt "page23.0"
+msgid "“Shut up. What did you do to Sakura?”"
+msgstr "“Kes sesini. Sakura'ya ne yaptın?”"
+
+#. ses: sak0905_sin_0020  (sin)
+#: 桜ルート九日目-05.ks:205
+msgctxt "page23.1"
+msgid "“Huh? I only [if exp=sf.gmature]took back what’s mine.[else]went to pick her up. She’s my sister, so[endif] I can’t leave her at someone else’s house forever.”"
+msgstr "“Ha? Ben sadece [if exp=sf.gmature]bana ait olanı geri aldım.[else]onu almaya gittim. Kız kardeşim o, sonsuza dek başkasının evinde bırakamam ya,[endif]”"
+
+#. ses: sak0905_shi_0090  (Shirou)
+#: 桜ルート九日目-05.ks:209
+msgctxt "page24.0"
+msgid "“Shinji.”"
+msgstr "“Shinji.”"
+
+#. ses: sak0905_sin_0030  (sin)
+#: 桜ルート九日目-05.ks:212
+msgctxt "page24.1"
+msgid "“Haha! That’s great, you’re getting pissed! You’re vexed that I took Sakura back!”[r][wsay canskip=1]"
+msgstr "“Haha! Harika, kudurmaya başladın! Sakura'yı geri almama sinirlendin!”[r][wsay canskip=1]"
+
+#: 桜ルート九日目-05.ks:214
+msgctxt "page24.2"
+msgid "Vexed…?"
+msgstr "Sinirlenmek mi…?"
+
+#: 桜ルート九日目-05.ks:215
+msgctxt "page24.3"
+msgid "No way. I don’t have such extra emotion."
+msgstr "Hayır, böyle fazladan bir duygum yok."
+
+#. ses: sak0905_shi_0100  (Shirou)
+#: 桜ルート九日目-05.ks:219
+msgctxt "page25.0"
+msgid "“Don’t waste my time. Just tell me what your business is.”"
+msgstr "“Vaktimi boşa harcama. Ne istediğini söyle.”"
+
+#. ses: sak0905_sin_0040  (sin)
+#: 桜ルート九日目-05.ks:222
+msgctxt "page25.1"
+msgid "“Heh[line3]you should know. Let’s decide our match. You don’t think that previous fight was the end, right?”"
+msgstr "“Heh—biliyor olmalısın. Maçımızı sonuçlandıralım. Önceki dövüşün sonu olduğunu düşünmüyorsun, değil mi?”"
+
+#. ses: sak0905_shi_0110  (Shirou)
+#: 桜ルート九日目-05.ks:226
+msgctxt "page26.0"
+msgid "“I do. You ran away. Everything was decided right then.”"
+msgstr "“Düşünüyorum. Sen kaçtın. Her şey o an kararlaştırıldı.”"
+
+#. ses: sak0905_sin_0050  (sin)
+#: 桜ルート九日目-05.ks:231
+msgctxt "page27.0"
+msgid "“It’s not decided…! That’s the difference in our Servants, not your power! I wouldn’t have run away if Saber wasn’t there! There’s no way I’ll lose if Saber doesn’t come…!”"
+msgstr "“Kararlaşmadı…! Bu Hizmetkarlarımız arasındaki fark, senin gücün değil! Saber orada olmasaydı kaçmazdım! Saber gelmezse kaybetmem imkânsız…!”"
+
+#: 桜ルート九日目-05.ks:234
+msgctxt "page28.0"
+msgid "If Saber doesn’t come…?"
+msgstr "Saber gelmezse…?"
+
+#: 桜ルート九日目-05.ks:235
+msgctxt "page28.1"
+msgid "…I see. Rider must not have told Shinji that Saber was eliminated."
+msgstr "…Anlıyorum. Rider, Shinji'ye Saber'ın elendiğini söylememiş olmalı."
+
+#: 桜ルート九日目-05.ks:236
+msgctxt "page28.2"
+msgid "I don’t know what Rider is thinking, but Shinji still thinks I’m a Master."
+msgstr "Rider ne düşünüyor bilmiyorum ama Shinji hâlâ benim bir Efendi olduğumu sanıyor."
+
+#: 桜ルート九日目-05.ks:238
+msgctxt "page28.3"
+msgid "Oh[line3]that must be why he [if exp=sf.gmature]kidnapped Sakura[else]forced Sakura to go with him[endif]."
+msgstr "Ah—demek bu yüzden [if exp=sf.gmature]Sakura'yı kaçırdı[else]Sakura'yı kendisiyle gitmeye zorladı[endif]."
+
+#: 桜ルート九日目-05.ks:240
+msgctxt "page28.4"
+msgid "In short, this phone call is to…"
+msgstr "Kısacası bu telefon görüşmesi…"
+
+#. ses: sak0905_shi_0120  (Shirou)
+#: 桜ルート九日目-05.ks:244
+msgctxt "page29.0"
+msgid "“Shinji. What are you going to do with Sakura?”"
+msgstr "“Shinji. Sakura'yı ne yapacaksın?”"
+
+#. ses: sak0905_sin_0060  (sin)
+#: 桜ルート九日目-05.ks:247
+msgctxt "page29.1"
+msgid "[if exp=sf.gmature]“Nothing. But that would depend on what you do.[else]“What a disturbing thing to say. I’m not going to do anything to my precious sister.[endif]"
+msgstr "[if exp=sf.gmature]“Hiçbir şey. Ama bu senin yapacaklarına bağlı.[else]“Ne rahatsız edici bir şey söylüyorsun. Değerli kız kardeşime hiçbir şey yapmayacağım.[endif]"
+
+#. ses: sak0905_sin_0070  (sin)
+#: 桜ルート九日目-05.ks:249
+msgctxt "page29.2"
+msgid "[if exp=sf.gmature]I won’t do anything to Sakura if you come alone. You know what that means, right?”[else]If you come by yourself to get her, that is.”[endif]"
+msgstr "[if exp=sf.gmature]Tek başına gelirsen Sakura'ya hiçbir şey yapmam. Bunun ne demek olduğunu biliyorsun, değil mi?”[else]Tabii onu almaya tek başına gelirsen.”[endif]"
+
+#. ses: sak0905_shi_0130  (Shirou)
+#: 桜ルート九日目-05.ks:253
+msgctxt "page30.0"
+msgid "“…You want me to fight you without Saber?”"
+msgstr "“…Saber olmadan seninle savaşmamı mı istiyorsun?”"
+
+#. ses: sak0905_sin_0080  (sin)
+#: 桜ルート九日目-05.ks:258
+msgctxt "page31.0"
+msgid "“Wow, you’re pretty bright today. Look, we’ll fight at school. [if exp=sf.gmature]I’ll give Sakura back to you if you come alone[else]If you come for her alone, you can take Sakura with you[endif]."
+msgstr "“Vay, bugün epey zekisin. Bak, okulda savaşacağız. [if exp=sf.gmature]Tek başına gelirsen Sakura'yı sana geri veririm[else]Onun için tek başına gelirsen Sakura'yı yanında götürebilirsin[endif]."
+
+#. ses: sak0905_sin_0090  (sin)
+#: 桜ルート九日目-05.ks:260
+msgctxt "page31.1"
+msgid "…Oh, but don’t try to pull any shit with me. Rider set up a boundary field over the school. I’ll know right away if you bring Saber along."
+msgstr "…Ah, ama bana numara yapmaya kalkma. Rider okulun üzerine bir Sınır Alanı kurdu. Saber'ı getirirsen hemen anlarım."
+
+#. ses: sak0905_sin_0100  (sin)
+#: 桜ルート九日目-05.ks:262
+msgctxt "page31.2"
+msgid "[if exp=sf.gmature]If that happens[line3]I can’t guarantee what’ll happen to her.”[else]Though of course[line3]I don’t think you’d do something so cowardly in front of Sakura.”[endif]"
+msgstr "[if exp=sf.gmature]Öyle olursa—ona ne olacağının garantisini veremem.”[else]Gerçi tabii—Sakura'nın önünde böyle korkakça bir şey yapacağını sanmıyorum.”[endif]"
+
+#: 桜ルート九日目-05.ks:268
+msgctxt "page32.0"
+msgid "“Ow…!”"
+msgstr "“Ah…!”"
+
+#: 桜ルート九日目-05.ks:270
+msgctxt "page32.1"
+msgid "I hear a sound of him kicking something."
+msgstr "Bir şeye tekme attığını duyuyorum."
+
+#: 桜ルート九日目-05.ks:272
+msgctxt "page32.2"
+msgid "I hear him snickering on the other end of the phone."
+msgstr "Telefonun diğer ucunda kıkırdadığını duyuyorum."
+
+#. ses: sak0905_shi_0140  (Shirou)
+#: 桜ルート九日目-05.ks:277
+msgctxt "page33.0"
+msgid "“I’ll go right away. Don’t do anything else to Sakura.”"
+msgstr "“Hemen gidiyorum. Sakura'ya başka bir şey yapma.”"
+
+#. ses: sak0905_sin_0110  (sin)
+#: 桜ルート九日目-05.ks:280
+msgctxt "page33.1"
+msgid "[if exp=sf.gmature]“Hah…! Fine, I’ll take that exchange.[else]“Okay, come as fast as you can.[endif]"
+msgstr "[if exp=sf.gmature]“Hah…! Peki, bu takası kabul ederim.[else]“Tamam, olabildiğince çabuk gel.[endif]"
+
+#. ses: sak0905_sin_0120  (sin)
+#: 桜ルート九日目-05.ks:282
+msgctxt "page33.2"
+msgid "But still, didn’t you take your time coming home?"
+msgstr "Ama yine de eve gelmek için epey oyalanmadın mı?"
+
+#. ses: sak0905_sin_0130  (sin)
+#: 桜ルート九日目-05.ks:284
+msgctxt "page33.3"
+msgid "[if exp=sf.gmature]You say not to do anything else to Sakura, but even I can’t think of any other things to do to her that I haven’t already tried.”[else]You’re a pretty cruel guy, making my precious little sister wait. Aren’t you, Emiya?”[endif]"
+msgstr "[if exp=sf.gmature]Sakura'ya başka bir şey yapma diyorsun ama denemediğim başka bir şey düşünemiyorum bile.”[else]Değerli küçük kız kardeşimi bekleterek epey zalimce davranıyorsun. Öyle değil mi, Emiya?”[endif]"
+
+#. ses: sak0905_shi_0150  (Shirou)
+#: 桜ルート九日目-05.ks:288
+msgctxt "page34.0"
+msgid "“[line3]What did you do to Sakura, Shinji?”"
+msgstr "“—Sakura'ya ne yaptın, Shinji?”"
+
+#. ses: sak0905_sin_0140  (sin)
+#: 桜ルート九日目-05.ks:291
+msgctxt "page34.1"
+msgid "[if exp=sf.gmature]“Who knows? I got bored with punching her, so I gave her to Rider. It’s just like that night. Rider bit Sakura’s neck and[line4]”[else]“Nothing. I’m too busy trying to keep Rider under control. It’s just like that night. Rider’s got this look on her face like she’s seeing something tasty[line4]”[wsay canskip=1][endif]"
+msgstr "[if exp=sf.gmature]“Kim bilir? Ona yumruk atmaktan sıkıldım, o yüzden Rider'a verdim. Tıpkı o gece gibi. Rider, Sakura'nın boynunu ısırdı ve—”[else]“Hiçbir şey. Rider'ı kontrol altında tutmaya çalışmaktan başım dertte. Tıpkı o gece gibi. Rider'ın yüzünde lezzetli bir şey görüyormuş gibi bir bakış var—”[wsay canskip=1][endif]"
+
+#: 桜ルート九日目-05.ks:302
+msgctxt "page35.0"
+msgid "I smack down the receiver."
+msgstr "Ahizeyi çarparak kapatıyorum."
+
+#. ses: sak0905_shi_0160  (Shirou)
+#: 桜ルート九日目-05.ks:304
+msgctxt "page35.1"
+msgid "[if exp=sf.gmature]“You did it, Shinji.”[else]“Why didn’t he come at me directly?”[endif]"
+msgstr "[if exp=sf.gmature]“Yaptın, Shinji.”[else]“Neden doğrudan bana gelmedi?”[endif]"
+
+#: 桜ルート九日目-05.ks:305
+msgctxt "page35.2"
+msgid "I can still hear his laugh."
+msgstr "Gülüşünü hâlâ duyabiliyorum."
+
+#: 桜ルート九日目-05.ks:306
+msgctxt "page35.3"
+msgid "I set off for school, my nerves blazing with anger."
+msgstr "Sinirlerim öfkeyle alev alev, okula doğru yola çıkıyorum."
+
+#: 桜ルート九日目-05.ks:317
+msgctxt "page36.0"
+msgid "I go outside."
+msgstr "Dışarı çıkıyorum."
+
+#: 桜ルート九日目-05.ks:318
+msgctxt "page36.1"
+msgid "The sky is dark, and the sun’s about to set."
+msgstr "Gökyüzü karanlık ve güneş batmak üzere."
+
+#: 桜ルート九日目-05.ks:319
+msgctxt "page36.2"
+msgid "I bet it’ll rain tonight."
+msgstr "Bu gece yağmur yağacak galiba."
+
+#: 桜ルート九日目-05.ks:320
+msgctxt "page36.3"
+msgid "I have to come home with Sakura before that."
+msgstr "Ondan önce Sakura'yla eve dönmeliyim."
+
+#: 桜ルート九日目-05.ks:330
+msgctxt "page37.0"
+msgid "The school building is deserted."
+msgstr "Okul binası ıssız."
+
+#: 桜ルート九日目-05.ks:331
+msgctxt "page37.1"
+msgid "Thanks to the series of comas, the school closed early."
+msgstr "Art arda gelen komalar yüzünden okul erken kapandı."
+
+#: 桜ルート九日目-05.ks:332
+msgctxt "page37.2"
+msgid "It’s past five o’clock, and there are no students or teachers at the school now."
+msgstr "Saat beşi geçti ve şu an okulda ne öğrenci ne de öğretmen var."
+
+#: 桜ルート九日目-05.ks:343
+msgctxt "page38.0"
+msgid "[line4]There’s hot steel in my back."
+msgstr "—Sırtımda kızgın çelik var."
+
+#: 桜ルート九日目-05.ks:345
+msgctxt "page38.1"
+msgid "The Magic Circuit is already made."
+msgstr "Büyü Devresi çoktan yapıldı."
+
+#: 桜ルート九日目-05.ks:346
+msgctxt "page38.2"
+msgid "I concentrate so that I can use my only weapon whenever necessary."
+msgstr "Tek silahımı gerektiğinde kullanabilmek için odaklanıyorum."
+
+#: 桜ルート九日目-05.ks:370
+msgctxt "page39.0"
+msgid "[line4]It must be Rider’s boundary field."
+msgstr "—Rider'ın Sınır Alanı olmalı."
+
+#: 桜ルート九日目-05.ks:372
+msgctxt "page39.1"
+msgid "The school’s tinted red, and my lungs are damaged every time I breathe."
+msgstr "Okul kızıla boyanmış ve her nefes alışımda ciğerlerim hasar görüyor."
+
+#: 桜ルート九日目-05.ks:382
+msgctxt "page39.2"
+msgid "I cough up blood."
+msgstr "Kan kusuyorum."
+
+#: 桜ルート九日目-05.ks:383
+msgctxt "page39.3"
+msgid "But I ignore it and run up the stairs."
+msgstr "Ama aldırmadan merdivenleri koşarak çıkıyorum."
+
+#: 桜ルート九日目-05.ks:387
+msgctxt "page40.0"
+msgid "I’m not certain, but I can still guess."
+msgstr "Emin değilim ama yine de tahmin edebiliyorum."
+
+#: 桜ルート九日目-05.ks:388
+msgctxt "page40.1"
+msgid "Considering Shinji, he wouldn’t position himself on unfamiliar territory."
+msgstr "Shinji'yi düşünürsek yabancı topraklarda konumlanmaz."
+
+#: 桜ルート九日目-05.ks:389
+msgctxt "page40.2"
+msgid "He has to be in the classroom on the third floor."
+msgstr "Üçüncü kattaki sınıfta olmalı."
+
+#: 桜ルート九日目-05.ks:393
+msgctxt "page41.0"
+msgid "I get up to the third floor."
+msgstr "Üçüncü kata çıkıyorum."
+
+#: 桜ルート九日目-05.ks:394
+msgctxt "page41.1"
+msgid "The red filter condenses, scraping off my magical energy with each step I take."
+msgstr "Kızıl filtre yoğunlaşıyor ve attığım her adımda Büyü Enerjimi kazıyor."
+
+#: 桜ルート九日目-05.ks:398
+msgctxt "page42.0"
+msgid "Was he waiting for me?"
+msgstr "Beni mi bekliyordu?"
+
+#: 桜ルート九日目-05.ks:399
+msgctxt "page42.1"
+msgid "Shinji is watching me from the entrance of room 2-C."
+msgstr "Shinji beni 2-C'nin girişinden izliyor."
+
+#. ses: sak0905_shi_0170  (Shirou)
+#: 桜ルート九日目-05.ks:403
+msgctxt "page43.0"
+msgid "“[line4]Shinji…!”"
+msgstr "“—Shinji…!”"
+
+#. ses: sak0905_sin_0150  (sin)
+#: 桜ルート九日目-05.ks:405
+msgctxt "page43.1"
+msgid "“Hah[line3]you’re finally here, Emiya…!”"
+msgstr "“Hah—sonunda geldin, Emiya…!”"
+
+#: 桜ルート九日目-05.ks:409
+msgctxt "page44.0"
+msgid "My brain boils up."
+msgstr "Beynim kaynıyor."
+
+#: 桜ルート九日目-05.ks:411
+msgctxt "page44.1"
+msgid "[line3]Sakura must be in the classroom."
+msgstr "—Sakura sınıfta olmalı."
+
+#: 桜ルート九日目-05.ks:413
+msgctxt "page44.2"
+msgid "I have to check if she’s all right."
+msgstr "İyi olup olmadığını kontrol etmeliyim."
+
+#: 桜ルート九日目-05.ks:414
+msgctxt "page44.3"
+msgid "If Shinji would get in my way, I would mercilessly…"
+msgstr "Shinji yoluma çıkarsa acımasızca…"
+
+#. ses: sak0905_sin_0160  (sin)
+#: 桜ルート九日目-05.ks:419
+msgctxt "page45.0"
+msgid "“It’s your turn, Rider! It’s the Master of the one who defeated you…! Repay him for that insult…!”"
+msgstr "“Sıra sende, Rider! Seni yenenin Efendisi bu…! Bu hakaretin acısını ondan çıkar…!”"
+
+#: 桜ルート九日目-05.ks:424
+msgctxt "page45.1"
+msgid "The black Servant stands in my way."
+msgstr "Kara Hizmetkar yoluma çıkıyor."
+
+#: 桜ルート九日目-05.ks:425
+msgctxt "page45.2"
+msgid "[line3]I don’t care."
+msgstr "—Umurumda değil."
+
+#: 桜ルート九日目-05.ks:426
+msgctxt "page45.3"
+msgid "I can’t stop, no matter who may be in front of me."
+msgstr "Önümde kim olursa olsun duramam."
+
+#: 桜ルート九日目-05.ks:436
+msgctxt "page46.0"
+msgid "[line3]The dagger is swung."
+msgstr "—Hançer savruluyor."
+
+#: 桜ルート九日目-05.ks:438
+msgctxt "page46.1"
+msgid "I read its course with amazing speed and avoid it."
+msgstr "Gidişatını inanılmaz bir hızla okuyup kaçınıyorum."
+
+#: 桜ルート九日目-05.ks:439
+msgctxt "page46.2"
+msgid "Having dodged the dagger, I pass by Rider next."
+msgstr "Hançerden kaçınınca sıradaki Rider'ın yanından geçiyorum."
+
+#: 桜ルート九日目-05.ks:440
+msgctxt "page46.3"
+msgid "It must be because of her tall figure and her long hair, but Rider cannot seize me as I rush past."
+msgstr "Uzun boyu ve uzun saçları yüzünden olmalı, yanından hızla geçerken Rider beni yakalayamıyor."
+
+#: 桜ルート九日目-05.ks:450
+msgctxt "page47.0"
+msgid "[line3]Got him."
+msgstr "—Yakaladım."
+
+#: 桜ルート九日目-05.ks:452
+msgctxt "page47.1"
+msgid "The distance is about five meters. I close in on Shinji in under two seconds, aim at the Command Spell controlling Rider, and…"
+msgstr "Mesafe yaklaşık beş metre. İki saniyeden kısa sürede Shinji'ye yaklaşıyorum, Rider'ı kontrol eden Komut Büyüsüne nişan alıyorum ve…"
+
+#. ses: sak0905_shi_0180  (Shirou)
+#: 桜ルート九日目-05.ks:468
+msgctxt "page47.2"
+msgid "“………!!!!?”"
+msgstr "“………!!!!?”"
+
+#: 桜ルート九日目-05.ks:469
+msgctxt "page47.3"
+msgid "My tongue bulges from my mouth."
+msgstr "Dilim ağzımdan taşıyor."
+
+#: 桜ルート九日目-05.ks:470
+msgctxt "page47.4"
+msgid "Something squeezes my neck from behind."
+msgstr "Arkamdan bir şey boynumu sıkıyor."
+
+#. ses: sak0905_sin_0170  (sin)
+#: 桜ルート九日目-05.ks:478
+msgctxt "page48.0"
+msgid "“[line4]Phew. What are you doing, Rider!? You call yourself a Servant, letting Emiya do things like this!?”"
+msgstr "“—Off. Ne yapıyorsun, Rider!? Bir Hizmetkar olduğunu söylüyorsun ve Emiya'nın böyle şeyler yapmasına izin mi veriyorsun!?”"
+
+#. ses: sak0905_rad_0000  (rad)
+#: 桜ルート九日目-05.ks:480
+msgctxt "page48.1"
+msgid "“……I am sorry. I took his concentration lightly.”"
+msgstr "“……Özür dilerim. Konsantrasyonunu hafife aldım.”"
+
+#: 桜ルート九日目-05.ks:482
+msgctxt "page48.2"
+msgid "[line3]I hear Rider’s voice from right behind me."
+msgstr "—Rider'ın sesini hemen arkamdan duyuyorum."
+
+#. ses: sak0905_shi_0190  (Shirou)
+#: 桜ルート九日目-05.ks:486
+msgctxt "page48.3"
+msgid "“Guh… kuh, ah…!”"
+msgstr "“Guh… kuh, ah…!”"
+
+#: 桜ルート九日目-05.ks:487
+msgctxt "page48.4"
+msgid "My feet don’t reach the ground."
+msgstr "Ayaklarım yere değmiyor."
+
+#: 桜ルート九日目-05.ks:488
+msgctxt "page48.5"
+msgid "Rider has wrapped a chain about my neck and lifted my body off the floor[line4]"
+msgstr "Rider boynuma bir zincir dolayıp bedenimi zeminden kaldırdı—"
+
+#. ses: sak0905_shi_0200  (Shirou)
+#: 桜ルート九日目-05.ks:491
+msgctxt "page48.6"
+msgid "“Ha[line4]gah, guh……!”"
+msgstr "“Ha—gah, guh……!”"
+
+#: 桜ルート九日目-05.ks:494
+msgctxt "page48.7"
+msgid "Suspended in the air like this, I can’t do anything to resist."
+msgstr "Havada böyle asılıyken direnmek için hiçbir şey yapamıyorum."
+
+#: 桜ルート九日目-05.ks:495
+msgctxt "page48.8"
+msgid "Rider is out of sight behind me, and my neck is already[line3]"
+msgstr "Rider arkamda gözden uzak ve boynum çoktan—"
+
+#. ses: sak0905_rad_0010  (rad)
+#: 桜ルート九日目-05.ks:498
+msgctxt "page48.9"
+msgid "“You lost because you lost your composure, Saber’s Master."
+msgstr "“Soğukkanlılığını kaybettiğin için yenildin, Saber'ın Efendisi."
+
+#. ses: sak0905_rad_0020  (rad)
+#: 桜ルート九日目-05.ks:500
+msgctxt "page48.10"
+msgid "I cannot entrust Sakura to you. …Though it is not my will, you must die here.”"
+msgstr "Sakura'yı sana emanet edemem. …İsteğim olmasa da burada ölmelisin.”"
+
+#. ses: sak0905_shi_0210  (Shirou)
+#: 桜ルート九日目-05.ks:502
+msgctxt "page48.11"
+msgid "“Guh[line4], ……”"
+msgstr "“Guh—, ……”"
+
+#: 桜ルート九日目-05.ks:505
+msgctxt "page48.12"
+msgid "…My consciousness fades away."
+msgstr "…Bilincim solup gidiyor."
+
+#: 桜ルート九日目-05.ks:506
+msgctxt "page48.13"
+msgid "A bit more."
+msgstr "Biraz daha."
+
+#: 桜ルート九日目-05.ks:507
+msgctxt "page48.14"
+msgid "It’s only a bit more, but my body is suspended in midair…"
+msgstr "Sadece biraz daha ama bedenim havada asılı…"
+
+#: 桜ルート九日目-05.ks:515
+msgctxt "page48.15"
+msgid "…And I hear the sound of [if exp=sf.gmature]my neck[else]bones[endif] breaking."
+msgstr "…Ve [if exp=sf.gmature]boynumun[else]kemiklerin[endif] kırılma sesini duyuyorum."
+

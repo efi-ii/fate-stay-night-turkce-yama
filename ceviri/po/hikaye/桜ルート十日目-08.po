@@ -1,0 +1,792 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-08.ks:11
+msgctxt "page0.0"
+msgid "A few minutes’ walk from the national highway."
+msgstr "Ulusal otoyoldan birkaç dakikalık yürüme mesafesi."
+
+#: 桜ルート十日目-08.ks:12
+msgctxt "page0.1"
+msgid "Even though I’ve never seen it in person, the forest’s entrance looks familiar. It’s white like morning mist, even during the day."
+msgstr "Orayı hiç görmemiş olsam da ormanın girişi tanıdık geliyor. Gündüz bile sabah sisi gibi bembeyaz."
+
+#: 桜ルート十日目-08.ks:13
+msgctxt "page0.2"
+msgid "The dim sunlight and fog steal the sense of time from this place."
+msgstr "Loş güneş ışığı ve sis, bu yerden zaman duygusunu çalıyor."
+
+#. ses: sak1008_shi_0000  (Shirou)
+#: 桜ルート十日目-08.ks:17
+msgctxt "page1.0"
+msgid "“…Whoa. Am I really going to be fine?”"
+msgstr "“…Vay. Gerçekten iyi olacak mıyım?”"
+
+#: 桜ルート十日目-08.ks:18
+msgctxt "page1.1"
+msgid "I can’t believe how reckless I’m being."
+msgstr "Ne kadar pervasız davrandığıma inanamıyorum."
+
+#: 桜ルート十日目-08.ks:19
+msgctxt "page1.2"
+msgid "I didn’t get lost back then because I was watching it through Illya, but this isn’t something I can manage by memory alone."
+msgstr "O zaman kaybolmadım çünkü Illya'nın gözünden izliyordum, ama bu sadece hafızayla başa çıkabileceğim bir şey değil."
+
+#. ses: sak1008_shi_0010  (Shirou)
+#: 桜ルート十日目-08.ks:23
+msgctxt "page2.0"
+msgid "“[line3]No, I can whine later. I’m desperate, so I just have to go tackle this.”"
+msgstr "“[line3]Hayır, sızlanmayı sonra yaparım. Çaresizim, o yüzden gidip bu işi halletmem lazım.”"
+
+#: 桜ルート十日目-08.ks:24
+msgctxt "page2.1"
+msgid "I put spirit in myself as I put the bag over my shoulder."
+msgstr "Çantayı omzuma atarken kendime moral veriyorum."
+
+#: 桜ルート十日目-08.ks:27
+msgctxt "page3.0"
+msgid "It’s past noon."
+msgstr "Öğleni geçiyor."
+
+#: 桜ルート十日目-08.ks:28
+msgctxt "page3.1"
+msgid "It takes about four hours to reach Illya’s castle from here, according to what I saw."
+msgstr "Gördüğüme göre buradan Illya'nın şatosuna ulaşmak yaklaşık dört saat sürüyor."
+
+#: 桜ルート十日目-08.ks:29
+msgctxt "page3.2"
+msgid "All I can rely on now are my physical strength, memory, and recollection skills[line4]"
+msgstr "Şu an güvenebileceğim tek şey bedensel gücüm, hafızam ve hatırlama becerim[line4]"
+
+#: 桜ルート十日目-08.ks:39
+msgctxt "page4.0"
+msgid "I walk through the forest."
+msgstr "Ormanda yürüyorum."
+
+#: 桜ルート十日目-08.ks:40
+msgctxt "page4.1"
+msgid "The smell of sap is a bit suffocating."
+msgstr "Özsu kokusu biraz boğucu."
+
+#: 桜ルート十日目-08.ks:41
+msgctxt "page4.2"
+msgid "The unpaved path is tiring to walk on."
+msgstr "Asfaltlanmamış yolda yürümek yorucu."
+
+#: 桜ルート十日目-08.ks:44
+msgctxt "page5.0"
+msgid "It’s been two hours, and I think I’m following the route Illya showed me."
+msgstr "İki saat oldu ve Illya'nın bana gösterdiği rotayı izlediğimi sanıyorum."
+
+#: 桜ルート十日目-08.ks:45
+msgctxt "page5.1"
+msgid "But it’s worrying that there’s no sign to confirm that I’m on track."
+msgstr "Ama doğru yolda olduğumu doğrulayacak hiçbir işaret olmaması endişe verici."
+
+#: 桜ルート十日目-08.ks:48
+msgctxt "page6.0"
+msgid "I can keep walking all day because of my training, but mental fatigue is chipping away at my energy."
+msgstr "Antrenmanım sayesinde bütün gün yürüyebilirim ama zihinsel yorgunluk enerjimi eritiyor."
+
+#: 桜ルート十日目-08.ks:49
+msgctxt "page6.1"
+msgid "If memory serves, I still have two hours to go."
+msgstr "Hafızam yanıltmıyorsa daha iki saatim var."
+
+#: 桜ルート十日目-08.ks:50
+msgctxt "page6.2"
+msgid "I can easily imagine what’ll happen if I don’t end up at the castle in that time."
+msgstr "Bu sürede şatoya varamazsam ne olacağını kolayca hayal edebiliyorum."
+
+#: 桜ルート十日目-08.ks:51
+msgctxt "page6.3"
+msgid "My physical limit is far, but I’ll make trivial mistakes with a disturbed mind."
+msgstr "Fiziksel sınırım uzakta ama dağınık bir zihinle önemsiz hatalar yaparım."
+
+#: 桜ルート十日目-08.ks:54
+msgctxt "page7.0"
+msgid "Rehydration and monitoring your condition are your highest priorities during mountain climbing, and you have to worry about which foot you step with and the depth of the bare rock you’re scaling."
+msgstr "Dağa tırmanırken en öncelikli şeyler sıvı almak ve durumunu izlemek, ayrıca hangi ayağınla bastığına ve tırmandığın çıplak kayanın derinliğine dikkat etmen gerekiyor."
+
+#: 桜ルート十日目-08.ks:57
+msgctxt "page8.0"
+msgid "Even though the forest isn’t as dangerous as a mountain, this place has a different kind of danger."
+msgstr "Orman bir dağ kadar tehlikeli olmasa da burada başka türden bir tehlike var."
+
+#: 桜ルート十日目-08.ks:58
+msgctxt "page8.1"
+msgid "Losing your sense of direction, not knowing where you are…"
+msgstr "Yön duygunu kaybetmek, nerede olduğunu bilmemek…"
+
+#: 桜ルート十日目-08.ks:59
+msgctxt "page8.2"
+msgid "There’s the danger of getting lost, and who knows what beasts you might encounter."
+msgstr "Kaybolma tehlikesi var ve ne tür canavarlarla karşılaşacağın belli olmaz."
+
+#: 桜ルート十日目-08.ks:62
+msgctxt "page9.0"
+msgid "The beasts living in this vast forest are likely to have their territories."
+msgstr "Bu geniş ormanda yaşayan hayvanların muhtemelen kendi bölgeleri vardır."
+
+#: 桜ルート十日目-08.ks:63
+msgctxt "page9.1"
+msgid "When people stray into those territories, they’re usually attacked."
+msgstr "İnsanlar o bölgelere saptığında genellikle saldırıya uğrar."
+
+#: 桜ルート十日目-08.ks:66
+msgctxt "page10.0"
+msgid "Walking aimlessly is like asking to be attacked, and even a straight animal trail needs to be avoided from time to time."
+msgstr "Amaçsızca yürümek saldırı davet etmek gibi ve dümdüz bir hayvan yolundan bile ara sıra kaçınmak gerekir."
+
+#: 桜ルート十日目-08.ks:67
+msgctxt "page10.1"
+msgid "Fortunately, snakes don’t seem to exist in this forest."
+msgstr "Neyse ki bu ormanda yılan yok gibi."
+
+#: 桜ルート十日目-08.ks:68
+msgctxt "page10.2"
+msgid "All I see are traces of wild dogs, and that’s rare too."
+msgstr "Tek gördüğüm yabani köpek izleri ve bu bile nadir."
+
+#: 桜ルート十日目-08.ks:71
+msgctxt "page11.0"
+msgid "I bet there aren’t many living things here because of the magic of Einzbern on this forest."
+msgstr "Burada pek canlı olmamasının sebebi ormanın üzerindeki Einzbern büyüsü olsa gerek."
+
+#: 桜ルート十日目-08.ks:72
+msgctxt "page11.1"
+msgid "But there are a few wild dogs, and there may be far worse things."
+msgstr "Ama birkaç yabani köpek var ve çok daha kötü şeyler de olabilir."
+
+#. ses: sak1008_shi_0020  (Shirou)
+#: 桜ルート十日目-08.ks:81
+msgctxt "page12.0"
+msgid "“[line3]Oh, that way is bad. I’ll have to watch out on my way home.”"
+msgstr "“[line3]Ah, o taraf kötü. Dönüş yolunda dikkat etmem gerekecek.”"
+
+#: 桜ルート十日目-08.ks:84
+msgctxt "page13.0"
+msgid "I go around the thicket that an animal may be lurking in and make my way according to my memory."
+msgstr "İçinde bir hayvanın pusuda beklediği çalılığı dolanıp hafızama göre ilerliyorum."
+
+#: 桜ルート十日目-08.ks:85
+msgctxt "page13.1"
+msgid "Discretion is the better part of valor."
+msgstr "Sağduyu cesaretin yarısıdır."
+
+#: 桜ルート十日目-08.ks:86
+msgctxt "page13.2"
+msgid "It’s a rule of thumb to simply avoid dangerous places rather than waiting until the danger confronts you and then running away."
+msgstr "Tehlike sana dayanana kadar bekleyip sonra kaçmak yerine tehlikeli yerlerden baştan kaçınmak temel bir kuraldır."
+
+#. ses: sak1008_shi_0030  (Shirou)
+#: 桜ルート十日目-08.ks:90
+msgctxt "page14.0"
+msgid "“…But still… This forest seems different from the one Illya showed me.”"
+msgstr "“…Yine de… Bu orman Illya'nın bana gösterdiğinden farklı görünüyor.”"
+
+#: 桜ルート十日目-08.ks:93
+msgctxt "page15.0"
+msgid "…The air around me feels different."
+msgstr "…Etrafımdaki hava farklı hissettiriyor."
+
+#: 桜ルート十日目-08.ks:94
+msgctxt "page15.1"
+msgid "An ominous chill runs down my back with every step."
+msgstr "Her adımda sırtımdan uğursuz bir ürperti geçiyor."
+
+#: 桜ルート十日目-08.ks:96
+msgctxt "page15.2"
+msgid "[line3]Don’t go any further."
+msgstr "[line3]Daha fazla ilerleme."
+
+#: 桜ルート十日目-08.ks:97
+msgctxt "page15.3"
+msgid "[line3]Get out of this forest now."
+msgstr "[line3]Hemen bu ormandan çık."
+
+#: 桜ルート十日目-08.ks:98
+msgctxt "page15.4"
+msgid "[line3]Nobody will return alive from this forest today."
+msgstr "[line3]Bugün bu ormandan kimse sağ dönmeyecek."
+
+#: 桜ルート十日目-08.ks:100
+msgctxt "page15.5"
+msgid "I feel like the swaying trees are warning me."
+msgstr "Sallanan ağaçlar beni uyarıyor gibi geliyor."
+
+#. ses: sak1008_shi_0040  (Shirou)
+#: 桜ルート十日目-08.ks:104
+msgctxt "page16.0"
+msgid "“[line5]Come to think of it, this smell is…”"
+msgstr "“[line5]Aklıma geldi, bu koku…”"
+
+#: 桜ルート十日目-08.ks:105
+msgctxt "page16.1"
+msgid "I thought it was sap, but that’s not quite right."
+msgstr "Özsu sanmıştım ama tam öyle değil."
+
+#: 桜ルート十日目-08.ks:106
+msgctxt "page16.2"
+msgid "…The sweet smell is nothing like the forest."
+msgstr "…Tatlı koku ormana hiç benzemiyor."
+
+#: 桜ルート十日目-08.ks:107
+msgctxt "page16.3"
+msgid "This is[line4]"
+msgstr "Bu[line4]"
+
+#: 桜ルート十日目-08.ks:117
+msgctxt "page16.4"
+msgid "[line4]Probably…"
+msgstr "[line4]Muhtemelen…"
+
+#. ses: sak1008_shi_0050  (Shirou)
+#: 桜ルート十日目-08.ks:122
+msgctxt "page17.0"
+msgid "“[line6]Hold on.”"
+msgstr "“[line6]Dur bir dakika.”"
+
+#: 桜ルート十日目-08.ks:124
+msgctxt "page17.1"
+msgid "I take out a wooden sword from my bag."
+msgstr "Çantadan bir tahta kılıç çıkarıyorum."
+
+#: 桜ルート十日目-08.ks:125
+msgctxt "page17.2"
+msgid "…I stop, concentrate, and strengthen it within a few minutes."
+msgstr "…Durup konsantre oluyorum ve birkaç dakika içinde güçlendiriyorum."
+
+#. ses: sak1008_shi_0060  (Shirou)
+#: 桜ルート十日目-08.ks:129
+msgctxt "page18.0"
+msgid "“[line5]Something’s coming.”"
+msgstr "“[line5]Bir şey geliyor.”"
+
+#: 桜ルート十日目-08.ks:130
+msgctxt "page18.1"
+msgid "…I hear footsteps from the other side of the thicket."
+msgstr "…Çalılığın öbür tarafından ayak sesleri duyuyorum."
+
+#: 桜ルート十日目-08.ks:131
+msgctxt "page18.2"
+msgid "I hear sounds among the swaying branches."
+msgstr "Sallanan dalların arasından sesler geliyor."
+
+#: 桜ルート十日目-08.ks:134
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-08.ks:135
+msgctxt "page19.1"
+msgid "…It’s coming."
+msgstr "…Geliyor."
+
+#: 桜ルート十日目-08.ks:137
+msgctxt "page19.2"
+msgid "It comes out and heads straight for me[line4]!"
+msgstr "Çıkıyor ve doğruca bana doğru geliyor[line4]!"
+
+#: 桜ルート十日目-08.ks:140
+msgctxt "page20.0"
+msgid "I raise my wooden sword."
+msgstr "Tahta kılıcımı kaldırıyorum."
+
+#: 桜ルート十日目-08.ks:141
+msgctxt "page20.1"
+msgid "Tensing my arms, I grip the sword and stand ready."
+msgstr "Kollarımı gererek kılıcı kavrıyor ve hazır bekliyorum."
+
+#. ses: sak1008_shi_0070  (Shirou)
+#: 桜ルート十日目-08.ks:146
+msgctxt "page20.2"
+msgid "“That’s it, don’t move[line4]!”"
+msgstr "“İşte bu, kıpırdama[line4]!”"
+
+#. ses: sak1008_rin_0000  (Rin)
+#: 桜ルート十日目-08.ks:149
+msgctxt "page20.3"
+msgid "“All right, don’t move[line4]!”"
+msgstr "“Pekâlâ, kıpırdama[line4]!”"
+
+#: 桜ルート十日目-08.ks:151
+msgctxt "page20.4"
+msgid "We both freeze."
+msgstr "İkimiz de donup kalıyoruz."
+
+#: 桜ルート十日目-08.ks:156
+msgctxt "page21.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-08.ks:157
+msgctxt "page21.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-08.ks:158
+msgctxt "page21.2"
+msgid "…………Well."
+msgstr "…………Şey."
+
+#: 桜ルート十日目-08.ks:159
+msgctxt "page21.3"
+msgid "How should I handle this situation?"
+msgstr "Bu duruma nasıl yaklaşmalıyım?"
+
+#. ses: sak1008_rin_0010  (Rin)
+#: 桜ルート十日目-08.ks:167
+msgctxt "page22.0"
+msgid "“…Hey. Can you lower that? This isn’t a haunted house, you know?”"
+msgstr "“…Hey. Bunu indirir misin? Burası hayalet evi değil, biliyorsun?”"
+
+#: 桜ルート十日目-08.ks:169
+msgctxt "page22.1"
+msgid "…Tohsaka lowers her guard first."
+msgstr "…Tohsaka önce siperini indiriyor."
+
+#. ses: sak1008_shi_0080  (Shirou)
+#: 桜ルート十日目-08.ks:173
+msgctxt "page23.0"
+msgid "“Oh, sorry.”"
+msgstr "“Ah, pardon.”"
+
+#: 桜ルート十日目-08.ks:174
+msgctxt "page23.1"
+msgid "I follow her example."
+msgstr "Onun örneğini izliyorum."
+
+#. ses: sak1008_rin_0020  (Rin)
+#: 桜ルート十日目-08.ks:179
+msgctxt "page24.0"
+msgid "“…Hmph. What a strange place to run into you."
+msgstr "“…Hmph. Seninle karşılaşmak için ne tuhaf bir yer."
+
+#. ses: sak1008_rin_0030  (Rin)
+#: 桜ルート十日目-08.ks:181
+msgctxt "page24.1"
+msgid "I guess I’d better ask, but you’re not just scouting sites for a picnic, are you?”"
+msgstr "Sormam gerek galiba ama piknik için yer keşfetmiyorsun, değil mi?”"
+
+#. ses: sak1008_shi_0090  (Shirou)
+#: 桜ルート十日目-08.ks:183
+msgctxt "page24.2"
+msgid "“Of course not. What about you? You’re not the type to take walks in a forest. What are you planning?”"
+msgstr "“Tabii ki hayır. Peki ya sen? Ormanda gezinen tipte biri değilsin. Ne planlıyorsun?”"
+
+#. ses: sak1008_rin_0040  (Rin)
+#: 桜ルート十日目-08.ks:188
+msgctxt "page25.0"
+msgid "“How rude, I do too take walks in the forest. Well, my business today is different.”"
+msgstr "“Ne kabalık, ben de ormanda gezerim. Neyse, bugünkü işim farklı.”"
+
+#: 桜ルート十日目-08.ks:189
+msgctxt "page25.1"
+msgid "She protests."
+msgstr "İtiraz ediyor."
+
+#: 桜ルート十日目-08.ks:190
+msgctxt "page25.2"
+msgid "The surprising part here is that she’s not denying that she’s planning something."
+msgstr "Burada şaşırtıcı olan, bir şey planladığını inkâr etmemesi."
+
+#. ses: sak1008_shi_0100  (Shirou)
+#: 桜ルート十日目-08.ks:194
+msgctxt "page26.0"
+msgid "“[line4]Tohsaka. Are you planning to fight Illya?”"
+msgstr "“[line4]Tohsaka. Illya'yla savaşmayı mı planlıyorsun?”"
+
+#: 桜ルート十日目-08.ks:195
+msgctxt "page26.1"
+msgid "I get right to the point."
+msgstr "Doğrudan konuya giriyorum."
+
+#. ses: sak1008_rin_0050  (Rin)
+#: 桜ルート十日目-08.ks:200
+msgctxt "page27.0"
+msgid "“…What if I am? You’re not a Master anymore. So you don’t have the right or the duty to meddle with our battles.”"
+msgstr "“…Ya öyleyse? Artık bir Efendi değilsin. Yani savaşlarımıza karışma hakkın da görevin de yok.”"
+
+#. ses: sak1008_shi_0110  (Shirou)
+#: 桜ルート十日目-08.ks:202
+msgctxt "page27.1"
+msgid "“[line4]I don’t. But I’ll stop you if you’re going to fight Illya.”"
+msgstr "“[line4]Yok. Ama Illya'yla savaşacaksan seni durdururum.”"
+
+#. ses: sak1008_rin_0060  (Rin)
+#: 桜ルート十日目-08.ks:207
+msgctxt "page28.0"
+msgid "“Why? Are you planning to have Illya join forces with Sakura?”"
+msgstr "“Neden? Illya'yı Sakura'yla birleştirmeyi mi planlıyorsun?”"
+
+#. ses: sak1008_shi_0120  (Shirou)
+#: 桜ルート十日目-08.ks:209
+msgctxt "page28.1"
+msgid "“That’s part of the reason. But you won’t come out unwounded if you fight Illya. One of you will end up hurt if you two fight. I don’t like that. First of all, I…”"
+msgstr "“Sebeplerden biri bu. Ama Illya'yla savaşırsan sağ salim çıkamazsın. İkiniz savaşırsanız biriniz yaralanır. Bunu istemiyorum. Her şeyden önce ben…”"
+
+#. ses: sak1008_rin_0070  (Rin)
+#: 桜ルート十日目-08.ks:214
+msgctxt "page29.0"
+msgid "“You decided to fight to stop the battles, right? I see you haven’t changed your mind.”"
+msgstr "“Savaşları durdurmak için savaşmaya karar vermiştin, değil mi? Görüyorum ki fikrini değiştirmemişsin.”"
+
+#: 桜ルート十日目-08.ks:216
+msgctxt "page29.1"
+msgid "Her sharp tone gone, Tohsaka shrugs in resignation."
+msgstr "Keskin tonu gitmiş, Tohsaka çaresizce omuz silkiyor."
+
+#. ses: sak1008_shi_0130  (Shirou)
+#: 桜ルート十日目-08.ks:220
+msgctxt "page30.0"
+msgid "“……Oh.”"
+msgstr "“……Ah.”"
+
+#: 桜ルート十日目-08.ks:221
+msgctxt "page30.1"
+msgid "That’s Tohsaka’s real face that she had on before that thing happened to Sakura."
+msgstr "Bu, Sakura'ya o olay olmadan önceki gerçek yüzü Tohsaka'nın."
+
+#. ses: sak1008_shi_0140  (Shirou)
+#: 桜ルート十日目-08.ks:225
+msgctxt "page31.0"
+msgid "“W-What? I can’t change it so easily because it’s something I decided on.”"
+msgstr "“N-Ne? Karar verdiğim bir şey olduğu için o kadar kolay değiştiremem.”"
+
+#. ses: sak1008_rin_0080  (Rin)
+#: 桜ルート十日目-08.ks:230
+msgctxt "page32.0"
+msgid "“I figured as much. Geez, I’ve suspected this for a while now, but…”"
+msgstr "“Tahmin etmiştim. Tüh, bir süredir bundan şüpheleniyordum ama…”"
+
+#: 桜ルート十日目-08.ks:231
+msgctxt "page32.1"
+msgid "I don’t know why."
+msgstr "Nedenini bilmiyorum."
+
+#: 桜ルート十日目-08.ks:232
+msgctxt "page32.2"
+msgid "But Tohsaka gives an exaggerated sigh…"
+msgstr "Ama Tohsaka abartılı bir iç çekiyor…"
+
+#. ses: sak1008_rin_0090  (Rin)
+#: 桜ルート十日目-08.ks:236
+msgctxt "page32.3"
+msgid "“You’re really stupid, aren’t you, Emiya-kun?”"
+msgstr "“Sen gerçekten aptalsın, değil mi, Emiya-kun?”"
+
+#: 桜ルート十日目-08.ks:238
+msgctxt "page32.4"
+msgid "…And gives a smile that surprises even me."
+msgstr "…Ve beni bile şaşırtan bir gülümseme veriyor."
+
+#. ses: sak1008_shi_0150  (Shirou)
+#: 桜ルート十日目-08.ks:242
+msgctxt "page33.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#. ses: sak1008_rin_0100  (Rin)
+#: 桜ルート十日目-08.ks:245
+msgctxt "page33.1"
+msgid "“But this is good. You never learn your lesson, but that’s what I expect from you. You should do your best as a clumsy person.”"
+msgstr "“Ama bu iyi. Hiç ders almıyorsun ama senden beklediğim de bu. Beceriksiz biri olarak elinden geleni yapmalısın.”"
+
+#. ses: sak1008_shi_0160  (Shirou)
+#: 桜ルート十日目-08.ks:250
+msgctxt "page34.0"
+msgid "“W-What’s with that triumphant expression!? You piss me off!”"
+msgstr "“B-Bu zafer ifadesi de ne!? Sinirimi bozuyorsun!”"
+
+#. ses: sak1008_rin_0110  (Rin)
+#: 桜ルート十日目-08.ks:255
+msgctxt "page35.0"
+msgid "“Now, now. So I guess you have business with Illya too. You’re really planning to talk with her?”"
+msgstr "“Tamam, tamam. Demek Illya'yla işin var. Gerçekten onunla konuşmayı mı planlıyorsun?”"
+
+#: 桜ルート十日目-08.ks:256
+msgctxt "page35.1"
+msgid "I’m angry, but Tohsaka just stares at me with a smile."
+msgstr "Kızgınım ama Tohsaka sadece gülümseyerek bana bakıyor."
+
+#. ses: sak1008_shi_0170  (Shirou)
+#: 桜ルート十日目-08.ks:260
+msgctxt "page36.0"
+msgid "“Hm[line4]”"
+msgstr "“Hm[line4]”"
+
+#: 桜ルート十日目-08.ks:261
+msgctxt "page36.1"
+msgid "…Damn."
+msgstr "…Lanet olsun."
+
+#: 桜ルート十日目-08.ks:262
+msgctxt "page36.2"
+msgid "I don’t know why, but I can never deal with Tohsaka in these situations. I feel like I’ll back myself further into a corner no matter what I say."
+msgstr "Nedenini bilmiyorum ama bu durumlarda Tohsaka'yla asla başa çıkamıyorum. Ne söylersem söyleyeyim kendimi daha da köşeye sıkıştıracakmışım gibi hissediyorum."
+
+#. ses: sak1008_rin_0120  (Rin)
+#: 桜ルート十日目-08.ks:267
+msgctxt "page37.0"
+msgid "“…? Why are you quiet all of a sudden? It’s not like you.”"
+msgstr "“…? Neden birden sustun? Sana yakışmıyor.”"
+
+#. ses: sak1008_shi_0180  (Shirou)
+#: 桜ルート十日目-08.ks:269
+msgctxt "page37.1"
+msgid "“……Heh. Yeah, you’re exactly right. I’m going to see Illya, so don’t bother me. I’ll chase you away if you come following me.”"
+msgstr "“……Heh. Evet, tam isabet. Illya'yı görmeye gidiyorum, o yüzden beni rahatsız etme. Peşimden gelirsen seni kovarım.”"
+
+#. ses: sak1008_rin_0130  (Rin)
+#: 桜ルート十日目-08.ks:274
+msgctxt "page38.0"
+msgid "“Huh? Oh, you know where Illyasviel lives?”"
+msgstr "“Ha? Ah, Illyasviel'in nerede yaşadığını biliyor musun?”"
+
+#. ses: sak1008_shi_0190  (Shirou)
+#: 桜ルート十日目-08.ks:276
+msgctxt "page38.1"
+msgid "“Oh.”"
+msgstr "“Ah.”"
+
+#: 桜ルート十日目-08.ks:277
+msgctxt "page38.2"
+msgid "Crap."
+msgstr "Eyvah."
+
+#: 桜ルート十日目-08.ks:278
+msgctxt "page38.3"
+msgid "Me and my big mouth."
+msgstr "Koskoca ağzım."
+
+#. ses: sak1008_rin_0140  (Rin)
+#: 桜ルート十日目-08.ks:283
+msgctxt "page39.0"
+msgid "“Good, can you lead me there?"
+msgstr "“Güzel, beni oraya götürebilir misin?"
+
+#. ses: sak1008_rin_0150  (Rin)
+#: 桜ルート十日目-08.ks:285
+msgctxt "page39.1"
+msgid "I know the general location, but I only have a really old map, and I can’t really trust it. It’s great if you know where it is.”"
+msgstr "Genel konumunu biliyorum ama elimde sadece çok eski bir harita var ve ona pek güvenemiyorum. Nerede olduğunu biliyorsan harika olur.”"
+
+#. ses: sak1008_shi_0200  (Shirou)
+#: 桜ルート十日目-08.ks:287
+msgctxt "page39.2"
+msgid "“[line4]Hey now. I told you not to follow me.”"
+msgstr "“[line4]Hey, hey. Peşimden gelme demiştim.”"
+
+#. ses: sak1008_rin_0160  (Rin)
+#: 桜ルート十日目-08.ks:292
+msgctxt "page40.0"
+msgid "“Oh. Can you let me be when you’re going to go talk to Illyasviel? If I find her first, she’ll be too busy to talk with you.”"
+msgstr "“Ah. Illyasviel'le konuşmaya gidecekken beni rahat bırakır mısın? Onu önce ben bulursam seninle konuşamayacak kadar meşgul olur.”"
+
+#. ses: sak1008_shi_0210  (Shirou)
+#: 桜ルート十日目-08.ks:296
+msgctxt "page41.0"
+msgid "“…! A-Are you threatening me!?"
+msgstr "“…! T-Tehdit mi ediyorsun!?"
+
+#. ses: sak1008_shi_0220  (Shirou)
+#: 桜ルート十日目-08.ks:298
+msgctxt "page41.1"
+msgid "First of all, you’re going to fight her even if we go together, right!?”"
+msgstr "Her şeyden önce, birlikte gitsek bile onunla savaşacaksın, değil mi!?”"
+
+#. ses: sak1008_rin_0170  (Rin)
+#: 桜ルート十日目-08.ks:303
+msgctxt "page42.0"
+msgid "“I won’t. It’s best if we can cooperate with her. Our priority is to kill Zouken, right? I came here to warn her.”"
+msgstr "“Savaşmayacağım. Onunla işbirliği yapabilirsek en iyisi. Önceliğimiz Zouken'i öldürmek, değil mi? Buraya onu uyarmak için geldim.”"
+
+#. ses: sak1008_shi_0230  (Shirou)
+#: 桜ルート十日目-08.ks:305
+msgctxt "page42.1"
+msgid "“[line4]! Warn her about what?”"
+msgstr "“[line4]! Neyle ilgili uyaracaksın?”"
+
+#. ses: sak1008_rin_0180  (Rin)
+#: 桜ルート十日目-08.ks:310
+msgctxt "page43.0"
+msgid "“Matou Zouken is planning something, so I’m going to warn her not to let her guard down. You remember what happened to Caster, right? It’ll be to our disadvantage if the same thing happens to Berserker."
+msgstr "“Matou Zouken bir şey planlıyor, o yüzden ona gardını düşürmemesini söyleyeceğim. Caster'a olanları hatırlıyorsun, değil mi? Aynısı Berserker'ın başına gelirse bizim aleyhimize olur."
+
+#. ses: sak1008_rin_0190  (Rin)
+#: 桜ルート十日目-08.ks:312
+msgctxt "page43.1"
+msgid "But I was ready to fight her even though I only came to warn her. Considering us, we can’t just talk."
+msgstr "Ama sadece uyarmaya gelmiş olsam da onunla savaşmaya hazırdım. Bizim durumumuzu düşününce sadece konuşamayız."
+
+#. ses: sak1008_rin_0200  (Rin)
+#: 桜ルート十日目-08.ks:314
+msgctxt "page43.2"
+msgid "I thought it can’t be helped if we ended up fighting after I warned her. I have to beat her eventually, so this is just a matter of time, right?”"
+msgstr "Onu uyardıktan sonra savaşmak zorunda kalırsak elden bir şey gelmez diye düşündüm. Eninde sonunda onu yenmem gerekiyor, bu sadece zaman meselesi, değil mi?”"
+
+#. ses: sak1008_rin_0210  (Rin)
+#: 桜ルート十日目-08.ks:319
+msgctxt "page44.0"
+msgid "“But you seem to have expectations. Then I don’t need to take risks, and things can end peacefully depending on your efforts.”"
+msgstr "“Ama sen umutlu görünüyorsun. O zaman risk almama gerek yok ve çabalarına bağlı olarak işler barışçıl şekilde bitebilir.”"
+
+#: 桜ルート十日目-08.ks:320
+msgctxt "page44.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: sak1008_rin_0220  (Rin)
+#: 桜ルート十日目-08.ks:325
+msgctxt "page45.0"
+msgid "“Hey, don’t make a difficult expression! I’ll go back without doing anything if you can persuade Illyasviel."
+msgstr "“Hey, öyle zor bir ifade takınma! Illyasviel'i ikna edebilirsen hiçbir şey yapmadan dönerim."
+
+#. ses: sak1008_rin_0230  (Rin)
+#: 桜ルート十日目-08.ks:327
+msgctxt "page45.1"
+msgid "But if you fail, we can beat her together or I’ll help so that we can both escape. How about it? It’s not a bad deal, right?”"
+msgstr "Ama başarısız olursan onu birlikte yenebiliriz ya da ikimiz de kaçabilelim diye yardım ederim. Ne dersin? Kötü bir anlaşma değil, değil mi?”"
+
+#. ses: sak1008_shi_0240  (Shirou)
+#: 桜ルート十日目-08.ks:331
+msgctxt "page46.0"
+msgid "“…Deal or not, you’re going to follow me anyway, right?”"
+msgstr "“…Anlaşma olsun olmasın, yine de peşimden geleceksin, değil mi?”"
+
+#. ses: sak1008_rin_0240  (Rin)
+#: 桜ルート十日目-08.ks:334
+msgctxt "page46.1"
+msgid "“Of course not, that’s a false accusation. We just happen to be heading in the same direction.”"
+msgstr "“Tabii ki hayır, iftira bu. Sadece aynı yöne gidiyoruz.”"
+
+#: 桜ルート十日目-08.ks:337
+msgctxt "page47.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-08.ks:338
+msgctxt "page47.1"
+msgid "She’s a devil."
+msgstr "Şeytanın tekidir."
+
+#: 桜ルート十日目-08.ks:339
+msgctxt "page47.2"
+msgid "But she’ll listen to me, so long as I’m guiding her."
+msgstr "Ama ona rehberlik ettiğim sürece beni dinleyecek."
+
+#: 桜ルート十日目-08.ks:340
+msgctxt "page47.3"
+msgid "Tohsaka will go fight Illya if I leave her be, but she’ll stay quiet if I take her with me."
+msgstr "Onu kendi haline bırakırsam gidip Illya'yla savaşacak ama yanımda götürürsem sessiz kalacak."
+
+#. ses: sak1008_shi_0250  (Shirou)
+#: 桜ルート十日目-08.ks:344
+msgctxt "page48.0"
+msgid "“[line4]I’m not too sure about the way either, okay?"
+msgstr "“[line4]Ben de yoldan pek emin değilim, tamam mı?"
+
+#. ses: sak1008_shi_0260  (Shirou)
+#: 桜ルート十日目-08.ks:346
+msgctxt "page48.1"
+msgid "Don’t complain if we get lost.”"
+msgstr "Kaybolursak şikayet etme.”"
+
+#. ses: sak1008_rin_0250  (Rin)
+#: 桜ルート十日目-08.ks:349
+msgctxt "page48.2"
+msgid "“You don’t need to worry. You’re heading exactly the way my map says. We won’t get lost with your guide and my map.”"
+msgstr "“Endişelenmene gerek yok. Tam olarak haritamın gösterdiği yöne gidiyorsun. Senin rehberliğin ve benim haritamla kaybolmayız.”"
+
+#. ses: sak1008_shi_0270  (Shirou)
+#: 桜ルート十日目-08.ks:353
+msgctxt "page49.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-08.ks:356
+msgctxt "page49.1"
+msgid "I sigh loudly, making sure Tohsaka can hear it."
+msgstr "Tohsaka'nın duyacağından emin olarak yüksek sesle iç çekiyorum."
+
+#. ses: sak1008_shi_0280  (Shirou)
+#: 桜ルート十日目-08.ks:361
+msgctxt "page50.0"
+msgid "“All right, I give up. Let’s go to the castle together. You won’t fight Illya, right?”"
+msgstr "“Tamam, pes ettim. Şatoya birlikte gidelim. Illya'yla savaşmayacaksın, değil mi?”"
+
+#. ses: sak1008_rin_0260  (Rin)
+#: 桜ルート十日目-08.ks:364
+msgctxt "page50.1"
+msgid "“Right, I won’t interfere while you’re talking with her. She’s troublesome if she’s your enemy, but she’s reliable if she’s[line4]”[wsay canskip=1]"
+msgstr "“Evet, onunla konuşurken karışmayacağım. Düşmanın olursa baş belası ama müttefik olursa güvenilir[line4]”[wsay canskip=1]"
+
+#. ses: sak1008_shi_0290  (Shirou)
+#: 桜ルート十日目-08.ks:378
+msgctxt "page51.0"
+msgid "“An earthquake…!?”"
+msgstr "“Deprem…!?”"
+
+#: 桜ルート十日目-08.ks:379
+msgctxt "page51.1"
+msgid "The trees shake."
+msgstr "Ağaçlar sarsılıyor."
+
+#: 桜ルート十日目-08.ks:380
+msgctxt "page51.2"
+msgid "I hear explosions in the distance."
+msgstr "Uzaklarda patlama sesleri duyuyorum."
+
+#: 桜ルート十日目-08.ks:381
+msgctxt "page51.3"
+msgid "…No."
+msgstr "…Hayır."
+
+#: 桜ルート十日目-08.ks:382
+msgctxt "page51.4"
+msgid "This isn’t an earthquake. Something like a typhoon is raging nearby[line4]"
+msgstr "Bu deprem değil. Yakınlarda bir tür fırtına kopuyor[line4]"
+
+#. ses: sak1008_shi_0300  (Shirou)
+#: 桜ルート十日目-08.ks:386
+msgctxt "page52.0"
+msgid "“Tohsaka, this is…!”"
+msgstr "“Tohsaka, bu…!”"
+
+#. ses: sak1008_rin_0270  (Rin)
+#: 桜ルート十日目-08.ks:389
+msgctxt "page52.1"
+msgid "“[line4]Berserker. I guess we were a bit too late.”"
+msgstr "“[line4]Berserker. Biraz geç kaldık galiba.”"
+
+#. ses: sak1008_shi_0310  (Shirou)
+#: 桜ルート十日目-08.ks:393
+msgctxt "page53.0"
+msgid "“Wha… Then Berserker’s the one raging around!?”"
+msgstr "“Ne… O zaman etrafı kasıp kavuran Berserker mı!?”"
+
+#. ses: sak1008_rin_0280  (Rin)
+#: 桜ルート十日目-08.ks:395
+msgctxt "page53.1"
+msgid "“Yes. We’re here, so there’s only one person Berserker would be fighting against. …What will you do? I’m going, but will you stay?”"
+msgstr "“Evet. Biz buradayız, yani Berserker'ın savaşabileceği tek kişi var. …Ne yapacaksın? Ben gidiyorum, sen kalacak mısın?”"
+
+#: 桜ルート十日目-08.ks:399
+msgctxt "page54.0"
+msgid "There’s no time to think."
+msgstr "Düşünecek vakit yok."
+
+#: 桜ルート十日目-08.ks:400
+msgctxt "page54.1"
+msgid "I…"
+msgstr "Ben…"
+

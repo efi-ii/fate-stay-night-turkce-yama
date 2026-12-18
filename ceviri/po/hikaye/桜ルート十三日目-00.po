@@ -1,0 +1,211 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1300_shi_0000  (Shirou)
+#: 桜ルート十三日目-00.ks:10
+msgctxt "page0.0"
+msgid "“[line8]Haa.”"
+msgstr "“[line8]Haa.”"
+
+#: 桜ルート十三日目-00.ks:12
+msgctxt "page0.1"
+msgid "My body’s still heavy."
+msgstr "Bedenim hâlâ ağır."
+
+#: 桜ルート十三日目-00.ks:13
+msgctxt "page0.2"
+msgid "I have to make lunch for Sakura, but I want to rest a bit and clear my head."
+msgstr "Sakura'ya öğle yemeği hazırlamam lazım ama biraz dinlenip kafamı toparlamak istiyorum."
+
+#: 桜ルート十三日目-00.ks:18
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-00.ks:19
+msgctxt "page1.1"
+msgid "I fall onto my futon, letting my face sink into the pillow."
+msgstr "Futonuma yığılıp yüzümü yastığa gömüyorum."
+
+#: 桜ルート十三日目-00.ks:28
+msgctxt "page2.0"
+msgid "…I know."
+msgstr "…Biliyorum."
+
+#: 桜ルート十三日目-00.ks:29
+msgctxt "page2.1"
+msgid "There wasn’t any postponement since that day."
+msgstr "O günden beri hiçbir erteleme olmadı."
+
+#: 桜ルート十三日目-00.ks:30
+msgctxt "page2.2"
+msgid "I can’t postpone the problem anymore."
+msgstr "Sorunu artık erteleyemem."
+
+#: 桜ルート十三日目-00.ks:31
+msgctxt "page2.3"
+msgid "About Sakura."
+msgstr "Sakura hakkında."
+
+#: 桜ルート十三日目-00.ks:32
+msgctxt "page2.4"
+msgid "I have to decide everything right now[line4]"
+msgstr "Her şeyi şimdi karara bağlamam gerek[line4]"
+
+#. ses: sak1300_has_0000  (Hassan)
+#: 桜ルート十三日目-00.ks:45
+msgctxt "page3.0"
+msgid "“[line4]Emiya Shirou.”"
+msgstr "“[line4]Emiya Shirou.”"
+
+#. ses: sak1300_shi_0010  (Shirou)
+#: 桜ルート十三日目-00.ks:55
+msgctxt "page4.0"
+msgid "“Who is it[line4]!?”"
+msgstr "“Kim o[line4]!?”"
+
+#: 桜ルート十三日目-00.ks:56
+msgctxt "page4.1"
+msgid "I jump up."
+msgstr "Yerimden sıçrıyorum."
+
+#: 桜ルート十三日目-00.ks:57
+msgctxt "page4.2"
+msgid "A voice. I heard a voice."
+msgstr "Bir ses. Bir ses duydum."
+
+#: 桜ルート十三日目-00.ks:58
+msgctxt "page4.3"
+msgid "I heard it from within this room."
+msgstr "Bu odanın içinden duydum."
+
+#. ses: sak1300_shi_0020  (Shirou)
+#: 桜ルート十三日目-00.ks:63
+msgctxt "page5.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-00.ks:65
+msgctxt "page5.1"
+msgid "A chill runs up my spine."
+msgstr "Sırtımdan aşağı bir ürperti iniyor."
+
+#: 桜ルート十三日目-00.ks:66
+msgctxt "page5.2"
+msgid "…The scary thing is that I still can’t tell where in the room it’s coming from."
+msgstr "…Korkutucu olan, sesin odanın neresinden geldiğini hâlâ çıkaramamam."
+
+#. ses: sak1300_has_0010  (Hassan)
+#: 桜ルート十三日目-00.ks:70
+msgctxt "page6.0"
+msgid "“Do not be alarmed. I did not come to take your life.”"
+msgstr "“Telaşlanma. Canını almaya gelmedim.”"
+
+#: 桜ルート十三日目-00.ks:72
+msgctxt "page6.1"
+msgid "A whisper by my ear."
+msgstr "Kulağımın dibinde bir fısıltı."
+
+#: 桜ルート十三日目-00.ks:73
+msgctxt "page6.2"
+msgid "The voice."
+msgstr "Ses."
+
+#: 桜ルート十三日目-00.ks:74
+msgctxt "page6.3"
+msgid "This fluent, yet alien, tone is of the Servant with the white skull."
+msgstr "Bu akıcı ama yabancı ton, beyaz kafatalı Hizmetkara ait."
+
+#. ses: sak1300_shi_0030  (Shirou)
+#: 桜ルート十三日目-00.ks:79
+msgctxt "page7.0"
+msgid "“Assassin[line4]”"
+msgstr "“Assassin[line4]”"
+
+#: 桜ルート十三日目-00.ks:81
+msgctxt "page7.1"
+msgid "…How was it possible?"
+msgstr "…Bu nasıl mümkün oldu?"
+
+#: 桜ルート十三日目-00.ks:82
+msgctxt "page7.2"
+msgid "His specialty may be killing people, but he made it here without being noticed or setting off the boundary field around the house!?"
+msgstr "Uzmanlık alanı insan öldürmek olabilir ama evin etrafındaki Sınır Alanını tetiklemeden ve fark edilmeden buraya kadar gelmiş!?"
+
+#. ses: sak1300_shi_0040  (Shirou)
+#: 桜ルート十三日目-00.ks:87
+msgctxt "page8.0"
+msgid "“……You didn’t come to kill me? Then you just want to talk?”"
+msgstr "“……Beni öldürmeye gelmedin mi? O zaman sadece konuşmak mı istiyorsun?”"
+
+#: 桜ルート十三日目-00.ks:90
+msgctxt "page9.0"
+msgid "I search for the presence behind me while I measure the distance to the hallway."
+msgstr "Koridora olan mesafeyi ölçerken arkamdaki varlığı arıyorum."
+
+#: 桜ルート十三日目-00.ks:91
+msgctxt "page9.1"
+msgid "It’ll take two full steps, three full seconds to dash out to the hallway into the yard."
+msgstr "Koridora, oradan avluya fırlamak iki tam adım, üç tam saniye sürer."
+
+#: 桜ルート十三日目-00.ks:92
+msgctxt "page9.2"
+msgid "Assassin can kill me four times over in that time."
+msgstr "Assassin o sürede beni dört kez öldürebilir."
+
+#: 桜ルート十三日目-00.ks:93
+msgctxt "page9.3"
+msgid "…Then my only way to live is to go along with him."
+msgstr "…O halde yaşamamın tek yolu onunla uyum sağlamak."
+
+#. ses: sak1300_has_0020  (Hassan)
+#: 桜ルート十三日目-00.ks:97
+msgctxt "page10.0"
+msgid "“Not I. It is the magus who wishes to speak with you.”"
+msgstr "“Ben değil. Seninle konuşmak isteyen büyücü.”"
+
+#. ses: sak1300_shi_0050  (Shirou)
+#: 桜ルート十三日目-00.ks:99
+msgctxt "page10.1"
+msgid "“…? Magus? You mean Zouken?”"
+msgstr "“…? Büyücü mü? Zouken'i mi diyorsun?”"
+
+#. ses: sak1300_has_0030  (Hassan)
+#: 桜ルート十三日目-00.ks:101
+msgctxt "page10.2"
+msgid "“Yes. He is waiting for you at the Matou household. He has no desire to fight. He will welcome you if you go there alone.”"
+msgstr "“Evet. Seni Matou evinde bekliyor. Savaşmak istemiyor. Oraya yalnız gidersen seni karşılayacak.”"
+
+#: 桜ルート十三日目-00.ks:104
+msgctxt "page11.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-00.ks:105
+msgctxt "page11.1"
+msgid "…Assassin’s words can be trusted to some degree."
+msgstr "…Assassin'in sözlerine bir dereceye kadar güvenilebilir."
+
+#: 桜ルート十三日目-00.ks:106
+msgctxt "page11.2"
+msgid "If he wanted to kill me, he could’ve done it the instant he snuck into the room."
+msgstr "Beni öldürmek isteseydi odaya süzüldüğü anda yapabilirdi."
+
+#: 桜ルート十三日目-00.ks:109
+msgctxt "page12.0"
+msgid "He didn’t kill me because Zouken wants to talk to me."
+msgstr "Zouken benimle konuşmak istediği için öldürmedi."
+
+#: 桜ルート十三日目-00.ks:110
+msgctxt "page12.1"
+msgid "That’s not to say it isn’t actually a trap, but[line4]"
+msgstr "Gerçekte bir tuzak olmadığı anlamına gelmez ama[line4]"
+

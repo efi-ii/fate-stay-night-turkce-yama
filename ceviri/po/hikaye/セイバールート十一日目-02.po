@@ -1,0 +1,800 @@
+# Fate/stay night Realta Nua - セイバールート十一日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十一日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十一日目-02.ks:12
+msgctxt "page0.0"
+msgid "[line2]I don’t even need to think about it."
+msgstr "[line2]Üzerinde düşünmeme bile gerek yok."
+
+#: セイバールート十一日目-02.ks:14
+msgctxt "page0.1"
+msgid "And I can only take so much."
+msgstr "Benim de dayanabileceğimin bir sınırı var."
+
+#: セイバールート十一日目-02.ks:15
+msgctxt "page0.2"
+msgid "Why does everyone think that Saber is disappearing?"
+msgstr "Neden herkes Saber’ın yok olacağını düşünüyor?"
+
+#: セイバールート十一日目-02.ks:16
+msgctxt "page0.3"
+msgid "Saber won’t disappear, and I’m going to fight with her until the very end."
+msgstr "Saber yok olmayacak ve ben sonuna kadar onunla birlikte dövüşeceğim."
+
+#: セイバールート十一日目-02.ks:17
+msgctxt "page0.4"
+msgid "I can’t undermine that oath with something like this."
+msgstr "Böyle bir şey uğruna o yemini bozamam."
+
+#. ses: sav1102_shi_0000  (Shirou)
+#: セイバールート十一日目-02.ks:22
+msgctxt "page1.0"
+msgid "“…Illya, I can’t do what you’re telling me. I have Saber. As long as I have Saber, I will only fight as a Master.”"
+msgstr "“…Illya, benden istediğin şeyi yapamam. Benim Saber’ım var. Saber yanımda olduğu sürece, yalnızca bir Efendi olarak savaşacağım.”"
+
+#. ses: sav1102_iri_0000  (Illya)
+#: セイバールート十一日目-02.ks:27
+msgctxt "page2.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十一日目-02.ks:29
+msgctxt "page2.1"
+msgid "I hear her gasp."
+msgstr "Nefesinin kesildiğini duyuyorum."
+
+#: セイバールート十一日目-02.ks:30
+msgctxt "page2.2"
+msgid "Her red eyes open for an instant like rigor mortis."
+msgstr "Kırmızı gözleri bir anlığına ölüm katılığı çökmüş gibi açılıyor."
+
+#. ses: sav1102_iri_0010  (Illya)
+#: セイバールート十一日目-02.ks:35
+msgctxt "page3.0"
+msgid "“…I see. You’re going to betray me too, huh?”"
+msgstr "“…Anlıyorum. Demek sen de bana ihanet edeceksin, ha?”"
+
+#: セイバールート十一日目-02.ks:38
+msgctxt "page3.1"
+msgid "Illya backs away."
+msgstr "Illya geri çekiliyor."
+
+#: セイバールート十一日目-02.ks:39
+msgctxt "page3.2"
+msgid "The girl looks down at me, not getting upset."
+msgstr "Kız, hiç sinirlenmeden tepeden bana bakıyor."
+
+#. ses: sav1102_iri_0020  (Illya)
+#: セイバールート十一日目-02.ks:44
+msgctxt "page4.0"
+msgid "“Fine. If you won’t listen to me, I won’t listen to you either."
+msgstr "“Peki. Sen beni dinlemezsen, ben de seni dinlemem."
+
+#. ses: sav1102_iri_0030  (Illya)
+#: セイバールート十一日目-02.ks:46
+msgctxt "page4.1"
+msgid "I’ve let you guys off up to now, but I’m done with that.”"
+msgstr "Şimdiye kadar sizi serbest bıraktım ama artık buna bir son veriyorum.”"
+
+#: セイバールート十一日目-02.ks:47
+msgctxt "page4.2"
+msgid "Illya’s voice is filled with murderous intent."
+msgstr "Illya’nın sesi öldürme niyetiyle dolu."
+
+#: セイバールート十一日目-02.ks:48
+msgctxt "page4.3"
+msgid "I feel an ominous tone to it."
+msgstr "Ses tonunda uğursuz bir tını hissediyorum."
+
+#. ses: sav1102_iri_0040  (Illya)
+#: セイバールート十一日目-02.ks:52
+msgctxt "page5.0"
+msgid "“Wait here. I’ll be done right away.”"
+msgstr "“Burada bekle. Hemen işimi bitirip döneceğim.”"
+
+#. ses: sav1102_shi_0010  (Shirou)
+#: セイバールート十一日目-02.ks:57
+msgctxt "page6.0"
+msgid "“Hold on…! What are you going to do, Illya…!?”"
+msgstr "“Dur bir dakika…! Ne yapacaksın, Illya…!?”"
+
+#. ses: sav1102_iri_0050  (Illya)
+#: セイバールート十一日目-02.ks:60
+msgctxt "page6.1"
+msgid "“I’m going to go kill Saber and Rin. You’ll regret your action a bit if I kill them, right?”"
+msgstr "“Gidip Saber’la Rin’i öldüreceğim. Onları öldürürsem yaptığından biraz pişman olursun, değil mi?”"
+
+#. ses: sav1102_shi_0020  (Shirou)
+#: セイバールート十一日目-02.ks:64
+msgctxt "page7.0"
+msgid "“Wha[line2]? Don’t say such a stupid thing…! Saber and Tohsaka have nothing to do with this! I’m saying I can’t be with you for my own reasons alone…!”"
+msgstr "“Ne[line2]? Böyle aptalca bir şey söyleme…! Saber’la Tohsaka’nın bununla hiçbir ilgisi yok! Seninle olamayacağımı sadece kendi sebeplerimden dolayı söylüyorum…!”"
+
+#. ses: sav1102_iri_0060  (Illya)
+#: セイバールート十一日目-02.ks:69
+msgctxt "page8.0"
+msgid "“Is that so? But I’m going to kill them anyways. You’ll be next, Shirou. I don’t need you if you’re not going to be mine.”"
+msgstr "“Öyle mi? Ama yine de onları öldüreceğim. Sonraki de sen olacaksın, Shirou. Benim olmayacaksan sana ihtiyacım yok.”"
+
+#: セイバールート十一日目-02.ks:73
+msgctxt "page9.0"
+msgid "She starts to go."
+msgstr "Yürümeye başlıyor."
+
+#: セイバールート十一日目-02.ks:74
+msgctxt "page9.1"
+msgid "She’s serious."
+msgstr "Ciddi."
+
+#: セイバールート十一日目-02.ks:75
+msgctxt "page9.2"
+msgid "She’s going to go kill Saber and Tohsaka."
+msgstr "Gidip Saber’la Tohsaka’yı öldürecek."
+
+#: セイバールート十一日目-02.ks:78
+msgctxt "page9.3"
+msgid "…And Illya will probably manage that easily."
+msgstr "…Ve Illya bunu muhtemelen kolayca başaracaktır."
+
+#. ses: sav1102_shi_0030  (Shirou)
+#: セイバールート十一日目-02.ks:83
+msgctxt "page10.0"
+msgid "“Don’t do it, Illya…! They have nothing to do with this…! I’m the one you captured, so just kill me if you hate me…! There’s no reason to kill them…!”"
+msgstr "“Yapma, Illya…! Onların bununla hiçbir ilgisi yok…! Yakaladığın kişi benim, benden nefret ediyorsan sadece beni öldür…! Onları öldürmen için hiçbir sebep yok…!”"
+
+#. ses: sav1102_iri_0070  (Illya)
+#: セイバールート十一日目-02.ks:87
+msgctxt "page11.0"
+msgid "“There is a reason. I can’t let other Masters live. That’s the Holy Grail War, right?”"
+msgstr "“Sebep var. Diğer Efendilerin yaşamasına izin veremem. Kutsal Kase Savaşı böyle bir şey, değil mi?”"
+
+#. ses: sav1102_shi_0040  (Shirou)
+#: セイバールート十一日目-02.ks:89
+msgctxt "page11.1"
+msgid "“Idiot, don’t say you’re going to kill people that easily…! It doesn’t suit you. You’re still a child, so you can’t do such things…!”"
+msgstr "“Aptal, insanları öldüreceğini bu kadar kolay söyleme…! Bu sana hiç yakışmıyor. Sen hâlâ bir çocuksun, böyle şeyler yapamazsın…!”"
+
+#: セイバールート十一日目-02.ks:93
+msgctxt "page12.0"
+msgid "After looking at me in amazement…"
+msgstr "Bana şaşkınlıkla baktıktan sonra…"
+
+#. ses: sav1102_iri_0080  (Illya)
+#: セイバールート十一日目-02.ks:97
+msgctxt "page12.1"
+msgid "“Too bad. I’ve already killed a Master, Onii-chan.”"
+msgstr "“Ne yazık. Ben çoktan bir Efendi öldürdüm bile, Onii-chan.”"
+
+#: セイバールート十一日目-02.ks:99
+msgctxt "page12.2"
+msgid "Illya says so with a cheerful face."
+msgstr "Illya bunu neşeli bir yüzle söylüyor."
+
+#. ses: sav1102_iri_0090  (Illya)
+#: セイバールート十一日目-02.ks:104
+msgctxt "page13.0"
+msgid "“It was only yesterday though. It was unexpected in a way, since I thought you were going to kill him.”"
+msgstr "“Gerçi daha dündü. Bir bakıma beklenmedik oldu, çünkü onu senin öldüreceğini sanıyordum.”"
+
+#. ses: sav1102_shi_0050  (Shirou)
+#: セイバールート十一日目-02.ks:108
+msgctxt "page14.0"
+msgid "“Wha[line2]?”"
+msgstr "“Ne[line2]?”"
+
+#: セイバールート十一日目-02.ks:110
+msgctxt "page14.1"
+msgid "At that moment."
+msgstr "O anda."
+
+#: セイバールート十一日目-02.ks:111
+msgctxt "page14.2"
+msgid "To my surprise, I clearly understand what she’s talking about."
+msgstr "Şaşırtıcı bir biçimde, neden bahsettiğini apaçık anlıyorum."
+
+#: セイバールート十一日目-02.ks:112
+msgctxt "page14.3"
+msgid "…Illya said she was in that building last night."
+msgstr "…Illya dün gece o binada olduğunu söylemişti."
+
+#: セイバールート十一日目-02.ks:113
+msgctxt "page14.4"
+msgid "So…"
+msgstr "Yani…"
+
+#: セイバールート十一日目-02.ks:114
+msgctxt "page14.5"
+msgid "Wasn’t the Master fleeing in front of her the perfect prey?"
+msgstr "Önünden kaçan Efendi onun için mükemmel bir av değil miydi?"
+
+#. ses: sav1102_shi_0060  (Shirou)
+#: セイバールート十一日目-02.ks:118
+msgctxt "page15.0"
+msgid "“Illya[line2]you…”"
+msgstr "“Illya[line2]sen…”"
+
+#. ses: sav1102_iri_0100  (Illya)
+#: セイバールート十一日目-02.ks:121
+msgctxt "page15.1"
+msgid "“I’m sorry. I did it because you didn’t. I don’t like snatching things, though.”"
+msgstr "“Özür dilerim. Sen yapmadığın için ben yaptım. Gerçi başkalarının avını kapmaktan pek hoşlanmam.”"
+
+#: セイバールート十一日目-02.ks:122
+msgctxt "page15.2"
+msgid "She doesn’t sound guilty at all."
+msgstr "Ses tonunda zerre kadar suçluluk yok."
+
+#: セイバールート十一日目-02.ks:123
+msgctxt "page15.3"
+msgid "For Illya, it must have been nothing at all."
+msgstr "Illya için bunun hiçbir önemi olmamış olmalı."
+
+#: セイバールート十一日目-02.ks:127
+msgctxt "page16.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十一日目-02.ks:129
+msgctxt "page16.1"
+msgid "…That makes me realize."
+msgstr "…Bu, gerçeği fark etmemi sağlıyor."
+
+#: セイバールート十一日目-02.ks:130
+msgctxt "page16.2"
+msgid "No, I should have known the last time I met her."
+msgstr "Hayır, bunu onunla son karşılaştığımda anlamış olmalıydım."
+
+#: セイバールート十一日目-02.ks:131
+msgctxt "page16.3"
+msgid "This girl has no sense of good and evil."
+msgstr "Bu kızda iyi ve kötü kavramı yok."
+
+#: セイバールート十一日目-02.ks:132
+msgctxt "page16.4"
+msgid "If the girl laughing innocently is Illya, the girl laughing mercilessly is also Illya."
+msgstr "Masumca gülen kız Illya’ysa, acımasızca gülen kız da Illya."
+
+#: セイバールート十一日目-02.ks:133
+msgctxt "page16.5"
+msgid "…It’s not like a devil and an angel are in her at the same time."
+msgstr "…İçinde aynı anda bir şeytan ve bir melek yaşıyor değil."
+
+#: セイバールート十一日目-02.ks:134
+msgctxt "page16.6"
+msgid "It’s just that Illya is a devil called an angel[line2]"
+msgstr "Sadece Illya, melek denilen bir şeytan[line2]"
+
+#. ses: sav1102_iri_0110  (Illya)
+#: セイバールート十一日目-02.ks:142
+msgctxt "page17.0"
+msgid "“Then, I’m off."
+msgstr "“O zaman ben gidiyorum."
+
+#. ses: sav1102_iri_0120  (Illya)
+#: セイバールート十一日目-02.ks:144
+msgctxt "page17.1"
+msgid "It’ll be your turn when I come back, so try your best to escape.”"
+msgstr "Döndüğümde sıra sana gelecek, o yüzden kaçmak için elinden geleni yap.”"
+
+#. ses: sav1102_iri_0130  (Illya)
+#: セイバールート十一日目-02.ks:149
+msgctxt "page18.0"
+msgid "“But a bird is a bird because it can’t escape from the cage."
+msgstr "“Ama bir kuş, kafesinden kaçamadığı için kuştur."
+
+#. ses: sav1102_iri_0140  (Illya)
+#: セイバールート十一日目-02.ks:151
+msgctxt "page18.1"
+msgid "I don’t think you’ll be able to escape from this cage.”"
+msgstr "Bu kafesten kaçabileceğini sanmıyorum.”"
+
+#: セイバールート十一日目-02.ks:163
+msgctxt "page19.0"
+msgid "…Illya leaves the room."
+msgstr "…Illya odadan çıkıyor."
+
+#: セイバールート十一日目-02.ks:164
+msgctxt "page19.1"
+msgid "What she says is true."
+msgstr "Söyledikleri doğru."
+
+#: セイバールート十一日目-02.ks:165
+msgctxt "page19.2"
+msgid "As she doesn’t understand threats or haggling, everything she says is true."
+msgstr "Tehdit ya da pazarlık nedir bilmediği için söylediği her şey doğru."
+
+#: セイバールート十一日目-02.ks:166
+msgctxt "page19.3"
+msgid "So I can’t stay here forever."
+msgstr "Bu yüzden burada sonsuza dek kalamam."
+
+#: セイバールート十一日目-02.ks:167
+msgctxt "page19.4"
+msgid "I have to escape and meet up with Saber before Illya attacks her."
+msgstr "Illya ona saldırmadan önce kaçıp Saber’la buluşmak zorundayım."
+
+#. ses: sav1102_shi_0070  (Shirou)
+#: セイバールート十一日目-02.ks:174
+msgctxt "page20.0"
+msgid "“Kuh[line2]damn…!”"
+msgstr "“Kıh[line2]lanet olsun…!”"
+
+#: セイバールート十一日目-02.ks:175
+msgctxt "page20.1"
+msgid "I shake my body and try to loosen the ropes."
+msgstr "Bedenimi sarsarak ipleri gevşetmeye çalışıyorum."
+
+#: セイバールート十一日目-02.ks:176
+msgctxt "page20.2"
+msgid "She really must think I can’t escape as there’s no one in the room."
+msgstr "Odada kimse olmadığına göre kaçamayacağımdan gerçekten emin olmalı."
+
+#: セイバールート十一日目-02.ks:177
+msgctxt "page20.3"
+msgid "I can get out of these ropes by myself if there’s no one keeping watch, but[line2]"
+msgstr "Nöbet tutan kimse yoksa bu iplerden kendi başıma kurtulabilirim ama[line2]"
+
+#. ses: sav1102_shi_0080  (Shirou)
+#: セイバールート十一日目-02.ks:186
+msgctxt "page21.0"
+msgid "“[line2]Damn, my body… is still[line2]”"
+msgstr "“[line2]Lanet olsun, bedenim… hâlâ[line2]”"
+
+#: セイバールート十一日目-02.ks:187
+msgctxt "page21.1"
+msgid "Not working well enough."
+msgstr "Yeterince iyi çalışmıyor."
+
+#: セイバールート十一日目-02.ks:188
+msgctxt "page21.2"
+msgid "Even though I can move, my limbs are heavy as steel and just moving them will run me out of breath."
+msgstr "Hareket edebilsem de uzuvlarım çelik gibi ağır ve sadece onları oynatmak bile nefesimi kesiyor."
+
+#. ses: sav1102_shi_0090  (Shirou)
+#: セイバールート十一日目-02.ks:192
+msgctxt "page22.0"
+msgid "“… Illya… she must have anticipated this. That’s why she said I won’t be able to get away…”"
+msgstr "“…Illya… bunu önceden hesaplamış olmalı. Kaçamayacağımı bu yüzden söyledi…”"
+
+#: セイバールート十一日目-02.ks:193
+msgctxt "page22.1"
+msgid "…Certainly, I can’t move."
+msgstr "…Gerçekten de hareket edemiyorum."
+
+#: セイバールート十一日目-02.ks:194
+msgctxt "page22.2"
+msgid "Even if I can get the rope off, I won’t be able to escape if my body won’t move to my satisfaction."
+msgstr "İpi çözebilsem bile bedenim istediğim gibi hareket etmezse kaçamam."
+
+#. ses: sav1102_shi_0100  (Shirou)
+#: セイバールート十一日目-02.ks:198
+msgctxt "page23.0"
+msgid "“…It’s not because I’m tired… Oh yeah, I can’t move because I saw Illya’s eyes…”"
+msgstr "“…Yorgun olduğumdan değil… Doğru ya, Illya’nın gözlerine baktığım için hareket edemiyorum…”"
+
+#: セイバールート十一日目-02.ks:201
+msgctxt "page24.0"
+msgid "It must be what they call the Mystic Eyes."
+msgstr "Mistik Gözler dedikleri şey bu olmalı."
+
+#: セイバールート十一日目-02.ks:202
+msgctxt "page24.1"
+msgid "They say a superior magus is able to intervene magically with a target just by looking into their eyes."
+msgstr "Üstün bir büyücünün, sadece gözlerinin içine bakarak hedefine büyüyle müdahale edebildiğini söylerler."
+
+#: セイバールート十一日目-02.ks:203
+msgctxt "page24.2"
+msgid "A common form of Mystic Eyes is “binding”, so this must be something like that."
+msgstr "Mistik Gözlerin yaygın bir türü “bağlama”dır, yani bu da öyle bir şey olmalı."
+
+#: セイバールート十一日目-02.ks:206
+msgctxt "page25.0"
+msgid "As eyes perceive visual information, their disadvantage is that they are weak against suggestion."
+msgstr "Gözler görsel bilgiyi algıladığı için dezavantajları telkine karşı zayıf olmalarıdır."
+
+#: セイバールート十一日目-02.ks:207
+msgctxt "page25.1"
+msgid "Therefore, a magus usually casts some protection over their eyes to shut out others’ magical energy."
+msgstr "Bu nedenle bir büyücü, başkalarının büyü enerjisini dışarıda tutmak için genellikle gözlerine bir tür koruma uygular."
+
+#. ses: sav1102_shi_0110  (Shirou)
+#: セイバールート十一日目-02.ks:211
+msgctxt "page26.0"
+msgid "“…Who knows what Tohsaka would say if she found out I was bound by suggestion without even casting a spell…”"
+msgstr "“…Tek bir büyü bile yapmadan telkinle bağlandığımı öğrense Tohsaka kim bilir ne derdi…”"
+
+#: セイバールート十一日目-02.ks:214
+msgctxt "page27.0"
+msgid "…Well, they’re just Mystic Eyes that are acquired with the use of magic."
+msgstr "…Gerçi bunlar yalnızca büyü kullanılarak edinilen Mistik Gözler."
+
+#: セイバールート十一日目-02.ks:215
+msgctxt "page27.1"
+msgid "But I hear that monsters born with such eyes don’t even need to look at the eyes of their target."
+msgstr "Ama böyle gözlerle doğan canavarların, hedeflerinin gözlerine bakmalarına bile gerek olmadığını duymuştum."
+
+#: セイバールート十一日目-02.ks:216
+msgctxt "page27.2"
+msgid "These people exhibit their ability just by “looking”, but I hear such powers are rare."
+msgstr "Bu insanlar yeteneklerini sadece “bakarak” sergilerler ama böyle güçlerin nadir olduğu söylenir."
+
+#: セイバールート十一日目-02.ks:219
+msgctxt "page28.0"
+msgid "So."
+msgstr "İşte."
+
+#: セイバールート十一日目-02.ks:220
+msgctxt "page28.1"
+msgid "Fortunately, it doesn’t seem like Illya’s Mystic Eyes are the special kind. This is just an intervention, sending her magical energy into my body."
+msgstr "Neyse ki Illya’nın Mistik Gözleri o özel türden değil gibi görünüyor. Bu sadece bedenime kendi büyü enerjisini göndererek yaptığı bir müdahale."
+
+#: セイバールート十一日目-02.ks:222
+msgctxt "page28.2"
+msgid "Then there is a way to dispel myself."
+msgstr "O hâlde kendimi bundan kurtarmanın bir yolu var."
+
+#: セイバールート十一日目-02.ks:223
+msgctxt "page28.3"
+msgid "I can’t move my body because Illya’s magical energy is invading my nerves."
+msgstr "Bedenimi hareket ettiremememin sebebi, Illya’nın büyü enerjisinin sinirlerimi istila etmiş olması."
+
+#: セイバールート十一日目-02.ks:224
+msgctxt "page28.4"
+msgid "So, if I remove that magical energy, I will be able to move again."
+msgstr "Yani o büyü enerjisini temizlersem yeniden hareket edebilirim."
+
+#. ses: sav1102_shi_0120  (Shirou)
+#: セイバールート十一日目-02.ks:229
+msgctxt "page29.0"
+msgid "“[line2]It’s simple. If mud has collected, all I have to do is wash it out with water.”"
+msgstr "“[line2]Çok basit. Çamur birikmişse tek yapmam gereken onu suyla yıkayıp atmak.”"
+
+#: セイバールート十一日目-02.ks:233
+msgctxt "page30.0"
+msgid "Closing my eyes, I concentrate on the inside of my body."
+msgstr "Gözlerimi kapatıp bedenimin içine odaklanıyorum."
+
+#: セイバールート十一日目-02.ks:234
+msgctxt "page30.1"
+msgid "…I don’t have the skills to detect or remove someone’s magical energy from within me."
+msgstr "…İçimdeki başka birinin büyü enerjisini tespit edecek ya da çıkaracak beceriye sahip değilim."
+
+#: セイバールート十一日目-02.ks:235
+msgctxt "page30.2"
+msgid "But such skills are unnecessary if the magical energy is not rooted in my body."
+msgstr "Ama büyü enerjisi bedenime kök salmamışsa böyle becerilere gerek yok."
+
+#: セイバールート十一日目-02.ks:236
+msgctxt "page30.3"
+msgid "If Illya’s magical energy is stagnant in my body, all I have to do is channel strong magical energy through me and push it out."
+msgstr "Illya’nın büyü enerjisi bedenimde durağan hâldeyse, tek yapmam gereken içimden güçlü bir büyü enerjisi geçirip onu dışarı itmek."
+
+#. ses: sav1102_shi_0130  (Shirou)
+#: セイバールート十一日目-02.ks:240
+msgctxt "page31.0"
+msgid "“…Sorry. It’s a violent method, but it’s all I can do.”"
+msgstr "“…Üzgünüm. Sert bir yöntem ama elimden gelen tek şey bu.”"
+
+#: セイバールート十一日目-02.ks:241
+msgctxt "page31.1"
+msgid "I apologize to my body as some consolation."
+msgstr "Bir nebze teselli olsun diye bedenimden özür diliyorum."
+
+#: セイバールート十一日目-02.ks:244
+msgctxt "page32.0"
+msgid "All I have to do now is my daily routine."
+msgstr "Şimdi tek yapmam gereken günlük rutinim."
+
+#: セイバールート十一日目-02.ks:246
+msgctxt "page32.1"
+msgid "The ritual where I drive in a nerve into my back."
+msgstr "Sırtıma bir sinir çaktığım o ritüel."
+
+#: セイバールート十一日目-02.ks:247
+msgctxt "page32.2"
+msgid "…No, it’s not that anymore."
+msgstr "…Hayır, artık o değil."
+
+#: セイバールート十一日目-02.ks:248
+msgctxt "page32.3"
+msgid "There’s no need to make a new one now."
+msgstr "Şimdi yeni bir tane yapmama gerek yok."
+
+#: セイバールート十一日目-02.ks:249
+msgctxt "page32.4"
+msgid "I can just push a switch inside of me."
+msgstr "İçimdeki bir düğmeye basmam yeterli."
+
+#: セイバールート十一日目-02.ks:250
+msgctxt "page32.5"
+msgid "I don’t have to make a Magic Circuit inside me as I just have to switch my nerves into a Magic Circuit."
+msgstr "İçimde yeni bir Büyü Devresi oluşturmama gerek yok, sadece sinirlerimi bir Büyü Devresine dönüştürmeliyim."
+
+#. ses: sav1102_shi_0140  (Shirou)
+#: セイバールート十一日目-02.ks:254
+msgctxt "page33.0"
+msgid "“Trace, on.”"
+msgstr "“İz sür.”"
+
+#: セイバールート十一日目-02.ks:256
+msgctxt "page33.1"
+msgid "I cast a spell to suggest myself."
+msgstr "Kendime telkinde bulunmak için büyü sözünü okuyorum."
+
+#: セイバールート十一日目-02.ks:257
+msgctxt "page33.2"
+msgid "Spells do not do anything to the world."
+msgstr "Büyü sözleri dünyaya hiçbir şey yapmaz."
+
+#: セイバールート十一日目-02.ks:258
+msgctxt "page33.3"
+msgid "It is only something that one casts on oneself as one intervening with the world."
+msgstr "Yalnızca dünyaya müdahale edecek kişinin kendi üzerinde uyguladığı bir şeydir."
+
+#: セイバールート十一日目-02.ks:259
+msgctxt "page33.4"
+msgid "Words are the best way to make your body transform."
+msgstr "Sözcükler, bedenini dönüştürmenin en iyi yoludur."
+
+#: セイバールート十一日目-02.ks:260
+msgctxt "page33.5"
+msgid "An order that only works on the self to create a divine mystery, a very simple magic called spell."
+msgstr "İlahi bir gizem yaratmak için yalnızca kişinin kendi üzerinde işleyen bir emir; büyü sözü denilen son derece basit bir büyücülük."
+
+#. ses: sav1102_shi_0150  (Shirou)
+#: セイバールート十一日目-02.ks:270
+msgctxt "page34.0"
+msgid "“[line2]Basic structure, analyzed.”"
+msgstr "“[line2]Temel yapı, analiz edildi.”"
+
+#: セイバールート十一日目-02.ks:272
+msgctxt "page34.1"
+msgid "My circulation speeds up."
+msgstr "Kan dolaşımım hızlanıyor."
+
+#: セイバールート十一日目-02.ks:273
+msgctxt "page34.2"
+msgid "My blood gains power."
+msgstr "Kanım güç kazanıyor."
+
+#: セイバールート十一日目-02.ks:274
+msgctxt "page34.3"
+msgid "My body turns into a device for pumping magical energy."
+msgstr "Bedenim, büyü enerjisi pompalayan bir cihaza dönüşüyor."
+
+#: セイバールート十一日目-02.ks:275
+msgctxt "page34.4"
+msgid "…It must be assistance from that jewel Tohsaka made me swallow."
+msgstr "…Tohsaka’nın bana yutturduğu o mücevherin yardımı olmalı."
+
+#: セイバールート十一日目-02.ks:276
+msgctxt "page34.5"
+msgid "The creation of magical energy that usually takes me an hour now only takes an instant."
+msgstr "Normalde bir saatimi alan büyü enerjisi üretimi, şimdi tek bir an sürüyor."
+
+#. ses: sav1102_shi_0160  (Shirou)
+#: セイバールート十一日目-02.ks:280
+msgctxt "page35.0"
+msgid "“[line2]Composition, analyzed.”"
+msgstr "“[line2]Bileşim, analiz edildi.”"
+
+#: セイバールート十一日目-02.ks:282
+msgctxt "page35.1"
+msgid "…I don’t even need to push the switch."
+msgstr "…Düğmeye basmama bile gerek yok."
+
+#: セイバールート十一日目-02.ks:283
+msgctxt "page35.2"
+msgid "I can just let the magical energy circulate and let my hands go."
+msgstr "Sadece büyü enerjisinin dolaşmasına izin verip ellerimi bırakabilirim."
+
+#: セイバールート十一日目-02.ks:284
+msgctxt "page35.3"
+msgid "…Well."
+msgstr "…Neyse."
+
+#: セイバールート十一日目-02.ks:285
+msgctxt "page35.4"
+msgid "I say push the switch, but I still haven’t figured out where this switch thing is."
+msgstr "Düğmeye basmak diyorum ama bu düğme denen şeyin nerede olduğunu hâlâ çözemedim."
+
+#: セイバールート十一日目-02.ks:297
+msgctxt "page36.0"
+msgid "[line2]The heat goes wild."
+msgstr "[line2]Sıcaklık kontrolden çıkıyor."
+
+#: セイバールート十一日目-02.ks:298
+msgctxt "page36.1"
+msgid "Calmly controlling my speeding heartbeat, I let my hands go from the spinning cord."
+msgstr "Hızlanan kalp atışlarımı sakince kontrol altında tutarak, dönen ipten ellerimi bırakıyorum."
+
+#. ses: sav1102_shi_0170  (Shirou)
+#: セイバールート十一日目-02.ks:306
+msgctxt "page37.0"
+msgid "“Guh…!”"
+msgstr "“Guh…!”"
+
+#: セイバールート十一日目-02.ks:310
+msgctxt "page37.1"
+msgid "Blood spills out my mouth."
+msgstr "Ağzımdan kan fışkırıyor."
+
+#: セイバールート十一日目-02.ks:311
+msgctxt "page37.2"
+msgid "Some vein must have been cut or something must have ripped inside me."
+msgstr "İçimde bir damar patlamış ya da bir şey yırtılmış olmalı."
+
+#: セイバールート十一日目-02.ks:312
+msgctxt "page37.3"
+msgid "I channeled enough magical energy to wash out the mud inside of me, so it’s fortunate if I only ended up coughing up blood. And to add, I don’t feel any pain."
+msgstr "İçimdeki çamuru yıkayıp atacak kadar büyü enerjisi akıttım, yani sadece kan kusmakla kurtulduysam şanslıyım. Üstelik hiç acı da hissetmiyorum."
+
+#. ses: sav1102_shi_0180  (Shirou)
+#: セイバールート十一日目-02.ks:316
+msgctxt "page38.0"
+msgid "“…Maybe I don’t feel pain because of that self-healing thing…”"
+msgstr "“…Belki de şu kendi kendini iyileştirme şeyi yüzünden acı hissetmiyorumdur…”"
+
+#: セイバールート十一日目-02.ks:318
+msgctxt "page38.1"
+msgid "It’s an abnormality I don’t understand, but I’m just happy to have it at times like this."
+msgstr "Anlam veremediğim bir anormallik ama böyle zamanlarda buna sahip olduğum için sadece mutluyum."
+
+#: セイバールート十一日目-02.ks:319
+msgctxt "page38.2"
+msgid "It’s my greatest and only strength for any wounds to heal if they’re not fatal."
+msgstr "Ölümcül olmadığı sürece her yaranın iyileşmesi benim en büyük ve tek gücüm."
+
+#: セイバールート十一日目-02.ks:323
+msgctxt "page39.0"
+msgid "…What I should be careful of is relying on it."
+msgstr "…Dikkat etmem gereken şey buna bel bağlamamak."
+
+#: セイバールート十一日目-02.ks:324
+msgctxt "page39.1"
+msgid "Because the cause is unknown. If I get myself injured relying on the healing, the healing might go away the next time."
+msgstr "Çünkü sebebi bilinmiyor. İyileşmeye güvenip kendimi yaralarsam, bir dahaki sefere o iyileşme ortadan kaybolabilir."
+
+#: セイバールート十一日目-02.ks:326
+msgctxt "page39.2"
+msgid "So, I shouldn’t rely on such a vague miracle."
+msgstr "Bu yüzden böylesine belirsiz bir mucizeye güvenmemeliyim."
+
+#. ses: sav1102_shi_0190  (Shirou)
+#: セイバールート十一日目-02.ks:330
+msgctxt "page40.0"
+msgid "“[line2]All right, the rope next.”"
+msgstr "“[line2]Pekâlâ, sırada ip var.”"
+
+#: セイバールート十一日目-02.ks:334
+msgctxt "page40.1"
+msgid "I loosen the rope."
+msgstr "İpi gevşetiyorum."
+
+#: セイバールート十一日目-02.ks:335
+msgctxt "page40.2"
+msgid "My wrists are bruised, but my hands weren’t tied tightly."
+msgstr "Bileklerim morarmış ama ellerim çok sıkı bağlanmamış."
+
+#: セイバールート十一日目-02.ks:336
+msgctxt "page40.3"
+msgid "…I don’t think it was Illya that tied me up, but it wasn’t tied too tightly."
+msgstr "…Beni bağlayanın Illya olduğunu sanmıyorum ama fazla sıkı bağlanmamıştı."
+
+#: セイバールート十一日目-02.ks:337
+msgctxt "page40.4"
+msgid "First of all, Illya wouldn’t be able to carry me here."
+msgstr "Her şeyden önce Illya beni buraya kadar taşıyamazdı."
+
+#: セイバールート十一日目-02.ks:338
+msgctxt "page40.5"
+msgid "Is there someone other than Illya who isn’t too strong?"
+msgstr "Illya dışında, pek de güçlü olmayan başka biri mi var?"
+
+#. ses: sav1102_shi_0200  (Shirou)
+#: セイバールート十一日目-02.ks:342
+msgctxt "page41.0"
+msgid "“…Definitely not Berserker. If he tied me up, my wrists would have been [if exp=sf.gmature]twisted off[else]smashed to pieces[endif] right then.”"
+msgstr "“…Kesinlikle Berserker değil. Beni o bağlasaydı, bileklerim daha o anda [if exp=sf.gmature]bükülüp kopmuş[else]paramparça olmuş[endif] olurdu.”"
+
+#: セイバールート十一日目-02.ks:344
+msgctxt "page41.1"
+msgid "I get up from the chair with a stupid remark."
+msgstr "Aptalca bir laf ederek sandalyeden kalkıyorum."
+
+#. ses: sav1102_shi_0210  (Shirou)
+#: セイバールート十一日目-02.ks:350
+msgctxt "page41.2"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十一日目-02.ks:351
+msgctxt "page41.3"
+msgid "…It’s good that I can move freely now, but it seems the movement was too violent."
+msgstr "…Artık özgürce hareket edebilmem iyi ama görünüşe göre hareket biraz fazla sert oldu."
+
+#: セイバールート十一日目-02.ks:354
+msgctxt "page41.4"
+msgid "I don’t have any wounds, but magical energy is still raging inside of me."
+msgstr "Hiç yaram yok ama büyü enerjisi hâlâ içimde azgınlaşıyor."
+
+#: セイバールート十一日目-02.ks:355
+msgctxt "page41.5"
+msgid "Just moving causes my body to be pummeled from the inside."
+msgstr "Sadece hareket etmek bile bedenimin içeriden yumruklanmasına yol açıyor."
+
+#: セイバールート十一日目-02.ks:356
+msgctxt "page41.6"
+msgid "…It must be the pain."
+msgstr "…Ağrıdan olmalı."
+
+#: セイバールート十一日目-02.ks:357
+msgctxt "page41.7"
+msgid "Dizziness and nausea assail me, and my limbs are senseless."
+msgstr "Baş dönmesi ve mide bulantısı bana saldırıyor, uzuvlarım hissiz."
+
+#: セイバールート十一日目-02.ks:359
+msgctxt "page41.8"
+msgid "I won’t be able to get back home before Illya like this[line2]"
+msgstr "Bu hâlde Illya’dan önce eve yetişemem[line2]"
+
+#. ses: sav1102_shi_0220  (Shirou)
+#: セイバールート十一日目-02.ks:363
+msgctxt "page42.0"
+msgid "“[line2]I’m being too faint-hearted. This is no time to think like that.”"
+msgstr "“[line2]Fazla yüreksiz davranıyorum. Böyle düşünecek zaman değil.”"
+
+#: セイバールート十一日目-02.ks:366
+msgctxt "page42.1"
+msgid "I slap my cheeks and start walking."
+msgstr "Yanaklarıma tokat atıp yürümeye başlıyorum."
+
+#: セイバールート十一日目-02.ks:369
+msgctxt "page43.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十一日目-02.ks:370
+msgctxt "page43.1"
+msgid "As I start to lean on the wall and head to the door…"
+msgstr "Duvara yaslanıp kapıya doğru ilerlemeye başladığım sırada…"
+
+#: セイバールート十一日目-02.ks:371
+msgctxt "page43.2"
+msgid "I hear a sound on the other side of the wall."
+msgstr "Duvarın öbür tarafından bir ses duyuyorum."
+
+#: セイバールート十一日目-02.ks:372
+msgctxt "page43.3"
+msgid "…Footsteps."
+msgstr "…Ayak sesleri."
+
+#: セイバールート十一日目-02.ks:373
+msgctxt "page43.4"
+msgid "A few of them too. These people, approaching while talking, stop in front of the door."
+msgstr "Hem de birkaç tane. Konuşarak yaklaşan bu kişiler kapının önünde duruyor."
+
+#. ses: sav1102_shi_0230  (Shirou)
+#: セイバールート十一日目-02.ks:377
+msgctxt "page44.0"
+msgid "“…A patrol…!? Damn, why do they have to come now…!?”"
+msgstr "“…Devriye mi…!? Kahretsin, neden tam şimdi gelmek zorundalar…!?”"
+
+#: セイバールート十一日目-02.ks:378
+msgctxt "page44.1"
+msgid "There’s no time to hide."
+msgstr "Saklanacak vakit yok."
+
+#: セイバールート十一日目-02.ks:379
+msgctxt "page44.2"
+msgid "I should[line2]"
+msgstr "Yapmam gereken[line2]"
+

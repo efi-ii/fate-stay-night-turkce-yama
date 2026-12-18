@@ -1,0 +1,747 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-14.ks:9
+msgctxt "page0.0"
+msgid "[line4]I should go check on her."
+msgstr "[line4]Gidip ona bakmalıyım."
+
+#: 桜ルート五日目-14.ks:11
+msgctxt "page0.1"
+msgid "If Saber’s right, this isn’t the time to be hung up on embarrassment."
+msgstr "Saber haklıysa, şimdi utanca takılıp kalmanın sırası değil."
+
+#. ses: sak0514_shi_0000  (Shirou)
+#: 桜ルート五日目-14.ks:19
+msgctxt "page1.0"
+msgid "“Sakura.”"
+msgstr "“Sakura.”"
+
+#: 桜ルート五日目-14.ks:20
+msgctxt "page1.1"
+msgid "I call out to her from the hallway."
+msgstr "Koridordan ona sesleniyorum."
+
+#: 桜ルート五日目-14.ks:21
+msgctxt "page1.2"
+msgid "There’s no reply from inside the dressing room."
+msgstr "Soyunma odasından cevap gelmiyor."
+
+#: 桜ルート五日目-14.ks:22
+msgctxt "page1.3"
+msgid "No, I don’t even feel a presence in there."
+msgstr "Hayır, içeride bir varlık bile hissetmiyorum."
+
+#. ses: sak0514_shi_0010  (Shirou)
+#: 桜ルート五日目-14.ks:27
+msgctxt "page2.0"
+msgid "“Sakura…? Hey, are you in there, Sakura?”"
+msgstr "“Sakura…? Hey, orada mısın, Sakura?”"
+
+#: 桜ルート五日目-14.ks:28
+msgctxt "page2.1"
+msgid "I knock on the door."
+msgstr "Kapıya vuruyorum."
+
+#: 桜ルート五日目-14.ks:29
+msgctxt "page2.2"
+msgid "…I gradually start to knock harder, and I’m banging on the door before I notice."
+msgstr "…Yavaş yavaş daha sert vurmaya başlıyorum ve fark etmeden kapıyı yumrukluyorum."
+
+#. ses: sak0514_shi_0020  (Shirou)
+#: 桜ルート五日目-14.ks:34
+msgctxt "page3.0"
+msgid "“Sakura…! Hey, say something…!”"
+msgstr "“Sakura…! Hey, bir şey söyle…!”"
+
+#: 桜ルート五日目-14.ks:35
+msgctxt "page3.1"
+msgid "My anxiety turns to cold certainty."
+msgstr "Endişem soğuk bir kesinliğe dönüşüyor."
+
+#: 桜ルート五日目-14.ks:36
+msgctxt "page3.2"
+msgid "…Something’s wrong."
+msgstr "…Bir terslik var."
+
+#: 桜ルート五日目-14.ks:37
+msgctxt "page3.3"
+msgid "I can’t go inside, so I’ll have to get Saber or Fuji-nee[line4]"
+msgstr "İçeri giremem, bu yüzden Saber'ı ya da Fuji-nee'yi çağırmalıyım[line4]"
+
+#. ses: sak0514_sak_0000  (Sakura)
+#: 桜ルート五日目-14.ks:41
+msgctxt "page4.0"
+msgid "“Huh? S-Senpai? Why are you so flustered?”"
+msgstr "“Hı? S-Senpai? Neden bu kadar telaşlısın?”"
+
+#. ses: sak0514_shi_0030  (Shirou)
+#: 桜ルート五日目-14.ks:43
+msgctxt "page4.1"
+msgid "“S-Sakura…!? …Oh, it’s nothing. I was wondering if something was wrong, since you were in there for a while.”"
+msgstr "“S-Sakura…!? …Ah, bir şey yok. Bir süredir içerideydin, bir sorun var mı diye merak ettim.”"
+
+#. ses: sak0514_sak_0010  (Sakura)
+#: 桜ルート五日目-14.ks:47
+msgctxt "page5.0"
+msgid "“A while…? Was I in here that long?”"
+msgstr "“Bir süredir mi…? O kadar uzun mu kaldım?”"
+
+#: 桜ルート五日目-14.ks:48
+msgctxt "page5.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート五日目-14.ks:49
+msgctxt "page5.2"
+msgid "Sakura sounds absent-minded."
+msgstr "Sakura dalgın konuşuyor."
+
+#: 桜ルート五日目-14.ks:50
+msgctxt "page5.3"
+msgid "She sounds lost in thought, as if she’d just woken up."
+msgstr "Yeni uyanmış gibi düşüncelere dalmış bir sesle konuşuyor."
+
+#. ses: sak0514_shi_0040  (Shirou)
+#: 桜ルート五日目-14.ks:54
+msgctxt "page6.0"
+msgid "“…Sakura. Don’t tell me you were…”"
+msgstr "“…Sakura. Sakın uyuyakaldığını söyleme…”"
+
+#. ses: sak0514_sak_0020  (Sakura)
+#: 桜ルート五日目-14.ks:56
+msgctxt "page6.1"
+msgid "“……Yes. It was so relaxing that I fell asleep a bit…”"
+msgstr "“……Evet. O kadar rahatlatıcıydı ki biraz uyuyakalmışım…”"
+
+#. ses: sak0514_shi_0050  (Shirou)
+#: 桜ルート五日目-14.ks:58
+msgctxt "page6.2"
+msgid "“Y[line4]You idiot. Don’t scare me like that.”"
+msgstr "“S[line4]Seni aptal. Beni böyle korkutma.”"
+
+#: 桜ルート五日目-14.ks:59
+msgctxt "page6.3"
+msgid "I crumple down to the floor."
+msgstr "Yere yığılıyorum."
+
+#. ses: sak0514_sak_0030  (Sakura)
+#: 桜ルート五日目-14.ks:63
+msgctxt "page7.0"
+msgid "“…I’m sorry. I’ll get out right away.”"
+msgstr "“…Özür dilerim. Hemen çıkıyorum.”"
+
+#. ses: sak0514_shi_0060  (Shirou)
+#: 桜ルート五日目-14.ks:65
+msgctxt "page7.1"
+msgid "“Please do. …Man, you’ll catch a cold if you sleep in the bathtub.”"
+msgstr "“Lütfen çık. …Of, küvette uyursan üşütürsün.”"
+
+#: 桜ルート五日目-14.ks:68
+msgctxt "page8.0"
+msgid "I lean against the wall."
+msgstr "Duvara yaslanıyorum."
+
+#: 桜ルート五日目-14.ks:69
+msgctxt "page8.1"
+msgid "…It turned out to be nothing, but I’m glad Sakura’s okay."
+msgstr "…Hiçbir şey çıkmadı ama Sakura'nın iyi olmasına sevindim."
+
+#: 桜ルート五日目-14.ks:70
+msgctxt "page8.2"
+msgid "She should be better once she gets a good night’s sleep."
+msgstr "İyi bir gece uykusu çektiğinde daha iyi olmalı."
+
+#. ses: sak0514_shi_0070  (Shirou)
+#: 桜ルート五日目-14.ks:78
+msgctxt "page9.0"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 桜ルート五日目-14.ks:80
+msgctxt "page9.1"
+msgid "I hear the sound of something heavy falling."
+msgstr "Ağır bir şeyin düşme sesini duyuyorum."
+
+#: 桜ルート五日目-14.ks:81
+msgctxt "page9.2"
+msgid "It came from the other side of the door."
+msgstr "Kapının diğer tarafından geldi."
+
+#. ses: sak0514_shi_0080  (Shirou)
+#: 桜ルート五日目-14.ks:85
+msgctxt "page10.0"
+msgid "“[line4]Sakura!?”"
+msgstr "“[line4]Sakura!?”"
+
+#: 桜ルート五日目-14.ks:86
+msgctxt "page10.1"
+msgid "There’s no reply."
+msgstr "Cevap yok."
+
+#: 桜ルート五日目-14.ks:87
+msgctxt "page10.2"
+msgid "I feel no presence on the other side of the door."
+msgstr "Kapının diğer tarafında bir varlık hissetmiyorum."
+
+#. ses: sak0514_shi_0090  (Shirou)
+#: 桜ルート五日目-14.ks:91
+msgctxt "page11.0"
+msgid "“…! I’m coming in, Sakura!”"
+msgstr "“…! Giriyorum, Sakura!”"
+
+#: 桜ルート五日目-14.ks:93
+msgctxt "page11.1"
+msgid "I rush into the dressing room."
+msgstr "Soyunma odasına dalıyorum."
+
+#: 桜ルート五日目-14.ks:95
+msgctxt "page11.2"
+msgid "There, I see Sakura on the floor."
+msgstr "Orada Sakura'yı yerde görüyorum."
+
+#. ses: sak0514_shi_0100  (Shirou)
+#: 桜ルート五日目-14.ks:105
+msgctxt "page12.0"
+msgid "“Sakura, Sakura…!”"
+msgstr "“Sakura, Sakura…!”"
+
+#: 桜ルート五日目-14.ks:108
+msgctxt "page12.1"
+msgid "I hold Sakura up in my arms."
+msgstr "Sakura'yı kollarımda tutuyorum."
+
+#: 桜ルート五日目-14.ks:109
+msgctxt "page12.2"
+msgid "Her body is soft and surprisingly hot."
+msgstr "Bedeni yumuşak ve şaşırtıcı derecede sıcak."
+
+#. ses: sak0514_sak_0040  (Sakura)
+#: 桜ルート五日目-14.ks:114
+msgctxt "page13.0"
+msgid "“Ah[line4]hm[line4]”"
+msgstr "“Ah[line4]hm[line4]”"
+
+#: 桜ルート五日目-14.ks:116
+msgctxt "page13.1"
+msgid "She doesn’t seem to be conscious, but she’s moaning in pain."
+msgstr "Bilinci yerinde değil gibi ama acıyla inliyor."
+
+#: 桜ルート五日目-14.ks:117
+msgctxt "page13.2"
+msgid "Her hand grabs her chest, as if wanting to take her shirt off."
+msgstr "Eli, sanki gömleğini çıkarmak istermiş gibi göğsünü kavrıyor."
+
+#. ses: sak0514_sak_0050  (Sakura)
+#: 桜ルート五日目-14.ks:121
+msgctxt "page14.0"
+msgid "“Haa……”"
+msgstr "“Haa……”"
+
+#: 桜ルート五日目-14.ks:123
+msgctxt "page14.1"
+msgid "She gasps."
+msgstr "Soluk soluğa kalıyor."
+
+#: 桜ルート五日目-14.ks:124
+msgctxt "page14.2"
+msgid "…This is way too much for me."
+msgstr "…Bu benim için fazla."
+
+#: 桜ルート五日目-14.ks:125
+msgctxt "page14.3"
+msgid "Her body is soft, and her hair is unraveled."
+msgstr "Bedeni yumuşak ve saçları dağılmış."
+
+#: 桜ルート五日目-14.ks:126
+msgctxt "page14.4"
+msgid "Her shirt is the only thing between my arms and her body, and this isn’t the Sakura I know."
+msgstr "Kollarımla bedeni arasındaki tek şey gömleği ve bu, tanıdığım Sakura değil."
+
+#: 桜ルート五日目-14.ks:129
+msgctxt "page15.0"
+msgid "Her shirt sticks to her body and emphasizes her large breasts, and I can’t take my eyes off of them."
+msgstr "Gömleği bedenine yapışıp iri göğüslerini belirginleştiriyor ve gözlerimi ayıramıyorum."
+
+#: 桜ルート五日目-14.ks:130
+msgctxt "page15.1"
+msgid "Her breasts move up and down along with her breaths, exposing her white neck."
+msgstr "Göğüsleri nefesleriyle birlikte inip kalkıyor ve beyaz boynunu açığa çıkarıyor."
+
+#: 桜ルート五日目-14.ks:133
+msgctxt "page16.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-14.ks:134
+msgctxt "page16.1"
+msgid "It feels like my heart will leap out of my chest."
+msgstr "Kalbim göğsümden fırlayacakmış gibi hissediyorum."
+
+#: 桜ルート五日目-14.ks:137
+msgctxt "page16.2"
+msgid "My head wouldn’t be this hot even if I drank a love potion."
+msgstr "Aşk iksiri içsem bile kafam bu kadar sıcak olmazdı."
+
+#: 桜ルート五日目-14.ks:138
+msgctxt "page16.3"
+msgid "I realize that my mouth is watering, and I swallow with great difficulty."
+msgstr "Ağzımın sulandığını fark ediyorum ve büyük güçlükle yutkunuyorum."
+
+#. ses: sak0514_sak_0060  (Sakura)
+#: 桜ルート五日目-14.ks:143
+msgctxt "page17.0"
+msgid "“Ah… Hm……”"
+msgstr "“Ah… Hm……”"
+
+#: 桜ルート五日目-14.ks:145
+msgctxt "page17.1"
+msgid "Her beautiful lips make my head go wild."
+msgstr "Güzel dudakları kafamı çıldırtıyor."
+
+#: 桜ルート五日目-14.ks:146
+msgctxt "page17.2"
+msgid "Her body is so hot and soft that it makes me [if exp=sf.gmature]imagine how good it must taste[else]realize how attractive it is[endif]."
+msgstr "Bedeni o kadar sıcak ve yumuşak ki [if exp=sf.gmature]ne kadar lezzetli olacağını hayal etmeme neden oluyor[else]ne kadar çekici olduğunu fark etmeme neden oluyor[endif]."
+
+#: 桜ルート五日目-14.ks:150
+msgctxt "page18.0"
+msgid "[line4]My head goes blank."
+msgstr "[line4]Aklım bomboş oluyor."
+
+#: 桜ルート五日目-14.ks:151
+msgctxt "page18.1"
+msgid "It’s not a girl’s body I’m holding, but a woman’s."
+msgstr "Tuttuğum bir kızın değil, bir kadının bedeni."
+
+#: 桜ルート五日目-14.ks:152
+msgctxt "page18.2"
+msgid "This isn’t the Sakura I know."
+msgstr "Bu tanıdığım Sakura değil."
+
+#: 桜ルート五日目-14.ks:154
+msgctxt "page18.3"
+msgid "Then[line3]it shouldn’t be a problem if I hold her a little[line3]"
+msgstr "O zaman[line3]onu biraz kucaklamamda sorun olmamalı[line3]"
+
+#. ses: sak0514_shi_0110  (Shirou)
+#: 桜ルート五日目-14.ks:158
+msgctxt "page19.0"
+msgid "“…! What the hell am I thinking…!?”"
+msgstr "“…! Ben ne düşünüyorum…!?”"
+
+#: 桜ルート五日目-14.ks:159
+msgctxt "page19.1"
+msgid "I shake my head."
+msgstr "Başımı sallıyorum."
+
+#: 桜ルート五日目-14.ks:160
+msgctxt "page19.2"
+msgid "This isn’t the time."
+msgstr "Şimdi sırası değil."
+
+#: 桜ルート五日目-14.ks:161
+msgctxt "page19.3"
+msgid "Even considering that Sakura just got out of the bath, her temperature isn’t normal."
+msgstr "Sakura'nın yeni banyodan çıktığını hesaba katsam bile ateşi normal değil."
+
+#: 桜ルート五日目-14.ks:162
+msgctxt "page19.4"
+msgid "Moreover[line3]simple anemia wouldn’t make her clutch at herself like that."
+msgstr "Üstelik[line3]sade kansızlık onu böyle kendine sarılmaya zorlamaz."
+
+#. ses: sak0514_shi_0120  (Shirou)
+#: 桜ルート五日目-14.ks:168
+msgctxt "page20.0"
+msgid "“Sakura! Hey, are you all right, Sakura…!?”"
+msgstr "“Sakura! Hey, iyi misin Sakura…!?”"
+
+#: 桜ルート五日目-14.ks:169
+msgctxt "page20.1"
+msgid "I call out to her."
+msgstr "Ona sesleniyorum."
+
+#. ses: sak0514_sak_0070  (Sakura)
+#: 桜ルート五日目-14.ks:173
+msgctxt "page20.2"
+msgid "“Ah[line4]fua…?”"
+msgstr "“Ah[line4]fua…?”"
+
+#: 桜ルート五日目-14.ks:174
+msgctxt "page20.3"
+msgid "…The hairs sticking to her forehead drop down."
+msgstr "…Alnına yapışan saçlar aşağı düşüyor."
+
+#: 桜ルート五日目-14.ks:175
+msgctxt "page20.4"
+msgid "Sakura slowly opens her eyes and stares at me."
+msgstr "Sakura yavaşça gözlerini açıp bana bakıyor."
+
+#. ses: sak0514_sak_0080  (Sakura)
+#: 桜ルート五日目-14.ks:183
+msgctxt "page21.0"
+msgid "“Huh? Senpai…? Why are you here…?”"
+msgstr "“Hı? Senpai…? Neden buradasın…?”"
+
+#. ses: sak0514_shi_0130  (Shirou)
+#: 桜ルート五日目-14.ks:185
+msgctxt "page21.1"
+msgid "“Hey, it’s not ‘Why am I here?’…! You should’ve told me if you’re sick!”"
+msgstr "“Hey, ‘Neden buradasın?’ denir mi şimdi…! Hasta olduğunu bana söylemeliydin!”"
+
+#. ses: sak0514_sak_0090  (Sakura)
+#: 桜ルート五日目-14.ks:187
+msgctxt "page21.2"
+msgid "“Huh…? I[line3]I’m sick?”"
+msgstr "“Hı…? Ben[line3]ben hasta mıyım?”"
+
+#. ses: sak0514_shi_0140  (Shirou)
+#: 桜ルート五日目-14.ks:191
+msgctxt "page22.0"
+msgid "“Who else would it be…!? Try feeling your forehead! It’s burning hot!”"
+msgstr "“Başka kim olacak…!? Alnına dokunup bir bak! Yanıyorsun!”"
+
+#. ses: sak0514_sak_0100  (Sakura)
+#: 桜ルート五日目-14.ks:193
+msgctxt "page22.1"
+msgid "“Huh? But I don’t feel hot at all…”"
+msgstr "“Hı? Ama hiç sıcak hissetmiyorum ki…”"
+
+#: 桜ルート五日目-14.ks:194
+msgctxt "page22.2"
+msgid "Sakura must still be half-asleep, as she is still in a daze."
+msgstr "Sakura hâlâ yarı uykuda olmalı, hâlâ sersem bir hali var."
+
+#. ses: sak0514_shi_0150  (Shirou)
+#: 桜ルート五日目-14.ks:198
+msgctxt "page23.0"
+msgid "“Just don’t move! I’m going to take you to your bed…!”"
+msgstr "“Sadece kıpırdama! Seni yatağına götüreceğim…!”"
+
+#. ses: sak0514_sak_0110  (Sakura)
+#: 桜ルート五日目-14.ks:204
+msgctxt "page23.1"
+msgid "“Kya…!? What’s going on, Senpai…!?”"
+msgstr "“Kya…!? Ne oluyor Senpai…!?”"
+
+#. ses: sak0514_shi_0160  (Shirou)
+#: 桜ルート五日目-14.ks:206
+msgctxt "page23.2"
+msgid "“I’m taking you to your room. Don’t struggle, okay? I don’t know if I can keep a hold if you do.”"
+msgstr "“Seni odana götürüyorum. Çırpınma, tamam mı? Çırpınırsan tutabilir miyim bilmiyorum.”"
+
+#: 桜ルート五日目-14.ks:208
+msgctxt "page23.3"
+msgid "I lift up Sakura in my arms and go out to the hallway."
+msgstr "Sakura’yı kollarıma alıp koridora çıkıyorum."
+
+#. ses: sak0514_sak_0120  (Sakura)
+#: 桜ルート五日目-14.ks:214
+msgctxt "page24.0"
+msgid "“…! S-S-Senpai, you’re carrying me!?”"
+msgstr "“…! S-S-Senpai, beni taşıyor musun!?”"
+
+#: 桜ルート五日目-14.ks:215
+msgctxt "page24.1"
+msgid "I must have surprised her, as she clings on to my neck."
+msgstr "Onu şaşırtmış olmalıyım, boynuma sarılıyor."
+
+#. ses: sak0514_shi_0170  (Shirou)
+#: 桜ルート五日目-14.ks:219
+msgctxt "page25.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート五日目-14.ks:220
+msgctxt "page25.1"
+msgid "I feel something soft on my chest, but I have to ignore it for now…!"
+msgstr "Göğsümde yumuşak bir şey hissediyorum ama şimdilik görmezden gelmeliyim…!"
+
+#. ses: sak0514_shi_0180  (Shirou)
+#: 桜ルート五日目-14.ks:225
+msgctxt "page26.0"
+msgid "“Man, this is harder than my daily training…!”"
+msgstr "“Of, bu günlük antrenmanımdan bile zor…!”"
+
+#: 桜ルート五日目-14.ks:228
+msgctxt "page26.1"
+msgid "It’s a matter of speed now."
+msgstr "Şimdi mesele hız."
+
+#: 桜ルート五日目-14.ks:229
+msgctxt "page26.2"
+msgid "I have to carry Sakura to her room before my reasoning disappears…!"
+msgstr "Aklım uçup gitmeden Sakura’yı odasına götürmeliyim…!"
+
+#. ses: sak0514_shi_0190  (Shirou)
+#: 桜ルート五日目-14.ks:239
+msgctxt "page27.0"
+msgid "“[line3]Let’s see. Your temperature is a bit over 37 degrees. Oh, it’s lower than I thought.”"
+msgstr "“[line3]Bakalım. Ateşin 37 dereceyi biraz geçiyor. Oh, düşündüğümden düşük.”"
+
+#: 桜ルート五日目-14.ks:240
+msgctxt "page27.1"
+msgid "I put the medical thermometer down and look at Sakura."
+msgstr "Tıbbi termometreyi bırakıp Sakura'ya bakıyorum."
+
+#. ses: sak0514_sak_0130  (Sakura)
+#: 桜ルート五日目-14.ks:244
+msgctxt "page28.0"
+msgid "“…I’m sorry… I guess I got dizzy since I was so nervous.”"
+msgstr "“…Özür dilerim… Sanırım çok gergin olduğum için başım döndü.”"
+
+#: 桜ルート五日目-14.ks:245
+msgctxt "page28.1"
+msgid "Sakura hides her face with the futon."
+msgstr "Sakura yüzünü futonla gizliyor."
+
+#. ses: sak0514_shi_0200  (Shirou)
+#: 桜ルート五日目-14.ks:249
+msgctxt "page29.0"
+msgid "“You can’t help catching a cold, right? You should be better by tomorrow if you drink some medicine and get a good night’s sleep."
+msgstr "“Üşütmeye engel olamazsın, değil mi? Biraz ilaç içip iyi bir gece uykusu çekersen yarına daha iyi olmalısın."
+
+#. ses: sak0514_shi_0210  (Shirou)
+#: 桜ルート五日目-14.ks:251
+msgctxt "page29.1"
+msgid "I’ll leave some water here on the chair, so don’t go out of the building, okay? You’ll cool your body if you go outside.”"
+msgstr "Sandalyenin üstüne biraz su bırakacağım, binanın dışına çıkma, tamam mı? Dışarı çıkarsan vücudun soğur.”"
+
+#: 桜ルート五日目-14.ks:252
+msgctxt "page29.2"
+msgid "I put another blanket over her, just in case, and turn the lights off."
+msgstr "Her ihtimale karşı üstüne bir battaniye daha örtüp ışıkları kapatıyorum."
+
+#. ses: sak0514_shi_0220  (Shirou)
+#: 桜ルート五日目-14.ks:260
+msgctxt "page30.0"
+msgid "“All right. I’ll come wake you up tomorrow morning, so you just take it easy until then.”"
+msgstr "“Tamam. Yarın sabah seni uyandırmaya gelirim, o zamana kadar sen sadece dinlen.”"
+
+#: 桜ルート五日目-14.ks:261
+msgctxt "page30.1"
+msgid "I pat her on her head, then start to walk to the door."
+msgstr "Başını okşayıp kapıya doğru yürümeye başlıyorum."
+
+#: 桜ルート五日目-14.ks:262
+msgctxt "page30.2"
+msgid "[line4]Then…"
+msgstr "[line4]Tam o sırada…"
+
+#: 桜ルート五日目-14.ks:264
+msgctxt "page30.3"
+msgid "Something pulls me back."
+msgstr "Bir şey beni geri çekiyor."
+
+#. ses: sak0514_shi_0230  (Shirou)
+#: 桜ルート五日目-14.ks:266
+msgctxt "page30.4"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート五日目-14.ks:267
+msgctxt "page30.5"
+msgid "I turn around to see that Sakura’s holding my sleeve."
+msgstr "Dönüp bakınca Sakura’nın koluma tutunduğunu görüyorum."
+
+#. ses: sak0514_shi_0240  (Shirou)
+#: 桜ルート五日目-14.ks:271
+msgctxt "page31.0"
+msgid "“Sakura…? Um, I can’t leave if you’re holding onto my shirt like that.”"
+msgstr "“Sakura…? Şey, gömleğimi böyle tutarsan gidemem.”"
+
+#. ses: sak0514_sak_0140  (Sakura)
+#: 桜ルート五日目-14.ks:273
+msgctxt "page31.1"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 桜ルート五日目-14.ks:274
+msgctxt "page31.2"
+msgid "She must have been doing it unconsciously, since she jerks her hand away when she realizes it."
+msgstr "Farkında olmadan yapmış olmalı, fark edince elini hemen çekiyor."
+
+#. ses: sak0514_sak_0150  (Sakura)
+#: 桜ルート五日目-14.ks:278
+msgctxt "page32.0"
+msgid "“I-I’m sorry, Senpai…! I-I-I wasn’t thinking…!”"
+msgstr "“Ö-özür dilerim Senpai…! D-d-düşünmeden yaptım…!”"
+
+#: 桜ルート五日目-14.ks:279
+msgctxt "page32.1"
+msgid "Sakura jumps up and tries to make an excuse."
+msgstr "Sakura sıçrayıp bir bahane bulmaya çalışıyor."
+
+#: 桜ルート五日目-14.ks:280
+msgctxt "page32.2"
+msgid "Even in the dark, I can tell that she’s blushing furiously."
+msgstr "Karanlıkta bile kıpkırmızı olduğunu anlayabiliyorum."
+
+#. ses: sak0514_shi_0250  (Shirou)
+#: 桜ルート五日目-14.ks:284
+msgctxt "page33.0"
+msgid "“Um, are you scared, Sakura?”"
+msgstr "“Şey, korkuyor musun Sakura?”"
+
+#. ses: sak0514_sak_0160  (Sakura)
+#: 桜ルート五日目-14.ks:286
+msgctxt "page33.1"
+msgid "“……I am. It’s scary to sleep alone in a place I don’t know.”"
+msgstr "“……Evet. Tanımadığım bir yerde yalnız uyumak korkutucu.”"
+
+#: 桜ルート五日目-14.ks:287
+msgctxt "page33.2"
+msgid "Her hair is hiding her face, so I can’t see her expression."
+msgstr "Saçları yüzünü gizlediği için ifadesini göremiyorum."
+
+#: 桜ルート五日目-14.ks:288
+msgctxt "page33.3"
+msgid "…But right now she seems just like the shy girl I met years ago."
+msgstr "…Ama şu an yıllar önce tanıştığım o utangaç kıza benziyor."
+
+#. ses: sak0514_shi_0260  (Shirou)
+#: 桜ルート五日目-14.ks:292
+msgctxt "page34.0"
+msgid "“[line3]I see. You must be uneasy, sleeping in an unfamiliar room with a cold.”"
+msgstr "“[line3]Anlıyorum. Hasta halde yabancı bir odada uyumak insanı huzursuz eder.”"
+
+#: 桜ルート五日目-14.ks:293
+msgctxt "page34.1"
+msgid "I sit down on the floor."
+msgstr "Yere oturuyorum."
+
+#: 桜ルート五日目-14.ks:294
+msgctxt "page34.2"
+msgid "I lay my back against her bed."
+msgstr "Sırtımı yatağına yaslıyorum."
+
+#: 桜ルート五日目-14.ks:295
+msgctxt "page34.3"
+msgid "It’s for the best, because I don’t think I can face Sakura right now."
+msgstr "Bu iyi oldu, çünkü şu an Sakura’nın yüzüne bakabileceğimi sanmıyorum."
+
+#. ses: sak0514_sak_0170  (Sakura)
+#: 桜ルート五日目-14.ks:299
+msgctxt "page35.0"
+msgid "“U-Um, Senpai…?”"
+msgstr "“Ş-Şey, Senpai…?”"
+
+#. ses: sak0514_shi_0270  (Shirou)
+#: 桜ルート五日目-14.ks:301
+msgctxt "page35.1"
+msgid "“I’ll stay here for a while. You should get used to the room in a little bit, and I’ll go if you fall asleep."
+msgstr "“Bir süre burada kalacağım. Odaya biraz alışırsın, uyursan giderim."
+
+#. ses: sak0514_shi_0280  (Shirou)
+#: 桜ルート五日目-14.ks:303
+msgctxt "page35.2"
+msgid "To be honest, I’m worried that you might push yourself. I’ll stay here for at least thirty minutes, so lay down and relax.”"
+msgstr "Açıkçası kendini zorlayabileceğinden endişeleniyorum. En az otuz dakika burada olacağım, o yüzden uzan ve rahatla.”"
+
+#: 桜ルート五日目-14.ks:304
+msgctxt "page35.3"
+msgid "I raise my hand and flutter it."
+msgstr "Elimi kaldırıp sallıyorum."
+
+#. ses: sak0514_sak_0180  (Sakura)
+#: 桜ルート五日目-14.ks:308
+msgctxt "page36.0"
+msgid "“[line3]Okay. Then please keep me company for just a bit.”"
+msgstr "“[line3]Tamam. O zaman biraz bana eşlik et lütfen.”"
+
+#: 桜ルート五日目-14.ks:312
+msgctxt "page37.0"
+msgid "I feel a slight movement of air."
+msgstr "Havada hafif bir hareket hissediyorum."
+
+#: 桜ルート五日目-14.ks:313
+msgctxt "page37.1"
+msgid "It must be Sakura pulling up her blanket."
+msgstr "Sakura battaniyesini çekiyor olmalı."
+
+#: 桜ルート五日目-14.ks:314
+msgctxt "page37.2"
+msgid "…I’m glad I can help Sakura like this."
+msgstr "…Sakura’ya böyle yardımcı olabildiğime sevindim."
+
+#: 桜ルート五日目-14.ks:315
+msgctxt "page37.3"
+msgid "This is nothing compared to what she has done for me."
+msgstr "Bu, onun benim için yaptıklarının yanında hiçbir şey."
+
+#: 桜ルート五日目-14.ks:319
+msgctxt "page38.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-14.ks:320
+msgctxt "page38.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-14.ks:321
+msgctxt "page38.2"
+msgid "The sound of the clock ticking echoes through the dark room."
+msgstr "Saatin tik takları karanlık odada yankılanıyor."
+
+#: 桜ルート五日目-14.ks:322
+msgctxt "page38.3"
+msgid "I don’t know if it’s because I have my back to her, or because I saw her sad face."
+msgstr "Ona sırtımı döndüğüm için mi, yoksa o üzgün yüzünü gördüğüm için mi bilmiyorum."
+
+#: 桜ルート五日目-14.ks:323
+msgctxt "page38.4"
+msgid "But the emotions that assailed me when I carried Sakura have disappeared, and I’m able to calmly stare at the clock."
+msgstr "Ama Sakura’yı taşırken beni ele geçiren duygular kayboldu ve saate sakince bakabiliyorum."
+
+#: 桜ルート五日目-14.ks:325
+msgctxt "page38.5"
+msgid "…And after a long period of silence…"
+msgstr "…Ve uzun bir sessizliğin ardından…"
+
+#. ses: sak0514_sak_0190  (Sakura)
+#: 桜ルート五日目-14.ks:329
+msgctxt "page39.0"
+msgid "“[line4]Are you awake, Senpai?”"
+msgstr "“[line4]Uyanık mısın Senpai?”"
+
+#: 桜ルート五日目-14.ks:331
+msgctxt "page39.1"
+msgid "A gentle voice lights up the darkness."
+msgstr "Yumuşak bir ses karanlığı aydınlatıyor."
+
+#. ses: sak0514_shi_0290  (Shirou)
+#: 桜ルート五日目-14.ks:335
+msgctxt "page40.0"
+msgid "“Mhm.”"
+msgstr "“Hı-hı.”"
+
+#: 桜ルート五日目-14.ks:336
+msgctxt "page40.1"
+msgid "I nod in response."
+msgstr "Karşılık olarak başımı sallıyorum."
+
+#: 桜ルート五日目-14.ks:337
+msgctxt "page40.2"
+msgid "That must have been good enough…"
+msgstr "Bu yeterli olmuş olmalı…"
+
+#. ses: sak0514_sak_0200  (Sakura)
+#: 桜ルート五日目-14.ks:340
+msgctxt "page40.3"
+msgid "“…Okay. Thank you for everything you did today.”"
+msgstr "“…Tamam. Bugün yaptığın her şey için teşekkürler.”"
+
+#: 桜ルート五日目-14.ks:342
+msgctxt "page40.4"
+msgid "…And Sakura falls asleep peacefully."
+msgstr "…Ve Sakura huzurla uykuya dalıyor."
+

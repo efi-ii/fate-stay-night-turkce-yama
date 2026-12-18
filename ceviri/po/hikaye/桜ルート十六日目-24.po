@@ -1,0 +1,167 @@
+# Fate/stay night Realta Nua - 桜ルート十六日目-24.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十六日目-24.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1624_dtg_0000  (dtg)
+#: 桜ルート十六日目-24.ks:19
+msgctxt "page0.0"
+msgid "Extra stage!"
+msgstr "Ekstra aşama!"
+
+#. ses: sak1624_dir_0000  (dir)
+#: 桜ルート十六日目-24.ks:28
+msgctxt "page0.1"
+msgid "Side B!"
+msgstr "B yüzü!"
+
+#. ses: sak1624_dir_0010  (dir)
+#: 桜ルート十六日目-24.ks:38
+msgctxt "page0.2"
+msgid "Sorry to keep you waiting! [if exp=sf.ghentai]Wanting her, her, and everyone else! This is the only harem[else]Loving her, her, and everyone else! This the most passionately romantic[endif] end in “Fate”!"
+msgstr "Beklettiğimiz için özür dileriz! [if exp=sf.ghentai]Onu, ötekini ve diğer herkesi istemek! Bu, “Fate”teki tek harem[else]Onu, ötekini ve diğer herkesi sevmek! Bu, “Fate”teki en tutkulu romantik[endif] son!"
+
+#. ses: sak1624_dtg_0010  (dtg)
+#: 桜ルート十六日目-24.ks:43
+msgctxt "page0.3"
+msgid "All right! [if exp=sf.ghentai]An erotic development that will keep you in animalistic passion for life awaits you[else]A wonderful ending where an indecisive boy can be spoiled by every[endif][line3]"
+msgstr "Pekala! [if exp=sf.ghentai]Sizi ömür boyu hayvani bir tutkuda tutacak erotik bir gelişme sizi bekliyor[else]Kararsız bir çocuğun herkes tarafından şımartılabileceği harika bir son[endif][line3]"
+
+#. ses: sak1624_dtg_0020  (dtg)
+#: 桜ルート十六日目-24.ks:55
+msgctxt "page0.4"
+msgid "Wait, how is this a [if exp=sf.ghentai]harem[else]romantic[endif] end!?"
+msgstr "Dur bir dakika, bu nasıl [if exp=sf.ghentai]harem[else]romantik[endif] son oluyor!?"
+
+#. ses: sak1624_dir_0020  (dir)
+#: 桜ルート十六日目-24.ks:69
+msgctxt "page0.5"
+msgid "……Ouu… So am I stretching it a bit too far, master?"
+msgstr "……Auu… Yani biraz fazla mı zorluyorum, Usta?"
+
+#. ses: sak1624_dtg_0030  (dtg)
+#: 桜ルート十六日目-24.ks:74
+msgctxt "page0.6"
+msgid "Geez, you can’t do anything suspenseful like this![ld file=藤道場01b(中) index=11000 method=crossfade pos=left time=200] I love having monsters you had a hard time killing come back after the ending credits and “fin” come up."
+msgstr "Of ya, böyle gerilimli hiçbir şey yapamazsın![ld file=藤道場01b(中) index=11000 method=crossfade pos=left time=200] Ben, öldürmekte zorlandığın canavarların kapanış jeneriğinden ve “son” yazısından sonra geri dönmesine bayılırım."
+
+#. ses: sak1624_drn_0000  (drn)
+#: 桜ルート十六日目-24.ks:84
+msgctxt "page0.7"
+msgid "The monster’s gotta be immortal."
+msgstr "Canavar ölümsüz olmalı."
+
+#. ses: sak1624_dir_0030  (dir)
+#: 桜ルート十六日目-24.ks:90
+msgctxt "page0.8"
+msgid "Oh, Senpai. Long time no see."
+msgstr "Aa, Senpai. Görüşmeyeli uzun zaman oldu."
+
+#. ses: sak1624_dtg_0050  (dtg)
+#: 桜ルート十六日目-24.ks:95
+msgctxt "page0.9"
+msgid "Geez. This is all because you were confined by lingering affection."
+msgstr "Of ya. Bunların hepsi geride kalan duygularına saplanıp kaldığın için oldu."
+
+#. ses: sak1624_dtg_0060  (dtg)
+#: 桜ルート十六日目-24.ks:98
+msgctxt "page0.10"
+msgid "You can only save one. That’s the decision you made coming into the final battle, so stick with it no matter what."
+msgstr "Sadece birini kurtarabilirsin. Son savaşa girerken verdiğin karar buydu, o yüzden ne olursa olsun ona sadık kal."
+
+#. ses: sak1624_dir_0040  (dir)
+#: 桜ルート十六日目-24.ks:103
+msgctxt "page0.11"
+msgid "Osu, that’s splendid, master."
+msgstr "Osu, bu harika, Usta."
+
+#. ses: sak1624_dir_0050  (dir)
+#: 桜ルート十六日目-24.ks:105
+msgctxt "page0.12"
+msgid "…But are you sure there’s no ending to save Saber?"
+msgstr "…Ama Saber'ı kurtaran bir son olmadığından emin misin?"
+
+#. ses: sak1624_drn_0010  (drn)
+#: 桜ルート十六日目-24.ks:109
+msgctxt "page0.13"
+msgid "Play the Saber route."
+msgstr "Saber rotasını oyna."
+
+#. ses: sak1624_dtg_0070  (dtg)
+#: 桜ルート十六日目-24.ks:114
+msgctxt "page0.14"
+msgid "You’re brutally honest, but that’s exactly right."
+msgstr "Acımasızca dürüstsün, ama kesinlikle haklısın."
+
+#. ses: sak1624_dtg_0080  (dtg)
+#: 桜ルート十六日目-24.ks:117
+msgctxt "page0.15"
+msgid "There’s no ending in Sakura-chan’s route to make Saber-chan happy, so all you Saber-chan supporters can give up."
+msgstr "Sakura-chan'ın rotasında Saber-chan'ı mutlu eden bir son yok, bu yüzden siz tüm Saber-chan destekçileri vazgeçebilirsiniz."
+
+#. ses: sak1624_dtg_0090  (dtg)
+#: 桜ルート十六日目-24.ks:128
+msgctxt "page0.16"
+msgid "Well, the Tiger Dojo is really finished."
+msgstr "Neyse, Kaplan Dojo gerçekten bitti."
+
+#. ses: sak1624_dtg_0100  (dtg)
+#: 桜ルート十六日目-24.ks:130
+msgctxt "page0.17"
+msgid "There’re forty dojos total, so thanks for bearing with us."
+msgstr "Toplamda kırk dojo var, bize katlandığınız için teşekkürler."
+
+#. ses: sak1624_dir_0060  (dir)
+#: 桜ルート十六日目-24.ks:135
+msgctxt "page0.18"
+msgid "Wow, there’s that many?"
+msgstr "Vay, o kadar çok mu var?"
+
+#. ses: sak1624_dir_0070  (dir)
+#: 桜ルート十六日目-24.ks:137
+msgctxt "page0.19"
+msgid "What happens if you collect all the stamps, Taiga?"
+msgstr "Tüm damgaları toplarsan ne oluyor, Taiga?"
+
+#. ses: sak1624_dtg_0110  (dtg)
+#: 桜ルート十六日目-24.ks:142
+msgctxt "page0.20"
+msgid "You’ll see after you collect them all."
+msgstr "Hepsini topladıktan sonra görürsün."
+
+#. ses: sak1624_dtg_0120  (dtg)
+#: 桜ルート十六日目-24.ks:144
+msgctxt "page0.21"
+msgid "The main story’s about to end, so it might be fun to use the skip function and start over if you haven’t seen a particular dojo."
+msgstr "Ana hikaye bitmek üzere, bu yüzden görmediğiniz belirli bir dojo varsa atlama işlevini kullanıp baştan başlamak eğlenceli olabilir."
+
+#. ses: sak1624_dtg_0130  (dtg)
+#: 桜ルート十六日目-24.ks:148
+msgctxt "page0.22"
+msgid "Anyway, thanks for playing the game until now!"
+msgstr "Her neyse, oyunu buraya kadar oynadığınız için teşekkürler!"
+
+#. ses: sak1624_dtg_0140  (dtg)
+#: 桜ルート十六日目-24.ks:150
+msgctxt "page0.23"
+msgid "The main story’s about to end, so please keep at it!"
+msgstr "Ana hikaye bitmek üzere, lütfen devam edin!"
+
+#. ses: sak1624_dir_0080  (dir)
+#: 桜ルート十六日目-24.ks:155
+msgctxt "page0.24"
+msgid "Yeah, thank you so much for everything until now! It was fun!"
+msgstr "Evet, şimdiye kadarki her şey için çok teşekkürler! Eğlenceliydi!"
+
+#. ses: sak1624_dir_0090  (dir)
+#: 桜ルート十六日目-24.ks:158
+msgctxt "page0.25"
+msgid "Goodbye! Let’s meet again after you fully complete the game!"
+msgstr "Hoşça kalın! Oyunu tamamen bitirdikten sonra tekrar görüşelim!"
+

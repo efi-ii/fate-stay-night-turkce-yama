@@ -1,0 +1,88 @@
+# Fate/stay night Realta Nua - 凛ルート五日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート五日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート五日目-11.ks:10
+msgctxt "page0.0"
+msgid "I still have the weapon in my hand[line4]!"
+msgstr "Silah hala elimde[line4]!"
+
+#: 凛ルート五日目-11.ks:23
+msgctxt "page1.0"
+msgid "I swing my arm while still suspended."
+msgstr "Hala havada asılıyken kolumu savuruyorum."
+
+#: 凛ルート五日目-11.ks:24
+msgctxt "page1.1"
+msgid "She must have seen it coming."
+msgstr "Geleceğini görmüş olmalı."
+
+#: 凛ルート五日目-11.ks:25
+msgctxt "page1.2"
+msgid "The Servant in black avoids it midair."
+msgstr "Siyahlar içindeki Hizmetkar havada ondan sıyrılıyor."
+
+#: 凛ルート五日目-11.ks:27
+msgctxt "page1.3"
+msgid "The Death in front of me smiles."
+msgstr "Önümdeki Ölüm gülümsüyor."
+
+#. ses: rin0511_shi_0000  (Shirou)
+#: 凛ルート五日目-11.ks:31
+msgctxt "page2.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート五日目-11.ks:39
+msgctxt "page2.1"
+msgid "I swing my body desperately to avoid it, but it’s useless."
+msgstr "Bundan kaçınmak için bedenimi çaresizce savuruyorum ama nafile."
+
+#: 凛ルート五日目-11.ks:40
+msgctxt "page2.2"
+msgid "The Servant mercilessly thrusts her “nail” [if exp=sf.gmature]at my eye[else]before my eyes[endif][line4]"
+msgstr "Hizmetkar, “çivi”sini acımasızca [if exp=sf.gmature]gözüme doğru[else]gözlerimin önüne[endif] saplıyor[line4]"
+
+#: 凛ルート五日目-11.ks:59
+msgctxt "page2.3"
+msgid "And she is shot from the side by numerous bright bullets."
+msgstr "Ve yandan sayısız parlak mermiyle vuruluyor."
+
+#. ses: rin0511_shi_0010  (Shirou)
+#: 凛ルート五日目-11.ks:74
+msgctxt "page3.0"
+msgid "“Ouch…!”"
+msgstr "“Ah…!”"
+
+#: 凛ルート五日目-11.ks:75
+msgctxt "page3.1"
+msgid "I fall to the ground."
+msgstr "Yere düşüyorum."
+
+#: 凛ルート五日目-11.ks:76
+msgctxt "page3.2"
+msgid "The bullets cut the chain and I hit my butt on the ground."
+msgstr "Mermiler zinciri kesiyor ve popomun üstüne yere çakılıyorum."
+
+#: 凛ルート五日目-11.ks:80
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-11.ks:85
+msgctxt "page4.1"
+msgid "The Servant in black turns her back."
+msgstr "Siyahlar içindeki Hizmetkar sırtını dönüyor."
+
+#: 凛ルート五日目-11.ks:86
+msgctxt "page4.2"
+msgid "She jumps onto a branch and retreats like a beast."
+msgstr "Bir dalın üzerine sıçrayıp bir canavar gibi geri çekiliyor."
+

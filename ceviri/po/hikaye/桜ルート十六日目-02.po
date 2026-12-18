@@ -1,0 +1,260 @@
+# Fate/stay night Realta Nua - 桜ルート十六日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十六日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十六日目-02.ks:9
+msgctxt "page0.0"
+msgid "[line3]I can’t just abandon Rider."
+msgstr "[line3]Rider'ı öylece yüzüstü bırakamam."
+
+#: 桜ルート十六日目-02.ks:11
+msgctxt "page0.1"
+msgid "I bear the pain and the shredding memory."
+msgstr "Acıya ve paramparça olan hafızama katlanıyorum."
+
+#: 桜ルート十六日目-02.ks:13
+msgctxt "page0.2"
+msgid "I pull out the Azoth Sword and run to the black swordsman."
+msgstr "Azoth Kılıcını çekip siyah kılıç ustasına doğru koşuyorum."
+
+#: 桜ルート十六日目-02.ks:23
+msgctxt "page1.0"
+msgid "If my determination was quick, my action was quick as well."
+msgstr "Kararlılığım hızlıydı, hareketim de bir o kadar hızlı."
+
+#: 桜ルート十六日目-02.ks:24
+msgctxt "page1.1"
+msgid "My legs are strong as an explosion,"
+msgstr "Bacaklarım bir patlama kadar güçlü,"
+
+#: 桜ルート十六日目-02.ks:25
+msgctxt "page1.2"
+msgid "and my body’s fast as a bullet."
+msgstr "ve bedenim bir kurşun kadar hızlı."
+
+#: 桜ルート十六日目-02.ks:29
+msgctxt "page2.0"
+msgid "Regurgitation of blood, backflow of my senses, backflow of poison."
+msgstr "Kanın geri tepmesi, duyularımın tersine akışı, zehrin tersine akışı."
+
+#: 桜ルート十六日目-02.ks:32
+msgctxt "page3.0"
+msgid "My left arm and my body become one."
+msgstr "Sol kolum ve bedenim tek bir bütün oluyor."
+
+#: 桜ルート十六日目-02.ks:33
+msgctxt "page3.1"
+msgid "An inexperienced warrior named Emiya Shirou turns into a supreme super being."
+msgstr "Emiya Shirou adındaki deneyimsiz savaşçı, yüce bir üstün varlığa dönüşüyor."
+
+#: 桜ルート十六日目-02.ks:42
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-02.ks:44
+msgctxt "page4.1"
+msgid "A second feels like ten."
+msgstr "Bir saniye on saniye gibi geliyor."
+
+#: 桜ルート十六日目-02.ks:46
+msgctxt "page4.2"
+msgid "[line3]I can manage it."
+msgstr "[line3]Bunu başarabilirim."
+
+#: 桜ルート十六日目-02.ks:47
+msgctxt "page4.3"
+msgid "I can match Saber by sacrificing Emiya Shirou."
+msgstr "Emiya Shirou'yu feda ederek Saber'a denk olabilirim."
+
+#. ses: sak1602_shi_0000  (Shirou)
+#: 桜ルート十六日目-02.ks:51
+msgctxt "page5.0"
+msgid "“Run, Rider[line4]!”"
+msgstr "“Kaç, Rider[line4]!”"
+
+#: 桜ルート十六日目-02.ks:52
+msgctxt "page5.1"
+msgid "I run to the confronting figures and attack from the side."
+msgstr "Karşı karşıya duran figürlere doğru koşup yandan saldırıyorum."
+
+#. ses: sak1602_rad_0000  (rad)
+#: 桜ルート十六日目-02.ks:54
+msgctxt "page5.2"
+msgid "“……Shirou…!?”"
+msgstr "“……Shirou…!?”"
+
+#: 桜ルート十六日目-02.ks:55
+msgctxt "page5.3"
+msgid "Rider’s on the ground."
+msgstr "Rider yerde."
+
+#: 桜ルート十六日目-02.ks:56
+msgctxt "page5.4"
+msgid "“[line10]”"
+msgstr "“[line10]”"
+
+#: 桜ルート十六日目-02.ks:57
+msgctxt "page5.5"
+msgid "Saber can only react with her eyes."
+msgstr "Saber yalnızca gözleriyle tepki verebiliyor."
+
+#: 桜ルート十六日目-02.ks:67
+msgctxt "page6.0"
+msgid "[line3]I got her."
+msgstr "[line3]Onu yakaladım."
+
+#: 桜ルート十六日目-02.ks:68
+msgctxt "page6.1"
+msgid "I take aim at her open side and [if exp=sf.gmature]cut at her left arm with the Azoth Sword[else]swing the Azoth Sword at her left arm[endif]."
+msgstr "Açıkta kalan yanına nişan alıp [if exp=sf.gmature]Azoth Kılıcıyla sol kolunu kesiyorum[else]Azoth Kılıcını sol koluna savuruyorum[endif]."
+
+#. ses: sak1602_shi_0010  (Shirou)
+#: 桜ルート十六日目-02.ks:82
+msgctxt "page7.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十六日目-02.ks:83
+msgctxt "page7.1"
+msgid "It breaks."
+msgstr "Kırılıyor."
+
+#: 桜ルート十六日目-02.ks:84
+msgctxt "page7.2"
+msgid "The sword that should’ve [if exp=sf.gmature]cut through Saber’s arm[else]pierced Saber’s flesh[endif] shatters at the moment of contact."
+msgstr "[if exp=sf.gmature]Saber'ın kolunu kesip geçmesi[else]Saber'ın etine saplanması[endif] gereken kılıç, temas ettiği anda paramparça oluyor."
+
+#: 桜ルート十六日目-02.ks:97
+msgctxt "page7.3"
+msgid "At the speed of light, the counterattack comes."
+msgstr "Işık hızında karşı saldırı geliyor."
+
+#: 桜ルート十六日目-02.ks:106
+msgctxt "page7.4"
+msgid "An arm flies off."
+msgstr "Bir kol havaya uçuyor."
+
+#: 桜ルート十六日目-02.ks:107
+msgctxt "page7.5"
+msgid "[if exp=sf.gmature]A severed left arm[else]It[endif] rolls across the ground, just as I planned."
+msgstr "[if exp=sf.gmature]Kopmuş bir sol kol[else]O[endif], tıpkı planladığım gibi yerde yuvarlanıyor."
+
+#: 桜ルート十六日目-02.ks:117
+msgctxt "page8.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十六日目-02.ks:118
+msgctxt "page8.1"
+msgid "Rider jumps back, while Saber just stands there."
+msgstr "Rider geriye sıçrarken, Saber öylece orada duruyor."
+
+#. ses: sak1602_shi_0020  (Shirou)
+#: 桜ルート十六日目-02.ks:122
+msgctxt "page8.2"
+msgid "“Ah[line4]Ahh, gah[line4]……!”"
+msgstr "“Ah[line4]Ahh, gah[line4]……!”"
+
+#: 桜ルート十六日目-02.ks:124
+msgctxt "page8.3"
+msgid "I kneel, trying to staunch the flow of blood from my left shoulder with my [if exp=sf.gmature]remaining[else]empty[endif] hand."
+msgstr "[if exp=sf.gmature]Kalan[else]Boş[endif] elimle sol omzumdan akan kanı durdurmaya çalışarak diz çöküyorum."
+
+#. ses: sak1602_shi_0030  (Shirou)
+#: 桜ルート十六日目-02.ks:129
+msgctxt "page9.0"
+msgid "“Ha, guh, guh, ahhhh……!”"
+msgstr "“Ha, guh, guh, ahhhh……!”"
+
+#: 桜ルート十六日目-02.ks:130
+msgctxt "page9.1"
+msgid "I writhe in agony."
+msgstr "Acı içinde kıvranıyorum."
+
+#. ses: sak1620_sao_0000  (sao)
+#: 桜ルート十六日目-02.ks:133
+msgctxt "page9.2"
+msgid "“It is not that I could not react. There was no need to react, Shirou.”"
+msgstr "“Tepki veremediğimden değil. Tepki vermeme gerek yoktu, Shirou.”"
+
+#: 桜ルート十六日目-02.ks:134
+msgctxt "page9.3"
+msgid "The black swordsman states without emotion."
+msgstr "Siyah kılıç ustası duygusuzca belirtiyor."
+
+#: 桜ルート十六日目-02.ks:136
+msgctxt "page9.4"
+msgid "She comes near me."
+msgstr "Yanıma yaklaşıyor."
+
+#: 桜ルート十六日目-02.ks:137
+msgctxt "page9.5"
+msgid "She steps behind my back, and…"
+msgstr "Arkamda duruyor ve…"
+
+#. ses: sak1620_sao_0010  (sao)
+#: 桜ルート十六日目-02.ks:142
+msgctxt "page10.0"
+msgid "“Now you have lost your weapon. …Sakura does not say it, but she wishes you to live. I am to take you to her if I am able to neutralize you before you die."
+msgstr "“Artık silahını da kaybettin. …Sakura bunu söylemiyor ama yaşamanı diliyor. Ölmeden önce seni etkisiz hale getirebilirsem ona götürmem gerekiyor."
+
+#. ses: sak1620_sao_0020  (sao)
+#: 桜ルート十六日目-02.ks:144
+msgctxt "page10.1"
+msgid "But[line4]”"
+msgstr "Ama[line4]”"
+
+#: 桜ルート十六日目-02.ks:151
+msgctxt "page11.0"
+msgid "The tip of her sword pricks my spine."
+msgstr "Kılıcının ucu omurgama batıyor."
+
+#: 桜ルート十六日目-02.ks:152
+msgctxt "page11.1"
+msgid "A cold weight of death, able to pierce my heart with one push."
+msgstr "Tek bir itişle kalbimi delip geçebilecek, ölümün soğuk ağırlığı."
+
+#. ses: sak1620_sao_0030  (sao)
+#: 桜ルート十六日目-02.ks:157
+msgctxt "page12.0"
+msgid "“…Choose. You can die by my sword or receive a death worse than death from Sakura. The decision is yours, Shirou.”"
+msgstr "“…Seç. Ya benim kılıcımla ölürsün ya da Sakura'nın elinden ölümden beter bir ölüm alırsın. Karar senin, Shirou.”"
+
+#: 桜ルート十六日目-02.ks:189
+msgctxt "page12.1"
+msgid "…I’m losing consciousness."
+msgstr "…Bilincimi kaybediyorum."
+
+#: 桜ルート十六日目-02.ks:190
+msgctxt "page12.2"
+msgid "My blood’s flowing out of me, and a sword is pressed against my back."
+msgstr "Kanım dışarı akıyor ve sırtıma bir kılıç dayanmış durumda."
+
+#: 桜ルート十六日目-02.ks:197
+msgctxt "page13.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-02.ks:199
+msgctxt "page13.1"
+msgid "…I don’t know what I chose."
+msgstr "…Neyi seçtiğimi bilmiyorum."
+
+#: 桜ルート十六日目-02.ks:200
+msgctxt "page13.2"
+msgid "There’s only one thing I’m sure of."
+msgstr "Emin olduğum tek bir şey var."
+
+#: 桜ルート十六日目-02.ks:201
+msgctxt "page13.3"
+msgid "It’s that I can’t save Sakura no matter what[line3]"
+msgstr "O da ne olursa olsun Sakura'yı kurtaramayacağım[line3]"
+

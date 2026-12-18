@@ -1,0 +1,74 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-15.ks:10
+msgctxt "page0.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-15.ks:12
+msgctxt "page0.1"
+msgid "My answer is already decided."
+msgstr "Cevabım çoktan belli."
+
+#: セイバールート十五日目-15.ks:13
+msgctxt "page0.2"
+msgid "I have no chance of winning, and the situation is the worst possible."
+msgstr "Kazanma şansım yok ve durum olabilecek en kötü halde."
+
+#: セイバールート十五日目-15.ks:14
+msgctxt "page0.3"
+msgid "But still[line2]"
+msgstr "Ama yine de[line2]"
+
+#. ses: sav1515_shi_0000  (Shirou)
+#: セイバールート十五日目-15.ks:18
+msgctxt "page1.0"
+msgid "“[line2]I’m going to fight. I owe him for a lot."
+msgstr "“[line2]Savaşacağım. Ona ödeyecek çok hesabım var."
+
+#. ses: sav1515_shi_0010  (Shirou)
+#: セイバールート十五日目-15.ks:20
+msgctxt "page1.1"
+msgid "I can’t back off no matter what. Kotomine Kirei is an enemy Emiya Shirou has to defeat.”"
+msgstr "Ne olursa olsun geri çekilemem. Kotomine Kirei, Emiya Shirou'nun yenmesi gereken bir düşman.”"
+
+#: セイバールート十五日目-15.ks:23
+msgctxt "page2.0"
+msgid "I have to settle things with him."
+msgstr "Onunla hesabımı görmeliyim."
+
+#: セイバールート十五日目-15.ks:24
+msgctxt "page2.1"
+msgid "As the one who survived ten years ago."
+msgstr "On yıl önce hayatta kalan kişi olarak."
+
+#: セイバールート十五日目-15.ks:25
+msgctxt "page2.2"
+msgid "As one of the orphans."
+msgstr "O yetimlerden biri olarak."
+
+#: セイバールート十五日目-15.ks:26
+msgctxt "page2.3"
+msgid "And as the son of Emiya Kiritsugu."
+msgstr "Ve Emiya Kiritsugu'nun oğlu olarak."
+
+#. ses: sav1515_rin_0000  (Rin)
+#: セイバールート十五日目-15.ks:30
+msgctxt "page3.0"
+msgid "“…I see. Then, I’ll give you this. It’s just for self-defense, but it should be better than nothing.”"
+msgstr "“…Anladım. Öyleyse sana bunu vereyim. Sadece kendini savunman için, ama hiç yoktan iyidir.”"
+
+#: セイバールート十五日目-15.ks:31
+msgctxt "page3.1"
+msgid "Saying so, Tohsaka reaches behind her and takes out a dagger."
+msgstr "Bunu söylerken Tohsaka elini arkasına uzatıp bir hançer çıkarıyor."
+

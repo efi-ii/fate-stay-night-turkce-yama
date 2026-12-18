@@ -1,0 +1,809 @@
+# Fate/stay night Realta Nua - 凛ルート十三日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十三日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十三日目-18.ks:12
+msgctxt "page0.0"
+msgid "[line4]And we walk to her."
+msgstr "[line4]Ve ona doğru yürüyoruz."
+
+#: 凛ルート十三日目-18.ks:14
+msgctxt "page0.1"
+msgid "The center of the hall."
+msgstr "Salonun ortası."
+
+#: 凛ルート十三日目-18.ks:15
+msgctxt "page0.2"
+msgid "With the sunlight coming in from the ceiling, the girl is sleeping amongst the rubble."
+msgstr "Tavandan giren güneş ışığı altında kız, enkazın arasında uyuyor."
+
+#: 凛ルート十三日目-18.ks:18
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-18.ks:19
+msgctxt "page1.1"
+msgid "Her eyes will never open again."
+msgstr "Gözleri bir daha asla açılmayacak."
+
+#: 凛ルート十三日目-18.ks:20
+msgctxt "page1.2"
+msgid "Looking closely, the girl is not white at all."
+msgstr "Dikkatle bakınca kız hiç de beyaz değil."
+
+#: 凛ルート十三日目-18.ks:21
+msgctxt "page1.3"
+msgid "She has red all over her, and she looks nothing like she did before."
+msgstr "Her yeri kırmızı ve eski hâline hiç benzemiyor."
+
+#. ses: rin1318_rin_0000  (Rin)
+#: 凛ルート十三日目-18.ks:26
+msgctxt "page2.0"
+msgid "“…It’s not your fault."
+msgstr "“…Senin suçun değil."
+
+#. ses: rin1318_rin_0010  (Rin)
+#: 凛ルート十三日目-18.ks:28
+msgctxt "page2.1"
+msgid "You know, right? We couldn’t have saved her.”"
+msgstr "Biliyorsun, değil mi? Onu kurtaramazdık.”"
+
+#: 凛ルート十三日目-18.ks:32
+msgctxt "page3.0"
+msgid "I know."
+msgstr "Biliyorum."
+
+#: 凛ルート十三日目-18.ks:33
+msgctxt "page3.1"
+msgid "I’ve been taught that there are people I can save and people I cannot save."
+msgstr "Kurtarabileceğim insanlar ve kurtaramayacağım insanlar olduğu bana öğretildi."
+
+#: 凛ルート十三日目-18.ks:34
+msgctxt "page3.2"
+msgid "I know it’ll put my own life in danger if I try to do something beyond my capabilities."
+msgstr "Gücümün ötesinde bir şey yapmaya çalışırsam kendi hayatımı tehlikeye atacağımı biliyorum."
+
+#: 凛ルート十三日目-18.ks:38
+msgctxt "page4.0"
+msgid "[line4]But still…"
+msgstr "[line4]Ama yine de…"
+
+#: 凛ルート十三日目-18.ks:40
+msgctxt "page4.1"
+msgid "I still wanted to save her."
+msgstr "Yine de onu kurtarmak istedim."
+
+#: 凛ルート十三日目-18.ks:41
+msgctxt "page4.2"
+msgid "I don’t want a child dying in front of me."
+msgstr "Gözümün önünde bir çocuğun ölmesini istemiyorum."
+
+#: 凛ルート十三日目-18.ks:42
+msgctxt "page4.3"
+msgid "I don’t want anyone dying in front of me."
+msgstr "Gözümün önünde kimsenin ölmesini istemiyorum."
+
+#: 凛ルート十三日目-18.ks:43
+msgctxt "page4.4"
+msgid "It is more painful and scary than anything else not to be able to save someone asking for help."
+msgstr "Yardım isteyen birini kurtaramamak her şeyden daha acı verici ve korkutucu."
+
+#: 凛ルート十三日目-18.ks:46
+msgctxt "page5.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-18.ks:47
+msgctxt "page5.1"
+msgid "There’s no way I can apologize, and I don’t know her well enough to apologize to her."
+msgstr "Özür dilememin imkânı yok ve ondan özür dileyecek kadar da tanımıyorum."
+
+#: 凛ルート十三日目-18.ks:48
+msgctxt "page5.2"
+msgid "This girl is unrelated to Emiya Shirou."
+msgstr "Bu kızın Emiya Shirou’yla bir ilgisi yok."
+
+#: 凛ルート十三日目-18.ks:49
+msgctxt "page5.3"
+msgid "I know that without having to be told, so why[line4]?"
+msgstr "Bunu söylenmesine gerek kalmadan biliyorum, peki neden[line4]?"
+
+#. ses: rin1318_shi_0000  (Shirou)
+#: 凛ルート十三日目-18.ks:54
+msgctxt "page6.0"
+msgid "“[line6], Oh.”"
+msgstr "“[line6], Ah.”"
+
+#: 凛ルート十三日目-18.ks:56
+msgctxt "page6.1"
+msgid "Why are these eyes crying?"
+msgstr "Bu gözler neden ağlıyor?"
+
+#. ses: rin1318_rin_0020  (Rin)
+#: 凛ルート十三日目-18.ks:60
+msgctxt "page7.0"
+msgid "“[line4]Why?”"
+msgstr "“[line4]Neden?”"
+
+#. ses: rin1318_shi_0010  (Shirou)
+#: 凛ルート十三日目-18.ks:63
+msgctxt "page7.1"
+msgid "“…Tohsaka?”"
+msgstr "“…Tohsaka?”"
+
+#. ses: rin1318_rin_0030  (Rin)
+#: 凛ルート十三日目-18.ks:67
+msgctxt "page8.0"
+msgid "“…Why?"
+msgstr "“…Neden?"
+
+#. ses: rin1318_rin_0040  (Rin)
+#: 凛ルート十三日目-18.ks:69
+msgctxt "page8.1"
+msgid "You should have known we’d be killed if we appeared in front of him."
+msgstr "Onun karşısına çıkarsak öldürüleceğimizi bilmeliydin."
+
+#. ses: rin1318_rin_0050  (Rin)
+#: 凛ルート十三日目-18.ks:71
+msgctxt "page8.2"
+msgid "So why did you try to save Illyasviel?"
+msgstr "Peki neden Illyasviel’i kurtarmaya çalıştın?"
+
+#. ses: rin1318_rin_0060  (Rin)
+#: 凛ルート十三日目-18.ks:73
+msgctxt "page8.3"
+msgid "No matter what the results may be, she was our enemy."
+msgstr "Sonuç ne olursa olsun, o bizim düşmanımızdı."
+
+#. ses: rin1318_rin_0070  (Rin)
+#: 凛ルート十三日目-18.ks:75
+msgctxt "page8.4"
+msgid "So how can you go so far for her sake?”"
+msgstr "Peki onun uğruna nasıl bu kadar ileri gidebiliyorsun?”"
+
+#: 凛ルート十三日目-18.ks:78
+msgctxt "page9.0"
+msgid "Is it an inquiry?"
+msgstr "Bu bir sorgu mu?"
+
+#: 凛ルート十三日目-18.ks:79
+msgctxt "page9.1"
+msgid "Tohsaka’s eyes are serious."
+msgstr "Tohsaka’nın gözleri ciddi."
+
+#. ses: rin1318_shi_0020  (Shirou)
+#: 凛ルート十三日目-18.ks:82
+msgctxt "page9.2"
+msgid "“[line3]I have no reason. I stopped him because I just wanted to save her.”"
+msgstr "“[line3]Bir sebebim yok. Onu durdurdum çünkü sadece onu kurtarmak istedim.”"
+
+#: 凛ルート十三日目-18.ks:85
+msgctxt "page9.3"
+msgid "There’s no other way to explain it."
+msgstr "Başka türlü açıklamanın yolu yok."
+
+#: 凛ルート十三日目-18.ks:86
+msgctxt "page9.4"
+msgid "After glaring at me…"
+msgstr "Bana ters ters baktıktan sonra…"
+
+#. ses: rin1318_rin_0080  (Rin)
+#: 凛ルート十三日目-18.ks:94
+msgctxt "page10.0"
+msgid "“…I see. I thought you were abnormal before, but I’m sure now."
+msgstr "“…Anlıyorum. Daha önce de anormal olduğunu düşünüyordum ama artık eminim."
+
+#. ses: rin1318_rin_0090  (Rin)
+#: 凛ルート十三日目-18.ks:96
+msgctxt "page10.1"
+msgid "Shirou. Your way of life is really distorted.”"
+msgstr "Shirou. Yaşam tarzın gerçekten çarpık.”"
+
+#: 凛ルート十三日目-18.ks:98
+msgctxt "page10.2"
+msgid "…She tries to open a lid that I’ve kept closed for so long."
+msgstr "…Uzun zamandır kapalı tuttuğum bir kapağı açmaya çalışıyor."
+
+#. ses: rin1318_shi_0030  (Shirou)
+#: 凛ルート十三日目-18.ks:104
+msgctxt "page11.0"
+msgid "“Distorted…?”"
+msgstr "“Çarpık mı…?”"
+
+#. ses: rin1318_rin_0100  (Rin)
+#: 凛ルート十三日目-18.ks:107
+msgctxt "page11.1"
+msgid "“That’s right. It’s wrong to live thinking that others are more important than you."
+msgstr "“Evet. Başkalarını kendinden daha önemli görerek yaşamak yanlış."
+
+#. ses: rin1318_rin_0110  (Rin)
+#: 凛ルート十三日目-18.ks:109
+msgctxt "page11.2"
+msgid "Look, I’m not talking about the common opinion that we save others so we can be loved."
+msgstr "Bak, başkalarını sevilmek için kurtardığımız yönündeki yaygın görüşten söz etmiyorum."
+
+#. ses: rin1318_rin_0120  (Rin)
+#: 凛ルート十三日目-18.ks:111
+msgctxt "page11.3"
+msgid "With such hypocrisy aside, we have to put ourselves first."
+msgstr "Böyle bir ikiyüzlülüğü bir kenara bırakırsak, önce kendimizi düşünmek zorundayız."
+
+#. ses: rin1318_rin_0130  (Rin)
+#: 凛ルート十三日目-18.ks:115
+msgctxt "page12.0"
+msgid "Well, there are people with others as their priority."
+msgstr "Tabii kendinden önce başkalarını koyanlar da var."
+
+#. ses: rin1318_rin_0140  (Rin)
+#: 凛ルート十三日目-18.ks:117
+msgctxt "page12.1"
+msgid "But you’re something ‘special’ that you can’t put on the scale. It’s like the scale itself. So why do you try to destroy that scale to save someone you don’t even know?"
+msgstr "Ama sen teraziye konamayacak ‘özel’ bir şeysin. Terazinin kendisi gibisin. Peki tanımadığın birini kurtarmak için neden o terazinin kendisini yıkmaya çalışıyorsun?"
+
+#. ses: rin1318_rin_0150  (Rin)
+#: 凛ルート十三日目-18.ks:122
+msgctxt "page13.0"
+msgid "…Yes, if you truly were a person who was merely alive, such self-denial would be fine."
+msgstr "…Evet, gerçekten sadece hayatta olan biri olsaydın, böyle bir kendini inkâr sorun olmazdı."
+
+#. ses: rin1318_rin_0160  (Rin)
+#: 凛ルート十三日目-18.ks:124
+msgctxt "page13.1"
+msgid "But you can’t do that."
+msgstr "Ama sen bunu yapamazsın."
+
+#. ses: rin1318_rin_0170  (Rin)
+#: 凛ルート十三日目-18.ks:126
+msgctxt "page13.2"
+msgid "You can’t pretend you are not living for yourself when you have such a strong sense of personal conviction and self-awareness."
+msgstr "Bu kadar güçlü bir kişisel inanca ve öz farkındalığa sahipken kendin için yaşamadığını varsayamazsın."
+
+#. ses: rin1318_rin_0180  (Rin)
+#: 凛ルート十三日目-18.ks:128
+msgctxt "page13.3"
+msgid "[line3]If you continue something like this, you’ll eventually break down.”"
+msgstr "[line3]Böyle bir şeye devam edersen, sonunda yıkılırsın.”"
+
+#: 凛ルート十三日目-18.ks:135
+msgctxt "page14.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-18.ks:137
+msgctxt "page14.1"
+msgid "No way."
+msgstr "Olamaz."
+
+#: 凛ルート十三日目-18.ks:138
+msgctxt "page14.2"
+msgid "I can’t break down."
+msgstr "Yıkılamam."
+
+#: 凛ルート十三日目-18.ks:139
+msgctxt "page14.3"
+msgid "I’m doing this so that I won’t break down."
+msgstr "Yıkılmamak için bunu yapıyorum."
+
+#: 凛ルート十三日目-18.ks:140
+msgctxt "page14.4"
+msgid "I’m trying to save people that I could not save so that I can hold my head high[line4]"
+msgstr "Kurtaramadığım insanları kurtarmaya çalışıyorum ki başım dik durabilsin[line4]"
+
+#. ses: rin1318_rin_0190  (Rin)
+#: 凛ルート十三日目-18.ks:148
+msgctxt "page15.0"
+msgid "“No. You’re broken already."
+msgstr "“Hayır. Zaten yıkıldın."
+
+#. ses: rin1318_rin_0200  (Rin)
+#: 凛ルート十三日目-18.ks:151
+msgctxt "page15.1"
+msgid "…So tell me. I don’t know what happened to you ten years ago, but that must be why you’re so screwed up…!”"
+msgstr "…O yüzden söyle bana. On yıl önce sana ne olduğunu bilmiyorum ama bu kadar bozuk olmanın sebebi o olmalı…!”"
+
+#: 凛ルート十三日目-18.ks:155
+msgctxt "page16.0"
+msgid "Tohsaka looks like she’s crying."
+msgstr "Tohsaka ağlıyor gibi görünüyor."
+
+#: 凛ルート十三日目-18.ks:156
+msgctxt "page16.1"
+msgid "Why does she have to make a face like that?"
+msgstr "Neden böyle bir yüz yapmak zorunda?"
+
+#: 凛ルート十三日目-18.ks:157
+msgctxt "page16.2"
+msgid "It’s as if…"
+msgstr "Sanki…"
+
+#: 凛ルート十三日目-18.ks:158
+msgctxt "page16.3"
+msgid "…She knows I’ll live a thankless life, so she’s trying to stop me."
+msgstr "…Nankör bir hayat yaşayacağımı bildiği için beni durdurmaya çalışıyor."
+
+#. ses: rin1318_rin_0210  (Rin)
+#: 凛ルート十三日目-18.ks:163
+msgctxt "page17.0"
+msgid "“…You were like this at school. You were so calm in front of all those bodies. …Even I mistook them for corpses, but you knew right away that they were alive.”"
+msgstr "“…Okulda da böyleydin. Bütün o bedenlerin önünde çok sakindin. …Ben bile onları ceset sanmıştım ama sen hemen hayatta olduklarını anladın.”"
+
+#. ses: rin1318_rin_0220  (Rin)
+#: 凛ルート十三日目-18.ks:167
+msgctxt "page18.0"
+msgid "“I always thought that it was strange."
+msgstr "“Bunu hep tuhaf bulmuşumdur."
+
+#. ses: rin1318_rin_0230  (Rin)
+#: 凛ルート十三日目-18.ks:169
+msgctxt "page18.1"
+msgid "You never had proper training as a magus, but you got calm every time you got into a fight to the death."
+msgstr "Hiç düzgün büyücü eğitimi almadın ama ölüm kalım dövüşüne her girdiğinde sakinleştin."
+
+#. ses: rin1318_rin_0240  (Rin)
+#: 凛ルート十三日目-18.ks:171
+msgctxt "page18.2"
+msgid "You would get enraged by seeing corpses, but you didn’t feel any shock or disgust."
+msgstr "Cesetleri görünce öfkelenirdin ama hiç şok ya da tiksinti hissetmezdin."
+
+#. ses: rin1318_rin_0250  (Rin)
+#: 凛ルート十三日目-18.ks:173
+msgctxt "page18.3"
+msgid "It’s probably because[line3]corpses are something you got used to seeing. You saw something gruesome ten years ago, right?”"
+msgstr "Bunun sebebi muhtemelen[line3]cesetleri görmeye alışık olman. On yıl önce korkunç bir şey gördün, değil mi?”"
+
+#: 凛ルート十三日目-18.ks:178
+msgctxt "page19.0"
+msgid "I got used to seeing them…?"
+msgstr "Görmeye alışmışım…?"
+
+#: 凛ルート十三日目-18.ks:179
+msgctxt "page19.1"
+msgid "Well, it’s true that it wasn’t my first time seeing a corpse."
+msgstr "Doğrusu bir cesedi ilk kez görmüyordum."
+
+#: 凛ルート十三日目-18.ks:180
+msgctxt "page19.2"
+msgid "The students at school, Rider who [if exp=sf.gmature]got her neck twisted off[else]died in a contorted position[endif], and even this girl sleeping in front of me now… I think they’ve died a natural death compared to that time."
+msgstr "Okuldaki öğrenciler, [if exp=sf.gmature]boynu koparılan[else]vücudu buruşup ölen[endif] Rider ve şu an önümde uyuyan bu kız bile… Sanırım o zamanla karşılaştırıldığında doğal bir ölümle öldüler."
+
+#: 凛ルート十三日目-18.ks:188
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-18.ks:190
+msgctxt "page20.1"
+msgid "But she’s wrong."
+msgstr "Ama yanılıyor."
+
+#: 凛ルート十三日目-18.ks:191
+msgctxt "page20.2"
+msgid "The fire ten years ago saved Emiya Shirou."
+msgstr "On yıl önceki yangın Emiya Shirou’yu kurtardı."
+
+#: 凛ルート十三日目-18.ks:192
+msgctxt "page20.3"
+msgid "That cannot be the main reason why Tohsaka is criticising me now."
+msgstr "Tohsaka’nın şimdi beni eleştirmesinin asıl sebebi bu olamaz."
+
+#. ses: rin1318_shi_0040  (Shirou)
+#: 凛ルート十三日目-18.ks:200
+msgctxt "page21.0"
+msgid "“That’s wrong, Tohsaka. I was saved, that’s all.”"
+msgstr "“Yanlış, Tohsaka. Ben kurtarıldım, hepsi bu.”"
+
+#. ses: rin1318_rin_0260  (Rin)
+#: 凛ルート十三日目-18.ks:205
+msgctxt "page22.0"
+msgid "“‘Saved’…? So you were saved from the fire ten years ago? And that was by Emiya Kiritsugu?”"
+msgstr "“‘Kurtarıldın’ mı…? Yani on yıl önceki yangından kurtarıldın? Ve bunu Emiya Kiritsugu yaptı?”"
+
+#. ses: rin1318_shi_0050  (Shirou)
+#: 凛ルート十三日目-18.ks:209
+msgctxt "page23.0"
+msgid "“Yes. But that’s it. That isn’t the reason for anything.”"
+msgstr "“Evet. Ama hepsi bu. Bu hiçbir şeyin sebebi değil.”"
+
+#: 凛ルート十三日目-18.ks:211
+msgctxt "page23.1"
+msgid "My heart aches when I answer."
+msgstr "Cevap verirken kalbim sızlıyor."
+
+#: 凛ルート十三日目-18.ks:212
+msgctxt "page23.2"
+msgid "My body is telling me that it’s a lie."
+msgstr "Bedenim bana bunun bir yalan olduğunu söylüyor."
+
+#. ses: rin1318_rin_0270  (Rin)
+#: 凛ルート十三日目-18.ks:217
+msgctxt "page24.0"
+msgid "“Then was there something else? Something you’re always regretting or something Emiya Kiritsugu took from you as compensation for saving you?”"
+msgstr "“O zaman başka bir şey mi vardı? Hep pişman olduğun ya da Emiya Kiritsugu’nun seni kurtarmasının karşılığında senden aldığı bir şey?”"
+
+#. ses: rin1318_shi_0060  (Shirou)
+#: 凛ルート十三日目-18.ks:221
+msgctxt "page25.0"
+msgid "“[line3]There’s no such thing. Kiritsugu merely saved me. And you talk about taking something from me, but at that time…”"
+msgstr "“[line3]Öyle bir şey yok. Kiritsugu beni sadece kurtardı. Ve sen benden bir şey almaktan söz ediyorsun ama o sırada…”"
+
+#: 凛ルート十三日目-18.ks:232
+msgctxt "page25.1"
+msgid "…I had nothing to give."
+msgstr "…Verecek hiçbir şeyim yoktu."
+
+#: 凛ルート十三日目-18.ks:241
+msgctxt "page26.0"
+msgid "[line3][indent]I saw many corpses."
+msgstr "[line3][indent]Çok sayıda ceset gördüm."
+
+#: 凛ルート十三日目-18.ks:242
+msgctxt "page26.1"
+msgid "I died at that time and was reborn."
+msgstr "O sırada öldüm ve yeniden doğdum."
+
+#: 凛ルート十三日目-18.ks:246
+msgctxt "page27.0"
+msgid "[line4]I do not have any regrets."
+msgstr "[line4]Hiç pişmanlığım yok."
+
+#: 凛ルート十三日目-18.ks:248
+msgctxt "page27.1"
+msgid "My eyes lost hatred there."
+msgstr "Gözlerim orada nefretini yitirdi."
+
+#: 凛ルート十三日目-18.ks:249
+msgctxt "page27.2"
+msgid "My hands lost anger there."
+msgstr "Ellerim orada öfkesini yitirdi."
+
+#: 凛ルート十三日目-18.ks:250
+msgctxt "page27.3"
+msgid "My legs lost hope there."
+msgstr "Bacaklarım orada umudunu yitirdi."
+
+#: 凛ルート十三日目-18.ks:251
+msgctxt "page27.4"
+msgid "My self lost its self there."
+msgstr "Benliğim orada kendini yitirdi."
+
+#: 凛ルート十三日目-18.ks:254
+msgctxt "page27.5"
+msgid "…So why?"
+msgstr "…Peki neden?"
+
+#: 凛ルート十三日目-18.ks:255
+msgctxt "page27.6"
+msgid "Why do I have this self-consciousness that Tohsaka speaks of?"
+msgstr "Tohsaka’nın söz ettiği bu öz bilinç bende neden var?"
+
+#. ses: rin1318_shi_0070  (Shirou)
+#: 凛ルート十三日目-18.ks:264
+msgctxt "page28.0"
+msgid "“[line8], That’s…”"
+msgstr "“[line8], Bu…”"
+
+#: 凛ルート十三日目-18.ks:266
+msgctxt "page28.1"
+msgid "I have accepted death."
+msgstr "Ölümü kabullenmiştim."
+
+#: 凛ルート十三日目-18.ks:267
+msgctxt "page28.2"
+msgid "I knew I was going to die."
+msgstr "Öleceğimi biliyordum."
+
+#: 凛ルート十三日目-18.ks:268
+msgctxt "page28.3"
+msgid "Even if my body was saved in that situation, there’s no way my mind could have been saved as well."
+msgstr "O durumda bedenim kurtarılsa bile zihnimin de kurtarılmış olması imkânsızdı."
+
+#: 凛ルート十三日目-18.ks:272
+msgctxt "page29.0"
+msgid "At that time…"
+msgstr "O sırada…"
+
+#: 凛ルート十三日目-18.ks:273
+msgctxt "page29.1"
+msgid "I was empty, and I just admired something sacred…"
+msgstr "İçim boştu ve yalnızca kutsal bir şeye hayranlık duydum…"
+
+#. ses: rin1318_shi_0080  (Shirou)
+#: 凛ルート十三日目-18.ks:285
+msgctxt "page30.0"
+msgid "“Oh[line4]that’s… right.”"
+msgstr "“Ah[line4]bu… doğru.”"
+
+#: 凛ルート十三日目-18.ks:287
+msgctxt "page30.1"
+msgid "I remember now."
+msgstr "Şimdi hatırlıyorum."
+
+#: 凛ルート十三日目-18.ks:288
+msgctxt "page30.2"
+msgid "No, I didn’t even put it into my memory."
+msgstr "Hayır, onu belleğime bile koymamıştım."
+
+#: 凛ルート十三日目-18.ks:289
+msgctxt "page30.3"
+msgid "So I didn’t realize until now that it’s what really saved me."
+msgstr "Bu yüzden beni gerçekten kurtaranın bu olduğunu şimdiye kadar fark etmemiştim."
+
+#. ses: rin1318_rin_0280  (Rin)
+#: 凛ルート十三日目-18.ks:297
+msgctxt "page31.0"
+msgid "“…Shirou? Did he make you establish a contract or something?”"
+msgstr "“…Shirou? Sana bir sözleşme falan mı yaptırdı?”"
+
+#. ses: rin1318_shi_0090  (Shirou)
+#: 凛ルート十三日目-18.ks:299
+msgctxt "page31.1"
+msgid "“No. He didn’t take anything away. I only received.”"
+msgstr "“Hayır. Hiçbir şey almadı. Ben yalnızca aldım.”"
+
+#: 凛ルート十三日目-18.ks:304
+msgctxt "page32.0"
+msgid "A world like hell."
+msgstr "Cehennem gibi bir dünya."
+
+#: 凛ルート十三日目-18.ks:305
+msgctxt "page32.1"
+msgid "In the place where everyone but me died, I was saved."
+msgstr "Benden başka herkesin öldüğü yerde ben kurtarıldım."
+
+#: 凛ルート十三日目-18.ks:307
+msgctxt "page32.2"
+msgid "Nobody saved me, and I wasn’t able to save anybody."
+msgstr "Beni kimse kurtarmadı ve ben kimseyi kurtaramadım."
+
+#: 凛ルート十三日目-18.ks:308
+msgctxt "page32.3"
+msgid "And at the very end, he granted something that I thought was a miracle."
+msgstr "Ve en sonunda mucize sandığım bir şey bahşetti."
+
+#. ses: rin1318_shi_0100  (Shirou)
+#: 凛ルート十三日目-18.ks:312
+msgctxt "page33.0"
+msgid "“[line3]I remember. Those eyes that looked down at me and the voice pleading for me to live."
+msgstr "“[line3]Hatırlıyorum. Bana bakan o gözler ve yaşamam için yalvaran ses."
+
+#. ses: rin1318_shi_0110  (Shirou)
+#: 凛ルート十三日目-18.ks:314
+msgctxt "page33.1"
+msgid "At that time, I thought not about the fact that I was saved, but the fact that someone’s there to save me… The fact itself is…”"
+msgstr "O sırada kurtarılmış olmayı değil, beni kurtarmak için birinin orada olmasını düşündüm… Bu gerçeğin kendisi…”"
+
+#: 凛ルート十三日目-18.ks:318
+msgctxt "page34.0"
+msgid "It’s so wonderful, and it’s such a miraculous thing."
+msgstr "Çok harika ve çok mucizevi bir şey."
+
+#: 凛ルート十三日目-18.ks:319
+msgctxt "page34.1"
+msgid "That’s why I admired it."
+msgstr "Bu yüzden ona hayran kaldım."
+
+#: 凛ルート十三日目-18.ks:320
+msgctxt "page34.2"
+msgid "I had nothing, and there was nothing remaining in me, I admired the first thing that came into my sight."
+msgstr "Hiçbir şeyim yoktu, içimde hiçbir şey kalmamıştı, gözüme ilk çarpan şeye hayran kaldım."
+
+#. ses: rin1318_shi_0120  (Shirou)
+#: 凛ルート十三日目-18.ks:326
+msgctxt "page35.0"
+msgid "“So I[line4]”"
+msgstr "“Yani ben[line4]”"
+
+#: 凛ルート十三日目-18.ks:330
+msgctxt "page36.0"
+msgid "[line3]That’s the only thing I had."
+msgstr "[line3]Sahip olduğum tek şey buydu."
+
+#: 凛ルート十三日目-18.ks:332
+msgctxt "page36.1"
+msgid "That’s the only emotion I felt after I was saved."
+msgstr "Kurtarıldıktan sonra hissettiğim tek duygu buydu."
+
+#: 凛ルート十三日目-18.ks:333
+msgctxt "page36.2"
+msgid "I was happy."
+msgstr "Mutluydum."
+
+#: 凛ルート十三日目-18.ks:334
+msgctxt "page36.3"
+msgid "I cried."
+msgstr "Ağladım."
+
+#: 凛ルート十三日目-18.ks:335
+msgctxt "page36.4"
+msgid "That’s all I could think about."
+msgstr "Düşünebildiğim tek şey buydu."
+
+#: 凛ルート十三日目-18.ks:337
+msgctxt "page36.5"
+msgid "So[line2]that’s all the emotion I could create[line2]"
+msgstr "Yani[line2]yaratabildiğim tek duygu buydu[line2]"
+
+#. ses: rin1318_shi_0130  (Shirou)
+#: 凛ルート十三日目-18.ks:343
+msgctxt "page37.0"
+msgid "“[line4]Yeah. You’re probably right.”"
+msgstr "“[line4]Evet. Muhtemelen haklısın.”"
+
+#: 凛ルート十三日目-18.ks:345
+msgctxt "page37.1"
+msgid "It’s distorted for me to put priority on others before me."
+msgstr "Kendimden önce başkalarına öncelik vermem çarpık."
+
+#: 凛ルート十三日目-18.ks:346
+msgctxt "page37.2"
+msgid "There is something seriously wrong with the procedure."
+msgstr "Süreçte ciddi bir sorun var."
+
+#. ses: rin1318_shi_0140  (Shirou)
+#: 凛ルート十三日目-18.ks:350
+msgctxt "page38.0"
+msgid "“But I was the only one who got saved. I thought about it at that time."
+msgstr "“Ama kurtarılan yalnızca bendim. O sırada bunu düşündüm."
+
+#. ses: rin1318_shi_0150  (Shirou)
+#: 凛ルート十三日目-18.ks:352
+msgctxt "page38.1"
+msgid "[line3]That if such a thing happened again, I would save everyone in place of all those I could not save then.”"
+msgstr "[line3]Öyle bir şey tekrar olursa, o zaman kurtaramadığım herkesin yerine herkesi kurtaracağımı.”"
+
+#. ses: rin1318_rin_0290  (Rin)
+#: 凛ルート十三日目-18.ks:357
+msgctxt "page39.0"
+msgid "“I’m telling you that’s crazy…!"
+msgstr "“Sana bunun çılgınca olduğunu söylüyorum…!"
+
+#. ses: rin1318_rin_0300  (Rin)
+#: 凛ルート十三日目-18.ks:359
+msgctxt "page39.1"
+msgid "Look, if you were saved, take care of yourself! I’m sorry for the people who got killed, but it’s only by chance that you were saved!"
+msgstr "Bak, kurtarıldıysan kendine bak! Öldürülen insanlar için üzgünüm ama kurtarılman sadece tesadüf!"
+
+#. ses: rin1318_rin_0310  (Rin)
+#: 凛ルート十三日目-18.ks:362
+msgctxt "page39.2"
+msgid "Then you should take full advantage of your good fortune. You suffered such a hell, so it’ll be a waste if you don’t have fun!”"
+msgstr "O zaman talihinden sonuna kadar yararlanmalısın. Böyle bir cehennem yaşadın, eğlenmezsen yazık olur!”"
+
+#: 凛ルート十三日目-18.ks:365
+msgctxt "page40.0"
+msgid "Tohsaka is seriously angry."
+msgstr "Tohsaka gerçekten kızgın."
+
+#: 凛ルート十三日目-18.ks:367
+msgctxt "page40.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-18.ks:368
+msgctxt "page40.2"
+msgid "Yeah, that makes me happy."
+msgstr "Evet, bu beni mutlu ediyor."
+
+#: 凛ルート十三日目-18.ks:369
+msgctxt "page40.3"
+msgid "I finally realize now, because Tohsaka is that kind of person."
+msgstr "Tohsaka böyle biri olduğu için sonunda şimdi fark ediyorum."
+
+#: 凛ルート十三日目-18.ks:376
+msgctxt "page41.0"
+msgid "The question I’ve been wondering about all by myself."
+msgstr "Tek başıma merak ettiğim soruyu."
+
+#: 凛ルート十三日目-18.ks:377
+msgctxt "page41.1"
+msgid "I wanted to be a superhero, and I always tried to help others."
+msgstr "Süper kahraman olmak istedim ve hep başkalarına yardım etmeye çalıştım."
+
+#: 凛ルート十三日目-18.ks:378
+msgctxt "page41.2"
+msgid "I knew there was something wrong with the method, but I did not understand what."
+msgstr "Yöntemde bir sorun olduğunu biliyordum ama ne olduğunu anlayamıyordum."
+
+#: 凛ルート十三日目-18.ks:385
+msgctxt "page42.0"
+msgid "[line3]But it’s so clear now."
+msgstr "[line3]Ama şimdi çok açık."
+
+#: 凛ルート十三日目-18.ks:386
+msgctxt "page42.1"
+msgid "It’s because of this person that is seriously angry for my sake."
+msgstr "Benim için gerçekten öfkelenen bu kişi sayesinde."
+
+#. ses: rin1318_rin_0320  (Rin)
+#: 凛ルート十三日目-18.ks:395
+msgctxt "page43.0"
+msgid "“W-What? You still don’t understand after I’ve told you this much?"
+msgstr "“N-Ne? Sana bu kadar şey söyledikten sonra hâlâ anlamıyor musun?"
+
+#. ses: rin1318_rin_0330  (Rin)
+#: 凛ルート十三日目-18.ks:397
+msgctxt "page43.1"
+msgid "You really make me mad. If you’re really that stupid, I’ll break my allian[line4]”"
+msgstr "Gerçekten delirtiyorsun beni. Gerçekten bu kadar aptalsan ittifak[line4]”"
+
+#. ses: rin1318_shi_0160  (Shirou)
+#: 凛ルート十三日目-18.ks:399
+msgctxt "page43.2"
+msgid "“I know. I told you you’re right, didn’t I?”"
+msgstr "“Biliyorum. Haklısın dedim, değil mi?”"
+
+#. ses: rin1318_rin_0340  (Rin)
+#: 凛ルート十三日目-18.ks:404
+msgctxt "page44.0"
+msgid "“Then[line4]”"
+msgstr "“O zaman[line4]”"
+
+#. ses: rin1318_shi_0170  (Shirou)
+#: 凛ルート十三日目-18.ks:406
+msgctxt "page44.1"
+msgid "“But I can’t listen to your warning."
+msgstr "“Ama uyarını dinleyemem."
+
+#. ses: rin1318_shi_0180  (Shirou)
+#: 凛ルート十三日目-18.ks:408
+msgctxt "page44.2"
+msgid "I realize there’s something wrong with me. But it’s all right."
+msgstr "Bende bir sorun olduğunun farkındayım. Ama sorun değil."
+
+#. ses: rin1318_shi_0190  (Shirou)
+#: 凛ルート十三日目-18.ks:410
+msgctxt "page44.3"
+msgid "Because there’s no way that wanting to help people can be a mistake.”"
+msgstr "Çünkü insanlara yardım etmek istemek yanlış olamaz.”"
+
+#: 凛ルート十三日目-18.ks:422
+msgctxt "page45.0"
+msgid "So…"
+msgstr "Yani…"
+
+#: 凛ルート十三日目-18.ks:423
+msgctxt "page45.1"
+msgid "I answer her with as much gratitude as I can possibly put in."
+msgstr "Ona elimden geldiğince çok minnettarlık katarak cevap veriyorum."
+
+#. ses: rin1318_rin_0350  (Rin)
+#: 凛ルート十三日目-18.ks:432
+msgctxt "page46.0"
+msgid "“[line6]!"
+msgstr "“[line6]!"
+
+#. ses: rin1318_rin_0360  (Rin)
+#: 凛ルート十三日目-18.ks:435
+msgctxt "page46.1"
+msgid "…Geez, I can’t say anything if you make a face like that.”"
+msgstr "…Off, böyle bir yüz yaparsan bir şey diyemem.”"
+
+#: 凛ルート十三日目-18.ks:437
+msgctxt "page46.2"
+msgid "Maybe it got awkward, as Tohsaka turns and walks away."
+msgstr "Belki ortam garipleşti, Tohsaka dönüp uzaklaşıyor."
+
+#: 凛ルート十三日目-18.ks:440
+msgctxt "page47.0"
+msgid "And then…"
+msgstr "Ve sonra…"
+
+#. ses: rin1318_rin_0370  (Rin)
+#: 凛ルート十三日目-18.ks:444
+msgctxt "page47.1"
+msgid "“[line3]Well, I guess it can’t be helped. I guess I’ll do something about it.”"
+msgstr "“[line3]Neyse, elden bir şey gelmez. Sanırım bir şeyler yaparım.”"
+
+#: 凛ルート十三日目-18.ks:446
+msgctxt "page47.2"
+msgid "She sighs as she says this."
+msgstr "Bunu söylerken iç çekiyor."
+

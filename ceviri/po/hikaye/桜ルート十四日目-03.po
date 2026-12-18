@@ -1,0 +1,323 @@
+# Fate/stay night Realta Nua - 桜ルート十四日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十四日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1403_shi_0000  (Shirou)
+#: 桜ルート十四日目-03.ks:12
+msgctxt "page0.0"
+msgid "“Shinji.”"
+msgstr "“Shinji.”"
+
+#: 桜ルート十四日目-03.ks:13
+msgctxt "page0.1"
+msgid "Shinji’s corpse is on the bed."
+msgstr "Shinji’nin cesedi yatağın üzerinde."
+
+#: 桜ルート十四日目-03.ks:14
+msgctxt "page0.2"
+msgid "There’s nothing else."
+msgstr "Başka bir şey yok."
+
+#: 桜ルート十四日目-03.ks:15
+msgctxt "page0.3"
+msgid "What happened here?"
+msgstr "Burada ne oldu?"
+
+#: 桜ルート十四日目-03.ks:16
+msgctxt "page0.4"
+msgid "There’s no way I would know, but…"
+msgstr "Bilmemin imkânı yok, ama…"
+
+#. ses: sak1403_shi_0010  (Shirou)
+#: 桜ルート十四日目-03.ks:18
+msgctxt "page0.5"
+msgid "“[line4]Sakura.”"
+msgstr "“[line4]Sakura.”"
+
+#: 桜ルート十四日目-03.ks:19
+msgctxt "page0.6"
+msgid "…Somehow, I can tell that Sakura killed him."
+msgstr "…Nedense onu Sakura’nın öldürdüğünü anlayabiliyorum."
+
+#: 桜ルート十四日目-03.ks:22
+msgctxt "page1.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十四日目-03.ks:23
+msgctxt "page1.1"
+msgid "I can’t think."
+msgstr "Düşünemiyorum."
+
+#: 桜ルート十四日目-03.ks:24
+msgctxt "page1.2"
+msgid "Shinji’s corpse."
+msgstr "Shinji’nin cesedi."
+
+#: 桜ルート十四日目-03.ks:25
+msgctxt "page1.3"
+msgid "Sakura’s whereabouts."
+msgstr "Sakura’nın nerede olduğu."
+
+#: 桜ルート十四日目-03.ks:26
+msgctxt "page1.4"
+msgid "It’s only been half a day since I embraced Sakura, so how did it end up like this?"
+msgstr "Sakura’ya sarılalı yalnızca yarım gün oldu, nasıl bu hale geldi?"
+
+#. ses: sak1403_zok_0000  (zok)
+#: 桜ルート十四日目-03.ks:35
+msgctxt "page2.0"
+msgid "“Oh. So it is the Emiya boy."
+msgstr "“Ah. Demek Emiya çocuğu."
+
+#. ses: sak1403_zok_0010  (zok)
+#: 桜ルート十四日目-03.ks:37
+msgctxt "page2.1"
+msgid "I would like to commend you for coming here, but it seems you were a bit too late.”"
+msgstr "Buraya gelmen için seni tebrik etmek isterdim, ama görünüşe göre biraz geç kalmışsın.”"
+
+#: 桜ルート十四日目-03.ks:40
+msgctxt "page3.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十四日目-03.ks:42
+msgctxt "page3.1"
+msgid "I turn around at the sudden voice."
+msgstr "Ani sese arkamı dönüyorum."
+
+#. ses: sak1403_shi_0020  (Shirou)
+#: 桜ルート十四日目-03.ks:46
+msgctxt "page4.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十四日目-03.ks:47
+msgctxt "page4.1"
+msgid "There’s no one behind me."
+msgstr "Arkamda kimse yok."
+
+#: 桜ルート十四日目-03.ks:49
+msgctxt "page4.2"
+msgid "I know there’s nobody in this house."
+msgstr "Bu evde kimse olmadığını biliyorum."
+
+#: 桜ルート十四日目-03.ks:50
+msgctxt "page4.3"
+msgid "Zouken’s voice is echoing through the room even though he’s not here."
+msgstr "Zouken’in sesi burada olmadığı halde odada yankılanıyor."
+
+#. ses: sak1403_shi_0030  (Shirou)
+#: 桜ルート十四日目-03.ks:54
+msgctxt "page5.0"
+msgid "“Zouken…! What did you do to Sakura…!?”"
+msgstr "“Zouken…! Sakura’ya ne yaptın…!?”"
+
+#. ses: sak1403_zok_0020  (zok)
+#: 桜ルート十四日目-03.ks:58
+msgctxt "page6.0"
+msgid "“I did nothing. As you can see, my unworthy grandson [if exp=sf.gmature]tried to violate her and was killed instead[else]had the tables turned on him and was killed by his sister[endif]. It’s nothing to make a fuss over."
+msgstr "“Hiçbir şey yapmadım. Gördüğün gibi, değersiz torunum [if exp=sf.gmature]ona tecavüz etmeye kalkıştı ve onun yerine öldürüldü[else]işlerin tersine dönmesiyle kız kardeşi tarafından öldürüldü[endif]. Gürültü edilecek bir şey değil."
+
+#. ses: sak1403_zok_0030  (zok)
+#: 桜ルート十四日目-03.ks:60
+msgctxt "page6.1"
+msgid "But[line3]this will be the last time I call him an unworthy grandson."
+msgstr "Ama[line3]ona değersiz torun dediğim son kez bu olacak."
+
+#. ses: sak1403_zok_0040  (zok)
+#: 桜ルート十四日目-03.ks:62
+msgctxt "page6.2"
+msgid "He was useless, but he fulfilled his role in the end.”"
+msgstr "Işe yaramazdı, ama sonunda rolünü yerine getirdi.”"
+
+#: 桜ルート十四日目-03.ks:65
+msgctxt "page7.0"
+msgid "He laughs."
+msgstr "Gülüyor."
+
+#: 桜ルート十四日目-03.ks:66
+msgctxt "page7.1"
+msgid "I can’t see the old magus, but I’m sure he’s laughing with a hideous face."
+msgstr "İhtiyar büyücüyü göremiyorum, ama iğrenç bir yüzle güldüğünden eminim."
+
+#. ses: sak1403_shi_0040  (Shirou)
+#: 桜ルート十四日目-03.ks:70
+msgctxt "page8.0"
+msgid "“Shinji’s role…?”"
+msgstr "“Shinji’nin rolü…?”"
+
+#. ses: sak1403_zok_0050  (zok)
+#: 桜ルート十四日目-03.ks:72
+msgctxt "page8.1"
+msgid "“Yes. I cannot make her put her mind to it. She hates me too much. So I had to have you or Shinji break her down."
+msgstr "“Evet. Onu buna ikna edemem. Benden çok nefret ediyor. Bu yüzden onu çökertmek için ya seni ya da Shinji’yi kullanmam gerekti."
+
+#. ses: sak1403_zok_0060  (zok)
+#: 桜ルート十四日目-03.ks:74
+msgctxt "page8.2"
+msgid "I needed Sakura to feel despair in this world to have her accept her own shadow.”"
+msgstr "Sakura’nın kendi gölgesini kabullenmesi için bu dünyada umutsuzluğu hissetmesine ihtiyacım vardı.”"
+
+#. ses: sak1403_shi_0050  (Shirou)
+#: 桜ルート十四日目-03.ks:78
+msgctxt "page9.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#. ses: sak1403_zok_0070  (zok)
+#: 桜ルート十四日目-03.ks:80
+msgctxt "page9.1"
+msgid "“Oh, my. It was my mistake. I took her emotional strength too lightly. I expected her to break easily, but she would never do so on her own."
+msgstr "“Vah vah. Benim hatamdı. Duygusal gücünü fazla hafife almışım. Kolayca kırılmasını bekliyordum, ama kendi başına asla kırılmazdı."
+
+#. ses: sak1403_zok_0080  (zok)
+#: 桜ルート十四日目-03.ks:82
+msgctxt "page9.2"
+msgid "[if exp=sf.gmature]It seems torturing her for a long time had its flaw. I[else]I certainly[endif] did not expect her to become so persistent.”"
+msgstr "[if exp=sf.gmature]Onu uzun süre işkence altında tutmanın bir kusuru varmış. Bu kadar inatçı olacağını[else]Bu kadar inatçı olacağını[endif] gerçekten beklemiyordum.”"
+
+#. ses: sak1403_shi_0060  (Shirou)
+#: 桜ルート十四日目-03.ks:86
+msgctxt "page10.0"
+msgid "“You[line8]”"
+msgstr "“Sen[line8]”"
+
+#: 桜ルート十四日目-03.ks:87
+msgctxt "page10.1"
+msgid "My nerves condense."
+msgstr "Sinirlerim geriliyor."
+
+#: 桜ルート十四日目-03.ks:88
+msgctxt "page10.2"
+msgid "Before I even understand what he’s saying, I clench my right fist, open my Magic Circuit, and…"
+msgstr "Ne dediğini anlamadan önce sağ yumruğumu sıkıyor, Büyü Devremi açıyorum ve…"
+
+#. ses: sak1403_zok_0090  (zok)
+#: 桜ルート十四日目-03.ks:92
+msgctxt "page11.0"
+msgid "“Well, if I am to be greedy, I wanted you to betray her. She would not have awakened incompletely, but her body and mind would have completely turned into the shadow in that case!"
+msgstr "“Eh, açgözlü olacaksam, ona ihanet etmeni isterdim. Eksik uyanmazdı, ama o durumda bedeni ve zihni tamamen gölgeye dönüşürdü!"
+
+#. ses: sak1403_zok_0100  (zok)
+#: 桜ルート十四日目-03.ks:94
+msgctxt "page11.1"
+msgid "But that is only a matter of time."
+msgstr "Ama bu sadece zaman meselesi."
+
+#. ses: sak1403_zok_0110  (zok)
+#: 桜ルート十四日目-03.ks:96
+msgctxt "page11.2"
+msgid "With Shinji’s death, she has finally accepted her position. I need only watch over her now. She will follow her instincts to [if exp=sf.gmature]feed on[else]hunt[endif] people, and destroy herself from overeating."
+msgstr "Shinji’nin ölümüyle sonunda yerini kabullendi. Artık yalnızca onu izlemem yeterli. İçgüdülerini izleyip insanları [if exp=sf.gmature]yiyecek[else]avlayacak[endif] ve aşırı yemekten kendini yok edecek."
+
+#. ses: sak1403_zok_0120  (zok)
+#: 桜ルート十四日目-03.ks:98
+msgctxt "page11.3"
+msgid "My work comes after th[line4]”"
+msgstr "Benim işim ondan sonra gel[line4]”"
+
+#: 桜ルート十四日目-03.ks:115
+msgctxt "page12.0"
+msgid "I punch the wall."
+msgstr "Duvara yumruk atıyorum."
+
+#: 桜ルート十四日目-03.ks:116
+msgctxt "page12.1"
+msgid "With all my might, I lash out at the darkness where the voice is coming from."
+msgstr "Var gücümle sesin geldiği karanlığa saldırıyorum."
+
+#: 桜ルート十四日目-03.ks:117
+msgctxt "page12.2"
+msgid "I unconsciously fill my hand with magical energy, which is transmitted into the wall and sweeps the darkness from the room."
+msgstr "Farkında olmadan elimi büyü enerjisiyle dolduruyorum, enerji duvara yayılıp karanlığı odadan süpürüyor."
+
+#. ses: sak1403_zok_0130  (zok)
+#: 桜ルート十四日目-03.ks:121
+msgctxt "page13.0"
+msgid "“My, how frightening. The worms I left to keep watch over this place have been crushed. Haha, soon my voice will no longer reach you.”[r][wsay canskip=1]"
+msgstr "“Vay, ne korkutucu. Burayı gözetlemesi için bıraktığım kurtlar ezildi. Haha, yakında sesim sana ulaşmayacak.”[r][wsay canskip=1]"
+
+#. ses: sak1403_shi_0070  (Shirou)
+#: 桜ルート十四日目-03.ks:123
+msgctxt "page13.1"
+msgid "“[line4]Shut up and get out here, Zouken…! I’ll rip you to pieces…!”"
+msgstr "“[line4]Kes sesini ve çık şuradan, Zouken…! Seni paramparça edeceğim…!”"
+
+#. ses: sak1403_zok_0140  (zok)
+#: 桜ルート十四日目-03.ks:127
+msgctxt "page14.0"
+msgid "“Well, I am afraid I cannot do that. The goal the Makiri have sought for five hundred years is within my grasp."
+msgstr "“Ne yazık ki bunu yapamam. Makiri’nin beş yüz yıldır aradığı hedef elimin altında."
+
+#. ses: sak1403_zok_0150  (zok)
+#: 桜ルート十四日目-03.ks:129
+msgctxt "page14.1"
+msgid "I cannot be killed now, yet I’m not so ungrateful as to kill you.”"
+msgstr "Şimdi öldürülemem, ama seni öldürecek kadar nankör de değilim.”"
+
+#. ses: sak1403_shi_0080  (Shirou)
+#: 桜ルート十四日目-03.ks:133
+msgctxt "page15.0"
+msgid "“Ungrateful…? Shut up! When did I do anything for you…!?”"
+msgstr "“Nankör…? Kapa çeneni! Ne zaman senin için bir şey yaptım…!?”"
+
+#. ses: sak1403_zok_0160  (zok)
+#: 桜ルート十四日目-03.ks:137
+msgctxt "page16.0"
+msgid "“You did. You raised Sakura. [if exp=sf.gmature]Before, she merely endured, but you taught her how[else]You were the one who taught her how it felt[endif] to desire others."
+msgstr "“Yaptın. Sakura’yı büyüttün. [if exp=sf.gmature]Eskiden sadece katlanıyordu, ama sen ona başkalarını arzulamanın nasıl bir şey olduğunu öğrettin[else]Başkalarını arzulamanın nasıl hissettirdiğini ona öğreten sendin[endif]."
+
+#. ses: sak1403_zok_0170  (zok)
+#: 桜ルート十四日目-03.ks:139
+msgctxt "page16.1"
+msgid "Yes, I appreciate what you did, Emiya Shirou. This ritual was a success because of you."
+msgstr "Evet, yaptığına minnettarım, Emiya Shirou. Bu ritüel senin sayende başarılı oldu."
+
+#. ses: sak1403_zok_0180  (zok)
+#: 桜ルート十四日目-03.ks:141
+msgctxt "page16.2"
+msgid "That is why I will not kill you. I need you to see her after she matures…!”"
+msgstr "Bu yüzden seni öldürmeyeceğim. Olgunlaştıktan sonra onu görmen gerekiyor…!”"
+
+#. ses: sak1403_shi_0090  (Shirou)
+#: 桜ルート十四日目-03.ks:145
+msgctxt "page17.0"
+msgid "“Zou… ken.”"
+msgstr "“Zou… ken.”"
+
+#. ses: sak1403_zok_0190  (zok)
+#: 桜ルート十四日目-03.ks:147
+msgctxt "page17.1"
+msgid "“Kaka, nobody can stop her now. She has killed her brother, so she cannot turn back."
+msgstr "“Kaka, artık kimse onu durduramaz. Ağabeyini öldürdü, geri dönemez."
+
+#. ses: sak1403_zok_0200  (zok)
+#: 桜ルート十四日目-03.ks:149
+msgctxt "page17.2"
+msgid "She will take in Archer’s soul from Einzbern’s Holy Grail and steal the key to reach the gate."
+msgstr "Einzbern’in Kutsal Kasesinden Archer’ın ruhunu alıp kapıya ulaşmak için anahtarı çalacak."
+
+#. ses: sak1403_zok_0210  (zok)
+#: 桜ルート十四日目-03.ks:151
+msgctxt "page17.3"
+msgid "That will be the end. Makiri’s earnest desire, the reproduction of the Third Sorcery, will be achieved…!”"
+msgstr "Bu son olacak. Makiri’nin yürekten arzusu, Üçüncü Büyü’nün yeniden üretilmesi gerçekleşecek…!”"
+
+#: 桜ルート十四日目-03.ks:154
+msgctxt "page18.0"
+msgid "The annoying laugh echoes through the room."
+msgstr "Can sıkıcı kahkaha odada yankılanıyor."
+
+#: 桜ルート十四日目-03.ks:155
+msgctxt "page18.1"
+msgid "I[line4]"
+msgstr "Ben[line4]"
+

@@ -1,0 +1,365 @@
+# Fate/stay night Realta Nua - 桜ルート四日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート四日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート四日目-04.ks:10
+msgctxt "page0.0"
+msgid "[line3]We should go patrol Shinto where there are more people."
+msgstr "[line3]İnsanların daha çok olduğu Shinto'da devriye gezmeliyiz."
+
+#: 桜ルート四日目-04.ks:12
+msgctxt "page0.1"
+msgid "The priest said I must fight if I do not want any victims out of this war."
+msgstr "Rahip, bu savaştan kurban istemiyorsam savaşmam gerektiğini söyledi."
+
+#: 桜ルート四日目-04.ks:13
+msgctxt "page0.2"
+msgid "As I am inexperienced as a Master, Saber and I can only hope to lure out the other Masters."
+msgstr "Efendi olarak tecrübesiz olduğum için Saber ve ben diğer Efendileri dışarı çekmeyi ummaktan başka bir şey yapamıyoruz."
+
+#: 桜ルート四日目-04.ks:14
+msgctxt "page0.3"
+msgid "…It’s not like I want to go with his plan, but using myself as bait is the only viable plan I can come up with."
+msgstr "…Onun planına uymak istediğimden değil ama kendimi yem yapmak aklıma gelen tek uygulanabilir plan."
+
+#. ses: sak0404_shi_0000  (Shirou)
+#: 桜ルート四日目-04.ks:18
+msgctxt "page1.0"
+msgid "“Let’s go to Shinto. If a Master is planning something evil, it should be easier to do it in Shinto than over here.”"
+msgstr "“Shinto'ya gidelim. Bir Efendi kötü bir şey planlıyorsa Shinto'da bunu yapmak buradakinden daha kolay olmalı.”"
+
+#. ses: sak0404_sav_0000  (sav)
+#: 桜ルート四日目-04.ks:21
+msgctxt "page1.1"
+msgid "“Understood. Then let us go.”"
+msgstr "“Anlaşıldı. O zaman gidelim.”"
+
+#: 桜ルート四日目-04.ks:25
+msgctxt "page2.0"
+msgid "…Going to Shinto means putting myself in danger."
+msgstr "…Shinto'ya gitmek kendimi tehlikeye atmak demek."
+
+#: 桜ルート四日目-04.ks:26
+msgctxt "page2.1"
+msgid "…I must accept the possibility that I’ll be killed."
+msgstr "…Öldürülme ihtimalini kabul etmeliyim."
+
+#: 桜ルート四日目-04.ks:27
+msgctxt "page2.2"
+msgid "I decided to fight, so I cannot make the same mistake as I did against Lancer."
+msgstr "Savaşmaya karar verdim, bu yüzden Lancer'a karşı yaptığım hatayı tekrarlayamam."
+
+#: 桜ルート四日目-04.ks:30
+msgctxt "page3.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 桜ルート四日目-04.ks:31
+msgctxt "page3.1"
+msgid "…You can say I’m a total rookie, but I’ve trained my mind as a magus every night."
+msgstr "…Tam bir acemi sayılabilirim ama her gece zihnimi bir büyücü olarak eğittim."
+
+#: 桜ルート四日目-04.ks:32
+msgctxt "page3.2"
+msgid "I steel up my mind just like when I insert the Magic Circuit into my back and start out for Shinto."
+msgstr "Büyü Devresini sırtıma yerleştirdiğim zamanki gibi zihnimi çelikleştirip Shinto'ya doğru yola çıkıyorum."
+
+#: 桜ルート四日目-04.ks:40
+msgctxt "page4.0"
+msgid "We patrol Shinto for about an hour."
+msgstr "Shinto'da yaklaşık bir saat devriye geziyoruz."
+
+#: 桜ルート四日目-04.ks:41
+msgctxt "page4.1"
+msgid "We found nothing amiss, and Saber detected no signs of other Servants."
+msgstr "Ters bir şey bulamadık ve Saber başka Hizmetkarların izine rastlamadı."
+
+#. ses: sak0404_shi_0010  (Shirou)
+#: 桜ルート四日目-04.ks:45
+msgctxt "page5.0"
+msgid "“[line3]So there’s nothing wrong with Shinto, huh? I thought there would be some kind of a reaction if we walked around so defenselessly.”"
+msgstr "“[line3]Yani Shinto'da bir sorun yok, ha? Böyle savunmasızca dolaşırsak bir tür tepki gelir sanmıştım.”"
+
+#: 桜ルート四日目-04.ks:46
+msgctxt "page5.1"
+msgid "I scold myself for being too optimistic."
+msgstr "Fazla iyimser olduğum için kendimi azarlıyorum."
+
+#: 桜ルート四日目-04.ks:47
+msgctxt "page5.2"
+msgid "I bet Tohsaka could’ve done a much better job of searching the place."
+msgstr "Eminim Tohsaka burayı çok daha iyi araştırabilirdi."
+
+#. ses: sak0404_sav_0010  (sav)
+#: 桜ルート四日目-04.ks:52
+msgctxt "page6.0"
+msgid "“No, your decisions are correct. If there is a flaw in your plan, it is simply that your skills are not up to par."
+msgstr "“Hayır, kararların doğru. Planında bir kusur varsa, o da sadece becerilerinin yeterli olmaması."
+
+#. ses: sak0404_sav_0020  (sav)
+#: 桜ルート四日目-04.ks:54
+msgctxt "page6.1"
+msgid "This was not wasted time. Although we did not find anything tonight, I am sure there will be results if we continue this every night.”"
+msgstr "Bu zaman kaybı değildi. Bu gece bir şey bulamamış olsak da her gece devam edersek sonuç alacağımdan eminim.”"
+
+#. ses: sak0404_shi_0020  (Shirou)
+#: 桜ルート四日目-04.ks:58
+msgctxt "page7.0"
+msgid "“Ugh… well, I hope so.”"
+msgstr "“Ugh… neyse, umarım öyle olur.”"
+
+#: 桜ルート四日目-04.ks:59
+msgctxt "page7.1"
+msgid "But it really hurts to know we’re failing due to my lack of skill."
+msgstr "Ama beceri eksikliğim yüzünden başarısız olduğumuzu bilmek gerçekten acıtıyor."
+
+#. ses: sak0404_shi_0030  (Shirou)
+#: 桜ルート四日目-04.ks:63
+msgctxt "page8.0"
+msgid "“[line3]Let’s go back to Miyama City. We’ll search my neighborhood if there’s nothing in Shinto.”"
+msgstr "“[line3]Miyama Şehri'ne geri dönelim. Shinto'da bir şey yoksa mahallemi arayacağız.”"
+
+#. ses: sak0404_sav_0030  (sav)
+#: 桜ルート四日目-04.ks:66
+msgctxt "page8.1"
+msgid "“Yes. Your enthusiasm is laudable, but we must first confirm the safety in our area.”"
+msgstr "“Evet. Hevesin övgüye değer ama önce bölgemizin güvenliğini doğrulamalıyız.”"
+
+#: 桜ルート四日目-04.ks:73
+msgctxt "page9.0"
+msgid "We return to Miyama City."
+msgstr "Miyama Şehri'ne dönüyoruz."
+
+#: 桜ルート四日目-04.ks:74
+msgctxt "page9.1"
+msgid "There’s nobody on the bridge, there’s no trace of cars."
+msgstr "Köprüde kimse yok, araba izi yok."
+
+#: 桜ルート四日目-04.ks:75
+msgctxt "page9.2"
+msgid "We cross the bridge within the silent night."
+msgstr "Sessiz gecenin içinde köprüyü geçiyoruz."
+
+#: 桜ルート四日目-04.ks:86
+msgctxt "page9.3"
+msgid "“[line4]!?”"
+msgstr "“——!?”"
+
+#: 桜ルート四日目-04.ks:87
+msgctxt "page9.4"
+msgid "At that instant."
+msgstr "O anda."
+
+#: 桜ルート四日目-04.ks:88
+msgctxt "page9.5"
+msgid "I hear a scream as I feel a chill run up my back."
+msgstr "Bir çığlık duyuyorum ve sırtımdan aşağı bir ürperti iniyor."
+
+#. ses: sak0404_shi_0040  (Shirou)
+#: 桜ルート四日目-04.ks:93
+msgctxt "page10.0"
+msgid "“It’s close by…! Saber, what is this…!?”"
+msgstr "“Yakında…! Saber, bu da ne…!?”"
+
+#. ses: sak0404_sav_0040  (sav)
+#: 桜ルート四日目-04.ks:96
+msgctxt "page10.1"
+msgid "“It is the presence of a Servant. It seems to be coming from the park below.”"
+msgstr "“Bir Hizmetkarın varlığı. Aşağıdaki parktan geliyor gibi.”"
+
+#. ses: sak0404_shi_0050  (Shirou)
+#: 桜ルート四日目-04.ks:101
+msgctxt "page11.0"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: 桜ルート四日目-04.ks:102
+msgctxt "page11.1"
+msgid "My heart starts to beat faster."
+msgstr "Kalbim hızlı atmaya başlıyor."
+
+#: 桜ルート四日目-04.ks:103
+msgctxt "page11.2"
+msgid "I knew it."
+msgstr "Biliyordum."
+
+#: 桜ルート四日目-04.ks:104
+msgctxt "page11.3"
+msgid "This is what I hoped would happen."
+msgstr "Olmasını umduğum şey bu."
+
+#: 桜ルート四日目-04.ks:105
+msgctxt "page11.4"
+msgid "So why is my mind paralyzed?"
+msgstr "Peki zihnim neden felç oldu?"
+
+#: 桜ルート四日目-04.ks:109
+msgctxt "page12.0"
+msgid "I was prepared to fight."
+msgstr "Savaşmaya hazırdım."
+
+#: 桜ルート四日目-04.ks:110
+msgctxt "page12.1"
+msgid "After I almost died, my hesitation vanished."
+msgstr "Neredeyse öldükten sonra tereddütüm kayboldu."
+
+#: 桜ルート四日目-04.ks:111
+msgctxt "page12.2"
+msgid "But my body would not move, and my head would not give any orders."
+msgstr "Ama bedenim kıpırdamıyor ve kafam hiçbir emir vermiyor."
+
+#: 桜ルート四日目-04.ks:115
+msgctxt "page13.0"
+msgid "…My naivety makes me want to puke."
+msgstr "…Saflığım kusmak istememe sebep oluyor."
+
+#: 桜ルート四日目-04.ks:116
+msgctxt "page13.1"
+msgid "I was not prepared at all."
+msgstr "Hiç hazır değildim."
+
+#: 桜ルート四日目-04.ks:117
+msgctxt "page13.2"
+msgid "There’s no way I could have been. My mind only pretended to understand everything and my body is not used to fighting."
+msgstr "Olmam da mümkün değildi. Zihnim her şeyi anlıyormuş gibi yaptı ve bedenim savaşmaya alışık değil."
+
+#: 桜ルート四日目-04.ks:119
+msgctxt "page13.3"
+msgid "[line3]Yes."
+msgstr "[line3]Evet."
+
+#: 桜ルート四日目-04.ks:120
+msgctxt "page13.4"
+msgid "To go to battle means…"
+msgstr "Savaşa gitmek demek…"
+
+#: 桜ルート四日目-04.ks:121
+msgctxt "page13.5"
+msgid "To kill your enemy before your enemy kills you."
+msgstr "Düşmanın seni öldürmeden önce onu öldürmek demek."
+
+#: 桜ルート四日目-04.ks:124
+msgctxt "page14.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート四日目-04.ks:125
+msgctxt "page14.1"
+msgid "I can’t move."
+msgstr "Kımıldayamıyorum."
+
+#: 桜ルート四日目-04.ks:126
+msgctxt "page14.2"
+msgid "I’m used to getting attacked, but I’m not used to doing the attacking."
+msgstr "Saldırıya uğramaya alışığım ama saldırmaya alışık değilim."
+
+#: 桜ルート四日目-04.ks:127
+msgctxt "page14.3"
+msgid "How stupid of me."
+msgstr "Ne kadar aptalım."
+
+#: 桜ルート四日目-04.ks:128
+msgctxt "page14.4"
+msgid "I’m fine with getting killed, but I never thought that I might be doing the killing[line4]"
+msgstr "Öldürülmeye razıyım ama öldüren ben olabileceğimi hiç düşünmemiştim[line4]"
+
+#. ses: sak0404_sav_0050  (sav)
+#: 桜ルート四日目-04.ks:138
+msgctxt "page15.0"
+msgid "“Please give me an order, Master. I do not know what has happened, but our enemy is close by. We may be able to save the person who screamed if we move quickly.”"
+msgstr "“Lütfen bana bir emir ver, Efendi. Ne olduğunu bilmiyorum ama düşman yakında. Hızlı hareket edersek çığlık atan kişiyi kurtarabiliriz.”"
+
+#: 桜ルート四日目-04.ks:141
+msgctxt "page16.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート四日目-04.ks:142
+msgctxt "page16.1"
+msgid "That erases everything."
+msgstr "Bu her şeyi siliyor."
+
+#: 桜ルート四日目-04.ks:143
+msgctxt "page16.2"
+msgid "The numbness throughout my body disappears."
+msgstr "Tüm bedenimdeki uyuşukluk kayboluyor."
+
+#: 桜ルート四日目-04.ks:144
+msgctxt "page16.3"
+msgid "The fear that I might kill,"
+msgstr "Öldürebileceğim korkusu,"
+
+#: 桜ルート四日目-04.ks:145
+msgctxt "page16.4"
+msgid "is overridden by the fear that I might let someone die."
+msgstr "birinin ölmesine izin verebileceğim korkusuyla bastırılıyor."
+
+#. ses: sak0404_shi_0060  (Shirou)
+#: 桜ルート四日目-04.ks:149
+msgctxt "page17.0"
+msgid "“I’m sorry, Saber…!”"
+msgstr "“Özür dilerim Saber…!”"
+
+#: 桜ルート四日目-04.ks:156
+msgctxt "page17.1"
+msgid "I apologize for my cowardice and start to run full speed."
+msgstr "Korkaklığım için özür dileyip tüm hızımla koşmaya başlıyorum."
+
+#: 桜ルート四日目-04.ks:157
+msgctxt "page17.2"
+msgid "We run to the origin of the scream, where we will fight someone to the death."
+msgstr "Birinin ölümüne savaşacağımız çığlığın kaynağına koşuyoruz."
+
+#: 桜ルート四日目-04.ks:158
+msgctxt "page17.3"
+msgid "I’m not prepared at all."
+msgstr "Hiç hazır değilim."
+
+#: 桜ルート四日目-04.ks:159
+msgctxt "page17.4"
+msgid "My limbs are shaking as I run."
+msgstr "Koşarken uzuvlarım titriyor."
+
+#: 桜ルート四日目-04.ks:160
+msgctxt "page17.5"
+msgid "[line4]It’s the right reaction."
+msgstr "[line4]Bu doğru tepki."
+
+#: 桜ルート四日目-04.ks:161
+msgctxt "page17.6"
+msgid "This fear will always be there as long as I don’t desire the Holy Grail and lack the will to fight."
+msgstr "Kutsal Kaseyi arzulamadığım ve savaşma iradesinden yoksun olduğum sürece bu korku hep olacak."
+
+#. ses: sak0404_shi_0070  (Shirou)
+#: 桜ルート四日目-04.ks:165
+msgctxt "page18.0"
+msgid "“[line3]I’m a big damn idiot…!”"
+msgstr "“[line3]Koca bir aptalım…!”"
+
+#: 桜ルート四日目-04.ks:167
+msgctxt "page18.1"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 桜ルート四日目-04.ks:168
+msgctxt "page18.2"
+msgid "If I have a reason to fight, I must believe in it."
+msgstr "Savaşmak için bir sebebim varsa ona inanmalıyım."
+
+#: 桜ルート四日目-04.ks:169
+msgctxt "page18.3"
+msgid "If my enemies are arming their minds with “the desire for the Holy Grail”…"
+msgstr "Düşmanlarım zihinlerini “Kutsal Kase arzusuyla” silahlandırıyorsa…"
+
+#: 桜ルート四日目-04.ks:170
+msgctxt "page18.4"
+msgid "I must defeat this fear with “the desire to stop all conflicts”[line4]!"
+msgstr "Ben de bu korkuyu “tüm çatışmaları durdurma arzusuyla” yenmeliyim[line4]!"
+

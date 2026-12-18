@@ -1,0 +1,32 @@
+# Fate/stay night Realta Nua - セイバールート一日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート一日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート一日目-09.ks:10
+msgctxt "page0.0"
+msgid "Relaxing after dinner, it’s almost nine o’clock."
+msgstr "Akşam yemeğinden sonra dinlenirken saat neredeyse dokuz oluyor."
+
+#. ses: sav0109_shi_0000  (Shirou)
+#: セイバールート一日目-09.ks:14
+msgctxt "page1.0"
+msgid "“Well, what shall I do?”"
+msgstr "“Eh, ne yapsam?”"
+
+#: セイバールート一日目-09.ks:15
+msgctxt "page1.1"
+msgid "There’s some time before my evening training."
+msgstr "Akşam antrenmanıma biraz zaman var."
+
+#: セイバールート一日目-09.ks:16
+msgctxt "page1.2"
+msgid "So then[line3]"
+msgstr "O zaman[line3]"
+

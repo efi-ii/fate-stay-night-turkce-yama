@@ -1,0 +1,514 @@
+# Fate/stay night Realta Nua - 凛ルート十三日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十三日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十三日目-00.ks:10
+msgctxt "page0.0"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 凛ルート十三日目-00.ks:11
+msgctxt "page0.1"
+msgid "Now we’re drinking tea after dinner."
+msgstr "Şimdi akşam yemeğinden sonra çay içiyoruz."
+
+#. ses: rin1300_rin_0000  (Rin)
+#: 凛ルート十三日目-00.ks:15
+msgctxt "page1.0"
+msgid "“So, projection has its limitations."
+msgstr "“Demek Yansıtma’nın da sınırları var."
+
+#. ses: rin1300_rin_0010  (Rin)
+#: 凛ルート十三日目-00.ks:17
+msgctxt "page1.1"
+msgid "Its power seems unlimited since it makes your imagination real, but projection has its own set of rules."
+msgstr "Hayal gücünü gerçeğe dönüştürdüğü için gücü sınırsız görünüyor ama Yansıtma’nın kendine ait kuralları var."
+
+#. ses: rin1300_rin_0020  (Rin)
+#: 凛ルート十三日目-00.ks:19
+msgctxt "page1.2"
+msgid "The simplest is about the projected object’s durability. The strength of its existence.”"
+msgstr "En basiti, yansıtılan nesnenin dayanıklılığıyla ilgili. Varlığının gücüyle.”"
+
+#: 凛ルート十三日目-00.ks:21
+msgctxt "page1.3"
+msgid "Tohsaka puts up a finger as she drinks her tea."
+msgstr "Tohsaka çayını içerken bir parmağını kaldırıyor."
+
+#. ses: rin1300_shi_0000  (Shirou)
+#: 凛ルート十三日目-00.ks:25
+msgctxt "page2.0"
+msgid "“Strength of its existence…? What? You mean its flimsiness in being unable to bear the existence of the illusion?”"
+msgstr "“Varlığının gücü mü…? Ne yani? Yanılsamanın varlığına dayanamayacak kadar zayıf olması mı demek istiyorsun?”"
+
+#: 凛ルート十三日目-00.ks:27
+msgctxt "page2.1"
+msgid "I sip the tea and tilt my head in wonder."
+msgstr "Çayımı yudumlayıp merakla başımı yana eğiyorum."
+
+#. ses: rin1300_rin_0030  (Rin)
+#: 凛ルート十三日目-00.ks:32
+msgctxt "page3.0"
+msgid "“…You seem like you don’t know anything, but you know some interesting terms. …Well, you’re not right, but not wrong."
+msgstr "“…Hiçbir şey bilmiyormuş gibi görünüyorsun ama bazı ilginç terimler biliyorsun. …Neyse, tam doğru değil ama yanlış da değil."
+
+#. ses: rin1300_rin_0040  (Rin)
+#: 凛ルート十三日目-00.ks:35
+msgctxt "page3.1"
+msgid "Projection uses your mental image to completely reproduce the genuine object. There is no exception to this."
+msgstr "Yansıtma, gerçek nesneyi birebir yeniden üretmek için zihnindeki imgeyi kullanır. Bunun istisnası yok."
+
+#. ses: rin1300_rin_0050  (Rin)
+#: 凛ルート十三日目-00.ks:37
+msgctxt "page3.2"
+msgid "You can’t project it if it’s not perfect inside of you. As it is a shadow of the true object, the projection magic requires that there be no mistake.”"
+msgstr "İçinde kusursuz değilse yansıtamazsın. Gerçek nesnenin bir gölgesi olduğu için Yansıtma büyüsü hiçbir hata kabul etmez.”"
+
+#. ses: rin1300_rin_0060  (Rin)
+#: 凛ルート十三日目-00.ks:41
+msgctxt "page4.0"
+msgid "“So[line3]basically, the projected object has the strength as you imagine it. An illusion is perfect in this regard."
+msgstr "“Yani[line3]kısacası, yansıtılan nesne senin hayal ettiğin kadar güçlüdür. Bu konuda yanılsama kusursuzdur."
+
+#. ses: rin1300_rin_0070  (Rin)
+#: 凛ルート十三日目-00.ks:43
+msgctxt "page4.1"
+msgid "The closer the knowledge and the image are to the true object, the more perfect the projected object is in real life.”"
+msgstr "Bilgi ve imge gerçek nesneye ne kadar yakınsa, yansıtılan nesne gerçek dünyada o kadar kusursuz olur.”"
+
+#. ses: rin1300_shi_0010  (Shirou)
+#: 凛ルート十三日目-00.ks:47
+msgctxt "page5.0"
+msgid "“…Hm? Wait, that’s strange."
+msgstr "“…Hm? Dur, bu tuhaf."
+
+#. ses: rin1300_shi_0020  (Shirou)
+#: 凛ルート十三日目-00.ks:49
+msgctxt "page5.1"
+msgid "I projected Archer’s swords. But Kuzuki destroyed them."
+msgstr "Archer’ın kılıçlarını yansıttım. Ama Kuzuki onları parçaladı."
+
+#. ses: rin1300_shi_0030  (Shirou)
+#: 凛ルート十三日目-00.ks:51
+msgctxt "page5.2"
+msgid "I know Caster strengthened Kuzuki’s fists, but they aren’t strong enough to destroy a Noble Phantasm."
+msgstr "Caster’ın Kuzuki’nin yumruklarını güçlendirdiğini biliyorum ama bir Asil İmgeyi yok edecek kadar güçlü değiller."
+
+#. ses: rin1300_shi_0040  (Shirou)
+#: 凛ルート十三日目-00.ks:53
+msgctxt "page5.3"
+msgid "Doesn’t that mean the Kanshou and Bakuya I projected are inferior to the originals?”"
+msgstr "Bu, yansıttığım Kanshou ve Bakuya’nın orijinallerinden aşağı olduğu anlamına gelmiyor mu?”"
+
+#. ses: rin1300_rin_0080  (Rin)
+#: 凛ルート十三日目-00.ks:58
+msgctxt "page6.0"
+msgid "“Yes, you realized a very good point, Emiya-kun."
+msgstr "“Evet, çok önemli bir noktayı fark ettin, Emiya-kun."
+
+#. ses: rin1300_rin_0090  (Rin)
+#: 凛ルート十三日目-00.ks:60
+msgctxt "page6.1"
+msgid "That’s the limit of projection, the strength of the object’s existence."
+msgstr "Yansıtmanın sınırı işte bu, nesnenin varlık gücü."
+
+#. ses: rin1300_rin_0100  (Rin)
+#: 凛ルート十三日目-00.ks:63
+msgctxt "page6.2"
+msgid "Projection is just a projection. It’s not creation. What makes the projection is the image in the caster’s mind. So when a flaw is created in the image, the projected object vanishes even if it has the same ability as the original.”"
+msgstr "Yansıtma sadece bir yansıtma. Yaratım değil. Yansıtmayı oluşturan, yansıtanın zihnindeki imge. Yani imgede bir kusur oluştuğunda, yansıtılan nesne orijinaliyle aynı yeteneğe sahip olsa bile yok olur.”"
+
+#. ses: rin1300_shi_0050  (Shirou)
+#: 凛ルート十三日目-00.ks:67
+msgctxt "page7.0"
+msgid "“…? When a flaw is created in the image…? Isn’t that also strange? You can’t project it if the image is incorrect, right?”"
+msgstr "“…? İmgede bir kusur oluştuğunda mı…? Bu da tuhaf değil mi? İmge yanlışsa zaten yansıtamazsın, değil mi?”"
+
+#. ses: rin1300_rin_0110  (Rin)
+#: 凛ルート十三日目-00.ks:72
+msgctxt "page8.0"
+msgid "“Right. So the flaw would be created after it is projected."
+msgstr "“Doğru. Yani kusur, yansıtıldıktan sonra oluşuyor."
+
+#. ses: rin1300_rin_0120  (Rin)
+#: 凛ルート十三日目-00.ks:75
+msgctxt "page8.1"
+msgid "…Let’s see. Let’s say you project a ‘sword that will not break’.”"
+msgstr "…Bakalım. Diyelim ki ‘kırılmayacak bir kılıç’ yansıttın.”"
+
+#: 凛ルート十三日目-00.ks:77
+msgctxt "page8.2"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#: 凛ルート十三日目-00.ks:78
+msgctxt "page8.3"
+msgid "Tohsaka nods in satisfaction."
+msgstr "Tohsaka memnun bir şekilde başını sallıyor."
+
+#. ses: rin1300_rin_0130  (Rin)
+#: 凛ルート十三日目-00.ks:83
+msgctxt "page9.0"
+msgid "“But a sword that will not break doesn’t exist."
+msgstr "“Ama kırılmayacak bir kılıç diye bir şey yok."
+
+#. ses: rin1300_rin_0140  (Rin)
+#: 凛ルート十三日目-00.ks:85
+msgctxt "page9.1"
+msgid "It’s just that the sword is famed or called ‘unbreakable’, so it can break if it comes across an illusion greater than itself.”"
+msgstr "Sadece o kılıç ‘kırılmaz’ diye ün yapmış ya da öyle anılıyor; yani kendisinden daha büyük bir yanılsamayla karşılaşırsa kırılabilir.”"
+
+#. ses: rin1300_shi_0060  (Shirou)
+#: 凛ルート十三日目-00.ks:89
+msgctxt "page10.0"
+msgid "“…? Doesn’t it mean my image was wrong once it breaks? I made a sword that won’t break, right?”"
+msgstr "“…? Kırıldığına göre imgem yanlıştı demek değil mi? Kırılmayacak bir kılıç yaptım, değil mi?”"
+
+#. ses: rin1300_rin_0150  (Rin)
+#: 凛ルート十三日目-00.ks:94
+msgctxt "page11.0"
+msgid "“That’s wrong."
+msgstr "“Hayır, yanlış."
+
+#. ses: rin1300_rin_0160  (Rin)
+#: 凛ルート十三日目-00.ks:96
+msgctxt "page11.1"
+msgid "It’s perfect the moment you project it. First of all, a ‘sword that will not break’ is just a name. There isn’t an actual sword that won’t break."
+msgstr "Yansıttığın anda kusursuz. Her şeyden önce ‘kırılmayacak kılıç’ yalnızca bir isim. Gerçekte kırılmayan bir kılıç yok."
+
+#. ses: rin1300_rin_0170  (Rin)
+#: 凛ルート十三日目-00.ks:98
+msgctxt "page11.2"
+msgid "But what you imagined is a ‘sword that won’t break’, right? If this sword breaks in real life, what is projected becomes a lie.”"
+msgstr "Ama senin hayal ettiğin şey ‘kırılmayan bir kılıç’, değil mi? Bu kılıç gerçek dünyada kırılırsa yansıtılan şey bir yalana dönüşür.”"
+
+#. ses: rin1300_rin_0180  (Rin)
+#: 凛ルート十三日目-00.ks:103
+msgctxt "page12.0"
+msgid "“This isn’t because the ‘sword broke’."
+msgstr "“Bunun sebebi ‘kılıcın kırılması’ değil."
+
+#. ses: rin1300_rin_0190  (Rin)
+#: 凛ルート十三日目-00.ks:105
+msgctxt "page12.1"
+msgid "What you imagined is a ‘sword that will not break’."
+msgstr "Senin hayal ettiğin şey ‘kırılmayacak bir kılıç’."
+
+#. ses: rin1300_rin_0200  (Rin)
+#: 凛ルート十三日目-00.ks:107
+msgctxt "page12.2"
+msgid "So when it breaks, the ‘sword that broke’ and the ‘sword that will not break’ in your imagination become two separate things."
+msgstr "Yani kırıldığında, ‘kırılmış kılıç’ ile hayalindeki ‘kırılmayacak kılıç’ iki ayrı şey hâline geliyor."
+
+#. ses: rin1300_rin_0210  (Rin)
+#: 凛ルート十三日目-00.ks:109
+msgctxt "page12.3"
+msgid "[line3]It’s because the scales between you and reality tip.”"
+msgstr "[line3]Sebep, seninle gerçeklik arasındaki terazinin devrilmesi.”"
+
+#: 凛ルート十三日目-00.ks:112
+msgctxt "page13.0"
+msgid "…?"
+msgstr "…?"
+
+#: 凛ルート十三日目-00.ks:113
+msgctxt "page13.1"
+msgid "So, if I sum it up…"
+msgstr "Özetlersem…"
+
+#. ses: rin1300_shi_0070  (Shirou)
+#: 凛ルート十三日目-00.ks:117
+msgctxt "page14.0"
+msgid "“[line3]All right."
+msgstr "“[line3]Pekâlâ."
+
+#. ses: rin1300_shi_0080  (Shirou)
+#: 凛ルート十三日目-00.ks:119
+msgctxt "page14.1"
+msgid "So, I imagined a sword that would not break and projected it. But the projected sword broke during battle."
+msgstr "Kırılmayacak bir kılıç hayal edip onu yansıttım. Ama yansıtılan kılıç savaş sırasında kırıldı."
+
+#. ses: rin1300_shi_0090  (Shirou)
+#: 凛ルート十三日目-00.ks:121
+msgctxt "page14.2"
+msgid "When that happened, I denied the sword, saying ‘Hey, this sword broke.’ As a result, the projected sword disappeared."
+msgstr "O olduğunda kılıcı ‘Hey, bu kılıç kırıldı’ diyerek reddettim. Sonuç olarak yansıtılan kılıç yok oldu."
+
+#. ses: rin1300_shi_0100  (Shirou)
+#: 凛ルート十三日目-00.ks:123
+msgctxt "page14.3"
+msgid "And that’s because there was an inconsistency between reality and the image, right?”"
+msgstr "Bunun sebebi de gerçeklikle imge arasında bir tutarsızlık olması, değil mi?”"
+
+#. ses: rin1300_rin_0220  (Rin)
+#: 凛ルート十三日目-00.ks:128
+msgctxt "page15.0"
+msgid "“You’re pretty bright. Yes, you’re right."
+msgstr "“Hiç de fena değilsin. Evet, doğru."
+
+#. ses: rin1300_rin_0230  (Rin)
+#: 凛ルート十三日目-00.ks:130
+msgctxt "page15.1"
+msgid "You projected Archer’s swords."
+msgstr "Archer’ın kılıçlarını yansıttın."
+
+#. ses: rin1300_rin_0240  (Rin)
+#: 凛ルート十三日目-00.ks:132
+msgctxt "page15.2"
+msgid "I don’t know how you ranked Archer’s swords, but you did not imagine swords that would break from Kuzuki’s attacks.”"
+msgstr "Archer’ın kılıçlarını nasıl derecelendirdiğini bilmiyorum ama Kuzuki’nin saldırılarıyla kırılacak kılıçlar hayal etmedin.”"
+
+#. ses: rin1300_rin_0250  (Rin)
+#: 凛ルート十三日目-00.ks:137
+msgctxt "page16.0"
+msgid "“But the swords were destroyed."
+msgstr "“Ama kılıçlar parçalandı."
+
+#. ses: rin1300_rin_0260  (Rin)
+#: 凛ルート十三日目-00.ks:139
+msgctxt "page16.1"
+msgid "At that time, you thought, ‘these aren’t Archer’s swords’."
+msgstr "O sırada ‘bunlar Archer’ın kılıçları değil’ diye düşündün."
+
+#. ses: rin1300_rin_0270  (Rin)
+#: 凛ルート十三日目-00.ks:141
+msgctxt "page16.2"
+msgid "The projected swords were denied by the maker, so they lost their strength of existence and became a fantasy once again.”"
+msgstr "Yansıtılan kılıçlar yaratıcısı tarafından reddedildi, böylece varlık güçlerini yitirip yeniden birer hayale dönüştüler.”"
+
+#: 凛ルート十三日目-00.ks:145
+msgctxt "page17.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-00.ks:146
+msgctxt "page17.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート十三日目-00.ks:147
+msgctxt "page17.2"
+msgid "Even projected weapons can break."
+msgstr "Yansıtılan silahlar bile kırılabilir."
+
+#: 凛ルート十三日目-00.ks:148
+msgctxt "page17.3"
+msgid "But it’s not the enemy, but you, who make them disappear from this world."
+msgstr "Ama onları bu dünyadan silen düşman değil, sensin."
+
+#: 凛ルート十三日目-00.ks:149
+msgctxt "page17.4"
+msgid "When the difference between the reality and the image becomes too large to be reconciled, the projected weapon disappears."
+msgstr "Gerçeklik ile imge arasındaki fark uzlaştırılamayacak kadar büyüdüğünde yansıtılan silah yok olur."
+
+#: 凛ルート十三日目-00.ks:150
+msgctxt "page17.5"
+msgid "It is because the one who projected the weapon stops believing in the image."
+msgstr "Çünkü silahı yansıtan kişi o imgeye inanmayı bırakmıştır."
+
+#. ses: rin1300_rin_0280  (Rin)
+#: 凛ルート十三日目-00.ks:155
+msgctxt "page18.0"
+msgid "“Do you get it now? So projection starts from the blueprint. You should consider material, properties, and even its history. If you have those down, I don’t think the projected object will disappear right away even if it’s a bit different.”"
+msgstr "“Şimdi anladın mı? Yani Yansıtma planla başlar. Malzemeyi, özellikleri, hatta tarihçesini bile hesaba katmalısın. Bunlar tamamsa, biraz farklı olsa bile yansıtılan nesne hemen yok olmaz bence.”"
+
+#. ses: rin1300_shi_0110  (Shirou)
+#: 凛ルート十三日目-00.ks:159
+msgctxt "page19.0"
+msgid "“Huh? Wouldn’t you start from how it was considered to be made?"
+msgstr "“Ha? Nasıl yapıldığından başlamaz mıydın?"
+
+#. ses: rin1300_shi_0120  (Shirou)
+#: 凛ルート十三日目-00.ks:161
+msgctxt "page19.1"
+msgid "Materials and techniques aren’t enough."
+msgstr "Malzeme ve teknik yetmez."
+
+#. ses: rin1300_shi_0130  (Shirou)
+#: 凛ルート十三日目-00.ks:163
+msgctxt "page19.2"
+msgid "Let’s take today’s dinner as example. It started when you said you wanted to eat Japanese food, right? So you have to start from the very beginning of the creation.”"
+msgstr "Bugünkü akşam yemeğini örnek alalım. Japon yemeği yemek istediğini söylemenle başladı, değil mi? Yani yaratımın en başından başlamalısın.”"
+
+#: 凛ルート十三日目-00.ks:167
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-00.ks:168
+msgctxt "page20.1"
+msgid "Oh."
+msgstr "Ah."
+
+#: 凛ルート十三日目-00.ks:169
+msgctxt "page20.2"
+msgid "Tohsaka’s stunned."
+msgstr "Tohsaka şaşkına dönmüş."
+
+#: 凛ルート十三日目-00.ks:173
+msgctxt "page21.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 凛ルート十三日目-00.ks:174
+msgctxt "page21.1"
+msgid "Tohsaka stares at me."
+msgstr "Tohsaka bana bakıyor."
+
+#: 凛ルート十三日目-00.ks:175
+msgctxt "page21.2"
+msgid "I drink tea and tilt my head in wonder."
+msgstr "Çayımı içip merakla başımı yana eğiyorum."
+
+#. ses: rin1300_shi_0140  (Shirou)
+#: 凛ルート十三日目-00.ks:179
+msgctxt "page22.0"
+msgid "“Hey, how did we start talking about this in the first place?”"
+msgstr "“Hey, bu konuya zaten nasıl geldik?”"
+
+#. ses: rin1300_rin_0290  (Rin)
+#: 凛ルート十三日目-00.ks:186
+msgctxt "page22.1"
+msgid "“…You’re right. I thought we were talking about what our future course of action should be…”"
+msgstr "“…Haklısın. Bundan sonra nasıl hareket edeceğimizi konuşuyorduk sanıyordum…”"
+
+#: 凛ルート十三日目-00.ks:190
+msgctxt "page23.0"
+msgid "Oh yeah."
+msgstr "Ha, doğru."
+
+#: 凛ルート十三日目-00.ks:191
+msgctxt "page23.1"
+msgid "We were talking about what our course of action should be…"
+msgstr "Nasıl hareket edeceğimizi konuşuyorduk…"
+
+#. ses: rin1300_rin_0300  (Rin)
+#: 凛ルート十三日目-00.ks:194
+msgctxt "page23.2"
+msgid "“Shirou. Do you want to seriously practice projection magic?”"
+msgstr "“Shirou. Yansıtma büyüsünü ciddi ciddi çalışmak ister misin?”"
+
+#: 凛ルート十三日目-00.ks:196
+msgctxt "page23.3"
+msgid "…When Tohsaka derailed the conversation."
+msgstr "…Tohsaka konuyu saptırdığında."
+
+#. ses: rin1300_rin_0310  (Rin)
+#: 凛ルート十三日目-00.ks:201
+msgctxt "page24.0"
+msgid "“…I remember now. We were so stumped that we started placing hope on uncertain factors.”"
+msgstr "“…Şimdi hatırladım. O kadar çıkmaza girmiştik ki belirsiz şeylere umut bağlamaya başlamıştık.”"
+
+#. ses: rin1300_shi_0150  (Shirou)
+#: 凛ルート十三日目-00.ks:203
+msgctxt "page24.1"
+msgid "“[line3]Yeah."
+msgstr "“[line3]Evet."
+
+#. ses: rin1300_shi_0160  (Shirou)
+#: 凛ルート十三日目-00.ks:205
+msgctxt "page24.2"
+msgid "First of all, all I can manage to project are swords. That hasn’t helped me too much, so it’s probably not much use.”"
+msgstr "Her şeyden önce yansıtabildiğim tek şey kılıçlar. Bu bana pek yardımcı olmadı, yani muhtemelen pek işe yaramaz.”"
+
+#: 凛ルート十三日目-00.ks:209
+msgctxt "page25.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 凛ルート十三日目-00.ks:210
+msgctxt "page25.1"
+msgid "Oh, she’s looking at me with those eyes again."
+msgstr "Ah, yine o gözlerle bana bakıyor."
+
+#: 凛ルート十三日目-00.ks:211
+msgctxt "page25.2"
+msgid "…I wonder why. She always makes that face when we talk about projection magic."
+msgstr "…Neden acaba. Yansıtma büyüsünden söz ettiğimizde hep bu yüzü yapıyor."
+
+#. ses: rin1300_rin_0320  (Rin)
+#: 凛ルート十三日目-00.ks:222
+msgctxt "page26.0"
+msgid "“…Oh well. Let’s confirm our current situation."
+msgstr "“…Neyse. Mevcut durumumuzu bir netleştirelim."
+
+#. ses: rin1300_rin_0330  (Rin)
+#: 凛ルート十三日目-00.ks:224
+msgctxt "page26.1"
+msgid "For now, our enemy is Caster. She isn’t too bad by herself, but we can’t do anything as long as she’s protected by Kuzuki and Archer."
+msgstr "Şimdilik düşmanımız Caster. Tek başına çok tehlikeli değil ama Kuzuki ve Archer onu korudukça elimizden bir şey gelmez."
+
+#. ses: rin1300_rin_0340  (Rin)
+#: 凛ルート十三日目-00.ks:227
+msgctxt "page26.2"
+msgid "Plus, it’s only a matter of time before Saber is controlled. The situation is getting worse by the second[line4]”"
+msgstr "Üstelik Saber’ın ele geçirilmesi an meselesi. Durum her saniye kötüleşiyor[line4]”"
+
+#. ses: rin1300_shi_0170  (Shirou)
+#: 凛ルート十三日目-00.ks:231
+msgctxt "page27.0"
+msgid "“…Yeah. But Saber isn’t under Caster’s complete control."
+msgstr "“…Evet. Ama Saber, Caster’ın tam kontrolü altında değil."
+
+#. ses: rin1300_shi_0180  (Shirou)
+#: 凛ルート十三日目-00.ks:234
+msgctxt "page27.1"
+msgid "That gives us a chance of victory."
+msgstr "Bu bize bir zafer şansı veriyor."
+
+#. ses: rin1300_shi_0190  (Shirou)
+#: 凛ルート十三日目-00.ks:236
+msgctxt "page27.2"
+msgid "There’s no chance of victory once Saber gives in.”"
+msgstr "Saber teslim olursa hiç şansımız kalmaz.”"
+
+#: 凛ルート十三日目-00.ks:239
+msgctxt "page28.0"
+msgid "I can’t let that happen."
+msgstr "Buna izin veremem."
+
+#: 凛ルート十三日目-00.ks:240
+msgctxt "page28.1"
+msgid "She told me to run."
+msgstr "Bana kaçmamı söyledi."
+
+#: 凛ルート十三日目-00.ks:241
+msgctxt "page28.2"
+msgid "She told me as she cried. So for Saber’s sake, I can’t let Caster do as she wishes."
+msgstr "Ağlayarak söyledi. Bu yüzden Saber için Caster’ın istediğini yapmasına izin veremem."
+
+#. ses: rin1300_rin_0350  (Rin)
+#: 凛ルート十三日目-00.ks:246
+msgctxt "page29.0"
+msgid "“[line4]That’s right."
+msgstr "“[line4]Doğru."
+
+#. ses: rin1300_rin_0360  (Rin)
+#: 凛ルート十三日目-00.ks:248
+msgctxt "page29.1"
+msgid "So, raise your hand if you have an idea. Shirou, do you have any good ideas?”"
+msgstr "Öyleyse fikri olan elini kaldırsın. Shirou, aklında iyi bir fikir var mı?”"
+
+#. ses: rin1300_shi_0200  (Shirou)
+#: 凛ルート十三日目-00.ks:252
+msgctxt "page30.0"
+msgid "“Hm[line4]”"
+msgstr "“Hm[line4]”"
+
+#: 凛ルート十三日目-00.ks:253
+msgctxt "page30.1"
+msgid "An idea that will break the current deadlock."
+msgstr "Mevcut çıkmazı kıracak bir fikir."
+
+#: 凛ルート十三日目-00.ks:255
+msgctxt "page30.2"
+msgid "If there is a way to oppose Caster, it is[line4]"
+msgstr "Caster’a karşı koymanın bir yolu varsa, o da[line4]"
+

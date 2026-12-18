@@ -1,0 +1,920 @@
+# Fate/stay night Realta Nua - 凛ルート九日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート九日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート九日目-08.ks:13
+msgctxt "page0.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:14
+msgctxt "page0.1"
+msgid "…I wake up."
+msgstr "…Uyanıyorum."
+
+#: 凛ルート九日目-08.ks:15
+msgctxt "page0.2"
+msgid "I feel heavy, like there’s lead inside my head."
+msgstr "Kafamın içinde kurşun varmış gibi ağır hissediyorum."
+
+#. ses: rin0908_shi_0000  (Shirou)
+#: 凛ルート九日目-08.ks:19
+msgctxt "page1.0"
+msgid "“[line4]What is this? I haven’t been waking up very well recently.”"
+msgstr "“[line4]Bu da ne? Son zamanlarda pek iyi uyanamıyorum.”"
+
+#: 凛ルート九日目-08.ks:20
+msgctxt "page1.1"
+msgid "Is it because I have lots to think about or because I’m seeing strange dreams?"
+msgstr "Düşünecek çok şeyim olduğu için mi, yoksa tuhaf rüyalar gördüğüm için mi?"
+
+#. ses: rin0908_shi_0010  (Shirou)
+#: 凛ルート九日目-08.ks:26
+msgctxt "page1.2"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート九日目-08.ks:27
+msgctxt "page1.3"
+msgid "Even though I usually don’t see dreams, I think I’ve been seeing something like a dream recently."
+msgstr "Normalde rüya görmesem de son zamanlarda rüya gibi bir şey görüyorum sanırım."
+
+#. ses: rin0908_shi_0020  (Shirou)
+#: 凛ルート九日目-08.ks:36
+msgctxt "page2.0"
+msgid "“…Well, they were beautiful swords…”"
+msgstr "“…Şey, güzel kılıçlardı…”"
+
+#: 凛ルート九日目-08.ks:37
+msgctxt "page2.1"
+msgid "I see images of swords in my dreams."
+msgstr "Rüyalarımda kılıç görüntüleri görüyorum."
+
+#: 凛ルート九日目-08.ks:38
+msgctxt "page2.2"
+msgid "In them, his shortswords come up pretty often."
+msgstr "Bunların içinde onun kısa kılıçları epey sık çıkıyor."
+
+#. ses: rin0908_shi_0030  (Shirou)
+#: 凛ルート九日目-08.ks:42
+msgctxt "page3.0"
+msgid "“[line3]Damn. Yeah, I like them. So what?”"
+msgstr "“[line3]Kahretsin. Evet, onları seviyorum. Ne olmuş yani?”"
+
+#: 凛ルート九日目-08.ks:47
+msgctxt "page3.1"
+msgid "I curse the person that’s not here and get up from my futon."
+msgstr "Burada olmayan kişiye lanet okuyup futonumdan kalkıyorum."
+
+#: 凛ルート九日目-08.ks:48
+msgctxt "page3.2"
+msgid "It’s before six in the morning."
+msgstr "Sabahın altısından önce."
+
+#: 凛ルート九日目-08.ks:49
+msgctxt "page3.3"
+msgid "I can’t be affected by strange dreams. I have to go make breakfast."
+msgstr "Tuhaf rüyalardan etkilenemem. Gidip kahvaltı hazırlamalıyım."
+
+#: 凛ルート九日目-08.ks:60
+msgctxt "page4.0"
+msgid "Saber sees me off as I leave the house."
+msgstr "Evden çıkarken Saber beni uğurluyor."
+
+#: 凛ルート九日目-08.ks:61
+msgctxt "page4.1"
+msgid "I’m getting used to this lifestyle, as the morning passes by smoothly."
+msgstr "Bu yaşam tarzına alışıyorum, sabah sorunsuzca geçiyor."
+
+#: 凛ルート九日目-08.ks:68
+msgctxt "page5.0"
+msgid "I don’t see Tohsaka at the gate."
+msgstr "Kapıda Tohsaka'yı görmüyorum."
+
+#: 凛ルート九日目-08.ks:69
+msgctxt "page5.1"
+msgid "Since the only suspect we had, Issei, turned out to be innocent, I bet she’s busy running around gathering information."
+msgstr "Tek şüphelimiz Issei masum çıktığına göre, bahse girerim bilgi toplamak için koşuşturmakla meşgul."
+
+#. ses: rin0908_shi_0040  (Shirou)
+#: 凛ルート九日目-08.ks:73
+msgctxt "page6.0"
+msgid "“[line3]Wait, it’s not someone else’s business. I have to investigate as well.”"
+msgstr "“[line3]Dur, bu başkasının işi değil. Ben de araştırmalıyım.”"
+
+#: 凛ルート九日目-08.ks:74
+msgctxt "page6.1"
+msgid "…But how will I do that?"
+msgstr "…Ama bunu nasıl yapacağım?"
+
+#: 凛ルート九日目-08.ks:75
+msgctxt "page6.2"
+msgid "I guess Tohsaka is investigating the people at school, so I guess I’ll investigate the building."
+msgstr "Tohsaka okuldaki insanları araştırıyor olmalı, ben de binayı araştırırım herhalde."
+
+#: 凛ルート九日目-08.ks:87
+msgctxt "page7.0"
+msgid "[line3]Well, life’s not convenient enough to let me notice anything I haven’t noticed before."
+msgstr "[line3]Şey, hayat daha önce fark etmediğim bir şeyi fark etmeme izin verecek kadar kolay değil."
+
+#: 凛ルート九日目-08.ks:88
+msgctxt "page7.1"
+msgid "I searched the school using all the breaks I had and the first half of lunch break, but I wasn’t able to find anything strange."
+msgstr "Elimdeki tüm araları ve öğle arasının ilk yarısını kullanarak okulu aradım ama tuhaf hiçbir şey bulamadım."
+
+#. ses: rin0908_ise_0000  (ise)
+#: 凛ルート九日目-08.ks:93
+msgctxt "page8.0"
+msgid "“Hm. I don’t know what you were up to, but good job on your work.”"
+msgstr "“Hm. Ne yaptığını bilmiyorum ama işinde başarılar.”"
+
+#: 凛ルート九日目-08.ks:94
+msgctxt "page8.1"
+msgid "He must be done eating already, as he greets me while reading an old poetry book."
+msgstr "Yemeğini çoktan bitirmiş olmalı, çünkü eski bir şiir kitabı okurken beni selamlıyor."
+
+#. ses: rin0908_shi_0050  (Shirou)
+#: 凛ルート九日目-08.ks:98
+msgctxt "page9.0"
+msgid "“……Thanks. I’m getting some tea since I’ll be eating here. Oh, where’s the teapot?”"
+msgstr "“……Sağ ol. Burada yiyeceğim için çay alacağım. Ah, çaydanlık nerede?”"
+
+#. ses: rin0908_ise_0010  (ise)
+#: 凛ルート九日目-08.ks:101
+msgctxt "page9.1"
+msgid "“Oh, it’s here. We only have kelp tea, but is that all right?”"
+msgstr "“Ah, burada. Elimizde sadece kombu çayı var, sorun olur mu?”"
+
+#. ses: rin0908_shi_0060  (Shirou)
+#: 凛ルート九日目-08.ks:105
+msgctxt "page10.0"
+msgid "“What? Hmm, then I’ll just take water. I just can’t take the muddled feeling of that tea.”"
+msgstr "“Ne? Hmm, o zaman sadece su alırım. O çayın bulanık hissine dayanamıyorum.”"
+
+#. ses: rin0908_ise_0020  (ise)
+#: 凛ルート九日目-08.ks:108
+msgctxt "page10.1"
+msgid "“I see. Then I shall go get some green tea from the teacher’s office tomorrow.”"
+msgstr "“Anlıyorum. O zaman yarın öğretmenler odasından yeşil çay getireceğim.”"
+
+#: 凛ルート九日目-08.ks:110
+msgctxt "page10.2"
+msgid "I leave the laughing Issei to himself, pour some water into my cup, and sit down at the table."
+msgstr "Gülen Issei'yi kendi haline bırakıp bardağıma su dolduruyorum ve masaya oturuyorum."
+
+#. ses: rin0908_shi_0070  (Shirou)
+#: 凛ルート九日目-08.ks:114
+msgctxt "page11.0"
+msgid "“Itadakimasu.”"
+msgstr "“Itadakimasu.”"
+
+#: 凛ルート九日目-08.ks:115
+msgctxt "page11.1"
+msgid "I clap my hands together and open my lunchbox."
+msgstr "Ellerimi birbirine vurup yemek kutumu açıyorum."
+
+#: 凛ルート九日目-08.ks:117
+msgctxt "page11.2"
+msgid "At the same time, someone knocks on the door."
+msgstr "Aynı anda biri kapıyı çalıyor."
+
+#. ses: rin0908_shi_0080  (Shirou)
+#: 凛ルート九日目-08.ks:119
+msgctxt "page11.3"
+msgid "“Huh? There’s someone at the door, Issei.”"
+msgstr "“Ha? Kapıda biri var, Issei.”"
+
+#. ses: rin0908_ise_0030  (ise)
+#: 凛ルート九日目-08.ks:122
+msgctxt "page11.4"
+msgid "“Hm? At this time?”"
+msgstr "“Hm? Bu saatte mi?”"
+
+#: 凛ルート九日目-08.ks:124
+msgctxt "page11.5"
+msgid "Issei slowly goes to the door."
+msgstr "Issei yavaşça kapıya gidiyor."
+
+#: 凛ルート九日目-08.ks:133
+msgctxt "page12.0"
+msgid "The visitor is Kuzuki-sensei, the one in charge of the student council."
+msgstr "Ziyaretçi, öğrenci konseyinden sorumlu Kuzuki-sensei."
+
+#: 凛ルート九日目-08.ks:134
+msgctxt "page12.1"
+msgid "I see Kuzuki-sensei a lot here, but I bet it’s “Emiya is in the student council room a lot” from his point of view."
+msgstr "Kuzuki-sensei'yi burada çok görüyorum ama bahse girerim onun açısından “Emiya öğrenci konseyi odasında çok oluyor”."
+
+#: 凛ルート九日目-08.ks:137
+msgctxt "page13.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:138
+msgctxt "page13.1"
+msgid "I silently eat my chicken-sprinkled lunch."
+msgstr "Tavuk serpiştirilmiş yemeğimi sessizce yiyorum."
+
+#: 凛ルート九日目-08.ks:139
+msgctxt "page13.2"
+msgid "There must not be anything important today, as Issei and Kuzuki-sensei are just chatting."
+msgstr "Bugün önemli bir şey olmamalı, çünkü Issei ve Kuzuki-sensei sadece sohbet ediyorlar."
+
+#: 凛ルート九日目-08.ks:142
+msgctxt "page14.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:143
+msgctxt "page14.1"
+msgid "Munch."
+msgstr "Lop lop."
+
+#: 凛ルート九日目-08.ks:144
+msgctxt "page14.2"
+msgid "Munch, munch."
+msgstr "Ham, ham."
+
+#. ses: rin0908_ise_0040  (ise)
+#: 凛ルート九日目-08.ks:149
+msgctxt "page15.0"
+msgid "“Sensei, it’s almost time.”"
+msgstr "“Sensei, zamanı neredeyse geldi.”"
+
+#. ses: rin0908_kuz_0000  (Kuzuki)
+#: 凛ルート九日目-08.ks:152
+msgctxt "page15.1"
+msgid "“Hm. I see. Sorry to take your time. I think you know without having it said, but do not forget to lock this place up. And make sure you leave school on time.”"
+msgstr "“Hm. Anlıyorum. Vaktini aldığım için kusura bakma. Söylemeye gerek yok ama burayı kilitlemeyi unutma. Ayrıca okuldan zamanında çıktığından emin ol.”"
+
+#. ses: rin0908_ise_0050  (ise)
+#: 凛ルート九日目-08.ks:154
+msgctxt "page15.2"
+msgid "“Yes, yes. I know.”"
+msgstr "“Evet, evet. Biliyorum.”"
+
+#: 凛ルート九日目-08.ks:156
+msgctxt "page15.3"
+msgid "Kuzuki-sensei leaves and Issei comes back in a good mood."
+msgstr "Kuzuki-sensei gidiyor ve Issei keyifli bir şekilde geri geliyor."
+
+#: 凛ルート九日目-08.ks:159
+msgctxt "page16.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:160
+msgctxt "page16.1"
+msgid "…Wow, I just saw something rare."
+msgstr "…Vay, az önce nadir bir şey gördüm."
+
+#: 凛ルート九日目-08.ks:161
+msgctxt "page16.2"
+msgid "It’s really rare to see Kuzuki-sensei chatting about meaningless things with a student."
+msgstr "Kuzuki-sensei'nin bir öğrenciyle anlamsız şeyler hakkında sohbet ettiğini görmek gerçekten nadir."
+
+#: 凛ルート九日目-08.ks:162
+msgctxt "page16.3"
+msgid "And with that shy Issei."
+msgstr "Üstelik şu utangaç Issei'yle."
+
+#: 凛ルート九日目-08.ks:163
+msgctxt "page16.4"
+msgid "…Oh. They might get along since they’re both stubborn, but it’s still strange."
+msgstr "…Ah. İkisi de inatçı oldukları için anlaşıyor olabilirler, ama yine de tuhaf."
+
+#. ses: rin0908_shi_0090  (Shirou)
+#: 凛ルート九日目-08.ks:167
+msgctxt "page17.0"
+msgid "“Hey, Issei.”"
+msgstr "“Hey, Issei.”"
+
+#. ses: rin0908_ise_0060  (ise)
+#: 凛ルート九日目-08.ks:170
+msgctxt "page17.1"
+msgid "“Hm? What, Emiya?”"
+msgstr "“Hm? Ne var, Emiya?”"
+
+#. ses: rin0908_shi_0100  (Shirou)
+#: 凛ルート九日目-08.ks:172
+msgctxt "page17.2"
+msgid "“I’ve been wondering for a while, but are you on good terms with Kuzuki?”"
+msgstr "“Bir süredir merak ediyorum, Kuzuki'yle aran iyi mi?”"
+
+#: 凛ルート九日目-08.ks:174
+msgctxt "page17.3"
+msgid "Oh, he’s surprised."
+msgstr "Ah, şaşırdı."
+
+#. ses: rin0908_shi_0110  (Shirou)
+#: 凛ルート九日目-08.ks:178
+msgctxt "page18.0"
+msgid "“[line3]No, it’s fine if you don’t want to answer. I just thought that was the case, so don’t worry about it.”"
+msgstr "“[line3]Hayır, cevap vermek istemiyorsan sorun değil. Sadece öyle olduğunu düşündüm, kafana takma.”"
+
+#. ses: rin0908_ise_0070  (ise)
+#: 凛ルート九日目-08.ks:181
+msgctxt "page18.1"
+msgid "“Oh, no. I just realized I haven’t told you about it. It is only natural that we are getting along. Kuzuki-sensei is like a brother to me.”"
+msgstr "“Ah, hayır. Sana bundan hiç bahsetmediğimi fark ettim. Anlaşmamız çok doğal. Kuzuki-sensei benim için ağabey gibi.”"
+
+#. ses: rin0908_shi_0120  (Shirou)
+#: 凛ルート九日目-08.ks:183
+msgctxt "page18.2"
+msgid "“[line7]Huh?”"
+msgstr "“[line7]Ha?”"
+
+#: 凛ルート九日目-08.ks:184
+msgctxt "page18.3"
+msgid "Kuzuki-sensei is like Issei’s brother?"
+msgstr "Kuzuki-sensei, Issei için ağabey gibi mi?"
+
+#. ses: rin0908_shi_0130  (Shirou)
+#: 凛ルート九日目-08.ks:188
+msgctxt "page19.0"
+msgid "“Hold on. What does that mean?”"
+msgstr "“Dur bakalım. Bu ne demek?”"
+
+#. ses: rin0908_ise_0080  (ise)
+#: 凛ルート九日目-08.ks:191
+msgctxt "page19.1"
+msgid "“I’m telling you that he’s like my older brother."
+msgstr "“Sana onun ağabeyim gibi olduğunu söylüyorum."
+
+#. ses: rin0908_ise_0090  (ise)
+#: 凛ルート九日目-08.ks:193
+msgctxt "page19.2"
+msgid "Souichirou[line3]Kuzuki-sensei has been staying over at my place for about three years. He is a naive person as you can see, but he has a sincere heart. He is living under the same roof as me, and he is someone I can respect as a person. It is only natural for me to respect him as my older brother.”"
+msgstr "Souichirou[line3]Kuzuki-sensei yaklaşık üç yıldır bende kalıyor. Gördüğün gibi saf biri, ama samimi bir kalbi var. Benimle aynı çatı altında yaşıyor ve bir insan olarak saygı duyabileceğim biri. Ona ağabeyim olarak saygı duymam çok doğal.”"
+
+#. ses: rin0908_shi_0140  (Shirou)
+#: 凛ルート九日目-08.ks:198
+msgctxt "page20.0"
+msgid "“[line5]Kuzuki lives at the Ryuudou Temple[line4]?”"
+msgstr "“[line5]Kuzuki Ryuudou Tapınağı'nda mı yaşıyor[line4]?”"
+
+#: 凛ルート九日目-08.ks:203
+msgctxt "page20.1"
+msgid "It feels like I got hit in the head with a hammer."
+msgstr "Kafama çekiç inmiş gibi hissediyorum."
+
+#: 凛ルート九日目-08.ks:204
+msgctxt "page20.2"
+msgid "But I act calm and ask Issei to continue."
+msgstr "Ama sakin görünüp Issei'den devam etmesini istiyorum."
+
+#. ses: rin0908_shi_0150  (Shirou)
+#: 凛ルート九日目-08.ks:208
+msgctxt "page21.0"
+msgid "“Oh yeah. You mentioned something about an unfamiliar woman at your place, right? Does Kuzuki know about her?”"
+msgstr "“Ha evet. Evinde tanımadığın bir kadından söz etmiştin, değil mi? Kuzuki onu biliyor mu?”"
+
+#. ses: rin0908_ise_0100  (ise)
+#: 凛ルート九日目-08.ks:211
+msgctxt "page21.1"
+msgid "“She is more than that, as she is his fiancée. We are letting her borrow a room until they hold their wedding celebration.”"
+msgstr "“Ondan fazlası, çünkü o onun nişanlısı. Düğün kutlamaları yapılana kadar ona bir oda ödünç veriyoruz.”"
+
+#: 凛ルート九日目-08.ks:214
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:219
+msgctxt "page22.1"
+msgid "A second shock."
+msgstr "İkinci şok."
+
+#. ses: rin0908_shi_0160  (Shirou)
+#: 凛ルート九日目-08.ks:221
+msgctxt "page22.2"
+msgid "“Issei. You wouldn’t call her an unfamiliar woman in that case, right?”"
+msgstr "“Issei. Bu durumda ona tanımadığın bir kadın demezdin, değil mi?”"
+
+#: 凛ルート九日目-08.ks:222
+msgctxt "page22.3"
+msgid "I try my hardest to object with a dizzy head."
+msgstr "Başım dönerken var gücümle itiraz etmeye çalışıyorum."
+
+#. ses: rin0908_ise_0110  (ise)
+#: 凛ルート九日目-08.ks:227
+msgctxt "page23.0"
+msgid "“An unfamiliar woman is an unfamiliar woman. Even if she may be Kuzuki-sensei’s fiancée, that is all I can say about her, as I don’t even know her name.”"
+msgstr "“Tanımadığım kadın tanımadığım kadındır. Kuzuki-sensei'nin nişanlısı olsa bile onun hakkında söyleyebileceğim tek şey bu, çünkü adını bile bilmiyorum.”"
+
+#: 凛ルート九日目-08.ks:228
+msgctxt "page23.1"
+msgid "Issei stops the conversation as if saying he’s angry."
+msgstr "Issei sinirlenmiş gibi konuşmayı kesiyor."
+
+#: 凛ルート九日目-08.ks:232
+msgctxt "page24.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:233
+msgctxt "page24.1"
+msgid "…A-Anyways."
+msgstr "…N-Neyse."
+
+#: 凛ルート九日目-08.ks:234
+msgctxt "page24.2"
+msgid "This is something I can’t ignore."
+msgstr "Bu görmezden gelebileceğim bir şey değil."
+
+#: 凛ルート九日目-08.ks:235
+msgctxt "page24.3"
+msgid "Kuzuki Souichirou is coming from the Ryuudou Temple, and there is a woman that is said to be at the Ryuudou Temple."
+msgstr "Kuzuki Souichirou, Ryuudou Tapınağı'ndan geliyor ve Ryuudou Tapınağı'nda olduğu söylenen bir kadın var."
+
+#: 凛ルート九日目-08.ks:236
+msgctxt "page24.4"
+msgid "I hear Kuzuki-sensei’s fiancée showed up about a month ago."
+msgstr "Kuzuki-sensei'nin nişanlısının yaklaşık bir ay önce ortaya çıktığını duydum."
+
+#: 凛ルート九日目-08.ks:237
+msgctxt "page24.5"
+msgid "If that’s Caster, all our answers are right there[line4]"
+msgstr "Eğer o Caster'sa, tüm cevaplarımız orada[line4]"
+
+#. ses: rin0908_shi_0170  (Shirou)
+#: 凛ルート九日目-08.ks:247
+msgctxt "page25.0"
+msgid "“So, that’s what I heard.”"
+msgstr "“İşte duyduğum bu.”"
+
+#: 凛ルート九日目-08.ks:249
+msgctxt "page25.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:251
+msgctxt "page25.2"
+msgid "In the classroom after school…"
+msgstr "Okuldan sonra sınıfta…"
+
+#: 凛ルート九日目-08.ks:252
+msgctxt "page25.3"
+msgid "We don’t even have ten more minutes until we have to go home, but I tell Tohsaka about Kuzuki-sensei."
+msgstr "Eve gitmemize on dakika bile kalmadı ama Tohsaka'ya Kuzuki-sensei'yi anlatıyorum."
+
+#. ses: rin0908_shi_0180  (Shirou)
+#: 凛ルート九日目-08.ks:256
+msgctxt "page26.0"
+msgid "“What do you think? Considering Issei’s case, I don’t think we should suspect him just because he’s from the Ryuudou Temple.”"
+msgstr "“Ne düşünüyorsun? Issei'nin durumunu göz önüne alırsak, sırf Ryuudou Tapınağı'ndan diye ondan şüphelenmemeliyiz bence.”"
+
+#. ses: rin0908_rin_0000  (Rin)
+#: 凛ルート九日目-08.ks:261
+msgctxt "page27.0"
+msgid "“…Kuzuki-sensei, huh? He’s not even a magus to start with, disregarding the fact that he doesn’t have the presence of a Master.”"
+msgstr "“…Kuzuki-sensei, ha? Bir Efendinin varlığına sahip olmamasını boş ver, zaten büyücü bile değil.”"
+
+#: 凛ルート九日目-08.ks:262
+msgctxt "page27.1"
+msgid "I don’t know if she’s listening to me, as Tohsaka is frowning to herself."
+msgstr "Beni dinleyip dinlemediğini bilmiyorum, çünkü Tohsaka kendi kendine kaşlarını çatıyor."
+
+#. ses: rin0908_shi_0190  (Shirou)
+#: 凛ルート九日目-08.ks:266
+msgctxt "page28.0"
+msgid "“He’s not a magus…? That’s good. I guess we can count him out in that case.”"
+msgstr "“Büyücü değil mi…? Bu iyi. O zaman onu eleyebiliriz sanırım.”"
+
+#. ses: rin0908_rin_0010  (Rin)
+#: 凛ルート九日目-08.ks:269
+msgctxt "page28.1"
+msgid "“Why? Someone as suspicious as him has to be a Master.”"
+msgstr "“Neden? Onun kadar şüpheli biri Efendi olmak zorunda.”"
+
+#: 凛ルート九日目-08.ks:270
+msgctxt "page28.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:271
+msgctxt "page28.3"
+msgid "…Well, I’m starting to get used to this."
+msgstr "…Şey, buna alışmaya başlıyorum."
+
+#: 凛ルート九日目-08.ks:272
+msgctxt "page28.4"
+msgid "But I still can’t keep up with Tohsaka’s thought processes."
+msgstr "Ama Tohsaka'nın düşünce süreçlerine hâlâ ayak uyduramıyorum."
+
+#. ses: rin0908_rin_0020  (Rin)
+#: 凛ルート九日目-08.ks:277
+msgctxt "page29.0"
+msgid "“We’ll ambush him tonight. I’ll try pulling some strings so that he’ll have to stay the nightshift, so you be ready too.”"
+msgstr "“Bu gece ona pusu kuracağız. Gece nöbeti tutmak zorunda kalması için biraz torpil yapmaya çalışacağım, sen de hazır ol.”"
+
+#. ses: rin0908_shi_0200  (Shirou)
+#: 凛ルート九日目-08.ks:281
+msgctxt "page30.0"
+msgid "“Hey[line4]hold on. We can’t do that."
+msgstr "“Hey[line4]dur. Bunu yapamayız."
+
+#. ses: rin0908_shi_0210  (Shirou)
+#: 凛ルート九日目-08.ks:283
+msgctxt "page30.1"
+msgid "Get him on night shift… Are you saying we’ll fight him tonight?”"
+msgstr "Onu gece nöbetine mi koyacaksın… Bu gece onunla savaşacağız mı demek istiyorsun?”"
+
+#. ses: rin0908_rin_0030  (Rin)
+#: 凛ルート九日目-08.ks:285
+msgctxt "page30.2"
+msgid "“Of course. There’s no guarantee that Kuzuki will come to school tomorrow."
+msgstr "“Tabii ki. Kuzuki'nin yarın okula geleceğinin garantisi yok."
+
+#. ses: rin0908_rin_0040  (Rin)
+#: 凛ルート九日目-08.ks:287
+msgctxt "page30.3"
+msgid "We won’t wait. We’ll make him stay at school until night and test if he’s a Master or not on his way home.”"
+msgstr "Beklemeyeceğiz. Geceye kadar okulda kalmasını sağlayacağız ve eve giderken Efendi olup olmadığını test edeceğiz.”"
+
+#. ses: rin0908_shi_0220  (Shirou)
+#: 凛ルート九日目-08.ks:291
+msgctxt "page31.0"
+msgid "“…Let me ask you to make sure. How are you going to test if he’s a Master or not?”"
+msgstr "“…Emin olmak için sorayım. Efendi olup olmadığını nasıl test edeceksin?”"
+
+#. ses: rin0908_rin_0050  (Rin)
+#: 凛ルート九日目-08.ks:294
+msgctxt "page31.1"
+msgid "“Using force. Just like I did to you.”"
+msgstr "“Güç kullanarak. Sana yaptığım gibi.”"
+
+#: 凛ルート九日目-08.ks:297
+msgctxt "page32.0"
+msgid "The phrase “just like I did to you” sounds a bit sweet."
+msgstr "“Sana yaptığım gibi” ifadesi biraz tatlı geliyor kulağa."
+
+#: 凛ルート九日目-08.ks:298
+msgctxt "page32.1"
+msgid "…So, as I thought, Tohsaka is a bully inside."
+msgstr "…Yani düşündüğüm gibi, Tohsaka özünde bir zorba."
+
+#: 凛ルート九日目-08.ks:299
+msgctxt "page32.2"
+msgid "Maybe I fought her over the playground’s peace when we were small."
+msgstr "Belki küçükken oyun bahçesinin huzuru için onunla kavga etmişimdir."
+
+#. ses: rin0908_shi_0230  (Shirou)
+#: 凛ルート九日目-08.ks:303
+msgctxt "page33.0"
+msgid "“[line3]I’m against it. There should be a gentler way to check. We shouldn’t have to take such dangerous measures.”"
+msgstr "“[line3]Karşıyım. Kontrol etmenin daha nazik bir yolu olmalı. Böyle tehlikeli önlemlere başvurmamıza gerek yok.”"
+
+#. ses: rin0908_rin_0060  (Rin)
+#: 凛ルート九日目-08.ks:306
+msgctxt "page33.1"
+msgid "“It’s not dangerous. I’m not indiscriminate, you know?"
+msgstr "“Tehlikeli değil. Gelişigüzel davranmıyorum, biliyor musun?"
+
+#. ses: rin0908_rin_0070  (Rin)
+#: 凛ルート九日目-08.ks:308
+msgctxt "page33.2"
+msgid "I’ll just shoot a light Gandr shot at him. If he’s a normal person, he’ll just sleep in for two days with a cold.”"
+msgstr "Ona hafif bir Gandr atışı yapacağım. Normal biriyse, üşütüp iki gün yatakta kalır.”"
+
+#. ses: rin0908_shi_0240  (Shirou)
+#: 凛ルート九日目-08.ks:312
+msgctxt "page34.0"
+msgid "“Oh[line4]that’s a problem as well. If Kuzuki is a Master, we’ll get into a battle right then and there. As we’re the ones attacking him, we won’t be able to talk to him.”"
+msgstr "“Ah[line4]bu da bir sorun. Kuzuki Efendiyse oracıkta savaşa gireriz. Ona saldıran biz olduğumuz için onunla konuşamayız.”"
+
+#. ses: rin0908_rin_0080  (Rin)
+#: 凛ルート九日目-08.ks:317
+msgctxt "page35.0"
+msgid "“…? I don’t get it. That’ll be even more convenient."
+msgstr "“…? Anlamadım. Bu daha da kullanışlı olur."
+
+#. ses: rin0908_rin_0090  (Rin)
+#: 凛ルート九日目-08.ks:319
+msgctxt "page35.1"
+msgid "What part of it do you think is dangerous?”"
+msgstr "Sence bunun neresi tehlikeli?”"
+
+#. ses: rin0908_shi_0250  (Shirou)
+#: 凛ルート九日目-08.ks:323
+msgctxt "page36.0"
+msgid "“I’m the one that doesn’t get you! I’m talking about how dangerous it’ll be for you.”"
+msgstr "“Seni anlamayan benim! Senin için ne kadar tehlikeli olacağından bahsediyorum.”"
+
+#: 凛ルート九日目-08.ks:325
+msgctxt "page36.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:326
+msgctxt "page36.2"
+msgid "Tohsaka must have finally realized, as she stops the conversation."
+msgstr "Tohsaka nihayet fark etmiş olmalı, çünkü konuşmayı kesiyor."
+
+#: 凛ルート九日目-08.ks:329
+msgctxt "page37.0"
+msgid "But that’s only for an instant."
+msgstr "Ama bu sadece bir anlığına."
+
+#. ses: rin0908_rin_0100  (Rin)
+#: 凛ルート九日目-08.ks:332
+msgctxt "page37.1"
+msgid "“I see. That’s fine as well. I’ll just do it by myself in that case.”"
+msgstr "“Anlıyorum. Bu da olur. O zaman bunu tek başıma yaparım.”"
+
+#: 凛ルート九日目-08.ks:333
+msgctxt "page37.2"
+msgid "She easily concludes."
+msgstr "Kolayca karar veriyor."
+
+#. ses: rin0908_shi_0260  (Shirou)
+#: 凛ルート九日目-08.ks:337
+msgctxt "page38.0"
+msgid "“Damn[line4]!”"
+msgstr "“Kahretsin[line4]!”"
+
+#: 凛ルート九日目-08.ks:338
+msgctxt "page38.1"
+msgid "I guess it’s meaningless to say anything to her once she’s determined to do something."
+msgstr "Sanırım bir şey yapmaya karar verdiğinde ona bir şey söylemenin anlamı yok."
+
+#. ses: rin0908_shi_0270  (Shirou)
+#: 凛ルート九日目-08.ks:342
+msgctxt "page39.0"
+msgid "“…All right, I’ll go along. I don’t know what reckless things you might do if I let you be.”"
+msgstr "“…Peki, ben de geliyorum. Seni kendi başına bıraksam hangi pervasız şeyleri yapacağını bilmiyorum.”"
+
+#. ses: rin0908_rin_0110  (Rin)
+#: 凛ルート九日目-08.ks:345
+msgctxt "page39.1"
+msgid "“That’s my line. …Geez.”"
+msgstr "“Bu benim repliğim. …Hay Allah.”"
+
+#. ses: rin0908_rin_0111  (Rin)
+#: 凛ルート九日目-08.ks:354
+msgctxt "page40.0"
+msgid "“…It’s time to leave. Then we’ll meet at seven at the park below the bridge. We’ll probably end up fighting, so you better be prepared.”"
+msgstr "“…Gitme vakti geldi. O zaman saat yedide köprünün altındaki parkta buluşuruz. Muhtemelen savaşmak zorunda kalacağız, o yüzden hazırlıklı ol.”"
+
+#: 凛ルート九日目-08.ks:359
+msgctxt "page40.1"
+msgid "She looks away and walks off."
+msgstr "Gözlerini kaçırıp uzaklaşıyor."
+
+#: 凛ルート九日目-08.ks:360
+msgctxt "page40.2"
+msgid "I leave the classroom after her."
+msgstr "Onun ardından sınıftan çıkıyorum."
+
+#. ses: rin0908_sav_0000  (sav)
+#: 凛ルート九日目-08.ks:373
+msgctxt "page41.0"
+msgid "“Then we will attack Caster’s Master tonight?”"
+msgstr "“O halde bu gece Caster'ın Efendisine saldıracak mıyız?”"
+
+#. ses: rin0908_shi_0290  (Shirou)
+#: 凛ルート九日目-08.ks:375
+msgctxt "page41.1"
+msgid "“We still don’t know if Kuzuki is a Master, but that’s pretty much the plan.”"
+msgstr "“Kuzuki'nin Efendi olup olmadığını hâlâ bilmiyoruz ama plan kabaca bu.”"
+
+#: 凛ルート九日目-08.ks:378
+msgctxt "page42.0"
+msgid "I report to Saber about today as soon as I get home."
+msgstr "Eve gelir gelmez Saber'a bugünü anlatıyorum."
+
+#: 凛ルート九日目-08.ks:379
+msgctxt "page42.1"
+msgid "Saber must agree with Tohsaka, as she is hyped up already."
+msgstr "Saber Tohsaka'yla aynı fikirde olmalı, çünkü şimdiden heyecanlanmış."
+
+#. ses: rin0908_shi_0300  (Shirou)
+#: 凛ルート九日目-08.ks:383
+msgctxt "page43.0"
+msgid "“So we won’t be training today. I’ll go make dinner right away, so let’s get ready for tonight… Wait, is it bad to eat before going to battle?”"
+msgstr "“Bugün antrenman yapmayacağız. Hemen gidip akşam yemeği hazırlayacağım, bu geceye hazırlanalım… Dur, savaşa gitmeden önce yemek yemek kötü mü?”"
+
+#. ses: rin0908_sav_0010  (sav)
+#: 凛ルート九日目-08.ks:388
+msgctxt "page44.0"
+msgid "“Huh…? Why are you asking? I believe there will be a problem if we get hungry during battle[line3]”"
+msgstr "“Ha…? Neden soruyorsun? Savaş sırasında acıkırsak sorun olacağını düşünüyorum[line3]”"
+
+#. ses: rin0908_shi_0310  (Shirou)
+#: 凛ルート九日目-08.ks:390
+msgctxt "page44.1"
+msgid "“Well, I was thinking that it might be too heavy. We don’t even have an hour left, so we might be better off eating after we come home.”"
+msgstr "“Şey, fazla ağır olabilir diye düşünüyordum. Bir saat bile kalmadı, eve geldikten sonra yesek daha iyi olabilir.”"
+
+#. ses: rin0908_sav_0020  (sav)
+#: 凛ルート九日目-08.ks:395
+msgctxt "page45.0"
+msgid "“Oh, I do not think that is the case. It is a quality of warriors to quickly digest anything we consume."
+msgstr "“Ah, öyle olduğunu sanmıyorum. Yediğimiz her şeyi hızla sindirmek savaşçıların bir özelliğidir."
+
+#. ses: rin0908_sav_0030  (sav)
+#: 凛ルート九日目-08.ks:397
+msgctxt "page45.1"
+msgid "I do not think food will be bad if one has been training and has led a proper lifestyle…”"
+msgstr "Eğitim yapmış ve düzgün bir yaşam sürmüş biri için yemeğin kötü olacağını sanmıyorum…”"
+
+#. ses: rin0908_shi_0320  (Shirou)
+#: 凛ルート九日目-08.ks:401
+msgctxt "page46.0"
+msgid "“Um. Does that mean I can cook dinner?”"
+msgstr "“Şey. Bu, akşam yemeği pişirebileceğim anlamına mı geliyor?”"
+
+#. ses: rin0908_sav_0040  (sav)
+#: 凛ルート九日目-08.ks:404
+msgctxt "page46.1"
+msgid "“Yes. I believe we will have more energy that way.”"
+msgstr "“Evet. Bu şekilde daha enerjik olacağımıza inanıyorum.”"
+
+#: 凛ルート九日目-08.ks:405
+msgctxt "page46.2"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート九日目-08.ks:406
+msgctxt "page46.3"
+msgid "I have trained to be able to move right after meals, so I guess there’s no problem."
+msgstr "Yemekten hemen sonra hareket edebilecek şekilde eğitim aldım, o yüzden sorun yok sanırım."
+
+#: 凛ルート九日目-08.ks:407
+msgctxt "page46.4"
+msgid "But I’ll make a light dinner just in case."
+msgstr "Ama yine de hafif bir akşam yemeği hazırlayacağım."
+
+#. ses: rin0908_shi_0330  (Shirou)
+#: 凛ルート九日目-08.ks:411
+msgctxt "page47.0"
+msgid "“Then I’ll be going to the living room. How about you, Saber?”"
+msgstr "“O halde ben oturma odasına gidiyorum. Sen ne yapacaksın, Saber?”"
+
+#. ses: rin0908_sav_0050  (sav)
+#: 凛ルート九日目-08.ks:414
+msgctxt "page47.1"
+msgid "“I cannot bother you. I will stay here and calm my mind.”"
+msgstr "“Seni rahatsız edemem. Burada kalıp zihnimi sakinleştireceğim.”"
+
+#: 凛ルート九日目-08.ks:415
+msgctxt "page47.2"
+msgid "I guess she’ll be sitting here Japanese-style in meditation."
+msgstr "Sanırım burada seiza oturup meditasyon yapacak."
+
+#. ses: rin0908_shi_0340  (Shirou)
+#: 凛ルート九日目-08.ks:419
+msgctxt "page48.0"
+msgid "“All right. I’ll come get you once dinner’s ready.”"
+msgstr "“Tamam. Yemek hazır olunca seni almaya geleceğim.”"
+
+#: 凛ルート九日目-08.ks:425
+msgctxt "page48.1"
+msgid "I leave the dojo."
+msgstr "Dojodan çıkıyorum."
+
+#: 凛ルート九日目-08.ks:426
+msgctxt "page48.2"
+msgid "It’s dark outside."
+msgstr "Dışarısı karanlık."
+
+#: 凛ルート九日目-08.ks:427
+msgctxt "page48.3"
+msgid "We’re meeting at seven. …That must mean we’ll be attacking Kuzuki-sensei about an hour after we meet."
+msgstr "Yedide buluşacağız. …Bu, buluştuktan yaklaşık bir saat sonra Kuzuki-sensei'ye saldıracağımız anlamına gelmeli."
+
+#: 凛ルート九日目-08.ks:430
+msgctxt "page49.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-08.ks:431
+msgctxt "page49.1"
+msgid "We’ll have to fight if Kuzuki turns out to be a Master."
+msgstr "Kuzuki Efendi çıkarsa savaşmak zorunda kalacağız."
+
+#: 凛ルート九日目-08.ks:432
+msgctxt "page49.2"
+msgid "Caster is a wary Servant."
+msgstr "Caster temkinli bir Hizmetkar."
+
+#: 凛ルート九日目-08.ks:433
+msgctxt "page49.3"
+msgid "She would never give us another chance at a surprise attack if she found out her Master had been attacked."
+msgstr "Efendisinin saldırıya uğradığını öğrenirse bize bir daha sürpriz saldırı şansı vermez."
+
+#: 凛ルート九日目-08.ks:434
+msgctxt "page49.4"
+msgid "…Then we’ll have to make sure to beat him if we’re going to attack."
+msgstr "…O zaman saldıracaksak onu kesinlikle yenmeliyiz."
+
+#: 凛ルート九日目-08.ks:435
+msgctxt "page49.5"
+msgid "I can’t let my enemy escape, nor can I run away."
+msgstr "Düşmanımın kaçmasına izin veremem, ben de kaçamam."
+
+#: 凛ルート九日目-08.ks:438
+msgctxt "page50.0"
+msgid "No matter who it may be, Caster’s Master has to be defeated to stop Caster, the one attacking all the people in this town."
+msgstr "Kim olursa olsun, bu kasabadaki herkese saldıran Caster'ı durdurmak için Efendisini yenmek zorundayız."
+
+#: 凛ルート九日目-08.ks:439
+msgctxt "page50.1"
+msgid "If all goes well, we’ll take away his Command Spell and he won’t be a Master anymore."
+msgstr "Her şey yolunda giderse Komut Büyülerini alırız ve artık Efendi olmaz."
+
+#: 凛ルート九日目-08.ks:440
+msgctxt "page50.2"
+msgid "…But in the worst case, we’ll have to try to kill each other."
+msgstr "…Ama en kötü durumda birbirimizi öldürmeye çalışmak zorunda kalacağız."
+
+#. ses: rin0908_shi_0350  (Shirou)
+#: 凛ルート九日目-08.ks:444
+msgctxt "page51.0"
+msgid "“[line3]Oh yeah. I have to take a weapon.”"
+msgstr "“[line3]Ha evet. Bir silah almalıyım.”"
+
+#: 凛ルート九日目-08.ks:445
+msgctxt "page51.1"
+msgid "A weapon at my place[line3]something I can easily put magical energy into[line3]would be a wooden sword."
+msgstr "Bende bulunan silah[line3]kolayca büyü enerjisi yükleyebileceğim bir şey[line3]tahta kılıç olurdu."
+
+#: 凛ルート九日目-08.ks:446
+msgctxt "page51.2"
+msgid "My success rate of the “strengthening” magic has been pretty good recently, so even a wooden sword would become a good weapon."
+msgstr "Son zamanlarda “güçlendirme” büyümün başarı oranı epey iyi, o yüzden tahta kılıç bile iyi bir silah olur."
+
+#: 凛ルート九日目-08.ks:447
+msgctxt "page51.3"
+msgid "But that’s only in the case of normal battles."
+msgstr "Ama bu sadece normal savaşlar için geçerli."
+
+#: 凛ルート九日目-08.ks:448
+msgctxt "page51.4"
+msgid "I’ll need a better weapon if I am to fight against a Master or a Servant."
+msgstr "Bir Efendiye ya da Hizmetkara karşı savaşacaksam daha iyi bir silaha ihtiyacım olacak."
+
+#. ses: rin0908_shi_0360  (Shirou)
+#: 凛ルート九日目-08.ks:452
+msgctxt "page52.0"
+msgid "“To be greedy[line4]swords like his.”"
+msgstr "“Açgözlü olmak gerekirse[line4]onunki gibi kılıçlar.”"
+
+#: 凛ルート九日目-08.ks:454
+msgctxt "page52.1"
+msgid "…I imagine what I saw in my dream."
+msgstr "…Rüyamda gördüğümü hayal ediyorum."
+
+#: 凛ルート九日目-08.ks:458
+msgctxt "page53.0"
+msgid "Twin swords of black and white."
+msgstr "Siyah ve beyaz ikiz kılıçlar."
+
+#: 凛ルート九日目-08.ks:459
+msgctxt "page53.1"
+msgid "If they’re about that long, I should be able to use them…"
+msgstr "Yaklaşık o uzunlukta olurlarsa onları kullanabilmeliyim…"
+
+#: 凛ルート九日目-08.ks:460
+msgctxt "page53.2"
+msgid "…And most of all[line3]I could fight decently if I had those swords."
+msgstr "…Ve her şeyden önce[line3]o kılıçlara sahip olsam düzgün savaşabilirim."
+
+#: 凛ルート九日目-08.ks:462
+msgctxt "page53.3"
+msgid "I’d be able to protect myself, not be a burden on Saber, and be proud that I’m Saber’s Master."
+msgstr "Kendimi koruyabilir, Saber'a yük olmaz ve Saber'ın Efendisi olmakla gurur duyabilirim."
+
+#. ses: rin0908_shi_0370  (Shirou)
+#: 凛ルート九日目-08.ks:467
+msgctxt "page54.0"
+msgid "“[line3]Man. It’s meaningless to ask for something you don’t have, you idiot.”"
+msgstr "“[line3]Hay Allah. Sahip olmadığın bir şeyi istemenin anlamı yok, salak.”"
+
+#: 凛ルート九日目-08.ks:470
+msgctxt "page55.0"
+msgid "My shoulders slump as I head to the porch."
+msgstr "Omuzlarım düşerek verandaya yöneliyorum."
+
+#: 凛ルート九日目-08.ks:471
+msgctxt "page55.1"
+msgid "I’ll just do what I can."
+msgstr "Elimden geleni yapacağım."
+
+#: 凛ルート九日目-08.ks:472
+msgctxt "page55.2"
+msgid "For now, I’ll concentrate on making dinner."
+msgstr "Şimdilik akşam yemeği yapmaya odaklanacağım."
+
+#: 凛ルート九日目-08.ks:473
+msgctxt "page55.3"
+msgid "Saber always seems so serious, but it seems Saber is looking forward to the meals. It’s been my recent secret joy to make her happy."
+msgstr "Saber hep çok ciddi görünür ama yemekleri iple çektiği anlaşılıyor. Onu mutlu etmek son zamanlarda gizli sevincim oldu."
+

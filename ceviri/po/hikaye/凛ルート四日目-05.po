@@ -1,0 +1,723 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート四日目-05.ks:12
+msgctxt "page0.0"
+msgid "…I’ll sneak out for a bit."
+msgstr "…Birazlığına sıvışayım."
+
+#: 凛ルート四日目-05.ks:13
+msgctxt "page0.1"
+msgid "Issei might be there if I go to the student council room, and it wouldn’t be a bad idea to start thinking up strategies for the final exam coming up in a month."
+msgstr "Öğrenci konseyi odasına gidersem Issei orada olabilir, hem bir ay sonra yapılacak final sınavları için şimdiden strateji düşünmeye başlamak fena fikir olmaz."
+
+#. ses: rin0405_shi_0000  (Shirou)
+#: 凛ルート四日目-05.ks:17
+msgctxt "page1.0"
+msgid "“All right. I’m going to go to the student council room. Do you know if Issei’s here, Fuji-nee?”"
+msgstr "“Pekala. Ben öğrenci konseyi odasına gidiyorum. Issei burada mı biliyor musun, Fuji-nee?”"
+
+#. ses: rin0405_tig_0000  (Taiga)
+#: 凛ルート四日目-05.ks:20
+msgctxt "page1.1"
+msgid "“Ryuudou-kun? Hmm… I don’t know. At the very least, I haven’t seen him.”"
+msgstr "“Ryuudou-kun mu? Hım… Bilmiyorum. En azından ben görmedim.”"
+
+#. ses: rin0405_shi_0010  (Shirou)
+#: 凛ルート四日目-05.ks:24
+msgctxt "page2.0"
+msgid "“I see. Well, I’ll come back if he’s not there. Tell Sakura that I give her my best regards.”"
+msgstr "“Anlıyorum. Neyse, orada değilse geri dönerim. Sakura’ya benden selam söyle.”"
+
+#. ses: rin0405_tig_0010  (Taiga)
+#: 凛ルート四日目-05.ks:27
+msgctxt "page2.1"
+msgid "“All right. But you’re picking a male friend over a female friend? You’re still just a boy, huh?”"
+msgstr "“Tamam. Ama bir kız arkadaşın yerine bir erkek arkadaşını mı tercih ediyorsun? Hala çocuksun, ha?”"
+
+#. ses: rin0405_shi_0020  (Shirou)
+#: 凛ルート四日目-05.ks:32
+msgctxt "page3.0"
+msgid "“[line4]Hm.”"
+msgstr "“[line4]Hm.”"
+
+#: 凛ルート四日目-05.ks:33
+msgctxt "page3.1"
+msgid "…I want to object, but Saber will notice me if I do."
+msgstr "…İtiraz etmek istiyorum ama edersem Saber beni fark edecek."
+
+#: 凛ルート四日目-05.ks:34
+msgctxt "page3.2"
+msgid "I’ll let Fuji-nee win this time, and I’ll sneak out of here."
+msgstr "Bu seferlik Fuji-nee’nin kazanmasına izin verip buradan sıvışacağım."
+
+#. ses: rin0405_sav_0000  (sav)
+#: 凛ルート四日目-05.ks:48
+msgctxt "page4.0"
+msgid "“You are walking strangely. Where are you going, Shirou?”"
+msgstr "“Garip yürüyorsun. Nereye gidiyorsun, Shirou?”"
+
+#. ses: rin0405_shi_0030  (Shirou)
+#: 凛ルート四日目-05.ks:52
+msgctxt "page4.1"
+msgid "“Gah.”"
+msgstr "“Gah.”"
+
+#: 凛ルート四日目-05.ks:55
+msgctxt "page5.0"
+msgid "I guess sneaking out was useless."
+msgstr "Görünüşe göre sıvışmaya çalışmam boşunaymış."
+
+#: 凛ルート四日目-05.ks:56
+msgctxt "page5.1"
+msgid "I tried to leave in a way she wouldn’t notice, but Saber is waiting for me outside."
+msgstr "Onun fark etmeyeceği şekilde çıkmaya çalışmıştım ama Saber dışarıda beni bekliyor."
+
+#. ses: rin0405_shi_0040  (Shirou)
+#: 凛ルート四日目-05.ks:60
+msgctxt "page6.0"
+msgid "“S-Saber. Um, well, I remembered that I had to do something…”"
+msgstr "“S-Saber. Şey, yani, yapmam gereken bir şey aklıma geldi de…”"
+
+#. ses: rin0405_sav_0010  (sav)
+#: 凛ルート四日目-05.ks:66
+msgctxt "page6.1"
+msgid "“Do something, huh? I believe your business here was only to deliver the lunch.”"
+msgstr "“Yapman gereken bir şey, öyle mi? Buradaki işinin sadece öğle yemeğini getirmek olduğunu sanıyordum.”"
+
+#. ses: rin0405_shi_0050  (Shirou)
+#: 凛ルート四日目-05.ks:70
+msgctxt "page7.0"
+msgid "“Uh, um… It’s minor business. I didn’t think I needed to tell you, so I didn’t.”"
+msgstr "“Şey, ımm… Ufak bir iş. Sana söylememe gerek olmadığını düşündüm, o yüzden söylemedim.”"
+
+#. ses: rin0405_sav_0020  (sav)
+#: 凛ルート四日目-05.ks:73
+msgctxt "page7.1"
+msgid "“I see. If it is minor business, there is certainly no need to tell me. You do have your own life after all.”"
+msgstr "“Anlıyorum. Ufak bir işse bana söylemene kesinlikle gerek yok. Sonuçta senin de kendi hayatın var.”"
+
+#: 凛ルート四日目-05.ks:76
+msgctxt "page8.0"
+msgid "I’m glad she’s so understanding."
+msgstr "Bu kadar anlayışlı olmasına sevindim."
+
+#: 凛ルート四日目-05.ks:77
+msgctxt "page8.1"
+msgid "…I’m glad, but is it because of my guilty conscience that she looks mad?"
+msgstr "…Sevindim ama kızgın görünmesi benim suçluluk duygumdan mı kaynaklanıyor acaba?"
+
+#. ses: rin0405_shi_0060  (Shirou)
+#: 凛ルート四日目-05.ks:81
+msgctxt "page9.0"
+msgid "“…Um. So, can you wait here?"
+msgstr "“…Şey. O zaman burada bekleyebilir misin?"
+
+#. ses: rin0405_shi_0070  (Shirou)
+#: 凛ルート四日目-05.ks:83
+msgctxt "page9.1"
+msgid "I’ll be back in an hour[line4]”"
+msgstr "Bir saate dönerim[line4]”"
+
+#. ses: rin0405_sav_0030  (sav)
+#: 凛ルート四日目-05.ks:92
+msgctxt "page10.0"
+msgid "“But that was your lifestyle until yesterday."
+msgstr "“Ama o, düne kadarki yaşam tarzındı."
+
+#. ses: rin0405_sav_0040  (sav)
+#: 凛ルート四日目-05.ks:94
+msgctxt "page10.1"
+msgid "You must act as a Master starting today. Thus, I must accompany you until I determine there is no danger, no matter how minor the business may be."
+msgstr "Bugünden itibaren bir Efendi gibi davranmalısın. Dolayısıyla işin ne kadar ufak olursa olsun, tehlike olmadığına kanaat getirene dek sana eşlik etmek zorundayım."
+
+#. ses: rin0405_sav_0050  (sav)
+#: 凛ルート四日目-05.ks:97
+msgctxt "page10.2"
+msgid "[line3]Well. Do you have any objections, Shirou?”"
+msgstr "[line3]Evet. Bir itirazın var mı, Shirou?”"
+
+#: 凛ルート四日目-05.ks:101
+msgctxt "page11.0"
+msgid "I do, but I can’t think of any excuses that will convince Saber."
+msgstr "Var ama Saber’ı ikna edecek hiçbir bahane gelmiyor aklıma."
+
+#. ses: rin0405_shi_0080  (Shirou)
+#: 凛ルート四日目-05.ks:105
+msgctxt "page12.0"
+msgid "“…Man. All right, let’s go, Saber. I’ll show you around school.”"
+msgstr "“…Of. Tamam, gidelim Saber. Sana okulu gezdireyim.”"
+
+#: 凛ルート四日目-05.ks:106
+msgctxt "page12.1"
+msgid "I slump my shoulders, give up, and call to her."
+msgstr "Omuzlarımı düşürüp pes ediyorum ve ona sesleniyorum."
+
+#. ses: rin0405_sav_0060  (sav)
+#: 凛ルート四日目-05.ks:109
+msgctxt "page12.2"
+msgid "“Yes, it would be helpful if you did so.”"
+msgstr "“Evet, öyle yaparsan çok faydalı olur.”"
+
+#: 凛ルート四日目-05.ks:110
+msgctxt "page12.3"
+msgid "So, the golden-haired foreign girl follows me as if it’s natural to do so."
+msgstr "Böylece altın saçlı yabancı kız, sanki çok doğalmış gibi peşimden geliyor."
+
+#: 凛ルート四日目-05.ks:113
+msgctxt "page13.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-05.ks:114
+msgctxt "page13.1"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 凛ルート四日目-05.ks:115
+msgctxt "page13.2"
+msgid "How will I explain this to Issei…?"
+msgstr "Bunu Issei’ye nasıl açıklayacağım…?"
+
+#. ses: rin0405_shi_0090  (Shirou)
+#: 凛ルート四日目-05.ks:122
+msgctxt "page14.0"
+msgid "“Gah.”"
+msgstr "“Gah.”"
+
+#: 凛ルート四日目-05.ks:123
+msgctxt "page14.1"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 凛ルート四日目-05.ks:124
+msgctxt "page14.2"
+msgid "The student council’s door is unlocked, today of all days."
+msgstr "Öğrenci konseyi odasının kapısı, kala kala bugün açık kalmış."
+
+#. ses: rin0405_sav_0070  (sav)
+#: 凛ルート四日目-05.ks:130
+msgctxt "page15.0"
+msgid "“That is the second ‘gah’ I have heard. It seems you really want to hide something from me.”"
+msgstr "“Bu duyduğum ikinci ‘gah’ oldu. Görünüşe göre benden gerçekten bir şey saklamak istiyorsun.”"
+
+#: 凛ルート四日目-05.ks:131
+msgctxt "page15.1"
+msgid "…And on top of that, she clearly sees my displeasure."
+msgstr "…Üstelik hoşnutsuzluğumu da apaçık görüyor."
+
+#: 凛ルート四日目-05.ks:132
+msgctxt "page15.2"
+msgid "I don’t know if it’s her insight as a swordsman, but I don’t think I can fool her."
+msgstr "Kılıç ustası sezgilerinden midir bilmem ama onu kandırabileceğimi sanmıyorum."
+
+#. ses: rin0405_shi_0100  (Shirou)
+#: 凛ルート四日目-05.ks:137
+msgctxt "page16.0"
+msgid "“I just didn’t want to cause a big commotion instead of just hiding things. …Well, I guess it’s fate that Issei’s here. I’ll introduce him to you.”"
+msgstr "“Sadece bir şey saklamaktan ziyade büyük bir kargaşa çıkarmak istemedim. …Neyse, Issei’nin burada olması kadermiş demek. Seni onunla tanıştırayım.”"
+
+#: 凛ルート四日目-05.ks:138
+msgctxt "page16.1"
+msgid "The student council room won’t have any other students, and we’ll be able to kill time until the archery club ends."
+msgstr "Öğrenci konseyi odasında başka öğrenci olmaz, hem okçuluk kulübü bitene kadar vakit öldürebiliriz."
+
+#. ses: rin0405_sav_0080  (sav)
+#: 凛ルート四日目-05.ks:143
+msgctxt "page17.0"
+msgid "“Issei…? Is he a friend of yours?”"
+msgstr "“Issei…? Bir arkadaşın mı?”"
+
+#. ses: rin0405_shi_0110  (Shirou)
+#: 凛ルート四日目-05.ks:145
+msgctxt "page17.1"
+msgid "“Yeah. He’s this school’s, let’s see[line4]leader of the self-defense force, and he’s a man of steel aiming for a smooth organizational structure.”"
+msgstr "“Evet. Bu okulun, şey[line4]öz savunma gücünün lideri ve sorunsuz bir organizasyon yapısı hedefleyen demir gibi bir adam.”"
+
+#. ses: rin0405_sav_0090  (sav)
+#: 凛ルート四日目-05.ks:150
+msgctxt "page18.0"
+msgid "“[line3]A leader of the self-defense force, huh? I might be able to hear some interesting stories from him.”"
+msgstr "“[line3]Öz savunma gücünün lideri, ha? Ondan ilginç hikayeler duyabilirim belki.”"
+
+#. ses: rin0405_shi_0120  (Shirou)
+#: 凛ルート四日目-05.ks:152
+msgctxt "page18.1"
+msgid "“Maybe. He’s a stubborn guy, so he might get along with you.”"
+msgstr "“Belki. İnatçı bir tiptir, seninle iyi anlaşabilir.”"
+
+#. ses: rin0405_shi_0130  (Shirou)
+#: 凛ルート四日目-05.ks:157
+msgctxt "page19.0"
+msgid "“Hey, I’m coming in, Issei[line2]”"
+msgstr "“Hey, içeri giriyorum Issei[line2]”"
+
+#: 凛ルート四日目-05.ks:163
+msgctxt "page19.1"
+msgid "I open the door."
+msgstr "Kapıyı açıyorum."
+
+#: 凛ルート四日目-05.ks:164
+msgctxt "page19.2"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 凛ルート四日目-05.ks:165
+msgctxt "page19.3"
+msgid "There is an unexpected person in the student council room."
+msgstr "Öğrenci konseyi odasında beklenmedik biri var."
+
+#: 凛ルート四日目-05.ks:169
+msgctxt "page20.0"
+msgid "I gulp."
+msgstr "Yutkunuyorum."
+
+#: 凛ルート四日目-05.ks:170
+msgctxt "page20.1"
+msgid "The one in the student council room is not Issei, but Kuzuki-sensei, the teacher in charge of the student council."
+msgstr "Öğrenci konseyi odasındaki kişi Issei değil, öğrenci konseyinden sorumlu öğretmen Kuzuki-sensei."
+
+#. ses: rin0405_shi_0140  (Shirou)
+#: 凛ルート四日目-05.ks:174
+msgctxt "page21.0"
+msgid "“Excuse me. Is Issei here today, Kuzuki-sensei?”"
+msgstr "“Affedersiniz. Bugün Issei burada mı, Kuzuki-sensei?”"
+
+#. ses: rin0405_kuz_0000  (Kuzuki)
+#: 凛ルート四日目-05.ks:180
+msgctxt "page21.1"
+msgid "“No, I have not seen him today. Do you have some business here, Emiya?”"
+msgstr "“Hayır, bugün onu görmedim. Burada bir işin mi vardı, Emiya?”"
+
+#. ses: rin0405_shi_0150  (Shirou)
+#: 凛ルート四日目-05.ks:182
+msgctxt "page21.2"
+msgid "“No, it’s more like business with Issei. I wanted to start preparing for the finals.”"
+msgstr "“Hayır, daha çok Issei’yle işim vardı. Finallere hazırlanmaya başlamak istiyordum.”"
+
+#. ses: rin0405_kuz_0010  (Kuzuki)
+#: 凛ルート四日目-05.ks:187
+msgctxt "page22.0"
+msgid "“I see. Then you should try waiting here. Knowing him, he might decide to escape the boredom at his house and come here.”"
+msgstr "“Anlıyorum. Öyleyse burada beklemeyi dene. Onu tanıyorsam, evindeki can sıkıntısından kaçıp buraya gelmeye karar verebilir.”"
+
+#. ses: rin0405_shi_0160  (Shirou)
+#: 凛ルート四日目-05.ks:189
+msgctxt "page22.1"
+msgid "“Can I stay in the student council room?”"
+msgstr "“Öğrenci konseyi odasında kalabilir miyim?”"
+
+#. ses: rin0405_kuz_0020  (Kuzuki)
+#: 凛ルート四日目-05.ks:192
+msgctxt "page22.2"
+msgid "“It should not be a problem. If it were a problem, something would have happened already.”"
+msgstr "“Sorun olmaz. Sorun olsaydı şimdiye kadar çoktan bir şey olurdu.”"
+
+#. ses: rin0405_kuz_0030  (Kuzuki)
+#: 凛ルート四日目-05.ks:196
+msgctxt "page23.0"
+msgid "“I will trust you to lock up this place. Put the key on my desk afterwards.”"
+msgstr "“Buranın kapısını kilitlemeni sana bırakıyorum. Anahtarı sonra masama bırak.”"
+
+#: 凛ルート四日目-05.ks:198
+msgctxt "page23.1"
+msgid "With that, Kuzuki-sensei leaves the student council room."
+msgstr "Bunu söyleyip Kuzuki-sensei öğrenci konseyi odasından çıkıyor."
+
+#: 凛ルート四日目-05.ks:201
+msgctxt "page24.0"
+msgid "…I guess he was being considerate."
+msgstr "…Sanırım düşünceli davrandı."
+
+#: 凛ルート四日目-05.ks:202
+msgctxt "page24.1"
+msgid "According to Issei, Kuzuki-sensei seems cold, but he actually has a delicate personality."
+msgstr "Issei’nin dediğine göre Kuzuki-sensei soğuk görünür ama aslında ince düşünceli bir kişiliği vardır."
+
+#: 凛ルート四日目-05.ks:203
+msgctxt "page24.2"
+msgid "He must have thought it’d be awkward for me to wait in the student council room with a teacher."
+msgstr "Bir öğretmenle öğrenci konseyi odasında beklemenin benim için tuhaf olacağını düşünmüş olmalı."
+
+#. ses: rin0405_kuz_0040  (Kuzuki)
+#: 凛ルート四日目-05.ks:214
+msgctxt "page25.0"
+msgid "“……Hm?”"
+msgstr "“……Hım?”"
+
+#: 凛ルート四日目-05.ks:215
+msgctxt "page25.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-05.ks:216
+msgctxt "page25.2"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート四日目-05.ks:217
+msgctxt "page25.3"
+msgid "As Kuzuki-sensei leaves the room, he bumps into Saber, who is waiting behind me."
+msgstr "Kuzuki-sensei odadan çıkarken arkamda bekleyen Saber’la burun buruna geliyor."
+
+#. ses: rin0405_shi_0170  (Shirou)
+#: 凛ルート四日目-05.ks:221
+msgctxt "page26.0"
+msgid "“…! S-Sensei! She’s my acquaintance, and she might come here next year, so she came to look at this school…!”"
+msgstr "“…! S-Sensei! O benim tanıdığım, gelecek yıl buraya gelebilir, o yüzden okulu görmeye geldi…!”"
+
+#: 凛ルート四日目-05.ks:224
+msgctxt "page27.0"
+msgid "I quickly make up an excuse."
+msgstr "Hemen bir bahane uyduruyorum."
+
+#: 凛ルート四日目-05.ks:225
+msgctxt "page27.1"
+msgid "But this excuse won’t be of any use."
+msgstr "Ama bu bahane hiçbir işe yaramayacak."
+
+#: 凛ルート四日目-05.ks:226
+msgctxt "page27.2"
+msgid "Even if she might be a potential student, I cannot bring an outsider into the school."
+msgstr "Aday öğrenci olabilecek olsa bile okula dışarıdan birini getiremem."
+
+#: 凛ルート四日目-05.ks:227
+msgctxt "page27.3"
+msgid "Fuji-nee is fine with that, but I don’t think the one in charge of the student council will consent to an excuse like that[line4]"
+msgstr "Fuji-nee buna ses çıkarmaz ama öğrenci konseyinden sorumlu kişinin böyle bir bahaneyi kabul edeceğini sanmıyorum[line4]"
+
+#. ses: rin0405_kuz_0050  (Kuzuki)
+#: 凛ルート四日目-05.ks:232
+msgctxt "page28.0"
+msgid "“…I see. This will be the first new student from a foreign country. It is unexpected, but I should be happy that there is a change.”"
+msgstr "“…Anlıyorum. Yabancı bir ülkeden gelen ilk yeni öğrenci olacak. Beklenmedik bir durum ama bir değişiklik olmasına sevinmeliyim.”"
+
+#. ses: rin0405_shi_0180  (Shirou)
+#: 凛ルート四日目-05.ks:234
+msgctxt "page28.1"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 凛ルート四日目-05.ks:239
+msgctxt "page29.0"
+msgid "…Um."
+msgstr "…Şey."
+
+#: 凛ルート四日目-05.ks:240
+msgctxt "page29.1"
+msgid "I guess Kuzuki-sensei is more understanding than I thought, as he’s watching Saber with admiration."
+msgstr "Görünüşe göre Kuzuki-sensei sandığımdan daha anlayışlı, Saber’ı hayranlıkla izliyor."
+
+#. ses: rin0405_kuz_0060  (Kuzuki)
+#: 凛ルート四日目-05.ks:245
+msgctxt "page30.0"
+msgid "“She should not go unnoticed if she enters this school."
+msgstr "“Bu okula girerse dikkat çekmemesi mümkün değil."
+
+#. ses: rin0405_kuz_0070  (Kuzuki)
+#: 凛ルート四日目-05.ks:247
+msgctxt "page30.1"
+msgid "If you are an acquaintance of hers, you should be considerate. You will be a senior next year. You should take care of the younger students.”"
+msgstr "Eğer tanıdığınsan düşünceli davranmalısın. Gelecek yıl son sınıf olacaksın. Küçük öğrencilere göz kulak olmalısın.”"
+
+#. ses: rin0405_shi_0190  (Shirou)
+#: 凛ルート四日目-05.ks:251
+msgctxt "page31.0"
+msgid "“Oh[line3]yes. Thank you, Sensei.”"
+msgstr "“Oh[line3]evet. Teşekkür ederim, Sensei.”"
+
+#. ses: rin0405_kuz_0080  (Kuzuki)
+#: 凛ルート四日目-05.ks:254
+msgctxt "page31.1"
+msgid "“The curfew on weekends is five o’clock. Go home before the gates close.”"
+msgstr "“Hafta sonları kapanış saati beştir. Kapılar kapanmadan eve dönün.”"
+
+#: 凛ルート四日目-05.ks:258
+msgctxt "page32.0"
+msgid "He leaves for the teacher’s office."
+msgstr "Öğretmenler odasına doğru gidiyor."
+
+#: 凛ルート四日目-05.ks:259
+msgctxt "page32.1"
+msgid "Saber watches him go."
+msgstr "Saber onun gidişini izliyor."
+
+#. ses: rin0405_shi_0200  (Shirou)
+#: 凛ルート四日目-05.ks:263
+msgctxt "page33.0"
+msgid "“Saber? Is something wrong with Kuzuki-sensei?”"
+msgstr "“Saber? Kuzuki-sensei’de bir tuhaflık mı var?”"
+
+#. ses: rin0405_sav_0100  (sav)
+#: 凛ルート四日目-05.ks:266
+msgctxt "page33.1"
+msgid "“…No, nothing in particular. At first, it felt as if he were no ordinary man, but the more I look at him the more ordinary he feels. I can declare that he is not a Master.”"
+msgstr "“…Hayır, özellikle bir şey yok. Başta sıradan bir adam değilmiş gibi hissettirdi ama ona baktıkça daha da sıradan geliyor. Bir Efendi olmadığını kesin olarak söyleyebilirim.”"
+
+#. ses: rin0405_shi_0210  (Shirou)
+#: 凛ルート四日目-05.ks:271
+msgctxt "page34.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-05.ks:272
+msgctxt "page34.1"
+msgid "I’m a bit surprised."
+msgstr "Biraz şaşırdım."
+
+#: 凛ルート四日目-05.ks:273
+msgctxt "page34.2"
+msgid "It seems Saber is checking if people are Masters or not every time we meet someone."
+msgstr "Görünüşe göre Saber, biriyle her karşılaştığımızda o kişinin Efendi olup olmadığını kontrol ediyor."
+
+#. ses: rin0405_shi_0220  (Shirou)
+#: 凛ルート四日目-05.ks:278
+msgctxt "page35.0"
+msgid "“That’s good. I’d be surprised as well if Kuzuki-sensei were a magus. But what do you mean, he’s not ordinary? Did you feel something special in him?”"
+msgstr "“Bu iyi. Kuzuki-sensei büyücü çıksaydı ben de şaşırırdım. Ama sıradan değil derken neyi kastettin? Onda özel bir şey mi hissettin?”"
+
+#. ses: rin0405_sav_0110  (sav)
+#: 凛ルート四日目-05.ks:283
+msgctxt "page36.0"
+msgid "“No, there was nothing special about him. But his breathing is too natural and too controlled."
+msgstr "“Hayır, onda özel bir şey yoktu. Ama nefes alışı fazlasıyla doğal ve fazlasıyla kontrollü."
+
+#. ses: rin0405_sav_0120  (sav)
+#: 凛ルート四日目-05.ks:285
+msgctxt "page36.1"
+msgid "…To be honest, I was admiring it. There are no wasted movements in his steps. I do not think I have seen anyone as good as him.”"
+msgstr "…Dürüst olmak gerekirse hayran kaldım. Adımlarında hiç boşa harcanan hareket yok. Onun kadar iyisini gördüğümü sanmıyorum.”"
+
+#: 凛ルート四日目-05.ks:288
+msgctxt "page37.0"
+msgid "Saber is really praising him."
+msgstr "Saber onu gerçekten övüyor."
+
+#: 凛ルート四日目-05.ks:289
+msgctxt "page37.1"
+msgid "But if he’s that good, isn’t he suspicious!?"
+msgstr "Ama o kadar iyiyse şüpheli değil mi!?"
+
+#. ses: rin0405_shi_0230  (Shirou)
+#: 凛ルート四日目-05.ks:293
+msgctxt "page38.0"
+msgid "“Hold on. Are you saying Kuzuki-sensei is strong in a fight?”"
+msgstr "“Bir dakika. Kuzuki-sensei’nin dövüşte güçlü olduğunu mu söylüyorsun?”"
+
+#. ses: rin0405_sav_0130  (sav)
+#: 凛ルート四日目-05.ks:296
+msgctxt "page38.1"
+msgid "“Huh? That person? Hmm, if it is him…"
+msgstr "“Ha? O kişi mi? Hım, söz konusu oysa…"
+
+#. ses: rin0405_sav_0140  (sav)
+#: 凛ルート四日目-05.ks:298
+msgctxt "page38.2"
+msgid "I believe he is about as strong as you, physically. In a true battle… I believe he will do as well as any ordinary man.”"
+msgstr "Fiziksel olarak aşağı yukarı senin kadar güçlü olduğunu düşünüyorum. Gerçek bir dövüşte… herhangi bir sıradan adam kadar iş çıkaracaktır.”"
+
+#: 凛ルート四日目-05.ks:301
+msgctxt "page39.0"
+msgid "Saber looks at me with wonder."
+msgstr "Saber bana merakla bakıyor."
+
+#: 凛ルート四日目-05.ks:302
+msgctxt "page39.1"
+msgid "But I’m the one wondering."
+msgstr "Ama asıl merak eden benim."
+
+#: 凛ルート四日目-05.ks:303
+msgctxt "page39.2"
+msgid "Kuzuki-sensei got Saber to admire him, so what does she mean by him being an ordinary person?"
+msgstr "Kuzuki-sensei, Saber’ın hayranlığını kazandı, peki onun sıradan biri olmasıyla ne demek istiyor?"
+
+#. ses: rin0405_sav_0150  (sav)
+#: 凛ルート四日目-05.ks:311
+msgctxt "page40.0"
+msgid "“I admired his breathing."
+msgstr "“Ben onun nefes alışına hayran kaldım."
+
+#. ses: rin0405_sav_0160  (sav)
+#: 凛ルート四日目-05.ks:313
+msgctxt "page40.1"
+msgid "That person’s breathing was ideal for a human. I admired only that one point.”"
+msgstr "O kişinin nefes alışı bir insan için idealdi. Sadece o tek noktaya hayran kaldım.”"
+
+#: 凛ルート四日目-05.ks:316
+msgctxt "page41.0"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート四日目-05.ks:317
+msgctxt "page41.1"
+msgid "While we drink the tea we brewed here, Saber explains in a strange way."
+msgstr "Burada demlediğimiz çayı içerken Saber tuhaf bir şekilde açıklıyor."
+
+#. ses: rin0405_shi_0240  (Shirou)
+#: 凛ルート四日目-05.ks:321
+msgctxt "page42.0"
+msgid "“You mean ‘breathing’ breathing? What’s so special about it if it’s ideal?”"
+msgstr "“Bayağı ‘nefes alma’ anlamında nefes alma mı? İdeal olması neden bu kadar özel ki?”"
+
+#. ses: rin0405_sav_0170  (sav)
+#: 凛ルート四日目-05.ks:324
+msgctxt "page42.1"
+msgid "“It will affect your physical ability as well as your interaction with nature. Western magi do not hold this technique in high regard, but Eastern teachings treat breathing and walking as superior abilities that cannot be taught.”"
+msgstr "“Fiziksel yeteneğini olduğu kadar doğayla etkileşimini de etkiler. Batılı büyücüler bu tekniğe pek itibar etmez ama Doğu öğretileri nefes almayı ve yürümeyi öğretilemeyecek üstün yetenekler olarak görür.”"
+
+#. ses: rin0405_sav_0180  (sav)
+#: 凛ルート四日目-05.ks:328
+msgctxt "page43.0"
+msgid "“The ibuki, taking in outside air, is a clear image of connecting the outside world and your inner body. I have heard that to breathe in is to take in God, and to breathe out is to release God."
+msgstr "“Dışarıdaki havayı içine çekmek olan ibuki, dış dünya ile iç bedenini birbirine bağlamanın berrak bir imgesidir. Nefes almanın Tanrı’yı içine almak, nefes vermenin ise Tanrı’yı serbest bırakmak olduğunu duymuştum."
+
+#. ses: rin0405_sav_0190  (sav)
+#: 凛ルート四日目-05.ks:330
+msgctxt "page43.1"
+msgid "This ‘right way to breathe’ is a secret technique in every school, and one can expect only about one student per generation to be able to acquire it.”"
+msgstr "Bu ‘doğru nefes alma biçimi’ her okulda gizli bir tekniktir ve her kuşaktan ancak tek bir öğrencinin bunu edinebilmesi beklenir.”"
+
+#. ses: rin0405_sav_0200  (sav)
+#: 凛ルート四日目-05.ks:334
+msgctxt "page44.0"
+msgid "“[line3]To put it another way, a person who casts spells to cast magic is only a magus."
+msgstr "“[line3]Başka bir deyişle, büyü yapmak için efsun okuyan kişi yalnızca bir büyücüdür."
+
+#. ses: rin0405_sav_0210  (sav)
+#: 凛ルート四日目-05.ks:336
+msgctxt "page44.1"
+msgid "But if one’s breathing, walking, and their existence itself can perform divine deeds, that person is a pure Magic Circuit that surpasses magi.”"
+msgstr "Ama birinin nefes alışı, yürüyüşü ve varlığının kendisi ilahi işler gerçekleştirebiliyorsa, o kişi büyücüleri aşan saf bir Büyü Devresidir.”"
+
+#. ses: rin0405_shi_0250  (Shirou)
+#: 凛ルート四日目-05.ks:340
+msgctxt "page45.0"
+msgid "“Oh… I think there was something like that in Shintoism."
+msgstr "“Oh… Şintoizmde de buna benzer bir şey vardı galiba."
+
+#. ses: rin0405_shi_0260  (Shirou)
+#: 凛ルート四日目-05.ks:342
+msgctxt "page45.1"
+msgid "Like exterminating evil with mere footsteps or clapping of the hands.”"
+msgstr "Sadece ayak sesleriyle ya da el çırpmakla kötülüğü kovmak gibi.”"
+
+#. ses: rin0405_sav_0220  (sav)
+#: 凛ルート四日目-05.ks:347
+msgctxt "page46.0"
+msgid "“Yes, one spends all one’s life mastering those embodiments."
+msgstr "“Evet, insan bu hallerde ustalaşmak için tüm ömrünü harcar."
+
+#. ses: rin0405_sav_0230  (sav)
+#: 凛ルート四日目-05.ks:349
+msgctxt "page46.1"
+msgid "But there are rare cases where one is born with this correct way of breathing or walking. These are people who themselves are Magic Circuits.”"
+msgstr "Ama kişinin bu doğru nefes alma ya da yürüme biçimiyle doğduğu nadir durumlar vardır. Bunlar bizzat kendileri Büyü Devresi olan insanlardır.”"
+
+#. ses: rin0405_sav_0240  (sav)
+#: 凛ルート四日目-05.ks:353
+msgctxt "page47.0"
+msgid "“As they are abnormal, they will be famed as prodigies and end up being claimed by magi. But there are a few who will grow up without catching anyone’s attention."
+msgstr "“Anormal oldukları için dahi olarak ün kazanırlar ve sonunda büyücüler tarafından sahiplenilirler. Ama kimsenin dikkatini çekmeden büyüyen birkaç kişi vardır."
+
+#. ses: rin0405_sav_0250  (sav)
+#: 凛ルート四日目-05.ks:355
+msgctxt "page47.1"
+msgid "These people have within them divine mysteries surpassing magic, without even knowing magic. But[line4]”"
+msgstr "Bu insanlar büyüyü bilmeden bile içlerinde büyüyü aşan ilahi gizemler barındırırlar. Ama[line4]”"
+
+#. ses: rin0405_shi_0270  (Shirou)
+#: 凛ルート四日目-05.ks:359
+msgctxt "page48.0"
+msgid "“But? So Kuzuki-sensei has a natural-born talent?”"
+msgstr "“Ama? Yani Kuzuki-sensei doğuştan yetenekli mi?”"
+
+#. ses: rin0405_sav_0260  (sav)
+#: 凛ルート四日目-05.ks:362
+msgctxt "page48.1"
+msgid "“No. I do not feel such a thing in him."
+msgstr "“Hayır. Onda böyle bir şey hissetmiyorum."
+
+#. ses: rin0405_sav_0270  (sav)
+#: 凛ルート四日目-05.ks:364
+msgctxt "page48.2"
+msgid "…Um, this is contradictory, but I believe his breathing and walking techniques were acquired through training.”"
+msgstr "…Şey, bu çelişkili ama onun nefes alma ve yürüme tekniklerini eğitimle kazandığına inanıyorum.”"
+
+#. ses: rin0405_sav_0280  (sav)
+#: 凛ルート四日目-05.ks:368
+msgctxt "page49.0"
+msgid "“I cannot believe it myself, but he is not a magus."
+msgstr "“Kendim de inanamıyorum ama o bir büyücü değil."
+
+#. ses: rin0405_sav_0290  (sav)
+#: 凛ルート四日目-05.ks:370
+msgctxt "page49.1"
+msgid "I believe his everyday training is affecting him in the perfect way.”"
+msgstr "Gündelik eğitiminin onu kusursuz bir şekilde etkilediğini düşünüyorum.”"
+
+#: 凛ルート四日目-05.ks:373
+msgctxt "page50.0"
+msgid "“……???”"
+msgstr "“……???”"
+
+#: 凛ルート四日目-05.ks:374
+msgctxt "page50.1"
+msgid "What does that mean?"
+msgstr "Bu ne anlama geliyor?"
+
+#: 凛ルート四日目-05.ks:375
+msgctxt "page50.2"
+msgid "Does it mean Kuzuki-sensei is living a pure and honest life?"
+msgstr "Bu, Kuzuki-sensei’nin saf ve dürüst bir hayat yaşadığı anlamına mı geliyor?"
+
+#. ses: rin0405_shi_0280  (Shirou)
+#: 凛ルート四日目-05.ks:379
+msgctxt "page51.0"
+msgid "“Saber. Then Kuzuki-sensei is…”"
+msgstr "“Saber. O zaman Kuzuki-sensei…”"
+
+#. ses: rin0405_sav_0300  (sav)
+#: 凛ルート四日目-05.ks:382
+msgctxt "page51.1"
+msgid "“It means that he is an ideal teacher. A person like him is not rare."
+msgstr "“İdeal bir öğretmen olduğu anlamına geliyor. Onun gibi biri nadir değildir."
+
+#. ses: rin0405_sav_0310  (sav)
+#: 凛ルート四日目-05.ks:384
+msgctxt "page51.2"
+msgid "It just means that he is admirable for someone like me who cannot breathe perfectly even with training.”"
+msgstr "Sadece eğitimle bile kusursuz nefes alamayan benim gibi biri için hayranlık uyandırıcı demek.”"
+
+#: 凛ルート四日目-05.ks:389
+msgctxt "page52.0"
+msgid "Saber sighs with regret."
+msgstr "Saber pişmanlıkla iç çekiyor."
+
+#: 凛ルート四日目-05.ks:391
+msgctxt "page52.1"
+msgid "…That’s something more surprising for me, though."
+msgstr "…Yine de benim için daha şaşırtıcı olan başka bir şey var."
+
+#: 凛ルート四日目-05.ks:392
+msgctxt "page52.2"
+msgid "So even Saber, who can do everything, can envy someone, huh?"
+msgstr "Demek her şeyi yapabilen Saber bile birini kıskanabiliyormuş, ha?"
+
+#: 凛ルート四日目-05.ks:397
+msgctxt "page53.0"
+msgid "As it turned out, Issei never showed up."
+msgstr "Sonuçta Issei hiç ortaya çıkmadı."
+
+#: 凛ルート四日目-05.ks:398
+msgctxt "page53.1"
+msgid "The school’s almost closing, so we lock up the room and go back to the archery range."
+msgstr "Okul neredeyse kapanmak üzere, bu yüzden odayı kilitleyip okçuluk poligonuna dönüyoruz."
+

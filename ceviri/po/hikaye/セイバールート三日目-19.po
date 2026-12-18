@@ -1,0 +1,184 @@
+# Fate/stay night Realta Nua - セイバールート三日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0319_dtg_0000  (dtg)
+#: セイバールート三日目-19.ks:17
+msgctxt "page0.0"
+msgid "Hello! I’m Fujimura Taiga, the instructor of the Tiger Dojo, a dream-like rescue corner that trains people who die easily."
+msgstr "Merhaba! Ben Fujimura Taiga, kolay ölen insanları eğiten rüya gibi bir kurtarma köşesi olan Kaplan Dojo'nun hocasıyım!"
+
+#. ses: sav0319_dir_0000  (dir)
+#: セイバールート三日目-19.ks:22
+msgctxt "page0.1"
+msgid "And I’m Illya, keeping Taiga company out of compassion, even though I don’t have to be here."
+msgstr "Ben de Illya, burada olmama gerek olmasa da şefkatimden Taiga'ya eşlik ediyorum."
+
+#. ses: sav0319_dtg_0010  (dtg)
+#: セイバールート三日目-19.ks:34
+msgctxt "page0.2"
+msgid "Daryaaaaaaaa!"
+msgstr "Daryaaaaaaaa!"
+
+#. ses: sav0319_dtg_0020  (dtg)
+#: セイバールート三日目-19.ks:43
+msgctxt "page0.3"
+msgid "Senior student! Your name in this dojo is senior student!"
+msgstr "Kıdemli öğrenci! Bu dojodaki adın kıdemli öğrenci!"
+
+#. ses: sav0319_dir_0010  (dir)
+#: セイバールート三日目-19.ks:48
+msgctxt "page0.4"
+msgid "Ouch… throwing me back… the demonic sword, Tora-shinai, is fearsome indeed…"
+msgstr "Ay… beni geri fırlattı… şeytan kılıcı Tora-shinai gerçekten korkunçmuş…"
+
+#: セイバールート三日目-19.ks:53
+msgctxt "page0.5"
+msgid "“Tora shinai” has been added to the weapons dictionary."
+msgstr "“Tora shinai” silah sözlüğüne eklendi."
+
+#. ses: sav0319_dtg_0030  (dtg)
+#: セイバールート三日目-19.ks:59
+msgctxt "page0.6"
+msgid "Huh? Did you hear a weird sound just now?"
+msgstr "Hı? Az önce garip bir ses duydun mu?"
+
+#. ses: sav0319_dir_0020  (dir)
+#: セイバールート三日目-19.ks:64
+msgctxt "page0.7"
+msgid "Nope. Anyways, what is the theme this time, Taiga?"
+msgstr "Hayır. Neyse, bu seferki konu ne, Taiga?"
+
+#. ses: sav0319_dtg_0040  (dtg)
+#: セイバールート三日目-19.ks:69
+msgctxt "page0.8"
+msgid "Yes, our topic this time is about the bad endings."
+msgstr "Evet, bu seferki konumuz kötü sonlar hakkında."
+
+#. ses: sav0319_dtg_0050  (dtg)
+#: セイバールート三日目-19.ks:71
+msgctxt "page0.9"
+msgid "It’s sudden, but [if exp=sf.gtext=='realta']in ‘Fate’, letting your guard down equals defeat[else]you die easily in ‘Fate’ if you let your guard down[endif]."
+msgstr "Aniden oldu ama [if exp=sf.gtext=='realta']‘Fate’te gardını düşürmek yenilgi demektir[else]‘Fate’te gardını düşürürsen kolayca ölürsün[endif]."
+
+#. ses: sav0319_dtg_0060  (dtg)
+#: セイバールート三日目-19.ks:74
+msgctxt "page0.10"
+msgid "Everyone basically shows no mercy, so it’s proper practice to save every time you reach a choice. Shirou’s everyday life is a scramble filled with red lights."
+msgstr "Herkes temelde acımasız, o yüzden her seçeneğe geldiğinde kayıt yapmak doğru bir alıştırma. Shirou'nun günlük hayatı kırmızı ışıklarla dolu bir çılgınlık."
+
+#. ses: sav0319_dir_0030  (dir)
+#: セイバールート三日目-19.ks:79
+msgctxt "page0.11"
+msgid "Yeah, Onii-chan is always so unguarded. As I thought, I have to protect him."
+msgstr "Evet, Onii-chan hep çok savunmasız. Dediğim gibi, onu korumam lazım."
+
+#. ses: sav0319_dtg_0070  (dtg)
+#: セイバールート三日目-19.ks:91
+msgctxt "page0.12"
+msgid "Chest."
+msgstr "Göğüs!"
+
+#. ses: sav0319_dir_0040  (dir)
+#: セイバールート三日目-19.ks:101
+msgctxt "page0.13"
+msgid "Ouuuch! Master, that shinai really hurts! Please use a more gentle shinai!"
+msgstr "Auuuuh! Efendim, o shinai gerçekten acıtıyor! Lütfen daha nazik bir shinai kullanın!"
+
+#. ses: sav0319_dtg_0080  (dtg)
+#: セイバールート三日目-19.ks:106
+msgctxt "page0.14"
+msgid "Request denied. A girl like you who kills out of love should run around the dojo three times. At once!"
+msgstr "Talep reddedildi. Sevgiden öldürmek gibi bir şey yapan senin gibi bir kız dojoda üç tur koşmalı. Hemen!"
+
+#. ses: sav0319_dir_0050  (dir)
+#: セイバールート三日目-19.ks:111
+msgctxt "page0.15"
+msgid "What? I’m against anything tiring."
+msgstr "Ne? Yorucu her şeye karşıyım."
+
+#. ses: sav0319_dtg_0090  (dtg)
+#: セイバールート三日目-19.ks:116
+msgctxt "page0.16"
+msgid "You don’t want this Tiger Stamp!?"
+msgstr "Bu Kaplan Damgası'nı istemiyor musun!?"
+
+#. ses: sav0319_dir_0060  (dir)
+#: セイバールート三日目-19.ks:121
+msgctxt "page0.17"
+msgid "Ohh. All right, I’ll go."
+msgstr "Ohh. Tamam, gidiyorum."
+
+#. ses: sav0319_dtg_0100  (dtg)
+#: セイバールート三日目-19.ks:126
+msgctxt "page0.18"
+msgid "Well. The cause of your death this time is considering to run away from that very dangerous kid."
+msgstr "Eh. Bu seferki ölüm nedenin, o çok tehlikeli çocuktan kaçmayı düşünmek."
+
+#. ses: sav0319_dtg_0110  (dtg)
+#: セイバールート三日目-19.ks:129
+msgctxt "page0.19"
+msgid "It’s kill or be killed once you meet her."
+msgstr "Onunla karşılaşınca ya öldürürsün ya öldürülürsün."
+
+#. ses: sav0319_dtg_0120  (dtg)
+#: セイバールート三日目-19.ks:131
+msgctxt "page0.20"
+msgid "Be careful, since a half-hearted choice will bring only death."
+msgstr "Dikkatli ol, çünkü yarım yamalak bir seçim sadece ölüm getirir."
+
+#. ses: sav0319_dir_0070  (dir)
+#: セイバールート三日目-19.ks:135
+msgctxt "page0.21"
+msgid "Tiger? There’s a weird cat near the dojo."
+msgstr "Kaplan? Dojonun yakınında garip bir kedi var."
+
+#. ses: sav0319_dtg_0130  (dtg)
+#: セイバールート三日目-19.ks:140
+msgctxt "page0.22"
+msgid "Step on its tail and drive it off."
+msgstr "Kuyruğuna bas ve kov onu."
+
+#. ses: sav0319_dtg_0140  (dtg)
+#: セイバールート三日目-19.ks:142
+msgctxt "page0.23"
+msgid "And don’t call me Tiger."
+msgstr "Bir de bana Kaplan deme."
+
+#. ses: sav0319_dir_0080  (dir)
+#: セイバールート三日目-19.ks:146
+msgctxt "page0.24"
+msgid "All right. I made it go somewhere."
+msgstr "Tamam. Onu bir yerlere gönderdim."
+
+#. ses: sav0319_dtg_0150  (dtg)
+#: セイバールート三日目-19.ks:151
+msgctxt "page0.25"
+msgid "Very well. Then we are done."
+msgstr "Çok güzel. O zaman bitirdik."
+
+#. ses: sav0319_dtg_0160  (dtg)
+#: セイバールート三日目-19.ks:154
+msgctxt "page0.26"
+msgid "The story is just getting started. Once you get through this trouble, the battle as a Master will finally… start… or maybe it won’t start yet…"
+msgstr "Hikâye daha yeni başlıyor. Bu belayı atlattığında, Efendi olarak savaş sonunda… başlayacak… ya da henüz başlamayacak da olabilir…"
+
+#. ses: sav0319_dir_0090  (dir)
+#: セイバールート三日目-19.ks:159
+msgctxt "page0.27"
+msgid "Which is it?"
+msgstr "Hangisi?"
+
+#. ses: sav0319_dtg_0170  (dtg)
+#: セイバールート三日目-19.ks:164
+msgctxt "page0.28"
+msgid "Hmmm… I guess a bit more training…?"
+msgstr "Hmmm… Sanırım biraz daha antrenman gerek…?"
+

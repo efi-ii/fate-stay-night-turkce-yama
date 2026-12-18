@@ -1,0 +1,744 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート四日目-00.ks:19
+msgctxt "page0.0"
+msgid "[line4]It’s a landscape I’ve never seen before."
+msgstr "[line4]Daha önce hiç görmediğim bir manzara."
+
+#: 凛ルート四日目-00.ks:21
+msgctxt "page0.1"
+msgid "The fiery sky above."
+msgstr "Yukarıda alevli gökyüzü."
+
+#: 凛ルート四日目-00.ks:22
+msgctxt "page0.2"
+msgid "An infinite number of swords at my feet."
+msgstr "Ayaklarımın altında sonsuz sayıda kılıç."
+
+#: 凛ルート四日目-00.ks:23
+msgctxt "page0.3"
+msgid "Are they traces of war?"
+msgstr "Bunlar bir savaşın izleri mi?"
+
+#: 凛ルート四日目-00.ks:24
+msgctxt "page0.4"
+msgid "The world is inorganic, and there are no living things."
+msgstr "Dünya cansız ve hiçbir canlı varlık yok."
+
+#: 凛ルート四日目-00.ks:28
+msgctxt "page1.0"
+msgid "The ashen wind courses through the forest of swords."
+msgstr "Kül rengi rüzgar kılıç ormanının içinden esip geçiyor."
+
+#: 凛ルート四日目-00.ks:29
+msgctxt "page1.1"
+msgid "The swords stand like trees in a forest."
+msgstr "Kılıçlar bir ormandaki ağaçlar gibi yükseliyor."
+
+#: 凛ルート四日目-00.ks:31
+msgctxt "page1.2"
+msgid "It’s not just ten or twenty."
+msgstr "Sadece on ya da yirmi tane değil."
+
+#: 凛ルート四日目-00.ks:32
+msgctxt "page1.3"
+msgid "Not a hundred or two hundred."
+msgstr "Yüz ya da iki yüz de değil."
+
+#: 凛ルート四日目-00.ks:33
+msgctxt "page1.4"
+msgid "No matter how many there are, if it is impossible for them to be counted, they might as well be infinite."
+msgstr "Kaç tane olurlarsa olsunlar, sayılmaları imkansızsa sonsuz sayılırlar."
+
+#: 凛ルート四日目-00.ks:38
+msgctxt "page2.0"
+msgid "The tools are rusting without anybody to use them."
+msgstr "Kullanacak kimse olmadan paslanıp giden aletler."
+
+#: 凛ルート四日目-00.ks:40
+msgctxt "page2.1"
+msgid "A ruin of infinite swords."
+msgstr "Sonsuz kılıçların harabesi."
+
+#: 凛ルート四日目-00.ks:48
+msgctxt "page3.0"
+msgid "[line3][indent]He thinks that…"
+msgstr "[line3][indent]O da düşünüyor ki…"
+
+#: 凛ルート四日目-00.ks:49
+msgctxt "page3.1"
+msgid "It is like a graveyard."
+msgstr "Tıpkı bir mezarlık gibi."
+
+#: 凛ルート四日目-00.ks:62
+msgctxt "page4.0"
+msgid "…My vision returns."
+msgstr "…Görüşüm geri dönüyor."
+
+#: 凛ルート四日目-00.ks:63
+msgctxt "page4.1"
+msgid "I don’t know how long it’s been, but I can feel the warm sunlight."
+msgstr "Ne kadar zaman geçti bilmiyorum ama sıcak güneş ışığını hissedebiliyorum."
+
+#. ses: rin0400_shi_0000  (Shirou)
+#: 凛ルート四日目-00.ks:66
+msgctxt "page4.2"
+msgid "“[line6]That dream…”"
+msgstr "“[line6]O rüya…”"
+
+#: 凛ルート四日目-00.ks:68
+msgctxt "page4.3"
+msgid "I open my eyes and recall the dream I was having."
+msgstr "Gözlerimi açıyor ve gördüğüm rüyayı hatırlıyorum."
+
+#: 凛ルート四日目-00.ks:69
+msgctxt "page4.4"
+msgid "…That hill of swords."
+msgstr "…O kılıç tepesi."
+
+#: 凛ルート四日目-00.ks:70
+msgctxt "page4.5"
+msgid "I’m sure I saw that dream because I saw Saber along with the fire in the cemetery…"
+msgstr "Mezarlıktaki yangınla birlikte Saber'ı gördüğüm için bu rüyayı görmüş olmalıyım…"
+
+#. ses: rin0400_rin_0000  (Rin)
+#: 凛ルート四日目-00.ks:78
+msgctxt "page5.0"
+msgid "“Oh, you’re awake? If you’re all right now, that’s good.”"
+msgstr "“Ah, uyandın mı? Şimdi iyiysen mesele yok.”"
+
+#. ses: rin0400_shi_0010  (Shirou)
+#: 凛ルート四日目-00.ks:80
+msgctxt "page5.1"
+msgid "“Huh……?”"
+msgstr "“Ha……?”"
+
+#: 凛ルート四日目-00.ks:81
+msgctxt "page5.2"
+msgid "Then…"
+msgstr "Ardından…"
+
+#: 凛ルート四日目-00.ks:82
+msgctxt "page5.3"
+msgid "Tohsaka Rin says this in her normal tone while looking down at me."
+msgstr "Tohsaka Rin, tepemden bana bakarak bunu her zamanki tonuyla söylüyor."
+
+#. ses: rin0400_shi_0020  (Shirou)
+#: 凛ルート四日目-00.ks:101
+msgctxt "page6.0"
+msgid "“!!!!!!!!!!!!”"
+msgstr "“!!!!!!!!!!!!”"
+
+#: 凛ルート四日目-00.ks:102
+msgctxt "page6.1"
+msgid "I jump up."
+msgstr "Yerimden sıçrıyorum."
+
+#: 凛ルート四日目-00.ks:103
+msgctxt "page6.2"
+msgid "I instantly jump back to the wall to get away from Tohsaka."
+msgstr "Tohsaka'dan uzaklaşmak için anında duvara doğru geri fırlıyorum."
+
+#. ses: rin0400_shi_0030  (Shirou)
+#: 凛ルート四日目-00.ks:108
+msgctxt "page7.0"
+msgid "“T-T-T-T-T-Tohsaka!? W-W-What!? Why are you in my room…!!?”"
+msgstr "“T-T-T-T-T-Tohsaka!? N-N-Ne!? Benim odamda ne işin var…!!?”"
+
+#: 凛ルート四日目-00.ks:112
+msgctxt "page8.0"
+msgid "My head spins."
+msgstr "Başım dönüyor."
+
+#: 凛ルート四日目-00.ks:113
+msgctxt "page8.1"
+msgid "I should’ve been at that hill of swords[line3]no, at the burning cemetery, so why am I asleep in my room!?"
+msgstr "O kılıç tepesinde[line3]hayır, yanan mezarlıkta olmalıydım, öyleyse neden kendi odamda uyuyorum!?"
+
+#. ses: rin0400_shi_0040  (Shirou)
+#: 凛ルート四日目-00.ks:117
+msgctxt "page9.0"
+msgid "“T-Tohsaka, why are you here, and what was I doing!?”"
+msgstr "“T-Tohsaka, neden buradasın ve ben ne yapıyordum!?”"
+
+#: 凛ルート四日目-00.ks:120
+msgctxt "page9.1"
+msgid "My head spins even more after I say that."
+msgstr "Bunu söyledikten sonra başım daha da çok dönüyor."
+
+#: 凛ルート四日目-00.ks:121
+msgctxt "page9.2"
+msgid "It’s not because of this surprising event."
+msgstr "Bu şaşırtıcı olay yüzünden değil."
+
+#: 凛ルート四日目-00.ks:122
+msgctxt "page9.3"
+msgid "I’m surprised the most at seeing Tohsaka right when I wake up[line3]and it’s causing my heart to beat at an abnormal rate."
+msgstr "En çok, uyanır uyanmaz Tohsaka'yı görmeye şaşırdım[line3]ve bu da kalbimin anormal bir hızla atmasına neden oluyor."
+
+#. ses: rin0400_rin_0010  (Rin)
+#: 凛ルート四日目-00.ks:127
+msgctxt "page10.0"
+msgid "“You should just be surprised about one thing. You’re not skilled enough to handle two.”"
+msgstr "“Sadece tek bir şeye şaşırsan iyi olur. İkisini birden idare edecek kadar becerikli değilsin.”"
+
+#: 凛ルート四日目-00.ks:128
+msgctxt "page10.1"
+msgid "Tohsaka is just acting cool."
+msgstr "Tohsaka gayet soğukkanlı davranıyor."
+
+#. ses: rin0400_shi_0050  (Shirou)
+#: 凛ルート四日目-00.ks:134
+msgctxt "page11.0"
+msgid "“Hm.”"
+msgstr "“Hm.”"
+
+#: 凛ルート四日目-00.ks:135
+msgctxt "page11.1"
+msgid "That snaps my groggy mind into focus."
+msgstr "Bu, sersemlemiş zihnimi anında yerine getiriyor."
+
+#: 凛ルート四日目-00.ks:136
+msgctxt "page11.2"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 凛ルート四日目-00.ks:137
+msgctxt "page11.3"
+msgid "It’s natural to be surprised at seeing Tohsaka immediately after waking up."
+msgstr "Uyanır uyanmaz Tohsaka'yı görünce şaşırmam doğal."
+
+#: 凛ルート四日目-00.ks:138
+msgctxt "page11.4"
+msgid "But that must mean[line4]"
+msgstr "Ama bu demek oluyor ki[line4]"
+
+#. ses: rin0400_shi_0060  (Shirou)
+#: 凛ルート四日目-00.ks:142
+msgctxt "page12.0"
+msgid "“…I see. I guess you carried me here after I fell unconscious.”"
+msgstr "“…Anladım. Sanırım bayıldıktan sonra beni buraya sen taşıdın.”"
+
+#. ses: rin0400_rin_0020  (Rin)
+#: 凛ルート四日目-00.ks:147
+msgctxt "page13.0"
+msgid "“Wow. You’re sharper than I thought. You’re confused, but you’re thinking as well. Yeah, this is certainly interesting.”"
+msgstr "“Vay be. Sandığımdan daha zekiymişsin. Kafan karışık ama bir yandan da düşünüyorsun. Evet, bu gerçekten ilginç.”"
+
+#: 凛ルート四日目-00.ks:150
+msgctxt "page14.0"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 凛ルート四日目-00.ks:151
+msgctxt "page14.1"
+msgid "I wish she wouldn’t say things that I could take as either insult or praise."
+msgstr "Keşke hakaret mi yoksa övgü mü olduğunu anlayamadığım şeyler söylemese."
+
+#. ses: rin0400_shi_0070  (Shirou)
+#: 凛ルート四日目-00.ks:155
+msgctxt "page15.0"
+msgid "“…Then it’s been only half a day?"
+msgstr "“…Öyleyse sadece yarım gün mü geçti?"
+
+#. ses: rin0400_shi_0080  (Shirou)
+#: 凛ルート四日目-00.ks:157
+msgctxt "page15.1"
+msgid "If you were able to get me home, that means we were able to get away?”"
+msgstr "Beni eve getirebildiğine göre, kaçmayı başardık demektir, değil mi?”"
+
+#. ses: rin0400_rin_0030  (Rin)
+#: 凛ルート四日目-00.ks:162
+msgctxt "page16.0"
+msgid "“Yup. I’m glad you’re so smart.”"
+msgstr "“Aynen öyle. Bu kadar akıllı olmana sevindim.”"
+
+#: 凛ルート四日目-00.ks:164
+msgctxt "page16.1"
+msgid "She must be satisfied."
+msgstr "Tatmin olmuş olmalı."
+
+#: 凛ルート四日目-00.ks:165
+msgctxt "page16.2"
+msgid "Saying goodbye, Tohsaka starts to leave."
+msgstr "Hoşça kal diyen Tohsaka çıkmaya hazırlanıyor."
+
+#. ses: rin0400_shi_0090  (Shirou)
+#: 凛ルート四日目-00.ks:169
+msgctxt "page17.0"
+msgid "“Huh[line4]hey, where are you going?”"
+msgstr "“Ha[line4]hey, nereye gidiyorsun?”"
+
+#. ses: rin0400_rin_0040  (Rin)
+#: 凛ルート四日目-00.ks:172
+msgctxt "page17.1"
+msgid "“Are you still asleep? This is your house. It’s not a place I can stay in.”"
+msgstr "“Hala uyuyor musun? Burası senin evin. Benim kalabileceğim bir yer değil.”"
+
+#: 凛ルート四日目-00.ks:175
+msgctxt "page18.0"
+msgid "She speaks clearly."
+msgstr "Açıkça konuşuyor."
+
+#: 凛ルート四日目-00.ks:176
+msgctxt "page18.1"
+msgid "Her eyes say…"
+msgstr "Gözleri bana…"
+
+#: 凛ルート四日目-00.ks:178
+msgctxt "page18.2"
+msgid "“We’re enemies.”"
+msgstr "“Biz düşmanız.”"
+
+#: 凛ルート四日目-00.ks:180
+msgctxt "page18.3"
+msgid "…To me."
+msgstr "…diyor."
+
+#: 凛ルート四日目-00.ks:183
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-00.ks:184
+msgctxt "page19.1"
+msgid "That’s true."
+msgstr "Doğru."
+
+#: 凛ルート四日目-00.ks:185
+msgctxt "page19.2"
+msgid "Last night…"
+msgstr "Dün gece…"
+
+#: 凛ルート四日目-00.ks:186
+msgctxt "page19.3"
+msgid "In that church, I said I would fight."
+msgstr "O kilisede savaşacağımı söylemiştim."
+
+#: 凛ルート四日目-00.ks:187
+msgctxt "page19.4"
+msgid "So we can only fight each other."
+msgstr "Yani artık birbirimizle savaşmaktan başka çaremiz yok."
+
+#. ses: rin0400_shi_0100  (Shirou)
+#: 凛ルート四日目-00.ks:191
+msgctxt "page20.0"
+msgid "“You’re right. I’m sorry. And sorry for being late, but thank you.”"
+msgstr "“Haklısın. Özür dilerim. Bir de geç kaldığım için kusura bakma ama teşekkür ederim.”"
+
+#: 凛ルート四日目-00.ks:193
+msgctxt "page20.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート四日目-00.ks:194
+msgctxt "page20.2"
+msgid "Then…"
+msgstr "Ardından…"
+
+#: 凛ルート四日目-00.ks:195
+msgctxt "page20.3"
+msgid "Tohsaka stops and glares at me."
+msgstr "Tohsaka duruyor ve bana ters ters bakıyor."
+
+#. ses: rin0400_rin_0050  (Rin)
+#: 凛ルート四日目-00.ks:200
+msgctxt "page21.0"
+msgid "“Hold on. Why are you thanking me?”"
+msgstr "“Bir dakika. Bana neden teşekkür ediyorsun?”"
+
+#. ses: rin0400_shi_0110  (Shirou)
+#: 凛ルート四日目-00.ks:202
+msgctxt "page21.1"
+msgid "“Well, you helped me, right? I’m even more thankful for that if you’re my enemy.”"
+msgstr "“Şey, bana yardım ettin, değil mi? Eğer düşmanımsan bunun için daha da minnettarım.”"
+
+#. ses: rin0400_rin_0060  (Rin)
+#: 凛ルート四日目-00.ks:214
+msgctxt "page22.0"
+msgid "“[line5]Hey. Sit right there, Emiya-kun.”"
+msgstr "“[line5]Hey. Tam şuraya otur, Emiya-kun.”"
+
+#: 凛ルート四日目-00.ks:217
+msgctxt "page22.1"
+msgid "Tohsaka returns to the room."
+msgstr "Tohsaka odaya geri dönüyor."
+
+#: 凛ルート四日目-00.ks:222
+msgctxt "page23.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 凛ルート四日目-00.ks:223
+msgctxt "page23.1"
+msgid "I don’t know what she wants, but I’m sure it’ll be bad if I don’t obey."
+msgstr "Ne istediğini bilmiyorum ama itaat etmezsem başımın derde gireceğinden eminim."
+
+#. ses: rin0400_rin_0070  (Rin)
+#: 凛ルート四日目-00.ks:228
+msgctxt "page24.0"
+msgid "“Come on.”"
+msgstr "“Hadi.”"
+
+#: 凛ルート四日目-00.ks:229
+msgctxt "page24.1"
+msgid "She taps on the tatami."
+msgstr "Tatamiye hafifçe vuruyor."
+
+#: 凛ルート四日目-00.ks:230
+msgctxt "page24.2"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート四日目-00.ks:231
+msgctxt "page24.3"
+msgid "…It seems she has a serious matter to talk about."
+msgstr "…Görünüşe göre konuşacak ciddi bir meselesi var."
+
+#: 凛ルート四日目-00.ks:232
+msgctxt "page24.4"
+msgid "I sit down."
+msgstr "Oturuyorum."
+
+#. ses: rin0400_rin_0080  (Rin)
+#: 凛ルート四日目-00.ks:237
+msgctxt "page25.0"
+msgid "“Look. I’ll tell you, since you don’t seem to understand. You’ll die if you think like that.”"
+msgstr "“Bak. Anlamıyormuşsun gibi göründüğü için sana söyleyeceğim. Böyle düşünürsen ölürsün.”"
+
+#. ses: rin0400_shi_0120  (Shirou)
+#: 凛ルート四日目-00.ks:239
+msgctxt "page25.1"
+msgid "“What do you mean if I think like that?”"
+msgstr "“Böyle düşünürsem derken neyi kastediyorsun?”"
+
+#. ses: rin0400_rin_0090  (Rin)
+#: 凛ルート四日目-00.ks:243
+msgctxt "page26.0"
+msgid "“I’m telling you not to thank your enemies. You’ll die a hundred times if you’re worried about such a thing."
+msgstr "“Düşmanlarına teşekkür etme diyorum. Böyle şeyleri dert edersen yüz kez ölürsün."
+
+#. ses: rin0400_rin_0100  (Rin)
+#: 凛ルート四日目-00.ks:245
+msgctxt "page26.1"
+msgid "Look, others are just obstacles. Don’t think they’re like you just because they have human form or they speak.”"
+msgstr "Bak, diğerleri sadece birer engel. İnsan biçiminde oldukları ya da konuştukları için senin gibi olduklarını sanma.”"
+
+#: 凛ルート四日目-00.ks:248
+msgctxt "page27.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-00.ks:249
+msgctxt "page27.1"
+msgid "Tohsaka speaks with a strong voice and sharp eyes."
+msgstr "Tohsaka güçlü bir ses ve keskin bakışlarla konuşuyor."
+
+#: 凛ルート四日目-00.ks:250
+msgctxt "page27.2"
+msgid "…She’s certainly right."
+msgstr "…Kesinlikle haklı."
+
+#: 凛ルート四日目-00.ks:251
+msgctxt "page27.3"
+msgid "If it’s wrong to feel compassion for an enemy, it is also wrong to consider them to be just like you."
+msgstr "Bir düşmana merhamet göstermek yanlışsa, onları kendin gibi görmek de yanlıştır."
+
+#: 凛ルート四日目-00.ks:252
+msgctxt "page27.4"
+msgid "Since I have decided to fight, they are only things I need to defeat."
+msgstr "Savaşmaya karar verdiğime göre, onlar yalnızca yenmem gereken varlıklar."
+
+#: 凛ルート四日目-00.ks:254
+msgctxt "page27.5"
+msgid "[line3]Yes, I understand her point of view."
+msgstr "[line3]Evet, onun bakış açısını anlıyorum."
+
+#: 凛ルート四日目-00.ks:255
+msgctxt "page27.6"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: rin0400_rin_0110  (Rin)
+#: 凛ルート四日目-00.ks:260
+msgctxt "page28.0"
+msgid "“Are you listening to me!? The Holy Grail War is just a war to kill each other, so don’t consider other Masters as human beings. Be ready to kill even your own family. Geez, this is the first rule of being a Master.”"
+msgstr "“Beni dinliyor musun!? Kutsal Kase Savaşı yalnızca birbirini öldürme savaşıdır, o yüzden diğer Efendileri insan olarak görme. Kendi aileni bile öldürmeye hazır ol. Of, bir Efendi olmanın ilk kuralı budur.”"
+
+#: 凛ルート四日目-00.ks:264
+msgctxt "page29.0"
+msgid "Tohsaka yells at me in annoyance."
+msgstr "Tohsaka sinirle bana bağırıyor."
+
+#: 凛ルート四日目-00.ks:266
+msgctxt "page29.1"
+msgid "Well, but…"
+msgstr "Pekala, ama…"
+
+#. ses: rin0400_shi_0130  (Shirou)
+#: 凛ルート四日目-00.ks:269
+msgctxt "page29.2"
+msgid "“I understand that. Then why didn’t you kill me?”"
+msgstr "“Bunu anlıyorum. O halde beni neden öldürmedin?”"
+
+#: 凛ルート四日目-00.ks:271
+msgctxt "page29.3"
+msgid "Isn’t this a problem?"
+msgstr "Bu bir sorun değil mi?"
+
+#. ses: rin0400_rin_0120  (Rin)
+#: 凛ルート四日目-00.ks:281
+msgctxt "page30.0"
+msgid "“Uh[line4]t-that’s because…”"
+msgstr "“Şey[line4]o-onun sebebi…”"
+
+#: 凛ルート四日目-00.ks:282
+msgctxt "page30.1"
+msgid "Where did her previous attitude go?"
+msgstr "Az önceki tavrı nereye gitti?"
+
+#: 凛ルート四日目-00.ks:283
+msgctxt "page30.2"
+msgid "She grumbles angrily."
+msgstr "Öfkeyle homurdanıyor."
+
+#. ses: rin0400_rin_0130  (Rin)
+#: 凛ルート四日目-00.ks:291
+msgctxt "page31.0"
+msgid "“H-Heh. I just didn’t feel like it. I owed you and it’s not fair to get you when you’re sleeping. So I just wasn’t in the mood.”"
+msgstr "“H-Heh. Sadece canım istemedi. Sana borcum vardı ve uyurken seni haklamak adil değil. Yani sadece havamda değildim.”"
+
+#. ses: rin0400_shi_0140  (Shirou)
+#: 凛ルート四日目-00.ks:295
+msgctxt "page32.0"
+msgid "“Tohsaka. Didn’t you just say something like doing everything to win?”"
+msgstr "“Tohsaka. Az önce kazanmak için her şeyi yapmak gibi bir şey söylememiş miydin?”"
+
+#. ses: rin0400_rin_0140  (Rin)
+#: 凛ルート四日目-00.ks:298
+msgctxt "page32.1"
+msgid "“Yes. So this is a mistake on my part. It was a mistake I made because I know I’m stronger. Well, I guess it’s flab on my mind.”"
+msgstr "“Evet. Yani bu benim hatam. Daha güçlü olduğumu bildiğim için yaptığım bir hata. Şey, sanırım zihnimde biraz yağlanma olmuş.”"
+
+#: 凛ルート四日目-00.ks:300
+msgctxt "page32.2"
+msgid "Oh, I heard that phrase before."
+msgstr "Ah, bu sözü daha önce duymuştum."
+
+#. ses: rin0400_shi_0150  (Shirou)
+#: 凛ルート四日目-00.ks:304
+msgctxt "page33.0"
+msgid "“Flab on your mind? Does that mean you’re fat?”"
+msgstr "“Zihninde yağlanma mı? Yani şişman mısın?”"
+
+#. ses: rin0400_rin_0150  (Rin)
+#: 凛ルート四日目-00.ks:312
+msgctxt "page33.1"
+msgid "“Fufufu. You sure are funny, Emiya-kun.”"
+msgstr "“Fufufu. Gerçekten çok komiksin, Emiya-kun.”"
+
+#: 凛ルート四日目-00.ks:315
+msgctxt "page33.2"
+msgid "Tohsaka smiles."
+msgstr "Tohsaka gülümsüyor."
+
+#. ses: rin0400_rin_0160  (Rin)
+#: 凛ルート四日目-00.ks:321
+msgctxt "page34.0"
+msgid "“But you shouldn’t say unnecessary things from now on. Stupid comments will only bring you death.”"
+msgstr "“Ama bundan sonra gereksiz şeyler söylememelisin. Aptalca yorumlar sana sadece ölüm getirir.”"
+
+#: 凛ルート四日目-00.ks:327
+msgctxt "page34.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-00.ks:328
+msgctxt "page34.2"
+msgid "…That was scary."
+msgstr "…Bu korkutucuydu."
+
+#: 凛ルート四日目-00.ks:329
+msgctxt "page34.3"
+msgid "I[if exp=sf.gtext!='realta'] feel a chill and[endif] back up without meaning to."
+msgstr "Farkında olmadan[if exp=sf.gtext!='realta'] ürperip[endif] geri çekiliyorum."
+
+#. ses: rin0400_rin_0170  (Rin)
+#: 凛ルート四日目-00.ks:337
+msgctxt "page35.0"
+msgid "“…Well, that’s all I had to say. Ask your Servant about the rest.”"
+msgstr "“…Neyse, söyleyeceklerim bu kadar. Geri kalanını Hizmetkarına sor.”"
+
+#: 凛ルート四日目-00.ks:339
+msgctxt "page35.1"
+msgid "Tohsaka stands up and leaves for sure this time."
+msgstr "Tohsaka ayağa kalkıyor ve bu sefer kesin olarak gidiyor."
+
+#. ses: rin0400_rin_0171  (Rin)
+#: 凛ルート四日目-00.ks:344
+msgctxt "page36.0"
+msgid "“Goodbye. We’ll be enemies next time we meet, so be prepared.”"
+msgstr "“Hoşça kal. Bir dahaki karşılaşmamızda düşman olacağız, o yüzden hazırlıklı ol.”"
+
+#: 凛ルート四日目-00.ks:351
+msgctxt "page37.0"
+msgid "And with that, she disappears."
+msgstr "Ve bununla birlikte gözden kayboluyor."
+
+#: 凛ルート四日目-00.ks:352
+msgctxt "page37.1"
+msgid "It really must have been a whim of hers to carry me here and to treat me."
+msgstr "Beni buraya taşıyıp tedavi etmesi gerçekten de anlık bir kaprisi olmalı."
+
+#: 凛ルート四日目-00.ks:353
+msgctxt "page37.2"
+msgid "She left with no regret or sentiment, leaving only the line that we’re enemies."
+msgstr "Hiçbir pişmanlık ya da duygu göstermeden, geride sadece düşman olduğumuz sözünü bırakarak gitti."
+
+#. ses: rin0400_shi_0170  (Shirou)
+#: 凛ルート四日目-00.ks:359
+msgctxt "page38.0"
+msgid "“[line4]Well.”"
+msgstr "“[line4]Pekâlâ.”"
+
+#: 凛ルート四日目-00.ks:360
+msgctxt "page38.1"
+msgid "I take a breath and analyze the situation."
+msgstr "Bir nefes alıp durumu analiz ediyorum."
+
+#: 凛ルート四日目-00.ks:361
+msgctxt "page38.2"
+msgid "I haven’t had time to think since I saw that fight between Lancer and Archer last night."
+msgstr "Dün gece Lancer ve Archer arasındaki o dövüşü gördüğümden beri düşünecek vaktim olmadı."
+
+#. ses: rin0400_shi_0180  (Shirou)
+#: 凛ルート四日目-00.ks:365
+msgctxt "page39.0"
+msgid "“…Oh. I see. Then that figure there must’ve been Tohsaka.”"
+msgstr "“…Ah. Anladım. O halde oradaki silüet Tohsaka olmalıydı.”"
+
+#: 凛ルート四日目-00.ks:366
+msgctxt "page39.1"
+msgid "I finally realize."
+msgstr "Sonunda farkına varıyorum."
+
+#: 凛ルート四日目-00.ks:369
+msgctxt "page40.0"
+msgid "I was stabbed by Lancer after that, was saved for some reason, was attacked by Lancer again[line4]"
+msgstr "Ondan sonra Lancer tarafından bıçaklandım, bir sebepten kurtuldum, sonra yine Lancer'ın saldırısına uğradım[line4]"
+
+#. ses: rin0400_shi_0190  (Shirou)
+#: 凛ルート四日目-00.ks:373
+msgctxt "page41.0"
+msgid "“Saber saved me, and I became a Master.”"
+msgstr "“Saber beni kurtardı ve ben de bir Efendi oldum.”"
+
+#: 凛ルート四日目-00.ks:374
+msgctxt "page41.1"
+msgid "What I heard at the church."
+msgstr "Kilisede duyduklarım."
+
+#: 凛ルート四日目-00.ks:375
+msgctxt "page41.2"
+msgid "The killings called the Holy Grail War."
+msgstr "Kutsal Kase Savaşı denen bu katliam."
+
+#: 凛ルート四日目-00.ks:376
+msgctxt "page41.3"
+msgid "The Holy Grail which grants any wish, given to the winner."
+msgstr "Kazanana verilecek olan, her dileği gerçekleştiren Kutsal Kase."
+
+#: 凛ルート四日目-00.ks:379
+msgctxt "page42.0"
+msgid "…I can’t absorb all the facts, but I have been attacked three times already."
+msgstr "…Tüm gerçekleri tam olarak sindiremiyorum, ama şimdiden üç kez saldırıya uğradım."
+
+#: 凛ルート四日目-00.ks:381
+msgctxt "page42.1"
+msgid "So I can’t be confused forever."
+msgstr "Bu yüzden sonsuza dek şaşkınlık içinde kalamam."
+
+#: 凛ルート四日目-00.ks:383
+msgctxt "page42.2"
+msgid "And most of all, I said I would fight since I could not ignore this battle."
+msgstr "Ve her şeyden önemlisi, bu savaşı görmezden gelemediğim için savaşacağımı söyledim."
+
+#: 凛ルート四日目-00.ks:386
+msgctxt "page43.0"
+msgid "A fight for a single chair, called the Holy Grail War."
+msgstr "Kutsal Kase Savaşı denen, tek bir koltuk için yapılan bir kavga."
+
+#: 凛ルート四日目-00.ks:387
+msgctxt "page43.1"
+msgid "No matter what your expectations are, once you enter it, you can’t survive unless you defeat your enemies."
+msgstr "Beklentilerin ne olursa olsun, bir kez içine girdin mi düşmanlarını yenmeden hayatta kalamazsın."
+
+#: 凛ルート四日目-00.ks:388
+msgctxt "page43.2"
+msgid "The problem is that defeating other Masters might result in harm to innocent people depending on your methods."
+msgstr "Sorun şu ki, yöntemine bağlı olarak diğer Efendileri yenmek masum insanların zarar görmesine yol açabilir."
+
+#: 凛ルート四日目-00.ks:391
+msgctxt "page44.0"
+msgid "That’s why…"
+msgstr "İşte bu yüzden…"
+
+#. ses: rin0400_kot_0000  (Kotomine)
+#: 凛ルート四日目-00.ks:394
+msgctxt "page44.1"
+msgid "[line3]Rejoice, Emiya Shirou."
+msgstr "[line3]Sevin, Emiya Shirou."
+
+#. ses: rin0400_shi_0191  (Shirou)
+#: 凛ルート四日目-00.ks:397
+msgctxt "page44.2"
+msgid "My reason for fighting is not to win the Holy Grail War."
+msgstr "Dövüşme nedenim Kutsal Kase Savaşı’nı kazanmak değil."
+
+#. ses: rin0400_kot_0020  (Kotomine)
+#: 凛ルート四日目-00.ks:400
+msgctxt "page44.3"
+msgid "[line3]Your wish will finally come true."
+msgstr "[line3]Dileğin sonunda gerçekleşecek."
+
+#. ses: rin0400_shi_0192  (Shirou)
+#: 凛ルート四日目-00.ks:403
+msgctxt "page44.4"
+msgid "It is to stop those that would try to win it by any means possible."
+msgstr "Onu her yolla kazanmaya çalışanları durdurmak."
+
+#: 凛ルート四日目-00.ks:410
+msgctxt "page45.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-00.ks:411
+msgctxt "page45.1"
+msgid "…It shouldn’t be a mistake."
+msgstr "…Bu bir hata olmamalı."
+
+#: 凛ルート四日目-00.ks:412
+msgctxt "page45.2"
+msgid "Emiya Shirou has been training in magic to become a superhero, to protect innocent people."
+msgstr "Emiya Shirou, masum insanları korumak, bir kahraman olmak için büyücülük eğitimi alıyordu."
+
+#. ses: rin0400_shi_0200  (Shirou)
+#: 凛ルート四日目-00.ks:416
+msgctxt "page46.0"
+msgid "“All right. I need to go talk to Saber.”"
+msgstr "“Pekala. Gidip Saber ile konuşmam gerek.”"
+
+#: 凛ルート四日目-00.ks:418
+msgctxt "page46.1"
+msgid "I shake off the priest’s words and exit into the hallway."
+msgstr "Rahibin sözlerini kafamdan silkeleyip koridora çıkıyorum."
+

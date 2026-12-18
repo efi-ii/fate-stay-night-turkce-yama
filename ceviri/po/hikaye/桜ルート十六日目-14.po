@@ -1,0 +1,619 @@
+# Fate/stay night Realta Nua - 桜ルート十六日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十六日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十六日目-14.ks:12
+msgctxt "page0.0"
+msgid "There’s no reception."
+msgstr "Telefon çekmiyor."
+
+#: 桜ルート十六日目-14.ks:13
+msgctxt "page0.1"
+msgid "The Ryuudou Temple hides in the dark, emitting alien powers like a crouching giant."
+msgstr "Ryuudou Tapınağı karanlığın içinde gizleniyor, çömelmiş bir dev gibi tuhaf güçler yayıyor."
+
+#: 桜ルート十六日目-14.ks:14
+msgctxt "page0.2"
+msgid "There must be wind blowing far above me."
+msgstr "Yukarıda, çok yukarıda rüzgâr esiyor olmalı."
+
+#: 桜ルート十六日目-14.ks:15
+msgctxt "page0.3"
+msgid "If I strain my ears, I can hear it howling."
+msgstr "Kulak kabartırsam uğultusunu duyabiliyorum."
+
+#. ses: sak1614_rad_0000  (rad)
+#: 桜ルート十六日目-14.ks:20
+msgctxt "page1.0"
+msgid "“…I feel a power from atop the stairs. It seems something is being created in the pond behind the compound.”"
+msgstr "“…Merdivenlerin tepesinden bir güç hissediyorum. Görünüşe göre yerleşkenin arkasındaki gölette bir şey yaratılıyor.”"
+
+#. ses: sak1614_rin_0000  (Rin)
+#: 桜ルート十六日目-14.ks:23
+msgctxt "page1.1"
+msgid "“No, we don’t have any business there. The gate above must be the ostensible gate for the Masters that want the Holy Grail. …If we want the Great Holy Grail, we have to go down instead of up.”"
+msgstr "“Hayır, orada hiçbir işimiz yok. Yukarıdaki kapı, Kutsal Kaseyi isteyen Efendiler için görünürdeki kapı olmalı. …Eğer Büyük Kaseyi istiyorsak yukarı değil, aşağı inmeliyiz.”"
+
+#: 桜ルート十六日目-14.ks:25
+msgctxt "page1.2"
+msgid "Tohsaka walks away from the stairs into the forest."
+msgstr "Tohsaka merdivenlerden uzaklaşıp ormana doğru yürüyor."
+
+#. ses: sak1614_shi_0000  (Shirou)
+#: 桜ルート十六日目-14.ks:29
+msgctxt "page2.0"
+msgid "“…Are you all right, Rider? There’s a boundary field around the Ryuudou Temple, right? I heard Servants can only go in from the front gate.”"
+msgstr "“…İyi misin, Rider? Ryuudou Tapınağının etrafında bir Sınır Alanı var, değil mi? Hizmetkarların sadece ön kapıdan girebildiğini duymuştum.”"
+
+#. ses: sak1614_rad_0010  (rad)
+#: 桜ルート十六日目-14.ks:33
+msgctxt "page3.0"
+msgid "“…I feel some strain, but this is tolerable."
+msgstr "“…Biraz zorlanma hissediyorum ama katlanılabilir düzeyde."
+
+#. ses: sak1614_rad_0020  (rad)
+#: 桜ルート十六日目-14.ks:35
+msgctxt "page3.1"
+msgid "This area contains the most suitable ley line in the land. Once we get inside, I can recover by drawing mana from the air.”"
+msgstr "Bu bölge bu topraklardaki en uygun ley hattını barındırıyor. İçeri girdiğimizde havadan mana çekerek toparlanabilirim.”"
+
+#. ses: sak1614_shi_0010  (Shirou)
+#: 桜ルート十六日目-14.ks:37
+msgctxt "page3.2"
+msgid "“I see. It must be tough, but please bear with us for a bit.”"
+msgstr "“Anlıyorum. Zor olmalı ama lütfen biraz daha dayan.”"
+
+#: 桜ルート十六日目-14.ks:50
+msgctxt "page4.0"
+msgid "We push our way through the tree branches."
+msgstr "Ağaç dallarının arasından kendimize yol açarak ilerliyoruz."
+
+#: 桜ルート十六日目-14.ks:51
+msgctxt "page4.1"
+msgid "There’s not even an animal trail over the mountain, so we even have to climb down rock walls."
+msgstr "Dağda hayvan patikası bile yok, bu yüzden kaya duvarlarından inmek zorunda bile kalıyoruz."
+
+#. ses: sak1614_rin_0010  (Rin)
+#: 桜ルート十六日目-14.ks:55
+msgctxt "page5.0"
+msgid "“Hm[line3]it should be around here, according to Illya… Do you see anything like an entrance, Shirou?”"
+msgstr "“Hm[line3]Illya'ya göre buralarda bir yerde olmalı… Girişe benzer bir şey görüyor musun, Shirou?”"
+
+#. ses: sak1614_shi_0020  (Shirou)
+#: 桜ルート十六日目-14.ks:57
+msgctxt "page5.1"
+msgid "“What do you mean, ‘like’?”"
+msgstr "“‘Benzer’ derken neyi kastediyorsun?”"
+
+#. ses: sak1614_rin_0020  (Rin)
+#: 桜ルート十六日目-14.ks:61
+msgctxt "page6.0"
+msgid "“Like a crack in a rock that we can slip through, or a suspicious-looking shrine. It’s an entrance, so I don’t think it’d just be a pit.”"
+msgstr "“İçinden süzülebileceğimiz bir kaya çatlağı ya da şüpheli görünen bir tapınak gibi. Sonuçta bir giriş, sıradan bir çukur olacağını sanmıyorum.”"
+
+#. ses: sak1614_shi_0030  (Shirou)
+#: 桜ルート十六日目-14.ks:63
+msgctxt "page6.1"
+msgid "“…Don’t be ridiculous. The stars are out, but I can’t see anything in a forest at night[line4]”"
+msgstr "“…Saçmalama. Yıldızlar görünüyor ama gece vakti ormanda hiçbir şey göremiyorum[line4]”"
+
+#: 桜ルート十六日目-14.ks:67
+msgctxt "page7.0"
+msgid "…Oh, I can."
+msgstr "…Ah, görebiliyorum."
+
+#: 桜ルート十六日目-14.ks:68
+msgctxt "page7.1"
+msgid "We must be behind the temple, because I see many dead trees."
+msgstr "Tapınağın arkasında olmalıyız, çünkü bir sürü kurumuş ağaç görüyorum."
+
+#: 桜ルート十六日目-14.ks:69
+msgctxt "page7.2"
+msgid "There’s no sign of human influence. There’s nothing here but dead trees and a small stream."
+msgstr "İnsan izine dair hiçbir belirti yok. Burada kurumuş ağaçlardan ve küçük bir dereden başka bir şey yok."
+
+#. ses: sak1614_shi_0040  (Shirou)
+#: 桜ルート十六日目-14.ks:73
+msgctxt "page8.0"
+msgid "“…Small stream?”"
+msgstr "“…Küçük bir dere mi?”"
+
+#: 桜ルート十六日目-14.ks:74
+msgctxt "page8.1"
+msgid "Hold on."
+msgstr "Dur bir dakika."
+
+#: 桜ルート十六日目-14.ks:75
+msgctxt "page8.2"
+msgid "That means the water’s coming from somewhere."
+msgstr "Bu, suyun bir yerden geldiği anlamına geliyor."
+
+#. ses: sak1614_shi_0050  (Shirou)
+#: 桜ルート十六日目-14.ks:79
+msgctxt "page9.0"
+msgid "“…Rider. There’s a bunch of rocks above the stream, right?"
+msgstr "“…Rider. Derenin yukarısında bir yığın kaya var, değil mi?"
+
+#. ses: sak1614_shi_0060  (Shirou)
+#: 桜ルート十六日目-14.ks:81
+msgctxt "page9.1"
+msgid "It’s too dark for me to see, but is that a cave?”"
+msgstr "Benim görmem için fazla karanlık ama orası bir mağara mı?”"
+
+#. ses: sak1614_rad_0030  (rad)
+#: 桜ルート十六日目-14.ks:83
+msgctxt "page9.2"
+msgid "“[line5]Please do not turn around, Shirou.”"
+msgstr "“[line5]Lütfen arkanızı dönmeyin, Shirou.”"
+
+#: 桜ルート十六日目-14.ks:85
+msgctxt "page9.3"
+msgid "I hear a small metallic sound."
+msgstr "Hafif, metalik bir ses duyuyorum."
+
+#: 桜ルート十六日目-14.ks:86
+msgctxt "page9.4"
+msgid "Rider must’ve taken off her restraint."
+msgstr "Rider bağını çıkarmış olmalı."
+
+#. ses: sak1614_rad_0040  (rad)
+#: 桜ルート十六日目-14.ks:90
+msgctxt "page10.0"
+msgid "“……Yes. It’s a natural cave, but you should just be able to fit through. It looks like the path ends about a meter in, but I sense a magical camouflage.”"
+msgstr "“……Evet. Doğal bir mağara ama zor da olsa sığabilirsiniz. Yol yaklaşık bir metre içeride bitiyor gibi görünüyor ama büyüsel bir kamuflaj seziyorum.”"
+
+#. ses: sak1614_shi_0070  (Shirou)
+#: 桜ルート十六日目-14.ks:92
+msgctxt "page10.1"
+msgid "“I see, thanks. [line3]Tohsaka. I guess there is something like it.”"
+msgstr "“Anlıyorum, teşekkürler. [line3]Tohsaka. Sanırım ona benzer bir şey var.”"
+
+#: 桜ルート十六日目-14.ks:101
+msgctxt "page11.0"
+msgid "We pick our way down to the stream."
+msgstr "Dereye doğru yolumuzu bularak iniyoruz."
+
+#: 桜ルート十六日目-14.ks:102
+msgctxt "page11.1"
+msgid "…It’s more like a spring flowing out from the rocks."
+msgstr "…Daha çok kayaların arasından akan bir pınar gibi."
+
+#: 桜ルート十六日目-14.ks:105
+msgctxt "page12.0"
+msgid "The stones are piled atop one another where it starts. There’s a crack big enough for one person to fit through."
+msgstr "Başladığı yerde taşlar üst üste yığılmış. Bir kişinin sığabileceği kadar büyük bir çatlak var."
+
+#: 桜ルート十六日目-14.ks:106
+msgctxt "page12.1"
+msgid "It’s like a snow hut made from rocks."
+msgstr "Kayalardan yapılmış bir kar kulübesine benziyor."
+
+#: 桜ルート十六日目-14.ks:107
+msgctxt "page12.2"
+msgid "You can see that a huge boulder is blocking the entrance, so nobody would even try to go in it."
+msgstr "Devasa bir kayanın girişi kapattığı görülebiliyor, bu yüzden kimse içeri girmeye kalkışmaz bile."
+
+#. ses: sak1614_rin_0030  (Rin)
+#: 桜ルート十六日目-14.ks:111
+msgctxt "page13.0"
+msgid "“[line4]This is it. You can pass through the rock.”"
+msgstr "“[line4]İşte burası. Kayanın içinden geçebilirsin.”"
+
+#: 桜ルート十六日目-14.ks:112
+msgctxt "page13.1"
+msgid "Tohsaka walks into the darkness without turning around."
+msgstr "Tohsaka arkasına dönmeden karanlığın içine yürüyor."
+
+#. ses: sak1614_rad_0050  (rad)
+#: 桜ルート十六日目-14.ks:114
+msgctxt "page13.2"
+msgid "“Please go ahead. I shall protect your back.”"
+msgstr "“Lütfen önden buyurun. Arkanızı koruyacağım.”"
+
+#: 桜ルート十六日目-14.ks:115
+msgctxt "page13.3"
+msgid "I nod and enter the darkness."
+msgstr "Başımı sallayıp karanlığa giriyorum."
+
+#: 桜ルート十六日目-14.ks:123
+msgctxt "page14.0"
+msgid "The sound of scraping on a hard surface."
+msgstr "Sert bir yüzeye sürtünme sesi."
+
+#: 桜ルート十六日目-14.ks:124
+msgctxt "page14.1"
+msgid "I progress down the wet rock using my hands."
+msgstr "Ellerimi kullanarak ıslak kayadan aşağı ilerliyorum."
+
+#: 桜ルート十六日目-14.ks:125
+msgctxt "page14.2"
+msgid "The ground slopes steeply downward."
+msgstr "Zemin dik bir açıyla aşağı eğimli."
+
+#: 桜ルート十六日目-14.ks:128
+msgctxt "page15.0"
+msgid "…The weight of the darkness is stifling."
+msgstr "…Karanlığın ağırlığı boğucu."
+
+#: 桜ルート十六日目-14.ks:129
+msgctxt "page15.1"
+msgid "Unless I keep my back to the ground as I move, I might fall into the endless dark."
+msgstr "Hareket ederken sırtımı yere dayamazsam sonsuz karanlığa düşebilirim."
+
+#: 桜ルート十六日目-14.ks:132
+msgctxt "page16.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十六日目-14.ks:133
+msgctxt "page16.1"
+msgid "I lay flat on my back as I slowly descend."
+msgstr "Yavaşça inerken sırtüstü uzanıyorum."
+
+#: 桜ルート十六日目-14.ks:134
+msgctxt "page16.2"
+msgid "……It’s dark, and I can’t tell how far down this path goes."
+msgstr "……Karanlık ve bu yolun ne kadar aşağı indiğini kestiremiyorum."
+
+#: 桜ルート十六日目-14.ks:135
+msgctxt "page16.3"
+msgid "My breathing echoes in my ears."
+msgstr "Nefes alışverişim kulaklarımda yankılanıyor."
+
+#. ses: sak1614_rin_0040  (Rin)
+#: 桜ルート十六日目-14.ks:139
+msgctxt "page17.0"
+msgid "“Shirou. I’m going to ask you now.”"
+msgstr "“Shirou. Sana şimdi soracağım.”"
+
+#: 桜ルート十六日目-14.ks:140
+msgctxt "page17.1"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 桜ルート十六日目-14.ks:141
+msgctxt "page17.2"
+msgid "Tohsaka, the one leading the way, suddenly speaks up."
+msgstr "Önden giden Tohsaka aniden konuşuyor."
+
+#. ses: sak1614_shi_0080  (Shirou)
+#: 桜ルート十六日目-14.ks:145
+msgctxt "page18.0"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: sak1614_rin_0050  (Rin)
+#: 桜ルート十六日目-14.ks:147
+msgctxt "page18.1"
+msgid "“The gem sword. Why did you make it for me?”"
+msgstr "“Mücevher kılıç. Onu benim için neden yaptın?”"
+
+#: 桜ルート十六日目-14.ks:149
+msgctxt "page18.2"
+msgid "She sounds blunt, as if she’s just asking to kill time while we’re descending."
+msgstr "Sesi dobra çıkıyor, sanki aşağı inerken vakit öldürmek için soruyormuş gibi."
+
+#. ses: sak1614_shi_0090  (Shirou)
+#: 桜ルート十六日目-14.ks:153
+msgctxt "page19.0"
+msgid "“Why ask?”"
+msgstr "“Neden soruyorsun?”"
+
+#. ses: sak1614_rin_0060  (Rin)
+#: 桜ルート十六日目-14.ks:155
+msgctxt "page19.1"
+msgid "“[line3]I’ve told you I’m planning to kill Sakura."
+msgstr "“[line3]Sana Sakura'yı öldürmeyi planladığımı söyledim."
+
+#. ses: sak1614_rin_0070  (Rin)
+#: 桜ルート十六日目-14.ks:157
+msgctxt "page19.2"
+msgid "Can you really give me a weapon, knowing that?”"
+msgstr "Bunu bile bile bana gerçekten silah verebiliyor musun?”"
+
+#: 桜ルート十六日目-14.ks:158
+msgctxt "page19.3"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 桜ルート十六日目-14.ks:159
+msgctxt "page19.4"
+msgid "I nod in agreement."
+msgstr "Onaylayarak başımı sallıyorum."
+
+#: 桜ルート十六日目-14.ks:160
+msgctxt "page19.5"
+msgid "Well, Tohsaka certainly has a point."
+msgstr "Doğrusu Tohsaka kesinlikle haklı."
+
+#. ses: sak1614_shi_0100  (Shirou)
+#: 桜ルート十六日目-14.ks:164
+msgctxt "page20.0"
+msgid "“I’m not okay with that. But I can’t save Sakura without you. It’s better to have two people instead of one."
+msgstr "“Buna razı değilim. Ama sen olmadan Sakura'yı kurtaramam. Bir kişi yerine iki kişi olmak daha iyi."
+
+#. ses: sak1614_shi_0110  (Shirou)
+#: 桜ルート十六日目-14.ks:166
+msgctxt "page20.1"
+msgid "And projecting the sword was a promise."
+msgstr "Ayrıca kılıcı yansıtmak bir sözdü."
+
+#. ses: sak1614_shi_0120  (Shirou)
+#: 桜ルート十六日目-14.ks:168
+msgctxt "page20.2"
+msgid "I couldn’t keep one of my promises with you, so I wanted to keep the other.”"
+msgstr "Sana verdiğim sözlerden birini tutamadım, bu yüzden diğerini tutmak istedim.”"
+
+#: 桜ルート十六日目-14.ks:171
+msgctxt "page21.0"
+msgid "It happened a long time ago."
+msgstr "Çok uzun zaman önce olmuştu."
+
+#: 桜ルート十六日目-14.ks:172
+msgctxt "page21.1"
+msgid "I asked for Tohsaka’s help after I lost Saber."
+msgstr "Saber'ı kaybettikten sonra Tohsaka'dan yardım istemiştim."
+
+#: 桜ルート十六日目-14.ks:173
+msgctxt "page21.2"
+msgid "Tohsaka responded to my call for help, and I made a promise with her."
+msgstr "Tohsaka yardım çağrıma yanıt vermişti ve ona bir söz vermiştim."
+
+#: 桜ルート十六日目-14.ks:177
+msgctxt "page22.0"
+msgid "To let her win."
+msgstr "Kazanmasını sağlayacağıma."
+
+#: 桜ルート十六日目-14.ks:178
+msgctxt "page22.1"
+msgid "I promised to make her the victor."
+msgstr "Onu galip yapacağıma söz vermiştim."
+
+#: 桜ルート十六日目-14.ks:181
+msgctxt "page23.0"
+msgid "…I can’t keep that promise anymore."
+msgstr "…Artık o sözü tutamam."
+
+#: 桜ルート十六日目-14.ks:182
+msgctxt "page23.1"
+msgid "So I have to keep the other promise with her."
+msgstr "Bu yüzden ona verdiğim diğer sözü tutmalıyım."
+
+#: 桜ルート十六日目-14.ks:183
+msgctxt "page23.2"
+msgid "For the girl I used to admire…"
+msgstr "Bir zamanlar hayranlık duyduğum kız için…"
+
+#: 桜ルート十六日目-14.ks:184
+msgctxt "page23.3"
+msgid "For Tohsaka Rin, who believed in someone who had nothing at the time."
+msgstr "O zamanlar hiçbir şeyi olmayan birine inanan Tohsaka Rin için."
+
+#. ses: sak1614_rin_0071  (Rin)
+#: 桜ルート十六日目-14.ks:188
+msgctxt "page24.0"
+msgid "“I see. You’re pretty faithful.”"
+msgstr "“Anlıyorum. Oldukça sadıksın.”"
+
+#. ses: sak1614_shi_0131  (Shirou)
+#: 桜ルート十六日目-14.ks:190
+msgctxt "page24.1"
+msgid "“Yeah, but not as much as you.”"
+msgstr "“Evet, ama senin kadar değil.”"
+
+#: 桜ルート十六日目-14.ks:193
+msgctxt "page25.0"
+msgid "Silence returns to the darkness."
+msgstr "Karanlığa yeniden sessizlik çöküyor."
+
+#: 桜ルート十六日目-14.ks:194
+msgctxt "page25.1"
+msgid "The conversation ends."
+msgstr "Konuşma sona eriyor."
+
+#: 桜ルート十六日目-14.ks:195
+msgctxt "page25.2"
+msgid "We continue our descent without looking at each other."
+msgstr "Birbirimize bakmadan inişimizi sürdürüyoruz."
+
+#: 桜ルート十六日目-14.ks:198
+msgctxt "page26.0"
+msgid "A long path that seems to lead to hell."
+msgstr "Cehenneme çıkıyormuş gibi görünen uzun bir yol."
+
+#: 桜ルート十六日目-14.ks:199
+msgctxt "page26.1"
+msgid "The path spirals downward, and just as I’m thinking we’re over a hundred meters underground…"
+msgstr "Yol spiral çizerek aşağı iniyor ve tam yerin yüz metreden fazla altına indiğimizi düşünürken…"
+
+#: 桜ルート十六日目-14.ks:200
+msgctxt "page26.2"
+msgid "The dark cave changes completely, welcoming us."
+msgstr "Karanlık mağara tamamen değişip bizi karşılıyor."
+
+#: 桜ルート十六日目-14.ks:209
+msgctxt "page27.0"
+msgid "The path that could only accommodate one person widens up and leads on."
+msgstr "Sadece bir kişinin sığabildiği yol genişleyip ileriye uzanıyor."
+
+#: 桜ルート十六日目-14.ks:210
+msgctxt "page27.1"
+msgid "There’s no need for light."
+msgstr "Işığa gerek yok."
+
+#: 桜ルート十六日目-14.ks:211
+msgctxt "page27.2"
+msgid "The cave is lit by a dim green glow, probably from some kind of luminous moss."
+msgstr "Mağara, muhtemelen bir tür parlayan yosundan gelen loş yeşil bir parıltıyla aydınlanıyor."
+
+#: 桜ルート十六日目-14.ks:220
+msgctxt "page28.0"
+msgid "The path is saturated with life force."
+msgstr "Yol yaşam gücüyle doymuş durumda."
+
+#: 桜ルート十六日目-14.ks:221
+msgctxt "page28.1"
+msgid "It feels too lively."
+msgstr "Fazlasıyla canlı hissettiriyor."
+
+#: 桜ルート十六日目-14.ks:222
+msgctxt "page28.2"
+msgid "An air of birth, filled with vigor and the joy of life."
+msgstr "Canlılık ve yaşam sevinciyle dolu bir doğum havası."
+
+#: 桜ルート十六日目-14.ks:223
+msgctxt "page28.3"
+msgid "An immense amount of od, and mana so strong that it’s almost visible."
+msgstr "Muazzam miktarda od ve neredeyse gözle görülebilecek kadar yoğun mana."
+
+#: 桜ルート十六日目-14.ks:226
+msgctxt "page29.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-14.ks:227
+msgctxt "page29.1"
+msgid "It makes me want to vomit."
+msgstr "İçimden kusmak geliyor."
+
+#: 桜ルート十六日目-14.ks:228
+msgctxt "page29.2"
+msgid "The warmth of life should be dazzling, but instead it’s something rotten, making me want to look away."
+msgstr "Yaşamın sıcaklığı göz kamaştırıcı olmalıydı ama onun yerine gözümü kaçırmak istememe yol açan çürümüş bir şey bu."
+
+#: 桜ルート十六日目-14.ks:232
+msgctxt "page30.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十六日目-14.ks:234
+msgctxt "page30.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-14.ks:236
+msgctxt "page30.2"
+msgid "I have no words to say to her."
+msgstr "Ona söyleyecek hiçbir sözüm yok."
+
+#: 桜ルート十六日目-14.ks:237
+msgctxt "page30.3"
+msgid "This is a land of death."
+msgstr "Burası bir ölüm diyarı."
+
+#: 桜ルート十六日目-14.ks:238
+msgctxt "page30.4"
+msgid "Talking to each other to soften the tension would only cost us our lives."
+msgstr "Gerginliği azaltmak için birbirimizle konuşmak bize yalnızca canımıza mal olur."
+
+#. ses: sak1614_rin_0090  (Rin)
+#: 桜ルート十六日目-14.ks:243
+msgctxt "page31.0"
+msgid "“[line3]Let’s go. From now on, look out for your own safety first.”"
+msgstr "“[line3]Gidelim. Bundan sonra önce kendi güvenliğinizi kollayın.”"
+
+#: 桜ルート十六日目-14.ks:246
+msgctxt "page31.1"
+msgid "…Tohsaka heads down the path, to the source of the black air."
+msgstr "…Tohsaka, siyah havanın kaynağına doğru yoldan aşağı ilerliyor."
+
+#: 桜ルート十六日目-14.ks:247
+msgctxt "page31.2"
+msgid "Rider and I follow after her, concentrating on our surroundings."
+msgstr "Rider ve ben etrafımıza odaklanarak onu takip ediyoruz."
+
+#: 桜ルート十六日目-14.ks:257
+msgctxt "page32.0"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 桜ルート十六日目-14.ks:258
+msgctxt "page32.1"
+msgid "I see something red on the ground."
+msgstr "Yerde kırmızı bir şey görüyorum."
+
+#: 桜ルート十六日目-14.ks:259
+msgctxt "page32.2"
+msgid "It’s a trace of blood."
+msgstr "Bu bir kan izi."
+
+#: 桜ルート十六日目-14.ks:260
+msgctxt "page32.3"
+msgid "It leads to the back."
+msgstr "Arka tarafa doğru uzanıyor."
+
+#: 桜ルート十六日目-14.ks:263
+msgctxt "page33.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-14.ks:264
+msgctxt "page33.1"
+msgid "Did someone come here before us?"
+msgstr "Bizden önce buraya biri mi geldi?"
+
+#: 桜ルート十六日目-14.ks:265
+msgctxt "page33.2"
+msgid "And someone wounded badly enough to leave behind a trail of blood?"
+msgstr "Üstelik arkasında kan izi bırakacak kadar ağır yaralanmış biri?"
+
+#. ses: sak1614_rad_0060  (rad)
+#: 桜ルート十六日目-14.ks:270
+msgctxt "page34.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#. ses: sak1614_shi_0140  (Shirou)
+#: 桜ルート十六日目-14.ks:272
+msgctxt "page34.1"
+msgid "“…Sorry. I’ll be right there.”"
+msgstr "“…Kusura bakma. Hemen geliyorum.”"
+
+#: 桜ルート十六日目-14.ks:274
+msgctxt "page34.2"
+msgid "I shake off that train of thought and head on."
+msgstr "Bu düşünceyi kafamdan atıp ilerlemeye devam ediyorum."
+
+#: 桜ルート十六日目-14.ks:275
+msgctxt "page34.3"
+msgid "I can’t be worrying about others."
+msgstr "Başkaları için endişelenecek durumda değilim."
+
+#. ses: sak1614_shi_0150  (Shirou)
+#: 桜ルート十六日目-14.ks:283
+msgctxt "page35.0"
+msgid "“[line7]!”"
+msgstr "“[line7]!”"
+
+#: 桜ルート十六日目-14.ks:284
+msgctxt "page35.1"
+msgid "My consciousness fades away if I let my guard down."
+msgstr "Gardımı düşürürsem bilincim kararıyor."
+
+#: 桜ルート十六日目-14.ks:285
+msgctxt "page35.2"
+msgid "I’ll disappear if I worry about needless things."
+msgstr "Gereksiz şeyler için endişelenirsem yok olacağım."
+
+#: 桜ルート十六日目-14.ks:286
+msgctxt "page35.3"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十六日目-14.ks:287
+msgctxt "page35.4"
+msgid "I tighten my grip on the pendant."
+msgstr "Kolye ucunu daha sıkı kavrıyorum."
+
+#: 桜ルート十六日目-14.ks:288
+msgctxt "page35.5"
+msgid "Letting the pain clear my mind, I step into the green darkness."
+msgstr "Acının zihnimi berraklaştırmasına izin vererek yeşil karanlığa adım atıyorum."
+

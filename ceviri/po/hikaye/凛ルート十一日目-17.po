@@ -1,0 +1,29 @@
+# Fate/stay night Realta Nua - 凛ルート十一日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十一日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1117_sae_0000  (Saegusa)
+#: 凛ルート十一日目-17.ks:32
+msgctxt "page0.0"
+msgid "*Notice*[r][wsay canskip=1]"
+msgstr "*Duyuru*[r][wsay canskip=1]"
+
+#. ses: rin1117_sae_0010  (Saegusa)
+#: 凛ルート十一日目-17.ks:34
+msgctxt "page0.1"
+msgid "This Tiger Dojo is canceled because the instructor has been kidnapped."
+msgstr "Eğitmen kaçırıldığı için bu Kaplan Dojosu iptal edilmiştir."
+
+#. ses: rin1117_sae_0020  (Saegusa)
+#: 凛ルート十一日目-17.ks:38
+msgctxt "page0.2"
+msgid "Please look forward to the new series, “Magical Fuji-nee, Magical Tiger”."
+msgstr "Lütfen yeni dizimiz “Büyülü Fuji-nee, Büyülü Kaplan”ı bekleyin."
+

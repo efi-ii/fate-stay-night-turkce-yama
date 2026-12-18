@@ -1,0 +1,263 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十一日目-01.ks:8
+msgctxt "page0.0"
+msgid "I’ll go see how Tohsaka and Illya are doing."
+msgstr "Gidip Tohsaka ile Illya’nın ne yaptığına bir bakayım."
+
+#: 桜ルート十一日目-01.ks:9
+msgctxt "page0.1"
+msgid "I’m curious about what they’re up to, and there might be something I can help with."
+msgstr "Ne işle uğraştıklarını merak ediyorum, belki yardımım dokunabilecek bir şey vardır."
+
+#. ses: sak1101_rin_0000  (Rin)
+#: 桜ルート十一日目-01.ks:20
+msgctxt "page1.0"
+msgid "“Nope. You’re just a bother, so get out of here.”"
+msgstr "“Hayır. Sadece başımıza bela oluyorsun, o yüzden defol buradan.”"
+
+#: 桜ルート十一日目-01.ks:21
+msgctxt "page1.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート十一日目-01.ks:22
+msgctxt "page1.2"
+msgid "One second after I knock, she kicks me out without time for a rebuttal."
+msgstr "Kapıyı çaldıktan bir saniye sonra, itiraz etmeme fırsat bile bırakmadan beni kapı dışarı ediyor."
+
+#. ses: sak1101_shi_0000  (Shirou)
+#: 桜ルート十一日目-01.ks:26
+msgctxt "page2.0"
+msgid "“Hey, what’s with that attitude? It could get scary later if you kick away someone’s goodwill.”"
+msgstr "“Hey, bu ne tavır? Birinin iyi niyetini tepersen sonradan başın belaya girebilir.”"
+
+#. ses: sak1101_rin_0010  (Rin)
+#: 桜ルート十一日目-01.ks:31
+msgctxt "page3.0"
+msgid "“What goodwill? We’re going to be using the Tohsaka and Einzbern’s secret magic, so there’s no way we can show it to other people."
+msgstr "“Ne iyi niyeti? Tohsaka ve Einzbern’in gizli büyücülüğünü kullanacağız, başkalarına gösterebileceğimiz hiçbir yol yok."
+
+#. ses: sak1101_rin_0020  (Rin)
+#: 桜ルート十一日目-01.ks:33
+msgctxt "page3.1"
+msgid "I’m glad to know you want to help, but your behavior itself is harmful. I’m sure you don’t want us finding out about your secrets, right?”"
+msgstr "Yardım etmek istediğini bilmek hoşuma gidiyor ama davranışın başlı başına zararlı. Senin de sırlarını öğrenmemizi istemediğine eminim, değil mi?”"
+
+#: 桜ルート十一日目-01.ks:36
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-01.ks:37
+msgctxt "page4.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 桜ルート十一日目-01.ks:38
+msgctxt "page4.2"
+msgid "When she puts it that way, I see her point."
+msgstr "Böyle söyleyince haklı olduğunu görüyorum."
+
+#: 桜ルート十一日目-01.ks:39
+msgctxt "page4.3"
+msgid "There are things I can’t tell her, even if we’re cooperating."
+msgstr "İşbirliği yapıyor olsak bile ona söyleyemeyeceğim şeyler var."
+
+#: 桜ルート十一日目-01.ks:41
+msgctxt "page4.4"
+msgid "Anyway."
+msgstr "Neyse."
+
+#. ses: sak1101_shi_0010  (Shirou)
+#: 桜ルート十一日目-01.ks:45
+msgctxt "page5.0"
+msgid "“Tohsaka. Why are you wearing glasses?”"
+msgstr "“Tohsaka. Neden gözlük takıyorsun?”"
+
+#. ses: sak1101_rin_0030  (Rin)
+#: 桜ルート十一日目-01.ks:48
+msgctxt "page5.1"
+msgid "“…Why? …What, does it look funny?”"
+msgstr "“…Neden? …Ne var, komik mi görünüyor?”"
+
+#. ses: sak1101_shi_0020  (Shirou)
+#: 桜ルート十一日目-01.ks:50
+msgctxt "page5.2"
+msgid "“Well, it’s not funny, but[line3]”"
+msgstr "“Şey, komik değil ama[line3]”"
+
+#: 桜ルート十一日目-01.ks:52
+msgctxt "page5.3"
+msgid "Her honor student style has upgraded, and she looks like some president now."
+msgstr "Çalışkan öğrenci tarzı bir üst seviyeye çıkmış, şimdi bir başkana benziyor."
+
+#. ses: sak1101_shi_0030  (Shirou)
+#: 桜ルート十一日目-01.ks:56
+msgctxt "page6.0"
+msgid "“[line3]It really suits you.”"
+msgstr "“[line3]Sana gerçekten çok yakışıyor.”"
+
+#. ses: sak1101_rin_0040  (Rin)
+#: 桜ルート十一日目-01.ks:59
+msgctxt "page6.1"
+msgid "“…I-I see. I don’t really know because I only wear glasses when I’m alone, but… it doesn’t look funny?”"
+msgstr "“…Ö-öyle mi. Gözlüğü sadece yalnızken taktığım için pek bilemiyorum ama… komik görünmüyor, yani?”"
+
+#. ses: sak1101_shi_0040  (Shirou)
+#: 桜ルート十一日目-01.ks:63
+msgctxt "page7.0"
+msgid "“No. I might be tricked into believing that you’re an honor student even though I know your true nature. Are you trying to hide your character?”"
+msgstr "“Hayır. Gerçek yüzünü bilsem bile çalışkan bir öğrenci olduğuna inanmam işten bile değil. Karakterini mi gizlemeye çalışıyorsun?”"
+
+#: 桜ルート十一日目-01.ks:70
+msgctxt "page7.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十一日目-01.ks:71
+msgctxt "page7.2"
+msgid "Hm? Did the room suddenly get cold?"
+msgstr "Hm? Oda birdenbire soğudu mu?"
+
+#. ses: sak1101_shi_0050  (Shirou)
+#: 桜ルート十一日目-01.ks:79
+msgctxt "page8.0"
+msgid "“Tohsaka? Um, I’m suddenly getting chills running down my back.”"
+msgstr "“Tohsaka? Şey, birdenbire sırtımdan aşağı ürperti iniyor.”"
+
+#: 桜ルート十一日目-01.ks:80
+msgctxt "page8.1"
+msgid "I ask her with my eyes if it’s just my imagination."
+msgstr "Sadece benim hayalim mi diye gözlerimle ona soruyorum."
+
+#. ses: sak1101_rin_0050  (Rin)
+#: 桜ルート十一日目-01.ks:83
+msgctxt "page8.2"
+msgid "“Oh, what a coincidence. My shoulders are shaking too, Emiya-kun."
+msgstr "“Oh, ne tesadüf. Benim de omuzlarım titriyor, Emiya-kun."
+
+#. ses: sak1101_rin_0060  (Rin)
+#: 桜ルート十一日目-01.ks:85
+msgctxt "page8.3"
+msgid "I’m thinking I should settle my match with you. If you have enough free time to be walking around, how about I train you until you can’t walk?”"
+msgstr "Seninle olan hesabımı görmem gerektiğini düşünüyorum. Etrafta dolaşacak kadar boş vaktin varsa, yürüyemez hale gelene kadar seni çalıştırmaya ne dersin?”"
+
+#. ses: sak1101_shi_0060  (Shirou)
+#: 桜ルート十一日目-01.ks:89
+msgctxt "page9.0"
+msgid "“Uh[line4]um.”"
+msgstr "“Uh[line4]şey.”"
+
+#: 桜ルート十一日目-01.ks:90
+msgctxt "page9.1"
+msgid "…Scary. She’s serious."
+msgstr "…Ürkütücü. Ciddi söylüyor."
+
+#: 桜ルート十一日目-01.ks:91
+msgctxt "page9.2"
+msgid "It seems she really wants to punish me for walking around when she told me to rest and save up my energy."
+msgstr "Dinlenip enerji biriktirmemi söylemişken ortalıkta gezdiğim için beni gerçekten cezalandırmak istiyor gibi."
+
+#. ses: sak1101_shi_0061  (Shirou)
+#: 桜ルート十一日目-01.ks:95
+msgctxt "page10.0"
+msgid "“…Sorry, I was being careless. I’ll go rest in my room like you told me to.”"
+msgstr "“…Üzgünüm, dikkatsizlik ettim. Söylediğin gibi odama gidip dinleneceğim.”"
+
+#. ses: sak1101_rin_0080  (Rin)
+#: 桜ルート十一日目-01.ks:104
+msgctxt "page11.0"
+msgid "“…Hmph. It’s fine, but don’t you have something else to do if you can walk around like that? We aren’t the only ones who might need your help.”"
+msgstr "“…Hmph. Tamam ama öyle dolaşabiliyorsan yapacak başka bir işin yok mu? Yardımına ihtiyaç duyabilecek tek kişi biz değiliz.”"
+
+#. ses: sak1101_shi_0070  (Shirou)
+#: 桜ルート十一日目-01.ks:106
+msgctxt "page11.1"
+msgid "“…? Who else needs my help?”"
+msgstr "“…? Başka kimin yardımıma ihtiyacı var?”"
+
+#. ses: sak1101_rin_0090  (Rin)
+#: 桜ルート十一日目-01.ks:111
+msgctxt "page12.0"
+msgid "“Right in the next room. For her, having you by her side is a big deal. You should know that. You’re the source of Sakura’s energy.”"
+msgstr "“Hemen yan odada. Onun için yanında olman çok önemli. Bunu bilmen gerek. Sakura’nın enerjisinin kaynağı sensin.”"
+
+#: 桜ルート十一日目-01.ks:115
+msgctxt "page13.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十一日目-01.ks:116
+msgctxt "page13.1"
+msgid "My face burns up."
+msgstr "Yüzüm yanıyor."
+
+#: 桜ルート十一日目-01.ks:117
+msgctxt "page13.2"
+msgid "It’s really embarrassing to have someone else say that."
+msgstr "Bunu başkasının söylemesi gerçekten utandırıcı."
+
+#. ses: sak1101_shi_0080  (Shirou)
+#: 桜ルート十一日目-01.ks:121
+msgctxt "page14.0"
+msgid "“Oh, okay, I understand. If I can go see Sakura, I’m going to.”"
+msgstr "“Oh, tamam, anlıyorum. Sakura’yı görebiliyorsam gideceğim.”"
+
+#: 桜ルート十一日目-01.ks:122
+msgctxt "page14.1"
+msgid "I nod awkwardly like a robot."
+msgstr "Bir robot gibi beceriksizce başımı sallıyorum."
+
+#. ses: sak1101_rin_0100  (Rin)
+#: 桜ルート十一日目-01.ks:127
+msgctxt "page15.0"
+msgid "“Of course you can go."
+msgstr "“Tabii ki gidebilirsin."
+
+#. ses: sak1101_rin_0110  (Rin)
+#: 桜ルート十一日目-01.ks:129
+msgctxt "page15.1"
+msgid "…Geez, you’re usually rough, but you’re really careful in the stupidest things, idiot.”"
+msgstr "…Off, normalde kabasın ama en aptalca şeylerde son derece titizsin, aptal.”"
+
+#: 桜ルート十一日目-01.ks:137
+msgctxt "page16.0"
+msgid "She shuts the door."
+msgstr "Kapıyı kapatıyor."
+
+#: 桜ルート十一日目-01.ks:138
+msgctxt "page16.1"
+msgid "Sakura’s room is right next door, not even a meter away."
+msgstr "Sakura’nın odası hemen yan tarafta, bir metre bile uzakta değil."
+
+#. ses: sak1101_shi_0090  (Shirou)
+#: 桜ルート十一日目-01.ks:142
+msgctxt "page17.0"
+msgid "“Calm down, calm down[line3]I’m just going to see how she’s doing.”"
+msgstr "“Sakin ol, sakin ol[line3]Sadece nasıl olduğuna bakacağım.”"
+
+#: 桜ルート十一日目-01.ks:143
+msgctxt "page17.1"
+msgid "I take a deep breath and glare at the door of the next room."
+msgstr "Derin bir nefes alıp yan odanın kapısına dik dik bakıyorum."
+
+#: 桜ルート十一日目-01.ks:144
+msgctxt "page17.2"
+msgid "I-It’s not like I have a guilty conscience."
+msgstr "S-suçluluk duyduğumdan değil."
+
+#: 桜ルート十一日目-01.ks:145
+msgctxt "page17.3"
+msgid "I’m just going to check if Sakura’s really resting or not."
+msgstr "Sadece Sakura’nın gerçekten dinlenip dinlenmediğini kontrol edeceğim."
+

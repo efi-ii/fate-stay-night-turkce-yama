@@ -1,0 +1,163 @@
+# Fate/stay night Realta Nua - 桜ルート六日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート六日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0602_shi_0000  (Shirou)
+#: 桜ルート六日目-02.ks:16
+msgctxt "page0.0"
+msgid "“I’m home.”"
+msgstr "“Döndüm.”"
+
+#. ses: sak0602_sav_0000  (sav)
+#: 桜ルート六日目-02.ks:29
+msgctxt "page0.1"
+msgid "“Where were you, Shirou!?”"
+msgstr "“Neredeydin, Shirou!?”"
+
+#. ses: sak0602_sak_0000  (Sakura)
+#: 桜ルート六日目-02.ks:40
+msgctxt "page0.2"
+msgid "“Where did you go, Senpai!?”"
+msgstr "“Nereye gittin, Senpai!?”"
+
+#. ses: sak0602_shi_0010  (Shirou)
+#: 桜ルート六日目-02.ks:42
+msgctxt "page0.3"
+msgid "“W-Whoa[line4]!?”"
+msgstr "“V-Vay[line4]!?”"
+
+#: 桜ルート六日目-02.ks:55
+msgctxt "page0.4"
+msgid "I jump back, bumping against the front door."
+msgstr "Geriye sıçrıyorum ve ön kapıya çarpıyorum."
+
+#. ses: sak0602_sav_0010  (sav)
+#: 桜ルート六日目-02.ks:67
+msgctxt "page1.0"
+msgid "“No, not ‘whoa’! I have told you many times not to go outside by yourself! Worse still, you snuck out while you were sick…!”"
+msgstr "“Hayır, ‘vay’ değil! Sana tek başına dışarı çıkma diye defalarca söyledim! Daha da kötüsü, hastayken gizlice sıvıştın…!”"
+
+#. ses: sak0602_sak_0010  (Sakura)
+#: 桜ルート六日目-02.ks:78
+msgctxt "page2.0"
+msgid "“Saber-san’s right!"
+msgstr "“Saber-san haklı!"
+
+#. ses: sak0602_sak_0020  (Sakura)
+#: 桜ルート六日目-02.ks:80
+msgctxt "page2.1"
+msgid "You wrote that you’d be back at two! Do you know what time it is!? Where were you for the extra two hours!?”"
+msgstr "Saat ikide döneceğini yazmıştın! Saatin kaç olduğunu biliyor musun!? Fazladan geçen iki saat boyunca neredeydin!?”"
+
+#. ses: sak0602_shi_0020  (Shirou)
+#: 桜ルート六日目-02.ks:84
+msgctxt "page3.0"
+msgid "“Uh[line4]no, hold on. I understand. I understand why you two are mad, so…”"
+msgstr "“Şey[line4]hayır, durun. Anlıyorum. İkinizin neden kızgın olduğunu anlıyorum, o yüzden…”"
+
+#: 桜ルート六日目-02.ks:85
+msgctxt "page3.1"
+msgid "If you guys will just calm down, I should be able to come up with an excuse…"
+msgstr "Siz biraz sakinleşirseniz bir bahane bulabilirim…"
+
+#. ses: sak0602_sav_0020  (sav)
+#: 桜ルート六日目-02.ks:96
+msgctxt "page4.0"
+msgid "“No, you do not understand…! I agreed with your decision to go to school yesterday, but I cannot forgive you this time. It seems you are healthy enough. I shall train you until dinner!”"
+msgstr "“Hayır, anlamıyorsun…! Dün okula gitme kararına katılmıştım ama bu sefer affedemem. Görünüşe göre yeterince sağlıklısın. Akşam yemeğine kadar seni eğiteceğim!”"
+
+#: 桜ルート六日目-02.ks:97
+msgctxt "page4.1"
+msgid "Saber pushes Sakura aside and steps closer."
+msgstr "Saber Sakura’yı kenara itip yaklaşıyor."
+
+#. ses: sak0602_sak_0030  (Sakura)
+#: 桜ルート六日目-02.ks:108
+msgctxt "page5.0"
+msgid "“Yes, the dojo is cleaned, so please use it! I heard how good Saber-san is from Fujimura-sensei, so I’m sure you’ll enjoy it!”"
+msgstr "“Evet, dojo temizlendi, o yüzden lütfen kullanın! Saber-san’ın ne kadar iyi olduğunu Fujimura-sensei’den duydum, eminim hoşuna gidecektir!”"
+
+#: 桜ルート六日目-02.ks:109
+msgctxt "page5.1"
+msgid "Sakura pushes Saber aside and roars at me."
+msgstr "Sakura Saber’ı kenara itip bana kükrüyor."
+
+#. ses: sak0602_shi_0030  (Shirou)
+#: 桜ルート六日目-02.ks:114
+msgctxt "page6.0"
+msgid "“Uh[line4]ugh.”"
+msgstr "“Şey[line4]ıhh.”"
+
+#: 桜ルート六日目-02.ks:115
+msgctxt "page6.1"
+msgid "…I can’t do this. I’ll only add fuel to the fire if I say the wrong thing. Saber might even go as far as breaking our contract."
+msgstr "…Yapamam. Yanlış bir şey söylersem ateşe körükle giderim. Saber hatta sözleşmemizi bozmaya bile kalkabilir."
+
+#. ses: sak0602_sav_0030  (sav)
+#: 桜ルート六日目-02.ks:122
+msgctxt "page6.2"
+msgid "“Where is your reply, Shirou!?”"
+msgstr "“Cevabın nerede, Shirou!?”"
+
+#. ses: sak0602_sak_0040  (Sakura)
+#: 桜ルート六日目-02.ks:126
+msgctxt "page6.3"
+msgid "“Where’s your reply, Senpai!?”"
+msgstr "“Cevabın nerede, Senpai!?”"
+
+#. ses: sak0602_shi_0040  (Shirou)
+#: 桜ルート六日目-02.ks:128
+msgctxt "page6.4"
+msgid "“[line6]Uh… I’m sorry.”"
+msgstr "“[line6]Şey… özür dilerim.”"
+
+#: 桜ルート六日目-02.ks:134
+msgctxt "page6.5"
+msgid "Rattle, rattle."
+msgstr "Tıkır tıkır."
+
+#: 桜ルート六日目-02.ks:135
+msgctxt "page6.6"
+msgid "I hate my front door for blocking my retreat."
+msgstr "Geri çekilmemi engellediği için ön kapımdan nefret ediyorum."
+
+#. ses: sak0602_sav_0040  (sav)
+#: 桜ルート六日目-02.ks:140
+msgctxt "page7.0"
+msgid "“Then let us go at once. Please prepare the first-aid kit, Sakura.”"
+msgstr "“O hâlde hemen gidelim. Lütfen ilk yardım çantasını hazırla, Sakura.”"
+
+#. ses: sak0602_sak_0050  (Sakura)
+#: 桜ルート六日目-02.ks:142
+msgctxt "page7.1"
+msgid "“Please do. Punish him all you want.”"
+msgstr "“Tabii. Canı istediği kadar cezalandır onu.”"
+
+#: 桜ルート六日目-02.ks:144
+msgctxt "page7.2"
+msgid "The two retreat together in unison."
+msgstr "İkisi aynı anda birlikte çekiliyor."
+
+#. ses: sak0602_shi_0050  (Shirou)
+#: 桜ルート六日目-02.ks:148
+msgctxt "page8.0"
+msgid "“………Man. I wonder if I’ll be able to eat dinner tonight.”"
+msgstr "“………Hay aksi. Acaba bu akşam yemek yiyebilecek miyim?”"
+
+#: 桜ルート六日目-02.ks:149
+msgctxt "page8.1"
+msgid "But I don’t know what they’ll do if I don’t go with them."
+msgstr "Ama onlarla gitmezsem ne yapacaklarını bilmiyorum."
+
+#: 桜ルート六日目-02.ks:150
+msgctxt "page8.2"
+msgid "…I guess I have to atone for my actions in the dojo…"
+msgstr "…Galiba yaptıklarımın bedelini dojoda ödemem gerekecek…"
+

@@ -1,0 +1,779 @@
+# Fate/stay night Realta Nua - セイバールート十三日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十三日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十三日目-14.ks:11
+msgctxt "page0.0"
+msgid "I cross the moonlit bridge."
+msgstr "Ay ışığı altındaki köprüden geçiyorum."
+
+#: セイバールート十三日目-14.ks:12
+msgctxt "page0.1"
+msgid "This is the place where I walked with Saber."
+msgstr "Saber’la birlikte yürüdüğüm yer burası."
+
+#: セイバールート十三日目-14.ks:13
+msgctxt "page0.2"
+msgid "At that time, I was just looking at the scenery, not thinking about anything."
+msgstr "O zamanlar hiçbir şey düşünmeden sadece manzarayı izliyordum."
+
+#. ses: sav1314_kot_0000  (Kotomine)
+#: セイバールート十三日目-14.ks:22
+msgctxt "page1.0"
+msgid "‘Saber will die if she obtains the Holy Grail."
+msgstr "‘Saber, Kutsal Kaseyi elde ederse ölecek."
+
+#. ses: sav1314_kot_0010  (Kotomine)
+#: セイバールート十三日目-14.ks:24
+msgctxt "page1.1"
+msgid "You know what that means, Emiya Shirou[line2]’"
+msgstr "Bunun ne anlama geldiğini biliyorsun, Emiya Shirou[line2]’"
+
+#. ses: sav1314_shi_0000  (Shirou)
+#: セイバールート十三日目-14.ks:29
+msgctxt "page2.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十三日目-14.ks:30
+msgctxt "page2.1"
+msgid "I know."
+msgstr "Biliyorum."
+
+#: セイバールート十三日目-14.ks:31
+msgctxt "page2.2"
+msgid "I know without him telling me."
+msgstr "Onun bana söylemesine gerek kalmadan biliyorum."
+
+#: セイバールート十三日目-14.ks:32
+msgctxt "page2.3"
+msgid "…But why is everything so complicated?"
+msgstr "…Ama her şey neden bu kadar karmaşık?"
+
+#: セイバールート十三日目-14.ks:33
+msgctxt "page2.4"
+msgid "Saber must not obtain the Holy Grail."
+msgstr "Saber Kutsal Kaseyi elde etmemeli."
+
+#: セイバールート十三日目-14.ks:34
+msgctxt "page2.5"
+msgid "But it is the only thing that can save her."
+msgstr "Ama onu kurtarabilecek tek şey de o."
+
+#. ses: sav1314_kot_0020  (Kotomine)
+#: セイバールート十三日目-14.ks:43
+msgctxt "page3.0"
+msgid "‘If you wish to be with her, you should give up the Holy Grail."
+msgstr "‘Eğer onunla birlikte olmayı diliyorsan, Kutsal Kaseden vazgeçmelisin."
+
+#. ses: sav1314_kot_0030  (Kotomine)
+#: セイバールート十三日目-14.ks:45
+msgctxt "page3.1"
+msgid "If you want to keep Saber, all you need to do is feed her souls[line2]’"
+msgstr "Saber’ı yanında tutmak istiyorsan yapman gereken tek şey onu ruhlarla beslemek[line2]’"
+
+#: セイバールート十三日目-14.ks:49
+msgctxt "page4.0"
+msgid "…I can’t do that."
+msgstr "…Bunu yapamam."
+
+#: セイバールート十三日目-14.ks:50
+msgctxt "page4.1"
+msgid "Even if I accepted that, Saber wouldn’t."
+msgstr "Ben kabul etsem bile Saber kabul etmez."
+
+#: セイバールート十三日目-14.ks:51
+msgctxt "page4.2"
+msgid "She would rather disappear than do such things."
+msgstr "Böyle şeyler yapmaktansa ortadan kaybolmayı tercih eder."
+
+#: セイバールート十三日目-14.ks:52
+msgctxt "page4.3"
+msgid "She would disappear and repeat this kind of war?"
+msgstr "Ortadan kaybolup bu tür savaşları tekrar tekrar yaşamak mı?"
+
+#. ses: sav1314_kot_0040  (Kotomine)
+#: セイバールート十三日目-14.ks:61
+msgctxt "page5.0"
+msgid "‘Then, keep one Command Spell."
+msgstr "‘O halde, bir Komut Büyüsünü sakla."
+
+#. ses: sav1314_kot_0050  (Kotomine)
+#: セイバールート十三日目-14.ks:63
+msgctxt "page5.1"
+msgid "[line2]That way, your wish shall be granted.’"
+msgstr "[line2]Böylece dileğin gerçekleşecektir.’"
+
+#. ses: sav1314_shi_0010  (Shirou)
+#: セイバールート十三日目-14.ks:68
+msgctxt "page6.0"
+msgid "“…! Damn, shut up[if exp=sf.gtext!='realta'], you shitty priest[endif]…!”"
+msgstr "“…! Lanet olsun, kapa çeneni[if exp=sf.gtext!='realta'], seni boktan rahip[endif]…!”"
+
+#: セイバールート十三日目-14.ks:73
+msgctxt "page6.1"
+msgid "I stop and punch at the rails as if shaking off the Command Spell."
+msgstr "Duruyorum ve sanki Komut Büyüsünü silkeleyip atmak istercesine korkuluklara yumruk atıyorum."
+
+#: セイバールート十三日目-14.ks:74
+msgctxt "page6.2"
+msgid "A hard steel sound echoes through the night."
+msgstr "Gecenin içinde sert bir çelik sesi yankılanıyor."
+
+#: セイバールート十三日目-14.ks:75
+msgctxt "page6.3"
+msgid "…That’s the only sound around here."
+msgstr "…Etraftaki tek ses bu."
+
+#: セイバールート十三日目-14.ks:76
+msgctxt "page6.4"
+msgid "There’re no people nor cars around."
+msgstr "Ortalıkta ne insan var ne de araba."
+
+#. ses: sav1314_shi_0020  (Shirou)
+#: セイバールート十三日目-14.ks:80
+msgctxt "page7.0"
+msgid "“Damn… why am I even thinking about it?”"
+msgstr "“Lanet olsun… bunu neden düşünüyorum ki?”"
+
+#: セイバールート十三日目-14.ks:82
+msgctxt "page7.1"
+msgid "I lean on the rail and spit it out."
+msgstr "Korkuluğa yaslanıp sözleri ağzımdan tükürürcesine çıkarıyorum."
+
+#: セイバールート十三日目-14.ks:83
+msgctxt "page7.2"
+msgid "I know I should just ignore Kotomine’s opinion."
+msgstr "Kotomine’nin fikrini görmezden gelmem gerektiğini biliyorum."
+
+#: セイバールート十三日目-14.ks:84
+msgctxt "page7.3"
+msgid "But his words had a charm that make me unable to ignore them."
+msgstr "Ama sözlerinde, görmezden gelmemi imkansız kılan bir cazibe vardı."
+
+#: セイバールート十三日目-14.ks:87
+msgctxt "page8.0"
+msgid "…What did I want to do and what was I trying to fight for?"
+msgstr "…Ben ne yapmak istiyordum ve ne uğruna savaşmaya çalışıyordum?"
+
+#: セイバールート十三日目-14.ks:88
+msgctxt "page8.1"
+msgid "At first, it was to end the Holy Grail War."
+msgstr "Başta amacım Kutsal Kase Savaşı’nı sona erdirmekti."
+
+#: セイバールート十三日目-14.ks:89
+msgctxt "page8.2"
+msgid "When did that purpose fade away and become secondary?"
+msgstr "O amaç ne zaman solup ikincil hale geldi?"
+
+#: セイバールート十三日目-14.ks:90
+msgctxt "page8.3"
+msgid "Was it when I was obstinate about fighting by myself?"
+msgstr "Tek başıma savaşmakta inat ettiğim zaman mı?"
+
+#: セイバールート十三日目-14.ks:91
+msgctxt "page8.4"
+msgid "Was it when I decided to cooperate with Saber, after I painfully realized how powerless I was?"
+msgstr "Ne kadar güçsüz olduğumu acı bir şekilde kavradıktan sonra Saber’la iş birliği yapmaya karar verdiğim zaman mı?"
+
+#: セイバールート十三日目-14.ks:96
+msgctxt "page9.0"
+msgid "Or."
+msgstr "Yoksa."
+
+#: セイバールート十三日目-14.ks:97
+msgctxt "page9.1"
+msgid "Is it from that time I made a sword for her, after that night in the ruins?"
+msgstr "Harabelerdeki o geceden sonra onun için bir kılıç yaptığım zamandan beri mi?"
+
+#: セイバールート十三日目-14.ks:106
+msgctxt "page10.0"
+msgid "[line2]I’m just trying to deceive myself with all that."
+msgstr "[line2]Tüm bunlarla sadece kendimi kandırmaya çalışıyorum."
+
+#: セイバールート十三日目-14.ks:108
+msgctxt "page10.1"
+msgid "I don’t even need to think about it."
+msgstr "Bunu düşünmeme bile gerek yok."
+
+#: セイバールート十三日目-14.ks:109
+msgctxt "page10.2"
+msgid "Back then."
+msgstr "O zaman."
+
+#: セイバールート十三日目-14.ks:110
+msgctxt "page10.3"
+msgid "When I met her in the moonlight in that shed, my mind was already made up[line2]"
+msgstr "O depoda ay ışığının altında onunla karşılaştığımda, kararım çoktan verilmişti[line2]"
+
+#: セイバールート十三日目-14.ks:114
+msgctxt "page11.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十三日目-14.ks:116
+msgctxt "page11.1"
+msgid "But that would have been fine."
+msgstr "Ama öyle kalsaydı sorun olmazdı."
+
+#: セイバールート十三日目-14.ks:117
+msgctxt "page11.2"
+msgid "If I hadn’t found out because of the dreams, this probably would’ve ended before I knew it."
+msgstr "Rüyalar yüzünden gerçeği öğrenmeseydim, muhtemelen farkına bile varmadan her şey bitip giderdi."
+
+#: セイバールート十三日目-14.ks:118
+msgctxt "page11.3"
+msgid "But I found out."
+msgstr "Ama öğrendim."
+
+#: セイバールート十三日目-14.ks:119
+msgctxt "page11.4"
+msgid "I couldn’t leave her alone and decided I didn’t want to lose her."
+msgstr "Onu tek başına bırakamazdım ve onu kaybetmek istemediğime karar verdim."
+
+#: セイバールート十三日目-14.ks:124
+msgctxt "page12.0"
+msgid "I want to stay like this."
+msgstr "Böyle kalmak istiyorum."
+
+#: セイバールート十三日目-14.ks:125
+msgctxt "page12.1"
+msgid "I want to keep watching her smile[line2]"
+msgstr "Onun gülümseyişini izlemeye devam etmek istiyorum[line2]"
+
+#. ses: sav1314_shi_0030  (Shirou)
+#: セイバールート十三日目-14.ks:137
+msgctxt "page13.0"
+msgid "“[line2]Ow.”"
+msgstr "“[line2]Ah.”"
+
+#: セイバールート十三日目-14.ks:139
+msgctxt "page13.1"
+msgid "The girl, watching the sunset alone on that hill of swords."
+msgstr "O kılıçlar tepesinde tek başına gün batımını izleyen kız."
+
+#: セイバールート十三日目-14.ks:140
+msgctxt "page13.2"
+msgid "My chest hurts thinking back to it."
+msgstr "Bunu düşününce göğsüm sızlıyor."
+
+#: セイバールート十三日目-14.ks:141
+msgctxt "page13.3"
+msgid "She never had time that was her own."
+msgstr "Kendine ait bir zamanı hiç olmadı."
+
+#: セイバールート十三日目-14.ks:142
+msgctxt "page13.4"
+msgid "…I just don’t like that."
+msgstr "…Bundan hiç hoşlanmıyorum."
+
+#: セイバールート十三日目-14.ks:145
+msgctxt "page14.0"
+msgid "Kiritsugu said we shouldn’t let girls cry."
+msgstr "Kiritsugu kızları ağlatmamamız gerektiğini söylemişti."
+
+#: セイバールート十三日目-14.ks:147
+msgctxt "page14.1"
+msgid "I think a smiling face is much better than a crying one."
+msgstr "Bence gülen bir yüz, ağlayan bir yüzden çok daha güzeldir."
+
+#: セイバールート十三日目-14.ks:148
+msgctxt "page14.2"
+msgid "That’s why I was irritated when Saber wasn’t smiling."
+msgstr "Saber gülümsemediğinde sinirlenmemin sebebi buydu."
+
+#: セイバールート十三日目-14.ks:149
+msgctxt "page14.3"
+msgid "But when I told her to smile."
+msgstr "Ama ona gülümsemesini söylediğimde."
+
+#: セイバールート十三日目-14.ks:150
+msgctxt "page14.4"
+msgid "She said that it was better if she saw me smiling."
+msgstr "Beni gülümserken görmenin kendisi için daha iyi olduğunu söylemişti."
+
+#: セイバールート十三日目-14.ks:152
+msgctxt "page14.5"
+msgid "[line2]That’s…"
+msgstr "[line2]Bu…"
+
+#: セイバールート十三日目-14.ks:153
+msgctxt "page14.6"
+msgid "It’s like seeing stars through a telescope that you can never reach."
+msgstr "Asla ulaşamayacağın yıldızlara bir teleskoptan bakmak gibi."
+
+#. ses: sav1314_shi_0040  (Shirou)
+#: セイバールート十三日目-14.ks:159
+msgctxt "page15.0"
+msgid "“[line4]Dammit.”"
+msgstr "“[line4]Kahretsin.”"
+
+#: セイバールート十三日目-14.ks:167
+msgctxt "page15.1"
+msgid "I look up at the night sky,"
+msgstr "Başımı kaldırıp gece göğüne bakıyorum,"
+
+#: セイバールート十三日目-14.ks:168
+msgctxt "page15.2"
+msgid "at the stars my hands will never reach…"
+msgstr "ellerimin asla ulaşamayacağı yıldızlara…"
+
+#: セイバールート十三日目-14.ks:169
+msgctxt "page15.3"
+msgid "Drip."
+msgstr "Pıt."
+
+#: セイバールート十三日目-14.ks:171
+msgctxt "page15.4"
+msgid "An unnoticed tear falls down my cheek."
+msgstr "Farkına varmadığım bir gözyaşı yanağımdan süzülüp damlıyor."
+
+#. ses: sav1314_shi_0050  (Shirou)
+#: セイバールート十三日目-14.ks:176
+msgctxt "page16.0"
+msgid "“[line2]I like her.”"
+msgstr "“[line2]Onu seviyorum.”"
+
+#: セイバールート十三日目-14.ks:178
+msgctxt "page16.1"
+msgid "I say so to no one."
+msgstr "Bunu kimseye değil, boşluğa söylüyorum."
+
+#: セイバールート十三日目-14.ks:179
+msgctxt "page16.2"
+msgid "However dull I am, I have to admit it."
+msgstr "Ne kadar kalın kafalı olursam olayım, bunu itiraf etmek zorundayım."
+
+#: セイバールート十三日目-14.ks:180
+msgctxt "page16.3"
+msgid "There’s nothing I can do about it."
+msgstr "Bu konuda yapabileceğim hiçbir şey yok."
+
+#: セイバールート十三日目-14.ks:181
+msgctxt "page16.4"
+msgid "I like her so much that I can cry for no reason."
+msgstr "Onu, sebepsiz yere ağlayabilecek kadar çok seviyorum."
+
+#. ses: sav1314_rin_0000  (Rin)
+#: セイバールート十三日目-14.ks:196
+msgctxt "page17.0"
+msgid "“Welcome back. You were pretty late.”"
+msgstr "“Hoş geldin. Bayağı geç kaldın.”"
+
+#: セイバールート十三日目-14.ks:198
+msgctxt "page17.1"
+msgid "[line2]And then."
+msgstr "[line2]Ve sonra."
+
+#: セイバールート十三日目-14.ks:199
+msgctxt "page17.2"
+msgid "Tohsaka is standing in the doorway."
+msgstr "Tohsaka kapı eşiğinde duruyor."
+
+#. ses: sav1314_shi_0060  (Shirou)
+#: セイバールート十三日目-14.ks:203
+msgctxt "page18.0"
+msgid "“T-Tohsaka…? Why are you[line2]”"
+msgstr "“T-Tohsaka…? Neden burada[line2]”"
+
+#. ses: sav1314_rin_0010  (Rin)
+#: セイバールート十三日目-14.ks:206
+msgctxt "page18.1"
+msgid "“Let’s talk inside. Come in, you seem tired.”"
+msgstr "“İçeride konuşalım. Gel içeri, yorgun görünüyorsun.”"
+
+#: セイバールート十三日目-14.ks:208
+msgctxt "page18.2"
+msgid "She takes my arm without asking me and starts to walk…"
+msgstr "Bana sormadan koluma girip yürümeye başlıyor…"
+
+#: セイバールート十三日目-14.ks:212
+msgctxt "page18.3"
+msgid "And takes me to her room."
+msgstr "Ve beni odasına götürüyor."
+
+#. ses: sav1314_rin_0020  (Rin)
+#: セイバールート十三日目-14.ks:217
+msgctxt "page19.0"
+msgid "“Here’s some tea. It must’ve been cold outside.”"
+msgstr "“Al, biraz çay. Dışarısı soğuk olmalı.”"
+
+#: セイバールート十三日目-14.ks:218
+msgctxt "page19.1"
+msgid "She says so rather bluntly, but she’s thoughtful."
+msgstr "Bunu oldukça düz bir tonda söylüyor ama düşünceli davranıyor."
+
+#. ses: sav1314_shi_0070  (Shirou)
+#: セイバールート十三日目-14.ks:222
+msgctxt "page20.0"
+msgid "“…Yeah, thanks.”"
+msgstr "“…Evet, sağ ol.”"
+
+#: セイバールート十三日目-14.ks:223
+msgctxt "page20.1"
+msgid "Honestly, I appreciate the hot tea."
+msgstr "Açıkçası sıcak çaya minnettarım."
+
+#: セイバールート十三日目-14.ks:224
+msgctxt "page20.2"
+msgid "It’s about an hour to the neighboring town."
+msgstr "Komşu şehre yürümek yaklaşık bir saat sürüyor."
+
+#: セイバールート十三日目-14.ks:225
+msgctxt "page20.3"
+msgid "Since I walked slowly, my body is freezing cold."
+msgstr "Yavaş yürüdüğüm için bedenim buz kesmiş durumda."
+
+#. ses: sav1314_rin_0030  (Rin)
+#: セイバールート十三日目-14.ks:230
+msgctxt "page21.0"
+msgid "“So, did you go to Kirei’s place?”"
+msgstr "“Ee, Kirei’nin yanına mı gittin?”"
+
+#: セイバールート十三日目-14.ks:231
+msgctxt "page21.1"
+msgid "She asks me directly."
+msgstr "Bana doğrudan soruyor."
+
+#: セイバールート十三日目-14.ks:232
+msgctxt "page21.2"
+msgid "…I see. So Tohsaka knew all along."
+msgstr "…Anlıyorum. Demek Tohsaka başından beri biliyordu."
+
+#: セイバールート十三日目-14.ks:233
+msgctxt "page21.3"
+msgid "But she didn’t even stop me, just waited for me to come home, and prepared me some tea."
+msgstr "Ama beni durdurmadı bile, sadece eve dönmemi bekleyip bana çay hazırladı."
+
+#: セイバールート十三日目-14.ks:236
+msgctxt "page22.0"
+msgid "…I’ve made up my mind, and I appreciate Tohsaka’s thoughtfulness."
+msgstr "…Kararımı verdim ve Tohsaka’nın bu düşünceli davranışına minnettarım."
+
+#: セイバールート十三日目-14.ks:237
+msgctxt "page22.1"
+msgid "That must be why."
+msgstr "Sebebi bu olmalı."
+
+#. ses: sav1314_shi_0080  (Shirou)
+#: セイバールート十三日目-14.ks:240
+msgctxt "page22.2"
+msgid "“Yeah, I did. I had something I wanted to ask him.”"
+msgstr "“Evet, gittim. Ona sormak istediğim bir şey vardı.”"
+
+#: セイバールート十三日目-14.ks:242
+msgctxt "page22.3"
+msgid "I reply honestly, not hiding anything."
+msgstr "Hiçbir şey saklamadan dürüstçe cevap veriyorum."
+
+#. ses: sav1314_rin_0040  (Rin)
+#: セイバールート十三日目-14.ks:247
+msgctxt "page23.0"
+msgid "“I see. I won’t ask what you went to do. That’s fine with you, right?”"
+msgstr "“Anlıyorum. Ne yapmaya gittiğini sormayacağım. Senin için sorun yok, değil mi?”"
+
+#. ses: sav1314_shi_0090  (Shirou)
+#: セイバールート十三日目-14.ks:249
+msgctxt "page23.1"
+msgid "“Yeah. It wasn’t anything too useful either."
+msgstr "“Evet. Zaten pek faydalı bir şey de değildi."
+
+#. ses: sav1314_shi_0100  (Shirou)
+#: セイバールート十三日目-14.ks:251
+msgctxt "page23.2"
+msgid "I just confirmed the situation.”"
+msgstr "Sadece durumu teyit ettim.”"
+
+#. ses: sav1314_rin_0050  (Rin)
+#: セイバールート十三日目-14.ks:256
+msgctxt "page24.0"
+msgid "“I see. But I’m surprised that Saber isn’t a complete Servant yet. It’s like a bad joke that the strongest Servant is the least complete.”"
+msgstr "“Anlıyorum. Ama Saber’ın hala tam bir Hizmetkar olmamasına şaşırdım. En güçlü Hizmetkarın en eksik olanı olması kötü bir şaka gibi.”"
+
+#. ses: sav1314_shi_0110  (Shirou)
+#: セイバールート十三日目-14.ks:258
+msgctxt "page24.1"
+msgid "“Yeah. Saber shouldn’t have become a Servant.”"
+msgstr "“Evet. Saber’ın bir Hizmetkar olmaması gerekirdi.”"
+
+#: セイバールート十三日目-14.ks:259
+msgctxt "page24.2"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#. ses: sav1314_rin_0060  (Rin)
+#: セイバールート十三日目-14.ks:264
+msgctxt "page25.0"
+msgid "“That’s a surprise. Maybe you and Archer could’ve gotten along. He said the same thing you did.”"
+msgstr "“Bu şaşırtıcı. Belki de Archer’la iyi anlaşabilirdiniz. O da seninle aynı şeyi söylemişti.”"
+
+#. ses: sav1314_shi_0120  (Shirou)
+#: セイバールート十三日目-14.ks:267
+msgctxt "page25.1"
+msgid "“…Eh? Archer, you mean…?”"
+msgstr "“…Ha? Archer derken…?”"
+
+#. ses: sav1314_rin_0070  (Rin)
+#: セイバールート十三日目-14.ks:272
+msgctxt "page26.0"
+msgid "“Yeah. Archer said he regrets it, so he doesn’t want Saber to experience the same thing.”"
+msgstr "“Evet. Archer bundan pişman olduğunu, bu yüzden Saber’ın aynı şeyi yaşamasını istemediğini söylemişti.”"
+
+#. ses: sav1314_shi_0130  (Shirou)
+#: セイバールート十三日目-14.ks:274
+msgctxt "page26.1"
+msgid "“…? Why would he worry about Saber?"
+msgstr "“…? Neden Saber için endişelensin ki?"
+
+#. ses: sav1314_shi_0140  (Shirou)
+#: セイバールート十三日目-14.ks:276
+msgctxt "page26.2"
+msgid "Didn’t he hate her?”"
+msgstr "Ondan nefret etmiyor muydu?”"
+
+#. ses: sav1314_rin_0080  (Rin)
+#: セイバールート十三日目-14.ks:281
+msgctxt "page27.0"
+msgid "“That’s true. But I think he might have been a knight with some connection to Saber."
+msgstr "“Öyle. Ama bence Saber’la bir bağlantısı olan bir şövalye olabilir."
+
+#. ses: sav1314_rin_0090  (Rin)
+#: セイバールート十三日目-14.ks:283
+msgctxt "page27.1"
+msgid "He was obviously going easy when he first fought Saber, right? I suspected it after that.”"
+msgstr "Saber’la ilk dövüştüğünde kendini tuttuğu belliydi, değil mi? Ondan sonra şüphelenmiştim.”"
+
+#. ses: sav1314_shi_0150  (Shirou)
+#: セイバールート十三日目-14.ks:287
+msgctxt "page28.0"
+msgid "“Really? But it didn’t seem like Saber recognized him.”"
+msgstr "“Gerçekten mi? Ama Saber onu tanımış gibi görünmüyordu.”"
+
+#. ses: sav1314_rin_0100  (Rin)
+#: セイバールート十三日目-14.ks:290
+msgctxt "page28.1"
+msgid "“Is that so? But Saber was the king, right?"
+msgstr "“Öyle mi? Ama Saber kraldı, değil mi?"
+
+#. ses: sav1314_rin_0110  (Rin)
+#: セイバールート十三日目-14.ks:292
+msgctxt "page28.2"
+msgid "So she can’t have known all her people, and there’s also the possibility that she’s forgotten him.”"
+msgstr "Dolayısıyla tüm halkını tanımış olamaz, üstelik onu unutmuş olma ihtimali de var.”"
+
+#. ses: sav1314_shi_0160  (Shirou)
+#: セイバールート十三日目-14.ks:296
+msgctxt "page29.0"
+msgid "“…Hey now. We’ll never get anywhere if you start saying things like that. If she sees him and doesn’t recognize him, I think that means she doesn’t know him.”"
+msgstr "“…Hadi ama. Böyle şeyler söylemeye başlarsan hiçbir yere varamayız. Onu görüp de tanımıyorsa, bence bu onu bilmediği anlamına gelir.”"
+
+#. ses: sav1314_rin_0120  (Rin)
+#: セイバールート十三日目-14.ks:301
+msgctxt "page30.0"
+msgid "“That might not be true. According to the legend, there were many knights that got chased out of Camelot. He might have been one of them."
+msgstr "“Öyle olmayabilir. Efsaneye göre Camelot’tan kovulan pek çok şövalye varmış. O da onlardan biri olabilir."
+
+#. ses: sav1314_rin_0130  (Rin)
+#: セイバールート十三日目-14.ks:303
+msgctxt "page30.1"
+msgid "If he was hiding his identity because of Saber, that would make sense.”"
+msgstr "Eğer Saber yüzünden kimliğini gizliyorduysa bu mantıklı olur.”"
+
+#: セイバールート十三日目-14.ks:306
+msgctxt "page31.0"
+msgid "Tohsaka’s actively talking to me."
+msgstr "Tohsaka benimle hararetle sohbet ediyor."
+
+#: セイバールート十三日目-14.ks:307
+msgctxt "page31.1"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-14.ks:308
+msgctxt "page31.2"
+msgid "Is she trying to care for me?"
+msgstr "Beni teselli etmeye mi çalışıyor?"
+
+#: セイバールート十三日目-14.ks:309
+msgctxt "page31.3"
+msgid "I don’t think it’s having much effect, but she’s a nice girl."
+msgstr "Pek işe yaradığını sanmıyorum ama iyi bir kız."
+
+#: セイバールート十三日目-14.ks:310
+msgctxt "page31.4"
+msgid "She’s usually merciless, but she tries to help people when they’re weakened."
+msgstr "Normalde acımasızdır ama insanlar zayıf düştüğünde yardım etmeye çalışır."
+
+#: セイバールート十三日目-14.ks:314
+msgctxt "page32.0"
+msgid "…And so, we drink tea together for a while."
+msgstr "…Böylece bir süre birlikte çay içiyoruz."
+
+#: セイバールート十三日目-14.ks:315
+msgctxt "page32.1"
+msgid "She must have run out of patience as she looks at me seriously."
+msgstr "Sabrı tükenmiş olacak ki bana ciddi bir ifadeyle bakıyor."
+
+#. ses: sav1314_rin_0140  (Rin)
+#: セイバールート十三日目-14.ks:320
+msgctxt "page33.0"
+msgid "“So. What do you want to do, Shirou?”"
+msgstr "“Ee. Ne yapmak istiyorsun, Shirou?”"
+
+#. ses: sav1314_shi_0170  (Shirou)
+#: セイバールート十三日目-14.ks:322
+msgctxt "page33.1"
+msgid "“Hm. I’ll go on a date tomorrow.”"
+msgstr "“Hm. Yarın randevuya çıkacağım.”"
+
+#: セイバールート十三日目-14.ks:324
+msgctxt "page33.2"
+msgid "I can’t think of anything else, and I already decided so on my way home."
+msgstr "Aklıma başka bir şey gelmiyor, üstelik eve dönerken buna çoktan karar verdim."
+
+#: セイバールート十三日目-14.ks:325
+msgctxt "page33.3"
+msgid "…And then."
+msgstr "…Ve sonra."
+
+#: セイバールート十三日目-14.ks:329
+msgctxt "page34.0"
+msgid "Where did that solemn atmosphere go? After making a really rude face, Tohsaka…"
+msgstr "O ağırbaşlı atmosfer nereye gitti? Gerçekten kaba bir surat ifadesi takındıktan sonra Tohsaka…"
+
+#. ses: sav1314_rin_0150  (Rin)
+#: セイバールート十三日目-14.ks:337
+msgctxt "page34.1"
+msgid "“Ha[line2]Haha, ahahahahahahahaha!”"
+msgstr "“Ha[line2]Haha, ahahahahahahahaha!”"
+
+#: セイバールート十三日目-14.ks:339
+msgctxt "page34.2"
+msgid "…Bursts into laughter."
+msgstr "…Kahkahalara boğuluyor."
+
+#. ses: sav1314_rin_0160  (Rin)
+#: セイバールート十三日目-14.ks:344
+msgctxt "page35.0"
+msgid "“Heehee, hold on, I-I wasn’t ready for that, aha, ahahaha! That’s great, that’s so amazingly selfish, Shirou!”"
+msgstr "“Hihi, dur bir dakika, b-buna hiç hazır değildim, aha, ahahaha! Bu harika, bu inanılmaz derecede bencilce, Shirou!”"
+
+#: セイバールート十三日目-14.ks:346
+msgctxt "page35.1"
+msgid "…Damn! Now that I think about it calmly, I should have known this was going to happen. I’m such an idiot…!"
+msgstr "…Lanet olsun! Şimdi sakin kafayla düşününce bunun olacağını bilmeliydim. Ne aptalım…!"
+
+#. ses: sav1314_shi_0180  (Shirou)
+#: セイバールート十三日目-14.ks:350
+msgctxt "page36.0"
+msgid "“S-Shut up! What’s wrong with being selfish? I know this isn’t the right time, but I won’t let you interfere!”"
+msgstr "“K-Kapa çeneni! Bencil olmanın nesi yanlış? Doğru zaman olmadığını biliyorum ama karışmana izin vermeyeceğim!”"
+
+#. ses: sav1314_rin_0170  (Rin)
+#: セイバールート十三日目-14.ks:357
+msgctxt "page36.1"
+msgid "“N-No, no. Shirou, Shirou, you’re too funny, hahahaha.”"
+msgstr "“H-Hayır, hayır. Shirou, Shirou, çok komiksin, hahahaha.”"
+
+#: セイバールート十三日目-14.ks:359
+msgctxt "page36.2"
+msgid "Tohsaka hits my back, holding her stomach."
+msgstr "Tohsaka karnını tutarak sırtıma vuruyor."
+
+#. ses: sav1314_shi_0190  (Shirou)
+#: セイバールート十三日目-14.ks:363
+msgctxt "page37.0"
+msgid "“Guh…”"
+msgstr "“Guh…”"
+
+#: セイバールート十三日目-14.ks:364
+msgctxt "page37.1"
+msgid "Could this be the worst treatment I’ve taken so far?"
+msgstr "Şimdiye kadar gördüğüm en kötü muamele bu olabilir mi?"
+
+#. ses: sav1314_rin_0180  (Rin)
+#: セイバールート十三日目-14.ks:369
+msgctxt "page38.0"
+msgid "“Ha, haha, ha[line2]oh, I’m laughing my heart out.”"
+msgstr "“Ha, haha, ha[line2]ah, doya doya güldüm.”"
+
+#: セイバールート十三日目-14.ks:372
+msgctxt "page38.1"
+msgid "She tries to catch her breath."
+msgstr "Nefesini toplamaya çalışıyor."
+
+#. ses: sav1314_shi_0200  (Shirou)
+#: セイバールート十三日目-14.ks:375
+msgctxt "page38.2"
+msgid "“…That’s good for you. It’s not funny at all for me.”"
+msgstr "“…Senin adına sevindim. Benim için hiç komik değil.”"
+
+#: セイバールート十三日目-14.ks:378
+msgctxt "page38.3"
+msgid "I complain."
+msgstr "Söylendim."
+
+#: セイバールート十三日目-14.ks:379
+msgctxt "page38.4"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: sav1314_rin_0190  (Rin)
+#: セイバールート十三日目-14.ks:385
+msgctxt "page39.0"
+msgid "“Do your best on the date. I like you guys.”"
+msgstr "“Randevunda elinden geleni yap. Sizi seviyorum.”"
+
+#: セイバールート十三日目-14.ks:387
+msgctxt "page39.1"
+msgid "Tohsaka says so, her attitude completely changed."
+msgstr "Tohsaka tavrı tamamen değişmiş bir halde bunu söylüyor."
+
+#. ses: sav1314_shi_0210  (Shirou)
+#: セイバールート十三日目-14.ks:392
+msgctxt "page40.0"
+msgid "“Ah… uh. Yeah, I will.”"
+msgstr "“Ah… şey. Evet, yapacağım.”"
+
+#: セイバールート十三日目-14.ks:395
+msgctxt "page40.1"
+msgid "I manage to reply."
+msgstr "Cevap vermeyi başarıyorum."
+
+#: セイバールート十三日目-14.ks:397
+msgctxt "page40.2"
+msgid "…That was a real surprise attack."
+msgstr "…Bu tam bir sürpriz saldırıydı."
+
+#: セイバールート十三日目-14.ks:398
+msgctxt "page40.3"
+msgid "If she says that kind of a thing with that kind of an expression, all I can do is nod[line2]"
+msgstr "Böyle bir ifadeyle böyle bir şey söylerse, yapabileceğim tek şey başımı sallamak olur[line2]"
+
+#: セイバールート十三日目-14.ks:405
+msgctxt "page41.0"
+msgid "I return to my room."
+msgstr "Odama döndüm."
+
+#: セイバールート十三日目-14.ks:406
+msgctxt "page41.1"
+msgid "Saber is still asleep, and the mansion is quiet like nothing has happened."
+msgstr "Saber hala uyuyor ve konak hiçbir şey olmamış gibi sessiz."
+
+#: セイバールート十三日目-14.ks:418
+msgctxt "page42.0"
+msgid "It was raining today, but what will the weather be like tomorrow?"
+msgstr "Bugün yağmur yağıyordu, acaba yarın hava nasıl olacak?"
+
+#: セイバールート十三日目-14.ks:419
+msgctxt "page42.1"
+msgid "Looking up at the moving clouds, I step out of character and wish for it to be sunny tomorrow."
+msgstr "Hareket eden bulutlara bakarak, hiç adetim olmadığı halde yarın havanın güneşli olmasını diliyorum."
+

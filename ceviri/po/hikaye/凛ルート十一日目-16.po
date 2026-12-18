@@ -1,0 +1,818 @@
+# Fate/stay night Realta Nua - 凛ルート十一日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十一日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十一日目-16.ks:15
+msgctxt "page0.0"
+msgid "It feels like I just got punched."
+msgstr "Sanki yeni yumruk yemiş gibi hissediyorum."
+
+#. ses: rin1116_shi_0000  (Shirou)
+#: 凛ルート十一日目-16.ks:18
+msgctxt "page0.1"
+msgid "“[line8], ah.”"
+msgstr "“[line8], ah.”"
+
+#: 凛ルート十一日目-16.ks:20
+msgctxt "page0.2"
+msgid "I wake up from the pain in my shoulder."
+msgstr "Omzumdaki acıyla uyanıyorum."
+
+#: 凛ルート十一日目-16.ks:21
+msgctxt "page0.3"
+msgid "…My body’s still there."
+msgstr "…Bedenim hâlâ yerinde."
+
+#: 凛ルート十一日目-16.ks:22
+msgctxt "page0.4"
+msgid "I feel my limbs and hear my own breathing."
+msgstr "Uzuvlarımı hissediyor ve kendi nefesimi duyuyorum."
+
+#: 凛ルート十一日目-16.ks:23
+msgctxt "page0.5"
+msgid "There’s bandage wrapped around my shoulder, and the bed I’m in is soft."
+msgstr "Omzuma sargı sarılmış ve içinde olduğum yatak yumuşak."
+
+#. ses: rin1116_shi_0010  (Shirou)
+#: 凛ルート十一日目-16.ks:27
+msgctxt "page1.0"
+msgid "“[line4]Huh? This place.. is…?”"
+msgstr "“[line4]Ha? Burası… neresi…?”"
+
+#: 凛ルート十一日目-16.ks:29
+msgctxt "page1.1"
+msgid "…I don’t know."
+msgstr "…Bilmiyorum."
+
+#: 凛ルート十一日目-16.ks:30
+msgctxt "page1.2"
+msgid "And[line4]someone said…"
+msgstr "Ve[line4]biri söylemişti…"
+
+#. ses: rin1116_rin_0000  (Rin)
+#: 凛ルート十一日目-16.ks:40
+msgctxt "page2.0"
+msgid "[line3]This is it. You don’t have to fight anymore[line3]"
+msgstr "[line3]Bu kadar. Artık savaşmana gerek yok[line3]"
+
+#. ses: rin1116_shi_0020  (Shirou)
+#: 凛ルート十一日目-16.ks:45
+msgctxt "page3.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 凛ルート十一日目-16.ks:46
+msgctxt "page3.1"
+msgid "I get up."
+msgstr "Kalktım."
+
+#: 凛ルート十一日目-16.ks:47
+msgctxt "page3.2"
+msgid "I remember everything and jump up from the be[line4]"
+msgstr "Her şeyi hatırlıyorum ve yataktan fırlıyorum[line4]"
+
+#. ses: rin1116_shi_0030  (Shirou)
+#: 凛ルート十一日目-16.ks:56
+msgctxt "page3.3"
+msgid "“Guh[line4]!”"
+msgstr "“Guh[line4]!”"
+
+#: 凛ルート十一日目-16.ks:58
+msgctxt "page3.4"
+msgid "Pain causes my back to arch."
+msgstr "Acı sırtımı kamburlaştırıyor."
+
+#. ses: rin1116_shi_0040  (Shirou)
+#: 凛ルート十一日目-16.ks:62
+msgctxt "page4.0"
+msgid "“Ah[line4]hh………!”"
+msgstr "“Ah[line4]hh………!”"
+
+#: 凛ルート十一日目-16.ks:64
+msgctxt "page4.1"
+msgid "…I feel my left shoulder."
+msgstr "…Sol omzumu yokluyorum."
+
+#: 凛ルート十一日目-16.ks:65
+msgctxt "page4.2"
+msgid "It’s burning hot."
+msgstr "Yanıyor."
+
+#: 凛ルート十一日目-16.ks:66
+msgctxt "page4.3"
+msgid "It feels much worse than a pulled muscle."
+msgstr "Kas çekilmesinden çok daha kötü hissettiriyor."
+
+#: 凛ルート十一日目-16.ks:67
+msgctxt "page4.4"
+msgid "No, I’m lucky that my arm is still attached after a sword went through it, but it still hurts bad."
+msgstr "Hayır, bir kılıç içinden geçtikten sonra kolum hâlâ yerinde olduğu için şanslıyım ama yine de çok acıyor."
+
+#. ses: rin1116_shi_0050  (Shirou)
+#: 凛ルート十一日目-16.ks:76
+msgctxt "page5.0"
+msgid "“Guh… ah, ah, ha[line4]”"
+msgstr "“Guh… ah, ah, ha[line4]”"
+
+#: 凛ルート十一日目-16.ks:78
+msgctxt "page5.1"
+msgid "I slowly get out of bed."
+msgstr "Yavaşça yataktan çıkıyorum."
+
+#: 凛ルート十一日目-16.ks:79
+msgctxt "page5.2"
+msgid "I can bear this pain if I grit my teeth."
+msgstr "Dişlerimi sıkarsam bu acıya katlanabilirim."
+
+#: 凛ルート十一日目-16.ks:80
+msgctxt "page5.3"
+msgid "Then[line4]"
+msgstr "Sonra[line4]"
+
+#: 凛ルート十一日目-16.ks:93
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:95
+msgctxt "page6.1"
+msgid "…The heat in my shoulder reaches my head."
+msgstr "…Omzumdaki sıcaklık kafama kadar ulaşıyor."
+
+#: 凛ルート十一日目-16.ks:96
+msgctxt "page6.2"
+msgid "I shake it off and move my legs."
+msgstr "Silkinip bacaklarımı hareket ettiriyorum."
+
+#. ses: rin1116_shi_0060  (Shirou)
+#: 凛ルート十一日目-16.ks:99
+msgctxt "page6.3"
+msgid "“[line4]No… one’s here?”"
+msgstr "“[line4]Kimse… yok mu?”"
+
+#: 凛ルート十一日目-16.ks:101
+msgctxt "page6.4"
+msgid "There shouldn’t be anyone."
+msgstr "Kimse olmamalı."
+
+#: 凛ルート十一日目-16.ks:102
+msgctxt "page6.5"
+msgid "I remember Tohsaka’s words."
+msgstr "Tohsaka’nın sözlerini hatırlıyorum."
+
+#: 凛ルート十一日目-16.ks:103
+msgctxt "page6.6"
+msgid "She said those words and left."
+msgstr "O sözleri söyleyip gitti."
+
+#: 凛ルート十一日目-16.ks:104
+msgctxt "page6.7"
+msgid "So she went to fight by herself."
+msgstr "Yani tek başına savaşmaya gitti."
+
+#. ses: rin1116_shi_0070  (Shirou)
+#: 凛ルート十一日目-16.ks:112
+msgctxt "page6.8"
+msgid "“Haa[line4]Haa, ah[line4]”"
+msgstr "“Haa[line4]Haa, ah[line4]”"
+
+#: 凛ルート十一日目-16.ks:114
+msgctxt "page6.9"
+msgid "I head to the door."
+msgstr "Kapıya yöneliyorum."
+
+#: 凛ルート十一日目-16.ks:115
+msgctxt "page6.10"
+msgid "I have to go outside."
+msgstr "Dışarı çıkmalıyım."
+
+#: 凛ルート十一日目-16.ks:116
+msgctxt "page6.11"
+msgid "I have to go find Tohsaka."
+msgstr "Tohsaka’yı bulmaya gitmeliyim."
+
+#. ses: rin1116_shi_0080  (Shirou)
+#: 凛ルート十一日目-16.ks:123
+msgctxt "page6.12"
+msgid "“Kuh[line4]”"
+msgstr "“Kuh[line4]”"
+
+#: 凛ルート十一日目-16.ks:124
+msgctxt "page6.13"
+msgid "I fall."
+msgstr "Düştüm."
+
+#: 凛ルート十一日目-16.ks:126
+msgctxt "page6.14"
+msgid "I almost collapse and support myself using the dresser."
+msgstr "Neredeyse yığılacağım, komodine tutunarak kendimi destekliyorum."
+
+#. ses: rin1116_shi_0090  (Shirou)
+#: 凛ルート十一日目-16.ks:135
+msgctxt "page6.15"
+msgid "“Guh[line4]”"
+msgstr "“Guh[line4]”"
+
+#: 凛ルート十一日目-16.ks:137
+msgctxt "page6.16"
+msgid "…It’s useless."
+msgstr "…Boşuna."
+
+#: 凛ルート十一日目-16.ks:138
+msgctxt "page6.17"
+msgid "I fall along with the dresser."
+msgstr "Komodinle birlikte yere düşüyorum."
+
+#. ses: rin1116_shi_0100  (Shirou)
+#: 凛ルート十一日目-16.ks:143
+msgctxt "page7.0"
+msgid "“Sorry… I made a mess, Tohsaka.”"
+msgstr "“Üzgünüm… ortalığı dağıttım, Tohsaka.”"
+
+#: 凛ルート十一日目-16.ks:144
+msgctxt "page7.1"
+msgid "I pick up the scattered stuff."
+msgstr "Etrafa saçılan eşyaları topluyorum."
+
+#. ses: rin1116_shi_0110  (Shirou)
+#: 凛ルート十一日目-16.ks:146
+msgctxt "page7.2"
+msgid "“……Huh?”"
+msgstr "“……Ha?”"
+
+#: 凛ルート十一日目-16.ks:147
+msgctxt "page7.3"
+msgid "I find something familiar."
+msgstr "Tanıdık bir şey buluyorum."
+
+#: 凛ルート十一日目-16.ks:159
+msgctxt "page7.4"
+msgid "It’s a simple pendant made of crystal."
+msgstr "Kristalden yapılmış basit bir kolye ucu."
+
+#. ses: rin1116_shi_0120  (Shirou)
+#: 凛ルート十一日目-16.ks:164
+msgctxt "page8.0"
+msgid "“…I think I saw this before[line4]”"
+msgstr "“…Bunu daha önce görmüş olmalıyım[line4]”"
+
+#: 凛ルート十一日目-16.ks:166
+msgctxt "page8.1"
+msgid "I saw it somewhere."
+msgstr "Bir yerde görmüştüm."
+
+#: 凛ルート十一日目-16.ks:167
+msgctxt "page8.2"
+msgid "…Yeah, it was like this back then as well."
+msgstr "…Evet, o zaman da böyleydi."
+
+#: 凛ルート十一日目-16.ks:168
+msgctxt "page8.3"
+msgid "The night I got pierced by Lancer…"
+msgstr "Lancer tarafından delindiğim gece…"
+
+#: 凛ルート十一日目-16.ks:169
+msgctxt "page8.4"
+msgid "The fatal wound was healed before I knew it."
+msgstr "Ölümcül yara ben fark etmeden iyileşmişti."
+
+#: 凛ルート十一日目-16.ks:170
+msgctxt "page8.5"
+msgid "There was something I picked up when I left the hallway with a tired body."
+msgstr "Yorgun bedenimle koridordan ayrılırken yerden aldığım bir şey vardı."
+
+#: 凛ルート十一日目-16.ks:183
+msgctxt "page9.0"
+msgid "It’s hot."
+msgstr "Sıcak."
+
+#: 凛ルート十一日目-16.ks:184
+msgctxt "page9.1"
+msgid "The poison in my shoulder gets to my brain and makes me dizzy."
+msgstr "Omzumdaki zehir beynime ulaşıp başımı döndürüyor."
+
+#. ses: rin1116_shi_0130  (Shirou)
+#: 凛ルート十一日目-16.ks:188
+msgctxt "page10.0"
+msgid "“…Yeah. This is the same one.”"
+msgstr "“…Evet. Bu, aynısı.”"
+
+#: 凛ルート十一日目-16.ks:190
+msgctxt "page10.1"
+msgid "I know, but my mind does not think."
+msgstr "Biliyorum ama aklım düşünmüyor."
+
+#: 凛ルート十一日目-16.ks:191
+msgctxt "page10.2"
+msgid "Like the thing I dismissed as a dream…"
+msgstr "Rüya diye geçiştirdiğim şey gibi…"
+
+#: 凛ルート十一日目-16.ks:192
+msgctxt "page10.3"
+msgid "Like whose Servant was fighting Lancer at that time…"
+msgstr "O sırada Lancer ile savaşan Hizmetkarın kimin olduğu gibi…"
+
+#: 凛ルート十一日目-16.ks:193
+msgctxt "page10.4"
+msgid "Like who could have saved me and who could have been there at that time…"
+msgstr "O sırada beni kimin kurtarabileceği ve orada kimin bulunabileceği gibi…"
+
+#: 凛ルート十一日目-16.ks:200
+msgctxt "page11.0"
+msgid "…There’s no need to think about it, but my head is spinning."
+msgstr "…Bunu düşünmeye gerek yok ama kafam dönüyor."
+
+#. ses: rin1116_shi_0140  (Shirou)
+#: 凛ルート十一日目-16.ks:205
+msgctxt "page12.0"
+msgid "“…Damn. She talked about owing me and all, but this is something I can never pay back[line4]”"
+msgstr "“…Kahretsin. Bana borçlu olduğundan falan bahsetmişti ama bu hiçbir zaman ödeyemeyeceğim bir şey[line4]”"
+
+#: 凛ルート十一日目-16.ks:207
+msgctxt "page12.1"
+msgid "I feel dizzy."
+msgstr "Başım dönüyor."
+
+#: 凛ルート十一日目-16.ks:208
+msgctxt "page12.2"
+msgid "My head’s messed up from pain, heat, and self-deprecation."
+msgstr "Kafam acıdan, sıcaktan ve kendime duyduğum küçümsemeden karmakarışık."
+
+#. ses: rin1116_shi_0150  (Shirou)
+#: 凛ルート十一日目-16.ks:216
+msgctxt "page13.0"
+msgid "“Haa[line4]ah[line4]”"
+msgstr "“Haa[line4]ah[line4]”"
+
+#: 凛ルート十一日目-16.ks:218
+msgctxt "page13.1"
+msgid "I move my legs."
+msgstr "Bacaklarımı hareket ettiriyorum."
+
+#: 凛ルート十一日目-16.ks:219
+msgctxt "page13.2"
+msgid "I have to look for her."
+msgstr "Onu aramalıyım."
+
+#: 凛ルート十一日目-16.ks:220
+msgctxt "page13.3"
+msgid "I have something I want to tell her, and there’s something she needs to know."
+msgstr "Ona söylemek istediğim bir şey var ve onun bilmesi gereken bir şey var."
+
+#: 凛ルート十一日目-16.ks:221
+msgctxt "page13.4"
+msgid "That’s all I can think about with this dizzy head[line4]"
+msgstr "Bu sersem kafayla düşünebildiğim tek şey bu[line4]"
+
+#. ses: rin1116_shi_0160  (Shirou)
+#: 凛ルート十一日目-16.ks:232
+msgctxt "page14.0"
+msgid "“Haa[line4]Haa, haa, ah[line4]”"
+msgstr "“Haa[line4]Haa, haa, ah[line4]”"
+
+#: 凛ルート十一日目-16.ks:234
+msgctxt "page14.1"
+msgid "When my senses return, I’m in front of the station."
+msgstr "Duyularım geri geldiğinde istasyonun önündeyim."
+
+#: 凛ルート十一日目-16.ks:235
+msgctxt "page14.2"
+msgid "My hazy head is moving based on a vague image."
+msgstr "Bulanık kafam belirsiz bir görüntüye dayanarak hareket ediyor."
+
+#: 凛ルート十一日目-16.ks:236
+msgctxt "page14.3"
+msgid "…That “she’s there”."
+msgstr "…O “orada”."
+
+#: 凛ルート十一日目-16.ks:237
+msgctxt "page14.4"
+msgid "It orders me to go there if I am to look for her."
+msgstr "Onu arayacaksam oraya gitmemi emrediyor."
+
+#: 凛ルート十一日目-16.ks:242
+msgctxt "page15.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:243
+msgctxt "page15.1"
+msgid "…I don’t know why I’m directed here."
+msgstr "…Neden buraya yönlendirildiğimi bilmiyorum."
+
+#: 凛ルート十一日目-16.ks:244
+msgctxt "page15.2"
+msgid "My boiling head is only thinking about this building."
+msgstr "Kaynayan kafam yalnızca bu binayı düşünüyor."
+
+#. ses: rin1116_shi_0170  (Shirou)
+#: 凛ルート十一日目-16.ks:253
+msgctxt "page16.0"
+msgid "“[line7]!”"
+msgstr "“[line7]!”"
+
+#: 凛ルート十一日目-16.ks:254
+msgctxt "page16.1"
+msgid "…Then I can only follow my instincts."
+msgstr "…O zaman yalnızca içgüdülerimi izleyebilirim."
+
+#: 凛ルート十一日目-16.ks:255
+msgctxt "page16.2"
+msgid "I didn’t have any way to look for Tohsaka from the start."
+msgstr "Tohsaka’yı aramak için en başından beri hiçbir yolum yoktu."
+
+#: 凛ルート十一日目-16.ks:256
+msgctxt "page16.3"
+msgid "So I can only cling to this thing."
+msgstr "O yüzden yalnızca buna tutunabilirim."
+
+#: 凛ルート十一日目-16.ks:269
+msgctxt "page17.0"
+msgid "[line4]I get to the rooftop."
+msgstr "[line4]Çatıya çıkıyorum."
+
+#: 凛ルート十一日目-16.ks:270
+msgctxt "page17.1"
+msgid "The wind blowing here is even colder and cools down my heated brain."
+msgstr "Burada esen rüzgâr daha da soğuk ve ısınmış beynimi serinletiyor."
+
+#. ses: rin1116_rin_0010  (Rin)
+#: 凛ルート十一日目-16.ks:273
+msgctxt "page17.2"
+msgid "“[line6]Why are you here?”"
+msgstr "“[line6]Neden buradasın?”"
+
+#: 凛ルート十一日目-16.ks:275
+msgctxt "page17.3"
+msgid "I hear someone gasp."
+msgstr "Birinin soluk aldığını duyuyorum."
+
+#: 凛ルート十一日目-16.ks:276
+msgctxt "page17.4"
+msgid "Tohsaka is looking down at the town from here, like that one night."
+msgstr "Tohsaka, o gecedeki gibi buradan kasabaya bakıyor."
+
+#. ses: rin1116_rin_0020  (Rin)
+#: 凛ルート十一日目-16.ks:281
+msgctxt "page18.0"
+msgid "“Go home. I don’t know what you want to do, but you’re an eyesore.”"
+msgstr "“Eve git. Ne yapmak istediğini bilmiyorum ama göz zevkimi bozuyorsun.”"
+
+#: 凛ルート十一日目-16.ks:283
+msgctxt "page18.1"
+msgid "She expresses her anger and stares at me."
+msgstr "Öfkesini ifade edip bana bakıyor."
+
+#: 凛ルート十一日目-16.ks:284
+msgctxt "page18.2"
+msgid "Behind her,"
+msgstr "Arkasında,"
+
+#: 凛ルート十一日目-16.ks:289
+msgctxt "page18.3"
+msgid "he is standing there, telling me silently that I am of no use."
+msgstr "orada duruyor, sessizce bana işe yaramaz olduğumu söylüyor."
+
+#. ses: rin1116_shi_0180  (Shirou)
+#: 凛ルート十一日目-16.ks:294
+msgctxt "page19.0"
+msgid "“I won’t go home. When I do, it’ll be with you. We promised to fight together, right?”"
+msgstr "“Eve gitmeyeceğim. Gidersem seninle giderim. Birlikte savaşacağımıza söz vermiştik, değil mi?”"
+
+#: 凛ルート十一日目-16.ks:295
+msgctxt "page19.1"
+msgid "I collect my hazy mind and move my lips."
+msgstr "Bulanık zihnimi toparlayıp dudaklarımı kıpırdatıyorum."
+
+#. ses: rin1116_rin_0030  (Rin)
+#: 凛ルート十一日目-16.ks:304
+msgctxt "page20.0"
+msgid "“Forget about that promise. First of all, what can you do? Without Saber, you’re no match for any Master.”"
+msgstr "“O sözü unut. Her şeyden önce ne yapabilirsin ki? Saber olmadan hiçbir Efendiye denk değilsin.”"
+
+#. ses: rin1116_shi_0190  (Shirou)
+#: 凛ルート十一日目-16.ks:306
+msgctxt "page20.1"
+msgid "“[line6]That’s…”"
+msgstr "“[line6]Bu…”"
+
+#. ses: rin1116_rin_0040  (Rin)
+#: 凛ルート十一日目-16.ks:311
+msgctxt "page21.0"
+msgid "“And there’s no need for you to fight."
+msgstr "“Üstelik savaşmana gerek yok."
+
+#. ses: rin1116_rin_0050  (Rin)
+#: 凛ルート十一日目-16.ks:313
+msgctxt "page21.1"
+msgid "You’re not a Master anymore, so you’ll be safe if you run to the church. You just need to stay there and the Holy Grail War will come to an end.”"
+msgstr "Artık Efendi değilsin, kiliseye koşarsan güvende olursun. Orada kalman yeterli, Kutsal Kase Savaşı sona erecek.”"
+
+#: 凛ルート十一日目-16.ks:317
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:318
+msgctxt "page22.1"
+msgid "I almost faint at her words."
+msgstr "Sözlerinden neredeyse bayılıyorum."
+
+#: 凛ルート十一日目-16.ks:320
+msgctxt "page22.2"
+msgid "It pisses me off."
+msgstr "Sinirimi bozuyor."
+
+#. ses: rin1116_shi_0200  (Shirou)
+#: 凛ルート十一日目-16.ks:323
+msgctxt "page22.3"
+msgid "“Don’t be stupid, I can’t leave Saber like that…!"
+msgstr "“Aptal olma, Saber’ı öyle bırakamam…!"
+
+#. ses: rin1116_shi_0210  (Shirou)
+#: 凛ルート十一日目-16.ks:325
+msgctxt "page22.4"
+msgid "Look, I said I’ll fight. So I’ll fight until the very en[line4]”"
+msgstr "Bak, savaşacağım dedim. Bu yüzden en so[line4]na kadar savaşacağım.”"
+
+#. ses: rin1116_shi_0220  (Shirou)
+#: 凛ルート十一日目-16.ks:335
+msgctxt "page23.0"
+msgid "“Guh[line4]!”"
+msgstr "“Guh[line4]!”"
+
+#: 凛ルート十一日目-16.ks:338
+msgctxt "page23.1"
+msgid "My vision turns red."
+msgstr "Görüşüm kıpkırmızı oluyor."
+
+#: 凛ルート十一日目-16.ks:339
+msgctxt "page23.2"
+msgid "I can’t talk."
+msgstr "Konuşamıyorum."
+
+#: 凛ルート十一日目-16.ks:340
+msgctxt "page23.3"
+msgid "Just yelling makes my muscles cramp up, and I almost die."
+msgstr "Sadece bağırmak bile kaslarımı kasıyor ve neredeyse ölüyorum."
+
+#. ses: rin1116_rin_0060  (Rin)
+#: 凛ルート十一日目-16.ks:349
+msgctxt "page24.0"
+msgid "“See. You had Saber’s help until now, but that’s how it is once you don’t have her help."
+msgstr "“Gördün mü. Şimdiye kadar Saber’ın yardımın vardı ama yardımı olmayınca böyle oluyor."
+
+#. ses: rin1116_rin_0070  (Rin)
+#: 凛ルート十一日目-16.ks:351
+msgctxt "page24.1"
+msgid "…Look, Emiya-kun. People normally die when they are killed. Your wound should be fatal, you know?”"
+msgstr "…Bak, Emiya-kun. İnsanlar normalde öldürülünce ölür. Yaran ölümcül olmalı, biliyor musun?”"
+
+#. ses: rin1116_shi_0230  (Shirou)
+#: 凛ルート十一日目-16.ks:356
+msgctxt "page25.0"
+msgid "“Ah[line4]haa, ah[line4]ah.”"
+msgstr "“Ah[line4]haa, ah[line4]ah.”"
+
+#: 凛ルート十一日目-16.ks:358
+msgctxt "page25.1"
+msgid "…Damn."
+msgstr "…Lanet olsun."
+
+#: 凛ルート十一日目-16.ks:359
+msgctxt "page25.2"
+msgid "I know that."
+msgstr "Biliyorum."
+
+#: 凛ルート十一日目-16.ks:360
+msgctxt "page25.3"
+msgid "I know, but it’s so painful that I can’t speak[line4]"
+msgstr "Biliyorum ama o kadar acıyor ki konuşamıyorum[line4]"
+
+#. ses: rin1116_rin_0080  (Rin)
+#: 凛ルート十一日目-16.ks:365
+msgctxt "page26.0"
+msgid "“And you talk about Saber and all, but it’s not a problem of yours."
+msgstr "“Ve Saber falan diyorsun ama bu senin sorunun değil."
+
+#. ses: rin1116_rin_0090  (Rin)
+#: 凛ルート十一日目-16.ks:367
+msgctxt "page26.1"
+msgid "You’re not a Master anymore, so it shouldn’t concern you what happens to Saber.”"
+msgstr "Artık Efendi değilsin, Saber’a ne olacağı seni ilgilendirmemeli.”"
+
+#: 凛ルート十一日目-16.ks:370
+msgctxt "page27.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:371
+msgctxt "page27.1"
+msgid "It does concern me."
+msgstr "İlgilendiriyor."
+
+#: 凛ルート十一日目-16.ks:372
+msgctxt "page27.2"
+msgid "All the more if Saber has helped me with pain like this up until now."
+msgstr "Saber şimdiye kadar bana böyle acılarda yardım ettiyse daha da çok."
+
+#. ses: rin1116_shi_0240  (Shirou)
+#: 凛ルート十一日目-16.ks:376
+msgctxt "page28.0"
+msgid "“…No, even… if I’m… not a Master."
+msgstr "“…Hayır, Efendi… olmasam bile."
+
+#. ses: rin1116_shi_0250  (Shirou)
+#: 凛ルート十一日目-16.ks:378
+msgctxt "page28.1"
+msgid "Saber… didn’t want it. I can’t… have her be controlled…!”"
+msgstr "Saber… bunu istemedi. Onun kontrol edilmesine… izin veremem…!”"
+
+#. ses: rin1116_rin_0100  (Rin)
+#: 凛ルート十一日目-16.ks:383
+msgctxt "page29.0"
+msgid "“[line4]I see. But you’re powerless."
+msgstr "“[line4]Anlıyorum. Ama güçsüzsün."
+
+#. ses: rin1116_rin_0110  (Rin)
+#: 凛ルート十一日目-16.ks:386
+msgctxt "page29.1"
+msgid "…Fine. If you don’t want to admit it yourself, I’ll tell you."
+msgstr "…Peki. Sen kabul etmek istemiyorsan ben söyleyeyim."
+
+#. ses: rin1116_rin_0120  (Rin)
+#: 凛ルート十一日目-16.ks:388
+msgctxt "page29.2"
+msgid "You can’t save Saber as you are now.”"
+msgstr "Şu haline Saber’ı kurtaramazsın.”"
+
+#: 凛ルート十一日目-16.ks:391
+msgctxt "page30.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:393
+msgctxt "page30.1"
+msgid "My heat disappears."
+msgstr "Sıcaklığım kayboluyor."
+
+#: 凛ルート十一日目-16.ks:394
+msgctxt "page30.2"
+msgid "Her cold words freeze my boiling brain."
+msgstr "Soğuk sözleri kaynayan beynimi donduruyor."
+
+#. ses: rin1116_rin_0130  (Rin)
+#: 凛ルート十一日目-16.ks:399
+msgctxt "page31.0"
+msgid "“That’s all."
+msgstr "“Hepsi bu."
+
+#. ses: rin1116_rin_0140  (Rin)
+#: 凛ルート十一日目-16.ks:401
+msgctxt "page31.1"
+msgid "You lost Saber and you’re not a Master anymore."
+msgstr "Saber’ı kaybettin ve artık Efendi değilsin."
+
+#. ses: rin1116_rin_0150  (Rin)
+#: 凛ルート十一日目-16.ks:403
+msgctxt "page31.2"
+msgid "There’s no reason for you to be involved in this massacre, so you can forfeit here, Shirou.”"
+msgstr "Bu katliama karışmanın hiçbir sebebi yok, burada pes edebilirsin, Shirou.”"
+
+#: 凛ルート十一日目-16.ks:407
+msgctxt "page32.0"
+msgid "Tohsaka turns and walks off."
+msgstr "Tohsaka dönüp uzaklaşıyor."
+
+#. ses: rin1116_shi_0260  (Shirou)
+#: 凛ルート十一日目-16.ks:411
+msgctxt "page32.1"
+msgid "“[line4]Stop, Tohsaka. But still[line4]”"
+msgstr "“[line4]Dur, Tohsaka. Ama yine de[line4]”"
+
+#. ses: rin1116_shi_0270  (Shirou)
+#: 凛ルート十一日目-16.ks:425
+msgctxt "page33.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十一日目-16.ks:426
+msgctxt "page33.1"
+msgid "Amidst the blowing winds…"
+msgstr "Esen rüzgârların ortasında…"
+
+#: 凛ルート十一日目-16.ks:427
+msgctxt "page33.2"
+msgid "Tohsaka kicks the ground without any hesitation."
+msgstr "Tohsaka hiç tereddüt etmeden yere tekme atıyor."
+
+#. ses: rin1116_shi_0280  (Shirou)
+#: 凛ルート十一日目-16.ks:430
+msgctxt "page33.3"
+msgid "“You idiot[line4]! What are you thinking[line4]!?”"
+msgstr "“Aptal[line4]! Ne düşünüyorsun[line4]!?”"
+
+#: 凛ルート十一日目-16.ks:432
+msgctxt "page33.4"
+msgid "I reach out frantically."
+msgstr "Çılgınca uzanıyorum."
+
+#: 凛ルート十一日目-16.ks:443
+msgctxt "page34.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:444
+msgctxt "page34.1"
+msgid "There’s no need for that."
+msgstr "Buna gerek yok."
+
+#: 凛ルート十一日目-16.ks:445
+msgctxt "page34.2"
+msgid "The knight in red appears next to Tohsaka as if protecting her."
+msgstr "Kırmızılı şövalye, onu korurcasına Tohsaka’nın yanında beliriyor."
+
+#: 凛ルート十一日目-16.ks:446
+msgctxt "page34.3"
+msgid "Even if she jumps off from this height, she should be able to land without a problem if she has her Servant."
+msgstr "Bu yükseklikten atlasa bile Hizmetkarı yanındaysa sorunsuz inebilmeli."
+
+#. ses: rin1116_rin_0160  (Rin)
+#: 凛ルート十一日目-16.ks:451
+msgctxt "page35.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:452
+msgctxt "page35.1"
+msgid "Tohsaka’s lips move slightly."
+msgstr "Tohsaka’nın dudakları hafifçe kıpırdıyor."
+
+#: 凛ルート十一日目-16.ks:453
+msgctxt "page35.2"
+msgid "…I can’t hear what she said."
+msgstr "…Ne söylediğini duyamıyorum."
+
+#: 凛ルート十一日目-16.ks:454
+msgctxt "page35.3"
+msgid "But her eyes…"
+msgstr "Ama gözleri…"
+
+#: 凛ルート十一日目-16.ks:473
+msgctxt "page36.0"
+msgid "[line3]You’ll die if you keep involving yourself."
+msgstr "[line3]Karışmaya devam edersen öleceksin."
+
+#: 凛ルート十一日目-16.ks:477
+msgctxt "page37.0"
+msgid "…Coldly tell me so as if it’s the last warning."
+msgstr "…Son uyarıymış gibi soğukça bunu söylüyor."
+
+#: 凛ルート十一日目-16.ks:489
+msgctxt "page38.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:491
+msgctxt "page38.1"
+msgid "My heat returns."
+msgstr "Sıcaklığım geri geliyor."
+
+#: 凛ルート十一日目-16.ks:492
+msgctxt "page38.2"
+msgid "The heat and the pain make my mind go crazy."
+msgstr "Sıcaklık ve acı aklımı çıldırtıyor."
+
+#: 凛ルート十一日目-16.ks:500
+msgctxt "page39.0"
+msgid "[line4][indent]I cannot save Saber."
+msgstr "[line4][indent]Saber’ı kurtaramam."
+
+#: 凛ルート十一日目-16.ks:501
+msgctxt "page39.1"
+msgid "And there is no reason for Emiya Shirou to fight."
+msgstr "Ve Emiya Shirou’nun savaşması için hiçbir sebep yok."
+
+#. ses: rin1116_shi_0290  (Shirou)
+#: 凛ルート十一日目-16.ks:505
+msgctxt "page40.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十一日目-16.ks:507
+msgctxt "page40.1"
+msgid "…My wound hurts."
+msgstr "…Yaram acıyor."
+
+#: 凛ルート十一日目-16.ks:508
+msgctxt "page40.2"
+msgid "I look down at the night scenery that swallowed Tohsaka and repeat those words in my head."
+msgstr "Tohsaka’yı yutan gece manzarasına bakıp bu sözleri kafamda tekrarlıyorum."
+

@@ -1,0 +1,634 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0809_shi_0000  (Shirou)
+#: 桜ルート八日目-09.ks:11
+msgctxt "page0.0"
+msgid "“[line5]Hah!”"
+msgstr "“[line5]Hah!”"
+
+#: 桜ルート八日目-09.ks:18
+msgctxt "page0.1"
+msgid "I charge at Zouken and swing my weapon with full force."
+msgstr "Zouken’e saldırıyor ve silahımı var gücümle savuruyorum."
+
+#: 桜ルート八日目-09.ks:19
+msgctxt "page0.2"
+msgid "I swing my weapon down onto his head."
+msgstr "Silahımı kafasına indiriyorum."
+
+#: 桜ルート八日目-09.ks:28
+msgctxt "page0.3"
+msgid "But something obstructs me, and my whole body is flung away."
+msgstr "Ama bir şey beni engelliyor ve bütün vücudum fırlatılıyor."
+
+#. ses: sak0809_shi_0010  (Shirou)
+#: 桜ルート八日目-09.ks:39
+msgctxt "page1.0"
+msgid "“Ah[line4]guh[line4]!”"
+msgstr "“Ah[line4]guh[line4]!”"
+
+#: 桜ルート八日目-09.ks:40
+msgctxt "page1.1"
+msgid "My back slams against the wall."
+msgstr "Sırtım duvara çarpıyor."
+
+#: 桜ルート八日目-09.ks:41
+msgctxt "page1.2"
+msgid "I must have been hit in the stomach, as I can’t breathe."
+msgstr "Karnıma vurulmuş olmalı, nefes alamıyorum."
+
+#: 桜ルート八日目-09.ks:42
+msgctxt "page1.3"
+msgid "My back is numb as if scorched with fire."
+msgstr "Sırtım ateşle yakılmış gibi uyuşuk."
+
+#: 桜ルート八日目-09.ks:46
+msgctxt "page2.0"
+msgid "I hear worms crawling about by my ear."
+msgstr "Kulağımın yanında kurtların sürünme seslerini duyuyorum."
+
+#: 桜ルート八日目-09.ks:47
+msgctxt "page2.1"
+msgid "The worms by the wall scatter to avoid being crushed by my landing."
+msgstr "Duvarın yanındaki kurtlar, düşüşümle ezilmemek için dağılıyor."
+
+#: 桜ルート八日目-09.ks:48
+msgctxt "page2.2"
+msgid "…Even the squirming sounds have a mocking tone."
+msgstr "…Kıvranma sesleri bile alaycı bir tonda."
+
+#. ses: sak0809_zok_0000  (zok)
+#: 桜ルート八日目-09.ks:53
+msgctxt "page3.0"
+msgid "“You’ve made it, Assassin. Then I shall leave the kid to you as well. This is an easy task compared to Saber, so enjoy it all you want.”"
+msgstr "“Başardın, Assassin. O hâlde çocuğu da sana bırakıyorum. Saber’a kıyasla bu kolay bir iş, istediğin kadar eğlen.”"
+
+#: 桜ルート八日目-09.ks:57
+msgctxt "page4.0"
+msgid "Zouken disappears."
+msgstr "Zouken yok oluyor."
+
+#: 桜ルート八日目-09.ks:58
+msgctxt "page4.1"
+msgid "And in his place…"
+msgstr "Ve onun yerinde…"
+
+#: 桜ルート八日目-09.ks:66
+msgctxt "page4.2"
+msgid "A white, skull mask is smiling in the darkness."
+msgstr "Karanlıkta beyaz, kafatasından bir maske gülümsüyor."
+
+#: 桜ルート八日目-09.ks:85
+msgctxt "page5.0"
+msgid "…That must be the Servant Assassin."
+msgstr "…Bu Hizmetkar Assassin olmalı."
+
+#: 桜ルート八日目-09.ks:86
+msgctxt "page5.1"
+msgid "An assassin with a black outfit and a white mask, appropriate for Matou Zouken."
+msgstr "Matou Zouken’e yakışır, siyah kıyafetli ve beyaz maskeli bir suikastçı."
+
+#: 桜ルート八日目-09.ks:89
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-09.ks:90
+msgctxt "page6.1"
+msgid "I’m going to die."
+msgstr "Öleceğim."
+
+#: 桜ルート八日目-09.ks:91
+msgctxt "page6.2"
+msgid "Pain on my left hand."
+msgstr "Sol elimde ağrı."
+
+#: 桜ルート八日目-09.ks:92
+msgctxt "page6.3"
+msgid "My numb mind."
+msgstr "Uyuşmuş zihnim."
+
+#: 桜ルート八日目-09.ks:93
+msgctxt "page6.4"
+msgid "My heart accepts the death coming in the next moment and pounds loudly."
+msgstr "Kalbim bir sonraki anda gelecek ölümü kabul ediyor ve gürültüyle çarpıyor."
+
+#: 桜ルート八日目-09.ks:99
+msgctxt "page6.5"
+msgid "And I accept the weapons thrown at my forehead, throat, heart, and stomach."
+msgstr "Ve alnıma, boğazıma, kalbime ve karnıma fırlatılan silahları kabulleniyorum."
+
+#: 桜ルート八日目-09.ks:112
+msgctxt "page6.6"
+msgid "A flash of silver light repels the weapons."
+msgstr "Bir gümüş ışık parıltısı silahları savuşturuyor."
+
+#: 桜ルート八日目-09.ks:113
+msgctxt "page6.7"
+msgid "The four daggers that tried to take my life are blocked with a sword."
+msgstr "Canımı almaya çalışan dört hançer bir kılıçla engelleniyor."
+
+#: 桜ルート八日目-09.ks:116
+msgctxt "page7.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート八日目-09.ks:117
+msgctxt "page7.1"
+msgid "There’s only one person who would do such a thing."
+msgstr "Böyle bir şey yapacak tek bir kişi var."
+
+#: 桜ルート八日目-09.ks:118
+msgctxt "page7.2"
+msgid "My left hand still hurts."
+msgstr "Sol elim hâlâ acıyor."
+
+#: 桜ルート八日目-09.ks:119
+msgctxt "page7.3"
+msgid "The Command Spell is still there."
+msgstr "Komut Büyüsü hâlâ orada."
+
+#: 桜ルート八日目-09.ks:120
+msgctxt "page7.4"
+msgid "Then[line4]"
+msgstr "O halde[line4]"
+
+#. ses: sak0809_shi_0020  (Shirou)
+#: 桜ルート八日目-09.ks:124
+msgctxt "page8.0"
+msgid "“Saber…!”"
+msgstr "“Saber…!”"
+
+#. ses: sak0809_zok_0010  (zok)
+#: 桜ルート八日目-09.ks:126
+msgctxt "page8.1"
+msgid "“Fool, did he not kill Saber…!?”"
+msgstr "“Aptal, Saber’ı öldürmemiş miydi…!?”"
+
+#: 桜ルート八日目-09.ks:129
+msgctxt "page9.0"
+msgid "I raise my head."
+msgstr "Başımı kaldırdım."
+
+#: 桜ルート八日目-09.ks:130
+msgctxt "page9.1"
+msgid "The one who has come to protect me from the white-masked Servant is…"
+msgstr "Beni beyaz maskeli Hizmetkardan korumaya gelen kişi…"
+
+#. ses: sak0809_shi_0030  (Shirou)
+#: 桜ルート八日目-09.ks:138
+msgctxt "page9.2"
+msgid "“What…?”"
+msgstr "“Ne…?”"
+
+#. ses: sak0809_zok_0020  (zok)
+#: 桜ルート八日目-09.ks:140
+msgctxt "page9.3"
+msgid "“Mm…?”"
+msgstr "“Mm…?”"
+
+#: 桜ルート八日目-09.ks:142
+msgctxt "page9.4"
+msgid "…A Servant dressed in black, just like Assassin."
+msgstr "…Tıpkı Assassin gibi siyahlar giymiş bir Hizmetkar."
+
+#. ses: sak0809_shi_0040  (Shirou)
+#: 桜ルート八日目-09.ks:146
+msgctxt "page10.0"
+msgid "“Ri… der…?”"
+msgstr "“Ri… der…?”"
+
+#: 桜ルート八日目-09.ks:148
+msgctxt "page10.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-09.ks:149
+msgctxt "page10.2"
+msgid "There’s no doubt about it."
+msgstr "Şüphe yok."
+
+#: 桜ルート八日目-09.ks:150
+msgctxt "page10.3"
+msgid "This is Shinji’s Servant, Rider."
+msgstr "Bu Shinji’nin Hizmetkarı, Rider."
+
+#: 桜ルート八日目-09.ks:151
+msgctxt "page10.4"
+msgid "Why is she here, and why did she save me[line4]?"
+msgstr "Neden burada ve beni neden kurtardı[line4]?"
+
+#. ses: sak0809_zok_0030  (zok)
+#: 桜ルート八日目-09.ks:155
+msgctxt "page11.0"
+msgid "“Are you going to oppose me…!? I don’t care, Assassin! Kill her too if she’s to get in our way!”"
+msgstr "“Bana karşı mı çıkacaksın…!? Umurumda değil, Assassin! Yolumuza çıkacaksa onu da öldür!”"
+
+#: 桜ルート八日目-09.ks:156
+msgctxt "page11.1"
+msgid "The skull answers Zouken’s screamed command."
+msgstr "Kafatası, Zouken’in bağırdığı emre cevap veriyor."
+
+#: 桜ルート八日目-09.ks:164
+msgctxt "page12.0"
+msgid "The long hair flutters."
+msgstr "Uzun saçlar dalgalanıyor."
+
+#: 桜ルート八日目-09.ks:165
+msgctxt "page12.1"
+msgid "Rider silently turns to Assassin and…"
+msgstr "Rider sessizce Assassin’e dönüyor ve…"
+
+#: 桜ルート八日目-09.ks:176
+msgctxt "page12.2"
+msgid "…She confronts the daggers that are fired like rain."
+msgstr "…Yağmur gibi atılan hançerlerle yüzleşiyor."
+
+#: 桜ルート八日目-09.ks:197
+msgctxt "page13.0"
+msgid "[line3]They move too quickly for mere human eyes to follow."
+msgstr "[line3]Çok hızlı hareket ediyorlar, sıradan insan gözleri takip edemez."
+
+#: 桜ルート八日目-09.ks:214
+msgctxt "page14.0"
+msgid "The masked figure leaps about the temple."
+msgstr "Maskeli figür tapınakta sıçrıyor."
+
+#: 桜ルート八日目-09.ks:215
+msgctxt "page14.1"
+msgid "He jumps from the wall to the ceiling, then from the ceiling to the floor, hurling daggers from each position."
+msgstr "Duvardan tavana, tavandan yere atlıyor ve her konumdan hançer fırlatıyor."
+
+#: 桜ルート八日目-09.ks:216
+msgctxt "page14.2"
+msgid "Coming from all directions, the daggers can neither be blocked nor avoided."
+msgstr "Her yönden gelen hançerler ne engellenebiliyor ne de kaçınılabiliyor."
+
+#: 桜ルート八日目-09.ks:219
+msgctxt "page15.0"
+msgid "The relentless onslaught carpets the floor in knives within seconds."
+msgstr "Amansız saldırı, saniyeler içinde zemini bıçaklarla kaplıyor."
+
+#: 桜ルート八日目-09.ks:220
+msgctxt "page15.1"
+msgid "Rider can’t manage this."
+msgstr "Rider bunu başaramaz."
+
+#: 桜ルート八日目-09.ks:221
+msgctxt "page15.2"
+msgid "I know how strong she is from the battle with Saber."
+msgstr "Saber’la savaşından ne kadar güçlü olduğunu biliyorum."
+
+#: 桜ルート八日目-09.ks:222
+msgctxt "page15.3"
+msgid "Assassin’s attack is something even Saber would have trouble blocking."
+msgstr "Assassin’in saldırısı Saber’ın bile engellemekte zorlanacağı türden."
+
+#: 桜ルート八日目-09.ks:223
+msgctxt "page15.4"
+msgid "It’s natural for Rider, who was defeated by Saber in one blow, not to be able to cope with the attack."
+msgstr "Saber tarafından tek vuruşta yenilen Rider’ın bu saldırıyla başa çıkamaması doğal."
+
+#: 桜ルート八日目-09.ks:242
+msgctxt "page16.0"
+msgid "The white skull mercilessly fires his weapons."
+msgstr "Beyaz kafatası acımasızca silahlarını fırlatıyor."
+
+#: 桜ルート八日目-09.ks:244
+msgctxt "page16.1"
+msgid "[line3]It…"
+msgstr "[line3]Bu…"
+
+#: 桜ルート八日目-09.ks:245
+msgctxt "page16.2"
+msgid "…Looks like an attack containing irritation."
+msgstr "…Öfke barındıran bir saldırıya benziyor."
+
+#. ses: sak0809_shi_0050  (Shirou)
+#: 桜ルート八日目-09.ks:263
+msgctxt "page17.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート八日目-09.ks:265
+msgctxt "page17.1"
+msgid "I realize the abnormality after the superiority is made clear."
+msgstr "Üstünlük belli olduktan sonra anormalliği fark ediyorum."
+
+#: 桜ルート八日目-09.ks:266
+msgctxt "page17.2"
+msgid "…They have not hit her."
+msgstr "…Ona isabet etmediler."
+
+#: 桜ルート八日目-09.ks:267
+msgctxt "page17.3"
+msgid "Not a single one of the daggers has struck its target."
+msgstr "Hançerlerin tek bir tanesi bile hedefini bulmadı."
+
+#. ses: sak0809_has_0000  (Hassan)
+#: 桜ルート八日目-09.ks:272
+msgctxt "page18.0"
+msgid "“You[line4]”"
+msgstr "“Seni[line4]”"
+
+#: 桜ルート八日目-09.ks:273
+msgctxt "page18.1"
+msgid "A voice comes from overhead."
+msgstr "Tepeden bir ses geliyor."
+
+#: 桜ルート八日目-09.ks:274
+msgctxt "page18.2"
+msgid "Apparently out of knives, Assassin looks down at his enemy with undisguised loathing."
+msgstr "Anlaşılan bıçakları bitmiş olan Assassin, düşmanına gizlemediği bir nefretle bakıyor."
+
+#: 桜ルート八日目-09.ks:275
+msgctxt "page18.3"
+msgid "There…"
+msgstr "Orada…"
+
+#: 桜ルート八日目-09.ks:294
+msgctxt "page19.0"
+msgid "[line4]Exists one giant serpent."
+msgstr "[line4]Bir dev yılan var."
+
+#: 桜ルート八日目-09.ks:297
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-09.ks:298
+msgctxt "page20.1"
+msgid "…I can’t believe it."
+msgstr "…İnanamıyorum."
+
+#: 桜ルート八日目-09.ks:299
+msgctxt "page20.2"
+msgid "So many."
+msgstr "Çok fazla."
+
+#: 桜ルート八日目-09.ks:300
+msgctxt "page20.3"
+msgid "Rider evaded the countless daggers with pure speed."
+msgstr "Rider sayısız hançerden salt hızıyla kaçtı."
+
+#: 桜ルート八日目-09.ks:303
+msgctxt "page21.0"
+msgid "It’s different from when she saved me."
+msgstr "Beni kurtardığı zamandan farklı."
+
+#: 桜ルート八日目-09.ks:304
+msgctxt "page21.1"
+msgid "Rider avoided all the daggers while crawling on the ground, as if saying there was no need to repel them."
+msgstr "Rider, püskürtmeye gerek olmadığını söylercesine yerde sürünerek bütün hançerlerden kaçındı."
+
+#. ses: sak0809_zok_0040  (zok)
+#: 桜ルート八日目-09.ks:308
+msgctxt "page22.0"
+msgid "“What are you playing around for, Assassin…!? You don’t need to go easy just because she is my grandson’s Servant! Finish her…!”"
+msgstr "“Neyle oynuyorsun, Assassin…!? Torunumun Hizmetkarı diye ona hoşgörülü davranmana gerek yok! Bitir şunu…!”"
+
+#. ses: sak0809_has_0010  (Hassan)
+#: 桜ルート八日目-09.ks:310
+msgctxt "page22.1"
+msgid "“I cannot do that[line3]she is different from before.”"
+msgstr "“Bunu yapamam[line3]eskisinden farklı.”"
+
+#: 桜ルート八日目-09.ks:313
+msgctxt "page23.0"
+msgid "Assassin stares at Rider while clinging to the ceiling."
+msgstr "Assassin tavana tutunarak Rider’a bakıyor."
+
+#: 桜ルート八日目-09.ks:314
+msgctxt "page23.1"
+msgid "Rider is different from before."
+msgstr "Rider eskisinden farklı."
+
+#: 桜ルート八日目-09.ks:315
+msgctxt "page23.2"
+msgid "Her magical energy and coercion is on a whole new level."
+msgstr "Büyü Enerjisi ve baskısı bambaşka bir seviyede."
+
+#: 桜ルート八日目-09.ks:316
+msgctxt "page23.3"
+msgid "Even if she’s still not as strong as Saber[line3]she certainly is stronger than Assassin."
+msgstr "Saber kadar güçlü olmasa bile[line3]kesinlikle Assassin’den güçlü."
+
+#. ses: sak0809_has_0020  (Hassan)
+#: 桜ルート八日目-09.ks:320
+msgctxt "page24.0"
+msgid "“Kuh[line4]why?”"
+msgstr "“Kuh[line4]neden?”"
+
+#: 桜ルート八日目-09.ks:321
+msgctxt "page24.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-09.ks:322
+msgctxt "page24.2"
+msgid "Rider doesn’t answer."
+msgstr "Rider cevap vermiyor."
+
+#: 桜ルート八日目-09.ks:323
+msgctxt "page24.3"
+msgid "But her body sinks even lower."
+msgstr "Ama bedeni daha da alçalıyor."
+
+#: 桜ルート八日目-09.ks:327
+msgctxt "page25.0"
+msgid "The instant I realize her movement is a gesture to aim at her prey…"
+msgstr "Hareketinin avını nişan alma işareti olduğunu fark ettiğim anda…"
+
+#: 桜ルート八日目-09.ks:339
+msgctxt "page25.1"
+msgid "Rider jumps up to the ceiling, and Assassin jumps down to the floor, their blades clashing in midair."
+msgstr "Rider tavana sıçrıyor, Assassin de yere atlıyor ve bıçakları havada çarpışıyor."
+
+#. ses: sak0809_has_0030  (Hassan)
+#: 桜ルート八日目-09.ks:360
+msgctxt "page26.0"
+msgid "“Kii[line4]!”"
+msgstr "“Kii[line4]!”"
+
+#: 桜ルート八日目-09.ks:369
+msgctxt "page26.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-09.ks:370
+msgctxt "page26.2"
+msgid "They land facing away from each other."
+msgstr "Birbirlerine sırtları dönük olarak yere iniyorlar."
+
+#: 桜ルート八日目-09.ks:371
+msgctxt "page26.3"
+msgid "Rider is unwounded."
+msgstr "Rider yaralı değil."
+
+#: 桜ルート八日目-09.ks:372
+msgctxt "page26.4"
+msgid "In contrast, Rider’s dagger is piercing Assassin’s shoulder."
+msgstr "Buna karşılık Rider’ın hançeri Assassin’in omzunu deliyor."
+
+#. ses: sak0809_has_0040  (Hassan)
+#: 桜ルート八日目-09.ks:376
+msgctxt "page27.0"
+msgid "“Kuh[line4]I can’t pull it out[line4]!?”"
+msgstr "“Kuh[line4]Çıkaramıyorum[line4]!?”"
+
+#: 桜ルート八日目-09.ks:377
+msgctxt "page27.1"
+msgid "Assassin tries to pull out the dagger in his shoulder."
+msgstr "Assassin omzundaki hançeri çıkarmaya çalışıyor."
+
+#: 桜ルート八日目-09.ks:380
+msgctxt "page28.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート八日目-09.ks:381
+msgctxt "page28.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート八日目-09.ks:382
+msgctxt "page28.2"
+msgid "With a clinking of chain links…"
+msgstr "Zincir halkalarının şıngırtısıyla…"
+
+#. ses: sak0809_shi_0060  (Shirou)
+#: 桜ルート八日目-09.ks:395
+msgctxt "page28.3"
+msgid "“W[line4]Whaaaaaat!?”"
+msgstr "“N[line4]Neeeeee!?”"
+
+#: 桜ルート八日目-09.ks:397
+msgctxt "page28.4"
+msgid "…Rider hurls Assassin through the air…!"
+msgstr "…Rider, Assassin’i havada savuruyor…!"
+
+#. ses: sak0809_has_0050  (Hassan)
+#: 桜ルート八日目-09.ks:439
+msgctxt "page29.0"
+msgid "“Gah, giii[line4]!”"
+msgstr "“Gah, giii[line4]!”"
+
+#: 桜ルート八日目-09.ks:440
+msgctxt "page29.1"
+msgid "The skull mask lets out a scream of anguish."
+msgstr "Kafatası maske ıstırap dolu bir çığlık atıyor."
+
+#: 桜ルート八日目-09.ks:441
+msgctxt "page29.2"
+msgid "Not saying a word, Rider continues to mercilessly swing Assassin about the room."
+msgstr "Tek kelime etmeden Rider, Assassin’i acımasızca odanın içinde sallamaya devam ediyor."
+
+#: 桜ルート八日目-09.ks:444
+msgctxt "page30.0"
+msgid "It’s just like a flail."
+msgstr "Tam bir döner gürz gibi."
+
+#: 桜ルート八日目-09.ks:445
+msgctxt "page30.1"
+msgid "Unable to do anything, Assassin is smashed against every surface in the room, his limbs bending in all directions."
+msgstr "Hiçbir şey yapamayan Assassin odadaki her yüzeye çarpıyor, uzuvları her yöne bükülüyor."
+
+#. ses: sak0809_shi_0070  (Shirou)
+#: 桜ルート八日目-09.ks:457
+msgctxt "page31.0"
+msgid "“Whoa…!”"
+msgstr "“Vay…!”"
+
+#: 桜ルート八日目-09.ks:458
+msgctxt "page31.1"
+msgid "I duck to avoid Assassin coming around with a whirlwind."
+msgstr "Girdap gibi dönen Assassin’den kaçmak için eğiliyorum."
+
+#. ses: sak0809_has_0060  (Hassan)
+#: 桜ルート八日目-09.ks:472
+msgctxt "page32.0"
+msgid "“Gah, kaga, gah[line4]!”"
+msgstr "“Gah, kaga, gah[line4]!”"
+
+#: 桜ルート八日目-09.ks:473
+msgctxt "page32.1"
+msgid "This isn’t on a level of being strong."
+msgstr "Bu güçlü olmak seviyesinde bir şey değil."
+
+#: 桜ルート八日目-09.ks:474
+msgctxt "page32.2"
+msgid "After flailing Assassin to her content, she uses the centrifugal force and lets go."
+msgstr "Assassin’i gönlünce savurduktan sonra merkezkaç kuvvetini kullanıp bırakıyor."
+
+#: 桜ルート八日目-09.ks:480
+msgctxt "page32.3"
+msgid "It’s a hammer throw."
+msgstr "Bir çekiç atma."
+
+#: 桜ルート八日目-09.ks:486
+msgctxt "page33.0"
+msgid "Assassin, his bones broken, is thrown at a wall head-first."
+msgstr "Kemikleri kırılan Assassin, başı önde bir duvara fırlatılıyor."
+
+#. ses: sak0809_shi_0080  (Shirou)
+#: 桜ルート八日目-09.ks:498
+msgctxt "page34.0"
+msgid "“…Oh.”"
+msgstr "“…Ah.”"
+
+#: 桜ルート八日目-09.ks:500
+msgctxt "page34.1"
+msgid "…He flies away."
+msgstr "…Uçup gidiyor."
+
+#: 桜ルート八日目-09.ks:501
+msgctxt "page34.2"
+msgid "Like a piece of lifeless trash, the masked Servant bounces through the compound, out the gate, and down the stairs, leaving a trail of blood behind him."
+msgstr "Cansız bir çöp parçası gibi maskeli Hizmetkar, arkasında bir kan izi bırakarak avluda zıplıyor, kapıdan çıkıyor ve merdivenlerden aşağı iniyor."
+
+#. ses: sak0809_shi_0090  (Shirou)
+#: 桜ルート八日目-09.ks:505
+msgctxt "page35.0"
+msgid "“Oh… wow…”"
+msgstr "“Ah… vay…”"
+
+#: 桜ルート八日目-09.ks:506
+msgctxt "page35.1"
+msgid "…How brutal."
+msgstr "…Ne acımasızlık."
+
+#: 桜ルート八日目-09.ks:507
+msgctxt "page35.2"
+msgid "I’m sure Servants aren’t so weak as to die from that, but he should be unable to continue fighting, at the very least."
+msgstr "Eminim Hizmetkarlar bundan ölecek kadar zayıf değildir ama en azından savaşmaya devam edemeyecek durumda olmalı."
+
+#. ses: sak0809_zok_0050  (zok)
+#: 桜ルート八日目-09.ks:517
+msgctxt "page36.0"
+msgid "“Fool[line4]”"
+msgstr "“Aptal[line4]”"
+
+#: 桜ルート八日目-09.ks:519
+msgctxt "page36.1"
+msgid "Zouken’s presence disappears."
+msgstr "Zouken’in varlığı kayboluyor."
+
+#: 桜ルート八日目-09.ks:520
+msgctxt "page36.2"
+msgid "The old magus must think he is at a disadvantage, since he flees after snarling a curse at Rider."
+msgstr "Yaşlı büyücü dezavantajlı olduğunu düşünmüş olmalı, çünkü Rider’a bir lanet hırladıktan sonra kaçıyor."
+
+#: 桜ルート八日目-09.ks:525
+msgctxt "page36.3"
+msgid "The worms that were squirming in the corner disappear, following their master."
+msgstr "Köşede kıvranan kurtlar, Efendilerinin ardından yok oluyor."
+

@@ -1,0 +1,696 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ortali metin (@align)
+#: 桜ルート十一日目-16.ks:21
+msgctxt "page0.0"
+msgid "[line4]It is in a red sea."
+msgstr "[line4]Kırmızı bir denizin içinde."
+
+#: 桜ルート十一日目-16.ks:25
+msgctxt "page1.0"
+msgid "The familiar scenery is submerged in seawater, turning the town into an aquarium."
+msgstr "Tanıdık manzara deniz suyuna gömülmüş, kasabayı bir akvaryuma çevirmiş."
+
+#: 桜ルート十一日目-16.ks:26
+msgctxt "page1.1"
+msgid "Instead of air, something thick flows into the throat."
+msgstr "Hava yerine boğazına kalın bir şey doluyor."
+
+#: 桜ルート十一日目-16.ks:27
+msgctxt "page1.2"
+msgid "The more it gasps for breath, the more of the heavy, watery substance it sucks in."
+msgstr "Nefes almak için çabaladıkça o ağır, sulu maddeden daha fazlasını içine çekiyor."
+
+#: 桜ルート十一日目-16.ks:29
+msgctxt "page1.3"
+msgid "So this has to be underwater."
+msgstr "Demek ki burası su altı olmalı."
+
+#: 桜ルート十一日目-16.ks:37
+msgctxt "page2.0"
+msgid "It gasps out that it is painful."
+msgstr "Acı çektiğini soluyarak dile getiriyor."
+
+#: 桜ルート十一日目-16.ks:38
+msgctxt "page2.1"
+msgid "It originally lived on land. It cannot possibly live underwater."
+msgstr "Aslında karada yaşıyordu. Su altında yaşaması mümkün değil."
+
+#: 桜ルート十一日目-16.ks:39
+msgctxt "page2.2"
+msgid "It tries to reach the surface, and it eventually reaches the highest place in the town."
+msgstr "Yüzeye ulaşmaya çalışıyor ve sonunda kasabanın en yüksek yerine varıyor."
+
+#: 桜ルート十一日目-16.ks:40
+msgctxt "page2.3"
+msgid "The suffocation does not abate."
+msgstr "Boğulma hissi azalmıyor."
+
+#: 桜ルート十一日目-16.ks:41
+msgctxt "page2.4"
+msgid "It looks down at the town, lungs burning from lack of oxygen, and curses the peacefully sleeping townspeople."
+msgstr "Oksijensizlikten yanan ciğerleriyle kasabaya bakıyor ve huzurla uyuyan kasaba halkına lanet okuyor."
+
+#: 桜ルート十一日目-16.ks:46
+msgctxt "page3.0"
+msgid "It hurts. It hurts. It hurts. It hurts."
+msgstr "Acıyor. Acıyor. Acıyor. Acıyor."
+
+#: 桜ルート十一日目-16.ks:49
+msgctxt "page3.1"
+msgid "There’s no air here."
+msgstr "Burada hava yok."
+
+#: 桜ルート十一日目-16.ks:50
+msgctxt "page3.2"
+msgid "There’s no pain here."
+msgstr "Burada acı yok."
+
+#: 桜ルート十一日目-16.ks:53
+msgctxt "page3.3"
+msgid "It hurts. It hurts. It hurts. It hurts."
+msgstr "Acıyor. Acıyor. Acıyor. Acıyor."
+
+#: 桜ルート十一日目-16.ks:56
+msgctxt "page3.4"
+msgid "[if exp=sf.gmature]It drags corpses behind it.[else]It drags something behind it.[endif]"
+msgstr "[if exp=sf.gmature]Arkasından cesetler sürüklüyor.[else]Arkasından bir şey sürüklüyor.[endif]"
+
+#: 桜ルート十一日目-16.ks:57
+msgctxt "page3.5"
+msgid "[if exp=sf.gmature]Its body is bright red with blood.[else]Its body is dyed bright red.[endif]"
+msgstr "[if exp=sf.gmature]Bedeni kandan parlak kırmızı.[else]Bedeni parlak kırmızıya boyanmış.[endif]"
+
+#: 桜ルート十一日目-16.ks:60
+msgctxt "page3.6"
+msgid "It hurts. It hurts. Need more. It hurts."
+msgstr "Acıyor. Acıyor. Daha fazlası lazım. Acıyor."
+
+#: 桜ルート十一日目-16.ks:69
+msgctxt "page4.0"
+msgid "In its black hands are many corpses."
+msgstr "Kara ellerinde çok sayıda ceset var."
+
+#: 桜ルート十一日目-16.ks:70
+msgctxt "page4.1"
+msgid "The distorted hands grasp many dead bodies."
+msgstr "Çarpılmış elleri çok sayıda cesedi kavrıyor."
+
+#. ortali metin (@align)
+#: 桜ルート十一日目-16.ks:80
+msgctxt "page5.0"
+msgid "Need more. Need more. Need more. Need more."
+msgstr "Daha fazlası lazım. Daha fazlası lazım. Daha fazlası lazım. Daha fazlası lazım."
+
+#: 桜ルート十一日目-16.ks:85
+msgctxt "page6.0"
+msgid "It smashes them, dyeing itself red."
+msgstr "Onları ezip kendini kırmızıya boyuyor."
+
+#: 桜ルート十一日目-16.ks:86
+msgctxt "page6.1"
+msgid "Need more air."
+msgstr "Daha fazla hava lazım."
+
+#: 桜ルート十一日目-16.ks:87
+msgctxt "page6.2"
+msgid "The air hurts."
+msgstr "Hava acıtıyor."
+
+#: 桜ルート十一日目-16.ks:88
+msgctxt "page6.3"
+msgid "The water pressure is uncaring."
+msgstr "Su basıncı umursamaz."
+
+#: 桜ルート十一日目-16.ks:89
+msgctxt "page6.4"
+msgid "The water pressure is unbearable."
+msgstr "Su basıncı dayanılmaz."
+
+#: 桜ルート十一日目-16.ks:91
+msgctxt "page6.5"
+msgid "It smears the [if exp=sf.gmature]red blood[else]streaming liquid[endif] all over its body."
+msgstr "Bütün bedenine [if exp=sf.gmature]kırmızı kanı[else]akan sıvıyı[endif] sürüyor."
+
+#: 桜ルート十一日目-16.ks:92
+msgctxt "page6.6"
+msgid "It probably thinks that the blood is the only watertight protection it has to live in this water."
+msgstr "Muhtemelen bu suda yaşamak için sahip olduğu tek su geçirmez korumanın kan olduğunu düşünüyor."
+
+#: 桜ルート十一日目-16.ks:106
+msgctxt "page7.0"
+msgid "It reaches out its twisted hands."
+msgstr "Çarpık ellerini uzatıyor."
+
+#: 桜ルート十一日目-16.ks:107
+msgctxt "page7.1"
+msgid "Illuminated by the moon, the dark hand becomes a giant shadow and descends to crush the town[line4]"
+msgstr "Ayın ışığıyla aydınlanan kara el devasa bir gölgeye dönüşüp kasabayı ezmek için iniyor[line4]"
+
+#. ses: sak1116_sak_0000  (Sakura)
+#: 桜ルート十一日目-16.ks:121
+msgctxt "page8.0"
+msgid "“Ah……!”"
+msgstr "“Ah……!”"
+
+#: 桜ルート十一日目-16.ks:123
+msgctxt "page8.1"
+msgid "She wakes up."
+msgstr "Uyanıyor."
+
+#: 桜ルート十一日目-16.ks:124
+msgctxt "page8.2"
+msgid "She’s breathing hard from her restless sleep."
+msgstr "Huzursuz uykusundan sonra sert sert soluyor."
+
+#: 桜ルート十一日目-16.ks:125
+msgctxt "page8.3"
+msgid "Astonished by the dream’s realism, she hugs her feverish body."
+msgstr "Rüyanın gerçekçiliği karşısında şaşkın, ateşler içindeki bedenine sarılıyor."
+
+#: 桜ルート十一日目-16.ks:127
+msgctxt "page8.4"
+msgid "At that instant…"
+msgstr "O anda…"
+
+#: 桜ルート十一日目-16.ks:128
+msgctxt "page8.5"
+msgid "Her hands are wet with blood."
+msgstr "Elleri kanla ıslak."
+
+#. ses: sak1116_sak_0010  (Sakura)
+#: 桜ルート十一日目-16.ks:133
+msgctxt "page9.0"
+msgid "“Ah, ah[line4]!”"
+msgstr "“Ah, ah[line4]!”"
+
+#: 桜ルート十一日目-16.ks:139
+msgctxt "page9.1"
+msgid "She shuts her eyes and pulls her hands away."
+msgstr "Gözlerini sımsıkı kapatıp ellerini çekiyor."
+
+#: 桜ルート十一日目-16.ks:141
+msgctxt "page9.2"
+msgid "…But when she looks again, they are clean."
+msgstr "…Ama yeniden baktığında temiz oluyorlar."
+
+#: 桜ルート十一日目-16.ks:142
+msgctxt "page9.3"
+msgid "Although she knows it was just a hallucination, she can’t stop trembling."
+msgstr "Bunun yalnızca bir halüsinasyon olduğunu bilse de titremesini durduramıyor."
+
+#: 桜ルート十一日目-16.ks:146
+msgctxt "page10.0"
+msgid "She trembles."
+msgstr "Titriyor."
+
+#: 桜ルート十一日目-16.ks:147
+msgctxt "page10.1"
+msgid "She trembles like a broken machine."
+msgstr "Bozuk bir makine gibi titriyor."
+
+#: 桜ルート十一日目-16.ks:148
+msgctxt "page10.2"
+msgid "She trembles so violently that bolts might spill from her ears."
+msgstr "O kadar şiddetle titriyor ki kulaklarından cıvatalar dökülebilir."
+
+#: 桜ルート十一日目-16.ks:149
+msgctxt "page10.3"
+msgid "All the parts in her body will spill out like that[line3]and the image is so frightening that she cannot stop trembling."
+msgstr "Vücudundaki bütün parçalar öyle dökülecek[line3]ve bu görüntü o kadar korkunç ki titremesini durduramıyor."
+
+#. ses: sak1116_sak_0020  (Sakura)
+#: 桜ルート十一日目-16.ks:154
+msgctxt "page11.0"
+msgid "“[line4]My face. Yeah, I have to go wash my face[line4]”"
+msgstr "“[line4]Yüzüm. Evet, yüzümü yıkamam lazım[line4]”"
+
+#: 桜ルート十一日目-16.ks:156
+msgctxt "page11.1"
+msgid "She heads to the bathroom."
+msgstr "Banyoya yöneliyor."
+
+#: 桜ルート十一日目-16.ks:159
+msgctxt "page11.2"
+msgid "She makes it only a few steps."
+msgstr "Yalnızca birkaç adım atabiliyor."
+
+#: 桜ルート十一日目-16.ks:160
+msgctxt "page11.3"
+msgid "Her quaking limbs will not follow her orders."
+msgstr "Titreyen uzuvları emirlerine uymuyor."
+
+#: 桜ルート十一日目-16.ks:161
+msgctxt "page11.4"
+msgid "She braces herself against a desk."
+msgstr "Bir masaya tutunarak dengesini koruyor."
+
+#. ses: sak1116_sak_0030  (Sakura)
+#: 桜ルート十一日目-16.ks:166
+msgctxt "page12.0"
+msgid "“…Ah… Ah[line4]”"
+msgstr "“…Ah… Ah[line4]”"
+
+#: 桜ルート十一日目-16.ks:169
+msgctxt "page12.1"
+msgid "Her vision wavers."
+msgstr "Görüşü dalgalanıyor."
+
+#: 桜ルート十一日目-16.ks:170
+msgctxt "page12.2"
+msgid "She can’t make it to the door. She can’t even see it clearly."
+msgstr "Kapıya ulaşamıyor. Onu net bir şekilde göremiyor bile."
+
+#: 桜ルート十一日目-16.ks:171
+msgctxt "page12.3"
+msgid "She can’t remember what kind of a dream she was having, or why she got out of bed."
+msgstr "Nasıl bir rüya gördüğünü ya da neden yataktan kalktığını hatırlayamıyor."
+
+#. ses: sak1116_sak_0040  (Sakura)
+#: 桜ルート十一日目-16.ks:176
+msgctxt "page13.0"
+msgid "“…Ugh… Ah.”"
+msgstr "“…Ugh… Ah.”"
+
+#: 桜ルート十一日目-16.ks:178
+msgctxt "page13.1"
+msgid "She’s broken."
+msgstr "Bozulmuş."
+
+#: 桜ルート十一日目-16.ks:179
+msgctxt "page13.2"
+msgid "She can’t remember anything."
+msgstr "Hiçbir şey hatırlayamıyor."
+
+#: 桜ルート十一日目-16.ks:180
+msgctxt "page13.3"
+msgid "She can’t think of anything."
+msgstr "Hiçbir şey düşünemiyor."
+
+#: 桜ルート十一日目-16.ks:181
+msgctxt "page13.4"
+msgid "[if exp=sf.ghentai]There is nothing but lust and hunger.[else]There is nothing but greed and hunger.[endif]"
+msgstr "[if exp=sf.ghentai]Şehvetten ve açlıktan başka bir şey yok.[else]Hırstan ve açlıktan başka bir şey yok.[endif]"
+
+#: 桜ルート十一日目-16.ks:182
+msgctxt "page13.5"
+msgid "[if exp=sf.ghentai]She wants hot skin, breath, sensation, penis, semen, and kind words.[else]She wants hot skin and kind words.[endif]"
+msgstr "[if exp=sf.ghentai]Sıcak deri, nefes, his, penis, meni ve nazik sözler istiyor.[else]Sıcak deri ve nazik sözler istiyor.[endif]"
+
+#: 桜ルート十一日目-16.ks:185
+msgctxt "page13.6"
+msgid "Her empty but mushed-up insides plead for more sex."
+msgstr "Boş ama ezilmiş içi daha fazla seks için yalvarıyor."
+
+#. ses: sak1116_sak_0050  (Sakura)
+#: 桜ルート十一日目-16.ks:191
+msgctxt "page14.0"
+msgid "“Ah[line8]uh.”"
+msgstr "“Ah[line8]uh.”"
+
+#: 桜ルート十一日目-16.ks:193
+msgctxt "page14.1"
+msgid "She lies on the desk and shakes her head."
+msgstr "Masanın üzerine uzanıp başını sallıyor."
+
+#: 桜ルート十一日目-16.ks:194
+msgctxt "page14.2"
+msgid "Fear and infinite self-hatred."
+msgstr "Korku ve sonsuz öz nefret."
+
+#: 桜ルート十一日目-16.ks:195
+msgctxt "page14.3"
+msgid "Something is wrong."
+msgstr "Bir şey yanlış."
+
+#: 桜ルート十一日目-16.ks:196
+msgctxt "page14.4"
+msgid "Why hasn’t she had enough?"
+msgstr "Neden hâlâ doymadı?"
+
+#: 桜ルート十一日目-16.ks:197
+msgctxt "page14.5"
+msgid "[if exp=sf.ghentai]A few hours ago, she was loved, just like in her fantasies, but it hasn’t filled her up at all.[else]A few hours ago, she was given what she needed, but it hasn’t filled her up at all.[endif]"
+msgstr "[if exp=sf.ghentai]Birkaç saat önce hayallerindeki gibi sevildi ama bu onu hiç doldurmadı.[else]Birkaç saat önce ihtiyacı olan şey ona verildi ama bu onu hiç doldurmadı.[endif]"
+
+#: 桜ルート十一日目-16.ks:198
+msgctxt "page14.6"
+msgid "[if exp=sf.ghentai]It felt great, and she thought there could be no greater happiness, but she’s not the least bit satisfied.[else]She was so glad, and she thought there could be no greater happiness, but she’s not the least bit satisfied.[endif]"
+msgstr "[if exp=sf.ghentai]Çok güzeldi ve bundan daha büyük bir mutluluk olamaz diye düşündü ama zerre kadar tatmin olmadı.[else]Çok sevindi ve bundan daha büyük bir mutluluk olamaz diye düşündü ama zerre kadar tatmin olmadı.[endif]"
+
+#: 桜ルート十一日目-16.ks:202
+msgctxt "page15.0"
+msgid "She’s probably empty, and that’s why he alone cannot fill her up."
+msgstr "Muhtemelen boş ve bu yüzden onu tek başına dolduramıyor."
+
+#: 桜ルート十一日目-16.ks:203
+msgctxt "page15.1"
+msgid "But she doesn’t want anyone else."
+msgstr "Ama başka kimseyi istemiyor."
+
+#: 桜ルート十一日目-16.ks:204
+msgctxt "page15.2"
+msgid "She wants to be his for much longer."
+msgstr "Çok daha uzun süre onun olmak istiyor."
+
+#: 桜ルート十一日目-16.ks:205
+msgctxt "page15.3"
+msgid "She wanted it at the cost of time, emotion, and other people, so why didn’t she do so? And she naturally realizes that she can eliminate all the things she just thought about."
+msgstr "Bunu zaman, duygu ve başka insanlar pahasına istedi, peki neden yapmadı? Ve az önce düşündüğü her şeyi ortadan kaldırabileceğini kendiliğinden fark ediyor."
+
+#. ses: sak1116_sak_0060  (Sakura)
+#: 桜ルート十一日目-16.ks:210
+msgctxt "page16.0"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 桜ルート十一日目-16.ks:216
+msgctxt "page16.1"
+msgid "She feels dizzy."
+msgstr "Başı dönüyor."
+
+#: 桜ルート十一日目-16.ks:217
+msgctxt "page16.2"
+msgid "It’s not so far-fetched."
+msgstr "Bu o kadar da uçuk değil."
+
+#: 桜ルート十一日目-16.ks:218
+msgctxt "page16.3"
+msgid "What’s scary is that…"
+msgstr "Korkutucu olan şu ki…"
+
+#: 桜ルート十一日目-16.ks:226
+msgctxt "page16.4"
+msgid "She really thought that it would be fun."
+msgstr "Bunun eğlenceli olacağını gerçekten düşündü."
+
+#. ses: sak1116_sak_0070  (Sakura)
+#: 桜ルート十一日目-16.ks:232
+msgctxt "page17.0"
+msgid "“Ah[line4]uh… ugh…!”"
+msgstr "“Ah[line4]uh… ugh…!”"
+
+#: 桜ルート十一日目-16.ks:234
+msgctxt "page17.1"
+msgid "She leans on the desk."
+msgstr "Masaya yaslanıyor."
+
+#: 桜ルート十一日目-16.ks:235
+msgctxt "page17.2"
+msgid "She keeps her collapsing body steady."
+msgstr "Çöken bedenini ayakta tutuyor."
+
+#: 桜ルート十一日目-16.ks:236
+msgctxt "page17.3"
+msgid "The frightening dream becomes clearer every day."
+msgstr "Korkunç rüya her gün daha da netleşiyor."
+
+#: 桜ルート十一日目-16.ks:237
+msgctxt "page17.4"
+msgid "The frightening dream becomes less frightening every day."
+msgstr "Korkunç rüya her gün daha az korkunç oluyor."
+
+#: 桜ルート十一日目-16.ks:239
+msgctxt "page17.5"
+msgid "She is breaking down."
+msgstr "Çöküyor."
+
+#: 桜ルート十一日目-16.ks:240
+msgctxt "page17.6"
+msgid "Until now, it was only her body."
+msgstr "Şimdiye kadar yalnızca bedeniydi."
+
+#: 桜ルート十一日目-16.ks:241
+msgctxt "page17.7"
+msgid "But now, she is beginning to go mad."
+msgstr "Ama şimdi delirmeye başlıyor."
+
+#. ses: sak1116_sak_0080  (Sakura)
+#: 桜ルート十一日目-16.ks:246
+msgctxt "page18.0"
+msgid "“…Uh… uh, ugh.”"
+msgstr "“…Uh… uh, ugh.”"
+
+#: 桜ルート十一日目-16.ks:248
+msgctxt "page18.1"
+msgid "Moans escape her mouth."
+msgstr "Ağzından inlemeler dökülüyor."
+
+#: 桜ルート十一日目-16.ks:249
+msgctxt "page18.2"
+msgid "Her vague memory is no problem."
+msgstr "Belirsiz belleği sorun değil."
+
+#: 桜ルート十一日目-16.ks:250
+msgctxt "page18.3"
+msgid "It doesn’t matter if she cannot remember what happened a few hours ago."
+msgstr "Birkaç saat önce olanı hatırlayamasa da önemi yok."
+
+#: 桜ルート十一日目-16.ks:251
+msgctxt "page18.4"
+msgid "She’s not scared of being in bed forever."
+msgstr "Sonsuza dek yatakta kalmaktan korkmuyor."
+
+#: 桜ルート十一日目-16.ks:255
+msgctxt "page19.0"
+msgid "She is terrified of becoming something else."
+msgstr "Başka bir şeye dönüşmekten dehşete düşüyor."
+
+#: 桜ルート十一日目-16.ks:256
+msgctxt "page19.1"
+msgid "She doesn’t want to become a bad person."
+msgstr "Kötü biri olmak istemiyor."
+
+#: 桜ルート十一日目-16.ks:257
+msgctxt "page19.2"
+msgid "If she slowly breaks down like this, she will [if exp=sf.gmature]go crazy[else]fall apart[endif] in the end."
+msgstr "Böyle yavaş yavaş çökerse sonunda [if exp=sf.gmature]çıldıracak[else]paramparça olacak[endif]."
+
+#: 桜ルート十一日目-16.ks:258
+msgctxt "page19.3"
+msgid "She will probably become something that will cause him the most trouble."
+msgstr "Muhtemelen ona en çok dert açacak bir şeye dönüşecek."
+
+#: 桜ルート十一日目-16.ks:262
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-16.ks:264
+msgctxt "page20.1"
+msgid "That’s what terrifies her."
+msgstr "Onu dehşete düşüren de bu."
+
+#: 桜ルート十一日目-16.ks:265
+msgctxt "page20.2"
+msgid "It’s scary to go crazy. It’s more scary than anything else."
+msgstr "Çıldırmak korkutucu. Her şeyden daha korkutucu."
+
+#: 桜ルート十一日目-16.ks:266
+msgctxt "page20.3"
+msgid "If she does, he will not touch her, nor will he love her."
+msgstr "Çıldırırsa ona dokunmayacak, onu sevmeyecek."
+
+#: 桜ルート十一日目-16.ks:267
+msgctxt "page20.4"
+msgid "She won’t be able to be with him. She won’t even know if she is with him."
+msgstr "Onunla birlikte olamayacak. Birlikte olup olmadığını bile bilmeyecek."
+
+#: 桜ルート十一日目-16.ks:268
+msgctxt "page20.5"
+msgid "Not only that. If she loses her mind, he will be with another woman."
+msgstr "Sadece bu da değil. Aklını kaybederse o başka bir kadınla olacak."
+
+#: 桜ルート十一日目-16.ks:272
+msgctxt "page21.0"
+msgid "She doesn’t want that. She really doesn’t want that."
+msgstr "Bunu istemiyor. Gerçekten istemiyor."
+
+#: 桜ルート十一日目-16.ks:273
+msgctxt "page21.1"
+msgid "She always thought he should be with someone else, someone better suited to him, but she can no longer accept that."
+msgstr "Hep onun başka biriyle, ona daha uygun biriyle olması gerektiğini düşündü ama artık bunu kabul edemiyor."
+
+#: 桜ルート十一日目-16.ks:282
+msgctxt "page22.0"
+msgid "[line4][indent]Because…"
+msgstr "[line4][indent]Çünkü…"
+
+#: 桜ルート十一日目-16.ks:283
+msgctxt "page22.1"
+msgid "He is already hers."
+msgstr "O artık onun."
+
+#: 桜ルート十一日目-16.ks:287
+msgctxt "page23.0"
+msgid "…That’s why it’s frightening."
+msgstr "…Bu yüzden korkutucu."
+
+#: 桜ルート十一日目-16.ks:288
+msgctxt "page23.1"
+msgid "She’s scared of what she might do."
+msgstr "Ne yapabileceğinden korkuyor."
+
+#. ses: sak1116_sak_0090  (Sakura)
+#: 桜ルート十一日目-16.ks:293
+msgctxt "page24.0"
+msgid "“…Ugh[line4]uh, kuh[line4]”"
+msgstr "“…Ugh[line4]uh, kuh[line4]”"
+
+#: 桜ルート十一日目-16.ks:295
+msgctxt "page24.1"
+msgid "She knows, yet there’s no salvation."
+msgstr "Biliyor ama kurtuluş yok."
+
+#: 桜ルート十一日目-16.ks:296
+msgctxt "page24.2"
+msgid "She cannot tell him of this dysfunction."
+msgstr "Bu işlev bozukluğunu ona söyleyemez."
+
+#: 桜ルート十一日目-16.ks:297
+msgctxt "page24.3"
+msgid "If she tells him, it will be back to the cold for her."
+msgstr "Söylerse yeniden soğuğa dönecek."
+
+#: 桜ルート十一日目-16.ks:298
+msgctxt "page24.4"
+msgid "She cannot return to the cold now that she has known warmth."
+msgstr "Sıcaklığı tattıktan sonra artık soğuğa dönemez."
+
+#: 桜ルート十一日目-16.ks:300
+msgctxt "page24.5"
+msgid "She wants to…"
+msgstr "İstiyor ki…"
+
+#: 桜ルート十一日目-16.ks:301
+msgctxt "page24.6"
+msgid "Keep smiling at him."
+msgstr "Ona gülümsemeye devam etsin."
+
+#: 桜ルート十一日目-16.ks:305
+msgctxt "page25.0"
+msgid "But she knows what will be lost if this continues."
+msgstr "Ama bu böyle sürerse neyin kaybolacağını biliyor."
+
+#: 桜ルート十一日目-16.ks:307
+msgctxt "page25.1"
+msgid "Her wish is just a desire."
+msgstr "Dileği yalnızca bir arzu."
+
+#: 桜ルート十一日目-16.ks:309
+msgctxt "page25.2"
+msgid "She wishes for one person’s happiness, yet her happiness requires the ruin of that same person."
+msgstr "Bir kişinin mutluluğunu diliyor, oysa kendi mutluluğu aynı kişinin yıkımını gerektiriyor."
+
+#: 桜ルート十一日目-16.ks:313
+msgctxt "page26.0"
+msgid "If she cannot do so, she should just break down and disappear."
+msgstr "Bunu yapamıyorsa çöküp yok olmalı."
+
+#: 桜ルート十一日目-16.ks:314
+msgctxt "page26.1"
+msgid "If she’s going to go crazy, she should disappear now and become a monster in a place with no people."
+msgstr "Çıldıracaksa şimdi yok olmalı ve insansız bir yerde canavara dönüşmeli."
+
+#: 桜ルート十一日目-16.ks:316
+msgctxt "page26.2"
+msgid "That should be the best choice."
+msgstr "En iyi seçim bu olmalı."
+
+#: 桜ルート十一日目-16.ks:320
+msgctxt "page27.0"
+msgid "But she still clings to it."
+msgstr "Ama yine de ona sarılıyor."
+
+#: 桜ルート十一日目-16.ks:321
+msgctxt "page27.1"
+msgid "She wishes for more because it’s warm and happy here."
+msgstr "Burası sıcak ve mutlu olduğu için daha fazlasını diliyor."
+
+#: 桜ルート十一日目-16.ks:322
+msgctxt "page27.2"
+msgid "So why?"
+msgstr "Peki neden?"
+
+#: 桜ルート十一日目-16.ks:323
+msgctxt "page27.3"
+msgid "Why is such a normal desire forbidden to her?"
+msgstr "Neden bu kadar normal bir arzu ona yasak?"
+
+#. ses: sak1116_sak_0100  (Sakura)
+#: 桜ルート十一日目-16.ks:328
+msgctxt "page28.0"
+msgid "“No[line4]No, no, no, no…!”"
+msgstr "“Ha[line4]Hayır, hayır, hayır, hayır…!”"
+
+#: 桜ルート十一日目-16.ks:330
+msgctxt "page28.1"
+msgid "She shakes off her weakness."
+msgstr "Zayıflığını silkip atıyor."
+
+#: 桜ルート十一日目-16.ks:331
+msgctxt "page28.2"
+msgid "She’s not envious."
+msgstr "Kıskanmıyor."
+
+#: 桜ルート十一日目-16.ks:332
+msgctxt "page28.3"
+msgid "She’s not holding any grudges."
+msgstr "Kin beslemiyor."
+
+#: 桜ルート十一日目-16.ks:333
+msgctxt "page28.4"
+msgid "She justifies her decision, saying that she merely wants to stay here."
+msgstr "Yalnızca burada kalmak istediğini söyleyerek kararını haklı çıkarıyor."
+
+#. ses: sak1116_sak_0110  (Sakura)
+#: 桜ルート十一日目-16.ks:338
+msgctxt "page29.0"
+msgid "“No[line4]this isn’t me.”"
+msgstr "“Ha[line4]hayır, bu ben değilim.”"
+
+#: 桜ルート十一日目-16.ks:340
+msgctxt "page29.1"
+msgid "She shakes her head in denial."
+msgstr "İnkâr ederek başını sallıyor."
+
+#: 桜ルート十一日目-16.ks:341
+msgctxt "page29.2"
+msgid "She shuts her dark mind with an empty head."
+msgstr "Boş bir kafayla karanlık zihnini kapatıyor."
+
+#: 桜ルート十一日目-16.ks:343
+msgctxt "page29.3"
+msgid "[line3]There are no happy endings."
+msgstr "[line3]Mutlu sonlar yok."
+
+#: 桜ルート十一日目-16.ks:345
+msgctxt "page29.4"
+msgid "She turns her eyes away from the obvious conclusion."
+msgstr "Gözlerini bariz sonuçtan çeviriyor."
+
+#. ses: sak1116_sak_0120  (Sakura)
+#: 桜ルート十一日目-16.ks:350
+msgctxt "page30.0"
+msgid "“Ugh[line4]uhh, ugh[line4]”"
+msgstr "“Ugh[line4]uhh, ugh[line4]”"
+
+#: 桜ルート十一日目-16.ks:352
+msgctxt "page30.1"
+msgid "…Her hazy mind is already experiencing another nightmare."
+msgstr "…Bulanık zihni şimdiden başka bir kâbus yaşıyor."
+
+#: 桜ルート十一日目-16.ks:354
+msgctxt "page30.2"
+msgid "Forcing down her wish to be saved, she keeps on crying."
+msgstr "Kurtarılma dileğini bastırarak ağlamaya devam ediyor."
+

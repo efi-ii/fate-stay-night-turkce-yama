@@ -1,0 +1,1557 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-35.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-35.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート九日目-35.ks:12
+msgctxt "page0.0"
+msgid "It seems Sakura is in critical condition."
+msgstr "Görünüşe göre Sakura'nın durumu kritik."
+
+#: 桜ルート九日目-35.ks:13
+msgctxt "page0.1"
+msgid "The liquid that came out of her earring was [if exp=sf.gmature]poison[else]what made her collapse[endif], and Kotomine is purifying it now."
+msgstr "Küpesinden çıkan sıvı [if exp=sf.gmature]zehirdi[else]onu bayıltan şeydi[endif], Kotomine şimdi onu arındırıyor."
+
+#: 桜ルート九日目-35.ks:16
+msgctxt "page1.0"
+msgid "Tohsaka doesn’t say anything."
+msgstr "Tohsaka hiçbir şey söylemiyor."
+
+#: 桜ルート九日目-35.ks:17
+msgctxt "page1.1"
+msgid "Neither Archer nor Rider are here."
+msgstr "Ne Archer ne de Rider burada."
+
+#: 桜ルート九日目-35.ks:18
+msgctxt "page1.2"
+msgid "Only the two of us are in the church, waiting for Kotomine’s return."
+msgstr "Kilisede yalnızca ikimiz varız, Kotomine'nin dönüşünü bekliyoruz."
+
+#. ses: sak0935_shi_0000  (Shirou)
+#: 桜ルート九日目-35.ks:26
+msgctxt "page2.0"
+msgid "“[line4]Tohsaka.”"
+msgstr "“[line4]Tohsaka.”"
+
+#: 桜ルート九日目-35.ks:27
+msgctxt "page2.1"
+msgid "Still sitting down, I call out to her."
+msgstr "Hâlâ oturur durumdayken ona sesleniyorum."
+
+#. ses: sak0935_rin_0000  (Rin)
+#: 桜ルート九日目-35.ks:30
+msgctxt "page2.2"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: sak0935_shi_0010  (Shirou)
+#: 桜ルート九日目-35.ks:32
+msgctxt "page2.3"
+msgid "“I want to ask you something.”"
+msgstr "“Sana bir şey sormak istiyorum.”"
+
+#. ses: sak0935_rin_0010  (Rin)
+#: 桜ルート九日目-35.ks:37
+msgctxt "page3.0"
+msgid "“……I thought so. Fine, I’ll tell you. It’s no use hiding it from you, and it’s meaningless to do so now."
+msgstr "“……Öyle düşünmüştüm. Peki, anlatacağım. Senden saklamanın faydası yok, şimdi saklamak anlamsız."
+
+#. ses: sak0935_rin_0020  (Rin)
+#: 桜ルート九日目-35.ks:39
+msgctxt "page3.1"
+msgid "So you want to ask about Sakura?”"
+msgstr "Yani Sakura'yı soracaksın?”"
+
+#: 桜ルート九日目-35.ks:42
+msgctxt "page4.0"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#: 桜ルート九日目-35.ks:43
+msgctxt "page4.1"
+msgid "Tohsaka takes a deep breath and starts to talk in her normal tone."
+msgstr "Tohsaka derin bir nefes alıp normal tonuyla konuşmaya başlıyor."
+
+#. ses: sak0935_rin_0030  (Rin)
+#: 桜ルート九日目-35.ks:51
+msgctxt "page5.0"
+msgid "“[line3]It all started quite some time ago. The Matou blood started to run thin, and their children were born with fewer and fewer Magic Circuits."
+msgstr "“[line3]Hepsi epey önce başladı. Matou kanı sulanmaya başladı ve çocukları gitgide daha az Büyü Devresiyle doğdu."
+
+#. ses: sak0935_rin_0040  (Rin)
+#: 桜ルート九日目-35.ks:53
+msgctxt "page5.1"
+msgid "The family is originally from another country, so I think the land of Japan didn’t suit them."
+msgstr "Aile aslen başka bir ülkeden, bu yüzden Japonya toprağı onlara uymadı sanırım."
+
+#. ses: sak0935_rin_0050  (Rin)
+#: 桜ルート九日目-35.ks:55
+msgctxt "page5.2"
+msgid "Their decline started when they started living here, and the Magic Circuit finally disappeared in this generation when Shinji was born.”"
+msgstr "Buraya yerleştiklerinde çöküş başladı ve Büyü Devresi nihayet bu kuşakta, Shinji doğduğunda kayboldu.”"
+
+#. ses: sak0935_rin_0060  (Rin)
+#: 桜ルート九日目-35.ks:59
+msgctxt "page6.0"
+msgid "“…The history of Matou ended with that."
+msgstr "“…Matou'nun tarihi bununla bitti."
+
+#. ses: sak0935_rin_0070  (Rin)
+#: 桜ルート九日目-35.ks:61
+msgctxt "page6.1"
+msgid "They should have taken an apprentice or something if they’d wanted their quest to continue. But the Matous are a distinguished family, and to the last, they refused to take in an outsider.”"
+msgstr "Arayışlarının sürmesini istiyorlarsa bir çırak ya da öyle bir şey almaları gerekirdi. Ama Matoular köklü bir aile ve sonuna kadar bir yabancıyı içlerine almayı reddettiler.”"
+
+#. ses: sak0935_rin_0080  (Rin)
+#: 桜ルート九日目-35.ks:66
+msgctxt "page7.0"
+msgid "“As a result, their successors had less magical energy, and it finally ran out in the end."
+msgstr "“Sonuç olarak varisleri giderek daha az büyü enerjisine sahip oldu ve sonunda tükendi."
+
+#. ses: sak0935_rin_0090  (Rin)
+#: 桜ルート九日目-35.ks:68
+msgctxt "page7.1"
+msgid "…They finally started looking for an apprentice when that happened, but no magus would come to a fallen family. Hundreds of years of Makiri history should have ended at that time.”"
+msgstr "…O olduğunda nihayet bir çırak aramaya başladılar ama hiçbir büyücü çöküşteki bir aileye gelmezdi. Yüzlerce yıllık Makiri tarihi o zaman bitmeliydi.”"
+
+#. ses: sak0935_rin_0100  (Rin)
+#: 桜ルート九日目-35.ks:72
+msgctxt "page8.0"
+msgid "“But they weren’t people who could give up then. Shinji’s father adopted a child and taught the child magic.”"
+msgstr "“Ama pes edebilecek insanlar değillerdi. Shinji'nin babası bir çocuk evlat edindi ve ona büyü öğretti.”"
+
+#. ses: sak0935_rin_0110  (Rin)
+#: 桜ルート九日目-35.ks:77
+msgctxt "page9.0"
+msgid "“[line3]So."
+msgstr "“[line3]Peki."
+
+#. ses: sak0935_rin_0120  (Rin)
+#: 桜ルート九日目-35.ks:79
+msgctxt "page9.1"
+msgid "I expect you wouldn’t know because your family is a special case, but a family of magi hands down its secrets to only one child. They don’t teach magic to any other children. Zouken said this, right?"
+msgstr "Senin ailen özel bir durum olduğu için bilmezsin ama büyücü aileler sırlarını yalnızca tek bir çocuğa devreder. Başka çocuklara büyü öğretmezler. Zouken bunu söylemişti, değil mi?"
+
+#. ses: sak0935_rin_0130  (Rin)
+#: 桜ルート九日目-35.ks:81
+msgctxt "page9.2"
+msgid "If there is a sibling, one is your successor, while the other is raised normally or put up for adoption.”"
+msgstr "Kardeş varsa biri varis olur, diğeri normal büyütülür ya da evlatlık verilir.”"
+
+#: 桜ルート九日目-35.ks:84
+msgctxt "page10.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:86
+msgctxt "page10.1"
+msgid "There’s no need for two successors."
+msgstr "İki varise gerek yok."
+
+#: 桜ルート九日目-35.ks:87
+msgctxt "page10.2"
+msgid "In a case of siblings… no, “sisters”, what would be done to the one who wasn’t needed?"
+msgstr "Kardeşlerde… hayır, “kız kardeşlerde”, gerekmeyen olana ne yapılırdı?"
+
+#: 桜ルート九日目-35.ks:90
+msgctxt "page11.0"
+msgid "Some may raise her and hide from her the fact that they are a family of magi."
+msgstr "Bazıları onu büyütüp büyücü bir aile olduklarını ondan saklayabilir."
+
+#: 桜ルート九日目-35.ks:91
+msgctxt "page11.1"
+msgid "But that’s difficult and inefficient."
+msgstr "Ama bu zor ve verimsiz."
+
+#: 桜ルート九日目-35.ks:92
+msgctxt "page11.2"
+msgid "If they trained their Magic Circuit over many generations, it would not be their wish to waste the excellent gene even if she is not chosen as the successor."
+msgstr "Büyü Devrelerini nesiller boyu geliştirdilerse, varis seçilmese bile o mükemmel geni boşa harcamak onların isteği olmazdı."
+
+#: 桜ルート九日目-35.ks:94
+msgctxt "page11.3"
+msgid "Then[line4]"
+msgstr "O halde[line4]"
+
+#. ses: sak0935_shi_0020  (Shirou)
+#: 桜ルート九日目-35.ks:98
+msgctxt "page12.0"
+msgid "“Tohsaka.”"
+msgstr "“Tohsaka.”"
+
+#. ses: sak0935_rin_0140  (Rin)
+#: 桜ルート九日目-35.ks:101
+msgctxt "page12.1"
+msgid "“Yes. I had a sister a year younger than me."
+msgstr "“Evet. Benden bir yaş küçük bir kız kardeşim vardı."
+
+#. ses: sak0935_rin_0150  (Rin)
+#: 桜ルート九日目-35.ks:103
+msgctxt "page12.2"
+msgid "…The declined Matou family had no hope of someone giving them a child for adoption."
+msgstr "…Çöküşteki Matou ailesinin birinin onlara evlatlık çocuk vereceğine dair umudu yoktu."
+
+#. ses: sak0935_rin_0160  (Rin)
+#: 桜ルート九日目-35.ks:105
+msgctxt "page12.3"
+msgid "It’s only natural for them to rely on the Tohsaka family, the ones they held a pact with for a long time.”"
+msgstr "Uzun zamandır antlaşma yaptıkları Tohsaka ailesine güvenmeleri çok doğal.”"
+
+#. ses: sak0935_rin_0170  (Rin)
+#: 桜ルート九日目-35.ks:110
+msgctxt "page13.0"
+msgid "“I don’t know which one of us my dad intended to make his successor. But I remained a Tohsaka, and she was taken to the Matou family."
+msgstr "“Babamın hangimizi varis yapmayı düşündüğünü bilmiyorum. Ama ben Tohsaka olarak kaldım, o da Matou ailesine götürüldü."
+
+#. ses: sak0935_rin_0180  (Rin)
+#: 桜ルート九日目-35.ks:112
+msgctxt "page13.1"
+msgid "That was eleven years ago."
+msgstr "Bu on bir yıl önceydi."
+
+#. ses: sak0935_rin_0190  (Rin)
+#: 桜ルート九日目-35.ks:114
+msgctxt "page13.2"
+msgid "I couldn’t go see her much after that. It was an agreement made with Matou, and I couldn’t readily go see the successor of the Matous.”"
+msgstr "Ondan sonra onu pek göremedim. Matou'yla yapılmış bir anlaşmaydı, Matou'ların varisini öyle kolay görmeye gidemezdim.”"
+
+#. ses: sak0935_shi_0030  (Shirou)
+#: 桜ルート九日目-35.ks:118
+msgctxt "page14.0"
+msgid "“I see. Then you and Sakura are…”"
+msgstr "“Anlıyorum. O hâlde sen ve Sakura…”"
+
+#. ses: sak0935_rin_0200  (Rin)
+#: 桜ルート九日目-35.ks:121
+msgctxt "page14.1"
+msgid "“Real sisters. …Well, we never called each other like that.”"
+msgstr "“Gerçek kız kardeşleriz. …Şey, birbirimize hiç öyle seslenmedik.”"
+
+#: 桜ルート九日目-35.ks:125
+msgctxt "page15.0"
+msgid "…I don’t know how much emotion is contained in those simple words."
+msgstr "…Bu basit sözlerde ne kadar duygu olduğunu bilmiyorum."
+
+#: 桜ルート九日目-35.ks:126
+msgctxt "page15.1"
+msgid "But that makes me understand."
+msgstr "Ama bu, anlamamı sağlıyor."
+
+#: 桜ルート九日目-35.ks:127
+msgctxt "page15.2"
+msgid "Why she always asked about Sakura."
+msgstr "Neden hep Sakura'yı sorduğunu."
+
+#: 桜ルート九日目-35.ks:128
+msgctxt "page15.3"
+msgid "Why she didn’t let Archer use his Noble Phantasm."
+msgstr "Neden Archer'ın Asil İmgesini kullanmasına izin vermediğini."
+
+#. ses: sak0935_shi_0040  (Shirou)
+#: 桜ルート九日目-35.ks:132
+msgctxt "page16.0"
+msgid "“…That’s good. You’re on Sakura’s side.”"
+msgstr "“…İyi. Sakura'nın tarafındasın.”"
+
+#: 桜ルート九日目-35.ks:133
+msgctxt "page16.1"
+msgid "A dim light shines into the gloom of my mind."
+msgstr "Zihnimin kasvetine loş bir ışık sızıyor."
+
+#: 桜ルート九日目-35.ks:134
+msgctxt "page16.2"
+msgid "…I don’t know what’s going to happen to Sakura, or what she’s going to do from now on."
+msgstr "…Sakura'ya ne olacağını ya da bundan sonra ne yapacağını bilmiyorum."
+
+#: 桜ルート九日目-35.ks:135
+msgctxt "page16.3"
+msgid "But if Tohsaka cares for Sakura, there just might be hope waiting on the ominous path ahead."
+msgstr "Ama Tohsaka Sakura'yı önemsiyorsa, önümüzdeki uğursuz yolda umut bizi bekliyor olabilir."
+
+#. ses: sak0935_rin_0210  (Rin)
+#: 桜ルート九日目-35.ks:140
+msgctxt "page17.0"
+msgid "“No. I’m not her ally or anything.”"
+msgstr "“Hayır. Onun müttefiki ya da öyle bir şey değilim.”"
+
+#: 桜ルート九日目-35.ks:142
+msgctxt "page17.1"
+msgid "[line3]But…"
+msgstr "[line3]Ama…"
+
+#: 桜ルート九日目-35.ks:143
+msgctxt "page17.2"
+msgid "Tohsaka denies me as if reading my thoughts."
+msgstr "Tohsaka düşüncelerimi okur gibi beni reddediyor."
+
+#. ses: sak0935_shi_0050  (Shirou)
+#: 桜ルート九日目-35.ks:147
+msgctxt "page18.0"
+msgid "“Not her ally…?”"
+msgstr "“Müttefiki değil misin…?”"
+
+#. ses: sak0935_rin_0220  (Rin)
+#: 桜ルート九日目-35.ks:150
+msgctxt "page18.1"
+msgid "“Right. If Sakura can’t be cured, I’ll dispose of her, just like I would with any other enemy. I can’t sit idly by while a magus indiscriminately attacks people. If Kirei can’t treat Sakura, then I’ll just have to get rid of her myself.”"
+msgstr "“Doğru. Sakura iyileştirilemezse onu, diğer düşmanlar gibi ortadan kaldıracağım. Bir büyücü gelişigüzel insanlara saldırırken el pençe divan duramam. Kirei Sakura'yı tedavi edemezse onu kendim ortadan kaldırmam gerekecek.”"
+
+#. ses: sak0935_shi_0060  (Shirou)
+#: 桜ルート九日目-35.ks:154
+msgctxt "page19.0"
+msgid "“W[line3]What are you saying…!? Sakura’s your sister, isn’t she!? Don’t ever say something like that…!”"
+msgstr "“N[line3]Ne diyorsun…!? Sakura senin kız kardeşin, değil mi!? Bir daha asla böyle bir şey söyleme…!”"
+
+#. ses: sak0935_rin_0230  (Rin)
+#: 桜ルート九日目-35.ks:159
+msgctxt "page20.0"
+msgid "“Sakura is a child of the Matous. She stopped being my sister eleven years ago.”"
+msgstr "“Sakura Matou'ların çocuğu. On bir yıl önce kız kardeşim olmaktan çıktı.”"
+
+#. ses: sak0935_shi_0070  (Shirou)
+#: 桜ルート九日目-35.ks:161
+msgctxt "page20.1"
+msgid "“Tohsaka, you[line4]”"
+msgstr "“Tohsaka, sen[line4]”"
+
+#. ses: sak0935_rin_0240  (Rin)
+#: 桜ルート九日目-35.ks:166
+msgctxt "page21.0"
+msgid "“…Hmph. The outcome won’t change even if Sakura is my family as you say. It wouldn’t change anything. In fact, that would give you even less right to interfere.”"
+msgstr "“…Hmph. Dediğin gibi Sakura ailem olsa bile sonuç değişmez. Hiçbir şeyi değiştirmez. Aslında bu, karışmaya hakkını daha da azaltır.”"
+
+#: 桜ルート九日目-35.ks:169
+msgctxt "page21.1"
+msgid "Tohsaka speaks as if it’s a matter of course."
+msgstr "Tohsaka bunu olağan bir şeymiş gibi söylüyor."
+
+#. ses: sak0935_shi_0080  (Shirou)
+#: 桜ルート九日目-35.ks:174
+msgctxt "page22.0"
+msgid "“[line5]Then you’re…”"
+msgstr "“[line5]O hâlde sen…”"
+
+#: 桜ルート九日目-35.ks:177
+msgctxt "page22.1"
+msgid "No different from Shinji."
+msgstr "Shinji'den farkın yok."
+
+#: 桜ルート九日目-35.ks:178
+msgctxt "page22.2"
+msgid "But before I can say the worst thing possible…"
+msgstr "Ama söyleyebileceğim en kötü şeyi söylemeden önce…"
+
+#. ses: sak0935_kot_0000  (Kotomine)
+#: 桜ルート九日目-35.ks:188
+msgctxt "page23.0"
+msgid "“What are you doing? The operation is complete, but she is still in critical condition. If you want to make a commotion, go do so outside.”"
+msgstr "“Ne yapıyorsunuz? Ameliyat tamamlandı ama durumu hâlâ kritik. Gürültü yapmak istiyorsanız dışarıda yapın.”"
+
+#: 桜ルート九日目-35.ks:190
+msgctxt "page23.1"
+msgid "…Kotomine Kirei emerges from the back of the church."
+msgstr "…Kotomine Kirei kilisenin arkasından çıkıyor."
+
+#. ses: sak0935_shi_0090  (Shirou)
+#: 桜ルート九日目-35.ks:197
+msgctxt "page24.0"
+msgid "“Kotomine, how’s Sakura……!?”"
+msgstr "“Kotomine, Sakura nasıl……!?”"
+
+#. ses: sak0935_rin_0250  (Rin)
+#: 桜ルート九日目-35.ks:200
+msgctxt "page24.1"
+msgid "“Kirei, how’s Sakura―!?”"
+msgstr "“Kirei, Sakura nasıl―!?”"
+
+#. ses: sak0935_kot_0010  (Kotomine)
+#: 桜ルート九日目-35.ks:209
+msgctxt "page24.2"
+msgid "“…Hmph. I can’t tell if you two are on bad terms or in good harmony.”"
+msgstr "“…Hmph. İkinizin arası kötü mü yoksa uyum içinde misiniz, anlayamıyorum.”"
+
+#. ses: sak0935_shi_0100  (Shirou)
+#: 桜ルート九日目-35.ks:213
+msgctxt "page25.0"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#. ses: sak0935_rin_0260  (Rin)
+#: 桜ルート九日目-35.ks:216
+msgctxt "page25.1"
+msgid "“[line4]H-Heh. You’re just mistaken.”"
+msgstr "“[line4]H-Heh. Yanılıyorsun sadece.”"
+
+#. ses: sak0935_kot_0020  (Kotomine)
+#: 桜ルート九日目-35.ks:221
+msgctxt "page26.0"
+msgid "“I see. Then sit down. I shall explain the state Matou Sakura is in.”"
+msgstr "“Anlıyorum. O hâlde oturun. Matou Sakura'nın durumunu açıklayacağım.”"
+
+#: 桜ルート九日目-35.ks:225
+msgctxt "page27.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:226
+msgctxt "page27.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:227
+msgctxt "page27.2"
+msgid "Taking our separate seats, we listen intently to the priest."
+msgstr "Ayrı ayrı oturup rahibi dikkatle dinliyoruz."
+
+#. ses: sak0935_kot_0030  (Kotomine)
+#: 桜ルート九日目-35.ks:232
+msgctxt "page28.0"
+msgid "“To put it simply, there is a foreign substance, a worm, in Matou Sakura’s body. The worm is called crest worm. It is like an artificial sanshi, the three corpses. Do you recognize this name?”"
+msgstr "“Basitçe söylemek gerekirse, Matou Sakura'nın bedeninde yabancı bir madde, bir kurt var. Bu kurda Mühür Kurdu deniyor. Yapay bir sanshi, yani üç ceset gibi bir şey. Bu ismi tanıyor musun?”"
+
+#: 桜ルート九日目-35.ks:235
+msgctxt "page29.0"
+msgid "…I shake my head."
+msgstr "…Başımı sallıyorum."
+
+#: 桜ルート九日目-35.ks:236
+msgctxt "page29.1"
+msgid "Sanshi[line3]a bug said to inhabit a human body that reports the person’s evil deeds to the Judge of Hell."
+msgstr "Sanshi[line3]insan bedeninde yaşayıp kişinin kötü işlerini Cehennem Hâkimi'ne bildirdiği söylenen bir böcek."
+
+#: 桜ルート九日目-35.ks:237
+msgctxt "page29.2"
+msgid "I’ve heard of sanshi, but I’ve never heard of a crest worm."
+msgstr "Sanshi'yi duymuştum ama Mühür Kurdunu hiç duymadım."
+
+#. ses: sak0935_kot_0040  (Kotomine)
+#: 桜ルート九日目-35.ks:242
+msgctxt "page30.0"
+msgid "“So you do not know. Well, it was originally just a harmless parasite."
+msgstr "“Demek bilmiyorsun. Şey, aslında zararsız bir asalaktı."
+
+#. ses: sak0935_kot_0050  (Kotomine)
+#: 桜ルート九日目-35.ks:244
+msgctxt "page30.1"
+msgid "It’s a familiar that lives off of its host’s magical energy. It is of the lowest rank of familiars, as it does nothing beyond telling its master whether or not its host still lives.”"
+msgstr "Konağının büyü enerjisiyle yaşayan bir Yoldaş. Konağının hâlâ yaşayıp yaşamadığını efendisine bildirmekten başka bir şey yapmadığı için Yoldaşların en alt rütbesinde.”"
+
+#. ses: sak0935_rin_0270  (Rin)
+#: 桜ルート九日目-35.ks:249
+msgctxt "page31.0"
+msgid "“……I see. So it’s like a monitoring device."
+msgstr "“……Anlıyorum. Yani bir gözetleme cihazı gibi."
+
+#. ses: sak0935_rin_0280  (Rin)
+#: 桜ルート九日目-35.ks:251
+msgctxt "page31.1"
+msgid "So Zouken’s monitoring Sakura with that?”"
+msgstr "Demek Zouken Sakura'yı bununla gözetliyor?”"
+
+#. ses: sak0935_kot_0060  (Kotomine)
+#: 桜ルート九日目-35.ks:254
+msgctxt "page31.2"
+msgid "“Oh. When was it decided that Matou Zouken is the master of the crest worm?”"
+msgstr "“Ah. Matou Zouken'in Mühür Kurdunun efendisi olduğu ne zaman kararlaştırıldı?”"
+
+#. ses: sak0935_rin_0290  (Rin)
+#: 桜ルート九日目-35.ks:259
+msgctxt "page32.0"
+msgid "“[line3]I’m sorry, but I’m in no mood for your long talk. Who else but that old bastard would do something like that to Sakura?”"
+msgstr "“[line3]Üzgünüm ama uzun konuşmaların için havamda değilim. Sakura'ya böyle bir şeyi o aşağılık ihtiyardan başka kim yapar?”"
+
+#. ses: sak0935_kot_0070  (Kotomine)
+#: 桜ルート九日目-35.ks:262
+msgctxt "page32.1"
+msgid "“I see, that is certainly true. Matou Shinji cannot use crest worms. So it can only be that vampire.”"
+msgstr "“Anlıyorum, bu kesinlikle doğru. Matou Shinji Mühür Kurtlarını kullanamaz. O halde ancak o vampir olabilir.”"
+
+#. ses: sak0935_rin_0300  (Rin)
+#: 桜ルート九日目-35.ks:267
+msgctxt "page33.0"
+msgid "“Right? Just go ahead and tell me the result. Can Sakura be saved or not?”"
+msgstr "“Değil mi? Sonucu söyle gitsin. Sakura kurtarılabilir mi, kurtarılamaz mı?”"
+
+#. ses: sak0935_kot_0080  (Kotomine)
+#: 桜ルート九日目-35.ks:272
+msgctxt "page34.0"
+msgid "“[line3]You are being hasty, Rin. You seem to understand her condition, but the boy does not. We should explain for his sake, right?”"
+msgstr "“[line3]Acele ediyorsun, Rin. Sen onun durumunu anlıyor gibisin ama çocuk anlamıyor. Onun hatırına açıklamalıyız, değil mi?”"
+
+#. ses: sak0935_rin_0310  (Rin)
+#: 桜ルート九日目-35.ks:275
+msgctxt "page34.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート九日目-35.ks:276
+msgctxt "page34.2"
+msgid "Tohsaka looks away awkwardly."
+msgstr "Tohsaka beceriksizce başka yöne bakıyor."
+
+#: 桜ルート九日目-35.ks:277
+msgctxt "page34.3"
+msgid "Judging by her expression, she doesn’t want me to find out."
+msgstr "İfadesinden anlaşıldığı kadarıyla öğrenmemi istemiyor."
+
+#. ses: sak0935_kot_0090  (Kotomine)
+#: 桜ルート九日目-35.ks:282
+msgctxt "page35.0"
+msgid "“Well, what shall we do, Emiya Shirou? Rin says she just wants to know the result.”"
+msgstr "“Peki, ne yapalım, Emiya Shirou? Rin sadece sonucu bilmek istediğini söylüyor.”"
+
+#. ses: sak0935_shi_0110  (Shirou)
+#: 桜ルート九日目-35.ks:284
+msgctxt "page35.1"
+msgid "“……No. Please explain things in order, Kotomine.”"
+msgstr "“……Hayır. Lütfen her şeyi sırasıyla açıklayın, Kotomine.”"
+
+#: 桜ルート九日目-35.ks:291
+msgctxt "page36.0"
+msgid "…I’m sorry for Tohsaka."
+msgstr "…Tohsaka için üzgünüm."
+
+#: 桜ルート九日目-35.ks:292
+msgctxt "page36.1"
+msgid "But I can’t yield to her about this. If this has to do with Sakura’s life, I have to know everything about it."
+msgstr "Ama bu konuda ona boyun eğemem. Sakura'nın hayatıyla ilgiliyse her şeyini bilmem gerek."
+
+#. ses: sak0935_kot_0100  (Kotomine)
+#: 桜ルート九日目-35.ks:300
+msgctxt "page37.0"
+msgid "“Then let me continue."
+msgstr "“O hâlde devam edeyim."
+
+#. ses: sak0935_kot_0110  (Kotomine)
+#: 桜ルート九日目-35.ks:302
+msgctxt "page37.1"
+msgid "The crest worm I explained earlier is undermining Matou Sakura’s nerves."
+msgstr "Daha önce açıkladığım Mühür Kurdu, Matou Sakura'nın sinirlerini çürütüyor."
+
+#. ses: sak0935_kot_0120  (Kotomine)
+#: 桜ルート九日目-35.ks:304
+msgctxt "page37.2"
+msgid "It must be the result of eleven years spent growing within her. The crest worm has turned into a nerve, like a Magic Circuit, and it has entangled with her own, swarming all throughout her body."
+msgstr "İçinde büyüdüğü on bir yılın sonucu olmalı. Mühür Kurdu bir Büyü Devresi gibi bir sinire dönüşmüş, onun kendi sinirleriyle iç içe geçmiş, bütün bedenine yayılmış."
+
+#. ses: sak0935_kot_0130  (Kotomine)
+#: 桜ルート九日目-35.ks:306
+msgctxt "page37.3"
+msgid "It has transformed into her Magic Crest. Under normal circumstances it is suspended, having no effect on Matou Sakura’s body.”"
+msgstr "Onun Büyü Mührüne dönüşmüş. Normal koşullarda askıda, Matou Sakura'nın bedeni üzerinde hiçbir etkisi yok.”"
+
+#. ses: sak0935_kot_0140  (Kotomine)
+#: 桜ルート九日目-35.ks:310
+msgctxt "page38.0"
+msgid "“But once activated, it will violate Matou Sakura’s nerves and will keep moving using her magical energy."
+msgstr "“Ama etkinleştiğinde Matou Sakura'nın sinirlerini ihlal edecek ve onun büyü enerjisini kullanarak hareket etmeye devam edecek."
+
+#. ses: sak0935_kot_0150  (Kotomine)
+#: 桜ルート九日目-35.ks:312
+msgctxt "page38.1"
+msgid "That’s what happened earlier. The crest worm roamed through her body, absorbing her magical energy.”"
+msgstr "Az önce olan buydu. Mühür Kurdu bedeninde dolaşıp büyü enerjisini emdi.”"
+
+#. ses: sak0935_kot_0160  (Kotomine)
+#: 桜ルート九日目-35.ks:316
+msgctxt "page39.0"
+msgid "“Had she remained in that state for half a day, she would certainly have died."
+msgstr "“O durumda yarım gün kalsaydı kesinlikle ölürdü."
+
+#. ses: sak0935_kot_0170  (Kotomine)
+#: 桜ルート九日目-35.ks:318
+msgctxt "page39.1"
+msgid "The crest worm would suck all of her magical energy as its power, then [if exp=sf.gmature]eat her flesh[else]aim for her body[endif] as nutrition. It means she would have her body consumed after her magical energy was sucked dry.”"
+msgstr "Mühür Kurdu bütün büyü enerjisini güç olarak emecek, sonra besin olarak [if exp=sf.gmature]etini yiyecek[else]bedenini hedef alacak[endif]. Yani büyü enerjisi kurutulduktan sonra bedeni tüketilecekti.”"
+
+#. ses: sak0935_kot_0180  (Kotomine)
+#: 桜ルート九日目-35.ks:323
+msgctxt "page40.0"
+msgid "“If you have a Magic Crest, you should well know how painful it is."
+msgstr "“Bir Büyü Mührünüz varsa bunun ne kadar acı verdiğini çok iyi bilmelisiniz."
+
+#. ses: sak0935_kot_0190  (Kotomine)
+#: 桜ルート九日目-35.ks:325
+msgctxt "page40.1"
+msgid "Even the faintest trace of a foreign substance puts a human body through discomfort, and can even be life-threatening. Having another creature entwining its nerves with your own, moving within you, would easily be enough to kill you.”"
+msgstr "En silik bir yabancı madde izi bile insan bedenini rahatsız eder, hatta hayati tehlike yaratabilir. Başka bir yaratığın sinirlerini sizinkilerle iç içe geçirip içinizde hareket etmesi, sizi öldürmeye kolayca yeter.”"
+
+#. ses: sak0935_kot_0200  (Kotomine)
+#: 桜ルート九日目-35.ks:330
+msgctxt "page41.0"
+msgid "“……In that regard, I’m surprised Matou Sakura was conscious until just now."
+msgstr "“……Bu bakımdan Matou Sakura'nın az öncesine kadar bilincinin açık olması beni şaşırttı."
+
+#. ses: sak0935_kot_0210  (Kotomine)
+#: 桜ルート九日目-35.ks:332
+msgctxt "page41.1"
+msgid "I do not know if Matou Sakura has a strong will, or if she is just used to the crest worm’s activation. We will need to ask her if we want this answered.”"
+msgstr "Matou Sakura'nın iradesi güçlü mü, yoksa Mühür Kurdunun etkinleşmesine alışkın mı, bilmiyorum. Bunun cevabını istiyorsak ona sormamız gerekecek.”"
+
+#. ses: sak0935_shi_0120  (Shirou)
+#: 桜ルート九日目-35.ks:336
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:338
+msgctxt "page42.1"
+msgid "I hear a sound."
+msgstr "Bir ses duyuyorum."
+
+#: 桜ルート九日目-35.ks:339
+msgctxt "page42.2"
+msgid "It’s the sound of my teeth grinding."
+msgstr "Dişlerimin gıcırdama sesi bu."
+
+#: 桜ルート九日目-35.ks:340
+msgctxt "page42.3"
+msgid "‘If you have a Magic Crest, you should well know how painful it is’?"
+msgstr "‘Bir Büyü Mührünüz varsa bunun ne kadar acı verdiğini çok iyi bilmelisiniz’ mi?"
+
+#: 桜ルート九日目-35.ks:343
+msgctxt "page43.0"
+msgid "I couldn’t possibly know."
+msgstr "Bilmem mümkün değil."
+
+#: 桜ルート九日目-35.ks:344
+msgctxt "page43.1"
+msgid "I cover myself in sweat just to insert one Magic Circuit into my body."
+msgstr "Bedenime tek bir Büyü Devresi yerleştirmek için bile terden sırılsıklam oluyorum."
+
+#: 桜ルート九日目-35.ks:345
+msgctxt "page43.2"
+msgid "Sakura has it several times worse."
+msgstr "Sakura'da bu birkaç kat daha kötü."
+
+#: 桜ルート九日目-35.ks:346
+msgctxt "page43.3"
+msgid "I couldn’t even guess at her pain."
+msgstr "Acısını tahmin bile edemem."
+
+#. ses: sak0935_rin_0320  (Rin)
+#: 桜ルート九日目-35.ks:351
+msgctxt "page44.0"
+msgid "“…Hold on. You said if it’s activated, right? Then the crest worm isn’t usually active?”"
+msgstr "“…Dur bir dakika. Etkinleşirse dedin, değil mi? O zaman Mühür Kurdu normalde etkin değil mi?”"
+
+#. ses: sak0935_kot_0220  (Kotomine)
+#: 桜ルート九日目-35.ks:355
+msgctxt "page45.0"
+msgid "“That is correct. The poison put on her only awakens the crest worm."
+msgstr "“Doğru. Üzerine sürülen zehir sadece Mühür Kurdunu uyandırıyor."
+
+#. ses: sak0935_kot_0230  (Kotomine)
+#: 桜ルート九日目-35.ks:357
+msgctxt "page45.1"
+msgid "The crest worm is only an observation device."
+msgstr "Mühür Kurdu yalnızca bir gözlem aracı."
+
+#. ses: sak0935_kot_0240  (Kotomine)
+#: 桜ルート九日目-35.ks:359
+msgctxt "page45.2"
+msgid "It is only activated as punishment for the host, Matou Sakura, when she breaks a ‘certain condition’.”"
+msgstr "Yalnızca konağı Matou Sakura ‘belirli bir koşulu’ çiğnediğinde ceza olarak etkinleşiyor.”"
+
+#: 桜ルート九日目-35.ks:362
+msgctxt "page46.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:363
+msgctxt "page46.1"
+msgid "Just listening to his words makes me go crazy."
+msgstr "Sözlerini dinlemek bile beni çıldırtıyor."
+
+#: 桜ルート九日目-35.ks:364
+msgctxt "page46.2"
+msgid "I know it’s not something Kotomine did, but I almost attack him for saying that."
+msgstr "Kotomine'nin yaptığı bir şey olmadığını biliyorum ama bunu söylediği için neredeyse ona saldıracağım."
+
+#: 桜ルート九日目-35.ks:367
+msgctxt "page47.0"
+msgid "I suppress my selfish emotion and…"
+msgstr "Bencil duygularımı bastırıp…"
+
+#. ses: sak0935_shi_0130  (Shirou)
+#: 桜ルート九日目-35.ks:369
+msgctxt "page47.1"
+msgid "“What is the condition?”"
+msgstr "“Koşul nedir?”"
+
+#: 桜ルート九日目-35.ks:370
+msgctxt "page47.2"
+msgid "I urge him to go on and tell me the heart of the matter."
+msgstr "Devam edip meselenin özünü söylemesi için onu sıkıştırıyorum."
+
+#. ses: sak0935_kot_0250  (Kotomine)
+#: 桜ルート九日目-35.ks:375
+msgctxt "page48.0"
+msgid "“Matou Sakura fell, and Rin tried to save her. But Rider prevented her from doing so."
+msgstr "“Matou Sakura düştü ve Rin onu kurtarmaya çalıştı. Ama Rider buna engel oldu."
+
+#. ses: sak0935_kot_0260  (Kotomine)
+#: 桜ルート九日目-35.ks:377
+msgctxt "page48.1"
+msgid "Then the condition is obvious. To abandon the battles as a Master. That should be the restriction of the crest worm.”"
+msgstr "O zaman koşul belli. Bir Efendi olarak savaşları bırakmak. Mühür Kurdunun kısıtlaması bu olmalı.”"
+
+#. ses: sak0935_kot_0270  (Kotomine)
+#: 桜ルート九日目-35.ks:381
+msgctxt "page49.0"
+msgid "“She has approved of the battles by entrusting Rider to Shinji. But the crest worm will torment her as she refuses it now. It has calmed down for now, but the crest worm will keep tormenting her."
+msgstr "“Rider'ı Shinji'ye emanet ederek savaşları onaylamış oldu. Ama şimdi bunu reddettiği için Mühür Kurdu ona eziyet edecek. Şimdilik sakinleşti ama Mühür Kurdu ona eziyet etmeye devam edecek."
+
+#. ses: sak0935_kot_0280  (Kotomine)
+#: 桜ルート九日目-35.ks:384
+msgctxt "page49.1"
+msgid "It will tell her, ‘What are you doing?"
+msgstr "Ona şunu söyleyecek: ‘Ne yapıyorsun?"
+
+#. ses: sak0935_kot_0290  (Kotomine)
+#: 桜ルート九日目-35.ks:386
+msgctxt "page49.2"
+msgid "If you are truly a Master, then go kill the other Masters."
+msgstr "Gerçekten bir Efendiysen git diğer Efendileri öldür."
+
+#. ses: sak0935_kot_0300  (Kotomine)
+#: 桜ルート九日目-35.ks:388
+msgctxt "page49.3"
+msgid "If you cannot, I will eat you and kill you’.”"
+msgstr "Yapamazsan seni yiyip öldürürüm.’”"
+
+#: 桜ルート九日目-35.ks:393
+msgctxt "page50.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート九日目-35.ks:394
+msgctxt "page50.1"
+msgid "My mind almost breaks down."
+msgstr "Aklım neredeyse çöküyor."
+
+#: 桜ルート九日目-35.ks:395
+msgctxt "page50.2"
+msgid "Just hearing about it makes sparks flash in my vision. More than anything, I want to kill that old man."
+msgstr "Bunu duymak bile gözlerimin önünde kıvılcımlar çaktırıyor. Her şeyden çok o ihtiyarı öldürmek istiyorum."
+
+#. ses: sak0935_shi_0140  (Shirou)
+#: 桜ルート九日目-35.ks:400
+msgctxt "page51.0"
+msgid "“…That’s the condition Sakura must follow?”"
+msgstr "“…Sakura'nın uyması gereken koşul bu mu?”"
+
+#. ses: sak0935_kot_0310  (Kotomine)
+#: 桜ルート九日目-35.ks:402
+msgctxt "page51.1"
+msgid "“It seems so. Nothing else seems likely.”"
+msgstr "“Öyle görünüyor. Başka bir şey olası görünmüyor.”"
+
+#. ses: sak0935_shi_0150  (Shirou)
+#: 桜ルート九日目-35.ks:404
+msgctxt "page51.2"
+msgid "“Then[line4]! Can’t she just not be a Master? If she uses up her Command Spell and cancels the contract with her Servant, she won’t be a Master anymore[line3]”"
+msgstr "“O hâlde[line4]! Efendi olmasa olmaz mı? Komut Büyüsünü harcayıp Hizmetkarıyla sözleşmeyi iptal ederse artık Efendi olmaz[line3]”"
+
+#. ses: sak0935_kot_0320  (Kotomine)
+#: 桜ルート九日目-35.ks:409
+msgctxt "page52.0"
+msgid "“I would not recommend that."
+msgstr "“Bunu önermem."
+
+#. ses: sak0935_kot_0330  (Kotomine)
+#: 桜ルート九日目-35.ks:411
+msgctxt "page52.1"
+msgid "I told you that the condition of the crest worm’s activation is to abandon her duty as a Master."
+msgstr "Sana Mühür Kurdunun etkinleşme koşulunun Efendi olarak görevini terk etmek olduğunu söyledim."
+
+#. ses: sak0935_kot_0340  (Kotomine)
+#: 桜ルート九日目-35.ks:413
+msgctxt "page52.2"
+msgid "If she cancels her contract with Rider, the crest worm will consume her for sure.”"
+msgstr "Rider'la sözleşmesini iptal ederse Mühür Kurdu onu kesinlikle yer.”"
+
+#. ses: sak0935_rin_0330  (Rin)
+#: 桜ルート九日目-35.ks:418
+msgctxt "page53.0"
+msgid "“I see. So she can fight and survive, or refuse to fight and be killed by the crest worm. Those are the only options Sakura has, right?”"
+msgstr "“Anlıyorum. Yani ya savaşıp hayatta kalacak ya da savaşmayı reddedip Mühür Kurdu tarafından öldürülecek. Sakura'nın tek seçeneği bunlar, değil mi?”"
+
+#. ses: sak0935_kot_0350  (Kotomine)
+#: 桜ルート九日目-35.ks:423
+msgctxt "page54.0"
+msgid "“Right. The crest worm will torment its host for as long as the Holy Grail War continues."
+msgstr "“Doğru. Mühür Kurdu, Kutsal Kase Savaşı sürdüğü sürece konağına eziyet edecek."
+
+#. ses: sak0935_kot_0360  (Kotomine)
+#: 桜ルート九日目-35.ks:425
+msgctxt "page54.1"
+msgid "If her condition keeps up, her body will not last long, and her mind will be destroyed. She has a Magic Crest all over her body, after all."
+msgstr "Durumu böyle sürerse bedeni uzun dayanmaz, zihni de yıkılır. Sonuçta bütün bedeninde bir Büyü Mührüne sahip."
+
+#. ses: sak0935_kot_0370  (Kotomine)
+#: 桜ルート九日目-35.ks:427
+msgctxt "page54.2"
+msgid "You should understand how absurd that is, Rin.”"
+msgstr "Bunun ne kadar saçma olduğunu anlamalısın, Rin.”"
+
+#. ses: sak0935_rin_0340  (Rin)
+#: 桜ルート九日目-35.ks:432
+msgctxt "page55.0"
+msgid "“…Yeah. Even though it should be familiar with my body, I still periodically get the urge to cut off my arm."
+msgstr "“…Evet. Bedenime alışık olması gerekse de hâlâ düzenli olarak kolumu kesme isteği duyuyorum."
+
+#. ses: sak0935_rin_0350  (Rin)
+#: 桜ルート九日目-35.ks:434
+msgctxt "page55.1"
+msgid "I’m like this with one arm, so her function as a human being should be violated if she has it all over her body."
+msgstr "Ben tek koldayken böyleyim, bütün bedeninde olsa insan olarak işlevi ihlal edilmiş olmalı."
+
+#. ses: sak0935_rin_0360  (Rin)
+#: 桜ルート九日目-35.ks:436
+msgctxt "page55.2"
+msgid "She’s no magus, but a cluster of Magic Circuits. The human mind should be overwritten by the wave of magical energy.”"
+msgstr "O bir büyücü değil, bir Büyü Devresi yığını. İnsan zihni büyü enerjisi dalgasıyla ezilmiş olmalı.”"
+
+#. ses: sak0935_shi_0160  (Shirou)
+#: 桜ルート九日目-35.ks:440
+msgctxt "page56.0"
+msgid "“Wha[line3]then Sakura is…”"
+msgstr "“Ne[line3]yani Sakura…”"
+
+#. ses: sak0935_kot_0380  (Kotomine)
+#: 桜ルート九日目-35.ks:443
+msgctxt "page56.1"
+msgid "“She is in danger if her condition keeps up."
+msgstr "“Durumu böyle sürerse tehlikede."
+
+#. ses: sak0935_kot_0390  (Kotomine)
+#: 桜ルート九日目-35.ks:445
+msgctxt "page56.2"
+msgid "I don’t know how many more days she can last, but the crest worm will spread further with each successive day. She will die if we cannot remove it before it infects her whole body, but her body will not last that long in any case.”"
+msgstr "Kaç gün daha dayanabileceğini bilmiyorum ama Mühür Kurdu her gün daha da yayılacak. Bütün bedenini sarmadan çıkaramazsak ölecek, ama bedeni zaten o kadar dayanamaz.”"
+
+#. ses: sak0935_kot_0400  (Kotomine)
+#: 桜ルート九日目-35.ks:450
+msgctxt "page57.0"
+msgid "“The only thing I did was to purify."
+msgstr "“Yaptığım tek şey arındırmaktı."
+
+#. ses: sak0935_kot_0410  (Kotomine)
+#: 桜ルート九日目-35.ks:452
+msgctxt "page57.1"
+msgid "The surgery to call back her lost magical energy and mind is after this, but the chance of success is very low."
+msgstr "Kaybolan büyü enerjisini ve zihnini geri çağırma ameliyatı bundan sonra, ama başarı şansı çok düşük."
+
+#. ses: sak0935_kot_0420  (Kotomine)
+#: 桜ルート九日目-35.ks:455
+msgctxt "page57.2"
+msgid "[line3]That is all."
+msgstr "[line3]Hepsi bu."
+
+#. ses: sak0935_kot_0430  (Kotomine)
+#: 桜ルート九日目-35.ks:457
+msgctxt "page57.3"
+msgid "To sum everything up, Matou Sakura cannot be saved. Are you satisfied now, Emiya Shirou?”"
+msgstr "Her şeyi özetlersek, Matou Sakura kurtarılamaz. Şimdi tatmin oldun mu, Emiya Shirou?”"
+
+#: 桜ルート九日目-35.ks:460
+msgctxt "page58.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:461
+msgctxt "page58.1"
+msgid "There’s no way I’m satisfied."
+msgstr "Tatmin olmam mümkün değil."
+
+#: 桜ルート九日目-35.ks:462
+msgctxt "page58.2"
+msgid "Sakura can’t be saved?"
+msgstr "Sakura kurtarılamaz mı?"
+
+#: 桜ルート九日目-35.ks:463
+msgctxt "page58.3"
+msgid "That’s ridiculous."
+msgstr "Bu saçma."
+
+#: 桜ルート九日目-35.ks:464
+msgctxt "page58.4"
+msgid "She was doing so well until yesterday, so why are things like this now…!?"
+msgstr "Dünün sonuna kadar çok iyiydi, neden şimdi böyle oldu…!?"
+
+#. ses: sak0935_shi_0170  (Shirou)
+#: 桜ルート九日目-35.ks:468
+msgctxt "page59.0"
+msgid "“[line3]What about removing it? Can’t you extract the crest worm?"
+msgstr "“[line3]Çıkarmaya ne dersin? Mühür Kurdunu çıkaramaz mısın?"
+
+#. ses: sak0935_shi_0180  (Shirou)
+#: 桜ルート九日目-35.ks:470
+msgctxt "page59.1"
+msgid "If you know it’s there, you should be able to take it out, right!?”"
+msgstr "Orada olduğunu biliyorsan çıkarabilmen gerekir, değil mi!?”"
+
+#. ses: sak0935_kot_0440  (Kotomine)
+#: 桜ルート九日目-35.ks:475
+msgctxt "page60.0"
+msgid "“Extraction would be difficult. The crest worm has already integrated itself into her Magic Circuits. Even the one who implanted it wouldn’t be able to extract it now."
+msgstr "“Çıkarmak zor olurdu. Mühür Kurdu çoktan Büyü Devrelerine yerleşmiş. Onu yerleştiren bile artık çıkaramaz."
+
+#. ses: sak0935_kot_0450  (Kotomine)
+#: 桜ルート九日目-35.ks:478
+msgctxt "page60.1"
+msgid "…Yes. If you wanted to extract it, you would have to rely on a miracle, or the Holy Grail.”"
+msgstr "…Evet. Çıkarmak istiyorsan bir mucizeye ya da Kutsal Kaseye güvenmen gerekir.”"
+
+#. ses: sak0935_shi_0190  (Shirou)
+#: 桜ルート九日目-35.ks:482
+msgctxt "page61.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート九日目-35.ks:484
+msgctxt "page61.1"
+msgid "The Holy Grail."
+msgstr "Kutsal Kase."
+
+#: 桜ルート九日目-35.ks:485
+msgctxt "page61.2"
+msgid "So that’s where it ends up, huh?"
+msgstr "Demek sonu böyle bitiyor."
+
+#: 桜ルート九日目-35.ks:486
+msgctxt "page61.3"
+msgid "Sakura’s only choice is to keep fighting as a Master,"
+msgstr "Sakura'nın tek seçeneği bir Efendi olarak savaşmaya devam etmek,"
+
+#: 桜ルート九日目-35.ks:487
+msgctxt "page61.4"
+msgid "and the power of the Holy Grail is the only thing that can save her[line4]?"
+msgstr "ve onu kurtarabilecek tek şey Kutsal Kasenin gücü[line4]?"
+
+#. ses: sak0935_rin_0370  (Rin)
+#: 桜ルート九日目-35.ks:491
+msgctxt "page62.0"
+msgid "“I understand the situation now, Kirei. Let me thank you.”"
+msgstr "“Durumu anladım, Kirei. Teşekkür etmeme izin ver.”"
+
+#: 桜ルート九日目-35.ks:492
+msgctxt "page62.1"
+msgid "She bows without showing much gratitude and confronts the priest."
+msgstr "Pek minnet göstermeden eğilip rahibin karşısına geçiyor."
+
+#. ses: sak0935_rin_0380  (Rin)
+#: 桜ルート九日目-35.ks:497
+msgctxt "page63.0"
+msgid "“But isn’t this too sudden? The crest worm wasn’t implanted in her yesterday. So why did she suddenly reach her limit?”"
+msgstr "“Ama bu çok ani değil mi? Mühür Kurdu dün yerleştirilmedi. Peki neden birdenbire sınırına ulaştı?”"
+
+#. ses: sak0935_kot_0460  (Kotomine)
+#: 桜ルート九日目-35.ks:502
+msgctxt "page64.0"
+msgid "“Why do you ask that now?"
+msgstr "“Bunu şimdi neden soruyorsun?"
+
+#. ses: sak0935_kot_0470  (Kotomine)
+#: 桜ルート九日目-35.ks:504
+msgctxt "page64.1"
+msgid "[if exp=sf.gmature]Matou Sakura’s body was tampered with[else]The crest worm was introduced to Matou Sakura’s body[endif] many years ago. The changes were so extensive that even her hair and eye colors no longer reflect her heritage. This did not start recently.”"
+msgstr "[if exp=sf.gmature]Matou Sakura'nın bedeniyle yıllar önce oynandı[else]Mühür Kurdu Matou Sakura'nın bedenine yıllar önce yerleştirildi[endif]. Değişimler o kadar kapsamlıydı ki saç ve göz renkleri bile artık soyunu yansıtmıyor. Bu yakınlarda başlamadı.”"
+
+#. ses: sak0935_kot_0480  (Kotomine)
+#: 桜ルート九日目-35.ks:508
+msgctxt "page65.0"
+msgid "“Well, it seems it was never intended to kill her as it’s doing now."
+msgstr "“Şey, görünüşe göre onu şimdi yaptığı gibi öldürmek hiç amaçlanmamış."
+
+#. ses: sak0935_kot_0490  (Kotomine)
+#: 桜ルート九日目-35.ks:510
+msgctxt "page65.1"
+msgid "It seems Matou Zouken did not intend to use Matou Sakura in this war. She is not adjusted to fighting. I would assume she was treated that way because unexpected conditions were met.”"
+msgstr "Matou Zouken, Matou Sakura'yı bu savaşta kullanmayı düşünmemiş gibi görünüyor. Savaşmaya ayarlanmamış. Ona böyle davranılmasının nedeni beklenmedik koşulların oluşması olmalı.”"
+
+#. ses: sak0935_rin_0390  (Rin)
+#: 桜ルート九日目-35.ks:515
+msgctxt "page66.0"
+msgid "“Unexpected conditions, huh? …I don’t know what those are, but that means Sakura suddenly won Zouken’s confidence?”"
+msgstr "“Beklenmedik koşullar, ha? …Bunların ne olduğunu bilmiyorum ama bu Sakura'nın birdenbire Zouken'in güvenini kazandığı anlamına mı geliyor?”"
+
+#. ses: sak0935_kot_0500  (Kotomine)
+#: 桜ルート九日目-35.ks:520
+msgctxt "page67.0"
+msgid "“Probably. I would assume some change occurred within her that Zouken did not expect."
+msgstr "“Muhtemelen. İçinde Zouken'in beklemediği bir değişim oluştuğunu varsayıyorum."
+
+#. ses: sak0935_kot_0510  (Kotomine)
+#: 桜ルート九日目-35.ks:522
+msgctxt "page67.1"
+msgid "But that is only one factor. There are other reasons for her drastic change."
+msgstr "Ama bu sadece bir etken. Köklü değişiminin başka nedenleri de var."
+
+#. ses: sak0935_kot_0520  (Kotomine)
+#: 桜ルート九日目-35.ks:524
+msgctxt "page67.2"
+msgid "She is now constantly using magical energy to maintain her Servant. If she cannot spare any for her crest worm, what will the starving worm do?”"
+msgstr "Şu an Hizmetkarını ayakta tutmak için sürekli büyü enerjisi kullanıyor. Mühür Kurdu için ayıramıyorsa aç kalan kurt ne yapar?”"
+
+#. ses: sak0935_rin_0400  (Rin)
+#: 桜ルート九日目-35.ks:529
+msgctxt "page68.0"
+msgid "“…I see. Regardless of the conditions, it’ll drain her body to acquire the magical energy it’s not getting[line3]"
+msgstr "“…Anlıyorum. Koşullar ne olursa olsun, alamadığı büyü enerjisini elde etmek için bedenini kurutur[line3]"
+
+#. ses: sak0935_rin_0410  (Rin)
+#: 桜ルート九日目-35.ks:532
+msgctxt "page68.1"
+msgid "But she wouldn’t lose magical energy if she doesn’t use Rider, so[line4]”"
+msgstr "Ama Rider'ı kullanmazsa büyü enerjisi kaybetmez, o hâlde[line4]”"
+
+#. ses: sak0935_kot_0530  (Kotomine)
+#: 桜ルート九日目-35.ks:537
+msgctxt "page69.0"
+msgid "“Yes, she should be able to live as before, for a while."
+msgstr "“Evet, bir süre öncekiyle aynı şekilde yaşayabilmeli."
+
+#. ses: sak0935_kot_0540  (Kotomine)
+#: 桜ルート九日目-35.ks:539
+msgctxt "page69.1"
+msgid "But I don’t think the old man will leave Matou Sakura alone.”"
+msgstr "Ama ihtiyarın Matou Sakura'yı rahat bırakacağını sanmıyorum.”"
+
+#. ses: sak0935_rin_0420  (Rin)
+#: 桜ルート九日目-35.ks:544
+msgctxt "page70.0"
+msgid "“……Right. He wouldn’t plant a creature like that in her otherwise."
+msgstr "“……Doğru. Aksi hâlde ona böyle bir yaratık yerleştirmezdi."
+
+#. ses: sak0935_rin_0430  (Rin)
+#: 桜ルート九日目-35.ks:546
+msgctxt "page70.1"
+msgid "The worm will [if exp=sf.gmature]kill her[else]take her over[endif] if she doesn’t fight,"
+msgstr "Savaşmazsa kurt onu [if exp=sf.gmature]öldürecek[else]ele geçirecek[endif],"
+
+#. ses: sak0935_rin_0440  (Rin)
+#: 桜ルート九日目-35.ks:548
+msgctxt "page70.2"
+msgid "and her body will also be destroyed if she fights and uses up magical energy."
+msgstr "savaşıp büyü enerjisini tüketirse de bedeni yok olacak."
+
+#. ses: sak0935_rin_0450  (Rin)
+#: 桜ルート九日目-35.ks:550
+msgctxt "page70.3"
+msgid "No, not only that, but Zouken can [if exp=sf.gmature]do anything he wants with[else]freely use[endif] Sakura because he’s the one who planted the worm in her.”"
+msgstr "Hayır, sadece bu değil, kurdu onun içine yerleştiren Zouken olduğu için Sakura'yı [if exp=sf.gmature]dilediği gibi kullanabilir[else]özgürce kullanabilir[endif].”"
+
+#. ses: sak0935_shi_0200  (Shirou)
+#: 桜ルート九日目-35.ks:554
+msgctxt "page71.0"
+msgid "“[line3]He can use Sakura…?”"
+msgstr "“[line3]Sakura'yı kullanabilir mi…?”"
+
+#. ses: sak0935_rin_0460  (Rin)
+#: 桜ルート九日目-35.ks:557
+msgctxt "page71.1"
+msgid "“Yes. Zouken is holding Sakura’s life in his hands. So defeating Zouken is the only way to save Sakura."
+msgstr "“Evet. Zouken, Sakura'nın hayatını elinde tutuyor. Yani Zouken'i yenmek Sakura'yı kurtarmanın tek yolu."
+
+#. ses: sak0935_rin_0470  (Rin)
+#: 桜ルート九日目-35.ks:559
+msgctxt "page71.2"
+msgid "[line3]But Emiya-kun."
+msgstr "[line3]Ama Emiya-kun."
+
+#. ses: sak0935_rin_0480  (Rin)
+#: 桜ルート九日目-35.ks:561
+msgctxt "page71.3"
+msgid "You have to defeat Sakura before you can defeat Zouken. She’s his puppet. I’m sure he would use her as his shield if you corner him.”"
+msgstr "Zouken'i yenmeden önce Sakura'yı yenmelisin. O onun kuklası. Onu köşeye sıkıştırırsan Sakura'yı kalkanı olarak kullanacağına eminim.”"
+
+#. ses: sak0935_kot_0550  (Kotomine)
+#: 桜ルート九日目-35.ks:566
+msgctxt "page72.0"
+msgid "“Exactly. Matou Sakura is a convenient tool for Zouken. He will control Matou Sakura as he instigated Matou Shinji."
+msgstr "“Kesinlikle. Matou Sakura, Zouken için elverişli bir araç. Matou Shinji'yi kışkırttığı gibi Matou Sakura'yı da kontrol edecek."
+
+#. ses: sak0935_kot_0560  (Kotomine)
+#: 桜ルート九日目-35.ks:568
+msgctxt "page72.1"
+msgid "In fact, she is superior as a Master. She is urged on by her worm, and she will run even wilder than Matou Shinji, just like Zouken wants.”"
+msgstr "Aslında bir Efendi olarak daha üstün. Kurdu tarafından dürtülüyor ve tıpkı Zouken'in istediği gibi Matou Shinji'den bile çılgınca koşacak.”"
+
+#. ses: sak0935_shi_0210  (Shirou)
+#: 桜ルート九日目-35.ks:570
+msgctxt "page72.2"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#. ses: sak0935_kot_0570  (Kotomine)
+#: 桜ルート九日目-35.ks:575
+msgctxt "page73.0"
+msgid "“…But I will be a bit irritated if everything goes his way."
+msgstr "“…Ama her şey onun istediği gibi giderse biraz sinirlenirim."
+
+#. ses: sak0935_kot_0580  (Kotomine)
+#: 桜ルート九日目-35.ks:577
+msgctxt "page73.1"
+msgid "I will perform the surgery on Matou Sakura. I have purified her poison and anesthetized her. The healing and the extraction of the crest worm will be performed next.”"
+msgstr "Matou Sakura'yı ameliyat edeceğim. Zehrini arındırdım ve onu uyuşturdum. İyileştirme ve Mühür Kurdunun çıkarılması sırada.”"
+
+#. ses: sak0935_rin_0490  (Rin)
+#: 桜ルート九日目-35.ks:582
+msgctxt "page74.0"
+msgid "“Huh…? Hey, Kirei…”"
+msgstr "“Ha…? Hey, Kirei…”"
+
+#. ses: sak0935_kot_0590  (Kotomine)
+#: 桜ルート九日目-35.ks:585
+msgctxt "page74.1"
+msgid "“It is hopeless, but I will do my best. I cannot simply allow Matou Sakura to die. And what sort of priest would I be if all I could do was rely on the Holy Grail?”"
+msgstr "“Umutsuz ama elimden geleni yapacağım. Matou Sakura'nın ölmesine öylece izin veremem. Hem tek yapabildiğim Kutsal Kaseye güvenmek olsaydı nasıl bir rahip olurdum?”"
+
+#: 桜ルート九日目-35.ks:588
+msgctxt "page75.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:589
+msgctxt "page75.1"
+msgid "Tohsaka’s surprise is natural."
+msgstr "Tohsaka'nın şaşkınlığı doğal."
+
+#: 桜ルート九日目-35.ks:590
+msgctxt "page75.2"
+msgid "His words are surprising even to me, and I’ve only known him for a short while."
+msgstr "Onu yalnızca kısa süredir tanıyan ben bile onun sözlerine şaşırdım."
+
+#: 桜ルート九日目-35.ks:591
+msgctxt "page75.3"
+msgid "…This isn’t a guess, but a conviction."
+msgstr "…Bu bir tahmin değil, bir kanaat."
+
+#: 桜ルート九日目-35.ks:592
+msgctxt "page75.4"
+msgid "Kotomine is seriously trying to save Sakura."
+msgstr "Kotomine, Sakura'yı kurtarmaya gerçekten çalışıyor."
+
+#: 桜ルート九日目-35.ks:593
+msgctxt "page75.5"
+msgid "It might just be because he’s a priest, but this is too much even for that."
+msgstr "Sadece rahip olduğu için olabilir ama bu bunun bile fazlası."
+
+#. ses: sak0935_rin_0500  (Rin)
+#: 桜ルート九日目-35.ks:598
+msgctxt "page76.0"
+msgid "“…What’s going on? This is the first time I’ve seen you support someone like this.”"
+msgstr "“…Ne oluyor? Birini böyle desteklediğini ilk kez görüyorum.”"
+
+#. ses: sak0935_kot_0600  (Kotomine)
+#: 桜ルート九日目-35.ks:601
+msgctxt "page76.1"
+msgid "“It’s not just a whim. It is simply too wasteful to let her die."
+msgstr "“Bu sadece bir heves değil. Onun ölmesine izin vermek çok israf olur."
+
+#. ses: sak0935_kot_0610  (Kotomine)
+#: 桜ルート九日目-35.ks:603
+msgctxt "page76.2"
+msgid "Well, I suppose it is better for the two of you to have another Master eliminated.”"
+msgstr "Şey, sanırım sizin için bir Efendinin daha elenmesi daha iyi.”"
+
+#: 桜ルート九日目-35.ks:607
+msgctxt "page77.0"
+msgid "The priest’s response is plain."
+msgstr "Rahibin cevabı sade."
+
+#: 桜ルート九日目-35.ks:608
+msgctxt "page77.1"
+msgid "Tohsaka glares at the priest…"
+msgstr "Tohsaka rahibe öfkeyle bakıyor…"
+
+#. ses: sak0935_rin_0510  (Rin)
+#: 桜ルート九日目-35.ks:612
+msgctxt "page77.2"
+msgid "“[line5]I’ll leave her to you. I’m going to come back when the surgery should be over.”"
+msgstr "“[line5]Onu sana emanet ediyorum. Ameliyat bitmiş olacağı zaman döneceğim.”"
+
+#: 桜ルート九日目-35.ks:615
+msgctxt "page77.3"
+msgid "…And leaves the church with those words."
+msgstr "…Ve bu sözlerle kiliseden ayrılıyor."
+
+#: 桜ルート九日目-35.ks:621
+msgctxt "page78.0"
+msgid "Tohsaka leaves, and the church regains its silence."
+msgstr "Tohsaka gidiyor ve kilise yeniden sessizliğe bürünüyor."
+
+#: 桜ルート九日目-35.ks:622
+msgctxt "page78.1"
+msgid "The priest silently sees Tohsaka off, and I can’t even stand up because I can’t think of anything."
+msgstr "Rahip Tohsaka'yı sessizce uğurluyor, ben ise hiçbir şey düşünemediğim için ayağa bile kalkamıyorum."
+
+#. ses: sak0935_kot_0620  (Kotomine)
+#: 桜ルート九日目-35.ks:627
+msgctxt "page79.0"
+msgid "“What are you doing? You are of no use to me here. I want no distractions. Go kill some time until the surgery ends.”"
+msgstr "“Ne yapıyorsun? Burada bana hiçbir faydan yok. Dikkatimin dağılmasını istemiyorum. Git, ameliyat bitene kadar vakit öldür.”"
+
+#. ses: sak0935_shi_0220  (Shirou)
+#: 桜ルート九日目-35.ks:629
+msgctxt "page79.1"
+msgid "“[line4]I won’t bother you. I trust you when it comes to surgeries. You helped that woman before too.”"
+msgstr "“[line4]Sizi rahatsız etmeyeceğim. Ameliyat konusunda size güveniyorum. O kadına da daha önce yardım etmiştiniz.”"
+
+#. ses: sak0935_kot_0630  (Kotomine)
+#: 桜ルート九日目-35.ks:634
+msgctxt "page80.0"
+msgid "“Hah. The scale of this surgery is much greater than before."
+msgstr "“Ha. Bu ameliyatın ölçeği öncekinden çok daha büyük."
+
+#. ses: sak0935_kot_0640  (Kotomine)
+#: 桜ルート九日目-35.ks:636
+msgctxt "page80.1"
+msgid "Matou Sakura stopped herself by shooting herself. She is suffering from autointoxication probably because she harmed you. To put it simply, she killed her own mind to stop herself since she was controlled by Zouken.”"
+msgstr "Matou Sakura kendini vurarak durdurdu. Muhtemelen sana zarar verdiği için kendi kendini zehirleme yaşıyor. Basitçe söylemek gerekirse Zouken tarafından kontrol edildiği için kendini durdurmak adına kendi zihnini öldürdü.”"
+
+#. ses: sak0935_kot_0650  (Kotomine)
+#: 桜ルート九日目-35.ks:641
+msgctxt "page81.0"
+msgid "“The procedure I’m about to perform is like starting a heart that has stopped. …Well, the crest worm has kept her body alive. If all I have to do is recover her mind, it should succeed.”"
+msgstr "“Yapacağım işlem, durmuş bir kalbi yeniden çalıştırmak gibi. …Şey, Mühür Kurdu bedenini hayatta tuttu. Tek yapmam gereken zihnini geri kazandırmaksa başarılı olmalı.”"
+
+#. ses: sak0935_kot_0660  (Kotomine)
+#: 桜ルート九日目-35.ks:646
+msgctxt "page82.0"
+msgid "“But your presence here is a liability. If you come barging in when you hear her scream, I will certainly fail. In any case, you bear no responsibility for her sufferings. You and Matou Sakura are strangers now.”"
+msgstr "“Ama burada olman bir yük. Çığlığını duyup içeri dalarsan kesinlikle başarısız olurum. Her hâlükârda, onun acılarında sorumluluğun yok. Sen ve Matou Sakura artık yabancısınız.”"
+
+#. ses: sak0935_shi_0230  (Shirou)
+#: 桜ルート九日目-35.ks:650
+msgctxt "page83.0"
+msgid "“[line4]Strangers?”"
+msgstr "“[line4]Yabancı mı?”"
+
+#. ses: sak0935_kot_0670  (Kotomine)
+#: 桜ルート九日目-35.ks:653
+msgctxt "page83.1"
+msgid "“I am telling you not to have any sympathy for her."
+msgstr "“Ona karşı merhamet hissetmemeni söylüyorum."
+
+#. ses: sak0935_kot_0680  (Kotomine)
+#: 桜ルート九日目-35.ks:655
+msgctxt "page83.2"
+msgid "There is nothing you can do. Leave, like Rin has done.”"
+msgstr "Yapabileceğin bir şey yok. Rin gibi git.”"
+
+#. ses: sak0935_shi_0240  (Shirou)
+#: 桜ルート九日目-35.ks:659
+msgctxt "page84.0"
+msgid "“[line3]Why? Can’t I pray for her sake here if I can’t do anything?”"
+msgstr "“[line3]Neden? Hiçbir şey yapamıyorsam burada onun hatırına dua edemez miyim?”"
+
+#. ses: sak0935_kot_0690  (Kotomine)
+#: 桜ルート九日目-35.ks:665
+msgctxt "page84.1"
+msgid "“That is a crime. You have no right to share her pain."
+msgstr "“Bu bir suç. Onun acısını paylaşmaya hakkın yok."
+
+#. ses: sak0935_kot_0700  (Kotomine)
+#: 桜ルート九日目-35.ks:667
+msgctxt "page84.2"
+msgid "Do you not understand? I am telling you the surgery will fail if you are here. You are only a harmful enemy to Sakura right now.”"
+msgstr "Anlamıyor musun? Sana, sen buradaysan ameliyatın başarısız olacağını söylüyorum. Şu an Sakura için zararlı bir düşmandan başka bir şey değilsin.”"
+
+#. ses: sak0935_shi_0250  (Shirou)
+#: 桜ルート九日目-35.ks:671
+msgctxt "page85.0"
+msgid "“Wh[line4]”"
+msgstr "“N[line4]”"
+
+#: 桜ルート九日目-35.ks:673
+msgctxt "page85.1"
+msgid "I can’t finish my sentence."
+msgstr "Cümlemi bitiremiyorum."
+
+#: 桜ルート九日目-35.ks:674
+msgctxt "page85.2"
+msgid "His words are heavy, and they are pointing out the crimes I didn’t know I had committed."
+msgstr "Sözleri ağır ve işlediğimi bilmediğim suçları gösteriyor."
+
+#. ses: sak0935_kot_0710  (Kotomine)
+#: 桜ルート九日目-35.ks:679
+msgctxt "page86.0"
+msgid "“Matou Sakura feels some kind of guilt towards you. If you are near her, she may refuse to wake up.”"
+msgstr "“Matou Sakura sana karşı bir tür suçluluk hissediyor. Yakınındaysan uyanmayı reddedebilir.”"
+
+#. ses: sak0935_shi_0260  (Shirou)
+#: 桜ルート九日目-35.ks:681
+msgctxt "page86.1"
+msgid "“…Guilt towards me…?”"
+msgstr "“…Bana karşı suçluluk mu…?”"
+
+#. ses: sak0935_kot_0720  (Kotomine)
+#: 桜ルート九日目-35.ks:685
+msgctxt "page87.0"
+msgid "“Yes. It is more like repentance than guilt."
+msgstr "“Evet. Suçluluktan çok pişmanlığa benziyor."
+
+#. ses: sak0935_kot_0730  (Kotomine)
+#: 桜ルート九日目-35.ks:687
+msgctxt "page87.1"
+msgid "[if exp=sf.gmature][line3]She is a victim of sexual abuse. It is easy to imagine the kind of training Matou Zouken imposed on her.[else][line3]As the successor of Matou, she has been a subject of prolonged experimentation.[endif]"
+msgstr "[if exp=sf.gmature][line3]O bir cinsel istismar mağduru. Matou Zouken'in ona ne tür bir eğitim uyguladığını hayal etmek zor değil.[else][line3]Matou'nun varisi olarak uzun süre deneylere maruz kaldı.[endif]"
+
+#. ses: sak0935_kot_0740  (Kotomine)
+#: 桜ルート九日目-35.ks:689
+msgctxt "page87.2"
+msgid "[if exp=sf.gmature]To state the fact, Matou Sakura is not a pure virgin, but a woman who knows men.”[else]It is easy to imagine what kind of training Matou Zouken imposed on her. To be blunt, Matou Sakura is not the pure maiden you wish her to be, but a witch contaminated by worms[line3]”[endif]"
+msgstr "[if exp=sf.gmature]Gerçeği söyleyeyim, Matou Sakura saf bir bakire değil, erkek tanıyan bir kadın.”[else]Matou Zouken'in ona ne tür bir eğitim uyguladığını hayal etmek zor değil. Açık konuşayım, Matou Sakura senin olmasını istediğin saf kız değil, kurtlarla kirlenmiş bir cadı[line3]”[endif]"
+
+#: 桜ルート九日目-35.ks:692
+msgctxt "page88.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 桜ルート九日目-35.ks:693
+msgctxt "page88.1"
+msgid "I’m not surprised."
+msgstr "Şaşırmıyorum."
+
+#: 桜ルート九日目-35.ks:694
+msgctxt "page88.2"
+msgid "I know this feeling."
+msgstr "Bu hissi biliyorum."
+
+#: 桜ルート九日目-35.ks:695
+msgctxt "page88.3"
+msgid "It’s just like when I found out Sakura was a Master."
+msgstr "Sakura'nın bir Efendi olduğunu öğrendiğim zamanki gibi."
+
+#: 桜ルート九日目-35.ks:696
+msgctxt "page88.4"
+msgid "I silently accepted the truth when I saw the Command Spell on her hand."
+msgstr "Elindeki Komut Büyüsünü görünce gerçeği sessizce kabullenmiştim."
+
+#. ses: sak0935_kot_0760  (Kotomine)
+#: 桜ルート九日目-35.ks:701
+msgctxt "page89.0"
+msgid "“The girl tried to hide that fact from you, but always sought salvation."
+msgstr "“Kız bunu senden saklamaya çalıştı ama hep kurtuluş aradı."
+
+#. ses: sak0935_kot_0770  (Kotomine)
+#: 桜ルート九日目-35.ks:703
+msgctxt "page89.1"
+msgid "I don’t know how long the [if exp=sf.gmature]abuse[else]torture[endif] called inheritance of magic lasted.”"
+msgstr "Büyü mirası denen [if exp=sf.gmature]istismarın[else]işkencenin[endif] ne kadar sürdüğünü bilmiyorum.”"
+
+#. ses: sak0935_kot_0780  (Kotomine)
+#: 桜ルート九日目-35.ks:708
+msgctxt "page90.0"
+msgid "“But[line3]what do you honestly think you can do now, when you stood by her side, completely oblivious, for all that time?"
+msgstr "“Ama[line3]o kadar zaman boyunca tamamen habersiz yanında dururken, şimdi dürüstçe ne yapabileceğini düşünüyorsun?"
+
+#. ses: sak0935_kot_0790  (Kotomine)
+#: 桜ルート九日目-35.ks:710
+msgctxt "page90.1"
+msgid "That’s what I mean by you not having the right to pray here. But if you still care for Matou Sakura, leave. That’s all you can do for now.”"
+msgstr "Burada dua etmeye hakkın olmaması bu yüzden. Ama hâlâ Matou Sakura'yı önemsiyorsan git. Şimdilik yapabileceğin tek şey bu.”"
+
+#: 桜ルート九日目-35.ks:713
+msgctxt "page91.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:715
+msgctxt "page91.1"
+msgid "…I get up."
+msgstr "…Ayağa kalkıyorum."
+
+#: 桜ルート九日目-35.ks:716
+msgctxt "page91.2"
+msgid "It’s not that he’s talked me into it."
+msgstr "Beni ikna etmiş değil."
+
+#: 桜ルート九日目-35.ks:717
+msgctxt "page91.3"
+msgid "It’s just that[line3]what he’s saying is correct."
+msgstr "Sadece[line3]söyledikleri doğru."
+
+#: 桜ルート九日目-35.ks:718
+msgctxt "page91.4"
+msgid "I shouldn’t be here if I really care for Sakura."
+msgstr "Sakura'yı gerçekten önemsiyorsam burada olmamalıyım."
+
+#: 桜ルート九日目-35.ks:719
+msgctxt "page91.5"
+msgid "I shouldn’t be allowed to care for Sakura when I can’t think at all."
+msgstr "Hiç düşünemezken Sakura'yı önemsemeye iznim olmamalı."
+
+#: 桜ルート九日目-35.ks:722
+msgctxt "page92.0"
+msgid "I turn my back to the priest and head for the door."
+msgstr "Rahibe sırtımı dönüp kapıya yöneliyorum."
+
+#. ses: sak0935_kot_0800  (Kotomine)
+#: 桜ルート九日目-35.ks:725
+msgctxt "page92.1"
+msgid "“Oh. I do not think I even need to mention this, but…”"
+msgstr "“Ah. Bunu söylememe bile gerek yok sanırım ama…”"
+
+#: 桜ルート九日目-35.ks:727
+msgctxt "page92.2"
+msgid "I don’t have the composure to turn around."
+msgstr "Arkamı dönecek soğukkanlılığım yok."
+
+#: 桜ルート九日目-35.ks:728
+msgctxt "page92.3"
+msgid "I stop, still facing the exit."
+msgstr "Hâlâ çıkışa dönükken duruyorum."
+
+#. ses: sak0935_kot_0810  (Kotomine)
+#: 桜ルート九日目-35.ks:732
+msgctxt "page93.0"
+msgid "“That incident you mentioned earlier. A woman was attacked when Matou Shinji still controlled Rider. She was saved thanks to you, but she would have died under normal circumstances.”"
+msgstr "“Az önce bahsettiğin olay. Matou Shinji, Rider'ı hâlâ kontrol ederken bir kadına saldırıldı. Senin sayende kurtuldu ama normal koşullarda ölürdü.”"
+
+#: 桜ルート九日目-35.ks:735
+msgctxt "page94.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:736
+msgctxt "page94.1"
+msgid "I’m pissed."
+msgstr "Çıldırıyorum."
+
+#: 桜ルート九日目-35.ks:737
+msgctxt "page94.2"
+msgid "Somehow, I understand why he’s bringing this up now."
+msgstr "Bir şekilde bunu şimdi neden açtığını anlıyorum."
+
+#. ses: sak0935_kot_0820  (Kotomine)
+#: 桜ルート九日目-35.ks:741
+msgctxt "page95.0"
+msgid "“That’s right. I need not mention who is at fault here. When Servants attack people, the responsibility lies on the Master.”"
+msgstr "“Doğru. Burada kimin suçlu olduğunu söylememe gerek yok. Hizmetkarlar insanlara saldırdığında sorumluluk Efendiye aittir.”"
+
+#. ses: sak0935_shi_0270  (Shirou)
+#: 桜ルート九日目-35.ks:745
+msgctxt "page96.0"
+msgid "“Are you saying Sakura’s at fault?”"
+msgstr "“Sakura'nın suçlu olduğunu mu söylüyorsun?”"
+
+#. ses: sak0935_kot_0830  (Kotomine)
+#: 桜ルート九日目-35.ks:747
+msgctxt "page96.1"
+msgid "“Of course not. I am only talking about the responsibility. I am not talking about good and evil. In reality, that woman is alive because of you.”"
+msgstr "“Elbette hayır. Yalnızca sorumluluktan bahsediyorum. İyi ve kötüden bahsetmiyorum. Gerçekte o kadın senin sayende yaşıyor.”"
+
+#: 桜ルート九日目-35.ks:750
+msgctxt "page97.0"
+msgid "[line4]But…"
+msgstr "[line4]Ama…"
+
+#: 桜ルート九日目-35.ks:752
+msgctxt "page97.1"
+msgid "If I made a wrong decision back then, Rider would’ve killed that woman."
+msgstr "O zaman yanlış bir karar verseydim Rider o kadını öldürürdü."
+
+#: 桜ルート九日目-35.ks:755
+msgctxt "page98.0"
+msgid "That means[line4]"
+msgstr "Bu demek ki[line4]"
+
+#. ses: sak0935_kot_0840  (Kotomine)
+#: 桜ルート九日目-35.ks:758
+msgctxt "page98.1"
+msgid "“Yes, this is about the future."
+msgstr "“Evet, bu gelecekle ilgili."
+
+#. ses: sak0935_kot_0850  (Kotomine)
+#: 桜ルート九日目-35.ks:760
+msgctxt "page98.2"
+msgid "If Matou Sakura recovers, it will be the same in the end."
+msgstr "Matou Sakura iyileşirse sonuç yine aynı olacak."
+
+#. ses: sak0935_kot_0860  (Kotomine)
+#: 桜ルート九日目-35.ks:762
+msgctxt "page98.3"
+msgid "The same thing is bound to happen again even if she regains her consciousness."
+msgstr "Bilincini geri kazansa bile aynı şey yeniden olmaya mahkûm."
+
+#. ses: sak0935_kot_0870  (Kotomine)
+#: 桜ルート九日目-35.ks:764
+msgctxt "page98.4"
+msgid "Which one will you protect then?”"
+msgstr "O zaman hangisini koruyacaksın?”"
+
+#: 桜ルート九日目-35.ks:766
+msgctxt "page98.5"
+msgid "[line3]We don’t know when Sakura might do the same thing."
+msgstr "[line3]Sakura'nın aynısını ne zaman yapacağını bilmiyoruz."
+
+#: 桜ルート九日目-35.ks:769
+msgctxt "page99.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-35.ks:770
+msgctxt "page99.1"
+msgid "I have nothing to say to him."
+msgstr "Ona söyleyecek bir şeyim yok."
+
+#: 桜ルート九日目-35.ks:771
+msgctxt "page99.2"
+msgid "I quickly make my way to the exit as if to run away from his words."
+msgstr "Sözlerinden kaçarcasına hızla çıkışa yöneliyorum."
+
+#. ses: sak0935_kot_0880  (Kotomine)
+#: 桜ルート九日目-35.ks:780
+msgctxt "page100.0"
+msgid "“Emiya Shirou. Do you remember why you became a Master?”"
+msgstr "“Emiya Shirou. Neden Efendi olduğunu hatırlıyor musun?”"
+
+#: 桜ルート九日目-35.ks:783
+msgctxt "page101.0"
+msgid "I grit my teeth and walk on."
+msgstr "Dişlerimi sıkıp yürümeye devam ediyorum."
+
+#: 桜ルート九日目-35.ks:784
+msgctxt "page101.1"
+msgid "His words are an ultimatum."
+msgstr "Sözleri bir ültimatom."
+
+#. ses: sak0935_kot_0890  (Kotomine)
+#: 桜ルート九日目-35.ks:792
+msgctxt "page102.0"
+msgid "“You said you would be a superhero."
+msgstr "“Süper kahraman olacağını söylemiştin."
+
+#. ses: sak0935_kot_0900  (Kotomine)
+#: 桜ルート九日目-35.ks:794
+msgctxt "page102.1"
+msgid "Then make your decision."
+msgstr "O hâlde kararını ver."
+
+#. ses: sak0935_kot_0910  (Kotomine)
+#: 桜ルート九日目-35.ks:796
+msgctxt "page102.2"
+msgid "Will you, or will you not cast aside your own desires like Emiya Kiritsugu[line3]to protect your ideal and your belief.”"
+msgstr "İdealini ve inancını korumak için, Emiya Kiritsugu gibi[line3]kendi arzularını bir kenara atacak mısın, atmayacak mısın.”"
+
+#: 桜ルート九日目-35.ks:805
+msgctxt "page103.0"
+msgid "I shut the door."
+msgstr "Kapıyı kapatıyorum."
+
+#: 桜ルート九日目-35.ks:806
+msgctxt "page103.1"
+msgid "The door to God’s house is heavy like the cross."
+msgstr "Tanrı'nın evinin kapısı, haç gibi ağır."
+

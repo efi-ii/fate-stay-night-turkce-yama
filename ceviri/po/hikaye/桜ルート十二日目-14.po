@@ -1,0 +1,705 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-14.ks:20
+msgctxt "page0.0"
+msgid "[line4]I’m seeing the scary dream again."
+msgstr "[line4]Yine korkunç rüyayı görüyorum."
+
+#: 桜ルート十二日目-14.ks:24
+msgctxt "page1.0"
+msgid "“Something” is walking."
+msgstr "“Bir şey” yürüyor."
+
+#: 桜ルート十二日目-14.ks:25
+msgctxt "page1.1"
+msgid "Something scary that kills people whenever it walks."
+msgstr "Yürüdükçe insanları öldüren korkunç bir şey."
+
+#: 桜ルート十二日目-14.ks:26
+msgctxt "page1.2"
+msgid "…I’m watching it from behind."
+msgstr "…Onu arkadan izliyorum."
+
+#: 桜ルート十二日目-14.ks:27
+msgctxt "page1.3"
+msgid "I don’t want to watch, but I can’t look away."
+msgstr "İzlemek istemiyorum ama gözlerimi ayıramıyorum."
+
+#: 桜ルート十二日目-14.ks:31
+msgctxt "page2.0"
+msgid "This is a nightmare."
+msgstr "Bu bir kâbus."
+
+#: 桜ルート十二日目-14.ks:32
+msgctxt "page2.1"
+msgid "A nightmare I’m seeing over and over."
+msgstr "Tekrar tekrar gördüğüm bir kâbus."
+
+#: 桜ルート十二日目-14.ks:41
+msgctxt "page3.0"
+msgid "But to be honest, I feel a sense of intimacy with it."
+msgstr "Ama dürüst olmak gerekirse ona karşı bir yakınlık hissediyorum."
+
+#: 桜ルート十二日目-14.ks:42
+msgctxt "page3.1"
+msgid "It was scary at first, but I’m getting used to it after a while."
+msgstr "İlk başta korkutucuydu ama bir süre sonra alışıyorum."
+
+#: 桜ルート十二日目-14.ks:44
+msgctxt "page3.2"
+msgid "Most importantly, that thing does not have an evil mind."
+msgstr "Hepsinden önemlisi, o şeyin kötü bir zihni yok."
+
+#: 桜ルート十二日目-14.ks:46
+msgctxt "page3.3"
+msgid "That thing is something similar to me that merely eats in a different way."
+msgstr "O şey bana benzeyen, sadece farklı bir şekilde yiyen bir şey."
+
+#. ses: sak1214_otk_0000  (otk)
+#: 桜ルート十二日目-14.ks:56
+msgctxt "page4.0"
+msgid "“             ”"
+msgstr "“             ”"
+
+#. ses: sak1214_otk_0010  (otk)
+#: 桜ルート十二日目-14.ks:58
+msgctxt "page4.1"
+msgid "“             ”"
+msgstr "“             ”"
+
+#. ses: sak1214_otk_0020  (otk)
+#: 桜ルート十二日目-14.ks:60
+msgctxt "page4.2"
+msgid "“                        !”"
+msgstr "“                        !”"
+
+#: 桜ルート十二日目-14.ks:65
+msgctxt "page5.0"
+msgid "…It’s the same tonight."
+msgstr "…Bu gece de aynı."
+
+#: 桜ルート十二日目-14.ks:66
+msgctxt "page5.1"
+msgid "Why do they all come?"
+msgstr "Neden hepsi geliyor?"
+
+#: 桜ルート十二日目-14.ks:67
+msgctxt "page5.2"
+msgid "Does it release [if exp=sf.gmature]some scent[else]something[endif] that attracts men?"
+msgstr "Erkekleri çeken [if exp=sf.gmature]bir koku[else]bir şey[endif] mi salıyor?"
+
+#: 桜ルート十二日目-14.ks:69
+msgctxt "page5.3"
+msgid "No matter how many it kills,"
+msgstr "Kaç tane öldürürse öldürsün,"
+
+#: 桜ルート十二日目-14.ks:70
+msgctxt "page5.4"
+msgid "no matter how many days it continues to kill,"
+msgstr "kaç gün öldürmeye devam ederse etsin,"
+
+#: 桜ルート十二日目-14.ks:71
+msgctxt "page5.5"
+msgid "the food comes to it."
+msgstr "yemek ona geliyor."
+
+#: 桜ルート十二日目-14.ks:81
+msgctxt "page6.0"
+msgid "It eats."
+msgstr "Yiyor."
+
+#: 桜ルート十二日目-14.ks:82
+msgctxt "page6.1"
+msgid "It [if exp=sf.gmature]smashed up the food[else]ate like it was being rushed[endif] when it first started, but it must be getting the hang of it recently."
+msgstr "İlk başladığında [if exp=sf.gmature]yemeği parçalıyordu[else]sanki acele ettiriliyormuş gibi yiyordu[endif] ama son zamanlarda işin püf noktasını kavramış olmalı."
+
+#: 桜ルート十二日目-14.ks:84
+msgctxt "page6.2"
+msgid "There’s no need to [if exp=sf.gmature]smash up the food[else]hurry[endif]."
+msgstr "[if exp=sf.gmature]Yemeği parçalamaya[else]Acele etmeye[endif] gerek yok."
+
+#: 桜ルート十二日目-14.ks:85
+msgctxt "page6.3"
+msgid "It just needs to pull it in and swallow it."
+msgstr "Sadece çekip yutması yeterli."
+
+#: 桜ルート十二日目-14.ks:86
+msgctxt "page6.4"
+msgid "It can eat the body and the soul like that."
+msgstr "Bedeni de ruhu da böyle yiyebiliyor."
+
+#: 桜ルート十二日目-14.ks:94
+msgctxt "page7.0"
+msgid "Sing and go."
+msgstr "Şarkı söyle ve git."
+
+#: 桜ルート十二日目-14.ks:95
+msgctxt "page7.1"
+msgid "It’s in a good mood tonight."
+msgstr "Bu gece keyfi yerinde."
+
+#: 桜ルート十二日目-14.ks:96
+msgctxt "page7.2"
+msgid "It has never shown any emotion, but it seems to be happy tonight."
+msgstr "Hiç duygu göstermedi ama bu gece mutlu görünüyor."
+
+#: 桜ルート十二日目-14.ks:100
+msgctxt "page8.0"
+msgid "I feel an affinity with it."
+msgstr "Ona bir yakınlık hissediyorum."
+
+#: 桜ルート十二日目-14.ks:101
+msgctxt "page8.1"
+msgid "I’m very happy tonight too."
+msgstr "Ben de bu gece çok mutluyum."
+
+#: 桜ルート十二日目-14.ks:102
+msgctxt "page8.2"
+msgid "Because this is the first time."
+msgstr "Çünkü bu ilk kez."
+
+#: 桜ルート十二日目-14.ks:103
+msgctxt "page8.3"
+msgid "Senpai asked for me for the first time."
+msgstr "Senpai ilk kez beni istedi."
+
+#: 桜ルート十二日目-14.ks:104
+msgctxt "page8.4"
+msgid "…Yes."
+msgstr "…Evet."
+
+#: 桜ルート十二日目-14.ks:105
+msgctxt "page8.5"
+msgid "There’s nothing to be afraid of now."
+msgstr "Artık korkacak bir şey yok."
+
+#: 桜ルート十二日目-14.ks:106
+msgctxt "page8.6"
+msgid "I keep seeing this nightmare, but it’s all right."
+msgstr "Bu kâbusu görmeye devam ediyorum ama sorun yok."
+
+#: 桜ルート十二日目-14.ks:107
+msgctxt "page8.7"
+msgid "The world looks so beautiful and kind now that Senpai’s looking at me."
+msgstr "Senpai bana baktığı için dünya artık çok güzel ve nazik görünüyor."
+
+#: 桜ルート十二日目-14.ks:111
+msgctxt "page9.0"
+msgid "So I feel like continuing this bad dream, and going to look for another meal."
+msgstr "Bu yüzden bu kötü rüyayı sürdürüp başka bir öğün aramaya gitmek istiyorum."
+
+#: 桜ルート十二日目-14.ks:112
+msgctxt "page9.1"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak1214_gil_0000  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:116
+msgctxt "page9.2"
+msgid "“[line3]You are certainly working hard. Double the amount tonight?”"
+msgstr "“[line3]Gerçekten de çok çalışıyorsun. Bu gece miktarı ikiye katlayalım mı?”"
+
+#: 桜ルート十二日目-14.ks:119
+msgctxt "page9.3"
+msgid "I meet someone that’s scarier than the nightmare."
+msgstr "Kâbustan bile daha korkunç biriyle karşılaşıyorum."
+
+#: 桜ルート十二日目-14.ks:125
+msgctxt "page10.0"
+msgid "It runs."
+msgstr "Kaçıyor."
+
+#: 桜ルート十二日目-14.ks:126
+msgctxt "page10.1"
+msgid "The thing that never felt fear ran away from the person."
+msgstr "Korkuyu hiç bilmeyen şey, o kişiden kaçtı."
+
+#: 桜ルート十二日目-14.ks:127
+msgctxt "page10.2"
+msgid "Golden hair and red eyes."
+msgstr "Altın saçlar ve kırmızı gözler."
+
+#: 桜ルート十二日目-14.ks:128
+msgctxt "page10.3"
+msgid "The person that has the same smell as me."
+msgstr "Benimle aynı kokuya sahip kişi."
+
+#: 桜ルート十二日目-14.ks:129
+msgctxt "page10.4"
+msgid "The golden Servant that…"
+msgstr "Altın Hizmetkar ki…"
+
+#. ses: sak1214_gil_0010  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:136
+msgctxt "page10.5"
+msgid "“You should die now, girl. You will not be able to die if you become familiar with it.”"
+msgstr "“Şimdi ölmelisin, kız. Buna alışırsan ölemezsin.”"
+
+#: 桜ルート十二日目-14.ks:140
+msgctxt "page10.6"
+msgid "…Warned me before to kill myself."
+msgstr "…Bana daha önce kendimi öldürmem için uyarıda bulunmuştu."
+
+#. ses: sak1214_otn_0000  (otn)
+#: 桜ルート十二日目-14.ks:145
+msgctxt "page11.0"
+msgid "“       ”"
+msgstr "“       ”"
+
+#: 桜ルート十二日目-14.ks:147
+msgctxt "page11.1"
+msgid "Run away."
+msgstr "Kaç."
+
+#: 桜ルート十二日目-14.ks:149
+msgctxt "page11.2"
+msgid "[align anchor=right text=\"From what?\"]"
+msgstr "[align anchor=right text=\"Neyden?\"]"
+
+#: 桜ルート十二日目-14.ks:151
+msgctxt "page11.3"
+msgid "Run away."
+msgstr "Kaç."
+
+#: 桜ルート十二日目-14.ks:153
+msgctxt "page11.4"
+msgid "[align anchor=right text=Who?]"
+msgstr "[align anchor=right text=Kimden?]"
+
+#: 桜ルート十二日目-14.ks:155
+msgctxt "page11.5"
+msgid "Run away."
+msgstr "Kaç."
+
+#. ortali metin (@align)
+#: 桜ルート十二日目-14.ks:157
+msgctxt "page11.6"
+msgid "Why?"
+msgstr "Neden?"
+
+#: 桜ルート十二日目-14.ks:162
+msgctxt "page12.0"
+msgid "My dream doesn’t end."
+msgstr "Rüyam bitmiyor."
+
+#: 桜ルート十二日目-14.ks:163
+msgctxt "page12.1"
+msgid "The thing panics and flees into the back alley."
+msgstr "Şey paniğe kapılıp arka sokağa kaçıyor."
+
+#: 桜ルート十二日目-14.ks:164
+msgctxt "page12.2"
+msgid "But that’s the end."
+msgstr "Ama bu son."
+
+#. ses: sak1214_gil_0020  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:167
+msgctxt "page12.3"
+msgid "“I was hoping for a poorly-made Holy Grail, but I never expected to reach the actual thing. It is a waste, but…”"
+msgstr "“Kötü yapılmış bir Kutsal Kase umuyordum ama gerçeğine ulaşacağımı hiç beklemiyordum. Yazık ama…”"
+
+#. ses: sak1214_gil_0030  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:182
+msgctxt "page13.0"
+msgid "“I will do the selection myself. Curse yourself for being too compatible.”"
+msgstr "“Seçimi kendim yapacağım. Fazla uyumlu olduğun için kendine lanet oku.”"
+
+#: 桜ルート十二日目-14.ks:184
+msgctxt "page13.1"
+msgid "In an instant, the thing is showered with weapons."
+msgstr "Bir anda şeyin üzerine silahlar yağıyor."
+
+#: 桜ルート十二日目-14.ks:193
+msgctxt "page14.0"
+msgid "…Huh?"
+msgstr "…Ha?"
+
+#: 桜ルート十二日目-14.ks:194
+msgctxt "page14.1"
+msgid "That’s strange. It hurts."
+msgstr "Bu tuhaf. Acıyor."
+
+#: 桜ルート十二日目-14.ks:196
+msgctxt "page14.2"
+msgid "That thing is the one that was stabbed, so why am I in pain?"
+msgstr "Bıçaklanan o şey, o hâlde neden ben acı çekiyorum?"
+
+#: 桜ルート十二日目-14.ks:198
+msgctxt "page14.3"
+msgid "That thing is the one that’s dead, so why am I on the ground?"
+msgstr "Ölen o şey, o hâlde neden ben yerdeyim?"
+
+#: 桜ルート十二日目-14.ks:200
+msgctxt "page14.4"
+msgid "I’m dreaming, so why[line4]"
+msgstr "Rüya görüyorum, o hâlde neden[line4]"
+
+#: 桜ルート十二日目-14.ks:241
+msgctxt "page15.0"
+msgid "Why is my body cut up?"
+msgstr "Neden bedenim parçalanmış?"
+
+#. ses: sak1214_sak_0000  (Sakura)
+#: 桜ルート十二日目-14.ks:248
+msgctxt "page16.0"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 桜ルート十二日目-14.ks:250
+msgctxt "page16.1"
+msgid "It hurts."
+msgstr "Acıyor."
+
+#: 桜ルート十二日目-14.ks:251
+msgctxt "page16.2"
+msgid "It hurts even though this is a dream, Senpai."
+msgstr "Rüya olmasına rağmen acıyor, Senpai."
+
+#: 桜ルート十二日目-14.ks:252
+msgctxt "page16.3"
+msgid "[if exp=sf.gmature]Pink, squishy stuff is[else]There’s lots of stuff[endif] hanging obscenely from my stomach."
+msgstr "Karnımdan [if exp=sf.gmature]pembe, yumuşacık şeyler[else]bir sürü şey[endif] müstehcen bir şekilde sarkıyor."
+
+#. ses: sak1214_sak_0010  (Sakura)
+#: 桜ルート十二日目-14.ks:257
+msgctxt "page17.0"
+msgid "“It[line4]hurts.”"
+msgstr "“Ac[line4]ıyor.”"
+
+#: 桜ルート十二日目-14.ks:259
+msgctxt "page17.1"
+msgid "I try [if exp=sf.gmature]moving my hands to put my intestines back in, but my hands are only connected by flaps of skin[else]to put the squishy stuff back in, but my hands are somewhere else[endif]."
+msgstr "[if exp=sf.gmature]Ellerimi hareket ettirip bağırsaklarımı geri koymaya çalışıyorum ama ellerim yalnızca deri parçalarıyla bağlı[else]O yumuşacık şeyleri geri koymaya çalışıyorum ama ellerim başka bir yerde[endif]."
+
+#: 桜ルート十二日目-14.ks:261
+msgctxt "page17.2"
+msgid "Legs[line3]there are legs, but [if exp=sf.gmature]I’m torn off from my waist down[else]they’re just dangling from my body[endif]."
+msgstr "Bacaklar[line3]bacaklar var ama [if exp=sf.gmature]belimden aşağısı yırtılıp kopmuş[else]sadece bedenimden sarkıyorlar[endif]."
+
+#. ses: sak1214_sak_0020  (Sakura)
+#: 桜ルート十二日目-14.ks:266
+msgctxt "page18.0"
+msgid "“[line4]No.”"
+msgstr "“[line4]Hayır.”"
+
+#: 桜ルート十二日目-14.ks:268
+msgctxt "page18.1"
+msgid "When I cry out, it hurts as if lightning hit my back."
+msgstr "Çığlık attığımda sırtıma yıldırım düşmüş gibi acıyor."
+
+#: 桜ルート十二日目-14.ks:270
+msgctxt "page18.2"
+msgid "But I can’t [if exp=sf.gmature]jump up because I don’t have my limbs[else]run away because I can’t move[endif]."
+msgstr "Ama [if exp=sf.gmature]uzuvlarım olmadığı için zıplayıp kalkamıyorum[else]kıpırdayamadığım için kaçamıyorum[endif]."
+
+#: 桜ルート十二日目-14.ks:271
+msgctxt "page18.3"
+msgid "Why am I…"
+msgstr "Neden ben…"
+
+#. ses: sak1214_gil_0040  (Gilgamesh)
+#. ortali metin (@align)
+#: 桜ルート十二日目-14.ks:291
+msgctxt "page19.0"
+msgid "“You’re still alive? You’re clinging to your life too miserably, girl.”"
+msgstr "“Hâlâ hayatta mısın? Hayatına çok sefilce tutunuyorsun, kız.”"
+
+#: 桜ルート十二日目-14.ks:302
+msgctxt "page20.0"
+msgid "[line4]He shows no mercy."
+msgstr "[line4]Hiç merhamet göstermiyor."
+
+#: 桜ルート十二日目-14.ks:304
+msgctxt "page20.1"
+msgid "The golden man snaps his fingers, summons a blade that’s bigger than my body, and comes to cut my neck."
+msgstr "Altın adam parmaklarını şaklatıyor, bedenimden daha büyük bir kılıç çağırıyor ve boynumu kesmeye geliyor."
+
+#. ses: sak1214_sak_0030  (Sakura)
+#: 桜ルート十二日目-14.ks:309
+msgctxt "page21.0"
+msgid "“Ah[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 桜ルート十二日目-14.ks:311
+msgctxt "page21.1"
+msgid "A bad dream."
+msgstr "Kötü bir rüya."
+
+#: 桜ルート十二日目-14.ks:312
+msgctxt "page21.2"
+msgid "This is a bad dream."
+msgstr "Bu kötü bir rüya."
+
+#: 桜ルート十二日目-14.ks:313
+msgctxt "page21.3"
+msgid "This is like the bad dreams I’ve had."
+msgstr "Gördüğüm kötü rüyalar gibi."
+
+#: 桜ルート十二日目-14.ks:314
+msgctxt "page21.4"
+msgid "This isn’t happening, and I’ll be in Senpai’s house when I wake up."
+msgstr "Bu gerçekleşmiyor ve uyandığımda Senpai’nin evinde olacağım."
+
+#: 桜ルート十二日目-14.ks:318
+msgctxt "page22.0"
+msgid "…So I have to wake up soon."
+msgstr "…O yüzden çabuk uyanmam gerek."
+
+#: 桜ルート十二日目-14.ks:319
+msgctxt "page22.1"
+msgid "Because it hurts."
+msgstr "Çünkü acıyor."
+
+#: 桜ルート十二日目-14.ks:320
+msgctxt "page22.2"
+msgid "It hurts so much that I could die, so if I don’t wake up, I’ll really[line4]"
+msgstr "Ölebileceğim kadar acıyor, o yüzden uyanmazsam gerçekten[line4]"
+
+#. ses: sak1214_sak_0040  (Sakura)
+#: 桜ルート十二日目-14.ks:331
+msgctxt "page23.0"
+msgid "“Ah[line4]Ah, ah………!!!!”"
+msgstr "“Ah[line4]Ah, ah………!!!!”"
+
+#: 桜ルート十二日目-14.ks:333
+msgctxt "page23.1"
+msgid "But I don’t wake up."
+msgstr "Ama uyanmıyorum."
+
+#: 桜ルート十二日目-14.ks:334
+msgctxt "page23.2"
+msgid "I don’t wake up from the dream."
+msgstr "Rüyadan uyanmıyorum."
+
+#: 桜ルート十二日目-14.ks:336
+msgctxt "page23.3"
+msgid "Help."
+msgstr "İmdat."
+
+#: 桜ルート十二日目-14.ks:337
+msgctxt "page23.4"
+msgid "Help, it hurts, help, help."
+msgstr "İmdat, acıyor, imdat, imdat."
+
+#: 桜ルート十二日目-14.ks:338
+msgctxt "page23.5"
+msgid "Quick, wake up, or I’ll really[line4]"
+msgstr "Çabuk, uyan, yoksa gerçekten[line4]"
+
+#: 桜ルート十二日目-14.ks:345
+msgctxt "page24.0"
+msgid "But I don’t wake up."
+msgstr "Ama uyanmıyorum."
+
+#: 桜ルート十二日目-14.ks:346
+msgctxt "page24.1"
+msgid "I don’t wake up from the dream."
+msgstr "Rüyadan uyanmıyorum."
+
+#: 桜ルート十二日目-14.ks:348
+msgctxt "page24.2"
+msgid "The dream."
+msgstr "Rüya."
+
+#: 桜ルート十二日目-14.ks:349
+msgctxt "page24.3"
+msgid "I can’t escape from my dream, Senpai[line4]"
+msgstr "Rüyamdan kaçamıyorum, Senpai[line4]"
+
+#: 桜ルート十二日目-14.ks:360
+msgctxt "page25.0"
+msgid "[line4]And the woman falls."
+msgstr "[line4]Ve kadın düşüyor."
+
+#: 桜ルート十二日目-14.ks:362
+msgctxt "page25.1"
+msgid "The woman, pierced with numerous Noble Phantasms, crawls on the ground like a bug."
+msgstr "Sayısız Asil İmge ile delinmiş kadın, bir böcek gibi yerde sürünüyor."
+
+#. ses: sak1214_sak_0050  (Sakura)
+#: 桜ルート十二日目-14.ks:372
+msgctxt "page26.0"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 桜ルート十二日目-14.ks:376
+msgctxt "page27.0"
+msgid "She is still conscious."
+msgstr "Hâlâ bilinci açık."
+
+#: 桜ルート十二日目-14.ks:377
+msgctxt "page27.1"
+msgid "Her life cannot be saved by any means, but she still frantically tries to move her limbs."
+msgstr "Hayatı hiçbir şekilde kurtarılamaz ama yine de çılgınca uzuvlarını hareket ettirmeye çalışıyor."
+
+#. ses: sak1214_gil_0050  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:382
+msgctxt "page28.0"
+msgid "“You’re still alive? You’re clinging to your life too miserably, girl.”"
+msgstr "“Hâlâ hayatta mısın? Hayatına çok sefilce tutunuyorsun, kız.”"
+
+#: 桜ルート十二日目-14.ks:384
+msgctxt "page28.1"
+msgid "A scornful death sentence."
+msgstr "Küçümseyici bir ölüm hükmü."
+
+#: 桜ルート十二日目-14.ks:385
+msgctxt "page28.2"
+msgid "The golden man[line3]a heroic spirit called Gilgamesh mercilessly readies the final attack."
+msgstr "Altın adam[line3]Gilgamesh adlı bir Kahraman Ruh, merhametsizce son saldırıya hazırlanıyor."
+
+#. ses: sak1214_sak_0060  (Sakura)
+#: 桜ルート十二日目-14.ks:395
+msgctxt "page29.0"
+msgid "“…I don’t want to die… Senpai finally accepted me… I want him to feel more of me[line3]”"
+msgstr "“…Ölmek istemiyorum… Senpai sonunda beni kabul etti… Beni daha çok hissetmesini istiyorum[line3]”"
+
+#: 桜ルート十二日目-14.ks:399
+msgctxt "page30.0"
+msgid "She must not see anything now."
+msgstr "Şu anda hiçbir şey görmüyor olmalı."
+
+#: 桜ルート十二日目-14.ks:400
+msgctxt "page30.1"
+msgid "The woman babbles about her mundane wish."
+msgstr "Kadın sıradan dileğini sayıklıyor."
+
+#: 桜ルート十二日目-14.ks:402
+msgctxt "page30.2"
+msgid "Reaching out with [if exp=sf.gmature]an arm that’s missing from the elbow down[else]a tattered arm[endif]."
+msgstr "[if exp=sf.gmature]Dirsekten aşağısı kopmuş bir kolla[else]Parçalanmış bir kolla[endif] uzanıyor."
+
+#: 桜ルート十二日目-14.ks:403
+msgctxt "page30.3"
+msgid "As if to cling to the small happiness she finally obtained."
+msgstr "Nihayet elde ettiği küçük mutluluğa tutunmak istercesine."
+
+#. ses: sak1214_sak_0070  (Sakura)
+#: 桜ルート十二日目-14.ks:412
+msgctxt "page31.0"
+msgid "“No… I don’t want to die, I don’t want to die…!"
+msgstr "“Hayır… Ölmek istemiyorum, ölmek istemiyorum…!"
+
+#. ses: sak1214_sak_0080  (Sakura)
+#: 桜ルート十二日目-14.ks:414
+msgctxt "page31.1"
+msgid "Because[line3]Because if I die now, Nee-san will…”"
+msgstr "Çünkü[line3]Çünkü şimdi ölürsem Nee-san…”"
+
+#. ses: sak1214_gil_0060  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:419
+msgctxt "page32.0"
+msgid "“That is unsightly. Do not trouble me.”"
+msgstr "“Çirkin görünüyorsun. Beni uğraştırma.”"
+
+#: 桜ルート十二日目-14.ks:423
+msgctxt "page32.1"
+msgid "The guillotine descends."
+msgstr "Giyotin iniyor."
+
+#: 桜ルート十二日目-14.ks:425
+msgctxt "page32.2"
+msgid "The dream ends."
+msgstr "Rüya sona eriyor."
+
+#: 桜ルート十二日目-14.ks:427
+msgctxt "page32.3"
+msgid "Still covered in blood, the woman’s consciousness disappears in the dirty back alley."
+msgstr "Hâlâ kana bulanmış hâlde kadının bilinci kirli arka sokakta kayboluyor."
+
+#. ses: sak1214_gil_0070  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:438
+msgctxt "page33.0"
+msgid "“Hm[line4]?”"
+msgstr "“Hm[line4]?”"
+
+#: 桜ルート十二日目-14.ks:440
+msgctxt "page33.1"
+msgid "By the time he turns around, it’s too late."
+msgstr "O arkasını döndüğünde artık çok geç."
+
+#. ses: sak1214_gil_0080  (Gilgamesh)
+#: 桜ルート十二日目-14.ks:447
+msgctxt "page34.0"
+msgid "“[line4]You have alrea[line4]!!!???”"
+msgstr "“[line4]Sen çoktan[line4]!!!???”"
+
+#: 桜ルート十二日目-14.ks:449
+msgctxt "page34.1"
+msgid "He is swallowed, beginning with his feet."
+msgstr "Ayaklarından başlayarak yutuluyor."
+
+#: 桜ルート十二日目-14.ks:450
+msgctxt "page34.2"
+msgid "There’s no way to run."
+msgstr "Kaçmanın yolu yok."
+
+#: 桜ルート十二日目-14.ks:451
+msgctxt "page34.3"
+msgid "Because…"
+msgstr "Çünkü…"
+
+#. ortali metin (@align)
+#: 桜ルート十二日目-14.ks:474
+msgctxt "page35.0"
+msgid "It takes longer than usual."
+msgstr "Normalden daha uzun sürüyor."
+
+#. ses: sak1214_sak_0090  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十二日目-14.ks:494
+msgctxt "page36.0"
+msgid "“…It hurts. It doesn’t heal because it’s not enough.”"
+msgstr "“…Acıyor. Yetmediği için iyileşmiyor.”"
+
+#: 桜ルート十二日目-14.ks:508
+msgctxt "page37.0"
+msgid "She starts to walk."
+msgstr "Yürümeye başlıyor."
+
+#: 桜ルート十二日目-14.ks:509
+msgctxt "page37.1"
+msgid "Her stomach is growling."
+msgstr "Karnı guruldıyor."
+
+#: 桜ルート十二日目-14.ks:510
+msgctxt "page37.2"
+msgid "The only driving force in her brain is hunger."
+msgstr "Beynindeki tek itici güç açlık."
+
+#: 桜ルート十二日目-14.ks:511
+msgctxt "page37.3"
+msgid "Is she still not satisfied after consuming a heroic spirit with energy worth a few hundred thousand souls?"
+msgstr "Birkaç yüz bin ruha denk enerjiye sahip bir Kahraman Ruhu tükettikten sonra bile hâlâ doymadı mı?"
+
+#. ses: sak1214_sak_0100  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十二日目-14.ks:525
+msgctxt "page38.0"
+msgid "“…It’s not enough. This isn’t enough at all.”"
+msgstr "“…Yetmiyor. Bu hiç yetmiyor.”"
+
+#: 桜ルート十二日目-14.ks:533
+msgctxt "page39.0"
+msgid "It’s as if she’s driven by a fever."
+msgstr "Sanki bir ateşle sürükleniyor."
+
+#: 桜ルート十二日目-14.ks:535
+msgctxt "page39.1"
+msgid "For the first time,"
+msgstr "İlk kez,"
+
+#: 桜ルート十二日目-14.ks:536
+msgctxt "page39.2"
+msgid "she starts walking to the breeding area out of her own will."
+msgstr "kendi iradesiyle üreme alanına doğru yürümeye başlıyor."
+

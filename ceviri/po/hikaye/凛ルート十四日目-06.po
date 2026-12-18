@@ -1,0 +1,562 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十四日目-06.ks:9
+msgctxt "page0.0"
+msgid "I’ll go talk to Saber."
+msgstr "Saber’la konuşmaya gidiyorum."
+
+#: 凛ルート十四日目-06.ks:10
+msgctxt "page0.1"
+msgid "…Even if we’re able to defeat Gilgamesh, Saber will leave once the war ends."
+msgstr "…Gilgamesh’i yenebilsek bile savaş bittiğinde Saber gidecek."
+
+#: 凛ルート十四日目-06.ks:11
+msgctxt "page0.2"
+msgid "Saber will destroy the Holy Grail herself and be relieved of her duty as a Servant."
+msgstr "Saber, Kutsal Kaseyi kendi eliyle yok edecek ve Hizmetkar görevinden azat olacak."
+
+#: 凛ルート十四日目-06.ks:12
+msgctxt "page0.3"
+msgid "I won’t be able to see her ever again."
+msgstr "Onu bir daha asla göremeyeceğim."
+
+#: 凛ルート十四日目-06.ks:16
+msgctxt "page1.0"
+msgid "…A last conversation."
+msgstr "…Son bir konuşma."
+
+#: 凛ルート十四日目-06.ks:17
+msgctxt "page1.1"
+msgid "I want to save something between us before we go into our final battle."
+msgstr "Son savaşımıza girmeden önce aramızda bir şeyi saklamak istiyorum."
+
+#. ses: rin1406_sav_0000  (sav)
+#: 凛ルート十四日目-06.ks:26
+msgctxt "page2.0"
+msgid "“Shirou? Why are you here?”"
+msgstr "“Shirou? Neden buradasın?”"
+
+#. ses: rin1406_shi_0000  (Shirou)
+#: 凛ルート十四日目-06.ks:28
+msgctxt "page2.1"
+msgid "“Oh, I just felt like coming to see you. Oh, am I a bother? Were you meditating in preparation for the battle?”"
+msgstr "“Ah, sadece seni görmek istedim. Ah, rahatsız mı ediyorum? Savaşa hazırlık için meditasyon mu yapıyordun?”"
+
+#. ses: rin1406_sav_0010  (sav)
+#: 凛ルート十四日目-06.ks:33
+msgctxt "page3.0"
+msgid "“Eh[line3]n-no. That is not true."
+msgstr "“Ee[line3]h-hayır. Öyle değil."
+
+#. ses: rin1406_sav_0020  (sav)
+#: 凛ルート十四日目-06.ks:35
+msgctxt "page3.1"
+msgid "I am happy since I wanted to see you as well, but… Um, I thought you went to Rin’s room.”"
+msgstr "Ben de seni görmek istediğim için memnunum ama… Şey, Rin’in odasına gittiğini sanmıştım.”"
+
+#. ses: rin1406_shi_0010  (Shirou)
+#: 凛ルート十四日目-06.ks:39
+msgctxt "page4.0"
+msgid "“…? Why would I go to Tohsaka’s room? She didn’t call for me.”"
+msgstr "“…? Neden Tohsaka’nın odasına gideyim? Beni çağırmadı.”"
+
+#. ses: rin1406_sav_0030  (sav)
+#: 凛ルート十四日目-06.ks:44
+msgctxt "page5.0"
+msgid "“Y-You are right. Please do not worry about it since it was just my imagination."
+msgstr "“H-Haklısın. Sadece hayalimdi, o yüzden lütfen dert etme."
+
+#. ses: rin1406_sav_0040  (sav)
+#: 凛ルート十四日目-06.ks:47
+msgctxt "page5.1"
+msgid "I-I thought that would be for the better, but I guess that was my concern.”"
+msgstr "B-Bunun daha iyi olacağını düşünmüştüm ama sanırım bu benim kaygımdı.”"
+
+#: 凛ルート十四日目-06.ks:50
+msgctxt "page6.0"
+msgid "“???”"
+msgstr "“???”"
+
+#: 凛ルート十四日目-06.ks:52
+msgctxt "page6.1"
+msgid "Saber is acting even weirder."
+msgstr "Saber daha da tuhaf davranıyor."
+
+#: 凛ルート十四日目-06.ks:53
+msgctxt "page6.2"
+msgid "…I don’t know why, but I guess she’ll blush even more if I let her be."
+msgstr "…Nedenini bilmiyorum ama onu kendi hâline bırakırsam daha da kızaracak sanırım."
+
+#. ses: rin1406_shi_0020  (Shirou)
+#: 凛ルート十四日目-06.ks:57
+msgctxt "page7.0"
+msgid "“What’s wrong, Saber? You’re acting weird."
+msgstr "“Ne oldu, Saber? Tuhaf davranıyorsun."
+
+#. ses: rin1406_shi_0030  (Shirou)
+#: 凛ルート十四日目-06.ks:59
+msgctxt "page7.1"
+msgid "Did something happen?”"
+msgstr "Bir şey mi oldu?”"
+
+#. ses: rin1406_sav_0050  (sav)
+#: 凛ルート十四日目-06.ks:68
+msgctxt "page8.0"
+msgid "“I-I am not acting weird! I am merely resting in preparation for the battle."
+msgstr "“T-Tuhaf davranmıyorum! Yalnızca savaşa hazırlık için dinleniyorum."
+
+#. ses: rin1406_sav_0060  (sav)
+#: 凛ルート十四日目-06.ks:71
+msgctxt "page8.1"
+msgid "But what about you, Shirou? I thought you were going to sleep so that you can go to the Ryuudou Temple in perfect condition.”"
+msgstr "Ama sen ne yapıyorsun, Shirou? Ryuudou Tapınağı’na kusursuz bir durumda gidebilmek için uyuyacağını sanıyordum.”"
+
+#. ses: rin1406_shi_0040  (Shirou)
+#: 凛ルート十四日目-06.ks:75
+msgctxt "page9.0"
+msgid "“Hm.”"
+msgstr "“Hm.”"
+
+#: 凛ルート十四日目-06.ks:76
+msgctxt "page9.1"
+msgid "If she asks me like that, I can’t tell her it’s because I wanted to see her face."
+msgstr "Bana böyle sorarsa yüzünü görmek istediğim için geldiğimi söyleyemem."
+
+#: 凛ルート十四日目-06.ks:79
+msgctxt "page10.0"
+msgid "I can’t tell her, so…"
+msgstr "Söyleyemem, o yüzden…"
+
+#. ses: rin1406_shi_0050  (Shirou)
+#: 凛ルート十四日目-06.ks:82
+msgctxt "page10.1"
+msgid "“…Hm, I couldn’t sleep either. I just thought I’d drink tea with you since I’m awake."
+msgstr "“…Hm, ben de uyuyamadım. Madem uyanığım, seninle çay içeyim dedim."
+
+#. ses: rin1406_shi_0060  (Shirou)
+#: 凛ルート十四日目-06.ks:84
+msgctxt "page10.2"
+msgid "I think Tohsaka’s busy, you know?”"
+msgstr "Tohsaka da meşgul sanırım, biliyorsun.”"
+
+#: 凛ルート十四日目-06.ks:86
+msgctxt "page10.3"
+msgid "I come up with an excuse on a whim."
+msgstr "Aklıma gelen bahaneyi söylüyorum."
+
+#. ses: rin1406_sav_0070  (sav)
+#: 凛ルート十四日目-06.ks:91
+msgctxt "page11.0"
+msgid "“Tea…? Even though we will be fighting the king of heroes in a few hours?”"
+msgstr "“Çay mı…? Birkaç saat sonra kahramanlar kralıyla savaşacakken?”"
+
+#. ses: rin1406_shi_0070  (Shirou)
+#: 凛ルート十四日目-06.ks:95
+msgctxt "page12.0"
+msgid "“Yeah. We can’t rest because we’re so tensed up, right?"
+msgstr "“Evet. Çok gergin olduğumuz için dinlenemiyoruz, değil mi?"
+
+#. ses: rin1406_shi_0080  (Shirou)
+#: 凛ルート十四日目-06.ks:97
+msgctxt "page12.1"
+msgid "Then have tea with me. I’ll make you the best tea.”"
+msgstr "O zaman benimle çay iç. Sana en güzel çayı yapacağım.”"
+
+#: 凛ルート十四日目-06.ks:100
+msgctxt "page12.2"
+msgid "I invite Saber by force."
+msgstr "Saber’ı zorla davet ediyorum."
+
+#: 凛ルート十四日目-06.ks:101
+msgctxt "page12.3"
+msgid "My face is all red and it’s embarrassing, but I want to drink tea with Saber."
+msgstr "Yüzüm kıpkırmızı ve utanç verici ama Saber’la çay içmek istiyorum."
+
+#. ses: rin1406_sav_0080  (sav)
+#: 凛ルート十四日目-06.ks:107
+msgctxt "page13.0"
+msgid "“Yes. It will be my pleasure to have tea with you, Shirou.”"
+msgstr "“Evet. Seninle çay içmek benim için bir zevk olacak, Shirou.”"
+
+#: 凛ルート十四日目-06.ks:110
+msgctxt "page13.1"
+msgid "Saber nods kindly."
+msgstr "Saber nazikçe başını sallıyor."
+
+#: 凛ルート十四日目-06.ks:115
+msgctxt "page14.0"
+msgid "[line3]If it’s decided, I should hurry up."
+msgstr "[line3]Madem karar verildi, acele etmeliyim."
+
+#: 凛ルート十四日目-06.ks:116
+msgctxt "page14.1"
+msgid "I’ll go to the kitchen, brew the Chinese tea I bought for a special occasion, and I’ll treat Saber[line3]"
+msgstr "Mutfağa gidip özel bir gün için aldığım Çin çayını demleyecek ve Saber’a ikram edeceğim[line3]"
+
+#: 凛ルート十四日目-06.ks:124
+msgctxt "page15.0"
+msgid "[line3]So."
+msgstr "[line3]Neyse."
+
+#: 凛ルート十四日目-06.ks:126
+msgctxt "page15.1"
+msgid "We didn’t do anything but drink the tea."
+msgstr "Çay içmekten başka bir şey yapmadık."
+
+#: 凛ルート十四日目-06.ks:127
+msgctxt "page15.2"
+msgid "We didn’t talk, not even a single word."
+msgstr "Konuşmadık, tek bir kelime bile etmedik."
+
+#: 凛ルート十四日目-06.ks:128
+msgctxt "page15.3"
+msgid "We just absent-mindedly stared at the dojo."
+msgstr "Sadece dalgın dalgın dojoya baktık."
+
+#: 凛ルート十四日目-06.ks:129
+msgctxt "page15.4"
+msgid "We watched the wooden floor we used to train on."
+msgstr "Antrenman yaptığımız ahşap zemine baktık."
+
+#. ses: rin1406_sav_0090  (sav)
+#: 凛ルート十四日目-06.ks:134
+msgctxt "page16.0"
+msgid "“Shirou. Please go see Rin. Knowing her, I am sure she has her new idea thought out.”"
+msgstr "“Shirou. Lütfen Rin’i görmeye git. Onu tanıdığıma göre yeni fikrini mutlaka düşünüp bulmuştur.”"
+
+#. ses: rin1406_shi_0090  (Shirou)
+#: 凛ルート十四日目-06.ks:136
+msgctxt "page16.1"
+msgid "“Oh, really? I guess I’ll go if you say so.”"
+msgstr "“Ah, öyle mi? Sen diyorsan giderim sanırım.”"
+
+#: 凛ルート十四日目-06.ks:138
+msgctxt "page16.2"
+msgid "I get up and leave the dojo."
+msgstr "Kalkıp dojodan çıkıyorum."
+
+#. ses: rin1406_sav_0100  (sav)
+#: 凛ルート十四日目-06.ks:146
+msgctxt "page17.0"
+msgid "“I shall see you later, Shirou.”"
+msgstr "“Sonra görüşürüz, Shirou.”"
+
+#. ses: rin1406_shi_0100  (Shirou)
+#: 凛ルート十四日目-06.ks:148
+msgctxt "page17.1"
+msgid "“Yeah. I’m gonna go check on your foul-tempered Master.”"
+msgstr "“Evet. Gidip senin huysuz Efendini bir kontrol edeyim.”"
+
+#: 凛ルート十四日目-06.ks:156
+msgctxt "page18.0"
+msgid "I leave the dojo while Saber sees me off."
+msgstr "Saber beni uğurlarken dojodan çıkıyorum."
+
+#: 凛ルート十四日目-06.ks:158
+msgctxt "page18.1"
+msgid "[line3]That ends our final time together."
+msgstr "[line3]Birlikte geçirdiğimiz son zamanımız böyle bitti."
+
+#: 凛ルート十四日目-06.ks:160
+msgctxt "page18.2"
+msgid "I didn’t leave anything definite."
+msgstr "Kesin bir şey bırakmadım."
+
+#: 凛ルート十四日目-06.ks:161
+msgctxt "page18.3"
+msgid "I couldn’t make any sure promise, no sensations I would be able to recall, no proof at all of Saber’s existence."
+msgstr "Hiçbir kesin söz veremedim, hatırlayabileceğim hiçbir his, Saber’ın varlığına dair hiçbir kanıt yok."
+
+#: 凛ルート十四日目-06.ks:165
+msgctxt "page19.0"
+msgid "…But I think this is right."
+msgstr "…Ama sanırım bu doğru."
+
+#: 凛ルート十四日目-06.ks:166
+msgctxt "page19.1"
+msgid "What’s left are memories that fade away."
+msgstr "Geriye kalanlar silinip giden anılar."
+
+#: 凛ルート十四日目-06.ks:167
+msgctxt "page19.2"
+msgid "So I’ll cherish this trifling event and hold it strong in my heart."
+msgstr "O yüzden bu önemsiz olayı kıymetli tutacak ve yüreğimde sımsıkı saklayacağım."
+
+#. ses: rin1406_shi_0110  (Shirou)
+#: 凛ルート十四日目-06.ks:176
+msgctxt "page20.0"
+msgid "“Hey. Are you awake, Tohsaka?”"
+msgstr "“Hey. Uyanık mısın, Tohsaka?”"
+
+#: 凛ルート十四日目-06.ks:177
+msgctxt "page20.1"
+msgid "I knock on the door."
+msgstr "Kapıyı çalıyorum."
+
+#. ses: rin1406_rin_0000  (Rin)
+#: 凛ルート十四日目-06.ks:181
+msgctxt "page21.0"
+msgid "“…I’m awake. Don’t you have to sleep? I thought you were talking to Saber in the dojo until a minute ago.”"
+msgstr "“…Uyanığım. Uyuman gerekmiyor mu? Bir dakika öncesine kadar dojoda Saber’la konuştuğunu sanıyordum.”"
+
+#. ses: rin1406_shi_0120  (Shirou)
+#: 凛ルート十四日目-06.ks:185
+msgctxt "page22.0"
+msgid "“Oh, were you watching?"
+msgstr "“Ah, izliyor muydun?"
+
+#. ses: rin1406_shi_0130  (Shirou)
+#: 凛ルート十四日目-06.ks:187
+msgctxt "page22.1"
+msgid "…I see, you can see the dojo from your room."
+msgstr "…Anlıyorum, odandan dojo görünüyor."
+
+#. ses: rin1406_shi_0140  (Shirou)
+#: 凛ルート十四日目-06.ks:189
+msgctxt "page22.2"
+msgid "You should’ve come, Tohsaka. It would’ve been better to have tea with the three of us.”"
+msgstr "Gelmeliydin, Tohsaka. Üçümüz çay içsek daha iyi olurdu.”"
+
+#. ses: rin1406_rin_0010  (Rin)
+#: 凛ルート十四日目-06.ks:193
+msgctxt "page23.0"
+msgid "“…………That’s fine."
+msgstr "“…………Sorun değil."
+
+#. ses: rin1406_rin_0020  (Rin)
+#: 凛ルート十四日目-06.ks:195
+msgctxt "page23.1"
+msgid "…………That’s not fine at all."
+msgstr "…………Hiç de sorun değil."
+
+#. ses: rin1406_rin_0030  (Rin)
+#: 凛ルート十四日目-06.ks:197
+msgctxt "page23.2"
+msgid "Well, come on in. I was about to go talk to you anyways.”"
+msgstr "Neyse, gir içeri. Zaten seninle konuşmaya gidecektim.”"
+
+#: 凛ルート十四日目-06.ks:199
+msgctxt "page23.3"
+msgid "Hmm. Those are surprisingly biting words."
+msgstr "Hmm. Şaşırtıcı derecede acı sözler bunlar."
+
+#. ses: rin1406_shi_0150  (Shirou)
+#: 凛ルート十四日目-06.ks:203
+msgctxt "page24.0"
+msgid "“…All right. Excuse me.”"
+msgstr "“…Pekâlâ. İzninle.”"
+
+#: 凛ルート十四日目-06.ks:204
+msgctxt "page24.1"
+msgid "I tilt my head in wonder as I enter her room."
+msgstr "Merakla başımı yana eğerek odasına giriyorum."
+
+#. ses: rin1406_rin_0040  (Rin)
+#: 凛ルート十四日目-06.ks:214
+msgctxt "page25.0"
+msgid "“I guess you’re pretty calm. What were you doing with Saber?”"
+msgstr "“Sanırım oldukça sakinsin. Saber’la ne yapıyordun?”"
+
+#: 凛ルート十四日目-06.ks:215
+msgctxt "page25.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート十四日目-06.ks:216
+msgctxt "page25.2"
+msgid "Tohsaka glares at me the instant I see her."
+msgstr "Tohsaka onu gördüğüm anda ters ters bakıyor."
+
+#. ses: rin1406_shi_0160  (Shirou)
+#: 凛ルート十四日目-06.ks:220
+msgctxt "page26.0"
+msgid "“Oh. I was only drinking tea with her."
+msgstr "“Ah. Sadece onunla çay içiyordum."
+
+#. ses: rin1406_shi_0170  (Shirou)
+#: 凛ルート十四日目-06.ks:222
+msgctxt "page26.1"
+msgid "We can’t be training when we’re going to be fighting soon. I can’t use up extra energy.”"
+msgstr "Yakında savaşacakken antrenman yapamayız. Fazladan enerji harcayamam.”"
+
+#. ses: rin1406_rin_0050  (Rin)
+#: 凛ルート十四日目-06.ks:227
+msgctxt "page27.0"
+msgid "“Extra energy[line4]y-you’re right. We can’t be using extra energy.”"
+msgstr "“Fazladan enerji[line4]h-haklısın. Fazladan enerji harcayamayız.”"
+
+#: 凛ルート十四日目-06.ks:229
+msgctxt "page27.1"
+msgid "…Wait."
+msgstr "…Dur."
+
+#: 凛ルート十四日目-06.ks:230
+msgctxt "page27.2"
+msgid "Why did she become so quiet?"
+msgstr "Neden bu kadar sessizleşti?"
+
+#. ses: rin1406_shi_0180  (Shirou)
+#: 凛ルート十四日目-06.ks:234
+msgctxt "page28.0"
+msgid "“…Tohsaka. Are you in a bad mood?”"
+msgstr "“…Tohsaka. Keyfin mi yok?”"
+
+#: 凛ルート十四日目-06.ks:235
+msgctxt "page28.1"
+msgid "I ask the obvious."
+msgstr "Aşikâr olanı soruyorum."
+
+#: 凛ルート十四日目-06.ks:237
+msgctxt "page28.2"
+msgid "OF COURSE!"
+msgstr "TABİİ Kİ!"
+
+#: 凛ルート十四日目-06.ks:239
+msgctxt "page28.3"
+msgid "That’s the obvious response she’s going to give, but I have to ask."
+msgstr "Vereceği aşikâr cevap bu ama sormak zorundayım."
+
+#: 凛ルート十四日目-06.ks:240
+msgctxt "page28.4"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: rin1406_rin_0060  (Rin)
+#: 凛ルート十四日目-06.ks:245
+msgctxt "page29.0"
+msgid "“…No. That’s not true.”"
+msgstr "“…Hayır. Öyle değil.”"
+
+#: 凛ルート十四日目-06.ks:246
+msgctxt "page29.1"
+msgid "She gives a strange response."
+msgstr "Tuhaf bir cevap veriyor."
+
+#. ses: rin1406_shi_0190  (Shirou)
+#: 凛ルート十四日目-06.ks:250
+msgctxt "page30.0"
+msgid "“Tohsaka. Are you sick or something?”"
+msgstr "“Tohsaka. Hasta falan mısın?”"
+
+#. ses: rin1406_rin_0070  (Rin)
+#: 凛ルート十四日目-06.ks:256
+msgctxt "page30.1"
+msgid "“No! …Geez, just sit down!"
+msgstr "“Hayır! …Off, otur şuraya!"
+
+#. ses: rin1406_rin_0080  (Rin)
+#: 凛ルート十四日目-06.ks:258
+msgctxt "page30.2"
+msgid "I’m going to give you a plan to beat Gilgamesh since you can’t come up with any!”"
+msgstr "Sen bir şey bulamadığına göre Gilgamesh’i yenmek için bir plan vereceğim sana!”"
+
+#: 凛ルート十四日目-06.ks:266
+msgctxt "page31.0"
+msgid "Tohsaka pulls me inside, locks the door, and walks to the back of the room."
+msgstr "Tohsaka beni içeri çekiyor, kapıyı kilitliyor ve odanın arka tarafına yürüyor."
+
+#: 凛ルート十四日目-06.ks:268
+msgctxt "page31.1"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 凛ルート十四日目-06.ks:270
+msgctxt "page31.2"
+msgid "I move to the center of the room for now."
+msgstr "Şimdilik odanın ortasına geçiyorum."
+
+#: 凛ルート十四日目-06.ks:271
+msgctxt "page31.3"
+msgid "I sit down on the cushion and face Tohsaka, who is sitting in a chair."
+msgstr "Minderin üstüne oturup sandalyede oturan Tohsaka’yla yüz yüze geliyorum."
+
+#: 凛ルート十四日目-06.ks:275
+msgctxt "page32.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-06.ks:276
+msgctxt "page32.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-06.ks:278
+msgctxt "page32.2"
+msgid "And an awkward silence follows."
+msgstr "Ve garip bir sessizlik izliyor."
+
+#. ses: rin1406_shi_0200  (Shirou)
+#: 凛ルート十四日目-06.ks:282
+msgctxt "page33.0"
+msgid "“Tohsaka. About Gilgamesh…”"
+msgstr "“Tohsaka. Gilgamesh hakkında…”"
+
+#. ses: rin1406_rin_0090  (Rin)
+#: 凛ルート十四日目-06.ks:285
+msgctxt "page33.1"
+msgid "“…I know. You don’t want Saber fighting him, right? You’re especially kind to her.”"
+msgstr "“…Biliyorum. Saber’ın onunla savaşmasını istemiyorsun, değil mi? Ona özellikle iyisin.”"
+
+#. ses: rin1406_shi_0210  (Shirou)
+#: 凛ルート十四日目-06.ks:289
+msgctxt "page34.0"
+msgid "“Hey, that’s not the point here."
+msgstr "“Hey, mesele bu değil."
+
+#. ses: rin1406_shi_0220  (Shirou)
+#: 凛ルート十四日目-06.ks:291
+msgctxt "page34.1"
+msgid "I’m saying that we should switch the roles since Saber won’t fare well against Gilgamesh. If Saber is defeated, you’ll be his next target.”"
+msgstr "Saber, Gilgamesh karşısında iyi bir performans gösteremeyeceği için rolleri değiştirmemiz gerektiğini söylüyorum. Saber yenilirse sıradaki hedef sen olursun.”"
+
+#. ses: rin1406_rin_0100  (Rin)
+#: 凛ルート十四日目-06.ks:296
+msgctxt "page35.0"
+msgid "“……Humph. You say switch roles, so what are you thinking?"
+msgstr "“……Hmph. Rol değiştirelim diyorsun, ne düşünüyorsun peki?"
+
+#. ses: rin1406_rin_0110  (Rin)
+#: 凛ルート十四日目-06.ks:298
+msgctxt "page35.1"
+msgid "I’m going to pass. That goldie used his riches to collect all the magic-resistant equipment in the world. I’ll do much worse than Saber. That should be the same for you as well, right?”"
+msgstr "Ben geçiyorum. O Altın Çocuk zenginliğini kullanıp dünyadaki büyüye dirençli bütün teçhizatı topladı. Saber’dan çok daha kötü bir performans gösteririm. Bu senin için de aynı olmalı, değil mi?”"
+
+#: 凛ルート十四日目-06.ks:301
+msgctxt "page36.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-06.ks:302
+msgctxt "page36.1"
+msgid "That’s… true, but…"
+msgstr "Bu… doğru ama…"
+
+#: 凛ルート十四日目-06.ks:313
+msgctxt "page37.0"
+msgid "…I can’t get those eyes out of my head."
+msgstr "…O gözler aklımdan çıkmıyor."
+
+#: 凛ルート十四日目-06.ks:315
+msgctxt "page37.1"
+msgid "Archer definitely told me this."
+msgstr "Archer bana bunu kesinlikle söyledi."
+
+#: 凛ルート十四日目-06.ks:316
+msgctxt "page37.2"
+msgid "That the golden Servant…"
+msgstr "Şu altın Hizmetkar…"
+
+#: 凛ルート十四日目-06.ks:317
+msgctxt "page37.3"
+msgid "That only Emiya Shirou can match Gilgamesh."
+msgstr "Gilgamesh’in dengi yalnızca Emiya Shirou."
+

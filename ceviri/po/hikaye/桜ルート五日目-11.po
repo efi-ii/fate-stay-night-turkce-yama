@@ -1,0 +1,276 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-11.ks:8
+msgctxt "page0.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-11.ks:9
+msgctxt "page0.1"
+msgid "No, this is an important matter."
+msgstr "Hayır, bu önemli bir mesele."
+
+#: 桜ルート五日目-11.ks:10
+msgctxt "page0.2"
+msgid "I can’t let other people handle it when it was my idea in the first place. It’s not in good faith if I don’t ask her myself."
+msgstr "Baştan benim fikrimken başkalarının halletmesine izin veremem. Ona kendim sormazsam samimi olmaz."
+
+#: 桜ルート五日目-11.ks:14
+msgctxt "page1.0"
+msgid "…Oh."
+msgstr "…Ah."
+
+#: 桜ルート五日目-11.ks:15
+msgctxt "page1.1"
+msgid "I hear the doorbell."
+msgstr "Kapı zilini duyuyorum."
+
+#. ses: sak0511_sak_0000  (Sakura)
+#: 桜ルート五日目-11.ks:17
+msgctxt "page1.2"
+msgid "“Excuse me.”"
+msgstr "“Müsaade eder misiniz.”"
+
+#: 桜ルート五日目-11.ks:18
+msgctxt "page1.3"
+msgid "I hear Sakura’s voice[if exp=sf.gtext!='realta'] from the entrance[endif]."
+msgstr "Sakura'nın sesini duyuyorum[if exp=sf.gtext!='realta'] girişten[endif]."
+
+#: 桜ルート五日目-11.ks:19
+msgctxt "page1.4"
+msgid "I guess I should strike while the iron’s hot and go ask her right now."
+msgstr "Sanırım demir sıcakken dövmeli ve hemen gidip ona sormalıyım."
+
+#. ses: sak0511_sak_0010  (Sakura)
+#: 桜ルート五日目-11.ks:30
+msgctxt "page2.0"
+msgid "“Oh, hello, Senpai. Are you about to cook dinner?”"
+msgstr "“Oh, merhaba, Senpai. Akşam yemeğini yapmak üzere misin?”"
+
+#. ses: sak0511_shi_0000  (Shirou)
+#: 桜ルート五日目-11.ks:32
+msgctxt "page2.1"
+msgid "“Yeah. I’m going to cook by myself today, so you can relax. But please look after Fuji-nee. She lost confidence in herself because Saber beat her mercilessly. Try to finish her off and play something like cards with her.”"
+msgstr "“Evet. Bugün yemeği tek başıma yapacağım, sen rahat et. Ama lütfen Fuji-nee'ye göz kulak ol. Saber ona acımasızca yenildiği için özgüvenini kaybetti. Onu biraz toparlamaya çalış ve kâğıt gibi bir şey oyna onunla.”"
+
+#. ses: sak0511_sak_0020  (Sakura)
+#: 桜ルート五日目-11.ks:37
+msgctxt "page3.0"
+msgid "“Oh, that’s terrible, Senpai. Today was a hard day for Fujimura-sensei.”"
+msgstr "“Oh, bu çok kötü, Senpai. Bugün Fujimura-sensei için zor bir gündü.”"
+
+#. ses: sak0511_shi_0010  (Shirou)
+#: 桜ルート五日目-11.ks:39
+msgctxt "page3.1"
+msgid "“…Oh yeah, she did mention something about that. Then play shogi with her.”"
+msgstr "“…Ah evet, bundan bahsetmişti. O zaman shogi oyna onunla.”"
+
+#. ses: sak0511_sak_0030  (Sakura)
+#: 桜ルート五日目-11.ks:44
+msgctxt "page4.0"
+msgid "“Shogi, huh? Okay, Fujimura-sensei is the master at that."
+msgstr "“Shogi mi? Tamam, Fujimura-sensei bu işin ustası."
+
+#. ses: sak0511_sak_0040  (Sakura)
+#: 桜ルート五日目-11.ks:46
+msgctxt "page4.1"
+msgid "She beats me even when she gives me a handicap.”"
+msgstr "Bana avans verdiğinde bile beni yeniyor.”"
+
+#: 桜ルート五日目-11.ks:50
+msgctxt "page5.0"
+msgid "Sakura’s in a good mood."
+msgstr "Sakura'nın keyfi yerinde."
+
+#: 桜ルート五日目-11.ks:51
+msgctxt "page5.1"
+msgid "Her bruise appears to be healing, and her earlier gloominess seems to have disappeared."
+msgstr "Morluğu iyileşiyor gibi ve az önceki kasveti kaybolmuş görünüyor."
+
+#: 桜ルート五日目-11.ks:52
+msgctxt "page5.2"
+msgid "Yeah, this is a good time to ask."
+msgstr "Evet, sormak için iyi bir zaman."
+
+#. ses: sak0511_shi_0020  (Shirou)
+#: 桜ルート五日目-11.ks:56
+msgctxt "page6.0"
+msgid "“So, Sakura. I know it’s a bit sudden, but could you stay over at my place starting tonight?”"
+msgstr "“Şey, Sakura. Biraz ani olduğunu biliyorum ama bu geceden başlayarak bende kalabilir misin?”"
+
+#. ses: sak0511_sak_0050  (Sakura)
+#: 桜ルート五日目-11.ks:59
+msgctxt "page6.1"
+msgid "“Huh[line4]? Stay over at your place…?”"
+msgstr "“Ha[line4]? Sizde mi kalayım…?”"
+
+#. ses: sak0511_shi_0030  (Shirou)
+#: 桜ルート五日目-11.ks:61
+msgctxt "page6.2"
+msgid "“I’m telling you not to go back to the Matou household for a while. Let’s see… I want you to stay over for like a week. Oh, I already got Fuji-nee’s approval.”"
+msgstr "“Bir süre Matou evine dönme diyorum. Bakalım… Bir hafta kadar kalmanı istiyorum. Ah, Fuji-nee'nin onayını zaten aldım.”"
+
+#: 桜ルート五日目-11.ks:65
+msgctxt "page7.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート五日目-11.ks:66
+msgctxt "page7.1"
+msgid "Sakura’s face stiffens."
+msgstr "Sakura'nın yüzü donuyor."
+
+#: 桜ルート五日目-11.ks:67
+msgctxt "page7.2"
+msgid "She stares at me, as if peering into my mind."
+msgstr "Zihnimin içine bakarmış gibi bana bakıyor."
+
+#. ses: sak0511_shi_0040  (Shirou)
+#: 桜ルート五日目-11.ks:72
+msgctxt "page8.0"
+msgid "“[line3]I know I’m being unreasonable. But I’ll have you stay over no matter what. I don’t care what you think of me, but please stay at my place for a while.”"
+msgstr "“[line3]Mantıksız davrandığımı biliyorum. Ama ne olursa olsun bende kalmanı sağlayacağım. Hakkımda ne düşündüğün umurumda değil ama lütfen bir süre bende kal.”"
+
+#: 桜ルート五日目-11.ks:75
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-11.ks:76
+msgctxt "page9.1"
+msgid "Sakura doesn’t answer."
+msgstr "Sakura cevap vermiyor."
+
+#: 桜ルート五日目-11.ks:77
+msgctxt "page9.2"
+msgid "She stares at me silently…"
+msgstr "Sessizce bana bakıyor…"
+
+#. ses: sak0511_sak_0060  (Sakura)
+#: 桜ルート五日目-11.ks:80
+msgctxt "page9.3"
+msgid "“[line4]Why is that?”"
+msgstr "“[line4]Neden?”"
+
+#: 桜ルート五日目-11.ks:82
+msgctxt "page9.4"
+msgid "…And then asks me that question."
+msgstr "…Ve sonra bana bu soruyu soruyor."
+
+#: 桜ルート五日目-11.ks:85
+msgctxt "page10.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート五日目-11.ks:86
+msgctxt "page10.1"
+msgid "I can’t tell her why."
+msgstr "Ona nedenini söyleyemem."
+
+#: 桜ルート五日目-11.ks:87
+msgctxt "page10.2"
+msgid "I can’t tell her that Shinji’s a Master, and anything else would just be a lie."
+msgstr "Shinji'nin bir Efendi olduğunu söyleyemem ve başka her şey yalan olur."
+
+#: 桜ルート五日目-11.ks:88
+msgctxt "page10.3"
+msgid "Everyone has their secrets."
+msgstr "Herkesin sırları var."
+
+#: 桜ルート五日目-11.ks:89
+msgctxt "page10.4"
+msgid "I’m a guy, so I have many secrets I can’t tell Fuji-nee or Sakura."
+msgstr "Ben bir erkeğim ve Fuji-nee'ye ya da Sakura'ya söyleyemeyeceğim birçok sırrım var."
+
+#: 桜ルート五日目-11.ks:92
+msgctxt "page11.0"
+msgid "…There are things you just can’t say, not even to the people most important to you."
+msgstr "…En önemli insanlara bile söyleyemeyeceğin şeyler var."
+
+#: 桜ルート五日目-11.ks:93
+msgctxt "page11.1"
+msgid "But that’s also why I can’t lie."
+msgstr "Ama aynı zamanda bu yüzden yalan söyleyemem."
+
+#: 桜ルート五日目-11.ks:94
+msgctxt "page11.2"
+msgid "Sakura’s an important family member to me, so I can’t lie to her."
+msgstr "Sakura benim için önemli bir aile üyesi, bu yüzden ona yalan söyleyemem."
+
+#: 桜ルート五日目-11.ks:97
+msgctxt "page12.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート五日目-11.ks:98
+msgctxt "page12.1"
+msgid "The air feels like it’s freezing over."
+msgstr "Hava donuyormuş gibi hissediyorum."
+
+#: 桜ルート五日目-11.ks:99
+msgctxt "page12.2"
+msgid "The silence seems to last forever, and Sakura hangs her head awkwardly."
+msgstr "Sessizlik sonsuza kadar sürecekmiş gibi geliyor ve Sakura tedirgince başını eğiyor."
+
+#: 桜ルート五日目-11.ks:100
+msgctxt "page12.3"
+msgid "I put my stupid brain to work, trying to come up with something to say."
+msgstr "Aptal beynimi çalıştırıp söyleyecek bir şey bulmaya çalışıyorum."
+
+#. ses: sak0511_shi_0050  (Shirou)
+#: 桜ルート五日目-11.ks:104
+msgctxt "page13.0"
+msgid "“Do I really have to tell you, Sakura?”"
+msgstr "“Sana söylemem gerekiyor mu gerçekten, Sakura?”"
+
+#: 桜ルート五日目-11.ks:105
+msgctxt "page13.1"
+msgid "She doesn’t respond."
+msgstr "Cevap vermiyor."
+
+#: 桜ルート五日目-11.ks:106
+msgctxt "page13.2"
+msgid "Instead, she just looks at me with a concerned expression."
+msgstr "Bunun yerine endişeli bir ifadeyle bana bakıyor."
+
+#. ses: sak0511_sak_0070  (Sakura)
+#: 桜ルート五日目-11.ks:109
+msgctxt "page13.3"
+msgid "“…Is it because you’re worried about me?”"
+msgstr "“…Benim için endişelendiğin için mi?”"
+
+#: 桜ルート五日目-11.ks:110
+msgctxt "page13.4"
+msgid "And she clearly states this."
+msgstr "Ve bunu açıkça söylüyor."
+
+#. ses: sak0511_shi_0060  (Shirou)
+#: 桜ルート五日目-11.ks:114
+msgctxt "page14.0"
+msgid "“[line3]Yeah, I’m worried about you. It’ll help me out if you stay here.”"
+msgstr "“[line3]Evet, senin için endişeleniyorum. Burada kalırsan bana yardımı dokunur.”"
+
+#: 桜ルート五日目-11.ks:116
+msgctxt "page14.1"
+msgid "…Her long hair sways."
+msgstr "…Uzun saçları sallanıyor."
+
+#: 桜ルート五日目-11.ks:117
+msgctxt "page14.2"
+msgid "Sakura nods in response…"
+msgstr "Sakura başını sallayarak karşılık veriyor…"
+
+#: 桜ルート五日目-11.ks:119
+msgctxt "page14.3"
+msgid "…She answers not with her words, but with a brilliant smile."
+msgstr "…Cevabını sözlerle değil, parlak bir gülümsemeyle veriyor."
+

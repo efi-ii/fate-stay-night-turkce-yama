@@ -1,0 +1,1553 @@
+# Fate/stay night Realta Nua - セイバールート十三日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十三日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十三日目-09.ks:11
+msgctxt "page0.0"
+msgid "Saber raises her sword."
+msgstr "Saber kılıcını kaldırıyor."
+
+#: セイバールート十三日目-09.ks:12
+msgctxt "page0.1"
+msgid "She is already within striking distance."
+msgstr "Çoktan vuruş mesafesine girdi."
+
+#. ses: sav1309_shi_0000  (Shirou)
+#: セイバールート十三日目-09.ks:19
+msgctxt "page1.0"
+msgid "“[line2]No. Don’t do it, Saber.”"
+msgstr "“[line2]Hayır. Yapma, Saber.”"
+
+#: セイバールート十三日目-09.ks:21
+msgctxt "page1.1"
+msgid "But I run to Saber as if driven by the pulse of my heart."
+msgstr "Ama kalbimin çarpıntısıyla itiliyormuşum gibi Saber’a doğru koşuyorum."
+
+#. ses: sav1309_sav_0000  (sav)
+#: セイバールート十三日目-09.ks:27
+msgctxt "page2.0"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#: セイバールート十三日目-09.ks:33
+msgctxt "page2.1"
+msgid "Saber suddenly stops."
+msgstr "Saber aniden duruyor."
+
+#: セイバールート十三日目-09.ks:34
+msgctxt "page2.2"
+msgid "It’s not that Caster did something."
+msgstr "Caster bir şey yaptığı için değil."
+
+#: セイバールート十三日目-09.ks:35
+msgctxt "page2.3"
+msgid "Saber felt ‘something’ from Caster and stopped herself."
+msgstr "Saber, Caster’dan ‘bir şey’ hissetti ve kendi kendini durdurdu."
+
+#. ses: sav1309_sav_0010  (sav)
+#: セイバールート十三日目-09.ks:40
+msgctxt "page3.0"
+msgid "“You[line2]”"
+msgstr "“Sen[line2]”"
+
+#: セイバールート十三日目-09.ks:43
+msgctxt "page3.1"
+msgid "Saber instantly tries to dodge it."
+msgstr "Saber anında kaçınmaya çalışıyor."
+
+#: セイバールート十三日目-09.ks:44
+msgctxt "page3.2"
+msgid "But."
+msgstr "Ama."
+
+#: セイバールート十三日目-09.ks:47
+msgctxt "page3.3"
+msgid "Caster must have hidden something in the ground as hands of bone burst out of the ground and grasp Saber’s feet[line2]!"
+msgstr "Caster toprağın altına bir şey gizlemiş olmalı ki yerden kemik eller fırlayıp Saber’ın ayaklarını kavrıyor[line2]!"
+
+#. ses: sav1309_cas_0000  (Caster)
+#: セイバールート十三日目-09.ks:52
+msgctxt "page4.0"
+msgid "“[line2]Hm. I was not expecting you to have instinctive foresight, but this is it, Saber!”"
+msgstr "“[line2]Hım. İçgüdüsel bir öngörün olmasını beklemiyordum ama işin bitti, Saber!”"
+
+#: セイバールート十三日目-09.ks:54
+msgctxt "page4.1"
+msgid "A blade emerges from Caster’s black robe."
+msgstr "Caster’ın kara cübbesinden bir bıçak çıkıyor."
+
+#: セイバールート十三日目-09.ks:60
+msgctxt "page5.0"
+msgid "It’s a weirdly shaped dagger."
+msgstr "Tuhaf şekilli bir hançer."
+
+#: セイバールート十三日目-09.ks:61
+msgctxt "page5.1"
+msgid "It’s thin and brittle. A blade not suitable for killing."
+msgstr "İnce ve kırılgan. Öldürmeye uygun olmayan bir bıçak."
+
+#: セイバールート十三日目-09.ks:62
+msgctxt "page5.2"
+msgid "[if exp=sf.gtext!='realta']But [endif]Saber detests this blade, and Caster swings it as if this is her chance for victory."
+msgstr "[if exp=sf.gtext!='realta']Ama [endif]Saber bu bıçaktan tiksiniyor ve Caster sanki bu zafer şansıymış gibi onu savuruyor."
+
+#: セイバールート十三日目-09.ks:66
+msgctxt "page6.0"
+msgid "Saber must be surprised, getting her feet grabbed from the ground."
+msgstr "Yerden ayaklarının yakalanması Saber’ı şaşırtmış olmalı."
+
+#: セイバールート十三日目-09.ks:67
+msgctxt "page6.1"
+msgid "She does not even repel the dagger and takes it in astonishment[line2]"
+msgstr "Hançeri geri bile püskürtmüyor ve hayret içinde darbeyi bekliyor[line2]"
+
+#. ses: sav1309_shi_0010  (Shirou)
+#: セイバールート十三日目-09.ks:70
+msgctxt "page6.2"
+msgid "“Y[line2]ouuuuuuuuuuu…!”"
+msgstr "“Se[line2]niiiiiiiii…!”"
+
+#. ses: sav1309_cas_0010  (Caster)
+#: セイバールート十三日目-09.ks:87
+msgctxt "page7.0"
+msgid "“Wha[line2]”"
+msgstr "“Ne[line2]”"
+
+#: セイバールート十三日目-09.ks:89
+msgctxt "page7.1"
+msgid "I can hear Caster’s voice behind me."
+msgstr "Arkamdan Caster’ın sesini duyabiliyorum."
+
+#: セイバールート十三日目-09.ks:90
+msgctxt "page7.2"
+msgid "I can’t see what the robe’s expression is like."
+msgstr "Cübbenin yüz ifadesinin nasıl olduğunu göremiyorum."
+
+#: セイバールート十三日目-09.ks:91
+msgctxt "page7.3"
+msgid "All I could do was stand in front of Saber and take the blade in her place."
+msgstr "Yapabildiğim tek şey Saber’ın önüne geçip bıçağı onun yerine yemek oldu."
+
+#. ses: sav1309_shi_0020  (Shirou)
+#: セイバールート十三日目-09.ks:99
+msgctxt "page8.0"
+msgid "“Gu[line2]ou…!!!!”"
+msgstr "“Gu[line2]ou…!!!!”"
+
+#: セイバールート十三日目-09.ks:100
+msgctxt "page8.1"
+msgid "…But it wasn’t a good job."
+msgstr "…Ama pek iyi bir iş çıkaramadım."
+
+#: セイバールート十三日目-09.ks:101
+msgctxt "page8.2"
+msgid "I didn’t have enough confidence to block Caster’s dagger straight on."
+msgstr "Caster’ın hançerini doğrudan engellemeye yetecek özgüvenim yoktu."
+
+#: セイバールート十三日目-09.ks:102
+msgctxt "page8.3"
+msgid "So I figured out it would be more certain if I covered Saber, and I held her in my arms as if to hide her."
+msgstr "O yüzden Saber’ı siper edersem daha kesin olacağını düşündüm ve onu saklamak ister gibi kollarıma aldım."
+
+#: セイバールート十三日目-09.ks:103
+msgctxt "page8.4"
+msgid "As a result, Caster’s dagger wrenched open my back."
+msgstr "Sonuç olarak, Caster’ın hançeri sırtımı yarıp açtı."
+
+#. ses: sav1309_shi_0030  (Shirou)
+#: セイバールート十三日目-09.ks:111
+msgctxt "page9.0"
+msgid "“Gu, ga…!!!!”"
+msgstr "“Gu, ga…!!!!”"
+
+#: セイバールート十三日目-09.ks:113
+msgctxt "page9.1"
+msgid "I stop myself from crying because of the pain and strengthen my grip on Saber."
+msgstr "Acıdan bağırmamak için kendimi tutup Saber’ı daha sıkı kavrıyorum."
+
+#. ses: sav1309_sav_0020  (sav)
+#: セイバールート十三日目-09.ks:117
+msgctxt "page10.0"
+msgid "“Shi… rou…?”"
+msgstr "“Shi… rou…?”"
+
+#: セイバールート十三日目-09.ks:119
+msgctxt "page10.1"
+msgid "I can’t tell what words are being said beside my ear."
+msgstr "Kulağımın dibinde hangi sözlerin söylendiğini seçemiyorum."
+
+#. ses: sav1309_shi_0040  (Shirou)
+#: セイバールート十三日目-09.ks:122
+msgctxt "page10.2"
+msgid "“Get… away[line2]Saber, go… back…”"
+msgstr "“Uzaklaş…[line2]Saber, geri… çekil…”"
+
+#: セイバールート十三日目-09.ks:124
+msgctxt "page10.3"
+msgid "Before I can tell her to jump away, Saber must have understood."
+msgstr "Ona geriye sıçramasını söyleyemeden Saber anlamış olmalı."
+
+#: セイバールート十三日目-09.ks:130
+msgctxt "page11.0"
+msgid "My body moves."
+msgstr "Bedenim hareket ediyor."
+
+#: セイバールート十三日目-09.ks:131
+msgctxt "page11.1"
+msgid "Saber jumps back[if exp=sf.gtext!='realta'] as if[endif] to shake off the hands coming from the ground, and I’m carried with her."
+msgstr "Saber[if exp=sf.gtext!='realta'] sanki[endif] yerden uzanan elleri silkip atmak istercesine geriye sıçrıyor ve ben de onunla birlikte taşınıyorum."
+
+#. ses: sav1309_sav_0030  (sav)
+#: セイバールート十三日目-09.ks:140
+msgctxt "page12.0"
+msgid "“Shirou, your wound[line4]!”"
+msgstr "“Shirou, yaran[line4]!”"
+
+#: セイバールート十三日目-09.ks:141
+msgctxt "page12.1"
+msgid "Saber’s voice is urgent."
+msgstr "Saber’ın sesi telaşlı."
+
+#: セイバールート十三日目-09.ks:142
+msgctxt "page12.2"
+msgid "Even though she laid me on the ground softly, the pain in my back just increases."
+msgstr "Beni yere yumuşakça yatırmasına rağmen sırtımdaki acı giderek artıyor."
+
+#: セイバールート十三日目-09.ks:144
+msgctxt "page12.3"
+msgid "It’s like having my back cut with scissors, then having lead driven into it."
+msgstr "Sanki sırtım makasla kesilip sonra içine kurşun çakılmış gibi."
+
+#: セイバールート十三日目-09.ks:146
+msgctxt "page12.4"
+msgid "From this pain, it feels like a cell phone is being pushed in the wound[line2]"
+msgstr "Bu acıya bakılırsa, yaranın içine bir cep telefonu sokuluyormuş gibi hissediyorum[line2]"
+
+#. ses: sav1309_sav_0040  (sav)
+#: セイバールート十三日目-09.ks:153
+msgctxt "page13.0"
+msgid "“Shirou, please hold on, Shirou[line2]!”"
+msgstr "“Shirou, lütfen dayan, Shirou[line2]!”"
+
+#: セイバールート十三日目-09.ks:155
+msgctxt "page13.1"
+msgid "…I guess she’s not panicking."
+msgstr "…Paniklemiyor sanırım."
+
+#: セイバールート十三日目-09.ks:156
+msgctxt "page13.2"
+msgid "But the loud voice rare for Saber makes me rather calm."
+msgstr "Ama Saber için nadir olan bu yüksek ses beni epey sakinleştiriyor."
+
+#. ses: sav1309_shi_0050  (Shirou)
+#: セイバールート十三日目-09.ks:161
+msgctxt "page14.0"
+msgid "“[line2]Hey, I can hear you even if you don’t shout."
+msgstr "“[line2]Hey, bağırmasan da seni duyabiliyorum."
+
+#. ses: sav1309_shi_0060  (Shirou)
+#: セイバールート十三日目-09.ks:163
+msgctxt "page14.1"
+msgid "This just hurts, so it’s nothing. Take care of Caster instead…”"
+msgstr "Bu sadece acıyor, yani önemli bir şey değil. Bunun yerine Caster’la ilgilen…”"
+
+#: セイバールート十三日目-09.ks:164
+msgctxt "page14.2"
+msgid "Nodding my head, I point at where Caster should be."
+msgstr "Başımı sallayarak Caster’ın olması gereken yeri işaret ediyorum."
+
+#. ses: sav1309_sav_0050  (sav)
+#: セイバールート十三日目-09.ks:171
+msgctxt "page15.0"
+msgid "“[line2]Yes. I will finish things right away. Please hold on for a little while.”"
+msgstr "“[line2]Evet. İşini hemen bitireceğim. Lütfen birazcık dayan.”"
+
+#: セイバールート十三日目-09.ks:173
+msgctxt "page15.1"
+msgid "…Saber faces Caster once again."
+msgstr "…Saber bir kez daha Caster’ın karşısına dikiliyor."
+
+#. ses: sav1309_sav_0060  (sav)
+#: セイバールート十三日目-09.ks:178
+msgctxt "page16.0"
+msgid "“So that is your Noble Phantasm, Caster?”"
+msgstr "“Demek senin Asil İmgen bu, Caster?”"
+
+#: セイバールート十三日目-09.ks:179
+msgctxt "page16.1"
+msgid "Saber’s voice sounds threatening."
+msgstr "Saber’ın sesi tehditkar çıkıyor."
+
+#: セイバールート十三日目-09.ks:180
+msgctxt "page16.2"
+msgid "The dark shadow clucks her tongue in irritation and raises the warped dagger in her hand."
+msgstr "Kara gölge sinirle dilini şaklatıyor ve elindeki eğri büğrü hançeri kaldırıyor."
+
+#. ses: sav1309_cas_0020  (Caster)
+#: セイバールート十三日目-09.ks:186
+msgctxt "page17.0"
+msgid "“…Yes. It is blunt as you can see, and it cannot kill even one person. But as you have sensed, it is a magical charm said to be almighty in one aspect."
+msgstr "“…Evet. Gördüğün gibi kör ve tek bir insanı bile öldüremez. Ama hissettiğin gibi, tek bir konuda her şeye kadir olduğu söylenen büyülü bir tılsım."
+
+#. ses: sav1309_cas_0030  (Caster)
+#: セイバールート十三日目-09.ks:188
+msgctxt "page17.1"
+msgid "…If you do not wish to touch it, I suggest that you do not come near me, Saber.”"
+msgstr "…Ona dokunmak istemiyorsan, bana yaklaşmamanı öneririm, Saber.”"
+
+#: セイバールート十三日目-09.ks:191
+msgctxt "page18.0"
+msgid "Even though she says so, I can sense less composure in Caster than before."
+msgstr "Böyle söylese de, Caster’da az öncekine kıyasla daha az soğukkanlılık hissediyorum."
+
+#: セイバールート十三日目-09.ks:193
+msgctxt "page18.1"
+msgid "Even as powerful as Caster is, as long as she uses magic, she won’t be able to hurt Saber."
+msgstr "Caster ne kadar güçlü olursa olsun, büyü kullandığı sürece Saber’a zarar veremeyecek."
+
+#: セイバールート十三日目-09.ks:194
+msgctxt "page18.2"
+msgid "No matter what kind of a Noble Phantasm that dagger is, it won’t do any good against Saber now."
+msgstr "O hançer ne tür bir Asil İmge olursa olsun, artık Saber’a karşı hiçbir işe yaramayacaktır."
+
+#. ses: sav1309_shi_0070  (Shirou)
+#: セイバールート十三日目-09.ks:198
+msgctxt "page19.0"
+msgid "“You should be able to beat her without a… problem… now.”"
+msgstr "“Artık onu hiç… sorun… yaşamadan yenebilmelisin.”"
+
+#: セイバールート十三日目-09.ks:199
+msgctxt "page19.1"
+msgid "I order her, gritting my teeth."
+msgstr "Dişlerimi sıkarak ona emir veriyorum."
+
+#. ses: sav1309_cas_0040  (Caster)
+#: セイバールート十三日目-09.ks:204
+msgctxt "page20.0"
+msgid "“Oh, is that fine, Saber? You can certainly corner me, Saber. But who will protect that man while you do so?"
+msgstr "“Ah, bu senin için sorun olmaz mı, Saber? Beni kesinlikle köşeye sıkıştırabilirsin, Saber. Ama sen bunu yaparken şu adamı kim koruyacak?"
+
+#. ses: sav1309_cas_0050  (Caster)
+#: セイバールート十三日目-09.ks:206
+msgctxt "page20.1"
+msgid "I do not think I need to say this, but you are the only one that is immune to my magic. Can you not guess what I will do to that boy if I am cornered?”"
+msgstr "Bunu söylememe gerek olduğunu sanmıyorum ama benim büyüme bağışık olan tek kişi sensin. Köşeye sıkıştırılırsam şu çocuğa ne yapacağımı tahmin edemiyor musun?”"
+
+#. ses: sav1309_sav_0070  (sav)
+#: セイバールート十三日目-09.ks:212
+msgctxt "page21.0"
+msgid "“[line2]You…”"
+msgstr "“[line2]Seni…”"
+
+#: セイバールート十三日目-09.ks:213
+msgctxt "page21.1"
+msgid "Saber says from the bottom of her lungs."
+msgstr "Saber bunu ciğerlerinin en derininden söylüyor."
+
+#: セイバールート十三日目-09.ks:219
+msgctxt "page22.0"
+msgid "[line2]The sound of the bones increases."
+msgstr "[line2]Kemiklerin sesi artıyor."
+
+#: セイバールート十三日目-09.ks:220
+msgctxt "page22.1"
+msgid "They surround us."
+msgstr "Etrafımızı sarıyorlar."
+
+#. ses: sav1309_shi_0080  (Shirou)
+#: セイバールート十三日目-09.ks:225
+msgctxt "page23.0"
+msgid "“Da[line2]mn.”"
+msgstr "“Kah[line2]retsin.”"
+
+#: セイバールート十三日目-09.ks:227
+msgctxt "page23.1"
+msgid "…I made a mistake."
+msgstr "…Hata yaptım."
+
+#: セイバールート十三日目-09.ks:228
+msgctxt "page23.2"
+msgid "Even if I could save Saber, it’s pointless if I’m hurt like this."
+msgstr "Saber’ı kurtarabilsem bile, böyle yaralandıktan sonra ne anlamı var."
+
+#: セイバールート十三日目-09.ks:229
+msgctxt "page23.3"
+msgid "I’ll only be a burden like this."
+msgstr "Bu halimle sadece yük olacağım."
+
+#: セイバールート十三日目-09.ks:230
+msgctxt "page23.4"
+msgid "If it was just Saber, Caster wouldn’t even be a match for her."
+msgstr "Tek başına Saber olsaydı, Caster ona denk bile olamazdı."
+
+#. ses: sav1309_sav_0080  (sav)
+#: セイバールート十三日目-09.ks:235
+msgctxt "page24.0"
+msgid "“…So you said you came here to talk, Caster.”"
+msgstr "“…Demek buraya konuşmaya geldiğini söylemiştin, Caster.”"
+
+#. ses: sav1309_shi_0090  (Shirou)
+#: セイバールート十三日目-09.ks:237
+msgctxt "page24.1"
+msgid "“Wha[line2]Sa… ber…”"
+msgstr "“Ne[line2]Sa… ber…”"
+
+#. ses: sav1309_sav_0090  (sav)
+#: セイバールート十三日目-09.ks:240
+msgctxt "page24.2"
+msgid "“Please do not say anything, Master. This is the right choice for now.”"
+msgstr "“Lütfen hiçbir şey söyleme, Efendim. Şimdilik doğru seçim bu.”"
+
+#: セイバールート十三日目-09.ks:244
+msgctxt "page25.0"
+msgid "Saber lowers her sword."
+msgstr "Saber kılıcını indiriyor."
+
+#: セイバールート十三日目-09.ks:245
+msgctxt "page25.1"
+msgid "I think I hear Caster laugh amidst the surrounding sounds of bones."
+msgstr "Etrafımızı saran kemik seslerinin arasından Caster’ın güldüğünü duyar gibi oluyorum."
+
+#. ses: sav1309_sav_0100  (sav)
+#: セイバールート十三日目-09.ks:250
+msgctxt "page26.0"
+msgid "“I shall listen to you, Caster. I may let you go depending on your conditions.”"
+msgstr "“Seni dinleyeceğim, Caster. Şartlarına bağlı olarak gitmene izin verebilirim.”"
+
+#. ses: sav1309_cas_0060  (Caster)
+#: セイバールート十三日目-09.ks:253
+msgctxt "page26.1"
+msgid "“Are you sane? I hold your lives in my hands."
+msgstr "“Aklın başında mı senin? Hayatlarınız benim elimde."
+
+#. ses: sav1309_cas_0070  (Caster)
+#: セイバールート十三日目-09.ks:255
+msgctxt "page26.2"
+msgid "If you act so boldly, I might just crush you.”"
+msgstr "Böyle küstahça davranırsan sizi şuracıkta eziveririm.”"
+
+#. ses: sav1309_sav_0110  (sav)
+#: セイバールート十三日目-09.ks:260
+msgctxt "page27.0"
+msgid "“Do not get me wrong. All you have is my Master’s life, not mine."
+msgstr "“Beni yanlış anlama. Elinde olan tek şey Efendimin hayatı, benimki değil."
+
+#. ses: sav1309_sav_0120  (sav)
+#: セイバールート十三日目-09.ks:263
+msgctxt "page27.1"
+msgid "[line2]But if you assault that, I will not hold back. If you are to kill my Master, I will be sure to defeat you with everything I have before I disappear.”"
+msgstr "[line2]Ama ona dokunursan, kendimi hiç tutmam. Efendimi öldürecek olursan, yok olmadan önce varım yoğumla seni mutlaka alt edeceğim.”"
+
+#: セイバールート十三日目-09.ks:268
+msgctxt "page28.0"
+msgid "The air freezes."
+msgstr "Hava buz kesiyor."
+
+#: セイバールート十三日目-09.ks:269
+msgctxt "page28.1"
+msgid "Even the bones around Caster are cowed by Saber’s words."
+msgstr "Caster’ın etrafındaki kemikler bile Saber’ın sözlerinden sinmiş durumda."
+
+#. ses: sav1309_cas_0080  (Caster)
+#: セイバールート十三日目-09.ks:274
+msgctxt "page29.0"
+msgid "“…Fine. I will not do anything to that boy. My target was you to begin with. There is nothing wrong with releasing a Master or two.”"
+msgstr "“…Pekala. O çocuğa hiçbir şey yapmayacağım. En başından beri hedefim sendin zaten. Bir ya da iki Efendiyi serbest bırakmakta bir sakınca yok.”"
+
+#. ses: sav1309_sav_0130  (sav)
+#: セイバールート十三日目-09.ks:277
+msgctxt "page29.1"
+msgid "“…? I was your target to begin with…?”"
+msgstr "“…? En başından beri hedefin ben miydim…?”"
+
+#. ses: sav1309_cas_0090  (Caster)
+#: セイバールート十三日目-09.ks:282
+msgctxt "page30.0"
+msgid "“Right. There is no reason to ignore a hero that can even defeat Berserker. The only remaining Servants are me, you, and Lancer. If you become my ally, Lancer is nothing.”"
+msgstr "“Doğru. Berserker’ı bile yenebilen bir kahramanı görmezden gelmek için hiçbir sebep yok. Geriye kalan tek Hizmetkarlar ben, sen ve Lancer. Eğer benim müttefikim olursan, Lancer hiçbir şeydir.”"
+
+#. ses: sav1309_sav_0140  (sav)
+#: セイバールート十三日目-09.ks:287
+msgctxt "page31.0"
+msgid "“[line2]Three are left? Then Assassin is already defeated?”"
+msgstr "“[line2]Üç kişi mi kaldı? O halde Assassin çoktan yenildi mi?”"
+
+#. ses: sav1309_cas_0100  (Caster)
+#: セイバールート十三日目-09.ks:290
+msgctxt "page31.1"
+msgid "“Who knows? He is not here anymore, so I assume he was defeated. It is only natural for a Servant who cannot protect their Master to disappear.”"
+msgstr "“Kim bilir? Artık burada değil, o yüzden yenildiğini varsayıyorum. Efendisini koruyamayan bir Hizmetkarın yok olması son derece doğaldır.”"
+
+#. ses: sav1309_shi_0100  (Shirou)
+#: セイバールート十三日目-09.ks:294
+msgctxt "page32.0"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十三日目-09.ks:295
+msgctxt "page32.1"
+msgid "Assassin was beaten…?"
+msgstr "Assassin yenilmiş mi…?"
+
+#: セイバールート十三日目-09.ks:296
+msgctxt "page32.2"
+msgid "Then the Master at Ryuudou Temple is no more?"
+msgstr "O zaman Ryuudou Tapınağındaki Efendi artık yok mu?"
+
+#: セイバールート十三日目-09.ks:297
+msgctxt "page32.3"
+msgid "I didn’t even know his identity, but that means another Master has disappeared."
+msgstr "Kimliğini bile bilmiyordum ama bu, bir Efendinin daha ortadan kaybolduğu anlamına geliyor."
+
+#: セイバールート十三日目-09.ks:298
+msgctxt "page32.4"
+msgid "The only remaining Servants are Saber, Caster, and Lancer, who has not shown himself since that first night[line2]"
+msgstr "Geriye kalan tek Hizmetkarlar Saber, Caster ve o ilk geceden beri kendini göstermeyen Lancer[line2]"
+
+#. ses: sav1309_cas_0110  (Caster)
+#: セイバールート十三日目-09.ks:303
+msgctxt "page33.0"
+msgid "“…Hm. This is the only useless talk I will engage in."
+msgstr "“…Hım. Yapacağım tek boş konuşma bu kadar."
+
+#. ses: sav1309_cas_0120  (Caster)
+#: セイバールート十三日目-09.ks:305
+msgctxt "page33.1"
+msgid "All I want is your Noble Phantasm. Give me your sword if you do not want your Master killed.”"
+msgstr "Tek istediğim senin Asil İmgen. Efendinin öldürülmesini istemiyorsan kılıcını bana ver.”"
+
+#. ses: sav1309_sav_0150  (sav)
+#: セイバールート十三日目-09.ks:310
+msgctxt "page34.0"
+msgid "“[line2]That is useless. I am the only one able to use this sword."
+msgstr "“[line2]Bu boşuna. Bu kılıcı kullanabilen tek kişi benim."
+
+#. ses: sav1309_sav_0160  (sav)
+#: セイバールート十三日目-09.ks:312
+msgctxt "page34.1"
+msgid "A heroic spirit must surely know that only the possessor of a Noble Phantasm may use it.”"
+msgstr "Bir Kahraman Ruh, bir Asil İmgeyi yalnızca sahibinin kullanabileceğini mutlaka biliyordur.”"
+
+#. ses: sav1309_cas_0130  (Caster)
+#: セイバールート十三日目-09.ks:317
+msgctxt "page35.0"
+msgid "“Oh, you are right. Then in that case, I will just have to obtain you as well."
+msgstr "“Ah, haklısın. Öyleyse bu durumda seni de elde etmem gerekecek."
+
+#. ses: sav1309_cas_0140  (Caster)
+#: セイバールート十三日目-09.ks:319
+msgctxt "page35.1"
+msgid "However superior the knight, I can persuade it to be on my side… and more than anything, I like you."
+msgstr "Şövalye ne kadar üstün olursa olsun, onu kendi tarafıma geçmeye ikna edebilirim… ve her şeyden önemlisi, senden hoşlandım."
+
+#. ses: sav1309_cas_0150  (Caster)
+#: セイバールート十三日目-09.ks:321
+msgctxt "page35.2"
+msgid "It would be fun to control you.”"
+msgstr "Seni kontrol etmek eğlenceli olacak.”"
+
+#: セイバールート十三日目-09.ks:324
+msgctxt "page36.0"
+msgid "Caster sounds really delighted."
+msgstr "Caster gerçekten keyiflenmiş gibi konuşuyor."
+
+#. ses: sav1309_shi_0110  (Shirou)
+#: セイバールート十三日目-09.ks:326
+msgctxt "page36.1"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート十三日目-09.ks:327
+msgctxt "page36.2"
+msgid "My lacerated consciousness boils up."
+msgstr "Parçalanmış bilincim kaynamaya başlıyor."
+
+#: セイバールート十三日目-09.ks:328
+msgctxt "page36.3"
+msgid "I kick the pain in my back aside and get up."
+msgstr "Sırtımdaki acıyı bir kenara itip ayağa kalkıyorum."
+
+#. ses: sav1309_shi_0120  (Shirou)
+#: セイバールート十三日目-09.ks:333
+msgctxt "page37.0"
+msgid "“Don’t be ridiculous[line2]”"
+msgstr "“Saçmalama[line2]”"
+
+#: セイバールート十三日目-09.ks:335
+msgctxt "page37.1"
+msgid "I can’t let Saber fall under Caster’s control just because of me."
+msgstr "Sırf benim yüzümden Saber’ın Caster’ın kontrolüne girmesine izin veremem."
+
+#: セイバールート十三日目-09.ks:336
+msgctxt "page37.2"
+msgid "I decided to protect Saber, so I can’t stay down with this kind of a wound[line2]!"
+msgstr "Saber’ı korumaya karar verdim, o yüzden böyle bir yarayla yerde yatıp kalamam[line2]!"
+
+#: セイバールート十三日目-09.ks:345
+msgctxt "page38.0"
+msgid "I take the wooden sword in my hand and swing at the bone creatures surrounding me."
+msgstr "Tahta kılıcı elime alıp etrafımı saran kemik yaratıklara savuruyorum."
+
+#. ses: sav1309_sav_0170  (sav)
+#: セイバールート十三日目-09.ks:357
+msgctxt "page39.0"
+msgid "“No, Shirou…!”"
+msgstr "“Hayır, Shirou…!”"
+
+#: セイバールート十三日目-09.ks:358
+msgctxt "page39.1"
+msgid "Saber’s voice sounds urgent."
+msgstr "Saber’ın sesi telaşlı çıkıyor."
+
+#. ses: sav1309_cas_0160  (Caster)
+#: セイバールート十三日目-09.ks:367
+msgctxt "page39.2"
+msgid "“Oh? If you want to commit suicide, I won’t stop you.”"
+msgstr "“Vay? Eğer intihar etmek istiyorsan seni durdurmam.”"
+
+#: セイバールート十三日目-09.ks:368
+msgctxt "page39.3"
+msgid "Caster sounds delighted."
+msgstr "Caster keyifli bir sesle konuşuyor."
+
+#: セイバールート十三日目-09.ks:377
+msgctxt "page39.4"
+msgid "The sound of many bones hitting against each other."
+msgstr "Birbirine çarpan sayısız kemiğin sesi."
+
+#: セイバールート十三日目-09.ks:380
+msgctxt "page40.0"
+msgid "As if to nullify all of those sounds…"
+msgstr "Sanki tüm bu sesleri yok edercesine…"
+
+#: セイバールート十三日目-09.ks:457
+msgctxt "page40.1"
+msgid "All the bone creatures are swept away instantly by a heavy rain of arrows."
+msgstr "Şiddetli bir ok yağmuru, tüm kemik yaratıkları bir anda süpürüp atıyor."
+
+#. ses: sav1309_shi_0130  (Shirou)
+#: セイバールート十三日目-09.ks:462
+msgctxt "page41.0"
+msgid "“Wha[line2]”"
+msgstr "“Ne[line2]”"
+
+#: セイバールート十三日目-09.ks:464
+msgctxt "page41.1"
+msgid "I stand there dumbfounded."
+msgstr "Şaşkınlıktan donakalmış halde orada dikiliyorum."
+
+#: セイバールート十三日目-09.ks:465
+msgctxt "page41.2"
+msgid "The arrows that showered down like rain have disappeared as if they were an illusion."
+msgstr "Yağmur gibi yağan oklar sanki bir yanılsamaymış gibi yok olmuşlar."
+
+#: セイバールート十三日目-09.ks:466
+msgctxt "page41.3"
+msgid "But it cannot be an illusion."
+msgstr "Ama bu bir yanılsama olamaz."
+
+#: セイバールート十三日目-09.ks:467
+msgctxt "page41.4"
+msgid "The swarming bone creatures do not exist anymore."
+msgstr "Kaynaşan kemik yaratıklar artık yoklar."
+
+#. ses: sav1309_cas_0170  (Caster)
+#: セイバールート十三日目-09.ks:475
+msgctxt "page42.0"
+msgid "“Kuh, who is it[line2]!?”"
+msgstr "“Kuh, kim o[line2]!?”"
+
+#: セイバールート十三日目-09.ks:476
+msgctxt "page42.1"
+msgid "Caster looks up."
+msgstr "Caster başını kaldırıp yukarı bakıyor."
+
+#: セイバールート十三日目-09.ks:477
+msgctxt "page42.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-09.ks:478
+msgctxt "page42.3"
+msgid "Saber must have already noticed this guy."
+msgstr "Saber bu adamı çoktan fark etmiş olmalı."
+
+#: セイバールート十三日目-09.ks:479
+msgctxt "page42.4"
+msgid "Saber is looking up at the ‘thing’ on top of the wall with surprise."
+msgstr "Saber duvarın tepesindeki ‘şeye’ şaşkınlıkla bakıyor."
+
+#: セイバールート十三日目-09.ks:508
+msgctxt "page43.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-09.ks:510
+msgctxt "page43.1"
+msgid "There’s something unexpected there."
+msgstr "Orada beklenmedik bir şey var."
+
+#: セイバールート十三日目-09.ks:511
+msgctxt "page43.2"
+msgid "The man with his back to the moon is golden."
+msgstr "Sırtını aya vermiş olan adam altın renginde."
+
+#: セイバールート十三日目-09.ks:512
+msgctxt "page43.3"
+msgid "The man clad in gold is looking down at the yard with a cruel smile[line2]"
+msgstr "Altınlara bürünmüş adam, zalim bir gülümsemeyle bahçeye tepeden bakıyor[line2]"
+
+#. ses: sav1309_cas_0180  (Caster)
+#: セイバールート十三日目-09.ks:516
+msgctxt "page44.0"
+msgid "“W-Who[line2]”"
+msgstr "“K-Kimsin[line2]”"
+
+#: セイバールート十三日目-09.ks:517
+msgctxt "page44.1"
+msgid "She must have instinctively realized that he has destroyed her troops as Caster raises her voice."
+msgstr "Askerlerini onun yok ettiğini içgüdüsel olarak anlamış olmalı ki Caster sesini yükseltiyor."
+
+#: セイバールート十三日目-09.ks:520
+msgctxt "page45.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-09.ks:521
+msgctxt "page45.1"
+msgid "The man doesn’t answer. No, he hasn’t even taken notice of Caster."
+msgstr "Adam cevap vermiyor. Hayır, Caster’ı fark etmemiş bile."
+
+#: セイバールート十三日目-09.ks:522
+msgctxt "page45.2"
+msgid "He is only looking at one person."
+msgstr "Sadece tek bir kişiye bakıyor."
+
+#: セイバールート十三日目-09.ks:523
+msgctxt "page45.3"
+msgid "The silver knight beside me."
+msgstr "Yanımdaki gümüş şövalyeye."
+
+#. ses: sav1309_cas_0190  (Caster)
+#: セイバールート十三日目-09.ks:527
+msgctxt "page46.0"
+msgid "“Answer! I am asking you who you are…!”"
+msgstr "“Cevap ver! Sana kim olduğunu soruyorum…!”"
+
+#: セイバールート十三日目-09.ks:529
+msgctxt "page46.1"
+msgid "Caster’s voice sounds emotional."
+msgstr "Caster’ın sesi duygusal çıkıyor."
+
+#: セイバールート十三日目-09.ks:530
+msgctxt "page46.2"
+msgid "And with that, the man finally looks at Caster."
+msgstr "Ve bunun üzerine adam nihayet Caster’a bakıyor."
+
+#. ses: sav1309_cas_0200  (Caster)
+#: セイバールート十三日目-09.ks:538
+msgctxt "page47.0"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十三日目-09.ks:539
+msgctxt "page47.1"
+msgid "Caster gasps, stared at by those red eyes."
+msgstr "O kızıl gözlerin bakışı altında Caster’ın nefesi kesiliyor."
+
+#: セイバールート十三日目-09.ks:540
+msgctxt "page47.2"
+msgid "The man’s stare is so cold."
+msgstr "Adamın bakışları buz gibi."
+
+#: セイバールート十三日目-09.ks:542
+msgctxt "page47.3"
+msgid "[line2]That thing isn’t treating Caster as human."
+msgstr "[line2]O varlık, Caster’ı insan yerine bile koymuyor."
+
+#: セイバールート十三日目-09.ks:544
+msgctxt "page47.4"
+msgid "Even I can tell from here."
+msgstr "Bunu buradan ben bile anlayabiliyorum."
+
+#: セイバールート十三日目-09.ks:545
+msgctxt "page47.5"
+msgid "It’s only natural for Caster, [if exp=sf.gtext=='realta']who looked into his eyes[else]the target of that stare[endif], to be terrified by that pressure."
+msgstr "[if exp=sf.gtext=='realta']Gözlerinin içine bakan[else]O bakışın hedefi olan[endif] Caster’ın bu baskı karşısında dehşete kapılması son derece doğal."
+
+#. ses: sav1309_cas_0210  (Caster)
+#: セイバールート十三日目-09.ks:549
+msgctxt "page48.0"
+msgid "“W-Why are you getting in my way[line2]?”"
+msgstr "“N-Neden yoluma çıkıyorsun[line2]?”"
+
+#: セイバールート十三日目-09.ks:551
+msgctxt "page48.1"
+msgid "She asks in a trembling voice."
+msgstr "Titreyen bir sesle soruyor."
+
+#: セイバールート十三日目-09.ks:552
+msgctxt "page48.2"
+msgid "She must know she’ll be swallowed if she doesn’t do so."
+msgstr "Bunu yapmazsa yutulup gideceğini biliyor olmalı."
+
+#: セイバールート十三日目-09.ks:553
+msgctxt "page48.3"
+msgid "[line2]But."
+msgstr "[line2]Ama."
+
+#. ses: sav1309_gil_0000  (Gilgamesh)
+#: セイバールート十三日目-09.ks:558
+msgctxt "page49.0"
+msgid "“I have no reason to name myself to a mongrel. Get out of my sight, you fool.”"
+msgstr "“Bir meleze adımı söylemek için hiçbir sebebim yok. Gözümün önünden çekil, aptal.”"
+
+#: セイバールート十三日目-09.ks:560
+msgctxt "page49.1"
+msgid "The man answers with a verdict of death."
+msgstr "Adam bir ölüm fermanıyla cevap veriyor."
+
+#: セイバールート十三日目-09.ks:570
+msgctxt "page50.0"
+msgid "A snap."
+msgstr "Bir parmak şıklatması."
+
+#: セイバールート十三日目-09.ks:572
+msgctxt "page50.1"
+msgid "When I realize the sound is of his fingers snapping, the tragedy has already begun."
+msgstr "O sesin onun parmaklarını şıklatması olduğunu fark ettiğimde, trajedi çoktan başlamış oluyor."
+
+#: セイバールート十三日目-09.ks:586
+msgctxt "page51.0"
+msgid "Many weapons suddenly appear in space and shoot at Caster like a machine gun."
+msgstr "Boşlukta aniden sayısız silah beliriyor ve bir makineli tüfek gibi Caster’a ateşleniyor."
+
+#. ses: sav1309_cas_0220  (Caster)
+#: セイバールート十三日目-09.ks:592
+msgctxt "page52.0"
+msgid "“[line2][margos][line2]!”"
+msgstr "“[line2][margos][line2]!”"
+
+#: セイバールート十三日目-09.ks:594
+msgctxt "page52.1"
+msgid "Caster raises her arm."
+msgstr "Caster kolunu kaldırıyor."
+
+#: セイバールート十三日目-09.ks:595
+msgctxt "page52.2"
+msgid "Concept of a shield."
+msgstr "Bir kalkan konsepti."
+
+#: セイバールート十三日目-09.ks:596
+msgctxt "page52.3"
+msgid "A film like glass is created right above Caster."
+msgstr "Caster’ın hemen üzerinde cam gibi bir katman oluşuyor."
+
+#: セイバールート十三日目-09.ks:599
+msgctxt "page53.0"
+msgid "[line2]It probably has strength equaling Berserker’s body."
+msgstr "[line2]Muhtemelen Berserker’ın bedenine denk bir dayanıklılığa sahip."
+
+#: セイバールート十三日目-09.ks:601
+msgctxt "page53.1"
+msgid "But was it useless because it was made of glass?"
+msgstr "Ama camdan yapıldığı için mi işe yaramadı?"
+
+#: セイバールート十三日目-09.ks:613
+msgctxt "page53.2"
+msgid "Built like a crystal, it cannot even block one of the showering weapons and shatters into pieces."
+msgstr "Kristal gibi örülmüş olan kalkan, yağan silahlardan tek birini bile engelleyemeyip paramparça oluyor."
+
+#. ses: sav1309_cas_0230  (Caster)
+#: セイバールート十三日目-09.ks:619
+msgctxt "page54.0"
+msgid "“Eh[line2]?”"
+msgstr "“Ha[line2]?”"
+
+#: セイバールート十三日目-09.ks:621
+msgctxt "page54.1"
+msgid "A dumbfounded voice."
+msgstr "Afallamış bir ses."
+
+#: セイバールート十三日目-09.ks:622
+msgctxt "page54.2"
+msgid "Without showing any concern for Caster’s question, they pierce the black robe."
+msgstr "Caster’ın sorusuna hiç aldırmadan, silahlar kara cübbeyi delip geçiyor."
+
+#: セイバールート十三日目-09.ks:624
+msgctxt "page54.3"
+msgid "There’s no mercy at all."
+msgstr "Zerre kadar merhamet yok."
+
+#: セイバールート十三日目-09.ks:626
+msgctxt "page54.4"
+msgid "The robe is pierced by lances. As the robe is blown away, more lances[se file=se284 nowait=true] pierce it."
+msgstr "Cübbe mızraklarla delik deşik ediliyor. Cübbe geriye savrulurken, daha fazla mızrak[se file=se284 nowait=true] onu deşiyor."
+
+#: セイバールート十三日目-09.ks:633
+msgctxt "page55.0"
+msgid "The sword into her falling body, an arrow into the arm falling to the ground, and the axe into her pained head. Each [if exp=sf.gmature]becomes a deadly guillotine[else]one leads her deeper into the realm of agony[endif]."
+msgstr "Düşen bedenine kılıç, yere inen koluna ok ve acı içindeki başına balta saplanıyor. Her biri [if exp=sf.gmature]ölümcül bir giyotine dönüşüyor[else]onu ıstırap diyarına daha da derinlemesine sürüklüyor[endif]."
+
+#: セイバールート十三日目-09.ks:635
+msgctxt "page55.1"
+msgid "Survival is impossible."
+msgstr "Hayatta kalmak imkansız."
+
+#: セイバールート十三日目-09.ks:637
+msgctxt "page55.2"
+msgid "Caster is [if exp=sf.gmature] completely cut apart and dismantled, and she now looks like a mountain of red meat[else]relentlessly struck by the chaotic variety of weapons, and she no longer looks human[endif]."
+msgstr "Caster [if exp=sf.gmature]tamamen doğranıp paramparça ediliyor ve artık kırmızı bir et yığınına benziyor[else]karmaşık bir silah yağmuruyla acımasızca vuruluyor ve artık insana benzemiyor[endif]."
+
+#: セイバールート十三日目-09.ks:643
+msgctxt "page56.0"
+msgid "…Wind blows."
+msgstr "…Rüzgar esiyor."
+
+#: セイバールート十三日目-09.ks:644
+msgctxt "page56.1"
+msgid "The black robe who lost its master floats away."
+msgstr "Sahibini kaybeden kara cübbe uçuşup gidiyor."
+
+#: セイバールート十三日目-09.ks:646
+msgctxt "page56.2"
+msgid "Floating away."
+msgstr "Uçuşup gidiyor."
+
+#: セイバールート十三日目-09.ks:648
+msgctxt "page56.3"
+msgid "The shredded robe still barely keeps its form."
+msgstr "Paramparça olmuş cübbe, formunu hala zar zor koruyor."
+
+#: セイバールート十三日目-09.ks:649
+msgctxt "page56.4"
+msgid "…Now, it is all that remains of what used to be Caster."
+msgstr "…Şu an bir zamanlar Caster olan şeyden geriye kalan tek şey bu."
+
+#: セイバールート十三日目-09.ks:652
+msgctxt "page57.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-09.ks:653
+msgctxt "page57.1"
+msgid "I can’t say anything."
+msgstr "Hiçbir şey söyleyemiyorum."
+
+#: セイバールート十三日目-09.ks:654
+msgctxt "page57.2"
+msgid "My strained mind just watches the black robe floating miserably in the wind."
+msgstr "Gerilmiş zihnim, kara cübbenin rüzgarda acınası bir halde savruluşunu izliyor sadece."
+
+#: セイバールート十三日目-09.ks:657
+msgctxt "page58.0"
+msgid "In that instant."
+msgstr "O anda."
+
+#. ses: sav1309_gil_0010  (Gilgamesh)
+#: セイバールート十三日目-09.ks:664
+msgctxt "page58.1"
+msgid "“[line2]How insolent. I told you to get out of my sight. It should only be polite to kill yourself quickly!”"
+msgstr "“[line2]Ne küstahlık. Sana gözümün önünden kaybolmanı söyledim. Kendini çabucak öldürmek nezaket gereği olmalıydı!”"
+
+#: セイバールート十三日目-09.ks:666
+msgctxt "page58.2"
+msgid "The golden man roars in a voice full of contempt."
+msgstr "Altın adam, küçümsemeyle dolu bir sesle kükrüyor."
+
+#. ses: sav1309_shi_0140  (Shirou)
+#: セイバールート十三日目-09.ks:672
+msgctxt "page59.0"
+msgid "“Wha[line2]”"
+msgstr "“Ne[line2]”"
+
+#: セイバールート十三日目-09.ks:674
+msgctxt "page59.1"
+msgid "It’s not an illusion."
+msgstr "Bu bir illüzyon değil."
+
+#: セイバールート十三日目-09.ks:675
+msgctxt "page59.2"
+msgid "The black robe twists like a wave, grows black wings, and tries to fly away."
+msgstr "Kara cübbe bir dalga gibi bükülüyor, siyah kanatlar çıkarıyor ve uçup kaçmaya çalışıyor."
+
+#: セイバールート十三日目-09.ks:681
+msgctxt "page60.0"
+msgid "But it’s too late."
+msgstr "Ama çok geç."
+
+#: セイバールート十三日目-09.ks:682
+msgctxt "page60.1"
+msgid "I don’t know what the man did."
+msgstr "Adamın ne yaptığını bilmiyorum."
+
+#: セイバールート十三日目-09.ks:683
+msgctxt "page60.2"
+msgid "It’s just that a crack ran through the night sky."
+msgstr "Sadece gece göğünde bir çatlak oluşuyor."
+
+#: セイバールート十三日目-09.ks:684
+msgctxt "page60.3"
+msgid "The dislocation in the sky swallows the black robe."
+msgstr "Gökyüzündeki bu yarık kara cübbeyi yutuyor."
+
+#: セイバールート十三日目-09.ks:685
+msgctxt "page60.4"
+msgid "It reminds me of someone getting run over by a steamroller."
+msgstr "Bana bir silindirin altında ezilen birini hatırlatıyor."
+
+#. ses: sav1309_cas_0240  (Caster)
+#: セイバールート十三日目-09.ks:689
+msgctxt "page61.0"
+msgid "“Ah[line2]Ah…!”"
+msgstr "“Ah[line2]Ah…!”"
+
+#: セイバールート十三日目-09.ks:691
+msgctxt "page61.1"
+msgid "The black robe falls."
+msgstr "Kara cübbe yere düşüyor."
+
+#: セイバールート十三日目-09.ks:692
+msgctxt "page61.2"
+msgid "Underneath it is Caster, unscathed."
+msgstr "Altındaki ise tek bir çizik bile almamış Caster."
+
+#: セイバールート十三日目-09.ks:693
+msgctxt "page61.3"
+msgid "There…"
+msgstr "Orada…"
+
+#: セイバールート十三日目-09.ks:702
+msgctxt "page61.4"
+msgid "The storm of swords showers onto her."
+msgstr "Kılıç fırtınası üzerine yağıyor."
+
+#. ses: sav1309_cas_0250  (Caster)
+#: セイバールート十三日目-09.ks:706
+msgctxt "page62.0"
+msgid "“Hi, ah, ahhhhhhhhhhhhhhhh!”"
+msgstr "“Hi, ah, ahhhhhhhhhhhhhhhh!”"
+
+#: セイバールート十三日目-09.ks:708
+msgctxt "page62.1"
+msgid "…The scream echoes through the night."
+msgstr "…Çığlık gecenin içinde yankılanıyor."
+
+#: セイバールート十三日目-09.ks:709
+msgctxt "page62.2"
+msgid "The swords multiply in response to the scream, and the scream gets louder in turn."
+msgstr "Çığlığa karşılık olarak kılıçlar çoğalıyor ve kılıçlar çoğaldıkça çığlık daha da yükseliyor."
+
+#. ses: sav1309_cas_0260  (Caster)
+#: セイバールート十三日目-09.ks:716
+msgctxt "page63.0"
+msgid "“Ah, ha, it hurts, take it out, it hurts, take it out, plea… se…!!!”"
+msgstr "“Ah, ha, acıyor, çıkarın, acıyor, çıkarın, lüt… fen…!!!”"
+
+#: セイバールート十三日目-09.ks:718
+msgctxt "page63.1"
+msgid "Caster must have regenerative powers like Saber."
+msgstr "Caster’ın da Saber gibi yenilenme gücü olmalı."
+
+#: セイバールート十三日目-09.ks:719
+msgctxt "page63.2"
+msgid "She cannot die even when swords are stabbed into her, so her figure is just too miserable."
+msgstr "Bedenine kılıçlar saplandığı halde ölemiyor, bu yüzden hali gerçekten içler acısı."
+
+#: セイバールート十三日目-09.ks:722
+msgctxt "page64.0"
+msgid "…The rain doesn’t stop."
+msgstr "…Yağmur durmuyor."
+
+#: セイバールート十三日目-09.ks:723
+msgctxt "page64.1"
+msgid "The weapons each differ in shape, and none of them are the same."
+msgstr "Silahların her biri farklı bir biçimde ve hiçbiri birbirinin aynısı değil."
+
+#: セイバールート十三日目-09.ks:724
+msgctxt "page64.2"
+msgid "And I don’t want to admit it, but[line2]each one of those weapons equals the ‘Noble Phantasms’ of the Servants."
+msgstr "Ve bunu kabul etmek istemiyorum ama[line2]o silahların her biri Hizmetkarların ‘Asil İmgeleri’ ile eş değerde."
+
+#. ses: sav1309_cas_0270  (Caster)
+#: セイバールート十三日目-09.ks:728
+msgctxt "page65.0"
+msgid "“No, this cannot… be[line2]such a… ridiculous… number[line2]”"
+msgstr "“Hayır, bu… olamaz[line2]böyle… akıl almaz bir… sayı[line2]”"
+
+#: セイバールート十三日目-09.ks:730
+msgctxt "page65.1"
+msgid "The merciless rain of Noble Phantasms."
+msgstr "Asil İmgelerin acımasız yağmuru."
+
+#: セイバールート十三日目-09.ks:731
+msgctxt "page65.2"
+msgid "Caster struggling under it is just[line2]"
+msgstr "Bunun altında çırpınan Caster ise[line2]"
+
+#. ses: sav1309_cas_0280  (Caster)
+#: セイバールート十三日目-09.ks:743
+msgctxt "page66.0"
+msgid "“Guh, ah, I am… dying…? I, am going to die?"
+msgstr "“Guh, ah, ben… ölüyor muyum…? Ben, ölecek miyim?"
+
+#: セイバールート十三日目-09.ks:745
+msgctxt "page66.1"
+msgid "Die… in such… ridiculous fashion… no, aha…"
+msgstr "Böyle… gülünç bir şekilde… ölmek… hayır, aha…"
+
+#: セイバールート十三日目-09.ks:747
+msgctxt "page66.2"
+msgid "This is too funny… no… this is not… true… aha, aha…"
+msgstr "Bu fazla komik… hayır… bu… gerçek değil… aha, aha…"
+
+#: セイバールート十三日目-09.ks:749
+msgctxt "page66.3"
+msgid "Haha… Ahahahaha, ahahahahahahahahahahahaha"
+msgstr "Haha… Ahahahaha, ahahahahahahahahahahahaha"
+
+#: セイバールート十三日目-09.ks:751
+msgctxt "page66.4"
+msgid "Ahahahahahahahahahahahahahahahahahahahaha"
+msgstr "Ahahahahahahahahahahahahahahahahahahahaha"
+
+#: セイバールート十三日目-09.ks:753
+msgctxt "page66.5"
+msgid "Hahahahahahahahahahahaaaaaaaaaaaaaaaaaaaa"
+msgstr "Hahahahahahahahahahahaaaaaaaaaaaaaaaaaaaa"
+
+#: セイバールート十三日目-09.ks:755
+msgctxt "page66.6"
+msgid "Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhh[line8]!!!!!”"
+msgstr "Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhh[line8]!!!!!”"
+
+#: セイバールート十三日目-09.ks:765
+msgctxt "page67.0"
+msgid "…And that ends it."
+msgstr "…Ve her şey bununla sona eriyor."
+
+#: セイバールート十三日目-09.ks:766
+msgctxt "page67.1"
+msgid "With a black mist hiding Caster, the Servant disappears."
+msgstr "Siyah bir sis Caster’ı gizlerken Hizmetkar ortadan kayboluyor."
+
+#: セイバールート十三日目-09.ks:769
+msgctxt "page68.0"
+msgid "The infinite cycle of torture that I thought would last forever lasted only about ten seconds in reality."
+msgstr "Sonsuza dek süreceğini sandığım o bitmek bilmez işkence döngüsü gerçekte sadece on saniye kadar sürmüştü."
+
+#: セイバールート十三日目-09.ks:770
+msgctxt "page68.1"
+msgid "Through it all."
+msgstr "Tüm bunlar boyunca."
+
+#: セイバールート十三日目-09.ks:771
+msgctxt "page68.2"
+msgid "Saber stares at the golden knight standing on top of the wall."
+msgstr "Saber, duvarın tepesinde duran altın şövalyeye dik dik bakıyor."
+
+#. ses: sav1309_gil_0020  (Gilgamesh)
+#: セイバールート十三日目-09.ks:776
+msgctxt "page69.0"
+msgid "“Huh. It is a great sin for a mere magus to even speak of capturing the king of knights."
+msgstr "“Hıh. Sıradan bir büyücünün Şövalyeler Kralı’nı ele geçirmekten söz etmesi bile büyük bir günah."
+
+#. ses: sav1309_gil_0030  (Gilgamesh)
+#: セイバールート十三日目-09.ks:778
+msgctxt "page69.1"
+msgid "It is rightly mine as I am the king. Such a skewering befits a fool pursuing the king’s treasure.”"
+msgstr "Kral ben olduğuma göre o haklı olarak bana aittir. Kralın hazinesinin peşine düşen bir aptala ancak böyle şişe geçirilmek yakışır.”"
+
+#. ses: sav1309_gil_0040  (Gilgamesh)
+#: セイバールート十三日目-09.ks:785
+msgctxt "page70.0"
+msgid "“So, long time no see, Saber. Do you remember the decision I made?”"
+msgstr "“Eee, görüşmeyeli uzun zaman oldu, Saber. Verdiğim kararı hatırlıyor musun?”"
+
+#: セイバールート十三日目-09.ks:786
+msgctxt "page70.1"
+msgid "The man says in an intimate manner."
+msgstr "Adam samimi bir tavırla konuşuyor."
+
+#: セイバールート十三日目-09.ks:787
+msgctxt "page70.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-09.ks:788
+msgctxt "page70.3"
+msgid "Saber doesn’t answer."
+msgstr "Saber cevap vermiyor."
+
+#: セイバールート十三日目-09.ks:789
+msgctxt "page70.4"
+msgid "But her glare is different from before."
+msgstr "Ama Saber’ın ona yönelttiği keskin bakış öncekilerden farklı."
+
+#. ses: sav1309_gil_0050  (Gilgamesh)
+#: セイバールート十三日目-09.ks:794
+msgctxt "page71.0"
+msgid "“Why that face? Are you still not ready?"
+msgstr "“Bu ne surat böyle? Hala hazır değil misin?"
+
+#. ses: sav1309_gil_0060  (Gilgamesh)
+#: セイバールート十三日目-09.ks:796
+msgctxt "page71.1"
+msgid "It has been ten years."
+msgstr "On yıl geçti."
+
+#. ses: sav1309_gil_0070  (Gilgamesh)
+#: セイバールート十三日目-09.ks:798
+msgctxt "page71.2"
+msgid "That should be enough time to decide[line2]oh, well… that’s only for me. It must be like yesterday for you."
+msgstr "Karar vermek için yeterli bir süre olmalı[line2]ah, gerçi… bu sadece benim için geçerli. Senin için dün gibi olmalı."
+
+#. ses: sav1309_gil_0080  (Gilgamesh)
+#: セイバールート十三日目-09.ks:800
+msgctxt "page71.3"
+msgid "…Geez, what a silly woman. Making a man wait.”"
+msgstr "…Aman tanrım, ne aptal bir kadın. Bir erkeği böyle bekletmek de ne.”"
+
+#: セイバールート十三日目-09.ks:803
+msgctxt "page72.0"
+msgid "The man laughs happily."
+msgstr "Adam keyifle gülüyor."
+
+#: セイバールート十三日目-09.ks:805
+msgctxt "page72.1"
+msgid "…My chest is hurting."
+msgstr "…Göğsüm ağrıyor."
+
+#: セイバールート十三日目-09.ks:806
+msgctxt "page72.2"
+msgid "Partly from seeing that tragedy."
+msgstr "Kısmen az önceki trajediye tanık olduğum için."
+
+#: セイバールート十三日目-09.ks:807
+msgctxt "page72.3"
+msgid "But more than that, I feel sick when that man looks down on Saber with such a ridiculous expression[line2]"
+msgstr "Ama bundan da öte, o adam Saber’a böylesine gülünç bir ifadeyle tepeden baktığı için midem bulanıyor[line2]"
+
+#. ses: sav1309_gil_0090  (Gilgamesh)
+#: セイバールート十三日目-09.ks:812
+msgctxt "page73.0"
+msgid "“[line2]. So there are more mongrels left.”"
+msgstr "“[line2]. Demek hala geride kalan soysuzlar var.”"
+
+#: セイバールート十三日目-09.ks:814
+msgctxt "page73.1"
+msgid "Commenting unhappily, the man turns to the mansion."
+msgstr "Hoşnutsuzca mırıldanarak adam konağa dönüyor."
+
+#: セイバールート十三日目-09.ks:815
+msgctxt "page73.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十三日目-09.ks:816
+msgctxt "page73.3"
+msgid "There[line2]on the porch in front of the living room are Illya and Tohsaka."
+msgstr "Orada[line2]oturma odasının önündeki verandada Illya ve Tohsaka var."
+
+#. ses: sav1309_iri_0000  (Illya)
+#: セイバールート十三日目-09.ks:821
+msgctxt "page74.0"
+msgid "“…What is that…”"
+msgstr "“…Bu da ne…”"
+
+#: セイバールート十三日目-09.ks:823
+msgctxt "page74.1"
+msgid "Illya is looking up at the man as if she’s seen a ghost."
+msgstr "Illya hayalet görmüş gibi başını kaldırıp adama bakıyor."
+
+#: セイバールート十三日目-09.ks:824
+msgctxt "page74.2"
+msgid "Straining her eyes, she shakes her head saying it’s impossible."
+msgstr "Gözlerini kısarak bunun imkansız olduğunu söyleyip başını sallıyor."
+
+#. ses: sav1309_iri_0010  (Illya)
+#: セイバールート十三日目-09.ks:828
+msgctxt "page75.0"
+msgid "“No[line2]who are you?”"
+msgstr "“Hayır[line2]kimsin sen?”"
+
+#. ses: sav1309_gil_0100  (Gilgamesh)
+#: セイバールート十三日目-09.ks:830
+msgctxt "page75.1"
+msgid "“Huh? Fool, you cannot tell? I am one of the heroic spirits you know so well.”"
+msgstr "“Ha? Aptal, anlayamıyor musun? Çok iyi bildiğin o Kahraman Ruhlardan biriyim.”"
+
+#. ses: sav1309_iri_0020  (Illya)
+#: セイバールート十三日目-09.ks:833
+msgctxt "page75.2"
+msgid "“[line2]Liar!”"
+msgstr "“[line2]Yalancı!”"
+
+#: セイバールート十三日目-09.ks:834
+msgctxt "page75.3"
+msgid "Illya jumps off the porch and glares at the man."
+msgstr "Illya verandadan aşağı atlıyor ve adama öfkeyle bakıyor."
+
+#. ses: sav1309_iri_0030  (Illya)
+#: セイバールート十三日目-09.ks:839
+msgctxt "page76.0"
+msgid "“I don’t know. I don’t know you. A Servant I don’t know about shouldn’t exist…!”"
+msgstr "“Tanımıyorum. Seni tanımıyorum. Benim bilmediğim bir Hizmetkar var olamaz…!”"
+
+#. ses: sav1309_shi_0150  (Shirou)
+#: セイバールート十三日目-09.ks:847
+msgctxt "page77.0"
+msgid "“Wha[line2]hold on, Illya……!”"
+msgstr "“Ne[line2]bekle, Illya……!”"
+
+#: セイバールート十三日目-09.ks:849
+msgctxt "page77.1"
+msgid "My call to restrain her comes too late."
+msgstr "Onu durdurmak için attığım sesleniş çok geç kalıyor."
+
+#: セイバールート十三日目-09.ks:854
+msgctxt "page77.2"
+msgid "The cluster of magical energy Illya releases shoots straight for that man."
+msgstr "Illya’nın saldığı Büyü Enerjisi kümesi doğrudan o adama fırlıyor."
+
+#: セイバールート十三日目-09.ks:859
+msgctxt "page78.0"
+msgid "A clanging sound."
+msgstr "Çınlayan bir metal sesi."
+
+#: セイバールート十三日目-09.ks:860
+msgctxt "page78.1"
+msgid "The man didn’t do anything."
+msgstr "Adam hiçbir şey yapmadı."
+
+#: セイバールート十三日目-09.ks:861
+msgctxt "page78.2"
+msgid "A mirror-like shield appeared in front of him and reflected Illya’s magical energy shot."
+msgstr "Önünde ayna gibi bir kalkan belirdi ve Illya’nın Büyü Enerjisi atışını geri yansıttı."
+
+#. ses: sav1309_iri_0040  (Illya)
+#: セイバールート十三日目-09.ks:868
+msgctxt "page79.0"
+msgid "“Eh[line2]?”"
+msgstr "“Ha[line2]?”"
+
+#: セイバールート十三日目-09.ks:869
+msgctxt "page79.1"
+msgid "As she fired the magical energy in anger, there’s no way she can react to it."
+msgstr "Büyü Enerjisini öfkeyle ateşlediği için buna tepki vermesinin imkanı yok."
+
+#: セイバールート十三日目-09.ks:870
+msgctxt "page79.2"
+msgid "Illya stands dumbfounded before the magical energy she fired[line2]"
+msgstr "Illya kendi ateşlediği Büyü Enerjisinin önünde afallamış bir halde kalakalıyor[line2]"
+
+#. ses: sav1309_rin_0000  (Rin)
+#: セイバールート十三日目-09.ks:891
+msgctxt "page80.0"
+msgid "“…! [line2]That hurts…”"
+msgstr "“…! [line2]Acıdı…”"
+
+#: セイバールート十三日目-09.ks:893
+msgctxt "page80.1"
+msgid "She is[if exp=sf.gtext!='realta'] barely[endif] saved by Tohsaka, who instantly blocked it."
+msgstr "Anında önüne geçip saldırıyı savuşturan Tohsaka sayesinde[if exp=sf.gtext!='realta'] kıl payı[endif] kurtuluyor."
+
+#. ses: sav1309_gil_0110  (Gilgamesh)
+#: セイバールート十三日目-09.ks:900
+msgctxt "page81.0"
+msgid "“…Hm. I see. It is a strange hybrid this time."
+msgstr "“…Hm. Anlıyorum. Bu seferki tuhaf bir melezmiş."
+
+#. ses: sav1309_gil_0120  (Gilgamesh)
+#: セイバールート十三日目-09.ks:902
+msgctxt "page81.1"
+msgid "I assume they have schemed a bit so as not to make the same mistakes as last time.”"
+msgstr "Geçen seferki hataları tekrarlamamak için biraz kafa yorup plan yapmışlar anlaşılan.”"
+
+#: セイバールート十三日目-09.ks:904
+msgctxt "page81.2"
+msgid "The man looks at Illya."
+msgstr "Adam Illya’ya bakıyor."
+
+#: セイバールート十三日目-09.ks:905
+msgctxt "page81.3"
+msgid "A cold stare like the one directed at Saber… a stare prizing a possession."
+msgstr "Tıpkı Saber’a yönelttiği gibi soğuk bir bakış… bir mülke değer biçen bir bakış."
+
+#. ses: sav1309_iri_0050  (Illya)
+#: セイバールート十三日目-09.ks:909
+msgctxt "page82.0"
+msgid "“…No. No, no, no no…! I-I hate you…!”"
+msgstr "“…Hayır. Hayır, hayır, hayır, hayır…! S-Senden nefret ediyorum…!”"
+
+#: セイバールート十三日目-09.ks:910
+msgctxt "page82.1"
+msgid "Illya still glares at the man, pinned by Tohsaka."
+msgstr "Illya, Tohsaka tarafından tutulmuş halde hala adama öfkeyle bakıyor."
+
+#. ses: sav1309_gil_0130  (Gilgamesh)
+#: セイバールート十三日目-09.ks:914
+msgctxt "page83.0"
+msgid "“I do not care about your circumstances. Open it quickly. You are the fifth one.”"
+msgstr "“Senin durumun umurumda değil. Çabucak aç. Beşincisi sensin.”"
+
+#: セイバールート十三日目-09.ks:915
+msgctxt "page83.1"
+msgid "The man speaks plainly."
+msgstr "Adam gayet sakin bir şekilde konuşuyor."
+
+#: セイバールート十三日目-09.ks:916
+msgctxt "page83.2"
+msgid "What kind of effect does it have?"
+msgstr "Bunun nasıl bir etkisi oluyor acaba?"
+
+#. ses: sav1309_iri_0060  (Illya)
+#: セイバールート十三日目-09.ks:920
+msgctxt "page83.3"
+msgid "“Ah[line2]no[line2]”"
+msgstr "“Ah[line2]hayır[line2]”"
+
+#: セイバールート十三日目-09.ks:922
+msgctxt "page83.4"
+msgid "Illya shakes violently and faints."
+msgstr "Illya şiddetle titriyor ve bayılıyor."
+
+#: セイバールート十三日目-09.ks:925
+msgctxt "page84.0"
+msgid "That’s it."
+msgstr "Hepsi bu kadar."
+
+#: セイバールート十三日目-09.ks:926
+msgctxt "page84.1"
+msgid "That’s all that’ll happen."
+msgstr "Olacak olan tek şey bu."
+
+#: セイバールート十三日目-09.ks:927
+msgctxt "page84.2"
+msgid "All Tohsaka and I can do is look up at that man."
+msgstr "Tohsaka ile benim yapabildiğimiz tek şey başımızı kaldırıp o adama bakmak."
+
+#: セイバールート十三日目-09.ks:929
+msgctxt "page84.3"
+msgid "…We both understand."
+msgstr "…İkimiz de anlıyoruz."
+
+#: セイバールート十三日目-09.ks:931
+msgctxt "page84.4"
+msgid "He isn’t looking at us."
+msgstr "O bize bakmıyor bile."
+
+#: セイバールート十三日目-09.ks:932
+msgctxt "page84.5"
+msgid "We would just share Caster’s fate if we raised our voices."
+msgstr "Sesimizi çıkaracak olsak biz de Caster ile aynı kaderi paylaşırdık."
+
+#: セイバールート十三日目-09.ks:935
+msgctxt "page85.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-09.ks:936
+msgctxt "page85.1"
+msgid "But Saber is different."
+msgstr "Ama Saber farklı."
+
+#: セイバールート十三日目-09.ks:937
+msgctxt "page85.2"
+msgid "She is staring at the gold knight in a different kind of silence."
+msgstr "Altın şövalyeye bambaşka bir sessizlikle dik dik bakıyor."
+
+#. ses: sav1309_sav_0180  (sav)
+#: セイバールート十三日目-09.ks:941
+msgctxt "page86.0"
+msgid "“Why[line2]are you still in this world, Archer?”"
+msgstr "“Neden[line2]hala bu dünyadasın, Archer?”"
+
+#: セイバールート十三日目-09.ks:942
+msgctxt "page86.1"
+msgid "Saber tries to control her voice."
+msgstr "Saber sesini kontrol altında tutmaya çalışıyor."
+
+#: セイバールート十三日目-09.ks:943
+msgctxt "page86.2"
+msgid "Tohsaka and I can only be shocked by her words."
+msgstr "Tohsaka ve ben ise onun sözleri karşısında şok olmaktan başka bir şey yapamıyoruz."
+
+#. ses: sav1309_gil_0140  (Gilgamesh)
+#: セイバールート十三日目-09.ks:947
+msgctxt "page87.0"
+msgid "“There need be no reason. The Holy Grail is mine. What is wrong with coming to collect what is mine?”"
+msgstr "“Bir sebep olmasına gerek yok. Kutsal Kase benimdir. Bana ait olanı almaya gelmemde ne yanlış var?”"
+
+#. ses: sav1309_sav_0190  (sav)
+#: セイバールート十三日目-09.ks:949
+msgctxt "page87.1"
+msgid "“How foolish. You are not a hero like that. No, first of all[line2]”"
+msgstr "“Ne saçmalık. Sen öyle bir kahraman değilsin. Hayır, her şeyden önce[line2]”"
+
+#. ses: sav1309_gil_0150  (Gilgamesh)
+#: セイバールート十三日目-09.ks:953
+msgctxt "page88.0"
+msgid "“Stop. If you say any more, we will have to fight."
+msgstr "“Dur. Bir kelime daha edersen savaşmak zorunda kalırız."
+
+#. ses: sav1309_gil_0160  (Gilgamesh)
+#: セイバールート十三日目-09.ks:955
+msgctxt "page88.1"
+msgid "[line2]Well, that was my original intention, but I lost interest. This place is too shabby to celebrate our reunion.”"
+msgstr "[line2]Gerçi asıl niyetim buydu ama hevesim kaçtı. Yeniden kavuşmamızı kutlamak için burası fazla döküntü bir yer.”"
+
+#: セイバールート十三日目-09.ks:962
+msgctxt "page89.0"
+msgid "Saying so, the man turns away."
+msgstr "Böyle diyerek adam arkasını dönüyor."
+
+#: セイバールート十三日目-09.ks:963
+msgctxt "page89.1"
+msgid "He turns his back as if saying he has no interest in us."
+msgstr "Bizimle hiç ilgilenmediğini söylercesine sırtını dönüyor."
+
+#. ses: sav1309_gil_0170  (Gilgamesh)
+#: セイバールート十三日目-09.ks:966
+msgctxt "page89.2"
+msgid "“We shall meet again sometime."
+msgstr "“Bir ara tekrar görüşürüz."
+
+#. ses: sav1309_gil_0180  (Gilgamesh)
+#: セイバールート十三日目-09.ks:968
+msgctxt "page89.3"
+msgid "My decision has not changed since that time. Be prepared by the time of our next meeting.”"
+msgstr "Kararım o zamandan beri değişmedi. Bir dahaki karşılaşmamıza kadar hazırlıklı ol.”"
+
+#: セイバールート十三日目-09.ks:974
+msgctxt "page90.0"
+msgid "The man disappears."
+msgstr "Adam ortadan kayboluyor."
+
+#: セイバールート十三日目-09.ks:975
+msgctxt "page90.1"
+msgid "[if exp=sf.gtext=='realta']The[else]With that, the[endif] tension in the air vanishes and the yard returns to its usual silence."
+msgstr "[if exp=sf.gtext=='realta']Havadaki[else]Bununla birlikte, havadaki[endif] gerilim dağılıyor ve bahçe alışıldık sessizliğine geri dönüyor."
+
+#: セイバールート十三日目-09.ks:977
+msgctxt "page90.2"
+msgid "But that’s the only thing that returned."
+msgstr "Ama geri dönen tek şey bu."
+
+#: セイバールート十三日目-09.ks:978
+msgctxt "page90.3"
+msgid "My home is ruined, and Illya is unconscious."
+msgstr "Evim harabeye dönmüş ve Illya kendinden geçmiş durumda."
+
+#: セイバールート十三日目-09.ks:979
+msgctxt "page90.4"
+msgid "Saber, keeping her back to us, still bears that heavy silence."
+msgstr "Bize sırtını dönmüş duran Saber ise hala o ağır sessizliği koruyor."
+

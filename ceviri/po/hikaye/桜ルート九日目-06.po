@@ -1,0 +1,496 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート九日目-06.ks:9
+msgctxt "page0.0"
+msgid "[line4]I have to decide what to do from now on."
+msgstr "[line4]Bundan sonra ne yapacağıma karar vermeliyim."
+
+#: 桜ルート九日目-06.ks:14
+msgctxt "page1.0"
+msgid "I chose to keep fighting."
+msgstr "Savaşmaya devam etmeyi seçtim."
+
+#: 桜ルート九日目-06.ks:15
+msgctxt "page1.1"
+msgid "Matou Zouken and Assassin."
+msgstr "Matou Zouken ve Assassin."
+
+#: 桜ルート九日目-06.ks:16
+msgctxt "page1.2"
+msgid "The black shadow wandering around the town."
+msgstr "Kasabada dolaşan kara gölge."
+
+#: 桜ルート九日目-06.ks:17
+msgctxt "page1.3"
+msgid "The battle between Masters over the Holy Grail."
+msgstr "Efendiler arasındaki Kutsal Kase savaşı."
+
+#: 桜ルート九日目-06.ks:18
+msgctxt "page1.4"
+msgid "I chose to stop it even without Saber."
+msgstr "Saber olmadan da bunu durdurmayı seçtim."
+
+#: 桜ルート九日目-06.ks:20
+msgctxt "page1.5"
+msgid "Then it shouldn’t matter how I do it."
+msgstr "O halde bunu nasıl yaptığım önemli olmamalı."
+
+#: 桜ルート九日目-06.ks:21
+msgctxt "page1.6"
+msgid "I need Tohsaka’s help if I don’t want there to be any more victims."
+msgstr "Başka kurban istemiyorsam Tohsaka'nın yardımına ihtiyacım var."
+
+#. ses: sak0906_shi_0000  (Shirou)
+#: 桜ルート九日目-06.ks:25
+msgctxt "page2.0"
+msgid "“[line3]Tohsaka."
+msgstr "“[line3]Tohsaka."
+
+#. ses: sak0906_shi_0010  (Shirou)
+#: 桜ルート九日目-06.ks:27
+msgctxt "page2.1"
+msgid "I lost Saber and my Command Spell. So I’m not a Master anymore, right?”"
+msgstr "Saber'ı ve Komut Büyümü kaybettim. Yani artık Efendi değilim, değil mi?”"
+
+#. ses: sak0906_rin_0000  (Rin)
+#: 桜ルート九日目-06.ks:36
+msgctxt "page3.0"
+msgid "“…Right. I forgot about that. You’re not a Master anymore. You have no reason to be involved in the Holy Grail War, and you’re less likely to be attacked by other Masters.”"
+msgstr "“…Doğru. Onu unutmuşum. Artık Efendi değilsin. Kutsal Kase Savaşı'na karışmak için bir sebebin yok ve diğer Efendilerin sana saldırma ihtimali de daha az.”"
+
+#. ses: sak0906_shi_0020  (Shirou)
+#: 桜ルート九日目-06.ks:40
+msgctxt "page4.0"
+msgid "“Yeah. I only wanted the Holy Grail because Saber wanted it. …I have no interest in it now that Saber’s gone.”"
+msgstr "“Evet. Kutsal Kaseyi sadece Saber istediği için istiyordum. …Saber gittiğine göre artık ilgim yok.”"
+
+#. ses: sak0906_rin_0010  (Rin)
+#: 桜ルート九日目-06.ks:43
+msgctxt "page4.1"
+msgid "“I see. Then you’re not going to be fighting anymore?”"
+msgstr "“Anlıyorum. O halde artık savaşmayacak mısın?”"
+
+#: 桜ルート九日目-06.ks:46
+msgctxt "page5.0"
+msgid "There’s no emotion in Tohsaka’s eyes."
+msgstr "Tohsaka'nın gözlerinde hiçbir duygu yok."
+
+#: 桜ルート九日目-06.ks:47
+msgctxt "page5.1"
+msgid "Her words are merely something she must ask as a Master, devoid of personal interest."
+msgstr "Sözleri yalnızca bir Efendi olarak sorması gereken, kişisel ilgiden yoksun bir şey."
+
+#: 桜ルート九日目-06.ks:50
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-06.ks:51
+msgctxt "page6.1"
+msgid "This is not a question, but a warning."
+msgstr "Bu bir soru değil, bir uyarı."
+
+#: 桜ルート九日目-06.ks:52
+msgctxt "page6.2"
+msgid "This is my last chance."
+msgstr "Bu son şansım."
+
+#: 桜ルート九日目-06.ks:53
+msgctxt "page6.3"
+msgid "She’s providing me with a chance to back out, telling me I’ll still make it if I want to withdraw."
+msgstr "Bana geri çekilme şansı sunuyor, çekilmek istersem yine de başarabileceğimi söylüyor."
+
+#. ses: sak0906_shi_0030  (Shirou)
+#: 桜ルート九日目-06.ks:57
+msgctxt "page7.0"
+msgid "“[line6]I will fight.”"
+msgstr "“[line6]Savaşacağım.”"
+
+#: 桜ルート九日目-06.ks:59
+msgctxt "page7.1"
+msgid "But my mind is made up."
+msgstr "Ama kararımı verdim."
+
+#: 桜ルート九日目-06.ks:60
+msgctxt "page7.2"
+msgid "I’ll remember her consideration, though."
+msgstr "Yine de onun düşünceliliğini hatırlayacağım."
+
+#. ses: sak0906_shi_0040  (Shirou)
+#: 桜ルート九日目-06.ks:64
+msgctxt "page8.0"
+msgid "“I will fight. I won’t stop fighting just because I’m not a Master. I chose to fight to stop the war.”"
+msgstr "“Savaşacağım. Sırf Efendi olmadığım için savaşmayı bırakmayacağım. Savaşı durdurmak için savaşmayı seçtim.”"
+
+#. ses: sak0906_rin_0020  (Rin)
+#: 桜ルート九日目-06.ks:67
+msgctxt "page8.1"
+msgid "“[line3]I see. Then I guess we’ll still keep our relationship."
+msgstr "“[line3]Anlıyorum. O halde ilişkimizi sürdürürüz herhalde."
+
+#. ses: sak0906_rin_0030  (Rin)
+#: 桜ルート九日目-06.ks:69
+msgctxt "page8.2"
+msgid "Even though we’re enemies, we’ll keep our truce in place until the shadow has been beaten.”"
+msgstr "Düşman olsak da gölge yenilene kadar ateşkesimizi koruruz.”"
+
+#: 桜ルート九日目-06.ks:72
+msgctxt "page9.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート九日目-06.ks:73
+msgctxt "page9.1"
+msgid "Tohsaka suddenly smiles."
+msgstr "Tohsaka birden gülümsüyor."
+
+#: 桜ルート九日目-06.ks:74
+msgctxt "page9.2"
+msgid "She looks friendly, as if something good has happened."
+msgstr "Sanki güzel bir şey olmuş gibi dostça görünüyor."
+
+#: 桜ルート九日目-06.ks:75
+msgctxt "page9.3"
+msgid "Well, I don’t care, but[line4]"
+msgstr "Şey, umurumda değil ama[line4]"
+
+#. ses: sak0906_shi_0050  (Shirou)
+#: 桜ルート九日目-06.ks:79
+msgctxt "page10.0"
+msgid "“[line3]Hold on. Why are we enemies?"
+msgstr "“[line3]Dur. Neden düşmanız?"
+
+#. ses: sak0906_shi_0060  (Shirou)
+#: 桜ルート九日目-06.ks:81
+msgctxt "page10.1"
+msgid "I’m not a Master anymore. There’s no reason for us to fight.”"
+msgstr "Artık Efendi değilim. Savaşmamız için bir sebep yok.”"
+
+#. ses: sak0906_rin_0040  (Rin)
+#: 桜ルート九日目-06.ks:86
+msgctxt "page11.0"
+msgid "“What are you saying? Even if you’ve lost your Command Spell and your Servant, you’re still Saber’s former Master."
+msgstr "“Ne diyorsun? Komut Büyüsünü ve Hizmetkarını kaybetmiş olsan da hâlâ Saber'ın eski Efendisisin."
+
+#. ses: sak0906_rin_0050  (Rin)
+#: 桜ルート九日目-06.ks:88
+msgctxt "page11.1"
+msgid "You were somehow chosen by the Holy Grail, so you have the right to obtain the Holy Grail until the very end. You’re still my rival even though you’re powerless.”"
+msgstr "Her nasılsa Kutsal Kase tarafından seçildin, yani sonuna kadar Kutsal Kaseyi elde etme hakkın var. Güçsüz olsan da hâlâ rakibimsin.”"
+
+#. ses: sak0906_shi_0070  (Shirou)
+#: 桜ルート九日目-06.ks:92
+msgctxt "page12.0"
+msgid "“Really? Even if I have no intention of obtaining the Holy Grail?”"
+msgstr "“Gerçekten mi? Kutsal Kaseyi elde etme niyetim olmasa bile?”"
+
+#. ses: sak0906_rin_0060  (Rin)
+#: 桜ルート九日目-06.ks:97
+msgctxt "page13.0"
+msgid "“That would depend on the situation, right? It’s possible that you end up needing the Holy Grail when you’re in a situation where you can obtain it, and you inevitably use it."
+msgstr "“Duruma bağlı, değil mi? Onu elde edebileceğin bir durumda kendini Kutsal Kaseye ihtiyaç duyarken bulup kaçınılmaz olarak kullanman mümkün."
+
+#. ses: sak0906_rin_0070  (Rin)
+#: 桜ルート九日目-06.ks:99
+msgctxt "page13.1"
+msgid "Unselfish people are affected by other people because they are unselfish.”"
+msgstr "Bencil olmayan insanlar, bencil olmadıkları için başkalarından etkilenir.”"
+
+#. ses: sak0906_shi_0080  (Shirou)
+#: 桜ルート九日目-06.ks:103
+msgctxt "page14.0"
+msgid "“Hm. You’re thinking too much, Tohsaka. Even if I end up needing the Holy Grail, that doesn’t mean I can obtain it.”"
+msgstr "“Hm. Fazla düşünüyorsun, Tohsaka. Kutsal Kaseye ihtiyaç duysam bile bu onu elde edebileceğim anlamına gelmez.”"
+
+#. ses: sak0906_rin_0080  (Rin)
+#: 桜ルート九日目-06.ks:108
+msgctxt "page15.0"
+msgid "“It’s just a what-if. But the possibility is there."
+msgstr "“Sadece bir varsayım. Ama ihtimal var."
+
+#. ses: sak0906_rin_0090  (Rin)
+#: 桜ルート九日目-06.ks:110
+msgctxt "page15.1"
+msgid "That’s why I’m saying we’re enemies, and that’s why magi that aren’t Masters anymore run to the church."
+msgstr "Bu yüzden düşmanız diyorum ve bu yüzden artık Efendi olmayan büyücüler kiliseye koşuyor."
+
+#. ses: sak0906_rin_0100  (Rin)
+#: 桜ルート九日目-06.ks:112
+msgctxt "page15.2"
+msgid "Even without their Servants, they’re still obstacles to the other Masters. Keep that in mind and watch out. It’s not just Zouken that wants to kill you.”"
+msgstr "Hizmetkarları olmasa bile diğer Efendiler için hâlâ engeller. Bunu aklında tut ve dikkat et. Seni öldürmek isteyen sadece Zouken değil.”"
+
+#. ses: sak0906_shi_0090  (Shirou)
+#: 桜ルート九日目-06.ks:116
+msgctxt "page16.0"
+msgid "“Hm…… I appreciate the warning, but…”"
+msgstr "“Hm…… Uyarın için sağ ol ama…”"
+
+#: 桜ルート九日目-06.ks:117
+msgctxt "page16.1"
+msgid "Um, I don’t like having Tohsaka as an enemy."
+msgstr "Şey, Tohsaka'yı düşman olarak istemiyorum."
+
+#. ses: sak0906_rin_0110  (Rin)
+#: 桜ルート九日目-06.ks:122
+msgctxt "page17.0"
+msgid "“…? Why the difficult face? We’re already enemies. Is there a problem with that?”"
+msgstr "“…? Neden zor bir yüz yapıyorsun? Zaten düşmanız. Bunda bir sorun mu var?”"
+
+#. ses: sak0906_shi_0100  (Shirou)
+#: 桜ルート九日目-06.ks:124
+msgctxt "page17.1"
+msgid "“Yeah. This means I can’t ask for your help after all.”"
+msgstr "“Evet. Bu, sonuçta senden yardım isteyemeyeceğim anlamına geliyor.”"
+
+#. ses: sak0906_rin_0120  (Rin)
+#: 桜ルート九日目-06.ks:132
+msgctxt "page18.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 桜ルート九日目-06.ks:133
+msgctxt "page18.1"
+msgid "She freezes."
+msgstr "Donup kalıyor."
+
+#: 桜ルート九日目-06.ks:134
+msgctxt "page18.2"
+msgid "She looks at me as if she’s seen a ghost."
+msgstr "Bana hayalet görmüş gibi bakıyor."
+
+#. ses: sak0906_rin_0130  (Rin)
+#: 桜ルート九日目-06.ks:138
+msgctxt "page19.0"
+msgid "“Why do you need my help…?”"
+msgstr "“Neden yardımıma ihtiyacın var…?”"
+
+#. ses: sak0906_shi_0110  (Shirou)
+#: 桜ルート九日目-06.ks:142
+msgctxt "page20.0"
+msgid "“Because I can’t do this by myself. Ending the Holy Grail War means defeating the other Masters, but I don’t have the power to do so.”"
+msgstr "“Çünkü bunu tek başıma yapamam. Kutsal Kase Savaşı'nı bitirmek diğer Efendileri yenmek demek ama bunu yapacak gücüm yok.”"
+
+#. ses: sak0906_shi_0120  (Shirou)
+#: 桜ルート九日目-06.ks:146
+msgctxt "page21.0"
+msgid "“…I know it looks pitiful, but I don’t care about that. I only have a few options, and I think this is the best thing I can do."
+msgstr "“…Acınası göründüğünü biliyorum ama umurumda değil. Sadece birkaç seçeneğim var ve bunun yapabileceğim en iyi şey olduğunu düşünüyorum."
+
+#. ses: sak0906_shi_0130  (Shirou)
+#: 桜ルート九日目-06.ks:148
+msgctxt "page21.1"
+msgid "That’s why I can’t be enemies with you."
+msgstr "Bu yüzden seninle düşman olamam."
+
+#. ses: sak0906_shi_0140  (Shirou)
+#: 桜ルート九日目-06.ks:150
+msgctxt "page21.2"
+msgid "[line3]I need you as an ally.”"
+msgstr "[line3]Bir müttefik olarak sana ihtiyacım var.”"
+
+#. ses: sak0906_rin_0140  (Rin)
+#: 桜ルート九日目-06.ks:160
+msgctxt "page22.0"
+msgid "“…Hey. Are you sane, Emiya-kun?”"
+msgstr "“…Hey. Aklın yerinde mi, Emiya-kun?”"
+
+#. ses: sak0906_shi_0150  (Shirou)
+#: 桜ルート九日目-06.ks:162
+msgctxt "page22.1"
+msgid "“I am. I’m too weak to fight alongside you, so I could end up weighing you down."
+msgstr "“Yerinde. Seninle yan yana savaşamayacak kadar zayıfım, belki sana yük bile olurum."
+
+#. ses: sak0906_shi_0160  (Shirou)
+#: 桜ルート九日目-06.ks:164
+msgctxt "page22.2"
+msgid "I can’t offer you anything in return, so there’s nothing in it for you if you help me."
+msgstr "Karşılığında sana hiçbir şey sunamam, bu yüzden bana yardım etmenin senin açından bir faydası yok."
+
+#. ses: sak0906_shi_0170  (Shirou)
+#: 桜ルート九日目-06.ks:166
+msgctxt "page22.3"
+msgid "…Yeah, cooperation like this isn’t usually possible.”"
+msgstr "…Evet, bu tür bir işbirliği normalde mümkün değil.”"
+
+#. ses: sak0906_rin_0150  (Rin)
+#: 桜ルート九日目-06.ks:171
+msgctxt "page23.0"
+msgid "“H-Heh. So you do understand."
+msgstr "“H-Heh. Yani anlıyorsun."
+
+#. ses: sak0906_rin_0160  (Rin)
+#: 桜ルート九日目-06.ks:173
+msgctxt "page23.1"
+msgid "Equivalent exchange is standard for magi, just like you say. I can’t lend something to someone with no money, and I can’t help someone who can’t help me in return. You know that’s for your own good too, right?”"
+msgstr "Denk takas büyücüler için standarttır, tıpkı dediğin gibi. Parası olmayana bir şey ödünç veremem, karşılığında bana yardım edemeyene yardım edemem. Bunun senin iyiliğin için de olduğunu biliyorsun, değil mi?”"
+
+#. ses: sak0906_rin_0170  (Rin)
+#: 桜ルート九日目-06.ks:178
+msgctxt "page24.0"
+msgid "“I gave you advice because we had a truce, but it’s a different matter if we’re actually allies. If that were the case, we’d have to share the reward too.”"
+msgstr "“Ateşkesimiz olduğu için sana tavsiye verdim ama gerçekten müttefik olursak bu başka mesele. Öyle olsa ödülü de paylaşmamız gerekirdi.”"
+
+#. ses: sak0906_shi_0180  (Shirou)
+#: 桜ルート九日目-06.ks:182
+msgctxt "page25.0"
+msgid "“I know. But I’m asking you anyway, even knowing that."
+msgstr "“Biliyorum. Ama bunu bile bile yine de soruyorum."
+
+#. ses: sak0906_shi_0190  (Shirou)
+#: 桜ルート九日目-06.ks:184
+msgctxt "page25.1"
+msgid "[line3]Please help me, Tohsaka. I’ll pay you back for this as long as I’m alive.”"
+msgstr "[line3]Lütfen bana yardım et, Tohsaka. Yaşadığım sürece bunun karşılığını öderim.”"
+
+#. ses: sak0906_rin_0180  (Rin)
+#: 桜ルート九日目-06.ks:189
+msgctxt "page26.0"
+msgid "“As long as you’re alive[line4]?”"
+msgstr "“Yaşadığın sürece[line4]?”"
+
+#: 桜ルート九日目-06.ks:202
+msgctxt "page26.1"
+msgid "Tohsaka looks away and mutters."
+msgstr "Tohsaka başını çevirip mırıldanıyor."
+
+#: 桜ルート九日目-06.ks:206
+msgctxt "page27.0"
+msgid "…I’m fully aware that I’m only a burden on her."
+msgstr "…Ona yalnızca yük olduğumun tamamen farkındayım."
+
+#: 桜ルート九日目-06.ks:207
+msgctxt "page27.1"
+msgid "But Tohsaka is the most reliable person I know, and I can trust her to do no wrong even if she obtains the Holy Grail."
+msgstr "Ama Tohsaka tanıdığım en güvenilir kişi ve Kutsal Kaseyi elde etse bile yanlış bir şey yapmayacağına güvenebilirim."
+
+#: 桜ルート九日目-06.ks:208
+msgctxt "page27.2"
+msgid "So Tohsaka is the only one I can see winning, and the only one I’m willing to cooperate with."
+msgstr "Yani Tohsaka kazandığını görebildiğim tek kişi ve işbirliği yapmak istediğim tek kişi."
+
+#. ses: sak0906_shi_0200  (Shirou)
+#: 桜ルート九日目-06.ks:212
+msgctxt "page28.0"
+msgid "“Tohsaka. Let me hear your answer.”"
+msgstr "“Tohsaka. Cevabını duyayım.”"
+
+#: 桜ルート九日目-06.ks:213
+msgctxt "page28.1"
+msgid "I look at her straight on."
+msgstr "Ona doğrudan bakıyorum."
+
+#. ses: sak0906_rin_0190  (Rin)
+#: 桜ルート九日目-06.ks:216
+msgctxt "page28.2"
+msgid "“…I-It’s obvious, right? Even if I team up with someone who’s not a Master, I…”"
+msgstr "“…B-Belli, değil mi? Efendi olmayan biriyle takım olsam bile ben…”"
+
+#. ses: sak0906_shi_0210  (Shirou)
+#: 桜ルート九日目-06.ks:220
+msgctxt "page29.0"
+msgid "“Tohsaka.”"
+msgstr "“Tohsaka.”"
+
+#. ses: sak0906_rin_0200  (Rin)
+#: 桜ルート九日目-06.ks:223
+msgctxt "page29.1"
+msgid "“I said I can’t help you even if you ask me like that. First of all…”"
+msgstr "“Böyle sorsan da sana yardım edemem dedim. Her şeyden önce…”"
+
+#. ses: sak0906_shi_0220  (Shirou)
+#: 桜ルート九日目-06.ks:227
+msgctxt "page30.0"
+msgid "“Tohsaka.”"
+msgstr "“Tohsaka.”"
+
+#. ses: sak0906_rin_0210  (Rin)
+#: 桜ルート九日目-06.ks:230
+msgctxt "page30.1"
+msgid "“…This is like a real contract.”"
+msgstr "“…Bu gerçek bir sözleşme gibi.”"
+
+#: 桜ルート九日目-06.ks:239
+msgctxt "page31.0"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート九日目-06.ks:240
+msgctxt "page31.1"
+msgid "Tohsaka looks down once, and…"
+msgstr "Tohsaka bir kez aşağı bakıyor ve…"
+
+#. ses: sak0906_rin_0220  (Rin)
+#: 桜ルート九日目-06.ks:248
+msgctxt "page31.2"
+msgid "“[line3]Geez, all right! Then here are the terms for our agreement!”"
+msgstr "“[line3]Off, tamam! O halde anlaşmamızın şartları şunlar!”"
+
+#: 桜ルート九日目-06.ks:250
+msgctxt "page31.3"
+msgid "She glares at me."
+msgstr "Bana dik dik bakıyor."
+
+#. ses: sak0906_shi_0230  (Shirou)
+#: 桜ルート九日目-06.ks:254
+msgctxt "page32.0"
+msgid "“…? What do you mean by terms?”"
+msgstr "“…? Şartlar derken ne demek istiyorsun?”"
+
+#. ses: sak0906_rin_0230  (Rin)
+#: 桜ルート九日目-06.ks:257
+msgctxt "page32.1"
+msgid "“Terms are terms!"
+msgstr "“Şartlar şartlardır!"
+
+#. ses: sak0906_rin_0240  (Rin)
+#: 桜ルート九日目-06.ks:260
+msgctxt "page32.2"
+msgid "…Um, this is a legitimate contract."
+msgstr "…Şey, bu meşru bir sözleşme."
+
+#. ses: sak0906_rin_0250  (Rin)
+#: 桜ルート九日目-06.ks:262
+msgctxt "page32.3"
+msgid "So I’ll consider it if you can promise me what I’m going to ask you.”"
+msgstr "Yani senden isteyeceğim şeye söz verebilirsen düşünürüm.”"
+
+#. ses: sak0906_shi_0240  (Shirou)
+#: 桜ルート九日目-06.ks:266
+msgctxt "page33.0"
+msgid "“…??? Tohsaka. I’ve already told you, I have nothing I can give back to you.”"
+msgstr "“…??? Tohsaka. Sana zaten söyledim, karşılığında verebileceğim hiçbir şeyim yok.”"
+
+#. ses: sak0906_rin_0260  (Rin)
+#: 桜ルート九日目-06.ks:269
+msgctxt "page33.1"
+msgid "“Just listen to me!”"
+msgstr "“Sadece beni dinle!”"
+
+#. ses: sak0906_shi_0250  (Shirou)
+#: 桜ルート九日目-06.ks:271
+msgctxt "page33.2"
+msgid "“……! A-All right, I’ll listen.”"
+msgstr "“……! T-Tamam, dinliyorum.”"
+
+#. ses: sak0906_rin_0270  (Rin)
+#: 桜ルート九日目-06.ks:276
+msgctxt "page34.0"
+msgid "“Okay. Here’s the first one. I don’t mind cooperating, but will you do as I tell you?"
+msgstr "“Güzel. İlki şu. İşbirliği yapmama itirazım yok ama dediklerimi yapacak mısın?"
+
+#. ses: sak0906_rin_0280  (Rin)
+#: 桜ルート九日目-06.ks:278
+msgctxt "page34.1"
+msgid "Will you obey me, no matter what I tell you to do, during a battle?”"
+msgstr "Savaş sırasında sana ne yapmanı söylersem söyleyeyim bana itaat edecek misin?”"
+

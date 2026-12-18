@@ -1,0 +1,168 @@
+# Fate/stay night Realta Nua - 凛ルート十三日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十三日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十三日目-06.ks:15
+msgctxt "page0.0"
+msgid "“[line16]”"
+msgstr "“[line16]”"
+
+#: 凛ルート十三日目-06.ks:17
+msgctxt "page0.1"
+msgid "I restrain my body that wants to go out."
+msgstr "Dışarı çıkmak isteyen bedenimi zapt ediyorum."
+
+#: 凛ルート十三日目-06.ks:18
+msgctxt "page0.2"
+msgid "I see Tohsaka biting her lips."
+msgstr "Tohsaka’nın dudaklarını ısırdığını görüyorum."
+
+#: 凛ルート十三日目-06.ks:23
+msgctxt "page1.0"
+msgid "…I know."
+msgstr "…Biliyorum."
+
+#: 凛ルート十三日目-06.ks:24
+msgctxt "page1.1"
+msgid "Tohsaka wants to stop him as well."
+msgstr "Tohsaka da onu durdurmak istiyor."
+
+#: 凛ルート十三日目-06.ks:25
+msgctxt "page1.2"
+msgid "But we’ll be the ones to be killed if we do so."
+msgstr "Ama bunu yaparsak öldürülecek olan biz oluruz."
+
+#: 凛ルート十三日目-06.ks:26
+msgctxt "page1.3"
+msgid "We can’t stop him."
+msgstr "Onu durduramayız."
+
+#. ortali metin (@align)
+#: 凛ルート十三日目-06.ks:34
+msgctxt "page2.0"
+msgid "The man’s arm reaches out for the girl."
+msgstr "Adamın kolu kıza doğru uzanıyor."
+
+#. ses: rin1306_shi_0000  (Shirou)
+#: 凛ルート十三日目-06.ks:40
+msgctxt "page3.0"
+msgid "“[line4], [line4], [line4]”"
+msgstr "“[line4], [line4], [line4]”"
+
+#: 凛ルート十三日目-06.ks:42
+msgctxt "page3.1"
+msgid "I can’t breathe."
+msgstr "Nefes alamıyorum."
+
+#: 凛ルート十三日目-06.ks:43
+msgctxt "page3.2"
+msgid "My feet are on fire from wanting to jump out."
+msgstr "Aşağı atlamak isteğinden ayaklarım yanıyor."
+
+#: 凛ルート十三日目-06.ks:44
+msgctxt "page3.3"
+msgid "My arms want to go over the terrace."
+msgstr "Kollarım terasın üzerinden aşmak istiyor."
+
+#: 凛ルート十三日目-06.ks:45
+msgctxt "page3.4"
+msgid "My body is shaking as if it broke down and it tries to go against my brain."
+msgstr "Bedenim çökmüş gibi titriyor ve beynime karşı koymaya çalışıyor."
+
+#. ortali metin (@align)
+#: 凛ルート十三日目-06.ks:54
+msgctxt "page4.0"
+msgid "[line3]It’s as if my mind has broken."
+msgstr "[line3]Sanki aklım parçalanmış gibi."
+
+#. ortali metin (@align)
+#: 凛ルート十三日目-06.ks:56
+msgctxt "page4.1"
+msgid "[line3]It’s as if I’ve gone crazy."
+msgstr "[line3]Sanki delirmişim gibi."
+
+#. ses: rin1306_shi_0010  (Shirou)
+#: 凛ルート十三日目-06.ks:61
+msgctxt "page5.0"
+msgid "“[line4], [line4], [line4]”"
+msgstr "“[line4], [line4], [line4]”"
+
+#: 凛ルート十三日目-06.ks:63
+msgctxt "page5.1"
+msgid "I kill my voice and kill my mind."
+msgstr "Sesimi öldürüyorum, aklımı öldürüyorum."
+
+#: 凛ルート十三日目-06.ks:64
+msgctxt "page5.2"
+msgid "I kill the girl below me as if to kill myself."
+msgstr "Altımdaki kızı, sanki kendimi öldürürcesine öldürüyorum."
+
+#: 凛ルート十三日目-06.ks:85
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-06.ks:87
+msgctxt "page6.1"
+msgid "And it ends."
+msgstr "Ve her şey bitiyor."
+
+#: 凛ルート十三日目-06.ks:88
+msgctxt "page6.2"
+msgid "The man pulls something out of the girl with a smile."
+msgstr "Adam gülümseyerek kızın içinden bir şey çekip çıkarıyor."
+
+#: 凛ルート十三日目-06.ks:89
+msgctxt "page6.3"
+msgid "A red, dripping object that looks like a fruit."
+msgstr "Meyveye benzeyen, damlayan kırmızı bir nesne."
+
+#: 凛ルート十三日目-06.ks:90
+msgctxt "page6.4"
+msgid "The thing in the man’s hand is the girl’s[if exp=sf.gmature] heart.[else][line3][endif]"
+msgstr "Adamın elindeki şey, kızın[if exp=sf.gmature] kalbi.[else][line3][endif]"
+
+#: 凛ルート十三日目-06.ks:98
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-06.ks:100
+msgctxt "page7.1"
+msgid "My mind burns down."
+msgstr "Aklım yanıp kül oluyor."
+
+#: 凛ルート十三日目-06.ks:101
+msgctxt "page7.2"
+msgid "My brain that has gone white shakes with violent anger."
+msgstr "Bembeyaz kesilen beynim şiddetli bir öfkeyle sarsılıyor."
+
+#. ses: rin1306_gil_0000  (Gilgamesh)
+#: 凛ルート十三日目-06.ks:106
+msgctxt "page8.0"
+msgid "“Oh? I smelled something bad, but I see, there was a fool that has been watching this spectacle, huh?”"
+msgstr "“Oh? Kötü bir koku almıştım ama anlıyorum, bu gösteriyi izleyen bir budala varmış, ha?”"
+
+#: 凛ルート十三日目-06.ks:107
+msgctxt "page8.1"
+msgid "With the [if exp=sf.gmature]girl’s heart[else]crimson object[endif] in his right hand…"
+msgstr "Sağ elindeki [if exp=sf.gmature]kızın kalbiyle[else]kızıl nesneyle[endif]…"
+
+#. ses: rin1306_gil_0010  (Gilgamesh)
+#: 凛ルート十三日目-06.ks:111
+msgctxt "page8.2"
+msgid "“How insolent of you. A mere mongrel should not look directly at me…!”"
+msgstr "“Ne küstahlık. Sıradan bir melez bana doğrudan bakmamalı…!”"
+
+#: 凛ルート十三日目-06.ks:113
+msgctxt "page8.3"
+msgid "He shoots off one of his numerous Noble Phantasms at me."
+msgstr "Sayısız Asil İmgesinden birini bana doğru fırlatıyor."
+

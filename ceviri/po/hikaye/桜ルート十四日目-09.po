@@ -1,0 +1,1795 @@
+# Fate/stay night Realta Nua - 桜ルート十四日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十四日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十四日目-09.ks:10
+msgctxt "page0.0"
+msgid "I don’t stop until I reach the church."
+msgstr "Kiliseye varana kadar durmuyorum."
+
+#: 桜ルート十四日目-09.ks:11
+msgctxt "page0.1"
+msgid "I was breathing hard when I was running down the hill, but my fatigue went away by the time I got to the intersection."
+msgstr "Yokuştan aşağı koşarken nefes nefese kalmıştım ama kavşağa vardığımda yorgunluğum geçmişti."
+
+#. ses: sak1409_shi_0000  (Shirou)
+#: 桜ルート十四日目-09.ks:15
+msgctxt "page1.0"
+msgid "“Haa[line5]Haa, haa.”"
+msgstr "“Haa[line5]Haa, haa.”"
+
+#: 桜ルート十四日目-09.ks:17
+msgctxt "page1.1"
+msgid "Even I’m surprised by how well I’m doing."
+msgstr "Ne kadar iyi gittiğime ben bile şaşırıyorum."
+
+#: 桜ルート十四日目-09.ks:18
+msgctxt "page1.2"
+msgid "Even though I took the shortest route, I ran full speed for five kilometers from my house to the church."
+msgstr "En kısa yolu izlememe rağmen evimden kiliseye kadar beş kilometreyi tam hızla koştum."
+
+#. ses: sak1409_shi_0010  (Shirou)
+#: 桜ルート十四日目-09.ks:22
+msgctxt "page2.0"
+msgid "“[line4]Wait, this is no time to be amazed at myself.”"
+msgstr "“[line4]Dur, kendime hayret etmenin sırası değil.”"
+
+#: 桜ルート十四日目-09.ks:23
+msgctxt "page2.1"
+msgid "I head to the entrance."
+msgstr "Girişe yöneliyorum."
+
+#: 桜ルート十四日目-09.ks:24
+msgctxt "page2.2"
+msgid "I pull myself together, readying myself to have Kotomine talk if he knows everything."
+msgstr "Kendimi toparlıyorum, her şeyi biliyorsa Kotomine'yi konuşturmaya hazırlanıyorum."
+
+#. ses: sak1409_shi_0020  (Shirou)
+#: 桜ルート十四日目-09.ks:32
+msgctxt "page3.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート十四日目-09.ks:33
+msgctxt "page3.1"
+msgid "The priest is in the chapel."
+msgstr "Rahip şapelde."
+
+#: 桜ルート十四日目-09.ks:36
+msgctxt "page4.0"
+msgid "It seems like he’s been waiting for me…"
+msgstr "Sanki beni bekliyormuş gibi…"
+
+#. ses: sak1409_kot_0000  (Kotomine)
+#: 桜ルート十四日目-09.ks:40
+msgctxt "page4.1"
+msgid "“Oh, what’s wrong, Emiya Shirou? I did not think you were admirable enough to come pray to God when you are at a loss. Did you change your religious beliefs?”"
+msgstr "“Oh, ne oldu Emiya Shirou? Çaresiz kalınca Tanrı'ya dua etmeye gelecek kadar takdire şayan olduğunu düşünmemiştim. Dini inançlarını mı değiştirdin?”"
+
+#: 桜ルート十四日目-09.ks:42
+msgctxt "page4.2"
+msgid "…And he offers an absurd welcome."
+msgstr "…Ve saçma bir karşılama yapıyor."
+
+#. ses: sak1409_shi_0030  (Shirou)
+#: 桜ルート十四日目-09.ks:46
+msgctxt "page5.0"
+msgid "“[line3]Shut up. I don’t have time for your sarcasm. If you want to make small talk, do it alone.”"
+msgstr "“[line3]Kapa çeneni. Alaylarına ayıracak vaktim yok. Sohbet etmek istiyorsan tek başına et.”"
+
+#. ses: sak1409_kot_0010  (Kotomine)
+#: 桜ルート十四日目-09.ks:49
+msgctxt "page5.1"
+msgid "“Oh. …I see, you seem disturbed. I’m surprised you made it here in your condition. Why don’t we go to the back if it’s going to be a long conversation? It must be hard for you to stay on your feet.”"
+msgstr "“Oh. …Anlıyorum, rahatsız görünüyorsun. Bu halinle buraya varabilmene şaşırdım. Konuşma uzun sürecekse arkaya geçelim mi? Ayakta durmak senin için zor olmalı.”"
+
+#. ses: sak1409_shi_0040  (Shirou)
+#: 桜ルート十四日目-09.ks:53
+msgctxt "page6.0"
+msgid "“I’m fine. Just answer me, Kotomine."
+msgstr "“İyiyim. Sadece cevap ver, Kotomine."
+
+#. ses: sak1409_shi_0050  (Shirou)
+#: 桜ルート十四日目-09.ks:55
+msgctxt "page6.1"
+msgid "You knew that Sakura is a Holy Grail, right?”"
+msgstr "Sakura'nın bir Kutsal Kase olduğunu biliyordun, değil mi?”"
+
+#. ses: sak1409_kot_0020  (Kotomine)
+#: 桜ルート十四日目-09.ks:62
+msgctxt "page7.0"
+msgid "“Of course. I opened her body, after all. I knew that she is a black Holy Grail that Matou Zouken coordinated.”"
+msgstr "“Elbette. Sonuçta bedenini açtım. Matou Zouken'in tasarladığı kara bir Kutsal Kase olduğunu biliyordum.”"
+
+#: 桜ルート十四日目-09.ks:63
+msgctxt "page7.1"
+msgid "The priest plainly answers,"
+msgstr "Rahip sade bir şekilde cevaplıyor,"
+
+#: 桜ルート十四日目-09.ks:64
+msgctxt "page7.2"
+msgid "as if it’s not a big deal."
+msgstr "sanki önemli bir şey değilmiş gibi."
+
+#. ses: sak1409_shi_0060  (Shirou)
+#: 桜ルート十四日目-09.ks:70
+msgctxt "page8.0"
+msgid "“Do you know what that means…!?”"
+msgstr "“Bunun ne demek olduğunu biliyor musun…!?”"
+
+#: 桜ルート十四日目-09.ks:71
+msgctxt "page8.1"
+msgid "My head boils up in an instant."
+msgstr "Kafam bir anda kaynıyor."
+
+#: 桜ルート十四日目-09.ks:72
+msgctxt "page8.2"
+msgid "I tried to be calm, but Kotomine’s reply shatters my composure."
+msgstr "Sakin olmaya çalıştım ama Kotomine'nin cevabı soğukkanlılığımı paramparça ediyor."
+
+#. ses: sak1409_kot_0030  (Kotomine)
+#: 桜ルート十四日目-09.ks:78
+msgctxt "page9.0"
+msgid "“Yes. I knew better than you what that meant."
+msgstr "“Evet. Bunun ne demek olduğunu senden iyi biliyordum."
+
+#. ses: sak1409_kot_0040  (Kotomine)
+#: 桜ルート十四日目-09.ks:80
+msgctxt "page9.1"
+msgid "If we let Matou Sakura live, she would end up killing many people. That is why I warned you. I asked you if she was worth keeping alive.”"
+msgstr "Matou Sakura'yı yaşatırsak sonunda çok insanı öldürecekti. Bu yüzden seni uyardım. Hayatta tutmaya değer mi diye sordum.”"
+
+#: 桜ルート十四日目-09.ks:83
+msgctxt "page10.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:84
+msgctxt "page10.1"
+msgid "I stop."
+msgstr "Duruyorum."
+
+#: 桜ルート十四日目-09.ks:85
+msgctxt "page10.2"
+msgid "…He’s right."
+msgstr "…Haklı."
+
+#: 桜ルート十四日目-09.ks:86
+msgctxt "page10.3"
+msgid "Kotomine did warn me back then."
+msgstr "Kotomine o zaman beni gerçekten uyarmıştı."
+
+#: 桜ルート十四日目-09.ks:87
+msgctxt "page10.4"
+msgid "He saved her, but he kept repeating that keeping her alive was a mistake."
+msgstr "Onu kurtardı ama onu hayatta tutmanın bir hata olduğunu tekrarlayıp durdu."
+
+#. ses: sak1409_shi_0070  (Shirou)
+#: 桜ルート十四日目-09.ks:91
+msgctxt "page11.0"
+msgid "“[line3]Then… then why did you save Sakura?"
+msgstr "“[line3]O halde… o halde neden Sakura'yı kurtardın?"
+
+#. ses: sak1409_shi_0080  (Shirou)
+#: 桜ルート十四日目-09.ks:93
+msgctxt "page11.1"
+msgid "I only wanted to protect her. But you don’t have a reason to.”"
+msgstr "Ben sadece onu korumak istedim. Ama senin bunun için bir sebebin yok.”"
+
+#. ses: sak1409_kot_0050  (Kotomine)
+#: 桜ルート十四日目-09.ks:98
+msgctxt "page12.0"
+msgid "“I do have a reason. Like you, I did not want to let Matou Sakura die. I could not leave the new life within her to die."
+msgstr "“Bir sebebim var. Senin gibi ben de Matou Sakura'nın ölmesini istemedim. İçindeki yeni hayatı ölüme terk edemezdim."
+
+#. ses: sak1409_kot_0060  (Kotomine)
+#: 桜ルート十四日目-09.ks:101
+msgctxt "page12.1"
+msgid "Humans die. Sakura’s death would be only natural. Were she the only one to die, I would never have gone to such lengths.”"
+msgstr "İnsanlar ölür. Sakura'nın ölümü gayet doğal olurdu. Yalnızca o ölecek olsaydı asla bu kadar zahmete girmezdim.”"
+
+#. ses: sak1409_shi_0090  (Shirou)
+#: 桜ルート十四日目-09.ks:105
+msgctxt "page13.0"
+msgid "“If Sakura were the only one to die?”"
+msgstr "“Yalnızca Sakura ölecek olsaydı mı?”"
+
+#: 桜ルート十四日目-09.ks:106
+msgctxt "page13.1"
+msgid "In short…"
+msgstr "Kısacası…"
+
+#: 桜ルート十四日目-09.ks:107
+msgctxt "page13.2"
+msgid "He’s saying he saved Sakura to save that black shadow…!?"
+msgstr "Sakura'yı o kara gölgeyi kurtarmak için kurtardığını mı söylüyor…!?"
+
+#. ses: sak1409_kot_0070  (Kotomine)
+#: 桜ルート十四日目-09.ks:112
+msgctxt "page14.0"
+msgid "“That is exactly right, Emiya Shirou. It is the law of nature for people to die from wounds. But you cannot kill what has not yet come into existence."
+msgstr "“Tam olarak öyle, Emiya Shirou. İnsanların yaralardan ölmesi doğanın kanunudur. Ama henüz var olmamış olanı öldüremezsin."
+
+#. ses: sak1409_kot_0080  (Kotomine)
+#: 桜ルート十四日目-09.ks:114
+msgctxt "page14.1"
+msgid "You protected Matou Sakura to save her."
+msgstr "Sen Matou Sakura'yı onu kurtarmak için korudun."
+
+#. ses: sak1409_kot_0090  (Kotomine)
+#: 桜ルート十四日目-09.ks:116
+msgctxt "page14.2"
+msgid "I saved Matou Sakura to protect the darkness that she conceived."
+msgstr "Ben Matou Sakura'yı onun içinde tasarladığı karanlığı korumak için kurtardım."
+
+#. ses: sak1409_kot_0100  (Kotomine)
+#: 桜ルート十四日目-09.ks:118
+msgctxt "page14.3"
+msgid "That is my motive. We had different goals, but we both needed the girl to live. Are you dissatisfied with the result?”"
+msgstr "Benim sebebim bu. Hedeflerimiz farklıydı ama ikimizin de kızın yaşamasına ihtiyacı vardı. Sonuçtan memnun değil misin?”"
+
+#: 桜ルート十四日目-09.ks:121
+msgctxt "page15.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:122
+msgctxt "page15.1"
+msgid "I’m not dissatisfied."
+msgstr "Memnuniyetsiz değilim."
+
+#: 桜ルート十四日目-09.ks:123
+msgctxt "page15.2"
+msgid "No matter what his intentions were, I had no choice but to ask for his help back then."
+msgstr "Niyeti ne olursa olsun o zaman ondan yardım istemekten başka çarem yoktu."
+
+#: 桜ルート十四日目-09.ks:124
+msgctxt "page15.3"
+msgid "And[line3]he sacrificed his entire Magic Crest to save Sakura."
+msgstr "Ve[line3]Sakura'yı kurtarmak için bütün Büyü Mührünü feda etti."
+
+#: 桜ルート十四日目-09.ks:125
+msgctxt "page15.4"
+msgid "I should at least thank him for the result."
+msgstr "En azından sonuç için ona teşekkür etmeliyim."
+
+#. ses: sak1409_shi_0100  (Shirou)
+#: 桜ルート十四日目-09.ks:129
+msgctxt "page16.0"
+msgid "“…You’re right. I’m not interested in what your motives are."
+msgstr "“…Haklısın. Sebeplerin umurumda değil."
+
+#. ses: sak1409_shi_0110  (Shirou)
+#: 桜ルート十四日目-09.ks:131
+msgctxt "page16.1"
+msgid "But let me ask you. If you’re saying that, you must know what that thing is.”"
+msgstr "Ama sana sorayım. Bunu söylüyorsan o şeyin ne olduğunu biliyor olmalısın.”"
+
+#. ses: sak1409_kot_0110  (Kotomine)
+#: 桜ルート十四日目-09.ks:136
+msgctxt "page17.0"
+msgid "“You must mean the shadow threatening the town."
+msgstr "“Kasabayı tehdit eden gölgeyi kastediyorsun."
+
+#. ses: sak1409_kot_0120  (Kotomine)
+#: 桜ルート十四日目-09.ks:138
+msgctxt "page17.1"
+msgid "…Well, I have an idea, but what about you?"
+msgstr "…Bir fikrim var ama sen ne düşünüyorsun?"
+
+#. ses: sak1409_kot_0130  (Kotomine)
+#: 桜ルート十四日目-09.ks:140
+msgctxt "page17.2"
+msgid "What do you think it is?”"
+msgstr "Sence o nedir?”"
+
+#. ses: sak1409_shi_0120  (Shirou)
+#: 桜ルート十四日目-09.ks:142
+msgctxt "page17.3"
+msgid "“…Zouken said it’s the contents of the Holy Grail. He said that what’s inside the Holy Grail is coming out through Sakura.”"
+msgstr "“…Zouken, Kutsal Kasenin içeriği olduğunu söyledi. Kutsal Kasenin içindekinin Sakura aracılığıyla dışarı çıktığını söyledi.”"
+
+#. ses: sak1409_kot_0140  (Kotomine)
+#: 桜ルート十四日目-09.ks:149
+msgctxt "page18.0"
+msgid "“[line3]You asked him yourself, eh? …I see, that is certainly something he might think of."
+msgstr "“[line3]Ona kendin sordun demek. …Anlıyorum, onun aklına gelebilecek bir şey bu kesinlikle."
+
+#. ses: sak1409_kot_0150  (Kotomine)
+#: 桜ルート十四日目-09.ks:151
+msgctxt "page18.1"
+msgid "So, do you believe everything he said? Do you believe the shadow is the contents of the Holy Grail appearing through Matou Sakura, and that it will continue to kill people as long as she is alive?”"
+msgstr "Peki söylediği her şeye inanıyor musun? Gölgenin Matou Sakura aracılığıyla ortaya çıkan Kutsal Kasenin içeriği olduğuna ve o yaşadığı sürece insan öldürmeye devam edeceğine inanıyor musun?”"
+
+#. ses: sak1409_shi_0130  (Shirou)
+#: 桜ルート十四日目-09.ks:155
+msgctxt "page19.0"
+msgid "“I won’t trust Zouken. …But his explanation matches the facts. I have to admit that Sakura and that shadow are related.”"
+msgstr "“Zouken'e güvenmeyeceğim. …Ama açıklaması gerçeklerle uyuşuyor. Sakura ile o gölgenin ilişkili olduğunu kabul etmeliyim.”"
+
+#. ses: sak1409_kot_0160  (Kotomine)
+#: 桜ルート十四日目-09.ks:160
+msgctxt "page20.0"
+msgid "“Yes. Zouken’s explanation contains no lie, but he is not telling the whole truth either."
+msgstr "“Evet. Zouken'in açıklamasında yalan yok ama gerçeğin tamamını da söylemiyor."
+
+#. ses: sak1409_kot_0170  (Kotomine)
+#: 桜ルート十四日目-09.ks:162
+msgctxt "page20.1"
+msgid "The power in the Holy Grail is colorless."
+msgstr "Kutsal Kasedeki güç renksizdir."
+
+#. ses: sak1409_kot_0180  (Kotomine)
+#: 桜ルート十四日目-09.ks:164
+msgctxt "page20.2"
+msgid "It is colorless, so it will never attack people on its own. Power without direction only disperses.”"
+msgstr "Renksiz olduğu için kendi başına asla insanlara saldırmaz. Yönü olmayan güç yalnızca dağılır.”"
+
+#. ses: sak1409_shi_0140  (Shirou)
+#: 桜ルート十四日目-09.ks:168
+msgctxt "page21.0"
+msgid "“Oh.”"
+msgstr "“Ah.”"
+
+#: 桜ルート十四日目-09.ks:169
+msgctxt "page21.1"
+msgid "…What he’s saying makes sense."
+msgstr "…Söyledikleri mantıklı."
+
+#: 桜ルート十四日目-09.ks:170
+msgctxt "page21.2"
+msgid "First of all, why is something that’s leaked out of the gate indiscriminately attacking people?"
+msgstr "Öncelikle kapıdan sızan bir şey neden ayrım gözetmeden insanlara saldırıyor?"
+
+#. ses: sak1409_shi_0150  (Shirou)
+#: 桜ルート十四日目-09.ks:174
+msgctxt "page22.0"
+msgid "“What’s going on? Why is it attacking people?”"
+msgstr "“Ne oluyor? Neden insanlara saldırıyor?”"
+
+#. ses: sak1409_kot_0190  (Kotomine)
+#: 桜ルート十四日目-09.ks:177
+msgctxt "page22.1"
+msgid "“I do not even need to mention why. There exists ‘something that kills people’ inside the Holy Grail. That is the only possible explanation.”"
+msgstr "“Nedenini söylememe bile gerek yok. Kutsal Kasenin içinde ‘insan öldüren bir şey’ var. Tek olası açıklama bu.”"
+
+#. ses: sak1409_shi_0160  (Shirou)
+#: 桜ルート十四日目-09.ks:179
+msgctxt "page22.2"
+msgid "“Wha[line6]”"
+msgstr "“Ne[line6]”"
+
+#: 桜ルート十四日目-09.ks:181
+msgctxt "page22.3"
+msgid "Something that kills people?"
+msgstr "İnsan öldüren bir şey mi?"
+
+#: 桜ルート十四日目-09.ks:182
+msgctxt "page22.4"
+msgid "That thing is inside the Holy Grail and ruining Sakura?"
+msgstr "O şey Kutsal Kasenin içinde ve Sakura'yı mahvediyor mu?"
+
+#: 桜ルート十四日目-09.ks:186
+msgctxt "page23.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:187
+msgctxt "page23.1"
+msgid "…My vision wavers."
+msgstr "…Görüşüm sallanıyor."
+
+#: 桜ルート十四日目-09.ks:188
+msgctxt "page23.2"
+msgid "This is too ridiculous to be true…"
+msgstr "Bu, gerçek olamayacak kadar saçma…"
+
+#: 桜ルート十四日目-09.ks:194
+msgctxt "page23.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:195
+msgctxt "page23.4"
+msgid "But didn’t I…"
+msgstr "Ama ben…"
+
+#: 桜ルート十四日目-09.ks:200
+msgctxt "page23.5"
+msgid "…Look up at such a thing ten years ago?"
+msgstr "…On yıl önce böyle bir şeye bakmamış mıydım?"
+
+#. ses: sak1409_shi_0170  (Shirou)
+#: 桜ルート十四日目-09.ks:208
+msgctxt "page24.0"
+msgid "“[line4]! That makes even less sense…!"
+msgstr "“[line4]! Bu daha da mantıksız…!"
+
+#. ses: sak1409_shi_0180  (Shirou)
+#: 桜ルート十四日目-09.ks:210
+msgctxt "page24.1"
+msgid "If the Holy Grail’s power is colorless, something that has a purpose like killing people shouldn’t exist in it!”"
+msgstr "Kutsal Kasenin gücü renksizse, içinde insan öldürmek gibi bir amacı olan bir şey var olmamalı!”"
+
+#. ses: sak1409_kot_0200  (Kotomine)
+#: 桜ルート十四日目-09.ks:215
+msgctxt "page25.0"
+msgid "“Correct. It is something that should not exist. It is a contradiction that should never have been created."
+msgstr "“Doğru. Var olmaması gereken bir şey. Asla yaratılmaması gereken bir çelişki."
+
+#. ses: sak1409_kot_0210  (Kotomine)
+#: 桜ルート十四日目-09.ks:217
+msgctxt "page25.1"
+msgid "[line3]But it is definitely there, within the Holy Grail."
+msgstr "[line3]Ama kesinlikle orada, Kutsal Kasenin içinde."
+
+#. ses: sak1409_kot_0220  (Kotomine)
+#: 桜ルート十四日目-09.ks:219
+msgctxt "page25.2"
+msgid "Ten years ago. I already told you how Kiritsugu and I fought for the Holy Grail."
+msgstr "On yıl önce. Kiritsugu ile Kutsal Kase için nasıl savaştığımızı sana zaten anlatmıştım."
+
+#. ses: sak1409_kot_0230  (Kotomine)
+#: 桜ルート十四日目-09.ks:221
+msgctxt "page25.3"
+msgid "Its contents were[if exp=sf.gtext!='realta'] already[endif] tainted at that time. The power that should have been colorless was instead a swirl that interpreted everything as slaughter.”"
+msgstr "İçeriği o zaman[if exp=sf.gtext!='realta'] çoktan[endif] lekelenmişti. Renksiz olması gereken güç, her şeyi katliam olarak yorumlayan bir girdaptı.”"
+
+#. ses: sak1409_kot_0240  (Kotomine)
+#: 桜ルート十四日目-09.ks:226
+msgctxt "page26.0"
+msgid "“But it is a big enough swirl of magical energy to grant wishes."
+msgstr "“Ama dilekleri gerçekleştirecek kadar büyük bir büyü enerjisi girdabı."
+
+#. ses: sak1409_kot_0250  (Kotomine)
+#: 桜ルート十四日目-09.ks:228
+msgctxt "page26.1"
+msgid "That function has not been lost."
+msgstr "Bu işlev kaybolmadı."
+
+#. ses: sak1409_kot_0260  (Kotomine)
+#: 桜ルート十四日目-09.ks:230
+msgctxt "page26.2"
+msgid "The only problem is that its idea of ‘happiness’ is to use the evil to expose the good."
+msgstr "Tek sorun, onun ‘mutluluk’ anlayışının, iyiyi ortaya çıkarmak için kötüyü kullanmak olması."
+
+#. ses: sak1409_kot_0270  (Kotomine)
+#: 桜ルート十四日目-09.ks:232
+msgctxt "page26.3"
+msgid "That is why it brought on that tragic fire ten years ago."
+msgstr "O yüzden on yıl önceki o trajik yangını çıkardı."
+
+#. ses: sak1409_kot_0280  (Kotomine)
+#: 桜ルート十四日目-09.ks:234
+msgctxt "page26.4"
+msgid "I still found the Holy Grail worthy, but Kiritsugu destroyed it, unable to accept its evil.”"
+msgstr "Ben yine de Kutsal Kaseyi değerli buldum ama Kiritsugu kötülüğünü kabul edemeyip onu yok etti.”"
+
+#. ses: sak1409_kot_0290  (Kotomine)
+#: 桜ルート十四日目-09.ks:239
+msgctxt "page27.0"
+msgid "“I need not remind you of the result. My Servant was showered with its tainted contents, and the mud that leaked from the Holy Grail burned the town and caused many deaths."
+msgstr "“Sonucu hatırlatmama gerek yok. Hizmetkarım onun lekeli içeriğiyle yıkandı ve Kutsal Kaseden sızan çamur kasabayı yaktı, çok ölüme yol açtı."
+
+#. ses: sak1409_kot_0300  (Kotomine)
+#: 桜ルート十四日目-09.ks:241
+msgctxt "page27.1"
+msgid "You should remember the scene.”"
+msgstr "Manzarayı hatırlıyor olmalısın.”"
+
+#: 桜ルート十四日目-09.ks:246
+msgctxt "page28.0"
+msgid "…Yeah, I did see it."
+msgstr "…Evet, gördüm."
+
+#: 桜ルート十四日目-09.ks:247
+msgctxt "page28.1"
+msgid "I saw the cause of it…!"
+msgstr "Sebebini gördüm…!"
+
+#. ses: sak1409_shi_0190  (Shirou)
+#: 桜ルート十四日目-09.ks:255
+msgctxt "page29.0"
+msgid "“[line3]Then that black hole is…”"
+msgstr "“[line3]O halde o kara delik…”"
+
+#. ses: sak1409_kot_0310  (Kotomine)
+#: 桜ルート十四日目-09.ks:257
+msgctxt "page29.1"
+msgid "“Yes, it is a gate called the Holy Grail."
+msgstr "“Evet, Kutsal Kase denen bir kapı."
+
+#. ses: sak1409_kot_0320  (Kotomine)
+#: 桜ルート十四日目-09.ks:259
+msgctxt "page29.2"
+msgid "How ironic. The cup that receives the purest souls."
+msgstr "Ne ironik. En saf ruhları kabul eden kadeh."
+
+#. ses: sak1409_kot_0330  (Kotomine)
+#: 桜ルート十四日目-09.ks:261
+msgctxt "page29.3"
+msgid "That pure object was completely tainted when a small amount of poison was mixed into it. It is colorless, after all. No matter how deep and magnificent the Holy Grail may have been, it was powerless against a colored foreign substance.”"
+msgstr "O saf nesne, içine az miktarda zehir karışınca tamamen lekelendi. Sonuçta renksiz. Kutsal Kase ne kadar derin ve muhteşem olursa olsun, renkli bir yabancı maddeye Karşı Güçsüzdü.”"
+
+#. ses: sak1409_shi_0200  (Shirou)
+#: 桜ルート十四日目-09.ks:265
+msgctxt "page30.0"
+msgid "“Foreign substance…? That’s what caused the content of the Holy Grail to change colors…?”"
+msgstr "“Yabancı madde mi…? Kutsal Kasenin içeriğinin renk değiştirmesine sebep olan bu mu…?”"
+
+#. ses: sak1409_kot_0340  (Kotomine)
+#: 桜ルート十四日目-09.ks:270
+msgctxt "page31.0"
+msgid "“Most likely. The Einzberns summoned something they should not have on the third ritual. As a result, an impurity was introduced into the Holy Grail War, the ritual they had prepared."
+msgstr "“Büyük ihtimalle. Einzbern'ler üçüncü ritüelde çağırmamaları gereken bir şeyi çağırdı. Sonuç olarak hazırladıkları ritüel olan Kutsal Kase Savaşı'na bir saflık bozucu karıştı."
+
+#. ses: sak1409_kot_0350  (Kotomine)
+#: 桜ルート十四日目-09.ks:272
+msgctxt "page31.1"
+msgid "Fifty years passed between the third and fourth wars, yet the impurity that had waited so long for its birth still could not emerge into the outside world.”"
+msgstr "Üçüncü ve dördüncü savaş arasında elli yıl geçti ama doğumunu bu kadar uzun süre bekleyen bu saflık bozucu yine de dış dünyaya çıkamadı.”"
+
+#. ses: sak1409_kot_0360  (Kotomine)
+#: 桜ルート十四日目-09.ks:277
+msgctxt "page32.0"
+msgid "“The fourth Holy Grail was too narrow."
+msgstr "“Dördüncü Kutsal Kase çok dardı."
+
+#. ses: sak1409_kot_0370  (Kotomine)
+#: 桜ルート十四日目-09.ks:279
+msgctxt "page32.1"
+msgid "The war reached its deadline with Archer and Saber still remaining, and the Holy Grail was not complete. The gate did open, but Kiritsugu instantly destroyed it.”"
+msgstr "Savaş, Archer ve Saber hâlâ hayattayken süresine ulaştı ve Kutsal Kase tamamlanmadı. Kapı açıldı ama Kiritsugu onu anında yok etti.”"
+
+#. ses: sak1409_shi_0210  (Shirou)
+#: 桜ルート十四日目-09.ks:283
+msgctxt "page33.0"
+msgid "“Impurity[line3]then that guy’s the main body of the black shadow…?”"
+msgstr "“Saflık bozucu[line3]yani o herif kara gölgenin ana gövdesi mi…?”"
+
+#. ses: sak1409_kot_0380  (Kotomine)
+#: 桜ルート十四日目-09.ks:286
+msgctxt "page33.1"
+msgid "“‘That guy’ is hardly the proper term."
+msgstr "“‘O herif’ pek uygun bir terim değil."
+
+#. ses: sak1409_kot_0390  (Kotomine)
+#: 桜ルート十四日目-09.ks:288
+msgctxt "page33.2"
+msgid "Even if the contents of the Holy Grail are tainted, it is still only a swirl of raw power. What’s inside is magical energy with a direction."
+msgstr "Kutsal Kasenin içeriği lekeli olsa bile hâlâ ham gücün bir girdabı. İçindeki, yönü olan büyü enerjisi."
+
+#. ses: sak1409_kot_0400  (Kotomine)
+#: 桜ルート十四日目-09.ks:290
+msgctxt "page33.3"
+msgid "It is a cursed swirl that is specialized and directed at killing people. It is a pure evil that is the embodiment of human evil.”"
+msgstr "İnsan öldürmeye özelleşmiş ve yöneltilmiş lanetli bir girdap. İnsan kötülüğünün vücut bulmuş hali olan saf bir kötülük.”"
+
+#. ses: sak1409_kot_0410  (Kotomine)
+#: 桜ルート十四日目-09.ks:295
+msgctxt "page34.0"
+msgid "“That is the phenomenon inside the Holy Grail[line3]the main body of the shadow roaming the town at night. Well, it is still only an expected baby that cannot even produce the shadow without Matou Sakura.”"
+msgstr "“Kutsal Kasenin içindeki olgu bu[line3]geceleri kasabada dolaşan gölgenin ana gövdesi. Neyse, Matou Sakura olmadan gölgeyi bile üretemeyen, henüz beklenen bir bebek.”"
+
+#. ses: sak1409_shi_0220  (Shirou)
+#: 桜ルート十四日目-09.ks:299
+msgctxt "page35.0"
+msgid "“Expected baby…? Don’t be ridiculous! Are you saying Sakura has to give birth to something mysterious like that…!?”"
+msgstr "“Beklenen bebek mi…? Saçmalama! Sakura'nın böyle gizemli bir şeyi doğurması gerektiğini mi söylüyorsun…!?”"
+
+#. ses: sak1409_kot_0420  (Kotomine)
+#: 桜ルート十四日目-09.ks:301
+msgctxt "page35.1"
+msgid "“No. It will appear from her body if she is a legitimately made Holy Grail."
+msgstr "“Hayır. Meşru biçimde yapılmış bir Kutsal Kase olsaydı bedeninden ortaya çıkardı."
+
+#. ses: sak1409_kot_0430  (Kotomine)
+#: 桜ルート十四日目-09.ks:303
+msgctxt "page35.2"
+msgid "But she is special."
+msgstr "Ama o özel."
+
+#. ses: sak1409_kot_0440  (Kotomine)
+#: 桜ルート十四日目-09.ks:306
+msgctxt "page35.3"
+msgid "That thing is trying to consume her and become the gate itself.”"
+msgstr "O şey onu tüketip kapının kendisi olmaya çalışıyor.”"
+
+#. ses: sak1409_kot_0450  (Kotomine)
+#: 桜ルート十四日目-09.ks:310
+msgctxt "page36.0"
+msgid "“Its birth. It is trying to come into this world by transferring its power to her."
+msgstr "“Doğumu. Gücünü ona aktararak bu dünyaya gelmeye çalışıyor."
+
+#. ses: sak1409_kot_0460  (Kotomine)
+#: 桜ルート十四日目-09.ks:312
+msgctxt "page36.1"
+msgid "It is power without a body. It has no need for a human form. It can exist in this world if someone inherits its power.”"
+msgstr "Bedensiz bir güç. İnsan biçimine ihtiyacı yok. Biri gücünü miras alırsa bu dünyada var olabilir.”"
+
+#. ses: sak1409_kot_0470  (Kotomine)
+#: 桜ルート十四日目-09.ks:316
+msgctxt "page37.0"
+msgid "“The content of the Holy Grail is not leaking out."
+msgstr "“Kutsal Kasenin içeriği sızmıyor."
+
+#. ses: sak1409_kot_0480  (Kotomine)
+#: 桜ルート十四日目-09.ks:318
+msgctxt "page37.1"
+msgid "It is an evil that is trying to bring itself into the world by permeating Matou Sakura."
+msgstr "Matou Sakura'yı kaplayarak kendini dünyaya getirmeye çalışan bir kötülük."
+
+#. ses: sak1409_kot_0490  (Kotomine)
+#: 桜ルート十四日目-09.ks:320
+msgctxt "page37.2"
+msgid "Therefore[line3]the black shadow is not the contents of the Holy Grail."
+msgstr "Dolayısıyla[line3]kara gölge Kutsal Kasenin içeriği değil."
+
+#. ses: sak1409_kot_0500  (Kotomine)
+#: 桜ルート十四日目-09.ks:322
+msgctxt "page37.3"
+msgid "It is already Matou Sakura herself."
+msgstr "O zaten Matou Sakura'nın kendisi."
+
+#. ses: sak1409_kot_0510  (Kotomine)
+#: 桜ルート十四日目-09.ks:324
+msgctxt "page37.4"
+msgid "It is permeating into the master, and once the power is completely succeeded, she will turn into the shadow.”"
+msgstr "Efendiyi kaplıyor ve güç tamamen devralındığında o gölgeye dönüşecek.”"
+
+#: 桜ルート十四日目-09.ks:327
+msgctxt "page38.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:328
+msgctxt "page38.1"
+msgid "…Hold on."
+msgstr "…Dur bir."
+
+#: 桜ルート十四日目-09.ks:329
+msgctxt "page38.2"
+msgid "…Hold on a minute, Kotomine."
+msgstr "…Bir dakika, Kotomine."
+
+#: 桜ルート十四日目-09.ks:330
+msgctxt "page38.3"
+msgid "Even if you say that, I can’t think straight."
+msgstr "Bunu söylesen bile düzgün düşünemiyorum."
+
+#. ses: sak1409_kot_0520  (Kotomine)
+#: 桜ルート十四日目-09.ks:335
+msgctxt "page39.0"
+msgid "“It was an incomplete Holy Grail from the start."
+msgstr "“Baştan beri tamamlanmamış bir Kutsal Kaseydi."
+
+#. ses: sak1409_kot_0530  (Kotomine)
+#: 桜ルート十四日目-09.ks:337
+msgctxt "page39.1"
+msgid "…No, she had already made the contract when the tainted Holy Grail from the last war was used."
+msgstr "…Hayır, geçen savaştaki lekeli Kutsal Kase kullanıldığında sözleşmeyi çoktan yapmıştı."
+
+#. ses: sak1409_kot_0540  (Kotomine)
+#: 桜ルート十四日目-09.ks:340
+msgctxt "page39.2"
+msgid "It would not have ended this way if the Einzbern’s Holy Grail were used. It would have been filled with curses, but they would not be compatible.”"
+msgstr "Einzbern'in Kutsal Kasesi kullanılsaydı böyle bitmezdi. Lanetlerle dolu olurdu ama uyumlu olmazlardı.”"
+
+#: 桜ルート十四日目-09.ks:343
+msgctxt "page40.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:344
+msgctxt "page40.1"
+msgid "Shut up."
+msgstr "Kapa çeneni."
+
+#: 桜ルート十四日目-09.ks:345
+msgctxt "page40.2"
+msgid "First of all, your talks are too long."
+msgstr "Öncelikle konuşmaların çok uzun."
+
+#: 桜ルート十四日目-09.ks:346
+msgctxt "page40.3"
+msgid "You should keep things simple."
+msgstr "İşleri basit tutmalısın."
+
+#: 桜ルート十四日目-09.ks:347
+msgctxt "page40.4"
+msgid "Like how that shadow isn’t Sakura’s subconscious."
+msgstr "Mesela o gölgenin Sakura'nın bilinçaltı olmadığı gibi."
+
+#: 桜ルート十四日目-09.ks:348
+msgctxt "page40.5"
+msgid "That’s what Zouken said, but the shadow is attacking people because that’s its nature."
+msgstr "Zouken öyle dedi ama gölge insanlara saldırıyor çünkü doğası bu."
+
+#: 桜ルート十四日目-09.ks:350
+msgctxt "page40.6"
+msgid "Sakura…"
+msgstr "Sakura…"
+
+#: 桜ルート十四日目-09.ks:351
+msgctxt "page40.7"
+msgid "It’s not something she wished for."
+msgstr "Bu onun dilediği bir şey değil."
+
+#. ses: sak1409_kot_0550  (Kotomine)
+#: 桜ルート十四日目-09.ks:356
+msgctxt "page41.0"
+msgid "“The curse swirling within the Holy Grail. The curse would not have been able to take form unless the Holy Grail was compatible with it."
+msgstr "“Kutsal Kasenin içinde dönen lanet. Kutsal Kase onunla uyumlu olmasaydı lanet biçim alamazdı."
+
+#. ses: sak1409_kot_0560  (Kotomine)
+#: 桜ルート十四日目-09.ks:358
+msgctxt "page41.1"
+msgid "Instead, it connected with something that could give it shape."
+msgstr "Bunun yerine ona biçim verebilecek bir şeyle bağlantı kurdu."
+
+#. ses: sak1409_kot_0570  (Kotomine)
+#: 桜ルート十四日目-09.ks:360
+msgctxt "page41.2"
+msgid "It would not have taken a definite form if it were a normal Holy Grail, such as Einzbern’s gold or a bronze using a body of a magus. It is a curse that has mass, after all. In some cases, it might turn into an expanding lump of flesh.”"
+msgstr "Einzbern'in altını ya da bir büyücünün bedenini kullanan bir bronz gibi normal bir Kutsal Kase olsaydı kesin bir biçim almazdı. Sonuçta kütlesi olan bir lanet. Bazı durumlarda genişleyen bir et yığınına dönüşebilir.”"
+
+#: 桜ルート十四日目-09.ks:363
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:364
+msgctxt "page42.1"
+msgid "I said I don’t care about things that don’t concern us."
+msgstr "Bizi ilgilendirmeyen şeylerin umurumda olmadığını söyledim."
+
+#: 桜ルート十四日目-09.ks:365
+msgctxt "page42.2"
+msgid "Get to the point."
+msgstr "Sadede gel."
+
+#: 桜ルート十四日目-09.ks:366
+msgctxt "page42.3"
+msgid "Let me know the conclusion."
+msgstr "Bana sonucu söyle."
+
+#: 桜ルート十四日目-09.ks:367
+msgctxt "page42.4"
+msgid "I thought I could save Sakura if I defeated the shadow."
+msgstr "Gölgeyi yenersem Sakura'yı kurtarabileceğimi sanmıştım."
+
+#: 桜ルート十四日目-09.ks:368
+msgctxt "page42.5"
+msgid "I thought I could save her if I could defeat it before Sakura completely turned into the Holy Grail."
+msgstr "Sakura tamamen Kutsal Kaseye dönüşmeden önce onu yenebilirsem Sakura'yı kurtarabileceğimi sanmıştım."
+
+#: 桜ルート十四日目-09.ks:369
+msgctxt "page42.6"
+msgid "But[line4]if that shadow is Sakura herself…"
+msgstr "Ama[line4]ya o gölge Sakura'nın ta kendisiyse…"
+
+#. ses: sak1409_kot_0580  (Kotomine)
+#: 桜ルート十四日目-09.ks:374
+msgctxt "page43.0"
+msgid "“The curse obtained a host named Matou Sakura."
+msgstr "“Lanet, Matou Sakura adında bir konak buldu."
+
+#. ses: sak1409_kot_0590  (Kotomine)
+#: 桜ルート十四日目-09.ks:376
+msgctxt "page43.1"
+msgid "She is a human who was raised to be a Magic Circuit, embedded with ‘the sense of touch’ that leaked out during the previous war. The more she opens the gate as the Holy Grail, the more she will combine with what is inside."
+msgstr "O, önceki savaşta dışarı sızan ‘dokunma duyusunun’ içine yerleştirildiği, bir Büyü Devresi olarak yetiştirilmiş bir insan. Kutsal Kase olarak kapıyı ne kadar açarsa, içerideki şeyle o kadar bütünleşecek."
+
+#. ses: sak1409_kot_0600  (Kotomine)
+#: 桜ルート十四日目-09.ks:378
+msgctxt "page43.2"
+msgid "But do not worry."
+msgstr "Ama endişelenme."
+
+#. ses: sak1409_kot_0610  (Kotomine)
+#: 桜ルート十四日目-09.ks:380
+msgctxt "page43.3"
+msgid "So long as she retains her sanity, the shadow will remain a shadow."
+msgstr "Aklını başında tuttuğu sürece gölge, gölge olarak kalacaktır."
+
+#. ses: sak1409_kot_0620  (Kotomine)
+#: 桜ルート十四日目-09.ks:382
+msgctxt "page43.4"
+msgid "No matter how much the curse may contaminate her, she still has command. As long as she tries to close the gate as a Holy Grail, the content will stay in her and not be able to escape outside.”"
+msgstr "Lanet onu ne kadar kirletirse kirletsin, kontrol hâlâ onda. Kutsal Kase olarak kapıyı kapalı tutmaya çalıştığı sürece içindekiler onun içinde kalacak ve dışarı kaçamayacaktır.”"
+
+#. ses: sak1409_kot_0630  (Kotomine)
+#: 桜ルート十四日目-09.ks:387
+msgctxt "page44.0"
+msgid "“It is the same as the relationship between a Servant and his Master."
+msgstr "“Bu, bir Hizmetkar ile Efendisi arasındaki ilişkiyle aynıdır."
+
+#. ses: sak1409_kot_0640  (Kotomine)
+#: 桜ルート十四日目-09.ks:389
+msgctxt "page44.1"
+msgid "The Servant, the curse, cannot use its power unless its Master, Matou Sakura, allows it. One cannot overturn this relationship, no matter how strong one may be."
+msgstr "Hizmetkar, yani lanet, Efendisi olan Matou Sakura izin vermedikçe gücünü kullanamaz. Ne kadar güçlü olursa olsun kimse bu ilişkiyi tersine çeviremez."
+
+#. ses: sak1409_kot_0650  (Kotomine)
+#: 桜ルート十四日目-09.ks:391
+msgctxt "page44.2"
+msgid "Matou Sakura’s sanity obstructs the curse’s desire to kill people.”"
+msgstr "Matou Sakura'nın aklı başında olması, lanetin insan öldürme arzusunun önünü kesiyor.”"
+
+#. ses: sak1409_kot_0660  (Kotomine)
+#: 桜ルート十四日目-09.ks:395
+msgctxt "page45.0"
+msgid "“Matou Sakura can accept the curse as a part of her, or her sanity can cave in to the magical energy of the curse. The darkness in her will be given birth the instant either occurs."
+msgstr "“Matou Sakura laneti kendi bir parçası olarak kabul edebilir ya da aklı lanetin Büyü Enerjisine yenik düşebilir. İkisinden biri gerçekleştiği an içindeki karanlık dünyaya gelecektir."
+
+#. ses: sak1409_kot_0670  (Kotomine)
+#: 桜ルート十四日目-09.ks:397
+msgctxt "page45.1"
+msgid "She is the shadow already. Even if the war were over, you could never return her to her original form.”"
+msgstr "O artık gölgenin kendisi. Savaş bitse bile onu asla eski hâline döndüremezsin.”"
+
+#: 桜ルート十四日目-09.ks:400
+msgctxt "page46.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:401
+msgctxt "page46.1"
+msgid "That means…"
+msgstr "Bu demek oluyor ki…"
+
+#: 桜ルート十四日目-09.ks:404
+msgctxt "page46.2"
+msgid "When I defeat that black shadow and see its corpse…"
+msgstr "O siyah gölgeyi yenip cesedini gördüğümde…"
+
+#: 桜ルート十四日目-09.ks:408
+msgctxt "page46.3"
+msgid "Sakura’s body will come out from beneath its darkness[line4]"
+msgstr "Karanlığının altından Sakura'nın bedeni çıkacak[line4]"
+
+#. ses: sak1409_shi_0230  (Shirou)
+#: 桜ルート十四日目-09.ks:427
+msgctxt "page47.0"
+msgid "“Haa[line4]    , ah.”"
+msgstr "“Haa[line4]    , ah.”"
+
+#: 桜ルート十四日目-09.ks:428
+msgctxt "page47.1"
+msgid "I thought my heart stopped."
+msgstr "Kalbimin durduğunu sandım."
+
+#: 桜ルート十四日目-09.ks:429
+msgctxt "page47.2"
+msgid "I clutch my chest and force myself to breathe."
+msgstr "Göğsümü tutup kendimi nefes almaya zorluyorum."
+
+#. ses: sak1409_shi_0240  (Shirou)
+#: 桜ルート十四日目-09.ks:433
+msgctxt "page48.0"
+msgid "“[line4]Then letting Sakura live means…”"
+msgstr "“[line4]O hâlde Sakura'yı yaşatmak demek…”"
+
+#. ses: sak1409_kot_0680  (Kotomine)
+#: 桜ルート十四日目-09.ks:436
+msgctxt "page48.1"
+msgid "“Letting that black shadow emerge. Her mind will eventually die, and hell will take form."
+msgstr "“O siyah gölgenin ortaya çıkmasına izin vermek demek. Zihni eninde sonunda ölecek ve cehennem biçim bulacak."
+
+#. ses: sak1409_kot_0690  (Kotomine)
+#: 桜ルート十四日目-09.ks:438
+msgctxt "page48.2"
+msgid "Well, I did not think her body could endure it, but you have done well, Emiya Shirou. She is still functioning as the Holy Grail, thanks to you.”"
+msgstr "Doğrusu bedeninin buna dayanabileceğini düşünmemiştim ama iyi iş çıkardın, Emiya Shirou. Senin sayende hâlâ Kutsal Kase olarak işlev görüyor.”"
+
+#: 桜ルート十四日目-09.ks:439
+msgctxt "page48.3"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#. ses: sak1409_shi_0250  (Shirou)
+#: 桜ルート十四日目-09.ks:447
+msgctxt "page49.0"
+msgid "“Do you want to turn Sakura into a monster…!?”"
+msgstr "“Sakura'yı bir canavara mı dönüştürmek istiyorsun…!?”"
+
+#. ses: sak1409_kot_0700  (Kotomine)
+#: 桜ルート十四日目-09.ks:452
+msgctxt "page50.0"
+msgid "“Of course. No matter what it may be, we cannot stop it as long as it has the will to be born."
+msgstr "“Elbette. Ne olursa olsun, doğma iradesi taşıdığı sürece onu durduramayız."
+
+#. ses: sak1409_kot_0710  (Kotomine)
+#: 桜ルート十四日目-09.ks:455
+msgctxt "page50.1"
+msgid "And do not misunderstand, Emiya Shirou."
+msgstr "Ve yanlış anlama, Emiya Shirou."
+
+#. ses: sak1409_kot_0720  (Kotomine)
+#: 桜ルート十四日目-09.ks:457
+msgctxt "page50.2"
+msgid "You call it a monster when it has not even come into this world?”"
+msgstr "Henüz bu dünyaya bile gelmemiş bir şeye canavar mı diyorsun?”"
+
+#. ses: sak1409_shi_0260  (Shirou)
+#: 桜ルート十四日目-09.ks:461
+msgctxt "page51.0"
+msgid "“Of course…! That shadow is a devil. It’s a devil that’s killing people without limit…!”"
+msgstr "“Elbette…! O gölge bir iblis. Sınırsızca insan öldüren bir iblis…!”"
+
+#. ses: sak1409_kot_0730  (Kotomine)
+#: 桜ルート十四日目-09.ks:464
+msgctxt "page51.1"
+msgid "“You are rushing to conclusions. Good and evil are what we decide on after it occurs. Nobody can deny what has yet to exist."
+msgstr "“Sonuca varmakta acele ediyorsun. İyi ve kötü, bir şey gerçekleştikten sonra karar verdiğimiz kavramlardır. Henüz var olmayan bir şeyi kimse inkâr edemez."
+
+#. ses: sak1409_kot_0740  (Kotomine)
+#: 桜ルート十四日目-09.ks:466
+msgctxt "page51.2"
+msgid "Or what? Are you saying the son of a criminal will definitely be a criminal? So we should kill him before he is born?”"
+msgstr "Yoksa ne? Bir suçlunun oğlunun kesinlikle suçlu olacağını mı söylüyorsun? O yüzden daha doğmadan öldürmeli miyiz?”"
+
+#. ses: sak1409_shi_0270  (Shirou)
+#: 桜ルート十四日目-09.ks:470
+msgctxt "page52.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十四日目-09.ks:471
+msgctxt "page52.1"
+msgid "How ridiculous."
+msgstr "Ne saçmalık."
+
+#: 桜ルート十四日目-09.ks:472
+msgctxt "page52.2"
+msgid "That thing is a killer by its very nature."
+msgstr "O şey doğası gereği bir katil."
+
+#: 桜ルート十四日目-09.ks:473
+msgctxt "page52.3"
+msgid "And in reality, it is killing people[line4]!"
+msgstr "Ve gerçekte de insanları öldürüyor[line4]!"
+
+#. ses: sak1409_kot_0750  (Kotomine)
+#: 桜ルート十四日目-09.ks:478
+msgctxt "page53.0"
+msgid "“That is your mistake. That shadow has only been created from the host, Matou Sakura. What is about to be born from the Holy Grail is something different."
+msgstr "“İşte yanıldığın nokta bu. O gölge yalnızca konaktan, yani Matou Sakura'dan yaratıldı. Kutsal Kaseden doğmak üzere olan şey bambaşka."
+
+#. ses: sak1409_kot_0760  (Kotomine)
+#: 桜ルート十四日目-09.ks:480
+msgctxt "page53.1"
+msgid "That shadow is merely using Matou Sakura to suck lives needed for its birth. It is the same as a baby that wants to live."
+msgstr "O gölge, doğumu için gereken canları emmek amacıyla yalnızca Matou Sakura'yı kullanıyor. Yaşamak isteyen bir bebekle aynı."
+
+#. ses: sak1409_kot_0770  (Kotomine)
+#: 桜ルート十四日目-09.ks:482
+msgctxt "page53.2"
+msgid "You cannot judge it to be good or evil, as it is doing so unconsciously.”"
+msgstr "Bunu bilinçsizce yaptığı için onun iyi mi yoksa kötü mü olduğuna hükmedemezsin.”"
+
+#. ses: sak1409_shi_0280  (Shirou)
+#: 桜ルート十四日目-09.ks:486
+msgctxt "page54.0"
+msgid "“Don’t be stupid! People are dying!”"
+msgstr "“Saçmalama! İnsanlar ölüyor!”"
+
+#. ses: sak1409_kot_0780  (Kotomine)
+#: 桜ルート十四日目-09.ks:489
+msgctxt "page54.1"
+msgid "“True. It shall receive punishment for its crime. But that is after it is born. Nobody can deny its existence right now."
+msgstr "“Doğru. Suçunun cezasını çekecektir. Ama bu, doğduktan sonra olacak bir şey. Şu anda kimse onun varlığını inkâr edemez."
+
+#. ses: sak1409_kot_0790  (Kotomine)
+#: 桜ルート十四日目-09.ks:491
+msgctxt "page54.2"
+msgid "You cannot reject that which has not yet been born and cannot be punished.”"
+msgstr "Henüz doğmamış ve cezalandırılamayacak olanı reddedemezsin.”"
+
+#. ses: sak1409_kot_0800  (Kotomine)
+#: 桜ルート十四日目-09.ks:495
+msgctxt "page55.0"
+msgid "“Look. A clear evil does not exist in this world."
+msgstr "“Bak. Bu dünyada apaçık bir kötülük yoktur."
+
+#. ses: sak1409_kot_0810  (Kotomine)
+#: 桜ルート十四日目-09.ks:497
+msgctxt "page55.1"
+msgid "But[line3]if there is an evil in this world…"
+msgstr "Ama[line3]eğer bu dünyada bir kötülük varsa…"
+
+#. ses: sak1409_kot_0820  (Kotomine)
+#: 桜ルート十四日目-09.ks:499
+msgctxt "page55.2"
+msgid "Would it not be the act of denying what is about to be born?”"
+msgstr "Bu, doğmak üzere olanı inkâr etme eylemi olmaz mıydı?”"
+
+#: 桜ルート十四日目-09.ks:502
+msgctxt "page56.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:503
+msgctxt "page56.1"
+msgid "I swallow my words."
+msgstr "Sözlerimi yutuyorum."
+
+#: 桜ルート十四日目-09.ks:504
+msgctxt "page56.2"
+msgid "It’s not that I agree with Kotomine that Sakura should become the contents of the Holy Grail."
+msgstr "Sakura'nın Kutsal Kasenin içindeki şeye dönüşmesi konusunda Kotomine'ye katıldığımdan değil."
+
+#: 桜ルート十四日目-09.ks:505
+msgctxt "page56.3"
+msgid "But condemning him won’t change anything, let alone save Sakura."
+msgstr "Ama onu kınamak hiçbir şeyi değiştirmeyecek, Sakura'yı kurtarmaktan bahsetmiyorum bile."
+
+#. ses: sak1409_shi_0290  (Shirou)
+#: 桜ルート十四日目-09.ks:509
+msgctxt "page57.0"
+msgid "“[line3]Kotomine. Is your intention to have Sakura turn into the Holy Grail?”"
+msgstr "“[line3]Kotomine. Amacın Sakura'yı Kutsal Kaseye dönüştürmek mi?”"
+
+#: 桜ルート十四日目-09.ks:512
+msgctxt "page57.1"
+msgid "I ask with hostility."
+msgstr "Düşmanca soruyorum."
+
+#: 桜ルート十四日目-09.ks:513
+msgctxt "page57.2"
+msgid "It’s a question to clarify our positions, a statement made too late to be a declaration of hostility."
+msgstr "Konumlarımızı netleştirmek için sorulan bir soru; bir düşmanlık ilanı olmak için fazla geç kalmış bir söz."
+
+#. ses: sak1409_kot_0830  (Kotomine)
+#: 桜ルート十四日目-09.ks:518
+msgctxt "page58.0"
+msgid "“I said that is why I saved her. I will bless whatever is born."
+msgstr "“Onu bu yüzden kurtardığımı söyledim. Doğan her ne olursa olsun onu kutsayacağım."
+
+#. ses: sak1409_kot_0840  (Kotomine)
+#: 桜ルート十四日目-09.ks:520
+msgctxt "page58.1"
+msgid "Just as you protect Matou Sakura, I will protect the embryo.”"
+msgstr "Senin Matou Sakura'yı koruduğun gibi, ben de embriyoyu koruyacağım.”"
+
+#. ses: sak1409_shi_0300  (Shirou)
+#: 桜ルート十四日目-09.ks:522
+msgctxt "page58.2"
+msgid "“[line3]I see. Does that mean you’re our enemy?”"
+msgstr "“[line3]Anlıyorum. Bu bizim düşmanımız olduğun anlamına mı geliyor?”"
+
+#. ses: sak1409_kot_0850  (Kotomine)
+#: 桜ルート十四日目-09.ks:527
+msgctxt "page59.0"
+msgid "“Of course. But it’s not that I want Matou Sakura’s life, or that I want the Holy Grail’s power like Matou Zouken."
+msgstr "“Elbette. Ama ne Matou Sakura'nın canını istiyorum ne de Matou Zouken gibi Kutsal Kasenin gücünü."
+
+#. ses: sak1409_kot_0860  (Kotomine)
+#: 桜ルート十四日目-09.ks:529
+msgctxt "page59.1"
+msgid "I will only protect what lies within the Holy Grail after it has been born. If the mother, Matou Sakura, should reject the child before it is born, I will respect her decision.”"
+msgstr "Ben yalnızca Kutsal Kasenin içindekini doğduktan sonra koruyacağım. Eğer anne, yani Matou Sakura, çocuk doğmadan önce onu reddederse kararına saygı duyarım.”"
+
+#: 桜ルート十四日目-09.ks:532
+msgctxt "page60.0"
+msgid "…There’s no lie in his words."
+msgstr "…Sözlerinde yalan yok."
+
+#: 桜ルート十四日目-09.ks:533
+msgctxt "page60.1"
+msgid "This priest does not care who wins the Holy Grail War."
+msgstr "Bu rahibin Kutsal Kase Savaşını kimin kazandığı umurunda değil."
+
+#: 桜ルート十四日目-09.ks:536
+msgctxt "page61.0"
+msgid "All he wants is the result."
+msgstr "Tek istediği sonuç."
+
+#: 桜ルート十四日目-09.ks:537
+msgctxt "page61.1"
+msgid "He just wants to see what appears after Zouken or I remain."
+msgstr "Sadece Zouken ya da ben geriye kaldıktan sonra neyin ortaya çıkacağını görmek istiyor."
+
+#: 桜ルート十四日目-09.ks:538
+msgctxt "page61.2"
+msgid "He has no intention of forcing Sakura and altering her."
+msgstr "Sakura'yı zorlamak ve onu değiştirmek gibi bir niyeti yok."
+
+#: 桜ルート十四日目-09.ks:539
+msgctxt "page61.3"
+msgid "He is saying he will save Sakura only when we’re unable to save her and when she turns into something else."
+msgstr "Sakura'yı yalnızca biz onu kurtaramadığımızda ve o başka bir şeye dönüştüğünde kurtaracağını söylüyor."
+
+#. ses: sak1409_shi_0310  (Shirou)
+#: 桜ルート十四日目-09.ks:543
+msgctxt "page62.0"
+msgid "“…All right. I won’t do anything to you as long as you’re just watching. No matter your intentions, you saved Sakura’s life."
+msgstr "“…Pekâlâ. Sadece izlediğin sürece sana bir şey yapmayacağım. Niyetin ne olursa olsun, Sakura'nın hayatını kurtardın."
+
+#. ses: sak1409_shi_0320  (Shirou)
+#: 桜ルート十四日目-09.ks:545
+msgctxt "page62.1"
+msgid "…That’s all I care about right now.”"
+msgstr "…Şu an umurumda olan tek şey bu.”"
+
+#. ses: sak1409_kot_0870  (Kotomine)
+#: 桜ルート十四日目-09.ks:550
+msgctxt "page63.0"
+msgid "“I see. All I did was save the body of the mother, but I will not say anything if that is what you think."
+msgstr "“Anlıyorum. Benim yaptığım tek şey annenin bedenini kurtarmaktı ama böyle düşünüyorsan bir şey demeyeceğim."
+
+#. ses: sak1409_kot_0880  (Kotomine)
+#: 桜ルート十四日目-09.ks:553
+msgctxt "page63.1"
+msgid "Well, is that all? Then go back to Matou Sakura. This is no time for her to be left alone.”"
+msgstr "Peki, hepsi bu mu? Öyleyse Matou Sakura'nın yanına dön. Onu yalnız bırakacak zaman değil.”"
+
+#: 桜ルート十四日目-09.ks:556
+msgctxt "page64.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十四日目-09.ks:558
+msgctxt "page64.1"
+msgid "The priest is worrying about Sakura’s health[line3]no, her mind."
+msgstr "Rahip Sakura'nın sağlığı[line3]hayır, zihni için endişeleniyor."
+
+#: 桜ルート十四日目-09.ks:559
+msgctxt "page64.2"
+msgid "We’re clearly enemies, yet I still can’t tell for certain."
+msgstr "Açıkça düşmanız, yine de bundan tam emin olamıyorum."
+
+#. ses: sak1409_shi_0330  (Shirou)
+#: 桜ルート十四日目-09.ks:563
+msgctxt "page65.0"
+msgid "“[line4]No. I want to ask one more thing."
+msgstr "“[line4]Hayır. Bir şey daha sormak istiyorum."
+
+#. ses: sak1409_shi_0340  (Shirou)
+#: 桜ルート十四日目-09.ks:565
+msgctxt "page65.1"
+msgid "…This will probably be my last question.”"
+msgstr "…Bu muhtemelen son sorum olacak.”"
+
+#. ses: sak1409_kot_0890  (Kotomine)
+#: 桜ルート十四日目-09.ks:568
+msgctxt "page65.2"
+msgid "“Oh. If that is the case, I cannot refuse. All right, I shall listen.”"
+msgstr "“Öyle mi. Madem öyle, reddedemem. Pekâlâ, dinliyorum.”"
+
+#. ses: sak1409_shi_0350  (Shirou)
+#: 桜ルート十四日目-09.ks:570
+msgctxt "page65.3"
+msgid "“[line4]Kotomine. Can Sakura be saved?”"
+msgstr "“[line4]Kotomine. Sakura kurtarılabilir mi?”"
+
+#: 桜ルート十四日目-09.ks:574
+msgctxt "page66.0"
+msgid "…The atmosphere changes."
+msgstr "…Hava değişiyor."
+
+#: 桜ルート十四日目-09.ks:575
+msgctxt "page66.1"
+msgid "The pressure from the priest increases as he gives me advice."
+msgstr "Bana tavsiyede bulunurken rahipten yayılan baskı artıyor."
+
+#. ses: sak1409_kot_0900  (Kotomine)
+#: 桜ルート十四日目-09.ks:580
+msgctxt "page67.0"
+msgid "“There is a way. But the success rate is about fifty-fifty."
+msgstr "“Bir yolu var. Ama başarı şansı yarı yarıya."
+
+#. ses: sak1409_kot_0910  (Kotomine)
+#: 桜ルート十四日目-09.ks:582
+msgctxt "page67.1"
+msgid "The person called Matou Sakura will disappear once she is complete as a Holy Grail. But if her mind can endure the power from the Holy Grail for a bit, that small amount of time will be your hope.”"
+msgstr "Matou Sakura denen kişi, Kutsal Kase olarak tamamlandığı an yok olacak. Ama eğer zihni Kutsal Kasenin gücüne bir süreliğine dayanabilirse, işte o kısa zaman dilimi senin umudun olacak.”"
+
+#. ses: sak1409_kot_0920  (Kotomine)
+#: 桜ルート十四日目-09.ks:586
+msgctxt "page68.0"
+msgid "“A few seconds at most."
+msgstr "“En fazla birkaç saniye."
+
+#. ses: sak1409_kot_0930  (Kotomine)
+#: 桜ルート十四日目-09.ks:588
+msgctxt "page68.1"
+msgid "You will need to control the Holy Grail and use its power to eliminate what is within her."
+msgstr "Kutsal Kaseyi kontrol altına alman ve içindeki şeyi ortadan kaldırmak için onun gücünü kullanman gerekecek."
+
+#. ses: sak1409_kot_0940  (Kotomine)
+#: 桜ルート十四日目-09.ks:590
+msgctxt "page68.2"
+msgid "In short, you’re using brute force. You just need to use the Holy Grail to kill the baby within her and the crest worm that is transforming her."
+msgstr "Kısacası kaba kuvvet kullanıyorsun. İçindeki bebeği ve onu dönüştüren Mühür Kurdunu öldürmek için Kutsal Kaseyi kullanman yeterli."
+
+#. ses: sak1409_kot_0950  (Kotomine)
+#: 桜ルート十四日目-09.ks:592
+msgctxt "page68.3"
+msgid "The Holy Grail is tainted, but it still has the power to grant wishes. If it is used to kill, it can kill any form of life.”"
+msgstr "Kutsal Kase kirlenmiş olsa da hâlâ dilekleri gerçekleştirme gücüne sahip. Öldürmek için kullanılırsa her türlü yaşam formunu öldürebilir.”"
+
+#. ses: sak1409_shi_0360  (Shirou)
+#: 桜ルート十四日目-09.ks:596
+msgctxt "page69.0"
+msgid "“[line4]So it all comes down to the Holy Grail, huh? From the start, this war is…”"
+msgstr "“[line4]Yani her şey Kutsal Kaseye bağlanıyor, öyle mi? Başından beri bu savaş…”"
+
+#. ses: sak1409_kot_0960  (Kotomine)
+#: 桜ルート十四日目-09.ks:599
+msgctxt "page69.1"
+msgid "“Yes, it all comes down to obtaining the Holy Grail."
+msgstr "“Evet, her şey Kutsal Kaseyi elde etmeye bağlanıyor."
+
+#. ses: sak1409_kot_0970  (Kotomine)
+#: 桜ルート十四日目-09.ks:601
+msgctxt "page69.2"
+msgid "But watch out. You are directing the power of the Holy Grail at itself."
+msgstr "Ama dikkatli ol. Kutsal Kasenin gücünü yine kendisine yöneltiyorsun."
+
+#. ses: sak1409_kot_0980  (Kotomine)
+#: 桜ルート十四日目-09.ks:603
+msgctxt "page69.3"
+msgid "A normal magus would not be able to control the magical energy, and it could end up repeating the disaster that occurred ten years ago."
+msgstr "Normal bir büyücü bu Büyü Enerjisini kontrol edemez ve bu durum on yıl önce yaşanan felaketin tekrarlanmasına yol açabilir."
+
+#. ses: sak1409_kot_0990  (Kotomine)
+#: 桜ルート十四日目-09.ks:605
+msgctxt "page69.4"
+msgid "Not only that. It is madness to try to take control of the Holy Grail in only a few seconds. It’s a miracle you will never achieve by yourself.”"
+msgstr "Sadece bu da değil. Sadece birkaç saniye içinde Kutsal Kasenin kontrolünü ele geçirmeye çalışmak deliliktir. Bu, tek başına asla başaramayacağın bir mucize.”"
+
+#. ses: sak1409_shi_0370  (Shirou)
+#: 桜ルート十四日目-09.ks:609
+msgctxt "page70.0"
+msgid "“Heh, but that’s the only way, right? Then I’ll do it. And if that’s the case, I do have one hope.”"
+msgstr "“Heh, ama tek yol bu, değil mi? O zaman yapacağım. Ve durum buysa, bir umudum var.”"
+
+#. ses: sak1409_kot_1000  (Kotomine)
+#: 桜ルート十四日目-09.ks:614
+msgctxt "page71.0"
+msgid "“I see, you have Rin."
+msgstr "“Anlıyorum, yanında Rin var."
+
+#. ses: sak1409_kot_1010  (Kotomine)
+#: 桜ルート十四日目-09.ks:616
+msgctxt "page71.1"
+msgid "Rin is Matou Sakura’s older sister. It should be possible to tune with her sister’s mind and moderate the reaction from the Holy Grail."
+msgstr "Rin, Matou Sakura'nın ablası. Kardeşinin zihniyle uyum sağlayıp Kutsal Kaseden gelen tepkiyi yumuşatması mümkün olmalı."
+
+#. ses: sak1409_kot_1020  (Kotomine)
+#: 桜ルート十四日目-09.ks:618
+msgctxt "page71.2"
+msgid "But I do not think Rin would go with such a ridiculous gamble.”"
+msgstr "Ama Rin'in böylesine saçma bir kumara gireceğini sanmıyorum.”"
+
+#: 桜ルート十四日目-09.ks:621
+msgctxt "page72.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:622
+msgctxt "page72.1"
+msgid "…That’s true."
+msgstr "…Bu doğru."
+
+#: 桜ルート十四日目-09.ks:623
+msgctxt "page72.2"
+msgid "I’ll have to convince her to change our course of action once I get home."
+msgstr "Eve döndüğümde hareket planımızı değiştirmesi için onu ikna etmem gerekecek."
+
+#. ses: sak1409_shi_0380  (Shirou)
+#: 桜ルート十四日目-09.ks:627
+msgctxt "page73.0"
+msgid "“It’s fine, that’s my problem."
+msgstr "“Sorun değil, o benim meselem."
+
+#. ses: sak1409_shi_0390  (Shirou)
+#: 桜ルート十四日目-09.ks:629
+msgctxt "page73.1"
+msgid "Well, bye. I hate to say it, but thanks. I don’t approve of your opinion, but I’ll thank you.”"
+msgstr "Neyse, hoşça kal. Söylemekten nefret ediyorum ama teşekkürler. Görüşlerini onaylamıyorum, yine de teşekkür ederim.”"
+
+#. ses: sak1409_kot_1030  (Kotomine)
+#: 桜ルート十四日目-09.ks:632
+msgctxt "page73.2"
+msgid "“Hold on. I answered your question, so I have something to ask of you as well.”"
+msgstr "“Dur bakalım. Sorunu yanıtladım, öyleyse benim de senden isteyeceğim bir şey var.”"
+
+#: 桜ルート十四日目-09.ks:635
+msgctxt "page74.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:636
+msgctxt "page74.1"
+msgid "I stop."
+msgstr "Duruyorum."
+
+#: 桜ルート十四日目-09.ks:637
+msgctxt "page74.2"
+msgid "…I don’t want to, but it’s nothing if I can return the favor."
+msgstr "…İstemiyorum ama iyiliğine karşılık verebileceksem sorun değil."
+
+#. ses: sak1409_shi_0400  (Shirou)
+#: 桜ルート十四日目-09.ks:641
+msgctxt "page75.0"
+msgid "“What? You’re the one that said this is it. Make it short.”"
+msgstr "“Nedir? İşimiz bitti diyen sendin. Kısa kes.”"
+
+#. ses: sak1409_kot_1040  (Kotomine)
+#: 桜ルート十四日目-09.ks:644
+msgctxt "page75.1"
+msgid "“Well. Let’s say by some chance, you do save Matou Sakura with this method."
+msgstr "“Peki. Diyelim ki bir mucize oldu ve bu yöntemle Matou Sakura'yı kurtardın."
+
+#. ses: sak1409_kot_1050  (Kotomine)
+#: 桜ルート十四日目-09.ks:646
+msgctxt "page75.2"
+msgid "But are you fine with that, Emiya Shirou? Even if Matou Sakura is not a Holy Grail anymore, it will not change the fact that she ate humans. Are you going to protect such a sinner?”"
+msgstr "Peki buna razı mısın, Emiya Shirou? Matou Sakura artık bir Kutsal Kase olmasa bile insan yediği gerçeği değişmeyecek. Böyle bir günahkârı koruyacak mısın?”"
+
+#: 桜ルート十四日目-09.ks:651
+msgctxt "page76.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:652
+msgctxt "page76.1"
+msgid "It stops."
+msgstr "Duruyor."
+
+#: 桜ルート十四日目-09.ks:653
+msgctxt "page76.2"
+msgid "My heart freezes."
+msgstr "Kalbim donuyor."
+
+#. ses: sak1409_kot_1060  (Kotomine)
+#: 桜ルート十四日目-09.ks:659
+msgctxt "page77.0"
+msgid "“You are not the only one who cannot bear it."
+msgstr "“Buna katlanamayacak olan tek kişi sen değilsin."
+
+#. ses: sak1409_kot_1070  (Kotomine)
+#: 桜ルート十四日目-09.ks:661
+msgctxt "page77.1"
+msgid "Matou Sakura has killed many. I do not think she will be able to forgive herself.”"
+msgstr "Matou Sakura pek çok kişiyi öldürdü. Kendini affedebileceğini sanmıyorum.”"
+
+#. ses: sak1409_shi_0410  (Shirou)
+#: 桜ルート十四日目-09.ks:663
+msgctxt "page77.2"
+msgid "“That’s[line6]”"
+msgstr "“Bu[line6]”"
+
+#. ses: sak1409_kot_1080  (Kotomine)
+#: 桜ルート十四日目-09.ks:665
+msgctxt "page77.3"
+msgid "“It must be painful to commit a crime and live on, knowing you cannot atone for it. Then is it not better to just kill her?"
+msgstr "“Bir suç işleyip onun kefaretini ödeyemeyeceğini bilerek yaşamaya devam etmek acı verici olmalı. Öyleyse onu doğrudan öldürmek daha iyi değil mi?"
+
+#. ses: sak1409_kot_1090  (Kotomine)
+#: 桜ルート十四日目-09.ks:667
+msgctxt "page77.4"
+msgid "It is less painful that way, and it will be an apology to all who she has killed.”"
+msgstr "Böylesi daha az acı verir ve öldürdüğü herkesten bir özür olur.”"
+
+#: 桜ルート十四日目-09.ks:670
+msgctxt "page78.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-09.ks:672
+msgctxt "page78.1"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十四日目-09.ks:673
+msgctxt "page78.2"
+msgid "The chain would end right there."
+msgstr "Zincir tam orada son bulurdu."
+
+#: 桜ルート十四日目-09.ks:674
+msgctxt "page78.3"
+msgid "It doesn’t matter if she intended to or not."
+msgstr "İsteyerek yapıp yapmaması fark etmez."
+
+#: 桜ルート十四日目-09.ks:675
+msgctxt "page78.4"
+msgid "No matter the reason, the assailant must be punished."
+msgstr "Sebebi ne olursa olsun, saldırgan cezalandırılmalıdır."
+
+#: 桜ルート十四日目-09.ks:676
+msgctxt "page78.5"
+msgid "If she took lives, she must repay the victims with something of equal value."
+msgstr "Can aldıysa, kurbanlara eşit değerde bir şeyle bedel ödemelidir."
+
+#: 桜ルート十四日目-09.ks:679
+msgctxt "page79.0"
+msgid "So kill."
+msgstr "Öyleyse öldür."
+
+#: 桜ルート十四日目-09.ks:680
+msgctxt "page79.1"
+msgid "My morals tell me I must kill Sakura if I truly pity the victims."
+msgstr "Ahlak anlayışım, kurbanlara gerçekten acıyorsam Sakura'yı öldürmem gerektiğini söylüyor."
+
+#: 桜ルート十四日目-09.ks:683
+msgctxt "page80.0"
+msgid "Not only that."
+msgstr "Sadece o da değil."
+
+#: 桜ルート十四日目-09.ks:684
+msgctxt "page80.1"
+msgid "If I can’t save Sakura and she becomes a Holy Grail, nothing can stop her."
+msgstr "Sakura'yı kurtaramazsam ve o bir Kutsal Kaseye dönüşürse, onu hiçbir şey durduramaz."
+
+#: 桜ルート十四日目-09.ks:685
+msgctxt "page80.2"
+msgid "Many more lives will be lost."
+msgstr "Çok daha fazla can yitip gidecek."
+
+#: 桜ルート十四日目-09.ks:690
+msgctxt "page80.3"
+msgid "Just like that day."
+msgstr "Tıpkı o günkü gibi."
+
+#: 桜ルート十四日目-09.ks:691
+msgctxt "page80.4"
+msgid "Innocent people will die without knowing the meaning of their death."
+msgstr "Masum insanlar ölümlerinin anlamını bile bilmeden ölecek."
+
+#: 桜ルート十四日目-09.ks:695
+msgctxt "page81.0"
+msgid "I swallow the gastric juice coming up my throat."
+msgstr "Boğazıma kadar yükselen mide suyunu yutkunuyorum."
+
+#: 桜ルート十四日目-09.ks:696
+msgctxt "page81.1"
+msgid "My eyes become bloodshot."
+msgstr "Gözlerim kan çanağına dönüyor."
+
+#: 桜ルート十四日目-09.ks:697
+msgctxt "page81.2"
+msgid "I might bleed out of my eyes."
+msgstr "Gözlerimden kan akacak gibi."
+
+#: 桜ルート十四日目-09.ks:698
+msgctxt "page81.3"
+msgid "[line3]I slash the pressure with thousands of swords and…"
+msgstr "[line3]Baskıyı binlerce kılıçla yarıp geçiyorum ve…"
+
+#. ses: sak1409_shi_0420  (Shirou)
+#: 桜ルート十四日目-09.ks:701
+msgctxt "page81.4"
+msgid "“[line4]Right. But that won’t be atonement.”"
+msgstr "“[line4]Haklısın. Ama bu bir kefaret olmayacak.”"
+
+#: 桜ルート十四日目-09.ks:703
+msgctxt "page81.5"
+msgid "…I confess that I’ll still protect Sakura."
+msgstr "…Sakura'yı yine de koruyacağımı itiraf ediyorum."
+
+#. ses: sak1409_kot_1100  (Kotomine)
+#: 桜ルート十四日目-09.ks:712
+msgctxt "page82.0"
+msgid "“[line3]I see. So that means you will not follow Emiya Kiritsugu’s path.”"
+msgstr "“[line3]Anlıyorum. Demek Emiya Kiritsugu'nun yolundan gitmeyeceksin.”"
+
+#: 桜ルート十四日目-09.ks:714
+msgctxt "page82.1"
+msgid "He talks as if he’s disinterested."
+msgstr "Sanki ilgisizmiş gibi konuşuyor."
+
+#: 桜ルート十四日目-09.ks:715
+msgctxt "page82.2"
+msgid "The priest regards me with a bored expression, as if disappointed."
+msgstr "Rahip, hayal kırıklığına uğramışçasına sıkılmış bir ifadeyle bana bakıyor."
+
+#. ses: sak1409_shi_0430  (Shirou)
+#: 桜ルート十四日目-09.ks:719
+msgctxt "page83.0"
+msgid "“Father’s path…?”"
+msgstr "“Babamın yolu mu…?”"
+
+#. ses: sak1409_kot_1110  (Kotomine)
+#: 桜ルート十四日目-09.ks:722
+msgctxt "page83.1"
+msgid "“That’s right. Your father loved humans."
+msgstr "“Doğru. Baban insanları severdi."
+
+#. ses: sak1409_kot_1120  (Kotomine)
+#: 桜ルート十四日目-09.ks:724
+msgctxt "page83.2"
+msgid "Higher, wider, farther. He loved humans as they go over[if exp=sf.gtext!='realta'] their[endif] limits without end. That is why he turned himself into the definite evil."
+msgstr "Daha yükseğe, daha genişe, daha uzağa. İnsanların[if exp=sf.gtext!='realta'] kendi[endif] sınırlarını sonu gelmeksizin aşmalarını seviyordu. İşte bu yüzden kendini mutlak kötülüğe dönüştürdü."
+
+#. ses: sak1409_kot_1130  (Kotomine)
+#: 桜ルート十四日目-09.ks:726
+msgctxt "page83.3"
+msgid "That man would have killed Matou Sakura. He threw away his human emotions for the sake of justice.”"
+msgstr "O adam Matou Sakura'yı öldürürdü. Adalet uğruna insani duygularını bir kenara attı.”"
+
+#. ses: sak1409_shi_0440  (Shirou)
+#: 桜ルート十四日目-09.ks:730
+msgctxt "page84.0"
+msgid "“…Is that any different from you?"
+msgstr "“…Bunun senden ne farkı var?"
+
+#. ses: sak1409_shi_0450  (Shirou)
+#: 桜ルート十四日目-09.ks:732
+msgctxt "page84.1"
+msgid "Casting away one person’s happiness for the sake of justice, for many people’s happiness.”"
+msgstr "Adalet uğruna, pek çok insanın mutluluğu için tek bir kişinin mutluluğunu feda etmek.”"
+
+#. ses: sak1409_kot_1140  (Kotomine)
+#: 桜ルート十四日目-09.ks:737
+msgctxt "page84.2"
+msgid "“[line3]No. What you people call happiness did not bring me joy.”"
+msgstr "“[line3]Hayır. Sizin mutluluk dediğiniz şey bana sevinç vermedi.”"
+
+#. ses: sak1409_shi_0460  (Shirou)
+#: 桜ルート十四日目-09.ks:741
+msgctxt "page85.0"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: 桜ルート十四日目-09.ks:742
+msgctxt "page85.1"
+msgid "That’s not a reply."
+msgstr "Bu bir yanıt değil."
+
+#: 桜ルート十四日目-09.ks:743
+msgctxt "page85.2"
+msgid "No, more than that…"
+msgstr "Hayır, bundan da öte…"
+
+#: 桜ルート十四日目-09.ks:744
+msgctxt "page85.3"
+msgid "He’s not even looking at me."
+msgstr "Bana bakmıyor bile."
+
+#. ses: sak1409_kot_1150  (Kotomine)
+#: 桜ルート十四日目-09.ks:749
+msgctxt "page86.0"
+msgid "“Right, we were different."
+msgstr "“Doğru, biz farklıydık."
+
+#. ses: sak1409_kot_1160  (Kotomine)
+#: 桜ルート十四日目-09.ks:751
+msgctxt "page86.1"
+msgid "He threw away what he had, but I had nothing to throw away."
+msgstr "O sahip olduklarını bir kenara attı, oysa benim atacak hiçbir şeyim yoktu."
+
+#. ses: sak1409_kot_1170  (Kotomine)
+#: 桜ルート十四日目-09.ks:753
+msgctxt "page86.2"
+msgid "The result was the same, but the process was completely different."
+msgstr "Sonuç aynıydı ama süreç tamamen farklıydı."
+
+#. ses: sak1409_kot_1180  (Kotomine)
+#: 桜ルート十四日目-09.ks:755
+msgctxt "page86.3"
+msgid "His existence was too unpleasant. His agony was truly unpleasant."
+msgstr "Onun varlığı fazlasıyla nahoştu. Çektiği ıstırap gerçekten nahoştu."
+
+#. ses: sak1409_kot_1190  (Kotomine)
+#: 桜ルート十四日目-09.ks:757
+msgctxt "page86.4"
+msgid "If he went to such lengths to cast it away, he should never have had it in the first place. But still he agonized over his decision, trying to pick it back up after he threw it away. As if saying that is the correct way for humans to live.”"
+msgstr "Eğer onu bir kenara atmak için bu kadar zahmete girdiyse, en başından ona hiç sahip olmamalıydı. Ama yine de kararının acısını çekti, fırlatıp attıktan sonra onu tekrar yerden almaya çalıştı. Sanki insanların yaşaması gereken doğru yol buymuş gibi.”"
+
+#. ses: sak1409_kot_1200  (Kotomine)
+#: 桜ルート十四日目-09.ks:762
+msgctxt "page87.0"
+msgid "“The difference was crucial. Yes. If I cannot obtain anything, why was I born into this world?”"
+msgstr "“Fark hayatiydi. Evet. Eğer hiçbir şey elde edemiyorsam, neden bu dünyaya doğdum?”"
+
+#: 桜ルート十四日目-09.ks:766
+msgctxt "page88.0"
+msgid "The priest’s words are not directed at anyone."
+msgstr "Rahibin sözleri kimseye yöneltilmiş değil."
+
+#: 桜ルート十四日目-09.ks:767
+msgctxt "page88.1"
+msgid "…But they contain anger."
+msgstr "…Ama öfke barındırıyor."
+
+#: 桜ルート十四日目-09.ks:768
+msgctxt "page88.2"
+msgid "They contain emotion, which I thought this man did not have."
+msgstr "Bu adamda olmadığını sandığım bir duyguyu barındırıyor."
+
+#. ses: sak1409_kot_1210  (Kotomine)
+#: 桜ルート十四日目-09.ks:773
+msgctxt "page89.0"
+msgid "“…Hah. Come to think of it, there is no way you can succeed Kiritsugu. He did what was necessary by throwing things away, but you insist on having it both ways."
+msgstr "“…Hah. Düşününce, Kiritsugu'nun halefi olmana imkân yok. O, bir şeyleri feda ederek gerekeni yaptı; sen ise ikisini birden elde etmekte ısrar ediyorsun."
+
+#. ses: sak1409_kot_1220  (Kotomine)
+#: 桜ルート十四日目-09.ks:775
+msgctxt "page89.1"
+msgid "You are similar to me."
+msgstr "Bana benziyorsun."
+
+#. ses: sak1409_kot_1230  (Kotomine)
+#: 桜ルート十四日目-09.ks:777
+msgctxt "page89.2"
+msgid "You died once and broke down when you were resurrected. It is posteriori, but you are like me, a defect from birth.”"
+msgstr "Bir kez öldün ve diriltildiğinde kırıldın. Sonradan edinilmiş olsa da, sen de benim gibisin; doğuştan kusurlu.”"
+
+#. ses: sak1409_shi_0470  (Shirou)
+#: 桜ルート十四日目-09.ks:779
+msgctxt "page89.3"
+msgid "“…What part of me is broken?”"
+msgstr "“…Benim hangi yanım kırık?”"
+
+#. ses: sak1409_kot_1240  (Kotomine)
+#: 桜ルート十四日目-09.ks:783
+msgctxt "page90.0"
+msgid "“You just do not realize it."
+msgstr "“Sadece farkında değilsin."
+
+#. ses: sak1409_kot_1250  (Kotomine)
+#: 桜ルート十四日目-09.ks:785
+msgctxt "page90.1"
+msgid "You have no concept of self. So I did not think you would concern yourself with a single person. No, rather[line3]”"
+msgstr "Sende benlik kavramı yok. Bu yüzden tek bir kişiyle ilgileneceğini düşünmemiştim. Hayır, daha doğrusu[line3]”"
+
+#: 桜ルート十四日目-09.ks:788
+msgctxt "page90.2"
+msgid "You are not concerned about many,"
+msgstr "Pek çok kişiyi önemsemiyorsun,"
+
+#: 桜ルート十四日目-09.ks:789
+msgctxt "page90.3"
+msgid "but concerned about all as if they were only one."
+msgstr "herkesi sanki tek bir kişiymiş gibi önemsiyorsun."
+
+#: 桜ルート十四日目-09.ks:791
+msgctxt "page90.4"
+msgid "[line4]Yes."
+msgstr "[line4]Evet."
+
+#: 桜ルート十四日目-09.ks:792
+msgctxt "page90.5"
+msgid "Kotomine Kirei sounds almost envious as he speaks to himself."
+msgstr "Kotomine Kirei kendi kendine konuşurken sesi neredeyse kıskanç çıkıyor."
+
+#. ses: sak1409_kot_1260  (Kotomine)
+#: 桜ルート十四日目-09.ks:797
+msgctxt "page91.0"
+msgid "“[line3]Anyway. I will not stop you if you plan to save Matou Sakura in spite of everything. Be burdened with as much sin as you want."
+msgstr "“[line3]Her neyse. Her şeye rağmen Matou Sakura'yı kurtarmayı planlıyorsan seni durdurmayacağım. İstediğin kadar günah yüklen."
+
+#. ses: sak1409_kot_1270  (Kotomine)
+#: 桜ルート十四日目-09.ks:800
+msgctxt "page91.1"
+msgid "But let me warn you."
+msgstr "Ama seni uyarayım."
+
+#. ses: sak1409_kot_1280  (Kotomine)
+#: 桜ルート十四日目-09.ks:802
+msgctxt "page91.2"
+msgid "If you want to save Matou Sakura in any way, you will need to kill Matou Zouken. He will take over her body after her mind disappears. You will not be able to save her after that.”"
+msgstr "Matou Sakura'yı herhangi bir şekilde kurtarmak istiyorsan, Matou Zouken'i öldürmen gerekecek. Zihni yok olduktan sonra bedenini ele geçirecektir. Ondan sonra onu kurtaramazsın.”"
+
+#. ses: sak1409_shi_0480  (Shirou)
+#: 桜ルート十四日目-09.ks:806
+msgctxt "page92.0"
+msgid "“You mean Zouken will take over Sakura?”"
+msgstr "“Zouken'in Sakura'yı ele geçireceğini mi söylüyorsun?”"
+
+#. ses: sak1409_kot_1290  (Kotomine)
+#: 桜ルート十四日目-09.ks:808
+msgctxt "page92.1"
+msgid "“Yes. His main body is a parasite. I do not know where the worm with his soul exists, but it is easy for him to take over another’s body as long as it is alive."
+msgstr "“Evet. Asıl bedeni bir parazittir. Ruhunu taşıyan kurdun nerede olduğunu bilmiyorum ama o hayatta olduğu sürece başka birinin bedenini ele geçirmesi onun için kolaydır."
+
+#. ses: sak1409_kot_1300  (Kotomine)
+#: 桜ルート十四日目-09.ks:810
+msgctxt "page92.2"
+msgid "He is immortal, in a way. You cannot completely eliminate him unless you find that tiny main body or purify his soul itself.”"
+msgstr "Bir bakıma ölümsüzdür. O küçücük asıl bedeni bulmadıkça ya da ruhunun kendisini arındırmadıkça onu tamamen ortadan kaldıramazsın.”"
+
+#. ses: sak1409_shi_0490  (Shirou)
+#: 桜ルート十四日目-09.ks:814
+msgctxt "page93.0"
+msgid "“[line3]I see. That’s actually a relief. I have to defeat Zouken either way.”"
+msgstr "“[line3]Anlıyorum. Bu aslında içimi rahatlattı. Zouken'i her halükârda yenmem gerekiyor.”"
+
+#. ses: sak1409_kot_1310  (Kotomine)
+#: 桜ルート十四日目-09.ks:817
+msgctxt "page93.1"
+msgid "“Hah. I see, it is certainly easy to understand."
+msgstr "“Hah. Anlıyorum, gerçekten de anlaşılması kolay."
+
+#. ses: sak1409_kot_1320  (Kotomine)
+#: 桜ルート十四日目-09.ks:819
+msgctxt "page93.2"
+msgid "Defeat Matou Zouken and make Matou Sakura the winner. Control the Holy Grail that appears and purify Matou Sakura’s body. So that is your course of action.”"
+msgstr "Matou Zouken'i yen ve Matou Sakura'yı kazanan yap. Ortaya çıkan Kutsal Kaseyi kontrol altına al ve Matou Sakura'nın bedenini arındır. Demek hareket planın bu.”"
+
+#: 桜ルート十四日目-09.ks:822
+msgctxt "page94.0"
+msgid "I don’t want to, but I nod."
+msgstr "İstemiyorum ama başımı sallıyorum."
+
+#: 桜ルート十四日目-09.ks:823
+msgctxt "page94.1"
+msgid "The plan should be simple, like Kotomine said."
+msgstr "Plan, Kotomine'nin dediği gibi basit olmalı."
+
+#. ses: sak1409_kot_1330  (Kotomine)
+#: 桜ルート十四日目-09.ks:828
+msgctxt "page95.0"
+msgid "“This is just my personal opinion, but Matou Sakura’s mind is surprisingly strong and too well-suited to the curse in the Holy Grail."
+msgstr "“Bu sadece benim kişisel görüşüm ama Matou Sakura'nın zihni şaşırtıcı derecede güçlü ve Kutsal Kasedeki lanete fazla uygun."
+
+#. ses: sak1409_kot_1340  (Kotomine)
+#: 桜ルート十四日目-09.ks:830
+msgctxt "page95.1"
+msgid "If Rin is the positive, she is the negative. If Matou Zouken made a mistake, it is right there. That black shadow has developed Matou Sakura over his expectations. That must be why he contacted you.”"
+msgstr "Rin pozitifse, o da negatif. Matou Zouken bir hata yaptıysa, o hata tam da burada. O siyah gölge, Matou Sakura'yı onun beklentilerinin ötesinde geliştirdi. Seninle iletişime geçmesinin sebebi bu olmalı.”"
+
+#. ses: sak1409_kot_1350  (Kotomine)
+#: 桜ルート十四日目-09.ks:835
+msgctxt "page96.0"
+msgid "“[line3]Protect Matou Sakura."
+msgstr "“[line3]Matou Sakura'yı koru."
+
+#. ses: sak1409_kot_1360  (Kotomine)
+#: 桜ルート十四日目-09.ks:837
+msgctxt "page96.1"
+msgid "If she can survive the emergence, she should not die.”"
+msgstr "Eğer ortaya çıkışı atlatabilirse, ölmemeli.”"
+
+#: 桜ルート十四日目-09.ks:840
+msgctxt "page96.2"
+msgid "I don’t say anything, but nod back."
+msgstr "Hiçbir şey söylemiyorum, sadece başımla onaylıyorum."
+
+#: 桜ルート十四日目-09.ks:841
+msgctxt "page96.3"
+msgid "Kotomine wants Sakura to change."
+msgstr "Kotomine, Sakura'nın değişmesini istiyor."
+
+#: 桜ルート十四日目-09.ks:842
+msgctxt "page96.4"
+msgid "But he’s still much better than Zouken."
+msgstr "Ama yine de Zouken'den çok daha iyidir."
+
+#. ses: sak1409_shi_0500  (Shirou)
+#: 桜ルート十四日目-09.ks:846
+msgctxt "page97.0"
+msgid "“You won’t get to take any part in this. I won’t let such a mysterious thing be born.”"
+msgstr "“Bu işte hiçbir payın olmayacak. Böylesine gizemli bir şeyin doğmasına izin vermeyeceğim.”"
+
+#. ses: sak1409_kot_1370  (Kotomine)
+#: 桜ルート十四日目-09.ks:849
+msgctxt "page97.1"
+msgid "“That is the spirit. Whatever happens, do not let Zouken have her.”"
+msgstr "“İşte bu ruh. Ne olursa olsun, onu Zouken'e bırakma.”"
+
+#: 桜ルート十四日目-09.ks:851
+msgctxt "page97.2"
+msgid "With a snort, I turn my back to him."
+msgstr "Burnumdan soluyarak ona sırtımı dönüyorum."
+
+#: 桜ルート十四日目-09.ks:854
+msgctxt "page98.0"
+msgid "[line3]I have no business here."
+msgstr "[line3]Burada işim kalmadı."
+
+#: 桜ルート十四日目-09.ks:856
+msgctxt "page98.1"
+msgid "I have to quickly go back to Sakura."
+msgstr "Bir an önce Sakura'nın yanına dönmeliyim."
+

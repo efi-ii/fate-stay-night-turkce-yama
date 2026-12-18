@@ -1,0 +1,1373 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-25.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-25.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十五日目-25.ks:11
+msgctxt "page0.0"
+msgid "It’s ten o’clock."
+msgstr "Saat on."
+
+#: 桜ルート十五日目-25.ks:12
+msgctxt "page0.1"
+msgid "Tohsaka said we’ll prepare for battle and go to the Ryuudou Temple before the date changes."
+msgstr "Tohsaka, savaşa hazırlanıp gün dönmeden Ryuudou Tapınağına gideceğimizi söyledi."
+
+#. ses: sak1525_rin_0000  (Rin)
+#: 桜ルート十五日目-25.ks:17
+msgctxt "page1.0"
+msgid "“Well. I’m going to have you project the gem sword, but how do you feel? Can you project it while suppressing Archer’s arm?”"
+msgstr "“Pekâlâ. Sana mücevher kılıcı yansıttıracağım ama nasıl hissediyorsun? Archer'ın kolunu bastırırken onu yansıtabilir misin?”"
+
+#. ses: sak1525_shi_0000  (Shirou)
+#: 桜ルート十五日目-25.ks:19
+msgctxt "page1.1"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 桜ルート十五日目-25.ks:20
+msgctxt "page1.2"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 桜ルート十五日目-25.ks:21
+msgctxt "page1.3"
+msgid "Illya hasn’t told her how I took the Shroud off."
+msgstr "Illya, Kefeni çıkardığımı ona söylememiş."
+
+#. ses: sak1525_shi_0010  (Shirou)
+#: 桜ルート十五日目-25.ks:23
+msgctxt "page1.4"
+msgid "“Well[line4]um, yeah…”"
+msgstr "“Şey[line4] hım, evet…”"
+
+#. ses: sak1525_rin_0010  (Rin)
+#: 桜ルート十五日目-25.ks:28
+msgctxt "page2.0"
+msgid "“Oh, that’s good to hear. Then the rest is up to Shirou and Illya."
+msgstr "“Oh, bunu duyduğuma sevindim. O zaman gerisi Shirou ve Illya'ya kalıyor."
+
+#. ses: sak1525_rin_0020  (Rin)
+#: 桜ルート十五日目-25.ks:30
+msgctxt "page2.1"
+msgid "The Azoth Sword, which is as close as we’re going to get to the gem sword, Shirou’s projection, and Illya’s support. We may not be able to replicate it, but if all goes well, we should at least be able to reproduce half of its original ability.”"
+msgstr "Mücevher kılıca en yakın şey olan Azoth Kılıcı, Shirou'nun Yansıtması ve Illya'nın desteği. Birebir aynısını yapamayabiliriz ama her şey yolunda giderse en azından orijinal yeteneğinin yarısını yeniden üretebilmeliyiz.”"
+
+#: 桜ルート十五日目-25.ks:31
+msgctxt "page2.2"
+msgid "Tohsaka hands me a dagger."
+msgstr "Tohsaka bana bir hançer uzatıyor."
+
+#: 桜ルート十五日目-25.ks:39
+msgctxt "page3.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十五日目-25.ks:40
+msgctxt "page3.1"
+msgid "The dagger is a ritualistic equipment."
+msgstr "Hançer, ritüel amaçlı bir ekipman."
+
+#: 桜ルート十五日目-25.ks:41
+msgctxt "page3.2"
+msgid "It might be something she favors, as it looks well-used."
+msgstr "Epey kullanılmış göründüğüne göre sevdiği bir eşya olmalı."
+
+#: 桜ルート十五日目-25.ks:42
+msgctxt "page3.3"
+msgid "Not only that. Even an amateur like me can feel how much magical energy is stored in this thing."
+msgstr "Sadece o da değil. Benim gibi bir amatör bile bu şeyin içinde ne kadar Büyü Enerjisi depolandığını hissedebiliyor."
+
+#: 桜ルート十五日目-25.ks:45
+msgctxt "page4.0"
+msgid "…Well, this is nothing compared to the shadow, but it’s still a hundred times more than my magical energy capacity."
+msgstr "…Şey, gölgeyle kıyaslandığında hiçbir şey ama yine de benim Büyü Enerjisi kapasitemin yüz katı kadar var."
+
+#. ses: sak1525_shi_0020  (Shirou)
+#: 桜ルート十五日目-25.ks:54
+msgctxt "page5.0"
+msgid "“…This is amazing. You had something like this up your sleeve?”"
+msgstr "“…Bu inanılmaz. Elinde böyle bir koz mu vardı?”"
+
+#. ses: sak1525_rin_0030  (Rin)
+#: 桜ルート十五日目-25.ks:57
+msgctxt "page5.1"
+msgid "“Of course it’s amazing. I used all the jewels I had, which contained ten years’ worth of magical energy.”"
+msgstr "“Elbette inanılmaz. Elimdeki on yıllık Büyü Enerjisi içeren bütün mücevherleri kullandım.”"
+
+#: 桜ルート十五日目-25.ks:60
+msgctxt "page6.0"
+msgid "Tohsaka sulks, like she didn’t want to use them."
+msgstr "Tohsaka sanki onları kullanmak istememiş gibi somurtuyor."
+
+#: 桜ルート十五日目-25.ks:61
+msgctxt "page6.1"
+msgid "…She seems generous, but maybe she’s really stingy when it comes to money."
+msgstr "…Cömert görünüyor ama belki de para söz konusu olduğunda gerçekten cimridir."
+
+#: 桜ルート十五日目-25.ks:62
+msgctxt "page6.2"
+msgid "Well, with that aside…"
+msgstr "Neyse, bunu bir kenara bırakırsak…"
+
+#. ses: sak1525_shi_0030  (Shirou)
+#: 桜ルート十五日目-25.ks:66
+msgctxt "page7.0"
+msgid "“Hmm, but is that really okay, Tohsaka? You don’t have any left for yourself if you’ve used everything you have, right? I know you’re still not fully recovered, so can you still fight?”"
+msgstr "“Hım, ama bu gerçekten sorun olmaz mı, Tohsaka? Elindeki her şeyi kullandıysan kendine hiç kalmadı, değil mi? Hâlâ tam olarak iyileşmediğini biliyorum, yine de savaşabilecek misin?”"
+
+#. ses: sak1525_rin_0040  (Rin)
+#: 桜ルート十五日目-25.ks:71
+msgctxt "page8.0"
+msgid "“Well, I can manage to move around. But I haven’t healed to the point where I can use magic again.”"
+msgstr "“Şey, hareket etmeyi başarabiliyorum. Ama tekrar büyü kullanabilecek kadar iyileşmedim.”"
+
+#. ses: sak1525_shi_0040  (Shirou)
+#: 桜ルート十五日目-25.ks:73
+msgctxt "page8.1"
+msgid "“Wait[line4]then…”"
+msgstr "“Bekle[line4] o zaman…”"
+
+#. ses: sak1525_rin_0050  (Rin)
+#: 桜ルート十五日目-25.ks:78
+msgctxt "page9.0"
+msgid "“You don’t need to worry. It’s fine as long as you can project the gem sword. The sword has absurd powers said to have even stopped the ‘falling moon’.”"
+msgstr "“Endişelenmene gerek yok. Mücevher kılıcı yansıtabildiğin sürece sorun yok. Kılıcın ‘düşen ayı’ bile durdurduğu söylenen akıl almaz güçleri var.”"
+
+#: 桜ルート十五日目-25.ks:81
+msgctxt "page10.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十五日目-25.ks:82
+msgctxt "page10.1"
+msgid "I don’t get what she means, but Tohsaka has great confidence."
+msgstr "Ne demek istediğini anlamıyorum ama Tohsaka kendine çok güveniyor."
+
+#: 桜ルート十五日目-25.ks:83
+msgctxt "page10.2"
+msgid "…Well, if she’s so sure of herself, I won’t worry either."
+msgstr "…Eh, kendinden bu kadar eminse ben de endişelenmeyeceğim."
+
+#. ses: sak1525_iri_0000  (Illya)
+#: 桜ルート十五日目-25.ks:88
+msgctxt "page11.0"
+msgid "“Let’s start, Shirou. It’ll take a long time to project that sword, even for you. We have to get started or the date’ll change.”"
+msgstr "“Başlayalım, Shirou. O kılıcı yansıtmak senin için bile uzun sürecek. Başlamamız lazım, yoksa gün dönecek.”"
+
+#. ses: sak1525_rin_0060  (Rin)
+#: 桜ルート十五日目-25.ks:93
+msgctxt "page12.0"
+msgid "“You’re right. Then let’s go back to your room. If we’re not someplace where you can relax, our chances are lower.”"
+msgstr "“Haklısın. O zaman odana dönelim. Rahatlayabileceğin bir yerde olmazsak şansımız düşer.”"
+
+#: 桜ルート十五日目-25.ks:95
+msgctxt "page12.1"
+msgid "Tohsaka heads back to the living room."
+msgstr "Tohsaka oturma odasına doğru dönüyor."
+
+#. ses: sak1525_shi_0050  (Shirou)
+#: 桜ルート十五日目-25.ks:99
+msgctxt "page13.0"
+msgid "“Oh, hold on. I’ll do the projection in the shed."
+msgstr "“Ah, bir dakika. Yansıtmayı depoda yapacağım."
+
+#. ses: sak1525_shi_0060  (Shirou)
+#: 桜ルート十五日目-25.ks:101
+msgctxt "page13.1"
+msgid "And I want to be alone with Illya while I do it, so can you wait in your room?”"
+msgstr "Ve bunu yaparken Illya'yla yalnız kalmak istiyorum, o yüzden odanda bekleyebilir misin?”"
+
+#. ses: sak1525_rin_0070  (Rin)
+#: 桜ルート十五日目-25.ks:104
+msgctxt "page13.2"
+msgid "“Why? I have to be there in case something happens, right?”"
+msgstr "“Neden? Bir şey olursa diye orada olmam gerekmez mi?”"
+
+#. ses: sak1525_iri_0010  (Illya)
+#: 桜ルート十五日目-25.ks:109
+msgctxt "page14.0"
+msgid "“There’s no need. It’s a bother if you’re here."
+msgstr "“Gerek yok. Burada olursan ayak bağı olursun."
+
+#. ses: sak1525_iri_0020  (Illya)
+#: 桜ルート十五日目-25.ks:111
+msgctxt "page14.1"
+msgid "Shirou gets distracted easily, so we might fail if you fall and get his attention when it counts the most.”"
+msgstr "Shirou'nun dikkati kolay dağılıyor, en kritik anda düşüp onun dikkatini çekersen başarısız olabiliriz.”"
+
+#. ses: sak1525_rin_0080  (Rin)
+#: 桜ルート十五日目-25.ks:116
+msgctxt "page15.0"
+msgid "“…Hey, that’s rude, Illya.”"
+msgstr "“…Hey, bu kabalık oldu, Illya.”"
+
+#: 桜ルート十五日目-25.ks:117
+msgctxt "page15.1"
+msgid "Tohsaka complains with a sour look."
+msgstr "Tohsaka ekşi bir yüzle yakınıyor."
+
+#: 桜ルート十五日目-25.ks:118
+msgctxt "page15.2"
+msgid "She’s not arguing back, maybe because she can’t deny the possibility that she’ll screw up at a crucial moment."
+msgstr "Karşı çıkmıyor; belki de kritik bir anda batırma ihtimalini inkâr edemediğindendir."
+
+#. ses: sak1525_rin_0090  (Rin)
+#: 桜ルート十五日目-25.ks:123
+msgctxt "page16.0"
+msgid "“…All right. Then I’ll wait outside the shed. Is that all right, Illya?”"
+msgstr "“…Pekâlâ. O zaman deponun dışında bekleyeceğim. Bu uygun mu, Illya?”"
+
+#. ses: sak1525_iri_0030  (Illya)
+#: 桜ルート十五日目-25.ks:126
+msgctxt "page16.1"
+msgid "“…I guess it can’t be helped. That’s the biggest compromise we can make.”"
+msgstr "“…Yapacak bir şey yok sanırım. Verebileceğimiz en büyük taviz bu.”"
+
+#. ses: sak1525_iri_0040  (Illya)
+#: 桜ルート十五日目-25.ks:139
+msgctxt "page17.0"
+msgid "“Rin. Don’t come in until I tell you to if you want us to reproduce the gem sword. I’ll call for you if something’s about to happen, so please stay outside until then no matter what.”"
+msgstr "“Rin. Mücevher kılıcı yeniden üretmemizi istiyorsan ben sana söyleyene kadar içeri girme. Bir şey olacak gibi olursa seni çağırırım, o zamana kadar ne olursa olsun lütfen dışarıda kal.”"
+
+#. ses: sak1525_rin_0100  (Rin)
+#: 桜ルート十五日目-25.ks:144
+msgctxt "page18.0"
+msgid "“You’re being persistent. I said I understand. I won’t come in even if I hear Shirou scream.”"
+msgstr "“Amma ısrarcısın. Anladım dedim ya. Shirou'nun çığlığını duysam bile içeri girmeyeceğim.”"
+
+#: 桜ルート十五日目-25.ks:146
+msgctxt "page18.1"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十五日目-25.ks:147
+msgctxt "page18.2"
+msgid "It doesn’t really matter, but I wish she’d picked a better example."
+msgstr "Pek önemi yok ama keşke daha iyi bir örnek seçseydi."
+
+#. ses: sak1525_iri_0050  (Illya)
+#: 桜ルート十五日目-25.ks:155
+msgctxt "page19.0"
+msgid "“Well, let’s go, Shirou.”"
+msgstr "“Hadi gidelim, Shirou.”"
+
+#: 桜ルート十五日目-25.ks:157
+msgctxt "page19.1"
+msgid "Illya goes into the shed."
+msgstr "Illya depoya giriyor."
+
+#: 桜ルート十五日目-25.ks:158
+msgctxt "page19.2"
+msgid "I decide to ask Tohsaka something before I follow."
+msgstr "Peşinden gitmeden önce Tohsaka'ya bir şey sormaya karar veriyorum."
+
+#. ses: sak1525_shi_0070  (Shirou)
+#: 桜ルート十五日目-25.ks:162
+msgctxt "page20.0"
+msgid "“Tohsaka. Can I have this sword?”"
+msgstr "“Tohsaka. Bu kılıcı alabilir miyim?”"
+
+#. ses: sak1525_rin_0110  (Rin)
+#: 桜ルート十五日目-25.ks:165
+msgctxt "page20.1"
+msgid "“…? You’re going to be projecting using that. The Azoth Sword will go away once the gem sword’s projected.”"
+msgstr "“…? Onu kullanarak Yansıtma yapacaksın. Mücevher kılıç yansıtıldığı anda Azoth Kılıcı yok olacak.”"
+
+#. ses: sak1525_shi_0080  (Shirou)
+#: 桜ルート十五日目-25.ks:169
+msgctxt "page21.0"
+msgid "“Yeah. You can have the gem sword, so can I have this in return?"
+msgstr "“Evet. Mücevher kılıcı sen alabilirsin, karşılığında bunu ben alabilir miyim?"
+
+#. ses: sak1525_shi_0090  (Shirou)
+#: 桜ルート十五日目-25.ks:171
+msgctxt "page21.1"
+msgid "See, this might break if I fail. I can’t concentrate, thinking how you might get angry if I break this.”"
+msgstr "Bak, başarısız olursam bu kırılabilir. Bunu kırarsam kızacağını düşünüp dururken odaklanamıyorum.”"
+
+#. ses: sak1525_rin_0120  (Rin)
+#: 桜ルート十五日目-25.ks:176
+msgctxt "page22.0"
+msgid "“…Geez. Fine. You can have the Azoth Sword if that’ll help you relax.”"
+msgstr "“…Aman be. Tamam. Rahatlamana yardımcı olacaksa Azoth Kılıcı senin olsun.”"
+
+#. ses: sak1525_shi_0100  (Shirou)
+#: 桜ルート十五日目-25.ks:178
+msgctxt "page22.1"
+msgid "“Thanks. Then I’m going to go do my best.”"
+msgstr "“Teşekkürler. O zaman gidip elimden geleni yapacağım.”"
+
+#: 桜ルート十五日目-25.ks:192
+msgctxt "page23.0"
+msgid "…I shut the door."
+msgstr "…Kapıyı kapatıyorum."
+
+#: 桜ルート十五日目-25.ks:193
+msgctxt "page23.1"
+msgid "I can’t let Tohsaka see this."
+msgstr "Tohsaka'nın bunu görmesine izin veremem."
+
+#: 桜ルート十五日目-25.ks:194
+msgctxt "page23.2"
+msgid "I’m sure she won’t stop me now, but she’ll definitely feel responsible."
+msgstr "Şimdi beni durdurmayacağından eminim ama kesinlikle kendini sorumlu hissedecektir."
+
+#: 桜ルート十五日目-25.ks:195
+msgctxt "page23.3"
+msgid "If I’m to smooth this out, I have to tell her I used it after everything is over and get retroactive approval."
+msgstr "Bunu yumuşatmak istiyorsam, her şey bittikten sonra kullandığımı söyleyip sonradan onayını almam gerekecek."
+
+#. ses: sak1525_iri_0060  (Illya)
+#: 桜ルート十五日目-25.ks:200
+msgctxt "page24.0"
+msgid "“…Are you ready, Shirou? You’ve released Archer’s arm already, so I don’t need to explain the steps, right?”"
+msgstr "“…Hazır mısın, Shirou? Archer'ın kolunu zaten serbest bıraktın, bu yüzden adımları açıklamama gerek yok, değil mi?”"
+
+#: 桜ルート十五日目-25.ks:201
+msgctxt "page24.1"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#: 桜ルート十五日目-25.ks:202
+msgctxt "page24.2"
+msgid "Illya tells me to sit down, and I do so."
+msgstr "Illya bana oturmamı söylüyor, ben de oturuyorum."
+
+#. ses: sak1525_shi_0110  (Shirou)
+#: 桜ルート十五日目-25.ks:206
+msgctxt "page25.0"
+msgid "“But Illya. I can only project what I’ve seen or what Archer made. I have no information on the gem sword. I can’t project it even if we have a blueprint and a dagger that’s just like it.”"
+msgstr "“Ama Illya. Ben yalnızca gördüğüm ya da Archer'ın yaptığı şeyleri yansıtabilirim. Mücevher kılıç hakkında hiçbir bilgim yok. Elimizde taslağı ve ona tıpatıp benzeyen bir hançer olsa bile onu yansıtamam.”"
+
+#. ses: sak1525_iri_0070  (Illya)
+#: 桜ルート十五日目-25.ks:210
+msgctxt "page26.0"
+msgid "“I know. I’ll first have you come inside my memory. I haven’t seen it either, but the record of the gem sword is in me."
+msgstr "“Biliyorum. Önce seni hafızamın içine alacağım. Ben de onu görmedim ama mücevher kılıcın kaydı benim içimde."
+
+#. ses: sak1525_iri_0080  (Illya)
+#: 桜ルート十五日目-25.ks:212
+msgctxt "page26.1"
+msgid "Tohsaka’s great master was there when the Great Holy Grail was made."
+msgstr "Büyük Kutsal Kase yapılırken Tohsaka'nın büyük üstadı oradaydı."
+
+#. ses: sak1525_iri_0090  (Illya)
+#: 桜ルート十五日目-25.ks:214
+msgctxt "page26.2"
+msgid "I’m sure the sword was there at that time.”"
+msgstr "Eminim kılıç da o sırada oradaydı.”"
+
+#. ses: sak1525_shi_0120  (Shirou)
+#: 桜ルート十五日目-25.ks:222
+msgctxt "page27.0"
+msgid "“Whoa, Illya[line4]”"
+msgstr "“Vay, Illya[line4]”"
+
+#. ses: sak1525_iri_0100  (Illya)
+#: 桜ルート十五日目-25.ks:224
+msgctxt "page27.1"
+msgid "“Just close your eyes. I’ll keep your body here and send your mind somewhere else. We did this before. I’ll send your vision into my memory, so analyze the gem sword there."
+msgstr "“Sadece gözlerini kapat. Bedenini burada tutacağım ve zihnini başka bir yere göndereceğim. Bunu daha önce de yaptık. Görüşünü hafızamın içine göndereceğim, o yüzden mücevher kılıcı orada analiz et."
+
+#. ses: sak1525_iri_0110  (Illya)
+#: 桜ルート十五日目-25.ks:226
+msgctxt "page27.2"
+msgid "…I’ll release your left arm once you’re inside. You’ll be hit by the pressure of two hundred years and the invasion from your arm at the same time. Brace yourself and try to finish the projection as fast as you can.”"
+msgstr "…İçeri girdiğinde sol kolunu serbest bırakacağım. Aynı anda hem iki yüz yılın baskısına hem de kolunun istilasına maruz kalacaksın. Kendini hazırla ve Yansıtmayı olabildiğince çabuk bitirmeye çalış.”"
+
+#: 桜ルート十五日目-25.ks:229
+msgctxt "page28.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:230
+msgctxt "page28.1"
+msgid "Illya’s voice is trembling."
+msgstr "Illya'nın sesi titriyor."
+
+#: 桜ルート十五日目-25.ks:231
+msgctxt "page28.2"
+msgid "…Her arms are as well."
+msgstr "…Kolları da öyle."
+
+#. ses: sak1525_iri_0120  (Illya)
+#: 桜ルート十五日目-25.ks:235
+msgctxt "page29.0"
+msgid "“…I’ll take you to the gem sword, so you just need to hold your breath. Clear your mind and don’t look at anything unnecessary. You just need to draw out his Zelretch[line4]”"
+msgstr "“…Seni mücevher kılıca götüreceğim, bu yüzden tek yapman gereken nefesini tutmak. Zihnini boşalt ve gereksiz hiçbir şeye bakma. Sadece onun Zelretch'ini çekip çıkarman gerekiyor[line4]”"
+
+#: 桜ルート十五日目-25.ks:249
+msgctxt "page30.0"
+msgid "[line4]Space splits."
+msgstr "[line4]Mekân yarılıyor."
+
+#: 桜ルート十五日目-25.ks:251
+msgctxt "page30.1"
+msgid "Is it because all my senses are within her memory…"
+msgstr "Tüm duyularım onun hafızasının içinde olduğu için mi…"
+
+#: 桜ルート十五日目-25.ks:253
+msgctxt "page30.2"
+msgid "or is it because my left arm is released?"
+msgstr "yoksa sol kolum serbest bırakıldığı için mi?"
+
+#: 桜ルート十五日目-25.ks:272
+msgctxt "page31.0"
+msgid "There’s no pain, the cognition of pain doesn’t matter now, I’m swallowed by my injury, I’m falling into a swirling maelstrom of pain."
+msgstr "Acı yok, acıyı algılamak artık önemli değil, yaram tarafından yutuluyorum, girdap gibi dönen bir acı anaforunun içine düşüyorum."
+
+#: 桜ルート十五日目-25.ks:283
+msgctxt "page32.0"
+msgid "I don’t know where I am."
+msgstr "Nerede olduğumu bilmiyorum."
+
+#. ortali metin (@align)
+#: 桜ルート十五日目-25.ks:295
+msgctxt "page33.0"
+msgid "I don’t know who I am."
+msgstr "Kim olduğumu bilmiyorum."
+
+#. ortali metin (@align)
+#: 桜ルート十五日目-25.ks:310
+msgctxt "page34.0"
+msgid "I don’t know what it means."
+msgstr "Bunun ne anlama geldiğini bilmiyorum."
+
+#: 桜ルート十五日目-25.ks:325
+msgctxt "page35.0"
+msgid "It’s a large circuit."
+msgstr "Büyük bir devre."
+
+#: 桜ルート十五日目-25.ks:326
+msgctxt "page35.1"
+msgid "Multi-layered Crests are carved on a bare rock that’s over fifty meters in radius."
+msgstr "Yarıçapı elli metreyi aşan çıplak bir kayanın üzerine çok katmanlı Mühürler oyulmuş."
+
+#: 桜ルート十五日目-25.ks:327
+msgctxt "page35.2"
+msgid "It’s like a large observatory, rotating by itself in the deserts of Arizona."
+msgstr "Arizona çöllerinde kendi kendine dönen büyük bir gözlemevi gibi."
+
+#: 桜ルート十五日目-25.ks:346
+msgctxt "page36.0"
+msgid "The circuits cover the area in many layers."
+msgstr "Devreler alanı katman katman kaplıyor."
+
+#: 桜ルート十五日目-25.ks:347
+msgctxt "page36.1"
+msgid "The geometric figures turn in place."
+msgstr "Geometrik şekiller oldukları yerde dönüyor."
+
+#: 桜ルート十五日目-25.ks:348
+msgctxt "page36.2"
+msgid "A white girl stands in the center of the beautiful spider’s nest."
+msgstr "Bu güzel örümcek ağının merkezinde beyaz bir kız duruyor."
+
+#: 桜ルート十五日目-25.ks:358
+msgctxt "page37.0"
+msgid "Her name is Justeaze."
+msgstr "Adı Justeaze."
+
+#: 桜ルート十五日目-25.ks:359
+msgctxt "page37.1"
+msgid "Justeaze Lizrich von Einzbern."
+msgstr "Justeaze Lizrich von Einzbern."
+
+#: 桜ルート十五日目-25.ks:360
+msgctxt "page37.2"
+msgid "She’s the magus that devised the Holy Grail War."
+msgstr "Kutsal Kase Savaşını tasarlayan büyücü."
+
+#: 桜ルート十五日目-25.ks:361
+msgctxt "page37.3"
+msgid "The great magus who was called the winter saint. A magus accompanied by Makiri Zouken and Tohsaka Nagato."
+msgstr "Kış azizesi olarak anılan büyük büyücü. Yanında Makiri Zouken ve Tohsaka Nagato bulunan büyücü."
+
+#: 桜ルート十五日目-25.ks:366
+msgctxt "page38.0"
+msgid "The Great Holy Grail is activated."
+msgstr "Büyük Kutsal Kase etkinleşiyor."
+
+#: 桜ルート十五日目-25.ks:367
+msgctxt "page38.1"
+msgid "Justeaze becomes the key reenacting the ancient sorcery."
+msgstr "Justeaze, kadim Gerçek Büyüyü yeniden canlandıran anahtara dönüşüyor."
+
+#: 桜ルート十五日目-25.ks:368
+msgctxt "page38.2"
+msgid "Yes. The Holy Grail is just a Holy Grail without her."
+msgstr "Evet. Kutsal Kase, o olmadan sadece bir Kutsal Kasedir."
+
+#: 桜ルート十五日目-25.ks:369
+msgctxt "page38.3"
+msgid "Her will is needed for Heaven’s Feel."
+msgstr "Heaven’s Feel için onun iradesi gerekir."
+
+#: 桜ルート十五日目-25.ks:370
+msgctxt "page38.4"
+msgid "The old man knows as well as Makiri and Tohsaka do that the Holy Grail is a mere wishbringer."
+msgstr "Yaşlı adam da tıpkı Makiri ve Tohsaka gibi, Kutsal Kasenin yalnızca bir dilek gerçekleştirici olduğunu biliyor."
+
+#: 桜ルート十五日目-25.ks:383
+msgctxt "page39.0"
+msgid "[line4]My vision narrows."
+msgstr "[line4]Görüşüm daralıyor."
+
+#: 桜ルート十五日目-25.ks:385
+msgctxt "page39.1"
+msgid "The world expands."
+msgstr "Dünya genişliyor."
+
+#: 桜ルート十五日目-25.ks:386
+msgctxt "page39.2"
+msgid "I concentrated on something needless. I did, so my body was ripped in half."
+msgstr "Gereksiz bir şeye odaklandım. Öyle yaptığım için bedenim ikiye ayrıldı."
+
+#: 桜ルート十五日目-25.ks:391
+msgctxt "page40.0"
+msgid "The world is too big for this small body."
+msgstr "Dünya bu küçük beden için fazla büyük."
+
+#: 桜ルート十五日目-25.ks:392
+msgctxt "page40.1"
+msgid "I’ll eventually see nothing."
+msgstr "Sonunda hiçbir şey göremez olacağım."
+
+#: 桜ルート十五日目-25.ks:393
+msgctxt "page40.2"
+msgid "The process behind this two-hundred-year-old ritual doesn’t matter."
+msgstr "Bu iki yüz yıllık ritüelin ardındaki sürecin bir önemi yok."
+
+#: 桜ルート十五日目-25.ks:395
+msgctxt "page40.3"
+msgid "There’s only one thing I need to look at."
+msgstr "Bakmam gereken tek bir şey var."
+
+#: 桜ルート十五日目-25.ks:396
+msgctxt "page40.4"
+msgid "I concentrate on the man standing in front of the Great Holy Grail. I concentrate on the dagger in his hand[line4]"
+msgstr "Büyük Kutsal Kasenin önünde duran adama odaklanıyorum. Elindeki hançere odaklanıyorum[line4]"
+
+#: 桜ルート十五日目-25.ks:409
+msgctxt "page41.0"
+msgid "[line4]That’s the original."
+msgstr "[line4]Orijinali bu."
+
+#: 桜ルート十五日目-25.ks:411
+msgctxt "page41.1"
+msgid "A ritual dagger with a jeweled blade."
+msgstr "Mücevherden bir bıçağa sahip ritüel hançeri."
+
+#: 桜ルート十五日目-25.ks:412
+msgctxt "page41.2"
+msgid "The kaleidoscopic gleam sears through my eyes and into my brain."
+msgstr "Kaleydoskopik parıltısı gözlerimi yakıp beynime işliyor."
+
+#. ses: sak1525_shi_0130  (Shirou)
+#: 桜ルート十五日目-25.ks:423
+msgctxt "page42.0"
+msgid "“[line8], [line8]”"
+msgstr "“[line8], [line8]”"
+
+#: 桜ルート十五日目-25.ks:430
+msgctxt "page43.0"
+msgid "I understand the instant I see it."
+msgstr "Gördüğüm anda anlıyorum."
+
+#: 桜ルート十五日目-25.ks:431
+msgctxt "page43.1"
+msgid "I understand that I can’t comprehend it."
+msgstr "Onu kavrayamayacağımı anlıyorum."
+
+#: 桜ルート十五日目-25.ks:432
+msgctxt "page43.2"
+msgid "All I can imitate is its shape."
+msgstr "Taklit edebileceğim tek şey biçimi."
+
+#: 桜ルート十五日目-25.ks:433
+msgctxt "page43.3"
+msgid "I can’t analyze its structure and project it."
+msgstr "Yapısını analiz edip yansıtamam."
+
+#: 桜ルート十五日目-25.ks:438
+msgctxt "page44.0"
+msgid "What kind of a magical theory was it constructed with?"
+msgstr "Ne tür bir büyü teorisiyle inşa edilmiş bu?"
+
+#: 桜ルート十五日目-25.ks:439
+msgctxt "page44.1"
+msgid "The old man’s dagger is still a mystery, even if I use Archer’s arm and every last piece of knowledge in heroic spirit Emiya."
+msgstr "Archer'ın kolunu ve Kahraman Ruh Emiya'nın sahip olduğu son bilgi kırıntısını bile kullansam, yaşlı adamın hançeri hâlâ bir gizem."
+
+#: 桜ルート十五日目-25.ks:442
+msgctxt "page44.2"
+msgid "It’s alien technology."
+msgstr "Bu, dünya dışı bir teknoloji."
+
+#: 桜ルート十五日目-25.ks:444
+msgctxt "page44.3"
+msgid "The old man is embodying general knowledge from a far future, beyond the reach of modern man[line4]"
+msgstr "Yaşlı adam, modern insanın erişemeyeceği uzak bir geleceğin genel bilgisini cisimleştiriyor[line4]"
+
+#. ses: sak1525_shi_0140  (Shirou)
+#: 桜ルート十五日目-25.ks:467
+msgctxt "page45.0"
+msgid "“[line4]. [line4]……!!”"
+msgstr "“[line4]. [line4]……!!”"
+
+#: 桜ルート十五日目-25.ks:475
+msgctxt "page46.0"
+msgid "I’m repelled."
+msgstr "Geri püskürtülüyorum."
+
+#: 桜ルート十五日目-25.ks:476
+msgctxt "page46.1"
+msgid "I can’t be repelled."
+msgstr "Geri püskürtülemem."
+
+#: 桜ルート十五日目-25.ks:477
+msgctxt "page46.2"
+msgid "I can’t reach it."
+msgstr "Ona ulaşamıyorum."
+
+#: 桜ルート十五日目-25.ks:478
+msgctxt "page46.3"
+msgid "Not reaching it is unforgivable."
+msgstr "Ulaşamamak affedilemez."
+
+#: 桜ルート十五日目-25.ks:485
+msgctxt "page47.0"
+msgid "I reach out."
+msgstr "Elimi uzatıyorum."
+
+#: 桜ルート十五日目-25.ks:486
+msgctxt "page47.1"
+msgid "I reach out."
+msgstr "Elimi uzatıyorum."
+
+#: 桜ルート十五日目-25.ks:487
+msgctxt "page47.2"
+msgid "I reach out."
+msgstr "Elimi uzatıyorum."
+
+#: 桜ルート十五日目-25.ks:488
+msgctxt "page47.3"
+msgid "My eyes are burned out, my brains are burned out."
+msgstr "Gözlerim yanıp kül oluyor, beynim yanıp kül oluyor."
+
+#: 桜ルート十五日目-25.ks:489
+msgctxt "page47.4"
+msgid "I extend my left arm for dozens of meters, extend, extend, extend[line8]"
+msgstr "Sol kolumu onlarca metre uzatıyorum, uzatıyorum, uzatıyorum[line8]"
+
+#. ses: sak1525_iri_0130  (Illya)
+#. ortali metin (@align)
+#: 桜ルート十五日目-25.ks:509
+msgctxt "page48.0"
+msgid "“Stop! Come back, Shirou…!”"
+msgstr "“Dur! Geri dön, Shirou…!”"
+
+#: 桜ルート十五日目-25.ks:515
+msgctxt "page49.0"
+msgid "I hear Illya’s voice."
+msgstr "Illya'nın sesini duyuyorum."
+
+#: 桜ルート十五日目-25.ks:516
+msgctxt "page49.1"
+msgid "But I’m not there yet."
+msgstr "Ama henüz orada değilim."
+
+#: 桜ルート十五日目-25.ks:517
+msgctxt "page49.2"
+msgid "I don’t even have my fingertips on it."
+msgstr "Parmak uçlarım bile değmedi."
+
+#: 桜ルート十五日目-25.ks:518
+msgctxt "page49.3"
+msgid "I can’t back out now."
+msgstr "Şimdi geri çekilemem."
+
+#: 桜ルート十五日目-25.ks:519
+msgctxt "page49.4"
+msgid "How can I back out after seeing that miracle, the ultimate one…!?"
+msgstr "O mucizeyi, o nihai şeyi gördükten sonra nasıl geri çekilebilirim…!?"
+
+#. ses: sak1525_iri_0140  (Illya)
+#. ortali metin (@align)
+#: 桜ルート十五日目-25.ks:530
+msgctxt "page50.0"
+msgid "“Give up…! Do you want to disappear, Shirou!?”"
+msgstr "“Vazgeç…! Yok olmak mı istiyorsun, Shirou!?”"
+
+#: 桜ルート十五日目-25.ks:540
+msgctxt "page51.0"
+msgid "Get there[line4]"
+msgstr "Ulaş[line4]"
+
+#: 桜ルート十五日目-25.ks:548
+msgctxt "page52.0"
+msgid "Get there[line9]"
+msgstr "Ulaş[line9]"
+
+#: 桜ルート十五日目-25.ks:556
+msgctxt "page53.0"
+msgid "Get there[line12]"
+msgstr "Ulaş[line12]"
+
+#: 桜ルート十五日目-25.ks:566
+msgctxt "page54.0"
+msgid "Get there[line20]"
+msgstr "Ulaş[line20]"
+
+#. ses: sak1525_shi_0150  (Shirou)
+#: 桜ルート十五日目-25.ks:587
+msgctxt "page55.0"
+msgid "“Haa, ah……!!!!!!!!”"
+msgstr "“Haa, ah……!!!!!!!!”"
+
+#. ses: sak1525_iri_0150  (Illya)
+#: 桜ルート十五日目-25.ks:599
+msgctxt "page55.1"
+msgid "“Shirou[line4]!”"
+msgstr "“Shirou[line4]!”"
+
+#: 桜ルート十五日目-25.ks:608
+msgctxt "page55.2"
+msgid "Did I jump myself, or was I pushed back by something?"
+msgstr "Kendim mi sıçradım, yoksa bir şey beni geri mi itti?"
+
+#: 桜ルート十五日目-25.ks:609
+msgctxt "page55.3"
+msgid "I’m flying, and I land on my back."
+msgstr "Savruluyorum ve sırtüstü yere düşüyorum."
+
+#. ses: sak1525_shi_0160  (Shirou)
+#: 桜ルート十五日目-25.ks:626
+msgctxt "page56.0"
+msgid "“Ha[line4]ga, ah[line4]!”"
+msgstr "“Ha[line4]ga, ah[line4]!”"
+
+#: 桜ルート十五日目-25.ks:629
+msgctxt "page56.1"
+msgid "My left arm      pain              ."
+msgstr "Sol kolum      acı              ."
+
+#: 桜ルート十五日目-25.ks:630
+msgctxt "page56.2"
+msgid "My tongue       my fingers             the trembling won’t                   ."
+msgstr "Dilim       parmaklarım             titreme durmuyor                   ."
+
+#. ses: sak1525_shi_0170  (Shirou)
+#: 桜ルート十五日目-25.ks:634
+msgctxt "page56.3"
+msgid "“Ah[line4]uwa, ah, ah[line4]!”"
+msgstr "“Ah[line4]uva, ah, ah[line4]!”"
+
+#: 桜ルート十五日目-25.ks:637
+msgctxt "page56.4"
+msgid "."
+msgstr "."
+
+#: 桜ルート十五日目-25.ks:638
+msgctxt "page56.5"
+msgid ",               ."
+msgstr ",               ."
+
+#. ses: sak1525_iri_0160  (Illya)
+#: 桜ルート十五日目-25.ks:643
+msgctxt "page57.0"
+msgid "“Stay      ! I’ll         Shroud           !”"
+msgstr "“Dayan      !         Kefeni           !”"
+
+#. ses: sak1525_shi_0180  (Shirou)
+#: 桜ルート十五日目-25.ks:646
+msgctxt "page57.1"
+msgid "“Haa, guh, ah………!”"
+msgstr "“Haa, guh, ah………!”"
+
+#: 桜ルート十五日目-25.ks:656
+msgctxt "page57.2"
+msgid "A big knife stabs me from the side."
+msgstr "Yandan büyük bir bıçak saplanıyor bana."
+
+#: 桜ルート十五日目-25.ks:657
+msgctxt "page57.3"
+msgid "It’s so uncomfortable that I repel the one wielding it[line4]"
+msgstr "Öylesine rahatsız edici ki onu tutanı geri itiyorum[line4]"
+
+#. ses: sak1525_iri_0170  (Illya)
+#: 桜ルート十五日目-25.ks:664
+msgctxt "page58.0"
+msgid "“Oh… Ouch[line4]”"
+msgstr "“Ah… Ahh[line4]”"
+
+#: 桜ルート十五日目-25.ks:669
+msgctxt "page58.1"
+msgid "And I realize I just punched Illya."
+msgstr "Ve az önce Illya'ya yumruk attığımı fark ediyorum."
+
+#. ses: sak1525_shi_0190  (Shirou)
+#: 桜ルート十五日目-25.ks:672
+msgctxt "page58.2"
+msgid "“……! I-I’m sorry, Illya, I[line4]”"
+msgstr "“……! Ö-Özür dilerim, Illya, ben[line4]”"
+
+#: 桜ルート十五日目-25.ks:675
+msgctxt "page58.3"
+msgid "She pats dust off herself and gets up."
+msgstr "Üzerindeki tozları silkeleyip ayağa kalkıyor."
+
+#: 桜ルート十五日目-25.ks:676
+msgctxt "page58.4"
+msgid "…Good. She’s not hurt."
+msgstr "…Güzel. Yaralanmamış."
+
+#. ses: sak1525_iri_0180  (Illya)
+#: 桜ルート十五日目-25.ks:685
+msgctxt "page59.0"
+msgid "“I told you not to look at unnecessary things, you idiot!"
+msgstr "“Sana gereksiz şeylere bakma dedim, aptal!"
+
+#. ses: sak1525_iri_0190  (Illya)
+#: 桜ルート十五日目-25.ks:687
+msgctxt "page59.1"
+msgid "…Geez, I’ll let you off the hook this time since it paid off, but I won’t forgive you if you disobey me again!”"
+msgstr "…Aman be, işe yaradığı için bu seferlik seni affediyorum ama bir daha sözümden çıkarsan affetmem!”"
+
+#: 桜ルート十五日目-25.ks:690
+msgctxt "page60.0"
+msgid "She points at my face as she scolds me."
+msgstr "Beni azarlarken parmağını yüzüme doğrultuyor."
+
+#: 桜ルート十五日目-25.ks:691
+msgctxt "page60.1"
+msgid "…Wait."
+msgstr "…Dur."
+
+#: 桜ルート十五日目-25.ks:692
+msgctxt "page60.2"
+msgid "Feeling something hard in my left hand, I look down."
+msgstr "Sol elimde sert bir şey hissedip aşağı bakıyorum."
+
+#: 桜ルート十五日目-25.ks:701
+msgctxt "page61.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:703
+msgctxt "page61.1"
+msgid "……I managed to project it."
+msgstr "……Yansıtmayı başardım."
+
+#: 桜ルート十五日目-25.ks:704
+msgctxt "page61.2"
+msgid "It’s projected, but it doesn’t seem like the one I saw."
+msgstr "Yansıtılmış, ama gördüğüme hiç benzemiyor."
+
+#: 桜ルート十五日目-25.ks:705
+msgctxt "page61.3"
+msgid "First of all, I don’t feel any magical energy in this thing."
+msgstr "Her şeyden önce bu şeyin içinde hiç Büyü Enerjisi hissetmiyorum."
+
+#: 桜ルート十五日目-25.ks:706
+msgctxt "page61.4"
+msgid "Tohsaka’s Azoth Sword is many times better than this, and this blade wouldn’t cut paper."
+msgstr "Tohsaka'nın Azoth Kılıcı bundan katbekat daha iyi, bu bıçak kâğıt bile kesmez."
+
+#. ses: sak1525_iri_0200  (Illya)
+#: 桜ルート十五日目-25.ks:717
+msgctxt "page62.0"
+msgid "“Yup. I have a lot to complain about, but thanks for your hard work, Shirou. Your projection was perfect. You showed me a flawless blade works.”"
+msgstr "“Evet. Şikâyet edecek çok şeyim var ama emeğin için teşekkürler, Shirou. Yansıtman mükemmeldi. Bana kusursuz bir kılıç zanaatkarlığı gösterdin.”"
+
+#. ses: sak1525_shi_0200  (Shirou)
+#: 桜ルート十五日目-25.ks:719
+msgctxt "page62.1"
+msgid "“Uh[line4]I don’t know, but is this any good? It looks pretty crappy.”"
+msgstr "“Öh[line4] bilmiyorum ama bu işe yarar mı ki? Bayağı dandik görünüyor.”"
+
+#. ses: sak1525_iri_0210  (Illya)
+#: 桜ルート十五日目-25.ks:724
+msgctxt "page63.0"
+msgid "“That’s fine as is. The sword is an extraordinary demonic sword that can only be used by Schweinorg’s lineage."
+msgstr "“Olduğu gibi gayet iyi. Bu kılıç, yalnızca Schweinorg'un soyundan gelenlerin kullanabileceği olağanüstü bir iblis kılıcı."
+
+#. ses: sak1525_iri_0220  (Illya)
+#: 桜ルート十五日目-25.ks:726
+msgctxt "page63.1"
+msgid "Well, I guess it’s fate. Sakura is receiving the protection of the third and Rin’s going to try to use the second. It wouldn’t end up as mere investigation if the Association were here. Every department would be running to put them on trial.”"
+msgstr "Eh, kader işte. Sakura Üçüncünün korumasını alıyor, Rin ise İkinciyi kullanmaya çalışacak. Birlik burada olsaydı mesele basit bir soruşturmayla bitmezdi. Her departman onları yargılamak için koşa koşa gelirdi.”"
+
+#: 桜ルート十五日目-25.ks:727
+msgctxt "page63.2"
+msgid "Illya laughs."
+msgstr "Illya gülüyor."
+
+#. ses: sak1525_shi_0210  (Shirou)
+#: 桜ルート十五日目-25.ks:731
+msgctxt "page64.0"
+msgid "“…Wow. So this dagger is that amazing?”"
+msgstr "“…Vay be. Yani bu hançer o kadar muhteşem mi?”"
+
+#. ses: sak1525_iri_0230  (Illya)
+#: 桜ルート十五日目-25.ks:734
+msgctxt "page64.1"
+msgid "“Yeah. To be more accurate, it’s a multi-dimensional refractory phenomenon, Gem Sword Kischur Zelretch Schweinorg."
+msgstr "“Evet. Daha doğru söylemek gerekirse, bu çok boyutlu bir kırılım fenomeni; Mücevher Kılıç Kischur Zelretch Schweinorg."
+
+#. ses: sak1525_iri_0240  (Illya)
+#: 桜ルート十五日目-25.ks:736
+msgctxt "page64.2"
+msgid "It’s called Gem Sword Zelretch, and it’s the old magus’s favored sword and Tohsaka’s heirloom.”"
+msgstr "Adı Mücevher Kılıç Zelretch; yaşlı büyücünün gözde kılıcı ve Tohsaka'nın aile yadigârı.”"
+
+#. ses: sak1525_iri_0250  (Illya)
+#: 桜ルート十五日目-25.ks:741
+msgctxt "page65.0"
+msgid "“But the sword wasn’t passed down the Tohsaka line, just the blueprint."
+msgstr "“Ama kılıç Tohsaka soyuna aktarılmadı, yalnızca taslağı aktarıldı."
+
+#. ses: sak1525_iri_0260  (Illya)
+#: 桜ルート十五日目-25.ks:743
+msgctxt "page65.1"
+msgid "It’s an assignment from the sorcerer that the Tohsaka magi must pursue for a long, long time.”"
+msgstr "Gerçek Büyücüden, Tohsaka büyücülerinin uzun, çok uzun bir süre boyunca peşinden koşması gereken bir ödev.”"
+
+#. ses: sak1525_shi_0220  (Shirou)
+#: 桜ルート十五日目-25.ks:747
+msgctxt "page66.0"
+msgid "“Assignment from a sorcerer… Wait, the great master Tohsaka was talking about is a sorcerer…!?”"
+msgstr "“Bir Gerçek Büyücüden ödev… Bir dakika, Tohsaka'nın bahsettiği büyük üstat bir Gerçek Büyücü mü…!?”"
+
+#. ses: sak1525_iri_0270  (Illya)
+#: 桜ルート十五日目-25.ks:752
+msgctxt "page67.0"
+msgid "“Yeah. But Zelretch is an oddball among the sorcerers in that he still associates himself with this world, so I’m sure he has other apprentices."
+msgstr "“Evet. Ama Zelretch, bu dünyayla hâlâ ilişkisini sürdüren tuhaf bir Gerçek Büyücüdür, o yüzden başka çırakları da olduğundan eminim."
+
+#. ses: sak1525_iri_0280  (Illya)
+#: 桜ルート十五日目-25.ks:754
+msgctxt "page67.1"
+msgid "I don’t think Zelretch is in this world, but he might show up once Rin’s capable of making the gem sword by herself.”"
+msgstr "Zelretch'in bu dünyada olduğunu sanmıyorum ama Rin mücevher kılıcı kendi başına yapabilecek hale geldiğinde ortaya çıkabilir.”"
+
+#. ses: sak1525_shi_0230  (Shirou)
+#: 桜ルート十五日目-25.ks:758
+msgctxt "page68.0"
+msgid "“Hmm……?”"
+msgstr "“Hım……?”"
+
+#: 桜ルート十五日目-25.ks:759
+msgctxt "page68.1"
+msgid "He’s not in this world, but might appear all of a sudden? Isn’t he just a wanderer that likes to travel?"
+msgstr "Bu dünyada değil ama aniden ortaya çıkabilir mi? Sadece seyahat etmeyi seven bir gezgin değil mi yani?"
+
+#: 桜ルート十五日目-25.ks:769
+msgctxt "page69.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:771
+msgctxt "page69.1"
+msgid "[line4]Whoa."
+msgstr "[line4]Vay."
+
+#: 桜ルート十五日目-25.ks:772
+msgctxt "page69.2"
+msgid "I let my guard down."
+msgstr "Gardımı düşürdüm."
+
+#: 桜ルート十五日目-25.ks:773
+msgctxt "page69.3"
+msgid "I get dizzy."
+msgstr "Başım dönüyor."
+
+#: 桜ルート十五日目-25.ks:777
+msgctxt "page69.4"
+msgid "I clench my right fist, feel the pendant digging into my torn flesh, and keep my consciousness."
+msgstr "Sağ yumruğumu sıkıyorum, kolyenin parçalanmış etime battığını hissediyorum ve bilincimi koruyorum."
+
+#. ses: sak1525_shi_0240  (Shirou)
+#: 桜ルート十五日目-25.ks:782
+msgctxt "page70.0"
+msgid "“[line4], [line4]”"
+msgstr "“[line4], [line4]”"
+
+#: 桜ルート十五日目-25.ks:785
+msgctxt "page70.1"
+msgid "I steady my breathing so Illya doesn’t notice."
+msgstr "Illya fark etmesin diye nefesimi düzenliyorum."
+
+#: 桜ルート十五日目-25.ks:786
+msgctxt "page70.2"
+msgid "My limbs[line4]I still feel my limbs."
+msgstr "Uzuvlarım[line4] uzuvlarımı hâlâ hissediyorum."
+
+#: 桜ルート十五日目-25.ks:789
+msgctxt "page71.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:790
+msgctxt "page71.1"
+msgid "……Good."
+msgstr "……Güzel."
+
+#: 桜ルート十五日目-25.ks:791
+msgctxt "page71.2"
+msgid "I thought I’d lose something if I used projection, but I’m not missing anything yet."
+msgstr "Yansıtma kullanırsam bir şeyimi kaybederim sanmıştım ama henüz eksik bir şeyim yok."
+
+#: 桜ルート十五日目-25.ks:792
+msgctxt "page71.3"
+msgid "My head’s still working."
+msgstr "Kafam hâlâ çalışıyor."
+
+#: 桜ルート十五日目-25.ks:793
+msgctxt "page71.4"
+msgid "The biggest proof is that I can check on my condition."
+msgstr "En büyük kanıt, durumumu kontrol edebiliyor olmam."
+
+#: 桜ルート十五日目-25.ks:794
+msgctxt "page71.5"
+msgid "I should be able to use one more projection."
+msgstr "Bir Yansıtma daha kullanabilmeliyim."
+
+#: 桜ルート十五日目-25.ks:798
+msgctxt "page72.0"
+msgid "[line3]No, I have to use it."
+msgstr "[line3]Hayır, kullanmak zorundayım."
+
+#: 桜ルート十五日目-25.ks:799
+msgctxt "page72.1"
+msgid "I have to save Sakura in a way different from Tohsaka."
+msgstr "Sakura'yı Tohsaka'nınkinden farklı bir yolla kurtarmalıyım."
+
+#: 桜ルート十五日目-25.ks:800
+msgctxt "page72.2"
+msgid "Archer’s arm will make it poss-"
+msgstr "Archer'ın kolu bunu mümkün kıla-"
+
+#. ses: sak1525_rin_0130  (Rin)
+#: 桜ルート十五日目-25.ks:809
+msgctxt "page73.0"
+msgid "“So             means. In short, the sorcery                parallel worlds. So his nickname            Kaleidoscope             ”"
+msgstr "“Yani             anlamına geliyor. Kısacası, o Gerçek Büyü                paralel dünyalar. Bu yüzden lakabı            Kaleydoskop             ”"
+
+#. ses: sak1525_shi_0250  (Shirou)
+#: 桜ルート十五日目-25.ks:811
+msgctxt "page73.1"
+msgid "“[line4]Tohsaka?”"
+msgstr "“[line4]Tohsaka?”"
+
+#. ses: sak1525_rin_0140  (Rin)
+#: 桜ルート十五日目-25.ks:815
+msgctxt "page73.2"
+msgid "“    ?      ,                    ?”"
+msgstr "“    ?      ,                    ?”"
+
+#: 桜ルート十五日目-25.ks:818
+msgctxt "page74.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:820
+msgctxt "page74.1"
+msgid "I can’t understand her."
+msgstr "Onu anlayamıyorum."
+
+#: 桜ルート十五日目-25.ks:821
+msgctxt "page74.2"
+msgid "It’s not that I can’t hear her. She’s just speaking in a language I don’t understand."
+msgstr "Onu duyamadığımdan değil. Sadece anlamadığım bir dilde konuşuyor."
+
+#: 桜ルート十五日目-25.ks:822
+msgctxt "page74.3"
+msgid "She’s talking in some strange language and holding something dangerous in her left hand."
+msgstr "Tuhaf bir dilde konuşuyor ve sol elinde tehlikeli bir şey tutuyor."
+
+#: 桜ルート十五日目-25.ks:826
+msgctxt "page75.0"
+msgid "…Tohsaka’s holding a sword I’ve never seen before."
+msgstr "…Tohsaka daha önce hiç görmediğim bir kılıç tutuyor."
+
+#: 桜ルート十五日目-25.ks:827
+msgctxt "page75.1"
+msgid "Never seen before?"
+msgstr "Daha önce hiç görmediğim mi?"
+
+#: 桜ルート十五日目-25.ks:828
+msgctxt "page75.2"
+msgid "That can’t be."
+msgstr "Olamaz."
+
+#: 桜ルート十五日目-25.ks:829
+msgctxt "page75.3"
+msgid "I projected (I think) that sword just now, and my left hand is empty, so it must mean I handed it to Tohsaka."
+msgstr "O kılıcı az önce yansıttım (sanırım) ve sol elim boş, demek ki onu Tohsaka'ya vermiş olmalıyım."
+
+#. ses: sak1525_rin_0150  (Rin)
+#: 桜ルート十五日目-25.ks:840
+msgctxt "page76.0"
+msgid "“Shirou?        from            ."
+msgstr "“Shirou?        beri            ."
+
+#. ses: sak1525_rin_0160  (Rin)
+#: 桜ルート十五日目-25.ks:842
+msgctxt "page76.1"
+msgid "Was the projection                ?”"
+msgstr "Yansıtma                mıydı?”"
+
+#: 桜ルート十五日目-25.ks:843
+msgctxt "page76.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:850
+msgctxt "page77.0"
+msgid "I get a chill."
+msgstr "İçimi bir ürperti kaplıyor."
+
+#: 桜ルート十五日目-25.ks:851
+msgctxt "page77.1"
+msgid "My memory’s vague."
+msgstr "Hafızam bulanık."
+
+#: 桜ルート十五日目-25.ks:852
+msgctxt "page77.2"
+msgid "I can’t recall anything."
+msgstr "Hiçbir şey hatırlayamıyorum."
+
+#: 桜ルート十五日目-25.ks:853
+msgctxt "page77.3"
+msgid "My understanding and the details don’t match up."
+msgstr "Kavrayışım ve ayrıntılar birbirini tutmuyor."
+
+#. ses: sak1525_shi_0260  (Shirou)
+#: 桜ルート十五日目-25.ks:857
+msgctxt "page78.0"
+msgid "“Guh[line4], ………!”"
+msgstr "“Guh[line4], ………!”"
+
+#: 桜ルート十五日目-25.ks:867
+msgctxt "page78.1"
+msgid "I clench my right hand."
+msgstr "Sağ elimi sıkıyorum."
+
+#: 桜ルート十五日目-25.ks:868
+msgctxt "page78.2"
+msgid "My eyes finally focus in exchange for dripping blood."
+msgstr "Damlayan kan karşılığında gözlerim nihayet odaklanıyor."
+
+#. ses: sak1525_shi_0270  (Shirou)
+#: 桜ルート十五日目-25.ks:873
+msgctxt "page79.0"
+msgid "“[line4]Um, Tohsaka.”"
+msgstr "“[line4]Şey, Tohsaka.”"
+
+#: 桜ルート十五日目-25.ks:874
+msgctxt "page79.1"
+msgid "I get up."
+msgstr "Kalktım."
+
+#: 桜ルート十五日目-25.ks:875
+msgctxt "page79.2"
+msgid "My limbs are light compared to my disconnected head."
+msgstr "Kopuk kafamla kıyaslandığında uzuvlarım hafif."
+
+#: 桜ルート十五日目-25.ks:876
+msgctxt "page79.3"
+msgid "They’re so light that I think they may be empty inside."
+msgstr "O kadar hafifler ki içlerinin boş olabileceğini düşünüyorum."
+
+#. ses: sak1525_rin_0170  (Rin)
+#: 桜ルート十五日目-25.ks:881
+msgctxt "page80.0"
+msgid "“It’s not ‘Tohsaka’. Illya and I will go test it out, so you should rest[line3]wait, what’s with your hand…!”"
+msgstr "“‘Tohsaka’ falan değil. Illya ve ben gidip bunu deneyeceğiz, o yüzden sen dinlenmelisin[line3] dur bir dakika, eline ne oldu senin…!”"
+
+#: 桜ルート十五日目-25.ks:889
+msgctxt "page81.0"
+msgid "Tohsaka grabs me."
+msgstr "Tohsaka beni yakalıyor."
+
+#: 桜ルート十五日目-25.ks:890
+msgctxt "page81.1"
+msgid "Her speed is surprisingly slow, but…"
+msgstr "Hızı şaşırtıcı derecede yavaş, ama…"
+
+#. ses: sak1525_rin_0180  (Rin)
+#: 桜ルート十五日目-25.ks:894
+msgctxt "page81.2"
+msgid "“Eh……? Why do you have this…?”"
+msgstr "“Ha……? Bu neden sende…?”"
+
+#: 桜ルート十五日目-25.ks:896
+msgctxt "page81.3"
+msgid "My mind isn’t working, and she has ahold of my hand before I know it."
+msgstr "Zihnim çalışmıyor ve ben ne olduğunu anlamadan elimi tutmuş oluyor."
+
+#: 桜ルート十五日目-25.ks:900
+msgctxt "page82.0"
+msgid "Tohsaka’s looking at the pendant in my palm with astonishment."
+msgstr "Tohsaka hayretle avucumdaki kolyeye bakıyor."
+
+#: 桜ルート十五日目-25.ks:901
+msgctxt "page82.1"
+msgid "I don’t know why she’s surprised."
+msgstr "Neden şaşırdığını bilmiyorum."
+
+#: 桜ルート十五日目-25.ks:902
+msgctxt "page82.2"
+msgid "But I have this because…"
+msgstr "Ama bu bende çünkü…"
+
+#. ses: sak1525_rin_0190  (Rin)
+#: 桜ルート十五日目-25.ks:907
+msgctxt "page83.0"
+msgid "“Shirou. Why do you have this? And are you crazy, holding it this tight?”"
+msgstr "“Shirou. Bu neden sende? Hem deli misin sen, bunu bu kadar sıkı tutuyorsun?”"
+
+#. ses: sak1525_shi_0280  (Shirou)
+#: 桜ルート十五日目-25.ks:909
+msgctxt "page83.1"
+msgid "“Why? I just have it as a charm. This is…”"
+msgstr "“Neden mi? Sadece uğur olarak yanımda taşıyorum. Bu…”"
+
+#: 桜ルート十五日目-25.ks:915
+msgctxt "page84.0"
+msgid "…Something I picked up."
+msgstr "…Yerden bulduğum bir şey."
+
+#: 桜ルート十五日目-25.ks:916
+msgctxt "page84.1"
+msgid "Why did I pick it up?"
+msgstr "Onu neden yerden aldım?"
+
+#: 桜ルート十五日目-25.ks:917
+msgctxt "page84.2"
+msgid "It’s something I shouldn’t forget, but I can’t remember."
+msgstr "Unutmamam gereken bir şey ama hatırlayamıyorum."
+
+#: 桜ルート十五日目-25.ks:918
+msgctxt "page84.3"
+msgid "But the stranger in my left arm knows what it is better than I do."
+msgstr "Ama sol kolumdaki yabancı, onun ne olduğunu benden daha iyi biliyor."
+
+#. ses: sak1525_shi_0290  (Shirou)
+#: 桜ルート十五日目-25.ks:922
+msgctxt "page85.0"
+msgid "“……Um, it’s something important. I have to have it on me until the end.”"
+msgstr "“……Şey, önemli bir şey. Sonuna kadar yanımda taşımam gerekiyor.”"
+
+#: 桜ルート十五日目-25.ks:925
+msgctxt "page86.0"
+msgid "Words that are not mine come out of my mouth."
+msgstr "Ağzımdan bana ait olmayan sözler dökülüyor."
+
+#. ses: sak1525_rin_0200  (Rin)
+#: 桜ルート十五日目-25.ks:932
+msgctxt "page86.1"
+msgid "“………"
+msgstr "“………"
+
+#. ses: sak1525_rin_0210  (Rin)
+#: 桜ルート十五日目-25.ks:935
+msgctxt "page86.2"
+msgid "Shirou. I also have that pendant.”"
+msgstr "Shirou. O kolyeden bende de var.”"
+
+#. ses: sak1525_shi_0300  (Shirou)
+#: 桜ルート十五日目-25.ks:941
+msgctxt "page87.0"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#: 桜ルート十五日目-25.ks:942
+msgctxt "page87.1"
+msgid "Tohsaka takes out a pendant from her pocket."
+msgstr "Tohsaka cebinden bir kolye çıkarıyor."
+
+#: 桜ルート十五日目-25.ks:943
+msgctxt "page87.2"
+msgid "It’s certainly the same."
+msgstr "Kesinlikle aynısı."
+
+#: 桜ルート十五日目-25.ks:944
+msgctxt "page87.3"
+msgid "It’s a simple design for a jewel user like Tohsaka, but I think something simple like this brings out her beauty."
+msgstr "Tohsaka gibi bir mücevher kullanıcısı için sade bir tasarım ama bence böyle sade bir şey onun güzelliğini ortaya çıkarıyor."
+
+#. ses: sak1525_shi_0310  (Shirou)
+#: 桜ルート十五日目-25.ks:953
+msgctxt "page88.0"
+msgid "“Wow, they’re the same.”"
+msgstr "“Vay be, aynısı.”"
+
+#: 桜ルート十五日目-25.ks:954
+msgctxt "page88.1"
+msgid "I nod back."
+msgstr "Başımı sallayarak onaylıyorum."
+
+#. ses: sak1525_rin_0220  (Rin)
+#: 桜ルート十五日目-25.ks:958
+msgctxt "page89.0"
+msgid "“No. Mine’s empty, but there’s still a bit left in yours. It’s not significant, but I’m sure there’s a meaning behind the usage of it.”"
+msgstr "“Hayır. Benimki boş, ama seninkinde hâlâ biraz kalmış. Önemli bir miktar değil ama kullanılmasının ardında bir anlam olduğundan eminim.”"
+
+#: 桜ルート十五日目-25.ks:959
+msgctxt "page89.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#. ses: sak1525_rin_0230  (Rin)
+#: 桜ルート十五日目-25.ks:963
+msgctxt "page90.0"
+msgid "“Keep that. It might come in handy.”"
+msgstr "“Bunu sakla. İşine yarayabilir.”"
+
+#: 桜ルート十五日目-25.ks:968
+msgctxt "page90.1"
+msgid "Tohsaka puts her pendant away and walks off with Illya."
+msgstr "Tohsaka kendi kolyesini kaldırıp Illya'yla birlikte uzaklaşıyor."
+
+#. ses: sak1525_shi_0320  (Shirou)
+#: 桜ルート十五日目-25.ks:972
+msgctxt "page91.0"
+msgid "“Hey, Tohsaka. Where are you going?”"
+msgstr "“Hey, Tohsaka. Nereye gidiyorsunuz?”"
+
+#. ses: sak1525_rin_0240  (Rin)
+#: 桜ルート十五日目-25.ks:975
+msgctxt "page91.1"
+msgid "“I need to talk to Illya. I’ll let you rest for an hour, so stay in your room."
+msgstr "“Illya'yla konuşmam lazım. Sana bir saat dinlenme izni veriyorum, o yüzden odanda kal."
+
+#. ses: sak1525_rin_0250  (Rin)
+#: 桜ルート十五日目-25.ks:977
+msgctxt "page91.2"
+msgid "And I’ll get seriously mad if you don’t treat your hand right away.”"
+msgstr "Ve elini hemen tedavi etmezsen gerçekten çok kızarım.”"
+
+#: 桜ルート十五日目-25.ks:981
+msgctxt "page92.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-25.ks:982
+msgctxt "page92.1"
+msgid "Tohsaka’s bad temper borders on outright hostility."
+msgstr "Tohsaka'nın asabi tavrı neredeyse açık bir düşmanlık sınırında."
+
+#: 桜ルート十五日目-25.ks:983
+msgctxt "page92.2"
+msgid "She takes Illya, who follows her without a word."
+msgstr "Tek kelime etmeden peşinden giden Illya'yı da yanına alıyor."
+

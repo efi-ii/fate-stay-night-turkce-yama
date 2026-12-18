@@ -1,0 +1,1006 @@
+# Fate/stay night Realta Nua - セイバールート四日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート四日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート四日目-02.ks:9
+msgctxt "page0.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート四日目-02.ks:10
+msgctxt "page0.1"
+msgid "I’m more interested in why Tohsaka is still here."
+msgstr "Tohsaka'nın neden hâlâ burada olduğu beni daha çok ilgilendiriyor."
+
+#. ses: sav0402_shi_0000  (Shirou)
+#: セイバールート四日目-02.ks:12
+msgctxt "page0.2"
+msgid "“Then I want to hear about the serious matter. I want to know why you stayed here.”"
+msgstr "“O zaman ciddi meseleyi duymak istiyorum. Neden burada kaldığını bilmek istiyorum.”"
+
+#. ses: sav0402_rin_0000  (Rin)
+#: セイバールート四日目-02.ks:17
+msgctxt "page1.0"
+msgid "“[line3]All right. Then I’ll ask for your conclusion first.”"
+msgstr "“[line3]Peki. O zaman önce senin kararını soracağım.”"
+
+#: セイバールート四日目-02.ks:18
+msgctxt "page1.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート四日目-02.ks:19
+msgctxt "page1.2"
+msgid "…What is it?"
+msgstr "…Ne oldu?"
+
+#: セイバールート四日目-02.ks:20
+msgctxt "page1.3"
+msgid "It seemed for a second like Tohsaka was disappointed…"
+msgstr "Bir an Tohsaka hayal kırıklığına uğramış gibi göründü…"
+
+#. ses: sav0402_rin_0010  (Rin)
+#: セイバールート四日目-02.ks:29
+msgctxt "page2.0"
+msgid "“[if exp=sf.gtext!='realta']Then [endif]I’ll be direct about it. What are you planning to do from now on?”"
+msgstr "“[if exp=sf.gtext!='realta']O zaman [endif]doğrudan söyleyeyim. Bundan sonra ne yapmayı planlıyorsun?”"
+
+#: セイバールート四日目-02.ks:30
+msgctxt "page2.1"
+msgid "She asks directly the one question I don’t want to be asked."
+msgstr "Sorulmasını en az istediğim soruyu doğrudan soruyor."
+
+#: セイバールート四日目-02.ks:33
+msgctxt "page3.0"
+msgid "…No, that’s not it."
+msgstr "…Hayır, öyle değil."
+
+#: セイバールート四日目-02.ks:34
+msgctxt "page3.1"
+msgid "It’s not that I don’t want her to ask me, but I haven’t made my mind up yet."
+msgstr "Sorulmasını istemediğim değil ama henüz karar vermedim."
+
+#: セイバールート四日目-02.ks:35
+msgctxt "page3.2"
+msgid "I’m the one who wants to ask, what do I do now."
+msgstr "Şimdi ne yapacağımı soran ben olmak istiyorum."
+
+#. ses: sav0402_shi_0010  (Shirou)
+#: セイバールート四日目-02.ks:39
+msgctxt "page4.0"
+msgid "“…Honestly, I don’t know. You say I should fight for the Holy Grail, but I’ve never been in a fight between magi."
+msgstr "“…Dürüst olmak gerekirse bilmiyorum. Kutsal Kase için savaşmam gerektiğini söylüyorsun ama ben hiç büyücüler arasındaki bir kavgada bulunmadım."
+
+#. ses: sav0402_shi_0020  (Shirou)
+#: セイバールート四日目-02.ks:41
+msgctxt "page4.1"
+msgid "First of all, I[line3]”"
+msgstr "Her şeyden önce ben[line3]”"
+
+#: セイバールート四日目-02.ks:43
+msgctxt "page4.2"
+msgid "I want to try to avoid killing people, and most of all[line3]"
+msgstr "İnsan öldürmekten kaçınmaya çalışmak istiyorum ve en önemlisi[line3]"
+
+#. ses: sav0402_shi_0030  (Shirou)
+#: セイバールート四日目-02.ks:47
+msgctxt "page5.0"
+msgid "“I’m not interested in something mysterious like the Holy Grail."
+msgstr "“Kutsal Kase gibi gizemli bir şeyle ilgilenmiyorum."
+
+#. ses: sav0402_shi_0040  (Shirou)
+#: セイバールート四日目-02.ks:49
+msgctxt "page5.1"
+msgid "I’m not too sure about risking my life for something I don’t want.”"
+msgstr "İstemediğim bir şey için hayatımı riske atmaktan pek emin değilim.”"
+
+#. ses: sav0402_rin_0020  (Rin)
+#: セイバールート四日目-02.ks:52
+msgctxt "page5.2"
+msgid "“I knew you’d say that. You’ll be killed by your Servant if you say something like that.”"
+msgstr "“Böyle diyeceğini biliyordum. Böyle bir şey söylersen Hizmetkarın tarafından öldürülürsün.”"
+
+#. ses: sav0402_shi_0050  (Shirou)
+#: セイバールート四日目-02.ks:56
+msgctxt "page6.0"
+msgid "“Wha… Why would I!?”"
+msgstr "“Ne… Neden öyle olsun!?”"
+
+#. ses: sav0402_rin_0030  (Rin)
+#: セイバールート四日目-02.ks:59
+msgctxt "page6.1"
+msgid "“Because the Servant’s goal is also the Holy Grail."
+msgstr "“Çünkü Hizmetkarın hedefi de Kutsal Kase."
+
+#. ses: sav0402_rin_0040  (Rin)
+#: セイバールート四日目-02.ks:61
+msgctxt "page6.2"
+msgid "They can be summoned by the Masters because the condition on their summoning is that they obtain the Holy Grail.”"
+msgstr "Efendiler tarafından çağrılabilirler çünkü çağrılmalarının koşulu Kutsal Kaseyi elde etmek.”"
+
+#. ses: sav0402_rin_0050  (Rin)
+#: セイバールート四日目-02.ks:65
+msgctxt "page7.0"
+msgid "“The most important thing for a Servant is to obtain the Holy Grail."
+msgstr "“Bir Hizmetkar için en önemli şey Kutsal Kaseyi elde etmek."
+
+#. ses: sav0402_rin_0060  (Rin)
+#: セイバールート四日目-02.ks:67
+msgctxt "page7.1"
+msgid "They obey their Master and risk their life for their Master, because they have a chance of obtaining the Holy Grail."
+msgstr "Efendilerine itaat edip onlar için hayatlarını tehlikeye atıyorlar çünkü Kutsal Kaseyi elde etme şansları var."
+
+#. ses: sav0402_rin_0070  (Rin)
+#: セイバールート四日目-02.ks:69
+msgctxt "page7.2"
+msgid "So just try saying that you don’t want the Holy Grail. You can’t complain even if they kill you and call you a betrayer.”"
+msgstr "Kutsal Kaseyi istemediğini söylemeyi dene bakalım. Seni öldürüp hain dese bile şikâyet edemezsin.”"
+
+#. ses: sav0402_shi_0060  (Shirou)
+#: セイバールート四日目-02.ks:73
+msgctxt "page8.0"
+msgid "“…What is that? That’s weird, because Servants are what the Master summons, right?"
+msgstr "“…Ne bu? Bu tuhaf çünkü Hizmetkarlar Efendinin çağırdığı şeyler, değil mi?"
+
+#. ses: sav0402_shi_0070  (Shirou)
+#: セイバールート四日目-02.ks:75
+msgctxt "page8.1"
+msgid "So[line3]”"
+msgstr "Yani[line3]”"
+
+#. ses: sav0402_rin_0080  (Rin)
+#: セイバールート四日目-02.ks:80
+msgctxt "page9.0"
+msgid "“Do you think a Servant would obey a human for no reward?"
+msgstr "“Bir Hizmetkarın karşılıksız bir insana itaat edeceğini mi sanıyorsun?"
+
+#. ses: sav0402_rin_0090  (Rin)
+#: セイバールート四日目-02.ks:82
+msgctxt "page9.1"
+msgid "The Holy Grail grants the wish of whoever obtains it. The Servant of the Master who obtains it is no exception."
+msgstr "Kutsal Kase onu elde eden kişinin dileğini yerine getirir. Onu elde eden Efendinin Hizmetkarı da bir istisna değil."
+
+#. ses: sav0402_rin_0100  (Rin)
+#: セイバールート四日目-02.ks:84
+msgctxt "page9.2"
+msgid "Even the Servants have their own wishes. That is why they respond to the otherwise impossible summoning.”"
+msgstr "Hizmetkarların bile kendi dilekleri var. Bu yüzden başka türlü imkânsız olan çağrıya cevap veriyorlar.”"
+
+#. ses: sav0402_rin_0110  (Rin)
+#: セイバールート四日目-02.ks:89
+msgctxt "page10.0"
+msgid "“It’s not that the Masters are summoning the Servants to obtain the Holy Grail."
+msgstr "“Efendiler Hizmetkarları Kutsal Kaseyi elde etmek için çağırmıyor."
+
+#. ses: sav0402_rin_0120  (Rin)
+#: セイバールート四日目-02.ks:91
+msgctxt "page10.1"
+msgid "The Servants are answering the Masters’ call because they can obtain the Holy Grail.”"
+msgstr "Hizmetkarlar Kutsal Kaseyi elde edebildikleri için Efendilerin çağrısına cevap veriyor.”"
+
+#: セイバールート四日目-02.ks:94
+msgctxt "page11.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-02.ks:96
+msgctxt "page11.1"
+msgid "Servants have their own desires…?"
+msgstr "Hizmetkarların kendi arzuları var mı…?"
+
+#: セイバールート四日目-02.ks:97
+msgctxt "page11.2"
+msgid "Then, does that mean Saber has a wish she wants the Holy Grail to grant?"
+msgstr "O hâlde bu, Saber'ın Kutsal Kasenin yerine getirmesini istediği bir dileği olduğu anlamına mı geliyor?"
+
+#. ses: sav0402_rin_0130  (Rin)
+#: セイバールート四日目-02.ks:102
+msgctxt "page12.0"
+msgid "“That’s why the Servants try to eliminate other Servants even without orders from their Masters. Only one can obtain the Holy Grail. They cannot accept other Masters obtaining the Holy Grail."
+msgstr "“Bu yüzden Hizmetkarlar Efendilerinden emir almadan bile diğer Hizmetkarları ortadan kaldırmaya çalışır. Kutsal Kaseyi yalnızca biri elde edebilir. Diğer Efendilerin Kutsal Kaseyi elde etmesini kabullenemezler."
+
+#. ses: sav0402_rin_0140  (Rin)
+#: セイバールート四日目-02.ks:104
+msgctxt "page12.1"
+msgid "Unlike their Masters, they don’t have the power to take away the Command Spells. So the only way they can disarm other Masters is to kill them.”"
+msgstr "Efendilerinden farklı olarak Komut Büyülerini alma güçleri yok. Bu yüzden diğer Efendileri silahsızlandırmanın tek yolu onları öldürmek.”"
+
+#. ses: sav0402_rin_0150  (Rin)
+#: セイバールート四日目-02.ks:109
+msgctxt "page13.0"
+msgid "“So even if the Master has no intention of fighting, battle is inevitable."
+msgstr "“Yani Efendinin dövüşme niyeti olmasa bile savaş kaçınılmaz."
+
+#. ses: sav0402_rin_0160  (Rin)
+#: セイバールート四日目-02.ks:111
+msgctxt "page13.1"
+msgid "A Master who is attacked by a Servant must fight it off with their own Servant. You heard enough from Kirei to know that this is the nature of the Holy Grail War, right?”"
+msgstr "Bir Hizmetkar tarafından saldırıya uğrayan Efendi, kendi Hizmetkarıyla onu püskürtmek zorunda. Kirei'den yeterince duydun, bunun Kutsal Kase Savaşı'nın doğası olduğunu biliyorsun, değil mi?”"
+
+#. ses: sav0402_shi_0080  (Shirou)
+#: セイバールート四日目-02.ks:115
+msgctxt "page14.0"
+msgid "“[line3]Yeah, he told me that last night."
+msgstr "“[line3]Evet, dün gece bana söyledi."
+
+#. ses: sav0402_shi_0090  (Shirou)
+#: セイバールート四日目-02.ks:117
+msgctxt "page14.1"
+msgid "But[line3]”"
+msgstr "Ama[line3]”"
+
+#: セイバールート四日目-02.ks:120
+msgctxt "page15.0"
+msgid "That means allowing your Servant to try to kill other Servants."
+msgstr "Bu, Hizmetkarının diğer Hizmetkarları öldürmeye çalışmasına izin vermek demek."
+
+#: セイバールート四日目-02.ks:121
+msgctxt "page15.1"
+msgid "I thought it would be over if I reached a compromise with other Masters, but if the Servants are ones summoned to obtain the Holy Grail and if it is true that they will not give it up, then a battle between the Servants is inevitable."
+msgstr "Diğer Efendilerle uzlaşmaya varırsam her şeyin biteceğini düşünmüştüm ama Hizmetkarlar Kutsal Kaseyi elde etmek için çağrılan varlıklarsa ve ondan vazgeçmeyeceklerse Hizmetkarlar arasındaki savaş kaçınılmaz."
+
+#: セイバールート四日目-02.ks:122
+msgctxt "page15.2"
+msgid "…Then…"
+msgstr "…O zaman…"
+
+#: セイバールート四日目-02.ks:123
+msgctxt "page15.3"
+msgid "The girl that fought to protect me is also ready to kill or be killed to obtain the Holy Grail?"
+msgstr "Beni korumak için dövüşen kız da Kutsal Kaseyi elde etmek için öldürmeye ya da öldürülmeye hazır mı?"
+
+#. ses: sav0402_shi_0100  (Shirou)
+#: セイバールート四日目-02.ks:127
+msgctxt "page16.0"
+msgid "“…That’s awful. I don’t know about this heroic spirit thing, but Saber is human. She was bleeding badly yesterday too.”"
+msgstr "“…Bu korkunç. Bu Kahraman Ruh meselesini bilmiyorum ama Saber bir insan. Dün de fena kanıyordu.”"
+
+#. ses: sav0402_rin_0170  (Rin)
+#: セイバールート四日目-02.ks:130
+msgctxt "page16.1"
+msgid "“Oh, don’t worry about that part. There’s no life or death for the Servants. Even if Servants are eliminated, they just go back to where they belong. Heroic spirits are a phenomenon, so they can’t be killed. The only ones that can be killed during a fight are the Masters.”"
+msgstr "“Oh, o kısım için endişelenme. Hizmetkarlar için ölüm kalım yok. Hizmetkarlar ortadan kaldırılsa bile ait oldukları yere geri dönerler. Kahraman Ruhlar bir olgudur, bu yüzden öldürülemezler. Bir dövüşte öldürülebilecek tek kişiler Efendiler.”"
+
+#. ses: sav0402_shi_0110  (Shirou)
+#: セイバールート四日目-02.ks:134
+msgctxt "page17.0"
+msgid "“No, but still…”"
+msgstr "“Hayır, ama yine de…”"
+
+#: セイバールート四日目-02.ks:135
+msgctxt "page17.1"
+msgid "Even if it’s a temporary death…"
+msgstr "Geçici bir ölüm olsa bile…"
+
+#: セイバールート四日目-02.ks:136
+msgctxt "page17.2"
+msgid "There’s still the fact that something human-shaped has disappeared from this world."
+msgstr "Bu dünyadan insan biçimli bir şeyin kaybolduğu gerçeği hâlâ var."
+
+#. ses: sav0402_rin_0180  (Rin)
+#: セイバールート四日目-02.ks:141
+msgctxt "page18.0"
+msgid "“What? Are you saying it’s murder? Are you still carrying such a sense of justice even though you’re a magus?”"
+msgstr "“Ne? Cinayet olduğunu mu söylüyorsun? Büyücü olmana rağmen hâlâ böyle bir adalet duygusu mu taşıyorsun?”"
+
+#: セイバールート四日目-02.ks:142
+msgctxt "page18.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート四日目-02.ks:146
+msgctxt "page19.0"
+msgid "Her comment is only natural."
+msgstr "Yorumu çok doğal."
+
+#: セイバールート四日目-02.ks:147
+msgctxt "page19.1"
+msgid "As a magus, death is always right beside me."
+msgstr "Bir büyücü olarak ölüm hep tam yanımda."
+
+#: セイバールート四日目-02.ks:148
+msgctxt "page19.2"
+msgid "I understand it and I’m already prepared for that."
+msgstr "Bunu anlıyorum ve buna zaten hazırım."
+
+#: セイバールート四日目-02.ks:149
+msgctxt "page19.3"
+msgid "But still[line3]I’m not strong enough to judge people’s deaths as good or bad."
+msgstr "Ama yine de[line3]insanların ölümlerini iyi ya da kötü diye yargılayacak kadar güçlü değilim."
+
+#. ses: sav0402_shi_0120  (Shirou)
+#: セイバールート四日目-02.ks:153
+msgctxt "page20.0"
+msgid "“[line3]Of course. I won’t participate in a fight to the death.”"
+msgstr "“[line3]Elbette. Ölümüne bir dövüşe katılmayacağım.”"
+
+#. ses: sav0402_rin_0190  (Rin)
+#: セイバールート四日目-02.ks:156
+msgctxt "page20.1"
+msgid "“Oh? So you’re just going to wait for the others to kill you? You’re ceding the victory to other Masters?”"
+msgstr "“Oh? Yani diğerlerinin seni öldürmesini mi bekleyeceksin? Zaferi diğer Efendilere mi bırakıyorsun?”"
+
+#. ses: sav0402_shi_0130  (Shirou)
+#: セイバールート四日目-02.ks:160
+msgctxt "page21.0"
+msgid "“That’s not it. The point is to survive to the end, right? I don’t have any intention of killing others, but I’ll have no mercy in a fight to protect myself."
+msgstr "“Öyle değil. Mesele sonuna kadar hayatta kalmak, değil mi? Başkalarını öldürme niyetim yok ama kendimi korumak için dövüşte merhamet göstermeyeceğim."
+
+#. ses: sav0402_shi_0140  (Shirou)
+#: セイバールート四日目-02.ks:162
+msgctxt "page21.1"
+msgid "…If the opponent is out to kill me, they won’t complain if they are killed in return, right?”"
+msgstr "…Karşı taraf beni öldürmeye geliyorsa karşılığında öldürülürse şikâyet edemez, değil mi?”"
+
+#. ses: sav0402_rin_0200  (Rin)
+#: セイバールート四日目-02.ks:167
+msgctxt "page22.0"
+msgid "“Oh, so you’ll be staying on the defensive. Then you’ll just be observing what other Masters are doing, right? So even if someone like yesterday goes around killing everyone, you’re going to ignore it?”"
+msgstr "“Oh, yani savunmada kalacaksın. O zaman sadece diğer Efendilerin ne yaptığını gözlemleyeceksin, değil mi? Yani dünkü gibi biri ortalıkta herkesi öldürse bile görmezden mi geleceksin?”"
+
+#: セイバールート四日目-02.ks:170
+msgctxt "page23.0"
+msgid "Someone like yesterday…?"
+msgstr "Dünkü gibi biri mi…?"
+
+#: セイバールート四日目-02.ks:179
+msgctxt "page23.1"
+msgid "She must mean that inhuman monster."
+msgstr "İnsanüstü canavarı kastediyor olmalı."
+
+#: セイバールート四日目-02.ks:181
+msgctxt "page23.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-02.ks:182
+msgctxt "page23.3"
+msgid "Superhuman strength that allows the destruction of a house or two with a single blow…"
+msgstr "Tek darbeyle bir iki evi yıkabilecek insanüstü güç…"
+
+#: セイバールート四日目-02.ks:183
+msgctxt "page23.4"
+msgid "…Certainly, if that thing wished, this town could be in ruins in just one night."
+msgstr "…Gerçekten, o şey isterse bu kasaba tek gecede harabeye dönebilir."
+
+#: セイバールート四日目-02.ks:186
+msgctxt "page24.0"
+msgid "And on top of that, the problem is that the Servants are normally in spirit form."
+msgstr "Üstelik sorun şu ki Hizmetkarlar normalde ruh formunda."
+
+#: セイバールート四日目-02.ks:187
+msgctxt "page24.1"
+msgid "Humans can’t see those in spirit form."
+msgstr "İnsanlar ruh formundakileri göremez."
+
+#: セイバールート四日目-02.ks:188
+msgctxt "page24.2"
+msgid "But since the Servants can affect the real world as spirits, you could call them the most powerful weapon."
+msgstr "Ama Hizmetkarlar ruh olarak gerçek dünyayı etkileyebildiği için onlara en güçlü silah denebilir."
+
+#: セイバールート四日目-02.ks:189
+msgctxt "page24.3"
+msgid "With the technology we have now, there are no weapons that can affect a spiritual being."
+msgstr "Şu an sahip olduğumuz teknolojiyle ruhani bir varlığı etkileyebilecek silah yok."
+
+#: セイバールート四日目-02.ks:192
+msgctxt "page25.0"
+msgid "Our attacks are useless against them, and their attacks can damage us."
+msgstr "Saldırılarımız onlara karşı işe yaramaz ama onların saldırıları bize zarar verebilir."
+
+#: セイバールート四日目-02.ks:193
+msgctxt "page25.1"
+msgid "It’s not just a one-sided game."
+msgstr "Bu tek taraflı bir oyun değil."
+
+#: セイバールート四日目-02.ks:194
+msgctxt "page25.2"
+msgid "Murder by a Servant is like a natural death for normal people."
+msgstr "Bir Hizmetkarın işlediği cinayet, normal insanlar için doğal ölüm gibi."
+
+#: セイバールート四日目-02.ks:195
+msgctxt "page25.3"
+msgid "Death caused by an invisible killer will just be treated as accidental death or suicide."
+msgstr "Görünmez bir katilin yol açtığı ölüm sadece kaza ya da intihar olarak değerlendirilir."
+
+#. ses: sav0402_shi_0150  (Shirou)
+#: セイバールート四日目-02.ks:200
+msgctxt "page26.0"
+msgid "“What is that? Servants[line3]no, Masters and Servants don’t just attack other Masters? Other people have nothing to do with them, right?”"
+msgstr "“Bu ne? Hizmetkarlar[line3]yani, Efendiler ve Hizmetkarlar sadece diğer Efendilere saldırmıyor mu? Diğer insanların onlarla bir ilgisi yok, değil mi?”"
+
+#. ses: sav0402_rin_0210  (Rin)
+#: セイバールート四日目-02.ks:203
+msgctxt "page26.1"
+msgid "“Yeah, I really wish that was the case. But if it were, you wouldn’t need a supervisor like Kirei, would you?”"
+msgstr "“Evet, keşke öyle olsa. Ama öyle olsaydı Kirei gibi bir gözetmene ihtiyaç olmazdı, değil mi?”"
+
+#. ses: sav0402_rin_0220  (Rin)
+#: セイバールート四日目-02.ks:208
+msgctxt "page27.0"
+msgid "“I should have said earlier that Servants are spirits. They are already complete, so they don’t grow."
+msgstr "“Daha önce söylemeliydim, Hizmetkarlar ruhtur. Zaten tamamlanmışlardır, bu yüzden gelişmezler."
+
+#. ses: sav0402_rin_0230  (Rin)
+#: セイバールート四日目-02.ks:210
+msgctxt "page27.1"
+msgid "But magical energy used as fuel is different."
+msgstr "Ama yakıt olarak kullanılan büyü enerjisi farklı."
+
+#. ses: sav0402_rin_0240  (Rin)
+#: セイバールート四日目-02.ks:212
+msgctxt "page27.2"
+msgid "The more magical energy they have available, the more they can use the powers they had in life."
+msgstr "Ellerindeki büyü enerjisi ne kadar çoksa hayattayken sahip oldukları güçleri o kadar çok kullanabilirler."
+
+#. ses: sav0402_rin_0250  (Rin)
+#: セイバールート四日目-02.ks:214
+msgctxt "page27.3"
+msgid "That part is the same as for us magi… do you understand?”"
+msgstr "Bu kısım bizim büyücüler için de aynı… anlıyor musun?”"
+
+#. ses: sav0402_shi_0160  (Shirou)
+#: セイバールート四日目-02.ks:218
+msgctxt "page28.0"
+msgid "“I do. So they can use magic repeatedly, right?”"
+msgstr "“Anlıyorum. Yani büyüyü tekrar tekrar kullanabiliyorlar, değil mi?”"
+
+#: セイバールート四日目-02.ks:222
+msgctxt "page29.0"
+msgid "You could say magical energy is the gunpowder to fill a gun, and the magus is the gun itself."
+msgstr "Büyü enerjisinin bir silahı dolduran barut, büyücünün de silahın kendisi olduğu söylenebilir."
+
+#: セイバールート四日目-02.ks:223
+msgctxt "page29.1"
+msgid "The type of gun depends on the magus’s abilities: pistol, rifle, machinegun, shotgun…"
+msgstr "Silahın türü büyücünün yeteneklerine bağlı: tabanca, tüfek, makineli, pompalı…"
+
+#: セイバールート四日目-02.ks:224
+msgctxt "page29.2"
+msgid "Using that metaphor, Servants are cannons."
+msgstr "Bu benzetmeyle Hizmetkarlar toplardır."
+
+#: セイバールート四日目-02.ks:225
+msgctxt "page29.3"
+msgid "Using a large amount of gunpowder, they fire a large bullet."
+msgstr "Büyük miktarda barut kullanıp büyük bir mermi fırlatırlar."
+
+#. ses: sav0402_rin_0260  (Rin)
+#: セイバールート四日目-02.ks:230
+msgctxt "page30.0"
+msgid "“That’s right. Servants aren’t given their mana by nature. They act with the magical energy inside them."
+msgstr "“Doğru. Hizmetkarlara doğaları gereği mana verilmez. İçlerindeki büyü enerjisiyle hareket ederler."
+
+#. ses: sav0402_rin_0270  (Rin)
+#: セイバールート四日目-02.ks:232
+msgctxt "page30.1"
+msgid "We Masters supply it, so Servants can only use their powers using their own magical energy plus the magical energy of their Master.”"
+msgstr "Biz Efendiler onu sağlarız, bu yüzden Hizmetkarlar güçlerini yalnızca kendi büyü enerjileri artı Efendilerinin büyü enerjisini kullanarak kullanabilir.”"
+
+#. ses: sav0402_rin_0280  (Rin)
+#: セイバールート四日目-02.ks:236
+msgctxt "page31.0"
+msgid "“But that means an amateur Master like you would be no match for other Masters, right?"
+msgstr "“Ama bu senin gibi amatör bir Efendinin diğer Efendilere denk olamayacağı anlamına gelir, değil mi?"
+
+#. ses: sav0402_rin_0290  (Rin)
+#: セイバールート四日目-02.ks:238
+msgctxt "page31.1"
+msgid "So there’s a loophole… well, I guess you could call it an obvious answer. Servants can supplement their magical energy from other sources."
+msgstr "Yani bir boşluk var… şey, belki bariz bir cevap denebilir. Hizmetkarlar büyü enerjilerini başka kaynaklardan takviye edebilir."
+
+#. ses: sav0402_rin_0300  (Rin)
+#: セイバールート四日目-02.ks:240
+msgctxt "page31.2"
+msgid "Servants are spirits, so they can get nourishment from eating things that are like them.”"
+msgstr "Hizmetkarlar ruh olduğundan kendilerine benzeyen şeyleri yiyerek beslenebilirler.”"
+
+#. ses: sav0402_shi_0170  (Shirou)
+#: セイバールート四日目-02.ks:244
+msgctxt "page32.0"
+msgid "“[line3]Hm?”"
+msgstr "“[line3]Hm?”"
+
+#: セイバールート四日目-02.ks:246
+msgctxt "page32.1"
+msgid "Nourished by eating things that are like them…?"
+msgstr "Kendilerine benzeyen şeyleri yiyerek beslenmek mi…?"
+
+#. ses: sav0402_shi_0180  (Shirou)
+#: セイバールート四日目-02.ks:249
+msgctxt "page32.2"
+msgid "“Things like them? You mean spirits? But what kind of spirits would they eat?”"
+msgstr "“Onlara benzeyen şeyler mi? Ruhları mı kastediyorsun? Ama ne tür ruhlar yerler ki?”"
+
+#. ses: sav0402_rin_0310  (Rin)
+#: セイバールート四日目-02.ks:254
+msgctxt "page33.0"
+msgid "“It’s a simple answer. Nature spirits obtain power from nature itself."
+msgstr "“Cevap basit. Doğa ruhları gücünü doğanın kendisinden alır."
+
+#. ses: sav0402_rin_0320  (Rin)
+#: セイバールート四日目-02.ks:256
+msgctxt "page33.1"
+msgid "So where do you think Servants, human spirits, get their power from?”"
+msgstr "Peki sence Hizmetkarlar, yani insan ruhları, güçlerini nereden alıyor?”"
+
+#. ses: sav0402_shi_0190  (Shirou)
+#: セイバールート四日目-02.ks:258
+msgctxt "page33.2"
+msgid "“[line3]Oh.”"
+msgstr "“[line3]Oh.”"
+
+#: セイバールート四日目-02.ks:259
+msgctxt "page33.3"
+msgid "It is a simple answer."
+msgstr "Basit bir cevap."
+
+#: セイバールート四日目-02.ks:260
+msgctxt "page33.4"
+msgid "As we humans eat meat, the human spirits[line3]"
+msgstr "Biz insanlar et yediğimiz gibi, insan ruhları[line3]"
+
+#. ses: sav0402_rin_0330  (Rin)
+#: セイバールート四日目-02.ks:265
+msgctxt "page34.0"
+msgid "“Exactly. Usually, they replenish enough magical energy from their Master."
+msgstr "“Aynen öyle. Normalde Efendilerinden yeterince büyü enerjisi tamamlarlar."
+
+#. ses: sav0402_rin_0340  (Rin)
+#: セイバールート四日目-02.ks:267
+msgctxt "page34.1"
+msgid "But it’s obvious that one gets more magical energy from many people rather than just one person, right?"
+msgstr "Ama tek bir kişiden çok insandan daha fazla büyü enerjisi alınacağı açık, değil mi?"
+
+#. ses: sav0402_rin_0350  (Rin)
+#: セイバールート四日目-02.ks:269
+msgctxt "page34.2"
+msgid "To put it bluntly, a weak Master makes his Servant eat humans.”"
+msgstr "Açık söylemek gerekirse zayıf bir Efendi Hizmetkarına insan yedirir.”"
+
+#: セイバールート四日目-02.ks:270
+msgctxt "page34.3"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#. ses: sav0402_rin_0360  (Rin)
+#: セイバールート四日目-02.ks:275
+msgctxt "page35.0"
+msgid "“Servants transform human emotions and souls into magical energy."
+msgstr "“Hizmetkarlar insan duygularını ve ruhlarını büyü enerjisine dönüştürür."
+
+#. ses: sav0402_rin_0370  (Rin)
+#: セイバールート四日目-02.ks:277
+msgctxt "page35.1"
+msgid "That is the most efficient way to make your Servant more powerful. There are many Masters who kill humans as sacrifices for their Servant.”"
+msgstr "Hizmetkarını güçlendirmenin en verimli yolu bu. Hizmetkarları için insanları kurban olarak öldüren birçok Efendi var.”"
+
+#. ses: sav0402_shi_0200  (Shirou)
+#: セイバールート四日目-02.ks:281
+msgctxt "page36.0"
+msgid "“As sacrifices… so you’re saying that if a Master didn’t care about his methods, he would kill humans to make his Servant stronger?”"
+msgstr "“Kurban olarak… yani bir Efendi yöntemlerine aldırmıyorsa Hizmetkarını güçlendirmek için insanları öldürür mü diyorsun?”"
+
+#. ses: sav0402_rin_0380  (Rin)
+#: セイバールート四日目-02.ks:284
+msgctxt "page36.1"
+msgid "“Yes. But I don’t think a smart Master would do such a thing.”"
+msgstr "“Evet. Ama akıllı bir Efendinin böyle bir şey yapacağını sanmıyorum.”"
+
+#. ses: sav0402_rin_0390  (Rin)
+#: セイバールート四日目-02.ks:289
+msgctxt "page37.0"
+msgid "“You see, even if Servants are powerful, there is a limit to their magical energy capacity. They can’t store more than their capacity, so there is a limit to how much they can kill and collect magical energy."
+msgstr "“Bak, Hizmetkarlar güçlü olsa bile büyü enerjisi kapasitelerinin bir sınırı var. Kapasitelerinden fazlasını depolayamazlar, bu yüzden ne kadar öldürüp büyü enerjisi toplayabilecekleri sınırlı."
+
+#. ses: sav0402_rin_0400  (Rin)
+#: セイバールート四日目-02.ks:291
+msgctxt "page37.1"
+msgid "The Association wouldn’t ignore you if you went around killing people, and most of all, other Masters might figure out your Servant’s abilities and identify them from the cause of death. Not to mention the identity of the Master as well."
+msgstr "İnsanları öldürerek dolaşırsan Birlik seni görmezden gelmez, hepsinden önemlisi diğer Efendiler Hizmetkarının yeteneklerini çözüp ölüm sebebinden tanımlayabilir. Efendinin kimliğini de elbette."
+
+#. ses: sav0402_rin_0410  (Rin)
+#: セイバールート四日目-02.ks:293
+msgctxt "page37.2"
+msgid "It is highly advantageous in the Holy Grail War to keep your identity a secret, so a normal Master should be stingy about using their Servant.”"
+msgstr "Kutsal Kase Savaşı'nda kimliğini gizli tutmak büyük avantaj, bu yüzden normal bir Efendi Hizmetkarını kullanmakta cimri olmalı.”"
+
+#: セイバールート四日目-02.ks:297
+msgctxt "page38.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: セイバールート四日目-02.ks:298
+msgctxt "page38.1"
+msgid "Certainly, if nobody knows that you are a Master, there’s no danger of other Masters attacking you."
+msgstr "Gerçekten, kimse Efendi olduğunu bilmiyorsa diğer Efendilerin sana saldırma tehlikesi yok."
+
+#: セイバールート四日目-02.ks:299
+msgctxt "page38.2"
+msgid "Conversely, if you know who the other Masters are, you could definitely pull a surprise attack on them."
+msgstr "Tersine, diğer Efendilerin kim olduğunu biliyorsan kesinlikle onlara sürpriz saldırı yapabilirsin."
+
+#: セイバールート四日目-02.ks:300
+msgctxt "page38.3"
+msgid "By that theory, there won’t be many Masters that would have their Servants attack humans and reveal their identity[line3]"
+msgstr "Bu teoriye göre Hizmetkarlarının insanlara saldırıp kimliklerini ifşa etmesine izin verecek çok Efendi olmaz[line3]"
+
+#. ses: sav0402_shi_0210  (Shirou)
+#: セイバールート四日目-02.ks:304
+msgctxt "page39.0"
+msgid "“…I’m glad. Then there’s no problem. That means Servants won’t indiscriminately attack humans without orders from their Master.”"
+msgstr "“…İyi ki. O zaman sorun yok. Yani Hizmetkarlar Efendilerinden emir almadan insanlara gelişigüzel saldırmayacak.”"
+
+#. ses: sav0402_rin_0420  (Rin)
+#: セイバールート四日目-02.ks:309
+msgctxt "page40.0"
+msgid "“Right. They are heroes, right? Someone who would go out and kill people wouldn’t be called a hero in the first place[line3]well, no, I can’t really say that for sure."
+msgstr "“Doğru. Onlar kahraman, değil mi? Çıkıp insan öldüren biri zaten kahraman diye anılmaz[line3]şey, hayır, bunu kesin olarak söyleyemem."
+
+#. ses: sav0402_rin_0430  (Rin)
+#: セイバールート四日目-02.ks:311
+msgctxt "page40.1"
+msgid "There are many examples of people becoming heroes just because they were a [if exp=sf.gmature]mass murderer[else]tyrant[endif].”"
+msgstr "Sırf [if exp=sf.gmature]toplu katil[else]tiran[endif] oldukları için kahraman olan çok insan örneği var.”"
+
+#: セイバールート四日目-02.ks:314
+msgctxt "page41.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート四日目-02.ks:315
+msgctxt "page41.1"
+msgid "Tohsaka makes an ominous comment."
+msgstr "Tohsaka uğursuz bir yorumda bulunuyor."
+
+#: セイバールート四日目-02.ks:316
+msgctxt "page41.2"
+msgid "As it seems to be her true feelings rather than just sarcasm, I guess Tohsaka is a realist."
+msgstr "Alaycılıktan çok gerçek hislerini yansıttığı için Tohsaka'nın bir realist olduğunu sanıyorum."
+
+#. ses: sav0402_rin_0440  (Rin)
+#: セイバールート四日目-02.ks:321
+msgctxt "page42.0"
+msgid "“Anyways, that’s what I wanted to confirm."
+msgstr "“Neyse, doğrulamak istediğim buydu."
+
+#. ses: sav0402_rin_0450  (Rin)
+#: セイバールート四日目-02.ks:323
+msgctxt "page42.1"
+msgid "Now you know what kind of beings Servants are, right?"
+msgstr "Artık Hizmetkarların ne tür varlıklar olduğunu biliyorsun, değil mi?"
+
+#. ses: sav0402_rin_0460  (Rin)
+#: セイバールート四日目-02.ks:325
+msgctxt "page42.2"
+msgid "Masters aren’t the only ones trying to win the Holy Grail War. As you’ve entered this battle, you have an obligation to command your Servant.”"
+msgstr "Kutsal Kase Savaşı'nı kazanmaya çalışan yalnızca Efendiler değil. Bu savaşa girdiğine göre Hizmetkarına komuta etme yükümlülüğün var.”"
+
+#: セイバールート四日目-02.ks:332
+msgctxt "page43.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート四日目-02.ks:333
+msgctxt "page43.1"
+msgid "…An obligation to command my Servant."
+msgstr "…Hizmetkarıma komuta etme yükümlülüğü."
+
+#: セイバールート四日目-02.ks:334
+msgctxt "page43.2"
+msgid "So I can’t allow my own Servant or other Servants to attack innocent people[line3]"
+msgstr "Yani ne kendi Hizmetkarımın ne de diğer Hizmetkarların masum insanlara saldırmasına izin veremem[line3]"
+
+#. ses: sav0402_rin_0470  (Rin)
+#: セイバールート四日目-02.ks:342
+msgctxt "page44.0"
+msgid "“So, you understand your situation?"
+msgstr "“Peki, durumunu anladın mı?"
+
+#. ses: sav0402_rin_0480  (Rin)
+#: セイバールート四日目-02.ks:344
+msgctxt "page44.1"
+msgid "Now, about your body. Do you remember what happened to you after that?”"
+msgstr "Şimdi bedeninden bahsedelim. Ondan sonra sana ne olduğunu hatırlıyor musun?”"
+
+#. ses: sav0402_shi_0220  (Shirou)
+#: セイバールート四日目-02.ks:348
+msgctxt "page45.0"
+msgid "“[line3]No, no memory of anything, I…”"
+msgstr "“[line3]Hayır, hiçbir şey hatırlamıyorum, ben…”"
+
+#: セイバールート四日目-02.ks:349
+msgctxt "page45.1"
+msgid "I ran towards Saber and got my stomach blown away by Berserker."
+msgstr "Saber'a doğru koştum ve Berserker midemi uçurdu."
+
+#: セイバールート四日目-02.ks:350
+msgctxt "page45.2"
+msgid "I lost consciousness then, and I don’t know anything about last night nor why I’m alive."
+msgstr "O sırada bilincimi kaybettim, dün gece hakkında da neden hayatta olduğum hakkında da hiçbir şey bilmiyorum."
+
+#. ses: sav0402_rin_0490  (Rin)
+#: セイバールート四日目-02.ks:355
+msgctxt "page46.0"
+msgid "“…Heh, that’s what I thought. Before I continue, I’ll explain what happened.”"
+msgstr "“…Heh, tahmin etmiştim. Devam etmeden önce ne olduğunu açıklayacağım.”"
+
+#: セイバールート四日目-02.ks:357
+msgctxt "page46.1"
+msgid "With an unpleasant sigh, Tohsaka starts to describe what happened yesterday."
+msgstr "Tatsız bir iç çekişle Tohsaka dün olanları anlatmaya başlıyor."
+
+#: セイバールート四日目-02.ks:360
+msgctxt "page47.0"
+msgid "It seems that Berserker left after I fell unconscious."
+msgstr "Berserker, ben bayıldıktan sonra gitmiş gibi görünüyor."
+
+#: セイバールート四日目-02.ks:361
+msgctxt "page47.1"
+msgid "She tells me that my body started to heal itself, and that it looked fine after about ten minutes."
+msgstr "Bedenimin kendini iyileştirmeye başladığını ve yaklaşık on dakika sonra iyi göründüğünü söylüyor."
+
+#: セイバールート四日目-02.ks:362
+msgctxt "page47.2"
+msgid "And she says she brought me here, since I didn’t regain my consciousness even when my wound had healed, and that’s where we are right now."
+msgstr "Yaram iyileştiğinde bile bilincim yerine gelmediği için beni buraya getirdiğini ve şu an bulunduğumuz yerin burası olduğunu söylüyor."
+
+#. ses: sav0402_rin_0500  (Rin)
+#: セイバールート四日目-02.ks:367
+msgctxt "page48.0"
+msgid "“The important thing here is that you survived on your own. I did help you, but it was your own power that healed that wound. Don’t mistake that part.”"
+msgstr "“Burada önemli olan kendi başına hayatta kalman. Sana yardım ettim ama o yarayı iyileştiren kendi gücündü. O kısmı karıştırma.”"
+
+#. ses: sav0402_shi_0230  (Shirou)
+#: セイバールート四日目-02.ks:371
+msgctxt "page49.0"
+msgid "“It sounds like a lie…"
+msgstr "“Yalan gibi geliyor…"
+
+#. ses: sav0402_shi_0240  (Shirou)
+#: セイバールート四日目-02.ks:373
+msgctxt "page49.1"
+msgid "…Then, you didn’t heal it?”"
+msgstr "…Yani sen iyileştirmedin mi?”"
+
+#. ses: sav0402_rin_0510  (Rin)
+#: セイバールート四日目-02.ks:378
+msgctxt "page50.0"
+msgid "“Of course not. I can’t do something like reviving a dying person anymore. Emiya Shirou himself healed his own wounds.”"
+msgstr "“Elbette hayır. Ölmekte olan birini diriltmek gibi bir şeyi artık yapamam. Emiya Shirou yaralarını kendisi iyileştirdi.”"
+
+#. ses: sav0402_shi_0250  (Shirou)
+#: セイバールート四日目-02.ks:382
+msgctxt "page51.0"
+msgid "“[line3]Hm.”"
+msgstr "“[line3]Hm.”"
+
+#: セイバールート四日目-02.ks:383
+msgctxt "page51.1"
+msgid "What can I do, now that she said that?"
+msgstr "O söylediğine göre ne yapabilirim ki?"
+
+#: セイバールート四日目-02.ks:384
+msgctxt "page51.2"
+msgid "My stomach is certainly healed, but I have doubts about Tohsaka’s story."
+msgstr "Midem gerçekten iyileşmiş ama Tohsaka'nın anlattığından şüpheliyim."
+
+#: セイバールート四日目-02.ks:385
+msgctxt "page51.3"
+msgid "I can’t use healing magic, let alone revival magic."
+msgstr "Diriltme büyüsü şöyle dursun, şifa büyüsü bile kullanamıyorum."
+
+#. ses: sav0402_rin_0520  (Rin)
+#: セイバールート四日目-02.ks:390
+msgctxt "page52.0"
+msgid "“Then the cause must be the Servant."
+msgstr "“O zaman sebep Hizmetkar olmalı."
+
+#. ses: sav0402_rin_0530  (Rin)
+#: セイバールート四日目-02.ks:392
+msgctxt "page52.1"
+msgid "Your Servant must be really powerful, or something went wrong during the summoning. …Well, I think it’s both, but I think some kind of line formed between you two.”"
+msgstr "Hizmetkarın gerçekten güçlü olmalı ya da çağırma sırasında bir şeyler ters gitti. …Şey, ikisi de olduğunu düşünüyorum ama ikinizin arasında bir tür hat oluşmuş olmalı.”"
+
+#. ses: sav0402_shi_0260  (Shirou)
+#: セイバールート四日目-02.ks:396
+msgctxt "page53.0"
+msgid "“A line? You mean like the karmic line connecting a familiar and a magus?”"
+msgstr "“Hat mı? Yoldaş ile büyücü arasındaki karmik hat gibi mi demek istiyorsun?”"
+
+#. ses: sav0402_rin_0540  (Rin)
+#: セイバールート四日目-02.ks:401
+msgctxt "page54.0"
+msgid "“Oh, so you have a working knowledge of familiars?"
+msgstr "“Oh, yani yoldaşlar hakkında bilgin var mı?"
+
+#. ses: sav0402_rin_0550  (Rin)
+#: セイバールート四日目-02.ks:403
+msgctxt "page54.1"
+msgid "Then this should be easy to explain. In other words, Emiya-kun and Saber’s relationship is not a normal relationship like that between a normal master and their familiar.”"
+msgstr "O zaman bunu açıklamak kolay olmalı. Yani Emiya-kun ile Saber'ın ilişkisi, normal bir efendi ile yoldaşı gibi normal bir ilişki değil.”"
+
+#. ses: sav0402_rin_0560  (Rin)
+#: セイバールート四日目-02.ks:408
+msgctxt "page55.0"
+msgid "“It looks like Saber has natural healing powers, so some of that may be flowing into you."
+msgstr "“Saber'ın doğal iyileşme güçleri var gibi görünüyor, bunun bir kısmı sana akıyor olabilir."
+
+#. ses: sav0402_rin_0570  (Rin)
+#: セイバールート四日目-02.ks:410
+msgctxt "page55.1"
+msgid "Normally, the magus’s power flows into the familiar, but in your case, the familiar’s power is flowing into you and helping you out.”"
+msgstr "Normalde büyücünün gücü yoldaşa akar ama senin durumunda yoldaşın gücü sana akıyor ve sana yardım ediyor.”"
+
+#. ses: sav0402_shi_0270  (Shirou)
+#: セイバールート四日目-02.ks:414
+msgctxt "page56.0"
+msgid "“…Hmmm. So, put simply, it’s like a river flowing upstream?”"
+msgstr "“…Hmmm. Yani basitçe söylemek gerekirse nehir ters akıyor gibi mi?”"
+
+#. ses: sav0402_rin_0580  (Rin)
+#: セイバールート四日目-02.ks:417
+msgctxt "page56.1"
+msgid "“That’s a good way to put it. It is not naturally possible, but I bet Saber’s magical energy is so great that it can even change the flow of a river. That’s the only reason she is able to go against Berserker with her small size.”"
+msgstr "“Güzel anlatım. Doğal olarak mümkün değil ama bahse girerim Saber'ın büyü enerjisi bir nehrin akışını bile değiştirecek kadar büyük. Küçük bedeniyle Berserker'a karşı koyabilmesinin tek sebebi bu.”"
+
+#. ses: sav0402_shi_0280  (Shirou)
+#: セイバールート四日目-02.ks:421
+msgctxt "page57.0"
+msgid "“Not naturally possible… then is the relationship between you and Archer that of a normal magus and familiar?”"
+msgstr "“Doğal olarak mümkün değil… peki senin ile Archer arasındaki ilişki normal bir büyücü ile yoldaş ilişkisi mi?”"
+
+#. ses: sav0402_rin_0590  (Rin)
+#: セイバールート四日目-02.ks:424
+msgctxt "page57.1"
+msgid "“Yes. He doesn’t listen to much of what I say, but we do still have such a relationship.”"
+msgstr "“Evet. Söylediklerimin çoğunu dinlemiyor ama yine de böyle bir ilişkimiz var.”"
+
+#. ses: sav0402_rin_0600  (Rin)
+#: セイバールート四日目-02.ks:429
+msgctxt "page58.0"
+msgid "“The connection between a Servant and a Master is like that of a gasoline and an engine. We provide the magical energy, and the Servant just uses it."
+msgstr "“Bir Hizmetkar ile Efendi arasındaki bağ, benzin ile motor gibi. Biz büyü enerjisini sağlıyoruz, Hizmetkar sadece onu kullanıyor."
+
+#. ses: sav0402_rin_0610  (Rin)
+#: セイバールート四日目-02.ks:431
+msgctxt "page58.1"
+msgid "…Well, I guess there have been some Masters who shared their physical bodies with their Servants to obtain fake immortality. Not dying until their Servants are dead, something like that… Hey, are you listening, Emiya-kun?”"
+msgstr "…Şey, sahte ölümsüzlük elde etmek için fiziksel bedenlerini Hizmetkarlarıyla paylaşan bazı Efendiler olmuş sanırım. Hizmetkarları ölene kadar ölmemek gibi bir şey… Hey, dinliyor musun Emiya-kun?”"
+
+#. ses: sav0402_shi_0290  (Shirou)
+#: セイバールート四日目-02.ks:436
+msgctxt "page59.0"
+msgid "“Huh…? Yeah, I’m listening."
+msgstr "“Ha…? Evet, dinliyorum."
+
+#. ses: sav0402_shi_0300  (Shirou)
+#: セイバールート四日目-02.ks:438
+msgctxt "page59.1"
+msgid "Then, are you saying most of the wounds on my body will heal even if I don’t do anything?”"
+msgstr "O zaman bedenimdeki yaraların çoğunun ben hiçbir şey yapmasam bile iyileşeceğini mi söylüyorsun?”"
+
+#. ses: sav0402_rin_0620  (Rin)
+#: セイバールート四日目-02.ks:443
+msgctxt "page60.0"
+msgid "“Using your Servant’s magical energy. I don’t know how, but I’m sure the cause is in Saber’s materialization. I know you haven’t learned the curse of self-healing.”"
+msgstr "“Hizmetkarının büyü enerjisini kullanarak. Nasıl olduğunu bilmiyorum ama sebebin Saber'ın maddeleşmesinde olduğuna eminim. Kendini iyileştirme lanetini öğrenmediğini biliyorum.”"
+
+#. ses: sav0402_shi_0310  (Shirou)
+#: セイバールート四日目-02.ks:445
+msgctxt "page60.1"
+msgid "“Of course not. My father never taught me anything that difficult.”"
+msgstr "“Elbette hayır. Babam bana öyle zor bir şey öğretmedi.”"
+
+#. ses: sav0402_rin_0630  (Rin)
+#: セイバールート四日目-02.ks:450
+msgctxt "page61.0"
+msgid "“No, I mean that if that’s the case, I’ve nothing to worry about. Don’t worry about it, it has nothing to do with you.”"
+msgstr "“Hayır, demek istediğim şu ki, öyleyse endişelenecek bir şeyim yok. Boş ver, seninle ilgisi yok.”"
+
+#: セイバールート四日目-02.ks:455
+msgctxt "page62.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート四日目-02.ks:456
+msgctxt "page62.1"
+msgid "What is it?"
+msgstr "Ne oldu?"
+
+#: セイバールート四日目-02.ks:457
+msgctxt "page62.2"
+msgid "Tohsaka’s words are indirect and hard to follow."
+msgstr "Tohsaka'nın sözleri dolaylı ve takip etmesi zor."
+
+#. ses: sav0402_rin_0640  (Rin)
+#: セイバールート四日目-02.ks:465
+msgctxt "page63.0"
+msgid "“Oh well. Just don’t do anything too reckless."
+msgstr "“Neyse. Sadece çok pervasızca bir şey yapma."
+
+#. ses: sav0402_rin_0650  (Rin)
+#: セイバールート四日目-02.ks:467
+msgctxt "page63.1"
+msgid "It’s good that you survived this time, but you won’t survive if you take that kind of a wound again. You shouldn’t get any optimistic hopes that you’ll survive any major wounds.”"
+msgstr "Bu sefer hayatta kalman iyi ama o tür bir yarayı tekrar alırsan hayatta kalamazsın. Büyük yaralardan kurtulacağına dair iyimser umutlara kapılmamalısın.”"
+
+#. ses: sav0402_shi_0320  (Shirou)
+#: セイバールート四日目-02.ks:471
+msgctxt "page64.0"
+msgid "“I understand. I feel bad about taking damage and having Saber helping me.”"
+msgstr "“Anlıyorum. Hasar alıp Saber'ın bana yardım etmesine üzülüyorum.”"
+
+#. ses: sav0402_rin_0660  (Rin)
+#: セイバールート四日目-02.ks:476
+msgctxt "page65.0"
+msgid "“Idiot, that’s not the reason. I’m sure you’re not just using Saber’s magical energy to heal your wounds."
+msgstr "“Aptal, sebep bu değil. Yaralarını iyileştirmek için sadece Saber'ın büyü enerjisini kullanmadığına eminim."
+
+#. ses: sav0402_rin_0670  (Rin)
+#: セイバールート四日目-02.ks:479
+msgctxt "page65.1"
+msgid "[line3]You’re definitely using something."
+msgstr "[line3]Kesinlikle bir şey kullanıyorsun."
+
+#. ses: sav0402_rin_0680  (Rin)
+#: セイバールート四日目-02.ks:481
+msgctxt "page65.2"
+msgid "I don’t know what it is… your life span, or your luck, or your savings account, but you’re definitely using something up.”"
+msgstr "Ne olduğunu bilmiyorum… ömrün, şansın ya da tasarruf hesabın, ama kesinlikle bir şey tüketiyorsun.”"
+
+#: セイバールート四日目-02.ks:482
+msgctxt "page65.3"
+msgid "Tohsaka gives a humph once again."
+msgstr "Tohsaka bir kez daha hmph diyor."
+
+#: セイバールート四日目-02.ks:483
+msgctxt "page65.4"
+msgid "I feel the same way, but…"
+msgstr "Ben de aynı şeyi hissediyorum ama…"
+
+#. ses: sav0402_shi_0330  (Shirou)
+#: セイバールート四日目-02.ks:487
+msgctxt "page66.0"
+msgid "“Tohsaka, doesn’t my savings account have nothing to do with this?”"
+msgstr "“Tohsaka, tasarruf hesabımın bununla bir ilgisi yok değil mi?”"
+
+#. ses: sav0402_rin_0690  (Rin)
+#: セイバールート四日目-02.ks:493
+msgctxt "page66.1"
+msgid "“Of course it’s connected! Magic uses up your money, so it’s something that drains your money the more you use it!"
+msgstr "“Elbette bağlantılı! Büyü paranı tüketir, ne kadar kullanırsan paranı o kadar tüketen bir şey!"
+
+#. ses: sav0402_rin_0700  (Rin)
+#: セイバールート四日目-02.ks:495
+msgctxt "page66.2"
+msgid "I won’t allow myself to be wrong!”"
+msgstr "Yanılmama izin vermeyeceğim!”"
+
+#: セイバールート四日目-02.ks:501
+msgctxt "page66.3"
+msgid "Tohsaka Rin erupts with the fires of personal grudges."
+msgstr "Tohsaka Rin kişisel kinlerin ateşiyle patlıyor."
+
+#: セイバールート四日目-02.ks:504
+msgctxt "page67.0"
+msgid "It’s strange."
+msgstr "Tuhaf."
+
+#: セイバールート四日目-02.ks:505
+msgctxt "page67.1"
+msgid "The more I talk with her, the more I understand this is the real Tohsaka Rin, and that the Tohsaka at school is just a mask she puts on."
+msgstr "Onunla ne kadar çok konuşursam, bunun gerçek Tohsaka Rin olduğunu ve okuldaki Tohsaka'nın yalnızca taktığı bir maske olduğunu o kadar iyi anlıyorum."
+
+#: セイバールート四日目-02.ks:506
+msgctxt "page67.2"
+msgid "…No, it’s something I had realized already yesterday."
+msgstr "…Hayır, bunu zaten dün fark etmiştim."
+

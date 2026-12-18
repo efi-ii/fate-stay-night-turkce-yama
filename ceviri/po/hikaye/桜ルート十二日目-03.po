@@ -1,0 +1,288 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-03.ks:10
+msgctxt "page0.0"
+msgid "It sounds more like a plea than a warning."
+msgstr "Bu bir uyarıdan çok bir yalvarışa benziyor."
+
+#: 桜ルート十二日目-03.ks:13
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-03.ks:14
+msgctxt "page1.1"
+msgid "I grasp my left arm that’s covered by the red cloth."
+msgstr "Kırmızı bezle kaplı sol kolumu kavrıyorum."
+
+#: 桜ルート十二日目-03.ks:15
+msgctxt "page1.2"
+msgid "I don’t want to take this off either."
+msgstr "Ben de bunu çıkarmak istemiyorum."
+
+#: 桜ルート十二日目-03.ks:17
+msgctxt "page1.3"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#. ses: sak1203_shi_0000  (Shirou)
+#: 桜ルート十二日目-03.ks:21
+msgctxt "page2.0"
+msgid "“…Then what about imitating Archer’s magic?"
+msgstr "“…Peki ya Archer'ın büyüsünü taklit etmeye ne dersin?"
+
+#. ses: sak1203_shi_0010  (Shirou)
+#: 桜ルート十二日目-03.ks:23
+msgctxt "page2.1"
+msgid "I won’t be able to draw out his magic unless I take this off, right?”"
+msgstr "Bunu çıkarmadan onun büyüsünü dışarı çekemem, değil mi?”"
+
+#. ses: sak1203_rin_0000  (Rin)
+#: 桜ルート十二日目-03.ks:28
+msgctxt "page3.0"
+msgid "“Right. So I’m going to have you loosen the Shroud a bit. That won’t break the seal, and the reaction from the arm should be small, right?”"
+msgstr "“Doğru. O yüzden Kefeni biraz gevşetmeni isteyeceğim. Bu mührü bozmaz ve koldan gelen tepki küçük olmalı, değil mi?”"
+
+#. ses: sak1203_shi_0020  (Shirou)
+#: 桜ルート十二日目-03.ks:30
+msgctxt "page3.1"
+msgid "“………Yeah. Then what you meant earlier by taking off the cloth is…”"
+msgstr "“………Evet. Peki az önce bezi çıkarmaktan kastın…”"
+
+#. ses: sak1203_rin_0010  (Rin)
+#: 桜ルート十二日目-03.ks:35
+msgctxt "page4.0"
+msgid "“Yes. I just meant loosening the cloth slightly."
+msgstr "“Evet. Sadece bezi hafifçe gevşetmeyi kastettim."
+
+#. ses: sak1203_rin_0020  (Rin)
+#: 桜ルート十二日目-03.ks:37
+msgctxt "page4.1"
+msgid "But that’s still a big deal, so I tested your determination.”"
+msgstr "Ama bu yine de büyük bir iş, o yüzden kararlılığını sınadım.”"
+
+#. ses: sak1203_rin_0030  (Rin)
+#: 桜ルート十二日目-03.ks:42
+msgctxt "page5.0"
+msgid "“You would have to do this eventually, anyway."
+msgstr "“Zaten er geç bunu yapman gerekecekti."
+
+#. ses: sak1203_rin_0040  (Rin)
+#: 桜ルート十二日目-03.ks:44
+msgctxt "page5.1"
+msgid "You don’t want to keep that on forever, right? You won’t be able to manage it in the future unless you can at least put it back on. Like taking a bath or if it comes undone somehow.”"
+msgstr "Onu sonsuza dek takılı tutmak istemezsin, değil mi? En azından geri bağlayabilmezsen ileride başa çıkamazsın. Banyo yaparken ya da bir şekilde çözülürse mesela.”"
+
+#. ses: sak1203_shi_0030  (Shirou)
+#: 桜ルート十二日目-03.ks:46
+msgctxt "page5.2"
+msgid "“Oh[line3]you’re right.”"
+msgstr "“Ah[line3]haklısın.”"
+
+#. ses: sak1203_rin_0050  (Rin)
+#: 桜ルート十二日目-03.ks:51
+msgctxt "page6.0"
+msgid "“Right? So you should at least get used to what happens when you loosen it."
+msgstr "“Değil mi? O yüzden en azından gevşetince neler olduğuna alışmalısın."
+
+#. ses: sak1203_rin_0060  (Rin)
+#: 桜ルート十二日目-03.ks:54
+msgctxt "page6.1"
+msgid "The crest from yesterday seems to have familiarized itself with your body, and your magical resistance has increased. Illya will protect your consciousness, so I think you’ll be [if exp=sf.gtext=='realta']okay[else]able to keep it unbound[endif] for about five minutes.”"
+msgstr "Dünkü mühür bedenine alışmış gibi görünüyor ve büyü direncin arttı. Illya bilincini koruyacak, bu yüzden yaklaşık beş dakika [if exp=sf.gtext=='realta']dayanırsın[else]bağsız tutabilirsin[endif] diye düşünüyorum.”"
+
+#. ses: sak1203_shi_0040  (Shirou)
+#: 桜ルート十二日目-03.ks:58
+msgctxt "page7.0"
+msgid "“Illya…? So you want us to suppress Archer’s arm together?”"
+msgstr "“Illya…? Yani Archer'ın kolunu birlikte bastırmamızı mı istiyorsun?”"
+
+#: 桜ルート十二日目-03.ks:61
+msgctxt "page7.1"
+msgid "I look at Illya, who has been quiet all this time."
+msgstr "Bunca zamandır sessiz duran Illya'ya bakıyorum."
+
+#. ses: sak1203_iri_0000  (Illya)
+#: 桜ルート十二日目-03.ks:67
+msgctxt "page8.0"
+msgid "“No. I’m only going to protect your mind, so it’s your role to endure the flowback from Archer."
+msgstr "“Hayır. Ben sadece zihnini koruyacağım, Archer'dan gelen geri akışa dayanmak senin işin."
+
+#. ses: sak1203_iri_0010  (Illya)
+#: 桜ルート十二日目-03.ks:69
+msgctxt "page8.1"
+msgid "You have to retrieve his experience, so you need to bear with it, not block it off.”"
+msgstr "Onun deneyimini geri almalısın, o yüzden onu engellememeli, katlanmalısın.”"
+
+#: 桜ルート十二日目-03.ks:72
+msgctxt "page9.0"
+msgid "…Oh."
+msgstr "…Ah."
+
+#: 桜ルート十二日目-03.ks:73
+msgctxt "page9.1"
+msgid "If Illya cuts off the flow of magical energy from Archer, I won’t be able to learn his techniques."
+msgstr "Illya Archer'dan gelen büyü enerjisinin akışını keserse, onun tekniklerini öğrenemem."
+
+#: 桜ルート十二日目-03.ks:74
+msgctxt "page9.2"
+msgid "Even if it’s poison for me, I have to taste it to understand its content."
+msgstr "Benim için zehir olsa bile, içeriğini anlamak için tatmak zorundayım."
+
+#. ses: sak1203_shi_0050  (Shirou)
+#: 桜ルート十二日目-03.ks:78
+msgctxt "page10.0"
+msgid "“…All right. So I’m to loosen the cloth and bear the flowback from the arm, right?”"
+msgstr "“…Pekala. Yani bezi gevşetip koldan gelen geri akışa dayanacağım, değil mi?”"
+
+#. ses: sak1203_rin_0070  (Rin)
+#: 桜ルート十二日目-03.ks:83
+msgctxt "page11.0"
+msgid "“Yes. Make sure to close your eyes and concentrate within yourself."
+msgstr "“Evet. Gözlerini kapatıp kendi içine yoğunlaşmayı unutma."
+
+#. ses: sak1203_rin_0080  (Rin)
+#: 桜ルート十二日目-03.ks:85
+msgctxt "page11.1"
+msgid "It’s just like opening the Magic Circuit, so it should be easy, right?"
+msgstr "Tıpkı Büyü Devresini açmak gibi, o yüzden kolay olmalı, değil mi?"
+
+#. ses: sak1203_rin_0090  (Rin)
+#: 桜ルート十二日目-03.ks:87
+msgctxt "page11.2"
+msgid "Your body just needs to experience Archer’s projection technique. Don’t worry about trying to understand it.”"
+msgstr "Bedeninin yalnızca Archer'ın yansıtma tekniğini deneyimlemesi yeterli. Anlamaya çalışmakla uğraşma.”"
+
+#. ses: sak1203_rin_0100  (Rin)
+#: 桜ルート十二日目-03.ks:96
+msgctxt "page12.0"
+msgid "“[line4]I’m sorry, but I’m gonna leave for a bit."
+msgstr "“[line4]Üzgünüm ama bir süreliğine gidiyorum."
+
+#. ses: sak1203_rin_0110  (Rin)
+#: 桜ルート十二日目-03.ks:98
+msgctxt "page12.1"
+msgid "I’ll leave the rest to you, Illya. Please train Shirou while I’m gone.”"
+msgstr "Gerisini sana bırakıyorum, Illya. Ben yokken Shirou'yu eğit lütfen.”"
+
+#: 桜ルート十二日目-03.ks:103
+msgctxt "page12.2"
+msgid "Tohsaka suddenly gets up and leaves without hurry."
+msgstr "Tohsaka birden kalkıp acele etmeden çıkıyor."
+
+#. ses: sak1203_shi_0060  (Shirou)
+#: 桜ルート十二日目-03.ks:107
+msgctxt "page13.0"
+msgid "“……? What’s up with her?”"
+msgstr "“……? Ona ne oldu?”"
+
+#. ses: sak1203_iri_0020  (Illya)
+#: 桜ルート十二日目-03.ks:110
+msgctxt "page13.1"
+msgid "“I don’t know. I think she forgot something."
+msgstr "“Bilmem. Sanırım bir şey unuttu."
+
+#. ses: sak1203_iri_0030  (Illya)
+#: 桜ルート十二日目-03.ks:113
+msgctxt "page13.2"
+msgid "But you have things to do yourself, Shirou."
+msgstr "Ama senin kendi yapacak işlerin var, Shirou."
+
+#. ses: sak1203_iri_0040  (Illya)
+#: 桜ルート十二日目-03.ks:115
+msgctxt "page13.3"
+msgid "I’m against something stupid like loosening the Shroud, but I’ll help since you promised her. Let’s finish this before she gets back.”"
+msgstr "Kefeni gevşetmek gibi aptalca bir şeye karşıyım ama ona söz verdiğin için yardım edeceğim. O dönmeden bitirelim.”"
+
+#: 桜ルート十二日目-03.ks:119
+msgctxt "page14.0"
+msgid "Illya comes behind me and lays her cold hand on my back."
+msgstr "Illya arkama geçip soğuk elini sırtıma koyuyor."
+
+#. ses: sak1203_shi_0070  (Shirou)
+#: 桜ルート十二日目-03.ks:123
+msgctxt "page15.0"
+msgid "“Illya…?”"
+msgstr "“Illya…?”"
+
+#. ses: sak1203_iri_0050  (Illya)
+#: 桜ルート十二日目-03.ks:125
+msgctxt "page15.1"
+msgid "“Just close your eyes and meditate."
+msgstr "“Sadece gözlerini kapat ve meditasyon yap."
+
+#. ses: sak1203_iri_0060  (Illya)
+#: 桜ルート十二日目-03.ks:127
+msgctxt "page15.2"
+msgid "I’ll protect your mind and loosen the Shroud once the Magic Circuit opens up."
+msgstr "Zihnini koruyacağım ve Büyü Devresi açılınca Kefeni gevşeteceğim."
+
+#. ses: sak1203_iri_0070  (Illya)
+#: 桜ルート十二日目-03.ks:129
+msgctxt "page15.3"
+msgid "I’ll time it, so you just have to bear the flowback of magical energy. Be sure to make desperate efforts, or the reaction will definitely swallow you.”"
+msgstr "Zamanlamasını ben yaparım, sen sadece büyü enerjisinin geri akışına dayan. Umutsuzca çabalamayı unutma, yoksa tepki seni kesinlikle yutar.”"
+
+#: 桜ルート十二日目-03.ks:135
+msgctxt "page16.0"
+msgid "Illya talks without emotion."
+msgstr "Illya duygusuz konuşuyor."
+
+#: 桜ルート十二日目-03.ks:137
+msgctxt "page16.1"
+msgid "I nod back and close my eyes."
+msgstr "Başımla onaylayıp gözlerimi kapatıyorum."
+
+#: 桜ルート十二日目-03.ks:142
+msgctxt "page17.0"
+msgid "…I quietly gather my senses and create another nerve inside me."
+msgstr "…Duyularımı sessizce toplayıp içimde bir sinir daha yaratıyorum."
+
+#: 桜ルート十二日目-03.ks:145
+msgctxt "page17.1"
+msgid "This step has gotten much easier over the past few days."
+msgstr "Bu adım son birkaç günde çok daha kolaylaştı."
+
+#: 桜ルート十二日目-03.ks:146
+msgctxt "page17.2"
+msgid "Once I complete the line of light running through my back…"
+msgstr "Sırtımdan geçen ışık çizgisini tamamladığımda…"
+
+#. ses: sak1203_iri_0080  (Illya)
+#: 桜ルート十二日目-03.ks:151
+msgctxt "page18.0"
+msgid "“I’m going to give you a needless warning."
+msgstr "“Gereksiz bir uyarı yapacağım."
+
+#. ses: sak1203_iri_0090  (Illya)
+#: 桜ルート十二日目-03.ks:153
+msgctxt "page18.1"
+msgid "Rin only knows the pain of having a heroic spirit’s arm transplanted onto you. She doesn’t know what this is going to cause. She has no idea what this is going to do to you."
+msgstr "Rin yalnızca bir Kahraman Ruhun kolunun sana nakledilmesinin acısını biliyor. Bunun neye yol açacağını bilmiyor. Bunun sana ne yapacağı hakkında hiçbir fikri yok."
+
+#. ses: sak1203_iri_0100  (Illya)
+#: 桜ルート十二日目-03.ks:155
+msgctxt "page18.2"
+msgid "But it can’t be helped."
+msgstr "Ama elden bir şey gelmez."
+
+#. ses: sak1203_iri_0110  (Illya)
+#: 桜ルート十二日目-03.ks:157
+msgctxt "page18.3"
+msgid "I’m the only one in the world who knows about the relationship between you and Archer.”"
+msgstr "Senin ve Archer'ın ilişkisini bilen dünyada tek kişi benim.”"
+
+#: 桜ルート十二日目-03.ks:166
+msgctxt "page19.0"
+msgid "Illya is saying something strange in a voice too vague to hear clearly."
+msgstr "Illya net duyulamayacak kadar belirsiz bir sesle tuhaf bir şey söylüyor."
+

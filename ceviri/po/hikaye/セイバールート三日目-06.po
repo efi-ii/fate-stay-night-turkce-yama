@@ -1,0 +1,329 @@
+# Fate/stay night Realta Nua - セイバールート三日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート三日目-06.ks:11
+msgctxt "page0.0"
+msgid "[line3]I’ll get away from this place."
+msgstr "[line3]Bu yerden uzaklaşacağım."
+
+#: セイバールート三日目-06.ks:13
+msgctxt "page0.1"
+msgid "Saber can’t beat that monster."
+msgstr "Saber o canavarı yenemez."
+
+#: セイバールート三日目-06.ks:14
+msgctxt "page0.2"
+msgid "She will certainly be killed if I let her continue fighting."
+msgstr "Dövüşmeye devam etmesine izin verirsem kesinlikle öldürülür."
+
+#: セイバールート三日目-06.ks:15
+msgctxt "page0.3"
+msgid "If that’s the case[line3]"
+msgstr "Öyleyse[line3]"
+
+#. ses: sav0306_shi_0000  (Shirou)
+#: セイバールート三日目-06.ks:19
+msgctxt "page1.0"
+msgid "“Tohsaka, this way…!”"
+msgstr "“Tohsaka, bu taraftan…!”"
+
+#. ses: sav0306_rin_0000  (Rin)
+#: セイバールート三日目-06.ks:22
+msgctxt "page1.1"
+msgid "“…!?”"
+msgstr "“…!?”"
+
+#: セイバールート三日目-06.ks:28
+msgctxt "page1.2"
+msgid "I take Tohsaka’s hand and start running."
+msgstr "Tohsaka'nın elini tutup koşmaya başlıyorum."
+
+#: セイバールート三日目-06.ks:32
+msgctxt "page2.0"
+msgid "If we are that girl’s targets, she will definitely come after us."
+msgstr "Eğer o kızın hedefi bizsek, kesinlikle peşimizden gelecek."
+
+#: セイバールート三日目-06.ks:34
+msgctxt "page2.1"
+msgid "Then Saber will survive, and we have a chance of surviving too if we run away to a place with more people…!"
+msgstr "O zaman Saber hayatta kalır, daha kalabalık bir yere kaçarsak bizim de hayatta kalma şansımız olur…!"
+
+#. ses: sav0306_rin_0010  (Rin)
+#: セイバールート三日目-06.ks:38
+msgctxt "page3.0"
+msgid "“Hey, you can’t turn your back on him[line3]!”"
+msgstr "“Hey, ona sırtını dönemezsin[line3]!”"
+
+#. ses: sav0306_shi_0010  (Shirou)
+#: セイバールート三日目-06.ks:40
+msgctxt "page3.1"
+msgid "“Huh…?”"
+msgstr "“Ha…?”"
+
+#: セイバールート三日目-06.ks:41
+msgctxt "page3.2"
+msgid "The hand I grabbed is shaken off."
+msgstr "Tuttuğum el silkeleniyor."
+
+#: セイバールート三日目-06.ks:64
+msgctxt "page3.3"
+msgid "And in a flash."
+msgstr "Ve bir anda."
+
+#: セイバールート三日目-06.ks:65
+msgctxt "page3.4"
+msgid "Tohsaka moves between me and “the thing”, as if to protect my defenseless back, and…"
+msgstr "Tohsaka, savunmasız sırtımı korurcasına benimle “o şey” arasına giriyor ve…"
+
+#. ses: sav0306_rin_0020  (Rin)
+#: セイバールート三日目-06.ks:81
+msgctxt "page4.0"
+msgid "“Ha[line3]gg…”"
+msgstr "“Ha[line3]gg…”"
+
+#: セイバールート三日目-06.ks:82
+msgctxt "page4.1"
+msgid "…[if exp=sf.gmature]Has her chest pierced through by[else]Her chest takes[endif] the giant’s sword."
+msgstr "…Devin kılıcı[if exp=sf.gmature] göğsünü deşip geçiyor[else] göğsüne giriyor[endif]."
+
+#. ses: sav0306_shi_0020  (Shirou)
+#: セイバールート三日目-06.ks:86
+msgctxt "page5.0"
+msgid "“[line4]Tohsa-”"
+msgstr "“[line4]Tohsa-”"
+
+#: セイバールート三日目-06.ks:87
+msgctxt "page5.1"
+msgid "I can feel my face stiffening as I turn around."
+msgstr "Arkama dönerken yüzümün kasıldığını hissediyorum."
+
+#: セイバールート三日目-06.ks:88
+msgctxt "page5.2"
+msgid "I hear a pained voice."
+msgstr "Acı dolu bir ses duyuyorum."
+
+#: セイバールート三日目-06.ks:89
+msgctxt "page5.3"
+msgid "Tohsaka coughs up blood and looks down at the sword in her chest."
+msgstr "Tohsaka kan kusuyor ve göğsüne saplanan kılıca bakıyor."
+
+#. ses: sav0306_rin_0030  (Rin)
+#: セイバールート三日目-06.ks:93
+msgctxt "page6.0"
+msgid "“Man[line3]what was I doing?”"
+msgstr "“Hay[line3]ben ne yapıyordum?”"
+
+#: セイバールート三日目-06.ks:94
+msgctxt "page6.1"
+msgid "…Does she mean trying to protect me, or trying to attack Berserker?"
+msgstr "…Beni korumaya çalışmayı mı, yoksa Berserker'a saldırmaya çalışmayı mı kastediyor?"
+
+#: セイバールート三日目-06.ks:95
+msgctxt "page6.2"
+msgid "Tohsaka tilts her head in wonder, as if she knew it was useless from the start and…"
+msgstr "Tohsaka, baştan beri boşuna olduğunu biliyormuş gibi şaşkınlıkla başını yana eğiyor ve…"
+
+#. ses: sav0306_rin_0031  (Rin)
+#: セイバールート三日目-06.ks:98
+msgctxt "page6.3"
+msgid "“[line3]The church. Go to Kirei.”"
+msgstr "“[line3]Kilise. Kirei'ye git.”"
+
+#: セイバールート三日目-06.ks:100
+msgctxt "page6.4"
+msgid "Leaving those words, she is thrown to the ground."
+msgstr "Bu sözleri bırakıp yere fırlatılıyor."
+
+#. ses: sav0306_shi_0040  (Shirou)
+#: セイバールート三日目-06.ks:109
+msgctxt "page7.0"
+msgid "“[line5]Ah..”"
+msgstr "“[line5]Ah..”"
+
+#: セイバールート三日目-06.ks:111
+msgctxt "page7.1"
+msgid "My body reacts before I can think."
+msgstr "Düşünmeden bedenim tepki veriyor."
+
+#: セイバールート三日目-06.ks:112
+msgctxt "page7.2"
+msgid "The black giant standing before me."
+msgstr "Karşımda duran kara dev."
+
+#: セイバールート三日目-06.ks:113
+msgctxt "page7.3"
+msgid "Using the opportunity when he threw Tohsaka away,"
+msgstr "Tohsaka'yı fırlattığı fırsattan yararlanarak,"
+
+#. ses: sav0306_shi_0050  (Shirou)
+#: セイバールート三日目-06.ks:117
+msgctxt "page7.4"
+msgid "“Ahhhhhhhhhhhhh[line3]!”"
+msgstr "“Ahhhhhhhhhhhhh[line3]!”"
+
+#: セイバールート三日目-06.ks:119
+msgctxt "page7.5"
+msgid "I run desperately, like an animal through rings of fire."
+msgstr "Ateş çemberlerinden geçen bir hayvan gibi çaresizce koşuyorum."
+
+#. ses: sav0306_iri_0000  (Illya)
+#: セイバールート三日目-06.ks:128
+msgctxt "page8.0"
+msgid "“Oh, he ran away. Heehee, that’s cute, Onii-chan. You think you can get away from Berserker?”"
+msgstr "“Oh, kaçtı. Hihi, çok tatlısın Onii-chan. Berserker'dan kaçabileceğini mi sanıyorsun?”"
+
+#: セイバールート三日目-06.ks:139
+msgctxt "page9.0"
+msgid "[line3]I run."
+msgstr "[line3]Koşuyorum."
+
+#: セイバールート三日目-06.ks:140
+msgctxt "page9.1"
+msgid "The only thing in my head is Tohsaka’s words."
+msgstr "Kafamdaki tek şey Tohsaka'nın sözleri."
+
+#: セイバールート三日目-06.ks:141
+msgctxt "page9.2"
+msgid "The church. I have to get up this hill and go to the church."
+msgstr "Kilise. Bu tepeyi çıkıp kiliseye gitmeliyim."
+
+#: セイバールート三日目-06.ks:142
+msgctxt "page9.3"
+msgid "Go to the church and ask for help from Kotomine."
+msgstr "Kiliseye gidip Kotomine'den yardım istemeliyim."
+
+#: セイバールート三日目-06.ks:143
+msgctxt "page9.4"
+msgid "I have to do it."
+msgstr "Bunu yapmak zorundayım."
+
+#: セイバールート三日目-06.ks:144
+msgctxt "page9.5"
+msgid "Or Tohsaka will die."
+msgstr "Yoksa Tohsaka ölecek."
+
+#: セイバールート三日目-06.ks:145
+msgctxt "page9.6"
+msgid "Or Saber will die too."
+msgstr "Yoksa Saber da ölecek."
+
+#: セイバールート三日目-06.ks:147
+msgctxt "page9.7"
+msgid "Or I won’t be able to save them, and I too, will…!"
+msgstr "Yoksa onları kurtaramayacağım ve ben de…!"
+
+#: セイバールート三日目-06.ks:156
+msgctxt "page10.0"
+msgid "A blow in the back."
+msgstr "Sırtımda bir darbe."
+
+#: セイバールート三日目-06.ks:157
+msgctxt "page10.1"
+msgid "Not with the sword."
+msgstr "Kılıçla değil."
+
+#: セイバールート三日目-06.ks:158
+msgctxt "page10.2"
+msgid "The giant struck my back with its arm like a bushhammer."
+msgstr "Dev, kolunu bir çekiç gibi sırtıma indirdi."
+
+#: セイバールート三日目-06.ks:166
+msgctxt "page11.0"
+msgid "[line3]Ah…"
+msgstr "[line3]Ah…"
+
+#. ses: sav0306_iri_0010  (Illya)
+#: セイバールート三日目-06.ks:171
+msgctxt "page11.1"
+msgid "“Geez, you’re useless…! I told you not to kill him easily, but you can’t even do that simple thing…!? You good-for-nothing, I’ll kill you to your last one if you disobey my orders again…!”"
+msgstr "“Off, işe yaramazsın…! Onu kolayca öldürme demiştim ama o basit şeyi bile yapamıyorsun…!? Seni hiçbir işe yaramaz, emirlerime bir daha karşı gelirsen sonuna kadar öldürürüm seni…!”"
+
+#: セイバールート三日目-06.ks:179
+msgctxt "page12.0"
+msgid "[line3]Ar, gh"
+msgstr "[line3]Ah, öh"
+
+#. ses: sav0306_iri_0020  (Illya)
+#: セイバールート三日目-06.ks:184
+msgctxt "page12.1"
+msgid "“Huh…? He’s alive…? He’s still alive even though he was thrown all the way over here…?”"
+msgstr "“Ha…? Yaşıyor mu…? Buraya kadar fırlatılmasına rağmen hâlâ yaşıyor mu…?”"
+
+#: セイバールート三日目-06.ks:189
+msgctxt "page13.0"
+msgid "[line3]I can’t breathe. My backbone is smashed, I can’t… breathe."
+msgstr "[line3]Nefes alamıyorum. Belkemiğim paramparça, nefes… alamıyorum."
+
+#. ses: sav0306_iri_0030  (Illya)
+#: セイバールート三日目-06.ks:194
+msgctxt "page13.1"
+msgid "“I see. You’re alive, Onii-chan. You can’t use any magic, but I guess there was still a reason you were chosen as a Master."
+msgstr "“Anlıyorum. Yaşıyorsun, Onii-chan. Hiç büyü kullanamıyorsun ama yine de Efendi seçilmenin bir sebebi vardı sanırım."
+
+#. ses: sav0306_iri_0040  (Illya)
+#: セイバールート三日目-06.ks:198
+msgctxt "page13.2"
+msgid "[line3]Good. There’d be no point in me coming to Japan if it wasn’t like this.”"
+msgstr "[line3]İyi. Böyle olmasaydı Japonya'ya gelmemin bir anlamı olmazdı.”"
+
+#. ses: sav0306_shi_0060  (Shirou)
+#: セイバールート三日目-06.ks:203
+msgctxt "page14.0"
+msgid "“[line3]Uh, [line3]”"
+msgstr "“[line3]Ah, [line3]”"
+
+#: セイバールート三日目-06.ks:212
+msgctxt "page14.1"
+msgid "…I can’t move."
+msgstr "…Kıpırdayamıyorum."
+
+#: セイバールート三日目-06.ks:213
+msgctxt "page14.2"
+msgid "You can’t call me alive anymore."
+msgstr "Artık bana canlı denemez."
+
+#: セイバールート三日目-06.ks:214
+msgctxt "page14.3"
+msgid "I… am…"
+msgstr "Ben… artık…"
+
+#. ses: sav0306_iri_0050  (Illya)
+#: セイバールート三日目-06.ks:228
+msgctxt "page15.0"
+msgid "“No, I won’t let you die that easily. I have to hurt you more and teach you how wonderful your life was up until now.”"
+msgstr "“Hayır, bu kadar kolay ölmene izin vermeyeceğim. Seni daha çok incitip şimdiye kadarki hayatının ne kadar harika olduğunu öğretmeliyim.”"
+
+#: セイバールート三日目-06.ks:232
+msgctxt "page16.0"
+msgid "The silver-haired girl holds my head."
+msgstr "Gümüş saçlı kız başımı tutuyor."
+
+#: セイバールート三日目-06.ks:233
+msgctxt "page16.1"
+msgid "Her cold white fingertips freeze my skull."
+msgstr "Soğuk beyaz parmak uçları kafatasımı donduruyor."
+
+#: セイバールート三日目-06.ks:249
+msgctxt "page17.0"
+msgid "In that instant, when I am turned into something that is not me,"
+msgstr "Ben olmayan bir şeye dönüştürüldüğüm o anda,"
+
+#. ses: sav0306_iri_0060  (Illya)
+#: セイバールート三日目-06.ks:257
+msgctxt "page18.0"
+msgid "“[line3]Fufu. I’ll turn you into an ugly doll that can’t even die. Onii-chan is going to take Kiritsugu’s place from now on.”"
+msgstr "“[line3]Fufu. Seni ölemeyen çirkin bir bebeğe dönüştüreceğim. Onii-chan bundan sonra Kiritsugu'nun yerini alacak.”"
+
+#: セイバールート三日目-06.ks:261
+msgctxt "page19.0"
+msgid "I wish with my last thoughts for Tohsaka and Saber to be safe."
+msgstr "Son düşüncelerimle Tohsaka ile Saber'ın güvende olmasını diliyorum."
+

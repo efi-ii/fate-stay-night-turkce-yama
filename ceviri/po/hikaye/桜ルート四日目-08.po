@@ -1,0 +1,812 @@
+# Fate/stay night Realta Nua - 桜ルート四日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート四日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート四日目-08.ks:13
+msgctxt "page0.0"
+msgid "[line4]We will wait until nightfall to go out into the city."
+msgstr "[line4]Şehre çıkmak için akşam olmasını bekleyeceğiz."
+
+#: 桜ルート四日目-08.ks:15
+msgctxt "page0.1"
+msgid "After some discussion, that is what we decided."
+msgstr "Biraz konuştuktan sonra karar verdiğimiz şey bu."
+
+#: 桜ルート四日目-08.ks:19
+msgctxt "page1.0"
+msgid "As Kotomine said, I can’t sense other Masters."
+msgstr "Kotomine'nin dediği gibi, diğer Efendileri hissedemiyorum."
+
+#: 桜ルート四日目-08.ks:20
+msgctxt "page1.1"
+msgid "Saber is the only one who can sense our enemies, and even then, she’s only able to sense nearby Servants."
+msgstr "Düşmanlarımızı hissedebilen tek kişi Saber ve o bile yalnızca yakındaki Hizmetkarları hissedebiliyor."
+
+#: 桜ルート四日目-08.ks:24
+msgctxt "page2.0"
+msgid "So naturally, our plan is to walk around and find information."
+msgstr "Yani doğal olarak planımız etrafta dolaşıp bilgi toplamak."
+
+#: 桜ルート四日目-08.ks:25
+msgctxt "page2.1"
+msgid "It’s like counting on luck, but it’s “risky but certain” according to Saber."
+msgstr "Şansa güvenmek gibi ama Saber'a göre “riskli ama kesin”."
+
+#: 桜ルート四日目-08.ks:29
+msgctxt "page3.0"
+msgid "Masters aren’t going to be holed up in their hideouts all the time."
+msgstr "Efendiler her zaman saklandıkları yerlerde kapalı kalmayacak."
+
+#: 桜ルート四日目-08.ks:30
+msgctxt "page3.1"
+msgid "If the Holy Grail War is a race, you have to do something to get ahead of the competition."
+msgstr "Kutsal Kase Savaşı bir yarışsa, rakiplerin önüne geçmek için bir şeyler yapmak gerekir."
+
+#: 桜ルート四日目-08.ks:31
+msgctxt "page3.2"
+msgid "That means the Servants search for the enemy’s hideout while the Masters use magic to set up traps."
+msgstr "Yani Hizmetkarlar düşmanın saklanma yerini ararken Efendiler tuzak kurmak için büyü kullanıyor."
+
+#: 桜ルート四日目-08.ks:32
+msgctxt "page3.3"
+msgid "We can use that to our advantage."
+msgstr "Bunu lehimize kullanabiliriz."
+
+#: 桜ルート四日目-08.ks:36
+msgctxt "page4.0"
+msgid "Lots of magical energy will be needed if either one does something. Even though I can’t sense other magi, I can detect the lingering traces of their power."
+msgstr "İkisi de bir şey yaparsa çok büyü enerjisi gerekir. Diğer büyücüleri hissedemesem de güçlerinin kalıntı izlerini algılayabilirim."
+
+#: 桜ルート四日目-08.ks:37
+msgctxt "page4.1"
+msgid "If we patrol the city looking for that, I’m sure we’ll find some signs of other Masters."
+msgstr "Şehirde bunu arayarak devriye gezersek diğer Efendilere dair bazı izler bulacağımızdan eminim."
+
+#: 桜ルート四日目-08.ks:41
+msgctxt "page5.0"
+msgid "…This is information I’ll be getting by using myself as bait."
+msgstr "…Bu, kendimi yem yaparak elde edeceğim bir bilgi."
+
+#: 桜ルート四日目-08.ks:42
+msgctxt "page5.1"
+msgid "I have no other method besides being bait, just like Kotomine said."
+msgstr "Kotomine'nin dediği gibi, yem olmaktan başka yöntemim yok."
+
+#: 桜ルート四日目-08.ks:46
+msgctxt "page6.0"
+msgid "We’ll start the patrols tonight."
+msgstr "Devriyelere bu gece başlayacağız."
+
+#: 桜ルート四日目-08.ks:47
+msgctxt "page6.1"
+msgid "Saber told me to stay at the house, but I refused, saying I would go with her."
+msgstr "Saber evde kalmamı söyledi ama onunla geleceğimi söyleyerek reddettim."
+
+#: 桜ルート四日目-08.ks:51
+msgctxt "page7.0"
+msgid "After a long, unproductive talk…"
+msgstr "Uzun, verimsiz bir konuşmadan sonra…"
+
+#. ses: sak0408_sav_0000  (sav)
+#: 桜ルート四日目-08.ks:59
+msgctxt "page7.1"
+msgid "‘…All right. But please promise you will always be with me. Can you swear not to go outside by yourself at night?’[r][wsay canskip=1]"
+msgstr "‘…Pekâlâ. Ama lütfen her zaman benimle olacağına söz ver. Geceleri tek başına dışarı çıkmayacağına yemin edebilir misin?’[r][wsay canskip=1]"
+
+#: 桜ルート四日目-08.ks:61
+msgctxt "page7.2"
+msgid "…Saber finally accepted my point of view."
+msgstr "…Saber sonunda bakış açımı kabul etti."
+
+#: 桜ルート四日目-08.ks:72
+msgctxt "page8.0"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 桜ルート四日目-08.ks:73
+msgctxt "page8.1"
+msgid "Our course of action is decided, but there are two more problems."
+msgstr "Hareket planımız belli ama iki sorun daha var."
+
+#. ses: sak0408_sav_0010  (sav)
+#: 桜ルート四日目-08.ks:78
+msgctxt "page9.0"
+msgid "“Shirou. I have explained to you before, but I cannot afford to use too much magical energy, especially if we plan to patrol tonight.”"
+msgstr "“Shirou. Daha önce açıkladım ama çok fazla büyü enerjisi harcayamam, özellikle bu gece devriye gezmeyi planlıyorsak.”"
+
+#. ses: sak0408_shi_0000  (Shirou)
+#: 桜ルート四日目-08.ks:83
+msgctxt "page10.0"
+msgid "“Yeah. You’re going to sleep as much as you can to preserve magical energy, right?"
+msgstr "“Evet. Büyü enerjisini korumak için olabildiğince uyuyacaksın, değil mi?"
+
+#. ses: sak0408_shi_0010  (Shirou)
+#: 桜ルート四日目-08.ks:85
+msgctxt "page10.1"
+msgid "Since I can’t provide you with magical energy, you have to maintain your body yourself."
+msgstr "Sana büyü enerjisi sağlayamadığım için bedenini kendin idame ettirmen gerekiyor."
+
+#. ses: sak0408_shi_0020  (Shirou)
+#: 桜ルート四日目-08.ks:87
+msgctxt "page10.2"
+msgid "So, say you can regenerate 8 units of magical energy per day and you need 6 units to sustain yourself[if exp=sf.gtext!='realta'] daily[endif]. That excess 2 units is what we can save up."
+msgstr "Yani diyelim ki günde 8 birim büyü enerjisi yenileyebiliyorsun ve kendini idame ettirmek için[if exp=sf.gtext!='realta'] günlük[endif] 6 birime ihtiyacın var. Bu fazla 2 birim biriktirebileceğimiz miktar."
+
+#. ses: sak0408_shi_0030  (Shirou)
+#: 桜ルート四日目-08.ks:89
+msgctxt "page10.3"
+msgid "And if you conserve well, you could use about 10 units during a battle, right?”"
+msgstr "İyi tasarruf edersen bir savaşta yaklaşık 10 birim kullanabilirsin, değil mi?”"
+
+#. ses: sak0408_sav_0020  (sav)
+#: 桜ルート四日目-08.ks:94
+msgctxt "page11.0"
+msgid "“That is true as long as I am not wounded or my armor does not become damaged. But against heroic spirits of such rank, that is not likely."
+msgstr "“Yaralanmadığım ya da zırhım hasar görmediği sürece bu doğru. Ama bu rütbedeki Kahraman Ruhlara karşı bu pek olası değil."
+
+#. ses: sak0408_sav_0030  (sav)
+#: 桜ルート四日目-08.ks:96
+msgctxt "page11.1"
+msgid "To put it in your terms, I used about 50 units against Lancer, and about 200 units against Berserker.”"
+msgstr "Senin terimlerinle söylersem, Lancer'a karşı yaklaşık 50 birim, Berserker'a karşı yaklaşık 200 birim kullandım.”"
+
+#: 桜ルート四日目-08.ks:100
+msgctxt "page12.0"
+msgid "She was pierced by Lancer, and her stomach was slashed by Berserker."
+msgstr "Lancer tarafından delindi ve Berserker tarafından karnı kesildi."
+
+#: 桜ルート四日目-08.ks:101
+msgctxt "page12.1"
+msgid "It makes sense for her to have used a lot of magical energy to heal those wounds."
+msgstr "O yaraları iyileştirmek için çok büyü enerjisi harcamış olması mantıklı."
+
+#: 桜ルート四日目-08.ks:102
+msgctxt "page12.2"
+msgid "It makes sense, but…"
+msgstr "Mantıklı ama…"
+
+#. ses: sak0408_sav_0031  (sav)
+#: 桜ルート四日目-08.ks:106
+msgctxt "page13.0"
+msgid "“I did not use that much magical energy to heal myself. I used it more to restore the armor that was destroyed. Most of my magical energy is fixed on protecting me.”"
+msgstr "“Kendimi iyileştirmek için o kadar büyü enerjisi kullanmadım. Daha çok yok olan zırhı onarmak için kullandım. Büyü enerjimin çoğu beni korumaya sabitlenmiş durumda.”"
+
+#: 桜ルート四日目-08.ks:109
+msgctxt "page14.0"
+msgid "…That’s how it is, according to her."
+msgstr "…Ona göre durum bu."
+
+#. ses: sak0408_shi_0040  (Shirou)
+#: 桜ルート四日目-08.ks:113
+msgctxt "page15.0"
+msgid "“So your armor is part of your body, right? So maintaining your body and your armor is the same thing. You have your armor off right now to preserve magical energy, right?”"
+msgstr "“Yani zırhın bedeninin bir parçası, değil mi? Bedenini ve zırhını idame ettirmek aynı şey. Şu an büyü enerjisini korumak için zırhını çıkarmış durumdasın, değil mi?”"
+
+#. ses: sak0408_sav_0040  (sav)
+#: 桜ルート四日目-08.ks:118
+msgctxt "page16.0"
+msgid "“Yes. But things like this should not be necessary for other Servants. I can only disarm myself since I cannot turn into spirit form, but Servants such as Archer and Lancer can become spirits to reduce the burden on their Masters.”"
+msgstr "“Evet. Ama diğer Hizmetkarlar için böyle şeyler gerekmemeli. Ben ruh hâline dönüşemediğim için yalnızca silahsızlanabilirim ama Archer ve Lancer gibi Hizmetkarlar Efendilerinin yükünü azaltmak için ruha dönüşebilir.”"
+
+#. ses: sak0408_shi_0050  (Shirou)
+#: 桜ルート四日目-08.ks:120
+msgctxt "page16.1"
+msgid "“I see, I see. …Oh, I guess this is good enough.”"
+msgstr "“Anlıyorum, anlıyorum. …Oh, sanırım bu yeterince iyi.”"
+
+#. ses: sak0408_sav_0050  (sav)
+#: 桜ルート四日目-08.ks:125
+msgctxt "page17.0"
+msgid "“Shirou. It is helpful that you are preparing our meal, but do you not think it is easing the tension?”"
+msgstr "“Shirou. Yemeğimizi hazırlaman yardımcı oluyor ama gerginliği hafiflettiğini düşünmüyor musun?”"
+
+#. ses: sak0408_shi_0060  (Shirou)
+#: 桜ルート四日目-08.ks:127
+msgctxt "page17.1"
+msgid "“Huh? No, I don’t think so.”"
+msgstr "“Ha? Hayır, sanmıyorum.”"
+
+#: 桜ルート四日目-08.ks:135
+msgctxt "page18.0"
+msgid "I don’t, but it is true my sense of urgency disappeared."
+msgstr "Sanmıyorum ama acil durum hissimin kaybolduğu doğru."
+
+#: 桜ルート四日目-08.ks:136
+msgctxt "page18.1"
+msgid "I was surprised when Saber told me about her condition after our strategy meeting."
+msgstr "Strateji toplantımızdan sonra Saber bana durumunu anlattığında şaşırmıştım."
+
+#: 桜ルート四日目-08.ks:137
+msgctxt "page18.2"
+msgid "As I don’t provide her with magical energy, she has her hands full with maintaining her body."
+msgstr "Ona büyü enerjisi sağlamadığım için bedenini idame ettirmekle uğraşmaktan başka bir şey yapamıyor."
+
+#: 桜ルート四日目-08.ks:138
+msgctxt "page18.3"
+msgid "I tried to change our course of action, saying that it should be impossible for her to fight in that condition, but…"
+msgstr "O durumda savaşmasının imkânsız olması gerektiğini söyleyip hareket planımızı değiştirmeye çalışmıştım ama…"
+
+#. ses: sak0408_shi_0070  (Shirou)
+#: 桜ルート四日目-08.ks:151
+msgctxt "page19.0"
+msgid "“Hey Saber. Let me ask you again, but how much magical energy do you have right now?”"
+msgstr "“Hey Saber. Bir kez daha sorayım, şu an ne kadar büyü enerjin var?”"
+
+#. ses: sak0408_sav_0060  (sav)
+#: 桜ルート四日目-08.ks:154
+msgctxt "page19.1"
+msgid "“In your terms, I have about 1000 units.”"
+msgstr "“Senin terimlerinle, yaklaşık 1000 birimim var.”"
+
+#: 桜ルート四日目-08.ks:156
+msgctxt "page19.2"
+msgid "[line3]So it’s something ridiculous like that."
+msgstr "[line3]Yani böyle saçma bir şey."
+
+#: 桜ルート四日目-08.ks:160
+msgctxt "page20.0"
+msgid "She said she spent about two hundred against Berserker, but she still has that much magical energy remaining."
+msgstr "Berserker'a karşı yaklaşık iki yüz harcadığını söyledi ama hâlâ o kadar büyü enerjisi kalmış."
+
+#: 桜ルート四日目-08.ks:161
+msgctxt "page20.1"
+msgid "And she says it’s not full. It’s scary to think how much magical energy she would’ve had with a proper Master."
+msgstr "Üstelik dolu olmadığını söylüyor. Düzgün bir Efendisi olsa ne kadar büyü enerjisi olurdu diye düşünmek korkutucu."
+
+#: 桜ルート四日目-08.ks:162
+msgctxt "page20.2"
+msgid "Her capacity is way beyond human, and I stop stupidly thinking how many times more of my magical energy it would take to fill her up."
+msgstr "Kapasitesi insanın çok ötesinde ve onu doldurmak için büyü enerjimin kaç katı gerekeceğini düşünmeyi bırakıyorum."
+
+#: 桜ルート四日目-08.ks:163
+msgctxt "page20.3"
+msgid "I finally understand why Tohsaka called Saber “the most superior Servant”."
+msgstr "Tohsaka'nın Saber'a neden “en üstün Hizmetkar” dediğini sonunda anlıyorum."
+
+#. ses: sak0408_shi_0080  (Shirou)
+#: 桜ルート四日目-08.ks:172
+msgctxt "page21.0"
+msgid "“…Of course I’m not nervous anymore. There’s nothing to worry about if you have that much magical energy and we only have to face six enemies.”"
+msgstr "“…Tabii ki artık gergin değilim. O kadar büyü enerjin varsa ve sadece altı düşmanla yüzleşeceksek endişelenecek bir şey yok.”"
+
+#. ses: sak0408_sav_0070  (sav)
+#: 桜ルート四日目-08.ks:182
+msgctxt "page22.0"
+msgid "“[line4]That is only if I am to fight them."
+msgstr "“[line4]Bu yalnızca onlarla savaşacak olursam geçerli."
+
+#. ses: sak0408_sav_0080  (sav)
+#: 桜ルート四日目-08.ks:184
+msgctxt "page22.1"
+msgid "I told you earlier, but using a Noble Phantasm takes lots of magical energy. It is hard to use my Noble Phantasm in my current state. Therefore I must save up as much magical energy as I can.”"
+msgstr "Az önce söyledim ama bir Asil İmge kullanmak çok büyü enerjisi harcar. Mevcut durumumda Asil İmgemi kullanmak zor. Bu yüzden olabildiğince çok büyü enerjisi biriktirmeliyim.”"
+
+#: 桜ルート四日目-08.ks:187
+msgctxt "page23.0"
+msgid "Saber’s mad."
+msgstr "Saber kızgın."
+
+#: 桜ルート四日目-08.ks:188
+msgctxt "page23.1"
+msgid "I can’t tell if she’s mad at me for being a burden,"
+msgstr "Yük olduğum için mi bana kızgın bilemiyorum,"
+
+#: 桜ルート四日目-08.ks:189
+msgctxt "page23.2"
+msgid "or because I’m keeping her here when she has to sleep."
+msgstr "yoksa uyuması gerekirken onu burada tuttuğum için mi."
+
+#. ses: sak0408_shi_0090  (Shirou)
+#: 桜ルート四日目-08.ks:193
+msgctxt "page24.0"
+msgid "“I understand your magical energy is important, but so is food, right? I used leftovers for lunch, so please eat a proper meal for dinner. You can sleep after you eat.”"
+msgstr "“Büyü enerjinin önemli olduğunu anlıyorum ama yemek de öyle, değil mi? Öğle yemeğinde artıkları kullandım, o yüzden akşam yemeğinde lütfen düzgün bir öğün ye. Yedikten sonra uyuyabilirsin.”"
+
+#: 桜ルート四日目-08.ks:197
+msgctxt "page25.0"
+msgid "“……[say storage=sak0408_sav_0090]All right. I do not intend to use my Noble Phantasm lightly. We shall talk about this later when you have a better understanding of what Servants are.”"
+msgstr "“……[say storage=sak0408_sav_0090]Pekâlâ. Asil İmgemi hafife almayı düşünmüyorum. Hizmetkarların ne olduğunu daha iyi anladığında bunu sonra konuşuruz.”"
+
+#: 桜ルート四日目-08.ks:199
+msgctxt "page25.1"
+msgid "Saber says this in a dissatisfied manner and takes a seat."
+msgstr "Saber bunu hoşnutsuz bir tavırla söyleyip oturuyor."
+
+#: 桜ルート四日目-08.ks:202
+msgctxt "page26.0"
+msgid "Good."
+msgstr "İyi."
+
+#: 桜ルート四日目-08.ks:204
+msgctxt "page26.1"
+msgid "She might complain, but she always listens to me."
+msgstr "Şikâyet edebilir ama bana hep kulak veriyor."
+
+#: 桜ルート四日目-08.ks:205
+msgctxt "page26.2"
+msgid "So the problem of “conserving magical energy” is settled now."
+msgstr "Yani “büyü enerjisini koruma” sorunu artık çözüldü."
+
+#: 桜ルート四日目-08.ks:206
+msgctxt "page26.3"
+msgid "In the first place, it’s not something we can do anything about, and the only way to help ourselves is to get a better understanding of our current situation."
+msgstr "Zaten bu konuda yapabileceğimiz bir şey yok ve kendimize yardım etmenin tek yolu mevcut durumumuzu daha iyi anlamak."
+
+#: 桜ルート四日目-08.ks:207
+msgctxt "page26.4"
+msgid "So…"
+msgstr "Yani…"
+
+#. ses: sak0408_sav_0100  (sav)
+#: 桜ルート四日目-08.ks:212
+msgctxt "page27.0"
+msgid "“But, Shirou."
+msgstr "“Ama Shirou."
+
+#. ses: sak0408_sav_0110  (sav)
+#: 桜ルート四日目-08.ks:214
+msgctxt "page27.1"
+msgid "You said you have two problems. What is the other problem?”"
+msgstr "İki sorunun olduğunu söylemiştin. Diğer sorun ne?”"
+
+#. ses: sak0408_shi_0100  (Shirou)
+#: 桜ルート四日目-08.ks:216
+msgctxt "page27.2"
+msgid "“Huh? Oh, it’ll come soon. Please do as I said.”"
+msgstr "“Ha? Oh, yakında gelecek. Lütfen dediğimi yap.”"
+
+#: 桜ルート四日目-08.ks:217
+msgctxt "page27.3"
+msgid "I cut some white radishes and put them into the saucepan."
+msgstr "Birkaç turp doğrayıp tencereye atıyorum."
+
+#: 桜ルート四日目-08.ks:224
+msgctxt "page28.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート四日目-08.ks:225
+msgctxt "page28.1"
+msgid "Saber tilts her head in confusion."
+msgstr "Saber şaşkınlıkla başını yana eğiyor."
+
+#: 桜ルート四日目-08.ks:226
+msgctxt "page28.2"
+msgid "There…"
+msgstr "Orada…"
+
+#. ses: sak0408_tig_0000  (Taiga)
+#: 桜ルート四日目-08.ks:230
+msgctxt "page28.3"
+msgid "“I’m home! Are you cooking, Shirou!?”"
+msgstr "“Geldim! Yemek mi yapıyorsun Shirou!?”"
+
+#. ses: sak0408_sak_0000  (Sakura)
+#: 桜ルート四日目-08.ks:232
+msgctxt "page28.4"
+msgid "“Excuse me, Senpai.”"
+msgstr "“Müsaadenizle, Senpai.”"
+
+#: 桜ルート四日目-08.ks:234
+msgctxt "page28.5"
+msgid "…I hear the usual voices from the entrance."
+msgstr "…Girişten alışılmış sesleri duyuyorum."
+
+#: 桜ルート四日目-08.ks:244
+msgctxt "page29.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:246
+msgctxt "page29.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:248
+msgctxt "page29.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:250
+msgctxt "page29.3"
+msgid "The silence is painful."
+msgstr "Sessizlik acı verici."
+
+#: 桜ルート四日目-08.ks:251
+msgctxt "page29.4"
+msgid "It’s only natural. Fuji-nee and Sakura are confused, and they’re looking at me for an explanation."
+msgstr "Doğal olarak. Fuji-nee ve Sakura şaşkın ve açıklama için bana bakıyorlar."
+
+#. ses: sak0408_shi_0110  (Shirou)
+#: 桜ルート四日目-08.ks:256
+msgctxt "page30.0"
+msgid "‘This is Saber. She’s going to be staying at this house starting today. Please give her your best regards.’[r][wsay canskip=1]"
+msgstr "‘Bu Saber. Bugünden itibaren bu evde kalacak. Lütfen ona en iyi dileklerinizi sunun.’[r][wsay canskip=1]"
+
+#: 桜ルート四日目-08.ks:259
+msgctxt "page30.1"
+msgid "It’s been ten minutes since that was my explanation to them."
+msgstr "Onlara bu açıklamayı yapalı on dakika oldu."
+
+#: 桜ルート四日目-08.ks:262
+msgctxt "page31.0"
+msgid "This lack of protest feels awkward."
+msgstr "Bu itirazsızlık tuhaf hissettiriyor."
+
+#: 桜ルート四日目-08.ks:263
+msgctxt "page31.1"
+msgid "I want to take a sip of tea, but I feel like the sound of it would echo through the room, so the hot tea sits there untouched."
+msgstr "Bir yudum çay içmek istiyorum ama sesinin odada yankılanacağını hissediyorum, bu yüzden sıcak çay dokunulmadan duruyor."
+
+#: 桜ルート四日目-08.ks:265
+msgctxt "page31.2"
+msgid "But sitting here won’t solve anything."
+msgstr "Ama burada oturmak hiçbir şeyi çözmez."
+
+#: 桜ルート四日目-08.ks:266
+msgctxt "page31.3"
+msgid "I have to move forward with courage."
+msgstr "Cesaretle ilerlemeliyim."
+
+#. ses: sak0408_shi_0120  (Shirou)
+#: 桜ルート四日目-08.ks:272
+msgctxt "page32.0"
+msgid "“We can’t turn her away since she came here for my father. She won’t stay long as she’s only here for sightseeing. Also, she’ll be staying in the separate building so it won’t be a problem.”"
+msgstr "“Babam için buraya geldiğinden onu geri çeviremeyiz. Sadece gezmek için burada olduğundan uzun kalmayacak. Ayrıca ek binada kalacak, yani sorun olmaz.”"
+
+#: 桜ルート四日目-08.ks:276
+msgctxt "page33.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:278
+msgctxt "page33.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:280
+msgctxt "page33.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:283
+msgctxt "page34.0"
+msgid "…The silence continues."
+msgstr "…Sessizlik sürüyor."
+
+#: 桜ルート四日目-08.ks:284
+msgctxt "page34.1"
+msgid "By the way…"
+msgstr "Bu arada…"
+
+#: 桜ルート四日目-08.ks:285
+msgctxt "page34.2"
+msgid "I can understand why Sakura and Fuji-nee are quiet, but why is Saber looking so surprised?"
+msgstr "Sakura ve Fuji-nee'nin neden sessiz olduğunu anlayabiliyorum ama Saber neden bu kadar şaşkın görünüyor?"
+
+#. ses: sak0408_tig_0010  (Taiga)
+#: 桜ルート四日目-08.ks:292
+msgctxt "page35.0"
+msgid "“[line4]Phew. Well, if she’s an acquaintance of Kiritsugu-san, it can’t be helped. I heard he had some relatives overseas, so, was it… Saber-san? She seems reliable, so I have no objections.”"
+msgstr "“[line4]Huh. Eh, Kiritsugu-san'ın bir tanıdığıysa elden bir şey gelmez. Yurt dışında akrabaları olduğunu duymuştum, şey, Saber-san mıydı? Güvenilir görünüyor, bir itirazım yok.”"
+
+#. ses: sak0408_sak_0010  (Sakura)
+#: 桜ルート四日目-08.ks:297
+msgctxt "page36.0"
+msgid "“…Um. Fujimura-sensei, that’s…”"
+msgstr "“…Şey. Fujimura-sensei, bu…”"
+
+#. ses: sak0408_tig_0020  (Taiga)
+#: 桜ルート四日目-08.ks:300
+msgctxt "page36.1"
+msgid "“I’m sorry. I understand how you feel, but this is Kiritsugu-san’s house. It would be shameful for us Japanese to throw out a foreigner who came here relying on us, right? It’s been getting dangerous lately, so we can’t just throw this cute girl out on the streets.”"
+msgstr "“Üzgünüm. Ne hissettiğini anlıyorum ama burası Kiritsugu-san'ın evi. Bize güvenerek gelen bir yabancıyı kapı dışarı etmek bizim için utanç verici olurdu, değil mi? Son zamanlarda tehlikeli olmaya başladı, bu yüzden bu tatlı kızı sokağa atamayız.”"
+
+#. ses: sak0408_sak_0020  (Sakura)
+#: 桜ルート四日目-08.ks:305
+msgctxt "page37.0"
+msgid "“……That’s true, but… is this okay with you, Senpai?”"
+msgstr "“……Doğru ama… senin için sorun yok mu Senpai?”"
+
+#. ses: sak0408_shi_0130  (Shirou)
+#: 桜ルート四日目-08.ks:307
+msgctxt "page37.1"
+msgid "“Yeah, this is what I intended. I’m going to have Saber stay here for a while. Are you against it, Sakura?”"
+msgstr "“Evet, amacım buydu. Saber'ın bir süre burada kalmasını sağlayacağım. Karşı mısın Sakura?”"
+
+#. ses: sak0408_sak_0030  (Sakura)
+#: 桜ルート四日目-08.ks:310
+msgctxt "page37.2"
+msgid "“…No, I do not mind if an acquaintance of yours stays here, but[line4]um, Saber is…”"
+msgstr "“…Hayır, bir tanıdığının burada kalmasında sakınca yok ama[line4]şey, Saber…”"
+
+#. ses: sak0408_shi_0140  (Shirou)
+#: 桜ルート四日目-08.ks:314
+msgctxt "page38.0"
+msgid "“Hm? Oh, it’s a strange name, right? She’s blunt like her name suggests, but I guarantee she’s a good person. She might sound strange since she’s not used to Japan, but it’ll really help me out if you can help her out, Sakura.”"
+msgstr "“Hm? Oh, garip bir isim, değil mi? İsminin ima ettiği gibi açık sözlü ama iyi biri olduğunu garanti ederim. Japonya'ya alışık olmadığı için tuhaf konuşabilir ama ona yardım edersen çok işime yarar Sakura.”"
+
+#. ses: sak0408_sak_0040  (Sakura)
+#: 桜ルート四日目-08.ks:319
+msgctxt "page39.0"
+msgid "“……All right. If you’re fine with it, then I am too.”"
+msgstr "“……Pekâlâ. Sen iyiysen ben de iyiyim.”"
+
+#: 桜ルート四日目-08.ks:320
+msgctxt "page39.1"
+msgid "Is she nervous because Saber’s a foreigner?"
+msgstr "Saber yabancı olduğu için mi gergin?"
+
+#: 桜ルート四日目-08.ks:321
+msgctxt "page39.2"
+msgid "Sakura nods while looking away from her."
+msgstr "Sakura ona bakmadan başını sallıyor."
+
+#: 桜ルート四日目-08.ks:331
+msgctxt "page40.0"
+msgid "So it’s dinnertime."
+msgstr "Yani akşam yemeği vakti."
+
+#: 桜ルート四日目-08.ks:332
+msgctxt "page40.1"
+msgid "I put extra effort into dinner to welcome Saber and to make up for lunch."
+msgstr "Saber'ı ağırlamak ve öğle yemeğini telafi etmek için akşam yemeğine ekstra çaba harcadım."
+
+#: 桜ルート四日目-08.ks:335
+msgctxt "page41.0"
+msgid "I began by preparing a minced bonito salad, then fried chicken with a zesty spring onion sauce, a classic meat-and-potato stew, and to top it all off, a variety of tempura including shrimp."
+msgstr "Önce kıyılmış bonito salatasıyla başladım, ardından taze soğan soslu kızarmış tavuk, klasik etli patates güveci ve hepsinin üstüne karides dahil çeşitli tempura hazırladım."
+
+#: 桜ルート四日目-08.ks:338
+msgctxt "page42.0"
+msgid "I went all-out on this meal, to the point that the variety of dishes is downright sinful, but…"
+msgstr "Bu yemeğe her şeyimi verdim, yemek çeşitliliği günah sayılacak kadar ama…"
+
+#: 桜ルート四日目-08.ks:340
+msgctxt "page42.1"
+msgid "It’s not popular with the main guest and my pupil."
+msgstr "Baş misafirin ve öğrencimin pek hoşuna gitmiyor."
+
+#. ses: sak0408_tig_0030  (Taiga)
+#: 桜ルート四日目-08.ks:348
+msgctxt "page43.0"
+msgid "“Wow, what is this tempura!? ‘Juicy’ and ‘tasty’ don’t begin to describe it! What did you do, Shirou!? I have a better opinion of shrimp now!”"
+msgstr "“Vay, bu tempura da ne!? ‘Sulu’ ve ‘lezzetli’ yetmez bile! Ne yaptın Shirou!? Karidesler hakkındaki fikrim değişti!”"
+
+#: 桜ルート四日目-08.ks:351
+msgctxt "page44.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート四日目-08.ks:352
+msgctxt "page44.1"
+msgid "Well…"
+msgstr "Eh…"
+
+#: 桜ルート四日目-08.ks:353
+msgctxt "page44.2"
+msgid "It’s all good since Fuji-nee’s enjoying it enough for the four of us."
+msgstr "Fuji-nee dördümüz yerine yiyip keyfini çıkardığı için sorun yok."
+
+#: 桜ルート四日目-08.ks:359
+msgctxt "page45.0"
+msgid "Dinner ends without trouble thanks to her."
+msgstr "Yemek onun sayesinde sorunsuz bitiyor."
+
+#: 桜ルート四日目-08.ks:360
+msgctxt "page45.1"
+msgid "I don’t know what happened, but Fuji-nee gave some of her food to Saber."
+msgstr "Ne olduğunu bilmiyorum ama Fuji-nee yemeğinin bir kısmını Saber'a verdi."
+
+#: 桜ルート四日目-08.ks:361
+msgctxt "page45.2"
+msgid "I guess Fuji-nee likes Saber because she is quiet."
+msgstr "Sanırım Fuji-nee, Saber'ı sessiz olduğu için sevdi."
+
+#: 桜ルート四日目-08.ks:364
+msgctxt "page46.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:365
+msgctxt "page46.1"
+msgid "Saber and Fuji-nee left to prepare Saber’s room."
+msgstr "Saber ve Fuji-nee, Saber'ın odasını hazırlamaya gitti."
+
+#: 桜ルート四日目-08.ks:373
+msgctxt "page46.2"
+msgid "And Sakura and I clean up after dinner."
+msgstr "Sakura ve ben de yemekten sonra toparlıyoruz."
+
+#: 桜ルート四日目-08.ks:374
+msgctxt "page46.3"
+msgid "Well, there’s nothing wrong with that, because it’s part of the usual chores."
+msgstr "Eh, bunda yanlış bir şey yok çünkü olağan işlerden biri."
+
+#. ses: sak0408_shi_0150  (Shirou)
+#: 桜ルート四日目-08.ks:378
+msgctxt "page47.0"
+msgid "“I’ll wash the dishes, so can you clean the table?"
+msgstr "“Ben bulaşıkları yıkarım, sen masayı toplayabilir misin?"
+
+#. ses: sak0408_shi_0160  (Shirou)
+#: 桜ルート四日目-08.ks:380
+msgctxt "page47.1"
+msgid "Oh, you don’t have to throw away the tempura oil. Can you put the lid on it and store it? It’s heavy. Can you handle it?”"
+msgstr "Oh, tempura yağını atman gerekmiyor. Kapağını kapatıp kaldırabilir misin? Ağır. Başa çıkabilir misin?”"
+
+#. ses: sak0408_sak_0050  (Sakura)
+#: 桜ルート四日目-08.ks:383
+msgctxt "page47.2"
+msgid "“Huh…? Oh, yes. I’m stronger than I look, you know?”"
+msgstr "“Ha…? Oh, evet. Göründüğümden güçlüyüm, biliyor musun?”"
+
+#: 桜ルート四日目-08.ks:386
+msgctxt "page48.0"
+msgid "She picks up the pot of oil."
+msgstr "Yağ tenceresini alıyor."
+
+#: 桜ルート四日目-08.ks:387
+msgctxt "page48.1"
+msgid "Good, so since she does archery, I didn’t need to worry."
+msgstr "İyi, okçuluk yaptığı için endişelenmeme gerek yokmuş."
+
+#. ses: sak0408_shi_0170  (Shirou)
+#: 桜ルート四日目-08.ks:389
+msgctxt "page48.2"
+msgid "“Well, archery isn’t all about strength either…”"
+msgstr "“Eh, okçuluk da sadece güçle ilgili değil…”"
+
+#: 桜ルート四日目-08.ks:390
+msgctxt "page48.3"
+msgid "I wash the dishes."
+msgstr "Bulaşıkları yıkıyorum."
+
+#: 桜ルート四日目-08.ks:393
+msgctxt "page49.0"
+msgid "Then…"
+msgstr "Ardından…"
+
+#. ses: sak0408_sak_0060  (Sakura)
+#: 桜ルート四日目-08.ks:396
+msgctxt "page49.1"
+msgid "“Huh? There’s less towels here, Senpai. The paper towel roll is empty and the plates are moved around.”"
+msgstr "“Ha? Burada daha az havlu var Senpai. Kâğıt havlu rulosu boş ve tabaklar yer değiştirmiş.”"
+
+#. ses: sak0408_shi_0180  (Shirou)
+#: 桜ルート四日目-08.ks:398
+msgctxt "page49.2"
+msgid "“What? Let’s see… Oh, you’re right. Did someone break in?”"
+msgstr "“Ne? Bakalım… Oh, haklısın. Biri mi girdi?”"
+
+#. ses: sak0408_sak_0070  (Sakura)
+#: 桜ルート四日目-08.ks:403
+msgctxt "page50.0"
+msgid "“Hmm. I don’t think there are robbers that only steal towels.”"
+msgstr "“Hmm. Sadece havlu çalan hırsız olduğunu sanmıyorum.”"
+
+#. ses: sak0408_shi_0190  (Shirou)
+#: 桜ルート四日目-08.ks:405
+msgctxt "page50.1"
+msgid "“Right. That’s no robber.”"
+msgstr "“Doğru. Bu hırsız değil.”"
+
+#: 桜ルート四日目-08.ks:409
+msgctxt "page51.0"
+msgid "The plates have been moved around."
+msgstr "Tabaklar yer değiştirmiş."
+
+#: 桜ルート四日目-08.ks:410
+msgctxt "page51.1"
+msgid "The paper towels are gone."
+msgstr "Kâğıt havlular yok."
+
+#: 桜ルート四日目-08.ks:411
+msgctxt "page51.2"
+msgid "Some towels are missing."
+msgstr "Bazı havlular eksik."
+
+#: 桜ルート四日目-08.ks:412
+msgctxt "page51.3"
+msgid "According to these clues…"
+msgstr "Bu ipuçlarına göre…"
+
+#. ses: sak0408_shi_0200  (Shirou)
+#: 桜ルート四日目-08.ks:416
+msgctxt "page51.4"
+msgid "“[line4]Oh. That’s right. Tohsaka was here.”"
+msgstr "“[line4]Oh. Doğru. Tohsaka buradaydı.”"
+
+#: 桜ルート四日目-08.ks:419
+msgctxt "page51.5"
+msgid "I remember now."
+msgstr "Şimdi hatırlıyorum."
+
+#: 桜ルート四日目-08.ks:422
+msgctxt "page52.0"
+msgid "Tohsaka was the one who treated me after that incident with Berserker."
+msgstr "Berserker olayından sonra beni tedavi eden Tohsaka'ydı."
+
+#: 桜ルート四日目-08.ks:423
+msgctxt "page52.1"
+msgid "I’m pretty sure that she used the paper towels during my treatment."
+msgstr "Tedavim sırasında kâğıt havluları kullandığına neredeyse eminim."
+
+#. ses: sak0408_sak_0080  (Sakura)
+#: 桜ルート四日目-08.ks:428
+msgctxt "page53.0"
+msgid "“Senpai. Do you mean Tohsaka-senpai?”"
+msgstr "“Senpai. Tohsaka-senpai'yi mi kastediyorsun?”"
+
+#. ses: sak0408_shi_0210  (Shirou)
+#: 桜ルート四日目-08.ks:430
+msgctxt "page53.1"
+msgid "“Yeah. I had her come in."
+msgstr "“Evet. İçeri girmesine izin verdim."
+
+#. ses: sak0408_shi_0220  (Shirou)
+#: 桜ルート四日目-08.ks:432
+msgctxt "page53.2"
+msgid "Um, I had a stupid accident and hurt myself. Tohsaka just happened to pass by and she kindly treated me. As expected from our school’s honor student, right? She’s so full of affection.”"
+msgstr "Şey, aptalca bir kaza geçirip yaralandım. Tohsaka tam o sırada oradan geçiyordu ve nazikçe beni tedavi etti. Okulumuzun örnek öğrencisine yakışır, değil mi? Sevgi dolu biri.”"
+
+#: 桜ルート四日目-08.ks:435
+msgctxt "page54.0"
+msgid "I don’t mean the last half, of course."
+msgstr "Tabii ki son yarısını kastetmiyorum."
+
+#: 桜ルート四日目-08.ks:436
+msgctxt "page54.1"
+msgid "My school’s proud honor student died last night."
+msgstr "Okulumun gurur duyulan örnek öğrencisi dün gece öldü."
+
+#: 桜ルート四日目-08.ks:437
+msgctxt "page54.2"
+msgid "It’s highly regrettable, but the image of “Tohsaka Rin as an honor student” died inside of me."
+msgstr "Çok üzücü ama “örnek öğrenci olarak Tohsaka Rin” imajı içimde öldü."
+
+#. ses: sak0408_sak_0090  (Sakura)
+#: 桜ルート四日目-08.ks:445
+msgctxt "page55.0"
+msgid "“…Why?”"
+msgstr "“…Neden?”"
+
+#. ses: sak0408_shi_0230  (Shirou)
+#: 桜ルート四日目-08.ks:447
+msgctxt "page55.1"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#. ses: sak0408_sak_0100  (Sakura)
+#: 桜ルート四日目-08.ks:450
+msgctxt "page55.2"
+msgid "“Why did Tohsaka-senpai come here? That’s strange. She has nothing to do with this place. I’m here, and she has no connection with Senpai, so why?”"
+msgstr "“Tohsaka-senpai neden buraya geldi? Tuhaf. Bu yerle bir ilgisi yok. Ben buradayım ve Senpai'yle bir bağlantısı yok, peki neden?”"
+
+#: 桜ルート四日目-08.ks:454
+msgctxt "page56.0"
+msgid "Sakura hangs her head and tries to control herself."
+msgstr "Sakura başını eğip kendini kontrol etmeye çalışıyor."
+
+#: 桜ルート四日目-08.ks:455
+msgctxt "page56.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-08.ks:456
+msgctxt "page56.2"
+msgid "I’m at a loss for words at this sudden event."
+msgstr "Bu ani durum karşısında ne diyeceğimi bilemiyorum."
+
+#: 桜ルート四日目-08.ks:457
+msgctxt "page56.3"
+msgid "She hugs herself tightly as if enduring some uneasiness."
+msgstr "Sanki bir huzursuzluğa katlanıyormuş gibi kendine sıkıca sarılıyor."
+

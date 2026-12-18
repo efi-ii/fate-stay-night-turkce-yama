@@ -1,0 +1,2971 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1508s_shi_0000  (Shirou)
+#: 凛ルート十四日目-08.ks:16
+msgctxt "page0.0"
+msgid "“…Tohsaka. Don’t get mad and hear me out."
+msgstr "“…Tohsaka. Sinirlenme ve beni dinle."
+
+#. ses: rin1508s_shi_0010  (Shirou)
+#: 凛ルート十四日目-08.ks:18
+msgctxt "page0.1"
+msgid "I’m going to fight…”"
+msgstr "Ben savaşacağım…”"
+
+#. ses: rin1508s_rin_0000  (Rin)
+#: 凛ルート十四日目-08.ks:22
+msgctxt "page0.2"
+msgid "“You’re going to fight him, right? "
+msgstr "“Onunla savaşacaksın, değil mi? "
+
+#. ses: rin1508s_rin_0010  (Rin)
+#: 凛ルート十四日目-08.ks:24
+msgctxt "page0.3"
+msgid "…Oh, so you realized it too, huh? Gilgamesh’s natural enemy is Archer’s magic.”"
+msgstr "…Ha, demek sen de fark ettin. Gilgamesh’in doğal düşmanı Archer’ın büyüsü.”"
+
+#. ses: rin1508s_shi_0020  (Shirou)
+#: 凛ルート十四日目-08.ks:28
+msgctxt "page2.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 凛ルート十四日目-08.ks:29
+msgctxt "page2.1"
+msgid "I open my mouth in surprise."
+msgstr "Şaşkınlıkla ağzımı açıyorum."
+
+#. ses: rin1508s_rin_0020  (Rin)
+#: 凛ルート十四日目-08.ks:34
+msgctxt "page3.0"
+msgid "“Huh? ……[wait canskip=0 time=500][chgfg storage=凛私服06a(中) textoff=0 time=300]You said you’re going to fight him when you haven’t realized that?”"
+msgstr "“Ha? ……[wait canskip=0 time=500][chgfg storage=凛私服06a(中) textoff=0 time=300]Bunu fark etmeden mi onunla savaşacağını söylüyorsun?”"
+
+#. ses: rin1508s_shi_0030  (Shirou)
+#: 凛ルート十四日目-08.ks:36
+msgctxt "page3.1"
+msgid "“Uh[line3]I didn’t have any proof, but I thought that I might have the best luck against him.”"
+msgstr "“Şey[line3]Elimde kanıt yoktu ama ona karşı en iyi şansın bende olabileceğini düşündüm.”"
+
+#. ses: rin1508s_rin_0030  (Rin)
+#: 凛ルート十四日目-08.ks:41
+msgctxt "page4.0"
+msgid "“……Oh. I don’t know who told you that, but you’re right."
+msgstr "“……Ha. Sana bunu kimin söylediğini bilmiyorum ama haklısın."
+
+#. ses: rin1508s_rin_0040  (Rin)
+#: 凛ルート十四日目-08.ks:43
+msgctxt "page4.1"
+msgid "What makes Gilgamesh so strong is the number of Noble Phantasms he has. But to put it another way, one can match him if one has the same number of Noble Phantasms.”"
+msgstr "Gilgamesh’i bu kadar güçlü yapan şey Asil İmgelerinin sayısı. Ama başka bir deyişle, aynı sayıda Asil İmgesi olan biri ona denk olabilir.”"
+
+#. ses: rin1508s_shi_0040  (Shirou)
+#: 凛ルート十四日目-08.ks:45
+msgctxt "page4.2"
+msgid "“[line4]The same number of Noble Phantasms…”"
+msgstr "“[line4]Aynı sayıda Asil İmge…”"
+
+#: 凛ルート十四日目-08.ks:46
+msgctxt "page4.3"
+msgid "It means I need to reproduce all the Noble Phantasms he takes out."
+msgstr "Yani onun çıkardığı bütün Asil İmgeleri yeniden üretmem gerekiyor demek."
+
+#. ses: rin1508s_rin_0050  (Rin)
+#: 凛ルート十四日目-08.ks:51
+msgctxt "page5.0"
+msgid "“…That’s right. He was calling you guys fakers. That’s probably because he saw you two as a threat. Heroic spirit Emiya would be a complete match for him.”"
+msgstr "“…Doğru. Sizlere sahteci diyordu. Muhtemelen sizi iki tehdit olarak gördüğü için. Kahraman Ruh Emiya ona tam anlamıyla denk olur.”"
+
+#: 凛ルート十四日目-08.ks:52
+msgctxt "page5.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-08.ks:53
+msgctxt "page5.2"
+msgid "That’s true, but…"
+msgstr "Doğru ama…"
+
+#. ses: rin1508s_shi_0050  (Shirou)
+#: 凛ルート十四日目-08.ks:57
+msgctxt "page6.0"
+msgid "“Maybe. But that’s impossible."
+msgstr "“Belki. Ama bu imkânsız."
+
+#. ses: rin1508s_shi_0060  (Shirou)
+#: 凛ルート十四日目-08.ks:59
+msgctxt "page6.1"
+msgid "I can barely manage to project one of Archer’s swords. I can’t keep up with his Noble Phantasms, and I don’t have enough magical energy to do so.”"
+msgstr "Archer’ın kılıçlarından birini bile zar zor yansıtabiliyorum. Onun Asil İmgelerine yetişemem ve bunun için yeterli büyü enerjim de yok.”"
+
+#. ses: rin1508s_rin_0060  (Rin)
+#: 凛ルート十四日目-08.ks:62
+msgctxt "page6.2"
+msgid "“That’s if your magic is just like it was until now."
+msgstr "“Bu, büyün şimdiye kadarki gibi kalırsa."
+
+#. ses: rin1508s_rin_0070  (Rin)
+#: 凛ルート十四日目-08.ks:64
+msgctxt "page6.3"
+msgid "But you remember what Archer’s Noble Phantasm was, right?"
+msgstr "Ama Archer’ın Asil İmgesinin ne olduğunu hatırlıyorsun, değil mi?"
+
+#. ses: rin1508s_rin_0080  (Rin)
+#: 凛ルート十四日目-08.ks:66
+msgctxt "page6.4"
+msgid "You can match Gilgamesh if you can use that magic[line3]that Reality Marble.”"
+msgstr "O büyüyü kullanabilirsen Gilgamesh’e denk olabilirsin[line3]o Gerçeklik Küresini.”"
+
+#: 凛ルート十四日目-08.ks:69
+msgctxt "page7.0"
+msgid "Tohsaka stares at me."
+msgstr "Tohsaka bana bakıyor."
+
+#: 凛ルート十四日目-08.ks:70
+msgctxt "page7.1"
+msgid "But I can’t live up to her expectation."
+msgstr "Ama beklentisini karşılayamam."
+
+#. ses: rin1508s_shi_0070  (Shirou)
+#: 凛ルート十四日目-08.ks:74
+msgctxt "page8.0"
+msgid "“That’s impossible. The Reality Marble is the ultimate forbidden magic. I don’t know how to use it, and Archer used magical energy several times my capacity to create that world.”"
+msgstr "“İmkânsız. Gerçeklik Küresi nihai yasak büyü. Nasıl kullanılacağını bilmiyorum ve Archer o dünyayı yaratmak için benim kapasitemin birkaç katı büyü enerjisi kullandı.”"
+
+#. ses: rin1508s_rin_0090  (Rin)
+#: 凛ルート十四日目-08.ks:79
+msgctxt "page9.0"
+msgid "“Yeah, I know it’s impossible."
+msgstr "“Evet, imkânsız olduğunu biliyorum."
+
+#. ses: rin1508s_rin_0100  (Rin)
+#: 凛ルート十四日目-08.ks:81
+msgctxt "page9.1"
+msgid "But you should know how to use it because all your magic is rooted in that.  ‘Strengthening’ and ‘projection’ both stem from your Reality Marble."
+msgstr "Ama tüm büyülerin bunun üzerine kurulu olduğu için nasıl kullanılacağını biliyor olmalısın. ‘Güçlendirme’ ve ‘yansıtma’ ikisi de senin Gerçeklik Kürenden doğuyor."
+
+#. ses: rin1508s_rin_0110  (Rin)
+#: 凛ルート十四日目-08.ks:83
+msgctxt "page9.2"
+msgid "I’m sure it’ll be a piece of cake once you have the necessary magical energy.”"
+msgstr "Gerekli büyü enerjisine sahip olduğunda eminim çocuk oyuncağı olur.”"
+
+#. ses: rin1508s_shi_0080  (Shirou)
+#: 凛ルート十四日目-08.ks:87
+msgctxt "page10.0"
+msgid "“……Okay. Let’s say that’s the case. But it’s still impossible. I don’t have the magical energy to set up the boundary field or maintain it."
+msgstr "“……Tamam. Diyelim ki öyle. Ama yine de imkânsız. Sınır Alanını kurmak ya da sürdürmek için büyü enerjim yok."
+
+#. ses: rin1508s_shi_0090  (Shirou)
+#: 凛ルート十四日目-08.ks:89
+msgctxt "page10.1"
+msgid "He must have trained his Magic Circuit for a long time, but I don’t have the magical energy[line4]”"
+msgstr "O, Büyü Devresini uzun süre eğitmiş olmalı ama benim büyü enerjim yok[line4]”"
+
+#. ses: rin1508s_rin_0120  (Rin)
+#: 凛ルート十四日目-08.ks:95
+msgctxt "page11.0"
+msgid "“I know."
+msgstr "“Biliyorum."
+
+#. ses: rin1508s_rin_0130  (Rin)
+#: 凛ルート十四日目-08.ks:97
+msgctxt "page11.1"
+msgid "Gilgamesh said it too, right? Magi take it from somewhere else if they can’t supply it themselves.”"
+msgstr "Gilgamesh de söyledi, değil mi? Büyücüler kendileri sağlayamıyorsa onu başka bir yerden alır.”"
+
+#. ses: rin1508s_shi_0100  (Shirou)
+#: 凛ルート十四日目-08.ks:101
+msgctxt "page12.0"
+msgid "“But I don’t have any way to take magical energy from somewhere else. I don’t collect it in gems like you do."
+msgstr "“Ama büyü enerjisini başka bir yerden alacak hiçbir yolum yok. Senin gibi mücevherlerde biriktirmiyorum."
+
+#. ses: rin1508s_shi_0110  (Shirou)
+#: 凛ルート十四日目-08.ks:103
+msgctxt "page12.1"
+msgid "…Wait. Are you telling me to use those gems?”"
+msgstr "…Dur. O mücevherleri kullanmamı mı söylüyorsun?”"
+
+#: 凛ルート十四日目-08.ks:104
+msgctxt "page12.2"
+msgid "I don’t have a magical element, so I don’t think I’d be able to do that."
+msgstr "Büyüsel bir elementim yok, bu yüzden bunu yapabileceğimi sanmıyorum."
+
+#. ses: rin1508s_rin_0140  (Rin)
+#: 凛ルート十四日目-08.ks:109
+msgctxt "page13.0"
+msgid "“If that worked, I would have done it already. But I’m the only one who can convert my gems, so that’s out."
+msgstr "“İşe yarasaydı zaten yapmıştım. Ama mücevherlerimi yalnızca ben dönüştürebilirim, yani o olmaz."
+
+#. ses: rin1508s_rin_0150  (Rin)
+#: 凛ルート十四日目-08.ks:112
+msgctxt "page13.1"
+msgid "…But the only approach is that one."
+msgstr "…Ama tek yaklaşım o."
+
+#. ses: rin1508s_rin_0160  (Rin)
+#: 凛ルート十四日目-08.ks:114
+msgctxt "page13.2"
+msgid "There are a lot of procedures in order to use someone else’s magical energy as your own, but the only thing we can do right now is that one, so[line3]”"
+msgstr "Başkasının büyü enerjisini kendi enerjin gibi kullanmak için birçok prosedür var, ama şu an yapabileceğimiz tek şey o, yani[line3]”"
+
+#. ses: rin1508s_shi_0120  (Shirou)
+#: 凛ルート十四日目-08.ks:118
+msgctxt "page14.0"
+msgid "“…Hey, Tohsaka. Could you at least tell me what you’re thinking? I can’t participate in the discussion like this.”"
+msgstr "“…Hey, Tohsaka. En azından ne düşündüğünü söyler misin? Böyle tartışmaya katılamıyorum.”"
+
+#. ses: rin1508s_rin_0170  (Rin)
+#: 凛ルート十四日目-08.ks:121
+msgctxt "page14.1"
+msgid "“Huh? [wait canskip=0 time=600][chgfg storage=凛私服14a(中) textoff=0 time=300]T-there’s no way I’d tell you that!”"
+msgstr "“Ha? [wait canskip=0 time=600][chgfg storage=凛私服14a(中) textoff=0 time=300]S-sana söylemem imkânsız!”"
+
+#: 凛ルート十四日目-08.ks:124
+msgctxt "page15.0"
+msgid "…Hmph."
+msgstr "…Hmph."
+
+#: 凛ルート十四日目-08.ks:125
+msgctxt "page15.1"
+msgid "Seems she thought of something she can’t tell me about."
+msgstr "Bana söyleyemeyeceği bir şey düşünmüş gibi."
+
+#. ses: rin1508s_rin_0180  (Rin)
+#: 凛ルート十四日目-08.ks:132
+msgctxt "page16.0"
+msgid "“I-It’s nothing."
+msgstr "“B-bir şey değil."
+
+#. ses: rin1508s_rin_0190  (Rin)
+#: 凛ルート十四日目-08.ks:134
+msgctxt "page16.1"
+msgid "I can think of a lot of methods, but I just happened to pick an improbable one…”"
+msgstr "Birçok yöntem düşünebilirim ama tesadüfen en olasılıksız olanı seçtim…”"
+
+#. ses: rin1508s_shi_0130  (Shirou)
+#: 凛ルート十四日目-08.ks:136
+msgctxt "page16.2"
+msgid "“I see. So, any good ideas?”"
+msgstr "“Anlıyorum. Peki, iyi bir fikrin var mı?”"
+
+#. ses: rin1508s_rin_0200  (Rin)
+#: 凛ルート十四日目-08.ks:141
+msgctxt "page17.0"
+msgid "“Yeah… To be frank, it’s about you and I."
+msgstr "“Evet… Açıkçası, seninle benimle ilgili."
+
+#. ses: rin1508s_rin_0210  (Rin)
+#: 凛ルート十四日目-08.ks:143
+msgctxt "page17.1"
+msgid "A method to connect two magi with reserves of magical energy.”"
+msgstr "Büyü enerjisi rezervi olan iki büyücüyü birbirine bağlama yöntemi.”"
+
+#. ses: rin1508s_shi_0140  (Shirou)
+#: 凛ルート十四日目-08.ks:147
+msgctxt "page18.0"
+msgid "“…You’re going to make a path between us to lend me magical energy?”"
+msgstr "“…Aramızda bir Pass kurup bana büyü enerjisi ödünç vereceksin, öyle mi?”"
+
+#. ses: rin1508s_rin_0220  (Rin)
+#: 凛ルート十四日目-08.ks:150
+msgctxt "page18.1"
+msgid "“Right. Even if you don’t have enough magical energy to use a Reality Marble, I do."
+msgstr "“Doğru. Gerçeklik Küresini kullanmaya yetecek büyü enerjin olmasa da benim var."
+
+#. ses: rin1508s_rin_0230  (Rin)
+#: 凛ルート十四日目-08.ks:152
+msgctxt "page18.2"
+msgid "I’ll have you fight Gilgamesh using my magical energy. Meanwhile, Saber and I will destroy the Holy Grail. I’ll have Saber, so even if my magical energy is depleted, I’ll still be able to fight.”"
+msgstr "Gilgamesh’le benim büyü enerjimi kullanarak savaşmanı sağlayacağım. Bu arada Saber’la ben Kutsal Kaseyi yok edeceğiz. Saber bende olacağı için büyü enerjim tükense bile savaşmaya devam edebilirim.”"
+
+#: 凛ルート十四日目-08.ks:155
+msgctxt "page19.0"
+msgid "If I can restrain Gilgamesh with my Reality Marble, as long as there are no other Masters or Servants left, the Holy Grail will be wide open."
+msgstr "Gerçeklik Küremle Gilgamesh’i durdurabilirsem, başka Efendi ya da Hizmetkar kalmadığı sürece Kutsal Kase ardına kadar açık olacak."
+
+#: 凛ルート十四日目-08.ks:156
+msgctxt "page19.1"
+msgid "With a magus like Tohsaka, as well as Saber, our chances of success might be pretty high."
+msgstr "Tohsaka gibi bir büyücü ve Saber’la başarı şansımız oldukça yüksek olabilir."
+
+#. ses: rin1508s_shi_0150  (Shirou)
+#: 凛ルート十四日目-08.ks:160
+msgctxt "page20.0"
+msgid "“…But still. Getting there is going to be hard. I don’t know how to make a path.”"
+msgstr "“…Yine de. Oraya varmak zor olacak. Pass nasıl kurulur bilmiyorum.”"
+
+#. ses: rin1508s_rin_0240  (Rin)
+#: 凛ルート十四日目-08.ks:164
+msgctxt "page20.1"
+msgid "“I know. Coming up with that is my job.”"
+msgstr "“Biliyorum. Onu bulmak benim işim.”"
+
+#: 凛ルート十四日目-08.ks:171
+msgctxt "page21.0"
+msgid "Tohsaka falls deep into thought for some reason."
+msgstr "Tohsaka nedense derin düşüncelere dalıyor."
+
+#: 凛ルート十四日目-08.ks:172
+msgctxt "page21.1"
+msgid "She doesn’t look very happy."
+msgstr "Pek mutlu görünmüyor."
+
+#. ses: rin1508s_rin_0250  (Rin)
+#: 凛ルート十四日目-08.ks:178
+msgctxt "page22.0"
+msgid "“When it comes to methods of making a path, I can count on one hand the ones that allow an immediate transfer of magical energy."
+msgstr "“Pass kurma yöntemlerinden büyü enerjisinin anında aktarılmasına izin verenleri bir elin parmaklarıyla sayabilirim."
+
+#. ses: rin1508s_rin_0260  (Rin)
+#: 凛ルート十四日目-08.ks:180
+msgctxt "page22.1"
+msgid "The most effective is to transplant Magic Circuits.”"
+msgstr "En etkilisi Büyü Devrelerini nakletmek.”"
+
+#: 凛ルート十四日目-08.ks:186
+msgctxt "page23.0"
+msgid "[line2]Transplant Magic Circuits?"
+msgstr "[line2]Büyü Devrelerini nakletmek mi?"
+
+#: 凛ルート十四日目-08.ks:187
+msgctxt "page23.1"
+msgid "Magic Circuits are like a second nervous system, and could be called the magus itself."
+msgstr "Büyü Devreleri ikinci bir sinir sistemi gibidir ve büyücünün kendisi sayılabilir."
+
+#: 凛ルート十四日目-08.ks:188
+msgctxt "page23.2"
+msgid "A magus’s mechanism that uses od to operate mana."
+msgstr "Mana’yı işletmek için od kullanan büyücü mekanizması."
+
+#: 凛ルート十四日目-08.ks:189
+msgctxt "page23.3"
+msgid "Say the time comes when a future descendant attains mysteries. In order for them to have the basic ability to be able to use that theory, this “living inheritance” is added to over the generations."
+msgstr "Gelecekteki bir torun gizemlere ulaştığında o teoriyi kullanabilmeleri için gereken temel yeteneğe sahip olmaları adına bu “yaşayan miras” nesiller boyunca eklenir."
+
+#: 凛ルート十四日目-08.ks:190
+msgctxt "page23.4"
+msgid "You could say it’s like blood and bone that strengthens through accumulation."
+msgstr "Birikimle güçlenen kan ve kemik gibi olduğu söylenebilir."
+
+#. ses: rin1508s_shi_0160  (Shirou)
+#: 凛ルート十四日目-08.ks:195
+msgctxt "page24.0"
+msgid "“…By Magic Circuits, you mean the ones inside us?”"
+msgstr "“…Büyü Devresi derken içimizdekileri mi kastediyorsun?”"
+
+#. ses: rin1508s_rin_0270  (Rin)
+#: 凛ルート十四日目-08.ks:198
+msgctxt "page24.1"
+msgid "“Right. There’s no more reliable path than one made when two magi transplant one another’s essence."
+msgstr "“Evet. İki büyücünün birbirinin özünü nakletmesiyle kurulan Pass’tan daha güvenilir bir yol yok."
+
+#. ses: rin1508s_rin_0280  (Rin)
+#: 凛ルート十四日目-08.ks:200
+msgctxt "page24.2"
+msgid "When part of the other person’s circuit becomes yours, it’s easy to transfer magical energy to it.”"
+msgstr "Diğer kişinin devresinin bir kısmı seninki olduğunda büyü enerjisini ona aktarmak kolay.”"
+
+#: 凛ルート十四日目-08.ks:203
+msgctxt "page25.0"
+msgid "Her brief explanation contains some guilt as well."
+msgstr "Kısa açıklamasında biraz suçluluk da var."
+
+#: 凛ルート十四日目-08.ks:204
+msgctxt "page25.1"
+msgid "…That’s natural. If we do something as drastic as transplanting Magic Circuits, there’s no knowing what might happen."
+msgstr "…Doğal. Büyü Devrelerini nakletmek gibi radikal bir şey yaparsak ne olacağı bilinmez."
+
+#: 凛ルート十四日目-08.ks:205
+msgctxt "page25.2"
+msgid "A person who gives up their Magic Circuits is giving up their status as a magus."
+msgstr "Büyü Devrelerinden vazgeçen kişi büyücü statüsünden de vazgeçmiş olur."
+
+#: 凛ルート十四日目-08.ks:206
+msgctxt "page25.3"
+msgid "But if this will settle things, then I won’t hesitate."
+msgstr "Ama bu işleri halledecekse tereddüt etmem."
+
+#. ses: rin1508s_shi_0170  (Shirou)
+#: 凛ルート十四日目-08.ks:210
+msgctxt "page26.0"
+msgid "“Okay. Let’s transfer my Magic Circuit.”"
+msgstr "“Tamam. Benim Büyü Devremi aktaralım.”"
+
+#: 凛ルート十四日目-08.ks:212
+msgctxt "page26.1"
+msgid "“………………”"
+msgstr "“………………”"
+
+#. ses: rin1508s_shi_0180  (Shirou)
+#: 凛ルート十四日目-08.ks:214
+msgctxt "page26.2"
+msgid "“W-What, Tohsaka?”"
+msgstr "“N-Ne, Tohsaka?”"
+
+#. ses: rin1508s_rin_0290  (Rin)
+#: 凛ルート十四日目-08.ks:217
+msgctxt "page26.3"
+msgid "“I’m grateful, but no. There’d be no point.”"
+msgstr "“Minnettarım ama hayır. Anlamı olmaz.”"
+
+#: 凛ルート十四日目-08.ks:220
+msgctxt "page27.0"
+msgid "Just like that."
+msgstr "Bu kadar."
+
+#: 凛ルート十四日目-08.ks:221
+msgctxt "page27.1"
+msgid "I had prepared myself, but she quickly rejected my suggestion."
+msgstr "Kendimi hazırlamıştım ama önerimi hemen reddetti."
+
+#. ses: rin1508s_shi_0190  (Shirou)
+#: 凛ルート十四日目-08.ks:225
+msgctxt "page28.0"
+msgid "“W-Why?”"
+msgstr "“N-Neden?”"
+
+#. ses: rin1508s_rin_0300  (Rin)
+#: 凛ルート十四日目-08.ks:228
+msgctxt "page28.1"
+msgid "“Look. The reason we’re transferring magical energy in the first place is so you can use your Reality Marble, right? Then why would we take away your circuits?"
+msgstr "“Bak. Büyü enerjisi aktarmamızın asıl sebebi senin Gerçeklik Küresini kullanabilmen, değil mi? O zaman neden devrelerini alalım?"
+
+#. ses: rin1508s_rin_0301  (Rin)
+#: 凛ルート十四日目-08.ks:230
+msgctxt "page28.2"
+msgid "Only with my magical energy and all your Magic Circuits will you be able to materialize that Reality Marble.”"
+msgstr "Gerçeklik Küresini ancak benim büyü enerjim ve senin tüm Büyü Devrelerinle somutlaştırabilirsin.”"
+
+#. ses: rin1508s_shi_0200  (Shirou)
+#: 凛ルート十四日目-08.ks:232
+msgctxt "page28.3"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:235
+msgctxt "page29.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート十四日目-08.ks:236
+msgctxt "page29.1"
+msgid "I’m the one who will be using the Reality Marble. To give shape to that immense illusion that erodes away the world, I need to completely open my Magic Circuits."
+msgstr "Gerçeklik Küresini kullanacak olan benim. Dünyayı aşındıran o muazzam yanılsamaya biçim vermek için Büyü Devrelerimi tamamen açmam gerekiyor."
+
+#: 凛ルート十四日目-08.ks:237
+msgctxt "page29.2"
+msgid "Transplanting those circuits to Tohsaka to make a path and consequently not having enough circuits to perform magic would be putting the cart before the horse."
+msgstr "Pass kurmak için o devreleri Tohsaka’ya nakletmek ve sonuç olarak büyü yapacak yeterli devrem olmaması, işi tersinden yapmak olurdu."
+
+#. ses: rin1508s_rin_0310  (Rin)
+#: 凛ルート十四日目-08.ks:242
+msgctxt "page30.0"
+msgid "“Get it?"
+msgstr "“Anladın mı?"
+
+#. ses: rin1508s_rin_0320  (Rin)
+#: 凛ルート十四日目-08.ks:244
+msgctxt "page30.1"
+msgid "That would mean taking time and effort just to decrease our potential for victory, Shirou.”"
+msgstr "Bu, zafer potansiyelimizi azaltmak için zaman ve emek harcamak demek olur, Shirou.”"
+
+#. ses: rin1508s_shi_0210  (Shirou)
+#: 凛ルート十四日目-08.ks:246
+msgctxt "page30.2"
+msgid "“Sorry, I didn’t think that far ahead.”"
+msgstr "“Üzgünüm, o kadar ileriyi düşünmemiştim.”"
+
+#. ses: rin1508s_rin_0330  (Rin)
+#: 凛ルート十四日目-08.ks:250
+msgctxt "page30.3"
+msgid "“It’s okay, you don’t need to apologize. I kind of expected that response. …Well, I didn’t expect it to be immediate, though.”"
+msgstr "“Sorun değil, özür dilemene gerek yok. Bu cevabı biraz bekliyordum. …Yine de bu kadar hemen vereceğini beklemiyordum.”"
+
+#. ses: rin1508s_shi_0220  (Shirou)
+#: 凛ルート十四日目-08.ks:254
+msgctxt "page31.0"
+msgid "“…Then are you transferring your Magic Circuit to me?”"
+msgstr "“…O zaman kendi Büyü Devreni bana mı aktaracaksın?”"
+
+#: 凛ルート十四日目-08.ks:255
+msgctxt "page31.1"
+msgid "But that’s…"
+msgstr "Ama bu…"
+
+#. ses: rin1508s_rin_0340  (Rin)
+#: 凛ルート十四日目-08.ks:258
+msgctxt "page31.2"
+msgid "“…Certainly, transferring my circuit to you would guarantee our fighting potential more than the reverse."
+msgstr "“…Doğru, devremi sana aktarmak savaş potansiyelimizi tersinden daha çok garanti eder."
+
+#. ses: rin1508s_rin_0350  (Rin)
+#: 凛ルート十四日目-08.ks:260
+msgctxt "page31.3"
+msgid "But I’m the one performing the transfer ritual. Decreasing my number of circuits while I’m using them would make the whole process unstable."
+msgstr "Ama aktarım ritüelini yapan benim. Devrelerimi kullanırken sayılarını azaltmak tüm süreci kararsız hale getirir."
+
+#. ses: rin1508s_rin_0360  (Rin)
+#: 凛ルート十四日目-08.ks:262
+msgctxt "page31.4"
+msgid "I could guarantee safety if it was something like a familiar contracting ritual, but doing that for a path between magi would be too out of the ordinary.”"
+msgstr "Yoldaş sözleşmesi ritüeli gibi bir şey olsaydı güvenliği garanti edebilirdim ama büyücüler arasında Pass için bunu yapmak fazla sıra dışı olurdu.”"
+
+#. ses: rin1508s_shi_0230  (Shirou)
+#: 凛ルート十四日目-08.ks:266
+msgctxt "page32.0"
+msgid "“…So you’re saying it could destroy us both?”"
+msgstr "“…Yani ikimizi de yok edebileceğini mi söylüyorsun?”"
+
+#. ses: rin1508s_rin_0370  (Rin)
+#: 凛ルート十四日目-08.ks:269
+msgctxt "page32.1"
+msgid "“Right, it would be out of the question for me to take your Magic Circuits, and giving my Magic Circuits to you would be a big mistake."
+msgstr "“Evet, senin Büyü Devrelerini almam söz konusu bile olamaz ve benimkileri sana vermek büyük bir hata olurdu."
+
+#. ses: rin1508s_rin_0380  (Rin)
+#: 凛ルート十四日目-08.ks:271
+msgctxt "page32.2"
+msgid "So[line3]”"
+msgstr "Yani[line3]”"
+
+#. ses: rin1508s_shi_0240  (Shirou)
+#: 凛ルート十四日目-08.ks:273
+msgctxt "page32.3"
+msgid "“So?”"
+msgstr "“Ee?”"
+
+#. ses: rin1508s_rin_0390  (Rin)
+#: 凛ルート十四日目-08.ks:276
+msgctxt "page32.4"
+msgid "“I’ll implant my Magic Crest into you.”"
+msgstr "“Büyü Mührümü sana aşılayacağım.”"
+
+#: 凛ルート十四日目-08.ks:288
+msgctxt "page33.0"
+msgid "[line3]A Magic Crest."
+msgstr "[line3]Bir Büyü Mührü."
+
+#: 凛ルート十四日目-08.ks:289
+msgctxt "page33.1"
+msgid "A bloodline’s history, in which all its secrets and mysteries are written."
+msgstr "Bir soyun tarihi, tüm sırlarının ve gizemlerinin yazılı olduğu."
+
+#: 凛ルート十四日目-08.ks:290
+msgctxt "page33.2"
+msgid "If Magic Circuits are blood and bone, then the Magic Crest would be the flesh."
+msgstr "Büyü Devreleri kan ve kemikse, Büyü Mührü et olurdu."
+
+#: 凛ルート十四日目-08.ks:294
+msgctxt "page34.0"
+msgid "A Magic Crest is magic given form."
+msgstr "Büyü Mührü, biçim verilmiş büyüdür."
+
+#: 凛ルート十四日目-08.ks:295
+msgctxt "page34.1"
+msgid "The proof of a single magus’s existence, as the family’s head spends a lifetime giving intangible magic a form."
+msgstr "Aile reisinin ömür boyu soyut büyüye biçim vermesiyle ortaya çıkan, tek bir büyücünün varlığının kanıtı."
+
+#: 凛ルート十四日目-08.ks:296
+msgctxt "page34.2"
+msgid "As the inheritor of a Magic Crest, Tohsaka can use the magic given shape by the past family heads."
+msgstr "Bir Büyü Mührünün varisi olarak Tohsaka, geçmiş aile reislerinin biçim verdiği büyüyü kullanabilir."
+
+#. ses: rin1508s_shi_0250  (Shirou)
+#: 凛ルート十四日目-08.ks:301
+msgctxt "page35.0"
+msgid "“…But that’s[line3]”"
+msgstr "“…Ama bu[line3]”"
+
+#. ses: rin1508s_rin_0400  (Rin)
+#: 凛ルート十四日目-08.ks:303
+msgctxt "page35.1"
+msgid "“If I’m going to give something away, it’s much easier if it’s the Magic Crest. After all, unlike a Magic Circuit, it exists to be passed on."
+msgstr "“Bir şey verecekse Büyü Mührü olursa çok daha kolay. Sonuçta Büyü Devresinin aksine, aktarılmak için var."
+
+#. ses: rin1508s_rin_0410  (Rin)
+#: 凛ルート十四日目-08.ks:305
+msgctxt "page35.2"
+msgid "…Well, it’s not really a part of me the way my Magic Circuits are, but it’s made from the Tohsaka lineage. It’ll do just fine for a path.”"
+msgstr "…Her ne kadar Büyü Devrelerim gibi benim bir parçam değilse de Tohsaka soyundan yapılmış. Pass için gayet iş görür.”"
+
+#. ses: rin1508s_shi_0260  (Shirou)
+#: 凛ルート十四日目-08.ks:309
+msgctxt "page36.0"
+msgid "“…Are you sure?”"
+msgstr "“…Emin misin?”"
+
+#. ses: rin1508s_rin_0420  (Rin)
+#: 凛ルート十四日目-08.ks:312
+msgctxt "page36.1"
+msgid "“Sure I’m sure. The magic that makes up the crest, well, it’ll become useless, but I’ll be able to convert it into a receiver."
+msgstr "“Elbette eminim. Mührü oluşturan büyü işe yaramaz hale gelecek ama onu bir alıcıya dönüştürebileceğim."
+
+#. ses: rin1508s_rin_0430  (Rin)
+#: 凛ルート十四日目-08.ks:315
+msgctxt "page36.2"
+msgid "Oh, or are you asking about the success rate? If I’ll be able to transplant the Magic Crest to someone outside of the family?”"
+msgstr "Ah, yoksa başarı oranını mı soruyorsun? Büyü Mührünü aile dışından birine nakledip nakledemeyeceğimi mi?”"
+
+#. ses: rin1508s_shi_0270  (Shirou)
+#: 凛ルート十四日目-08.ks:319
+msgctxt "page37.0"
+msgid "“……Yeah. I’m worried about that too, I guess.”"
+msgstr "“……Evet. Sanırım bu konuda da endişeliyim.”"
+
+#. ses: rin1508s_rin_0440  (Rin)
+#: 凛ルート十四日目-08.ks:322
+msgctxt "page37.1"
+msgid "“Don’t worry, leave it to me. I’ll back you up, and you and Saber and I will win and get the Holy Grail."
+msgstr "“Endişelenme, bana bırak. Seni destekleyeceğim, sen, Saber ve ben kazanıp Kutsal Kaseyi alacağız."
+
+#. ses: rin1508s_rin_0450  (Rin)
+#: 凛ルート十四日目-08.ks:325
+msgctxt "page37.2"
+msgid "Yeah, it’s already decided, so this time for sure there’s no way I’m gonna screw up at the crucial moment.”"
+msgstr "Evet, artık karar verildi, bu sefer kesin kritik anda batırmam imkânsız.”"
+
+#: 凛ルート十四日目-08.ks:328
+msgctxt "page38.0"
+msgid "She asserts it brightly, with a beaming smile."
+msgstr "Bunu neşeyle, ışıl ışıl bir gülümsemeyle söylüyor."
+
+#: 凛ルート十四日目-08.ks:329
+msgctxt "page38.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:330
+msgctxt "page38.2"
+msgid "With that, I knew that it was wrong of me to be worried."
+msgstr "Bununla endişelenmemin yanlış olduğunu anladım."
+
+#: 凛ルート十四日目-08.ks:333
+msgctxt "page39.0"
+msgid "Because she’s removing her Magic Crest."
+msgstr "Çünkü Büyü Mührünü çıkarıyor."
+
+#: 凛ルート十四日目-08.ks:334
+msgctxt "page39.1"
+msgid "With her own hands, she’ll erase her bloodline’s greatest desire."
+msgstr "Kendi elleriyle soyunun en büyük arzusunu silecek."
+
+#: 凛ルート十四日目-08.ks:335
+msgctxt "page39.2"
+msgid "[line3]That fact…"
+msgstr "[line3]Bu gerçek…"
+
+#: 凛ルート十四日目-08.ks:336
+msgctxt "page39.3"
+msgid "Tohsaka easily laughs at it without showing a hint of regret, and I’ve seen that strength many times now."
+msgstr "Tohsaka bunu hiç pişmanlık belirtisi göstermeden kolayca gülüp geçiyor ve bu gücü artık defalarca gördüm."
+
+#. ses: rin1508s_rin_0460  (Rin)
+#: 凛ルート十四日目-08.ks:341
+msgctxt "page40.0"
+msgid "“W-What? What’s with the sympathetic look all of a sudden."
+msgstr "“N-Ne? Birden bu acıyan bakış da ne."
+
+#. ses: rin1508s_rin_0470  (Rin)
+#: 凛ルート十四日目-08.ks:343
+msgctxt "page40.1"
+msgid "I-Is there something funny about my face?”"
+msgstr "Y-Yüzümde komik bir şey mi var?”"
+
+#. ses: rin1508s_shi_0280  (Shirou)
+#: 凛ルート十四日目-08.ks:345
+msgctxt "page40.2"
+msgid "“Huh? …Ah. Yeah, it’s the same as when we went to the church for the first time. How do I put this… Your good points are hard to understand.”"
+msgstr "“Ha? …Ah. Evet, kiliseye ilk gittiğimiz zamanki gibi. Nasıl söylesem… İyi yönlerini anlamak zor.”"
+
+#. ses: rin1508s_rin_0480  (Rin)
+#: 凛ルート十四日目-08.ks:348
+msgctxt "page40.3"
+msgid "“…What a rude way of putting it."
+msgstr "“…Ne kaba bir söyleyiş."
+
+#. ses: rin1508s_rin_0490  (Rin)
+#: 凛ルート十四日目-08.ks:350
+msgctxt "page40.4"
+msgid "That reminds me. Was I making a funny face back then?”"
+msgstr "Bu aklıma getirdi. O zaman komik bir yüz mü yapıyordum?”"
+
+#: 凛ルート十四日目-08.ks:359
+msgctxt "page41.0"
+msgid "That fateful night when I summoned Saber."
+msgstr "Saber’ı çağırdığım o kader gecesi."
+
+#: 凛ルート十四日目-08.ks:360
+msgctxt "page41.1"
+msgid "When I was feeling sick in the church, Tohsaka’s expression as she showed sincere concern for someone who was nothing but an enemy helped me more than I can say."
+msgstr "Kilisede kendimi kötü hissederken, düşmandan başka bir şey olmayan birine karşı gösterdiği içten endişeli Tohsaka’nın ifadesi bana anlatamayacağım kadar yardımcı oldu."
+
+#: 凛ルート十四日目-08.ks:361
+msgctxt "page41.2"
+msgid "I don’t have room to talk, but Tohsaka turned out to be a better person than average."
+msgstr "Konuşacak durumda değilim ama Tohsaka ortalamadan çok daha iyi biri çıktı."
+
+#. ses: rin1508s_shi_0290  (Shirou)
+#: 凛ルート十四日目-08.ks:366
+msgctxt "page42.0"
+msgid "“Well, it was a pretty funny face."
+msgstr "“Evet, oldukça komik bir yüzdü."
+
+#. ses: rin1508s_shi_0300  (Shirou)
+#: 凛ルート十四日目-08.ks:368
+msgctxt "page42.1"
+msgid "At the time, I was still thinking of you as an honor student. I didn’t think you could make that kind of face.”"
+msgstr "O zamanlar seni hâlâ örnek öğrenci olarak görüyordum. Böyle bir yüz yapabileceğini düşünmemiştim.”"
+
+#. ses: rin1508s_rin_0500  (Rin)
+#: 凛ルート十四日目-08.ks:371
+msgctxt "page42.2"
+msgid "“…Hmph. Sure, I’m really a ruthless woman feigning innocence. Sorry for being hard to understand.”"
+msgstr "“…Hmph. Tabii, aslında masum rolü yapan acımasız bir kadınım. Anlaşılması zor olduğum için özür dilerim.”"
+
+#: 凛ルート十四日目-08.ks:374
+msgctxt "page43.0"
+msgid "But that’s what saved me."
+msgstr "Ama beni kurtaran buydu."
+
+#: 凛ルート十四日目-08.ks:375
+msgctxt "page43.1"
+msgid "She’s softhearted, but a realist, with a strong heart that casts away her own weakness."
+msgstr "Yumuşak kalpli ama gerçekçi, kendi zayıflığını silip atan güçlü bir yüreği var."
+
+#: 凛ルート十四日目-08.ks:376
+msgctxt "page43.2"
+msgid "…She bottles her doubts and pain inside of her and moves forward magnificently, enough to dazzle those around her."
+msgstr "…Şüphelerini ve acısını içine kapatıp çevresindekileri kamaştıracak kadar muhteşem bir şekilde ilerliyor."
+
+#. ses: rin1508s_rin_0510  (Rin)
+#: 凛ルート十四日目-08.ks:382
+msgctxt "page44.0"
+msgid "“So. That’s fine, but what are you staring at me for?”"
+msgstr "“Peki. Bu iyi de, neden bana bakıyorsun?”"
+
+#. ses: rin1508s_shi_0310  (Shirou)
+#: 凛ルート十四日目-08.ks:384
+msgctxt "page44.1"
+msgid "“Huh? Oh, I see. Seems I was just captivated for a second. It’s a bit late to say this, but I was thinking, it must be because you’re like that that I fell in love with you.”"
+msgstr "“Ha? Ah, anlıyorum. Sanırım bir an büyülenmişim. Bunu söylemek için biraz geç ama senden hoşlanmamın sebebi senin böyle biri olman olmalı.”"
+
+#. ses: rin1508s_rin_0520  (Rin)
+#: 凛ルート十四日目-08.ks:387
+msgctxt "page44.2"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: 凛ルート十四日目-08.ks:390
+msgctxt "page45.0"
+msgid "So I can’t lose either."
+msgstr "Yani ben de kaybedemem."
+
+#: 凛ルート十四日目-08.ks:391
+msgctxt "page45.1"
+msgid "Tohsaka generously, nonchalantly said she would transfer her Magic Crest to me, so I’ll respond with utmost confidence for her sake."
+msgstr "Tohsaka cömertçe ve umursamazca Büyü Mührünü bana aktaracağını söyledi, ben de onun uğruna azami güvenle karşılık vereceğim."
+
+#. ses: rin1508s_rin_0530  (Rin)
+#: 凛ルート十四日目-08.ks:397
+msgctxt "page46.0"
+msgid "“[shock count=-4 time=300 vmax=20]Wh- This isn’t the time to talk about l-l-loving me, but[line3]but I don’t mind just listening, I mean…”"
+msgstr "“[shock count=-4 time=300 vmax=20]N-Şimdi s-s-sevmek hakkında konuşmanın sırası değil ama[line3]ama dinlemeyi sorun etmem, yani…”"
+
+#: 凛ルート十四日目-08.ks:398
+msgctxt "page46.1"
+msgid "Tohsaka’s fists are clenched."
+msgstr "Tohsaka’nın yumrukları sıkılı."
+
+#: 凛ルート十四日目-08.ks:399
+msgctxt "page46.2"
+msgid "Good. She’s full of fighting spirit, so she must realize how prepared I am."
+msgstr "İyi. Savaş ruhuyla dolu, o yüzden ne kadar hazır olduğumu anlıyor olmalı."
+
+#. ses: rin1508s_shi_0320  (Shirou)
+#: 凛ルート十四日目-08.ks:403
+msgctxt "page47.0"
+msgid "“Yeah, I know. We don’t have the time for idle chatter right now."
+msgstr "“Evet, biliyorum. Şu an boş sohbet edecek vaktimiz yok."
+
+#. ses: rin1508s_shi_0330  (Shirou)
+#: 凛ルート十四日目-08.ks:405
+msgctxt "page47.1"
+msgid "So, let’s hurry up and start the transplant. What exactly do we need to do, Tohsaka?”"
+msgstr "O halde nakli bir an önce başlatalım. Tam olarak ne yapmamız gerekiyor, Tohsaka?”"
+
+#. ses: rin1508s_rin_0540  (Rin)
+#: 凛ルート十四日目-08.ks:408
+msgctxt "page47.2"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 凛ルート十四日目-08.ks:409
+msgctxt "page47.3"
+msgid "Her mouth falls open."
+msgstr "Ağzı açık kalıyor."
+
+#: 凛ルート十四日目-08.ks:410
+msgctxt "page47.4"
+msgid "…That’s weird. Did I say something strange just now?"
+msgstr "…Garip. Az önce tuhaf bir şey mi söyledim?"
+
+#. ses: rin1508s_rin_0550  (Rin)
+#: 凛ルート十四日目-08.ks:422
+msgctxt "page48.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: rin1508s_shi_0340  (Shirou)
+#: 凛ルート十四日目-08.ks:424
+msgctxt "page48.1"
+msgid "“What’s wrong? Did you remember something inconvenient?”"
+msgstr "“Ne oldu? İşine gelmeyen bir şey mi hatırladın?”"
+
+#: 凛ルート十四日目-08.ks:425
+msgctxt "page48.2"
+msgid "For example, some kind of jinx that means the ritual will fail if we do it at this hour.[clfg storage=凛私服12c(中) textoff=0 time=10]"
+msgstr "Mesela bu saatte yaparsak ritüelin başarısız olacağını söyleyen bir tür uğursuzluk.[clfg storage=凛私服12c(中) textoff=0 time=10]"
+
+#. ses: rin1508s_rin_0560  (Rin)
+#: 凛ルート十四日目-08.ks:438
+msgctxt "page48.3"
+msgid "“[line3]Nothing really. Just a little headache."
+msgstr "“[line3]Hiçbir şey. Sadece hafif bir baş ağrısı."
+
+#. ses: rin1508s_rin_0570  (Rin)
+#: 凛ルート十四日目-08.ks:440
+msgctxt "page48.4"
+msgid "I should be used to it, but I underestimated how thick you can be, Emiya-kun."
+msgstr "Alışmış olmam gerekirdi ama ne kadar kalın kafalı olabileceğini hafife almışım, Emiya-kun."
+
+#. ses: rin1508s_rin_0580  (Rin)
+#: 凛ルート十四日目-08.ks:443
+msgctxt "page48.5"
+msgid "…Hmph, but it’s nothing new, so it’s fine. The words themselves were, well, not bad, so I’ll accept it.”"
+msgstr "…Hmph, yine de yeni bir şey değil, sorun yok. Sözlerin kendisi, şey, fena değildi, kabul ediyorum.”"
+
+#: 凛ルート十四日目-08.ks:444
+msgctxt "page48.6"
+msgid "“??”"
+msgstr "“??”"
+
+#: 凛ルート十四日目-08.ks:448
+msgctxt "page50.0"
+msgid "Turning away ostentatiously,[se storage=se512.wav] Tohsaka pulls some small objects out of her luggage."
+msgstr "Gösterişli bir şekilde yüzünü çevirerek,[se storage=se512.wav] Tohsaka bagajından küçük nesneler çıkarıyor."
+
+#. ses: rin1508s_rin_0590  (Rin)
+#: 凛ルート十四日目-08.ks:451
+msgctxt "page50.1"
+msgid "“Okay. First, take this. It’s like a painkiller.”"
+msgstr "“Tamam. Önce şunu al. Ağrı kesici gibi bir şey.”"
+
+#. ses: rin1508s_shi_0350  (Shirou)
+#: 凛ルート十四日目-08.ks:453
+msgctxt "page50.2"
+msgid "“A-All right.”"
+msgstr "“T-Tamam.”"
+
+#: 凛ルート十四日目-08.ks:455
+msgctxt "page50.3"
+msgid "I put the pill into my mouth."
+msgstr "Hapı ağzıma atıyorum."
+
+#: 凛ルート十四日目-08.ks:461
+msgctxt "page50.4"
+msgid "Tohsaka turns off the light in the room, and begins etching some kind of design into the floor."
+msgstr "Tohsaka odanın ışığını kapatıyor ve yere bir tür desen çizmeye başlıyor."
+
+#: 凛ルート十四日目-08.ks:471
+msgctxt "page51.0"
+msgid "I wait like this for five minutes."
+msgstr "Beş dakika böyle bekliyorum."
+
+#: 凛ルート十四日目-08.ks:472
+msgctxt "page51.1"
+msgid "After finishing the preparations, Tohsaka sits down on the bed."
+msgstr "Hazırlıkları bitirdikten sonra Tohsaka yatağa oturuyor."
+
+#. ses: rin1508s_shi_0360  (Shirou)
+#: 凛ルート十四日目-08.ks:478
+msgctxt "page52.0"
+msgid "“So, Tohsaka. What should I do?”"
+msgstr "“Peki, Tohsaka. Ne yapmalıyım?”"
+
+#: 凛ルート十四日目-08.ks:479
+msgctxt "page52.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:480
+msgctxt "page52.2"
+msgid "It’s not that she didn’t hear me."
+msgstr "Beni duymadığından değil."
+
+#: 凛ルート十四日目-08.ks:481
+msgctxt "page52.3"
+msgid "Tohsaka furrows her brow in a strangely awkward expression."
+msgstr "Tohsaka garip bir şekilde tedirgin bir ifadeyle kaşlarını çatıyor."
+
+#. ses: rin1508s_shi_0370  (Shirou)
+#: 凛ルート十四日目-08.ks:485
+msgctxt "page53.0"
+msgid "“What, is it something that’s hard to say? I’m prepared, you know. No matter how absurd it is, you can’t surprise me.”"
+msgstr "“Ne, söylemesi zor bir şey mi? Hazırım, biliyor musun. Ne kadar saçma olursa olsun, beni şaşırtamazsın.”"
+
+#: 凛ルート十四日目-08.ks:486
+msgctxt "page53.1"
+msgid "That’s what it means to trust her."
+msgstr "Ona güvenmek demek bu."
+
+#: 凛ルート十四日目-08.ks:487
+msgctxt "page53.2"
+msgid "Tohsaka nods in assent, and then,"
+msgstr "Tohsaka onaylar gibi başını sallıyor ve ardından,"
+
+#. ses: rin1508s_rin_0600  (Rin)
+#: 凛ルート十四日目-08.ks:493
+msgctxt "page53.3"
+msgid "“…This is hard to say, but…"
+msgstr "“…Bunu söylemek zor ama…"
+
+#. ses: rin1508s_rin_0610  (Rin)
+#: 凛ルート十四日目-08.ks:495
+msgctxt "page53.4"
+msgid "Just take off your clothes.”"
+msgstr "Sadece giysilerini çıkar.”"
+
+#: 凛ルート十四日目-08.ks:496
+msgctxt "page53.5"
+msgid "In a strained voice, she gives an unfamiliar order."
+msgstr "Gergin bir sesle alışılmadık bir emir veriyor."
+
+#: 凛ルート十四日目-08.ks:501
+msgctxt "page53.6"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:502
+msgctxt "page53.7"
+msgid "Time to confirm the situation."
+msgstr "Durumu doğrulama zamanı."
+
+#: 凛ルート十四日目-08.ks:503
+msgctxt "page53.8"
+msgid "The room’s lights are off."
+msgstr "Odanın ışıkları kapalı."
+
+#: 凛ルート十四日目-08.ks:504
+msgctxt "page53.9"
+msgid "Tohsaka is sitting on the bed with her face down, strangely nervous."
+msgstr "Tohsaka yatağın üzerinde başı öne eğik, garip bir şekilde gergin oturuyor."
+
+#: 凛ルート十四日目-08.ks:505
+msgctxt "page53.10"
+msgid "…Though it’s a bit late to confirm this, I think Tohsaka’s soft-looking body and extremely supple legs are sensational."
+msgstr "…Bunu doğrulamak için biraz geç ama Tohsaka’nın yumuşak görünen bedeninin ve son derece zarif bacaklarının sansasyonel olduğunu düşünüyorum."
+
+#: 凛ルート十四日目-08.ks:506
+msgctxt "page53.11"
+msgid "And."
+msgstr "Ve."
+
+#: 凛ルート十四日目-08.ks:511
+msgctxt "page53.12"
+msgid "She ordered me to take off my clothes."
+msgstr "Bana giysilerimi çıkarmamı emretti."
+
+#. ses: rin1508s_shi_0380  (Shirou)
+#: 凛ルート十四日目-08.ks:515
+msgctxt "page55.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: rin1508s_rin_0620  (Rin)
+#: 凛ルート十四日目-08.ks:521
+msgctxt "page55.1"
+msgid "“Hey you, don’t get any weird ideas! I just told you to take off your clothes!"
+msgstr "“Hey sen, tuhaf fikirlere kapılma! Sadece giysilerini çıkar dedim!"
+
+#. ses: rin1508s_rin_0630  (Rin)
+#: 凛ルート十四日目-08.ks:523
+msgctxt "page55.2"
+msgid "I-I’ll take mine off too, so it’s fair!”"
+msgstr "B-Ben de benimkini çıkaracağım, yani adil!”"
+
+#: 凛ルート十四日目-08.ks:524
+msgctxt "page55.3"
+msgid "She yells at me. “I see,” I think, withdrawing my strange expectation."
+msgstr "Bana bağırıyor. “Anlıyorum,” diye düşünüyorum, tuhaf beklentimi geri çekerek."
+
+#. ses: rin1508s_shi_0390  (Shirou)
+#: 凛ルート十四日目-08.ks:529
+msgctxt "page56.0"
+msgid "“…Huh? You’re taking your clothes off too…?”"
+msgstr "“…Ha? Sen de mi giysilerini çıkarıyorsun…?”"
+
+#: 凛ルート十四日目-08.ks:530
+msgctxt "page56.1"
+msgid "I don’t think that leaves much room for weird ideas or misunderstandings."
+msgstr "Bence bu, tuhaf fikirlere ya da yanlış anlamalara pek yer bırakmıyor."
+
+#. ses: rin1508s_shi_0400  (Shirou)
+#: 凛ルート十四日目-08.ks:534
+msgctxt "page57.0"
+msgid "“……………”"
+msgstr "“……………”"
+
+#. ses: rin1508s_rin_0640  (Rin)
+#: 凛ルート十四日目-08.ks:537
+msgctxt "page57.1"
+msgid "“I-I said don’t misunderstand me! We need to take off our clothes to make it easier to transfer body heat, there’s no other meaning to it!"
+msgstr "“B-Bana yanlış anlama dedim! Vücut ısısını aktarmayı kolaylaştırmak için giysilerimizi çıkarmamız gerek, başka bir anlamı yok!"
+
+#. ses: rin1508s_rin_0650  (Rin)
+#: 凛ルート十四日目-08.ks:539
+msgctxt "page57.2"
+msgid "Understand? To transplant the Magic Crest, we need to enter a state of high sympathy. So we have to take off as much extra stuff as we can, right?”"
+msgstr "Anladın mı? Büyü Mührünü nakletmek için yüksek bir sempati durumuna girmemiz gerek. Bu yüzden elimizden geldiğince fazlalıkları çıkarmalıyız, değil mi?”"
+
+#. ses: rin1508s_shi_0410  (Shirou)
+#: 凛ルート十四日目-08.ks:541
+msgctxt "page57.3"
+msgid "“O-Oh, I see.”"
+msgstr "“A-Ah, anlıyorum.”"
+
+#: 凛ルート十四日目-08.ks:546
+msgctxt "page58.0"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 凛ルート十四日目-08.ks:547
+msgctxt "page58.1"
+msgid "I don’t know what a Magic Crest transplant is all about, but “transplant” probably means something like a medical transplant, so we’d need to expose our skin."
+msgstr "Büyü Mührü nakli ne demek bilmiyorum ama “nakil” muhtemelen tıbbi nakil gibi bir şey demek, o yüzden tenimizi açığa çıkarmamız gerek."
+
+#. ses: rin1508s_shi_0420  (Shirou)
+#: 凛ルート十四日目-08.ks:549
+msgctxt "page58.2"
+msgid "“You could have just explained it… Uh, I can just take off my shirt, right?”"
+msgstr "“Açıklayabilirdin ki… Şey, sadece gömleğimi çıkarsam olur, değil mi?”"
+
+#. ses: rin1508s_rin_0660  (Rin)
+#: 凛ルート十四日目-08.ks:552
+msgctxt "page58.3"
+msgid "“O-Of course. If you take your pants off I’m throwing that heater at you.”"
+msgstr "“T-Tabii ki. Pantolonunu çıkarırsan şu sobayı sana fırlatırım.”"
+
+#: 凛ルート十四日目-08.ks:555
+msgctxt "page59.0"
+msgid "The scary part is that she probably would."
+msgstr "Korkutucu olan, muhtemelen yapacak olması."
+
+#: 凛ルート十四日目-08.ks:556
+msgctxt "page59.1"
+msgid "I take off my shirt. …She’s given me treatment several times, but I’m still kind of embarrassed."
+msgstr "Gömleğimi çıkarıyorum. …Birkaç kez tedavi etti ama yine de biraz utanıyorum."
+
+#: 凛ルート十四日目-08.ks:558
+msgctxt "page59.2"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:559
+msgctxt "page59.3"
+msgid "I hear a deep breath in the dim light, probably Tohsaka’s."
+msgstr "Loş ışıkta derin bir nefes duyuyorum, muhtemelen Tohsaka’nınkidir."
+
+#. ses: rin1508s_rin_0670  (Rin)
+#: 凛ルート十四日目-08.ks:564
+msgctxt "page60.0"
+msgid "“…Then, next. Shirou, look the other way for a minute.”"
+msgstr "“…O zaman, sıradaki. Shirou, bir dakika öbür tarafa bak.”"
+
+#. ses: rin1508s_shi_0430  (Shirou)
+#: 凛ルート十四日目-08.ks:566
+msgctxt "page60.1"
+msgid "“I see, so you’re going to undress too, Tohsaka.”"
+msgstr "“Anlıyorum, demek sen de soyunacaksın, Tohsaka.”"
+
+#: 凛ルート十四日目-08.ks:567
+msgctxt "page60.2"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 凛ルート十四日目-08.ks:568
+msgctxt "page60.3"
+msgid "She doesn’t answer."
+msgstr "Cevap vermiyor."
+
+#: 凛ルート十四日目-08.ks:573
+msgctxt "page60.4"
+msgid "Her silence must be an affirmative answer. I turn around and fall silent."
+msgstr "Sessizliği onay anlamına geliyor olmalı. Arkamı dönüp susuyorum."
+
+#: 凛ルート十四日目-08.ks:576
+msgctxt "page61.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: rin1508s_rin_0680  (Rin)
+#: 凛ルート十四日目-08.ks:581
+msgctxt "page62.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:582
+msgctxt "page62.1"
+msgid "While I’m turned around, I take a deep breath to keep myself calm."
+msgstr "Arkam dönükken sakin kalmak için derin bir nefes alıyorum."
+
+#: 凛ルート十四日目-08.ks:583
+msgctxt "page62.2"
+msgid "I’m going to take over Tohsaka’s Magic Crest, and make a path between us."
+msgstr "Tohsaka’nın Büyü Mührünü devralacağım ve aramızda bir Pass kuracağım."
+
+#: 凛ルート十四日目-08.ks:584
+msgctxt "page62.3"
+msgid "I’ll borrow Tohsaka’s magical energy in order to invoke the Reality Marble to defeat that Servant."
+msgstr "O Hizmetkarı yenmek için Gerçeklik Küresini çağırmak üzere Tohsaka’nın büyü enerjisini ödünç alacağım."
+
+#: 凛ルート十四日目-08.ks:585
+msgctxt "page62.4"
+msgid "So this is just part of the process of that long and arduous battle."
+msgstr "Yani bu, o uzun ve zorlu savaşın sadece bir parçası."
+
+#: 凛ルート十四日目-08.ks:586
+msgctxt "page62.5"
+msgid "…As long as I understand that, I should be able to shut out any unnecessary worldly thoughts."
+msgstr "…Bunu anladığım sürece, gereksiz dünyevi düşünceleri zihnimden uzak tutabilmeliyim."
+
+#: 凛ルート十四日目-08.ks:589
+msgctxt "page63.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#. ses: rin1508s_rin_0690  (Rin)
+#: 凛ルート十四日目-08.ks:591
+msgctxt "page63.1"
+msgid "“……Okay, Shirou.”"
+msgstr "“……Tamam, Shirou.”"
+
+#: 凛ルート十四日目-08.ks:592
+msgctxt "page63.2"
+msgid "My heart skips a beat."
+msgstr "Kalbim bir an duruyor."
+
+#: 凛ルート十四日目-08.ks:593
+msgctxt "page63.3"
+msgid "I slowly turn around."
+msgstr "Yavaşça arkamı dönüyorum."
+
+#. ses: rin1508s_shi_0440  (Shirou)
+#: 凛ルート十四日目-08.ks:602
+msgctxt "page64.0"
+msgid "“……Hmph.”"
+msgstr "“……Hmph.”"
+
+#: 凛ルート十四日目-08.ks:603
+msgctxt "page64.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート十四日目-08.ks:604
+msgctxt "page64.2"
+msgid "I know it’s rude, but I unintentionally knit my brows."
+msgstr "Kaba olduğunu biliyorum ama istemsizce kaşlarımı çatıyorum."
+
+#. ses: rin1508s_shi_0450  (Shirou)
+#: 凛ルート十四日目-08.ks:609
+msgctxt "page65.0"
+msgid "“Tohsaka. What’s with that halfhearted state of undress?”"
+msgstr "“Tohsaka. Bu yarım yamalak soyunma da ne?”"
+
+#: 凛ルート十四日目-08.ks:610
+msgctxt "page65.1"
+msgid "Tohsaka took off her clothes."
+msgstr "Tohsaka giysilerini çıkardı."
+
+#: 凛ルート十四日目-08.ks:612
+msgctxt "page65.2"
+msgid "But it doesn’t feel like she put any effort into it."
+msgstr "Ama bunun için hiç çaba harcamış gibi hissettirmiyor."
+
+#. ses: rin1508s_rin_0700  (Rin)
+#: 凛ルート十四日目-08.ks:618
+msgctxt "page66.0"
+msgid "“W-What?! Are you saying you’re dissatisfied?!”"
+msgstr "“N-Ne?! Memnun olmadığını mı söylüyorsun?!”"
+
+#. ses: rin1508s_shi_0460  (Shirou)
+#: 凛ルート十四日目-08.ks:620
+msgctxt "page66.1"
+msgid "“…It’s more like the balance is off… The point is, I took off my shirt, so it’s disproportionate if you only do this much. If it’s not symmetrical I can’t settle down.”"
+msgstr "“…Daha çok denge bozuk gibi… Mesele şu, ben gömleğimi çıkardım, sen sadece bu kadarını yaparsan orantısız. Simetrik olmazsa içim rahat etmiyor.”"
+
+#. ses: rin1508s_rin_0710  (Rin)
+#: 凛ルート十四日目-08.ks:622
+msgctxt "page66.2"
+msgid "“Urk. …I got it, I just have to bare both legs. …Never knew this guy was such a maniac…”"
+msgstr "“Urk. …Anladım, iki bacağımı da açmam yeter. …Bu herifin bu kadar manyak olduğunu bilmiyordum…”"
+
+#. ses: rin1508s_rin_0720  (Rin)
+#: 凛ルート十四日目-08.ks:627
+msgctxt "page67.0"
+msgid "“……………”"
+msgstr "“……………”"
+
+#: 凛ルート十四日目-08.ks:628
+msgctxt "page67.1"
+msgid "…Well."
+msgstr "…Neyse."
+
+#: 凛ルート十四日目-08.ks:629
+msgctxt "page67.2"
+msgid "Probably for the best that I don’t inquire as to what she’s talking about."
+msgstr "Neden bahsettiğini sormamam muhtemelen en iyisi."
+
+#. ses: rin1508s_shi_0470  (Shirou)
+#: 凛ルート十四日目-08.ks:633
+msgctxt "page68.0"
+msgid "“I don’t mind. But you’re the one performing the ritual. If that’s enough to make it succeed, I won’t complain.”"
+msgstr "“Sorun değil. Ama ritüeli yapan sensin. Başarılı olması için bu yeterliyse itiraz etmem.”"
+
+#. ses: rin1508s_rin_0730  (Rin)
+#: 凛ルート十四日目-08.ks:639
+msgctxt "page68.1"
+msgid "“…Well, it’ll be harder if I don’t take them off… but I mean, it’d be a waste to show everything…”"
+msgstr "“…Şey, çıkarmazsam daha zor olacak… ama yani, her şeyi göstermek israf olur…”"
+
+#: 凛ルート十四日目-08.ks:640
+msgctxt "page68.2"
+msgid "Tohsaka mutters to herself."
+msgstr "Tohsaka kendi kendine mırıldanıyor."
+
+#: 凛ルート十四日目-08.ks:641
+msgctxt "page68.3"
+msgid "Thankfully, I’ve got my hands full keeping calm, so I can’t argue with Tohsaka."
+msgstr "Neyse ki sakin kalmaya çalışmaktan elim ayağım dolu, Tohsaka’yla tartışamam."
+
+#. ses: rin1508s_rin_0740  (Rin)
+#: 凛ルート十四日目-08.ks:645
+msgctxt "page69.0"
+msgid "“…Okay Shirou, turn around again.”"
+msgstr "“…Tamam Shirou, tekrar arkanı dön.”"
+
+#: 凛ルート十四日目-08.ks:650
+msgctxt "page69.1"
+msgid "I turn around as she mumbles."
+msgstr "O mırıldanırken arkamı dönüyorum."
+
+#: 凛ルート十四日目-08.ks:653
+msgctxt "page69.2"
+msgid "This time the rustling of Tohsaka’s clothes goes on longer."
+msgstr "Bu sefer Tohsaka’nın giysilerinin hışırtısı daha uzun sürüyor."
+
+#: 凛ルート十四日目-08.ks:654
+msgctxt "page69.3"
+msgid "One more time, I command my heart to remember that this is a serious ritual."
+msgstr "Kalbime bir kez daha bunun ciddi bir ritüel olduğunu hatırlamasını emrediyorum."
+
+#: 凛ルート十四日目-08.ks:655
+msgctxt "page69.4"
+msgid "Even if Tohsaka’s dressed immodestly, everything will be ruined if I let my mind race."
+msgstr "Tohsaka ahlaksızca giyinmiş olsa bile zihnimin koşmasına izin verirsem her şey mahvolur."
+
+#. ses: rin1508s_rin_0750  (Rin)
+#: 凛ルート十四日目-08.ks:659
+msgctxt "page70.0"
+msgid "“…I-Is this any better, Shirou?”"
+msgstr "“…B-Bu daha iyi mi, Shirou?”"
+
+#: 凛ルート十四日目-08.ks:660
+msgctxt "page70.1"
+msgid "Tohsaka’s voice is trembling."
+msgstr "Tohsaka’nın sesi titriyor."
+
+#: 凛ルート十四日目-08.ks:661
+msgctxt "page70.2"
+msgid "I take a long look at her."
+msgstr "Ona uzun uzun bakıyorum."
+
+#: 凛ルート十四日目-08.ks:674
+msgctxt "page71.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:675
+msgctxt "page71.1"
+msgid "The light of the lamp softly illuminates her body."
+msgstr "Lambanın ışığı bedenini yumuşakça aydınlatıyor."
+
+#: 凛ルート十四日目-08.ks:676
+msgctxt "page71.2"
+msgid "Her thin shoulders and neck. The lines of her collarbone are beautifully drawn."
+msgstr "İnce omuzları ve boynu. Köprücük kemiğinin çizgileri güzelce çizilmiş."
+
+#: 凛ルート十四日目-08.ks:679
+msgctxt "page71.3"
+msgid "…I’m beat. Having become so serious about this, there’s no way I can ignore the sight in front of me."
+msgstr "…Mahvoldum. Bu kadar ciddi olduktan sonra önümdeki manzarayı görmezden gelmem imkânsız."
+
+#. ses: rin1508s_rin_0760  (Rin)
+#: 凛ルート十四日目-08.ks:684
+msgctxt "page72.0"
+msgid "“……How is it? Are you satisfied now?”"
+msgstr "“……Nasıl? Şimdi memnun musun?”"
+
+#: 凛ルート十四日目-08.ks:685
+msgctxt "page72.1"
+msgid "I’m relieved that Tohsaka is still belligerent even when she’s so beautiful."
+msgstr "Tohsaka bu kadar güzelken bile hâlâ kavgacı olduğu için rahatlıyorum."
+
+#: 凛ルート十四日目-08.ks:686
+msgctxt "page72.2"
+msgid "My face relaxes, and I may be smiling without meaning to."
+msgstr "Yüzüm gevşiyor ve istemsizce gülümsüyor olabilirim."
+
+#. ses: rin1508s_shi_0480  (Shirou)
+#: 凛ルート十四日目-08.ks:690
+msgctxt "page73.0"
+msgid "“No complaints here. In fact, this might be harder.”"
+msgstr "“Şikâyetim yok. Hatta bu daha zor olabilir.”"
+
+#: 凛ルート十四日目-08.ks:691
+msgctxt "page73.1"
+msgid "I hide my face with my hand and take a deep breath."
+msgstr "Yüzümü elimle gizleyip derin bir nefes alıyorum."
+
+#: 凛ルート十四日目-08.ks:692
+msgctxt "page73.2"
+msgid "My face is probably red, so I’ll seem nervous unless I hide it."
+msgstr "Yüzüm muhtemelen kızarmıştır, saklamazsam gergin görünürüm."
+
+#. ses: rin1508s_rin_0770  (Rin)
+#: 凛ルート十四日目-08.ks:696
+msgctxt "page74.0"
+msgid "“Hmph. After seeing that face I think I’ll call this a draw."
+msgstr "“Hmph. O yüzü gördükten sonra bunu berabere sayabilirim."
+
+#. ses: rin1508s_rin_0780  (Rin)
+#: 凛ルート十四日目-08.ks:698
+msgctxt "page74.1"
+msgid "…Okay, Shirou, come here.”"
+msgstr "…Tamam, Shirou, gel buraya.”"
+
+#: 凛ルート十四日目-08.ks:702
+msgctxt "page75.0"
+msgid "Tohsaka beckons me from atop the bed."
+msgstr "Tohsaka yatağın üstünden bana el sallıyor."
+
+#: 凛ルート十四日目-08.ks:704
+msgctxt "page75.1"
+msgid "I feel nervous facing a girl on top of a bed looking like this."
+msgstr "Yatağın üstündeki bir kızla böyle yüz yüze gelmek beni geriyor."
+
+#: 凛ルート十四日目-08.ks:706
+msgctxt "page75.2"
+msgid "…We sit across from one another. The bed bounces slightly under our weight."
+msgstr "…Karşılıklı oturuyoruz. Yatak ağırlığımızın altında hafifçe sallanıyor."
+
+#: 凛ルート十四日目-08.ks:721
+msgctxt "page76.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 凛ルート十四日目-08.ks:722
+msgctxt "page76.1"
+msgid "“………”"
+msgstr "“………”"
+
+#: 凛ルート十四日目-08.ks:723
+msgctxt "page76.2"
+msgid "Neither of us speak a word, and we take another deep breath."
+msgstr "İkimiz de tek kelime etmiyoruz ve bir kez daha derin nefes alıyoruz."
+
+#: 凛ルート十四日目-08.ks:724
+msgctxt "page76.3"
+msgid "…The ritual to transfer Tohsaka’s Magic Crest is about to begin."
+msgstr "…Tohsaka’nın Büyü Mührünü aktarma ritüeli başlamak üzere."
+
+#: 凛ルート十四日目-08.ks:725
+msgctxt "page76.4"
+msgid "We move closer together and I stiffen my restless mind."
+msgstr "Birbirimize yaklaşıyoruz ve huzursuz zihnimi sertleştiriyorum."
+
+#: 凛ルート十四日目-08.ks:726
+msgctxt "page76.5"
+msgid "I clear my head, and concentrate."
+msgstr "Kafamı boşaltıp odaklanıyorum."
+
+#: 凛ルート十四日目-08.ks:729
+msgctxt "page76.6"
+msgid "What I’m about to receive from Tohsaka is no mere magic seal."
+msgstr "Tohsaka’dan alacağım şey sıradan bir Büyü Mührü değil."
+
+#. ses: rin1508s_rin_0790  (Rin)
+#: 凛ルート十四日目-08.ks:734
+msgctxt "page77.0"
+msgid "“I’m starting. I’ll put this on your chest.”"
+msgstr "“Başlıyorum. Bunu göğsüne koyacağım.”"
+
+#: 凛ルート十四日目-08.ks:740
+msgctxt "page77.1"
+msgid "She extends her left arm, where the Magic Crest is."
+msgstr "Büyü Mührünün bulunduğu sol kolunu uzatıyor."
+
+#: 凛ルート十四日目-08.ks:741
+msgctxt "page77.2"
+msgid "…Her arm is exposed, and the pattern on her upper arm emerges faintly as it fills with magical energy."
+msgstr "…Kolu açıkta ve üst kolundaki desen, büyü enerjisiyle dolarken belli belirsiz beliriyor."
+
+#. ses: rin1508s_rin_0800  (Rin)
+#: 凛ルート十四日目-08.ks:745
+msgctxt "page78.0"
+msgid "“After we’ve sympathized, I’ll transplant the Magic Crest into your Magic Circuit."
+msgstr "“Sempati kurduktan sonra Büyü Mührünü senin Büyü Devrene nakledeceğim."
+
+#. ses: rin1508s_rin_0810  (Rin)
+#: 凛ルート十四日目-08.ks:747
+msgctxt "page78.1"
+msgid "The Magic Crest is a part of another person’s body[line3]I’ll be transplanting something foreign into you, so your body may reject it.”"
+msgstr "Büyü Mührü başka bir insanın bedeninin parçası[line3]sana yabancı bir şey nakledeceğim, bu yüzden bedenin onu reddedebilir.”"
+
+#. ses: rin1508s_shi_0490  (Shirou)
+#: 凛ルート十四日目-08.ks:749
+msgctxt "page78.2"
+msgid "“I understand. I’m used to that kind of chaos.”"
+msgstr "“Anlıyorum. Bu tür kaosa alışkınım.”"
+
+#: 凛ルート十四日目-08.ks:762
+msgctxt "page79.0"
+msgid "That’s what training my Magic Circuits always meant to me."
+msgstr "Büyü Devrelerimi eğitmek benim için hep bu anlama geldi."
+
+#: 凛ルート十四日目-08.ks:763
+msgctxt "page79.1"
+msgid "Forcing a foreign second nerve into me and controlling it[line3]though I’m not sure if a Magic Crest is the same sort of thing."
+msgstr "Bana yabancı bir ikinci siniri zorla yerleştirip kontrol etmek[line3]gerçi Büyü Mührü da aynı türden bir şey mi emin değilim."
+
+#. ses: rin1508s_rin_0820  (Rin)
+#: 凛ルート十四日目-08.ks:767
+msgctxt "page80.0"
+msgid "“That’s right. You’re used to doing absurd things to your body, aren’t you.”"
+msgstr "“Doğru. Bedenine saçma şeyler yapmaya alışkınsın, değil mi.”"
+
+#: 凛ルート十四日目-08.ks:768
+msgctxt "page80.1"
+msgid "Tohsaka lets out a laugh, as if remembering my absurd training method has made her ease up."
+msgstr "Tohsaka saçma antrenman yöntemimi hatırlamak onu rahatlatmış gibi bir kahkaha atıyor."
+
+#: 凛ルート十四日目-08.ks:769
+msgctxt "page80.2"
+msgid "However."
+msgstr "Ancak."
+
+#. ses: rin1508s_rin_0830  (Rin)
+#: 凛ルート十四日目-08.ks:774
+msgctxt "page81.0"
+msgid "“That said, if you do anything weird I’ll kill you.”"
+msgstr "“Bununla birlikte, tuhaf bir şey yaparsan seni öldürürüm.”"
+
+#: 凛ルート十四日目-08.ks:775
+msgctxt "page81.1"
+msgid "She suddenly narrows her eyes and glares at me."
+msgstr "Birden gözlerini kısıp bana ters ters bakıyor."
+
+#. ses: rin1508s_shi_0500  (Shirou)
+#: 凛ルート十四日目-08.ks:778
+msgctxt "page81.2"
+msgid "“……Define ‘weird’?”"
+msgstr "“……‘Tuhaf’ ne demek?”"
+
+#: 凛ルート十四日目-08.ks:779
+msgctxt "page81.3"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:781
+msgctxt "page81.4"
+msgid "She ignores me."
+msgstr "Beni görmezden geliyor."
+
+#: 凛ルート十四日目-08.ks:784
+msgctxt "page82.0"
+msgid "She draws close to me, our shoulders almost colliding."
+msgstr "Omuzlarımız neredeyse çarpışacak kadar yanıma sokuluyor."
+
+#: 凛ルート十四日目-08.ks:785
+msgctxt "page82.1"
+msgid "It’s like I’m hugging Tohsaka’s left hand to my chest."
+msgstr "Sanki Tohsaka’nın sol elini göğsüme bastırıyormuşum gibi."
+
+#: 凛ルート十四日目-08.ks:786
+msgctxt "page82.2"
+msgid "Tohsaka’s breath is on the nape of my neck."
+msgstr "Tohsaka’nın nefesi ensemde."
+
+#: 凛ルート十四日目-08.ks:787
+msgctxt "page82.3"
+msgid "Not just a deep breath, but…"
+msgstr "Sadece derin bir nefes değil, ama…"
+
+#. ses: sav1408_rin_0630  (Rin)
+#: 凛ルート十四日目-08.ks:800
+msgctxt "page83.0"
+msgid "‘Gib dem wandernden Vogel das Trinkwasser, der vom langen Weg kommt."
+msgstr "‘Gib dem wandernden Vogel das Trinkwasser, der vom langen Weg kommt."
+
+#: 凛ルート十四日目-08.ks:802
+msgctxt "page83.1"
+msgid "‘Wings abreast, engender."
+msgstr "‘Kanatlar yan yana, yarat."
+
+#. ses: sav1408_rin_0631  (Rin)
+#: 凛ルート十四日目-08.ks:806
+msgctxt "page83.2"
+msgid "Benutz den Vogelrahmen, in dem der Schl[uuml]ssel nicht angewendet wird.’"
+msgstr "Benutz den Vogelrahmen, in dem der Schl[uuml]ssel nicht angewendet wird.’"
+
+#: 凛ルート十四日目-08.ks:808
+msgctxt "page83.3"
+msgid "Crest restraint, first, sixtieth, suspend.’"
+msgstr "Mühür kısıtlaması, birinci, altmışıncı, askıya al.’"
+
+#: 凛ルート十四日目-08.ks:817
+msgctxt "page84.0"
+msgid "My breathing trembles as she says her spell."
+msgstr "Büyüsünü okurken nefesim titriyor."
+
+#: 凛ルート十四日目-08.ks:818
+msgctxt "page84.1"
+msgid "I can feel the magical energy coursing through Tohsaka’s body through her hand."
+msgstr "Tohsaka’nın bedeninden elinin aracılığıyla akan büyü enerjisini hissedebiliyorum."
+
+#: 凛ルート十四日目-08.ks:819
+msgctxt "page84.2"
+msgid "Her slender fingers are upon my chest. My heartbeat, and Tohsaka’s pulse."
+msgstr "İnce parmakları göğsümde. Kalp atışım ve Tohsaka’nın nabzı."
+
+#. ses: sav1408_rin_0640  (Rin)
+#: 凛ルート十四日目-08.ks:833
+msgctxt "page85.0"
+msgid "‘Ich spinne den Regenbogen in neuem selbst."
+msgstr "‘Ich spinne den Regenbogen in neuem selbst."
+
+#: 凛ルート十四日目-08.ks:835
+msgctxt "page85.1"
+msgid "‘Engrave the oath."
+msgstr "‘Yemini kazı."
+
+#. ses: sav1408_rin_0641  (Rin)
+#: 凛ルート十四日目-08.ks:839
+msgctxt "page85.2"
+msgid "Heites Wetter, Regen, Wind, Schnee, Krieg, Ende, ununterbrochen.’"
+msgstr "Heites Wetter, Regen, Wind, Schnee, Krieg, Ende, ununterbrochen.’"
+
+#: 凛ルート十四日目-08.ks:841
+msgctxt "page85.3"
+msgid "One, two, three, four, five, six, not counting.’"
+msgstr "Bir, iki, üç, dört, beş, altı, sayma.’"
+
+#: 凛ルート十四日目-08.ks:850
+msgctxt "page86.0"
+msgid "I close my eyes and try to deepen my concentration."
+msgstr "Gözlerimi kapatıp konsantrasyonumu derinleştirmeye çalışıyorum."
+
+#: 凛ルート十四日目-08.ks:851
+msgctxt "page86.1"
+msgid "…The pulse and waves overlap. Tohsaka is the one uniting them, and I maintain the rhythm."
+msgstr "…Nabız ve dalgalar üst üste biniyor. Onları birleştiren Tohsaka, ben de ritmi sürdürüyorum."
+
+#: 凛ルート十四日目-08.ks:852
+msgctxt "page86.2"
+msgid "…I unify my mind, and keep my mind clear like I do when I train. That’s all I can do, since I have no experience in sympathizing."
+msgstr "…Zihnimi birleştirip antrenman yaparken olduğu gibi berrak tutuyorum. Sempati kurma deneyimim olmadığından yapabileceğim tek şey bu."
+
+#. ses: sav1408_rin_0650  (Rin)
+#: 凛ルート十四日目-08.ks:865
+msgctxt "page87.0"
+msgid "‘Nimm an, ohne anderer Meinung zu sein, ohne zu fallen."
+msgstr "‘Nimm an, ohne anderer Meinung zu sein, ohne zu fallen."
+
+#: 凛ルート十四日目-08.ks:867
+msgctxt "page87.1"
+msgid "‘Small and big."
+msgstr "‘Küçük ve büyük."
+
+#. ses: sav1408_rin_0651  (Rin)
+#: 凛ルート十四日目-08.ks:871
+msgctxt "page87.2"
+msgid "Es nimmt an, ohne zu f[uuml]rchten, ohne zu zweifeln."
+msgstr "Es nimmt an, ohne zu f[uuml]rchten, ohne zu zweifeln."
+
+#: 凛ルート十四日目-08.ks:873
+msgctxt "page87.3"
+msgid "Big and small."
+msgstr "Büyük ve küçük."
+
+#. ses: sav1408_rin_0652  (Rin)
+#: 凛ルート十四日目-08.ks:877
+msgctxt "page87.4"
+msgid "Sieg im Freund, der auf eine Reise entfernt geht.’"
+msgstr "Sieg im Freund, der auf eine Reise entfernt geht.’"
+
+#: 凛ルート十四日目-08.ks:879
+msgctxt "page87.5"
+msgid "Wings abreast, originated.’"
+msgstr "Kanatlar yan yana, doğdu.’"
+
+#: 凛ルート十四日目-08.ks:888
+msgctxt "page88.0"
+msgid "My eyes are shut so tightly it’s as if they’re sewn shut."
+msgstr "Gözlerim dikilmiş gibi sıkıca kapalı."
+
+#: 凛ルート十四日目-08.ks:889
+msgctxt "page88.1"
+msgid "My sense of smell dulls, and my tongue tastes nothing."
+msgstr "Koku alma duyum körelmiş, dilim hiçbir şeyin tadını almıyor."
+
+#: 凛ルート十四日目-08.ks:890
+msgctxt "page88.2"
+msgid "My body’s senses are[flicker count=1 time=300] going out of whack. I can’t tell if I’m sitting or standing."
+msgstr "Bedenimin duyuları[flicker count=1 time=300] şaşırmış durumda. Oturuyor muyum, ayakta mıyım bilemiyorum."
+
+#: 凛ルート十四日目-08.ks:891
+msgctxt "page88.3"
+msgid "On the other hand, Tohsaka’s touch feels hot.[flicker count=2 time=300] I can’t differentiate my own pulse from Tohsaka’s waves."
+msgstr "Öte yandan Tohsaka’nın dokunuşu sıcak hissettiriyor.[flicker count=2 time=300] Kendi nabzımla Tohsaka’nın dalgalarını ayırt edemiyorum."
+
+#: 凛ルート十四日目-08.ks:898
+msgctxt "page89.0"
+msgid "I hallucinate someone gripping my heart."
+msgstr "Birinin kalbimi kavradığını görüyorum."
+
+#: 凛ルート十四日目-08.ks:899
+msgctxt "page89.1"
+msgid "I imagine myself gripping someone’s heart."
+msgstr "Kendimin birinin kalbini kavradığını hayal ediyorum."
+
+#: 凛ルート十四日目-08.ks:900
+msgctxt "page89.2"
+msgid "I grope around with my fingers to check the feeling of the palm being transmitted to me[line2]"
+msgstr "Bana iletilen avuç içinin hissini kontrol etmek için parmaklarımla yokluyorum[line2]"
+
+#. ses: rin1508s_twm_0000  (twm)
+#: 凛ルート十四日目-08.ks:903
+msgctxt "page89.3"
+msgid "“……Ngh!”"
+msgstr "“……Ngh!”"
+
+#: 凛ルート十四日目-08.ks:906
+msgctxt "page90.0"
+msgid "My ears still work, and I hear that voice."
+msgstr "Kulaklarım hâlâ çalışıyor ve o sesi duyuyorum."
+
+#: 凛ルート十四日目-08.ks:907
+msgctxt "page90.1"
+msgid "No, my body is so unclear that I can’t tell if that was my body, or if what I just heard was Tohsaka’s voice."
+msgstr "Hayır, bedenim o kadar belirsiz ki, o sesin benim bedenimden mi çıktığını, yoksa az önce duyduğum şeyin Tohsaka’nın sesi mi olduğunu ayırt edemiyorum."
+
+#. ses: rin1508s_rin_0890  (Rin)
+#: 凛ルート十四日目-08.ks:911
+msgctxt "page91.0"
+msgid "“Hah…… tch… phew……”"
+msgstr "“Hah…… tch… fiuh……”"
+
+#: 凛ルート十四日目-08.ks:913
+msgctxt "page91.1"
+msgid "…That breathing sounds like someone is in pain."
+msgstr "…O nefes sesi sanki birinin canı yanıyormuş gibi."
+
+#: 凛ルート十四日目-08.ks:914
+msgctxt "page91.2"
+msgid "I know it’s not my own breathing I’m hearing, so I listen carefully."
+msgstr "Duyduğum nefesin benim nefesim olmadığını biliyorum, bu yüzden dikkatle dinliyorum."
+
+#. ses: rin1508s_rin_0900  (Rin)
+#: 凛ルート十四日目-08.ks:923
+msgctxt "page92.0"
+msgid "‘Hey, take this seriously, Shirou.’"
+msgstr "‘Hey, bunu ciddiye al, Shirou.’"
+
+#: 凛ルート十四日目-08.ks:926
+msgctxt "page93.0"
+msgid "I get scolded from inside myself."
+msgstr "İçimden azarlanıyorum."
+
+#: 凛ルート十四日目-08.ks:927
+msgctxt "page93.1"
+msgid "I try to ask what this means, what’s happening."
+msgstr "Bunun ne anlama geldiğini, neler olduğunu sormaya çalışıyorum."
+
+#. ses: rin1508s_rin_0910  (Rin)
+#: 凛ルート十四日目-08.ks:931
+msgctxt "page94.0"
+msgid "‘This is the initial stage of the sympathizing, so our senses are switching places and going wild."
+msgstr "‘Bu sempatinin ilk aşaması, bu yüzden duyularımız yer değiştirip çıldırıyor."
+
+#. ses: rin1508s_rin_0920  (Rin)
+#: 凛ルート十四日目-08.ks:933
+msgctxt "page94.1"
+msgid "The real thing’s still coming, so if you don’t concentrate you’ll be repelled by our shared senses[line3]’"
+msgstr "Asıl olan henüz gelmedi, o yüzden odaklanmazsan ortak duyularımız tarafından reddedileceksin[line3]’"
+
+#: 凛ルート十四日目-08.ks:937
+msgctxt "page95.0"
+msgid "That’s all I hear before suddenly losing sight of myself."
+msgstr "Duyduğum tek şey bu, ardından birden kendimi kaybediyorum."
+
+#: 凛ルート十四日目-08.ks:938
+msgctxt "page95.1"
+msgid "It feels like my body has turned into paper that is being folded up."
+msgstr "Bedenim katlanmakta olan bir kâğıda dönüşmüş gibi hissediyorum."
+
+#: 凛ルート十四日目-08.ks:939
+msgctxt "page95.2"
+msgid "It’s being slowly, carefully put away. But time has stopped in the outside world, so from the outside it must look like it’s happening at the speed of light."
+msgstr "Yavaşça, özenle kaldırılıyor. Ama dış dünyada zaman durmuş, bu yüzden dışarıdan ışık hızında oluyormuş gibi görünmeli."
+
+#: 凛ルート十四日目-08.ks:940
+msgctxt "page95.3"
+msgid "There’s no end to the stowing and reduction."
+msgstr "Kaldırma ve küçültmenin sonu yok."
+
+#: 凛ルート十四日目-08.ks:941
+msgctxt "page95.4"
+msgid "Any flat object should have a limit to how many times it can be folded no matter how wide its surface area, but my body is being shut up deeper and deeper."
+msgstr "Yüzey alanı ne kadar geniş olursa olsun, her düz nesnenin kaç kez katlanabileceğinin bir sınırı olmalı ama bedenim giderek daha derine kapatılıyor."
+
+#: 凛ルート十四日目-08.ks:942
+msgctxt "page95.5"
+msgid "My field of vision is turning blue. The world before I was folded up is red."
+msgstr "Görüş alanım maviye dönüyor. Katlanmadan önceki dünya kırmızı."
+
+#: 凛ルート十四日目-08.ks:945
+msgctxt "page96.0"
+msgid "[line3]I’m floating."
+msgstr "[line3]Süzülüyorum."
+
+#: 凛ルート十四日目-08.ks:946
+msgctxt "page96.1"
+msgid "I’m falling but floating, and the world is passing by me at high speed."
+msgstr "Düşüyorum ama süzülüyorum ve dünya yüksek hızla yanımdan geçip gidiyor."
+
+#: 凛ルート十四日目-08.ks:947
+msgctxt "page96.2"
+msgid "When I try to reach out my hand to get used to this fast yet frozen world…"
+msgstr "Bu hızlı ama donmuş dünyaya alışmak için elimi uzatmaya çalıştığımda…"
+
+#: 凛ルート十四日目-08.ks:950
+msgctxt "page97.0"
+msgid "[line6]Ah."
+msgstr "[line6]Ah."
+
+#: 凛ルート十四日目-08.ks:952
+msgctxt "page97.1"
+msgid "I realize that my arms were already folded up."
+msgstr "Kollarımın zaten katlanmış olduğunu fark ediyorum."
+
+#: 凛ルート十四日目-08.ks:953
+msgctxt "page97.2"
+msgid "That’s worrying. I got rid of the excess things and the things I don’t need here, but it’s a problem if I don’t have my limbs. I can’t recognize myself."
+msgstr "Bu endişe verici. Fazlalıkları ve ihtiyacım olmayan şeyleri burada attım ama uzuvlarım yoksa sorun. Kendimi tanıyamıyorum."
+
+#: 凛ルート十四日目-08.ks:954
+msgctxt "page97.3"
+msgid "So the first thing I should do isn’t to affirm the world, but to hypothesize my own form."
+msgstr "Yani yapmam gereken ilk şey dünyayı onaylamak değil, kendi biçimimi varsaymak."
+
+#: 凛ルート十四日目-08.ks:990
+msgctxt "page98.0"
+msgid "I clench both my hands."
+msgstr "İki elimi de sıkıyorum."
+
+#: 凛ルート十四日目-08.ks:991
+msgctxt "page98.1"
+msgid "Even if only hypothetically, I recognize my own self."
+msgstr "Yalnızca varsayımsal olsa bile kendi benliğimi tanıyorum."
+
+#: 凛ルート十四日目-08.ks:993
+msgctxt "page98.2"
+msgid "There is no top or bottom. No sky or earth. I’m floating in a blue celestial sphere."
+msgstr "Alt ya da üst yok. Gökyüzü ya da yer yok. Mavi bir gök küresinin içinde süzülüyorum."
+
+#: 凛ルート十四日目-08.ks:995
+msgctxt "page98.3"
+msgid "It’s peaceful. Not in terms of sound, but rather the entire shape is peaceful and complete."
+msgstr "Huzurlu. Ses açısından değil, daha çok bütün biçim huzurlu ve tam."
+
+#: 凛ルート十四日目-08.ks:1005
+msgctxt "page99.0"
+msgid "Time is passing outside."
+msgstr "Dışarıda zaman geçiyor."
+
+#: 凛ルート十四日目-08.ks:1006
+msgctxt "page99.1"
+msgid "The outside is entirely filled by this blue sea."
+msgstr "Dışarısı tamamen bu mavi denizle dolu."
+
+#: 凛ルート十四日目-08.ks:1007
+msgctxt "page99.2"
+msgid "There is nothing inside the celestial sphere."
+msgstr "Gök küresinin içinde hiçbir şey yok."
+
+#: 凛ルート十四日目-08.ks:1008
+msgctxt "page99.3"
+msgid "In other words[line3]from the perspective of the blue sea, this sphere itself is the sky."
+msgstr "Başka bir deyişle[line3]mavi denizin bakış açısından bu küre kendisi gökyüzü."
+
+#: 凛ルート十四日目-08.ks:1016
+msgctxt "page100.0"
+msgid "A world egg."
+msgstr "Bir dünya yumurtası."
+
+#: 凛ルート十四日目-08.ks:1017
+msgctxt "page100.1"
+msgid "Has this sphere been covered with a shell?"
+msgstr "Bu küre bir kabukla mı kaplandı?"
+
+#: 凛ルート十四日目-08.ks:1018
+msgctxt "page100.2"
+msgid "Or have the exterior and interior been reversed?"
+msgstr "Yoksa dış ve iç mi tersine döndü?"
+
+#: 凛ルート十四日目-08.ks:1019
+msgctxt "page100.3"
+msgid "Is this everything born from nothing, or nothing forced out from everything?"
+msgstr "Bu hiçlikten doğan her şey mi, yoksa her şeyden zorla çıkarılan hiçlik mi?"
+
+#: 凛ルート十四日目-08.ks:1020
+msgctxt "page100.4"
+msgid "Inverted, the celestial sphere continues to turn."
+msgstr "Tersine dönmüş gök küresi dönmeye devam ediyor."
+
+#: 凛ルート十四日目-08.ks:1024
+msgctxt "page101.0"
+msgid "Time continues to turn."
+msgstr "Zaman dönmeye devam ediyor."
+
+#: 凛ルート十四日目-08.ks:1025
+msgctxt "page101.1"
+msgid "An intangible thing that took form over many months and years."
+msgstr "Birçok ay ve yıl boyunca biçim kazanmış soyut bir şey."
+
+#: 凛ルート十四日目-08.ks:1026
+msgctxt "page101.2"
+msgid "There is no repeated form, and no different life."
+msgstr "Tekrar eden bir biçim yok ve farklı bir yaşam yok."
+
+#: 凛ルート十四日目-08.ks:1027
+msgctxt "page101.3"
+msgid "A phenomenon shared by everything."
+msgstr "Her şeyin paylaştığı bir olgu."
+
+#: 凛ルート十四日目-08.ks:1028
+msgctxt "page101.4"
+msgid "Things of the same form gather, and give shape to entirely different laws."
+msgstr "Aynı biçimdeki şeyler toplanır ve tamamen farklı yasalara biçim verir."
+
+#: 凛ルート十四日目-08.ks:1037
+msgctxt "page102.0"
+msgid "Each rare cause…"
+msgstr "Her nadir neden…"
+
+#: 凛ルート十四日目-08.ks:1038
+msgctxt "page102.1"
+msgid "Displays a great effect."
+msgstr "Büyük bir etki gösterir."
+
+#: 凛ルート十四日目-08.ks:1040
+msgctxt "page102.2"
+msgid "[line3]Beautiful. They’re just like fish traversing the sea."
+msgstr "[line3]Güzel. Tıpkı denizi aşan balıklar gibiler."
+
+#: 凛ルート十四日目-08.ks:1044
+msgctxt "page103.0"
+msgid "There is no will in this complete world."
+msgstr "Bu tam dünyada hiçbir irade yok."
+
+#: 凛ルート十四日目-08.ks:1045
+msgctxt "page103.1"
+msgid "No persistence or defense, no symbiosis or antagonism."
+msgstr "Israr ya da savunma yok, ortak yaşam ya da düşmanlık yok."
+
+#: 凛ルート十四日目-08.ks:1046
+msgctxt "page103.2"
+msgid "Anything that comes here is taken as intent."
+msgstr "Buraya gelen her şey niyet olarak alınır."
+
+#: 凛ルート十四日目-08.ks:1047
+msgctxt "page103.3"
+msgid "If I am a foreign substance come to exploit it…"
+msgstr "Eğer ben onu sömürmeye gelmiş yabancı bir madde isem…"
+
+#: 凛ルート十四日目-08.ks:1048
+msgctxt "page103.4"
+msgid "Then they will respond naturally."
+msgstr "O zaman doğal olarak karşılık verecekler."
+
+#: 凛ルート十四日目-08.ks:1058
+msgctxt "page104.0"
+msgid "A remarkably long time passes."
+msgstr "Olağanüstü uzun bir süre geçiyor."
+
+#: 凛ルート十四日目-08.ks:1059
+msgctxt "page104.1"
+msgid "The assembly of the crest draws the design of the foreign substance."
+msgstr "Mührün birleşimi yabancı maddenin tasarımını çiziyor."
+
+#: 凛ルート十四日目-08.ks:1060
+msgctxt "page104.2"
+msgid "But what requires caution is…"
+msgstr "Ama dikkat gerektiren şey…"
+
+#: 凛ルート十四日目-08.ks:1071
+msgctxt "page105.0"
+msgid "‘[line6]’"
+msgstr "‘[line6]’"
+
+#: 凛ルート十四日目-08.ks:1073
+msgctxt "page105.1"
+msgid "It inverts."
+msgstr "Tersine dönüyor."
+
+#: 凛ルート十四日目-08.ks:1074
+msgctxt "page105.2"
+msgid "I see an illusion."
+msgstr "Bir yanılsama görüyorum."
+
+#: 凛ルート十四日目-08.ks:1077
+msgctxt "page105.3"
+msgid "A hidden past passes through, one that is not my own."
+msgstr "Benim olmayan, gizli bir geçmiş geçip gidiyor."
+
+#: 凛ルート十四日目-08.ks:1096
+msgctxt "page106.0"
+msgid "I see an old memory."
+msgstr "Eski bir anı görüyorum."
+
+#: 凛ルート十四日目-08.ks:1097
+msgctxt "page106.1"
+msgid "The morning of parting with a certain person. Someone else’s memory, of being sent to a holiday villa far from Fuyuki because of the beginning of a conflict."
+msgstr "Belli bir kişiyle vedalaşılan sabah. Bir çatışmanın başlangıcı yüzünden Fuyuki’den uzak bir tatil köşküne gönderilmenin, başkasına ait bir anısı."
+
+#: 凛ルート十四日目-08.ks:1115
+msgctxt "page107.0"
+msgid "[line3]What requires caution is…"
+msgstr "[line3]Dikkat gerektiren şey…"
+
+#: 凛ルート十四日目-08.ks:1117
+msgctxt "page107.1"
+msgid "No matter what the intent behind the reaction is…"
+msgstr "Tepkinin ardındaki niyet ne olursa olsun…"
+
+#: 凛ルート十四日目-08.ks:1118
+msgctxt "page107.2"
+msgid "To the human consciousness, the process they are carrying out is nothing less than divine punishment."
+msgstr "İnsan bilinci için yürüttükleri süreç ilahi cezadan başka bir şey değil."
+
+#: 凛ルート十四日目-08.ks:1126
+msgctxt "page108.0"
+msgid "‘[line6]’"
+msgstr "‘[line6]’"
+
+#: 凛ルート十四日目-08.ks:1128
+msgctxt "page108.1"
+msgid "In this body that has no need for eyes or brain, I feel dizzy."
+msgstr "Göze ya da beyne ihtiyacı olmayan bu bedende başım dönüyor."
+
+#: 凛ルート十四日目-08.ks:1129
+msgctxt "page108.2"
+msgid "Information is passing me."
+msgstr "Bilgi yanımdan geçiyor."
+
+#: 凛ルート十四日目-08.ks:1148
+msgctxt "page109.0"
+msgid "I return to an old memory."
+msgstr "Eski bir anıya dönüyorum."
+
+#: 凛ルート十四日目-08.ks:1149
+msgctxt "page109.1"
+msgid "The morning of parting with a certain person."
+msgstr "Belli bir kişiyle vedalaşılan sabah."
+
+#: 凛ルート十四日目-08.ks:1150
+msgctxt "page109.2"
+msgid "Someone else’s memory, of seeing off someone who would never hold their hand again."
+msgstr "Bir daha asla elini tutmayacak birini uğurlamanın, başkasına ait bir anısı."
+
+#: 凛ルート十四日目-08.ks:1179
+msgctxt "page110.0"
+msgid "‘[line4]’"
+msgstr "‘[line4]’"
+
+#: 凛ルート十四日目-08.ks:1181
+msgctxt "page110.1"
+msgid "The lines of the Magic Crest swim around me."
+msgstr "Büyü Mührünün çizgileri etrafımda yüzüyor."
+
+#: 凛ルート十四日目-08.ks:1182
+msgctxt "page110.2"
+msgid "They swirl around, searching for the bait that has appeared."
+msgstr "Ortaya çıkan yemi aramak için etrafımda dönüyorlar."
+
+#: 凛ルート十四日目-08.ks:1183
+msgctxt "page110.3"
+msgid "…There’s nothing I can do."
+msgstr "…Yapabileceğim hiçbir şey yok."
+
+#: 凛ルート十四日目-08.ks:1184
+msgctxt "page110.4"
+msgid "There’s nothing bait can do to begin with."
+msgstr "Yemin zaten yapabileceği hiçbir şey yok."
+
+#: 凛ルート十四日目-08.ks:1185
+msgctxt "page110.5"
+msgid "The only way to produce a result is to observe and accept everything in this way."
+msgstr "Sonuç elde etmenin tek yolu her şeyi böyle gözlemleyip kabul etmek."
+
+#: 凛ルート十四日目-08.ks:1199
+msgctxt "page111.0"
+msgid "The transformation is gradual."
+msgstr "Dönüşüm yavaş yavaş gerçekleşiyor."
+
+#: 凛ルート十四日目-08.ks:1200
+msgctxt "page111.1"
+msgid "Time surrounds me like a spiral, and passes within me…"
+msgstr "Zaman beni bir spiral gibi çevreliyor ve içimden geçiyor…"
+
+#: 凛ルート十四日目-08.ks:1212
+msgctxt "page111.2"
+msgid "‘[line8]’"
+msgstr "‘[line8]’"
+
+#: 凛ルート十四日目-08.ks:1221
+msgctxt "page111.3"
+msgid "And corrodes me, as if swallowing nothingness."
+msgstr "Ve hiçliği yutar gibi beni aşındırıyor."
+
+#: 凛ルート十四日目-08.ks:1246
+msgctxt "page112.0"
+msgid "Persons: two."
+msgstr "Kişi: iki."
+
+#: 凛ルート十四日目-08.ks:1247
+msgctxt "page112.1"
+msgid "Season: winter."
+msgstr "Mevsim: kış."
+
+#: 凛ルート十四日目-08.ks:1249
+msgctxt "page112.2"
+msgid "Title: Farewell."
+msgstr "Başlık: Veda."
+
+#: 凛ルート十四日目-08.ks:1260
+msgctxt "page113.0"
+msgid "A bouquet is offered up."
+msgstr "Bir buket sunuluyor."
+
+#: 凛ルート十四日目-08.ks:1261
+msgctxt "page113.1"
+msgid "A young girl stands before a gravestone."
+msgstr "Genç bir kız bir mezar taşının önünde duruyor."
+
+#: 凛ルート十四日目-08.ks:1262
+msgctxt "page113.2"
+msgid "Behind her stands a towering priest."
+msgstr "Arkasında heybetli bir rahip duruyor."
+
+#: 凛ルート十四日目-08.ks:1263
+msgctxt "page113.3"
+msgid "No words are spoken."
+msgstr "Tek söz edilmiyor."
+
+#: 凛ルート十四日目-08.ks:1264
+msgctxt "page113.4"
+msgid "This day too, the girl firmly bottles up her grief."
+msgstr "Bu gün de kız yasını sımsıkı içine hapsediyor."
+
+#: 凛ルート十四日目-08.ks:1275
+msgctxt "page114.0"
+msgid "Foreign substance added."
+msgstr "Yabancı madde eklendi."
+
+#: 凛ルート十四日目-08.ks:1276
+msgctxt "page114.1"
+msgid "A spiral blade wringing the body."
+msgstr "Bedeni sıkan sarmal bir bıçak."
+
+#: 凛ルート十四日目-08.ks:1277
+msgctxt "page114.2"
+msgid "Like a vicious thrush."
+msgstr "Gaddar bir ardıç kuşu gibi."
+
+#: 凛ルート十四日目-08.ks:1279
+msgctxt "page114.3"
+msgid "The transfer of the crest has begun."
+msgstr "Mührün aktarımı başladı."
+
+#: 凛ルート十四日目-08.ks:1296
+msgctxt "page115.0"
+msgid "I observe a gruesome fact."
+msgstr "Ürkütücü bir gerçeği gözlemliyorum."
+
+#: 凛ルート十四日目-08.ks:1297
+msgctxt "page115.1"
+msgid "Thankfully, my ability to feel pain has been folded away."
+msgstr "Neyse ki acı hissetme yeteneğim katlanıp kaldırıldı."
+
+#: 凛ルート十四日目-08.ks:1298
+msgctxt "page115.2"
+msgid "As if it is someone else’s concern, I watch myself being locked up, bound, dismembered, disassembled, and played with."
+msgstr "Sanki bir başkasının derdiymiş gibi, kendimin kilitlenip bağlanışını, parçalanıp sökülüşünü ve oyuncak edilişini izliyorum."
+
+#: 凛ルート十四日目-08.ks:1299
+msgctxt "page115.3"
+msgid "Flesh is very easily shredded."
+msgstr "Et çok kolay parçalanıyor."
+
+#: 凛ルート十四日目-08.ks:1300
+msgctxt "page115.4"
+msgid "Bone is very easily whittled."
+msgstr "Kemik çok kolay yontuluyor."
+
+#: 凛ルート十四日目-08.ks:1301
+msgctxt "page115.5"
+msgid "All that is left is a soul that will feel pain for all eternity."
+msgstr "Geriye kalan, sonsuza dek acı hissedecek bir ruh."
+
+#: 凛ルート十四日目-08.ks:1309
+msgctxt "page116.0"
+msgid "[align anchor=center indent=true indentOffset=20 text=\"It’s like one arm has become the leg of an insect\"]"
+msgstr "[align anchor=center indent=true indentOffset=20 text=\"Bir kolum bir böceğin bacağına dönüşmüş gibi\"]"
+
+#: 凛ルート十四日目-08.ks:1310
+msgctxt "page116.1"
+msgid "it feels[indent]"
+msgstr "hissettiriyor[indent]"
+
+#: 凛ルート十四日目-08.ks:1311
+msgctxt "page116.2"
+msgid "disgusting."
+msgstr "iğrenç."
+
+#: 凛ルート十四日目-08.ks:1320
+msgctxt "page117.0"
+msgid "This is her pain, too."
+msgstr "Bu onun da acısı."
+
+#: 凛ルート十四日目-08.ks:1321
+msgctxt "page117.1"
+msgid "The pain I once heard of, of carrying the Magic Crest."
+msgstr "Bir zamanlar duyduğum, Büyü Mührünü taşımanın acısı."
+
+#: 凛ルート十四日目-08.ks:1322
+msgctxt "page117.2"
+msgid "I feel respect for her."
+msgstr "Ona saygı duyuyorum."
+
+#: 凛ルート十四日目-08.ks:1326
+msgctxt "page117.3"
+msgid "She holds in this level of discomfort, maybe many times more repulsive, with a brilliant smile."
+msgstr "Belki kat kat daha iğrenç olan bu rahatsızlığı parlak bir gülümsemeyle içinde tutuyor."
+
+#: 凛ルート十四日目-08.ks:1327
+msgctxt "page117.4"
+msgid "It doesn’t feel unpleasant at all."
+msgstr "Hiç de nahoş hissettirmiyor."
+
+#: 凛ルート十四日目-08.ks:1328
+msgctxt "page117.5"
+msgid "If I think of that, what is there to fear?"
+msgstr "Bunu düşününce korkacak ne var?"
+
+#: 凛ルート十四日目-08.ks:1335
+msgctxt "page118.0"
+msgid "‘[line6]’"
+msgstr "‘[line6]’"
+
+#: 凛ルート十四日目-08.ks:1337
+msgctxt "page118.1"
+msgid "I touch an even deeper place."
+msgstr "Daha da derin bir yere dokunuyorum."
+
+#: 凛ルート十四日目-08.ks:1338
+msgctxt "page118.2"
+msgid "In her memories full of nothing but partings, there was one."
+msgstr "Ayrılıklardan başka hiçbir şey içermeyen anılarında bir tane vardı."
+
+#: 凛ルート十四日目-08.ks:1339
+msgctxt "page118.3"
+msgid "One meeting that filled her heart with longing."
+msgstr "Kalbini özlemle dolduran bir karşılaşma."
+
+#: 凛ルート十四日目-08.ks:1364
+msgctxt "page119.0"
+msgid "Someone was running in the school grounds."
+msgstr "Biri okul bahçesinde koşuyordu."
+
+#: 凛ルート十四日目-08.ks:1365
+msgctxt "page119.1"
+msgid "A running high jump."
+msgstr "Bir koşu atlayışı."
+
+#: 凛ルート十四日目-08.ks:1366
+msgctxt "page119.2"
+msgid "He ran towards a bar, over and over."
+msgstr "Defalarca çıtaya doğru koştu."
+
+#: 凛ルート十四日目-08.ks:1378
+msgctxt "page120.0"
+msgid "She was watching."
+msgstr "O izliyordu."
+
+#: 凛ルート十四日目-08.ks:1379
+msgctxt "page120.1"
+msgid "For no reason, until the sun set."
+msgstr "Sebepsiz, güneş batana kadar."
+
+#: 凛ルート十四日目-08.ks:1380
+msgctxt "page120.2"
+msgid "Wondering what meaning there was to such a thing."
+msgstr "Böyle bir şeyin ne anlamı olduğunu merak ederek."
+
+#: 凛ルート十四日目-08.ks:1381
+msgctxt "page120.3"
+msgid "Looking somehow betrayed, looking as though she was seeing something precious, she gazed at the scene for a very long time."
+msgstr "Bir şekilde ihanete uğramış gibi, değerli bir şey görüyormuş gibi görünerek, manzaraya çok uzun süre baktı."
+
+#: 凛ルート十四日目-08.ks:1386
+msgctxt "page121.0"
+msgid "That’s all there is to the story."
+msgstr "Hikâye bu kadar."
+
+#: 凛ルート十四日目-08.ks:1387
+msgctxt "page121.1"
+msgid "An after-school occurrence that could happen anywhere."
+msgstr "Her yerde olabilecek bir okul çıkışı olayı."
+
+#: 凛ルート十四日目-08.ks:1388
+msgctxt "page121.2"
+msgid "But to her, it was an indelible childhood memory, something akin to a revolution."
+msgstr "Ama onun için silinmez bir çocukluk anısıydı, bir devrimle aynı türden bir şey."
+
+#: 凛ルート十四日目-08.ks:1390
+msgctxt "page121.3"
+msgid "[line3]Faintly…"
+msgstr "[line3]Belli belirsiz…"
+
+#: 凛ルート十四日目-08.ks:1391
+msgctxt "page121.4"
+msgid "I recognize the scene too, from a day very long ago."
+msgstr "Ben de bu sahneyi çok eski bir günden tanıyorum."
+
+#: 凛ルート十四日目-08.ks:1406
+msgctxt "page122.0"
+msgid "Time returns to the outside."
+msgstr "Zaman dışarıya dönüyor."
+
+#: 凛ルート十四日目-08.ks:1407
+msgctxt "page122.1"
+msgid "The world is returning to completion."
+msgstr "Dünya tamlığına geri dönüyor."
+
+#: 凛ルート十四日目-08.ks:1408
+msgctxt "page122.2"
+msgid "My consciousness, solidified from being folded up so tightly, begins to disappear."
+msgstr "Bu kadar sıkı katlanmaktan katılaşan bilincim kaybolmaya başlıyor."
+
+#: 凛ルート十四日目-08.ks:1409
+msgctxt "page122.3"
+msgid "Like a bubble bursting on the surface of the sea."
+msgstr "Denizin yüzeyinde patlayan bir kabarcık gibi."
+
+#: 凛ルート十四日目-08.ks:1410
+msgctxt "page122.4"
+msgid "Accepting the foreign body in my arm, I’m cut loose from the inside."
+msgstr "Kolumdaki yabancı cismi kabul ederek içeriden koparılıyorum."
+
+#. ses: rin1508s_shi_0510  (Shirou)
+#: 凛ルート十四日目-08.ks:1431
+msgctxt "page123.0"
+msgid "“………, tch.”"
+msgstr "“………, tch.”"
+
+#: 凛ルート十四日目-08.ks:1432
+msgctxt "page123.1"
+msgid "…My body feels heavy."
+msgstr "…Bedenim ağır hissettiriyor."
+
+#: 凛ルート十四日目-08.ks:1433
+msgctxt "page123.2"
+msgid "Still half asleep, I open my eyes and look around aimlessly."
+msgstr "Hâlâ yarı uykulu, gözlerimi açıp amaçsızca etrafıma bakıyorum."
+
+#: 凛ルート十四日目-08.ks:1436
+msgctxt "page123.3"
+msgid "The room is dark, and only the dim light of the side lamp is lit."
+msgstr "Oda karanlık, yalnızca komodin lambasının loş ışığı yanıyor."
+
+#: 凛ルート十四日目-08.ks:1445
+msgctxt "page124.0"
+msgid "“…, …”"
+msgstr "“…, …”"
+
+#: 凛ルート十四日目-08.ks:1446
+msgctxt "page124.1"
+msgid "My consciousness becomes clear."
+msgstr "Bilincim berraklaşıyor."
+
+#: 凛ルート十四日目-08.ks:1447
+msgctxt "page124.2"
+msgid "I’m lying face-up on a bed with my shirt off."
+msgstr "Gömleğim çıkarılmış, sırtüstü bir yatakta yatıyorum."
+
+#: 凛ルート十四日目-08.ks:1448
+msgctxt "page124.3"
+msgid "My left shoulder is hot and sweaty."
+msgstr "Sol omzum sıcak ve terli."
+
+#: 凛ルート十四日目-08.ks:1449
+msgctxt "page124.4"
+msgid "When I try to wipe it off with my hand, it stings like a burn."
+msgstr "Elimle silmeye çalıştığımda yanık gibi yakıyor."
+
+#: 凛ルート十四日目-08.ks:1450
+msgctxt "page124.5"
+msgid "…Something feels off, as if I’ve grown an extra finger. I’m clearly different than I was before now."
+msgstr "…Sanki fazladan bir parmağım çıkmış gibi tuhaf hissediyorum. Artık eskisinden açıkça farklıyım."
+
+#. ses: rin1508s_shi_0520  (Shirou)
+#: 凛ルート十四日目-08.ks:1456
+msgctxt "page125.0"
+msgid "“That’s right, Tohsaka, did it work[line2]?!”"
+msgstr "“Doğru, Tohsaka, işe yaradı mı[line2]?!”"
+
+#: 凛ルート十四日目-08.ks:1457
+msgctxt "page125.1"
+msgid "How much time has passed?"
+msgstr "Ne kadar zaman geçti?"
+
+#: 凛ルート十四日目-08.ks:1458
+msgctxt "page125.2"
+msgid "Maybe I passed out and overslept and it’s been several hours[line2]"
+msgstr "Belki bayılıp uyuyakaldım ve saatler geçti[line2]"
+
+#. ses: rin1508s_shi_0530  (Shirou)
+#: 凛ルート十四日目-08.ks:1467
+msgctxt "page126.0"
+msgid "“[line6], huh.”"
+msgstr "“[line6], ha.”"
+
+#: 凛ルート十四日目-08.ks:1468
+msgctxt "page126.1"
+msgid "So she is here."
+msgstr "Demek buradaymış."
+
+#: 凛ルート十四日目-08.ks:1469
+msgctxt "page126.2"
+msgid "Good, I thought I oversl… Wait."
+msgstr "İyi, uyuyakaldım sanmıştım… Dur."
+
+#: 凛ルート十四日目-08.ks:1474
+msgctxt "page127.0"
+msgid "…I think I might be getting glared at here."
+msgstr "…Sanırım bana ters ters bakılıyor."
+
+#. ses: rin1508s_shi_0540  (Shirou)
+#: 凛ルート十四日目-08.ks:1478
+msgctxt "page128.0"
+msgid "“…Tohsaka? Did it work?”"
+msgstr "“…Tohsaka? İşe yaradı mı?”"
+
+#. ses: rin1508s_rin_0930  (Rin)
+#: 凛ルート十四日目-08.ks:1481
+msgctxt "page128.1"
+msgid "“…Of course it worked. So well that nobody could complain. So perfectly that there won’t be after-effects. So flawlessly that even Kirei, who specializes in this stuff, would give it a backhanded compliment like ‘well done, for my disciple’.”"
+msgstr "“…Tabii ki işe yaradı. Kimsenin şikâyet edemeyeceği kadar iyi. Hiçbir yan etki kalmayacak kadar mükemmel. Bu konuda uzman olan Kirei bile ‘öğrencim için iyi iş’ diye iğneleyici bir iltifat edecek kadar kusursuz.”"
+
+#. ses: rin1508s_shi_0550  (Shirou)
+#: 凛ルート十四日目-08.ks:1483
+msgctxt "page128.2"
+msgid "“A-Ahh[line3]”"
+msgstr "“A-Ahh[line3]”"
+
+#: 凛ルート十四日目-08.ks:1488
+msgctxt "page129.0"
+msgid "G-Guess that means it worked really well."
+msgstr "H-Herhalde gerçekten iyi işlediği anlamına geliyor."
+
+#: 凛ルート十四日目-08.ks:1489
+msgctxt "page129.1"
+msgid "Just one problem. Tohsaka doesn’t seem boastful or proud."
+msgstr "Tek sorun var. Tohsaka övünç ya da gurur duyuyor gibi görünmüyor."
+
+#: 凛ルート十四日目-08.ks:1490
+msgctxt "page129.2"
+msgid "Actually, she’s mad."
+msgstr "Aslında kızgın."
+
+#: 凛ルート十四日目-08.ks:1491
+msgctxt "page129.3"
+msgid "Really mad."
+msgstr "Gerçekten kızgın."
+
+#: 凛ルート十四日目-08.ks:1492
+msgctxt "page129.4"
+msgid "She’s sulking like she’s about to blow her top."
+msgstr "Patlamak üzere olan biri gibi küsmüş."
+
+#: 凛ルート十四日目-08.ks:1497
+msgctxt "page130.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート十四日目-08.ks:1498
+msgctxt "page130.1"
+msgid "…Looks like the situation has gone kinda bad."
+msgstr "…Durum biraz kötüye gitmiş gibi."
+
+#: 凛ルート十四日目-08.ks:1499
+msgctxt "page130.2"
+msgid "I need to catch on to why she feels this way and calm her down as quickly as possible, but unworthy student that I am, I can’t even figure out what my master is angry about."
+msgstr "Neden böyle hissettiğini anlayıp onu bir an önce sakinleştirmem gerek ama layık olmayan bir öğrenci olarak, üstadımın neye kızdığını bile çözemiyorum."
+
+#. ses: rin1508s_shi_0560  (Shirou)
+#: 凛ルート十四日目-08.ks:1506
+msgctxt "page131.0"
+msgid "“Ow…”"
+msgstr "“Ah…”"
+
+#: 凛ルート十四日目-08.ks:1507
+msgctxt "page131.1"
+msgid "My upper arm throbs with pain."
+msgstr "Üst kolum acıyla zonkluyor."
+
+#: 凛ルート十四日目-08.ks:1508
+msgctxt "page131.2"
+msgid "It’s a weird sensation, like a deep cut combined with a burn."
+msgstr "Derin bir kesik ve yanık birleşmiş gibi garip bir his."
+
+#. ses: rin1508s_shi_0570  (Shirou)
+#: 凛ルート十四日目-08.ks:1517
+msgctxt "page132.0"
+msgid "“Woah[line3]”"
+msgstr "“Vay[line3]”"
+
+#: 凛ルート十四日目-08.ks:1518
+msgctxt "page132.1"
+msgid "There’s no doubt about it."
+msgstr "Şüphe yok."
+
+#: 凛ルート十四日目-08.ks:1519
+msgctxt "page132.2"
+msgid "A design is branded on my left shoulder."
+msgstr "Sol omzuma bir desen dağlanmış."
+
+#: 凛ルート十四日目-08.ks:1520
+msgctxt "page132.3"
+msgid "It gives off a faint blue light, not unlike Tohsaka’s Magic Crest."
+msgstr "Tohsaka’nın Büyü Mühründen farksız, belli belirsiz mavi bir ışık yayıyor."
+
+#. ses: rin1508s_shi_0580  (Shirou)
+#: 凛ルート十四日目-08.ks:1524
+msgctxt "page133.0"
+msgid "“Tohsaka, is this…”"
+msgstr "“Tohsaka, bu…”"
+
+#. ses: rin1508s_rin_0940  (Rin)
+#: 凛ルート十四日目-08.ks:1526
+msgctxt "page133.1"
+msgid "“Yes. It’s the Magic Crest I transplanted to you. It’s just a circuit with no trace of the original magic left now, though.”"
+msgstr "“Evet. Sana naklettiğim Büyü Mührü. Ama artık orijinal büyüden iz kalmamış, sadece bir devre.”"
+
+#. ses: rin1508s_shi_0590  (Shirou)
+#: 凛ルート十四日目-08.ks:1528
+msgctxt "page133.2"
+msgid "“I see… but that’s amazing. I thought it would hurt more, but it doesn’t hurt at all. It’s just a little heavy.”"
+msgstr "“Anlıyorum… ama bu harika. Daha çok acıyacağını sanmıştım ama hiç acımıyor. Sadece biraz ağır.”"
+
+#. ses: rin1508s_rin_0950  (Rin)
+#: 凛ルート十四日目-08.ks:1532
+msgctxt "page134.0"
+msgid "“You’ll get used to that soon enough. It’s just a path to transfer magical energy, so it shouldn’t have too much of an effect on the body."
+msgstr "“Buna yakında alışırsın. Sadece büyü enerjisini aktaracak bir Pass, bu yüzden bedene çok fazla etkisi olmamalı."
+
+#. ses: rin1508s_rin_0960  (Rin)
+#: 凛ルート十四日目-08.ks:1534
+msgctxt "page134.1"
+msgid "The crest… no, the circuit will mimic your body, so half a year from now you won’t feel anything.”"
+msgstr "Mühür… hayır, devre bedenini taklit edecek, yani yarım yıl sonra hiçbir şey hissetmeyeceksin.”"
+
+#. ses: rin1508s_shi_0600  (Shirou)
+#: 凛ルート十四日目-08.ks:1537
+msgctxt "page134.2"
+msgid "“I see. So does this mean…?”"
+msgstr "“Anlıyorum. Yani bu şu demek mi…?”"
+
+#. ses: rin1508s_rin_0970  (Rin)
+#: 凛ルート十四日目-08.ks:1541
+msgctxt "page135.0"
+msgid "“The transfer is complete. It’s fundamentally a one-way path from me to you, so you can’t send magical energy to me. At this stage, I can only send my magical energy to you."
+msgstr "“Aktarım tamamlandı. Temelde benden sana tek yönlü bir Pass, yani bana büyü enerjisi gönderemezsin. Bu aşamada ben sana yalnızca büyü enerjimi gönderebilirim."
+
+#. ses: rin1508s_rin_0980  (Rin)
+#: 凛ルート十四日目-08.ks:1543
+msgctxt "page135.1"
+msgid "From here on out, everything hangs on your effort. We’ve solved the issue of the magical energy to create the Reality Marble, so the only thing left is[line3]”"
+msgstr "Bundan sonra her şey senin çabana bağlı. Gerçeklik Küresini yaratacak büyü enerjisi sorununu çözdük, geriye kalan tek şey[line3]”"
+
+#: 凛ルート十四日目-08.ks:1546
+msgctxt "page136.0"
+msgid "Me."
+msgstr "Ben."
+
+#: 凛ルート十四日目-08.ks:1547
+msgctxt "page136.1"
+msgid "All that’s left is for me to activate all my Magic Circuits and successfully create the Reality Marble."
+msgstr "Geriye yalnızca tüm Büyü Devrelerimi etkinleştirip Gerçeklik Küresini başarıyla yaratmak kalıyor."
+
+#. ses: rin1508s_shi_0610  (Shirou)
+#: 凛ルート十四日目-08.ks:1551
+msgctxt "page137.0"
+msgid "“…Yeah. Thank you, Tohsaka. I’m grateful for the Magic Crest.”"
+msgstr "“…Evet. Sağ ol, Tohsaka. Büyü Mührünü verdiğin için minnettarım.”"
+
+#. ses: rin1508s_rin_0990  (Rin)
+#: 凛ルート十四日目-08.ks:1554
+msgctxt "page137.1"
+msgid "“Of course. I won’t let you apologize. If you put it into money it’d be in the trillions, so you’d take a lifetime paying it back.”"
+msgstr "“Tabii ki. Özür dilemene izin vermem. Paraya vursak trilyonlar eder, ömür boyu ödersin.”"
+
+#. ses: rin1508s_shi_0620  (Shirou)
+#: 凛ルート十四日目-08.ks:1557
+msgctxt "page137.2"
+msgid "“Haha, that really would be a lifetime."
+msgstr "“Haha, gerçekten ömür boyu sürerdi."
+
+#. ses: rin1508s_shi_0630  (Shirou)
+#: 凛ルート十四日目-08.ks:1559
+msgctxt "page137.3"
+msgid "So. Why are you so mad, Tohsaka?”"
+msgstr "Peki. Neden bu kadar kızgınsın, Tohsaka?”"
+
+#. ses: rin1508s_rin_1000  (Rin)
+#: 凛ルート十四日目-08.ks:1564
+msgctxt "page138.0"
+msgid "“………You saw, didn’t you.”"
+msgstr "“………Gördün, değil mi.”"
+
+#. ses: rin1508s_shi_0640  (Shirou)
+#: 凛ルート十四日目-08.ks:1566
+msgctxt "page138.1"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 凛ルート十四日目-08.ks:1567
+msgctxt "page138.2"
+msgid "Saw what?"
+msgstr "Neyi gördüm?"
+
+#: 凛ルート十四日目-08.ks:1570
+msgctxt "page138.3"
+msgid "…I-It couldn’t be. I was totally blank during the ritual, but did I actually push Tohsaka down or something…?!"
+msgstr "…O-Olamaz. Ritüel sırasında tamamen boştum ama gerçekten Tohsaka’yı yere falan mı yatırdım…?!"
+
+#. ses: rin1508s_shi_0650  (Shirou)
+#: 凛ルート十四日目-08.ks:1574
+msgctxt "page139.0"
+msgid "“W-Wait, did I do something?!”"
+msgstr "“B-Bekle, bir şey mi yaptım?!”"
+
+#. ses: rin1508s_rin_1010  (Rin)
+#: 凛ルート十四日目-08.ks:1576
+msgctxt "page139.1"
+msgid "“Like I said. You saw it, didn’t you, you beast.”"
+msgstr "“Dediğim gibi. Gördün, değil mi, hayvan.”"
+
+#. ses: rin1508s_shi_0660  (Shirou)
+#: 凛ルート十四日目-08.ks:1578
+msgctxt "page139.2"
+msgid "“B-[shock count=-3 time=400 vmax=30]Beast?!”"
+msgstr "“H-[shock count=-3 time=400 vmax=30]Hayvan mı?!”"
+
+#: 凛ルート十四日目-08.ks:1580
+msgctxt "page139.3"
+msgid "No way, did I really do something that would make me deserve to be called that?!"
+msgstr "Olamaz, gerçekten böyle anılmayı hak edecek bir şey mi yaptım?!"
+
+#: 凛ルート十四日目-08.ks:1581
+msgctxt "page139.4"
+msgid "No, it can’t be. I mean, the bed doesn’t look very messed up, and if something like that had happened I wouldn’t be alive now anyway!"
+msgstr "Hayır, olamaz. Yani yatak pek dağınık görünmüyor ve öyle bir şey olsaydı zaten şimdi hayatta olmazdım!"
+
+#. ses: rin1508s_shi_0670  (Shirou)
+#: 凛ルート十四日目-08.ks:1585
+msgctxt "page140.0"
+msgid "“Y-Yeah. First of all, my eyes didn’t work during the ritual, or at least I mostly just saw white. All I saw was imagery that looked like Magic Circuits and[line3]”"
+msgstr "“E-Evet. Her şeyden önce ritüel sırasında gözlerim çalışmadı, ya da çoğunlukla sadece beyaz gördüm. Tek gördüğüm Büyü Devrelerine benzeyen imgeler ve[line3]”"
+
+#: 凛ルート十四日目-08.ks:1593
+msgctxt "page141.0"
+msgid "Ah."
+msgstr "Ah."
+
+#: 凛ルート十四日目-08.ks:1594
+msgctxt "page141.1"
+msgid "…Does that mean Tohsaka was talking about that?"
+msgstr "…Tohsaka’nın bahsettiği bu mu demek?"
+
+#: 凛ルート十四日目-08.ks:1595
+msgctxt "page141.2"
+msgid "The illusions I glimpsed."
+msgstr "Gördüğüm yanılsamalar."
+
+#: 凛ルート十四日目-08.ks:1596
+msgctxt "page141.3"
+msgid "It’s not unusual to see visions at the depths of someone’s mind when in a sympathized state."
+msgstr "Sempati halindeyken birinin zihninin derinliklerinde görüntüler görmek olağandışı değil."
+
+#: 凛ルート十四日目-08.ks:1597
+msgctxt "page141.4"
+msgid "It must be the same thing as me seeing Saber’s dreams, or the heroic spirit Emiya’s."
+msgstr "Saber’ın ya da Kahraman Ruh Emiya’nın rüyalarını görmemle aynı şey olmalı."
+
+#: 凛ルート十四日目-08.ks:1602
+msgctxt "page142.0"
+msgid "I slap my knee in understanding."
+msgstr "Anladığımı belirtmek için dizime vuruyorum."
+
+#: 凛ルート十四日目-08.ks:1603
+msgctxt "page142.1"
+msgid "In that case, what I’m most curious about is that one. That dusky schoolyard that didn’t fit in with the other dreams."
+msgstr "Öyleyse en çok merak ettiğim şey şu. Diğer rüyalara uymayan, alacakaranlık bir okul bahçesi."
+
+#. ses: rin1508s_rin_1020  (Rin)
+#: 凛ルート十四日目-08.ks:1607
+msgctxt "page143.0"
+msgid "“…………Hmph.”"
+msgstr "“…………Hmph.”"
+
+#. ses: rin1508s_shi_0680  (Shirou)
+#: 凛ルート十四日目-08.ks:1610
+msgctxt "page143.1"
+msgid "“That’s it, Tohsaka, you had a weird dream, right?"
+msgstr "“Doğru, Tohsaka, tuhaf bir rüya gördün, değil mi?"
+
+#. ses: rin1508s_shi_0690  (Shirou)
+#: 凛ルート十四日目-08.ks:1613
+msgctxt "page143.2"
+msgid "There was some guy on a school’s grounds who was high-jumping like an idiot, and you watched him the whooole time until the sun set. What was that abo[line2][wsay canskip=1],[playstop nowait=1 time=200][se storage=se605.wav][dash accel=0 cx=400 cy=301 imag=3.3 irot=-0.0 layer=base mag=1.2 mx=0 my=0 opacity=255 rot=-0.0 storage=m02タイガーぱんち textoff=0 time=200][quake hmax=10 time=1500 vmax=30][wdash canskip=0][say storage=rin1508s_shi_0691] gwah?!”"
+msgstr "Okul bahçesinde aptal gibi yüksek atlama yapan bir herif vardı ve sen güneş batana kadar ona bütüüün zaman baktın. Bu ne ola[line2][wsay canskip=1],[playstop nowait=1 time=200][se storage=se605.wav][dash accel=0 cx=400 cy=301 imag=3.3 irot=-0.0 layer=base mag=1.2 mx=0 my=0 opacity=255 rot=-0.0 storage=m02タイガーぱんち textoff=0 time=200][quake hmax=10 time=1500 vmax=30][wdash canskip=0][say storage=rin1508s_shi_0691] guaah?!”"
+
+#: 凛ルート十四日目-08.ks:1617
+msgctxt "page144.0"
+msgid "Before I can finish, a pillow smacks me in the face."
+msgstr "Cümlemi bitiremeden yüzüme bir yastık çarpıyor."
+
+#: 凛ルート十四日目-08.ks:1618
+msgctxt "page144.1"
+msgid "It’s like a slash combined with a full swing."
+msgstr "Tam salınımla birleşmiş bir kesik gibi."
+
+#: 凛ルート十四日目-08.ks:1619
+msgctxt "page144.2"
+msgid "A satisfactory blow that Saber or Fuji-nee would admire!"
+msgstr "Saber’ın ya da Fuji-nee’nin takdir edeceği tatmin edici bir darbe!"
+
+#. ses: rin1508s_shi_0700  (Shirou)
+#: 凛ルート十四日目-08.ks:1632
+msgctxt "page145.0"
+msgid "“Gah, hah[line3]”"
+msgstr "“Gah, hah[line3]”"
+
+#: 凛ルート十四日目-08.ks:1633
+msgctxt "page145.1"
+msgid "There’s one problem."
+msgstr "Bir sorun var."
+
+#: 凛ルート十四日目-08.ks:1634
+msgctxt "page145.2"
+msgid "The normally fluffy pillow has such an impact and damage that it’s as if it’s filled with water."
+msgstr "Normalde kabarık olan yastığın etkisi ve hasarı, sanki suyla doluymuş gibi."
+
+#. ses: rin1508s_shi_0710  (Shirou)
+#: 凛ルート十四日目-08.ks:1640
+msgctxt "page146.0"
+msgid "“Hey, Tohsaka, what…!”"
+msgstr "“Hey, Tohsaka, ne…!”"
+
+#. ses: rin1508s_rin_1030  (Rin)
+#: 凛ルート十四日目-08.ks:1642
+msgctxt "page146.1"
+msgid "“Shut up, shut up, shut uuuuup!!”"
+msgstr "“Kapa çeneni, kapa, kapaaa çeneni!!”"
+
+#: 凛ルート十四日目-08.ks:1655
+msgctxt "page147.0"
+msgid "She pursues me with the pillow."
+msgstr "Yastıkla peşimden geliyor."
+
+#: 凛ルート十四日目-08.ks:1656
+msgctxt "page147.1"
+msgid "Tohsaka hits me repeatedly with overhead swings of the pillow in her immodest state."
+msgstr "Tohsaka ahlaksız halde yastığı tepeden indirip beni art arda dövüyor."
+
+#. ses: rin1508s_shi_0720  (Shirou)
+#: 凛ルート十四日目-08.ks:1661
+msgctxt "page148.0"
+msgid "“Ow, ow ow, did you put magical energy in that thing?!"
+msgstr "“Ah, ah ah, onun içine büyü enerjisi mi koydun?!"
+
+#. ses: rin1508s_shi_0730  (Shirou)
+#: 凛ルート十四日目-08.ks:1663
+msgctxt "page148.1"
+msgid "Just stop already! This is weird, what’s wrong with you?!”"
+msgstr "Artık dur! Bu garip, sana ne oluyor?!”"
+
+#. ses: rin1508s_rin_1040  (Rin)
+#: 凛ルート十四日目-08.ks:1669
+msgctxt "page148.2"
+msgid "“S-Shut up, you beast! What’re you getting so arrogant for, peeking at people’s secrets?!”"
+msgstr "“K-Kapa çeneni, hayvan! İnsanların sırlarına göz atarak bu kadar küstahlaşmaya ne hakkın var?!”"
+
+#. ses: rin1508s_shi_0740  (Shirou)
+#: 凛ルート十四日目-08.ks:1675
+msgctxt "page148.3"
+msgid "“Woah, ah, wa-wait, that was a secret?!”"
+msgstr "“Vay, ah, b-bekle, o bir sır mıydı?!”"
+
+#: 凛ルート十四日目-08.ks:1684
+msgctxt "page149.0"
+msgid "I shout in surprise, and receive a direct hit to the face from the opening in my guard."
+msgstr "Şaşkınlıkla bağırıyorum ve açılan korumamdan yüzüme doğrudan bir darbe alıyorum."
+
+#. ses: rin1508s_rin_1050  (Rin)
+#: 凛ルート十四日目-08.ks:1686
+msgctxt "page149.1"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#. ses: rin1508s_shi_0750  (Shirou)
+#: 凛ルート十四日目-08.ks:1688
+msgctxt "page149.2"
+msgid "“Guh.”"
+msgstr "“Guh.”"
+
+#: 凛ルート十四日目-08.ks:1689
+msgctxt "page149.3"
+msgid "An agonizing pillow uppercut."
+msgstr "Acı veren bir yastık yukarı darbesi."
+
+#: 凛ルート十四日目-08.ks:1695
+msgctxt "page150.0"
+msgid "Combined with the fatigue from the transfer, I’m knocked down again."
+msgstr "Aktarımın yorgunluğuyla birleşince yine yere seriliyorum."
+
+#: 凛ルート十四日目-08.ks:1698
+msgctxt "page150.1"
+msgid "Tohsaka must still be angry, as she grabs the back of my neck and drags me across the floor."
+msgstr "Tohsaka hâlâ kızgın olmalı ki ensemden tutup beni yerde sürüklüyor."
+
+#. ses: rin1508s_rin_1060  (Rin)
+#: 凛ルート十四日目-08.ks:1705
+msgctxt "page151.0"
+msgid "“[line3]Hmph. It’s fine. I’ll look at your embarrassing memories next time. I won’t go easy on you when that time comes even if you prostrate yourself before me. That’s right.”"
+msgstr "“[line3]Hmph. Sorun değil. Bir dahaki sefere ben senin utanç verici anılarına bakarım. O zaman önümde secdeye kapansan bile sana yumuşak davranmam. İşte öyle.”"
+
+#. ses: rin1508s_shi_0760  (Shirou)
+#: 凛ルート十四日目-08.ks:1707
+msgctxt "page151.1"
+msgid "“Anything but that… Wait, could it be…”"
+msgstr "“Her şey olur ama bu olmasın… Dur, yoksa…”"
+
+#: 凛ルート十四日目-08.ks:1711
+msgctxt "page152.0"
+msgid "I wasn’t able to ask after all."
+msgstr "Sonuçta soramadım."
+
+#: 凛ルート十四日目-08.ks:1712
+msgctxt "page152.1"
+msgid "She tosses me out of the room by my neck."
+msgstr "Beni ensemden tutup odadan dışarı atıyor."
+
+#. ses: rin1508s_rin_1070  (Rin)
+#: 凛ルート十四日目-08.ks:1716
+msgctxt "page153.0"
+msgid "“Emiya-kun? Girls have a lot of preparation to do, so would you mind going back to your own room?”"
+msgstr "“Emiya-kun? Kızların yapacak çok hazırlığı var, kendi odana dönmeyi sakıncalı bulur musun?”"
+
+#: 凛ルート十四日目-08.ks:1719
+msgctxt "page153.1"
+msgid "With that mean grin of hers[line3]Tohsaka slams the door."
+msgstr "O kötü sırıtışıyla[line3]Tohsaka kapıyı çarpıyor."
+
+#: 凛ルート十四日目-08.ks:1720
+msgctxt "page153.2"
+msgid "…Pushed into the hallway without my shirt, I stare blankly at the door."
+msgstr "…Gömleksiz koridora itilmiş halde kapıya boş boş bakıyorum."
+
+#. ses: rin1508s_shi_0770  (Shirou)
+#: 凛ルート十四日目-08.ks:1725
+msgctxt "page154.0"
+msgid "“…Don’t be stupid. Guys have lots of stuff too.”"
+msgstr "“…Saçmalama. Erkeklerin de yapacak çok şeyi var.”"
+
+#: 凛ルート十四日目-08.ks:1726
+msgctxt "page154.1"
+msgid "I stand up, still clutching my dizzy head."
+msgstr "Başım dönerken kafamı tutarak ayağa kalkıyorum."
+
+#: 凛ルート十四日目-08.ks:1727
+msgctxt "page154.2"
+msgid "I want to say something back to Tohsaka on the other side of the door, but I give up."
+msgstr "Kapının öbür tarafındaki Tohsaka’ya bir şey söylemek istiyorum ama vazgeçiyorum."
+
+#: 凛ルート十四日目-08.ks:1728
+msgctxt "page154.3"
+msgid "In the end, I wasn’t able to ask what the scene I saw meant to Tohsaka."
+msgstr "Sonuçta gördüğüm sahnenin Tohsaka için ne anlama geldiğini soramadım."
+
+#. ses: rin1508s_shi_0780  (Shirou)
+#: 凛ルート十四日目-08.ks:1732
+msgctxt "page155.0"
+msgid "“…Oh well. If she’s that mad about it, it must have some special meaning.”"
+msgstr "“…Neyse. O kadar kızıyorsa özel bir anlamı olmalı.”"
+
+#: 凛ルート十四日目-08.ks:1733
+msgctxt "page155.1"
+msgid "Muttering stupidly to myself, I go back to my room."
+msgstr "Kendi kendime aptalca mırıldanarak odama dönüyorum."
+
+#: 凛ルート十四日目-08.ks:1737
+msgctxt "page156.0"
+msgid "It was probably just an excuse for Tohsaka to kick me out, but it’s true that there’s no time."
+msgstr "Bu muhtemelen Tohsaka’nın beni kovması için bir bahaneydi ama zamanın olmadığı doğru."
+
+#: 凛ルート十四日目-08.ks:1738
+msgctxt "page156.1"
+msgid "The date has already changed."
+msgstr "Tarih zaten değişti."
+
+#: 凛ルート十四日目-08.ks:1739
+msgctxt "page156.2"
+msgid "There’s probably less than an hour left before we head to the temple."
+msgstr "Tapınağa gitmeden önce muhtemelen bir saatten az kaldı."
+
+#. ses: rin1508s_shi_0790  (Shirou)
+#: 凛ルート十四日目-08.ks:1751
+msgctxt "page157.0"
+msgid "“Hm[line4]yeah, this is…”"
+msgstr "“Hm[line4]evet, bu…”"
+
+#: 凛ルート十四日目-08.ks:1754
+msgctxt "page157.1"
+msgid "I close my eyes and feel the magical energy pouring into me."
+msgstr "Gözlerimi kapatıp içime akan büyü enerjisini hissediyorum."
+
+#: 凛ルート十四日目-08.ks:1755
+msgctxt "page157.2"
+msgid "Tohsaka isn’t consciously supplying me with magical energy yet, but it’s already enough to fill me up."
+msgstr "Tohsaka henüz bilinçli olarak bana büyü enerjisi sağlamıyor ama bu bile beni doldurmaya yetiyor."
+
+#: 凛ルート十四日目-08.ks:1758
+msgctxt "page158.0"
+msgid "If Emiya Shirou’s magical energy capacity is 20 or 30, she always has 500 magical energy."
+msgstr "Emiya Shirou’nun büyü enerjisi kapasitesi 20 ya da 30 ise, onda her zaman 500 büyü enerjisi var."
+
+#: 凛ルート十四日目-08.ks:1760
+msgctxt "page158.1"
+msgid "……I’m sure it would take years to fill up her whole capacity, but I bet her maximum capacity could reach a thousand."
+msgstr "……Tüm kapasitesini doldurmanın yıllar alacağına eminim ama azami kapasitesinin bine ulaşabileceğine bahse girerim."
+
+#. ses: rin1508s_shi_0800  (Shirou)
+#: 凛ルート十四日目-08.ks:1769
+msgctxt "page159.0"
+msgid "“……I’m amazed. She really is amazing.”"
+msgstr "“……Şaşkınım. Gerçekten harika biri.”"
+
+#: 凛ルート十四日目-08.ks:1770
+msgctxt "page159.1"
+msgid "It makes me realize her greatness again."
+msgstr "Bu, büyüklüğünü bana bir kez daha fark ettiriyor."
+
+#: 凛ルート十四日目-08.ks:1771
+msgctxt "page159.2"
+msgid "Well, she’s exhausted right now and most magi only keep about 80 percent of their magical energy, so Tohsaka has about 400 magical energy right now."
+msgstr "Şey, şu an bitkin ve çoğu büyücü büyü enerjisinin yalnızca yüzde sekseni kadarını tutar, yani Tohsaka’da şu an yaklaşık 400 büyü enerjisi var."
+
+#: 凛ルート十四日目-08.ks:1774
+msgctxt "page160.0"
+msgid "But that’s still a huge amount."
+msgstr "Ama bu hâlâ çok büyük bir miktar."
+
+#: 凛ルート十四日目-08.ks:1775
+msgctxt "page160.1"
+msgid "I use about two magical energy to use one strengthening magic,"
+msgstr "Bir güçlendirme büyüsü kullanmak için yaklaşık iki büyü enerjisi harcıyorum"
+
+#: 凛ルート十四日目-08.ks:1776
+msgctxt "page160.2"
+msgid "and about five magical energy to use one projection magic."
+msgstr "ve bir yansıtma büyüsü için yaklaşık beş büyü enerjisi."
+
+#: 凛ルート十四日目-08.ks:1777
+msgctxt "page160.3"
+msgid "Using that example, I can use my projection magic dozens of times now when I could only do it six times before."
+msgstr "Bu örnekle, daha önce yalnızca altı kez yapabildiğim yansıtma büyümü şimdi onlarca kez kullanabilirim."
+
+#. ses: rin1508s_shi_0810  (Shirou)
+#: 凛ルート十四日目-08.ks:1781
+msgctxt "page161.0"
+msgid "“……Well a cheap vehicle will overheat even if there is enough gasoline.”"
+msgstr "“……Ama ucuz bir araç, yeterince benzin olsa bile aşırı ısınır.”"
+
+#: 凛ルート十四日目-08.ks:1782
+msgctxt "page161.1"
+msgid "But this has greatly increased my power."
+msgstr "Ama bu gücümü büyük ölçüde artırdı."
+
+#: 凛ルート十四日目-08.ks:1783
+msgctxt "page161.2"
+msgid "I might even be able to beat that king of heroes with this."
+msgstr "Bununla o kahramanlar kralını bile yenebilirim."
+
+#: 凛ルート十四日目-08.ks:1787
+msgctxt "page162.0"
+msgid "All that’s left is[line4]"
+msgstr "Geriye kalan tek şey[line4]"
+
+#. ses: rin1508s_shi_0820  (Shirou)
+#: 凛ルート十四日目-08.ks:1797
+msgctxt "page162.1"
+msgid "“[line3]There’s one more hour. I should rest my body until then.”"
+msgstr "“[line3]Bir saat daha var. O zamana kadar bedenimi dinlendirmeliyim.”"
+
+#: 凛ルート十四日目-08.ks:1799
+msgctxt "page162.2"
+msgid "I’ll rest and recover my mental and physical energy for the final battle at the Ryuudou Temple."
+msgstr "Ryuudou Tapınağı’ndaki son savaş için zihinsel ve fiziksel enerjimi dinlenip toparlayacağım."
+
+#: 凛ルート十四日目-08.ks:1800
+msgctxt "page162.3"
+msgid "……Everything is set."
+msgstr "……Her şey hazır."
+
+#: 凛ルート十四日目-08.ks:1801
+msgctxt "page162.4"
+msgid "I’ll fully prepare myself since Tohsaka has given me her Magic Crest and opened up her heart to me[line4]"
+msgstr "Tohsaka bana Büyü Mührünü verip kalbini açtığı için kendimi tamamen hazırlayacağım[line4]"
+

@@ -1,0 +1,918 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-11.ks:9
+msgctxt "page0.0"
+msgid "Tohsaka is waiting at the door."
+msgstr "Tohsaka kapıda bekliyor."
+
+#: 桜ルート十二日目-11.ks:10
+msgctxt "page0.1"
+msgid "It’s ten o’clock."
+msgstr "Saat on."
+
+#: 桜ルート十二日目-11.ks:11
+msgctxt "page0.2"
+msgid "I know it’s useless, but it’s time to go patrol the town."
+msgstr "Faydasız olduğunu biliyorum ama kasabada devriye gezme vakti geldi."
+
+#. ses: sak1211_rin_0000  (Rin)
+#: 桜ルート十二日目-11.ks:16
+msgctxt "page1.0"
+msgid "“…That was fast. How’s Sakura?”"
+msgstr "“…Çabuk oldu. Sakura nasıl?”"
+
+#. ses: sak1211_shi_0000  (Shirou)
+#: 桜ルート十二日目-11.ks:18
+msgctxt "page1.1"
+msgid "“I made her go to sleep. I’m sure she was tired. She fell asleep soon after she laid down.”"
+msgstr "“Uyumaya yolladım. Yorgun olduğuna eminim. Uzanır uzanmaz uykuya daldı.”"
+
+#. ses: sak1211_rin_0010  (Rin)
+#: 桜ルート十二日目-11.ks:22
+msgctxt "page2.0"
+msgid "“I see. Then we’ll leave the rest to Illya and Rider. We can’t see Rider, but I’m sure she’s guarding Sakura from somewhere in this house.”"
+msgstr "“Anladım. O zaman gerisini Illya ve Rider'a bırakalım. Rider'ı göremiyoruz ama bu evin içinde bir yerden Sakura'yı koruduğuna eminim.”"
+
+#: 桜ルート十二日目-11.ks:25
+msgctxt "page3.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十二日目-11.ks:27
+msgctxt "page3.1"
+msgid "Rider is protecting Sakura, just like she says."
+msgstr "Rider tıpkı dediği gibi Sakura'yı koruyor."
+
+#: 桜ルート十二日目-11.ks:28
+msgctxt "page3.2"
+msgid "I’m sure she’s remaining in spirit form to ease the burden on Sakura."
+msgstr "Sakura'nın yükünü hafifletmek için ruh halinde kaldığına eminim."
+
+#. ses: sak1211_kot_0000  (Kotomine)
+#. ortali metin (@align)
+#: 桜ルート十二日目-11.ks:37
+msgctxt "page4.0"
+msgid "‘She probably will not last a few more days.’"
+msgstr "‘Muhtemelen birkaç gün daha dayanamayacak.’"
+
+#: 桜ルート十二日目-11.ks:40
+msgctxt "page5.0"
+msgid "…I recall the priest’s words."
+msgstr "…Rahibin sözlerini hatırlıyorum."
+
+#: 桜ルート十二日目-11.ks:41
+msgctxt "page5.1"
+msgid "The crest worm in her body will take her magical energy as long as the Holy Grail War continues."
+msgstr "Bedenindeki Mühür Kurdu, Kutsal Kase Savaşı sürdüğü müddetçe onun büyü enerjisini emecek."
+
+#: 桜ルート十二日目-11.ks:42
+msgctxt "page5.2"
+msgid "It’s dangerous to put form to her Servant in her condition, and she should save her energy for emergencies."
+msgstr "Bu durumda Hizmetkarını bedenlendirmek tehlikeli, enerjisini acil durumlar için saklamalı."
+
+#: 桜ルート十二日目-11.ks:43
+msgctxt "page5.3"
+msgid "That’s why Rider is in spirit form."
+msgstr "Rider bu yüzden ruh halinde."
+
+#. ses: sak1211_rin_0020  (Rin)
+#: 桜ルート十二日目-11.ks:48
+msgctxt "page6.0"
+msgid "“You look gloomy. Do you want to say something?”"
+msgstr "“Kasvetli görünüyorsun. Söylemek istediğin bir şey var mı?”"
+
+#. ses: sak1211_shi_0010  (Shirou)
+#: 桜ルート十二日目-11.ks:50
+msgctxt "page6.1"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 桜ルート十二日目-11.ks:51
+msgctxt "page6.2"
+msgid "Something I want to say…?"
+msgstr "Söylemek istediğim bir şey mi…?"
+
+#: 桜ルート十二日目-11.ks:52
+msgctxt "page6.3"
+msgid "How stupid. Of course I want to say something."
+msgstr "Ne aptalca. Tabii ki söylemek istediğim şey var."
+
+#. ses: sak1211_shi_0020  (Shirou)
+#: 桜ルート十二日目-11.ks:56
+msgctxt "page7.0"
+msgid "“Tohsaka. Can we beat Zouken tonight?”"
+msgstr "“Tohsaka. Bu gece Zouken'i yenebilir miyiz?”"
+
+#: 桜ルート十二日目-11.ks:58
+msgctxt "page7.1"
+msgid "We have no time to waste."
+msgstr "Kaybedecek vaktimiz yok."
+
+#: 桜ルート十二日目-11.ks:59
+msgctxt "page7.2"
+msgid "Sakura is weakening day by day."
+msgstr "Sakura günden güne zayıflıyor."
+
+#: 桜ルート十二日目-11.ks:60
+msgctxt "page7.3"
+msgid "If I’m to believe the priest’s words, she might die tomorrow[line4]"
+msgstr "Rahibin sözlerine inanacaksam, yarın ölebilir[line4]"
+
+#. ses: sak1211_rin_0030  (Rin)
+#: 桜ルート十二日目-11.ks:65
+msgctxt "page8.0"
+msgid "“That’s impossible. We can’t match him right now."
+msgstr "“İmkânsız. Şu an ona denk değiliz."
+
+#. ses: sak1211_rin_0040  (Rin)
+#: 桜ルート十二日目-11.ks:67
+msgctxt "page8.1"
+msgid "…I understand your rush, but you have to be patient if you want to save Sakura. We can’t help her if we die.”"
+msgstr "…Acelen anlıyorum ama Sakura'yı kurtarmak istiyorsan sabırlı olmalısın. Biz ölürsek ona yardım edemeyiz.”"
+
+#. ses: sak1211_shi_0030  (Shirou)
+#: 桜ルート十二日目-11.ks:69
+msgctxt "page8.2"
+msgid "“[line3]We won’t fight yet. …Okay, I understand that. Then…”"
+msgstr "“[line3]Henüz savaşmayacağız. …Tamam, bunu anlıyorum. O zaman…”"
+
+#. ses: sak1211_rin_0050  (Rin)
+#: 桜ルート十二日目-11.ks:74
+msgctxt "page9.0"
+msgid "“You want to say there’s no point in patrolling? Shirou. Is beating Zouken all we want to do? No, right? You don’t want any innocent people getting involved and dying, right?”"
+msgstr "“Devriyenin anlamı yok mu demek istiyorsun? Shirou. Tek istediğimiz Zouken'i yenmek mi? Hayır, değil mi? Masum insanların olaya karışıp ölmesini istemiyorsun, değil mi?”"
+
+#: 桜ルート十二日目-11.ks:77
+msgctxt "page10.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-11.ks:78
+msgctxt "page10.1"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十二日目-11.ks:79
+msgctxt "page10.2"
+msgid "I know. I know."
+msgstr "Biliyorum. Biliyorum."
+
+#: 桜ルート十二日目-11.ks:80
+msgctxt "page10.3"
+msgid "The patrol has a meaning. Even if we just run away if we find them, we have to do everything we can so that there won’t be victims like yesterday."
+msgstr "Devriyenin bir anlamı var. Onları bulursak sadece kaçsak bile, dünkü gibi kurbanlar olmaması için elimizden geleni yapmalıyız."
+
+#: 桜ルート十二日目-11.ks:82
+msgctxt "page10.4"
+msgid "…But…"
+msgstr "…Ama…"
+
+#: 桜ルート十二日目-11.ks:83
+msgctxt "page10.5"
+msgid "What did I swear to protect more than that oath[line4]?"
+msgstr "O yeminden daha fazla neyi korumaya yemin etmiştim ki[line4]?"
+
+#. ses: sak1211_rin_0060  (Rin)
+#: 桜ルート十二日目-11.ks:97
+msgctxt "page11.0"
+msgid "“…Shirou…? Are you all right, Emiya-kun…?”"
+msgstr "“…Shirou…? İyi misin, Emiya-kun…?”"
+
+#. ses: sak1211_shi_0040  (Shirou)
+#: 桜ルート十二日目-11.ks:99
+msgctxt "page11.1"
+msgid "“[line3]Oh, I just felt a bit dizzy. I’m sorry, Tohsaka. I wasn’t thinking.”"
+msgstr "“[line3]Oh, sadece biraz başım döndü. Özür dilerim, Tohsaka. Düşünmüyordum.”"
+
+#. ses: sak1211_rin_0070  (Rin)
+#: 桜ルート十二日目-11.ks:104
+msgctxt "page12.0"
+msgid "“You don’t have to apologize. Sakura’s in danger, but you must be tired as well."
+msgstr "“Özür dilemene gerek yok. Sakura tehlikede ama sen de yorgun olmalısın."
+
+#. ses: sak1211_rin_0080  (Rin)
+#: 桜ルート十二日目-11.ks:106
+msgctxt "page12.1"
+msgid "I was actually going to have you acquire projection in three days, but you worked hard and succeeded at it today. I understand that you want to fight now.”"
+msgstr "Aslında yansıtmayı üç günde edinmeni sağlayacaktım ama sen çok çalıştın ve bugün başardın. Şimdi savaşmak istediğini anlıyorum.”"
+
+#. ses: sak1211_shi_0050  (Shirou)
+#: 桜ルート十二日目-11.ks:111
+msgctxt "page13.0"
+msgid "“[line8]What?”"
+msgstr "“[line8]Ne?”"
+
+#: 桜ルート十二日目-11.ks:113
+msgctxt "page13.1"
+msgid "I’m able to use projection after just today’s training…?"
+msgstr "Sadece bugünkü eğitimle yansıtmayı kullanabiliyor muyum…?"
+
+#. ses: sak1211_rin_0090  (Rin)
+#: 桜ルート十二日目-11.ks:118
+msgctxt "page14.0"
+msgid "“What? Did I say something weird?”"
+msgstr "“Ne? Tuhaf bir şey mi söyledim?”"
+
+#. ses: sak1211_shi_0060  (Shirou)
+#: 桜ルート十二日目-11.ks:120
+msgctxt "page14.1"
+msgid "“[line3]No. Um, the training was so hard that it took everything I had to get through it, so it doesn’t seem real.”"
+msgstr "“[line3]Hayır. Şey, eğitim o kadar zordu ki atlatmak için bütün gücümü harcadım, o yüzden gerçek gibi gelmiyor.”"
+
+#. ses: sak1211_rin_0100  (Rin)
+#: 桜ルート十二日目-11.ks:125
+msgctxt "page15.0"
+msgid "“Yeah, you were absorbed in it. But you were able to project a dagger on your last try, thanks to that."
+msgstr "“Evet, kendini kaptırmıştın. Ama sayesinde son denemede bir hançer yansıtabildin."
+
+#. ses: sak1211_rin_0110  (Rin)
+#: 桜ルート十二日目-11.ks:127
+msgctxt "page15.1"
+msgid "Well, your success rate is below ten percent, so you need to keep practicing.”"
+msgstr "Neyse, başarı oranın yüzde onun altında, o yüzden pratik yapmaya devam etmelisin.”"
+
+#: 桜ルート十二日目-11.ks:131
+msgctxt "page16.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十二日目-11.ks:132
+msgctxt "page16.1"
+msgid "…Well, I guess that’s how it was if I was that into it."
+msgstr "…Peki, o kadar kendimi kaptırdıysam öyle olmuştur herhalde."
+
+#: 桜ルート十二日目-11.ks:133
+msgctxt "page16.2"
+msgid "That’s probably why it was late afternoon when I noticed."
+msgstr "Muhtemelen bu yüzden fark ettiğimde öğleden sonra geç olmuştu."
+
+#: 桜ルート十二日目-11.ks:144
+msgctxt "page17.0"
+msgid "[line3]When we get to town, I realize something’s wrong."
+msgstr "[line3]Kasabaya vardığımızda bir şeylerin ters olduğunu fark ediyorum."
+
+#: 桜ルート十二日目-11.ks:151
+msgctxt "page18.0"
+msgid "Tohsaka must notice as well, because she shuts her mouth and concentrates on the surroundings."
+msgstr "Tohsaka da fark etmiş olmalı, çünkü susup çevreye odaklanıyor."
+
+#: 桜ルート十二日目-11.ks:152
+msgctxt "page18.1"
+msgid "The scene’s the same as always."
+msgstr "Manzara her zamanki gibi."
+
+#: 桜ルート十二日目-11.ks:153
+msgctxt "page18.2"
+msgid "It’s past ten o’clock, and the town is dark and quiet."
+msgstr "Saat ondan geçti ve kasaba karanlık ve sessiz."
+
+#: 桜ルート十二日目-11.ks:154
+msgctxt "page18.3"
+msgid "There’s no one out on the streets, and there is no sound."
+msgstr "Sokaklarda kimse yok, ses de yok."
+
+#: 桜ルート十二日目-11.ks:155
+msgctxt "page18.4"
+msgid "…It’s become familiar since the Holy Grail War started. A quiet, nighttime atmosphere."
+msgstr "…Kutsal Kase Savaşı başladığından beri tanıdık geldi. Sessiz, gece atmosferi."
+
+#: 桜ルート十二日目-11.ks:157
+msgctxt "page18.5"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak1211_rin_0120  (Rin)
+#: 桜ルート十二日目-11.ks:161
+msgctxt "page19.0"
+msgid "“[line8]It’s quiet.”"
+msgstr "“[line8]Sessiz.”"
+
+#: 桜ルート十二日目-11.ks:163
+msgctxt "page19.1"
+msgid "Tohsaka murmurs beside me."
+msgstr "Tohsaka yanımda mırıldanıyor."
+
+#: 桜ルート十二日目-11.ks:164
+msgctxt "page19.2"
+msgid "…Yes."
+msgstr "…Evet."
+
+#: 桜ルート十二日目-11.ks:165
+msgctxt "page19.3"
+msgid "It’s quiet here."
+msgstr "Burası sessiz."
+
+#: 桜ルート十二日目-11.ks:166
+msgctxt "page19.4"
+msgid "The town has been quiet at night these past few days."
+msgstr "Kasaba son birkaç gündür geceleri sessiz."
+
+#: 桜ルート十二日目-11.ks:167
+msgctxt "page19.5"
+msgid "It’s the deepest silence, the deepest sleep."
+msgstr "En derin sessizlik, en derin uyku."
+
+#: 桜ルート十二日目-11.ks:170
+msgctxt "page20.0"
+msgid "But still…"
+msgstr "Yine de…"
+
+#: 桜ルート十二日目-11.ks:171
+msgctxt "page20.1"
+msgid "The silence tonight is quieter even than that."
+msgstr "Bu geceki sessizlik ondan bile daha sessiz."
+
+#. ses: sak1211_rin_0130  (Rin)
+#: 桜ルート十二日目-11.ks:175
+msgctxt "page21.0"
+msgid "“…Hey. Was it like that over there yesterday? Not just the houses, but even the streetlamps are off.”"
+msgstr "“…Hey. Dün orası da böyle miydi? Sadece evler değil, sokak lambaları bile kapalı.”"
+
+#: 桜ルート十二日目-11.ks:178
+msgctxt "page22.0"
+msgid "Tohsaka is looking down the road that leads to the Ryuudou Temple."
+msgstr "Tohsaka Ryuudou Tapınağı'na giden yola bakıyor."
+
+#: 桜ルート十二日目-11.ks:179
+msgctxt "page22.1"
+msgid "The opposite direction from Shinto, right into the suburbs."
+msgstr "Shinto'nun tam tersi yön, doğrudan banliyölere."
+
+#: 桜ルート十二日目-11.ks:180
+msgctxt "page22.2"
+msgid "There’s no light there, and it looks like a black wall."
+msgstr "Orada ışık yok ve siyah bir duvara benziyor."
+
+#. ses: sak1211_shi_0070  (Shirou)
+#: 桜ルート十二日目-11.ks:184
+msgctxt "page23.0"
+msgid "“[line6]Let’s go.”"
+msgstr "“[line6]Gidelim.”"
+
+#: 桜ルート十二日目-11.ks:185
+msgctxt "page23.1"
+msgid "I step into the dark town."
+msgstr "Karanlık kasabaya adım atıyorum."
+
+#: 桜ルート十二日目-11.ks:186
+msgctxt "page23.2"
+msgid "Tohsaka is silent."
+msgstr "Tohsaka sessiz."
+
+#: 桜ルート十二日目-11.ks:187
+msgctxt "page23.3"
+msgid "…This is something we don’t even need to think about."
+msgstr "…Bunu düşünmemize bile gerek yok."
+
+#: 桜ルート十二日目-11.ks:188
+msgctxt "page23.4"
+msgid "We both know what happened."
+msgstr "İkimiz de ne olduğunu biliyoruz."
+
+#: 桜ルート十二日目-11.ks:189
+msgctxt "page23.5"
+msgid "It’s contradictory."
+msgstr "Çelişkili."
+
+#: 桜ルート十二日目-11.ks:190
+msgctxt "page23.6"
+msgid "We know we’ll have to admit the truth if we go, but we start walking, hoping that we’ll be proven wrong."
+msgstr "Gidersek gerçeği kabul etmek zorunda kalacağımızı biliyoruz ama yanıldığımızın kanıtlanmasını umarak yürümeye başlıyoruz."
+
+#. ses: sak1211_shi_0080  (Shirou)
+#: 桜ルート十二日目-11.ks:206
+msgctxt "page24.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート十二日目-11.ks:207
+msgctxt "page24.1"
+msgid "What did I feel when I first saw it?"
+msgstr "İlk gördüğümde ne hissetmiştim?"
+
+#: 桜ルート十二日目-11.ks:209
+msgctxt "page24.2"
+msgid "A black wall, completely obscuring the other side…"
+msgstr "Öte yanı tamamen gizleyen siyah bir duvar…"
+
+#: 桜ルート十二日目-11.ks:210
+msgctxt "page24.3"
+msgid "The instant I pass it, I understand what happened in this area."
+msgstr "Ondan geçtiğim anda bu bölgede ne olduğunu anlıyorum."
+
+#: 桜ルート十二日目-11.ks:222
+msgctxt "page25.0"
+msgid "The town is too quiet."
+msgstr "Kasaba fazla sessiz."
+
+#: 桜ルート十二日目-11.ks:223
+msgctxt "page25.1"
+msgid "It’s not that the town is asleep."
+msgstr "Kasaba uyuyor değil."
+
+#: 桜ルート十二日目-11.ks:225
+msgctxt "page25.2"
+msgid "This is nothingness, devoid of any human presence."
+msgstr "Burası hiçlik, hiçbir insan varlığından eser yok."
+
+#: 桜ルート十二日目-11.ks:226
+msgctxt "page25.3"
+msgid "It’s total stillness, brought on by the death of everything in the area."
+msgstr "Bölgedeki her şeyin ölümüyle gelen mutlak bir durgunluk."
+
+#: 桜ルート十二日目-11.ks:238
+msgctxt "page26.0"
+msgid "I get dizzy."
+msgstr "Başım dönüyor."
+
+#: 桜ルート十二日目-11.ks:239
+msgctxt "page26.1"
+msgid "There’s no change in the town."
+msgstr "Kasabada hiçbir değişiklik yok."
+
+#: 桜ルート十二日目-11.ks:240
+msgctxt "page26.2"
+msgid "The area[line4]about fifty households are standing in the darkness with no change."
+msgstr "Bölge[line4]yaklaşık elli hane karanlıkta hiçbir değişiklik olmadan duruyor."
+
+#: 桜ルート十二日目-11.ks:244
+msgctxt "page27.0"
+msgid "There’s no sign of broken doors."
+msgstr "Kırık kapı izi yok."
+
+#: 桜ルート十二日目-11.ks:245
+msgctxt "page27.1"
+msgid "There’s no sign of broken windows."
+msgstr "Kırık pencere izi yok."
+
+#: 桜ルート十二日目-11.ks:246
+msgctxt "page27.2"
+msgid "And of course, there are no cranes to remove the roof and take everything out of these houses."
+msgstr "Ve tabii ki çatıları kaldırıp bu evlerdeki her şeyi dışarı çıkaran vinçler de yok."
+
+#: 桜ルート十二日目-11.ks:248
+msgctxt "page27.3"
+msgid "And at the same time…"
+msgstr "Ve aynı zamanda…"
+
+#: 桜ルート十二日目-11.ks:249
+msgctxt "page27.4"
+msgid "The presence of the hundreds of people who should live in this area is gone."
+msgstr "Bu bölgede yaşaması gereken yüzlerce insanın varlığı yok olmuş."
+
+#. ses: sak1211_rin_0140  (Rin)
+#: 桜ルート十二日目-11.ks:268
+msgctxt "page28.0"
+msgid "“[line4]Emiya-kun. Let’s go in that house.”"
+msgstr "“[line4]Emiya-kun. Şu eve girelim.”"
+
+#: 桜ルート十二日目-11.ks:271
+msgctxt "page28.1"
+msgid "She puts on gloves and goes into a nearby house."
+msgstr "Eldivenlerini takıp yakındaki bir eve giriyor."
+
+#: 桜ルート十二日目-11.ks:272
+msgctxt "page28.2"
+msgid "She goes by the gate."
+msgstr "Kapının yanından geçiyor."
+
+#: 桜ルート十二日目-11.ks:273
+msgctxt "page28.3"
+msgid "She opens the front door."
+msgstr "Ön kapıyı açıyor."
+
+#: 桜ルート十二日目-11.ks:274
+msgctxt "page28.4"
+msgid "She walks through the hallway."
+msgstr "Koridordan yürüyor."
+
+#: 桜ルート十二日目-11.ks:275
+msgctxt "page28.5"
+msgid "She goes up the stairs, looks through the second floor, confirms that it’s empty, and goes back outside."
+msgstr "Merdivenleri çıkıyor, ikinci katı gözden geçiriyor, boş olduğunu doğrulayıp dışarı dönüyor."
+
+#. ses: sak1211_shi_0090  (Shirou)
+#: 桜ルート十二日目-11.ks:279
+msgctxt "page29.0"
+msgid "“[line4]The people in the blacked-out houses are…”"
+msgstr "“[line4]Işıkları sönük evlerdeki insanlar…”"
+
+#: 桜ルート十二日目-11.ks:281
+msgctxt "page29.1"
+msgid "Tohsaka says they’re gone."
+msgstr "Tohsaka gittiklerini söylüyor."
+
+#: 桜ルート十二日目-11.ks:282
+msgctxt "page29.2"
+msgid "The town is like always."
+msgstr "Kasaba her zamanki gibi."
+
+#: 桜ルート十二日目-11.ks:283
+msgctxt "page29.3"
+msgid "The buildings haven’t even been scratched, and there are no corpses."
+msgstr "Binalara çizik bile düşmemiş, ceset de yok."
+
+#: 桜ルート十二日目-11.ks:284
+msgctxt "page29.4"
+msgid "It’s so clean that nobody would notice the abnormality even in the morning."
+msgstr "O kadar temiz ki sabahleyin bile kimse anormalliği fark etmez."
+
+#: 桜ルート十二日目-11.ks:285
+msgctxt "page29.5"
+msgid "But still…"
+msgstr "Yine de…"
+
+#: 桜ルート十二日目-11.ks:296
+msgctxt "page29.6"
+msgid "This area looks more barren than that time."
+msgstr "Bu bölge o zamankinden bile daha çorak görünüyor."
+
+#: 桜ルート十二日目-11.ks:301
+msgctxt "page30.0"
+msgid "We look through a few more houses, but it yields the same results."
+msgstr "Birkaç ev daha gözden geçiriyoruz ama sonuç aynı."
+
+#: 桜ルート十二日目-11.ks:302
+msgctxt "page30.1"
+msgid "The buildings have no damage, but the people in them are gone."
+msgstr "Binalarda hasar yok ama içindeki insanlar gitmiş."
+
+#: 桜ルート十二日目-11.ks:303
+msgctxt "page30.2"
+msgid "All that’s there are traces of magical energy."
+msgstr "Geriye sadece büyü enerjisinin izleri kalmış."
+
+#: 桜ルート十二日目-11.ks:312
+msgctxt "page30.3"
+msgid "Every building, road, and ground."
+msgstr "Her bina, yol ve zemin."
+
+#: 桜ルート十二日目-11.ks:313
+msgctxt "page30.4"
+msgid "The black afterimage is stuck everywhere."
+msgstr "Siyah artı görüntü her yere yapışmış."
+
+#: 桜ルート十二日目-11.ks:332
+msgctxt "page30.5"
+msgid "I know that thing caused this disaster."
+msgstr "Bu felaketin sebebinin o şey olduğunu biliyorum."
+
+#: 桜ルート十二日目-11.ks:335
+msgctxt "page31.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-11.ks:336
+msgctxt "page31.1"
+msgid "I feel dizzy."
+msgstr "Başım dönüyor."
+
+#: 桜ルート十二日目-11.ks:337
+msgctxt "page31.2"
+msgid "I feel like vomiting."
+msgstr "Kusacak gibi hissediyorum."
+
+#: 桜ルート十二日目-11.ks:338
+msgctxt "page31.3"
+msgid "Corpses without corpses."
+msgstr "Cesedi olmayan cesetler."
+
+#: 桜ルート十二日目-11.ks:339
+msgctxt "page31.4"
+msgid "Blood without blood."
+msgstr "Kanı olmayan kan."
+
+#: 桜ルート十二日目-11.ks:340
+msgctxt "page31.5"
+msgid "The desolate town, engulfed by the shadow."
+msgstr "Gölgenin yuttuğu ıssız kasaba."
+
+#: 桜ルート十二日目-11.ks:341
+msgctxt "page31.6"
+msgid "I’m walking in such a place…"
+msgstr "Böyle bir yerde yürüyorum…"
+
+#: 桜ルート十二日目-11.ks:356
+msgctxt "page31.7"
+msgid "So why does an unrelated image pop up in my head?"
+msgstr "Peki neden kafamda alakasız bir görüntü beliriyor?"
+
+#: 桜ルート十二日目-11.ks:359
+msgctxt "page32.0"
+msgid "…But it’s not unrelated."
+msgstr "…Ama alakasız değil."
+
+#: 桜ルート十二日目-11.ks:360
+msgctxt "page32.1"
+msgid "It can’t be unrelated if it comes to mind."
+msgstr "Aklıma geliyorsa alakasız olamaz."
+
+#: 桜ルート十二日目-11.ks:362
+msgctxt "page32.2"
+msgid "‘[line4]Stop.’"
+msgstr "‘[line4]Dur.’"
+
+#: 桜ルート十二日目-11.ks:364
+msgctxt "page32.3"
+msgid "Remember. Remember."
+msgstr "Hatırla. Hatırla."
+
+#: 桜ルート十二日目-11.ks:365
+msgctxt "page32.4"
+msgid "You know this. You know this presence, this smell."
+msgstr "Bunu biliyorsun. Bu varlığı, bu kokuyu biliyorsun."
+
+#: 桜ルート十二日目-11.ks:393
+msgctxt "page33.0"
+msgid "It happened back then too."
+msgstr "O zaman da olmuştu."
+
+#: 桜ルート十二日目-11.ks:394
+msgctxt "page33.1"
+msgid "What did you imagine when you saw it for the first time?"
+msgstr "İlk gördüğünde ne hayal ettin?"
+
+#: 桜ルート十二日目-11.ks:396
+msgctxt "page33.2"
+msgid "‘[line4]Don’t realize it.’"
+msgstr "‘[line4]Fark etme.’"
+
+#: 桜ルート十二日目-11.ks:410
+msgctxt "page33.3"
+msgid "It’s the same."
+msgstr "Aynısı."
+
+#: 桜ルート十二日目-11.ks:412
+msgctxt "page33.4"
+msgid "No, something heavier engulfed this area."
+msgstr "Hayır, daha ağır bir şey bu bölgeyi yuttu."
+
+#: 桜ルート十二日目-11.ks:415
+msgctxt "page34.0"
+msgid "‘[line4]No.’"
+msgstr "‘[line4]Hayır.’"
+
+#: 桜ルート十二日目-11.ks:426
+msgctxt "page34.1"
+msgid "That time too."
+msgstr "O zaman da."
+
+#: 桜ルート十二日目-11.ks:427
+msgctxt "page34.2"
+msgid "Why did you…"
+msgstr "Neden sen…"
+
+#: 桜ルート十二日目-11.ks:444
+msgctxt "page34.3"
+msgid "…Imagine such a thing?"
+msgstr "…Böyle bir şey hayal ettin?"
+
+#: 桜ルート十二日目-11.ks:452
+msgctxt "page35.0"
+msgid "‘[line4]That’s…’"
+msgstr "‘[line4]Bu…’"
+
+#: 桜ルート十二日目-11.ks:456
+msgctxt "page36.0"
+msgid "I have no positive proof."
+msgstr "Olumlu bir kanıtım yok."
+
+#: 桜ルート十二日目-11.ks:457
+msgctxt "page36.1"
+msgid "I have no reason."
+msgstr "Gerekçem yok."
+
+#: 桜ルート十二日目-11.ks:458
+msgctxt "page36.2"
+msgid "I have no motive."
+msgstr "Saikim yok."
+
+#: 桜ルート十二日目-11.ks:459
+msgctxt "page36.3"
+msgid "I have no evidence."
+msgstr "Delilim yok."
+
+#: 桜ルート十二日目-11.ks:467
+msgctxt "page37.0"
+msgid "‘[line4]Who is this similar to?’"
+msgstr "‘[line4]Bu kime benziyor?’"
+
+#: 桜ルート十二日目-11.ks:471
+msgctxt "page38.0"
+msgid "That can’t be."
+msgstr "Olamaz."
+
+#: 桜ルート十二日目-11.ks:472
+msgctxt "page38.1"
+msgid "It’s impossible."
+msgstr "İmkânsız."
+
+#: 桜ルート十二日目-11.ks:473
+msgctxt "page38.2"
+msgid "I can’t admit it."
+msgstr "Kabul edemem."
+
+#: 桜ルート十二日目-11.ks:474
+msgctxt "page38.3"
+msgid "But the more I think…"
+msgstr "Ama düşündükçe…"
+
+#. ses: sak1211_sak_0000  (Sakura)
+#: 桜ルート十二日目-11.ks:483
+msgctxt "page39.0"
+msgid "‘[line4]If I become a bad person…’"
+msgstr "‘[line4]Kötü biri olursam…’"
+
+#: 桜ルート十二日目-11.ks:487
+msgctxt "page40.0"
+msgid "I have no proof, so I’m made to believe that my intuition is right."
+msgstr "Kanıtım yok ama sezgimin doğru olduğuna inandırılıyorum."
+
+#: 桜ルート十二日目-11.ks:489
+msgctxt "page40.1"
+msgid "Yes. Because the sensation is…"
+msgstr "Evet. Çünkü his…"
+
+#. ses: sak1211_shi_0100  (Shirou)
+#: 桜ルート十二日目-11.ks:498
+msgctxt "page41.0"
+msgid "‘[line4]Stop. Don’t think about stupid things.’"
+msgstr "‘[line4]Dur. Aptalca şeyler düşünme.’"
+
+#: 桜ルート十二日目-11.ks:506
+msgctxt "page42.0"
+msgid "…Too similar to the heavy nightmare [if exp=sf.ghentai]that comes after making love to[else]from the night when I thought about[endif] [block len=6][line3]"
+msgstr "…Ağır kâbusa [if exp=sf.ghentai]sevişmenin ardından gelene[else]düşündüğüm geceden kalana[endif] fazla benziyor [block len=6][line3]"
+
+#. ses: sak1211_rin_0150  (Rin)
+#: 桜ルート十二日目-11.ks:517
+msgctxt "page43.0"
+msgid "“Shirou? Why did you stop? Is something wrong?”"
+msgstr "“Shirou? Neden durdun? Bir sorun mu var?”"
+
+#: 桜ルート十二日目-11.ks:518
+msgctxt "page43.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 桜ルート十二日目-11.ks:522
+msgctxt "page43.2"
+msgid "I shake my head to dispel the dizziness."
+msgstr "Baş dönmesini gidermek için başımı sallıyorum."
+
+#: 桜ルート十二日目-11.ks:523
+msgctxt "page43.3"
+msgid "…It seems the traces of the shadow are getting to me."
+msgstr "…Gölgenin izleri bana işliyor gibi."
+
+#. ses: sak1211_shi_0110  (Shirou)
+#: 桜ルート十二日目-11.ks:527
+msgctxt "page44.0"
+msgid "“No, I just feel nauseous. Don’t worry about me and go on.”"
+msgstr "“Hayır, sadece midem bulanıyor. Benim için endişelenme, devam et.”"
+
+#. ses: sak1211_rin_0160  (Rin)
+#: 桜ルート十二日目-11.ks:530
+msgctxt "page44.1"
+msgid "“Really? …That’s bad. So its lingering presence affects you, even with your increased magical resistance."
+msgstr "“Gerçekten mi? …Bu kötü. Demek büyü direncin artmış olsa bile kalıntısı seni etkiliyor."
+
+#. ses: sak1211_rin_0170  (Rin)
+#: 桜ルート十二日目-11.ks:532
+msgctxt "page44.2"
+msgid "…Well, I guess that’s to be expected with the amount of magical energy. You can’t engulf a town unless that’s the case.”"
+msgstr "…Yine de bu kadar büyü enerjisiyle beklenen bir şey. Aksi halde bir kasabayı yutamazdı.”"
+
+#. ses: sak1211_shi_0120  (Shirou)
+#: 桜ルート十二日目-11.ks:537
+msgctxt "page45.0"
+msgid "“Oh[line3]it’s not like I’m out of energy. I just felt sick, so it didn’t take anything from me.”"
+msgstr "“Oh[line3]enerjim tükenmiş değil. Sadece midem bulandı, benden bir şey almadı.”"
+
+#: 桜ルート十二日目-11.ks:538
+msgctxt "page45.1"
+msgid "Tohsaka understands."
+msgstr "Tohsaka anlıyor."
+
+#: 桜ルート十二日目-11.ks:539
+msgctxt "page45.2"
+msgid "More importantly, we have to find out what happened here."
+msgstr "Daha önemlisi, burada ne olduğunu bulmalıyız."
+
+#. ses: sak1211_shi_0130  (Shirou)
+#: 桜ルート十二日目-11.ks:543
+msgctxt "page46.0"
+msgid "“……So. What happened there?”"
+msgstr "“……Peki. Burada ne oldu?”"
+
+#. ses: sak1211_rin_0180  (Rin)
+#: 桜ルート十二日目-11.ks:546
+msgctxt "page46.1"
+msgid "“Well… It’s eating, just like all the other incidents. It’s just that the scale is much greater."
+msgstr "“Şey… Diğer bütün olaylar gibi yemek yiyor. Sadece ölçek çok daha büyük."
+
+#. ses: sak1211_rin_0190  (Rin)
+#: 桜ルート十二日目-11.ks:548
+msgctxt "page46.2"
+msgid "Guessing from the traces, it didn’t go to each house individually. It probably engulfed the area like a tidal wave and melted into the ground. It must’ve been hungry. It wanted to finish the food in one mouthful.”"
+msgstr "İzlerden tahmin edersek her eve ayrı ayrı gitmemiş. Muhtemelen bölgeyi bir dalga gibi yutup zemine karışmış. Aç olmalı. Yemeği tek lokmada bitirmek istemiş.”"
+
+#. ses: sak1211_rin_0200  (Rin)
+#: 桜ルート十二日目-11.ks:553
+msgctxt "page47.0"
+msgid "“But it seems it doesn’t like inorganic stuff. It went past anything that wasn’t alive, only digesting what was."
+msgstr "“Ama cansız şeyleri sevmiyor gibi. Canlı olmayan her şeyin yanından geçmiş, sadece canlı olanı sindirmiş."
+
+#. ses: sak1211_rin_0210  (Rin)
+#: 桜ルート十二日目-11.ks:555
+msgctxt "page47.1"
+msgid "…If there’s any comfort, it’s that they disappeared right away. There was no time to feel any fear or pain.”"
+msgstr "…Bir teselli varsa o da hemen yok olmaları. Korku ya da acı hissedecek zamanları olmadı.”"
+
+#: 桜ルート十二日目-11.ks:559
+msgctxt "page48.0"
+msgid "A boundary field of dissolution."
+msgstr "Bir çözülme Sınır Alanı."
+
+#: 桜ルート十二日目-11.ks:560
+msgctxt "page48.1"
+msgid "Tohsaka explains that it’s like the boundary field Rider set up at school, but much stronger and instantaneous."
+msgstr "Tohsaka, Rider'ın okulda kurduğu Sınır Alanına benzediğini ama çok daha güçlü ve anlık olduğunu açıklıyor."
+
+#. ses: sak1211_rin_0220  (Rin)
+#: 桜ルート十二日目-11.ks:565
+msgctxt "page49.0"
+msgid "“The problem is that I couldn’t detect the magic, even though it’s so powerful."
+msgstr "“Sorun, bu kadar güçlü olmasına rağmen büyüyü fark edememiş olmam."
+
+#. ses: sak1211_rin_0230  (Rin)
+#: 桜ルート十二日目-11.ks:567
+msgctxt "page49.1"
+msgid "…If that shadow did this, it means this is not its magic, but just an ordinary action. In short, the dissolution in this area is like tossing around in its sleep for that shadow.”"
+msgstr "…Bunu o gölge yaptıysa, bu onun büyüsü değil, sıradan bir hareketi demek. Kısacası bu bölgedeki çözülme, o gölge için uykusunda dönüp durmak gibi bir şey.”"
+
+#: 桜ルート十二日目-11.ks:571
+msgctxt "page50.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 桜ルート十二日目-11.ks:572
+msgctxt "page50.1"
+msgid "But it’s over."
+msgstr "Ama bitti."
+
+#: 桜ルート十二日目-11.ks:573
+msgctxt "page50.2"
+msgid "The shadow is satisfied with the food and disappeared. There’s no way or reason for us to follow it."
+msgstr "Gölge yemekten tatmin olup kayboldu. Onu takip etmemiz için ne yol ne sebep var."
+
+#: 桜ルート十二日目-11.ks:576
+msgctxt "page51.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-11.ks:577
+msgctxt "page51.1"
+msgid "There’s no reason to keep patrolling."
+msgstr "Devriye gezmeye devam etmek için sebep yok."
+
+#: 桜ルート十二日目-11.ks:578
+msgctxt "page51.2"
+msgid "The damage has already been done, and we can’t do anything without a way to sense the shadow."
+msgstr "Hasar çoktan verildi ve gölgeyi sezmenin bir yolu olmadan hiçbir şey yapamayız."
+
+#: 桜ルート十二日目-11.ks:579
+msgctxt "page51.3"
+msgid "We thought we could save people if we rushed to the scene when the shadow or Zouken was attacking them."
+msgstr "Gölge ya da Zouken insanlara saldırırken olay yerine yetişirsek insanları kurtarabileceğimizi sanmıştık."
+
+#: 桜ルート十二日目-11.ks:580
+msgctxt "page51.4"
+msgid "But it’s meaningless now."
+msgstr "Ama şimdi anlamsız."
+
+#: 桜ルート十二日目-11.ks:583
+msgctxt "page52.0"
+msgid "Because we have no way to find that shadow, and most of all…"
+msgstr "Çünkü o gölgeyi bulmanın bir yolu yok ve en önemlisi…"
+
+#. ses: sak1211_rin_0240  (Rin)
+#: 桜ルート十二日目-11.ks:586
+msgctxt "page52.1"
+msgid "“[line3]I suspected it, but that thing is growing every day. It’ll be an unstoppable monster the next time it appears.”"
+msgstr "“[line3]Şüphelenmiştim ama o şey her gün büyüyor. Bir sonraki ortaya çıkışında durdurulamaz bir canavar olacak.”"
+
+#: 桜ルート十二日目-11.ks:588
+msgctxt "page52.2"
+msgid "…We have no chance of victory right now."
+msgstr "…Şu an kazanma şansımız yok."
+

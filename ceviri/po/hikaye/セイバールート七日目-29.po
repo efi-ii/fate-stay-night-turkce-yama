@@ -1,0 +1,655 @@
+# Fate/stay night Realta Nua - セイバールート七日目-29.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート七日目-29.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート七日目-29.ks:11
+msgctxt "page0.0"
+msgid "Even after lunch, we do the same things."
+msgstr "Öğle yemeğinden sonra da aynı şeyleri yapıyoruz."
+
+#: セイバールート七日目-29.ks:12
+msgctxt "page0.1"
+msgid "I wholeheartedly exchange shinai blows with Saber."
+msgstr "Saber’la tüm kalbimle shinai darbeleri değiş tokuş ediyorum."
+
+#: セイバールート七日目-29.ks:13
+msgctxt "page0.2"
+msgid "The training that should continue until Tohsaka or Fuji-nee gets home is…"
+msgstr "Tohsaka ya da Fuji-nee eve gelene kadar sürmesi gereken antrenman…"
+
+#: セイバールート七日目-29.ks:17
+msgctxt "page0.3"
+msgid "…Interrupted by a doorbell to let me know a visitor is here."
+msgstr "…Bir ziyaretçinin geldiğini haber veren kapı zilinin sesiyle bölünüyor."
+
+#. ses: sav0729_sav_0000  (sav)
+#: セイバールート七日目-29.ks:22
+msgctxt "page1.0"
+msgid "“Shirou, it seems there is a visitor.”"
+msgstr "“Shirou, görünüşe göre bir ziyaretçi var.”"
+
+#. ses: sav0729_shi_0000  (Shirou)
+#: セイバールート七日目-29.ks:24
+msgctxt "page1.1"
+msgid "“Yeah, I heard it. I’ll go, so please stay here.”"
+msgstr "“Evet, duydum. Ben bakarım, sen burada kal lütfen.”"
+
+#. ses: sav0729_sav_0010  (sav)
+#: セイバールート七日目-29.ks:26
+msgctxt "page1.2"
+msgid "“…No. There is a possibility that it is an unwanted visitor. I shall accompany you, just in case.”"
+msgstr "“…Hayır. İstenmeyen bir ziyaretçi olma ihtimali var. Her ihtimale karşı sana eşlik edeceğim.”"
+
+#. ses: sav0729_shi_0010  (Shirou)
+#: セイバールート七日目-29.ks:28
+msgctxt "page1.3"
+msgid "“[line3]Hm.”"
+msgstr "“[line3]Hm.”"
+
+#: セイバールート七日目-29.ks:29
+msgctxt "page1.4"
+msgid "What Saber says is plausible."
+msgstr "Saber’ın söyledikleri akla yatkın."
+
+#: セイバールート七日目-29.ks:32
+msgctxt "page2.0"
+msgid "…It is, but if the visitor happens to be a neighbor, there is a chance they’ll get suspicious of Saber."
+msgstr "…Öyle ama ziyaretçi bir komşuysa Saber’dan şüphelenme ihtimali var."
+
+#: セイバールート七日目-29.ks:33
+msgctxt "page2.1"
+msgid "Because it’s supposedly just me living in this house."
+msgstr "Çünkü bu evde yalnızca benim yaşadığım varsayılıyor."
+
+#: セイバールート七日目-29.ks:34
+msgctxt "page2.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sav0729_shi_0020  (Shirou)
+#: セイバールート七日目-29.ks:38
+msgctxt "page3.0"
+msgid "“Well, what happens will be what happens.”"
+msgstr "“Neyse, ne olacaksa olur.”"
+
+#: セイバールート七日目-29.ks:40
+msgctxt "page3.1"
+msgid "Sakura and Fuji-nee come here often, so I shouldn’t start worrying about public image now."
+msgstr "Sakura ve Fuji-nee buraya sık sık geliyor, şimdi kamuoyundaki imajım için endişelenmeye başlamamalıyım."
+
+#. ses: sav0729_shi_0030  (Shirou)
+#: セイバールート七日目-29.ks:44
+msgctxt "page4.0"
+msgid "“All right, come on, Saber. But please stay quiet if the visitor’s a normal person.”"
+msgstr "“Tamam, gel Saber. Ama ziyaretçi sıradan biriyse lütfen sessiz kal.”"
+
+#. ses: sav0729_sav_0020  (sav)
+#: セイバールート七日目-29.ks:46
+msgctxt "page4.1"
+msgid "“I know. I am to be your distant relative, is that right?”"
+msgstr "“Biliyorum. Senin uzak bir akraban olacağım, doğru mu?”"
+
+#. ses: sav0729_shi_0040  (Shirou)
+#: セイバールート七日目-29.ks:48
+msgctxt "page4.2"
+msgid "“Yeah, that’s good.”"
+msgstr "“Evet, iyi.”"
+
+#. ses: sav0729_shi_0050  (Shirou)
+#: セイバールート七日目-29.ks:57
+msgctxt "page5.0"
+msgid "“Yeah, I’m coming!”"
+msgstr "“Evet, geliyorum!”"
+
+#: セイバールート七日目-29.ks:59
+msgctxt "page5.1"
+msgid "Hurried by the doorbell, I open the entrance door."
+msgstr "Kapı zilinin acelesiyle giriş kapısını açıyorum."
+
+#. ses: sav0729_ise_0000  (ise)
+#: セイバールート七日目-29.ks:67
+msgctxt "page6.0"
+msgid "“Excuse me. I heard you were not feeling well, so I came to see how you were doing, Emiya.”"
+msgstr "“Affedersin. Hasta olduğunu duydum, nasıl olduğunu görmeye geldim, Emiya.”"
+
+#: セイバールート七日目-29.ks:68
+msgctxt "page6.1"
+msgid "Instead."
+msgstr "Onun yerine."
+
+#: セイバールート七日目-29.ks:69
+msgctxt "page6.2"
+msgid "The visitor is not some enemy or some neighbor, but a friend from school."
+msgstr "Ziyaretçi bir düşman ya da komşu değil, okuldan bir arkadaş."
+
+#. ses: sav0729_shi_0060  (Shirou)
+#: セイバールート七日目-29.ks:74
+msgctxt "page7.0"
+msgid "“Oh, it’s just you, Issei.”"
+msgstr "“Oh, sensin demek, Issei.”"
+
+#. ses: sav0729_ise_0010  (ise)
+#: セイバールート七日目-29.ks:77
+msgctxt "page7.1"
+msgid "“It’s rude to say that. Is that an appropriate attitude to take towards a friend who has come to see you?”"
+msgstr "“Bunu söylemek kabalık. Seni görmeye gelmiş bir arkadaşa karşı uygun bir tavır mı bu?”"
+
+#: セイバールート七日目-29.ks:78
+msgctxt "page7.2"
+msgid "Complaining, Issei hands me a paper bag."
+msgstr "Şikayet eden Issei bana bir kâğıt torba uzatıyor."
+
+#. ses: sav0729_shi_0070  (Shirou)
+#: セイバールート七日目-29.ks:82
+msgctxt "page8.0"
+msgid "“Hm? What’s this? Apples?”"
+msgstr "“Hm? Bu ne? Elma mı?”"
+
+#. ses: sav0729_ise_0020  (ise)
+#: セイバールート七日目-29.ks:85
+msgctxt "page8.1"
+msgid "“It’s a get-well gift. When the person who usually never gets sick is absent from school, I should at least bring something.”"
+msgstr "“Geçmiş olsun hediyesi. Normalde asla hasta olmayan biri okula gelmeyince en azından bir şey getirmem gerekir.”"
+
+#. ses: sav0729_shi_0080  (Shirou)
+#: セイバールート七日目-29.ks:89
+msgctxt "page9.0"
+msgid "“[line2]Hm.”"
+msgstr "“[line2]Hm.”"
+
+#: セイバールート七日目-29.ks:91
+msgctxt "page9.1"
+msgid "I’m grateful for his concern, but I’m not absent because I’m sick."
+msgstr "İlgisine minnettarım ama hasta olduğum için okula gelmiş değilim."
+
+#: セイバールート七日目-29.ks:92
+msgctxt "page9.2"
+msgid "…And also, it seems wrong for a young student to bring a bag of apples for a sick friend."
+msgstr "…Ayrıca genç bir öğrencinin hasta bir arkadaşı için bir torba elma getirmesi bana yanlış geliyor."
+
+#. ses: sav0729_ise_0030  (ise)
+#: セイバールート七日目-29.ks:97
+msgctxt "page10.0"
+msgid "“What, Emiya? Don’t you like fruit?”"
+msgstr "“Ne oldu, Emiya? Meyveleri sevmiyor musun?”"
+
+#. ses: sav0729_shi_0090  (Shirou)
+#: セイバールート七日目-29.ks:99
+msgctxt "page10.1"
+msgid "“Oh, I like them. Yeah, it’s complicated, but I’ll accept your good intentions.”"
+msgstr "“Oh, seviyorum. Evet, karmaşık ama iyi niyetini kabul ediyorum.”"
+
+#: セイバールート七日目-29.ks:100
+msgctxt "page10.2"
+msgid "I bow in appreciation."
+msgstr "Minnetle eğiliyorum."
+
+#. ses: sav0729_ise_0040  (ise)
+#: セイバールート七日目-29.ks:105
+msgctxt "page11.0"
+msgid "“…Emiya. This is a sudden question, but who is that woman behind you?”"
+msgstr "“…Emiya. Ani bir soru ama arkandaki o kadın kim?”"
+
+#. ses: sav0729_shi_0100  (Shirou)
+#: セイバールート七日目-29.ks:107
+msgctxt "page11.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: セイバールート七日目-29.ks:109
+msgctxt "page11.2"
+msgid "That said, I turn around."
+msgstr "Bunun üzerine arkamı dönüyorum."
+
+#: セイバールート七日目-29.ks:118
+msgctxt "page11.3"
+msgid "Of course, Saber followed me here."
+msgstr "Tabii ki Saber beni buraya kadar takip etmiş."
+
+#. ses: sav0729_shi_0110  (Shirou)
+#: セイバールート七日目-29.ks:123
+msgctxt "page12.0"
+msgid "“Oh[line2]”"
+msgstr "“Oh[line2]”"
+
+#: セイバールート七日目-29.ks:125
+msgctxt "page12.1"
+msgid "I see. Issei must have seen Saber when I bowed."
+msgstr "Anlıyorum. Eğildiğimde Issei, Saber’ı görmüş olmalı."
+
+#. ses: sav0729_ise_0050  (ise)
+#: セイバールート七日目-29.ks:135
+msgctxt "page13.0"
+msgid "“…It is not someone I’ve seen before. Why is such a woman at your house?”"
+msgstr "“…Daha önce görmediğim biri. Böyle bir kadın evinde ne yapıyor?”"
+
+#: セイバールート七日目-29.ks:136
+msgctxt "page13.1"
+msgid "Issei stares rudely at Saber."
+msgstr "Issei kaba bir şekilde Saber’a bakıyor."
+
+#: セイバールート七日目-29.ks:137
+msgctxt "page13.2"
+msgid "He’s really bashful in front of strangers and he can be really coldhearted towards strangers or people he dislikes."
+msgstr "Yabancılar karşısında gerçekten çekingen ve yabancılara ya da sevmediği insanlara karşı çok soğuk olabiliyor."
+
+#. ses: sav0729_shi_0120  (Shirou)
+#: セイバールート七日目-29.ks:141
+msgctxt "page14.0"
+msgid "“Uh, well, she’s called Saber and, um…”"
+msgstr "“Şey, yani, adı Saber ve, şey…”"
+
+#. ses: sav0729_sav_0030  (sav)
+#: セイバールート七日目-29.ks:150
+msgctxt "page14.1"
+msgid "“I am a distant relative of Shirou. I was treated kindly by the master of this house, Kiritsugu, when he was in my country."
+msgstr "“Ben Shirou’nun uzak bir akrabasıyım. Bu evin sahibi Kiritsugu, ülkemdeyken bana iyi davrandı."
+
+#. ses: sav0729_sav_0040  (sav)
+#: セイバールート七日目-29.ks:152
+msgctxt "page14.2"
+msgid "I came to sightsee here the other day, and I am staying here thanks to my relation to him.”"
+msgstr "Geçen gün buraya gezmeye geldim ve onunla olan bağım sayesinde burada kalıyorum.”"
+
+#. ses: sav0729_shi_0130  (Shirou)
+#: セイバールート七日目-29.ks:156
+msgctxt "page15.0"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: セイバールート七日目-29.ks:157
+msgctxt "page15.1"
+msgid "Saber smoothly delivers a convincing story."
+msgstr "Saber akıcı bir şekilde ikna edici bir hikaye anlatıyor."
+
+#. ses: sav0729_ise_0060  (ise)
+#: セイバールート七日目-29.ks:167
+msgctxt "page16.0"
+msgid "“So you’re an acquaintance of Emiya’s father? I hear he loved traveling. I am sure he would have had the chance to meet someone like you.”"
+msgstr "“Yani Emiya’nın babasının tanıdığısınız? Seyahat etmeyi çok sevdiğini duymuştum. Sizin gibi biriyle tanışma fırsatı olmuştur kesinlikle.”"
+
+#. ses: sav0729_shi_0140  (Shirou)
+#: セイバールート七日目-29.ks:169
+msgctxt "page16.1"
+msgid "“[line5]What!?”"
+msgstr "“[line5]Ne!?”"
+
+#: セイバールート七日目-29.ks:170
+msgctxt "page16.2"
+msgid "Ryuudou Issei, who’s supposedly bashful around strangers, easily accepts the fact."
+msgstr "Yabancılar karşısında çekingen olduğu söylenen Ryuudou Issei, bu gerçeği kolayca kabul ediyor."
+
+#. ses: sav0729_ise_0070  (ise)
+#: セイバールート七日目-29.ks:175
+msgctxt "page17.0"
+msgid "“I see. I understand your situation, Emiya."
+msgstr "“Anlıyorum. Durumunu anlıyorum, Emiya."
+
+#. ses: sav0729_ise_0080  (ise)
+#: セイバールート七日目-29.ks:177
+msgctxt "page17.1"
+msgid "Your sickness is just an excuse and you were showing her around, right?”"
+msgstr "Hastalığın sadece bahane ve ona etrafı gezdiriyordun, doğru mu?”"
+
+#. ses: sav0729_shi_0150  (Shirou)
+#: セイバールート七日目-29.ks:181
+msgctxt "page18.0"
+msgid "“Uh[line2]yeah. I guess you could say that.”"
+msgstr "“Ee[line2]evet. Öyle diyebilirsin sanırım.”"
+
+#: セイバールート七日目-29.ks:182
+msgctxt "page18.1"
+msgid "…Yeah, I guess I’m not lying, on the grand scale."
+msgstr "…Evet, büyük resimde yalan söylemiyorum sanırım."
+
+#. ses: sav0729_ise_0090  (ise)
+#: セイバールート七日目-29.ks:186
+msgctxt "page19.0"
+msgid "“Then you won’t mind if I intrude. Get me some tea in appreciation for me bringing it back. Let’s talk about what has happened at school these past two days.”"
+msgstr "“O zaman içeri girmemin sakıncası yok. Getirdiğim için karşılığında bana çay ver. Bu iki günde okulda olanları konuşalım.”"
+
+#: セイバールート七日目-29.ks:187
+msgctxt "page19.1"
+msgid "Issei comes in, taking off his shoes."
+msgstr "Issei ayakkabılarını çıkarıp içeri giriyor."
+
+#. ses: sav0729_shi_0160  (Shirou)
+#: セイバールート七日目-29.ks:191
+msgctxt "page20.0"
+msgid "“…? What do you mean by appreciation? I’m busy, you know?"
+msgstr "“…? Karşılık ne demek? Meşgulüm biliyorsun?"
+
+#. ses: sav0729_shi_0170  (Shirou)
+#: セイバールート七日目-29.ks:193
+msgctxt "page20.1"
+msgid "Let’s talk some other time.”"
+msgstr "Başka bir zaman konuşalım.”"
+
+#. ses: sav0729_ise_0100  (ise)
+#: セイバールート七日目-29.ks:196
+msgctxt "page20.2"
+msgid "“What are you saying? You left your bike outside our place, right?”"
+msgstr "“Ne diyorsun? Bisikletini bizim tarafta bırakmıştın, değil mi?”"
+
+#. ses: sav0729_shi_0180  (Shirou)
+#: セイバールート七日目-29.ks:200
+msgctxt "page21.0"
+msgid "“Oh… yeah, I left my bike at the Ryuudou Temple.”"
+msgstr "“Oh… evet, bisikletimi Ryuudou Tapınağı’nda bırakmıştım.”"
+
+#. ses: sav0729_ise_0110  (ise)
+#: セイバールート七日目-29.ks:202
+msgctxt "page21.1"
+msgid "“Yes. So I brought you your bike."
+msgstr "“Evet. Bu yüzden bisikletini getirdim."
+
+#. ses: sav0729_ise_0120  (ise)
+#: セイバールート七日目-29.ks:204
+msgctxt "page21.2"
+msgid "Even though I was busy, I went straight home without attending the student council and came here. Are you saying you cannot even give me some tea for that?”"
+msgstr "Meşgul olmama rağmen öğrenci konseyine katılmadan doğruca eve gidip buraya geldim. Bunun karşılığında bana bir çay bile veremeyecek misin?”"
+
+#. ses: sav0729_shi_0190  (Shirou)
+#: セイバールート七日目-29.ks:209
+msgctxt "page22.0"
+msgid "“[line2]Ugh.”"
+msgstr "“[line2]Ugh.”"
+
+#: セイバールート七日目-29.ks:211
+msgctxt "page22.1"
+msgid "That’s certainly helpful."
+msgstr "Bu gerçekten çok işime yarar."
+
+#: セイバールート七日目-29.ks:212
+msgctxt "page22.2"
+msgid "Even though I have 3 bicycles, the one I left at the Ryuudou Temple is the most expensive one and my favorite."
+msgstr "3 bisikletim olmasına rağmen Ryuudou Tapınağı’nda bıraktığım en pahalısı ve en sevdiğim."
+
+#. ses: sav0729_shi_0200  (Shirou)
+#: セイバールート七日目-29.ks:216
+msgctxt "page23.0"
+msgid "“…Sorry, Saber. Can we take a little break?”"
+msgstr "“…Özür dilerim, Saber. Biraz mola verebilir miyiz?”"
+
+#: セイバールート七日目-29.ks:223
+msgctxt "page23.1"
+msgid "Saber nods silently."
+msgstr "Saber sessizce başını sallıyor."
+
+#. ses: sav0729_shi_0210  (Shirou)
+#: セイバールート七日目-29.ks:227
+msgctxt "page24.0"
+msgid "“Sorry. Could you guys go to the living room? I’ll go prepare some tea. Japanese tea for Issei and English tea for Saber, right?”"
+msgstr "“Özür dilerim. Siz oturma odasına geçer misiniz? Gidip çay hazırlayayım. Issei’ye Japon çayı, Saber’a İngiliz çayı, değil mi?”"
+
+#. ses: sav0729_sav_0050  (sav)
+#: セイバールート七日目-29.ks:232
+msgctxt "page25.0"
+msgid "“Wha… I-I am joining as well!? I-I do not know about that. I do not think you will be able to talk freely with your friend if I am there.”"
+msgstr "“Ne… B-Ben de mi katılıyorum!? B-Bilmem ki. Ben oradayken arkadaşınla özgürce konuşabileceğini sanmıyorum.”"
+
+#. ses: sav0729_shi_0220  (Shirou)
+#: セイバールート七日目-29.ks:236
+msgctxt "page26.0"
+msgid "“That’s not true. Right, Issei?”"
+msgstr "“Öyle değil. Değil mi, Issei?”"
+
+#. ses: sav0729_ise_0130  (ise)
+#: セイバールート七日目-29.ks:238
+msgctxt "page26.1"
+msgid "“Right. Girls are loud, but Saber-san is fine. Humble women are a part of our cultural heritage.”"
+msgstr "“Doğru. Kızlar gürültülüdür ama Saber-san sorun değil. Alçakgönüllü kadınlar kültürel mirasımızın bir parçasıdır.”"
+
+#. ses: sav0729_shi_0230  (Shirou)
+#: セイバールート七日目-29.ks:242
+msgctxt "page27.0"
+msgid "“See. So please go ahead.”"
+msgstr "“Gördün mü. O halde buyurun.”"
+
+#. ses: sav0729_sav_0060  (sav)
+#: セイバールート七日目-29.ks:245
+msgctxt "page27.1"
+msgid "“Uh… yes. I understand, but Shirou…”"
+msgstr "“Ee… evet. Anlıyorum ama Shirou…”"
+
+#. ses: sav0729_shi_0240  (Shirou)
+#: セイバールート七日目-29.ks:249
+msgctxt "page28.0"
+msgid "“What? Is there something else?”"
+msgstr "“Ne? Başka bir şey mi var?”"
+
+#. ses: sav0729_sav_0070  (sav)
+#: セイバールート七日目-29.ks:251
+msgctxt "page28.1"
+msgid "“Could I have Japanese tea as well? I do not dislike Japanese tea.”"
+msgstr "“Ben de Japon çayı alabilir miyim? Japon çayından hoşlanmamak gibi bir durumum yok.”"
+
+#: セイバールート七日目-29.ks:253
+msgctxt "page28.2"
+msgid "For some reason, Saber says so clearly."
+msgstr "Saber nedense bunu net bir şekilde söylüyor."
+
+#: セイバールート七日目-29.ks:254
+msgctxt "page28.3"
+msgid "It feels a bit weird, her saying that in her usual manner."
+msgstr "Bunu her zamanki tavrıyla söylemesi biraz tuhaf geliyor."
+
+#: セイバールート七日目-29.ks:262
+msgctxt "page29.0"
+msgid "We talk about meaningless things for an hour, then Issei decides to go home."
+msgstr "Bir saat boyunca anlamsız şeyler konuşuyoruz, sonra Issei eve gitmeye karar veriyor."
+
+#: セイバールート七日目-29.ks:263
+msgctxt "page29.1"
+msgid "The conversation we had in the living room was mostly about school, and I asked him tentatively if there was anything strange going on, but it seems school continued as usual."
+msgstr "Oturma odasında yaptığımız konuşma çoğunlukla okulla ilgiliydi ve ona çekinerek tuhaf bir şey olup olmadığını sordum ama okul her zamanki gibi devam ediyor gibi."
+
+#. ses: sav0729_ise_0140  (ise)
+#: セイバールート七日目-29.ks:268
+msgctxt "page30.0"
+msgid "“I’ll see you. Will you be skipping tomorrow as well?”"
+msgstr "“Görüşürüz. Yarın da gelmeyecek misin?”"
+
+#. ses: sav0729_shi_0250  (Shirou)
+#: セイバールート七日目-29.ks:270
+msgctxt "page30.1"
+msgid "“Yeah, I can’t go to school this week. I have to be with Saber tomorrow again.”"
+msgstr "“Evet, bu hafta okula gidemem. Yarın yine Saber’la birlikte olmam gerekiyor.”"
+
+#. ses: sav0729_ise_0150  (ise)
+#: セイバールート七日目-29.ks:275
+msgctxt "page31.0"
+msgid "“I see. Well, there shouldn’t be any problems if you are with that girl. There are suspicious aspects, but they don’t even need to be considered.”"
+msgstr "“Anlıyorum. O kızla birlikteysen sorun olmaması gerek. Şüpheli yönleri var ama bunları düşünmeye bile gerek yok.”"
+
+#: セイバールート七日目-29.ks:277
+msgctxt "page31.1"
+msgid "Issei nods to himself."
+msgstr "Issei kendi kendine başını sallıyor."
+
+#: セイバールート七日目-29.ks:278
+msgctxt "page31.2"
+msgid "…Come to think of it, how was it possible for this guy, so bashful around strangers, not to hate Saber?"
+msgstr "…Aklıma gelmişken, yabancılar karşısında bu kadar çekingen bu herif Saber’dan nasıl nefret etmedi?"
+
+#. ses: sav0729_shi_0260  (Shirou)
+#: セイバールート七日目-29.ks:282
+msgctxt "page32.0"
+msgid "“Hey Issei. You were in a good mood even though it was your first time meeting Saber. What’s up with that?”"
+msgstr "“Hey Issei. Saber’la ilk kez tanışmana rağmen keyfin yerindeydi. Bu da ne?”"
+
+#. ses: sav0729_ise_0160  (ise)
+#: セイバールート七日目-29.ks:285
+msgctxt "page32.1"
+msgid "“What are you saying? I grew up in a temple. What would I do if I couldn’t tell good from evil? I do not know her origins, but her spirit is pure. She cannot be a bad person.”"
+msgstr "“Ne diyorsun? Ben bir tapınakta büyüdüm. İyiyi kötüden ayıramasam ne yapardım? Kökenini bilmiyorum ama ruhu saf. Kötü biri olamaz.”"
+
+#. ses: sav0729_shi_0270  (Shirou)
+#: セイバールート七日目-29.ks:289
+msgctxt "page33.0"
+msgid "“Wow. So you can tell that sort of thing? I’m a bit impressed.”"
+msgstr "“Vay. Yani böyle şeyleri ayırt edebiliyor musun? Biraz etkilendim.”"
+
+#. ses: sav0729_ise_0170  (ise)
+#: セイバールート七日目-29.ks:292
+msgctxt "page33.1"
+msgid "“…Well, I can’t normally. But even an amateur can tell if it’s that great."
+msgstr "“…Normalde edemem. Ama bu kadar büyük olursa acemi bile fark eder."
+
+#. ses: sav0729_ise_0180  (ise)
+#: セイバールート七日目-29.ks:294
+msgctxt "page33.2"
+msgid "Even a monk in training will notice divinity if a Buddha stands next to him. In other words, Saber-san is that beautiful.”"
+msgstr "Eğitimdeki bir keşiş bile yanında bir Buda dursa kutsallığı fark eder. Yani Saber-san o kadar güzel.”"
+
+#: セイバールート七日目-29.ks:297
+msgctxt "page34.0"
+msgid "…This is rare indeed."
+msgstr "…Bu gerçekten nadir."
+
+#: セイバールート七日目-29.ks:298
+msgctxt "page34.1"
+msgid "Issei is praising a woman."
+msgstr "Issei bir kadını övüyor."
+
+#. ses: sav0729_shi_0280  (Shirou)
+#: セイバールート七日目-29.ks:302
+msgctxt "page35.0"
+msgid "“I see. So you like Saber too.”"
+msgstr "“Anlıyorum. Yani sen de Saber’ı sevdin.”"
+
+#: セイバールート七日目-29.ks:303
+msgctxt "page35.1"
+msgid "That’s good."
+msgstr "Bu iyi."
+
+#: セイバールート七日目-29.ks:304
+msgctxt "page35.2"
+msgid "I was worried Issei wouldn’t like her since all she did was sit there and listen silently."
+msgstr "Orada sessizce oturup dinlemekten başka bir şey yapmadığı için Issei’nin ondan hoşlanmayacağından endişeleniyordum."
+
+#. ses: sav0729_ise_0190  (ise)
+#: セイバールート七日目-29.ks:309
+msgctxt "page36.0"
+msgid "“Of course. She’s a good girl. It’s hard to dislike her.”"
+msgstr "“Tabii ki. İyi bir kız. Ondan nefret etmek zor.”"
+
+#. ses: sav0729_shi_0290  (Shirou)
+#: セイバールート七日目-29.ks:311
+msgctxt "page36.1"
+msgid "“Yeah. I see she’s a good girl, but she’s a little antisocial, right? She’s always like that, so it doesn’t mean she dislikes you.”"
+msgstr "“Evet. İyi bir kız olduğunu görüyorum ama biraz asosyal, değil mi? Hep öyle, yani senden hoşlanmadığı anlamına gelmez.”"
+
+#. ses: sav0729_ise_0200  (ise)
+#: セイバールート七日目-29.ks:316
+msgctxt "page37.0"
+msgid "“Huh? Is she antisocial?”"
+msgstr "“Ha? Asosyal mi?”"
+
+#. ses: sav0729_shi_0300  (Shirou)
+#: セイバールート七日目-29.ks:318
+msgctxt "page37.1"
+msgid "“She is. She hasn’t laughed yet. She’s always had a troubled face, even when we were laughing[if exp=sf.gtext!='realta'] and talking about Fuji-nee[endif].”"
+msgstr "“Öyle. Henüz hiç gülmedi. Gülüştüğümüz[if exp=sf.gtext!='realta'] ve Fuji-nee hakkında konuştuğumuz[endif] zamanlarda bile hep dertli bir yüzü vardı.”"
+
+#. ses: sav0729_ise_0210  (ise)
+#: セイバールート七日目-29.ks:321
+msgctxt "page37.2"
+msgid "“No, she was smiling quite a lot.”"
+msgstr "“Hayır, epey gülümsüyordu.”"
+
+#. ses: sav0729_shi_0310  (Shirou)
+#: セイバールート七日目-29.ks:323
+msgctxt "page37.3"
+msgid "“[line2]Huh?”"
+msgstr "“[line2]Ha?”"
+
+#: セイバールート七日目-29.ks:326
+msgctxt "page38.0"
+msgid "That’s ridiculous."
+msgstr "Bu saçma."
+
+#: セイバールート七日目-29.ks:327
+msgctxt "page38.1"
+msgid "It’s true that Saber looks peaceful sometimes."
+msgstr "Saber’ın bazen huzurlu göründüğü doğru."
+
+#: セイバールート七日目-29.ks:328
+msgctxt "page38.2"
+msgid "But when I haven’t yet seen her smile even once…!?"
+msgstr "Ama onun bir kez bile gülümsediğini henüz görmemişken…!?"
+
+#. ses: sav0729_shi_0320  (Shirou)
+#: セイバールート七日目-29.ks:332
+msgctxt "page39.0"
+msgid "“You’re lying. I can’t imagine Saber busting her sides with laughter.”"
+msgstr "“Yalan söylüyorsun. Saber’ın kahkahadan katıldığını hayal edemiyorum.”"
+
+#. ses: sav0729_ise_0220  (ise)
+#: セイバールート七日目-29.ks:335
+msgctxt "page39.1"
+msgid "“…No, it’s not like that."
+msgstr "“…Hayır, öyle değil."
+
+#. ses: sav0729_ise_0230  (ise)
+#: セイバールート七日目-29.ks:337
+msgctxt "page39.2"
+msgid "She was smiling when she saw you smile. Didn’t you notice?”"
+msgstr "Senin gülümsediğini görünce o da gülümsüyordu. Fark etmedin mi?”"
+
+#: セイバールート七日目-29.ks:338
+msgctxt "page39.3"
+msgid "[line3]?"
+msgstr "[line3]?"
+
+#: セイバールート七日目-29.ks:339
+msgctxt "page39.4"
+msgid "She was smiling when she saw me smile…?"
+msgstr "Benim gülümsediğimi görünce o da gülümsüyordu…?"
+
+#. ses: sav0729_shi_0330  (Shirou)
+#: セイバールート七日目-29.ks:343
+msgctxt "page40.0"
+msgid "“…Um. Does that mean she was making fun of me…?”"
+msgstr "“…Şey. Bu benimle alay ettiği anlamına mı geliyor…?”"
+
+#. ses: sav0729_ise_0240  (ise)
+#: セイバールート七日目-29.ks:346
+msgctxt "page40.1"
+msgid "“[line2]I see, you interpret some things rather oddly."
+msgstr "“[line2]Anlıyorum, bazı şeyleri oldukça tuhaf yorumluyorsun."
+
+#. ses: sav0729_ise_0250  (ise)
+#: セイバールート七日目-29.ks:348
+msgctxt "page40.2"
+msgid "But you should torment yourself on that issue. Everything starts from questioning yourself. Kah!”"
+msgstr "Ama bu konuda kendine eziyet etmelisin. Her şey kendini sorgulamakla başlar. Kah!”"
+
+#: セイバールート七日目-29.ks:352
+msgctxt "page41.0"
+msgid "With his usual comments, he leaves laughing."
+msgstr "Her zamanki yorumlarıyla gülerek ayrılıyor."
+
+#. ses: sav0729_shi_0340  (Shirou)
+#: セイバールート七日目-29.ks:355
+msgctxt "page41.1"
+msgid "“Hm[line2]what does he mean?”"
+msgstr "“Hm[line2]ne demek istiyor?”"
+
+#: セイバールート七日目-29.ks:357
+msgctxt "page41.2"
+msgid "He leaves me with only suggestive comments."
+msgstr "Bana sadece imalı yorumlar bırakıp gidiyor."
+
+#: セイバールート七日目-29.ks:358
+msgctxt "page41.3"
+msgid "At least say goodbye to me, you idiot."
+msgstr "En azından bana veda et, aptal."
+

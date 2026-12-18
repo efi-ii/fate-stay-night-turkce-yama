@@ -1,0 +1,387 @@
+# Fate/stay night Realta Nua - セイバールート十日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十日目-02.ks:12
+msgctxt "page0.0"
+msgid "[line2]We walk through the town."
+msgstr "[line2]Şehirde yürüyoruz."
+
+#: セイバールート十日目-02.ks:14
+msgctxt "page0.1"
+msgid "It’s past eight o’clock."
+msgstr "Saat sekizi geçti."
+
+#: セイバールート十日目-02.ks:15
+msgctxt "page0.2"
+msgid "At this time when the station gets the most crowded, Saber and I stare at the map of the city."
+msgstr "İstasyonun en kalabalık olduğu bu saatte, Saber ve ben şehir haritasına bakıyoruz."
+
+#. ses: sav1002_sav_0000  (sav)
+#: セイバールート十日目-02.ks:20
+msgctxt "page1.0"
+msgid "“We have gone around most of the main buildings. Are there any other places to go?”"
+msgstr "“Ana binaların çoğunu dolaştık. Gidecek başka bir yer var mı?”"
+
+#. ses: sav1002_shi_0000  (Shirou)
+#: セイバールート十日目-02.ks:22
+msgctxt "page1.1"
+msgid "“Let’s see, there’s a factory a little way away. We should look there since people gather there as well. Well, I don’t think a factory is Shinji’s style, though.”"
+msgstr "“Bakalım, biraz ileride bir fabrika var. İnsanlar orada da toplandığı için oraya da bakmalıyız. Gerçi bir fabrikanın Shinji’nin tarzı olduğunu sanmıyorum.”"
+
+#: セイバールート十日目-02.ks:25
+msgctxt "page2.0"
+msgid "…Even as I answer, it’s hard to look at Saber."
+msgstr "…Cevap verirken bile Saber’ın yüzüne bakmak zor geliyor."
+
+#: セイバールート十日目-02.ks:26
+msgctxt "page2.1"
+msgid "It must be because that conversation earlier is still affecting me."
+msgstr "Az önceki o konuşma beni hâlâ etkiliyor olmalı."
+
+#: セイバールート十日目-02.ks:27
+msgctxt "page2.2"
+msgid "Since Saber is acting like she doesn’t care, it bothers me even more."
+msgstr "Saber hiç umursamıyormuş gibi davrandığı için bu beni daha da rahatsız ediyor."
+
+#. ses: sav1002_shi_0010  (Shirou)
+#: セイバールート十日目-02.ks:31
+msgctxt "page3.0"
+msgid "“How about you, Saber? Can you feel Rider’s presence?”"
+msgstr "“Peki ya sen, Saber? Rider’ın varlığını hissedebiliyor musun?”"
+
+#. ses: sav1002_sav_0010  (sav)
+#: セイバールート十日目-02.ks:34
+msgctxt "page3.1"
+msgid "“…No, I do not. I have fought her once, so I should be able to perceive her if she is nearby[line2]”"
+msgstr "“…Hayır, hissedemiyorum. Onunla bir kez dövüştüğüm için yakındaysa algılayabilmem gerekirdi[line2]”"
+
+#: セイバールート十日目-02.ks:44
+msgctxt "page4.0"
+msgid "A strange feeling pierces my heart."
+msgstr "Garip bir his kalbime saplanıyor."
+
+#: セイバールート十日目-02.ks:45
+msgctxt "page4.1"
+msgid "A wave of magical energy that even I can feel."
+msgstr "Benim bile hissedebildiğim bir Büyü Enerjisi dalgası."
+
+#: セイバールート十日目-02.ks:46
+msgctxt "page4.2"
+msgid "There’s no way Saber can’t feel that."
+msgstr "Saber’ın bunu hissetmemesi imkânsız."
+
+#. ses: sav1002_sav_0020  (sav)
+#: セイバールート十日目-02.ks:51
+msgctxt "page5.0"
+msgid "“…Shirou. I believe I do not even need to say this, but…”"
+msgstr "“…Shirou. Bunu söylememe bile gerek olmadığını düşünüyorum ama…”"
+
+#. ses: sav1002_shi_0020  (Shirou)
+#: セイバールート十日目-02.ks:53
+msgctxt "page5.1"
+msgid "“I know. …Are they near, Saber?”"
+msgstr "“Biliyorum. …Yakındalar mı, Saber?”"
+
+#. ses: sav1002_sav_0030  (sav)
+#: セイバールート十日目-02.ks:55
+msgctxt "page5.2"
+msgid "“No, I do not think they are that close yet. But they are certainly watching. …This magical energy is probably to provoke us.”"
+msgstr "“Hayır, henüz o kadar yakın olduklarını sanmıyorum. Ama kesinlikle izliyorlar. …Bu Büyü Enerjisi muhtemelen bizi kışkırtmak için.”"
+
+#: セイバールート十日目-02.ks:58
+msgctxt "page6.0"
+msgid "They are watching us… so that must mean they finally fell for the decoy."
+msgstr "Bizi izliyorlar… o hâlde sonunda yemi yuttular demektir."
+
+#: セイバールート十日目-02.ks:59
+msgctxt "page6.1"
+msgid "If they’re emitting magical energy so obviously, they must be trying to tempt us."
+msgstr "Büyü Enerjisini bu kadar bariz bir şekilde yayıyorlarsa bizi çekmeye çalışıyor olmalılar."
+
+#. ses: sav1002_shi_0030  (Shirou)
+#: セイバールート十日目-02.ks:63
+msgctxt "page7.0"
+msgid "“[line2]So. Is this Rider’s presence?”"
+msgstr "“[line2]Öyleyse. Bu Rider’ın varlığı mı?”"
+
+#: セイバールート十日目-02.ks:65
+msgctxt "page7.1"
+msgid "My mind switches."
+msgstr "Zihnim anında değişiyor."
+
+#: セイバールート十日目-02.ks:66
+msgctxt "page7.2"
+msgid "The awkwardness from before disappears."
+msgstr "Az önceki o tuhaf hava kayboluyor."
+
+#. ses: sav1002_sav_0040  (sav)
+#: セイバールート十日目-02.ks:71
+msgctxt "page8.0"
+msgid "“I shall follow the magical energy. Please be careful, Master.”"
+msgstr "“Büyü Enerjisini takip edeceğim. Lütfen dikkatli ol, Efendim.”"
+
+#: セイバールート十日目-02.ks:72
+msgctxt "page8.1"
+msgid "I nod silently."
+msgstr "Sessizce başımı sallıyorum."
+
+#: セイバールート十日目-02.ks:74
+msgctxt "page8.2"
+msgid "The murderous intent stinging my skin is coming from the office district, empty of people."
+msgstr "Tenimi sızlatan öldürme niyeti, insanlardan arınmış ofis bölgesinden geliyor."
+
+#: セイバールート十日目-02.ks:82
+msgctxt "page9.0"
+msgid "Maybe no one is working overtime today of all days."
+msgstr "Belki de bugün özellikle kimse fazla mesaiye kalmamıştır."
+
+#: セイバールート十日目-02.ks:83
+msgctxt "page9.1"
+msgid "Most of the lights in the buildings you could call the symbol of Shinto have already disappeared."
+msgstr "Shinto’nun sembolü denebilecek binaların çoğundaki ışıklar çoktan sönmüş."
+
+#: セイバールート十日目-02.ks:86
+msgctxt "page10.0"
+msgid "Not many people are walking through the roads, and the view isn’t that bad."
+msgstr "Yollarda yürüyen pek kimse yok ve görüş açısı da fena değil."
+
+#: セイバールート十日目-02.ks:87
+msgctxt "page10.1"
+msgid "No one looks suspicious, and if Shinji is anywhere, he would be ahead of us… perhaps the park we were just in."
+msgstr "Şüpheli görünen kimse yok, eğer Shinji bir yerdeyse önümüzde olmalı… belki de az önce bulunduğumuz parkta."
+
+#: セイバールート十日目-02.ks:95
+msgctxt "page11.0"
+msgid "…The murderous intent is getting stronger."
+msgstr "…Öldürme niyeti giderek güçleniyor."
+
+#: セイバールート十日目-02.ks:96
+msgctxt "page11.1"
+msgid "There’s no mistake that an enemy is nearby."
+msgstr "Yakında bir düşman olduğuna hiç şüphe yok."
+
+#: セイバールート十日目-02.ks:97
+msgctxt "page11.2"
+msgid "No, more like…"
+msgstr "Hayır, daha ziyade…"
+
+#. ses: sav1002_shi_0040  (Shirou)
+#: セイバールート十日目-02.ks:100
+msgctxt "page11.3"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十日目-02.ks:101
+msgctxt "page11.4"
+msgid "I feel a chill run down my spine."
+msgstr "Sırtımdan aşağı bir ürperti iniyor."
+
+#: セイバールート十日目-02.ks:103
+msgctxt "page11.5"
+msgid "From the intensity of the murderous intent that even I can feel, perhaps we are already in the range of the enemy."
+msgstr "Benim bile hissedebildiğim bu öldürme niyetinin yoğunluğuna bakılırsa, belki de çoktan düşmanın menziline girdik."
+
+#. ses: sav1002_shi_0050  (Shirou)
+#: セイバールート十日目-02.ks:107
+msgctxt "page12.0"
+msgid "“…Watch out, Saber. Something’s strange.”"
+msgstr "“…Dikkatli ol, Saber. Bir tuhaflık var.”"
+
+#. ses: sav1002_sav_0050  (sav)
+#: セイバールート十日目-02.ks:110
+msgctxt "page12.1"
+msgid "“…Yes, your senses are correct. I do not think they will attack us out in the open, but we should still be careful.”"
+msgstr "“…Evet, hislerin doğru. Bize herkesin gözü önünde saldıracaklarını sanmıyorum ama yine de dikkatli olmalıyız.”"
+
+#: セイバールート十日目-02.ks:114
+msgctxt "page13.0"
+msgid "Nodding silently, we head to the park."
+msgstr "Sessizce başımızı sallayıp parka doğru ilerliyoruz."
+
+#: セイバールート十日目-02.ks:115
+msgctxt "page13.1"
+msgid "I’ll ignore the oppressive pressure that feels like having a knife stuck at my neck."
+msgstr "Boynuma bir bıçak dayanmış gibi hissettiren bu boğucu baskıyı görmezden geleceğim."
+
+#: セイバールート十日目-02.ks:117
+msgctxt "page13.2"
+msgid "Rider and Shinji are nowhere in the office district."
+msgstr "Rider ve Shinji ofis bölgesinde hiçbir yerde yok."
+
+#: セイバールート十日目-02.ks:118
+msgctxt "page13.3"
+msgid "If they are going to attack, it will be in the park where nobody will see[line2]"
+msgstr "Eğer saldıracaklarsa, kimsenin görmeyeceği parkta saldıracaklar[line2]"
+
+#. ses: sav1002_sav_0060  (sav)
+#: セイバールート十日目-02.ks:126
+msgctxt "page14.0"
+msgid "“Shirou[line2]!”"
+msgstr "“Shirou[line2]!”"
+
+#. ses: sav1002_shi_0060  (Shirou)
+#: セイバールート十日目-02.ks:128
+msgctxt "page14.1"
+msgid "“Saber?”"
+msgstr "“Saber?”"
+
+#: セイバールート十日目-02.ks:136
+msgctxt "page15.0"
+msgid "I turn to Saber."
+msgstr "Saber’a dönüyorum."
+
+#: セイバールート十日目-02.ks:137
+msgctxt "page15.1"
+msgid "She rushes at me like lightning-"
+msgstr "Bana doğru şimşek gibi atılıyor-"
+
+#: セイバールート十日目-02.ks:151
+msgctxt "page15.2"
+msgid "and deflects the attack over my head."
+msgstr "ve başımın üzerindeki saldırıyı savuşturuyor."
+
+#. ses: sav1002_shi_0070  (Shirou)
+#: セイバールート十日目-02.ks:155
+msgctxt "page16.0"
+msgid "“…!?”"
+msgstr "“…!?”"
+
+#: セイバールート十日目-02.ks:161
+msgctxt "page16.1"
+msgid "I look up."
+msgstr "Yukarı bakıyorum."
+
+#: セイバールート十日目-02.ks:162
+msgctxt "page16.2"
+msgid "In my sight is a large building, towering overhead as if to reach the heavens."
+msgstr "Görüş alanımda, gökyüzüne ulaşacakmış gibi tepemde yükselen devasa bir bina var."
+
+#: セイバールート十日目-02.ks:163
+msgctxt "page16.3"
+msgid "And clinging on its side like a spider is the figure of the enemy."
+msgstr "Ve cephesine bir örümcek gibi tutunmuş hâlde düşmanın figürü duruyor."
+
+#. ses: sav1002_shi_0080  (Shirou)
+#: セイバールート十日目-02.ks:172
+msgctxt "page16.4"
+msgid "“Wha[line2]?”"
+msgstr "“Ne[line2]?”"
+
+#: セイバールート十日目-02.ks:174
+msgctxt "page16.5"
+msgid "Long hair covering her whole body, and flexible white limbs."
+msgstr "Tüm bedenini örten uzun saçlar ve esnek, beyaz uzuvlar."
+
+#: セイバールート十日目-02.ks:175
+msgctxt "page16.6"
+msgid "The figure with the masked face is none other than Servant Rider…!!"
+msgstr "Yüzü maskeli o figür, Hizmetkar Rider’dan başkası değil…!!"
+
+#. ses: sav1002_rad_0000  (rad)
+#: セイバールート十日目-02.ks:178
+msgctxt "page16.7"
+msgid "“[line2]Huh.”"
+msgstr "“[line2]Hıh.”"
+
+#: セイバールート十日目-02.ks:180
+msgctxt "page16.8"
+msgid "The figure clinging around the fifth floor looks at me and licks her lips."
+msgstr "Beşinci kat civarına tutunmuş olan figür bana bakıp dudaklarını yalıyor."
+
+#: セイバールート十日目-02.ks:181
+msgctxt "page16.9"
+msgid "…I feel a freezing chill."
+msgstr "…Dondurucu bir ürperti hissediyorum."
+
+#: セイバールート十日目-02.ks:182
+msgctxt "page16.10"
+msgid "There’s no mistake."
+msgstr "Hiç şüphe yok."
+
+#: セイバールート十日目-02.ks:183
+msgctxt "page16.11"
+msgid "She came down from the top of the building to kill me using my overhead blind spot[line2]!"
+msgstr "Tepemdeki kör noktamı kullanarak beni öldürmek için binanın tepesinden aşağı indi[line2]!"
+
+#: セイバールート十日目-02.ks:193
+msgctxt "page16.12"
+msgid "Saber lands on the ground."
+msgstr "Saber yere iniyor."
+
+#: セイバールート十日目-02.ks:194
+msgctxt "page16.13"
+msgid "Saber, who jumped above me and deflected the attack, has instantly armed herself."
+msgstr "Üzerime sıçrayıp saldırıyı savuşturan Saber, bir anda zırhını kuşanmış durumda."
+
+#. ses: sav1002_shi_0090  (Shirou)
+#: セイバールート十日目-02.ks:198
+msgctxt "page17.0"
+msgid "“Saber, she’s…!”"
+msgstr "“Saber, o…!”"
+
+#. ses: sav1002_sav_0070  (sav)
+#: セイバールート十日目-02.ks:200
+msgctxt "page17.1"
+msgid "“I will follow her! Please stay here, Shirou…!”"
+msgstr "“Onu takip edeceğim! Lütfen burada kal, Shirou…!”"
+
+#. ses: sav1002_shi_0100  (Shirou)
+#: セイバールート十日目-02.ks:202
+msgctxt "page17.2"
+msgid "“Huh… how are you going to follow her!?”"
+msgstr "“Ne… onu nasıl takip edeceksin!?”"
+
+#: セイバールート十日目-02.ks:207
+msgctxt "page17.3"
+msgid "She kicks the ground."
+msgstr "Yeri tekmeliyor."
+
+#: セイバールート十日目-02.ks:208
+msgctxt "page17.4"
+msgid "The silver armor disappears from my vision in an instant."
+msgstr "Gümüş zırh bir anda görüş alanımdan kayboluyor."
+
+#. ses: sav1002_shi_0110  (Shirou)
+#: セイバールート十日目-02.ks:212
+msgctxt "page18.0"
+msgid "“Wha[line2]!?”"
+msgstr "“Ne[line2]!?”"
+
+#: セイバールート十日目-02.ks:214
+msgctxt "page18.1"
+msgid "If Rider coming down from the top of the building is ridiculous, so is Saber pursuing her just by jumping."
+msgstr "Rider’ın binanın tepesinden inmesi ne kadar saçmaysa, Saber’ın onu sırf zıplayarak takip etmesi de o kadar saçma."
+
+#: セイバールート十日目-02.ks:217
+msgctxt "page19.0"
+msgid "No, perhaps because they are Servants, normal logic doesn’t apply to them."
+msgstr "Hayır, belki de Hizmetkar oldukları için normal mantık onlara işlemiyordur."
+
+#: セイバールート十日目-02.ks:218
+msgctxt "page19.1"
+msgid "Like Rider, Saber kicks the side of the building and charges at Rider like lightning[line2]!"
+msgstr "Tıpkı Rider gibi, Saber da binanın cephesini tekmeleyip şimşek gibi Rider’ın üzerine atılıyor[line2]!"
+
+#: セイバールート十日目-02.ks:233
+msgctxt "page20.0"
+msgid "The two shadows intersect at great speeds."
+msgstr "İki gölge müthiş bir hızla kesişiyor."
+
+#: セイバールート十日目-02.ks:234
+msgctxt "page20.1"
+msgid "They clash overhead and separate, and then kick off the building and clash again. It’s like watching fighter aircrafts’ dogfight."
+msgstr "Tepede çarpışıp ayrılıyor, sonra binadan destek alıp tekrar çarpışıyorlar. Savaş uçaklarının it dalaşını izlemek gibi."
+
+#: セイバールート十日目-02.ks:235
+msgctxt "page20.2"
+msgid "I[line2]"
+msgstr "Ben[line2]"
+

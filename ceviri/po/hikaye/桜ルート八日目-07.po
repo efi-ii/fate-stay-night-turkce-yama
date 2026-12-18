@@ -1,0 +1,301 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート八日目-07.ks:9
+msgctxt "page0.0"
+msgid "It’s obvious that the situation is getting worse by the second."
+msgstr "Durumun saniye saniye kötüleştiği ortada."
+
+#: 桜ルート八日目-07.ks:10
+msgctxt "page0.1"
+msgid "Then I’ll escape this danger while I can still move."
+msgstr "O halde hâlâ hareket edebiliyorken bu tehlikeden kaçacağım."
+
+#: 桜ルート八日目-07.ks:11
+msgctxt "page0.2"
+msgid "I’ll beat that old magus before all those worms can crawl at my body[line4]!"
+msgstr "O solucanlar bedenime tırmanmadan önce şu yaşlı büyücüyü alt edeceğim[line4]!"
+
+#: 桜ルート八日目-07.ks:24
+msgctxt "page1.0"
+msgid "My attack doesn’t feel effective."
+msgstr "Saldırım etkili gelmiyor."
+
+#: 桜ルート八日目-07.ks:25
+msgctxt "page1.1"
+msgid "A diagonal slash cuts the old magus from shoulder to hip[if exp=sf.gmature]. Scraps of flesh scatter across[else], and the remains fall to the floor of[endif] the temple."
+msgstr "Çapraz bir kesik yaşlı büyücüyü omuzdan kalçaya biçiyor[if exp=sf.gmature]. Et parçaları tapınağın dört bir yanına saçılıyor[else], kalıntıları tapınağın zeminine düşüyor[endif]."
+
+#. ses: sak0807_zok_0000  (zok)
+#: 桜ルート八日目-07.ks:30
+msgctxt "page2.0"
+msgid "“My[line4]! I see, I see. You sure are a resolute child!”"
+msgstr "“Benim[line4]! Anlıyorum, anlıyorum. Gerçekten kararlı bir çocuksun!”"
+
+#: 桜ルート八日目-07.ks:31
+msgctxt "page2.1"
+msgid "The [if exp=sf.gmature]head[else]piece of the old magus[endif] on the ground laughs."
+msgstr "Yerdeki [if exp=sf.gmature]baş[else]yaşlı büyücü parçası[endif] gülüyor."
+
+#. ses: sak0807_shi_0000  (Shirou)
+#: 桜ルート八日目-07.ks:39
+msgctxt "page3.0"
+msgid "“[line4], ……!”"
+msgstr "“[line4], ……!”"
+
+#: 桜ルート八日目-07.ks:40
+msgctxt "page3.1"
+msgid "My weapon crumbles to dust."
+msgstr "Silahım toza dönüşüp dağılıyor."
+
+#: 桜ルート八日目-07.ks:41
+msgctxt "page3.2"
+msgid "[line3]Damn."
+msgstr "[line3]Kahretsin."
+
+#: 桜ルート八日目-07.ks:42
+msgctxt "page3.3"
+msgid "He sacrificed his body just to rot the stick I strengthened…!"
+msgstr "Güçlendirdiğim sopayı çürütmek için bedenini feda etti…!"
+
+#. ses: sak0807_zok_0010  (zok)
+#: 桜ルート八日目-07.ks:46
+msgctxt "page4.0"
+msgid "“It’s over now. Your youthful ardor has cost you your only weapon. My, young people lack patience these days.”"
+msgstr "“Şimdi bitti. Genç ateşin tek silahına mal oldu. Vay vay, bugünün gençlerinde sabır yok.”"
+
+#. ses: sak0807_shi_0010  (Shirou)
+#: 桜ルート八日目-07.ks:48
+msgctxt "page4.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート八日目-07.ks:55
+msgctxt "page5.0"
+msgid "I run."
+msgstr "Koşuyorum."
+
+#: 桜ルート八日目-07.ks:56
+msgctxt "page5.1"
+msgid "I run, stepping on the worms in my way."
+msgstr "Önüme çıkan solucanlara basarak koşuyorum."
+
+#: 桜ルート八日目-07.ks:57
+msgctxt "page5.2"
+msgid "Death follows close on my heels."
+msgstr "Ölüm topuklarımın dibinde."
+
+#: 桜ルート八日目-07.ks:58
+msgctxt "page5.3"
+msgid "I try to escape the waves of worms attacking me."
+msgstr "Bana saldıran solucan dalgalarından kaçmaya çalışıyorum."
+
+#: 桜ルート八日目-07.ks:59
+msgctxt "page5.4"
+msgid "I ram the black wall with my shoulder…!"
+msgstr "Omzumla kara duvara çarpıyorum…!"
+
+#. ses: sak0807_shi_0020  (Shirou)
+#: 桜ルート八日目-07.ks:75
+msgctxt "page6.0"
+msgid "“I’m out…!”"
+msgstr "“Çıktım…!”"
+
+#: 桜ルート八日目-07.ks:76
+msgctxt "page6.1"
+msgid "Unable to stop my momentum, I fall and roll on the ground."
+msgstr "İvmemi durduramayıp düşüp yerde yuvarlanıyorum."
+
+#. ses: sak0807_shi_0030  (Shirou)
+#: 桜ルート八日目-07.ks:80
+msgctxt "page7.0"
+msgid "“Hah, ah…!”"
+msgstr "“Hah, ah…!”"
+
+#: 桜ルート八日目-07.ks:81
+msgctxt "page7.1"
+msgid "The worms aren’t coming after me."
+msgstr "Solucanlar peşimden gelmiyor."
+
+#: 桜ルート八日目-07.ks:82
+msgctxt "page7.2"
+msgid "It must be because I ran frantically, as I end up out on the other side of the compound."
+msgstr "Çılgınca koştuğum için olmalı, yerleşkenin öbür tarafında çıkmışım."
+
+#. ses: sak0807_shi_0040  (Shirou)
+#: 桜ルート八日目-07.ks:87
+msgctxt "page8.0"
+msgid "“Ouch……”"
+msgstr "“Ay……”"
+
+#: 桜ルート八日目-07.ks:88
+msgctxt "page8.1"
+msgid "I must have landed funny, as my whole body is hurt."
+msgstr "Kötü düşmüş olmalıyım, bütün vücudum ağrıyor."
+
+#. ses: sak0807_shi_0050  (Shirou)
+#: 桜ルート八日目-07.ks:90
+msgctxt "page8.2"
+msgid "“So what? More importantly[line4]”"
+msgstr "“Ne olmuş yani? Daha önemlisi[line4]”"
+
+#: 桜ルート八日目-07.ks:93
+msgctxt "page9.0"
+msgid "I have to find Saber as fast as I can."
+msgstr "Saber'ı olabildiğince çabuk bulmalıyım."
+
+#: 桜ルート八日目-07.ks:94
+msgctxt "page9.1"
+msgid "I have a bad feeling."
+msgstr "İçimde kötü bir his var."
+
+#: 桜ルート八日目-07.ks:95
+msgctxt "page9.2"
+msgid "I have to see Saber’s face, to reassure myself that she’s all right[line4]"
+msgstr "Saber'ın yüzünü görüp iyi olduğundan emin olmalıyım[line4]"
+
+#: 桜ルート八日目-07.ks:102
+msgctxt "page10.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート八日目-07.ks:103
+msgctxt "page10.1"
+msgid "The water surface rustles."
+msgstr "Su yüzeyi hışırdıyor."
+
+#: 桜ルート八日目-07.ks:104
+msgctxt "page10.2"
+msgid "Sensing danger, I jump back."
+msgstr "Tehlikeyi sezip geri sıçrıyorum."
+
+#: 桜ルート八日目-07.ks:114
+msgctxt "page11.0"
+msgid "I get my feet away from the wet mud."
+msgstr "Ayaklarımı ıslak çamurdan uzaklaştırıyorum."
+
+#. ses: sak0807_shi_0060  (Shirou)
+#: 桜ルート八日目-07.ks:122
+msgctxt "page11.1"
+msgid "“……!?”"
+msgstr "“……!?”"
+
+#: 桜ルート八日目-07.ks:123
+msgctxt "page11.2"
+msgid "But I’m only able to jump back for a split second."
+msgstr "Ama sadece bir anlık geri sıçrayabiliyorum."
+
+#: 桜ルート八日目-07.ks:126
+msgctxt "page12.0"
+msgid "[line3]A sharp pain."
+msgstr "[line3]Keskin bir acı."
+
+#: 桜ルート八日目-07.ks:127
+msgctxt "page12.1"
+msgid "I feel something strange on my heel and look down."
+msgstr "Topuğumda tuhaf bir şey hissedip aşağı bakıyorum."
+
+#. ses: sak0807_shi_0070  (Shirou)
+#: 桜ルート八日目-07.ks:137
+msgctxt "page13.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート八日目-07.ks:138
+msgctxt "page13.1"
+msgid "It’s red."
+msgstr "Kırmızı."
+
+#: 桜ルート八日目-07.ks:139
+msgctxt "page13.2"
+msgid "[if exp=sf.gmature]My feet are missing from the heels down.[else]When I jumped off the ground, my feet were[line4].[endif]"
+msgstr "[if exp=sf.gmature]Ayaklarım topuklardan aşağısı yok.[else]Yerden sıçradığımda ayaklarım[line4].[endif]"
+
+#. ses: sak0807_shi_0080  (Shirou)
+#: 桜ルート八日目-07.ks:143
+msgctxt "page14.0"
+msgid "“…It must be that.”"
+msgstr "“…Bu olmalı.”"
+
+#: 桜ルート八日目-07.ks:144
+msgctxt "page14.1"
+msgid "I stepped on numerous worms during my escape."
+msgstr "Kaçarken sayısız solucana bastım."
+
+#: 桜ルート八日目-07.ks:145
+msgctxt "page14.2"
+msgid "…The strengthened stick rotted just by slashing at Zouken."
+msgstr "…Güçlendirilmiş sopa sadece Zouken'e vurmakla çürüdü."
+
+#: 桜ルート八日目-07.ks:146
+msgctxt "page14.3"
+msgid "Then it’s natural for my feet, which stepped on those worms, to follow the same fate."
+msgstr "O halde o solucanlara basan ayaklarımın da aynı kadere uğraması doğal."
+
+#. ses: sak0807_shi_0090  (Shirou)
+#: 桜ルート八日目-07.ks:151
+msgctxt "page15.0"
+msgid "“Guh…!”"
+msgstr "“Guh…!”"
+
+#: 桜ルート八日目-07.ks:152
+msgctxt "page15.1"
+msgid "I try to crawl out of the mud using my arms."
+msgstr "Kollarımla çamurdan sürünerek çıkmaya çalışıyorum."
+
+#. ses: sak0807_zok_0020  (zok)
+#: 桜ルート八日目-07.ks:157
+msgctxt "page16.0"
+msgid "“Hah. You were close, child. Your decision was correct, but you lacked the necessary skill.”"
+msgstr "“Hah. Az kalmıştı, evlat. Kararın doğruydu ama gereken beceriden yoksundun.”"
+
+#: 桜ルート八日目-07.ks:158
+msgctxt "page16.1"
+msgid "The worm-user’s voice echoes."
+msgstr "Solucan kullanıcısının sesi yankılanıyor."
+
+#: 桜ルート八日目-07.ks:159
+msgctxt "page16.2"
+msgid "[line3]The muddy ground."
+msgstr "[line3]Çamurlu zemin."
+
+#: 桜ルート八日目-07.ks:160
+msgctxt "page16.3"
+msgid "Since ancient times, spiders have dwelt in the damp places of the earth."
+msgstr "Eski çağlardan beri örümcekler yerin nemli yerlerinde yaşar."
+
+#. ses: sak0807_zok_0030  (zok)
+#: 桜ルート八日目-07.ks:164
+msgctxt "page17.0"
+msgid "“[line3]Well, I have obtained Saber."
+msgstr "“[line3]Eee, Saber'ı ele geçirdim."
+
+#. ses: sak0807_zok_0040  (zok)
+#: 桜ルート八日目-07.ks:166
+msgctxt "page17.1"
+msgid "Too bad. The last reason to keep you alive has disappeared.”"
+msgstr "Yazık. Seni hayatta tutmanın son sebebi de ortadan kalktı.”"
+
+#: 桜ルート八日目-07.ks:180
+msgctxt "page18.0"
+msgid "Worms I’ve never seen before come scattering down."
+msgstr "Hiç görmediğim solucanlar yağmur gibi dökülüyor."
+
+#: 桜ルート八日目-07.ks:181
+msgctxt "page18.1"
+msgid "Hundreds of poisons that bite on my skin, crawl in my flesh, and melt my bones."
+msgstr "Tenimi ısıran, etimde sürünen ve kemiklerimi eriten yüzlerce zehir."
+
+#: 桜ルート八日目-07.ks:187
+msgctxt "page18.2"
+msgid "[line3]I had to bear the unimaginable pain until my consciousness faded away."
+msgstr "[line3]Bilincim kaybolana kadar tahayyül edilemez acıya katlanmak zorunda kaldım."
+

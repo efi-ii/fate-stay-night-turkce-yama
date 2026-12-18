@@ -1,0 +1,47 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0901_shi_0000  (Shirou)
+#: 桜ルート九日目-01.ks:9
+msgctxt "page0.0"
+msgid "“Was he on guard against my counterattack?”"
+msgstr "“Karşı saldırımdan mı çekindi?”"
+
+#. ses: sak0901_rin_0000  (Rin)
+#: 桜ルート九日目-01.ks:14
+msgctxt "page1.0"
+msgid "“I don’t think so. From what you’ve said, I don’t think your counterattack would’ve been effective. And if I were Zouken, I wouldn’t leave a trapped enemy enough room to counterattack."
+msgstr "“Sanmıyorum. Anlattıklarına göre karşı saldırın etkili olmazdı. Ayrıca ben Zouken olsam tuzağa düşen düşmana karşı saldırı yapacak kadar alan bırakmazdım."
+
+#. ses: sak0901_rin_0010  (Rin)
+#: 桜ルート九日目-01.ks:16
+msgctxt "page1.1"
+msgid "Setting up a trap shows that you’re determined to kill your opponent."
+msgstr "Tuzak kurmak, rakibini öldürmeye kararlı olduğunu gösterir."
+
+#. ses: sak0901_rin_0020  (Rin)
+#: 桜ルート九日目-01.ks:18
+msgctxt "page1.2"
+msgid "If you’re worried that your target will attack you once he’s fallen into the trap, your trap is a failure.”"
+msgstr "Hedefin tuzağa düştükten sonra sana saldıracak diye endişeleniyorsan tuzağın başarısız demektir.”"
+
+#. ses: sak0901_shi_0010  (Shirou)
+#: 桜ルート九日目-01.ks:22
+msgctxt "page2.0"
+msgid "“I see. An opinion expected from a perfectionist, Tohsaka.”"
+msgstr "“Anlıyorum. Mükemmeliyetçi Tohsaka’dan beklenen bir görüş.”"
+
+#. ses: sak0901_rin_0030  (Rin)
+#: 桜ルート九日目-01.ks:25
+msgctxt "page2.1"
+msgid "“That was just a generalization. You don’t go into the cage yourself if you want to capture your opponent alive, right?”"
+msgstr "“Bu sadece genel bir ifadeydi. Rakibini canlı yakalamak istiyorsan kafese kendin girmezsin, değil mi?”"
+

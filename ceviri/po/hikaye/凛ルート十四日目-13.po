@@ -1,0 +1,84 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十四日目-13.ks:16
+msgctxt "page0.0"
+msgid "[line3]If I’m going to die either way, I can’t let him escape…!"
+msgstr "[line3]Nasıl olsa öleceksem onun kaçmasına izin veremem…!"
+
+#. ses: rin1413_shi_0000  (Shirou)
+#: 凛ルート十四日目-13.ks:19
+msgctxt "page0.1"
+msgid "“No way[line4]”"
+msgstr "“Olmaz[line4]”"
+
+#: 凛ルート十四日目-13.ks:21
+msgctxt "page0.2"
+msgid "I wrap the chain further around my arm."
+msgstr "Zinciri kolumun etrafına daha da sarıyorum."
+
+#: 凛ルート十四日目-13.ks:22
+msgctxt "page0.3"
+msgid "I grab onto the chain so that it won’t let me go."
+msgstr "Beni bırakmasın diye zincire yapışıyorum."
+
+#. ses: rin1413_shi_0010  (Shirou)
+#: 凛ルート十四日目-13.ks:25
+msgctxt "page0.4"
+msgid "“[line4]Don’t come out into this world again…!”"
+msgstr "“[line4]Bir daha bu dünyaya çıkma…!”"
+
+#: 凛ルート十四日目-13.ks:27
+msgctxt "page0.5"
+msgid "I don’t resist the pull and throw my body into the void."
+msgstr "Çekişe direnmiyorum ve bedenimi boşluğa atıyorum."
+
+#. ses: rin1413_gil_0000  (Gilgamesh)
+#: 凛ルート十四日目-13.ks:38
+msgctxt "page0.6"
+msgid "“Fool[line3]are you insane……!!!!?”"
+msgstr "“Aptal[line3]delirdin mi……!!!!?”"
+
+#: 凛ルート十四日目-13.ks:53
+msgctxt "page0.7"
+msgid "I roll down."
+msgstr "Yuvarlanıyorum."
+
+#: 凛ルート十四日目-13.ks:54
+msgctxt "page0.8"
+msgid "I fall into the eternal darkness while my body is being melted away."
+msgstr "Bedenim eriyip giderken sonsuz karanlığa düşüyorum."
+
+#: 凛ルート十四日目-13.ks:68
+msgctxt "page1.0"
+msgid "A black mud that [if exp=sf.gmature]melts my skin, shaves off my flesh, and removes my bones[else]mercilessly eats into my body[endif]."
+msgstr "[if exp=sf.gmature]Derimi eriten, etimi kazıyan ve kemiklerimi yok eden[else]bedenimi acımasızca kemiren[endif] siyah bir çamur."
+
+#: 凛ルート十四日目-13.ks:70
+msgctxt "page1.1"
+msgid "My body is taken away and the soul called Emiya Shirou falls into the darkness."
+msgstr "Bedenim alınıyor ve Emiya Shirou denen ruh karanlığa düşüyor."
+
+#: 凛ルート十四日目-13.ks:74
+msgctxt "page2.0"
+msgid "Is it because the fall was so long?"
+msgstr "Düşüş çok uzun sürdüğü için mi?"
+
+#: 凛ルート十四日目-13.ks:75
+msgctxt "page2.1"
+msgid "I feel like I’m going up after a while, and…"
+msgstr "Bir süre sonra yükseliyormuşum gibi hissediyorum ve…"
+
+#: 凛ルート十四日目-13.ks:93
+msgctxt "page2.2"
+msgid "I’m swallowed by a big, grail-like sun."
+msgstr "Kase benzeri koca bir güneşe yutuluyorum."
+

@@ -1,0 +1,615 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十五日目-04.ks:11
+msgctxt "page0.0"
+msgid "We emerge into a clearing."
+msgstr "Bir açıklığa çıkıyoruz."
+
+#: 桜ルート十五日目-04.ks:12
+msgctxt "page0.1"
+msgid "An empty, circular space within the vast forest."
+msgstr "Uçsuz bucaksız ormanın içinde boş, dairesel bir alan."
+
+#: 桜ルート十五日目-04.ks:13
+msgctxt "page0.2"
+msgid "The castle I saw through Illya’s eyes is standing there, just like I remembered."
+msgstr "Illya'nın gözlerinden gördüğüm kale, tıpkı hatırladığım gibi orada duruyor."
+
+#: 桜ルート十五日目-04.ks:16
+msgctxt "page1.0"
+msgid "There’s no one around."
+msgstr "Etrafta kimse yok."
+
+#: 桜ルート十五日目-04.ks:17
+msgctxt "page1.1"
+msgid "It’s strange that there’s no watch anywhere, but I can’t back out even if this is a trap."
+msgstr "Hiçbir yerde gözcü olmaması tuhaf ama bu bir tuzak olsa bile geri dönemem."
+
+#. ses: sak1504_shi_0000  (Shirou)
+#: 桜ルート十五日目-04.ks:21
+msgctxt "page2.0"
+msgid "“Kotomine. Can we get up to the second floor from that tree?”"
+msgstr "“Kotomine. Şu ağaçtan ikinci kata çıkabilir miyiz?”"
+
+#: 桜ルート十五日目-04.ks:23
+msgctxt "page2.1"
+msgid "Even if they don’t know we’re here, it’ll be suicidal to go in from the front door."
+msgstr "Burada olduğumuzu bilmeseler bile ön kapıdan girmek intihar olur."
+
+#: 桜ルート十五日目-04.ks:24
+msgctxt "page2.2"
+msgid "It might be useless, but I have to do everything I can."
+msgstr "İşe yaramayabilir ama elimden gelen her şeyi yapmalıyım."
+
+#. ses: sak1504_kot_0000  (Kotomine)
+#: 桜ルート十五日目-04.ks:28
+msgctxt "page3.0"
+msgid "“…Right."
+msgstr "“…Doğru."
+
+#. ses: sak1504_kot_0010  (Kotomine)
+#: 桜ルート十五日目-04.ks:30
+msgctxt "page3.1"
+msgid "If we wish to sneak in, we should use a waterway, but they aren’t the sort to fall for such time-consuming methods."
+msgstr "Eğer gizlice sızmak istiyorsak bir su yolunu kullanmalıyız ama onlar böyle zaman alan yöntemlere kanacak tipler değil."
+
+#. ses: sak1504_kot_0020  (Kotomine)
+#: 桜ルート十五日目-04.ks:32
+msgctxt "page3.2"
+msgid "They will notice our intrusion once we enter the castle. I would like to go directly to where Illyasviel is held captive and escape immediately, but[line4]”"
+msgstr "Kaleye girdiğimiz anda izinsiz girişimizi fark edeceklerdir. Doğrudan Illyasviel'in tutulduğu yere gidip hemen kaçmak isterdim ama[line4]”"
+
+#: 桜ルート十五日目-04.ks:35
+msgctxt "page4.0"
+msgid "The priest looks up at the castle, pondering."
+msgstr "Rahip kaleye doğru bakıp düşünüyor."
+
+#: 桜ルート十五日目-04.ks:36
+msgctxt "page4.1"
+msgid "…He narrows his eyes as if trying to look through the wall, staring at each window in turn."
+msgstr "…Sanki duvarın arkasını görmeye çalışıyormuş gibi gözlerini kısıyor ve her bir pencereye sırayla bakıyor."
+
+#. ses: sak1504_kot_0030  (Kotomine)
+#: 桜ルート十五日目-04.ks:40
+msgctxt "page5.0"
+msgid "“[line3]What a surprise. It seems they really do think lightly of us, Emiya.”"
+msgstr "“[line3]Ne sürpriz. Görünüşe göre bizi gerçekten hafife alıyorlar, Emiya.”"
+
+#: 桜ルート十五日目-04.ks:41
+msgctxt "page5.1"
+msgid "A happy voice."
+msgstr "Neşeli bir ses."
+
+#. ses: sak1504_shi_0010  (Shirou)
+#: 桜ルート十五日目-04.ks:43
+msgctxt "page5.2"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#: 桜ルート十五日目-04.ks:44
+msgctxt "page5.3"
+msgid "I’ve never heard this tone from him before, so I doubt my ears for a second."
+msgstr "Ondan daha önce hiç böyle bir ton duymamıştım, bu yüzden bir anlığına kulaklarımdan şüphe ediyorum."
+
+#. ses: sak1504_shi_0020  (Shirou)
+#: 桜ルート十五日目-04.ks:48
+msgctxt "page6.0"
+msgid "“W-What, Kotomine? Did you find something?”"
+msgstr "“N-Ne oldu, Kotomine? Bir şey mi buldun?”"
+
+#. ses: sak1504_kot_0040  (Kotomine)
+#: 桜ルート十五日目-04.ks:50
+msgctxt "page6.1"
+msgid "“I did."
+msgstr "“Buldum."
+
+#. ses: sak1504_kot_0050  (Kotomine)
+#: 桜ルート十五日目-04.ks:52
+msgctxt "page6.2"
+msgid "[line3]Let me ask. Do you have experience in mountain climbing, Emiya Shirou?”"
+msgstr "[line3]Sorayım. Dağcılık deneyimin var mı, Emiya Shirou?”"
+
+#. ses: sak1504_shi_0030  (Shirou)
+#: 桜ルート十五日目-04.ks:56
+msgctxt "page7.0"
+msgid "“…………Don’t tell me…”"
+msgstr "“…………Sakın söyleme…”"
+
+#. ses: sak1504_kot_0060  (Kotomine)
+#: 桜ルート十五日目-04.ks:58
+msgctxt "page7.1"
+msgid "“I mean free climbing, of course. It is vertical, but there is no overhang and there are enough holds. We can maintain a secure footing. It will be easy to climb this wall without tools. Compared to a wall of ice, this is like walking down the street.”"
+msgstr "“Elbette serbest tırmanışı kastediyorum. Dikey ama çıkıntı yok ve yeterince tutamak var. Sağlam bir dayanak koruyabiliriz. Aletsiz bu duvara tırmanmak kolay olacaktır. Bir buz duvarıyla kıyaslandığında bu, sokakta yürümek gibidir.”"
+
+#. ses: sak1504_shi_0040  (Shirou)
+#: 桜ルート十五日目-04.ks:60
+msgctxt "page7.2"
+msgid "“Wai[line4]”"
+msgstr "“Bekle[line4]”"
+
+#: 桜ルート十五日目-04.ks:61
+msgctxt "page7.3"
+msgid "Kotomine puts his hand on the wall before I can stop him."
+msgstr "Kotomine, ben onu durduramadan elini duvara koyuyor."
+
+#. ses: sak1504_shi_0050  (Shirou)
+#: 桜ルート十五日目-04.ks:65
+msgctxt "page8.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十五日目-04.ks:66
+msgctxt "page8.1"
+msgid "He presses himself against the wall and climbs up."
+msgstr "Kendini duvara bastırıp yukarı tırmanıyor."
+
+#: 桜ルート十五日目-04.ks:67
+msgctxt "page8.2"
+msgid "He’s going slow, but I see how stable he is."
+msgstr "Yavaş ilerliyor ama ne kadar dengeli olduğunu görebiliyorum."
+
+#. ses: sak1504_kot_0070  (Kotomine)
+#: 桜ルート十五日目-04.ks:71
+msgctxt "page9.0"
+msgid "“What are you doing? If you cannot find the points, copy me. You should not be so weak that four stories are too much for you."
+msgstr "“Ne yapıyorsun? Noktaları bulamıyorsan beni taklit et. Dört katın sana fazla geleceği kadar zayıf olmamalısın."
+
+#. ses: sak1504_kot_0080  (Kotomine)
+#: 桜ルート十五日目-04.ks:73
+msgctxt "page9.1"
+msgid "[line3]Oh, and leave the Black Key. We can pick it up on the way out.”"
+msgstr "[line3]Ah, Kara Anahtarı da bırak. Çıkarken alabiliriz.”"
+
+#: 桜ルート十五日目-04.ks:74
+msgctxt "page9.2"
+msgid "The priest continues to climb as he speaks."
+msgstr "Rahip konuşurken tırmanmaya devam ediyor."
+
+#. ses: sak1504_shi_0060  (Shirou)
+#: 桜ルート十五日目-04.ks:78
+msgctxt "page10.0"
+msgid "“[line3]He’s serious.”"
+msgstr "“[line3]Ciddi bu adam.”"
+
+#: 桜ルート十五日目-04.ks:81
+msgctxt "page10.1"
+msgid "I throw down the sword and get on the wall."
+msgstr "Kılıcı aşağı atıp duvara geçiyorum."
+
+#: 桜ルート十五日目-04.ks:82
+msgctxt "page10.2"
+msgid "…He must have picked an easy section to climb. The rocks are pretty rough, so I can manage to get ahold of them."
+msgstr "…Tırmanması kolay bir bölüm seçmiş olmalı. Kayalar epey pürüzlü, bu yüzden tutunmayı başarabiliyorum."
+
+#: 桜ルート十五日目-04.ks:85
+msgctxt "page11.0"
+msgid "You don’t just use your strength to climb up."
+msgstr "Yukarı tırmanmak için sadece gücünü kullanmazsın."
+
+#: 桜ルート十五日目-04.ks:86
+msgctxt "page11.1"
+msgid "Knowing if the next hold is safe, knowing if the small hold can support your weight, knowing if there’s another hold after you move…"
+msgstr "Bir sonraki tutamağın güvenli olup olmadığını bilmek, o küçük tutamağın ağırlığını taşıyıp taşıyamayacağını bilmek, hareket ettikten sonra başka bir tutamak olup olmadığını bilmek…"
+
+#: 桜ルート十五日目-04.ks:87
+msgctxt "page11.2"
+msgid "A vertical climb is like a puzzle of improvisation."
+msgstr "Dikey bir tırmanış, doğaçlama bir bulmaca gibidir."
+
+#: 桜ルート十五日目-04.ks:88
+msgctxt "page11.3"
+msgid "Even if the goal is a meter away, you have to go back down and try a new route if you can’t find the next hold."
+msgstr "Hedef bir metre ötede olsa bile, bir sonraki tutamağı bulamazsan aşağı inip yeni bir rota denemen gerekir."
+
+#: 桜ルート十五日目-04.ks:91
+msgctxt "page12.0"
+msgid "A route to the destination."
+msgstr "Hedefe giden bir rota."
+
+#: 桜ルート十五日目-04.ks:92
+msgctxt "page12.1"
+msgid "The technique of thinking two or three steps ahead only comes with experience."
+msgstr "İki ya da üç adım sonrasını düşünme tekniği yalnızca deneyimle gelir."
+
+#: 桜ルート十五日目-04.ks:94
+msgctxt "page12.2"
+msgid "That’s experience I lack, so I have to copy exactly what Kotomine does."
+msgstr "Bende eksik olan deneyim de bu, dolayısıyla Kotomine'nin yaptığını birebir taklit etmek zorundayım."
+
+#: 桜ルート十五日目-04.ks:95
+msgctxt "page12.3"
+msgid "I’ll instantly fall if I miss the target by a few centimeters or grip the handle with the wrong force."
+msgstr "Hedefi birkaç santimetre ıskalarsam ya da tutamağı yanlış güçle kavrarsam anında düşerim."
+
+#. ses: sak1504_shi_0070  (Shirou)
+#: 桜ルート十五日目-04.ks:99
+msgctxt "page13.0"
+msgid "“[line4]I can’t believe it. You let an amateur do something like this?”"
+msgstr "“[line4]İnanamıyorum. Bir amatöre böyle bir şey mi yaptırıyorsun?”"
+
+#: 桜ルート十五日目-04.ks:100
+msgctxt "page13.1"
+msgid "I grumble as I climb up."
+msgstr "Yukarı tırmanırken söyleniyorum."
+
+#: 桜ルート十五日目-04.ks:101
+msgctxt "page13.2"
+msgid "…Well, it’s ridiculous, but it’s not totally reckless."
+msgstr "…Pekala, saçma ama tamamen pervasızca da değil."
+
+#: 桜ルート十五日目-04.ks:102
+msgctxt "page13.3"
+msgid "Normally, one climbs like this near the top of a mountain."
+msgstr "Normalde insan böyle tırmanışları bir dağın zirvesine yakın yerlerde yapar."
+
+#: 桜ルート十五日目-04.ks:105
+msgctxt "page14.0"
+msgid "The wall isn’t the only thing a climber fights against."
+msgstr "Bir dağcının savaştığı tek şey duvar değildir."
+
+#: 桜ルート十五日目-04.ks:106
+msgctxt "page14.1"
+msgid "Just as the deep sea is a sanctuary that humans cannot violate, high places are also a sacred place."
+msgstr "Tıpkı derin denizlerin insanların ihlal edemeyeceği bir kutsal alan olması gibi, yüksek yerler de kutsal bir yerdir."
+
+#: 桜ルート十五日目-04.ks:109
+msgctxt "page15.0"
+msgid "There’s not enough oxygen above the altitude of six thousand meters, and untrained people cannot stay there for more than a few hours."
+msgstr "Altı bin metre irtifanın üzerinde yeterli oksijen yoktur ve eğitimsiz insanlar orada birkaç saatten fazla kalamaz."
+
+#: 桜ルート十五日目-04.ks:110
+msgctxt "page15.1"
+msgid "Nausea, dizziness, brain edema from lack of oxygen, and finally, death."
+msgstr "Mide bulantısı, baş dönmesi, oksijen eksikliğinden beyin ödemi ve sonunda ölüm."
+
+#: 桜ルート十五日目-04.ks:111
+msgctxt "page15.2"
+msgid "This is a hell that gets worse the higher you go."
+msgstr "Yukarı çıktıkça kötüleşen bir cehennemdir bu."
+
+#: 桜ルート十五日目-04.ks:114
+msgctxt "page16.0"
+msgid "And intense cold. Your bare skin would freeze, and even a slight scratch would turn into necrosis."
+msgstr "Ve şiddetli soğuk. Çıplak tenin donar, en ufak bir çizik bile nekroza dönüşür."
+
+#: 桜ルート十五日目-04.ks:115
+msgctxt "page16.1"
+msgid "Climbing is done in such extreme environments."
+msgstr "Dağcılık işte böylesine uç koşullarda yapılır."
+
+#: 桜ルート十五日目-04.ks:116
+msgctxt "page16.2"
+msgid "Compared to that, merely climbing a wall is hardly impossible."
+msgstr "Onunla kıyaslandığında, sadece bir duvara tırmanmak pek de imkansız sayılmaz."
+
+#. ses: sak1504_shi_0080  (Shirou)
+#: 桜ルート十五日目-04.ks:120
+msgctxt "page17.0"
+msgid "“[line4]But still[line4]”"
+msgstr "“[line4]Ama yine de[line4]”"
+
+#: 桜ルート十五日目-04.ks:122
+msgctxt "page17.1"
+msgid "…It’s still hard."
+msgstr "…Yine de zor."
+
+#: 桜ルート十五日目-04.ks:123
+msgctxt "page17.2"
+msgid "I can only use the tips of my fingers."
+msgstr "Sadece parmak uçlarımı kullanabiliyorum."
+
+#: 桜ルート十五日目-04.ks:124
+msgctxt "page17.3"
+msgid "I have to put my weight there and support my body using a small foothold."
+msgstr "Ağırlığımı oraya verip küçük bir basamakla vücudumu desteklemem gerekiyor."
+
+#: 桜ルート十五日目-04.ks:125
+msgctxt "page17.4"
+msgid "I can’t keep up with him unless I’ve trained every inch of my body…!"
+msgstr "Vücudumun her santimini eğitmediğim sürece ona yetişemem…!"
+
+#. ses: sak1504_kot_0090  (Kotomine)
+#: 桜ルート十五日目-04.ks:129
+msgctxt "page18.0"
+msgid "“Hm…? Hold on, she moved. I thought it was above, but it’s actually below us. Emiya, go down to the third floor window and go inside.”"
+msgstr "“Hım…? Dur, hareket etti. Yukarıda sanmıştım ama aslında altımızda. Emiya, üçüncü kat penceresine in ve içeri gir.”"
+
+#. ses: sak1504_shi_0090  (Shirou)
+#: 桜ルート十五日目-04.ks:131
+msgctxt "page18.1"
+msgid "“Hey[line3]are you crazy?!”"
+msgstr "“Hey[line3]delirdin mi sen?!”"
+
+#: 桜ルート十五日目-04.ks:133
+msgctxt "page18.2"
+msgid "I’m not a spider, so I can’t do such a thing[line4]"
+msgstr "Örümcek değilim, böyle bir şey yapamam[line4]"
+
+#. ses: sak1504_shi_0100  (Shirou)
+#: 桜ルート十五日目-04.ks:137
+msgctxt "page19.0"
+msgid "“Kotomine, there’s a window…! How can I go inside!?”"
+msgstr "“Kotomine, orada pencere var…! İçeri nasıl gireceğim!?”"
+
+#. ses: sak1504_kot_0100  (Kotomine)
+#: 桜ルート十五日目-04.ks:139
+msgctxt "page19.1"
+msgid "“I don’t care, break through it.”"
+msgstr "“Umurumda değil, kırıp geç.”"
+
+#. ses: sak1504_shi_0110  (Shirou)
+#: 桜ルート十五日目-04.ks:141
+msgctxt "page19.2"
+msgid "“…! You fraud, if it was going to be like this…”"
+msgstr "“…! Seni düzenbaz, böyle olacaksa…”"
+
+#: 桜ルート十五日目-04.ks:142
+msgctxt "page19.3"
+msgid "It would’ve been so much easier if we’d just gone inside using that tree[line4]!"
+msgstr "Şu ağacı kullanarak içeri girseydik çok daha kolay olurdu[line4]!"
+
+#. ses: sak1504_shi_0120  (Shirou)
+#: 桜ルート十五日目-04.ks:154
+msgctxt "page20.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十五日目-04.ks:155
+msgctxt "page20.1"
+msgid "I jump into the castle."
+msgstr "Kalenin içine atlıyorum."
+
+#: 桜ルート十五日目-04.ks:156
+msgctxt "page20.2"
+msgid "I break the window and jump in using the same motion."
+msgstr "Pencereyi kırıp aynı hareketle içeri dalıyorum."
+
+#: 桜ルート十五日目-04.ks:157
+msgctxt "page20.3"
+msgid "I grab the wall with both hands, swing my body at the window, and kick my way in."
+msgstr "İki elimle duvara tutunuyor, vücudumu pencereye doğru savuruyor ve tekmeleyerek içeri giriyorum."
+
+#. ses: sak1504_shi_0130  (Shirou)
+#: 桜ルート十五日目-04.ks:161
+msgctxt "page21.0"
+msgid "“Ha[line4]ah……!”"
+msgstr "“Ha[line4]ah……!”"
+
+#: 桜ルート十五日目-04.ks:162
+msgctxt "page21.1"
+msgid "I roll across the expensive-looking carpet."
+msgstr "Pahalı görünen halının üzerinde yuvarlanıyorum."
+
+#: 桜ルート十五日目-04.ks:163
+msgctxt "page21.2"
+msgid "My body was falling when I swung my legs."
+msgstr "Bacaklarımı savurduğumda vücudum düşmekteydi."
+
+#: 桜ルート十五日目-04.ks:164
+msgctxt "page21.3"
+msgid "If I’d kicked out a bit later, I would’ve hit the wall and landed back-first on the ground."
+msgstr "Biraz daha geç tekmeleseydim duvara çarpıp sırtüstü yere çakılırdım."
+
+#. ses: sak1504_shi_0140  (Shirou)
+#: 桜ルート十五日目-04.ks:168
+msgctxt "page22.0"
+msgid "“Damn, I’d die if I fell on my head from the third floor…”"
+msgstr "“Lanet olsun, üçüncü kattan başımın üstüne düşsem ölürdüm…”"
+
+#: 桜ルート十五日目-04.ks:169
+msgctxt "page22.1"
+msgid "It’s dangerous to kick into a window and roll while scattering glass shards, but it’s no worse than expected."
+msgstr "Bir pencereyi tekmeleyip cam kırıkları saçarak yuvarlanmak tehlikeli ama beklenenden kötü değil."
+
+#. ses: sak1504_iri_0000  (Illya)
+#: 桜ルート十五日目-04.ks:175
+msgctxt "page22.2"
+msgid "“……Shirou?”"
+msgstr "“……Shirou?”"
+
+#: 桜ルート十五日目-04.ks:176
+msgctxt "page22.3"
+msgid "[line3]The instant I raise my head…"
+msgstr "[line3]Başımı kaldırdığım an…"
+
+#: 桜ルート十五日目-04.ks:177
+msgctxt "page22.4"
+msgid "All trifling matters escape my mind."
+msgstr "Tüm önemsiz şeyler aklımdan uçup gidiyor."
+
+#. ses: sak1504_shi_0150  (Shirou)
+#: 桜ルート十五日目-04.ks:185
+msgctxt "page23.0"
+msgid "“[line4]Illya.”"
+msgstr "“[line4]Illya.”"
+
+#: 桜ルート十五日目-04.ks:186
+msgctxt "page23.1"
+msgid "I forget I’m in enemy territory."
+msgstr "Düşman bölgesinde olduğumu unutuyorum."
+
+#: 桜ルート十五日目-04.ks:187
+msgctxt "page23.2"
+msgid "I recall what happened in the yard."
+msgstr "Bahçede olanları hatırlıyorum."
+
+#: 桜ルート十五日目-04.ks:188
+msgctxt "page23.3"
+msgid "Illya told me goodbye with a false smile."
+msgstr "Illya bana sahte bir gülümsemeyle veda etmişti."
+
+#. ses: sak1504_iri_0010  (Illya)
+#: 桜ルート十五日目-04.ks:197
+msgctxt "page24.0"
+msgid "“[line4]Unbelievable. Why did you come, Shirou? There’s nothing you can do now. Are you going to waste your effort again?”"
+msgstr "“[line4]İnanılmaz. Neden geldin, Shirou? Artık yapabileceğin hiçbir şey yok. Çabanı yine mi boşa harcayacaksın?”"
+
+#: 桜ルート十五日目-04.ks:198
+msgctxt "page24.1"
+msgid "A cold voice."
+msgstr "Soğuk bir ses."
+
+#: 桜ルート十五日目-04.ks:199
+msgctxt "page24.2"
+msgid "Illya puts on a cold face."
+msgstr "Illya soğuk bir yüz takınıyor."
+
+#: 桜ルート十五日目-04.ks:202
+msgctxt "page25.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-04.ks:203
+msgctxt "page25.1"
+msgid "I’m used to it."
+msgstr "Buna alışığım."
+
+#: 桜ルート十五日目-04.ks:204
+msgctxt "page25.2"
+msgid "I’m used to seeing that face on her, but…"
+msgstr "Onun o yüzünü görmeye alışığım ama…"
+
+#. ses: sak1504_iri_0020  (Illya)
+#: 桜ルート十五日目-04.ks:208
+msgctxt "page26.0"
+msgid "“You still don’t understand? You can leave Sakura to me. This is my duty, so you can just go home and…”"
+msgstr "“Hala anlamıyor musun? Sakura'yı bana bırakabilirsin. Bu benim görevim, o yüzden eve dönüp…”"
+
+#. ses: sak1504_shi_0160  (Shirou)
+#: 桜ルート十五日目-04.ks:216
+msgctxt "page26.1"
+msgid "“Idiot. Don’t say dealing with the aftermath is your duty.”"
+msgstr "“Aptal. Enkazı toplamanın senin görevin olduğunu söyleme.”"
+
+#: 桜ルート十五日目-04.ks:218
+msgctxt "page26.2"
+msgid "I slap her across the cheek, unable to forgive her."
+msgstr "Onu affedemeyerek yanağına bir tokat atıyorum."
+
+#. ses: sak1504_iri_0030  (Illya)
+#: 桜ルート十五日目-04.ks:223
+msgctxt "page27.0"
+msgid "“Wha[line4] H-How dare you…! It’s not like a gentleman to slap a lady’s cheek! I-I won’t forgive you if you do such a thing to me!”"
+msgstr "“Ne[line4] N-Nasıl cüret edersin…! Bir hanımefendinin yanağına tokat atmak centilmenliğe sığmaz! B-Bana böyle bir şey yaparsan seni affetmem!”"
+
+#. ses: sak1504_shi_0170  (Shirou)
+#: 桜ルート十五日目-04.ks:225
+msgctxt "page27.1"
+msgid "“It’s me that won’t forgive you, you idiot…! I’d be punching you if you were a guy, you bad girl…!”"
+msgstr "“Seni affetmeyecek olan benim, aptal…! Erkek olsaydın yumruk atardım, seni yaramaz kız…!”"
+
+#: 桜ルート十五日目-04.ks:230
+msgctxt "page28.0"
+msgid "I yell back at her."
+msgstr "Ona geri bağırıyorum."
+
+#: 桜ルート十五日目-04.ks:232
+msgctxt "page28.1"
+msgid "I’m happy to be able to see her, but I’m really angry."
+msgstr "Onu görebildiğim için mutluyum ama gerçekten çok öfkeliyim."
+
+#. ses: sak1504_iri_0040  (Illya)
+#: 桜ルート十五日目-04.ks:237
+msgctxt "page29.0"
+msgid "“W-What!? I didn’t do anything to make you mad! I went with Sakura to fulfill my role! It was the best decision I could make, so you don’t have the right to complain[line4]”"
+msgstr "“N-Ne!? Seni kızdıracak hiçbir şey yapmadım! Rolümü yerine getirmek için Sakura'yla gittim! Verebileceğim en iyi karardı, bu yüzden şikayet etmeye hakkın yok[line4]”"
+
+#. ses: sak1504_shi_0180  (Shirou)
+#: 桜ルート十五日目-04.ks:241
+msgctxt "page30.0"
+msgid "“Shut up, I don’t care about that…!"
+msgstr "“Sus, umurumda değil…!"
+
+#. ses: sak1504_shi_0190  (Shirou)
+#: 桜ルート十五日目-04.ks:244
+msgctxt "page30.1"
+msgid "Look, I don’t know about your role. I just came to bring back a bad girl who ran away selfishly."
+msgstr "Bak, senin rolün falan bilmem. Ben sadece bencilce kaçıp giden yaramaz bir kızı geri getirmeye geldim."
+
+#. ses: sak1504_shi_0200  (Shirou)
+#: 桜ルート十五日目-04.ks:246
+msgctxt "page30.2"
+msgid "I won’t be tricked, no matter how much you bluff and pretend you’re all right. I’m going to take you home as long as you don’t want to be here…!”"
+msgstr "Ne kadar blöf yapıp iyiymiş gibi davransan da kanmayacağım. Burada olmak istemediğin sürece seni eve götüreceğim…!”"
+
+#. ses: sak1504_iri_0050  (Illya)
+#: 桜ルート十五日目-04.ks:251
+msgctxt "page31.0"
+msgid "“Wha[line4] W-Who’s bluffing!? I’m not hating it. This body is made to be a Holy Grail. I don’t like becoming the key for them, but if I can use the power of the Holy Grail, Sakura will…”"
+msgstr "“Ne[line4] K-Kim blöf yapıyormuş!? Bundan nefret etmiyorum. Bu beden bir Kutsal Kase olmak için yaratıldı. Onlar için anahtar olmayı sevmiyorum ama Kutsal Kasenin gücünü kullanabilirsem Sakura…”"
+
+#. ses: sak1504_shi_0210  (Shirou)
+#: 桜ルート十五日目-04.ks:255
+msgctxt "page32.0"
+msgid "“That’s called a bluff, you idiot!"
+msgstr "“Buna blöf denir, aptal!"
+
+#. ses: sak1504_shi_0220  (Shirou)
+#: 桜ルート十五日目-04.ks:257
+msgctxt "page32.1"
+msgid "……Look, I don’t care about the Holy Grail. Illya is Illya. If you want to stay as yourself, just ignore all of this. Don’t sacrifice your life for someone else…!”"
+msgstr "……Bak, Kutsal Kase umurumda değil. Illya, Illya'dır. Kendin olarak kalmak istiyorsan tüm bunları boş ver. Hayatını başkası için feda etme…!”"
+
+#: 桜ルート十五日目-04.ks:261
+msgctxt "page33.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-04.ks:262
+msgctxt "page33.1"
+msgid "She looks away."
+msgstr "Bakışlarını kaçırıyor."
+
+#: 桜ルート十五日目-04.ks:263
+msgctxt "page33.2"
+msgid "She bites her lip and…"
+msgstr "Dudağını ısırıyor ve…"
+
+#. ses: sak1504_iri_0060  (Illya)
+#: 桜ルート十五日目-04.ks:267
+msgctxt "page33.3"
+msgid "“That goes for you too, Shirou[line7]”"
+msgstr "“Aynısı senin için de geçerli, Shirou[line7]”"
+
+#: 桜ルート十五日目-04.ks:269
+msgctxt "page33.4"
+msgid "…Murmurs something I can’t hear."
+msgstr "…Duyamadığım bir şeyler mırıldanıyor."
+
+#. ses: sak1504_iri_0070  (Illya)
+#: 桜ルート十五日目-04.ks:274
+msgctxt "page34.0"
+msgid "“…Fine. Let’s say I don’t like this whole thing. What about it? We can’t beat Sakura nor run away from her."
+msgstr "“…Pekala. Diyelim ki tüm bunlardan hoşlanmıyorum. Ne olmuş yani? Sakura'yı ne yenebiliriz ne de ondan kaçabiliriz."
+
+#. ses: sak1504_iri_0080  (Illya)
+#: 桜ルート十五日目-04.ks:276
+msgctxt "page34.1"
+msgid "It’s impossible to get me out of the castle. That’s why Zouken’s letting me roam freely."
+msgstr "Beni kaleden çıkarman imkansız. Zouken'in serbestçe dolaşmama izin vermesinin sebebi bu."
+
+#. ses: sak1504_iri_0090  (Illya)
+#: 桜ルート十五日目-04.ks:278
+msgctxt "page34.2"
+msgid "He’ll overlook you for now, but you won’t make it out of the forest if you’re with me.”"
+msgstr "Şimdilik sana göz yumar ama benimle olursan ormandan sağ çıkamazsın.”"
+
+#: 桜ルート十五日目-04.ks:281
+msgctxt "page35.0"
+msgid "Her red eyes reject me, telling me to go back."
+msgstr "Kırmızı gözleri beni reddediyor, geri dönmemi söylüyor."
+
+#: 桜ルート十五日目-04.ks:284
+msgctxt "page35.1"
+msgid "I[line4]"
+msgstr "Ben[line4]"
+

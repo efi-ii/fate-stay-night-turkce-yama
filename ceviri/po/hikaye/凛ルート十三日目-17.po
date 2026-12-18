@@ -1,0 +1,726 @@
+# Fate/stay night Realta Nua - 凛ルート十三日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十三日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十三日目-17.ks:16
+msgctxt "page0.0"
+msgid "The terrace falls."
+msgstr "Teras çöküyor."
+
+#: 凛ルート十三日目-17.ks:17
+msgctxt "page0.1"
+msgid "The man’s Noble Phantasm destroys the wall of the castle."
+msgstr "Adamın Asil İmgesi şatonun duvarını yıkıyor."
+
+#: 凛ルート十三日目-17.ks:47
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:48
+msgctxt "page1.1"
+msgid "I don’t move at all."
+msgstr "Hiç kıpırdamıyorum."
+
+#: 凛ルート十三日目-17.ks:49
+msgctxt "page1.2"
+msgid "I don’t care about the rubble falling down."
+msgstr "Düşen enkaz umurumda değil."
+
+#: 凛ルート十三日目-17.ks:50
+msgctxt "page1.3"
+msgid "I don’t have time to run, and I have no intention of running."
+msgstr "Kaçacak vaktim yok ve kaçmaya niyetim de yok."
+
+#: 凛ルート十三日目-17.ks:51
+msgctxt "page1.4"
+msgid "I don’t care even if a big piece of debris scratches against my back."
+msgstr "Büyük bir moloz parçası sırtımı sıyırsa da umurumda değil."
+
+#: 凛ルート十三日目-17.ks:52
+msgctxt "page1.5"
+msgid "I can’t think of looking away from that guy now."
+msgstr "Şu an o herifin üzerinden gözümü ayırmayı düşünemiyorum bile."
+
+#. ses: rin1317_gil_0000  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:57
+msgctxt "page2.0"
+msgid "“[line3]Oh. So it is Saber’s Master.”"
+msgstr "“[line3]Oh. Demek Saber’ın Efendisi.”"
+
+#: 凛ルート十三日目-17.ks:58
+msgctxt "page2.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:59
+msgctxt "page2.2"
+msgid "His red eyes react to my enmity."
+msgstr "Kızıl gözleri düşmanlığıma tepki veriyor."
+
+#: 凛ルート十三日目-17.ks:63
+msgctxt "page3.0"
+msgid "[line3][if exp=sf.gtext=='realta']My blood is boiling[else]I’m going crazy[endif]."
+msgstr "[line3][if exp=sf.gtext=='realta']Kanım kaynıyor[else]Delireceğim[endif]."
+
+#: 凛ルート十三日目-17.ks:65
+msgctxt "page3.1"
+msgid "I’ll die in the next instant. There’s no way I’m not afraid of that."
+msgstr "Bir sonraki anda öleceğim. Bundan korkmamam imkânsız."
+
+#: 凛ルート十三日目-17.ks:66
+msgctxt "page3.2"
+msgid "But my body refuses to run away and keeps screaming to defeat that enemy."
+msgstr "Ama bedenim kaçmayı reddediyor ve o düşmanı yenmem için bağırıp duruyor."
+
+#: 凛ルート十三日目-17.ks:67
+msgctxt "page3.3"
+msgid "The girl’s corpse keeps ordering me not to forgive that man."
+msgstr "Kızın cesedi o adamı affetmemem için bana emretmeye devam ediyor."
+
+#: 凛ルート十三日目-17.ks:71
+msgctxt "page4.0"
+msgid "It’s only natural for me to [if exp=sf.gtext=='realta']lose all reason[else]go crazy[endif]."
+msgstr "[if exp=sf.gtext=='realta']Aklımı tamamen kaybetmem[else]Delirmem[endif] çok doğal."
+
+#: 凛ルート十三日目-17.ks:72
+msgctxt "page4.1"
+msgid "My mind churns with conflicting impulses towards life and death."
+msgstr "Aklım yaşama ve ölüme dair çelişen dürtülerle çalkalanıyor."
+
+#: 凛ルート十三日目-17.ks:75
+msgctxt "page5.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin1317_gil_0010  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:78
+msgctxt "page5.1"
+msgid "“It seems you have a will to fight, but that is nothing. You are worthless without Saber.”"
+msgstr "“Savaşma iradesi varmış gibi görünüyor ama bu hiçbir şey değil. Saber olmadan değersizsin.”"
+
+#: 凛ルート十三日目-17.ks:80
+msgctxt "page5.2"
+msgid "A sword appears in his left hand."
+msgstr "Sol elinde bir kılıç beliriyor."
+
+#: 凛ルート十三日目-17.ks:81
+msgctxt "page5.3"
+msgid "The sword is mercilessly raised and should come down to kill Emiya Shirou."
+msgstr "Kılıç acımasızca kaldırılıyor ve Emiya Shirou’yu öldürmek için inmesi gerekiyor."
+
+#: 凛ルート十三日目-17.ks:84
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:85
+msgctxt "page6.1"
+msgid "I keep glaring at the enemy."
+msgstr "Düşmana bakmaya devam ediyorum."
+
+#: 凛ルート十三日目-17.ks:86
+msgctxt "page6.2"
+msgid "I can’t even think about showing my back to him."
+msgstr "Ona sırtımı dönmeyi düşünemiyorum bile."
+
+#. ses: rin1317_sin_0000  (sin)
+#: 凛ルート十三日目-17.ks:91
+msgctxt "page7.0"
+msgid "“[line3]Hold on. I know this guy.”"
+msgstr "“[line3]Dur. Bu herifi tanıyorum.”"
+
+#: 凛ルート十三日目-17.ks:92
+msgctxt "page7.1"
+msgid "The man’s sword stops."
+msgstr "Adamın kılıcı duruyor."
+
+#: 凛ルート十三日目-17.ks:94
+msgctxt "page7.2"
+msgid "Shinji, who was watching from the other side of the wall, walks to the center of the hall."
+msgstr "Duvarın öbür tarafından izleyen Shinji, salonun ortasına yürüyor."
+
+#. ses: rin1317_sin_0010  (sin)
+#: 凛ルート十三日目-17.ks:99
+msgctxt "page8.0"
+msgid "“Yo. Long time no see, Emiya. I didn’t expect to see you here, so I’m a bit surprised.”"
+msgstr "“Yo. Uzun zaman oldu, Emiya. Seni burada görmeyi beklemiyordum, biraz şaşırdım.”"
+
+#: 凛ルート十三日目-17.ks:100
+msgctxt "page8.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:107
+msgctxt "page9.0"
+msgid "The man does not move."
+msgstr "Adam kıpırdamıyor."
+
+#: 凛ルート十三日目-17.ks:108
+msgctxt "page9.1"
+msgid "There’s about ten meters between us."
+msgstr "Aramızda yaklaşık on metre var."
+
+#: 凛ルート十三日目-17.ks:109
+msgctxt "page9.2"
+msgid "…Would I be able to get near him? Even Berserker could not close this distance."
+msgstr "…Ona yaklaşabilir miyim? Berserker bile bu mesafeyi kapatamadı."
+
+#. ses: rin1317_sin_0020  (sin)
+#: 凛ルート十三日目-17.ks:117
+msgctxt "page10.0"
+msgid "“Oh, are you so scared that you can’t talk!? Well, I understand how you feel. I was like that when Rider got killed."
+msgstr "“Oh, o kadar korktun ki konuşamıyor musun!? Neyse, ne hissettiğini anlıyorum. Rider öldürüldüğünde ben de öyleydim."
+
+#. ses: rin1317_sin_0030  (sin)
+#: 凛ルート十三日目-17.ks:119
+msgctxt "page10.1"
+msgid "Yeah, that’s right, that’s right! I’m glad you let me go back then!”"
+msgstr "Evet, doğru, doğru! O zaman beni bıraktığına sevindim!”"
+
+#: 凛ルート十三日目-17.ks:126
+msgctxt "page11.0"
+msgid "There’s nothing I can use as a weapon."
+msgstr "Silah olarak kullanabileceğim hiçbir şey yok."
+
+#: 凛ルート十三日目-17.ks:127
+msgctxt "page11.1"
+msgid "But I don’t care."
+msgstr "Ama umurumda değil."
+
+#: 凛ルート十三日目-17.ks:128
+msgctxt "page11.2"
+msgid "My head is clear right now."
+msgstr "Şu an kafam berrak."
+
+#: 凛ルート十三日目-17.ks:129
+msgctxt "page11.3"
+msgid "I don’t feel any uneasiness about projecting his swords right now[line4]"
+msgstr "Şu an onun kılıçlarını yansıtmak konusunda hiçbir tereddüt hissetmiyorum[line4]"
+
+#. ses: rin1317_sin_0040  (sin)
+#: 凛ルート十三日目-17.ks:133
+msgctxt "page12.0"
+msgid "“Hey, I’m telling you to look at me…!”"
+msgstr "“Hey, sana bana bak diyorum…!”"
+
+#: 凛ルート十三日目-17.ks:134
+msgctxt "page12.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:138
+msgctxt "page13.0"
+msgid "…I slightly shift my gaze in his direction."
+msgstr "…Bakışlarımı hafifçe onun yönüne kaydırıyorum."
+
+#: 凛ルート十三日目-17.ks:139
+msgctxt "page13.1"
+msgid "I look at Shinji while keeping the man in my view."
+msgstr "Adamı görüş alanımda tutarak Shinji’ye bakıyorum."
+
+#. ses: rin1317_sin_0050  (sin)
+#: 凛ルート十三日目-17.ks:144
+msgctxt "page14.0"
+msgid "“That’s right. So you do know who’s the most powerful here.”"
+msgstr "“Evet, öyle. Demek burada kimin en güçlü olduğunu biliyorsun.”"
+
+#: 凛ルート十三日目-17.ks:145
+msgctxt "page14.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:146
+msgctxt "page14.2"
+msgid "I gasp."
+msgstr "Nefesim kesiliyor."
+
+#: 凛ルート十三日目-17.ks:147
+msgctxt "page14.3"
+msgid "It’s not because of what he said. It’s unexpected that he is saying so from the bottom of his heart."
+msgstr "Söylediği şey yüzünden değil. Bunu içtenlikle söylemesi beklenmedik."
+
+#. ses: rin1317_sin_0060  (sin)
+#: 凛ルート十三日目-17.ks:152
+msgctxt "page15.0"
+msgid "“That’s right. So you know, right, Emiya? You’ll die now.”"
+msgstr "“Evet, öyle. Biliyorsun, değil mi, Emiya? Şimdi öleceksin.”"
+
+#: 凛ルート十三日目-17.ks:155
+msgctxt "page16.0"
+msgid "…How out-of-place."
+msgstr "…Ne kadar yersiz."
+
+#: 凛ルート十三日目-17.ks:157
+msgctxt "page16.1"
+msgid "Why say something that’s so obvious?"
+msgstr "Neden bu kadar apaçık bir şey söylüyor?"
+
+#. ses: rin1317_sin_0070  (sin)
+#: 凛ルート十三日目-17.ks:161
+msgctxt "page17.0"
+msgid "“Sorry I didn’t introduce him to you yet, but he’s my new Servant. He’s more amazing than Rider, right?”"
+msgstr "“Seni tanıştırmadığım için kusura bakma ama bu benim yeni Hizmetkarım. Rider’dan daha harika, değil mi?”"
+
+#: 凛ルート十三日目-17.ks:162
+msgctxt "page17.1"
+msgid "Shinji puts his hand on the man’s shoulder."
+msgstr "Shinji elini adamın omzuna koyuyor."
+
+#: 凛ルート十三日目-17.ks:163
+msgctxt "page17.2"
+msgid "And with a delighted face…"
+msgstr "Ve sevinçli bir yüzle…"
+
+#. ses: rin1317_sin_0080  (sin)
+#: 凛ルート十三日目-17.ks:166
+msgctxt "page17.3"
+msgid "“Beg for your life, Emiya. I might consider it.”"
+msgstr "“Hayatın için yalvar, Emiya. Belki düşünürüm.”"
+
+#: 凛ルート十三日目-17.ks:167
+msgctxt "page17.4"
+msgid "…He says something unimaginable."
+msgstr "…Akıl almaz bir şey söylüyor."
+
+#. ses: rin1317_shi_0000  (Shirou)
+#: 凛ルート十三日目-17.ks:171
+msgctxt "page18.0"
+msgid "“I refuse.”"
+msgstr "“Reddediyorum.”"
+
+#: 凛ルート十三日目-17.ks:172
+msgctxt "page18.1"
+msgid "I do not hesitate."
+msgstr "Tereddüt etmiyorum."
+
+#: 凛ルート十三日目-17.ks:173
+msgctxt "page18.2"
+msgid "I answer right away without showing any signs of even considering it."
+msgstr "Düşündüğüme dair hiçbir belirti göstermeden hemen cevap veriyorum."
+
+#. ses: rin1317_sin_0090  (sin)
+#: 凛ルート十三日目-17.ks:178
+msgctxt "page19.0"
+msgid "“……! Fine, then you can die.”"
+msgstr "“……! Peki o zaman, ölebilirsin.”"
+
+#: 凛ルート十三日目-17.ks:180
+msgctxt "page19.1"
+msgid "Shinji jumps back."
+msgstr "Shinji geri sıçrıyor."
+
+#: 凛ルート十三日目-17.ks:184
+msgctxt "page20.0"
+msgid "The man, still with a cold expression, finally brings his sword do[line4]"
+msgstr "Hâlâ soğuk bir ifadeyle duran adam sonunda kılıcını indi[line4]"
+
+#. ses: rin1317_rin_0000  (Rin)
+#: 凛ルート十三日目-17.ks:188
+msgctxt "page20.1"
+msgid "“Hold on. I won’t guarantee your Master’s life if you move an inch.”"
+msgstr "“Dur. Kıpırdarsan Efendinin hayatını garanti etmem.”"
+
+#: 凛ルート十三日目-17.ks:190
+msgctxt "page20.2"
+msgid "[line4]And the man stops his sword once again."
+msgstr "[line4]Ve adam kılıcını bir kez daha durduruyor."
+
+#: 凛ルート十三日目-17.ks:201
+msgctxt "page21.0"
+msgid "Everyone looks up."
+msgstr "Herkes yukarı bakıyor."
+
+#: 凛ルート十三日目-17.ks:202
+msgctxt "page21.1"
+msgid "Everyone down in the hall turns his attention to the girl on the terrace."
+msgstr "Salondaki herkes dikkatini terastaki kıza çeviriyor."
+
+#: 凛ルート十三日目-17.ks:205
+msgctxt "page22.0"
+msgid "Tohsaka’s hand is aimed at Shinji."
+msgstr "Tohsaka’nın eli Shinji’ye doğrultulmuş."
+
+#: 凛ルート十三日目-17.ks:206
+msgctxt "page22.1"
+msgid "Even though Shinji is not a magus, he should know what that means."
+msgstr "Shinji büyücü olmasa da bunun ne anlama geldiğini bilmeli."
+
+#: 凛ルート十三日目-17.ks:208
+msgctxt "page22.2"
+msgid "Tohsaka’s serious."
+msgstr "Tohsaka ciddi."
+
+#: 凛ルート十三日目-17.ks:209
+msgctxt "page22.3"
+msgid "If the man brings down his sword, she will kill Shinji as retaliation."
+msgstr "Adam kılıcını indirirse karşılık olarak Shinji’yi öldürecek."
+
+#. ses: rin1317_sin_0100  (sin)
+#: 凛ルート十三日目-17.ks:213
+msgctxt "page23.0"
+msgid "“T-Tohsaka…! Why are you here…!?”"
+msgstr "“T-Tohsaka…! Burada ne işin var…!?”"
+
+#: 凛ルート十三日目-17.ks:214
+msgctxt "page23.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-17.ks:215
+msgctxt "page23.2"
+msgid "She doesn’t answer, but just keeps her aim on Shinji."
+msgstr "Cevap vermiyor, sadece nişanını Shinji’de tutuyor."
+
+#. ses: rin1317_sin_0110  (sin)
+#: 凛ルート十三日目-17.ks:219
+msgctxt "page24.0"
+msgid "“W[line3]What, are you really going to shoot me, you murderer…!?”"
+msgstr "“N[line3]Ne, gerçekten bana mı ateş edeceksin, katil…!?”"
+
+#. ses: rin1317_rin_0010  (Rin)
+#: 凛ルート十三日目-17.ks:221
+msgctxt "page24.1"
+msgid "“You’re the one who killed first."
+msgstr "“İlk öldüren sensin."
+
+#. ses: rin1317_rin_0020  (Rin)
+#: 凛ルート十三日目-17.ks:223
+msgctxt "page24.2"
+msgid "[line3]Well, I don’t care about that. The right to kill and be killed are the same. You should know that with your human instincts even if you’re not a magus.”"
+msgstr "[line3]Neyse, bu umurumda değil. Öldürme hakkı ile öldürülme hakkı aynıdır. Büyücü olmasan da insan içgüdünle bunu bilmelisin.”"
+
+#. ses: rin1317_sin_0120  (sin)
+#: 凛ルート十三日目-17.ks:225
+msgctxt "page24.3"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十三日目-17.ks:226
+msgctxt "page24.4"
+msgid "Shinji retreats weakly, being stared down by Tohsaka."
+msgstr "Shinji, Tohsaka’nın bakışları altında güçsüzce geri çekiliyor."
+
+#: 凛ルート十三日目-17.ks:229
+msgctxt "page25.0"
+msgid "And…"
+msgstr "Ve…"
+
+#. ses: rin1317_gil_0020  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:232
+msgctxt "page25.1"
+msgid "“[line4]Hm.”"
+msgstr "“[line4]Hm.”"
+
+#: 凛ルート十三日目-17.ks:234
+msgctxt "page25.2"
+msgid "…The man just watches it in delight."
+msgstr "…Adam bunu zevkle izliyor."
+
+#: 凛ルート十三日目-17.ks:237
+msgctxt "page26.0"
+msgid "He looks at Tohsaka."
+msgstr "Tohsaka’ya bakıyor."
+
+#: 凛ルート十三日目-17.ks:245
+msgctxt "page26.1"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 凛ルート十三日目-17.ks:246
+msgctxt "page26.2"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 凛ルート十三日目-17.ks:247
+msgctxt "page26.3"
+msgid "I think there was a strange shaking for an instant."
+msgstr "Bir anlığına garip bir sarsıntı oldu sanıyorum."
+
+#. ses: rin1317_gil_0030  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:263
+msgctxt "page27.0"
+msgid "“I see. You know you will not be able to kill me, so you went after the Master instead. You brought on the negotiation because you know I would not stop even if you killed my Master.”"
+msgstr "“Anlıyorum. Beni öldüremeyeceğini bildiğin için bunun yerine Efendiyi hedef aldın. Efendimi öldürsen bile durmayacağımı bildiğin için müzakere yoluna gittin.”"
+
+#. ses: rin1317_rin_0030  (Rin)
+#: 凛ルート十三日目-17.ks:267
+msgctxt "page28.0"
+msgid "“…That’s right. You wouldn’t stop even if I killed Shinji. But you can consider it in this situation, right?"
+msgstr "“…Doğru. Shinji’yi öldürsem bile durmazsın. Ama bu durumda bunu düşünebilirsin, değil mi?"
+
+#. ses: rin1317_rin_0040  (Rin)
+#: 凛ルート十三日目-17.ks:269
+msgctxt "page28.1"
+msgid "You can save Shinji right now. If you’re a Servant, it should be a hard blow for you to lose your Master.”"
+msgstr "Shinji’yi şu an kurtarabilirsin. Bir Hizmetkarsan Efendini kaybetmek senin için ağır bir darbe olmalı.”"
+
+#. ses: rin1317_gil_0040  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:274
+msgctxt "page29.0"
+msgid "“Hah. I see, you are pretty clever. That is your only option if you want to save that mongrel.”"
+msgstr "“Hah. Anlıyorum, hayli akıllısın. O melezi kurtarmak istiyorsan tek seçeneğin bu.”"
+
+#: 凛ルート十三日目-17.ks:276
+msgctxt "page29.1"
+msgid "His sword disappears."
+msgstr "Kılıcı kayboluyor."
+
+#: 凛ルート十三日目-17.ks:277
+msgctxt "page29.2"
+msgid "He turns his back to me as if he’s lost interest."
+msgstr "İlgisini kaybetmiş gibi bana sırtını dönüyor."
+
+#. ses: rin1317_sin_0130  (sin)
+#: 凛ルート十三日目-17.ks:287
+msgctxt "page30.0"
+msgid "“…! What are you doing!? Who told you to stop…!?”"
+msgstr "“…! Ne yapıyorsun!? Sana durmanı kim söyledi…!?”"
+
+#. ses: rin1317_gil_0050  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:290
+msgctxt "page30.1"
+msgid "“No[line3]the situation has changed, Shinji. She will be perfect as the vessel.”"
+msgstr "“Hayır[line3]durum değişti, Shinji. O, kap olarak mükemmel olacak.”"
+
+#. ses: rin1317_sin_0140  (sin)
+#: 凛ルート十三日目-17.ks:293
+msgctxt "page30.2"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 凛ルート十三日目-17.ks:296
+msgctxt "page31.0"
+msgid "Shinji stops breathing."
+msgstr "Shinji’nin nefesi kesiliyor."
+
+#: 凛ルート十三日目-17.ks:297
+msgctxt "page31.1"
+msgid "His face filled with irritation suddenly turns into a dirty smile."
+msgstr "Öfkeyle dolu yüzü birden pis bir sırıtışa dönüşüyor."
+
+#. ses: rin1317_sin_0150  (sin)
+#: 凛ルート十三日目-17.ks:300
+msgctxt "page31.2"
+msgid "“I see[line3]wow, I’m glad you’re still alive, Tohsaka.”"
+msgstr "“Anlıyorum[line3]vay, hâlâ hayatta olmana sevindim, Tohsaka.”"
+
+#. ses: rin1317_rin_0050  (Rin)
+#: 凛ルート十三日目-17.ks:308
+msgctxt "page32.0"
+msgid "“I see. I’m relieved as well. I’ve known you for a long time even though you’re like that. It’d be discouraging to have you dead already.”"
+msgstr "“Anlıyorum. Ben de rahatladım. Öyle biri olsan da seni uzun zamandır tanıyorum. Şimdiden ölmüş olman moral bozucu olurdu.”"
+
+#: 凛ルート十三日目-17.ks:312
+msgctxt "page33.0"
+msgid "Laughing, Shinji claps his hands."
+msgstr "Shinji gülerek ellerini çırpıyor."
+
+#: 凛ルート十三日目-17.ks:313
+msgctxt "page33.1"
+msgid "…It’s so strange."
+msgstr "…Çok garip."
+
+#: 凛ルート十三日目-17.ks:314
+msgctxt "page33.2"
+msgid "Shinji shows no fear even though Tohsaka can end his life."
+msgstr "Tohsaka hayatına son verebilecekken Shinji hiç korku göstermiyor."
+
+#: 凛ルート十三日目-17.ks:315
+msgctxt "page33.3"
+msgid "It seems an overwhelming joy is numbing his emotions."
+msgstr "Ezici bir sevinç duygularını uyuşturuyor gibi."
+
+#. ses: rin1317_sin_0160  (sin)
+#: 凛ルート十三日目-17.ks:324
+msgctxt "page34.0"
+msgid "“Oh well. With that aside, how about it, Tohsaka? Do you want to forget about Emiya and team up with us?”"
+msgstr "“Neyse. Bunu bir kenara bırakalım, ne dersin Tohsaka? Emiya’yı unutup bizimle takım olmak ister misin?”"
+
+#. ses: rin1317_rin_0060  (Rin)
+#: 凛ルート十三日目-17.ks:326
+msgctxt "page34.1"
+msgid "“[line3]’Us’?”"
+msgstr "“[line3]‘Bizimle’?”"
+
+#. ses: rin1317_sin_0170  (sin)
+#: 凛ルート十三日目-17.ks:331
+msgctxt "page35.0"
+msgid "“That’s right. You should know that Caster is stocking up power. The Ryuudou Temple is the altar this time. It’s a bit unfavorable for us if she’s taking position there and stocking up magical energy.”"
+msgstr "“Evet. Caster’ın güç topladığını biliyorsundur. Bu sefer sunak Ryuudou Tapınağı. Orada yerleşip büyü enerjisi toplaması bizim için biraz elverişsiz.”"
+
+#: 凛ルート十三日目-17.ks:334
+msgctxt "page36.0"
+msgid "Shinji says this with both his hands raised."
+msgstr "Shinji bunu iki elini kaldırarak söylüyor."
+
+#: 凛ルート十三日目-17.ks:335
+msgctxt "page36.1"
+msgid "That’s an obvious fact."
+msgstr "Bu apaçık bir gerçek."
+
+#: 凛ルート十三日目-17.ks:336
+msgctxt "page36.2"
+msgid "If I have to add, it seems Shinji doesn’t know Caster obtained Saber and Archer."
+msgstr "Eklemem gerekirse, Shinji Caster’ın Saber’ı ve Archer’ı da ele geçirdiğini bilmiyor gibi."
+
+#. ses: rin1317_sin_0180  (sin)
+#: 凛ルート十三日目-17.ks:341
+msgctxt "page37.0"
+msgid "“You can tell, right? There’s not much chance of victory by myself."
+msgstr "“Anlıyorsun, değil mi? Tek başıma zafer şansım pek yok."
+
+#. ses: rin1317_sin_0190  (sin)
+#: 凛ルート十三日目-17.ks:343
+msgctxt "page37.1"
+msgid "I beat Berserker’s Master, but this isn’t enough. We can make one that will even beat Caster if you join us.”"
+msgstr "Berserker’ın Efendisini yendim ama bu yetmez. Bize katılırsan Caster’ı bile yenecek bir güç yaratabiliriz.”"
+
+#: 凛ルート十三日目-17.ks:344
+msgctxt "page37.2"
+msgid "Shinji invites her with confidence."
+msgstr "Shinji onu kendinden emin bir şekilde davet ediyor."
+
+#: 凛ルート十三日目-17.ks:345
+msgctxt "page37.3"
+msgid "To that…"
+msgstr "Buna karşılık…"
+
+#. ses: rin1317_rin_0070  (Rin)
+#: 凛ルート十三日目-17.ks:349
+msgctxt "page38.0"
+msgid "“I refuse, Shinji. I don’t know who you’re connected with, but there’s no way I would follow a guy that is being used.”"
+msgstr "“Reddediyorum, Shinji. Kimlerle bağlantılı olduğunu bilmiyorum ama kullanılan bir herifin peşinden gitmem söz konusu bile olamaz.”"
+
+#: 凛ルート十三日目-17.ks:351
+msgctxt "page38.1"
+msgid "Tohsaka refuses him without twitching a brow."
+msgstr "Tohsaka kaşını bile oynatmadan onu reddediyor."
+
+#. ses: rin1317_sin_0200  (sin)
+#: 凛ルート十三日目-17.ks:356
+msgctxt "page39.0"
+msgid "“W[line4]What…?”"
+msgstr "“N[line4]Ne…?”"
+
+#. ses: rin1317_rin_0080  (Rin)
+#: 凛ルート十三日目-17.ks:358
+msgctxt "page39.1"
+msgid "“Can’t you tell? I’m warning you since I’ve known you for a long time. You should get some intelligence to observe what’s going on around you."
+msgstr "“Anlamıyor musun? Seni uzun zamandır tanıdığım için uyarıyorum. Etrafında olup bitenleri gözlemleyecek biraz zekâ edinmelisin."
+
+#. ses: rin1317_rin_0090  (Rin)
+#: 凛ルート十三日目-17.ks:360
+msgctxt "page39.2"
+msgid "You’re the only one who considers Matou Shinji to be a Master. Don’t you realize by now that you don’t have talent as a magus?”"
+msgstr "Matou Shinji’yi Efendi olarak gören tek kişi sensin. Büyücü olarak yeteneğin olmadığını hâlâ fark etmedin mi?”"
+
+#. ses: rin1317_sin_0210  (sin)
+#: 凛ルート十三日目-17.ks:363
+msgctxt "page39.3"
+msgid "“You[line6]!”"
+msgstr "“Sen[line6]!”"
+
+#: 凛ルート十三日目-17.ks:366
+msgctxt "page40.0"
+msgid "Shinji’s face stiffens up."
+msgstr "Shinji’nin yüzü geriliyor."
+
+#: 凛ルート十三日目-17.ks:367
+msgctxt "page40.1"
+msgid "The harsh words must have caused him to forget that his life is in Tohsaka’s hands."
+msgstr "Sert sözler hayatının Tohsaka’nın elinde olduğunu unutturmuş olmalı."
+
+#. ses: rin1317_sin_0220  (sin)
+#: 凛ルート十三日目-17.ks:371
+msgctxt "page40.2"
+msgid "“Do it, Gilgamesh! Kill Emiya and Tohsaka…!”"
+msgstr "“Yap, Gilgamesh! Emiya’yı ve Tohsaka’yı öldür…!”"
+
+#: 凛ルート十三日目-17.ks:373
+msgctxt "page40.3"
+msgid "Shinji orders his Servant."
+msgstr "Shinji Hizmetkarına emir veriyor."
+
+#: 凛ルート十三日目-17.ks:376
+msgctxt "page41.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin1317_sin_0230  (sin)
+#: 凛ルート十三日目-17.ks:385
+msgctxt "page41.1"
+msgid "“W-What, I told you to kill them…! It should be easy for you to kill them before I get killed…!”"
+msgstr "“N-Ne, onları öldür dedim…! Ben öldürülmeden önce onları öldürmen kolay olmalı…!”"
+
+#. ses: rin1317_gil_0060  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:387
+msgctxt "page41.2"
+msgid "“[line3]No, this is too bad, but we are out of time. It will rot if we take any more time.”"
+msgstr "“[line3]Hayır, çok kötü ama vaktimiz doldu. Daha fazla zaman harcarsak çürüyecek.”"
+
+#: 凛ルート十三日目-17.ks:391
+msgctxt "page42.0"
+msgid "The man shows Shinji, who is walking up to him in anger, what is in his right hand."
+msgstr "Adam öfkeyle yanına yürüyen Shinji’ye sağ elindekini gösteriyor."
+
+#: 凛ルート十三日目-17.ks:392
+msgctxt "page42.1"
+msgid "…A red [if exp=sf.gmature]piece of meat[else]mass[endif]."
+msgstr "…Kırmızı bir [if exp=sf.gmature]et parçası[else]kütle[endif]."
+
+#: 凛ルート十三日目-17.ks:393
+msgctxt "page42.2"
+msgid "It is the still-throbbing [if exp=sf.gmature]heart[else]thing[endif] he ripped out of that girl."
+msgstr "O kızdan söküp aldığı, hâlâ atmakta olan [if exp=sf.gmature]kalp[else]şey[endif]."
+
+#. ses: rin1317_sin_0240  (sin)
+#: 凛ルート十三日目-17.ks:398
+msgctxt "page43.0"
+msgid "“Kuh[line4]”"
+msgstr "“Kh[line4]”"
+
+#: 凛ルート十三日目-17.ks:399
+msgctxt "page43.1"
+msgid "Shinji grits his teeth in vexation."
+msgstr "Shinji hıncından dişlerini gıcırdatıyor."
+
+#. ses: rin1317_sin_0250  (sin)
+#: 凛ルート十三日目-17.ks:403
+msgctxt "page44.0"
+msgid "“[line3]Damn, don’t regret it, Tohsaka! I won’t let you be on my side now…!”"
+msgstr "“[line3]Kahretsin, pişman olma, Tohsaka! Artık yanımda olmana izin vermeyeceğim…!”"
+
+#: 凛ルート十三日目-17.ks:405
+msgctxt "page44.1"
+msgid "Shinji runs towards the gate."
+msgstr "Shinji kapıya doğru koşuyor."
+
+#: 凛ルート十三日目-17.ks:408
+msgctxt "page45.0"
+msgid "…The other one stays."
+msgstr "…Diğeri kalıyor."
+
+#: 凛ルート十三日目-17.ks:409
+msgctxt "page45.1"
+msgid "And after watching his master’s disgraceful behavior…"
+msgstr "Ve Efendisinin rezilce davranışını izledikten sonra…"
+
+#. ses: rin1317_gil_0070  (Gilgamesh)
+#: 凛ルート十三日目-17.ks:413
+msgctxt "page45.2"
+msgid "“So that is it. You have a good friend.”"
+msgstr "“Demek öyle. İyi bir arkadaşın var.”"
+
+#: 凛ルート十三日目-17.ks:416
+msgctxt "page45.3"
+msgid "With those delighted words he leaves the room filled with rubble."
+msgstr "Bu sevinçli sözlerle molozla dolu odadan ayrılıyor."
+

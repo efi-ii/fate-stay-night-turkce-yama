@@ -1,0 +1,1547 @@
+# Fate/stay night Realta Nua - 凛ルート六日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート六日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート六日目-12.ks:11
+msgctxt "page0.0"
+msgid "Caster has disappeared."
+msgstr "Caster ortadan kayboldu."
+
+#: 凛ルート六日目-12.ks:12
+msgctxt "page0.1"
+msgid "Only Archer and I remain here."
+msgstr "Burada sadece Archer ve ben kaldık."
+
+#: 凛ルート六日目-12.ks:15
+msgctxt "page1.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート六日目-12.ks:16
+msgctxt "page1.1"
+msgid "His figure just gets on my nerves."
+msgstr "Onun varlığı sinirlerimi bozuyor."
+
+#: 凛ルート六日目-12.ks:17
+msgctxt "page1.2"
+msgid "Archer has saved me twice already."
+msgstr "Archer beni şimdiden iki kez kurtardı."
+
+#: 凛ルート六日目-12.ks:18
+msgctxt "page1.3"
+msgid "Caster would’ve taken my Command Spell without him, and I’m sure I would have died from that rain of light."
+msgstr "O olmasaydı Caster Komut Büyümü alacaktı ve o ışık yağmurundan da kesin ölürdüm."
+
+#: 凛ルート六日目-12.ks:21
+msgctxt "page2.0"
+msgid "But this is different."
+msgstr "Ama bu farklı."
+
+#: 凛ルート六日目-12.ks:22
+msgctxt "page2.1"
+msgid "I can’t forgive him for letting Caster go[line4]"
+msgstr "Caster'ı serbest bıraktığı için onu affedemem[line4]"
+
+#. ses: rin0612_shi_0000  (Shirou)
+#: 凛ルート六日目-12.ks:28
+msgctxt "page3.0"
+msgid "“Archer. Why did you let Caster go?”"
+msgstr "“Archer. Neden Caster'ın gitmesine izin verdin?”"
+
+#. ses: rin0612_arc_0000  (Archer)
+#: 凛ルート六日目-12.ks:31
+msgctxt "page3.1"
+msgid "“It’s because now is not the time to fight her. Even if I did attack her, she would have just run away. Don’t tell me you did not see her teleport.”"
+msgstr "“Çünkü şimdi onunla dövüşme zamanı değil. Ona saldırsaydım bile kaçıp giderdi. Işınlandığını görmediğini söyleme bana.”"
+
+#: 凛ルート六日目-12.ks:35
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-12.ks:36
+msgctxt "page4.1"
+msgid "…That’s certainly true."
+msgstr "…Bu kesinlikle doğru."
+
+#: 凛ルート六日目-12.ks:37
+msgctxt "page4.2"
+msgid "We wouldn’t be able to get Caster if she really wanted to get away."
+msgstr "Caster gerçekten kaçmak isteseydi onu yakalayamazdık."
+
+#: 凛ルート六日目-12.ks:38
+msgctxt "page4.3"
+msgid "After all, this is her territory."
+msgstr "Sonuçta burası onun bölgesi."
+
+#: 凛ルート六日目-12.ks:39
+msgctxt "page4.4"
+msgid "It’s that witch."
+msgstr "Karşımızdaki o cadı."
+
+#: 凛ルート六日目-12.ks:40
+msgctxt "page4.5"
+msgid "Even if she may have been weak, I’m sure she had at least one or two more tricks left up her sleeve."
+msgstr "Zayıflamış olsa bile, kolunda sakladığı en az bir iki numarası daha olduğuna eminim."
+
+#. ses: rin0612_arc_0010  (Archer)
+#: 凛ルート六日目-12.ks:45
+msgctxt "page5.0"
+msgid "“It seems you understand now. If we want to defeat Caster, we have to defeat her Master. Even if she can teleport away, she will eventually disappear if we defeat her Master.”"
+msgstr "“Görünüşe göre şimdi anladın. Caster'ı yenmek istiyorsak Efendisini yenmemiz gerek. Işınlanıp kaçabilse bile, Efendisini yenersek eninde sonunda yok olacaktır.”"
+
+#: 凛ルート六日目-12.ks:48
+msgctxt "page6.0"
+msgid "…Going after the Master and not the Servant."
+msgstr "…Hizmetkarın değil, Efendinin peşine düşmek."
+
+#: 凛ルート六日目-12.ks:49
+msgctxt "page6.1"
+msgid "That’s the correct and the safest approach to the Holy Grail War."
+msgstr "Kutsal Kase Savaşı'na doğru ve en güvenli yaklaşım bu."
+
+#. ses: rin0612_shi_0010  (Shirou)
+#: 凛ルート六日目-12.ks:53
+msgctxt "page7.0"
+msgid "“…I know that. But you’re going to let her get away?"
+msgstr "“…Bunu biliyorum. Ama onun kaçmasına izin mi vereceksin?"
+
+#. ses: rin0612_shi_0020  (Shirou)
+#: 凛ルート六日目-12.ks:55
+msgctxt "page7.1"
+msgid "The incidents in town are all her doing. There will be more victims until we stop Caster. I can’t ignore her and let her be.”"
+msgstr "Kasabadaki olayların hepsi onun işi. Caster'ı durdurana kadar daha fazla kurban olacak. Onu görmezden gelip kendi haline bırakamam.”"
+
+#. ses: rin0612_arc_0020  (Archer)
+#: 凛ルート六日目-12.ks:60
+msgctxt "page8.0"
+msgid "“Why? It’s not something that is harmful to you. Actually, I would like for her to continue."
+msgstr "“Neden? Sana zarar veren bir şey değil. Hatta devam etmesini isterim."
+
+#. ses: rin0612_arc_0030  (Archer)
+#: 凛ルート六日目-12.ks:62
+msgctxt "page8.1"
+msgid "Caster will keep sucking up magical energy and eventually defeat Berserker. We can defeat Caster after that."
+msgstr "Caster büyü enerjisi emmeye devam edip sonunda Berserker'ı yenecek. Ondan sonra Caster'ı biz yeneriz."
+
+#. ses: rin0612_arc_0040  (Archer)
+#: 凛ルート六日目-12.ks:64
+msgctxt "page8.2"
+msgid "Rin and I can defeat Caster, but not Berserker. I’ll let Caster do as she wishes until she defeats Berserker.”"
+msgstr "Rin ve ben Caster'ı yenebiliriz ama Berserker'ı yenemeyiz. Berserker'ı yenene kadar Caster'ın istediğini yapmasına izin vereceğim.”"
+
+#: 凛ルート六日目-12.ks:67
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-12.ks:68
+msgctxt "page9.1"
+msgid "My head heats up."
+msgstr "Kanım beynime sıçrıyor."
+
+#: 凛ルート六日目-12.ks:69
+msgctxt "page9.2"
+msgid "I get so pissed off that I want to punch Archer."
+msgstr "O kadar sinirleniyorum ki Archer'a yumruk atmak istiyorum."
+
+#. ses: rin0612_shi_0030  (Shirou)
+#: 凛ルート六日目-12.ks:73
+msgctxt "page10.0"
+msgid "“[line3]Don’t be ridiculous. Tohsaka won’t do such a thing.”"
+msgstr "“[line3]Saçmalama. Tohsaka böyle bir şey yapmaz.”"
+
+#. ses: rin0612_arc_0050  (Archer)
+#: 凛ルート六日目-12.ks:78
+msgctxt "page11.0"
+msgid "“You’re right. That’s why I want Caster to do so as fast as possible. We can’t avoid fighting if Rin finds Caster. It would be ideal if Caster can defeat Berserker right before that happens.”"
+msgstr "“Haklısın. Bu yüzden Caster'ın bunu olabildiğince çabuk yapmasını istiyorum. Rin, Caster'ı bulursa dövüşmekten kaçınamayız. Caster'ın Berserker'ı tam bundan önce yenmesi ideal olur.”"
+
+#. ses: rin0612_arc_0060  (Archer)
+#: 凛ルート六日目-12.ks:83
+msgctxt "page12.0"
+msgid "“I don’t know how many people will be sacrificed, but it should be cheap if Berserker can be defeated."
+msgstr "“Kaç kişi kurban olur bilmiyorum ama Berserker yenilebiliyorsa bu ucuz bir bedel sayılır."
+
+#. ses: rin0612_arc_0070  (Archer)
+#: 凛ルート六日目-12.ks:85
+msgctxt "page12.1"
+msgid "Humans die anyway. It will not change the ultimate result no matter how they die.”"
+msgstr "İnsanlar zaten ölür. Nasıl öldükleri nihai sonucu değiştirmez.”"
+
+#. ses: rin0612_shi_0040  (Shirou)
+#: 凛ルート六日目-12.ks:89
+msgctxt "page13.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#. ses: rin0612_arc_0080  (Archer)
+#: 凛ルート六日目-12.ks:92
+msgctxt "page13.1"
+msgid "“Caster’s too reserved. She should not only take their magical energy, but their lives as well. It’ll be easier for me to fight if everybody in this town dies. My Master’s too optimistic. If that happens, I’m sure she’ll do anything to win.”"
+msgstr "“Caster fazla çekingen. Sadece büyü enerjilerini değil, canlarını da almalıydı. Bu kasabadaki herkes ölürse benim için dövüşmesi daha kolay olur. Efendim fazla iyimser. Öyle bir şey olursa kazanmak için her şeyi yapacağına eminim.”"
+
+#: 凛ルート六日目-12.ks:95
+msgctxt "page14.0"
+msgid "The knight in red states with a smile."
+msgstr "Kızıl şövalye gülümseyerek bunu dile getiriyor."
+
+#: 凛ルート六日目-12.ks:105
+msgctxt "page14.1"
+msgid "He says it with delight."
+msgstr "Bunu keyifle söylüyor."
+
+#: 凛ルート六日目-12.ks:106
+msgctxt "page14.2"
+msgid "That the people here are only a bother."
+msgstr "Buradaki insanların sadece birer yük olduğunu."
+
+#: 凛ルート六日目-12.ks:115
+msgctxt "page14.3"
+msgid "He’s saying the same thing Caster said[line3]!"
+msgstr "Caster'ın söylediğinin aynısını söylüyor[line3]!"
+
+#. ses: rin0612_shi_0050  (Shirou)
+#: 凛ルート六日目-12.ks:119
+msgctxt "page15.0"
+msgid "“Y[line4]”"
+msgstr "“S[line4]”"
+
+#. ses: rin0612_arc_0090  (Archer)
+#: 凛ルート六日目-12.ks:122
+msgctxt "page15.1"
+msgid "“Oh, I think you know that Rin’s the type that is concerned with formality. She’s great as a magus, but she’s not dirty enough as a Master."
+msgstr "“Ah, Rin'in kurallara bağlı bir tip olduğunu biliyorsundur. Büyücü olarak harika ama bir Efendi olarak yeterince kirli değil."
+
+#. ses: rin0612_arc_0100  (Archer)
+#: 凛ルート六日目-12.ks:124
+msgctxt "page15.2"
+msgid "I wouldn’t be this troubled if she would be more like Caster[line3]”"
+msgstr "Biraz daha Caster gibi olsaydı bu kadar uğraşmazdım[line3]”"
+
+#. ses: rin0612_shi_0060  (Shirou)
+#: 凛ルート六日目-12.ks:128
+msgctxt "page16.0"
+msgid "“You[line4]!”"
+msgstr "“Seni[line4]!”"
+
+#: 凛ルート六日目-12.ks:134
+msgctxt "page16.1"
+msgid "I punch at Archer’s face."
+msgstr "Archer'ın yüzüne bir yumruk savuruyorum."
+
+#: 凛ルート六日目-12.ks:135
+msgctxt "page16.2"
+msgid "Of course, it does not hit as Archer avoids it without trouble."
+msgstr "Elbette isabet etmiyor, Archer zahmetsizce savuşturuyor."
+
+#. ses: rin0612_arc_0110  (Archer)
+#: 凛ルート六日目-12.ks:140
+msgctxt "page17.0"
+msgid "“What are you doing? I thought we were cooperating.”"
+msgstr "“Ne yapıyorsun? İş birliği yapıyoruz sanıyordum.”"
+
+#. ses: rin0612_shi_0070  (Shirou)
+#: 凛ルート六日目-12.ks:142
+msgctxt "page17.1"
+msgid "“Shut up…!"
+msgstr "“Kapa çeneni…!"
+
+#. ses: rin0612_shi_0080  (Shirou)
+#: 凛ルート六日目-12.ks:144
+msgctxt "page17.2"
+msgid "I’m not like you. I can’t sacrifice people around me to win…!”"
+msgstr "Ben senin gibi değilim. Kazanmak için etrafımdaki insanları kurban edemem…!”"
+
+#. ses: rin0612_arc_0120  (Archer)
+#: 凛ルート六日目-12.ks:149
+msgctxt "page18.0"
+msgid "“I feel the same way, Emiya Shirou. But you cannot save everyone."
+msgstr "“Ben de aynı şekilde hissediyorum, Emiya Shirou. Ama herkesi kurtaramazsın."
+
+#. ses: rin0612_arc_0130  (Archer)
+#: 凛ルート六日目-12.ks:151
+msgctxt "page18.1"
+msgid "For example, the damage will extend beyond this town if Caster obtains the Holy Grail. That goes for Illyasviel and the other Masters."
+msgstr "Örneğin Caster Kutsal Kaseyi elde ederse, zarar bu kasabanın ötesine taşacaktır. Aynı şey Illyasviel ve diğer Efendiler için de geçerli."
+
+#. ses: rin0612_arc_0140  (Archer)
+#: 凛ルート六日目-12.ks:153
+msgctxt "page18.2"
+msgid "As far as I know, you and Rin are the only Masters that will not use the Holy Grail for your own good. Therefore, there will be more victims unless we win the Holy Grail War.”"
+msgstr "Bildiğim kadarıyla Kutsal Kaseyi kendi çıkarı için kullanmayacak tek Efendiler sen ve Rinsiniz. Dolayısıyla Kutsal Kase Savaşı'nı biz kazanmazsak daha fazla kurban olacaktır.”"
+
+#. ses: rin0612_arc_0150  (Archer)
+#: 凛ルート六日目-12.ks:158
+msgctxt "page19.0"
+msgid "“In that case[line3]we will sacrifice the people in this town for our benefit."
+msgstr "“Bu durumda[line3] kendi yararımız için bu kasabadaki insanları kurban edeceğiz."
+
+#. ses: rin0612_arc_0160  (Archer)
+#: 凛ルート六日目-12.ks:160
+msgctxt "page19.1"
+msgid "It will be exactly as you want if the damage is reduced as a result.”"
+msgstr "Sonuç olarak zarar azalacaksa bu tam da senin istediğin gibi olacak.”"
+
+#: 凛ルート六日目-12.ks:164
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-12.ks:166
+msgctxt "page20.1"
+msgid "My head is numb."
+msgstr "Kafam uyuşuyor."
+
+#: 凛ルート六日目-12.ks:167
+msgctxt "page20.2"
+msgid "He doesn’t even need to tell me that."
+msgstr "Bunu bana söylemesine bile gerek yok."
+
+#: 凛ルート六日目-12.ks:171
+msgctxt "page21.0"
+msgid "One cannot save everyone."
+msgstr "İnsan herkesi kurtaramaz."
+
+#: 凛ルート六日目-12.ks:173
+msgctxt "page21.1"
+msgid "Kiritsugu always said that."
+msgstr "Kiritsugu bunu hep söylerdi."
+
+#: 凛ルート六日目-12.ks:174
+msgctxt "page21.2"
+msgid "So I shouldn’t feel anything even if he says so[line3]but it just pisses me off…!"
+msgstr "Yani o bunu söylese bile hiçbir şey hissetmemem gerekir[line3] ama beni delirtiyor…!"
+
+#. ses: rin0612_arc_0170  (Archer)
+#: 凛ルート六日目-12.ks:179
+msgctxt "page22.0"
+msgid "“You said you do not want to involve innocent people, right?"
+msgstr "“Masum insanları işe karıştırmak istemediğini söylemiştin, değil mi?"
+
+#. ses: rin0612_arc_0180  (Archer)
+#: 凛ルート六日目-12.ks:181
+msgctxt "page22.1"
+msgid "Then accept it. Nobody can be saved if you try to save everybody."
+msgstr "O halde kabullen. Herkesi kurtarmaya çalışırsan kimse kurtarılamaz."
+
+#. ses: rin0612_arc_0190  (Archer)
+#: 凛ルート六日目-12.ks:183
+msgctxt "page22.2"
+msgid "As Caster said, we are similar, unfortunately. We would have to cooperate if we do not want any victims.”"
+msgstr "Caster'ın dediği gibi, maalesef birbirimize benziyoruz. Kurban verilmesini istemiyorsak iş birliği yapmamız gerekir.”"
+
+#. ses: rin0612_shi_0090  (Shirou)
+#: 凛ルート六日目-12.ks:187
+msgctxt "page23.0"
+msgid "“No…! I won’t cooperate with you. I will never accept you…!”"
+msgstr "“Hayır…! Seninle iş birliği yapmayacağım. Seni asla kabul etmeyeceğim…!”"
+
+#. ses: rin0612_arc_0200  (Archer)
+#: 凛ルート六日目-12.ks:193
+msgctxt "page23.1"
+msgid "“[line3]I see. You only trust Rin, after all.”"
+msgstr "“[line3]Anlıyorum. Sonuçta sadece Rin'e güveniyorsun.”"
+
+#: 凛ルート六日目-12.ks:198
+msgctxt "page24.0"
+msgid "I turn my back to Archer."
+msgstr "Archer’a sırtımı dönüyorum."
+
+#: 凛ルート六日目-12.ks:199
+msgctxt "page24.1"
+msgid "I’m different from him."
+msgstr "Ben ondan farklıyım."
+
+#: 凛ルート六日目-12.ks:200
+msgctxt "page24.2"
+msgid "If I can’t ignore Caster, there’s only one thing I need to do."
+msgstr "Caster'ı görmezden gelemiyorsam yapmam gereken tek bir şey var."
+
+#. ses: rin0612_arc_0210  (Archer)
+#: 凛ルート六日目-12.ks:204
+msgctxt "page25.0"
+msgid "“Do not tell me you’ll go after Caster.”"
+msgstr "“Bana Caster'ın peşinden gideceğini söyleme.”"
+
+#: 凛ルート六日目-12.ks:205
+msgctxt "page25.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート六日目-12.ks:206
+msgctxt "page25.2"
+msgid "I ignore him and keep walking."
+msgstr "Onu görmezden gelip yürümeye devam ediyorum."
+
+#: 凛ルート六日目-12.ks:207
+msgctxt "page25.3"
+msgid "I’m heading inside the temple."
+msgstr "Tapınağın içine doğru ilerliyorum."
+
+#: 凛ルート六日目-12.ks:208
+msgctxt "page25.4"
+msgid "Since this is Caster’s territory, her workshop has to be inside the temple somewhere."
+msgstr "Burası Caster'ın bölgesi olduğuna göre atölyesi tapınağın içinde bir yerde olmalı."
+
+#. ses: rin0612_arc_0220  (Archer)
+#: 凛ルート六日目-12.ks:212
+msgctxt "page26.0"
+msgid "“I can’t believe it. You cannot match Caster by yourself. You should stop if you don’t want to die.”"
+msgstr "“İnanamıyorum. Caster ile tek başına boy ölçüşemezsin. Ölmek istemiyorsan durmalısın.”"
+
+#: 凛ルート六日目-12.ks:213
+msgctxt "page26.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート六日目-12.ks:214
+msgctxt "page26.2"
+msgid "Archer follows me, as if he has more to say."
+msgstr "Archer söyleyecek daha fazla şeyi varmış gibi peşimden geliyor."
+
+#. ses: rin0612_arc_0230  (Archer)
+#: 凛ルート六日目-12.ks:218
+msgctxt "page27.0"
+msgid "“Man, are you going to throw away the life that I’ve saved?"
+msgstr "“Yahu, benim kurtardığım hayatı çöpe mi atacaksın?"
+
+#. ses: rin0612_arc_0240  (Archer)
+#: 凛ルート六日目-12.ks:220
+msgctxt "page27.1"
+msgid "I don’t mind, but at least thank me before you die."
+msgstr "Benim için sorun yok ama ölmeden önce bari bana teşekkür et."
+
+#. ses: rin0612_arc_0250  (Archer)
+#: 凛ルート六日目-12.ks:222
+msgctxt "page27.2"
+msgid "I helped you out of kindness. I won’t ask for you to treat me like your savior, but at least thank me like a friend.”"
+msgstr "Sana iyilik olsun diye yardım ettim. Bana kurtarıcın gibi davranmanı istemiyorum ama en azından bir arkadaş gibi teşekkür et.”"
+
+#. ses: rin0612_shi_0100  (Shirou)
+#: 凛ルート六日目-12.ks:226
+msgctxt "page28.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 凛ルート六日目-12.ks:228
+msgctxt "page28.1"
+msgid "Man, he’s really getting on my nerves!"
+msgstr "Of, gerçekten sinirlerimi bozuyor!"
+
+#. ses: rin0612_shi_0110  (Shirou)
+#: 凛ルート六日目-12.ks:231
+msgctxt "page28.2"
+msgid "“[line4]Shut up, I won’t feel any friendship towards you! Just go back to Tohsaka’s place! I won’t ask for your help even if you offer it to me!”"
+msgstr "“[line4]Kapa çeneni, sana karşı hiçbir dostluk hissetmeyeceğim! Tohsaka'nın yanına dön! Bana yardım teklif etsen bile senden yardım istemeyeceğim!”"
+
+#: 凛ルート六日目-12.ks:234
+msgctxt "page29.0"
+msgid "I look away and walk towards the temple again."
+msgstr "Başımı çevirip yeniden tapınağa doğru yürüyorum."
+
+#: 凛ルート六日目-12.ks:235
+msgctxt "page29.1"
+msgid "There…"
+msgstr "Orada…"
+
+#. ses: rin0612_arc_0260  (Archer)
+#: 凛ルート六日目-12.ks:240
+msgctxt "page29.2"
+msgid "“[line4]I see. Good thing you don’t like me.”"
+msgstr "“[line4]Anlıyorum. Benden hoşlanmaman iyi olmuş.”"
+
+#: 凛ルート六日目-12.ks:242
+msgctxt "page29.3"
+msgid "A chilling intent to kill comes from behind me."
+msgstr "Arkamdan buz gibi bir öldürme niyeti yükseliyor."
+
+#. ses: rin0612_shi_0120  (Shirou)
+#: 凛ルート六日目-12.ks:246
+msgctxt "page30.0"
+msgid "“[line4]What?”"
+msgstr "“[line4]Ne?”"
+
+#: 凛ルート六日目-12.ks:247
+msgctxt "page30.1"
+msgid "I jump back as I turn around…"
+msgstr "Arkamı dönerken geriye sıçrıyorum…"
+
+#: 凛ルート六日目-12.ks:256
+msgctxt "page30.2"
+msgid "At the same time, Archer swings his sword."
+msgstr "Aynı anda Archer kılıcını savuruyor."
+
+#. ses: rin0612_shi_0130  (Shirou)
+#: 凛ルート六日目-12.ks:271
+msgctxt "page31.0"
+msgid "“Ah[line4]guh…?”"
+msgstr "“Ah[line4] gah…?”"
+
+#: 凛ルート六日目-12.ks:274
+msgctxt "page31.1"
+msgid "I’m cut at my shoulder."
+msgstr "Omzumdan kesiliyorum."
+
+#: 凛ルート六日目-12.ks:275
+msgctxt "page31.2"
+msgid "My blood comes flowing out, and my consciousness will fade away if I let my guard down."
+msgstr "Kanım oluk oluk akıyor ve dikkatimi bırakırsam bilincim kapanacak."
+
+#: 凛ルート六日目-12.ks:276
+msgctxt "page31.3"
+msgid "The pain is so sharp that it feels like my body is burning."
+msgstr "Acı o kadar keskin ki bedenim yanıyormuş gibi hissediyorum."
+
+#. ses: rin0612_shi_0140  (Shirou)
+#: 凛ルート六日目-12.ks:286
+msgctxt "page32.0"
+msgid "“Haa[line4]ah.”"
+msgstr "“Haa[line4] ah.”"
+
+#: 凛ルート六日目-12.ks:292
+msgctxt "page32.1"
+msgid "I back up with wobbling steps."
+msgstr "Sendeleyen adımlarla geri çekiliyorum."
+
+#: 凛ルート六日目-12.ks:293
+msgctxt "page32.2"
+msgid "It’s not to run away."
+msgstr "Kaçmak için değil."
+
+#: 凛ルート六日目-12.ks:294
+msgctxt "page32.3"
+msgid "I just don’t have any power, so my feet move back to try to keep my body upright."
+msgstr "Sadece hiç gücüm kalmadığı için ayaklarım bedenimi dik tutmaya çalışarak geriye kayıyor."
+
+#. ses: rin0612_shi_0150  (Shirou)
+#: 凛ルート六日目-12.ks:298
+msgctxt "page33.0"
+msgid "“Y-You[line4]”"
+msgstr "“S-Sen[line4]”"
+
+#. ses: rin0612_arc_0270  (Archer)
+#: 凛ルート六日目-12.ks:301
+msgctxt "page33.1"
+msgid "“I missed, huh? It must have been my mistake in letting out my intent to kill, or it must have been your cleverness in jumping back instantly. Well, I don’t care either way.”"
+msgstr "“Iskaladım mı? Ya öldürme niyetimi dışarı vurduğum için benim hatamdı ya da anında geriye sıçradığın için senin kurnazlığın. Neyse, ikisi de umurumda değil.”"
+
+#: 凛ルート六日目-12.ks:303
+msgctxt "page33.2"
+msgid "Archer walks toward me with the sword wet with my blood."
+msgstr "Archer, kanımla ıslanmış kılıcıyla bana doğru yürüyor."
+
+#. ses: rin0612_shi_0160  (Shirou)
+#: 凛ルート六日目-12.ks:307
+msgctxt "page34.0"
+msgid "“Ah[line5]guh[line4]!”"
+msgstr "“Ah[line5] gah[line4]!”"
+
+#: 凛ルート六日目-12.ks:309
+msgctxt "page34.1"
+msgid "I’ll be killed."
+msgstr "Öldürülecektim."
+
+#: 凛ルート六日目-12.ks:311
+msgctxt "page34.2"
+msgid "I feel that I’ll be killed, so I move my feet in desperation."
+msgstr "Öldürüleceğimi hissediyorum, bu yüzden çaresizce ayaklarımı hareket ettiriyorum."
+
+#: 凛ルート六日目-12.ks:312
+msgctxt "page34.3"
+msgid "[line3]The temple’s exit."
+msgstr "[line3]Tapınağın çıkışı."
+
+#: 凛ルート六日目-12.ks:313
+msgctxt "page34.4"
+msgid "I slowly retreat, trying to make my way to the mountain gate."
+msgstr "Dağ kapısına ulaşmaya çalışarak yavaşça geri çekiliyorum."
+
+#: 凛ルート六日目-12.ks:319
+msgctxt "page35.0"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: 凛ルート六日目-12.ks:321
+msgctxt "page35.1"
+msgid "…He must know this is a fatal wound."
+msgstr "…Bunun ölümcül bir yara olduğunu biliyor olmalı."
+
+#: 凛ルート六日目-12.ks:322
+msgctxt "page35.2"
+msgid "Archer walks toward me without hurry."
+msgstr "Archer acele etmeden bana doğru yürüyor."
+
+#. ses: rin0612_shi_0170  (Shirou)
+#: 凛ルート六日目-12.ks:333
+msgctxt "page36.0"
+msgid "“Haa[line4]ah, ah[line4]!”"
+msgstr "“Haa[line4] ah, ah[line4]!”"
+
+#: 凛ルート六日目-12.ks:335
+msgctxt "page36.1"
+msgid "My mind’s fading."
+msgstr "Zihnim bulanıyor."
+
+#: 凛ルート六日目-12.ks:336
+msgctxt "page36.2"
+msgid "I don’t know what I’m doing."
+msgstr "Ne yaptığımı bilmiyorum."
+
+#: 凛ルート六日目-12.ks:337
+msgctxt "page36.3"
+msgid "I don’t know why I’m heading to the mountain gate, I don’t know why I was attacked. My mind is flowing out along with my blood."
+msgstr "Neden dağ kapısına gittiğimi bilmiyorum, neden saldırıya uğradığımı bilmiyorum. Zihnim kanımla birlikte akıp gidiyor."
+
+#: 凛ルート六日目-12.ks:346
+msgctxt "page37.0"
+msgid "…Maybe I’m still conscious because of the sword he’s holding."
+msgstr "…Belki de hala bilincimin açık olmasının sebebi onun tuttuğu kılıç."
+
+#: 凛ルート六日目-12.ks:347
+msgctxt "page37.1"
+msgid "The white shortsword."
+msgstr "Beyaz kısa kılıç."
+
+#: 凛ルート六日目-12.ks:348
+msgctxt "page37.2"
+msgid "The plain swords are captivating my eyes, and they are stopping me from closing them."
+msgstr "O sade kılıçlar gözlerimi büyülüyor ve onları kapamama engel oluyor."
+
+#. ses: rin0612_shi_0180  (Shirou)
+#: 凛ルート六日目-12.ks:356
+msgctxt "page38.0"
+msgid "“Agh[line4]!”"
+msgstr "“Ah[line4]!”"
+
+#: 凛ルート六日目-12.ks:358
+msgctxt "page38.1"
+msgid "But it comes to an end."
+msgstr "Ama bunun da sonu geliyor."
+
+#: 凛ルート六日目-12.ks:359
+msgctxt "page38.2"
+msgid "The mountain gate is behind me when I realize."
+msgstr "Farkına vardığımda dağ kapısı arkamda kalmış."
+
+#: 凛ルート六日目-12.ks:360
+msgctxt "page38.3"
+msgid "Even though the steps are somewhere behind me, I can’t even turn around."
+msgstr "Basamaklar arkamda bir yerde olmasına rağmen arkamı bile dönemiyorum."
+
+#: 凛ルート六日目-12.ks:361
+msgctxt "page38.4"
+msgid "It’s because Archer will slash Emiya Shirou’s body in half the moment I turn my back[line4]"
+msgstr "Çünkü sırtımı döndüğüm an Archer, Emiya Shirou'nun bedenini ikiye bölecek[line4]"
+
+#. ses: rin0612_arc_0280  (Archer)
+#: 凛ルート六日目-12.ks:366
+msgctxt "page39.0"
+msgid "“This is it. Since you do not have a reason to fight, die here.”"
+msgstr "“Buraya kadar. Savaşmak için bir sebebin olmadığına göre burada öl.”"
+
+#: 凛ルート六日目-12.ks:369
+msgctxt "page39.1"
+msgid "He raises his sword."
+msgstr "Kılıcını kaldırıyor."
+
+#: 凛ルート六日目-12.ks:370
+msgctxt "page39.2"
+msgid "The white yin sword is raised like a guillotine."
+msgstr "Beyaz yin kılıcı bir giyotin gibi havaya kalkıyor."
+
+#. ses: rin0612_shi_0190  (Shirou)
+#: 凛ルート六日目-12.ks:374
+msgctxt "page40.0"
+msgid "“What……? Reason[line4]to fight…?”"
+msgstr "“Ne……? Savaşmak için[line4] sebep mi…?”"
+
+#. ses: rin0612_arc_0290  (Archer)
+#: 凛ルート六日目-12.ks:377
+msgctxt "page40.1"
+msgid "“That’s right. It is only hypocrisy for you to fight for someone else and not yourself. You only wish for peace, and not victory."
+msgstr "“Doğru. Kendin için değil de başkası için savaşman yalnızca ikiyüzlülük. Sen zaferi değil, sadece barışı diliyorsun."
+
+#. ses: rin0612_arc_0300  (Archer)
+#: 凛ルート六日目-12.ks:379
+msgctxt "page40.2"
+msgid "[line3]Such a thing does not exist anywhere in this world.”"
+msgstr "[line3]Böyle bir şey bu dünyanın hiçbir yerinde yoktur.”"
+
+#. ses: rin0612_shi_0200  (Shirou)
+#: 凛ルート六日目-12.ks:383
+msgctxt "page41.0"
+msgid "“Wh[line4]at?”"
+msgstr "“N[line4]e?”"
+
+#: 凛ルート六日目-12.ks:385
+msgctxt "page41.1"
+msgid "I oppose Archer’s words in my fading consciousness."
+msgstr "Solup giden bilincimde Archer'ın sözlerine karşı çıkıyorum."
+
+#: 凛ルート六日目-12.ks:386
+msgctxt "page41.2"
+msgid "But my body and mind are about to disappear."
+msgstr "Ama bedenim ve zihnim yok olmak üzere."
+
+#. ses: rin0612_arc_0310  (Archer)
+#: 凛ルート六日目-12.ks:400
+msgctxt "page42.0"
+msgid "“[line4]Farewell. Drown in your ideals and die.”"
+msgstr "“[line4]Elveda. İdeallerinde boğul ve öl.”"
+
+#: 凛ルート六日目-12.ks:404
+msgctxt "page43.0"
+msgid "His voice is filled with hatred."
+msgstr "Sesi nefretle dolu."
+
+#: 凛ルート六日目-12.ks:405
+msgctxt "page43.1"
+msgid "He swings the Yin-Sword Bakuya."
+msgstr "Yin Kılıcı Bakuya'yı savuruyor."
+
+#: 凛ルート六日目-12.ks:411
+msgctxt "page43.2"
+msgid "He aims for the wound on my shoulder to cut my body for sure this time."
+msgstr "Bu sefer bedenimi kesin olarak kesmek için omzumdaki yarayı hedefliyor."
+
+#: 凛ルート六日目-12.ks:413
+msgctxt "page43.3"
+msgid "[line3]But right before that…"
+msgstr "[line3]Ama tam ondan önce…"
+
+#: 凛ルート六日目-12.ks:415
+msgctxt "page43.4"
+msgid "I want to oppose him so much that I jump backwards."
+msgstr "Ona karşı koymayı o kadar çok istiyorum ki geriye doğru sıçrıyorum."
+
+#. ses: rin0612_arc_0320  (Archer)
+#: 凛ルート六日目-12.ks:426
+msgctxt "page44.0"
+msgid "“Hm[line4]!?”"
+msgstr "“Hm[line4]!?”"
+
+#: 凛ルート六日目-12.ks:427
+msgctxt "page44.1"
+msgid "His sword cuts through air, and my body flies through the air."
+msgstr "Kılıcı havayı yarıyor ve bedenim havada süzülüyor."
+
+#: 凛ルート六日目-12.ks:428
+msgctxt "page44.2"
+msgid "The bottomless darkness is behind me."
+msgstr "Arkamda dipsiz karanlık var."
+
+#: 凛ルート六日目-12.ks:436
+msgctxt "page44.3"
+msgid "A big impact."
+msgstr "Büyük bir darbe."
+
+#: 凛ルート六日目-12.ks:437
+msgctxt "page44.4"
+msgid "After that, my body rolls down the stairs."
+msgstr "Ardından bedenim merdivenlerden aşağı yuvarlanıyor."
+
+#. ses: rin0612_koj_0000  (koj)
+#: 凛ルート六日目-12.ks:462
+msgctxt "page45.0"
+msgid "“What is it?”"
+msgstr "“Ne oldu?”"
+
+#: 凛ルート六日目-12.ks:463
+msgctxt "page45.1"
+msgid "I hear an unfamiliar voice."
+msgstr "Tanıdık olmayan bir ses duyuyorum."
+
+#. ses: rin0612_sav_0000  (sav)
+#: 凛ルート六日目-12.ks:468
+msgctxt "page46.0"
+msgid "“Shirou…!?”"
+msgstr "“Shirou…!?”"
+
+#: 凛ルート六日目-12.ks:469
+msgctxt "page46.1"
+msgid "And I also hear a familiar voice."
+msgstr "Ve tanıdık bir ses de duyuyorum."
+
+#. ses: rin0612_shi_0210  (Shirou)
+#: 凛ルート六日目-12.ks:473
+msgctxt "page47.0"
+msgid "“[line4]Sa… ber[line3]……?”"
+msgstr "“[line4]Sa… ber[line3]……?”"
+
+#: 凛ルート六日目-12.ks:475
+msgctxt "page47.1"
+msgid "My vision is almost gone."
+msgstr "Görüşüm neredeyse tamamen gitti."
+
+#: 凛ルート六日目-12.ks:476
+msgctxt "page47.2"
+msgid "I try to lift my body up and fall onto the steps."
+msgstr "Bedenimi kaldırmaya çalışıyorum ve basamaklara yığılıyorum."
+
+#. ses: rin0612_sav_0010  (sav)
+#: 凛ルート六日目-12.ks:482
+msgctxt "page48.0"
+msgid "“Please hold on, Shirou…! You were pushed down the steps with this wound…!?”"
+msgstr "“Lütfen dayan, Shirou…! Bu yarayla basamaklardan aşağı mı itildin…!?”"
+
+#: 凛ルート六日目-12.ks:484
+msgctxt "page48.1"
+msgid "…Is it Saber?"
+msgstr "…Saber mı?"
+
+#: 凛ルート六日目-12.ks:485
+msgctxt "page48.2"
+msgid "Saber supports my body while she talks with urgency."
+msgstr "Saber telaşla konuşurken bedenimi destekliyor."
+
+#. ses: rin0612_shi_0220  (Shirou)
+#: 凛ルート六日目-12.ks:489
+msgctxt "page49.0"
+msgid "“Ah[line4]gh.”"
+msgstr "“Ah[line4] gh.”"
+
+#: 凛ルート六日目-12.ks:490
+msgctxt "page49.1"
+msgid "But that’s bad."
+msgstr "Ama bu kötü."
+
+#: 凛ルート六日目-12.ks:491
+msgctxt "page49.2"
+msgid "I don’t know who it is, but there’s another Servant here."
+msgstr "Kim olduğunu bilmiyorum ama burada başka bir Hizmetkar daha var."
+
+#: 凛ルート六日目-12.ks:492
+msgctxt "page49.3"
+msgid "She’ll get attacked without being able to defend if she’s so worried about me[line4]"
+msgstr "Benim için bu kadar endişelenirse kendini savunamadan saldırıya uğrayacak[line4]"
+
+#. ses: rin0612_shi_0230  (Shirou)
+#: 凛ルート六日目-12.ks:496
+msgctxt "page50.0"
+msgid "“I-It’s[line4]fine, Saber…”"
+msgstr "“İ-İyiyim[line4] Saber…”"
+
+#. ses: rin0612_sav_0020  (sav)
+#: 凛ルート六日目-12.ks:500
+msgctxt "page50.1"
+msgid "“Be quiet…! We will still make it. With your healing powers, if we return home right away[line4]”"
+msgstr "“Sessiz ol…! Hala yetişebiliriz. İyileşme güçlerinle hemen eve dönersek[line4]”"
+
+#: 凛ルート六日目-12.ks:501
+msgctxt "page50.2"
+msgid "…She must have realized after saying that much."
+msgstr "…Bu kadarını söyledikten sonra fark etmiş olmalı."
+
+#: 凛ルート六日目-12.ks:502
+msgctxt "page50.3"
+msgid "Saber turns back to the Servant, still supporting me."
+msgstr "Saber hala beni desteklerken Hizmetkara doğru dönüyor."
+
+#. ses: rin0612_sav_0030  (sav)
+#: 凛ルート六日目-12.ks:507
+msgctxt "page51.0"
+msgid "“[line3]Assassin. Why did you not attack me?”"
+msgstr "“[line3]Assassin. Bana neden saldırmadın?”"
+
+#. ses: rin0612_koj_0010  (koj)
+#: 凛ルート六日目-12.ks:510
+msgctxt "page51.1"
+msgid "“That would be too rude. Nobody can pick a flower that only appears for an instant.”"
+msgstr "“Bu fazla kaba olurdu. Sadece bir anlığına açan bir çiçeği kimse koparamaz.”"
+
+#: 凛ルート六日目-12.ks:514
+msgctxt "page52.0"
+msgid "“[line4]?”"
+msgstr "“[line4]?”"
+
+#: 凛ルート六日目-12.ks:515
+msgctxt "page52.1"
+msgid "Saber tilts her head in wonder, unable to understand her enemy’s intention."
+msgstr "Düşmanının niyetini anlayamayan Saber şaşkınlıkla başını yana eğiyor."
+
+#. ses: rin0612_koj_0020  (koj)
+#: 凛ルート六日目-12.ks:519
+msgctxt "page53.0"
+msgid "“I was charmed by your face. Your fighting face was nice, but your tense face is beautiful as well. I had to admire it.”"
+msgstr "“Yüzün beni büyüledi. Savaşırkenki yüzün güzeldi ama bu gergin yüzün de bir o kadar güzel. Hayran kalmamak elde değil.”"
+
+#: 凛ルート六日目-12.ks:520
+msgctxt "page53.1"
+msgid "…Is it a kimono?"
+msgstr "…O bir kimono mu?"
+
+#: 凛ルート六日目-12.ks:521
+msgctxt "page53.2"
+msgid "The traditionally-dressed Servant turns his back."
+msgstr "Geleneksel kıyafetli Hizmetkar arkasını dönüyor."
+
+#. ses: rin0612_koj_0030  (koj)
+#: 凛ルート六日目-12.ks:526
+msgctxt "page54.0"
+msgid "“This is enough for tonight. Leave, Saber.”"
+msgstr "“Bu gecelik bu kadar yeter. Git, Saber.”"
+
+#. ses: rin0612_sav_0040  (sav)
+#: 凛ルート六日目-12.ks:529
+msgctxt "page54.1"
+msgid "“Wha[line4]are you going to let us go, Assassin?”"
+msgstr "“Ne[line4] gitmemize izin mi vereceksin, Assassin?”"
+
+#. ses: rin0612_koj_0040  (koj)
+#: 凛ルート六日目-12.ks:531
+msgctxt "page54.2"
+msgid "“Yes. If you promise to continue this battle someday, I will let you go."
+msgstr "“Evet. Bir gün bu savaşa devam etmeye söz verirsen gitmene izin veririm."
+
+#. ses: rin0612_koj_0050  (koj)
+#: 凛ルート六日目-12.ks:533
+msgctxt "page54.3"
+msgid "You cannot fight to your satisfaction like this. That is not my wish.”"
+msgstr "Bu halinle doyasıya savaşamazsın. Benim dileğim bu değil.”"
+
+#: 凛ルート六日目-12.ks:537
+msgctxt "page55.0"
+msgid "Saber glares at Assassin,"
+msgstr "Saber, Assassin'e dik dik bakıyor,"
+
+#: 凛ルート六日目-12.ks:538
+msgctxt "page55.1"
+msgid "and Assassin stares calmly at Saber."
+msgstr "ve Assassin de sakin bir şekilde Saber'ı süzüyor."
+
+#: 凛ルート六日目-12.ks:539
+msgctxt "page55.2"
+msgid "The breath-taking staredown continues for less than ten seconds."
+msgstr "Nefes kesen bu bakışma on saniyeden kısa sürüyor."
+
+#. ses: rin0612_sav_0050  (sav)
+#: 凛ルート六日目-12.ks:544
+msgctxt "page56.0"
+msgid "“…I understand, Assassin. I shall settle this match someday.”"
+msgstr "“…Anlaşıldı, Assassin. Bu maçı bir gün mutlaka sonuçlandıracağım.”"
+
+#. ses: rin0612_koj_0060  (koj)
+#: 凛ルート六日目-12.ks:546
+msgctxt "page56.1"
+msgid "“That is a good response. I will be waiting, king of knights.”"
+msgstr "“Güzel bir cevap. Seni bekliyor olacağım, şövalyeler kralı.”"
+
+#: 凛ルート六日目-12.ks:548
+msgctxt "page56.2"
+msgid "Saber goes down the steps with me in her arms."
+msgstr "Saber beni kollarında taşıyarak basamaklardan aşağı iniyor."
+
+#: 凛ルート六日目-12.ks:549
+msgctxt "page56.3"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#: 凛ルート六日目-12.ks:556
+msgctxt "page56.4"
+msgid "I see the knight in red running down from the mountain, determined not to let me go."
+msgstr "Beni bırakmamaya kararlı kızıl şövalyenin dağdan aşağı koştuğunu görüyorum."
+
+#. ses: rin0612_sav_0060  (sav)
+#: 凛ルート六日目-12.ks:564
+msgctxt "page57.0"
+msgid "“Archer…?”"
+msgstr "“Archer…?”"
+
+#: 凛ルート六日目-12.ks:565
+msgctxt "page57.1"
+msgid "Saber says so in wonder."
+msgstr "Saber şaşkınlıkla böyle diyor."
+
+#: 凛ルート六日目-12.ks:567
+msgctxt "page57.2"
+msgid "[line3]He said…"
+msgstr "[line3]Demişti ki…"
+
+#: 凛ルート六日目-12.ks:568
+msgctxt "page57.3"
+msgid "That he will kill only when he swears to kill."
+msgstr "Yalnızca öldürmeye yemin ettiğinde öldürecekmiş."
+
+#: 凛ルート六日目-12.ks:572
+msgctxt "page58.0"
+msgid "Then there’s no way Archer will let me go."
+msgstr "Öyleyse Archer'ın beni bırakmasının imkanı yok."
+
+#: 凛ルート六日目-12.ks:573
+msgctxt "page58.1"
+msgid "If he used his sword to kill me…"
+msgstr "Beni öldürmek için kılıcını çektiyse…"
+
+#: 凛ルート六日目-12.ks:574
+msgctxt "page58.2"
+msgid "I’m sure he will kill me here no matter what."
+msgstr "Ne olursa olsun beni burada öldüreceğine eminim."
+
+#: 凛ルート六日目-12.ks:584
+msgctxt "page59.0"
+msgid "His red robe flutters like a wing."
+msgstr "Kızıl pelerini bir kanat gibi dalgalanıyor."
+
+#: 凛ルート六日目-12.ks:585
+msgctxt "page59.1"
+msgid "It doesn’t matter if Saber’s here or not."
+msgstr "Saber burada olsun ya da olmasın fark etmiyor."
+
+#: 凛ルート六日目-12.ks:586
+msgctxt "page59.2"
+msgid "Archer jumps down and slashes his sword at me…!"
+msgstr "Archer aşağı sıçrayıp kılıcını bana savuruyor…!"
+
+#: 凛ルート六日目-12.ks:604
+msgctxt "page60.0"
+msgid "Swords clash."
+msgstr "Kılıçlar çarpışıyor."
+
+#: 凛ルート六日目-12.ks:606
+msgctxt "page60.1"
+msgid "[line3]The sword attacks with lightning speed."
+msgstr "[line3]Kılıç şimşek hızıyla saldırıyor."
+
+#: 凛ルート六日目-12.ks:608
+msgctxt "page60.2"
+msgid "The intercepting blade parries Archer’s attack and goes for his neck…!"
+msgstr "Araya giren bıçak Archer'ın saldırısını savuşturup boğazına yöneliyor…!"
+
+#. ses: rin0612_arc_0330  (Archer)
+#: 凛ルート六日目-12.ks:628
+msgctxt "page60.3"
+msgid "“[line4]! Assassin, you[line4]!”"
+msgstr "“[line4]! Assassin, seni[line4]!”"
+
+#: 凛ルート六日目-12.ks:631
+msgctxt "page60.4"
+msgid "Archer twists his body and lands back down."
+msgstr "Archer bedenini büküp yeniden yere iniyor."
+
+#: 凛ルート六日目-12.ks:633
+msgctxt "page60.5"
+msgid "The knight in red cannot come down the steps, being blocked off by the Servant in a kimono."
+msgstr "Kimonolu Hizmetkar tarafından önü kesilen kızıl şövalye basamaklardan aşağı inemiyor."
+
+#. ses: rin0612_arc_0340  (Archer)
+#: 凛ルート六日目-12.ks:638
+msgctxt "page61.0"
+msgid "“Are you going to get in my way, samurai?”"
+msgstr "“Yoluma mı çıkacaksın, samuray?”"
+
+#: 凛ルート六日目-12.ks:644
+msgctxt "page61.1"
+msgid "Archer readies his twin swords and faces Servant Assassin."
+msgstr "Archer ikiz kılıçlarını hazırlayıp Hizmetkar Assassin ile yüzleşiyor."
+
+#: 凛ルート六日目-12.ks:645
+msgctxt "page61.2"
+msgid "Assassin readies his sword as if nothing has happened."
+msgstr "Assassin hiçbir şey olmamış gibi kılıcını hazırlıyor."
+
+#. ses: rin0612_koj_0070  (koj)
+#: 凛ルート六日目-12.ks:654
+msgctxt "page62.0"
+msgid "“That is my line. Are you going to get in my way when I have told them I will let them go?”"
+msgstr "“O benim lafım. Onların gitmesine izin vereceğimi söylemişken benim yoluma mı çıkacaksın?”"
+
+#: 凛ルート六日目-12.ks:655
+msgctxt "page62.1"
+msgid "He says so with delight."
+msgstr "Bunu keyifle söylüyor."
+
+#: 凛ルート六日目-12.ks:656
+msgctxt "page62.2"
+msgid "I don’t know what he’s thinking, but he must really be letting us go[line4]"
+msgstr "Ne düşündüğünü bilmiyorum ama gerçekten de gitmemize izin veriyor olmalı[line4]"
+
+#. ses: rin0612_koj_0080  (koj)
+#: 凛ルート六日目-12.ks:662
+msgctxt "page63.0"
+msgid "“In any event, my role is to guard this gate. I won’t let you through alive, nor will I let you out alive."
+msgstr "“Her halükarda benim görevim bu kapıyı korumak. Ne sağ salim geçmene izin veririm ne de sağ salim çıkmana."
+
+#. ses: rin0612_koj_0090  (koj)
+#: 凛ルート六日目-12.ks:664
+msgctxt "page63.1"
+msgid "[line3]I let you go on your way in, but it is a different story on your way out. Your head is not elegant, but I shall accept it for tonight.”"
+msgstr "[line3]Girerken gitmene izin verdim ama çıkarken durum farklı. Kellen pek zarif değil ama bu gecelik kabul edeceğim.”"
+
+#: 凛ルート六日目-12.ks:673
+msgctxt "page63.2"
+msgid "…His intent to kill leaks out."
+msgstr "…Öldürme niyeti dışarı sızıyor."
+
+#: 凛ルート六日目-12.ks:674
+msgctxt "page63.3"
+msgid "Assassin’s intent to kill is as sharp as his longsword."
+msgstr "Assassin'in öldürme niyeti uzun kılıcı kadar keskin."
+
+#: 凛ルート六日目-12.ks:675
+msgctxt "page63.4"
+msgid "It’s not overbearing like the ones Archer and Saber have."
+msgstr "Archer ve Saber'ınki gibi ezici değil."
+
+#: 凛ルート六日目-12.ks:676
+msgctxt "page63.5"
+msgid "But an enmity sharpened to the extreme is going for the enemy’s neck[line4]"
+msgstr "Ama son haddine kadar bilenmiş bir düşmanlık düşmanın boğazına yöneliyor[line4]"
+
+#. ses: rin0612_arc_0350  (Archer)
+#: 凛ルート六日目-12.ks:681
+msgctxt "page63.6"
+msgid "“[line3]Well said. A mere tool of Caster that could not even hurt Saber is going to fight me?”"
+msgstr "“[line3]Güzel konuştun. Saber'ı bile yaralayamayan, Caster'ın basit bir aleti benimle mi dövüşecek?”"
+
+#. ses: rin0612_koj_0100  (koj)
+#: 凛ルート六日目-12.ks:687
+msgctxt "page64.0"
+msgid "“That goes for you as well. I sent you to surprise that fox, but I am disappointed that you came back for your own safety.”"
+msgstr "“Aynı şey senin için de geçerli. Seni o tilkiyi gafil avlaman için gönderdim ama kendi güvenliğin için geri dönmen beni hayal kırıklığına uğrattı.”"
+
+#: 凛ルート六日目-12.ks:693
+msgctxt "page64.1"
+msgid "They only confront each other for a short while."
+msgstr "Sadece kısa bir süreliğine karşı karşıya geliyorlar."
+
+#: 凛ルート六日目-12.ks:707
+msgctxt "page64.2"
+msgid "They attack each other with amazing techniques."
+msgstr "İnanılmaz tekniklerle birbirlerine saldırıyorlar."
+
+#: 凛ルート六日目-12.ks:710
+msgctxt "page65.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-12.ks:711
+msgctxt "page65.1"
+msgid "I’m fascinated by the scene."
+msgstr "Bu sahne beni büyülüyor."
+
+#: 凛ルート六日目-12.ks:712
+msgctxt "page65.2"
+msgid "To be honest, I can’t understand Assassin’s technique."
+msgstr "Dürüst olmak gerekirse Assassin'in tekniğini anlayamıyorum."
+
+#: 凛ルート六日目-12.ks:713
+msgctxt "page65.3"
+msgid "Even to my experienced eyes, it’s way too fast and too sharp."
+msgstr "Benim tecrübeli gözlerime göre bile fazlasıyla hızlı ve fazlasıyla keskin."
+
+#: 凛ルート六日目-12.ks:717
+msgctxt "page66.0"
+msgid "But[line4]that’s why I’m fascinated by “his” technique."
+msgstr "Ama[line4] beni “onun” tekniğinin büyülemesinin sebebi de bu."
+
+#: 凛ルート六日目-12.ks:718
+msgctxt "page66.1"
+msgid "The dancing twin swords."
+msgstr "Dans eden ikiz kılıçlar."
+
+#: 凛ルート六日目-12.ks:719
+msgctxt "page66.2"
+msgid "Archer is defending Assassin’s incomprehensible attacks with a technique I might be able to acquire."
+msgstr "Archer, Assassin'in akıl almaz saldırılarını benim de edinebileceğim bir teknikle savunuyor."
+
+#: 凛ルート六日目-12.ks:723
+msgctxt "page67.0"
+msgid "…To be honest, you could say I admire it."
+msgstr "…Dürüst olmak gerekirse buna hayran kaldığımı söyleyebilirim."
+
+#: 凛ルート六日目-12.ks:724
+msgctxt "page67.1"
+msgid "He is fighting off Assassin’s demonic technique with techniques only trained by his will and not his natural talent."
+msgstr "Assassin'in şeytani tekniğini, doğuştan gelen yeteneğiyle değil yalnızca iradesiyle geliştirdiği tekniklerle savuşturuyor."
+
+#: 凛ルート六日目-12.ks:728
+msgctxt "page68.0"
+msgid "…Damn, it’s natural that he’s strong."
+msgstr "…Kahretsin, güçlü olması çok doğal."
+
+#: 凛ルート六日目-12.ks:729
+msgctxt "page68.1"
+msgid "Strength unlike Tohsaka or Saber."
+msgstr "Tohsaka'nınkinden ya da Saber'ınkinden farklı bir güç."
+
+#: 凛ルート六日目-12.ks:730
+msgctxt "page68.2"
+msgid "All the training he went through because he’s not extraordinary…"
+msgstr "Sıradan biri olmadığı için geçtiği bütün o eğitimler…"
+
+#: 凛ルート六日目-12.ks:731
+msgctxt "page68.3"
+msgid "[line3]He probably had nothing."
+msgstr "[line3]Muhtemelen hiçbir şeyi yoktu."
+
+#: 凛ルート六日目-12.ks:732
+msgctxt "page68.4"
+msgid "That’s why he took the small thing he had, trained it with all his might, and got it to that level[line4]"
+msgstr "Bu yüzden elindeki küçücük şeyi aldı, bütün gücüyle geliştirdi ve onu o seviyeye getirdi[line4]"
+
+#. ses: rin0612_sav_0070  (sav)
+#: 凛ルート六日目-12.ks:736
+msgctxt "page69.0"
+msgid "“…Shirou, let us go now. We have to treat your body.”"
+msgstr "“…Shirou, hadi artık gidelim. Vücudunu tedavi etmemiz gerek.”"
+
+#: 凛ルート六日目-12.ks:738
+msgctxt "page69.1"
+msgid "I come back to reality with Saber’s voice."
+msgstr "Saber’ın sesiyle gerçeğe dönüyorum."
+
+#: 凛ルート六日目-12.ks:744
+msgctxt "page69.2"
+msgid "We leave the Ryuudou Temple with Saber carrying me."
+msgstr "Saber beni taşırken Ryuudou Tapınağı’ndan ayrılıyoruz."
+
+#: 凛ルート六日目-12.ks:745
+msgctxt "page69.3"
+msgid "The clashing of Assassin and Archer can still be heard behind us."
+msgstr "Assassin ile Archer’ın çatışması arkamızda hâlâ duyuluyor."
+
+#: 凛ルート六日目-12.ks:758
+msgctxt "page70.0"
+msgid "My wound is almost healed by the time we get back."
+msgstr "Geri döndüğümüzde yaram neredeyse iyileşmiş."
+
+#. ses: rin0612_rin_0000  (Rin)
+#: 凛ルート六日目-12.ks:767
+msgctxt "page70.1"
+msgid "‘Saber’s self-healing powers might be flowing into you since you’re connected with her.’"
+msgstr "‘Onunla bağlantılı olduğun için Saber’ın kendi kendini iyileştirme gücü sana akıyor olabilir.’"
+
+#: 凛ルート六日目-12.ks:773
+msgctxt "page70.2"
+msgid "Tohsaka’s guess might be right as my wound heals faster when Saber’s touching me."
+msgstr "Tohsaka’nın tahmini doğru olabilir, çünkü Saber bana dokunduğunda yaram daha hızlı iyileşiyor."
+
+#. ses: rin0612_sav_0080  (sav)
+#: 凛ルート六日目-12.ks:778
+msgctxt "page71.0"
+msgid "“So what happened, Shirou?”"
+msgstr "“Peki ne oldu, Shirou?”"
+
+#: 凛ルート六日目-12.ks:779
+msgctxt "page71.1"
+msgid "Saber demands an explanation once we get to the dojo after treating my wound and getting changed."
+msgstr "Yaramı tedavi edip üstümü değiştirdikten sonra dojoya varınca Saber bir açıklama istiyor."
+
+#: 凛ルート六日目-12.ks:783
+msgctxt "page72.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-12.ks:784
+msgctxt "page72.1"
+msgid "I try to tell her all the important things."
+msgstr "Bütün önemli şeyleri anlatmaya çalışıyorum."
+
+#: 凛ルート六日目-12.ks:785
+msgctxt "page72.2"
+msgid "How I was controlled by Caster and went to the temple…"
+msgstr "Caster tarafından nasıl kontrol edilip tapınağa gittiğimi…"
+
+#: 凛ルート六日目-12.ks:786
+msgctxt "page72.3"
+msgid "The relationship between Caster and the coma incidents happening in town…"
+msgstr "Caster ile kasabada yaşanan koma olayları arasındaki ilişkiyi…"
+
+#: 凛ルート六日目-12.ks:787
+msgctxt "page72.4"
+msgid "How Archer came and saved me when my Command Spell was about to get taken away…"
+msgstr "Komut Büyüm elimden alınmak üzereyken Archer’ın nasıl gelip beni kurtardığını…"
+
+#: 凛ルート六日目-12.ks:788
+msgctxt "page72.5"
+msgid "And how Archer tried to kill me in the end."
+msgstr "Ve sonunda Archer’ın beni nasıl öldürmeye çalıştığını."
+
+#: 凛ルート六日目-12.ks:792
+msgctxt "page73.0"
+msgid "Saber is pondering something."
+msgstr "Saber bir şey düşünüyor."
+
+#: 凛ルート六日目-12.ks:793
+msgctxt "page73.1"
+msgid "I’m sure she wants to first organize things in her head since so many things occurred in one night."
+msgstr "Tek bir gecede o kadar çok şey olduğu için önce kafasında toparlamak istediğinden eminim."
+
+#. ses: rin0612_sav_0090  (sav)
+#: 凛ルート六日目-12.ks:796
+msgctxt "page73.2"
+msgid "“…I see. Then Archer let Caster go?”"
+msgstr "“…Anlıyorum. Yani Archer, Caster’ı serbest bıraktı?”"
+
+#. ses: rin0612_shi_0240  (Shirou)
+#: 凛ルート六日目-12.ks:800
+msgctxt "page74.0"
+msgid "“Yeah, he let her go. He’s the worst guy ever. He’s not any different from Caster if he’s using Caster to win…!”"
+msgstr "“Evet, bıraktı. Gelmiş geçmiş en berbat herifi. Kazanmak için Caster’ı kullanıyorsa Caster’dan hiçbir farkı yok…!”"
+
+#: 凛ルート六日目-12.ks:801
+msgctxt "page74.1"
+msgid "It pisses me off again now that I recall it."
+msgstr "Hatırlayınca yine sinirim bozuluyor."
+
+#: 凛ルート六日目-12.ks:802
+msgctxt "page74.2"
+msgid "Damn, I should have punched him in his face back then…!"
+msgstr "Kahretsin, o zaman suratına yumruğu geçirmeliydim…!"
+
+#: 凛ルート六日目-12.ks:806
+msgctxt "page75.0"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 凛ルート六日目-12.ks:807
+msgctxt "page75.1"
+msgid "Saber has a weird expression."
+msgstr "Saber’ın tuhaf bir ifadesi var."
+
+#. ses: rin0612_shi_0250  (Shirou)
+#: 凛ルート六日目-12.ks:811
+msgctxt "page76.0"
+msgid "“…Saber. Why are you smiling?”"
+msgstr "“…Saber. Neden gülümsüyorsun?”"
+
+#. ses: rin0612_sav_0100  (sav)
+#: 凛ルート六日目-12.ks:813
+msgctxt "page76.1"
+msgid "“Well, I just thought it is rare for you to insult someone. I have only been with you for a few days, but I understand that you are not one to insult others.”"
+msgstr "“Şey, birine hakaret etmenin senin için nadir bir şey olduğunu düşündüm. Seninle yalnızca birkaç gündür birlikteyim ama başkalarına hakaret edecek biri olmadığını anlıyorum.”"
+
+#. ses: rin0612_shi_0260  (Shirou)
+#: 凛ルート六日目-12.ks:817
+msgctxt "page77.0"
+msgid "“Hm[line8]”"
+msgstr "“Hm[line8]”"
+
+#: 凛ルート六日目-12.ks:818
+msgctxt "page77.1"
+msgid "…Now that she mentions it, I contemplate my immature actions for complaining."
+msgstr "…Söylediğine göre, şikâyet etmekle ne kadar çocukça davrandığımı düşünüyorum."
+
+#. ses: rin0612_shi_0270  (Shirou)
+#: 凛ルート六日目-12.ks:822
+msgctxt "page78.0"
+msgid "“…But I can’t help it. Archer said things that deserve it. And most of all, he insulted his own partner, Tohsaka.”"
+msgstr "“…Ama elimde değil. Archer hak edecek şeyler söyledi. Hepsinden önemlisi, kendi ortağı Tohsaka’ya hakaret etti.”"
+
+#. ses: rin0612_sav_0110  (sav)
+#: 凛ルート六日目-12.ks:827
+msgctxt "page79.0"
+msgid "“Yes. [line3]But Shirou, I would like to ask something. Are you angry at Archer’s betrayal?"
+msgstr "“Evet. [line3]Ama Shirou, bir şey sormak istiyorum. Archer’ın ihanetine mi kızgınsın?"
+
+#. ses: rin0612_sav_0120  (sav)
+#: 凛ルート六日目-12.ks:829
+msgctxt "page79.1"
+msgid "It seems you are not mad at Archer for attacking you.”"
+msgstr "Sana saldırdığı için Archer’a kızgın değilmişsin gibi görünüyor.”"
+
+#. ses: rin0612_shi_0280  (Shirou)
+#: 凛ルート六日目-12.ks:833
+msgctxt "page80.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 凛ルート六日目-12.ks:834
+msgctxt "page80.1"
+msgid "[line3]Oh yeah."
+msgstr "[line3]Doğru ya."
+
+#: 凛ルート六日目-12.ks:835
+msgctxt "page80.2"
+msgid "So the fact that Archer tried to kill me would be “betrayal”."
+msgstr "Yani Archer’ın beni öldürmeye çalışması “ihanet” sayılır."
+
+#: 凛ルート六日目-12.ks:836
+msgctxt "page80.3"
+msgid "…But that’s…"
+msgstr "…Ama bu…"
+
+#. ses: rin0612_shi_0290  (Shirou)
+#: 凛ルート六日目-12.ks:840
+msgctxt "page81.0"
+msgid "“…No. It doesn’t mean he betrayed me."
+msgstr "“…Hayır. Bana ihanet ettiği anlamına gelmiyor."
+
+#. ses: rin0612_shi_0300  (Shirou)
+#: 凛ルート六日目-12.ks:842
+msgctxt "page81.1"
+msgid "I haven’t made any promises with him from the beginning. So I think it’s fair even if he attacked me.”"
+msgstr "Onunla en başından beri hiçbir söz vermedim. Bu yüzden bana saldırması bile haklı sayılır diye düşünüyorum.”"
+
+#. ses: rin0612_sav_0130  (sav)
+#: 凛ルート六日目-12.ks:849
+msgctxt "page81.2"
+msgid "“That is true, but… Geez, you are a mystery to me.”"
+msgstr "“Doğru, ama… Off, sen benim için tam bir muammasın.”"
+
+#: 凛ルート六日目-12.ks:854
+msgctxt "page82.0"
+msgid "She says so in utter amazement."
+msgstr "Bunu tam bir şaşkınlıkla söylüyor."
+
+#: 凛ルート六日目-12.ks:856
+msgctxt "page82.1"
+msgid "But I think there’s some friendliness in her tone."
+msgstr "Ama sesinde bir tür samimiyet olduğunu düşünüyorum."
+
+#. ses: rin0612_sav_0140  (sav)
+#: 凛ルート六日目-12.ks:861
+msgctxt "page83.0"
+msgid "“I feel the same way as you, Shirou. We cannot let Caster be, but Archer is not cruel.”"
+msgstr "“Ben de senin gibi hissediyorum, Shirou. Caster’ı başıboş bırakamayız ama Archer acımasız değil.”"
+
+#. ses: rin0612_shi_0310  (Shirou)
+#: 凛ルート六日目-12.ks:863
+msgctxt "page83.1"
+msgid "“Huh…? Wait, what part of our conversation were you listening to?”"
+msgstr "“Ha…? Dur, konuşmamızın hangi kısmını dinliyordun?”"
+
+#. ses: rin0612_sav_0150  (sav)
+#: 凛ルート六日目-12.ks:867
+msgctxt "page84.0"
+msgid "“Everything. Based on all that I have heard, I am saying I have the same opinion as you."
+msgstr "“Hepsini. Duyduğum her şeye dayanarak seninle aynı görüşte olduğumu söylüyorum."
+
+#. ses: rin0612_sav_0160  (sav)
+#: 凛ルート六日目-12.ks:869
+msgctxt "page84.1"
+msgid "And his sword technique is a clear stream. He must not have anything evil in his mind. I believe his dance-like techniques indicate his character.”"
+msgstr "Üstelik kılıç tekniği berrak bir dere gibi. Aklında kötü hiçbir şey olmasa gerek. Dans gibi tekniklerinin karakterini gösterdiğine inanıyorum.”"
+
+#: 凛ルート六日目-12.ks:873
+msgctxt "page85.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 凛ルート六日目-12.ks:874
+msgctxt "page85.1"
+msgid "I like it even less now."
+msgstr "Bu hoşuma daha da gitmiyor."
+
+#: 凛ルート六日目-12.ks:875
+msgctxt "page85.2"
+msgid "Something’s wrong with Saber to praise him."
+msgstr "Saber’ın onu övmesinde bir terslik var."
+
+#: 凛ルート六日目-12.ks:876
+msgctxt "page85.3"
+msgid "First of all, Archer’s technique is[line4]"
+msgstr "Her şeyden önce Archer’ın tekniği[line4]"
+
+#. ses: rin0612_shi_0320  (Shirou)
+#: 凛ルート六日目-12.ks:887
+msgctxt "page86.0"
+msgid "“Oh[line8]”"
+msgstr "“Ah[line8]”"
+
+#: 凛ルート六日目-12.ks:888
+msgctxt "page86.1"
+msgid "No, I was crazy back then!"
+msgstr "Hayır, o zaman aklımı kaçırmıştım!"
+
+#: 凛ルート六日目-12.ks:889
+msgctxt "page86.2"
+msgid "He’s like a yogurt that’s about to expire compared to Saber!"
+msgstr "Saber’ın yanında son kullanma tarihi geçmek üzere olan bir yoğurt gibi!"
+
+#. ses: rin0612_shi_0330  (Shirou)
+#: 凛ルート六日目-12.ks:893
+msgctxt "page87.0"
+msgid "“Humph. What are you saying? His technique is nothing. He couldn’t kill me even when he attacked me by surprise. How can he call himself a Servant like that?”"
+msgstr "“Hmph. Ne diyorsun sen? Tekniği hiçbir şey. Ona sürpriz saldırdığında bile beni öldüremedi. Böyle olup nasıl kendine Hizmetkar diyebiliyor?”"
+
+#. ses: rin0612_sav_0170  (sav)
+#: 凛ルート六日目-12.ks:896
+msgctxt "page87.1"
+msgid "“It is because you have talent as well, Shirou. You should be able to be as good as Archer if you train for a long time.”"
+msgstr "“Çünkü sen de yeteneklisin, Shirou. Uzun süre çalışırsan Archer kadar iyi olabilirsin.”"
+
+#. ses: rin0612_shi_0340  (Shirou)
+#: 凛ルート六日目-12.ks:900
+msgctxt "page88.0"
+msgid "“Guh[line4]”"
+msgstr "“Guh[line4]”"
+
+#: 凛ルート六日目-12.ks:901
+msgctxt "page88.1"
+msgid "I can’t object if Saber says so with a face like that."
+msgstr "Saber öyle bir yüzle söyleyince itiraz edemiyorum."
+
+#: 凛ルート六日目-12.ks:902
+msgctxt "page88.2"
+msgid "…Anyway, it seems Saber approves of Archer’s technique."
+msgstr "…Neyse, görünüşe göre Saber, Archer’ın tekniğini onaylıyor."
+
+#: 凛ルート六日目-12.ks:903
+msgctxt "page88.3"
+msgid "I don’t know why, but I don’t like that fact."
+msgstr "Nedenini bilmiyorum ama bu durumdan hoşlanmıyorum."
+
+#. ses: rin0612_shi_0350  (Shirou)
+#: 凛ルート六日目-12.ks:907
+msgctxt "page89.0"
+msgid "“[line4]Saber. You said I have talent, right?”"
+msgstr "“[line4]Saber. Yeteneğim olduğunu söyledin, değil mi?”"
+
+#. ses: rin0612_sav_0180  (sav)
+#: 凛ルート六日目-12.ks:910
+msgctxt "page89.1"
+msgid "“Yes. You will be a good fighter if you train for a long time.”"
+msgstr "“Evet. Uzun süre çalışırsan iyi bir savaşçı olursun.”"
+
+#. ses: rin0612_shi_0360  (Shirou)
+#: 凛ルート六日目-12.ks:914
+msgctxt "page90.0"
+msgid "“…I’ve decided. Teach me stuff as soon as my wound heals."
+msgstr "“…Karar verdim. Yaram iyileşir iyileşmez bana bir şeyler öğret."
+
+#. ses: rin0612_shi_0370  (Shirou)
+#: 凛ルート六日目-12.ks:916
+msgctxt "page90.1"
+msgid "Not how to survive, but how to fight.”"
+msgstr "Hayatta kalmayı değil, nasıl savaşılacağını.”"
+
+#: 凛ルート六日目-12.ks:917
+msgctxt "page90.2"
+msgid "I hold Saber’s hand and stare at her directly in her eyes."
+msgstr "Saber’ın elini tutup doğrudan gözlerinin içine bakıyorum."
+
+#. ses: rin0612_sav_0190  (sav)
+#: 凛ルート六日目-12.ks:922
+msgctxt "page91.0"
+msgid "“Eh[line4]oh, yes. I do not mind if you say so.”"
+msgstr "“Ee[line4]ah, evet. Sen öyle diyorsan itirazım yok.”"
+
+#: 凛ルート六日目-12.ks:926
+msgctxt "page92.0"
+msgid "All right. I have no complaints if Saber can teach me."
+msgstr "Tamam. Saber öğretebilirse benim şikâyetim yok."
+
+#: 凛ルート六日目-12.ks:927
+msgctxt "page92.1"
+msgid "I won’t make the same mistake I made tonight, and it’s not like me to keep running away."
+msgstr "Bu gece yaptığım hatayı tekrarlamayacağım, sürekli kaçmak da bana yakışmaz."
+
+#: 凛ルート六日目-12.ks:930
+msgctxt "page93.0"
+msgid "…And more than anything…"
+msgstr "…Hem hepsinden önemlisi…"
+
+#: 凛ルート六日目-12.ks:931
+msgctxt "page93.1"
+msgid "I cannot lose to that guy who said we need more victims in order to reduce the number of victims[line4]"
+msgstr "Kurbanların sayısını azaltmak için daha fazla kurban gerekir diyen o herife yenilemem[line4]"
+

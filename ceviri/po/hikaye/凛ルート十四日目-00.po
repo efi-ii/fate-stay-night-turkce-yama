@@ -1,0 +1,633 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1400_cas_0000  (Caster)
+#: 凛ルート十四日目-00.ks:10
+msgctxt "page0.0"
+msgid "“Ah[line4]kuh.”"
+msgstr "“Ah[line4]gh.”"
+
+#: 凛ルート十四日目-00.ks:12
+msgctxt "page0.1"
+msgid "Caster regains consciousness."
+msgstr "Caster’ın bilinci yerine geliyor."
+
+#: 凛ルート十四日目-00.ks:14
+msgctxt "page0.2"
+msgid "Protected by Kuzuki, Caster looks around the temple."
+msgstr "Kuzuki tarafından korunan Caster tapınağın içine bakıyor."
+
+#: 凛ルート十四日目-00.ks:17
+msgctxt "page1.0"
+msgid "…This is it."
+msgstr "…İşte bu."
+
+#: 凛ルート十四日目-00.ks:18
+msgctxt "page1.1"
+msgid "The surprise attack won’t work on Caster anymore."
+msgstr "Baskın artık Caster’a işlemeyecek."
+
+#: 凛ルート十四日目-00.ks:19
+msgctxt "page1.2"
+msgid "Tohsaka is tired and I can only project two more swords."
+msgstr "Tohsaka yorgun ve ben yalnızca iki kılıç daha yansıtabilirim."
+
+#: 凛ルート十四日目-00.ks:21
+msgctxt "page1.3"
+msgid "[line4]If…"
+msgstr "[line4]Eğer…"
+
+#: 凛ルート十四日目-00.ks:22
+msgctxt "page1.4"
+msgid "If Caster uses “her” in this situation, we will never make it out of here alive[line4]"
+msgstr "Eğer Caster bu durumda “onu” kullanırsa, buradan asla canlı çıkamayız[line4]"
+
+#. ses: rin1400_cas_0010  (Caster)
+#: 凛ルート十四日目-00.ks:27
+msgctxt "page2.0"
+msgid "“……Phew. I thank you, Master. I would have been defeated without you.”"
+msgstr "“……Fiuh. Teşekkür ederim, Efendi. Sen olmasaydın yenilirdim.”"
+
+#. ses: rin1400_kuz_0000  (Kuzuki)
+#: 凛ルート十四日目-00.ks:30
+msgctxt "page2.1"
+msgid "“You do not need to flatter me. Just get Saber. We cannot take them lightly.”"
+msgstr "“Beni pohpohlamana gerek yok. Sadece Saber’ı al. Onları hafife alamayız.”"
+
+#. ses: rin1400_cas_0020  (Caster)
+#: 凛ルート十四日目-00.ks:33
+msgctxt "page2.2"
+msgid "“Yes. That is a good decision, Master.”"
+msgstr "“Evet. Bu iyi bir karar, Efendi.”"
+
+#: 凛ルート十四日目-00.ks:34
+msgctxt "page2.3"
+msgid "Caster points to the woman on the altar."
+msgstr "Caster sunaktaki kadını işaret ediyor."
+
+#: 凛ルート十四日目-00.ks:37
+msgctxt "page3.0"
+msgid "The visible binding of the curse."
+msgstr "Lanetin gözle görülür bağı."
+
+#: 凛ルート十四日目-00.ks:38
+msgctxt "page3.1"
+msgid "And when Caster tries to release it…"
+msgstr "Ve Caster onu serbest bırakmaya çalışırken…"
+
+#. ses: rin1400_arc_0000  (Archer)
+#: 凛ルート十四日目-00.ks:52
+msgctxt "page4.0"
+msgid "“[line3]Yes. If only you had done it a few seconds sooner.”"
+msgstr "“[line3]Evet. Keşke bunu birkaç saniye önce yapsaydın.”"
+
+#: 凛ルート十四日目-00.ks:57
+msgctxt "page5.0"
+msgid "Above me."
+msgstr "Üstümde."
+
+#: 凛ルート十四日目-00.ks:58
+msgctxt "page5.1"
+msgid "I hear a soft voice from the stairs leading up."
+msgstr "Yukarı çıkan merdivenlerden yumuşak bir ses duyuyorum."
+
+#: 凛ルート十四日目-00.ks:62
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-00.ks:63
+msgctxt "page6.1"
+msgid "It is Caster that notices the strange event first."
+msgstr "Garip olayı ilk fark eden Caster oluyor."
+
+#: 凛ルート十四日目-00.ks:64
+msgctxt "page6.2"
+msgid "Kuzuki doesn’t notice."
+msgstr "Kuzuki fark etmiyor."
+
+#: 凛ルート十四日目-00.ks:65
+msgctxt "page6.3"
+msgid "It is because Kuzuki cannot detect magical energy."
+msgstr "Çünkü Kuzuki büyü enerjisini algılayamıyor."
+
+#: 凛ルート十四日目-00.ks:69
+msgctxt "page7.0"
+msgid "Caster moves."
+msgstr "Caster hareket ediyor."
+
+#: 凛ルート十四日目-00.ks:70
+msgctxt "page7.1"
+msgid "Above her Master…"
+msgstr "Efendisinin üstünde…"
+
+#: 凛ルート十四日目-00.ks:71
+msgctxt "page7.2"
+msgid "Above Kuzuki Souichirou’s head…"
+msgstr "Kuzuki Souichirou’nun başının üstünde…"
+
+#: 凛ルート十四日目-00.ks:79
+msgctxt "page7.3"
+msgid "Are floating numerous swords."
+msgstr "Sayısız kılıç süzülüyor."
+
+#. ses: rin1400_cas_0030  (Caster)
+#: 凛ルート十四日目-00.ks:87
+msgctxt "page7.4"
+msgid "“Souichirou[line8]!”"
+msgstr "“Souichirou[line8]!”"
+
+#: 凛ルート十四日目-00.ks:89
+msgctxt "page7.5"
+msgid "She must have figured out that her injuries will prevent her from blocking them with magic."
+msgstr "Yaralarının, onları büyüyle engellemesine izin vermeyeceğini anlamış olmalı."
+
+#: 凛ルート十四日目-00.ks:90
+msgctxt "page7.6"
+msgid "Caster uses her body to protect her Master."
+msgstr "Caster Efendisini korumak için kendi bedenini kullanıyor."
+
+#. ses: rin1400_arc_0010  (Archer)
+#. ortali metin (@align)
+#: 凛ルート十四日目-00.ks:100
+msgctxt "page8.0"
+msgid "“[line4]Trace, on.”"
+msgstr "“[line4]İz sür.”"
+
+#: 凛ルート十四日目-00.ks:104
+msgctxt "page9.0"
+msgid "The murmuring voice from above says those words."
+msgstr "Yukarıdan gelen mırıltılı ses bu sözleri söylüyor."
+
+#: 凛ルート十四日目-00.ks:124
+msgctxt "page10.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-00.ks:126
+msgctxt "page10.1"
+msgid "…The sounds end."
+msgstr "…Sesler sona eriyor."
+
+#: 凛ルート十四日目-00.ks:127
+msgctxt "page10.2"
+msgid "The swords appearing in midair come down at one target and pierce one body."
+msgstr "Havada beliren kılıçlar tek bir hedefe iniyor ve tek bir bedeni deliyor."
+
+#: 凛ルート十四日目-00.ks:128
+msgctxt "page10.3"
+msgid "The numerous blades rip and tear the meat, then disappear like an illusion."
+msgstr "Sayısız bıçak eti parçalayıp yırttıktan sonra bir illüzyon gibi kayboluyor."
+
+#: 凛ルート十四日目-00.ks:132
+msgctxt "page11.0"
+msgid "What’s left are traces of blood."
+msgstr "Geriye kan izleri kalıyor."
+
+#. ses: rin1400_cas_0040  (Caster)
+#: 凛ルート十四日目-00.ks:135
+msgctxt "page11.1"
+msgid "“Ah…… guh…… ah…”"
+msgstr "“Ah…… gh…… ah…”"
+
+#: 凛ルート十四日目-00.ks:137
+msgctxt "page11.2"
+msgid "It…"
+msgstr "O…"
+
+#: 凛ルート十四日目-00.ks:138
+msgctxt "page11.3"
+msgid "Having become his shield of her own free will, she now turns her bloody body to the man behind her."
+msgstr "Kendi isteğiyle onun kalkanı olan kadın, şimdi kanlı bedenini arkasındaki adama çeviriyor."
+
+#: 凛ルート十四日目-00.ks:141
+msgctxt "page12.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 凛ルート十四日目-00.ks:143
+msgctxt "page12.1"
+msgid "Kuzuki is silent."
+msgstr "Kuzuki sessiz."
+
+#: 凛ルート十四日目-00.ks:144
+msgctxt "page12.2"
+msgid "In front of him is the skewered Servant."
+msgstr "Önünde kılıçlarla delik deşik edilmiş Hizmetkar duruyor."
+
+#: 凛ルート十四日目-00.ks:145
+msgctxt "page12.3"
+msgid "…Maybe there’s no need to hide it now."
+msgstr "…Belki artık gizlemeye gerek yok."
+
+#: 凛ルート十四日目-00.ks:146
+msgctxt "page12.4"
+msgid "The robe is removed from her head, and the woman walks over to her master with a bare face."
+msgstr "Cüppe başından çıkarılıyor ve kadın çıplak yüzle Efendisinin yanına yürüyor."
+
+#. ses: rin1400_cas_0050  (Caster)
+#: 凛ルート十四日目-00.ks:158
+msgctxt "page13.0"
+msgid "“Ah[line3]Ah, ah[line4]”"
+msgstr "“Ah[line3]Ah, ah[line4]”"
+
+#: 凛ルート十四日目-00.ks:160
+msgctxt "page13.1"
+msgid "…Her body is collapsing."
+msgstr "…Bedeni çöküyor."
+
+#: 凛ルート十四日目-00.ks:161
+msgctxt "page13.2"
+msgid "With a dying body, the woman looks up at her master who has not twitched a brow."
+msgstr "Can çekişen bedeniyle kadın, kaşını bile oynatmayan Efendisine bakıyor."
+
+#: 凛ルート十四日目-00.ks:162
+msgctxt "page13.3"
+msgid "Her slender fingers run across the expressionless face."
+msgstr "İnce parmakları ifadesiz yüzünde geziniyor."
+
+#. ses: rin1400_cas_0060  (Caster)
+#: 凛ルート十四日目-00.ks:175
+msgctxt "page14.0"
+msgid "“Oh[line4]are you okay, Master?”"
+msgstr "“Oh[line4]iyi misin, Efendi?”"
+
+#: 凛ルート十四日目-00.ks:177
+msgctxt "page14.1"
+msgid "Her voice seems clear."
+msgstr "Sesi berrak görünüyor."
+
+#: 凛ルート十四日目-00.ks:178
+msgctxt "page14.2"
+msgid "There is no change in Kuzuki."
+msgstr "Kuzuki’de hiçbir değişiklik yok."
+
+#: 凛ルート十四日目-00.ks:179
+msgctxt "page14.3"
+msgid "He only answers with a simple “yes” and does not even look at Caster."
+msgstr "Yalnızca basit bir “evet” diye cevap veriyor ve Caster’a bakmıyor bile."
+
+#. ses: rin1400_cas_0070  (Caster)
+#: 凛ルート十四日目-00.ks:184
+msgctxt "page15.0"
+msgid "“Good. It would trouble me if you died.”"
+msgstr "“İyi. Ölürsen başım derde girerdi.”"
+
+#: 凛ルート十四日目-00.ks:186
+msgctxt "page15.1"
+msgid "She looks as if it is fine."
+msgstr "Sanki sorun yokmuş gibi görünüyor."
+
+#: 凛ルート十四日目-00.ks:187
+msgctxt "page15.2"
+msgid "…No, the woman smiles knowing what kind of man he is."
+msgstr "…Hayır, kadın onun nasıl bir adam olduğunu bilerek gülümsüyor."
+
+#. ses: rin1400_cas_0080  (Caster)
+#: 凛ルート十四日目-00.ks:192
+msgctxt "page16.0"
+msgid "“But this is cruel. I finally found a wish…”"
+msgstr "“Ama bu acımasızca. Sonunda bir dilek bulmuştum…”"
+
+#: 凛ルート十四日目-00.ks:194
+msgctxt "page16.1"
+msgid "The fingers running along his cheek fall down."
+msgstr "Yanağında gezinen parmaklar aşağı düşüyor."
+
+#: 凛ルート十四日目-00.ks:195
+msgctxt "page16.2"
+msgid "Beginning at her toes, Caster’s body is disappearing."
+msgstr "Ayak parmaklarından başlayarak Caster’ın bedeni kayboluyor."
+
+#. ses: rin1400_kuz_0010  (Kuzuki)
+#: 凛ルート十四日目-00.ks:199
+msgctxt "page17.0"
+msgid "“You do not have to grieve. I will make your wish come true.”"
+msgstr "“Yas tutmana gerek yok. Dileğini gerçekleştireceğim.”"
+
+#: 凛ルート十四日目-00.ks:201
+msgctxt "page17.1"
+msgid "She smiles at the simple answer."
+msgstr "Basit cevaba gülümsüyor."
+
+#: 凛ルート十四日目-00.ks:202
+msgctxt "page17.2"
+msgid "She smiles as if seeing a short-lived dream."
+msgstr "Kısa ömürlü bir rüya görüyormuş gibi gülümsüyor."
+
+#. ses: rin1400_cas_0090  (Caster)
+#: 凛ルート十四日目-00.ks:205
+msgctxt "page17.3"
+msgid "“That is impossible. Because my wish…”"
+msgstr "“İmkânsız. Çünkü benim dileğim…”"
+
+#. ses: rin1400_cas_0100  (Caster)
+#: 凛ルート十四日目-00.ks:221
+msgctxt "page18.0"
+msgid "[line3]Was being fulfilled until now."
+msgstr "[line3]Şimdiye kadar gerçekleşiyordu."
+
+#: 凛ルート十四日目-00.ks:236
+msgctxt "page18.1"
+msgid "The witch collapses as if going to sleep."
+msgstr "Cadı uykuya dalıyormuş gibi yığılıyor."
+
+#: 凛ルート十四日目-00.ks:239
+msgctxt "page19.0"
+msgid "…The purple robe falls."
+msgstr "…Mor cüppe düşüyor."
+
+#: 凛ルート十四日目-00.ks:240
+msgctxt "page19.1"
+msgid "The robe without its wearer fades and disappears as if following her."
+msgstr "Sahibi olmayan cüppe, onu takip edercesine solup kayboluyor."
+
+#: 凛ルート十四日目-00.ks:244
+msgctxt "page20.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 凛ルート十四日目-00.ks:245
+msgctxt "page20.1"
+msgid "Kuzuki does not even look at her. His attention is focused on the man above."
+msgstr "Kuzuki ona bakmıyor bile. Dikkati yukarıdaki adamda."
+
+#: 凛ルート十四日目-00.ks:246
+msgctxt "page20.2"
+msgid "The knight in red who should be above me."
+msgstr "Tepemde olması gereken kırmızı şövalyede."
+
+#: 凛ルート十四日目-00.ks:260
+msgctxt "page21.0"
+msgid "[line4]I get a headache."
+msgstr "[line4]Başım ağrıyor."
+
+#: 凛ルート十四日目-00.ks:262
+msgctxt "page21.1"
+msgid "It’s not just because I’ve abused projection."
+msgstr "Yalnızca yansıtmayı kötüye kullandığım için değil."
+
+#: 凛ルート十四日目-00.ks:263
+msgctxt "page21.2"
+msgid "The muttered spell…"
+msgstr "Mırıldanılan büyü…"
+
+#: 凛ルート十四日目-00.ks:264
+msgctxt "page21.3"
+msgid "The spell he said is smashing my brain with nausea."
+msgstr "Söylediği büyü beynimi bulantıyla ezip geçiyor."
+
+#: 凛ルート十四日目-00.ks:268
+msgctxt "page22.0"
+msgid "[line5]’Trace, on’."
+msgstr "[line5]’İz sür’."
+
+#: 凛ルート十四日目-00.ks:270
+msgctxt "page22.1"
+msgid "That’s what he said."
+msgstr "Böyle dedi."
+
+#: 凛ルート十四日目-00.ks:271
+msgctxt "page22.2"
+msgid "He said the exact words of the spell that shouldn’t be used by anyone else but me."
+msgstr "Benden başka kimsenin kullanmaması gereken büyünün sözlerini tıpatıp söyledi."
+
+#: 凛ルート十四日目-00.ks:275
+msgctxt "page23.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-00.ks:277
+msgctxt "page23.1"
+msgid "Archer comes down the stairs and stands in the temple."
+msgstr "Archer merdivenlerden inip tapınağın içinde duruyor."
+
+#: 凛ルート十四日目-00.ks:278
+msgctxt "page23.2"
+msgid "Tohsaka is watching him with surprise."
+msgstr "Tohsaka ona şaşkınlıkla bakıyor."
+
+#. ses: rin1400_rin_0000  (Rin)
+#: 凛ルート十四日目-00.ks:286
+msgctxt "page24.0"
+msgid "“……Archer… I thought so, but… it’s true?”"
+msgstr "“……Archer… Tahmin etmiştim ama… doğru muymuş?”"
+
+#: 凛ルート十四日目-00.ks:287
+msgctxt "page24.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-00.ks:288
+msgctxt "page24.2"
+msgid "Archer does not answer."
+msgstr "Archer cevap vermiyor."
+
+#: 凛ルート十四日目-00.ks:290
+msgctxt "page24.3"
+msgid "He is only watching his enemy, Kuzuki."
+msgstr "Yalnızca düşmanı Kuzuki’ye bakıyor."
+
+#. ses: rin1400_kuz_0020  (Kuzuki)
+#: 凛ルート十四日目-00.ks:298
+msgctxt "page25.0"
+msgid "“…Treacherous friend, huh? You were going for this from the start, Archer.”"
+msgstr "“…Hain bir dost, ha? Baştan beri bunun peşindeydin, Archer.”"
+
+#. ses: rin1400_arc_0020  (Archer)
+#: 凛ルート十四日目-00.ks:301
+msgctxt "page25.1"
+msgid "“Yes. But this is more like the Trojan horse."
+msgstr "“Evet. Ama bu daha çok Truva atına benziyor."
+
+#. ses: rin1400_arc_0030  (Archer)
+#: 凛ルート十四日目-00.ks:303
+msgctxt "page25.2"
+msgid "I had to defeat the Greek hero. So this is more appropriate as a comparison.”"
+msgstr "Yunan kahramanını yenmem gerekiyordu. O yüzden bu kıyaslama daha uygun.”"
+
+#: 凛ルート十四日目-00.ks:305
+msgctxt "page25.3"
+msgid "Archer shows no guilt even though he has betrayed Caster in front of us."
+msgstr "Archer, gözümüzün önünde Caster’a ihanet etmiş olmasına rağmen hiçbir suçluluk göstermiyor."
+
+#. ses: rin1400_kuz_0030  (Kuzuki)
+#: 凛ルート十四日目-00.ks:310
+msgctxt "page26.0"
+msgid "“I see. I guess it was Caster’s mistake for drawing in a guy like you.”"
+msgstr "“Anlıyorum. Senin gibi birini içeri çekmek Caster’ın hatasıydı sanırım.”"
+
+#: 凛ルート十四日目-00.ks:311
+msgctxt "page26.1"
+msgid "Kuzuki does not change his tone even in front of a betrayer."
+msgstr "Kuzuki bir haine karşı bile ses tonunu değiştirmiyor."
+
+#: 凛ルート十四日目-00.ks:312
+msgctxt "page26.2"
+msgid "He still has the will to fight."
+msgstr "Hâlâ savaşma iradesi var."
+
+#: 凛ルート十四日目-00.ks:313
+msgctxt "page26.3"
+msgid "He is not a magus and he has lost Caster, but he has the will to continue fighting."
+msgstr "Büyücü değil ve Caster’ı kaybetti ama savaşmaya devam etme iradesi var."
+
+#: 凛ルート十四日目-00.ks:317
+msgctxt "page27.0"
+msgid "…He readies himself."
+msgstr "…Hazırlanıyor."
+
+#: 凛ルート十四日目-00.ks:318
+msgctxt "page27.1"
+msgid "As Caster is gone, Kuzuki’s strength must have dropped substantially."
+msgstr "Caster gittiğine göre Kuzuki’nin gücü epeyce düşmüş olmalı."
+
+#: 凛ルート十四日目-00.ks:319
+msgctxt "page27.2"
+msgid "His “snake” is still there, but Caster’s strengthening that made his fists into steel is gone."
+msgstr "“Yılanı” hâlâ orada ama yumruklarını çeliğe çeviren Caster’ın güçlendirmesi gitti."
+
+#: 凛ルート十四日目-00.ks:321
+msgctxt "page27.3"
+msgid "But still, Kuzuki faces Archer like before."
+msgstr "Ama yine de Kuzuki, Archer’la eskisi gibi yüzleşiyor."
+
+#. ses: rin1400_arc_0040  (Archer)
+#: 凛ルート十四日目-00.ks:326
+msgctxt "page28.0"
+msgid "“I see. I will not stop you if you want to continue.”"
+msgstr "“Anlıyorum. Devam etmek istiyorsan seni durdurmayacağım.”"
+
+#: 凛ルート十四日目-00.ks:333
+msgctxt "page28.1"
+msgid "Archer readies his twin swords."
+msgstr "Archer ikiz kılıçlarını hazırlıyor."
+
+#: 凛ルート十四日目-00.ks:334
+msgctxt "page28.2"
+msgid "Their duel has begun."
+msgstr "Düelloları başladı."
+
+#. ses: rin1400_shi_0000  (Shirou)
+#: 凛ルート十四日目-00.ks:338
+msgctxt "page29.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 凛ルート十四日目-00.ks:339
+msgctxt "page29.1"
+msgid "Is that all right?"
+msgstr "Bu doğru mu?"
+
+#: 凛ルート十四日目-00.ks:340
+msgctxt "page29.2"
+msgid "Kuzuki said he has no interest in the Holy Grail."
+msgstr "Kuzuki Kutsal Kaseye ilgisi olmadığını söylemişti."
+
+#: 凛ルート十四日目-00.ks:341
+msgctxt "page29.3"
+msgid "A Master in name only, he merely went along with Caster."
+msgstr "Yalnızca adı Efendi olan biri olarak Caster’a eşlik etmişti sadece."
+
+#: 凛ルート十四日目-00.ks:342
+msgctxt "page29.4"
+msgid "Then there’s no reason for him to fight now that Caster’s gone."
+msgstr "O zaman Caster gittiğine göre artık savaşması için bir sebep yok."
+
+#. ses: rin1400_shi_0010  (Shirou)
+#: 凛ルート十四日目-00.ks:346
+msgctxt "page30.0"
+msgid "“[line3]Hold on. Why are you continuing, Kuzuki? You were only doing as Caster told you. Caster’s gone now, so there’s no reason for you to fight anymore.”"
+msgstr "“[line3]Dur. Neden devam ediyorsun, Kuzuki? Sadece Caster’ın söylediğini yapıyordun. Caster gitti, artık savaşman için hiçbir sebep yok.”"
+
+#: 凛ルート十四日目-00.ks:347
+msgctxt "page30.1"
+msgid "I glare at them, gritting my teeth against the pain."
+msgstr "Acıya karşı dişlerimi sıkarak onlara bakıyorum."
+
+#: 凛ルート十四日目-00.ks:350
+msgctxt "page31.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-00.ks:351
+msgctxt "page31.1"
+msgid "Kuzuki narrows his eyes a bit."
+msgstr "Kuzuki gözlerini biraz kısıyor."
+
+#. ses: rin1400_kuz_0040  (Kuzuki)
+#: 凛ルート十四日目-00.ks:356
+msgctxt "page32.0"
+msgid "“Right. I do not have a reason to fight. Like you, I had no interest in the Holy Grail.”"
+msgstr "“Doğru. Savaşmak için bir sebebim yok. Senin gibi benim de Kutsal Kaseye ilgim yoktu.”"
+
+#. ses: rin1400_shi_0020  (Shirou)
+#: 凛ルート十四日目-00.ks:360
+msgctxt "page33.0"
+msgid "“Then…”"
+msgstr "“O zaman…”"
+
+#. ses: rin1400_kuz_0050  (Kuzuki)
+#: 凛ルート十四日目-00.ks:363
+msgctxt "page33.1"
+msgid "“[line4]But this is something I have started. I cannot stop midway.”"
+msgstr "“[line4]Ama bu benim başlattığım bir şey. Yarıda bırakamam.”"
+
+#: 凛ルート十四日目-00.ks:369
+msgctxt "page33.2"
+msgid "That’s it."
+msgstr "Hepsi bu kadar."
+
+#: 凛ルート十四日目-00.ks:370
+msgctxt "page33.3"
+msgid "That’s all the reason he has."
+msgstr "Sebebi bu kadar."
+
+#: 凛ルート十四日目-00.ks:384
+msgctxt "page34.0"
+msgid "[line4]The battle starts."
+msgstr "[line4]Savaş başlıyor."
+
+#: 凛ルート十四日目-00.ks:385
+msgctxt "page34.1"
+msgid "The battle should end in one blow."
+msgstr "Savaş tek hamlede bitmeli."
+
+#: 凛ルート十四日目-00.ks:387
+msgctxt "page34.2"
+msgid "Even if Kuzuki has superhuman fighting abilities, he’s fighting a Servant."
+msgstr "Kuzuki insanüstü dövüş becerilerine sahip olsa da bir Hizmetkarla savaşıyor."
+
+#: 凛ルート十四日目-00.ks:388
+msgctxt "page34.3"
+msgid "He can’t be a match just by being “superhuman”."
+msgstr "Yalnızca “insanüstü” olmakla bir rakip olamaz."
+
+#: 凛ルート十四日目-00.ks:391
+msgctxt "page35.0"
+msgid "Even though this is called a battle, it is actually just disposal of the loser."
+msgstr "Buna savaş denmesine rağmen aslında kaybedenin yok edilmesinden ibaret."
+
+#: 凛ルート十四日目-00.ks:393
+msgctxt "page35.1"
+msgid "The fate of the loser…"
+msgstr "Kaybedenin kaderi…"
+
+#: 凛ルート十四日目-00.ks:394
+msgctxt "page35.2"
+msgid "It is the battle between Masters to kill and be killed, and that is the end they have to be ready for. One shouldn’t fight at all if he can’t accept that."
+msgstr "Bu, birbirini öldürmek ve öldürülmek için savaşan Efendiler arasındaki bir savaş ve hazır olmaları gereken son bu. Bunu kabul edemeyen hiç savaşmamalı."
+
+#: 凛ルート十四日目-00.ks:395
+msgctxt "page35.3"
+msgid "But still[line4]"
+msgstr "Ama yine de[line4]"
+

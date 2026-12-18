@@ -1,0 +1,556 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0509_shi_0000  (Shirou)
+#: 桜ルート五日目-09.ks:13
+msgctxt "page0.0"
+msgid "“I’m home… huh? Fuji-nee’s home already?”"
+msgstr "“Döndüm… ha? Fuji-nee çoktan eve gelmiş mi?”"
+
+#: 桜ルート五日目-09.ks:14
+msgctxt "page0.1"
+msgid "I take my shoes off and go into the hallway."
+msgstr "Ayakkabılarımı çıkarıp koridora giriyorum."
+
+#: 桜ルート五日目-09.ks:15
+msgctxt "page0.2"
+msgid "What is the archery club advisor doing, coming home so early?"
+msgstr "Okçuluk kulübü danışmanı bu kadar erken eve gelip ne yapıyor?"
+
+#. ses: sak0509_sav_0000  (sav)
+#: 桜ルート五日目-09.ks:27
+msgctxt "page1.0"
+msgid "“Welcome home, Shirou.”"
+msgstr "“Hoş geldin, Shirou.”"
+
+#. ses: sak0509_tig_0000  (Taiga)
+#: 桜ルート五日目-09.ks:29
+msgctxt "page1.1"
+msgid "“…Hm, so you’re finally home, simpleton.”"
+msgstr "“…Hm, sonunda eve geldin demek, saftirik.”"
+
+#: 桜ルート五日目-09.ks:31
+msgctxt "page1.2"
+msgid "Saber is sitting Japanese-style in a good manner, and Fuji-nee has her head on the table in a bad manner."
+msgstr "Saber düzgünce seiza oturuyor, Fuji-nee ise başını kötü bir şekilde masaya yaslamış."
+
+#: 桜ルート五日目-09.ks:34
+msgctxt "page2.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-09.ks:35
+msgctxt "page2.1"
+msgid "Fuji-nee looks utterly defeated."
+msgstr "Fuji-nee tamamen yenilmiş görünüyor."
+
+#: 桜ルート五日目-09.ks:36
+msgctxt "page2.2"
+msgid "…I’m curious as to why, but I’m sure it’s nothing that important."
+msgstr "…Nedenini merak ediyorum ama eminim önemli bir şey değildir."
+
+#. ses: sak0509_shi_0010  (Shirou)
+#: 桜ルート五日目-09.ks:40
+msgctxt "page3.0"
+msgid "“I’m home. Did anything happen while I was gone, Saber?”"
+msgstr "“Döndüm. Ben yokken bir şey oldu mu, Saber?”"
+
+#. ses: sak0509_sav_0010  (sav)
+#: 桜ルート五日目-09.ks:43
+msgctxt "page3.1"
+msgid "“No, I saw nothing unusual. How about you, Shirou? Did you find anything noteworthy at your school?”"
+msgstr "“Hayır, olağandışı bir şey görmedim. Sen ne dersin Shirou? Okulunda kayda değer bir şey buldun mu?”"
+
+#. ses: sak0509_shi_0020  (Shirou)
+#: 桜ルート五日目-09.ks:47
+msgctxt "page4.0"
+msgid "“No, me neither. Shinji was absent, but school was like always. I don’t think we need to worry about anything happening there[line4]”"
+msgstr "“Hayır, ben de bulmadım. Shinji gelmedi ama okul her zamanki gibiydi. Orada bir şey olacağından endişelenmemize gerek yok sanırım[line4]”"
+
+#: 桜ルート五日目-09.ks:48
+msgctxt "page4.1"
+msgid "With Fuji-nee sitting right there, I can’t just come out and say “there isn’t a Master at my school.”"
+msgstr "Fuji-nee tam orada otururken “okulumda Efendi yok” diye açıkça söyleyemem."
+
+#. ses: sak0509_tig_0010  (Taiga)
+#: 桜ルート五日目-09.ks:53
+msgctxt "page5.0"
+msgid "“…Hm, I smell something. I feel a sour presence, like an old 10000 yen bill you forgot about hiding, a presence of a secret.”"
+msgstr "“…Hm, bir koku alıyorum. Ekşi bir varlık hissediyorum, saklamayı unuttuğun eski bir 10000 yenlik banknot gibi, bir sır varlığı.”"
+
+#: 桜ルート五日目-09.ks:55
+msgctxt "page5.1"
+msgid "The lazy dog sniffs the air."
+msgstr "Tembel köpek havayı kokluyor."
+
+#. ses: sak0509_tig_0020  (Taiga)
+#: 桜ルート五日目-09.ks:60
+msgctxt "page6.0"
+msgid "“You smell like rusted shackles, Shirou. Very suspicious."
+msgstr "“Paslı kelepçe gibi kokuyorsun Shirou. Çok şüpheli."
+
+#. ses: sak0509_tig_0030  (Taiga)
+#: 桜ルート五日目-09.ks:62
+msgctxt "page6.1"
+msgid "Are you hiding something from me-nya?”"
+msgstr "Benden bir şey mi saklıyorsun-nya?”"
+
+#. ses: sak0509_shi_0030  (Shirou)
+#: 桜ルート五日目-09.ks:64
+msgctxt "page6.2"
+msgid "“Whoa.”"
+msgstr "“Vay.”"
+
+#: 桜ルート五日目-09.ks:65
+msgctxt "page6.3"
+msgid "I can’t believe it."
+msgstr "İnanamıyorum."
+
+#: 桜ルート五日目-09.ks:66
+msgctxt "page6.4"
+msgid "She’s acting crazy."
+msgstr "Delirmiş gibi davranıyor."
+
+#. ses: sak0509_shi_0040  (Shirou)
+#: 桜ルート五日目-09.ks:70
+msgctxt "page7.0"
+msgid "“…Saber, did something happen with Fuji-nee? It takes something really big to turn her this way.”"
+msgstr "“…Saber, Fuji-nee'yle bir şey mi oldu? Onu bu hâle getirmek için gerçekten büyük bir şey olması gerek.”"
+
+#. ses: sak0509_sav_0020  (sav)
+#: 桜ルート五日目-09.ks:73
+msgctxt "page7.1"
+msgid "“Uh… no, I did not do anything. I believe Taiga is lethargic because she is hungry.”"
+msgstr "“Şey… hayır, bir şey yapmadım. Taiga'nın uyuşuk olmasının sebebi açlık sanırım.”"
+
+#: 桜ルート五日目-09.ks:74
+msgctxt "page7.2"
+msgid "She says those awful words quite casually."
+msgstr "Bu korkunç sözleri oldukça rahatça söylüyor."
+
+#. ses: sak0509_tig_0040  (Taiga)
+#: 桜ルート五日目-09.ks:84
+msgctxt "page8.0"
+msgid "“You’re lying! You’re the one who beat me up, saying you wanted to know how strong I am, Saber-chan!”"
+msgstr "“Yalan söylüyorsun! Ne kadar güçlü olduğumu öğrenmek istediğini söyleyip beni döven sensin, Saber-chan!”"
+
+#: 桜ルート五日目-09.ks:85
+msgctxt "page8.1"
+msgid "Fuji-nee pounds on the table."
+msgstr "Fuji-nee masaya vuruyor."
+
+#: 桜ルート五日目-09.ks:88
+msgctxt "page9.0"
+msgid "…It must have been a frightening, humiliating experience, since she’s hiding behind me even as she glowers at Saber."
+msgstr "…Korkutucu ve aşağılayıcı bir deneyim olmalı, çünkü Saber'a ters ters bakarken bile arkamda saklanıyor."
+
+#: 桜ルート五日目-09.ks:89
+msgctxt "page9.1"
+msgid "And I don’t know when she started calling Saber Saber-chan."
+msgstr "Ve Saber'a ne zamandan beri Saber-chan dediğini bilmiyorum."
+
+#. ses: sak0509_shi_0050  (Shirou)
+#: 桜ルート五日目-09.ks:93
+msgctxt "page10.0"
+msgid "“…Saber. Did you have a match with Fuji-nee?”"
+msgstr "“…Saber. Fuji-nee'yle maç mı yaptın?”"
+
+#. ses: sak0509_sav_0030  (sav)
+#: 桜ルート五日目-09.ks:96
+msgctxt "page10.1"
+msgid "“Um… I proposed that we move around if we had some free time. Since a match using shinai would not prove fatal, Taiga agreed with my proposal[line4]”"
+msgstr "“Şey… boş vaktimiz varsa hareket etmeyi önerdim. Shinai'yle yapılan bir maç ölümcül olmayacağı için Taiga önerime razı oldu[line4]”"
+
+#. ses: sak0509_tig_0050  (Taiga)
+#: 桜ルート五日目-09.ks:101
+msgctxt "page11.0"
+msgid "“Don’t let her fool you, Shirou. Saber-chan was really about to kill me. I can tell. I know about guns."
+msgstr "“Seni kandırmasına izin verme Shirou. Saber-chan gerçekten beni öldürmek üzereydi. Anlayabiliyorum. Silahlardan anlarım."
+
+#. ses: sak0509_tig_0060  (Taiga)
+#: 桜ルート五日目-09.ks:103
+msgctxt "page11.1"
+msgid "She was about to kill me. She really was about to kill me. She’ll turn me into butter if I let my guard down!”"
+msgstr "Beni öldürmek üzereydi. Gerçekten beni öldürmek üzereydi. Dikkatimi kaybedersem beni tereyağına çevirir!”"
+
+#: 桜ルート五日目-09.ks:107
+msgctxt "page12.0"
+msgid "Fuji-nee trembles."
+msgstr "Fuji-nee titriyor."
+
+#. ses: sak0509_shi_0060  (Shirou)
+#: 桜ルート五日目-09.ks:109
+msgctxt "page12.1"
+msgid "“…Saber, um…”"
+msgstr "“…Saber, şey…”"
+
+#: 桜ルート五日目-09.ks:110
+msgctxt "page12.2"
+msgid "Did she go all-out against Fuji-nee…?"
+msgstr "Fuji-nee'ye karşı tüm gücüyle mi saldırdı…?"
+
+#. ses: sak0509_sav_0040  (sav)
+#: 桜ルート五日目-09.ks:115
+msgctxt "page13.0"
+msgid "“Eh… um, I believe I let my guard down a bit."
+msgstr "“Eh… şey, sanırım biraz dikkatimi kaybettim."
+
+#. ses: sak0509_sav_0050  (sav)
+#: 桜ルート五日目-09.ks:117
+msgctxt "page13.1"
+msgid "I was angry that you were late, and Taiga was stronger than I expected, so my reflexes took over[line4]”"
+msgstr "Geç kaldığın için kızgındım ve Taiga beklediğimden güçlüydü, bu yüzden refleksler devreye girdi[line4]”"
+
+#: 桜ルート五日目-09.ks:118
+msgctxt "page13.2"
+msgid "…Wow, that’s scary."
+msgstr "…Vay, bu korkutucu."
+
+#: 桜ルート五日目-09.ks:119
+msgctxt "page13.3"
+msgid "Fuji-nee is a fifth-degree black belt in kendo, but Saber’s on another level entirely."
+msgstr "Fuji-nee kendoda beşinci dan siyah kuşak ama Saber tamamen başka bir seviyede."
+
+#. ses: sak0509_tig_0070  (Taiga)
+#: 桜ルート五日目-09.ks:124
+msgctxt "page14.0"
+msgid "“Anyway, don’t go sneaking into Saber-chan’s room at night or in the morning if you don’t wanna die!"
+msgstr "“Her neyse, ölmek istemiyorsan gece ya da sabah Saber-chan'ın odasına gizlice girme!"
+
+#. ses: sak0509_tig_0080  (Taiga)
+#: 桜ルート五日目-09.ks:126
+msgctxt "page14.1"
+msgid "You’ll see hell if you make a move on her! It’ll be your own fault if you die!”"
+msgstr "Ona el uzatırsan cehennemi görürsün! Ölürsen kendi suçun olur!”"
+
+#. ses: sak0509_shi_0070  (Shirou)
+#: 桜ルート五日目-09.ks:128
+msgctxt "page14.2"
+msgid "“……Ugh.”"
+msgstr "“……Ugh.”"
+
+#: 桜ルート五日目-09.ks:132
+msgctxt "page15.0"
+msgid "…Oh yeah."
+msgstr "…Ha, evet."
+
+#: 桜ルート五日目-09.ks:133
+msgctxt "page15.1"
+msgid "There’s another problem for me."
+msgstr "Benim için başka bir sorun daha var."
+
+#: 桜ルート五日目-09.ks:134
+msgctxt "page15.2"
+msgid "I have to do something about Saber, who is determined to sleep in the same room as me."
+msgstr "Benimle aynı odada uyumaya kararlı olan Saber'la ilgili bir şey yapmalıyım."
+
+#: 桜ルート五日目-09.ks:135
+msgctxt "page15.3"
+msgid "I’m a teenage guy. [if exp=sf.gtext=='realta']If I sleep in the same room as someone like her[line4]It’d be a problem.[else]I don’t know what’ll happen if I sleep in the same room as someone like her[line4][endif]"
+msgstr "Ben ergenlik çağında bir erkeğim. [if exp=sf.gtext=='realta']Onun gibi biriyle aynı odada uyursam[line4]Sorun olur.[else]Onun gibi biriyle aynı odada uyursam ne olacağını bilmiyorum[line4][endif]"
+
+#. ses: sak0509_sav_0060  (sav)
+#: 桜ルート五日目-09.ks:140
+msgctxt "page16.0"
+msgid "“You need not worry, Taiga. If that is Shirou’s command, I can only obey. I will never fight back.”"
+msgstr "“Endişelenme Taiga. Bu Shirou'nun emriyse yalnızca itaat edebilirim. Asla karşılık vermem.”"
+
+#. ses: sak0509_tig_0090  (Taiga)
+#: 桜ルート五日目-09.ks:145
+msgctxt "page17.0"
+msgid "“Hmmmm? Did you say something outrageous?”"
+msgstr "“Hmmmm? Rezil bir şey mi söyledin?”"
+
+#. ses: sak0509_sav_0070  (sav)
+#: 桜ルート五日目-09.ks:148
+msgctxt "page17.1"
+msgid "“No. Taiga, I will be sleeping in the same room as Shirou tonight, but please do not misunderstand.”"
+msgstr "“Hayır. Taiga, bu gece Shirou'yla aynı odada uyuyacağım ama lütfen yanlış anlama.”"
+
+#: 桜ルート五日目-09.ks:150
+msgctxt "page17.2"
+msgid "Saber states it as a matter of course."
+msgstr "Saber bunu gayet doğal bir şeymiş gibi söylüyor."
+
+#: 桜ルート五日目-09.ks:158
+msgctxt "page17.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-09.ks:159
+msgctxt "page17.4"
+msgid "Fuji-nee freezes."
+msgstr "Fuji-nee donuyor."
+
+#: 桜ルート五日目-09.ks:162
+msgctxt "page18.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート五日目-09.ks:168
+msgctxt "page18.1"
+msgid "Here it comes…"
+msgstr "Başlıyor…"
+
+#: 桜ルート五日目-09.ks:169
+msgctxt "page18.2"
+msgid "Considering the power balance between us, it’s going to be me."
+msgstr "Aramızdaki güç dengesi düşünülürse, olan bana olacak."
+
+#. ses: sak0509_shi_0080  (Shirou)
+#: 桜ルート五日目-09.ks:173
+msgctxt "page19.0"
+msgid "“Fuji-nee. I’ve kept this a secret until now, but…”"
+msgstr "“Fuji-nee. Bunu şimdiye kadar gizli tuttum ama…”"
+
+#: 桜ルート五日目-09.ks:174
+msgctxt "page19.1"
+msgid "I try to pacify Fuji-nee, who is standing behind me."
+msgstr "Arkamda duran Fuji-nee'yi yatıştırmaya çalışıyorum."
+
+#. ses: sak0509_tig_0100  (Taiga)
+#: 桜ルート五日目-09.ks:178
+msgctxt "page19.2"
+msgid "“Alrighty.”"
+msgstr "“Tamamdır.”"
+
+#: 桜ルート五日目-09.ks:179
+msgctxt "page19.3"
+msgid "She completely ignores me, and I hear sounds of her stacking something like telephone books."
+msgstr "Beni tamamen görmezden geliyor ve telefon rehberi gibi bir şeyleri üst üste dizdiğini duyuyorum."
+
+#. ses: sak0509_shi_0090  (Shirou)
+#: 桜ルート五日目-09.ks:183
+msgctxt "page20.0"
+msgid "“Listen to me."
+msgstr "“Beni dinle."
+
+#. ses: sak0509_shi_0100  (Shirou)
+#: 桜ルート五日目-09.ks:185
+msgctxt "page20.1"
+msgid "[line4]Saber doesn’t understand Japanese.”"
+msgstr "[line4]Saber Japonca anlamıyor.”"
+
+#. ses: sak0509_tig_0110  (Taiga)
+#: 桜ルート五日目-09.ks:187
+msgctxt "page20.2"
+msgid "“Here I go.”"
+msgstr "“Geliyorum.”"
+
+#: 桜ルート五日目-09.ks:188
+msgctxt "page20.3"
+msgid "Oh, I knew it."
+msgstr "Oh, biliyordum."
+
+#: 桜ルート五日目-09.ks:194
+msgctxt "page20.4"
+msgid "She’s doing something like a sleeper-hold on me."
+msgstr "Bana uyku kilidi gibi bir şey yapıyor."
+
+#: 桜ルート五日目-09.ks:195
+msgctxt "page20.5"
+msgid "Fuji-nee doesn’t know how to go easy, so it’s really dangerous for her to choke someone[line4]"
+msgstr "Fuji-nee yumuşak davranmayı bilmediği için birini boğması gerçekten tehlikeli[line4]"
+
+#. ses: sak0509_shi_0110  (Shirou)
+#: 桜ルート五日目-09.ks:200
+msgctxt "page21.0"
+msgid "“No, this isn’t the time for this! Hey, F-Fuji-nee, you got me good! I’m really going to pass out…!”"
+msgstr "“Hayır, şimdi sırası değil! Hey, F-Fuji-nee, güzel yakaladın! Gerçekten bayılacağım…!”"
+
+#: 桜ルート五日目-09.ks:206
+msgctxt "page21.1"
+msgid "I hear my bones creaking."
+msgstr "Kemiklerimin gıcırdadığını duyuyorum."
+
+#: 桜ルート五日目-09.ks:207
+msgctxt "page21.2"
+msgid "Continued grappling is Fuji-nee’s only reply."
+msgstr "Fuji-nee'nin tek cevabı kilidi sürdürmek."
+
+#. ses: sak0509_shi_0120  (Shirou)
+#: 桜ルート五日目-09.ks:213
+msgctxt "page22.0"
+msgid "“Whoa, I give up…! No, don’t throw me now!”"
+msgstr "“Vay, pes ediyorum…! Hayır, şimdi fırlatma beni!”"
+
+#: 桜ルート五日目-09.ks:214
+msgctxt "page22.1"
+msgid "I start to pass out, and as a last resort, I start to tap out."
+msgstr "Bayılmaya başlıyorum ve son çare olarak teslim işareti vermeye başlıyorum."
+
+#: 桜ルート五日目-09.ks:215
+msgctxt "page22.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak0509_tig_0120  (Taiga)
+#: 桜ルート五日目-09.ks:219
+msgctxt "page23.0"
+msgid "“Shut up, you spoiled brat! I never raised you that way!!!!”"
+msgstr "“Kes sesini, şımarık velet! Seni böyle yetiştirmedim!!!!”"
+
+#: 桜ルート五日目-09.ks:226
+msgctxt "page23.1"
+msgid "[line4]Oh, I’m really passing out now."
+msgstr "[line4]Oh, şimdi gerçekten bayılıyorum."
+
+#: 桜ルート五日目-09.ks:228
+msgctxt "page23.2"
+msgid "…Man… Why don’t my troubles come one at a time?"
+msgstr "…Off… Sorunlarım neden tek tek gelmiyor?"
+
+#. ses: sak0509_shi_0130  (Shirou)
+#: 桜ルート五日目-09.ks:239
+msgctxt "page24.0"
+msgid "“[line4]Man, that was terrible.”"
+msgstr "“[line4]Off, berbattı.”"
+
+#: 桜ルート五日目-09.ks:241
+msgctxt "page24.1"
+msgid "I crack the joints in my neck."
+msgstr "Boynumdaki eklemleri çıtlatıyorum."
+
+#: 桜ルート五日目-09.ks:242
+msgctxt "page24.2"
+msgid "Thanks to my training, I only got some bruises, even though I was thrown down to the floor."
+msgstr "Antrenmanım sayesinde yere fırlatılmama rağmen sadece birkaç çürük oldu."
+
+#. ses: sak0509_tig_0130  (Taiga)
+#: 桜ルート五日目-09.ks:247
+msgctxt "page25.0"
+msgid "“Um, I’m sorry… I was going to let go halfway so you could break your fall, but you were heavier than I thought and I had my hands full with just throwing you.”"
+msgstr "“Şey, özür dilerim… Düşüşünü yumuşatman için yarıda bırakacaktım ama düşündüğümden ağırdın ve seni fırlatmakla uğraşmaktan elim doluydu.”"
+
+#. ses: sak0509_shi_0140  (Shirou)
+#: 桜ルート五日目-09.ks:251
+msgctxt "page26.0"
+msgid "“Of course. I’m not a kid anymore. Don’t try throwing me with those thin arms of yours. At worst, you would’ve fallen with me.”"
+msgstr "“Tabii. Artık çocuk değilim. O ince kollarınla beni fırlatmaya çalışma. En kötü ihtimalle benimle beraber düşecektin.”"
+
+#. ses: sak0509_tig_0140  (Taiga)
+#: 桜ルート五日目-09.ks:254
+msgctxt "page26.1"
+msgid "“…Sorry.”"
+msgstr "“…Özür dilerim.”"
+
+#. ses: sak0509_shi_0150  (Shirou)
+#: 桜ルート五日目-09.ks:258
+msgctxt "page27.0"
+msgid "“You’re at fault too, Saber. You’ll be sleeping in the room next to mine, so we’re technically not in the same room.”"
+msgstr "“Senin de suçun var Saber. Benim yanımdaki odada uyuyacaksın, yani teknik olarak aynı odada değiliz.”"
+
+#. ses: sak0509_sav_0080  (sav)
+#: 桜ルート五日目-09.ks:261
+msgctxt "page27.1"
+msgid "“Uh… But I need to protect you, so…”"
+msgstr "“Şey… Ama seni korumam gerek, o yüzden…”"
+
+#. ses: sak0509_shi_0160  (Shirou)
+#: 桜ルート五日目-09.ks:265
+msgctxt "page28.0"
+msgid "“You can protect me well enough from there. First of all, I’ll wear out if you sleep in the same room as me. I’m sorry, but that’s the best compromise I can offer you. If you want more from me, you’re going to have to fight for it.”"
+msgstr "“Oradan da yeterince koruyabilirsin. Öncelikle, aynı odada uyursan yıpranırım. Üzgünüm ama sunabileceğim en iyi uzlaşma bu. Benden daha fazlasını istiyorsan bunun için savaşman gerekecek.”"
+
+#. ses: sak0509_sav_0090  (sav)
+#: 桜ルート五日目-09.ks:268
+msgctxt "page28.1"
+msgid "“Hmm… This is a difficult matter.”"
+msgstr "“Hmm… Bu zor bir mesele.”"
+
+#. ses: sak0509_shi_0170  (Shirou)
+#: 桜ルート五日目-09.ks:273
+msgctxt "page29.0"
+msgid "“It’s fine if you two understand. Well, I guess I’ll go cook dinner.”"
+msgstr "“İkiniz de anlıyorsanız sorun yok. Eh, sanırım gidip akşam yemeğini yapacağım.”"
+
+#: 桜ルート五日目-09.ks:274
+msgctxt "page29.1"
+msgid "I get up while trying to loosen up my neck."
+msgstr "Boynumu gevşetmeye çalışarak kalkıyorum."
+
+#. ses: sak0509_shi_0180  (Shirou)
+#: 桜ルート五日目-09.ks:278
+msgctxt "page30.0"
+msgid "“Oh, Fuji-nee."
+msgstr "“Oh, Fuji-nee."
+
+#. ses: sak0509_shi_0190  (Shirou)
+#: 桜ルート五日目-09.ks:280
+msgctxt "page30.1"
+msgid "I’m thinking of having Sakura stay over starting tonight. What do you think? I figured I’d let her use the outbuilding where Saber stayed last night.”"
+msgstr "Sakura'nın bu geceden itibaren burada kalmasını düşünüyorum. Ne dersin? Saber'ın dün gece kaldığı ek binayı ona vermeyi düşünmüştüm.”"
+
+#. ses: sak0509_tig_0150  (Taiga)
+#: 桜ルート五日目-09.ks:287
+msgctxt "page30.2"
+msgid "“You’re going to let Sakura-chan stay over? I’m fine with that, but what’s going on? You’ve been acting really strange these past few days.”"
+msgstr "“Sakura-chan'ın kalmasına izin mi vereceksin? Benim için sorun yok ama neler oluyor? Son birkaç gündür gerçekten tuhaf davranıyorsun.”"
+
+#. ses: sak0509_shi_0200  (Shirou)
+#: 桜ルート五日目-09.ks:291
+msgctxt "page31.0"
+msgid "“…Well, um, Sakura doesn’t seem to be doing well recently. Shinji’s not home much, so I thought it’d be better for her to have people around.”"
+msgstr "“…Şey, Sakura son zamanlarda iyi görünmüyor. Shinji pek evde olmuyor, bu yüzden etrafında insanlar olmasının daha iyi olacağını düşündüm.”"
+
+#. ses: sak0509_tig_0160  (Taiga)
+#: 桜ルート五日目-09.ks:296
+msgctxt "page32.0"
+msgid "“Okay… I don’t mind, but have you actually asked her? She seemed all right during club practice.”"
+msgstr "“Tamam… Sakıncası yok ama ona gerçekten sordun mu? Kulüp antrenmanında iyi görünüyordu.”"
+
+#. ses: sak0509_shi_0210  (Shirou)
+#: 桜ルート五日目-09.ks:300
+msgctxt "page33.0"
+msgid "“No, I was going to ask her later[line3]wait, what did you do about the club? Why did you leave so early?”"
+msgstr "“Hayır, sonra soracaktım[line3]dur, kulüpte ne yaptın? Neden bu kadar erken ayrıldın?”"
+
+#. ses: sak0509_tig_0170  (Taiga)
+#: 桜ルート五日目-09.ks:302
+msgctxt "page33.1"
+msgid "“Hm? Oh, someone got injured, so I left Mitsuzuri-san in charge, took the person home, and came straight here.”"
+msgstr "“Hm? Oh, biri yaralandı, ben de Mitsuzuri-san'ı sorumlu bırakıp kişiyi eve götürdüm ve doğrudan buraya geldim.”"
+
+#: 桜ルート五日目-09.ks:306
+msgctxt "page34.0"
+msgid "…So that’s what happened, huh?"
+msgstr "…Demek öyle oldu, ha?"
+
+#: 桜ルート五日目-09.ks:307
+msgctxt "page34.1"
+msgid "It’s disturbing to hear someone got injured in the archery club, but Fuji-nee wouldn’t be here if it was serious."
+msgstr "Okçuluk kulübünde birinin yaralandığını duymak rahatsız edici ama ciddi olsa Fuji-nee burada olmazdı."
+
+#: 桜ルート五日目-09.ks:308
+msgctxt "page34.2"
+msgid "I bet it’s something like a jammed finger or anemia."
+msgstr "Eminim parmak burkulması ya da anemi gibi bir şeydir."
+
+#: 桜ルート五日目-09.ks:311
+msgctxt "page35.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート五日目-09.ks:312
+msgctxt "page35.1"
+msgid "Well, this is my chance."
+msgstr "Eh, bu benim şansım."
+
+#: 桜ルート五日目-09.ks:313
+msgctxt "page35.2"
+msgid "Fuji-nee considers Sakura a part of the family, just like I do."
+msgstr "Fuji-nee, benim gibi Sakura'yı ailenin bir parçası olarak görüyor."
+
+#: 桜ルート五日目-09.ks:315
+msgctxt "page35.3"
+msgid "Then[line4]"
+msgstr "O zaman[line4]"
+

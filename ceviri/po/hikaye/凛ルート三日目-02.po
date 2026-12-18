@@ -1,0 +1,319 @@
+# Fate/stay night Realta Nua - 凛ルート三日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート三日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート三日目-02.ks:8
+msgctxt "page0.0"
+msgid "Tohsaka is right."
+msgstr "Tohsaka haklı."
+
+#: 凛ルート三日目-02.ks:9
+msgctxt "page0.1"
+msgid "Saber drew Berserker away from here."
+msgstr "Saber, Berserker’ı buradan uzaklaştırdı."
+
+#: 凛ルート三日目-02.ks:11
+msgctxt "page0.2"
+msgid "Then I should get away from this dangerous place and await Saber’s return[line4]"
+msgstr "O zaman bu tehlikeli yerden uzaklaşıp Saber’ın dönüşünü beklemeliyim[line4]"
+
+#. ses: rin0302_shi_0000  (Shirou)
+#: 凛ルート三日目-02.ks:24
+msgctxt "page1.0"
+msgid "“Haa… Haa… Haa…”"
+msgstr "“Haa… Haa… Haa…”"
+
+#: 凛ルート三日目-02.ks:26
+msgctxt "page1.1"
+msgid "I passed the bridge from Shinto and ran straight home."
+msgstr "Shinto’dan köprüyü geçip doğruca eve koştum."
+
+#: 凛ルート三日目-02.ks:27
+msgctxt "page1.2"
+msgid "I never looked back as I ran."
+msgstr "Koşarken bir kez bile arkama bakmadım."
+
+#: 凛ルート三日目-02.ks:28
+msgctxt "page1.3"
+msgid "I don’t know if I was scared of the unknown pursuer or if I felt guilty for leaving Saber behind."
+msgstr "Bilinmeyen bir takipçiden mi korktum yoksa Saber’ı geride bıraktığım için mi suçluluk duydum bilmiyorum."
+
+#: 凛ルート三日目-02.ks:29
+msgctxt "page1.4"
+msgid "…Anyway, I desperately ran here."
+msgstr "…Her neyse, çaresizce buraya koştum."
+
+#: 凛ルート三日目-02.ks:38
+msgctxt "page2.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-02.ks:40
+msgctxt "page2.1"
+msgid "…The living room is just as I left it."
+msgstr "…Oturma odası tam bıraktığım gibi."
+
+#: 凛ルート三日目-02.ks:41
+msgctxt "page2.2"
+msgid "The air has been motionless ever since Lancer attacked and Tohsaka came here."
+msgstr "Lancer saldırdığından ve Tohsaka buraya geldiğinden beri hava kıpırtısız."
+
+#: 凛ルート三日目-02.ks:42
+msgctxt "page2.3"
+msgid "I go near the restored window."
+msgstr "Onarılmış pencerenin yanına gidiyorum."
+
+#: 凛ルート三日目-02.ks:43
+msgctxt "page2.4"
+msgid "I find two small pieces of glass on the floor that Tohsaka must have overlooked."
+msgstr "Yerde Tohsaka’nın gözden kaçırmış olması gereken iki küçük cam parçası buluyorum."
+
+#. ses: rin0302_shi_0010  (Shirou)
+#: 凛ルート三日目-02.ks:47
+msgctxt "page3.0"
+msgid "“…There’s no crack in the glass… I wonder how Tohsaka made up for these pieces.”"
+msgstr "“…Camda hiç çatlak yok… Acaba Tohsaka bu parçaların eksiğini nasıl kapattı.”"
+
+#: 凛ルート三日目-02.ks:49
+msgctxt "page3.1"
+msgid "I murmur to myself."
+msgstr "Kendi kendime mırıldanıyorum."
+
+#: 凛ルート三日目-02.ks:50
+msgctxt "page3.2"
+msgid "…I don’t know why, but I don’t feel like turning the lights on."
+msgstr "…Neden bilmiyorum ama ışıkları açasım gelmiyor."
+
+#: 凛ルート三日目-02.ks:51
+msgctxt "page3.3"
+msgid "I hide in the darkness as if to hide my weakness."
+msgstr "Zayıflığımı gizlemek istercesine karanlığa saklanıyorum."
+
+#: 凛ルート三日目-02.ks:54
+msgctxt "page4.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート三日目-02.ks:56
+msgctxt "page4.1"
+msgid "What I should be thinking about."
+msgstr "Ne düşünmem gerektiği."
+
+#: 凛ルート三日目-02.ks:57
+msgctxt "page4.2"
+msgid "What I should say."
+msgstr "Ne söylemem gerektiği."
+
+#: 凛ルート三日目-02.ks:58
+msgctxt "page4.3"
+msgid "I’m running away from these things."
+msgstr "Bu şeylerden kaçıyorum."
+
+#: 凛ルート三日目-02.ks:59
+msgctxt "page4.4"
+msgid "…The people that were here until a few hours ago."
+msgstr "…Birkaç saat öncesine kadar burada olan insanlar."
+
+#: 凛ルート三日目-02.ks:60
+msgctxt "page4.5"
+msgid "The people who were by my side until a few minutes ago."
+msgstr "Birkaç dakika öncesine kadar yanımda olan insanlar."
+
+#: 凛ルート三日目-02.ks:61
+msgctxt "page4.6"
+msgid "I have to ask myself if it was right to leave them behind, but I can’t bring myself to get out of the dark."
+msgstr "Onları geride bırakmanın doğru olup olmadığını kendime sormam gerek, ama karanlıktan çıkmaya bir türlü cesaret edemiyorum."
+
+#: 凛ルート三日目-02.ks:66
+msgctxt "page5.0"
+msgid "The wall clock points to three."
+msgstr "Duvar saati üçü gösteriyor."
+
+#: 凛ルート三日目-02.ks:67
+msgctxt "page5.1"
+msgid "…It’s been thirty minutes since then."
+msgstr "…O zamandan beri otuz dakika geçmiş."
+
+#: 凛ルート三日目-02.ks:68
+msgctxt "page5.2"
+msgid "No matter who won, I’m sure the battle is over now."
+msgstr "Kim kazanmış olursa olsun, savaş şimdiye kadar kesin bitmiştir."
+
+#: 凛ルート三日目-02.ks:71
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-02.ks:73
+msgctxt "page6.1"
+msgid "I should go back."
+msgstr "Geri dönmeliyim."
+
+#: 凛ルート三日目-02.ks:74
+msgctxt "page6.2"
+msgid "When I raise my head to turn the lights on and cheer myself up…"
+msgstr "Işıkları açıp kendimi toparlamak için başımı kaldırdığımda…"
+
+#: 凛ルート三日目-02.ks:80
+msgctxt "page6.3"
+msgid "A sharp pain runs through my left hand."
+msgstr "Sol elimden keskin bir acı geçiyor."
+
+#. ses: rin0302_shi_0020  (Shirou)
+#: 凛ルート三日目-02.ks:84
+msgctxt "page7.0"
+msgid "“…The Command Spell…?”"
+msgstr "“…Komut Büyüsü mü…?”"
+
+#: 凛ルート三日目-02.ks:85
+msgctxt "page7.1"
+msgid "The color has faded from my Command Spell."
+msgstr "Komut Büyümün rengi solmuş."
+
+#: 凛ルート三日目-02.ks:86
+msgctxt "page7.2"
+msgid "Even though the shape is still there, the bright light that proves I am Saber’s Master has disappeared."
+msgstr "Şekli hala orada olsa da, Saber’ın Efendisi olduğumu kanıtlayan parlak ışık kaybolmuş."
+
+#: 凛ルート三日目-02.ks:87
+msgctxt "page7.3"
+msgid "I understand instinctively what that means."
+msgstr "Bunun ne anlama geldiğini içgüdüsel olarak anlıyorum."
+
+#. ses: rin0302_shi_0030  (Shirou)
+#: 凛ルート三日目-02.ks:90
+msgctxt "page7.4"
+msgid "“Saber…!”"
+msgstr "“Saber…!”"
+
+#: 凛ルート三日目-02.ks:92
+msgctxt "page7.5"
+msgid "I follow my instinct and run out from the darkness."
+msgstr "İçgüdülerimi izleyip karanlıktan dışarı fırlıyorum."
+
+#: 凛ルート三日目-02.ks:101
+msgctxt "page8.0"
+msgid "I run outside."
+msgstr "Dışarı koşuyorum."
+
+#: 凛ルート三日目-02.ks:102
+msgctxt "page8.1"
+msgid "I won’t make it now."
+msgstr "Artık yetişemem."
+
+#: 凛ルート三日目-02.ks:103
+msgctxt "page8.2"
+msgid "I know I can’t make it, but I start to run back…"
+msgstr "Yetişemeyeceğimi biliyorum ama yine de geri koşmaya başlıyorum…"
+
+#: 凛ルート三日目-02.ks:112
+msgctxt "page8.3"
+msgid "And I’m stabbed in the heart by some unknown thing."
+msgstr "Ve bilinmeyen bir şey tarafından kalbimden bıçaklanıyorum."
+
+#. ses: rin0302_ran_0000  (ran)
+#: 凛ルート三日目-02.ks:127
+msgctxt "page9.0"
+msgid "“          ,           ”"
+msgstr "“          ,           ”"
+
+#: 凛ルート三日目-02.ks:129
+msgctxt "page9.1"
+msgid "…I can’t hear too well."
+msgstr "…Pek iyi duyamıyorum."
+
+#: 凛ルート三日目-02.ks:130
+msgctxt "page9.2"
+msgid "I can tell there’s someone in front of me, the one who stabbed my heart, but I can’t see very clearly."
+msgstr "Önümde biri olduğunu, kalbimi deşen kişiyi seçebiliyorum ama pek net göremiyorum."
+
+#. ses: rin0302_ran_0010  (ran)
+#: 凛ルート三日目-02.ks:135
+msgctxt "page10.0"
+msgid "“       [line3]?    ,     ”"
+msgstr "“       [line3]?    ,     ”"
+
+#: 凛ルート三日目-02.ks:137
+msgctxt "page10.1"
+msgid "The one in front of me sneers and tells me I am stupid."
+msgstr "Önümdeki kişi alaycı bir şekilde sırıtıp bana aptal olduğumu söylüyor."
+
+#: 凛ルート三日目-02.ks:138
+msgctxt "page10.2"
+msgid "The one in front of me is laughing that I have no way of surviving without my Servant."
+msgstr "Önümdeki kişi, Hizmetkarım olmadan hayatta kalmamın hiçbir yolu olmadığına gülüyor."
+
+#. ses: rin0302_shi_0040  (Shirou)
+#: 凛ルート三日目-02.ks:142
+msgctxt "page11.0"
+msgid "“Oh[line4], ………”"
+msgstr "“Ah[line4], ………”"
+
+#: 凛ルート三日目-02.ks:144
+msgctxt "page11.1"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 凛ルート三日目-02.ks:145
+msgctxt "page11.2"
+msgid "Emiya Shirou will be killed the instant Saber is lost."
+msgstr "Emiya Shirou, Saber kaybedildiği anda öldürülür."
+
+#: 凛ルート三日目-02.ks:146
+msgctxt "page11.3"
+msgid "As I don’t have a way to protect myself, I have no way to survive without Saber."
+msgstr "Kendimi korumanın bir yolu olmadığı için Saber olmadan hayatta kalmamın da bir yolu yok."
+
+#: 凛ルート三日目-02.ks:150
+msgctxt "page12.0"
+msgid "But I didn’t realize that, and I secluded myself."
+msgstr "Ama bunu fark etmedim ve kendimi içeri kapattım."
+
+#: 凛ルート三日目-02.ks:151
+msgctxt "page12.1"
+msgid "This is the result."
+msgstr "Sonucu da bu."
+
+#: 凛ルート三日目-02.ks:152
+msgctxt "page12.2"
+msgid "It doesn’t matter if I’m in the house or if I run away somewhere."
+msgstr "Evde olmam ya da bir yere kaçmam hiçbir şeyi değiştirmiyor."
+
+#. ses: rin0302_shi_0050  (Shirou)
+#: 凛ルート三日目-02.ks:157
+msgctxt "page13.0"
+msgid "“G[line3]uh[line4]”"
+msgstr "“G[line3]uh[line4]”"
+
+#: 凛ルート三日目-02.ks:159
+msgctxt "page13.1"
+msgid "…My mind starts to fade."
+msgstr "…Zihnim bulanıklaşmaya başlıyor."
+
+#: 凛ルート三日目-02.ks:160
+msgctxt "page13.2"
+msgid "I don’t care who it is or what I got stabbed by."
+msgstr "Bunun kim olduğu ya da neyle bıçaklandığım umurumda değil."
+
+#: 凛ルート三日目-02.ks:161
+msgctxt "page13.3"
+msgid "It doesn’t matter if I die today or tomorrow."
+msgstr "Bugün ölmem ya da yarın ölmem fark etmez."
+
+#: 凛ルート三日目-02.ks:165
+msgctxt "page14.0"
+msgid "Because…"
+msgstr "Çünkü…"
+
+#: 凛ルート三日目-02.ks:167
+msgctxt "page14.1"
+msgid "The instant my Command Spell lost its brightness, my life was lost as well[line4]"
+msgstr "Komut Büyüm parlaklığını kaybettiği anda, hayatım da yitip gitmişti zaten[line4]"
+

@@ -1,0 +1,819 @@
+# Fate/stay night Realta Nua - セイバールート六日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート六日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート六日目-05.ks:11
+msgctxt "page0.0"
+msgid "I see the two off and return to the living room."
+msgstr "İkisini uğurlayıp salona döndüm."
+
+#: セイバールート六日目-05.ks:12
+msgctxt "page0.1"
+msgid "I said I had to talk to them after dinner, so Tohsaka and Saber are waiting in the living room with serious expressions."
+msgstr "Akşam yemeğinden sonra onlarla konuşmam gerektiğini söylemiştim, bu yüzden Tohsaka ve Saber ciddi ifadelerle salonda bekliyorlar."
+
+#. ses: sav0605_rin_0000  (Rin)
+#: セイバールート六日目-05.ks:17
+msgctxt "page1.0"
+msgid "“Thanks. [line2]So what is it that you want to talk about?”"
+msgstr "“Teşekkürler. [line2]Peki, ne hakkında konuşmak istiyorsun?”"
+
+#. ses: sav0605_shi_0000  (Shirou)
+#: セイバールート六日目-05.ks:19
+msgctxt "page1.1"
+msgid "“About the other Masters. There’s something I want to tell you guys.”"
+msgstr "“Diğer Efendiler hakkında. Size söylemek istediğim bir şey var.”"
+
+#: セイバールート六日目-05.ks:21
+msgctxt "page1.2"
+msgid "Saber raises her brows a bit."
+msgstr "Saber kaşlarını biraz kaldırdı."
+
+#: セイバールート六日目-05.ks:22
+msgctxt "page1.3"
+msgid "…As a Servant, she must prefer battles where she uses her sword to these peaceful days."
+msgstr "…Bir Hizmetkar olarak bu huzurlu günlerden çok kılıcını kullandığı savaşları tercih ediyor olmalı."
+
+#: セイバールート六日目-05.ks:25
+msgctxt "page2.0"
+msgid "But her wounds shouldn’t have healed yet."
+msgstr "Ama yaraları henüz iyileşmemiş olmalı."
+
+#: セイバールート六日目-05.ks:26
+msgctxt "page2.1"
+msgid "The wound on her chest made by Lancer’s “Noble Phantasm” isn’t something even Saber can heal quickly."
+msgstr "Lancer’ın “Asil İmgesi”nin göğsünde açtığı yara, Saber’ın bile çabucak iyileştirebileceği bir şey değil."
+
+#: セイバールート六日目-05.ks:29
+msgctxt "page3.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-05.ks:30
+msgctxt "page3.1"
+msgid "Thinking about that makes me hesitate telling them about Shinji."
+msgstr "Bunu düşününce Shinji’yi anlatmaktan çekiniyorum."
+
+#: セイバールート六日目-05.ks:31
+msgctxt "page3.2"
+msgid "I feel the same way as Shinji."
+msgstr "Shinji’yle aynı şeyi hissediyorum."
+
+#: セイバールート六日目-05.ks:32
+msgctxt "page3.3"
+msgid "I want to avoid starting fights, and[line3]I think the girl in front of me swinging a sword is a disparate image."
+msgstr "Kavga başlatmaktan kaçınmak istiyorum ve[line3]karşımdaki kılıç savuran kızın uyumsuz bir görüntü olduğunu düşünüyorum."
+
+#. ses: sav0605_sav_0000  (sav)
+#: セイバールート六日目-05.ks:37
+msgctxt "page4.0"
+msgid "“Shirou. You have something to tell us?”"
+msgstr "“Shirou. Bize söyleyecek bir şeyin mi var?”"
+
+#. ses: sav0605_shi_0010  (Shirou)
+#: セイバールート六日目-05.ks:39
+msgctxt "page4.1"
+msgid "“Uh[line2]yeah. Right. …To put it simply, I went and met with Rider’s Master today.”"
+msgstr "“Şey[line2]evet. Doğru. …Kısaca, bugün gidip Rider’ın Efendisiyle görüştüm.”"
+
+#. ses: sav0605_rin_0010  (Rin)
+#: セイバールート六日目-05.ks:48
+msgctxt "page5.0"
+msgid "“Wha… Rider’s Master!? When did this happen!?”"
+msgstr "“Ne… Rider’ın Efendisi mi!? Bu ne zaman oldu!?”"
+
+#. ses: sav0605_sav_0010  (sav)
+#: セイバールート六日目-05.ks:50
+msgctxt "page5.1"
+msgid "“Ridiculous! Meeting with another Master by yourself, what were you thinking!?”"
+msgstr "“Saçma! Tek başına başka bir Efendiyle buluşmak, ne düşünüyordun!?”"
+
+#. ses: sav0605_shi_0020  (Shirou)
+#: セイバールート六日目-05.ks:52
+msgctxt "page5.2"
+msgid "“Whoa, hold on, calm down…! It’s all right. I’m not hurt, so don’t get mad.”"
+msgstr "“Vay, dur, sakin olun…! Sorun yok. Yaralanmadım, kızmayın.”"
+
+#. ses: sav0605_sav_0020  (sav)
+#: セイバールート六日目-05.ks:62
+msgctxt "page6.0"
+msgid "“Do not get mad!? No, I am not mad."
+msgstr "“Kızmayın mı!? Hayır, kızgın değilim."
+
+#. ses: sav0605_sav_0030  (sav)
+#: セイバールート六日目-05.ks:64
+msgctxt "page6.1"
+msgid "I am only stunned by your actions.”"
+msgstr "Sadece hareketlerine şaşkınım.”"
+
+#. ses: sav0605_rin_0020  (Rin)
+#: セイバールート六日目-05.ks:66
+msgctxt "page6.2"
+msgid "“…Me too. Well, it’s no use arguing over what’s done."
+msgstr "“…Ben de. Neyse, olmuş şeyler üzerinde tartışmanın faydası yok."
+
+#. ses: sav0605_rin_0030  (Rin)
+#: セイバールート六日目-05.ks:68
+msgctxt "page6.3"
+msgid "So, what’s going on Shirou?”"
+msgstr "Peki, ne oldu Shirou?”"
+
+#: セイバールート六日目-05.ks:71
+msgctxt "page7.0"
+msgid "Tohsaka and Saber glare at me with obvious anger in their eyes."
+msgstr "Tohsaka ve Saber gözlerinde bariz bir öfkeyle bana dik dik baktılar."
+
+#: セイバールート六日目-05.ks:72
+msgctxt "page7.1"
+msgid "…Geez."
+msgstr "…Off."
+
+#: セイバールート六日目-05.ks:73
+msgctxt "page7.2"
+msgid "I thought they would say something about me being thoughtless, but I didn’t think they would get this mad."
+msgstr "Düşüncesizliğim hakkında bir şeyler söylerler sanmıştım ama bu kadar kızacaklarını düşünmemiştim."
+
+#. ses: sav0605_shi_0030  (Shirou)
+#: セイバールート六日目-05.ks:77
+msgctxt "page8.0"
+msgid "“…I met him this afternoon."
+msgstr "“…Onunla bu öğleden sonra buluştum."
+
+#. ses: sav0605_shi_0040  (Shirou)
+#: セイバールート六日目-05.ks:79
+msgctxt "page8.1"
+msgid "I only went because he wanted to talk to me, and it’s not like we fought.”"
+msgstr "Sadece benimle konuşmak istediği için gittim, dövüşmedik.”"
+
+#. ses: sav0605_rin_0040  (Rin)
+#: セイバールート六日目-05.ks:81
+msgctxt "page8.2"
+msgid "“I can tell by looking. So, what kind of a guy was Rider’s Master?”"
+msgstr "“Bakınca anlıyorum. Peki, Rider’ın Efendisi nasıl biriydi?”"
+
+#. ses: sav0605_shi_0050  (Shirou)
+#: セイバールート六日目-05.ks:85
+msgctxt "page9.0"
+msgid "“What kind of guy… well, it’s Shinji."
+msgstr "“Nasıl biri… şey, Shinji."
+
+#. ses: sav0605_shi_0060  (Shirou)
+#: セイバールート六日目-05.ks:87
+msgctxt "page9.1"
+msgid "He called out to me when I was searching for the boundary field. He said he wanted to talk to me and asked me to follow him, so I went to Matou’s house.”"
+msgstr "Sınır Alanını ararken bana seslendi. Benimle konuşmak istediğini söyleyip arkasından gelmemi istedi, ben de Matou’ların evine gittim.”"
+
+#. ses: sav0605_rin_0050  (Rin)
+#: セイバールート六日目-05.ks:92
+msgctxt "page10.0"
+msgid "“Wha[line2]Shinji? You mean, that Shinji!?”"
+msgstr "“Ne[line2]Shinji mi? Yani şu Shinji mi!?”"
+
+#. ses: sav0605_shi_0070  (Shirou)
+#: セイバールート六日目-05.ks:94
+msgctxt "page10.1"
+msgid "“Yeah. Rider was obeying him, and he knew about the Holy Grail War. According to him, the Matou family is a lineage of magi with a history.”"
+msgstr "“Evet. Rider ona itaat ediyordu ve Kutsal Kase Savaşı’nı biliyordu. Söylediğine göre Matou ailesi geçmişi olan bir büyücü soyu.”"
+
+#. ses: sav0605_rin_0060  (Rin)
+#: セイバールート六日目-05.ks:103
+msgctxt "page11.0"
+msgid "“Huh[line3]yeah, well, that’s true, but… it can’t be true. The Matou family was exhausted in the last generation. No matter what they do, their children won’t have a Magic Circuit. That’s for certain.”"
+msgstr "“Ha[line3]evet, doğru ama… olamaz. Matou ailesi son nesilde tükendi. Ne yaparlarsa yapsınlar çocuklarının Büyü Devresi olmaz. Bu kesin.”"
+
+#: セイバールート六日目-05.ks:106
+msgctxt "page12.0"
+msgid "Tohsaka declares so."
+msgstr "Tohsaka bunu ilan etti."
+
+#: セイバールート六日目-05.ks:107
+msgctxt "page12.1"
+msgid "If so, Shinji and Sakura really must not have Magic Circuits."
+msgstr "Öyleyse Shinji ve Sakura’nın gerçekten Büyü Devreleri olmamalı."
+
+#. ses: sav0605_shi_0080  (Shirou)
+#: セイバールート六日目-05.ks:111
+msgctxt "page13.0"
+msgid "“Yeah, Shinji said that too. But he said they still had the knowledge. Something about it being taught only to Shinji, the eldest son, so Sakura didn’t know about it."
+msgstr "“Evet, Shinji de öyle dedi. Ama yine de bilgiye sahip olduklarını söyledi. Sadece büyük oğul Shinji’ye öğretildiğiyle ilgili bir şey, bu yüzden Sakura bilmiyordu."
+
+#. ses: sav0605_shi_0090  (Shirou)
+#: セイバールート六日目-05.ks:113
+msgctxt "page13.1"
+msgid "…In short, he’s a Master rather like me. He said he doesn’t have any magical energy, so he wouldn’t be detected by your perceptions.”"
+msgstr "…Kısacası, bana benzeyen bir Efendi. Hiç büyü enerjisi olmadığını, bu yüzden algılarınla tespit edilemeyeceğini söyledi.”"
+
+#. ses: sav0605_rin_0070  (Rin)
+#: セイバールート六日目-05.ks:118
+msgctxt "page14.0"
+msgid "“…I see. I messed up. There certainly could be such cases… If they have grimoires remaining, he would be able to become a Master. Then geez, my actions were totally obvious to him! I’m an idiot.”"
+msgstr "“…Anlıyorum. Batırdım. Böyle durumlar kesinlikle olabilir… Büyü kitapları kalmışsa Efendi olabilir. O zaman off, hareketlerim ona tamamen belliydi! Aptalım.”"
+
+#: セイバールート六日目-05.ks:121
+msgctxt "page15.0"
+msgid "Tohsaka is mumbling, reflecting on her actions."
+msgstr "Tohsaka hareketlerini gözden geçirerek mırıldanıyordu."
+
+#: セイバールート六日目-05.ks:122
+msgctxt "page15.1"
+msgid "…Hm. Tohsaka is close to perfect, but I think there are a few things missing."
+msgstr "…Hm. Tohsaka mükemmele yakın ama sanırım birkaç eksiği var."
+
+#: セイバールート六日目-05.ks:123
+msgctxt "page15.2"
+msgid "Unfortunately, they’re the most crucial ones."
+msgstr "Ne yazık ki bunlar en kritik olanlar."
+
+#. ses: sav0605_rin_0080  (Rin)
+#: セイバールート六日目-05.ks:128
+msgctxt "page16.0"
+msgid "“That was a mistake on my part. I should have kept an eye on Shinji. If I’d known, I wouldn’t have let him construct that boundary field.”"
+msgstr "“Bu benim hatamdı. Shinji’yi gözaltında tutmalıydım. Bilseydim o Sınır Alanını kurmasına izin vermezdim.”"
+
+#. ses: sav0605_shi_0100  (Shirou)
+#: セイバールート六日目-05.ks:130
+msgctxt "page16.1"
+msgid "“Oh, Shinji said the boundary field at school wasn’t his. He said there’s another Master at school.”"
+msgstr "“Ah, Shinji okuldaki Sınır Alanının kendisinin olmadığını söyledi. Okulda başka bir Efendi olduğunu söyledi.”"
+
+#. ses: sav0605_rin_0090  (Rin)
+#: セイバールート六日目-05.ks:135
+msgctxt "page17.0"
+msgid "“Yes, that’s true. It’s obvious that there’s another Master at school who we don’t know about."
+msgstr "“Evet, doğru. Okulda bizim bilmediğimiz başka bir Efendinin olduğu aşikâr."
+
+#. ses: sav0605_rin_0100  (Rin)
+#: セイバールート六日目-05.ks:137
+msgctxt "page17.1"
+msgid "But Shirou… don’t tell me you’re just trusting Shinji’s word that he’s not the one who constructed the boundary field?”"
+msgstr "Ama Shirou… sakın Sınır Alanını kendisinin kurmadığı sözüne güvendiğini söyleme?”"
+
+#. ses: sav0605_shi_0110  (Shirou)
+#: セイバールート六日目-05.ks:141
+msgctxt "page18.0"
+msgid "“…No, I’m not that good-natured. As long as Shinji goes to our school, I think there’s an even chance it’s his doing. The alternative being the unknown Master.”"
+msgstr "“…Hayır, o kadar iyi niyetli değilim. Shinji bizim okula gittiği sürece bunun onun işi olma ihtimalinin eşit olduğunu düşünüyorum. Diğer seçenek bilinmeyen Efendi.”"
+
+#. ses: sav0605_rin_0110  (Rin)
+#: セイバールート六日目-05.ks:146
+msgctxt "page19.0"
+msgid "“Even, huh? …I think you’re still being very good-natured."
+msgstr "“Eşit, ha? …Bence hâlâ çok iyi niyetlisin."
+
+#. ses: sav0605_rin_0120  (Rin)
+#: セイバールート六日目-05.ks:148
+msgctxt "page19.1"
+msgid "Well, that’s fine. That good nature is just the way you are, and that must be why Shinji told you his true identity.”"
+msgstr "Neyse, sorun değil. O iyi niyet senin tarzın ve Shinji’nin sana gerçek kimliğini söylemesinin nedeni de bu olmalı.”"
+
+#: セイバールート六日目-05.ks:149
+msgctxt "page19.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#. ses: sav0605_rin_0130  (Rin)
+#: セイバールート六日目-05.ks:154
+msgctxt "page20.0"
+msgid "“Oh well. So what did you talk with Shinji about?”"
+msgstr "“Neyse. Peki Shinji’yle ne konuştunuz?”"
+
+#. ses: sav0605_shi_0120  (Shirou)
+#: セイバールート六日目-05.ks:156
+msgctxt "page20.1"
+msgid "“He asked me if I wanted to cooperate with him. It seems Shinji has no intention of fighting, so he seemed to want to ally with someone he knew.”"
+msgstr "“Onunla iş birliği yapmak isteyip istemediğimi sordu. Görünüşe göre Shinji’nin savaşmaya niyeti yok, bu yüzden tanıdığı biriyle ittifak kurmak istemiş gibiydi.”"
+
+#. ses: sav0605_rin_0131  (Rin)
+#: セイバールート六日目-05.ks:161
+msgctxt "page21.0"
+msgid "“Eh[line2]Shirou, then you…”"
+msgstr "“Ha[line2]Shirou, o zaman sen…”"
+
+#. ses: sav0605_shi_0131  (Shirou)
+#: セイバールート六日目-05.ks:163
+msgctxt "page21.1"
+msgid "“No, isn’t it natural to refuse? I’ve already joined up with you."
+msgstr "“Hayır, reddetmek doğal değil mi? Sizinle zaten birleştim."
+
+#. ses: sav0605_shi_0132  (Shirou)
+#: セイバールート六日目-05.ks:165
+msgctxt "page21.2"
+msgid "Even if I were to agree, I’d have to ask you first.”"
+msgstr "Kabul etsem bile önce size sormam gerekirdi.”"
+
+#. ses: sav0605_rin_0160  (Rin)
+#: セイバールート六日目-05.ks:170
+msgctxt "page22.0"
+msgid "“Oh… yeah. That… is true. But didn’t you say you refused?”"
+msgstr "“Ah… evet. Bu… doğru. Ama reddettim demedin mi?”"
+
+#. ses: sav0605_shi_0140  (Shirou)
+#: セイバールート六日目-05.ks:172
+msgctxt "page22.1"
+msgid "“Yeah. Like I said, I answered Shinji on my own. It wasn’t something to debate. …Oh, was I too hasty?”"
+msgstr "“Evet. Dediğim gibi Shinji’ye kendi başıma cevap verdim. Tartışılacak bir şey değildi. …Ah, çok mu aceleci davrandım?”"
+
+#. ses: sav0605_rin_0170  (Rin)
+#: セイバールート六日目-05.ks:177
+msgctxt "page23.0"
+msgid "“…Not particularly. I think your decision was correct. Well, if you were the one asked, it’s not something I can complain about.”"
+msgstr "“…Pek sayılmaz. Bence kararın doğruydu. Neyse, sorulan sendiysen şikâyet edebileceğim bir şey değil.”"
+
+#: セイバールート六日目-05.ks:179
+msgctxt "page23.1"
+msgid "The way she mumbles so isn’t like Tohsaka at all."
+msgstr "Bunu mırıldanma şekli hiç Tohsaka’ya benzemiyordu."
+
+#. ses: sav0605_shi_0150  (Shirou)
+#: セイバールート六日目-05.ks:183
+msgctxt "page24.0"
+msgid "“That was it from Shinji."
+msgstr "“Shinji’den olay bu kadar."
+
+#. ses: sav0605_shi_0160  (Shirou)
+#: セイバールート六日目-05.ks:185
+msgctxt "page24.1"
+msgid "From what I saw, Rider isn’t a strong Servant. Even putting Berserker outside of the picture, I don’t think she had the same presence as Lancer. And Rider herself was more normal than I expected.”"
+msgstr "Gördüğüm kadarıyla Rider güçlü bir Hizmetkar değil. Berserker’ı bir kenara bıraksam bile Lancer’la aynı varlığa sahip olduğunu sanmıyorum. Ve Rider’ın kendisi beklediğimden daha normaldi.”"
+
+#. ses: sav0605_sav_0040  (sav)
+#: セイバールート六日目-05.ks:190
+msgctxt "page25.0"
+msgid "“…If you think so, it must be true. But a Servant’s true power is determined by their Noble Phantasm. Please do not underestimate her until we find out Rider’s true identity.”"
+msgstr "“…Öyle düşünüyorsan doğru olmalı. Ama bir Hizmetkarın gerçek gücü Asil İmgesiyle belirlenir. Rider’ın gerçek kimliğini öğrenene kadar lütfen onu hafife alma.”"
+
+#. ses: sav0605_shi_0170  (Shirou)
+#: セイバールート六日目-05.ks:194
+msgctxt "page26.0"
+msgid "“…Yeah. I couldn’t tell at all which heroine she was. See, Lancer and Berserker feel like heroes, right? But Rider didn’t have that feeling. I felt like she was different from a normal Servant.”"
+msgstr "“…Evet. Hangi kahraman olduğunu hiç anlayamadım. Bak, Lancer ve Berserker kahraman gibi hissettiriyor, değil mi? Ama Rider’da o his yoktu. Normal bir Hizmetkardan farklı olduğunu hissettim.”"
+
+#. ses: sav0605_sav_0050  (sav)
+#: セイバールート六日目-05.ks:199
+msgctxt "page27.0"
+msgid "“[line2]Different from a normal Servant?"
+msgstr "“[line2]Normal bir Hizmetkardan farklı mı?"
+
+#. ses: sav0605_sav_0060  (sav)
+#: セイバールート六日目-05.ks:201
+msgctxt "page27.1"
+msgid "I do not understand. Rin, can you explain Shirou’s strange feeling?”"
+msgstr "Anlamıyorum. Rin, Shirou’nun bu garip hissini açıklayabilir misin?”"
+
+#. ses: sav0605_rin_0180  (Rin)
+#: セイバールート六日目-05.ks:206
+msgctxt "page28.0"
+msgid "“Huh…? Uh… yeah, I think I understand."
+msgstr "“Ha…? Şey… evet, sanırım anlıyorum."
+
+#. ses: sav0605_rin_0190  (Rin)
+#: セイバールート六日目-05.ks:208
+msgctxt "page28.1"
+msgid "Well, it’s because the Master influences which heroic spirit is summoned as the Servant. The Master and Servant end up being similar people."
+msgstr "Şöyle ki, Hizmetkar olarak hangi Kahraman Ruhun çağrılacağını Efendi etkiler. Efendi ve Hizmetkar benzer insanlar olur."
+
+#. ses: sav0605_rin_0200  (Rin)
+#: セイバールート六日目-05.ks:213
+msgctxt "page29.0"
+msgid "“So if the Master is a noble person, a heroic spirit similar to them will be summoned. And if a person with a huge scar in their mind summons a heroic spirit, a heroic spirit with a scar in their mind appears as well."
+msgstr "Yani Efendi soylu bir insansa ona benzer bir Kahraman Ruh çağrılır. Ve zihninde büyük bir yara olan biri Kahraman Ruh çağırırsa, zihninde yara olan bir Kahraman Ruh da belirir."
+
+#. ses: sav0605_rin_0210  (Rin)
+#: セイバールート六日目-05.ks:215
+msgctxt "page29.1"
+msgid "The strange feeling Shirou had towards Rider must be that."
+msgstr "Shirou’nun Rider’a karşı hissettiği garip his bu olmalı."
+
+#. ses: sav0605_rin_0220  (Rin)
+#: セイバールート六日目-05.ks:217
+msgctxt "page29.2"
+msgid "A Master with a crooked mind sometimes summons vengeful ghosts almost like heroic spirits instead of a hero.”"
+msgstr "Zihni çarpık bir Efendi bazen kahraman yerine neredeyse Kahraman Ruh gibi intikamcı hayaletler çağırır.”"
+
+#. ses: sav0605_shi_0180  (Shirou)
+#: セイバールート六日目-05.ks:221
+msgctxt "page30.0"
+msgid "“Vengeful ghost almost like heroic spirits… could that be what you were talking about before[line2]”"
+msgstr "“Neredeyse Kahraman Ruh gibi intikamcı hayalet… daha önce bahsettiğin şey bu olabilir mi[line2]”"
+
+#. ses: sav0605_rin_0230  (Rin)
+#: セイバールート六日目-05.ks:224
+msgctxt "page30.1"
+msgid "“Yes. A [if exp=sf.gmature]mass murderer[else]tyrant[endif] that loves the sight of blood and thinks nothing of killing people."
+msgstr "“Evet. Kan görmeyi seven, insan öldürmeyi hiç umursamayan bir [if exp=sf.gmature]seri katil[else]zorba[endif]."
+
+#. ses: sav0605_rin_0240  (Rin)
+#: セイバールート六日目-05.ks:226
+msgctxt "page30.2"
+msgid "Actually, there are heroes with only [if exp=sf.gmature]massacres[else]atrocities[endif] to their legend, so it’s not strange for something like that to become a Servant.”"
+msgstr "Aslında efsanesinde yalnızca [if exp=sf.gmature]katliamlar[else]vahşetler[endif] olan kahramanlar da var, bu yüzden böyle bir şeyin Hizmetkar olması garip değil.”"
+
+#: セイバールート六日目-05.ks:229
+msgctxt "page31.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-05.ks:230
+msgctxt "page31.1"
+msgid "Is that so?"
+msgstr "Öyle mi?"
+
+#: セイバールート六日目-05.ks:231
+msgctxt "page31.2"
+msgid "Certainly, I could only smell blood on Rider, but she didn’t seem like a blood-thirsty killer…"
+msgstr "Gerçi Rider’da sadece kan kokusu alıyordum ama kana susamış bir katile benzemiyordu…"
+
+#. ses: sav0605_shi_0190  (Shirou)
+#: セイバールート六日目-05.ks:235
+msgctxt "page32.0"
+msgid "“…Well, that’s all there is to say about Rider."
+msgstr "“…Neyse, Rider hakkında söylenecek bu kadar."
+
+#. ses: sav0605_shi_0200  (Shirou)
+#: セイバールート六日目-05.ks:237
+msgctxt "page32.1"
+msgid "There’s one more thing, but it might be the most important."
+msgstr "Bir şey daha var ama belki de en önemlisi."
+
+#. ses: sav0605_shi_0210  (Shirou)
+#: セイバールート六日目-05.ks:239
+msgctxt "page32.2"
+msgid "According to Rider, there seems to be another Master at the Ryuudou Temple. I guess this Master is collecting magical energy from everyone in this town. What do you two make of this?”"
+msgstr "Rider’a göre Ryuudou Tapınağı’nda başka bir Efendi var gibi görünüyor. Sanırım bu Efendi bu kasabadaki herkesten büyü enerjisi topluyor. İkiniz buna ne diyorsunuz?”"
+
+#. ses: sav0605_rin_0250  (Rin)
+#: セイバールート六日目-05.ks:244
+msgctxt "page33.0"
+msgid "“Ryuudou Temple…? You mean that temple at the top of the mountain?”"
+msgstr "“Ryuudou Tapınağı mı…? Dağın tepesindeki o tapınağı mı kastediyorsun?”"
+
+#. ses: sav0605_shi_0220  (Shirou)
+#: セイバールート六日目-05.ks:246
+msgctxt "page33.1"
+msgid "“Yeah. What, does it mean something to you, Tohsaka?”"
+msgstr "“Evet. Ne, senin için bir anlamı mı var Tohsaka?”"
+
+#. ses: sav0605_rin_0260  (Rin)
+#: セイバールート六日目-05.ks:251
+msgctxt "page34.0"
+msgid "“Of course not. It’s just the opposite. I’ve never been to the Ryuudou Temple."
+msgstr "“Elbette hayır. Tam tersi. Ryuudou Tapınağı’na hiç gitmedim."
+
+#. ses: sav0605_rin_0270  (Rin)
+#: セイバールート六日目-05.ks:253
+msgctxt "page34.1"
+msgid "I don’t know what kind of a Master this person is, but normally, you wouldn’t choose to position yourself in such a remote place.”"
+msgstr "Bu Efendinin nasıl biri olduğunu bilmiyorum ama normalde kendini böyle ücra bir yere konumlandırmazsın.”"
+
+#. ses: sav0605_shi_0230  (Shirou)
+#: セイバールート六日目-05.ks:257
+msgctxt "page35.0"
+msgid "“Right. I was also surprised when I heard that a Master’s at the Ryuudou Temple."
+msgstr "“Doğru. Ben de Ryuudou Tapınağı’nda bir Efendi olduğunu duyunca şaşırdım."
+
+#. ses: sav0605_shi_0240  (Shirou)
+#: セイバールート六日目-05.ks:259
+msgctxt "page35.1"
+msgid "Even though it won’t draw people’s attention, there are many monks living there. If they act strangely, I think there’d be an quick uproar.”"
+msgstr "İnsanların dikkatini çekmese de orada çok sayıda keşiş yaşıyor. Garip davranırlarsa hemen bir kargaşa çıkacağını düşünüyorum.”"
+
+#. ses: sav0605_rin_0280  (Rin)
+#: セイバールート六日目-05.ks:264
+msgctxt "page36.0"
+msgid "“Hmmm… I can’t quite trust that story."
+msgstr "“Hmmm… bu hikâyeye pek güvenemiyorum."
+
+#. ses: sav0605_rin_0290  (Rin)
+#: セイバールート六日目-05.ks:266
+msgctxt "page36.1"
+msgid "Even if it was the case, the Ryuudou Temple is on the outskirts of the suburbs, right?"
+msgstr "Öyle olsa bile Ryuudou Tapınağı banliyölerin uç kısmında, değil mi?"
+
+#. ses: sav0605_rin_0300  (Rin)
+#: セイバールート六日目-05.ks:268
+msgctxt "page36.2"
+msgid "To reach out to Miyama City and Shinto is more like a waste of magical energy than a great magic. Such large scale magic is impossible even with the magical energy collected from it.”"
+msgstr "Miyama Şehri’ne ve Shinto’ya ulaşmak büyük bir büyüden çok büyü enerjisi israfı olur. Oradan toplanan büyü enerjisiyle bile böyle büyük ölçekli bir büyü imkânsız.”"
+
+#: セイバールート六日目-05.ks:272
+msgctxt "page37.0"
+msgid "Then, Tohsaka starts to think with a troubled face."
+msgstr "Sonra Tohsaka dertli bir yüzle düşünmeye başladı."
+
+#: セイバールート六日目-05.ks:273
+msgctxt "page37.1"
+msgid "I’m relying on Tohsaka’s opinion, so there’s nothing I can do until she talks again."
+msgstr "Tohsaka’nın fikrine güveniyorum, o yeniden konuşana kadar yapabileceğim bir şey yok."
+
+#. ses: sav0605_sav_0070  (sav)
+#: セイバールート六日目-05.ks:278
+msgctxt "page38.0"
+msgid "“[line2]No, that story is very plausible."
+msgstr "“[line2]Hayır, bu hikâye çok makul."
+
+#. ses: sav0605_sav_0080  (sav)
+#: セイバールート六日目-05.ks:280
+msgctxt "page38.1"
+msgid "If one takes that temple, such magic would be naturally possible.”"
+msgstr "O tapınağı ele geçirirsen böyle bir büyü doğal olarak mümkün olur.”"
+
+#. ses: sav0605_shi_0250  (Shirou)
+#: セイバールート六日目-05.ks:282
+msgctxt "page38.2"
+msgid "“…? Saber by ‘that temple’[line2]you know of Ryuudou Temple? I haven’t taken you there yet.”"
+msgstr "“…? Saber, ‘o tapınak’ derken[line2]Ryuudou Tapınağı’nı biliyor musun? Seni henüz oraya götürmedim.”"
+
+#. ses: sav0605_sav_0090  (sav)
+#: セイバールート六日目-05.ks:287
+msgctxt "page39.0"
+msgid "“Did you forget, Shirou? I have participated in the Holy Grail War previously as well. I am well-informed about the city, and I know that the temple is a fallen ley line.”"
+msgstr "“Unuttun mu Shirou? Daha önce de Kutsal Kase Savaşı’na katıldım. Şehir hakkında bilgiliyim ve o tapınağın çökmüş bir ley hattı olduğunu biliyorum.”"
+
+#. ses: sav0605_rin_0310  (Rin)
+#: セイバールート六日目-05.ks:292
+msgctxt "page40.0"
+msgid "“[line2]Fallen ley line!? Hold on, that’s what my house is! Why are there two foci of ley lines in one area!?”"
+msgstr "“[line2]Çökmüş ley hattı mı!? Dur, benim evim de öyle! Neden bir bölgede iki ley hattı odağı var!?”"
+
+#. ses: sav0605_sav_0100  (sav)
+#: セイバールート六日目-05.ks:296
+msgctxt "page41.0"
+msgid "“I do not know, but that temple is a place magi can call sacred."
+msgstr "“Bilmiyorum ama o tapınak büyücülerin kutsal diyebileceği bir yer."
+
+#. ses: sav0605_sav_0110  (sav)
+#: セイバールート六日目-05.ks:298
+msgctxt "page41.1"
+msgid "I hear it is where the life of the region flows to, so it would be a perfect base to collect souls from. A magus need only to intervene in the natural flow to collect life forces from the whole city.”"
+msgstr "Bölgenin yaşamının aktığı yer olduğunu duydum, bu yüzden ruhları toplamak için mükemmel bir üs olurdu. Bir büyücünün tüm şehirden yaşam güçlerini toplaması için doğal akışa müdahale etmesi yeterli.”"
+
+#. ses: sav0605_rin_0320  (Rin)
+#: セイバールート六日目-05.ks:303
+msgctxt "page42.0"
+msgid "“…I’ve never heard of that."
+msgstr "“…Bunu hiç duymadım."
+
+#. ses: sav0605_rin_0330  (Rin)
+#: セイバールート六日目-05.ks:305
+msgctxt "page42.1"
+msgid "But if that’s the case, then it would certainly be possible for someone to steal life forces from all the people in the city…”"
+msgstr "Ama öyleyse, birinin şehirdeki herkesten yaşam güçlerini çalması kesinlikle mümkün olurdu…”"
+
+#. ses: sav0605_shi_0260  (Shirou)
+#: セイバールート六日目-05.ks:309
+msgctxt "page43.0"
+msgid "“In other words, it’s just an area that’s spiritually superior, right? That’s only natural. You don’t build a temple anywhere else.”"
+msgstr "“Yani sadece ruhsal olarak üstün bir bölge, değil mi? Bu doğal. Tapınağı başka bir yere yapmazsın.”"
+
+#. ses: sav0605_rin_0340  (Rin)
+#: セイバールート六日目-05.ks:314
+msgctxt "page44.0"
+msgid "“Ugh[line2]o-of course. You don’t need to tell me that.”"
+msgstr "“Ugh[line2]e-elbette. Bunu bana söylemene gerek yok.”"
+
+#. ses: sav0605_shi_0270  (Shirou)
+#: セイバールート六日目-05.ks:316
+msgctxt "page44.1"
+msgid "“I thought so. Temples and shrines have been built in sacred places to protect the town since ancient times. It’s not that the monks pray to grant happiness. They remove evil by sealing the ill-omened. On that basis, it’s only natural that the mountain Ryuudou Temple is on would be a [if exp=sf.gtext=='realta']special[else]sacred[endif] place.”"
+msgstr "“Öyle düşünmüştüm. Tapınaklar ve türbeler eski çağlardan beri kasabayı korumak için kutsal yerlere inşa edilmiştir. Keşişler mutluluk bahşetsin diye dua etmez. Uğursuzu mühürleyerek kötülüğü uzaklaştırırlar. Buna göre Ryuudou Tapınağı’nın bulunduğu dağın [if exp=sf.gtext=='realta']özel[else]kutsal[endif] bir yer olması çok doğal.”"
+
+#. ses: sav0605_rin_0350  (Rin)
+#: セイバールート六日目-05.ks:321
+msgctxt "page45.0"
+msgid "“[line3]!”"
+msgstr "“[line3]!”"
+
+#. ses: sav0605_shi_0280  (Shirou)
+#: セイバールート六日目-05.ks:323
+msgctxt "page45.1"
+msgid "“Hey[line2]I don’t want to consider this, but did you think that Ryuudou Temple was just for show?”"
+msgstr "“Hey[line2]bunu düşünmek istemiyorum ama Ryuudou Tapınağı’nın sadece gösteriş olduğunu mu düşündün?”"
+
+#. ses: sav0605_rin_0360  (Rin)
+#: セイバールート六日目-05.ks:326
+msgctxt "page45.2"
+msgid "“Yeah, I did, is there something wrong with that!? Until now, I thought that temple was just for show because it didn’t have any practicing healers!”"
+msgstr "“Evet, düşündüm, bunda yanlış bir şey mi var!? Şimdiye kadar o tapınağı sadece gösteriş sanıyordum çünkü ruhani şifacılar yoktu!”"
+
+#. ses: sav0605_shi_0290  (Shirou)
+#: セイバールート六日目-05.ks:328
+msgctxt "page45.3"
+msgid "“Practicing healers…? What is that?”"
+msgstr "“Ruhani şifacılar mı…? O ne?”"
+
+#. ses: sav0605_rin_0370  (Rin)
+#: セイバールート六日目-05.ks:333
+msgctxt "page46.0"
+msgid "“People who let ghosts go to heaven without using chants, faith, or prayers."
+msgstr "“Hayaletleri ilahi, inanç ya da dua kullanmadan cennete gönderen insanlar."
+
+#. ses: sav0605_rin_0380  (Rin)
+#: セイバールート六日目-05.ks:335
+msgctxt "page46.1"
+msgid "Enlightened people try to do so with just Buddhist powers, but monks without enough training haven’t reached that level yet, so they add their own power to create spells like ours."
+msgstr "Aydınlanmış insanlar bunu sadece Budist güçlerle yapmaya çalışır ama yeterince eğitim almamış keşişler henüz o seviyeye ulaşmadı, bu yüzden kendi güçlerini ekleyip bizimkine benzer büyüler yaratırlar."
+
+#. ses: sav0605_rin_0390  (Rin)
+#: セイバールート六日目-05.ks:337
+msgctxt "page46.2"
+msgid "There’s some kind of organization of those kinds of people in this country. But they’re incompatible with the Magic Association, so I don’t know too much about them.”"
+msgstr "Bu ülkede bu tür insanların bir tür örgütü var. Ama Büyücüler Birliği’yle uyumsuzlar, bu yüzden onlar hakkında fazla bir şey bilmiyorum.”"
+
+#. ses: sav0605_rin_0400  (Rin)
+#: セイバールート六日目-05.ks:342
+msgctxt "page47.0"
+msgid "“No, more importantly, the temple."
+msgstr "“Hayır, daha önemlisi tapınak."
+
+#. ses: sav0605_rin_0410  (Rin)
+#: セイバールート六日目-05.ks:344
+msgctxt "page47.1"
+msgid "If that temple is a ley line, Masters should try to take it immediately. That’s strange… why are others ignoring that place?”"
+msgstr "O tapınak bir ley hattıysa Efendilerin hemen ele geçirmeye çalışması gerekir. Tuhaf… neden diğerleri orayı görmezden geliyor?”"
+
+#. ses: sav0605_shi_0300  (Shirou)
+#: セイバールート六日目-05.ks:348
+msgctxt "page48.0"
+msgid "“Because the Ryuudou Temple is there, right? They keep watch so it doesn’t get misused.”"
+msgstr "“Çünkü Ryuudou Tapınağı orada, değil mi? Kötüye kullanılmasın diye göz kulak oluyorlar.”"
+
+#. ses: sav0605_rin_0420  (Rin)
+#: セイバールート六日目-05.ks:351
+msgctxt "page48.1"
+msgid "“The monks at the Ryuudou Temple are all pure monks in training."
+msgstr "“Ryuudou Tapınağı’ndaki keşişlerin hepsi eğitim gören saf keşişler."
+
+#. ses: sav0605_rin_0430  (Rin)
+#: セイバールート六日目-05.ks:353
+msgctxt "page48.2"
+msgid "They aren’t like us, so it’d be easy for a Master to control them.”"
+msgstr "Bizim gibi değiller, bir Efendinin onları kontrol etmesi kolay olur.”"
+
+#. ses: sav0605_sav_0120  (sav)
+#: セイバールート六日目-05.ks:358
+msgctxt "page49.0"
+msgid "“No, Rin, that is wrong. It would certainly be easy for a Master to gain control of that temple. But that mountain has a boundary field that is inconvenient for Masters.”"
+msgstr "“Hayır Rin, yanlış. Bir Efendinin o tapınağı ele geçirmesi kesinlikle kolay olurdu. Ama o dağda Efendiler için rahatsız edici bir Sınır Alanı var.”"
+
+#. ses: sav0605_rin_0440  (Rin)
+#: セイバールート六日目-05.ks:363
+msgctxt "page50.0"
+msgid "“…? A boundary field that’s inconvenient for us?”"
+msgstr "“…? Bizim için rahatsız edici bir Sınır Alanı mı?”"
+
+#. ses: sav0605_sav_0130  (sav)
+#: セイバールート六日目-05.ks:366
+msgctxt "page50.1"
+msgid "“Yes. There is a spell on that mountain that tries to eliminate anything other than natural spirits. It has no effect on normal humans, but it is a dreadful place for us Servants.”"
+msgstr "“Evet. O dağda doğal ruhlar dışındaki her şeyi yok etmeye çalışan bir büyü var. Normal insanlara etkisi yok ama biz Hizmetkarlar için korkunç bir yer.”"
+
+#. ses: sav0605_rin_0450  (Rin)
+#: セイバールート六日目-05.ks:371
+msgctxt "page51.0"
+msgid "“Eliminates anything other than natural spirits[line2]then that means Servants can’t enter the mountain!”"
+msgstr "“Doğal ruhlar dışındaki her şeyi yok ediyor[line2]o zaman bu Hizmetkarların dağa giremeyeceği anlamına geliyor!”"
+
+#. ses: sav0605_sav_0140  (sav)
+#: セイバールート六日目-05.ks:376
+msgctxt "page52.0"
+msgid "“It is possible, but our abilities would degrade."
+msgstr "“Mümkün ama yeteneklerimiz zayıflar."
+
+#. ses: sav0605_sav_0150  (sav)
+#: セイバールート六日目-05.ks:378
+msgctxt "page52.1"
+msgid "It is much like receiving a Command Spell telling us not to go near that place.”"
+msgstr "Bu, o yere yaklaşmamamızı söyleyen bir Komut Büyüsü almak gibi bir şey.”"
+
+#. ses: sav0605_rin_0460  (Rin)
+#: セイバールート六日目-05.ks:380
+msgctxt "page52.2"
+msgid "“[line2]Then how is the Master at the Ryuudou Temple maintaining its Servant?”"
+msgstr "“[line2]O zaman Ryuudou Tapınağı’ndaki Efendi Hizmetkarını nasıl ayakta tutuyor?”"
+
+#. ses: sav0605_sav_0160  (sav)
+#: セイバールート六日目-05.ks:385
+msgctxt "page53.0"
+msgid "“There is no boundary field once you enter the temple."
+msgstr "“Tapınağa girdikten sonra Sınır Alanı yok."
+
+#. ses: sav0605_sav_0170  (sav)
+#: セイバールート六日目-05.ks:387
+msgctxt "page53.1"
+msgid "I hear that the boundary field was originally a border to protect the temple. The boundary field is only something that rejects people from outside, so it has no other powers.”"
+msgstr "Sınır Alanının aslında tapınağı korumak için bir sınır olduğunu duydum. Sınır Alanı yalnızca dışarıdan gelenleri reddeden bir şey, başka bir gücü yok.”"
+
+#. ses: sav0605_rin_0470  (Rin)
+#: セイバールート六日目-05.ks:392
+msgctxt "page54.0"
+msgid "“…Then if we make it inside, there’s nothing that affects the Servant?"
+msgstr "“…O zaman içeri girersek Hizmetkara etki eden bir şey yok mu?"
+
+#. ses: sav0605_rin_0480  (Rin)
+#: セイバールート六日目-05.ks:394
+msgctxt "page54.1"
+msgid "…But that’s strange. If you close the temple off like that, the ley line itself would stop. You would have to at least keep one way open or it couldn’t be the center of the ley line, right?”"
+msgstr "…Ama bu tuhaf. Tapınağı böyle kapatırsan ley hattının kendisi durur. En azından bir yolu açık tutmalısın yoksa ley hattının merkezi olamaz, değil mi?”"
+
+#. ses: sav0605_sav_0180  (sav)
+#: セイバールート六日目-05.ks:398
+msgctxt "page55.0"
+msgid "“Yes. If you think in terms of the temple, it cannot refuse those visiting through the proper entrance. It may be following on this idea, but I heard that the road leading to the temple does not have the boundary field."
+msgstr "“Evet. Tapınak açısından düşünürsen, doğru girişten gelen ziyaretçileri reddedemez. Belki bu fikre dayanıyordur ama tapınağa giden yolda Sınır Alanı olmadığını duydum."
+
+#. ses: sav0605_sav_0190  (sav)
+#: セイバールート六日目-05.ks:400
+msgctxt "page55.1"
+msgid "At that temple, only the main gate does not have the power to command us Servants.”"
+msgstr "O tapınakta yalnızca ana kapının bizim Hizmetkarlara hükmetme gücü yok.”"
+
+#. ses: sav0605_rin_0490  (Rin)
+#: セイバールート六日目-05.ks:405
+msgctxt "page56.0"
+msgid "“…I see. That must be it. If you close off all the gates, the air inside will stagnate. Hmm, only the main gate, huh…?”"
+msgstr "“…Anlıyorum. Bu olmalı. Bütün kapıları kapatırsan içerideki hava durgunlaşır. Hmm, sadece ana kapı, ha…?”"
+
+#. ses: sav0605_sav_0200  (sav)
+#: セイバールート六日目-05.ks:410
+msgctxt "page57.0"
+msgid "“That is all that I can tell you."
+msgstr "“Size söyleyebileceğim bu kadar."
+
+#. ses: sav0605_sav_0210  (sav)
+#: セイバールート六日目-05.ks:412
+msgctxt "page57.1"
+msgid "[line2]So, please come up with a plan. We have proven that there is a Master, so I believe there is only one action to take.”"
+msgstr "[line2]O halde lütfen bir plan yapın. Bir Efendinin olduğunu kanıtladık, bence yapılacak tek bir hareket var.”"
+
+#: セイバールート六日目-05.ks:419
+msgctxt "page58.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-05.ks:420
+msgctxt "page58.1"
+msgid "I know what Saber wants to say."
+msgstr "Saber’ın ne söylemek istediğini biliyorum."
+
+#: セイバールート六日目-05.ks:421
+msgctxt "page58.2"
+msgid "Her eyes tell me that since the location of the enemy is known, all that’s left is to attack."
+msgstr "Gözleri bana, düşmanın yeri bilindiğine göre geriye saldırmaktan başka bir şey kalmadığını söylüyor."
+
+#: セイバールート六日目-05.ks:422
+msgctxt "page58.3"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#. ses: sav0605_rin_0500  (Rin)
+#: セイバールート六日目-05.ks:430
+msgctxt "page59.0"
+msgid "“I’m going to pass on this."
+msgstr "“Ben bunu pas geçeceğim."
+
+#. ses: sav0605_rin_0510  (Rin)
+#: セイバールート六日目-05.ks:432
+msgctxt "page59.1"
+msgid "It seems like a trap, and honestly, I can’t take any action with this little information. If you’re going to go to their home ground, you should at least wait until you find out what kind of Servant they have.”"
+msgstr "Tuzak gibi görünüyor ve dürüst olmak gerekirse bu kadar az bilgiyle hiçbir harekette bulunamam. Onların kendi sahasına gideceksen en azından nasıl bir Hizmetkarları olduğunu öğrenene kadar beklemelisin.”"
+
+#. ses: sav0605_sav_0220  (sav)
+#: セイバールート六日目-05.ks:437
+msgctxt "page60.0"
+msgid "“…That is unexpected. I thought that you would go and fight.”"
+msgstr "“…Bu beklenmedikti. Gidip savaşacağını düşünmüştüm.”"
+
+#. ses: sav0605_rin_0520  (Rin)
+#: セイバールート六日目-05.ks:439
+msgctxt "page60.1"
+msgid "“Go ahead and insult me. Archer isn’t fully healed yet, so I’ll remain a spectator for a while.”"
+msgstr "“Hakaret et, çekinme. Archer henüz tamamen iyileşmedi, bu yüzden bir süre seyirci kalacağım.”"
+
+#. ses: sav0605_sav_0230  (sav)
+#: セイバールート六日目-05.ks:444
+msgctxt "page61.0"
+msgid "“I understand. Then Shirou, let us go to the temple by ourselves.”"
+msgstr "“Anlıyorum. O halde Shirou, tapınağa kendimiz gidelim.”"
+
+#: セイバールート六日目-05.ks:445
+msgctxt "page61.1"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-05.ks:451
+msgctxt "page61.2"
+msgid "Saber says this as if it is the natural thing to do."
+msgstr "Saber bunu sanki en doğal şeymiş gibi söyledi."
+
+#: セイバールート六日目-05.ks:452
+msgctxt "page61.3"
+msgid "But that’s…"
+msgstr "Ama bu…"
+

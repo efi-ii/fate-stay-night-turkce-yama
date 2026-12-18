@@ -1,0 +1,1621 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート四日目-03.ks:11
+msgctxt "page0.0"
+msgid "We’ve skipped breakfast and it’s noon already, so we decide to eat lunch."
+msgstr "Kahvaltıyı atladık ve şimdiden öğle oldu, o yüzden öğle yemeği yemeye karar veriyoruz."
+
+#: 凛ルート四日目-03.ks:12
+msgctxt "page0.1"
+msgid "Saber can’t turn into a spirit like Archer, and I’m not sending her magical energy like all the other Masters are doing."
+msgstr "Saber, Archer gibi ruh formuna geçemiyor ve ben de diğer tüm Efendilerin yaptığı gibi ona Büyü Enerjisi göndermiyorum."
+
+#: 凛ルート四日目-03.ks:13
+msgctxt "page0.2"
+msgid "It doesn’t need to be said that this is because I’m an unskilled Master."
+msgstr "Bunun beceriksiz bir Efendi olmamdan kaynaklandığını söylemeye bile gerek yok."
+
+#: 凛ルート四日目-03.ks:16
+msgctxt "page1.0"
+msgid "It seems she can sleep to stop consuming magical energy, but doing so doesn’t replenish it."
+msgstr "Görünüşe göre Büyü Enerjisi tüketimini durdurmak için uyuyabiliyor, ama bunu yapmak enerjisini yenilemiyor."
+
+#: 凛ルート四日目-03.ks:17
+msgctxt "page1.1"
+msgid "So food will be her only source of energy. I’m in charge of cooking, so I can’t be lazy about it."
+msgstr "Dolayısıyla tek enerji kaynağı yemek olacak. Yemek işlerinden ben sorumluyum, o yüzden tembellik edemem."
+
+#. ses: rin0403_shi_0000  (Shirou)
+#: 凛ルート四日目-03.ks:23
+msgctxt "page2.0"
+msgid "“Servants take physical form using magical energy, right?"
+msgstr "“Hizmetkarlar Büyü Enerjisi kullanarak fiziksel form alıyor, değil mi?"
+
+#. ses: rin0403_shi_0010  (Shirou)
+#: 凛ルート四日目-03.ks:25
+msgctxt "page2.1"
+msgid "Then[line4]since you can’t restore magical energy, you’ll get weaker every time you fight?”"
+msgstr "O zaman[line4]Büyü Enerjisini yenileyemediğine göre, her savaştığında daha da güçsüzleşecek misin?”"
+
+#: 凛ルート四日目-03.ks:27
+msgctxt "page2.2"
+msgid "I ask her after cleaning up our meal."
+msgstr "Yemeği topladıktan sonra ona soruyorum."
+
+#. ses: rin0403_sav_0000  (sav)
+#: 凛ルート四日目-03.ks:32
+msgctxt "page3.0"
+msgid "“It does not mean I cannot restore any magical energy."
+msgstr "“Hiç Büyü Enerjisi yenileyemediğim anlamına gelmiyor."
+
+#. ses: rin0403_sav_0010  (sav)
+#: 凛ルート四日目-03.ks:34
+msgctxt "page3.1"
+msgid "Magical energy is constantly created within oneself. A Servant without any outside source can create magical energy using its own Magic Circuit.”"
+msgstr "Büyü Enerjisi insanın içinde sürekli olarak üretilir. Dışarıdan bir kaynağı olmayan bir Hizmetkar da kendi Büyü Devresini kullanarak Büyü Enerjisi üretebilir.”"
+
+#. ses: rin0403_shi_0020  (Shirou)
+#: 凛ルート四日目-03.ks:36
+msgctxt "page3.2"
+msgid "“I see. Then there’s no problem, right?”"
+msgstr "“Anlıyorum. O zaman bir sorun yok, değil mi?”"
+
+#. ses: rin0403_sav_0020  (sav)
+#: 凛ルート四日目-03.ks:41
+msgctxt "page4.0"
+msgid "“…Well, how shall I explain this? Hmm, let me use that faucet as an example."
+msgstr "“…Şey, bunu nasıl açıklasam? Hım, örnek olarak şu musluğu kullanayım."
+
+#. ses: rin0403_sav_0030  (sav)
+#: 凛ルート四日目-03.ks:43
+msgctxt "page4.1"
+msgid "Water is dripping out of the faucet right now, correct? Please consider that as my magical energy being created. And the cup receiving the drop is me."
+msgstr "Şu an musluktan su damlıyor, doğru mu? Bunu benim üretilen Büyü Enerjim olarak düşün lütfen. Damlayı tutan bardak da benim."
+
+#. ses: rin0403_sav_0040  (sav)
+#: 凛ルート四日目-03.ks:45
+msgctxt "page4.2"
+msgid "In this state, I can accumulate magical energy slowly.”"
+msgstr "Bu halde yavaş yavaş Büyü Enerjisi biriktirebilirim.”"
+
+#. ses: rin0403_sav_0050  (sav)
+#: 凛ルート四日目-03.ks:49
+msgctxt "page5.0"
+msgid "“Well, there will be more dripping water the more water the cup holds."
+msgstr "“Eh, bardakta ne kadar çok su varsa damlayan su da o kadar artar."
+
+#. ses: rin0403_sav_0060  (sav)
+#: 凛ルート四日目-03.ks:51
+msgctxt "page5.1"
+msgid "As long as the cup holds some water, the faucet will create more. But when the water runs out, when I use up my magical energy, the faucet shuts off.”"
+msgstr "Bardakta biraz su olduğu sürece musluk daha fazlasını üretir. Ama su bittiğinde, yani Büyü Enerjimi tükettiğimde, musluk kapanır.”"
+
+#. ses: rin0403_sav_0070  (sav)
+#: 凛ルート四日目-03.ks:56
+msgctxt "page6.0"
+msgid "“There will be no supply of magical energy, and the cup will be forever empty."
+msgstr "“Artık Büyü Enerjisi akışı olmaz ve bardak sonsuza dek boş kalır."
+
+#. ses: rin0403_sav_0080  (sav)
+#: 凛ルート四日目-03.ks:58
+msgctxt "page6.1"
+msgid "[line3]That means elimination for the Servant."
+msgstr "[line3]Bu da Hizmetkarın yok olması demektir."
+
+#. ses: rin0403_sav_0090  (sav)
+#: 凛ルート四日目-03.ks:60
+msgctxt "page6.2"
+msgid "Either to receive a fatal wound or to lose enough magical energy… Well, the latter rarely occurs.”"
+msgstr "Ya ölümcül bir yara almak ya da yeterince Büyü Enerjisi kaybetmek… Gerçi ikincisi nadiren olur.”"
+
+#. ses: rin0403_shi_0030  (Shirou)
+#: 凛ルート四日目-03.ks:64
+msgctxt "page7.0"
+msgid "“…But all you need is at least a drop of water in the cup, right? If there’s a bit of water left in the cup, the faucet will create more water and fill the cup up.”"
+msgstr "“…Ama tek ihtiyacın olan bardakta en azından bir damla su kalması, değil mi? Bardakta birazcık su kalırsa musluk daha fazla su üretip bardağı doldurur.”"
+
+#. ses: rin0403_sav_0100  (sav)
+#: 凛ルート四日目-03.ks:69
+msgctxt "page8.0"
+msgid "“Yes. But the water in the cup is constantly consumed."
+msgstr "“Evet. Ama bardaktaki su sürekli olarak tüketilir."
+
+#. ses: rin0403_sav_0110  (sav)
+#: 凛ルート四日目-03.ks:71
+msgctxt "page8.1"
+msgid "It is lost without me doing anything, and it will be lost at a faster pace during battles."
+msgstr "Hiçbir şey yapmasam bile azalır ve savaşlar sırasında çok daha hızlı bir tempoyla tükenir."
+
+#. ses: rin0403_sav_0120  (sav)
+#: 凛ルート四日目-03.ks:73
+msgctxt "page8.2"
+msgid "…To put it simply, a more powerful action requires more water. If I am to use my Noble Phantasm, I could empty out the whole cup even if it may be full.”"
+msgstr "…Basitçe söylemek gerekirse, daha güçlü bir hamle daha fazla su gerektirir. Asil İmgemi kullanacak olursam, ağzına kadar dolu olsa bile tüm bardağı boşaltabilirim.”"
+
+#: 凛ルート四日目-03.ks:77
+msgctxt "page9.0"
+msgid "…This is getting complicated now."
+msgstr "…Bu iş giderek karmaşıklaşıyor."
+
+#: 凛ルート四日目-03.ks:78
+msgctxt "page9.1"
+msgid "To sum it up, as I, her faucet, am not giving her magical energy, she can only restore magical energy at a slow pace. The rate being just that of dripping water."
+msgstr "Özetlemek gerekirse, musluğu olan ben ona Büyü Enerjisi vermediğim için Büyü Enerjisini yalnızca yavaş bir tempoyla yenileyebiliyor. Hızı da ancak damlayan su kadar."
+
+#: 凛ルート四日目-03.ks:79
+msgctxt "page9.2"
+msgid "Therefore, she should end battles as quickly as she can and sleep right after that to stop consuming any unnecessary magical energy."
+msgstr "Bu yüzden savaşları olabildiğince çabuk bitirmeli ve gereksiz Büyü Enerjisi tüketimini durdurmak için hemen ardından uyumalı."
+
+#. ses: rin0403_shi_0040  (Shirou)
+#: 凛ルート四日目-03.ks:83
+msgctxt "page10.0"
+msgid "“[line3]Man. So the Noble Phantasm is a luxury we can’t afford, huh?”"
+msgstr "“[line3]Vay canına. Demek Asil İmge bizim göze alamayacağımız bir lüks, ha?”"
+
+#. ses: rin0403_sav_0130  (sav)
+#: 凛ルート四日目-03.ks:86
+msgctxt "page10.1"
+msgid "“Correct. But it does not mean I cannot use it."
+msgstr "“Doğru. Ama onu hiç kullanamayacağım anlamına gelmiyor."
+
+#. ses: rin0403_sav_0140  (sav)
+#: 凛ルート四日目-03.ks:88
+msgctxt "page10.2"
+msgid "I should be able to use it once if I reduce the power I put into it.”"
+msgstr "İçine koyduğum gücü azaltırsam bir kez kullanabilmeliyim.”"
+
+#. ses: rin0403_shi_0050  (Shirou)
+#: 凛ルート四日目-03.ks:92
+msgctxt "page11.0"
+msgid "“What are you saying? I can’t let you do that. You’re not allowed to use your Noble Phantasm, okay? I don’t know how I’ll apologize to you if it causes you to die.”"
+msgstr "“Ne diyorsun sen? Bunu yapmana izin veremem. Asil İmgeni kullanmak yasak, tamam mı? Senin ölmene sebep olursa senden nasıl özür dilerim bilmiyorum.”"
+
+#: 凛ルート四日目-03.ks:93
+msgctxt "page11.1"
+msgid "I place the tea in front of Saber."
+msgstr "Saber'ın önüne çayı koyuyorum."
+
+#. ses: rin0403_sav_0150  (sav)
+#: 凛ルート四日目-03.ks:98
+msgctxt "page12.0"
+msgid "“[line8]Hm.”"
+msgstr "“[line8]Hım.”"
+
+#: 凛ルート四日目-03.ks:100
+msgctxt "page12.1"
+msgid "She frowns and reaches for the tea."
+msgstr "Kaşlarını çatıp çaya uzanıyor."
+
+#: 凛ルート四日目-03.ks:103
+msgctxt "page13.0"
+msgid "[line4]Then."
+msgstr "[line4]Derken."
+
+#: 凛ルート四日目-03.ks:107
+msgctxt "page13.1"
+msgid "The phone rings."
+msgstr "Telefon çalıyor."
+
+#. ses: rin0403_shi_0060  (Shirou)
+#: 凛ルート四日目-03.ks:111
+msgctxt "page14.0"
+msgid "“…A phone call at this time on a Sunday…”"
+msgstr "“…Pazar günü bu saatte telefon…”"
+
+#: 凛ルート四日目-03.ks:112
+msgctxt "page14.1"
+msgid "I have all too good an idea as to who it may be, but I’m scared by the consequences of ignoring the call."
+msgstr "Kimin aradığına dair fazlasıyla iyi bir fikrim var, ama telefonu açmamanın sonuçlarından korkuyorum."
+
+#. ses: rin0403_shi_0070  (Shirou)
+#: 凛ルート四日目-03.ks:119
+msgctxt "page15.0"
+msgid "“[line4]Hello, this is Emiya.”"
+msgstr "“[line4]Alo, ben Emiya.”"
+
+#. ses: rin0403_tig_0000  (Taiga)
+#: 凛ルート四日目-03.ks:123
+msgctxt "page15.1"
+msgid "“Hi, this is Fujimura!”"
+msgstr "“Selam, ben Fujimura!”"
+
+#: 凛ルート四日目-03.ks:126
+msgctxt "page16.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-03.ks:127
+msgctxt "page16.1"
+msgid "I feel dizzy."
+msgstr "Başım dönüyor."
+
+#: 凛ルート四日目-03.ks:128
+msgctxt "page16.2"
+msgid "She is the strongest in one regard."
+msgstr "Bir bakımdan en güçlü kişi o."
+
+#: 凛ルート四日目-03.ks:129
+msgctxt "page16.3"
+msgid "She simply discards all the chaotic events that happened since last night, and I feel like it’s just a normal day."
+msgstr "Dün geceden beri yaşanan tüm o kaotik olayları bir çırpıda silip atıyor ve kendimi sıradan bir gündeymişim gibi hissediyorum."
+
+#. ses: rin0403_shi_0080  (Shirou)
+#: 凛ルート四日目-03.ks:133
+msgctxt "page17.0"
+msgid "“…What? Sorry, but I’m busy right now, Fuji-nee.”"
+msgstr "“…Ne var? Kusura bakma ama şu an meşgulüm, Fuji-nee.”"
+
+#. ses: rin0403_tig_0010  (Taiga)
+#: 凛ルート四日目-03.ks:140
+msgctxt "page17.1"
+msgid "“Hey, I’m busy too. I gave up my day off to teach my students.”"
+msgstr "“Hey, ben de meşgulüm. Öğrencilerime ders vermek için tatil günümden feragat ettim.”"
+
+#: 凛ルート四日目-03.ks:147
+msgctxt "page17.2"
+msgid "It sure is strange."
+msgstr "Gerçekten çok tuhaf."
+
+#: 凛ルート四日目-03.ks:148
+msgctxt "page17.3"
+msgid "I feel like Fuji-nee’s right in front of me, puffing with pride."
+msgstr "Fuji-nee sanki tam önümde gururla göğsünü kabartıyormuş gibi hissediyorum."
+
+#. ses: rin0403_shi_0090  (Shirou)
+#: 凛ルート四日目-03.ks:152
+msgctxt "page18.0"
+msgid "“I see. Then I guess this isn’t the time to be chit-chatting. There are no robbers or fires here. You can rest assured and go back to your club.”"
+msgstr "“Anlıyorum. O zaman gevezelik etmenin sırası değil sanırım. Burada hırsız ya da yangın yok. İçin rahat olsun, kulübüne dönebilirsin.”"
+
+#: 凛ルート四日目-03.ks:153
+msgctxt "page18.1"
+msgid "I try to cut off our conversation."
+msgstr "Konuşmayı kesmeye çalışıyorum."
+
+#. ses: rin0403_tig_0020  (Taiga)
+#: 凛ルート四日目-03.ks:158
+msgctxt "page19.0"
+msgid "“H-Hold on! I’m calling you, so it’ll be terrible if you hang up without hearing me out!”"
+msgstr "“B-Bir dakika! Seni ben arıyorum, beni dinlemeden kapatırsan fena olur!”"
+
+#: 凛ルート四日目-03.ks:159
+msgctxt "page19.1"
+msgid "…I’ve been in trouble since last night, but it won’t do any good to tell her that."
+msgstr "…Dün geceden beri başım dertte ama bunu ona söylemenin hiçbir faydası olmaz."
+
+#: 凛ルート四日目-03.ks:160
+msgctxt "page19.2"
+msgid "Well, I guess she’s in a little trouble right now too."
+msgstr "Eh, sanırım onun da şu an başı biraz dertte."
+
+#. ses: rin0403_shi_0100  (Shirou)
+#: 凛ルート四日目-03.ks:164
+msgctxt "page20.0"
+msgid "“…Fine. So what do you want?”"
+msgstr "“…Tamam. Ne istiyorsun?”"
+
+#. ses: rin0403_tig_0030  (Taiga)
+#: 凛ルート四日目-03.ks:166
+msgctxt "page20.1"
+msgid "“I want to eat lunch, Shirou. How about that sweet omelet you make?”"
+msgstr "“Öğle yemeği yemek istiyorum, Shirou. Şu yaptığın tatlı omletten ne haber?”"
+
+#: 凛ルート四日目-03.ks:168
+msgctxt "page20.2"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: rin0403_tig_0040  (Taiga)
+#: 凛ルート四日目-03.ks:170
+msgctxt "page20.3"
+msgid "“That’ll be it for my order. I want it delivered to the archery range right away. Bye.”"
+msgstr "“Siparişim bu kadar. Hemen okçuluk salonuna teslim edilmesini istiyorum. Bay bay.”"
+
+#: 凛ルート四日目-03.ks:176
+msgctxt "page20.4"
+msgid "…Geez. What’s up with that teacher?"
+msgstr "…Hay Allah. Bu öğretmenin derdi ne böyle?"
+
+#. ses: rin0403_shi_0110  (Shirou)
+#: 凛ルート四日目-03.ks:181
+msgctxt "page21.0"
+msgid "“…Man, I guess it can’t be helped. I hear beasts go wild when they get hungry…”"
+msgstr "“…Eh, çaresi yok sanırım. Duyduğuma göre canavarlar acıkınca vahşileşiyormuş…”"
+
+#: 凛ルート四日目-03.ks:182
+msgctxt "page21.1"
+msgid "I put on the apron I just took off."
+msgstr "Az önce çıkardığım önlüğü tekrar giyiyorum."
+
+#: 凛ルート四日目-03.ks:183
+msgctxt "page21.2"
+msgid "…Well, we have leftovers from lunch, and the omelet will be easy to make."
+msgstr "…Neyse, öğle yemeğinden artanlar var ve omleti yapmak kolay olur."
+
+#. ses: rin0403_shi_0120  (Shirou)
+#: 凛ルート四日目-03.ks:188
+msgctxt "page22.0"
+msgid "“I’m done[line4]Saber, can you watch the house for a bit?"
+msgstr "“Hazırım[line4]Saber, biraz eve göz kulak olabilir misin?"
+
+#. ses: rin0403_shi_0130  (Shirou)
+#: 凛ルート四日目-03.ks:190
+msgctxt "page22.1"
+msgid "I’ll only be gone for a while.”"
+msgstr "Çok uzun sürmeyecek.”"
+
+#: 凛ルート四日目-03.ks:191
+msgctxt "page22.2"
+msgid "I carry Fuji-nee’s boxed lunch and go out into the hallway."
+msgstr "Fuji-nee'nin bentosunu alıp koridora çıkıyorum."
+
+#: 凛ルート四日目-03.ks:196
+msgctxt "page22.3"
+msgid "Saber follows me for some reason."
+msgstr "Saber nedense peşimden geliyor."
+
+#: 凛ルート四日目-03.ks:201
+msgctxt "page23.0"
+msgid "I put on my shoes."
+msgstr "Ayakkabılarımı giyiyorum."
+
+#: 凛ルート四日目-03.ks:202
+msgctxt "page23.1"
+msgid "When I look next to me…"
+msgstr "Yanıma baktığımda…"
+
+#: 凛ルート四日目-03.ks:204
+msgctxt "page23.2"
+msgid "Saber is there, putting her own shoes on."
+msgstr "Saber orada, kendi ayakkabılarını giyiyor."
+
+#. ses: rin0403_shi_0140  (Shirou)
+#: 凛ルート四日目-03.ks:208
+msgctxt "page24.0"
+msgid "“…Saber?”"
+msgstr "“…Saber?”"
+
+#: 凛ルート四日目-03.ks:209
+msgctxt "page24.1"
+msgid "I call out to her timidly."
+msgstr "Ona çekingen bir şekilde sesleniyorum."
+
+#: 凛ルート四日目-03.ks:210
+msgctxt "page24.2"
+msgid "…Well, I know what she’s going to say, but I have to ask her."
+msgstr "…Şey, ne diyeceğini biliyorum ama yine de sormam gerek."
+
+#. ses: rin0403_shi_0150  (Shirou)
+#: 凛ルート四日目-03.ks:214
+msgctxt "page25.0"
+msgid "“Um, well?”"
+msgstr "“Şey, acaba?”"
+
+#. ses: rin0403_sav_0160  (sav)
+#: 凛ルート四日目-03.ks:217
+msgctxt "page25.1"
+msgid "“I shall accompany you if you are going outside. Servants protect their Masters. It is too dangerous to let you walk outside alone.”"
+msgstr "“Dışarı çıkıyorsan sana eşlik edeceğim. Hizmetkarlar Efendilerini korur. Dışarıda tek başına dolaşmana izin vermek fazlasıyla tehlikeli.”"
+
+#: 凛ルート四日目-03.ks:220
+msgctxt "page26.0"
+msgid "…I thought so."
+msgstr "…Öyle tahmin etmiştim."
+
+#: 凛ルート四日目-03.ks:221
+msgctxt "page26.1"
+msgid "Well, this is something I have to tell her eventually."
+msgstr "Eh, bu ona er ya da geç söylemem gereken bir şey."
+
+#: 凛ルート四日目-03.ks:222
+msgctxt "page26.2"
+msgid "This is a good time, so I’ll tell her now."
+msgstr "İyi bir zaman, o yüzden şimdi söyleyeceğim."
+
+#. ses: rin0403_shi_0160  (Shirou)
+#: 凛ルート四日目-03.ks:226
+msgctxt "page27.0"
+msgid "“Saber. Masters try to avoid getting attention, right? Then daytime should be a safe time. They won’t attack me unless I go to an isolated place.”"
+msgstr "“Saber. Efendiler dikkat çekmekten kaçınmaya çalışır, değil mi? O halde gündüz vakti güvenli olmalı. Issız bir yere gitmediğim sürece bana saldırmazlar.”"
+
+#. ses: rin0403_sav_0170  (sav)
+#: 凛ルート四日目-03.ks:231
+msgctxt "page28.0"
+msgid "“I am aware of that fact. But there could be exceptions."
+msgstr "“Bu gerçeğin farkındayım. Ama istisnalar olabilir."
+
+#. ses: rin0403_sav_0180  (sav)
+#: 凛ルート四日目-03.ks:233
+msgctxt "page28.1"
+msgid "Since you are inexperienced, I should be by your side constantly.”"
+msgstr "Deneyimsiz olduğun için sürekli yanında olmalıyım.”"
+
+#. ses: rin0403_shi_0170  (Shirou)
+#: 凛ルート四日目-03.ks:237
+msgctxt "page29.0"
+msgid "“Wha[line8]”"
+msgstr "“Ne[line8]”"
+
+#: 凛ルート四日目-03.ks:238
+msgctxt "page29.1"
+msgid "Does she mean she’ll be with me all the time[line4]!?"
+msgstr "Her zaman benimle olacağını mı kastediyor[line4]!?"
+
+#. ses: rin0403_shi_0180  (Shirou)
+#: 凛ルート四日目-03.ks:242
+msgctxt "page30.0"
+msgid "“Y-Y-Y-You idiot. I can’t do that!"
+msgstr "“S-S-S-Seni aptal. Bunu yapamam!"
+
+#. ses: rin0403_shi_0190  (Shirou)
+#: 凛ルート四日目-03.ks:244
+msgctxt "page30.1"
+msgid "First of all, what will we do when I go to sleep!?”"
+msgstr "Her şeyden önce, ben uyurken ne yapacağız!?”"
+
+#. ses: rin0403_sav_0190  (sav)
+#: 凛ルート四日目-03.ks:249
+msgctxt "page31.0"
+msgid "“Are you testing me, Shirou? That is the time that requires the most attention. I shall be on standby, right next to you.”"
+msgstr "“Beni mi sınıyorsun, Shirou? En çok dikkat gerektiren zaman odur. Hemen yanında nöbette bekleyeceğim.”"
+
+#. ses: rin0403_shi_0200  (Shirou)
+#: 凛ルート四日目-03.ks:251
+msgctxt "page31.1"
+msgid "“Wha[line6]!”"
+msgstr "“Ne[line6]!”"
+
+#: 凛ルート四日目-03.ks:255
+msgctxt "page32.0"
+msgid "I hide my blushing face and take a huge breath to calm myself down."
+msgstr "Kızaran yüzümü gizleyip kendimi sakinleştirmek için derin bir nefes alıyorum."
+
+#: 凛ルート四日目-03.ks:256
+msgctxt "page32.1"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート四日目-03.ks:257
+msgctxt "page32.2"
+msgid "…Damn, how stupid of me."
+msgstr "…Lanet olsun, ne aptalım."
+
+#: 凛ルート四日目-03.ks:258
+msgctxt "page32.3"
+msgid "I finally realize this important fact."
+msgstr "Bu önemli gerçeği sonunda fark ediyorum."
+
+#: 凛ルート四日目-03.ks:259
+msgctxt "page32.4"
+msgid "This is what it means to fight alongside her!"
+msgstr "Onunla omuz omuza savaşmak bu anlama geliyor!"
+
+#. ses: rin0403_sav_0200  (sav)
+#: 凛ルート四日目-03.ks:264
+msgctxt "page33.0"
+msgid "“What is wrong, Shirou? I do not think it should surprise you. It is just that I shall be doing as Rin did last night.”"
+msgstr "“Sorun ne, Shirou? Seni şaşırtacak bir şey olduğunu sanmıyorum. Yalnızca Rin'in dün gece yaptığını yapacağım.”"
+
+#: 凛ルート四日目-03.ks:265
+msgctxt "page33.1"
+msgid "……!"
+msgstr "……!"
+
+#: 凛ルート四日目-03.ks:266
+msgctxt "page33.2"
+msgid "Don’t kid me! I’ll go crazy before I even fight if you do that!"
+msgstr "Benimle dalga geçme! Öyle bir şey yaparsan daha savaşmadan aklımı kaçırırım!"
+
+#. ses: rin0403_shi_0210  (Shirou)
+#: 凛ルート四日目-03.ks:270
+msgctxt "page34.0"
+msgid "“I-I can’t allow that! I’ll prepare you a room, so you can sleep there!”"
+msgstr "“B-Buna izin veremem! Sana bir oda hazırlayacağım, orada uyuyabilirsin!”"
+
+#: 凛ルート四日目-03.ks:272
+msgctxt "page34.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-03.ks:273
+msgctxt "page34.2"
+msgid "…Ugh."
+msgstr "…Ugh."
+
+#: 凛ルート四日目-03.ks:274
+msgctxt "page34.3"
+msgid "I won’t give in even if you look at me like that."
+msgstr "Bana öyle baksan bile pes etmeyeceğim."
+
+#. ses: rin0403_sav_0210  (sav)
+#: 凛ルート四日目-03.ks:279
+msgctxt "page35.0"
+msgid "“Please stop this nonsense, Shirou. I have tolerated most of your contradictions, but I cannot compromise on this. Your plan is full of mistakes for a Master. I cannot obey you unless you explain your reasoning.”"
+msgstr "“Lütfen bu saçmalığı bırak, Shirou. Çelişkilerinin çoğuna tahammül ettim ama bu konuda taviz veremem. Planın bir Efendi için hatalarla dolu. Gerekçeni açıklamadıkça sana itaat edemem.”"
+
+#: 凛ルート四日目-03.ks:282
+msgctxt "page36.0"
+msgid "Saber looks up at me."
+msgstr "Saber başını kaldırıp bana bakıyor."
+
+#: 凛ルート四日目-03.ks:283
+msgctxt "page36.1"
+msgid "She’s putting pressure on me, but I stare back at her."
+msgstr "Üzerimde baskı kuruyor ama ben de ona dik dik bakıyorum."
+
+#. ses: rin0403_shi_0220  (Shirou)
+#: 凛ルート四日目-03.ks:287
+msgctxt "page37.0"
+msgid "“I-I don’t have a reason! I’m telling you to just do so. It’s safe during the daytime, so go ahead and rest!”"
+msgstr "“B-Bir sebebim yok! Sana sadece öyle yap diyorum. Gündüz vakti güvenli, o yüzden git dinlen!”"
+
+#. ses: rin0403_sav_0220  (sav)
+#: 凛ルート四日目-03.ks:292
+msgctxt "page38.0"
+msgid "“[line3]I refuse. I cannot obey unless you give me a clear reason.”"
+msgstr "“[line3]Reddediyorum. Bana net bir sebep sunmadıkça itaat edemem.”"
+
+#. ses: rin0403_shi_0230  (Shirou)
+#: 凛ルート四日目-03.ks:296
+msgctxt "page39.0"
+msgid "“Y[line3]You don’t get it, huh!? You’re a girl, so there’s no way I can sleep in the same room as you…!”"
+msgstr "“S[line3]Sen anlamıyorsun, ha!? Sen bir kızsın, o yüzden seninle aynı odada uyumamın imkanı yok…!”"
+
+#: 凛ルート四日目-03.ks:298
+msgctxt "page39.1"
+msgid "Saber freezes."
+msgstr "Saber donup kalıyor."
+
+#. ses: rin0403_shi_0240  (Shirou)
+#: 凛ルート四日目-03.ks:302
+msgctxt "page40.0"
+msgid "“A-Anyway, I’m going to prepare you a room when I come home, so rest until then…!”"
+msgstr "“N-Neyse, eve dönünce sana bir oda hazırlayacağım, o zamana kadar dinlen…!”"
+
+#: 凛ルート四日目-03.ks:308
+msgctxt "page40.1"
+msgid "I run out the door."
+msgstr "Kapıdan dışarı fırlıyorum."
+
+#: 凛ルート四日目-03.ks:311
+msgctxt "page40.2"
+msgid "Man, this is pathetic, but I’m running away. And I’m doing it in front of my opponent, too!"
+msgstr "Vay canına, çok acınası ama kaçıyorum. Hem de rakibimin gözü önünde!"
+
+#. ses: rin0403_shi_0250  (Shirou)
+#: 凛ルート四日目-03.ks:317
+msgctxt "page41.0"
+msgid "“…Geez, am I a kid or something!?”"
+msgstr "“…Hay Allah, çocuk muyum ben ya!?”"
+
+#: 凛ルート四日目-03.ks:318
+msgctxt "page41.1"
+msgid "I run outside and slap my blushing face."
+msgstr "Dışarı koşup kızaran yüzüme hafifçe tokat atıyorum."
+
+#: 凛ルート四日目-03.ks:321
+msgctxt "page42.0"
+msgid "…Well, anyway."
+msgstr "…Eh, her neyse."
+
+#: 凛ルート四日目-03.ks:322
+msgctxt "page42.1"
+msgid "Saber should understand since I told her so firmly."
+msgstr "Ona o kadar kararlı söylediğime göre Saber anlamıştır."
+
+#: 凛ルート四日目-03.ks:323
+msgctxt "page42.2"
+msgid "I’ll apologize for yelling at her after I come home."
+msgstr "Eve dönünce ona bağırdığım için özür dilerim."
+
+#: 凛ルート四日目-03.ks:331
+msgctxt "page43.0"
+msgid "I go down the hill."
+msgstr "Yokuştan aşağı iniyorum."
+
+#: 凛ルート四日目-03.ks:332
+msgctxt "page43.1"
+msgid "It takes about thirty minutes to get to school on foot. I don’t have to hurry, but I’m walking quickly right now."
+msgstr "Okula yürüyerek gitmek yaklaşık otuz dakika sürüyor. Acele etmeme gerek yok ama şu an hızlı yürüyorum."
+
+#: 凛ルート四日目-03.ks:333
+msgctxt "page43.2"
+msgid "The reason being…"
+msgstr "Sebebi ise…"
+
+#: 凛ルート四日目-03.ks:341
+msgctxt "page43.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-03.ks:344
+msgctxt "page43.4"
+msgid "The girl walking silently behind me."
+msgstr "Arkamdan sessizce yürüyen kız."
+
+#: 凛ルート四日目-03.ks:347
+msgctxt "page44.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-03.ks:348
+msgctxt "page44.1"
+msgid "She’ll follow me to school if I don’t do anything."
+msgstr "Bir şey yapmazsam okula kadar peşimden gelecek."
+
+#: 凛ルート四日目-03.ks:349
+msgctxt "page44.2"
+msgid "I have to clearly tell her right here!"
+msgstr "Ona tam burada açıkça söylemeliyim!"
+
+#. ses: rin0403_shi_0260  (Shirou)
+#: 凛ルート四日目-03.ks:353
+msgctxt "page45.0"
+msgid "“Saber. I told you to wait at the house. You won’t obey your Master?”"
+msgstr "“Saber. Sana evde beklemeni söyledim. Efendine itaat etmeyecek misin?”"
+
+#: 凛ルート四日目-03.ks:354
+msgctxt "page45.1"
+msgid "I stop and turn to her."
+msgstr "Durup ona dönüyorum."
+
+#: 凛ルート四日目-03.ks:361
+msgctxt "page45.2"
+msgid "After glaring at me…"
+msgstr "Bana dik dik baktıktan sonra…"
+
+#. ses: rin0403_sav_0230  (sav)
+#: 凛ルート四日目-03.ks:366
+msgctxt "page46.0"
+msgid "“[line3]Who knows. If a Servant is not following its Master’s order, it must mean the Servant did not hear the Master.”"
+msgstr "“[line3]Kim bilir. Bir Hizmetkar Efendisinin emrine uymuyorsa, bu Hizmetkarın Efendisini duymadığı anlamına gelir.”"
+
+#: 凛ルート四日目-03.ks:368
+msgctxt "page46.1"
+msgid "She turns away from me."
+msgstr "Yüzünü benden çeviriyor."
+
+#: 凛ルート四日目-03.ks:372
+msgctxt "page47.0"
+msgid "I ignore Saber and go down the hill."
+msgstr "Saber'ı görmezden gelip yokuştan inmeye devam ediyorum."
+
+#: 凛ルート四日目-03.ks:373
+msgctxt "page47.1"
+msgid "Behind me…"
+msgstr "Arkamda…"
+
+#: 凛ルート四日目-03.ks:375
+msgctxt "page47.2"
+msgid "Saber is there, silently putting pressure on me."
+msgstr "Saber orada, sessizce üzerimde baskı kuruyor."
+
+#. ses: rin0403_shi_0270  (Shirou)
+#: 凛ルート四日目-03.ks:379
+msgctxt "page48.0"
+msgid "“Go home now. Do I have to tell you that it’s annoying to have you following me?”"
+msgstr "“Hemen eve dön. Peşimden gelmenin sinir bozucu olduğunu söylemem mi gerekiyor?”"
+
+#: 凛ルート四日目-03.ks:380
+msgctxt "page48.1"
+msgid "I glare at the girl who is walking exactly five meters behind me."
+msgstr "Tam beş metre arkamdan yürüyen kıza sertçe bakıyorum."
+
+#: 凛ルート四日目-03.ks:384
+msgctxt "page49.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-03.ks:385
+msgctxt "page49.1"
+msgid "I don’t know what her problem is, but I’m just met with silent defiance."
+msgstr "Derdi ne bilmiyorum ama tek aldığım karşılık sessiz bir meydan okuma."
+
+#: 凛ルート四日目-03.ks:386
+msgctxt "page49.2"
+msgid "…Geez."
+msgstr "…Of ya."
+
+#: 凛ルート四日目-03.ks:387
+msgctxt "page49.3"
+msgid "I have no idea what she’s so mad about, but I’m sure she’s just obstinate."
+msgstr "Neye bu kadar kızdığına dair hiçbir fikrim yok ama eminim sadece inatçılık ediyordur."
+
+#. ses: rin0403_shi_0280  (Shirou)
+#: 凛ルート四日目-03.ks:391
+msgctxt "page50.0"
+msgid "“[line3]Fine, do what you want.”"
+msgstr "“[line3]Peki, ne istersen yap.”"
+
+#: 凛ルート四日目-03.ks:392
+msgctxt "page50.1"
+msgid "I ignore Saber and walk on."
+msgstr "Saber'ı görmezden gelip yürümeye devam ediyorum."
+
+#: 凛ルート四日目-03.ks:396
+msgctxt "page51.0"
+msgid "I go up the hill leading to the school."
+msgstr "Okula çıkan yokuşu tırmanıyorum."
+
+#: 凛ルート四日目-03.ks:397
+msgctxt "page51.1"
+msgid "This town has lots of hills, but this one is especially long."
+msgstr "Bu kasabada çok yokuş var ama bu özellikle uzun."
+
+#: 凛ルート四日目-03.ks:398
+msgctxt "page51.2"
+msgid "The school on top of the hill is high enough to be able to see everything in this town."
+msgstr "Tepedeki okul, bu kasabadaki her şeyi görebilecek kadar yüksekte."
+
+#: 凛ルート四日目-03.ks:401
+msgctxt "page52.0"
+msgid "It’s a bit past one o’clock."
+msgstr "Saat biri biraz geçmiş."
+
+#: 凛ルート四日目-03.ks:402
+msgctxt "page52.1"
+msgid "Fortunately, I don’t see any students around."
+msgstr "Neyse ki etrafta hiç öğrenci görünmüyor."
+
+#: 凛ルート四日目-03.ks:403
+msgctxt "page52.2"
+msgid "It’s Sunday, so I bet most people in the clubs are still resting after eating their lunch."
+msgstr "Pazar günü olduğu için kulüplerdeki çoğu kişi öğle yemeğini yedikten sonra hala dinleniyordur herhalde."
+
+#. ses: rin0403_shi_0290  (Shirou)
+#: 凛ルート四日目-03.ks:405
+msgctxt "page52.3"
+msgid "“…Well, that’s good, but I still shouldn’t go any further.”"
+msgstr "“…Eh, bu iyi, ama yine de daha fazla ilerlememeliyim.”"
+
+#: 凛ルート四日目-03.ks:406
+msgctxt "page52.4"
+msgid "I sigh and give up."
+msgstr "İç çekip pes ediyorum."
+
+#: 凛ルート四日目-03.ks:409
+msgctxt "page53.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-03.ks:410
+msgctxt "page53.1"
+msgid "I turn around."
+msgstr "Arkamı dönüyorum."
+
+#: 凛ルート四日目-03.ks:412
+msgctxt "page53.2"
+msgid "When I stop, Saber comes up to me and glares."
+msgstr "Durduğumda Saber yanıma gelip bana dik dik bakıyor."
+
+#: 凛ルート四日目-03.ks:413
+msgctxt "page53.3"
+msgid "…She looks even more angry, as I’ve been ignoring her this whole time."
+msgstr "…Bunca zamandır onu görmezden geldiğim için daha da öfkeli görünüyor."
+
+#. ses: rin0403_shi_0300  (Shirou)
+#: 凛ルート四日目-03.ks:417
+msgctxt "page54.0"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#. ses: rin0403_sav_0240  (sav)
+#: 凛ルート四日目-03.ks:420
+msgctxt "page54.1"
+msgid "“What is it? I believe you told me to do as I wish.”"
+msgstr "“Ne oldu? Sanırım bana istediğimi yapmamı söylemiştin.”"
+
+#. ses: rin0403_shi_0310  (Shirou)
+#: 凛ルート四日目-03.ks:422
+msgctxt "page54.2"
+msgid "“…Hm. So you only hear things that are convenient for you, huh?”"
+msgstr "“…Hım. Demek sadece işine gelen şeyleri duyuyorsun, ha?”"
+
+#. ses: rin0403_sav_0250  (sav)
+#: 凛ルート四日目-03.ks:427
+msgctxt "page55.0"
+msgid "“Of course. I am a Servant, so I cannot allow my Master to be in danger.”"
+msgstr "“Elbette. Ben bir Hizmetkarım, Efendimin tehlikeye girmesine izin veremem.”"
+
+#. ses: rin0403_shi_0320  (Shirou)
+#: 凛ルート四日目-03.ks:431
+msgctxt "page56.0"
+msgid "“[line4]Geez. All right, you win. I give up, so let’s go to school together. You should understand that the school is a safe place if you go there."
+msgstr "“[line4]Hay Allah. Tamam, sen kazandın. Pes ediyorum, o halde okula birlikte gidelim. Oraya gidince okulun güvenli bir yer olduğunu anlarsın."
+
+#. ses: rin0403_shi_0330  (Shirou)
+#: 凛ルート四日目-03.ks:433
+msgctxt "page56.1"
+msgid "And I’m sorry for yelling at you earlier.”"
+msgstr "Ayrıca az önce sana bağırdığım için özür dilerim.”"
+
+#. ses: rin0403_sav_0260  (sav)
+#: 凛ルート四日目-03.ks:438
+msgctxt "page57.0"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#. ses: rin0403_shi_0340  (Shirou)
+#: 凛ルート四日目-03.ks:441
+msgctxt "page57.1"
+msgid "“Well, let’s make up a story for you. You’re a relative of my father, and you came here to visit and sightsee. Is that all right?”"
+msgstr "“Pekala, senin için bir hikaye uyduralım. Babamın bir akrabasısın ve buraya ziyaret edip etrafı gezmeye geldin. Uygun mu?”"
+
+#: 凛ルート四日目-03.ks:442
+msgctxt "page57.2"
+msgid "I walk up the hill with Saber."
+msgstr "Saber'la birlikte yokuşu çıkıyorum."
+
+#. ses: rin0403_sav_0270  (sav)
+#: 凛ルート四日目-03.ks:447
+msgctxt "page58.0"
+msgid "“Oh[line3]Yes. I do not mind if that is convenient for you.”"
+msgstr "“Ah[line3]Evet. Senin için uygunsa benim açımdan sakıncası yok.”"
+
+#. ses: rin0403_shi_0350  (Shirou)
+#: 凛ルート四日目-03.ks:449
+msgctxt "page58.1"
+msgid "“All right, that’s what we’ll go with. Yeah… you would’ve met them sooner or later, so it doesn’t matter if I introduce them to you now.”"
+msgstr "“Tamam, böyle yapacağız. Evet… er ya da geç onlarla tanışacaktın zaten, o yüzden seni şimdi tanıştırmamın bir sakıncası yok.”"
+
+#: 凛ルート四日目-03.ks:453
+msgctxt "page59.0"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 凛ルート四日目-03.ks:454
+msgctxt "page59.1"
+msgid "Saber is bound to meet Sakura and Fuji-nee if she’s staying at my place."
+msgstr "Saber benim evimde kalıyorsa Sakura ve Fuji-nee'yle tanışması kaçınılmaz."
+
+#. ses: rin0403_shi_0360  (Shirou)
+#: 凛ルート四日目-03.ks:458
+msgctxt "page60.0"
+msgid "“Oh yeah. I forgot to ask you, but where did you get those clothes?”"
+msgstr "“Ha, doğru. Sana sormayı unuttum, o kıyafetleri nereden buldun?”"
+
+#. ses: rin0403_sav_0280  (sav)
+#: 凛ルート四日目-03.ks:461
+msgctxt "page60.1"
+msgid "“Rin gave these to me. She said I will need normal clothes since I cannot turn into spirit form.”"
+msgstr "“Bunları bana Rin verdi. Ruh formuna geçemediğim için normal kıyafetlere ihtiyacım olacağını söyledi.”"
+
+#: 凛ルート四日目-03.ks:464
+msgctxt "page61.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 凛ルート四日目-03.ks:465
+msgctxt "page61.1"
+msgid "That’s unexpected."
+msgstr "Bu beklenmedik."
+
+#: 凛ルート四日目-03.ks:466
+msgctxt "page61.2"
+msgid "I’m not surprised by Tohsaka’s kindness, but just that she’d have such feminine clothes."
+msgstr "Tohsaka'nın nezaketine değil, bu kadar kadınsı kıyafetlere sahip olmasına şaşırdım."
+
+#. ses: rin0403_shi_0370  (Shirou)
+#: 凛ルート四日目-03.ks:470
+msgctxt "page62.0"
+msgid "“Then what about that armor? Is that back at the house?”"
+msgstr "“Peki ya o zırh? Evde mi kaldı?”"
+
+#. ses: rin0403_sav_0290  (sav)
+#: 凛ルート四日目-03.ks:473
+msgctxt "page62.1"
+msgid "“No. That armor is formed from my magical energy. I can remove it at will. It will immediately protect me during battle.”"
+msgstr "“Hayır. O zırh benim Büyü Enerjimden oluşuyor. İstediğim zaman çıkarabilirim. Savaş sırasında beni anında koruyacaktır.”"
+
+#. ses: rin0403_shi_0380  (Shirou)
+#: 凛ルート四日目-03.ks:477
+msgctxt "page63.0"
+msgid "“Hm. So you can take it out at will?”"
+msgstr "“Hım. Yani istediğin zaman ortaya çıkarabiliyor musun?”"
+
+#. ses: rin0403_sav_0300  (sav)
+#: 凛ルート四日目-03.ks:480
+msgctxt "page63.1"
+msgid "“Yes. So you need not worry. I shall protect you even if an enemy attacks us here.”"
+msgstr "“Evet. O yüzden endişelenmene gerek yok. Burada bize bir düşman saldırsa bile seni korurum.”"
+
+#. ses: rin0403_shi_0390  (Shirou)
+#: 凛ルート四日目-03.ks:484
+msgctxt "page64.0"
+msgid "“Yeah, that’s comforting.”"
+msgstr "“Evet, bu rahatlatıcı.”"
+
+#: 凛ルート四日目-03.ks:485
+msgctxt "page64.1"
+msgid "Maybe because I’ve kept so quiet up until now, my honest opinion slips out."
+msgstr "Belki de şimdiye kadar çok sessiz kaldığım için dürüst düşüncem ağzımdan kaçıveriyor."
+
+#: 凛ルート四日目-03.ks:492
+msgctxt "page64.2"
+msgid "Saber does not answer me and continues up the hill."
+msgstr "Saber bana cevap vermiyor ve yokuşu çıkmaya devam ediyor."
+
+#: 凛ルート四日目-03.ks:500
+msgctxt "page65.0"
+msgid "We reach the school gate."
+msgstr "Okul kapısına ulaşıyoruz."
+
+#: 凛ルート四日目-03.ks:501
+msgctxt "page65.1"
+msgid "Oh well. I guess I’ll just pretend I’m showing a new student around school."
+msgstr "Neyse. Yeni bir öğrenciye okulu gezdiriyormuş gibi yaparım herhalde."
+
+#. ses: rin0403_shi_0400  (Shirou)
+#: 凛ルート四日目-03.ks:505
+msgctxt "page66.0"
+msgid "“Saber. If anybody stops you, just shake your head. It’ll be great if you can make an expression like you don’t understand Japanese.”"
+msgstr "“Saber. Biri seni durdurursa sadece başını iki yana salla. Japonca anlamıyormuşsun gibi bir ifade takınabilirsen harika olur.”"
+
+#: 凛ルート四日目-03.ks:508
+msgctxt "page66.1"
+msgid "I turn to Saber."
+msgstr "Saber’a dönüyorum."
+
+#: 凛ルート四日目-03.ks:513
+msgctxt "page67.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin0403_shi_0410  (Shirou)
+#: 凛ルート四日目-03.ks:515
+msgctxt "page67.1"
+msgid "“Saber? What’s with that severe expression? Don’t scare me like that.”"
+msgstr "“Saber? Bu ciddi ifade de neyin nesi? Beni öyle korkutma.”"
+
+#. ses: rin0403_sav_0310  (sav)
+#: 凛ルート四日目-03.ks:520
+msgctxt "page68.0"
+msgid "“Huh…? Oh no, I was not looking at you, Shirou. I was just surprised at how strong the lingering magical energy is here.”"
+msgstr "“Ha…? Ah hayır, sana bakmıyordum, Shirou. Sadece burada kalan Büyü Enerjisinin ne kadar güçlü olduğuna şaşırdım.”"
+
+#. ses: rin0403_shi_0420  (Shirou)
+#: 凛ルート四日目-03.ks:525
+msgctxt "page69.0"
+msgid "“Lingering magical energy? Is that true?”"
+msgstr "“Kalan Büyü Enerjisi mi? Gerçekten mi?”"
+
+#: 凛ルート四日目-03.ks:526
+msgctxt "page69.1"
+msgid "Saber says so, but I don’t feel anything."
+msgstr "Saber öyle söylüyor ama ben hiçbir şey hissetmiyorum."
+
+#: 凛ルート四日目-03.ks:527
+msgctxt "page69.2"
+msgid "…Well, I can’t feel any magical energy unless it’s really strong."
+msgstr "…Gerçi gerçekten güçlü olmadığı sürece hiçbir Büyü Enerjisini hissedemem."
+
+#. ses: rin0403_sav_0320  (sav)
+#: 凛ルート四日目-03.ks:532
+msgctxt "page70.0"
+msgid "“Yes. But it is not something to be surprised about. Rin is in the same grade as you, correct? This is a place where a great magus has gone for over a year. I am sure she has a workshop, so some magical energy will flow out no matter how well she may try to hide it.”"
+msgstr "“Evet. Ama şaşırılacak bir şey değil. Rin seninle aynı sınıfta, doğru mu? Burası büyük bir büyücünün bir yıldan uzun süredir geldiği bir yer. Eminim bir atölyesi vardır, bu yüzden ne kadar iyi gizlemeye çalışırsa çalışsın bir miktar Büyü Enerjisi dışarı sızacaktır.”"
+
+#: 凛ルート四日目-03.ks:533
+msgctxt "page70.1"
+msgid "It seems the magical energy Saber feels is from Tohsaka."
+msgstr "Görünüşe göre Saber'ın hissettiği Büyü Enerjisi Tohsaka'dan geliyor."
+
+#. ses: rin0403_shi_0430  (Shirou)
+#: 凛ルート四日目-03.ks:537
+msgctxt "page71.0"
+msgid "“Hmm. She’s pretty stupid for getting her magical energy sensed even before you went inside. …Wait, is she in there right now!?”"
+msgstr "“Hım. Daha sen içeri bile girmeden Büyü Enerjisinin sezilmesine izin verecek kadar aptalmış. …Bekle, şu an içeride mi!?”"
+
+#. ses: rin0403_sav_0330  (sav)
+#: 凛ルート四日目-03.ks:542
+msgctxt "page72.0"
+msgid "“No, it does not seem she is in there. I should be able to feel the energy more strongly if she is. Nobody resembling a magus is currently on this property."
+msgstr "“Hayır, içeride gibi görünmüyor. Öyle olsaydı enerjiyi daha güçlü hissedebilirdim. Şu anda bu arazide büyücüye benzeyen kimse yok."
+
+#. ses: rin0403_sav_0340  (sav)
+#: 凛ルート四日目-03.ks:544
+msgctxt "page72.1"
+msgid "…There is a strange feeling, but there is no danger.”"
+msgstr "…Tuhaf bir his var ama herhangi bir tehlike yok.”"
+
+#. ses: rin0403_shi_0440  (Shirou)
+#: 凛ルート四日目-03.ks:548
+msgctxt "page73.0"
+msgid "“I told you there’s no danger here. All right, let’s go in.”"
+msgstr "“Sana buranın tehlikesiz olduğunu söylemiştim. Pekala, içeri girelim.”"
+
+#. ses: rin0403_mit_0000  (mit)
+#: 凛ルート四日目-03.ks:558
+msgctxt "page74.0"
+msgid "“Oh, Emiya? What are you doing? Are you in charge of her meal?”"
+msgstr "“Oh, Emiya? Ne yapıyorsun? Onun yemeğinden sen mi sorumlusun?”"
+
+#: 凛ルート四日目-03.ks:559
+msgctxt "page74.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-03.ks:560
+msgctxt "page74.2"
+msgid "A person that knows you well comes in handy at a time like this."
+msgstr "Seni iyi tanıyan biri böyle zamanlarda çok işe yarıyor."
+
+#: 凛ルート四日目-03.ks:561
+msgctxt "page74.3"
+msgid "Mitsuzuri Ayako, the captain of the archery club, even figured out why I was here just by seeing me."
+msgstr "Okçuluk kulübünün kaptanı Mitsuzuri Ayako, beni görür görmez neden burada olduğumu anladı."
+
+#. ses: rin0403_shi_0450  (Shirou)
+#: 凛ルート四日目-03.ks:565
+msgctxt "page75.0"
+msgid "“I’m here to deliver her lunch as you guessed. Is Fuji-nee here?”"
+msgstr "“Tahmin ettiğin gibi öğle yemeğini getirdim. Fuji-nee burada mı?”"
+
+#. ses: rin0403_mit_0010  (mit)
+#: 凛ルート四日目-03.ks:570
+msgctxt "page76.0"
+msgid "“Yup. Man, you’ve saved us. We were worried because she was hungry and started getting edgy. The cafeteria’s closed, so we were considering going somewhere to buy her food.”"
+msgstr "“Evet. Vay be, bizi kurtardın. Acıkıp gerginleşmeye başladığı için endişeleniyorduk. Kantin kapalı olduğundan ona yiyecek bir şeyler almaya gitmeyi düşünüyorduk.”"
+
+#. ses: rin0403_shi_0460  (Shirou)
+#: 凛ルート四日目-03.ks:574
+msgctxt "page77.0"
+msgid "“Was it that serious? Wait, were you thinking of going to Toyoetsu by yourself?”"
+msgstr "“O kadar ciddi miydi? Bekle, Toyoetsu'ya tek başına mı gitmeyi düşünüyordun?”"
+
+#. ses: rin0403_mit_0020  (mit)
+#: 凛ルート四日目-03.ks:577
+msgctxt "page77.1"
+msgid "“Where else can I go? We’re short on money already, so I can’t be spending money on emergency food.”"
+msgstr "“Başka nereye gidebilirim ki? Zaten paramız kısıtlı, acil durum yiyeceğine para harcayamam.”"
+
+#: 凛ルート四日目-03.ks:580
+msgctxt "page78.0"
+msgid "As expected from Mitsuzuri, the woman who hates to waste money."
+msgstr "Parayı boşa harcamaktan nefret eden Mitsuzuri'den beklendiği gibi."
+
+#: 凛ルート四日目-03.ks:581
+msgctxt "page78.1"
+msgid "By the way, Toyoetsu is the name of the supermarket in the shopping district."
+msgstr "Bu arada Toyoetsu, alışveriş bölgesindeki süpermarketin adı."
+
+#: 凛ルート四日目-03.ks:582
+msgctxt "page78.2"
+msgid "In the archery club, anyone resting their arm and taking a break is sent on a grocery run as an exercise."
+msgstr "Okçuluk kulübünde kolunu dinlendirip mola veren herkes egzersiz olarak market alışverişine gönderilir."
+
+#: 凛ルート四日目-03.ks:583
+msgctxt "page78.3"
+msgid "…It’s a contradictory custom because even though it’s an exercise to rest your arm, you have to carry back a lot of groceries."
+msgstr "…Çelişkili bir gelenek, çünkü kolunu dinlendirmek için yapılan bir egzersiz olmasına rağmen dönüşte bir sürü market poşeti taşımak zorundasın."
+
+#. ses: rin0403_shi_0470  (Shirou)
+#: 凛ルート四日目-03.ks:587
+msgctxt "page79.0"
+msgid "“…That’s some misfortune. Here’s the lunch. It’s a bit late, but go ahead and give it to Fuji-nee.”"
+msgstr "“…Ne talihsizlik. Yemek burada. Biraz geç kaldım ama buyur, Fuji-nee'ye ver.”"
+
+#: 凛ルート四日目-03.ks:589
+msgctxt "page79.1"
+msgid "I hold out the bag."
+msgstr "Poşeti uzatıyorum."
+
+#. ses: rin0403_mit_0030  (mit)
+#: 凛ルート四日目-03.ks:594
+msgctxt "page80.0"
+msgid "“Wow, a three-layered boxed lunch. It’s been a while since I’ve seen this. You’re good at doing small, intricate things.”"
+msgstr "“Vay canına, üç katlı bir bento. Bunu görmeyeli epey olmuştu. Küçük, ince işlerde iyisin.”"
+
+#: 凛ルート四日目-03.ks:595
+msgctxt "page80.1"
+msgid "I don’t know what she’s happy about, but she smiles."
+msgstr "Neye sevindiğini bilmiyorum ama gülümsüyor."
+
+#: 凛ルート四日目-03.ks:598
+msgctxt "page81.0"
+msgid "…Oh yeah, she’s good at mass-production."
+msgstr "…Ah doğru, o seri üretimde iyidir."
+
+#: 凛ルート四日目-03.ks:599
+msgctxt "page81.1"
+msgid "Mitsuzuri is usually in charge of dinner during our training camp, and she surprises us every time."
+msgstr "Eğitim kampımızda akşam yemeklerinden genelde Mitsuzuri sorumludur ve bizi her seferinde şaşırtır."
+
+#: 凛ルート四日目-03.ks:600
+msgctxt "page81.2"
+msgid "The world of cooking is deep, considering how a curry with whole potatoes in it tasted good."
+msgstr "İçinde bütün patatesler olan bir körinin bu kadar lezzetli olabildiğini düşünürsek, aşçılık dünyası gerçekten derin."
+
+#: 凛ルート四日目-03.ks:603
+msgctxt "page82.0"
+msgid "…Well, anyway."
+msgstr "…Eh, her neyse."
+
+#: 凛ルート四日目-03.ks:604
+msgctxt "page82.1"
+msgid "Mitsuzuri only looks inside the bag and doesn’t take it."
+msgstr "Mitsuzuri sadece poşetin içine bakıyor ve onu almıyor."
+
+#. ses: rin0403_shi_0480  (Shirou)
+#: 凛ルート四日目-03.ks:608
+msgctxt "page83.0"
+msgid "“Hey, just take the bag. Isn’t it a problem in there with Fuji-nee going wild?”"
+msgstr "“Hey, al şu poşeti. Fuji-nee içeride ortalığı birbirine katarken sorun çıkmıyor mu?”"
+
+#. ses: rin0403_mit_0040  (mit)
+#: 凛ルート四日目-03.ks:613
+msgctxt "page84.0"
+msgid "“Yeah. If you think so, you should go in there quickly and give the lunch to her."
+msgstr "“Evet. Öyle düşünüyorsan çabuk içeri girip yemeği ona kendin vermelisin."
+
+#. ses: rin0403_mit_0050  (mit)
+#: 凛ルート四日目-03.ks:615
+msgctxt "page84.1"
+msgid "First of all, you should know she’d get mad if I turned you away here. I don’t want to be chewed out by Fujimura-sensei, so go on in.”"
+msgstr "Her şeyden önce, seni buradan geri çevirirsem kızacağını bilmen gerek. Fujimura-sensei'den azar işitmek istemiyorum, o yüzden gir içeri.”"
+
+#: 凛ルート四日目-03.ks:616
+msgctxt "page84.2"
+msgid "She points to the range using her chin."
+msgstr "Çenesiyle okçuluk salonunu işaret ediyor."
+
+#: 凛ルート四日目-03.ks:620
+msgctxt "page85.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-03.ks:621
+msgctxt "page85.1"
+msgid "She’s right. It can get scary later on if I don’t at least go see her."
+msgstr "Haklı. En azından onu görmeye gitmezsem sonradan işler korkutucu bir hal alabilir."
+
+#: 凛ルート四日目-03.ks:622
+msgctxt "page85.2"
+msgid "I’m not here for archery practice, so I can go home as soon as I hand her the lunch."
+msgstr "Okçuluk antrenmanı için burada değilim, o yüzden yemeği verir vermez eve dönebilirim."
+
+#: 凛ルート四日目-03.ks:625
+msgctxt "page86.0"
+msgid "I give up and head to the archery range."
+msgstr "Pes edip okçuluk salonuna yöneliyorum."
+
+#. ses: rin0403_shi_0490  (Shirou)
+#: 凛ルート四日目-03.ks:627
+msgctxt "page86.1"
+msgid "“But Mitsuzuri, you should be checking if Fuji-nee has her lunch or not since you’ve been here long enough. It’s bad if the teacher starts looking at her students’ lunches.”"
+msgstr "“Ama Mitsuzuri, yeterince uzun süredir burada olduğuna göre Fuji-nee'nin öğle yemeği getirip getirmediğini kontrol etmen gerekirdi. Öğretmenin öğrencilerinin yemeklerine göz dikmeye başlaması kötü.”"
+
+#. ses: rin0403_mit_0060  (mit)
+#: 凛ルート四日目-03.ks:632
+msgctxt "page87.0"
+msgid "“Well, I was a bit tired this morning. I’ve been busy lately, so I don’t have much time to spare. Well, it does no good to be complaining to you[line4]”"
+msgstr "“Şey, bu sabah biraz yorgundum. Son zamanlarda meşgulüm, o yüzden pek boş vaktim olmuyor. Neyse, sana şikayet etmenin bir faydası yok[line4]”"
+
+#: 凛ルート四日目-03.ks:639
+msgctxt "page88.0"
+msgid "Then, she suddenly comes up to me and whispers into my ear."
+msgstr "Derken aniden yanıma yaklaşıp kulağıma fısıldıyor."
+
+#. ses: rin0403_mit_0070  (mit)
+#: 凛ルート四日目-03.ks:645
+msgctxt "page88.1"
+msgid "“…So, who is she? She’s really beautiful. Do you know her?”"
+msgstr "“…Peki, o kim? Gerçekten çok güzel. Onu tanıyor musun?”"
+
+#: 凛ルート四日目-03.ks:646
+msgctxt "page88.2"
+msgid "Her voice is tense as she asks."
+msgstr "Sorarken sesi gergin."
+
+#: 凛ルート四日目-03.ks:650
+msgctxt "page89.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-03.ks:651
+msgctxt "page89.1"
+msgid "Yeah… You’d usually be surprised to see Saber."
+msgstr "Evet… Saber'ı görünce normalde şaşırırsın tabii."
+
+#: 凛ルート四日目-03.ks:652
+msgctxt "page89.2"
+msgid "All the more if she’s coming into the archery range after me."
+msgstr "Hele ki benim peşimden okçuluk salonuna giriyorsa."
+
+#. ses: rin0403_mit_0080  (mit)
+#: 凛ルート四日目-03.ks:657
+msgctxt "page90.0"
+msgid "“So? Is that an acquaintance of yours?”"
+msgstr "“Ee? Bir tanıdığın mı?”"
+
+#. ses: rin0403_shi_0500  (Shirou)
+#: 凛ルート四日目-03.ks:659
+msgctxt "page90.1"
+msgid "“It’s kind of complicated, but let’s just say she is. …And if you can go ahead and tell everyone not to make a fuss about her when we go in, I’ll be indebted to you.”"
+msgstr "“Biraz karışık, ama öyle diyelim. …Hem içeri girdiğimizde herkese onun hakkında yaygara koparmamalarını söylersen sana borçlu kalırım.”"
+
+#. ses: rin0403_mit_0090  (mit)
+#: 凛ルート四日目-03.ks:664
+msgctxt "page91.0"
+msgid "“……All right. I’m curious, but I like that condition. Don’t take it back later, okay, Emiya?”"
+msgstr "“……Tamam. Merak ediyorum ama bu şart hoşuma gitti. Sonradan cayma sakın, tamam mı Emiya?”"
+
+#: 凛ルート四日目-03.ks:666
+msgctxt "page91.1"
+msgid "I open the door."
+msgstr "Kapıyı açıyorum."
+
+#: 凛ルート四日目-03.ks:667
+msgctxt "page91.2"
+msgid "Saber silently follows after me and Mitsuzuri."
+msgstr "Saber sessizce benim ve Mitsuzuri'nin peşinden geliyor."
+
+#: 凛ルート四日目-03.ks:672
+msgctxt "page92.0"
+msgid "We enter the archery range."
+msgstr "Okçuluk salonuna giriyoruz."
+
+#: 凛ルート四日目-03.ks:673
+msgctxt "page92.1"
+msgid "…The range is as loud as a battlefield, since it’s right after lunch."
+msgstr "…Öğle yemeğinin hemen sonrası olduğundan salon bir savaş alanı kadar gürültülü."
+
+#. ses: rin0403_ote_0000  (ote)
+#: 凛ルート四日目-03.ks:677
+msgctxt "page93.0"
+msgid "“Fujimura-sensei[line2]! Misaki-san is saying she’s going to die of stomach-ache! How old was that cracker!?”"
+msgstr "“Fujimura-sensei[line2]! Misaki-san karın ağrısından öleceğini söylüyor! O kraker kaç yıllıktı!?”"
+
+#. ses: rin0403_tig_0050  (Taiga)
+#: 凛ルート四日目-03.ks:680
+msgctxt "page93.1"
+msgid "“That’s just her side hurting! I ate it and I’m doing fine, so just give her some kelp tea!”"
+msgstr "“Sadece yanı ağrıyordur! Ben yedim ve turp gibiyim, ona biraz yosun çayı verin yeter!”"
+
+#. ses: rin0403_ote_0010  (ote)
+#: 凛ルート四日目-03.ks:684
+msgctxt "page94.0"
+msgid "“Taiga-sensei! I’m going to practice, so can you move the stove? It’s cold in the corner of the range!”"
+msgstr "“Taiga-sensei! Antrenman yapacağım, sobayı biraz çekebilir misiniz? Salonun köşesi buz gibi!”"
+
+#. ses: rin0403_tig_0060  (Taiga)
+#: 凛ルート四日目-03.ks:687
+msgctxt "page94.1"
+msgid "“All right. Since you have some guts, go run around the range three times in shorts. Go and beat that rotten character of yours into shape.”"
+msgstr "“Pekala. Madem bu kadar cesursun, şortla salonun etrafında üç tur koş. Git de o çürük karakterini hizaya sok.”"
+
+#. ses: rin0403_ote_0020  (ote)
+#: 凛ルート四日目-03.ks:691
+msgctxt "page95.0"
+msgid "“Sensei! We have someone bleeding over here! Kitako-kun cut her cheek with the bow string!”"
+msgstr "“Sensei! Burada kanayan biri var! Kitako-kun yay kirişiyle yanağını kesti!”"
+
+#. ses: rin0403_tig_0070  (Taiga)
+#: 凛ルート四日目-03.ks:694
+msgctxt "page95.1"
+msgid "“Hmm, you don’t have to go to the nurse’s office for this small wound."
+msgstr "“Hım, bu kadarcık yara için revire gitmene gerek yok."
+
+#. ses: rin0403_tig_0080  (Taiga)
+#: 凛ルート四日目-03.ks:696
+msgctxt "page95.2"
+msgid "Just rub some of the aloe planted in the back on it.”"
+msgstr "Arka tarafta ekili olan aloe veradan biraz sür üstüne.”"
+
+#. ses: rin0403_ote_0030  (ote)
+#: 凛ルート四日目-03.ks:701
+msgctxt "page96.0"
+msgid "“Ouch. Geez, why is this bow like this? I can’t put the string on well if it’s like this.”"
+msgstr "“Ah. Off, bu yay neden böyle? Böyleyken kirişi düzgün takamıyorum.”"
+
+#. ses: rin0403_tig_0090  (Taiga)
+#: 凛ルート四日目-03.ks:704
+msgctxt "page96.1"
+msgid "“Oh, there! Don’t push on the top. You’re still young, so get someone to help you if it’s difficult. If you break it, your neck will be broken later on."
+msgstr "“Hey, oradaki! Üstüne bastırma. Daha gençsin, zorlanıyorsan birinden yardım iste. Kırarsan birazdan senin boynun kırılacak."
+
+#. ses: rin0403_tig_0100  (Taiga)
+#: 凛ルート四日目-03.ks:706
+msgctxt "page96.2"
+msgid "That is, I’m going to break your neck for breaking our precious bow.”"
+msgstr "Yani değerli yayımızı kırdığın için boynunu ben kıracağım.”"
+
+#. ses: rin0403_ote_0040  (ote)
+#: 凛ルート四日目-03.ks:710
+msgctxt "page97.0"
+msgid "“Sensei! We don’t have any powder! My hand’s slipping!”"
+msgstr "“Sensei! Hiç pudramız kalmamış! Elim kayıyor!”"
+
+#. ses: rin0403_tig_0110  (Taiga)
+#: 凛ルート四日目-03.ks:713
+msgctxt "page97.1"
+msgid "“Oh, really? Can someone go to the storage room and get some of the stock?”"
+msgstr "“Ah, sahiden mi? Biri depoya gidip stoktan biraz getirebilir mi?”"
+
+#. ses: rin0403_ote_0050  (ote)
+#: 凛ルート四日目-03.ks:717
+msgctxt "page98.0"
+msgid "“Sensei, we’re out of stock as well! I think it’s because you forgot to order more the other day!”"
+msgstr "“Sensei, stokta da kalmamış! Geçen gün yenisini sipariş etmeyi unuttuğunuz için sanırım!”"
+
+#. ses: rin0403_tig_0120  (Taiga)
+#: 凛ルート四日目-03.ks:724
+msgctxt "page98.1"
+msgid "“Oh, man. Then, the first years are to go to the baseball club and steal some rosin bags!”"
+msgstr "“Hay aksi. O zaman birinci sınıflar beyzbol kulübüne gidip biraz reçine torbası çalsın!”"
+
+#. ses: rin0403_ote_0060  (ote)
+#: 凛ルート四日目-03.ks:726
+msgctxt "page98.2"
+msgid "“Man, she’s nuts[line2]!”"
+msgstr "“Vay be, bu kadın deli[line2]!”"
+
+#: 凛ルート四日目-03.ks:729
+msgctxt "page98.3"
+msgid "They scream in unison."
+msgstr "Hep bir ağızdan bağırıyorlar."
+
+#: 凛ルート四日目-03.ks:734
+msgctxt "page99.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-03.ks:735
+msgctxt "page99.1"
+msgid "Man."
+msgstr "Vay canına."
+
+#: 凛ルート四日目-03.ks:736
+msgctxt "page99.2"
+msgid "This place doesn’t change at all."
+msgstr "Burası hiç değişmiyor."
+
+#. ses: rin0403_shi_0510  (Shirou)
+#: 凛ルート四日目-03.ks:740
+msgctxt "page100.0"
+msgid "“[line4]Well.”"
+msgstr "“[line4]Pekâlâ.”"
+
+#: 凛ルート四日目-03.ks:741
+msgctxt "page100.1"
+msgid "I can’t be watching this hellish scene forever."
+msgstr "Bu cehennem manzarasını sonsuza kadar izleyemem."
+
+#. ses: rin0403_shi_0520  (Shirou)
+#: 凛ルート四日目-03.ks:745
+msgctxt "page101.0"
+msgid "“Oh, great timing. Hey, Sakura[line1]”"
+msgstr "“Ah, harika zamanlama. Hey, Sakura[line1]”"
+
+#: 凛ルート四日目-03.ks:746
+msgctxt "page101.1"
+msgid "I call out to her."
+msgstr "Ona sesleniyorum."
+
+#. ses: rin0403_sak_0000  (Sakura)
+#: 凛ルート四日目-03.ks:749
+msgctxt "page101.2"
+msgid "“Senpai…!?”"
+msgstr "“Senpai…!?”"
+
+#: 凛ルート四日目-03.ks:751
+msgctxt "page101.3"
+msgid "Sakura puts down the bow in her hand and runs to me."
+msgstr "Sakura elindeki yayı bırakıp bana doğru koşuyor."
+
+#. ses: rin0403_sak_0010  (Sakura)
+#: 凛ルート四日目-03.ks:756
+msgctxt "page102.0"
+msgid "“Senpai! W-Why did you come here today? Um, could it be, um…”"
+msgstr "“Senpai! B-Bugün buraya neden geldin? Şey, yoksa, şey…”"
+
+#. ses: rin0403_shi_0530  (Shirou)
+#: 凛ルート四日目-03.ks:758
+msgctxt "page102.1"
+msgid "“Yeah, I brought lunch for Fuji-nee."
+msgstr "“Evet, Fuji-nee'ye öğle yemeği getirdim."
+
+#. ses: rin0403_shi_0540  (Shirou)
+#: 凛ルート四日目-03.ks:760
+msgctxt "page102.2"
+msgid "I’m sorry, but can you go get that crazy teacher over there?”"
+msgstr "Kusura bakma ama şuradaki çılgın öğretmeni çağırabilir misin?”"
+
+#. ses: rin0403_sak_0020  (Sakura)
+#: 凛ルート四日目-03.ks:765
+msgctxt "page103.0"
+msgid "“Oh[line4]Oh yeah… She was calling someone…”"
+msgstr "“Ah[line4]Ah evet… Birini arıyordu…”"
+
+#: 凛ルート四日目-03.ks:766
+msgctxt "page103.1"
+msgid "“?”"
+msgstr "“?”"
+
+#: 凛ルート四日目-03.ks:767
+msgctxt "page103.2"
+msgid "I don’t know where her cheerfulness went, as she slumps her shoulders."
+msgstr "Omuzları düşerken neşesinin nereye gittiğini bilemiyorum."
+
+#. ses: rin0403_shi_0550  (Shirou)
+#: 凛ルート四日目-03.ks:771
+msgctxt "page104.0"
+msgid "“That’s it. Fuji-nee’s giving absurd orders because she’s hungry, right? It might be too late, but let her eat this since I made it."
+msgstr "“İşte bu. Fuji-nee aç olduğu için saçma sapan emirler veriyor, değil mi? Biraz geç kalmış olabilirim ama madem yaptım, bunu yesin."
+
+#. ses: rin0403_shi_0560  (Shirou)
+#: 凛ルート四日目-03.ks:773
+msgctxt "page104.1"
+msgid "Oh, I’m sorry for coming home late last night. And thanks for making me dinner.”"
+msgstr "Ha, dün gece eve geç döndüğüm için özür dilerim. Akşam yemeğini yaptığın için de teşekkürler.”"
+
+#. ses: rin0403_sak_0030  (Sakura)
+#: 凛ルート四日目-03.ks:778
+msgctxt "page105.0"
+msgid "“…Yes. I’m glad that you say so, but…”"
+msgstr "“…Evet. Bunu söylemene sevindim ama…”"
+
+#: 凛ルート四日目-03.ks:780
+msgctxt "page105.1"
+msgid "She looks behind me."
+msgstr "Arkamı süzüyor."
+
+#: 凛ルート四日目-03.ks:782
+msgctxt "page105.2"
+msgid "There stands a gold-haired girl unsuited to this range."
+msgstr "Orada, bu salona hiç uymayan altın saçlı bir kız duruyor."
+
+#. ses: rin0403_sak_0040  (Sakura)
+#: 凛ルート四日目-03.ks:790
+msgctxt "page106.0"
+msgid "“…Um, Senpai?”"
+msgstr "“…Şey, Senpai?”"
+
+#. ses: rin0403_shi_0570  (Shirou)
+#: 凛ルート四日目-03.ks:792
+msgctxt "page106.1"
+msgid "“Hm? Oh, was I too late? I made some for you as well, but was it unnecessary?”"
+msgstr "“Hım? Ah, çok mu geç kaldım? Senin için de biraz yapmıştım ama gerek yok muydu?”"
+
+#. ses: rin0403_sak_0050  (Sakura)
+#: 凛ルート四日目-03.ks:799
+msgctxt "page106.2"
+msgid "“No, that’s not true. I-I’m hungry as well! …Um, I gave half of my lunch to Sensei.”"
+msgstr "“Hayır, öyle değil. B-Ben de açım! …Şey, öğle yemeğimin yarısını Sensei'ye verdim.”"
+
+#. ses: rin0403_shi_0580  (Shirou)
+#: 凛ルート四日目-03.ks:803
+msgctxt "page107.0"
+msgid "“Yeah, I thought so. I made your lunch so that you can eat it right away. It shouldn’t take that long to eat it."
+msgstr "“Evet, tahmin etmiştim. Hemen yiyebilmen için seninkini de hazırladım. Yemesi uzun sürmez."
+
+#. ses: rin0403_shi_0590  (Shirou)
+#: 凛ルート四日目-03.ks:805
+msgctxt "page107.1"
+msgid "…Well, I don’t think anyone’s going to complain if that’s the case.”"
+msgstr "…Eh, durum buysa kimsenin şikayet edeceğini sanmıyorum.”"
+
+#. ses: rin0403_sak_0060  (Sakura)
+#: 凛ルート四日目-03.ks:810
+msgctxt "page108.0"
+msgid "“Y-You’re right! I’ll have some then. Um, will you be here all today?”"
+msgstr "“H-Haklısın! O zaman biraz yiyeyim. Şey, bugün bütün gün burada mısın?”"
+
+#. ses: rin0403_shi_0600  (Shirou)
+#: 凛ルート四日目-03.ks:814
+msgctxt "page109.0"
+msgid "“Yeah. Since I’m here, I’ll stay here until the club is over. I skipped making dinner yesterday, so I’ll cook dinner today. Come and eat with us.”"
+msgstr "“Evet. Madem geldim, kulüp bitene kadar burada kalacağım. Dün akşam yemeği yapmayı atladım, o yüzden bugün akşam yemeğini ben yapacağım. Gel de bizimle ye.”"
+
+#. ses: rin0403_sak_0070  (Sakura)
+#: 凛ルート四日目-03.ks:819
+msgctxt "page110.0"
+msgid "“[line3]Yes, it’ll be my pleasure. Then I’m going to go get Sensei. Senpai, please don’t just drop off lunch and go away, okay?”"
+msgstr "“[line3]Evet, memnuniyetle. O zaman gidip Sensei'yi çağırayım. Senpai, lütfen yemeği bırakıp hemen gitme, tamam mı?”"
+
+#: 凛ルート四日目-03.ks:823
+msgctxt "page111.0"
+msgid "Sakura goes to get Fuji-nee in a hurry."
+msgstr "Sakura aceleyle Fuji-nee'yi çağırmaya gidiyor."
+
+#: 凛ルート四日目-03.ks:824
+msgctxt "page111.1"
+msgid "When I look around, Mitsuzuri is explaining things to the students that are getting rowdy from seeing Saber."
+msgstr "Etrafıma baktığımda, Mitsuzuri'nin Saber'ı görüp gürültü çıkarmaya başlayan öğrencilere durumu açıkladığını görüyorum."
+
+#: 凛ルート四日目-03.ks:828
+msgctxt "page112.0"
+msgid "[line3]Well."
+msgstr "[line3]Neyse."
+
+#: 凛ルート四日目-03.ks:829
+msgctxt "page112.1"
+msgid "I’ve accomplished my goal."
+msgstr "Amacıma ulaştım."
+
+#. ses: rin0403_tig_0130  (Taiga)
+#: 凛ルート四日目-03.ks:842
+msgctxt "page113.0"
+msgid "“I’m full now. The sugar’s flowing to my brain, so I’m finally up to par now.”"
+msgstr "“Artık doydum. Beynime şeker gittiğine göre sonunda kendime geldim.”"
+
+#: 凛ルート四日目-03.ks:845
+msgctxt "page114.0"
+msgid "The break room."
+msgstr "Dinlenme odası."
+
+#: 凛ルート四日目-03.ks:846
+msgctxt "page114.1"
+msgid "Fuji-nee is munching on some sweet bean jelly as she drinks some tea."
+msgstr "Fuji-nee çayını yudumlarken bir yandan da tatlı fasulye jölesi atıştırıyor."
+
+#: 凛ルート四日目-03.ks:847
+msgctxt "page114.2"
+msgid "The only thing audible in the quiet dojo is the sound of arrows. It must be because Fuji-nee is calm now."
+msgstr "Sessiz dojoda duyulan tek şey ok sesleri. Fuji-nee artık sakinleştiği için olmalı."
+
+#. ses: rin0403_sak_0080  (Sakura)
+#: 凛ルート四日目-03.ks:852
+msgctxt "page115.0"
+msgid "“Sensei. I’m going to the range now, so excuse me.”"
+msgstr "“Sensei. Ben şimdi atış alanına gidiyorum, izninizle.”"
+
+#. ses: rin0403_tig_0140  (Taiga)
+#: 凛ルート四日目-03.ks:855
+msgctxt "page115.1"
+msgid "“All righty. Oh, can you tell Mitsuzuri-san to come here? I need to talk to her.”"
+msgstr "“Tamamdır. Ha, Mitsuzuri-san'a buraya gelmesini söyler misin? Onunla konuşmam gerek.”"
+
+#. ses: rin0403_sak_0090  (Sakura)
+#: 凛ルート四日目-03.ks:860
+msgctxt "page116.0"
+msgid "“Okay. Please stay at your leisure, Senpai. If you can, it’d help me out if you would coach me.”"
+msgstr "“Tamam. Sen rahatına bak, Senpai. Mümkünse bana biraz koçluk yaparsan çok işime yarar.”"
+
+#: 凛ルート四日目-03.ks:862
+msgctxt "page116.1"
+msgid "Sakura bows and leaves."
+msgstr "Sakura eğilip gidiyor."
+
+#: 凛ルート四日目-03.ks:863
+msgctxt "page116.2"
+msgid "But when she does so…"
+msgstr "Ama bunu söylerken…"
+
+#: 凛ルート四日目-03.ks:870
+msgctxt "page116.3"
+msgid "She looks uneasily at Saber, who is watching us quietly by the wall."
+msgstr "Duvarın dibinden bizi sessizce izleyen Saber'a huzursuzca bakıyor."
+
+#. ses: rin0403_tig_0150  (Taiga)
+#: 凛ルート四日目-03.ks:875
+msgctxt "page117.0"
+msgid "“So, what are you gonna do now? The club’s over at five, so will you just watch until then?”"
+msgstr "“Eee, şimdi ne yapacaksın? Kulüp beşte bitiyor, o zamana kadar sadece izleyecek misin?”"
+
+#. ses: rin0403_shi_0610  (Shirou)
+#: 凛ルート四日目-03.ks:885
+msgctxt "page118.0"
+msgid "“…Hmm…”"
+msgstr "“…Hım…”"
+
+#: 凛ルート四日目-03.ks:887
+msgctxt "page118.1"
+msgid "What should I do?"
+msgstr "Ne yapmalıyım?"
+
+#: 凛ルート四日目-03.ks:888
+msgctxt "page118.2"
+msgid "It seems Saber is looking at the archery range with interest. So I should[line3]"
+msgstr "Görünüşe göre Saber okçuluk alanını ilgiyle izliyor. O halde[line3]"
+

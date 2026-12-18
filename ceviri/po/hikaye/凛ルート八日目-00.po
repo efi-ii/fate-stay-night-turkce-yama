@@ -1,0 +1,337 @@
+# Fate/stay night Realta Nua - 凛ルート八日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート八日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート八日目-00.ks:11
+msgctxt "page0.0"
+msgid "It’s lunchtime, so I go to the student council room."
+msgstr "Öğle arası, bu yüzden öğrenci konseyi odasına gidiyorum."
+
+#. ses: rin0800_shi_0000  (Shirou)
+#: 凛ルート八日目-00.ks:13
+msgctxt "page0.1"
+msgid "“Excuse me.”"
+msgstr "“Müsaade eder misiniz.”"
+
+#: 凛ルート八日目-00.ks:15
+msgctxt "page0.2"
+msgid "I call out and open the door."
+msgstr "Seslenip kapıyı açıyorum."
+
+#. ses: rin0800_ise_0000  (ise)
+#: 凛ルート八日目-00.ks:21
+msgctxt "page0.3"
+msgid "“Oh. You’re going to eat lunch here today, Emiya?”"
+msgstr "“A. Bugün yemeği burada mı yiyeceksin, Emiya?”"
+
+#: 凛ルート八日目-00.ks:22
+msgctxt "page0.4"
+msgid "Issei is eating lunch by himself inside."
+msgstr "Issei içeride tek başına yemek yiyor."
+
+#: 凛ルート八日目-00.ks:23
+msgctxt "page0.5"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート八日目-00.ks:24
+msgctxt "page0.6"
+msgid "…Good, this is convenient."
+msgstr "…İyi, bu işime geldi."
+
+#. ses: rin0800_shi_0010  (Shirou)
+#: 凛ルート八日目-00.ks:28
+msgctxt "page1.0"
+msgid "“How is it? How did yesterday’s incident turn out?”"
+msgstr "“Nasıl? Dünkü olay ne oldu?”"
+
+#: 凛ルート八日目-00.ks:29
+msgctxt "page1.1"
+msgid "I sit down at the table and start talking casually."
+msgstr "Masaya oturup rahat bir şekilde konuşmaya başlıyorum."
+
+#. ses: rin0800_ise_0010  (ise)
+#: 凛ルート八日目-00.ks:34
+msgctxt "page2.0"
+msgid "“It’s still unexplained. They are saying something about there being chemicals in the empty classroom on the first floor. That’s the reason they came up with after searching through the school all night.”"
+msgstr "“Hâlâ açıklanmadı. Birinci kattaki boş sınıfta kimyasal madde olduğunu söylüyorlar. Bütün gece okulu aradıktan sonra buldukları sebep bu.”"
+
+#: 凛ルート八日目-00.ks:35
+msgctxt "page2.1"
+msgid "He must be unhappy, and he starts biting on a tough-looking carrot."
+msgstr "Mutsuz olmalı, sert görünen bir havucu ısırmaya başlıyor."
+
+#. ses: rin0800_ise_0020  (ise)
+#: 凛ルート八日目-00.ks:40
+msgctxt "page3.0"
+msgid "“But you were lucky. You skipped school after lunch and managed to avoid the disaster. Yes, I guess you were rewarded for your good daily conduct.”"
+msgstr "“Ama şanslıydın. Öğle yemeğinden sonra okuldan kaçıp felaketten kurtulmayı başardın. Evet, günlük iyi davranışlarının ödülünü aldın sanırım.”"
+
+#: 凛ルート八日目-00.ks:44
+msgctxt "page4.0"
+msgid "He now sips on his tea happily."
+msgstr "Şimdi mutlu mutlu çayını yudumluyor."
+
+#: 凛ルート八日目-00.ks:45
+msgctxt "page4.1"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 凛ルート八日目-00.ks:46
+msgctxt "page4.2"
+msgid "This isn’t the right atmosphere to interrogate him, so I’ll wait and see for a while."
+msgstr "Bu, onu sorguya çekmek için uygun bir ortam değil, o yüzden bir süre bekleyip göreceğim."
+
+#. ses: rin0800_shi_0020  (Shirou)
+#: 凛ルート八日目-00.ks:51
+msgctxt "page5.0"
+msgid "“Huh[line4]!?”"
+msgstr "“Hah——!?”"
+
+#: 凛ルート八日目-00.ks:52
+msgctxt "page5.1"
+msgid "Suddenly, I notice lunch break will be over in five minutes[line3]!"
+msgstr "Birden öğle arasının beş dakika içinde biteceğini fark ediyorum[line3]!"
+
+#. ses: rin0800_ise_0030  (ise)
+#: 凛ルート八日目-00.ks:56
+msgctxt "page6.0"
+msgid "“…? What’s wrong, Emiya? Did you come up with something?”"
+msgstr "“…? Ne oldu, Emiya? Aklına bir şey mi geldi?”"
+
+#. ses: rin0800_shi_0030  (Shirou)
+#: 凛ルート八日目-00.ks:58
+msgctxt "page6.1"
+msgid "“No, but I remembered something. This isn’t the time to be leisurely eating lunch.”"
+msgstr "“Hayır, ama bir şey hatırladım. Rahat rahat öğle yemeği yiyecek zaman değil şimdi.”"
+
+#: 凛ルート八日目-00.ks:59
+msgctxt "page6.2"
+msgid "“?”"
+msgstr "“?”"
+
+#: 凛ルート八日目-00.ks:60
+msgctxt "page6.3"
+msgid "I quickly wrap up my lunchbox and turn to Issei."
+msgstr "Yemek kutumu hızla toplayıp Issei'ye dönüyorum."
+
+#. ses: rin0800_ise_0040  (ise)
+#: 凛ルート八日目-00.ks:65
+msgctxt "page7.0"
+msgid "“…Hm, I have a bad feeling about this. Please do not ask me for money."
+msgstr "“…Hm, bundan kötü bir his alıyorum. Lütfen benden para isteme."
+
+#. ses: rin0800_ise_0050  (ise)
+#: 凛ルート八日目-00.ks:67
+msgctxt "page7.1"
+msgid "I don’t have any even if you want to borrow some.”"
+msgstr "Ödünç almak istesen bile hiç param yok.”"
+
+#: 凛ルート八日目-00.ks:68
+msgctxt "page7.2"
+msgid "I get up from my chair."
+msgstr "Sandalyemden kalkıyorum."
+
+#: 凛ルート八日目-00.ks:70
+msgctxt "page7.3"
+msgid "…I don’t have time."
+msgstr "…Vaktim yok."
+
+#: 凛ルート八日目-00.ks:71
+msgctxt "page7.4"
+msgid "I take a deep breath."
+msgstr "Derin bir nefes aldım."
+
+#. ses: rin0800_shi_0040  (Shirou)
+#: 凛ルート八日目-00.ks:73
+msgctxt "page7.5"
+msgid "“Issei. Don’t ask questions and just take your top off.”"
+msgstr "“Issei. Soru sorma ve üstünü çıkar.”"
+
+#: 凛ルート八日目-00.ks:74
+msgctxt "page7.6"
+msgid "I clearly state what needs to be done."
+msgstr "Yapılması gerekeni net bir şekilde söylüyorum."
+
+#. ses: rin0800_ise_0060  (ise)
+#: 凛ルート八日目-00.ks:88
+msgctxt "page8.0"
+msgid "“W-Whaaaaaaaaaaaaaat!!!!????”"
+msgstr "“N-Neeeeeeeeeeeeeeeee!!!!????”"
+
+#. ses: rin0800_shi_0050  (Shirou)
+#: 凛ルート八日目-00.ks:90
+msgctxt "page8.1"
+msgid "“I told you to take your uniform off. Take your shirt off as well."
+msgstr "“Üniformanı çıkar dedim. Gömleğini de çıkar."
+
+#. ses: rin0800_shi_0060  (Shirou)
+#: 凛ルート八日目-00.ks:92
+msgctxt "page8.2"
+msgid "It’s not any good unless you’re naked.”"
+msgstr "Çıplak olmadan bir işe yaramaz.”"
+
+#. ses: rin0800_ise_0070  (ise)
+#: 凛ルート八日目-00.ks:101
+msgctxt "page9.0"
+msgid "“[line3]W-W-W-W-W-What are you asking for!? Are you insane!? Is it a new way to question me!? No, do I have to do this now!?”"
+msgstr "“[line3]N-N-N-N-N-Ne istiyorsun!? Deli misin!? Beni sorgulamanın yeni yolu mu bu!? Hayır, şimdi mi yapmam gerek!?”"
+
+#. ses: rin0800_shi_0070  (Shirou)
+#: 凛ルート八日目-00.ks:103
+msgctxt "page9.1"
+msgid "“Yup, this is urgent. Just take off your top. It’ll be too late once school ends!”"
+msgstr "“Evet, bu acil. Sadece üstünü çıkar. Okul bitince çok geç olacak!”"
+
+#: 凛ルート八日目-00.ks:106
+msgctxt "page10.0"
+msgid "I attack Issei."
+msgstr "Issei'ye saldırıyorum."
+
+#. ses: rin0800_ise_0080  (ise)
+#: 凛ルート八日目-00.ks:113
+msgctxt "page10.1"
+msgid "“Whoa[line4]! Stop it, you fool! Are you really from a family of warriors!?”"
+msgstr "“Vay[line4]! Dur, aptal! Gerçekten bir savaşçı ailesindensin değil mi!?”"
+
+#. ses: rin0800_shi_0080  (Shirou)
+#: 凛ルート八日目-00.ks:126
+msgctxt "page11.0"
+msgid "“[line8]All right.”"
+msgstr "“[line8]Tamam.”"
+
+#: 凛ルート八日目-00.ks:128
+msgctxt "page11.1"
+msgid "To summarize, I didn’t find a Command Spell on Issei’s body."
+msgstr "Özetlersek, Issei'nin vücudunda Komut Büyüsü bulamadım."
+
+#: 凛ルート八日目-00.ks:129
+msgctxt "page11.2"
+msgid "I checked thoroughly, but I didn’t find anything like a Command Spell."
+msgstr "Dikkatlice kontrol ettim ama Komut Büyüsü gibi bir şey bulamadım."
+
+#. ses: rin0800_shi_0090  (Shirou)
+#: 凛ルート八日目-00.ks:133
+msgctxt "page12.0"
+msgid "“Good. This is really good.”"
+msgstr "“İyi. Bu gerçekten iyi.”"
+
+#: 凛ルート八日目-00.ks:134
+msgctxt "page12.1"
+msgid "I nod to myself."
+msgstr "Kendi kendime başımı sallıyorum."
+
+#. ses: rin0800_ise_0090  (ise)
+#: 凛ルート八日目-00.ks:139
+msgctxt "page13.0"
+msgid "“What’s so good…!? What’s with you doing all this for nothing!?”"
+msgstr "“Neyi iyi…!? Bunca şeyi boş yere yapmanın nesi var!?”"
+
+#. ses: rin0800_shi_0100  (Shirou)
+#: 凛ルート八日目-00.ks:141
+msgctxt "page13.1"
+msgid "“? Oh, yeah. I’m sorry, Issei. I can’t tell you what’s going on, but I needed to check something. It’s done with now, so there’s no longer any problem.”"
+msgstr "“? Ah, evet. Üzgünüm, Issei. Neler olduğunu söyleyemem ama bir şeyi kontrol etmem gerekiyordu. Bitti, artık sorun yok.”"
+
+#: 凛ルート八日目-00.ks:144
+msgctxt "page14.0"
+msgid "I bow and apologize."
+msgstr "Eğilip özür diliyorum."
+
+#. ses: rin0800_ise_0100  (ise)
+#: 凛ルート八日目-00.ks:147
+msgctxt "page14.1"
+msgid "“Hm[line4]o-okay. If you think you have done something bad, it is natural for you to apologize.”"
+msgstr "“Hm[line4]ta-tamam. Kötü bir şey yaptığını düşünüyorsan özür dilemen doğal.”"
+
+#: 凛ルート八日目-00.ks:149
+msgctxt "page14.2"
+msgid "Issei goes silent with a serious face."
+msgstr "Issei ciddi bir yüzle sessizleşiyor."
+
+#: 凛ルート八日目-00.ks:152
+msgctxt "page15.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート八日目-00.ks:153
+msgctxt "page15.1"
+msgid "But now, the search has gone back to square one."
+msgstr "Ama şimdi arama başa döndü."
+
+#: 凛ルート八日目-00.ks:154
+msgctxt "page15.2"
+msgid "If Issei, the one at the Ryuudou Temple, is innocent, there’s nobody else here that might be Caster’s Master."
+msgstr "Ryuudou Tapınağı'ndaki Issei masumsa, Caster'ın Efendisi olabilecek başka kimse yok."
+
+#. ses: rin0800_shi_0110  (Shirou)
+#: 凛ルート八日目-00.ks:158
+msgctxt "page16.0"
+msgid "“…Hey, Issei. Is there something strange going on at the temple?”"
+msgstr "“…Hey, Issei. Tapınakta tuhaf bir şey oluyor mu?”"
+
+#. ses: rin0800_ise_0110  (ise)
+#: 凛ルート八日目-00.ks:161
+msgctxt "page16.1"
+msgid "“Hm? What do you mean by something strange?”"
+msgstr "“Hm? Tuhaf derken ne demek istiyorsun?”"
+
+#. ses: rin0800_shi_0120  (Shirou)
+#: 凛ルート八日目-00.ks:163
+msgctxt "page16.2"
+msgid "“I don’t know. But is there anything that’s different?”"
+msgstr "“Bilmiyorum. Ama farklı olan bir şey var mı?”"
+
+#. ses: rin0800_ise_0120  (ise)
+#: 凛ルート八日目-00.ks:168
+msgctxt "page17.0"
+msgid "“…Let’s see. If you mean recently, there is an unfamiliar woman. But that’s about it. My father and brother are as always.”"
+msgstr "“…Bakalım. Yakın zamanı kastediyorsan, tanımadığımız bir kadın var. Ama o kadar. Babam ve ağabeyim her zamanki gibi.”"
+
+#: 凛ルート八日目-00.ks:173
+msgctxt "page17.1"
+msgid "Issei says so naturally."
+msgstr "Issei bunu doğal bir şekilde söylüyor."
+
+#: 凛ルート八日目-00.ks:176
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート八日目-00.ks:177
+msgctxt "page18.1"
+msgid "…There’s an unfamiliar woman?"
+msgstr "…Tanımadığı bir kadın mı var?"
+
+#: 凛ルート八日目-00.ks:178
+msgctxt "page18.2"
+msgid "Could that be Caster? …Well, I’m sure she could pretend to be human without a problem."
+msgstr "Caster olabilir mi? …Neyse, eminim sorunsuz insan taklidi yapabilir."
+
+#: 凛ルート八日目-00.ks:179
+msgctxt "page18.3"
+msgid "Or would that be Caster’s Master?"
+msgstr "Yoksa Caster'ın Efendisi mi?"
+
+#: 凛ルート八日目-00.ks:182
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート八日目-00.ks:183
+msgctxt "page19.1"
+msgid "…Maybe I should ask Issei about it."
+msgstr "…Belki bunu Issei'ye sormalıyım."
+
+#: 凛ルート八日目-00.ks:184
+msgctxt "page19.2"
+msgid "I’ll[line3]"
+msgstr "Ben[line3]"
+

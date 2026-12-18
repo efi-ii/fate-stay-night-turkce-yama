@@ -1,0 +1,524 @@
+# Fate/stay night Realta Nua - セイバールート十一日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十一日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1101_shi_0000  (Shirou)
+#: セイバールート十一日目-01.ks:11
+msgctxt "page0.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-01.ks:13
+msgctxt "page0.1"
+msgid "I don’t know how serious Illya is."
+msgstr "Illya’nın ne kadar ciddi olduğunu bilmiyorum."
+
+#: セイバールート十一日目-01.ks:14
+msgctxt "page0.2"
+msgid "I’m sure it’s just a metaphor or something when she tells me to be her Servant, and even if I did become her familiar, nothing would change."
+msgstr "Eminim bana Hizmetkarı olmamı söylediğinde bu sadece bir benzetme falandır, ayrıca yoldaşı olsam bile hiçbir şey değişmez."
+
+#: セイバールート十一日目-01.ks:17
+msgctxt "page1.0"
+msgid "I won’t be of any use, and Illya already has Berserker."
+msgstr "Hiçbir işine yaramam ve Illya’nın zaten Berserker’ı var."
+
+#: セイバールート十一日目-01.ks:18
+msgctxt "page1.1"
+msgid "Illya shouldn’t need a crappy magus like myself."
+msgstr "Illya’nın benim gibi beş para etmez bir büyücüye ihtiyacı olmamalı."
+
+#. ses: sav1101_iri_0000  (Illya)
+#: セイバールート十一日目-01.ks:23
+msgctxt "page2.0"
+msgid "“Now answer."
+msgstr "“Şimdi cevap ver."
+
+#. ses: sav1101_iri_0010  (Illya)
+#: セイバールート十一日目-01.ks:25
+msgctxt "page2.1"
+msgid "Will you be with me…?”"
+msgstr "Benimle olacak mısın…?”"
+
+#: セイバールート十一日目-01.ks:26
+msgctxt "page2.2"
+msgid "Illya’s voice is full of expectation."
+msgstr "Illya’nın sesi beklentiyle dolu."
+
+#: セイバールート十一日目-01.ks:27
+msgctxt "page2.3"
+msgid "I…"
+msgstr "Ben…"
+
+#. ses: sav1101_shi_0010  (Shirou)
+#: セイバールート十一日目-01.ks:31
+msgctxt "page2.4"
+msgid "“…All right. I’ll be your familiar.”"
+msgstr "“…Pekala. Senin yoldaşın olacağım.”"
+
+#: セイバールート十一日目-01.ks:33
+msgctxt "page2.5"
+msgid "…Answer with a lie as a temporary measure."
+msgstr "…Geçici bir önlem olarak yalanla cevap ver."
+
+#. ses: sav1101_iri_0020  (Illya)
+#: セイバールート十一日目-01.ks:55
+msgctxt "page3.0"
+msgid "“Yes…! Great! Now, we’ll be together forever, Onii-chan!”"
+msgstr "“Evet…! Harika! Artık sonsuza dek birlikte olacağız, Onii-chan!”"
+
+#. ses: sav1101_shi_0020  (Shirou)
+#: セイバールート十一日目-01.ks:62
+msgctxt "page3.1"
+msgid "“Wha…?”"
+msgstr "“Ne…?”"
+
+#: セイバールート十一日目-01.ks:63
+msgctxt "page3.2"
+msgid "She must be really happy as she is jumping around in joy."
+msgstr "Gerçekten çok mutlu olmalı ki sevinçten zıplayıp duruyor."
+
+#: セイバールート十一日目-01.ks:66
+msgctxt "page4.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-01.ks:68
+msgctxt "page4.1"
+msgid "…My heart’s in pain."
+msgstr "…Kalbim sızlıyor."
+
+#: セイバールート十一日目-01.ks:69
+msgctxt "page4.2"
+msgid "I convinced myself that I could not help it since I’m a captive, and I deceived Illya."
+msgstr "Tutsak olduğum için elimden bir şey gelmediğine kendimi ikna edip Illya’yı kandırdım."
+
+#: セイバールート十一日目-01.ks:70
+msgctxt "page4.3"
+msgid "Seeing her this happy makes me feel sorry, and makes me feel like I could listen to her selfishness a bit[line2]"
+msgstr "Onu bu kadar mutlu görmek içimde suçluluk uyandırıyor ve bencilliğine biraz kulak verebilirmişim gibi hissettiriyor[line2]"
+
+#. ses: sav1101_shi_0030  (Shirou)
+#: セイバールート十一日目-01.ks:81
+msgctxt "page5.0"
+msgid "“Huh[line2]?”"
+msgstr "“Ha[line2]?”"
+
+#: セイバールート十一日目-01.ks:84
+msgctxt "page5.1"
+msgid "I feel dizzy."
+msgstr "Başım dönüyor."
+
+#: セイバールート十一日目-01.ks:85
+msgctxt "page5.2"
+msgid "It feels like an invisible weight is resting on my back."
+msgstr "Sırtımda görünmez bir ağırlık varmış gibi hissediyorum."
+
+#. ses: sav1101_shi_0040  (Shirou)
+#: セイバールート十一日目-01.ks:89
+msgctxt "page6.0"
+msgid "“Illya.”"
+msgstr "“Illya.”"
+
+#: セイバールート十一日目-01.ks:90
+msgctxt "page6.1"
+msgid "I call out to her, driven by the unknown uneasiness."
+msgstr "Bu bilinmez huzursuzluğun itkisiyle ona sesleniyorum."
+
+#. ses: sav1101_iri_0030  (Illya)
+#: セイバールート十一日目-01.ks:95
+msgctxt "page7.0"
+msgid "“Hm, what Shirou? Oh, I’ll take off your ropes right away.”"
+msgstr "“Hım, ne oldu Shirou? Ah, iplerini hemen çözeceğim.”"
+
+#. ses: sav1101_shi_0050  (Shirou)
+#: セイバールート十一日目-01.ks:98
+msgctxt "page7.1"
+msgid "“…That’s not it, but[line2]I feel a bit sick.”"
+msgstr "“…O değil de[line2]kendimi biraz kötü hissediyorum.”"
+
+#: セイバールート十一日目-01.ks:100
+msgctxt "page7.2"
+msgid "I feel like I’m about to throw up, so I desperately adjust my breathing."
+msgstr "Kusacakmışım gibi hissettiğimden çaresizce nefesimi düzenlemeye çalışıyorum."
+
+#. ses: sav1101_iri_0040  (Illya)
+#: セイバールート十一日目-01.ks:108
+msgctxt "page8.0"
+msgid "“What? You don’t feel well, your body’s heavy, and you can’t help feeling uneasy?”"
+msgstr "“Ne? Kendini iyi hissetmiyorsun, bedenin ağırlaştı ve elinde olmadan huzursuzluk mu duyuyorsun?”"
+
+#: セイバールート十一日目-01.ks:116
+msgctxt "page8.1"
+msgid "[line2]That smile."
+msgstr "[line2]O gülümseme."
+
+#: セイバールート十一日目-01.ks:117
+msgctxt "page8.2"
+msgid "Looking at that cruel smile that knows everything about me…"
+msgstr "Hakkımdaki her şeyi bilen o zalim gülümsemeye bakarken…"
+
+#. ses: sav1101_shi_0060  (Shirou)
+#: セイバールート十一日目-01.ks:121
+msgctxt "page9.0"
+msgid "“[line2]Illya.”"
+msgstr "“[line2]Illya.”"
+
+#. ses: sav1101_iri_0050  (Illya)
+#: セイバールート十一日目-01.ks:124
+msgctxt "page9.1"
+msgid "“Yeah, I know everything about you now. Because you made a contract with me."
+msgstr "“Evet, artık seninle ilgili her şeyi biliyorum. Çünkü benimle bir anlaşma yaptın."
+
+#. ses: sav1101_iri_0060  (Illya)
+#: セイバールート十一日目-01.ks:126
+msgctxt "page9.2"
+msgid "You can’t hide anything from me now.”"
+msgstr "Artık benden hiçbir şey saklayamazsın.”"
+
+#. ses: sav1101_shi_0070  (Shirou)
+#: セイバールート十一日目-01.ks:135
+msgctxt "page10.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十一日目-01.ks:136
+msgctxt "page10.1"
+msgid "This is bad."
+msgstr "Bu kötü."
+
+#: セイバールート十一日目-01.ks:137
+msgctxt "page10.2"
+msgid "Directed by the unknown uneasiness different from the former direct uneasiness, I stand up."
+msgstr "Az önceki doğrudan huzursuzluktan farklı o bilinmez huzursuzluğun yönlendirmesiyle ayağa kalkıyorum."
+
+#: セイバールート十一日目-01.ks:138
+msgctxt "page10.3"
+msgid "But my body won’t move."
+msgstr "Ama bedenim hareket etmiyor."
+
+#: セイバールート十一日目-01.ks:139
+msgctxt "page10.4"
+msgid "It’s not bound by Illya’s magical energy."
+msgstr "Illya’nın Büyü Enerjisiyle bağlanmış değil."
+
+#: セイバールート十一日目-01.ks:140
+msgctxt "page10.5"
+msgid "My body doesn’t move at my will…!?"
+msgstr "Bedenim benim irademle hareket etmiyor…!?"
+
+#. ses: sav1101_shi_0080  (Shirou)
+#: セイバールート十一日目-01.ks:144
+msgctxt "page11.0"
+msgid "“Illya, what have you…!?”"
+msgstr "“Illya, ne yaptın…!?”"
+
+#. ses: sav1101_iri_0070  (Illya)
+#: セイバールート十一日目-01.ks:147
+msgctxt "page11.1"
+msgid "“It’s you yourself that did it. You feel sick because you lied to me. You’re so kind that you hurt yourself.”"
+msgstr "“Bunu yapan bizzat sensin. Bana yalan söylediğin için kendini kötü hissediyorsun. O kadar naziksin ki kendine zarar veriyorsun.”"
+
+#. ses: sav1101_iri_0080  (Illya)
+#: セイバールート十一日目-01.ks:152
+msgctxt "page12.0"
+msgid "“…But yeah. You didn’t put too much feeling in your answer, so I’ll ask you again."
+msgstr "“…Ama evet. Cevabına pek duygu katmadın, o yüzden sana bir kez daha soracağım."
+
+#. ses: sav1101_iri_0090  (Illya)
+#: セイバールート十一日目-01.ks:154
+msgctxt "page12.1"
+msgid "Onii-chan, you will be mine, right?”"
+msgstr "Onii-chan, benim olacaksın, değil mi?”"
+
+#. ses: sav1101_shi_0090  (Shirou)
+#: セイバールート十一日目-01.ks:165
+msgctxt "page13.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート十一日目-01.ks:167
+msgctxt "page13.1"
+msgid "The weight on my back digs through my skin and permeates inside me."
+msgstr "Sırtımdaki ağırlık derimi delip içime işliyor."
+
+#. ses: sav1101_iri_0100  (Illya)
+#: セイバールート十一日目-01.ks:172
+msgctxt "page14.0"
+msgid "“Come on, admit it, Shirou. Your soul is mine now.”"
+msgstr "“Hadi, kabul et Shirou. Ruhun artık benim.”"
+
+#. ses: sav1101_shi_0100  (Shirou)
+#: セイバールート十一日目-01.ks:183
+msgctxt "page15.0"
+msgid "“Ah[line3]gah…!”"
+msgstr "“Ah[line3]gah…!”"
+
+#: セイバールート十一日目-01.ks:184
+msgctxt "page15.1"
+msgid "I gasp."
+msgstr "Nefesim kesiliyor."
+
+#: セイバールート十一日目-01.ks:185
+msgctxt "page15.2"
+msgid "My mouth opens by itself and my tongue repeats the words without thought."
+msgstr "Ağzım kendiliğinden açılıyor ve dilim hiç düşünmeden kelimeleri tekrarlıyor."
+
+#. ses: sav1101_shi_0110  (Shirou)
+#: セイバールート十一日目-01.ks:190
+msgctxt "page16.0"
+msgid "“All… right[line2]I’ll be… your… familiar[line2]”"
+msgstr "“Pek… ala[line2]Senin… yoldaşın… olacağım[line2]”"
+
+#. ses: sav1101_iri_0110  (Illya)
+#: セイバールート十一日目-01.ks:215
+msgctxt "page17.0"
+msgid "“Yes. I have accepted Emiya Shirou, in the name of Illyasviel."
+msgstr "“Evet. Illyasviel adına, Emiya Shirou’yu kabul ettim."
+
+#. ses: sav1101_iri_0120  (Illya)
+#: セイバールート十一日目-01.ks:218
+msgctxt "page17.1"
+msgid "Fufu. I’ve seized your soul now.”"
+msgstr "Fufu. Artık ruhunu ele geçirdim.”"
+
+#. ses: sav1101_shi_0120  (Shirou)
+#: セイバールート十一日目-01.ks:223
+msgctxt "page18.0"
+msgid "“[line2]Illya.”"
+msgstr "“[line2]Illya.”"
+
+#: セイバールート十一日目-01.ks:225
+msgctxt "page18.1"
+msgid "I have to get up, tear off this rope, and run away as fast as I can."
+msgstr "Kalkmalı, bu ipi koparmalı ve olabildiğince hızlı kaçmalıyım."
+
+#: セイバールート十一日目-01.ks:226
+msgctxt "page18.2"
+msgid "Even if Illya gets in the way, I can push her to the side."
+msgstr "Illya yoluma çıksa bile onu kenara itebilirim."
+
+#: セイバールート十一日目-01.ks:227
+msgctxt "page18.3"
+msgid "Things will get out of hand if I don’t."
+msgstr "Bunu yapmazsam işler kontrolden çıkacak."
+
+#: セイバールート十一日目-01.ks:228
+msgctxt "page18.4"
+msgid "Yes, things will get out of hand, so why[line2]"
+msgstr "Evet, işler kontrolden çıkacak, o halde neden[line2]"
+
+#. ses: sav1101_shi_0130  (Shirou)
+#: セイバールート十一日目-01.ks:232
+msgctxt "page19.0"
+msgid "“My body won’t move…”"
+msgstr "“Bedenim hareket etmiyor…”"
+
+#: セイバールート十一日目-01.ks:234
+msgctxt "page19.1"
+msgid "My limbs won’t respond as if telling me I’m not their master."
+msgstr "Uzuvlarım, sanki bana artık sahipleri olmadığımı söyler gibi tepki vermiyor."
+
+#. ses: sav1101_iri_0130  (Illya)
+#: セイバールート十一日目-01.ks:239
+msgctxt "page20.0"
+msgid "“Oh, you don’t have to worry, Shirou. It’s just that all the commands to your body are shut out right now."
+msgstr "“Ah, endişelenmene gerek yok, Shirou. Sadece bedenine giden tüm komutlar şu an kapalı."
+
+#. ses: sav1101_iri_0140  (Illya)
+#: セイバールート十一日目-01.ks:241
+msgctxt "page20.1"
+msgid "I’ll make that body something that’ll hold your soul, and I’ll quickly make you a new body."
+msgstr "O bedeni ruhunu muhafaza edecek bir şeye dönüştüreceğim ve sana hemen yeni bir beden yapacağım."
+
+#. ses: sav1101_iri_0150  (Illya)
+#: セイバールート十一日目-01.ks:243
+msgctxt "page20.2"
+msgid "Human bodies are fragile, so I’m going to transfer your mind into something that won’t matter if it breaks.”"
+msgstr "İnsan bedenleri kırılgan, o yüzden zihnini kırılsa da sorun olmayacak bir şeye aktaracağım.”"
+
+#. ses: sav1101_iri_0160  (Illya)
+#: セイバールート十一日目-01.ks:248
+msgctxt "page21.0"
+msgid "“Oh, but I guess you don’t understand what I’m saying, huh?"
+msgstr "“Ah, ama ne dediğimi anlamıyorsun galiba, değil mi?"
+
+#. ses: sav1101_iri_0170  (Illya)
+#: セイバールート十一日目-01.ks:250
+msgctxt "page21.1"
+msgid "Hmm, I guess you won’t understand even if I explain, and it’s more about getting used to it than learning about it."
+msgstr "Hım, açıklasam da anlamazsın herhalde; zaten bu öğrenmekten çok alışmakla ilgili bir şey."
+
+#. ses: sav1101_iri_0180  (Illya)
+#: セイバールート十一日目-01.ks:253
+msgctxt "page21.2"
+msgid "Sella, Leysritt. I’m going to start the Apport right now, so bring me a suitable doll.”"
+msgstr "Sella, Leysritt. Apport’a şimdi başlayacağım, o yüzden bana uygun bir bebek getirin.”"
+
+#. ses: sav1101_shi_0140  (Shirou)
+#: セイバールート十一日目-01.ks:259
+msgctxt "page22.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十一日目-01.ks:261
+msgctxt "page22.1"
+msgid "I can’t even talk now."
+msgstr "Artık konuşamıyorum bile."
+
+#: セイバールート十一日目-01.ks:262
+msgctxt "page22.2"
+msgid "Even though I’m here, I feel like I’m watching it all through a screen."
+msgstr "Burada olmama rağmen her şeyi bir ekrandan izliyormuşum gibi hissediyorum."
+
+#. ses: sav1101_ser_0000  (ser)
+#: セイバールート十一日目-01.ks:272
+msgctxt "page23.0"
+msgid "“Here you go, Milady. I hear you are going to perform the Apport…”"
+msgstr "“Buyurun, Hanımefendi. Duyduğuma göre Apport’u gerçekleştirecekmişsiniz…”"
+
+#. ses: sav1101_iri_0181  (Illya)
+#: セイバールート十一日目-01.ks:275
+msgctxt "page23.1"
+msgid "“Yes. I really don’t want to wear it, but I’ll use the heavenly garment since I don’t want to fail no matter what. Liz, can you get it ready?”"
+msgstr "“Evet. Gerçekten giymek istemiyorum ama ne olursa olsun başarısız olmak istemediğim için göksel elbiseyi kullanacağım. Liz, hazırlayabilir misin?”"
+
+#. ses: sav1101_riz_0000  (riz)
+#: セイバールート十一日目-01.ks:278
+msgctxt "page23.2"
+msgid "“…It is done. But is this all right, Illya…?”"
+msgstr "“…Hazır. Ama bu gerçekten doğru mu, Illya…?”"
+
+#. ses: sav1101_iri_0190  (Illya)
+#: セイバールート十一日目-01.ks:283
+msgctxt "page24.0"
+msgid "“W-What? Are you going to tell me what to do even though you’re a failure, Leysritt!? S-Shirou agreed, so I can make him my familiar…!”"
+msgstr "“N-Ne? Sen bir başarısızlık olduğun halde bana ne yapacağımı mı söyleyeceksin, Leysritt!? S-Shirou kabul etti, yani onu yoldaşım yapabilirim…!”"
+
+#. ses: sav1101_ser_0010  (ser)
+#: セイバールート十一日目-01.ks:291
+msgctxt "page25.0"
+msgid "“No, you are not mistaken."
+msgstr "“Hayır, yanılmıyorsunuz."
+
+#. ses: sav1101_ser_0020  (ser)
+#: セイバールート十一日目-01.ks:293
+msgctxt "page25.1"
+msgid "You are saying too much, Leysritt. We do not care what happens to such a human. No, since he is able to feel her miracle, it should be an honor for him.”"
+msgstr "Fazla ileri gidiyorsun, Leysritt. Böyle bir insana ne olacağı umurumuzda değil. Hayır, onun mucizesini hissedebileceği için bu onun adına bir onur olmalı.”"
+
+#. ses: sav1101_riz_0010  (riz)
+#: セイバールート十一日目-01.ks:298
+msgctxt "page26.0"
+msgid "“…Sella, you indulge Illya too much. Do you realize that has the opposite effect…?”"
+msgstr "“…Sella, Illya’yı fazla şımartıyorsun. Bunun ters etki yarattığının farkında mısın…?”"
+
+#. ses: sav1101_ser_0030  (ser)
+#: セイバールート十一日目-01.ks:303
+msgctxt "page27.0"
+msgid "“Leysritt! Do not speak of Milady like that…! Illyasviel-sama is the successor of Einzbern’s miracle. She is different from failures like us.”"
+msgstr "“Leysritt! Hanımefendi hakkında öyle konuşma…! Illyasviel-sama, Einzbern mucizesinin varisidir. O, bizim gibi başarısızlıklardan farklı.”"
+
+#. ses: sav1101_riz_0020  (riz)
+#: セイバールート十一日目-01.ks:308
+msgctxt "page28.0"
+msgid "“…Sigh. Illya, let’s start. Sella is really annoying.”"
+msgstr "“…Off. Illya, başlayalım. Sella gerçekten çok sinir bozucu.”"
+
+#. ses: sav1101_ser_0040  (ser)
+#: セイバールート十一日目-01.ks:310
+msgctxt "page28.1"
+msgid "“Leysritt!”"
+msgstr "“Leysritt!”"
+
+#: セイバールート十一日目-01.ks:314
+msgctxt "page29.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十一日目-01.ks:315
+msgctxt "page29.1"
+msgid "Of the two servants, the calm one approaches me."
+msgstr "İki hizmetçiden sakin olanı bana yaklaşıyor."
+
+#: セイバールート十一日目-01.ks:318
+msgctxt "page30.0"
+msgid "Liz[line2]the one called Leysritt…"
+msgstr "Liz[line2]Leysritt denen kişi…"
+
+#. ses: sav1101_riz_0030  (riz)
+#: セイバールート十一日目-01.ks:322
+msgctxt "page30.1"
+msgid "“…Sorry. You won’t be able to go back into this container anymore.”"
+msgstr "“…Üzgünüm. Artık bu kabın içine geri dönemeyeceksin.”"
+
+#: セイバールート十一日目-01.ks:329
+msgctxt "page30.2"
+msgid "…Blanks my vision as if turning off a switch."
+msgstr "…Sanki bir düğmeyi kapatır gibi görüşümü karartıyor."
+
+#. ses: sav1101_ser_0050  (ser)
+#: セイバールート十一日目-01.ks:334
+msgctxt "page31.0"
+msgid "“Oh, Milady. It seems someone has trespassed in the forest. What should we do? Should we send Berserker?”"
+msgstr "“Ah, Hanımefendi. Görünüşe göre ormana birileri izinsiz girmiş. Ne yapalım? Berserker’ı gönderelim mi?”"
+
+#: セイバールート十一日目-01.ks:338
+msgctxt "page32.0"
+msgid "I hear their voices."
+msgstr "Seslerini duyuyorum."
+
+#: セイバールート十一日目-01.ks:339
+msgctxt "page32.1"
+msgid "…That’s strange."
+msgstr "…Bu tuhaf."
+
+#: セイバールート十一日目-01.ks:340
+msgctxt "page32.2"
+msgid "My mind isn’t connected to my limbs and my senses are already gone."
+msgstr "Zihnim uzuvlarıma bağlı değil ve duyularım çoktan gitti."
+
+#: セイバールート十一日目-01.ks:341
+msgctxt "page32.3"
+msgid "If I’m not connected to my body, what is listening to their voices?"
+msgstr "Bedenime bağlı değilsem, onların seslerini duyan ne?"
+
+#. ses: sav1101_iri_0200  (Illya)
+#: セイバールート十一日目-01.ks:346
+msgctxt "page33.0"
+msgid "“Of course not. They came a long way to come here, so it’s impolite unless we welcome them properly. You two hide yourselves with Berserker."
+msgstr "“Elbette hayır. Buraya kadar uzun bir yol gelmişler, onları düzgünce karşılamazsak kabalık olur. İkiniz Berserker’la birlikte saklanın."
+
+#. ses: sav1101_iri_0210  (Illya)
+#: セイバールート十一日目-01.ks:348
+msgctxt "page33.1"
+msgid "I will have Rin and Saber see that Shirou has become mine. After that, I’ll let Berserker do what he wants.”"
+msgstr "Rin ve Saber’a, Shirou’nun benim olduğunu göstereceğim. Ondan sonra Berserker’ı ne isterse yapması için serbest bırakırım.”"
+
+#: セイバールート十一日目-01.ks:352
+msgctxt "page34.0"
+msgid "…She giggles."
+msgstr "…Kıkırdıyor."
+
+#: セイバールート十一日目-01.ks:359
+msgctxt "page34.1"
+msgid "I don’t have any senses, but I feel like my arm has been grabbed."
+msgstr "Hiçbir duyum yok ama kolumdan tutulmuşum gibi hissediyorum."
+
+#: セイバールート十一日目-01.ks:366
+msgctxt "page35.0"
+msgid "[line2]I start to pass out."
+msgstr "[line2]Bilincim kapanmaya başlıyor."
+
+#: セイバールート十一日目-01.ks:367
+msgctxt "page35.1"
+msgid "I don’t know what will happen to me in a few minutes, but[line2]I can understand that my fight has already ended…"
+msgstr "Birkaç dakika içinde bana ne olacağını bilmiyorum ama[line2]savaşımın çoktan sona erdiğini anlayabiliyorum…"
+

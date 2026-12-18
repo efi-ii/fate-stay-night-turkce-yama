@@ -1,0 +1,1479 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-29.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-29.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-29.ks:22
+msgctxt "page0.0"
+msgid "[line4]It’s hot."
+msgstr "[line4]Sıcak."
+
+#: 桜ルート十日目-29.ks:27
+msgctxt "page1.0"
+msgid "I’m trapped in a sultry stone room."
+msgstr "Bunaltıcı bir taş odada kapana kısılmış durumdayım."
+
+#: 桜ルート十日目-29.ks:28
+msgctxt "page1.1"
+msgid "The heat radiating from my shoulder is like a plague of microscopic bugs eating my cells."
+msgstr "Omzumdan yayılan sıcaklık, hücrelerimi yiyen mikroskobik böceklerden oluşan bir salgın gibi."
+
+#: 桜ルート十日目-29.ks:29
+msgctxt "page1.2"
+msgid "My shoulder. [if exp=sf.gmature]The place where my arm used to be is covered with honey, and ants are swarming on it so it looks like a carpet.[else]It’s as if countless ants are swarming on my unseen wound.[endif]"
+msgstr "Omzum. [if exp=sf.gmature]Kolumun eskiden olduğu yer balla kaplı ve üzerinde karıncalar kaynaşıyor, halı gibi görünüyor.[else]Sanki görünmeyen yaramın üzerinde sayısız karınca kaynaşıyor.[endif]"
+
+#: 桜ルート十日目-29.ks:42
+msgctxt "page2.0"
+msgid "[line6]It’s hot."
+msgstr "[line6]Sıcak."
+
+#: 桜ルート十日目-29.ks:47
+msgctxt "page3.0"
+msgid "My body is burning from within."
+msgstr "Vücudum içten yanıyor."
+
+#: 桜ルート十日目-29.ks:48
+msgctxt "page3.1"
+msgid "This isn’t like a sultry stone room, but more like a sealed frying pan."
+msgstr "Burası bunaltıcı bir taş odadan çok, kapatılmış bir tavaya benziyor."
+
+#: 桜ルート十日目-29.ks:49
+msgctxt "page3.2"
+msgid "I hear the sound of something burning and realize that I’ve been scorched black."
+msgstr "Bir şeyin yanma sesini duyuyorum ve simsiyah kavrulduğumu fark ediyorum."
+
+#: 桜ルート十日目-29.ks:62
+msgctxt "page4.0"
+msgid "[line10]It’s hot."
+msgstr "[line10]Sıcak."
+
+#: 桜ルート十日目-29.ks:67
+msgctxt "page5.0"
+msgid "The heat melts my mind, leaving my body untouched."
+msgstr "Sıcaklık zihnimi eritiyor, bedenime dokunmuyor."
+
+#: 桜ルート十日目-29.ks:68
+msgctxt "page5.1"
+msgid "Slowly and fiercely."
+msgstr "Yavaşça ve şiddetle."
+
+#: 桜ルート十日目-29.ks:69
+msgctxt "page5.2"
+msgid "It burns through my genes as if trying to overwrite them."
+msgstr "Genlerimi sanki üzerine yazmaya çalışırcasına yakıp geçiyor."
+
+#: 桜ルート十日目-29.ks:71
+msgctxt "page5.3"
+msgid "…Is this nightmare finally coming to an end?"
+msgstr "…Bu kâbus sonunda bitiyor mu?"
+
+#: 桜ルート十日目-29.ks:81
+msgctxt "page6.0"
+msgid "[line12]It’s hot."
+msgstr "[line12]Sıcak."
+
+#: 桜ルート十日目-29.ks:86
+msgctxt "page7.0"
+msgid "The hole is sealed so that the ants cannot escape."
+msgstr "Delik, karıncalar kaçamasın diye mühürlenmiş."
+
+#: 桜ルート十日目-29.ks:91
+msgctxt "page7.1"
+msgid "[line4]It’s hot."
+msgstr "[line4]Sıcak."
+
+#: 桜ルート十日目-29.ks:92
+msgctxt "page7.2"
+msgid "[line4]It’s hot."
+msgstr "[line4]Sıcak."
+
+#: 桜ルート十日目-29.ks:93
+msgctxt "page7.3"
+msgid "[line4]It’s hot."
+msgstr "[line4]Sıcak."
+
+#: 桜ルート十日目-29.ks:94
+msgctxt "page7.4"
+msgid "[line4]It’s hot."
+msgstr "[line4]Sıcak."
+
+#: 桜ルート十日目-29.ks:95
+msgctxt "page7.5"
+msgid "[line4]It’s hot, it’s hot, it’s hot, it’s hot……!!!!!"
+msgstr "[line4]Sıcak, sıcak, sıcak, sıcak……!!!!!"
+
+#: 桜ルート十日目-29.ks:100
+msgctxt "page8.0"
+msgid "The hole is in my shoulder."
+msgstr "Delik omzumda."
+
+#: 桜ルート十日目-29.ks:101
+msgctxt "page8.1"
+msgid "[if exp=sf.gmature]I don’t know why, but my missing left arm[else]The hole[endif] became a gateway, allowing the ants to flood into my body."
+msgstr "[if exp=sf.gmature]Nedenini bilmiyorum ama eksik sol kolum[else]Delik[endif] bir kapıya dönüştü ve karıncaların vücuduma akın etmesine izin verdi."
+
+#: 桜ルート十日目-29.ks:103
+msgctxt "page8.2"
+msgid "And the entrance[line4]the hole to let them out is sealed with flesh that’s not mine[line4]!"
+msgstr "Ve giriş[line4]onları dışarı çıkaracak delik, bana ait olmayan etle mühürlenmiş[line4]!"
+
+#: 桜ルート十日目-29.ks:112
+msgctxt "page9.0"
+msgid "It’s changing."
+msgstr "Değişiyor."
+
+#: 桜ルート十日目-29.ks:113
+msgctxt "page9.1"
+msgid "It’s changing to something I don’t know."
+msgstr "Bilmediğim bir şeye dönüşüyor."
+
+#: 桜ルート十日目-29.ks:114
+msgctxt "page9.2"
+msgid "It’s coming in."
+msgstr "İçeri giriyor."
+
+#: 桜ルート十日目-29.ks:115
+msgctxt "page9.3"
+msgid "Knowledge I shouldn’t have is flowing into me."
+msgstr "Sahip olmamam gereken bilgi içime akıyor."
+
+#: 桜ルート十日目-29.ks:116
+msgctxt "page9.4"
+msgid "It is his battle experience and battle information."
+msgstr "Bu onun savaş deneyimi ve savaş bilgisi."
+
+#. ses: sak1029_shi_0000  (Shirou)
+#: 桜ルート十日目-29.ks:126
+msgctxt "page10.0"
+msgid "“Ha[line4]ah, gah[line4]!”"
+msgstr "“Ha[line4]ah, gah[line4]!”"
+
+#: 桜ルート十日目-29.ks:133
+msgctxt "page11.0"
+msgid "This is his Noble Phantasm."
+msgstr "Bu onun Asil İmgesi."
+
+#: 桜ルート十日目-29.ks:134
+msgctxt "page11.1"
+msgid "It’s not the pair of swords."
+msgstr "Kılıç çifti değil."
+
+#: 桜ルート十日目-29.ks:135
+msgctxt "page11.2"
+msgid "Kanshou and Bakuya."
+msgstr "Kanshou ve Bakuya."
+
+#: 桜ルート十日目-29.ks:136
+msgctxt "page11.3"
+msgid "Favoring the treasured swords made by an ancient blacksmith, he himself was a blacksmith heroic spirit."
+msgstr "Kadim bir demircinin yaptığı değerli kılıçları tercih eden o, kendisi de demirci bir Kahraman Ruhtu."
+
+#: 桜ルート十日目-29.ks:140
+msgctxt "page12.0"
+msgid "That’s why he creates."
+msgstr "Bu yüzden yaratıyor."
+
+#: 桜ルート十日目-29.ks:141
+msgctxt "page12.1"
+msgid "He duplicates everything he sees and understands."
+msgstr "Gördüğü ve anladığı her şeyi kopyalıyor."
+
+#: 桜ルート十日目-29.ks:142
+msgctxt "page12.2"
+msgid "No."
+msgstr "Hayır."
+
+#: 桜ルート十日目-29.ks:143
+msgctxt "page12.3"
+msgid "It is not duplication, but projection."
+msgstr "Bu kopyalama değil, yansıtma."
+
+#: 桜ルート十日目-29.ks:144
+msgctxt "page12.4"
+msgid "A unique magic that reproduces the real thing using an image in the caster’s mind."
+msgstr "Büyücünün zihnindeki imgeyi kullanarak gerçeğini yeniden üreten eşsiz bir büyü."
+
+#: 桜ルート十日目-29.ks:146
+msgctxt "page12.5"
+msgid "And[line3]the heat burning my mind tells me to manage this skill."
+msgstr "Ve[line3]zihnimi yakan sıcaklık bana bu beceriyi yönetmemi söylüyor."
+
+#. ses: sak1029_shi_0010  (Shirou)
+#: 桜ルート十日目-29.ks:192
+msgctxt "page13.0"
+msgid "“Haa[line4]ahh, ah[line4]!”"
+msgstr "“Haa[line4]ahh, ah[line4]!”"
+
+#: 桜ルート十日目-29.ks:199
+msgctxt "page14.0"
+msgid "Don’t kid me. That’s impossible. It won’t fit."
+msgstr "Dalga geçme. Bu imkansız. Sığmayacak."
+
+#: 桜ルート十日目-29.ks:200
+msgctxt "page14.1"
+msgid "I don’t know about projection. I’m not at that level yet."
+msgstr "Yansıtma hakkında bir şey bilmiyorum. Henüz o seviyede değilim."
+
+#: 桜ルート十日目-29.ks:201
+msgctxt "page14.2"
+msgid "Cutting corners like this will destroy my body."
+msgstr "Böyle kestirmeden gitmek bedenimi yok edecek."
+
+#: 桜ルート十日目-29.ks:202
+msgctxt "page14.3"
+msgid "First of all, I have my hands full with myself. I can’t memorize or use someone else’s ability."
+msgstr "Her şeyden önce kendimle başım yeterince dertte. Başkasının yeteneğini ezberleyip kullanamam."
+
+#: 桜ルート十日目-29.ks:203
+msgctxt "page14.4"
+msgid "I don’t have the needed power to begin with, and we’re strangers with no connection, so there’s no way it will become familiar with my body. No, I won’t be able to bear it even if it becomes familiar with my body."
+msgstr "Zaten gerekli güce sahip değilim ve aramızda hiçbir bağ olmayan yabancılarız, bedenime alışması mümkün değil. Hayır, bedenime alışsa bile buna dayanamam."
+
+#: 桜ルート十日目-29.ks:204
+msgctxt "page14.5"
+msgid "You can’t put time out of order or destroy the regularity. Even if you help me, I don’t have the skills to handle it[line4]"
+msgstr "Zamanı bozamazsın, düzeni yok edemezsin. Bana yardım etsen bile bunu idare edecek becerim yok[line4]"
+
+#: 桜ルート十日目-29.ks:217
+msgctxt "page14.6"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-29.ks:219
+msgctxt "page14.7"
+msgid "…My consciousness slowly returns."
+msgstr "…Bilincim yavaşça geri geliyor."
+
+#: 桜ルート十日目-29.ks:220
+msgctxt "page14.8"
+msgid "I’m sleeping on an unfamiliar bed in an unknown room."
+msgstr "Bilmediğim bir odada, tanımadığım bir yatakta uyuyorum."
+
+#. ses: sak1029_shi_0020  (Shirou)
+#: 桜ルート十日目-29.ks:224
+msgctxt "page15.0"
+msgid "“…Huh…?”"
+msgstr "“…Ha…?”"
+
+#: 桜ルート十日目-29.ks:225
+msgctxt "page15.1"
+msgid "I raise my body."
+msgstr "Bedenimi kaldırıyorum."
+
+#: 桜ルート十日目-29.ks:226
+msgctxt "page15.2"
+msgid "I think[line4]I met Saber at the forest, ran away with Tohsaka, and Illya[line4]"
+msgstr "Sanırım[line4]ormanda Saber'la karşılaştım, Tohsaka'yla kaçtım ve Illya[line4]"
+
+#: 桜ルート十日目-29.ks:229
+msgctxt "page15.3"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-29.ks:231
+msgctxt "page15.4"
+msgid "Our eyes meet."
+msgstr "Gözlerimiz buluşuyor."
+
+#: 桜ルート十日目-29.ks:232
+msgctxt "page15.5"
+msgid "Illya is beside the bed, staring at me with blank amazement."
+msgstr "Illya yatağın yanında, boş bir şaşkınlıkla bana bakıyor."
+
+#. ses: sak1029_shi_0030  (Shirou)
+#: 桜ルート十日目-29.ks:237
+msgctxt "page16.0"
+msgid "“[line4]I see. So you’re all right, Illya.”"
+msgstr "“[line4]Anlıyorum. Yani iyisin, Illya.”"
+
+#: 桜ルート十日目-29.ks:239
+msgctxt "page16.1"
+msgid "I sigh with relief."
+msgstr "Rahatlayarak iç çekiyorum."
+
+#: 桜ルート十日目-29.ks:240
+msgctxt "page16.2"
+msgid "I don’t get the situation, but I’m glad Illya’s all right."
+msgstr "Durumu anlamıyorum ama Illya'nın iyi olmasına sevindim."
+
+#. ses: sak1029_iri_0000  (Illya)
+#: 桜ルート十日目-29.ks:245
+msgctxt "page17.0"
+msgid "“Oh, good! You’re awake, Shirou!”"
+msgstr "“Ah, iyi! Uyandın, Shirou!”"
+
+#. ses: sak1029_shi_0040  (Shirou)
+#: 桜ルート十日目-29.ks:248
+msgctxt "page17.1"
+msgid "“Huh[line4]wait, Illya…!”"
+msgstr "“Ha[line4]dur, Illya…!”"
+
+#: 桜ルート十日目-29.ks:253
+msgctxt "page17.2"
+msgid "Illya charges at me."
+msgstr "Illya bana atılıyor."
+
+#. ses: sak1029_shi_0050  (Shirou)
+#: 桜ルート十日目-29.ks:257
+msgctxt "page18.0"
+msgid "“Whoa.”"
+msgstr "“Vay.”"
+
+#. ses: sak1029_iri_0010  (Illya)
+#: 桜ルート十日目-29.ks:259
+msgctxt "page18.1"
+msgid "“I’m glad… I’m so glad, Shirou…!”"
+msgstr "“Çok sevindim… Çok sevindim, Shirou…!”"
+
+#: 桜ルート十日目-29.ks:260
+msgctxt "page18.2"
+msgid "Hugging me, she buries her face in my chest and repeats herself over and over."
+msgstr "Bana sarılıp yüzünü göğsüme gömerek tekrar tekrar aynı şeyi söylüyor."
+
+#: 桜ルート十日目-29.ks:263
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-29.ks:264
+msgctxt "page19.1"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 桜ルート十日目-29.ks:265
+msgctxt "page19.2"
+msgid "I don’t get what’s going on, but I can’t do anything if she’s crying like this."
+msgstr "Neler olduğunu anlamıyorum ama böyle ağlarken yapabileceğim bir şey yok."
+
+#. ses: sak1029_iri_0020  (Illya)
+#: 桜ルート十日目-29.ks:269
+msgctxt "page20.0"
+msgid "“Does your wound hurt? I’ll make him put on another one if you think it’s slightly strange!”"
+msgstr "“Yaran acıyor mu? Biraz tuhaf bulursan ona bir tane daha taktırırım!”"
+
+#. ses: sak1029_shi_0060  (Shirou)
+#: 桜ルート十日目-29.ks:271
+msgctxt "page20.1"
+msgid "“……? Oh, it doesn’t hurt anywhere. More importantly, can you explain to me what happened after th[line4]”"
+msgstr "“……? Ah, hiçbir yerim acımıyor. Daha da önemlisi, ondan sonra ne olduğunu bana açıklar mısın, o[line4]”"
+
+#: 桜ルート十日目-29.ks:278
+msgctxt "page20.2"
+msgid "As I speak…"
+msgstr "Ben konuşurken…"
+
+#. ses: sak1029_shi_0070  (Shirou)
+#: 桜ルート十日目-29.ks:282
+msgctxt "page20.3"
+msgid "“Gih[line4]!?”"
+msgstr "“Gih[line4]!?”"
+
+#: 桜ルート十日目-29.ks:291
+msgctxt "page21.0"
+msgid "I feel like a long knife is thrust into me."
+msgstr "İçime uzun bir bıçak saplanmış gibi hissediyorum."
+
+#. ses: sak1029_shi_0080  (Shirou)
+#: 桜ルート十日目-29.ks:299
+msgctxt "page22.0"
+msgid "“Ha[line4]gih, guh[line4]!”"
+msgstr "“Ha[line4]gih, guh[line4]!”"
+
+#: 桜ルート十日目-29.ks:302
+msgctxt "page22.1"
+msgid "Unable to bear the pain, I tear at my chest with my right hand."
+msgstr "Acıya dayanamayıp sağ elimle göğsümü yırtıyorum."
+
+#. ses: sak1029_iri_0030  (Illya)
+#: 桜ルート十日目-29.ks:306
+msgctxt "page23.0"
+msgid "“Shirou…!? Calm down! Don’t try to bear it, but try to repress your left arm…!”"
+msgstr "“Shirou…!? Sakin ol! Dayanmaya çalışma, sol kolunu bastırmaya çalış…!”"
+
+#. ses: sak1029_shi_0090  (Shirou)
+#: 桜ルート十日目-29.ks:308
+msgctxt "page23.1"
+msgid "“Oh[line4]left… arm…?”"
+msgstr "“Ah[line4]sol… kol…?”"
+
+#: 桜ルート十日目-29.ks:309
+msgctxt "page23.2"
+msgid "……I don’t quite get it."
+msgstr "……Pek anlamıyorum."
+
+#: 桜ルート十日目-29.ks:310
+msgctxt "page23.3"
+msgid "I don’t, but I want to escape this pain as quickly as possible."
+msgstr "Anlamıyorum ama bu acıdan bir an önce kurtulmak istiyorum."
+
+#. ses: sak1029_shi_0100  (Shirou)
+#: 桜ルート十日目-29.ks:322
+msgctxt "page24.0"
+msgid "“[line4]Haa[line4]Haa, ha[line4]ah.”"
+msgstr "“[line4]Haa[line4]Haa, ha[line4]ah.”"
+
+#: 桜ルート十日目-29.ks:324
+msgctxt "page24.1"
+msgid "…I relax my mind."
+msgstr "…Zihnimi rahatlatıyorum."
+
+#: 桜ルート十日目-29.ks:325
+msgctxt "page24.2"
+msgid "Once I start meditating, I quickly understand which part of me is abnormal."
+msgstr "Meditasyona başlar başlamaz bedenimin hangi kısmının anormal olduğunu çabucak anlıyorum."
+
+#: 桜ルート十日目-29.ks:326
+msgctxt "page24.3"
+msgid "I can control it more or less if I know the origin of the pain."
+msgstr "Acının kaynağını bilirsem az çok kontrol edebilirim."
+
+#: 桜ルート十日目-29.ks:327
+msgctxt "page24.4"
+msgid "I just need to create a barrier so that the foreign substance can’t enter my body."
+msgstr "Yabancı maddenin vücuduma girememesi için bir bariyer oluşturmam yeterli."
+
+#. ses: sak1029_shi_0110  (Shirou)
+#: 桜ルート十日目-29.ks:338
+msgctxt "page25.0"
+msgid "“[line4]Phew. I’m fine now, Illya.”"
+msgstr "“[line4]Off. Şimdi iyiyim, Illya.”"
+
+#. ses: sak1029_iri_0040  (Illya)
+#: 桜ルート十日目-29.ks:341
+msgctxt "page25.1"
+msgid "“Yeah, I can tell. I wondered what’d happen, but they don’t seem to reject each other, at the very least.”"
+msgstr "“Evet, görebiliyorum. Ne olacağını merak etmiştim ama en azından birbirlerini reddetmiyorlar gibi.”"
+
+#: 桜ルート十日目-29.ks:342
+msgctxt "page25.2"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 桜ルート十日目-29.ks:343
+msgctxt "page25.3"
+msgid "It seems like Illya knows what’s causing the pain."
+msgstr "Illya acıya neyin sebep olduğunu biliyor gibi."
+
+#. ses: sak1029_shi_0120  (Shirou)
+#: 桜ルート十日目-29.ks:352
+msgctxt "page26.0"
+msgid "“……Hm?”"
+msgstr "“……Hım?”"
+
+#: 桜ルート十日目-29.ks:353
+msgctxt "page26.1"
+msgid "I look at myself and notice that I’m wearing big hospital clothes."
+msgstr "Kendime bakıyorum ve üzerimde büyük hastane giysileri olduğunu fark ediyorum."
+
+#: 桜ルート十日目-29.ks:354
+msgctxt "page26.2"
+msgid "…No, these are more like [if exp=sf.gmature]restraints[else]belts[endif]."
+msgstr "…Hayır, bunlar daha çok [if exp=sf.gmature]bağlara[else]kemerlere[endif] benziyor."
+
+#: 桜ルート十日目-29.ks:355
+msgctxt "page26.3"
+msgid "All I can move is my right arm. Everything else is firmly belted down, and I can’t take them off myself."
+msgstr "Oynatabildiğim tek yer sağ kolum. Geri kalan her şey sıkıca kemerle bağlanmış ve kendi kendime çıkaramıyorum."
+
+#. ses: sak1029_shi_0130  (Shirou)
+#: 桜ルート十日目-29.ks:359
+msgctxt "page27.0"
+msgid "“What are these? Why am I wearing something like this, Illya?”"
+msgstr "“Bunlar ne? Neden böyle bir şey giyiyorum, Illya?”"
+
+#. ses: sak1029_iri_0050  (Illya)
+#: 桜ルート十日目-29.ks:366
+msgctxt "page27.1"
+msgid "“U-Um… that’s…”"
+msgstr "“Ş-Şey… o…”"
+
+#: 桜ルート十日目-29.ks:367
+msgctxt "page27.2"
+msgid "Illya looks away awkwardly."
+msgstr "Illya sıkılgan bir şekilde başını çeviriyor."
+
+#. ses: sak1029_kot_0000  (Kotomine)
+#: 桜ルート十日目-29.ks:370
+msgctxt "page27.3"
+msgid "“I shall explain the rest, Emiya Shirou.”"
+msgstr "“Gerisini ben açıklayacağım, Emiya Shirou.”"
+
+#: 桜ルート十日目-29.ks:372
+msgctxt "page27.4"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 桜ルート十日目-29.ks:373
+msgctxt "page27.5"
+msgid "A person I really don’t want to see appears."
+msgstr "Hiç görmek istemediğim biri beliriyor."
+
+#. ses: sak1029_kot_0010  (Kotomine)
+#: 桜ルート十日目-29.ks:378
+msgctxt "page28.0"
+msgid "“She has recovered as well. All I need to do here is to explain the situation, so leave if you have no business.”"
+msgstr "“O da iyileşti. Burada yapmam gereken tek şey durumu açıklamak, işin yoksa çıkabilirsin.”"
+
+#. ses: sak1029_iri_0060  (Illya)
+#: 桜ルート十日目-29.ks:384
+msgctxt "page28.1"
+msgid "“…Hah, yeah right. I’m going to leave with Shirou. There isn’t a problem even if I’m here if you’re not going to do anything, right?”"
+msgstr "“…Hah, tabii. Shirou'yla birlikte çıkacağım. Bir şey yapmayacaksan burada olmamda sorun yok, değil mi?”"
+
+#. ses: sak1029_kot_0020  (Kotomine)
+#: 桜ルート十日目-29.ks:389
+msgctxt "page29.0"
+msgid "“I see, there certainly is no problem. But I would like to keep the explanation short. If you will not interrupt, go sit in the corner quietly.”"
+msgstr "“Anlıyorum, kesinlikle sorun yok. Ama açıklamayı kısa tutmak istiyorum. Sözümü kesmeyeceksen git köşede sessizce otur.”"
+
+#. ses: sak1029_iri_0070  (Illya)
+#: 桜ルート十日目-29.ks:392
+msgctxt "page29.1"
+msgid "“All right, I guess I’ll do so.”"
+msgstr "“Peki, öyle yapayım bari.”"
+
+#: 桜ルート十日目-29.ks:394
+msgctxt "page29.2"
+msgid "Illya passes Kotomine and walks to the wall."
+msgstr "Illya, Kotomine'nin yanından geçip duvara doğru yürüyor."
+
+#. ses: sak1029_kot_0030  (Kotomine)
+#: 桜ルート十日目-29.ks:402
+msgctxt "page30.0"
+msgid "“[line4]Well. I shall answer your question before I explain the situation. Do not be too surprised, Emiya Shirou.”"
+msgstr "“[line4]Şimdi. Durumu açıklamadan önce sorunu yanıtlayacağım. Çok şaşırma, Emiya Shirou.”"
+
+#: 桜ルート十日目-29.ks:407
+msgctxt "page30.1"
+msgid "Kotomine reaches out."
+msgstr "Kotomine elini uzatıyor."
+
+#: 桜ルート十日目-29.ks:408
+msgctxt "page30.2"
+msgid "He unbuckles the belts and removes the coverings."
+msgstr "Kemerlerin tokalarını çözüp örtüleri kaldırıyor."
+
+#. ses: sak1029_shi_0140  (Shirou)
+#: 桜ルート十日目-29.ks:417
+msgctxt "page31.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十日目-29.ks:419
+msgctxt "page31.1"
+msgid "The arm there is not Emiya Shirou’s arm."
+msgstr "Oradaki kol Emiya Shirou'nun kolu değil."
+
+#: 桜ルート十日目-29.ks:422
+msgctxt "page32.0"
+msgid "I can tell even through the wrapped cloth."
+msgstr "Sarılı bezin üzerinden bile anlayabiliyorum."
+
+#: 桜ルート十日目-29.ks:423
+msgctxt "page32.1"
+msgid "…My left arm is not part of my body."
+msgstr "…Sol kolum vücudumun bir parçası değil."
+
+#: 桜ルート十日目-29.ks:424
+msgctxt "page32.2"
+msgid "It is a foreign substance that should not be there, attached by opposing the natural Providence."
+msgstr "Orada olmaması gereken, doğal Takdir'e karşı gelinerek eklenmiş yabancı bir madde."
+
+#. ses: sak1029_shi_0150  (Shirou)
+#: 桜ルート十日目-29.ks:428
+msgctxt "page33.0"
+msgid "“Kotomine, this is…”"
+msgstr "“Kotomine, bu…”"
+
+#. ses: sak1029_kot_0040  (Kotomine)
+#: 桜ルート十日目-29.ks:430
+msgctxt "page33.1"
+msgid "“It is Archer’s left arm. In accordance with Archer’s wish, I have transplanted it from his corpse.”"
+msgstr "“Bu Archer'ın sol kolu. Archer'ın dileği doğrultusunda cesedinden nakil yaptım.”"
+
+#. ses: sak1029_shi_0160  (Shirou)
+#: 桜ルート十日目-29.ks:434
+msgctxt "page34.0"
+msgid "“Archer’s wish…? Wait, did you say corpse?”"
+msgstr "“Archer'ın dileği mi…? Dur, ceset mi dedin?”"
+
+#. ses: sak1029_kot_0050  (Kotomine)
+#: 桜ルート十日目-29.ks:436
+msgctxt "page34.1"
+msgid "“He disappeared after the transplant was completed. He was almost dead when he was carried here, but surprisingly, he endured until the operation ended. It must be because of his capacity for independent action.”"
+msgstr "“Nakil tamamlandıktan sonra kayboldu. Buraya getirildiğinde neredeyse ölmüştü ama şaşırtıcı şekilde ameliyat bitene kadar dayandı. Bağımsız hareket kapasitesi yüzündendir.”"
+
+#: 桜ルート十日目-29.ks:439
+msgctxt "page35.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十日目-29.ks:440
+msgctxt "page35.1"
+msgid "Archer has been eliminated."
+msgstr "Archer elendi."
+
+#: 桜ルート十日目-29.ks:441
+msgctxt "page35.2"
+msgid "Then the remaining Servants are Zouken’s Assassin, Sakura’s Rider, and…"
+msgstr "O halde kalan Hizmetkarlar Zouken'in Assassin'i, Sakura'nın Rider'ı ve…"
+
+#: 桜ルート十日目-29.ks:450
+msgctxt "page35.3"
+msgid "…No."
+msgstr "…Hayır."
+
+#: 桜ルート十日目-29.ks:451
+msgctxt "page35.4"
+msgid "I don’t think I can call her a Servant anymore."
+msgstr "Ona artık Hizmetkar diyebileceğimi sanmıyorum."
+
+#. ses: sak1029_shi_0170  (Shirou)
+#: 桜ルート十日目-29.ks:455
+msgctxt "page36.0"
+msgid "“…Hold on. Archer disappeared, right? Then isn’t it weird that his arm’s still here?”"
+msgstr "“…Dur bir dakika. Archer kayboldu, değil mi? O zaman kolunun hâlâ burada olması tuhaf değil mi?”"
+
+#. ses: sak1029_kot_0060  (Kotomine)
+#: 桜ルート十日目-29.ks:460
+msgctxt "page37.0"
+msgid "“His left arm would have disappeared too if he disappeared before the transplant was completed. But that has been cut and planted to your body while Archer was still in this world. It is a part of a heroic spirit that has been connected to your Magic Circuit, and it stays in this world using your magical energy."
+msgstr "“Sol kolu, nakil tamamlanmadan kaybolsaydı o da kaybolurdu. Ama Archer hâlâ bu dünyadayken kesilip senin bedenine dikildi. Büyü Devrene bağlanmış bir Kahraman Ruh parçası ve senin büyü enerjini kullanarak bu dünyada kalıyor."
+
+#. ses: sak1029_kot_0070  (Kotomine)
+#: 桜ルート十日目-29.ks:462
+msgctxt "page37.1"
+msgid "…It has become a part of your body after the transplant was completed. The left arm will remain even if Archer disappears after that. That left arm is already yours now.”"
+msgstr "…Nakil tamamlandıktan sonra bedeninin bir parçası oldu. Ondan sonra Archer kaybolsa da sol kol kalır. O sol kol artık senin.”"
+
+#. ses: sak1029_shi_0180  (Shirou)
+#: 桜ルート十日目-29.ks:466
+msgctxt "page38.0"
+msgid "“Then… this is really his arm?”"
+msgstr "“O zaman… bu gerçekten onun kolu mu?”"
+
+#. ses: sak1029_kot_0080  (Kotomine)
+#: 桜ルート十日目-29.ks:469
+msgctxt "page38.1"
+msgid "“Yes. You two would have died in your conditions. Archer lost the core that anchored him in this world, while you [if exp=sf.gmature]lost your arm in a mortal wound[else]were mortally wounded[endif]."
+msgstr "“Evet. O durumlarda ikiniz de ölürdünüz. Archer onu bu dünyaya bağlayan çekirdeği kaybetti, sen ise [if exp=sf.gmature]ölümcül bir yarayla kolunu kaybettin[else]ölümcül şekilde yaralandın[endif]."
+
+#. ses: sak1029_kot_0090  (Kotomine)
+#: 桜ルート十日目-29.ks:472
+msgctxt "page38.2"
+msgid "Fortunately, Archer did not have many physical wounds, so he saved your life by offering you his body.”"
+msgstr "Neyse ki Archer'ın fiziksel yarası çok değildi, bedenini sana sunarak hayatını kurtardı.”"
+
+#: 桜ルート十日目-29.ks:476
+msgctxt "page39.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-29.ks:478
+msgctxt "page39.1"
+msgid "…The [if exp=sf.gmature]left arm that melted[else]half of my body that was swallowed[endif]."
+msgstr "…[if exp=sf.gmature]Eriyen sol kol[else]Yutulan vücudumun yarısı[endif]."
+
+#: 桜ルート十日目-29.ks:479
+msgctxt "page39.2"
+msgid "The heat that violated my mind, and this left arm that is not mine."
+msgstr "Zihnimi ihlal eden sıcaklık ve bana ait olmayan bu sol kol."
+
+#: 桜ルート十日目-29.ks:480
+msgctxt "page39.3"
+msgid "Everything tells me that the event in that forest really did happen."
+msgstr "Her şey bana o ormandaki olayın gerçekten yaşandığını söylüyor."
+
+#: 桜ルート十日目-29.ks:482
+msgctxt "page39.4"
+msgid "[line4]I fell in that forest."
+msgstr "[line4]O ormanda yere yığıldım."
+
+#: 桜ルート十日目-29.ks:483
+msgctxt "page39.5"
+msgid "And I was saved by Archer after that."
+msgstr "Ve ondan sonra Archer tarafından kurtarıldım."
+
+#. ses: sak1029_shi_0190  (Shirou)
+#: 桜ルート十日目-29.ks:488
+msgctxt "page40.0"
+msgid "“…But is it even possible to transplant a Servant’s body onto a human’s?”"
+msgstr "“…Ama bir Hizmetkarın bedenini bir insana nakletmek mümkün mü?”"
+
+#. ses: sak1029_iri_0080  (Illya)
+#: 桜ルート十日目-29.ks:491
+msgctxt "page40.1"
+msgid "“It’s possible to just connect them. Spiritual doctors are said to heal the soul and not the body. I guess this priest here is the real thing, in contrast to his looks.”"
+msgstr "“Sadece bağlamak mümkün. Ruhani doktorların bedeni değil ruhu iyileştirdiği söylenir. Görünüşünün aksine bu rahip gerçekten usta galiba.”"
+
+#. ses: sak1029_kot_0100  (Kotomine)
+#: 桜ルート十日目-29.ks:496
+msgctxt "page41.0"
+msgid "“I accept your compliment, but this is nothing to celebrate."
+msgstr "“Iltifatını kabul ediyorum ama bu kutlanacak bir şey değil."
+
+#. ses: sak1029_kot_0110  (Kotomine)
+#: 桜ルート十日目-29.ks:498
+msgctxt "page41.1"
+msgid "Joining two separate spiritual bodies is forbidden magic. It cannot succeed."
+msgstr "İki ayrı ruhani bedeni birleştirmek yasaklı büyüdür. Başarılı olamaz."
+
+#. ses: sak1029_kot_0120  (Kotomine)
+#: 桜ルート十日目-29.ks:500
+msgctxt "page41.2"
+msgid "Spiritual bodies… resurrection and restoration of souls are divine mysteries that cannot be handled with magic. That is why I thought I only succeeded in shape, and expected him to die of shock, but[line4]”"
+msgstr "Ruhani bedenler… ruhların diriltilmesi ve onarılması, büyüyle ele alınamayan ilahi gizemlerdir. Bu yüzden yalnızca biçimde başardığımı düşündüm ve şokla öleceğini bekledim ama[line4]”"
+
+#. ses: sak1029_iri_0090  (Illya)
+#: 桜ルート十日目-29.ks:505
+msgctxt "page42.0"
+msgid "“…Shirou and Archer are a special case. I found out earlier that he would pull through if the connection was made.”"
+msgstr "“…Shirou ve Archer özel bir durum. Bağlantı kurulursa atlatacağını daha önce öğrenmiştim.”"
+
+#: 桜ルート十日目-29.ks:508
+msgctxt "page43.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十日目-29.ks:509
+msgctxt "page43.1"
+msgid "Illya looks away and lets her eyes wander sadly."
+msgstr "Illya bakışlarını kaçırıp gözlerini hüzünle gezdiriyor."
+
+#. ses: sak1029_kot_0130  (Kotomine)
+#: 桜ルート十日目-29.ks:514
+msgctxt "page44.0"
+msgid "“Oh. Well, I do not know why. All I know is that you two were suited for each other. I was surprised when I started the operation. Even twin brothers would not look this alike.”"
+msgstr "“Ah. Neden olduğunu bilmiyorum. Tek bildiğim ikinizin birbirinize uygun olduğu. Ameliyata başladığımda şaşırdım. İkiz kardeşler bile bu kadar benzemez.”"
+
+#: 桜ルート十日目-29.ks:515
+msgctxt "page44.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-29.ks:516
+msgctxt "page44.2"
+msgid "I flex my left arm to test his words."
+msgstr "Sözlerini denemek için sol kolumu oynatıyorum."
+
+#: 桜ルート十日目-29.ks:520
+msgctxt "page45.0"
+msgid "…I don’t feel anything."
+msgstr "…Hiçbir şey hissetmiyorum."
+
+#: 桜ルート十日目-29.ks:521
+msgctxt "page45.1"
+msgid "I don’t even feel pain. It’s like a lump of dead meat."
+msgstr "Acı bile hissetmiyorum. Ölü bir et parçası gibi."
+
+#: 桜ルート十日目-29.ks:522
+msgctxt "page45.2"
+msgid "It doesn’t move, no matter what I do."
+msgstr "Ne yaparsam yapayım kıpırdamıyor."
+
+#: 桜ルート十日目-29.ks:523
+msgctxt "page45.3"
+msgid "It’s like a hand numbed by loss of circulation."
+msgstr "Kan dolaşımı kesilmiş uyuşuk bir el gibi."
+
+#: 桜ルート十日目-29.ks:524
+msgctxt "page45.4"
+msgid "The sensation of a part of my body not moving brings mental fear rather than physical pain."
+msgstr "Vücudumun bir parçasının kıpırdamaması fiziksel acıdan çok zihinsel bir korku getiriyor."
+
+#: 桜ルート十日目-29.ks:528
+msgctxt "page46.0"
+msgid "…The left arm is just a piece of metal."
+msgstr "…Sol kol sadece bir parça metal."
+
+#: 桜ルート十日目-29.ks:530
+msgctxt "page46.1"
+msgid "One might feel constricted like this if one became a tin man."
+msgstr "İnsan teneke adama dönüşse belki böyle sıkışık hissederdi."
+
+#. ses: sak1029_shi_0200  (Shirou)
+#: 桜ルート十日目-29.ks:539
+msgctxt "page47.0"
+msgid "“…It doesn’t move at all. Was the operation really successful?”"
+msgstr "“…Hiç kıpırdamıyor. Ameliyat gerçekten başarılı oldu mu?”"
+
+#. ses: sak1029_kot_0140  (Kotomine)
+#: 桜ルート十日目-29.ks:541
+msgctxt "page47.1"
+msgid "“Do not wish for such an excessive thing. That is all it can do right after connecting it. It shall familiarize with your body in a few days. I told you earlier, but you two are compatible. At this rate, it should heal well enough to give you no trouble in leading an ordinary life.”"
+msgstr "“Böyle aşırı bir şey dileme. Bağlandıktan hemen sonra yapabileceği bu kadar. Birkaç gün içinde vücuduna alışacak. Daha önce söyledim, ikiniz uyumlusunuz. Bu gidişle sıradan hayat sürmende sorun çıkarmayacak kadar iyi iyileşmeli.”"
+
+#. ses: sak1029_kot_0150  (Kotomine)
+#: 桜ルート十日目-29.ks:546
+msgctxt "page48.0"
+msgid "“But be warned. I am only saying that the Magic Circuits are compatible."
+msgstr "“Ama uyarayım. Sadece Büyü Devrelerinin uyumlu olduğunu söylüyorum."
+
+#. ses: sak1029_kot_0160  (Kotomine)
+#: 桜ルート十日目-29.ks:548
+msgctxt "page48.1"
+msgid "No matter how suited you may be to his arm, this arm is the arm of a heroic spirit, something a human cannot handle. No, it is more like a weapon than an arm. It is powerful, but it will swallow you if you use it.”"
+msgstr "Koluna ne kadar uygun olursan ol, bu kol bir Kahraman Ruhun kolu, bir insanın baş edemeyeceği bir şey. Hayır, daha çok bir koldan çok silah gibi. Güçlü ama kullanırsan seni yutar.”"
+
+#. ses: sak1029_shi_0210  (Shirou)
+#: 桜ルート十日目-29.ks:550
+msgctxt "page48.2"
+msgid "“[line3]Does that mean I’ll self-destruct?”"
+msgstr "“[line3]Yani kendi kendimi mi yok edeceğim?”"
+
+#. ses: sak1029_kot_0170  (Kotomine)
+#: 桜ルート十日目-29.ks:555
+msgctxt "page49.0"
+msgid "“Of course. If a human like you uses the arm of a heroic spirit, your body will be consumed by Archer’s arm. No, the term blown away is more accurate.”"
+msgstr "“Elbette. Senin gibi bir insan bir Kahraman Ruhun kolunu kullanırsa bedenin Archer'ın kolu tarafından tüketilir. Hayır, savrulmak daha doğru bir tabir.”"
+
+#. ses: sak1029_kot_0180  (Kotomine)
+#: 桜ルート十日目-29.ks:560
+msgctxt "page50.0"
+msgid "“Your body is spiritually far inferior to Archer’s arm. Archer’s Magic Circuit will be activated if you use that arm even once."
+msgstr "“Bedenin ruhsal olarak Archer'ın kolundan çok aşağıda. O kolu bir kez bile kullanırsan Archer'ın Büyü Devresi etkinleşir."
+
+#. ses: sak1029_kot_0190  (Kotomine)
+#: 桜ルート十日目-29.ks:562
+msgctxt "page50.1"
+msgid "At that time[line3]your body will be unable to withstand Archer’s magic, and it will break down."
+msgstr "O zaman[line3]bedenin Archer'ın büyüsüne dayanamayacak ve çökecek."
+
+#. ses: sak1029_kot_0200  (Kotomine)
+#: 桜ルート十日目-29.ks:565
+msgctxt "page50.2"
+msgid "Look, it is not that your lifespan is shortened with each use."
+msgstr "Bak, her kullanımda ömrün kısalıyor değil."
+
+#. ses: sak1029_kot_0210  (Kotomine)
+#: 桜ルート十日目-29.ks:567
+msgctxt "page50.3"
+msgid "The time bomb in you will be turned on once you use it.”"
+msgstr "İçindeki saatli bomba, kullandığın anda çalıştırılır.”"
+
+#: 桜ルート十日目-29.ks:571
+msgctxt "page51.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-29.ks:573
+msgctxt "page51.1"
+msgid "…What is that?"
+msgstr "…O da ne?"
+
+#: 桜ルート十日目-29.ks:574
+msgctxt "page51.2"
+msgid "In short, that means I’ll certainly die if I try to do what Archer does even once."
+msgstr "Kısacası, Archer'ın yaptığını bir kez bile yapmaya çalışırsam kesinlikle öleceğim demek."
+
+#. ses: sak1029_shi_0220  (Shirou)
+#: 桜ルート十日目-29.ks:577
+msgctxt "page51.3"
+msgid "“……Then this cloth is for that reason…?”"
+msgstr "“……O zaman bu bez bunun için mi…?”"
+
+#. ses: sak1029_kot_0220  (Kotomine)
+#: 桜ルート十日目-29.ks:582
+msgctxt "page52.0"
+msgid "“Yes, it is a seal. The Magic Circuit in your left arm will not be activated as long as you keep it on. Your arm is treated as a different object even if you use magic."
+msgstr "“Evet, bir mühür. Üzerinde tuttuğun sürece sol kolundaki Büyü Devresi etkinleşmez. Büyü kullansan bile kolun farklı bir nesne olarak ele alınır."
+
+#. ses: sak1029_kot_0230  (Kotomine)
+#: 桜ルート十日目-29.ks:584
+msgctxt "page52.1"
+msgid "But do not let your guard down. Magical energy flows through your body even if you do not use any magic. Pain will assail your arm as it reacts and tries to activate."
+msgstr "Ama gardını düşürme. Hiç büyü kullanmasan bile vücudunda büyü enerjisi akar. Kolun tepki verip etkinleşmeye çalıştıkça acı saldırır."
+
+#. ses: sak1029_kot_0240  (Kotomine)
+#: 桜ルート十日目-29.ks:586
+msgctxt "page52.2"
+msgid "Your left arm is covered with the Shroud of Martin to prevent that."
+msgstr "Sol kolun bunu önlemek için Martin Kefeni'yle örtülü."
+
+#. ses: sak1029_kot_0250  (Kotomine)
+#: 桜ルート十日目-29.ks:588
+msgctxt "page52.3"
+msgid "It should be able to suppress the infringement from your left arm to a certain extent as long as you keep it on.”"
+msgstr "Üzerinde tuttuğun sürece sol kolundan gelen tecavüzü belli ölçüde bastırabilmeli.”"
+
+#. ses: sak1029_shi_0230  (Shirou)
+#: 桜ルート十日目-29.ks:592
+msgctxt "page53.0"
+msgid "“Hold on. To a certain extent? That means…”"
+msgstr "“Dur bir dakika. Belli ölçüde mi? Bu şu demek…”"
+
+#. ses: sak1029_kot_0260  (Kotomine)
+#: 桜ルート十日目-29.ks:597
+msgctxt "page54.0"
+msgid "“It cannot completely suppress your arm. …Yes, you will be consumed by Archer’s arm whether you use it or not."
+msgstr "“Kolunu tamamen bastıramaz. …Evet, kullansan da kullanmasan da Archer'ın kolu tarafından tüketileceksin."
+
+#. ses: sak1029_kot_0270  (Kotomine)
+#: 桜ルート十日目-29.ks:599
+msgctxt "page54.1"
+msgid "If you want to live to old age, become a great enough magus to match the arm. You should then be able to seal your arm without the shroud.”"
+msgstr "Yaşlılığa kadar yaşamak istiyorsan kola denk gelecek kadar büyük bir büyücü ol. O zaman kefen olmadan da kolunu mühürleyebilmelisin.”"
+
+#. ses: sak1029_kot_0280  (Kotomine)
+#: 桜ルート十日目-29.ks:604
+msgctxt "page55.0"
+msgid "“I estimate it will be about ten years before the arm consumes you. You have that much time. You can become a master magus and control your arm, or you can fail and be consumed. It is not an imminent threat.”"
+msgstr "“Kolun seni tüketmeden önce yaklaşık on yıl olduğunu tahmin ediyorum. O kadar zamanın var. Usta bir büyücü olup kolunu kontrol edebilirsin ya da başarısız olup tüketilirsin. Yakın bir tehdit değil.”"
+
+#: 桜ルート十日目-29.ks:607
+msgctxt "page56.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-29.ks:609
+msgctxt "page56.1"
+msgid "This is like I was remodeled without my knowing."
+msgstr "Haberim olmadan yeniden şekillendirilmiş gibiyim."
+
+#: 桜ルート十日目-29.ks:610
+msgctxt "page56.2"
+msgid "…But it’s no use complaining."
+msgstr "…Ama şikayet etmek işe yaramaz."
+
+#: 桜ルート十日目-29.ks:611
+msgctxt "page56.3"
+msgid "I would’ve died in that forest."
+msgstr "O ormanda ölecektim."
+
+#: 桜ルート十日目-29.ks:612
+msgctxt "page56.4"
+msgid "Transplanting Archer’s arm was the only way to save my life, so complaining would mean I don’t want to live."
+msgstr "Archer'ın kolunu nakletmek hayatımı kurtarmanın tek yoluydu, o yüzden şikayet etmek yaşamak istemediğim anlamına gelir."
+
+#. ses: sak1029_shi_0240  (Shirou)
+#: 桜ルート十日目-29.ks:616
+msgctxt "page57.0"
+msgid "“[line4]I understand. Let me thank you."
+msgstr "“[line4]Anlıyorum. Teşekkür etmeme izin ver."
+
+#. ses: sak1029_shi_0250  (Shirou)
+#: 桜ルート十日目-29.ks:618
+msgctxt "page57.1"
+msgid "…You did another favor for me. Could you please pray that it doesn’t happen a fourth time?”"
+msgstr "…Bir iyilik daha yaptın. Dördüncü kez olmaması için dua eder misin?”"
+
+#. ses: sak1029_kot_0290  (Kotomine)
+#: 桜ルート十日目-29.ks:621
+msgctxt "page57.2"
+msgid "“I suppose I do not need to worry if you can talk like that. Then go outside. Rin is waiting for you in the chapel.”"
+msgstr "“Böyle konuşabiliyorsan endişelenmeme gerek yok sanırım. O zaman dışarı çık. Rin seni şapelde bekliyor.”"
+
+#: 桜ルート十日目-29.ks:625
+msgctxt "page58.0"
+msgid "Kotomine heads to the door."
+msgstr "Kotomine kapıya yöneliyor."
+
+#: 桜ルート十日目-29.ks:626
+msgctxt "page58.1"
+msgid "I get off from the bed and put on the prepared jacket."
+msgstr "Yataktan inip hazırlanan ceketi giyiyorum."
+
+#: 桜ルート十日目-29.ks:627
+msgctxt "page58.2"
+msgid "I can’t move my left hand, so I just drape it over my shoulder."
+msgstr "Sol elimi oynatamıyorum, o yüzden omzumun üzerine atıyorum."
+
+#. ses: sak1029_shi_0260  (Shirou)
+#: 桜ルート十日目-29.ks:631
+msgctxt "page59.0"
+msgid "“Okay, it won’t hurt if I keep my guard up. Let’s go, Illya.”"
+msgstr "“Tamam, gardımı korursam acımaz. Gidelim, Illya.”"
+
+#. ses: sak1029_iri_0100  (Illya)
+#: 桜ルート十日目-29.ks:634
+msgctxt "page59.1"
+msgid "“Oh… yeah, I’m coming.”"
+msgstr "“Ah… evet, geliyorum.”"
+
+#: 桜ルート十日目-29.ks:644
+msgctxt "page60.0"
+msgid "…I exit and find myself in the courtyard."
+msgstr "…Çıkıyorum ve kendimi avluda buluyorum."
+
+#: 桜ルート十日目-29.ks:645
+msgctxt "page60.1"
+msgid "The sky is dark, and it’s already nighttime."
+msgstr "Gökyüzü karanlık, çoktan gece olmuş."
+
+#. ses: sak1029_kot_0300  (Kotomine)
+#: 桜ルート十日目-29.ks:650
+msgctxt "page61.0"
+msgid "“I forgot to tell you, but you can easily take off that Shroud."
+msgstr "“Söylemeyi unuttum ama o Kefen'i kolayca çıkarabilirsin."
+
+#. ses: sak1029_kot_0310  (Kotomine)
+#: 桜ルート十日目-29.ks:652
+msgctxt "page61.1"
+msgid "The choice is always yours. You are free to use Archer’s power, but your survival will not be guaranteed."
+msgstr "Seçim her zaman senin. Archer'ın gücünü kullanmakta özgürsün ama hayatta kalman garanti değil."
+
+#. ses: sak1029_kot_0320  (Kotomine)
+#: 桜ルート十日目-29.ks:654
+msgctxt "page61.2"
+msgid "Do your best with that in mind.”"
+msgstr "Bunu aklında tutarak elinden geleni yap.”"
+
+#: 桜ルート十日目-29.ks:668
+msgctxt "page62.0"
+msgid "Tohsaka glares at me as soon as I enter the chapel."
+msgstr "Şapele girer girmez Tohsaka bana sert sert bakıyor."
+
+#: 桜ルート十日目-29.ks:669
+msgctxt "page62.1"
+msgid "…I don’t know what I did to deserve it, but I’m relieved to know she’s all right."
+msgstr "…Bunu neyi hak etmek için yaptığımı bilmiyorum ama iyi olduğunu bilmek beni rahatlatıyor."
+
+#. ses: sak1029_kot_0330  (Kotomine)
+#: 桜ルート十日目-29.ks:674
+msgctxt "page63.0"
+msgid "“Well. Everyone is treated now. Archer’s arm has been transplanted to Emiya Shirou, and Rin’s poison is purified. Is there anything else you require of me?”"
+msgstr "“Pekâlâ. Herkes tedavi edildi. Archer'ın kolu Emiya Shirou'ya nakledildi ve Rin'in zehri arındırıldı. Benden başka bir isteğiniz var mı?”"
+
+#. ses: sak1029_rin_0000  (Rin)
+#: 桜ルート十日目-29.ks:677
+msgctxt "page63.1"
+msgid "“……Of course not. You might claim our lives as collateral if you do us any more favors.”"
+msgstr "“……Tabii ki hayır. Bize daha fazla iyilik yaparsan hayatlarımızı teminat olarak talep edebilirsin.”"
+
+#. ses: sak1029_kot_0340  (Kotomine)
+#: 桜ルート十日目-29.ks:682
+msgctxt "page64.0"
+msgid "“I see. Then we shall be parting here, but let me ask as the supervisor."
+msgstr "“Anlıyorum. O zaman burada ayrılacağız ama denetçi olarak sorayım."
+
+#. ses: sak1029_kot_0350  (Kotomine)
+#: 桜ルート十日目-29.ks:684
+msgctxt "page64.1"
+msgid "What are you going to do now, Rin?"
+msgstr "Şimdi ne yapacaksın, Rin?"
+
+#. ses: sak1029_kot_0360  (Kotomine)
+#: 桜ルート十日目-29.ks:686
+msgctxt "page64.2"
+msgid "The Holy Grail War is a failure now."
+msgstr "Kutsal Kase Savaşı artık başarısız."
+
+#. ses: sak1029_kot_0370  (Kotomine)
+#: 桜ルート十日目-29.ks:688
+msgctxt "page64.3"
+msgid "The outcome is practically decided already, as most of the remaining Masters do not have Servants.”"
+msgstr "Kalan Efendilerin çoğunun Hizmetkarı olmadığı için sonuç pratikte zaten belli.”"
+
+#: 桜ルート十日目-29.ks:692
+msgctxt "page65.0"
+msgid "Tohsaka shuts her mouth."
+msgstr "Tohsaka ağzını kapatıyor."
+
+#: 桜ルート十日目-29.ks:693
+msgctxt "page65.1"
+msgid "…The match is pretty much decided, just like Kotomine said."
+msgstr "…Maç, Kotomine'nin dediği gibi neredeyse karara bağlandı."
+
+#: 桜ルート十日目-29.ks:694
+msgctxt "page65.2"
+msgid "The only Masters with Servants are Zouken and Sakura."
+msgstr "Hizmetkarı olan tek Efendiler Zouken ve Sakura."
+
+#: 桜ルート十日目-29.ks:695
+msgctxt "page65.3"
+msgid "…Ordinarily the last two standing would fight, but Sakura cannot oppose Zouken. Looking at it that way, it’s already over."
+msgstr "…Normalde ayakta kalan son iki kişi savaşırdı ama Sakura, Zouken'e karşı gelemez. Bu açıdan bakınca zaten bitmiş."
+
+#. ses: sak1029_kot_0380  (Kotomine)
+#: 桜ルート十日目-29.ks:700
+msgctxt "page66.0"
+msgid "“Matou Zouken will either recapture Matou Sakura or kill her. It will be difficult to stop him, and you are under no obligation to do so. There is no benefit to kill Zouken.”"
+msgstr "“Matou Zouken ya Matou Sakura'yı yeniden ele geçirecek ya da öldürecek. Onu durdurmak zor olacak ve bunu yapmak zorunda değilsin. Zouken'i öldürmenin bir faydası yok.”"
+
+#. ses: sak1029_rin_0010  (Rin)
+#: 桜ルート十日目-29.ks:703
+msgctxt "page66.1"
+msgid "“Oh, is that because Masters without their Servants can’t obtain the Holy Grail?”"
+msgstr "“Ah, Hizmetkarı olmayan Efendiler Kutsal Kaseyi elde edemediği için mi?”"
+
+#. ses: sak1029_kot_0390  (Kotomine)
+#: 桜ルート十日目-29.ks:708
+msgctxt "page67.0"
+msgid "“Right. That is why there is no reason to fight. Any more battle is meaningless. You would be wise to stay in your mansion and wait until the war is over.”"
+msgstr "“Doğru. Bu yüzden savaşmak için sebep yok. Daha fazla savaş anlamsız. Malikanende kalıp savaş bitene kadar beklemen akıllıca olur.”"
+
+#. ses: sak1029_rin_0020  (Rin)
+#: 桜ルート十日目-29.ks:711
+msgctxt "page67.1"
+msgid "“[line3]Thanks for the warning. But I’m not going to forfeit.”"
+msgstr "“[line3]Uyarın için sağ ol. Ama pes etmeyeceğim.”"
+
+#. ses: sak1029_kot_0400  (Kotomine)
+#: 桜ルート十日目-29.ks:716
+msgctxt "page68.0"
+msgid "“[line3]I’m surprised. So you cannot give up the Holy Grail?”"
+msgstr "“[line3]Şaşırdım. Yani Kutsal Kaseden vazgeçemiyor musun?”"
+
+#. ses: sak1029_rin_0030  (Rin)
+#: 桜ルート十日目-29.ks:719
+msgctxt "page68.1"
+msgid "“Of course not. I’m still a Master, even if I lost my Servant. Don’t assume that I’m going to forfeit just because I’m alone now.”"
+msgstr "“Tabii ki hayır. Hizmetkarımı kaybetsem de hâlâ bir Efendiyim. Şimdi yalnızım diye pes edeceğimi varsayma.”"
+
+#. ses: sak1029_kot_0410  (Kotomine)
+#: 桜ルート十日目-29.ks:724
+msgctxt "page69.0"
+msgid "“Oh. I see, you are certainly right. There is one other who shamelessly stayed on the battlefield after losing his Servant. So you cannot give up easily.”"
+msgstr "“Ah. Anlıyorum, kesinlikle haklısın. Hizmetkarını kaybettikten sonra utanmazca savaş alanında kalan bir kişi daha var. Yani kolay kolay pes edemezsin.”"
+
+#. ses: sak1029_rin_0040  (Rin)
+#: 桜ルート十日目-29.ks:729
+msgctxt "page70.0"
+msgid "“[line4]Heh, Shirou has nothing to do with this."
+msgstr "“[line4]Heh, Shirou'nun bununla bir ilgisi yok."
+
+#. ses: sak1029_rin_0050  (Rin)
+#: 桜ルート十日目-29.ks:731
+msgctxt "page70.1"
+msgid "This is my decision. I haven’t given up yet, and I don’t intend to let Zouken win. Neither of those will save her.”"
+msgstr "Bu benim kararım. Henüz pes etmedim ve Zouken'in kazanmasına izin vermeye de niyetim yok. İkisi de onu kurtarmaz.”"
+
+#. ses: sak1029_shi_0270  (Shirou)
+#: 桜ルート十日目-29.ks:741
+msgctxt "page71.0"
+msgid "“Tohsaka.”"
+msgstr "“Tohsaka.”"
+
+#: 桜ルート十日目-29.ks:742
+msgctxt "page71.1"
+msgid "I open my eyes wide and look at Tohsaka."
+msgstr "Gözlerimi kocaman açıp Tohsaka'ya bakıyorum."
+
+#. ses: sak1029_rin_0060  (Rin)
+#: 桜ルート十日目-29.ks:747
+msgctxt "page72.0"
+msgid "“W-Why do you look so happy? I-I didn’t copy you, okay? I’m not giving up because I think I still have a chance of winning. I’m not like you, staying in it even when I don’t have any chance.”"
+msgstr "“N-Neden bu kadar mutlu görünüyorsun? B-Seni taklit etmedim, tamam mı? Hâlâ kazanma şansım olduğunu düşündüğüm için pes etmiyorum. Senin gibi hiç şansım olmasa bile içinde kalmıyorum.”"
+
+#. ses: sak1029_shi_0280  (Shirou)
+#: 桜ルート十日目-29.ks:749
+msgctxt "page72.1"
+msgid "“[line3]Yeah, I thought so. That’s what I expected from you, Tohsaka.”"
+msgstr "“[line3]Evet, öyle düşünmüştüm. Senden beklediğim de buydu, Tohsaka.”"
+
+#. ses: sak1029_rin_0070  (Rin)
+#: 桜ルート十日目-29.ks:754
+msgctxt "page73.0"
+msgid "“……That’s annoying in a way too, but it’s fine if you understand.”"
+msgstr "“……Bu da bir bakıma sinir bozucu ama anladıysan sorun yok.”"
+
+#: 桜ルート十日目-29.ks:756
+msgctxt "page73.1"
+msgid "She looks away."
+msgstr "Bakışlarını kaçırıyor."
+
+#: 桜ルート十日目-29.ks:759
+msgctxt "page74.0"
+msgid "Tohsaka doesn’t want to give the Holy Grail to Zouken not because of her sense of justice."
+msgstr "Tohsaka, Kutsal Kaseyi Zouken'e vermek istemiyor ama bunun sebebi adalet duygusu değil."
+
+#: 桜ルート十日目-29.ks:760
+msgctxt "page74.1"
+msgid "Sakura cannot be saved if Zouken wins."
+msgstr "Zouken kazanırsa Sakura kurtarılamaz."
+
+#: 桜ルート十日目-29.ks:762
+msgctxt "page74.2"
+msgid "If we want to save Sakura, Sakura has to obtain the Holy Grail[line3]or else someone who wants to save her has to claim it."
+msgstr "Sakura'yı kurtarmak istiyorsak Sakura'nın Kutsal Kaseyi elde etmesi gerekiyor[line3]ya da onu kurtarmak isteyen birinin ele geçirmesi gerekiyor."
+
+#: 桜ルート十日目-29.ks:765
+msgctxt "page75.0"
+msgid "That’s why Tohsaka said she or Sakura has to win."
+msgstr "Bu yüzden Tohsaka, kendisinin ya da Sakura'nın kazanması gerektiğini söyledi."
+
+#: 桜ルート十日目-29.ks:767
+msgctxt "page75.1"
+msgid "That’s the only reason she’s fighting against Matou Zouken."
+msgstr "Matou Zouken'e karşı savaşmasının tek sebebi bu."
+
+#: 桜ルート十日目-29.ks:769
+msgctxt "page75.2"
+msgid "Tohsaka cannot obtain the Holy Grail anymore, but is still wanting to save Sakura, her younger sister."
+msgstr "Tohsaka artık Kutsal Kaseyi elde edemiyor ama yine de küçük kız kardeşi Sakura'yı kurtarmak istiyor."
+
+#. ses: sak1029_kot_0420  (Kotomine)
+#: 桜ルート十日目-29.ks:774
+msgctxt "page76.0"
+msgid "“Hm. So what about you, Emiya Shirou? Will you not give up the Holy Grail, just like Rin?”"
+msgstr "“Hm. Peki ya sen, Emiya Shirou? Rin gibi sen de Kutsal Kaseden vazgeçmeyecek misin?”"
+
+#. ses: sak1029_shi_0290  (Shirou)
+#: 桜ルート十日目-29.ks:776
+msgctxt "page76.1"
+msgid "“No, I won’t stop fighting. I have my goals too. I won’t let Zouken do as he wishes.”"
+msgstr "“Hayır, savaşmayı bırakmayacağım. Benim de hedeflerim var. Zouken'in istediğini yapmasına izin vermeyeceğim.”"
+
+#. ses: sak1029_kot_0430  (Kotomine)
+#: 桜ルート十日目-29.ks:781
+msgctxt "page77.0"
+msgid "“…I see. I shall not stop you if you want to fight. There is a hopeless difference in your powers, but Matou Zouken is a weak person. I am sure you can devise some plan.”"
+msgstr "“…Anlıyorum. Savaşmak istiyorsan seni durdurmayacağım. Güçleriniz arasında umutsuz bir fark var ama Matou Zouken zayıf biri. Eminim bir plan düşünebilirsin.”"
+
+#: 桜ルート十日目-29.ks:788
+msgctxt "page78.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十日目-29.ks:789
+msgctxt "page78.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十日目-29.ks:790
+msgctxt "page78.2"
+msgid "We look at each other silently."
+msgstr "Sessizce birbirimize bakıyoruz."
+
+#: 桜ルート十日目-29.ks:793
+msgctxt "page79.0"
+msgid "…Some plan, huh?"
+msgstr "…Bir plan, ha?"
+
+#: 桜ルート十日目-29.ks:794
+msgctxt "page79.1"
+msgid "I can’t come up with one by myself, but with Tohsaka, we just might figure out how to beat the old man[line3]"
+msgstr "Kendi başıma bir tane bulamam ama Tohsaka'yla belki o ihtiyarı nasıl yeneceğimizi çözebiliriz[line3]"
+
+#: 桜ルート十日目-29.ks:800
+msgctxt "page80.0"
+msgid "Our conversation ends."
+msgstr "Konuşmamız bitiyor."
+
+#: 桜ルート十日目-29.ks:801
+msgctxt "page80.1"
+msgid "The treatment is over, so Kotomine requests that we leave, as we are not asking for protection here."
+msgstr "Tedavi bitti, burada koruma istemediğimiz için Kotomine ayrılmamızı istiyor."
+
+#. ses: sak1029_shi_0300  (Shirou)
+#: 桜ルート十日目-29.ks:805
+msgctxt "page81.0"
+msgid "“[line3]I’m leaving even if you don’t tell me to. Hey, do you have a place to go, Illya?”"
+msgstr "“[line3]Sen söylemesen de gidiyorum. Hey, gidecek yerin var mı, Illya?”"
+
+#. ses: sak1029_iri_0110  (Illya)
+#: 桜ルート十日目-29.ks:811
+msgctxt "page81.1"
+msgid "“…? I still have my castle, and Sella and Liz will come if I call to them, so I still have a place to go back to. …Why are you asking such a thing?”"
+msgstr "“…? Hâlâ şatom var, Sella ve Liz de seslenirsem gelir, yani dönecek yerim var. …Neden böyle bir şey soruyorsun?”"
+
+#. ses: sak1029_shi_0310  (Shirou)
+#: 桜ルート十日目-29.ks:815
+msgctxt "page82.0"
+msgid "“Well, it’s dangerous to be by yourself, right? I want you to stay at my place if you don’t mind. I think that’s more convenient too.”"
+msgstr "“Şey, tek başına olmak tehlikeli, değil mi? Sakıncası yoksa benim evimde kalmanı istiyorum. Bence bu daha da uygun.”"
+
+#. ses: sak1029_iri_0120  (Illya)
+#: 桜ルート十日目-29.ks:818
+msgctxt "page82.1"
+msgid "“I don’t mind, but I have to refuse. That woman is at your place.”"
+msgstr "“Sakıncası yok ama reddetmem gerek. O kadın senin evinde.”"
+
+#: 桜ルート十日目-29.ks:819
+msgctxt "page82.2"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート十日目-29.ks:820
+msgctxt "page82.3"
+msgid "Illya answers me in a weird way."
+msgstr "Illya bana tuhaf bir şekilde cevap veriyor."
+
+#: 桜ルート十日目-29.ks:823
+msgctxt "page83.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十日目-29.ks:824
+msgctxt "page83.1"
+msgid "I stare at Tohsaka because I don’t understand what she means by “I don’t mind, but I won’t go”."
+msgstr "“Sakıncası yok ama gitmeyeceğim” ile ne demek istediğini anlamadığım için Tohsaka'ya bakıyorum."
+
+#: 桜ルート十日目-29.ks:826
+msgctxt "page83.2"
+msgid "Oh, she looks like she doesn’t want to interfere."
+msgstr "Ah, karışmak istemiyor gibi görünüyor."
+
+#. ses: sak1029_kot_0440  (Kotomine)
+#: 桜ルート十日目-29.ks:834
+msgctxt "page84.0"
+msgid "“Oh. So you chose Matou Sakura, Emiya Shirou.”"
+msgstr "“Ah. Demek Matou Sakura'yı seçtin, Emiya Shirou.”"
+
+#. ses: sak1029_shi_0320  (Shirou)
+#: 桜ルート十日目-29.ks:836
+msgctxt "page84.1"
+msgid "“…Kotomine?”"
+msgstr "“…Kotomine?”"
+
+#. ses: sak1029_kot_0450  (Kotomine)
+#: 桜ルート十日目-29.ks:840
+msgctxt "page85.0"
+msgid "“I do not mind taking care of Illyasviel. Even if she goes back to her castle, Matou Zouken will only kidnap her.”"
+msgstr "“Illyasviel'le ilgilenmekte sakınca görmem. Şatosuna dönse bile Matou Zouken onu kaçıracaktır.”"
+
+#. ses: sak1029_shi_0330  (Shirou)
+#: 桜ルート十日目-29.ks:842
+msgctxt "page85.1"
+msgid "“I refuse. I’m taking Illya.”"
+msgstr "“Reddediyorum. Illya'yı ben alıyorum.”"
+
+#. ses: sak1029_rin_0080  (Rin)
+#: 桜ルート十日目-29.ks:845
+msgctxt "page85.2"
+msgid "“No way. I’m borrowing Illya.”"
+msgstr "“Olmaz. Illya'yı ben ödünç alıyorum.”"
+
+#. ses: sak1029_iri_0130  (Illya)
+#: 桜ルート十日目-29.ks:848
+msgctxt "page85.3"
+msgid "“I’m sorry, but I can choose where I want to go.”"
+msgstr "“Üzgünüm ama nereye gitmek istediğimi ben seçebilirim.”"
+
+#. ses: sak1029_kot_0460  (Kotomine)
+#: 桜ルート十日目-29.ks:853
+msgctxt "page86.0"
+msgid "“………"
+msgstr "“………"
+
+#. ses: sak1029_kot_0470  (Kotomine)
+#: 桜ルート十日目-29.ks:856
+msgctxt "page86.1"
+msgid "That is unfortunate. So Illyasviel is to stay at the Tohsaka household?”"
+msgstr "Ne yazık. Yani Illyasviel Tohsaka malikanesinde mi kalacak?”"
+
+#. ses: sak1029_iri_0140  (Illya)
+#: 桜ルート十日目-29.ks:859
+msgctxt "page86.2"
+msgid "“D-Don’t say such a stupid thing…! The Master of Einzbern will not go to Tohsaka’s house!”"
+msgstr "“S-Böyle aptalca bir şey söyleme…! Einzbern'in Efendisi Tohsaka'nın evine gitmez!”"
+
+#. ses: sak1029_rin_0090  (Rin)
+#: 桜ルート十日目-29.ks:864
+msgctxt "page87.0"
+msgid "“Okay. Then where are you going to go? You’ll have to go back to your castle if you don’t want to stay at the church, my house, or Shirou’s place.”"
+msgstr "“Tamam. O zaman nereye gideceksin? Kilisede, evimde ya da Shirou'nun yanında kalmak istemiyorsan şatona dönmen gerekecek.”"
+
+#. ses: sak1029_iri_0150  (Illya)
+#: 桜ルート十日目-29.ks:869
+msgctxt "page88.0"
+msgid "“I know. That place is my workshop, so I won’t go into the care of another Master. I’m going to do things myself even without Berserker.”"
+msgstr "“Biliyorum. Orası benim atölyem, o yüzden başka bir Efendinin himayesine girmeyeceğim. Berserker olmadan bile işleri kendim yapacağım.”"
+
+#. ses: sak1029_rin_0100  (Rin)
+#: 桜ルート十日目-29.ks:874
+msgctxt "page89.0"
+msgid "“Oh, I thought so. You almost killed Shirou once, but he came and saved you in spite of that. But you don’t feel any appreciation and you’re going back to your castle, huh?"
+msgstr "“Ah, öyle düşünmüştüm. Shirou'yu bir kez neredeyse öldürdün ama buna rağmen gelip seni kurtardı. Ama hiç minnettarlık hissetmiyorsun ve şatona dönüyorsun, ha?"
+
+#. ses: sak1029_rin_0110  (Rin)
+#: 桜ルート十日目-29.ks:876
+msgctxt "page89.1"
+msgid "Did you hear that, Emiya-kun? After all you’ve done for her, she still hates you. She says she doesn’t want to stay in that tiny house of yours.”"
+msgstr "Duydun mu, Emiya-kun? Onun için yaptığın onca şeyden sonra hâlâ senden nefret ediyor. O küçücük evinde kalmak istemediğini söylüyor.”"
+
+#. ses: sak1029_iri_0160  (Illya)
+#: 桜ルート十日目-29.ks:881
+msgctxt "page90.0"
+msgid "“W-What are you saying, Rin!?"
+msgstr "“N-Ne diyorsun, Rin!?"
+
+#. ses: sak1029_iri_0170  (Illya)
+#: 桜ルート十日目-29.ks:883
+msgctxt "page90.1"
+msgid "I never said anything like that[line4]”"
+msgstr "Ben hiç öyle bir şey söylemedim[line4]”"
+
+#. ses: sak1029_rin_0120  (Rin)
+#: 桜ルート十日目-29.ks:886
+msgctxt "page90.2"
+msgid "“You are saying it. You’re not going to Emiya-kun’s place because he’s unreliable, right? You’re saying you’re going back to your castle where you can feel safe.”"
+msgstr "“Söylüyorsun. Emiya-kun'un yanına gitmiyorsun çünkü güvenilmez, değil mi? Kendini güvende hissedebileceğin şatona döneceğini söylüyorsun.”"
+
+#. ses: sak1029_iri_0180  (Illya)
+#: 桜ルート十日目-29.ks:891
+msgctxt "page91.0"
+msgid "“…That’s true… But I’m going back to my castle because I have to get away from Shirou[line4]”"
+msgstr "“…Bu doğru… Ama şatoya dönüyorum çünkü Shirou'dan uzaklaşmam gerek[line4]”"
+
+#. ses: sak1029_rin_0130  (Rin)
+#: 桜ルート十日目-29.ks:894
+msgctxt "page91.1"
+msgid "“Huh? Oh, I see. So him being reliable doesn’t matter because you hate him, huh? Well, why didn’t you say that in the first place?”"
+msgstr "“Ha? Ah, anlıyorum. Yani ondan nefret ettiğin için güvenilir olması önemli değil, ha? Peki, neden en başta bunu söylemedin?”"
+
+#: 桜ルート十日目-29.ks:895
+msgctxt "page91.2"
+msgid "Tohsaka calmly criticizes Illya."
+msgstr "Tohsaka sakince Illya'yı eleştiriyor."
+
+#. ses: sak1029_shi_0340  (Shirou)
+#: 桜ルート十日目-29.ks:906
+msgctxt "page92.0"
+msgid "“[line4]Oh.”"
+msgstr "“[line4]Ah.”"
+
+#: 桜ルート十日目-29.ks:908
+msgctxt "page92.1"
+msgid "This is bad."
+msgstr "Bu kötü."
+
+#: 桜ルート十日目-29.ks:909
+msgctxt "page92.2"
+msgid "Just as I’m worrying that this will turn bloody…"
+msgstr "Bunun kanlı bir hal alacağından endişelenirken…"
+
+#. ses: sak1029_iri_0190  (Illya)
+#: 桜ルート十日目-29.ks:919
+msgctxt "page93.0"
+msgid "“T-That’s not true! I never said I don’t want Shirou! It’s something else that I don’t like…!”"
+msgstr "“B-Bu doğru değil! Shirou'yu istemediğimi hiç söylemedim! Beğenmediğim başka bir şey var…!”"
+
+#. ses: sak1029_rin_0140  (Rin)
+#: 桜ルート十日目-29.ks:922
+msgctxt "page93.1"
+msgid "“[line4]Hear that? You’re really popular, Emiya-kun.”"
+msgstr "“[line4]Duydun mu? Gerçekten çok popülersin, Emiya-kun.”"
+
+#: 桜ルート十日目-29.ks:923
+msgctxt "page93.2"
+msgid "Tohsaka smiles gently,"
+msgstr "Tohsaka nazikçe gülümsüyor,"
+
+#: 桜ルート十日目-29.ks:925
+msgctxt "page93.3"
+msgid "and Illya glares at her with vexation."
+msgstr "ve Illya ona hınçla bakıyor."
+
+#: 桜ルート十日目-29.ks:929
+msgctxt "page94.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十日目-29.ks:930
+msgctxt "page94.1"
+msgid "…Um."
+msgstr "…Şey."
+
+#: 桜ルート十日目-29.ks:931
+msgctxt "page94.2"
+msgid "So whose house is Illya going to…?"
+msgstr "Peki Illya kimin evine gidecek…?"
+

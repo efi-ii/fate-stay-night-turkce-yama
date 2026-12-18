@@ -1,0 +1,1881 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0919_shi_0000  (Shirou)
+#: 桜ルート九日目-19.ks:9
+msgctxt "page0.0"
+msgid "“[line4]Ah.”"
+msgstr "“[line4]Ah.”"
+
+#: 桜ルート九日目-19.ks:11
+msgctxt "page0.1"
+msgid "I throw away the knife."
+msgstr "Bıçağı fırlatıp atıyorum."
+
+#: 桜ルート九日目-19.ks:12
+msgctxt "page0.2"
+msgid "Trying not to look at the [if exp=sf.gmature]blood[else]wound[endif], I run to where Sakura is sitting."
+msgstr "[if exp=sf.gmature]Kana[else]Yaraya[endif] bakmamaya çalışarak Sakura’nın oturduğu yere koşuyorum."
+
+#. ses: sak0919_shi_0010  (Shirou)
+#: 桜ルート九日目-19.ks:16
+msgctxt "page1.0"
+msgid "“Sakura…!”"
+msgstr "“Sakura…!”"
+
+#. ses: sak0919_sak_0000  (Sakura)
+#: 桜ルート九日目-19.ks:19
+msgctxt "page1.1"
+msgid "“…Senpai[line4]”"
+msgstr "“…Senpai[line4]”"
+
+#: 桜ルート九日目-19.ks:20
+msgctxt "page1.2"
+msgid "Sakura doesn’t raise her head to look at me."
+msgstr "Sakura başını kaldırıp bana bakmıyor."
+
+#: 桜ルート九日目-19.ks:23
+msgctxt "page2.0"
+msgid "…She’s trying to avoid talking to me."
+msgstr "…Benimle konuşmaktan kaçınmaya çalışıyor."
+
+#: 桜ルート九日目-19.ks:24
+msgctxt "page2.1"
+msgid "I don’t know if it’s because of Shinji, or because of all the things I’ve hidden from her."
+msgstr "Bunun Shinji yüzünden mi, yoksa ondan sakladığım onca şey yüzünden mi olduğunu bilmiyorum."
+
+#: 桜ルート九日目-19.ks:25
+msgctxt "page2.2"
+msgid "All I can tell is that Sakura’s body is hotter than this morning."
+msgstr "Tek anladığım, Sakura’nın vücudunun bu sabahkinden daha sıcak olduğu."
+
+#. ses: sak0919_shi_0020  (Shirou)
+#: 桜ルート九日目-19.ks:29
+msgctxt "page3.0"
+msgid "“…It’s fine. Let’s talk later."
+msgstr "“…Sorun değil. Sonra konuşuruz."
+
+#. ses: sak0919_shi_0030  (Shirou)
+#: 桜ルート九日目-19.ks:31
+msgctxt "page3.1"
+msgid "We’ll go home for now and[line4]”"
+msgstr "Şimdilik eve gidelim ve[line4]”"
+
+#: 桜ルート九日目-19.ks:38
+msgctxt "page3.2"
+msgid "“…!”"
+msgstr "“…!”"
+
+#. ses: sak0919_rin_0000  (Rin)
+#: 桜ルート九日目-19.ks:45
+msgctxt "page3.3"
+msgid "“It’s over. The match is decided, Shinji.”"
+msgstr "“Bitti. Maçın sonucu belli, Shinji.”"
+
+#: 桜ルート九日目-19.ks:48
+msgctxt "page4.0"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 桜ルート九日目-19.ks:49
+msgctxt "page4.1"
+msgid "I realize that Tohsaka is behind me."
+msgstr "Tohsaka’nın arkamda olduğunu fark ediyorum."
+
+#: 桜ルート九日目-19.ks:57
+msgctxt "page5.0"
+msgid "After being wounded by Archer, Rider is crouching down on the floor."
+msgstr "Archer’dan yara alan Rider yere çömelmiş."
+
+#: 桜ルート九日目-19.ks:58
+msgctxt "page5.1"
+msgid "Her clothes are wet with blood. Even though it’s not fatal, she shouldn’t be able to continue fighting."
+msgstr "Giysileri kanla ıslanmış. Ölümcül olmasa da savaşmaya devam etmemesi gerek."
+
+#. ses: sak0919_sin_0000  (sin)
+#: 桜ルート九日目-19.ks:63
+msgctxt "page6.0"
+msgid "“T-Tohsaka…!?"
+msgstr "“T-Tohsaka…!?"
+
+#. ses: sak0919_sin_0010  (sin)
+#: 桜ルート九日目-19.ks:65
+msgctxt "page6.1"
+msgid "Damn, that’s not fair! You broke your promise, Emiya…! I told you to come alone!”"
+msgstr "Kahretsin, bu haksızlık! Sözünü bozdun, Emiya…! Sana yalnız gel demiştim!”"
+
+#. ses: sak0919_rin_0010  (Rin)
+#: 桜ルート九日目-19.ks:70
+msgctxt "page7.0"
+msgid "“Yeah. But that was an order, not a promise, right? Then I think it’s illogical to call it unfair.”"
+msgstr "“Evet. Ama o bir emirdi, söz değil, değil mi? O zaman haksızlık demek mantıksız bence.”"
+
+#. ses: sak0919_sin_0020  (sin)
+#: 桜ルート九日目-19.ks:75
+msgctxt "page8.0"
+msgid "“T[line3]That’s sophistry! It’s natural for him to come alone since he said he’ll come alone!”"
+msgstr "“B[line3]Bu bir safsata! Yalnız geleceğini söylediğine göre yalnız gelmesi doğal!”"
+
+#. ses: sak0919_rin_0020  (Rin)
+#: 桜ルート九日目-19.ks:80
+msgctxt "page9.0"
+msgid "“…That’s fine."
+msgstr "“…Neyse."
+
+#. ses: sak0919_rin_0030  (Rin)
+#: 桜ルート九日目-19.ks:82
+msgctxt "page9.1"
+msgid "We were together, but Emiya-kun didn’t ask me for help. I came here because I wanted to.”"
+msgstr "Birlikteydik ama Emiya-kun benden yardım istemedi. Buraya kendi isteğimle geldim.”"
+
+#. ses: sak0919_sin_0030  (sin)
+#: 桜ルート九日目-19.ks:87
+msgctxt "page10.0"
+msgid "“You’re lying…! Why are you here if he didn’t get you!?"
+msgstr "“Yalan söylüyorsun…! Seni getirmediyse neden buradasın!?"
+
+#. ses: sak0919_sin_0040  (sin)
+#: 桜ルート九日目-19.ks:89
+msgctxt "page10.1"
+msgid "Emiya acted honest and tricked me!”"
+msgstr "Emiya dürüst görünüp beni kandırdı!”"
+
+#. ses: sak0919_rin_0040  (Rin)
+#: 桜ルート九日目-19.ks:94
+msgctxt "page11.0"
+msgid "“Oh, that? That’s simple. I was next to him when you called. You had such a loud voice, Matou-kun. I was able to hear you even though Emiya-kun was trying to hide it.”"
+msgstr "“Ha, o mu? Basit. Sen aradığında yanındaydım. Sesin çok yüksekti, Matou-kun. Emiya-kun saklamaya çalışsa da duyabildim.”"
+
+#. ses: sak0919_rin_0050  (Rin)
+#: 桜ルート九日目-19.ks:99
+msgctxt "page12.0"
+msgid "“Do you understand now? There’s no way I’d just sit there if Sakura’s been [if exp=sf.gmature]kidnapped[else]taken[endif]. You lured Emiya-kun to you at the price of making me your enemy.”"
+msgstr "“Şimdi anladın mı? Sakura’yı [if exp=sf.gmature]kaçırdıysan[else]aldıysan[endif] öylece oturmam, bunu bilmeliydin. Beni düşmanın yapmak pahasına Emiya-kun’u kendine çektin.”"
+
+#. ses: sak0919_sin_0050  (sin)
+#: 桜ルート九日目-19.ks:106
+msgctxt "page13.0"
+msgid "“Kuh[line3]so you’re here for Sakura too?"
+msgstr "“Kuh[line3]yani sen de Sakura için mi geldin?"
+
+#. ses: sak0919_sin_0060  (sin)
+#: 桜ルート九日目-19.ks:108
+msgctxt "page13.1"
+msgid "…Sakura. Sakura, Sakura, Sakura, SakuraSakuraSakuraSakuraSakura…!"
+msgstr "…Sakura. Sakura, Sakura, Sakura, SakuraSakuraSakuraSakuraSakura…!"
+
+#. ses: sak0919_sin_0070  (sin)
+#: 桜ルート九日目-19.ks:110
+msgctxt "page13.2"
+msgid "[if exp=sf.gmature]I don’t believe this! Are you still concerned about it!? She’s just a quiet bitch that shrinks with fear! Look, I’m a Master![else]I don’t believe this! Are you the same as Emiya!? Look, I’m a Master![endif]"
+msgstr "[if exp=sf.gmature]İnanamıyorum! Hâlâ onu mu dert ediyorsun!? O korkudan büzülen sessiz bir sürtük! Bak, ben bir Efendiyim![else]İnanamıyorum! Sen de Emiya gibi misin!? Bak, ben bir Efendiyim![endif]"
+
+#. ses: sak0919_sin_0080  (sin)
+#: 桜ルート九日目-19.ks:112
+msgctxt "page13.3"
+msgid "[if exp=sf.gmature]You shouldn’t worry about them! You should just be concerned about me…!!”[else]If you’re a Master too, you shouldn’t worry about Sakura! You should just be concerned about me…!!”[endif]"
+msgstr "[if exp=sf.gmature]Onlar için endişelenmemelisin! Sadece beni dert etmelisin…!!”[else]Sen de bir Efendiysen Sakura için endişelenmemelisin! Sadece beni dert etmelisin…!!”[endif]"
+
+#. ses: sak0919_rin_0060  (Rin)
+#: 桜ルート九日目-19.ks:117
+msgctxt "page14.0"
+msgid "“I see. Then why don’t you make your Servant fight?"
+msgstr "“Anladım. O zaman neden Hizmetkarına savaştırmıyorsun?"
+
+#. ses: sak0919_rin_0070  (Rin)
+#: 桜ルート九日目-19.ks:119
+msgctxt "page14.1"
+msgid "Archer only cut her stomach. He hasn’t destroyed the core of her embodiment, her neck or her heart. Go ahead and heal Rider if you’re a legitimate Master.”"
+msgstr "Archer sadece karnını kesti. Bedenlenmesinin çekirdeğini, boynunu ya da kalbini yok etmedi. Gerçek bir Efendiysen Rider’ı iyileştir bakalım.”"
+
+#. ses: sak0919_sin_0090  (sin)
+#: 桜ルート九日目-19.ks:122
+msgctxt "page14.2"
+msgid "“Kuh[line4]damn you…!”"
+msgstr "“Kuh[line4]lanet olsun sana…!”"
+
+#: 桜ルート九日目-19.ks:126
+msgctxt "page15.0"
+msgid "Shinji scrambles away and takes out a book."
+msgstr "Shinji telaşla geri çekilip bir kitap çıkarıyor."
+
+#. ses: sak0919_shi_0040  (Shirou)
+#: 桜ルート九日目-19.ks:128
+msgctxt "page15.1"
+msgid "“That’s[line4]”"
+msgstr "“Bu[line4]”"
+
+#: 桜ルート九日目-19.ks:129
+msgctxt "page15.2"
+msgid "That’s Shinji’s Command Spell that burned up at that park."
+msgstr "O parkta yanıp giden Shinji’nin Komut Büyüsü."
+
+#: 桜ルート九日目-19.ks:130
+msgctxt "page15.3"
+msgid "He still has it…!?"
+msgstr "Hâlâ onda mı…!?"
+
+#. ses: sak0919_sin_0100  (sin)
+#: 桜ルート九日目-19.ks:135
+msgctxt "page16.0"
+msgid "“Get up, Rider! It’s your Master’s order! Get up and beat Archer…!”"
+msgstr "“Kalk, Rider! Efendinin emri bu! Kalk ve Archer’ı yen…!”"
+
+#: 桜ルート九日目-19.ks:136
+msgctxt "page16.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:138
+msgctxt "page16.2"
+msgid "There’s no reply."
+msgstr "Cevap yok."
+
+#: 桜ルート九日目-19.ks:139
+msgctxt "page16.3"
+msgid "Rider is crouching, motionless."
+msgstr "Rider çömelmiş, kıpırdamıyor."
+
+#: 桜ルート九日目-19.ks:142
+msgctxt "page17.0"
+msgid "A puddle of blood is under her, and the blood keeps flowing."
+msgstr "Altında bir kan gölü var ve kan akmaya devam ediyor."
+
+#: 桜ルート九日目-19.ks:143
+msgctxt "page17.1"
+msgid "She is the one who needs help right now."
+msgstr "Şu anda yardıma ihtiyacı olan o."
+
+#: 桜ルート九日目-19.ks:144
+msgctxt "page17.2"
+msgid "To order her to fight is to hasten her death."
+msgstr "Ona savaşmasını emretmek ölümünü hızlandırmaktır."
+
+#. ses: sak0919_sin_0110  (sin)
+#: 桜ルート九日目-19.ks:149
+msgctxt "page18.0"
+msgid "“Damn…! You’re my Servant, so fight until you die, you bitch…!”"
+msgstr "“Lanet olsun…! Sen benim Hizmetkarımsın, o yüzden ölene kadar savaş, sürtük…!”"
+
+#: 桜ルート九日目-19.ks:156
+msgctxt "page19.0"
+msgid "Shinji’s fingers tighten on the book."
+msgstr "Shinji’nin parmakları kitabı sıkıyor."
+
+#: 桜ルート九日目-19.ks:157
+msgctxt "page19.1"
+msgid "That must be how he uses his Command Spell. With trembling movements, Rider tries to stand."
+msgstr "Komut Büyüsünü böyle kullanıyor olmalı. Rider titreyen hareketlerle ayağa kalkmaya çalışıyor."
+
+#. ses: sak0919_shi_0050  (Shirou)
+#: 桜ルート九日目-19.ks:161
+msgctxt "page20.0"
+msgid "“Stop[line3]that’s enough, Shinji, give up…! Rider will die if you push her any more…!”"
+msgstr "“Dur[line3]yeter, Shinji, pes et…! Daha fazla zorlarsan Rider ölecek…!”"
+
+#. ses: sak0919_sin_0120  (sin)
+#: 桜ルート九日目-19.ks:167
+msgctxt "page20.1"
+msgid "“Hah! Servants don’t die that easily! [if exp=sf.gmature]You just shut up and take care of that piece of trash[else]I’m taking Sakura back[endif]…!”"
+msgstr "“Hah! Hizmetkarlar o kadar kolay ölmez! [if exp=sf.gmature]Sen sus da şu çöpe bak[else]Sakura’yı geri alıyorum[endif]…!”"
+
+#: 桜ルート九日目-19.ks:171
+msgctxt "page21.0"
+msgid "Shinji does not relent."
+msgstr "Shinji taviz vermiyor."
+
+#. ses: sak0919_shi_0060  (Shirou)
+#: 桜ルート九日目-19.ks:173
+msgctxt "page21.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート九日目-19.ks:174
+msgctxt "page21.2"
+msgid "I let go of Sakura and rush him again."
+msgstr "Sakura’yı bırakıp yine ona atılıyorum."
+
+#: 桜ルート九日目-19.ks:178
+msgctxt "page22.0"
+msgid "[line3]At that instant…"
+msgstr "[line3]O anda…"
+
+#. ses: sak0919_sak_0010  (Sakura)
+#: 桜ルート九日目-19.ks:182
+msgctxt "page22.1"
+msgid "“…No…! No more…!”"
+msgstr "“…Hayır…! Yeter artık…!”"
+
+#. ses: sak0919_shi_0070  (Shirou)
+#: 桜ルート九日目-19.ks:186
+msgctxt "page23.0"
+msgid "“[line4]Sakura?”"
+msgstr "“[line4]Sakura?”"
+
+#: 桜ルート九日目-19.ks:187
+msgctxt "page23.1"
+msgid "I stop and turn back."
+msgstr "Durup arkamı dönüyorum."
+
+#: 桜ルート九日目-19.ks:188
+msgctxt "page23.2"
+msgid "[if exp=sf.gmature]Clutching her stomach, she[else]She[endif] moans as if in the throes of a nightmare."
+msgstr "[if exp=sf.gmature]Karnını tutarak[else]Kâbus görüyormuş gibi[endif] inliyor."
+
+#. ses: sak0919_sin_0130  (sin)
+#: 桜ルート九日目-19.ks:199
+msgctxt "page24.0"
+msgid "“Wha[line4]!?”"
+msgstr "“Ne[line4]!?”"
+
+#: 桜ルート九日目-19.ks:200
+msgctxt "page24.1"
+msgid "Shinji’s book burns to ashes, just as it did that night."
+msgstr "Shinji’nin kitabı, o gece olduğu gibi yanıp kül oluyor."
+
+#. ses: sak0919_shi_0080  (Shirou)
+#: 桜ルート九日目-19.ks:209
+msgctxt "page25.0"
+msgid "“[line4]What?”"
+msgstr "“[line4]Ne?”"
+
+#: 桜ルート九日目-19.ks:210
+msgctxt "page25.1"
+msgid "Wind blows inside the enclosed hallway."
+msgstr "Kapalı koridorun içinde rüzgâr esiyor."
+
+#: 桜ルート九日目-19.ks:211
+msgctxt "page25.2"
+msgid "It’s coming from Rider, who was lying on the ground, and from Sakura, who is still crouching."
+msgstr "Yerde yatan Rider’dan ve hâlâ çömelmiş duran Sakura’dan geliyor."
+
+#. ses: sak0919_rin_0080  (Rin)
+#: 桜ルート九日目-19.ks:229
+msgctxt "page26.0"
+msgid "“[line4]No way. This is Rider…?”"
+msgstr "“[line4]Yok artık. Bu Rider mı…?”"
+
+#: 桜ルート九日目-19.ks:231
+msgctxt "page26.1"
+msgid "Tohsaka stands ready while Archer silently watches the enemy that stood up."
+msgstr "Tohsaka hazır beklerken Archer, ayağa kalkan düşmanı sessizce izliyor."
+
+#: 桜ルート九日目-19.ks:242
+msgctxt "page26.2"
+msgid "Rider is completely healed."
+msgstr "Rider tamamen iyileşmiş."
+
+#: 桜ルート九日目-19.ks:243
+msgctxt "page26.3"
+msgid "The power flowing from her body is just like when she was at the Ryuudou Temple."
+msgstr "Vücudundan akan güç, Ryuudou Tapınağı’ndaki haline tıpatıp benziyor."
+
+#: 桜ルート九日目-19.ks:250
+msgctxt "page27.0"
+msgid "“[line4]?”"
+msgstr "“[line4]?”"
+
+#: 桜ルート九日目-19.ks:251
+msgctxt "page27.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート九日目-19.ks:252
+msgctxt "page27.2"
+msgid "Her figure disappears."
+msgstr "Figürü kayboluyor."
+
+#: 桜ルート九日目-19.ks:253
+msgctxt "page27.3"
+msgid "Rider suddenly disappears from my vision…"
+msgstr "Rider bir anda gözlerimin önünden kayboluyor…"
+
+#. ses: sak0919_rin_0090  (Rin)
+#: 桜ルート九日目-19.ks:257
+msgctxt "page28.0"
+msgid "“Get down, Emiya-kun[line4]!”"
+msgstr "“Eğil, Emiya-kun[line4]!”"
+
+#. ses: sak0919_shi_0090  (Shirou)
+#: 桜ルート九日目-19.ks:259
+msgctxt "page28.1"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート九日目-19.ks:268
+msgctxt "page28.2"
+msgid "The moment I duck, long hair flutters right above me."
+msgstr "Eğildiğim anda tam üstümden uzun saçlar savruluyor."
+
+#. ses: sak0919_shi_0100  (Shirou)
+#: 桜ルート九日目-19.ks:280
+msgctxt "page29.0"
+msgid "“Sakura…!”"
+msgstr "“Sakura…!”"
+
+#: 桜ルート九日目-19.ks:281
+msgctxt "page29.1"
+msgid "Rider has instantly jumped with Sakura in hand."
+msgstr "Rider, Sakura’yı kapıp anında sıçramış."
+
+#: 桜ルート九日目-19.ks:282
+msgctxt "page29.2"
+msgid "She lands opposite us[line3]between Shinji and the rest of us."
+msgstr "Karşımıza iniyor[line3]Shinji ile bizim aramıza."
+
+#. ses: sak0919_sin_0140  (sin)
+#: 桜ルート九日目-19.ks:287
+msgctxt "page30.0"
+msgid "“Huh? …What are you doing? [if exp=sf.gmature]Who told you to bring Sakura?[else]I ordered you to fight.[endif]”"
+msgstr "“Ha? …Ne yapıyorsun? [if exp=sf.gmature]Sana Sakura’yı getirmeni kim söyledi?[else]Sana savaşmanı emretmiştim.[endif]”"
+
+#. ses: sak0919_rad_0000  (rad)
+#: 桜ルート九日目-19.ks:293
+msgctxt "page30.1"
+msgid "“No, there was no such order. As a Servant, I merely protected my master.”"
+msgstr "“Hayır, böyle bir emir yoktu. Bir Hizmetkar olarak sadece efendimi korudum.”"
+
+#: 桜ルート九日目-19.ks:296
+msgctxt "page31.0"
+msgid "Rider lets Sakura down and glances at Shinji."
+msgstr "Rider, Sakura’yı yere bırakıp Shinji’ye bir göz atıyor."
+
+#: 桜ルート九日目-19.ks:297
+msgctxt "page31.1"
+msgid "…Her eyes are covered with a leather mask, but her expression is frighteningly cold."
+msgstr "…Gözleri deri bir maskeyle kapalı ama ifadesi ürkütücü derecede soğuk."
+
+#. ses: sak0919_sin_0150  (sin)
+#: 桜ルート九日目-19.ks:302
+msgctxt "page32.0"
+msgid "“D-Don’t be stupid. I’m your Master. Why are you wasting time instead of protecting me[line4]”"
+msgstr "“A-Aptallık etme. Ben senin Efendinim. Beni korumak yerine neden vakit kaybediyorsun[line4]”"
+
+#. ses: sak0919_rad_0010  (rad)
+#: 桜ルート九日目-19.ks:304
+msgctxt "page32.1"
+msgid "“Shinji. A Command Spell appears on the body of a Master. I have never accepted anyone who does not bear the holy sign as my Master.”"
+msgstr "“Shinji. Komut Büyüsü bir Efendinin bedeninde belirir. Kutsal işareti taşımayan hiç kimseyi Efendim olarak kabul etmedim.”"
+
+#. ses: sak0919_sin_0160  (sin)
+#: 桜ルート九日目-19.ks:309
+msgctxt "page33.0"
+msgid "“What[line3]?”"
+msgstr "“Ne[line3]?”"
+
+#. ses: sak0919_rad_0020  (rad)
+#: 桜ルート九日目-19.ks:311
+msgctxt "page33.1"
+msgid "“You are a fraud. You have lost the book which granted you false ownership, so I can no longer obey you.”"
+msgstr "“Sen bir sahtekârsın. Sana sahte sahipliği veren kitabı kaybettin, artık sana itaat edemem.”"
+
+#: 桜ルート九日目-19.ks:319
+msgctxt "page34.0"
+msgid "Rider turns away from Shinji."
+msgstr "Rider, Shinji’den yüzünü çeviriyor."
+
+#: 桜ルート九日目-19.ks:320
+msgctxt "page34.1"
+msgid "That motion tells Shinji that she will never look at him again."
+msgstr "Bu hareket Shinji’ye bir daha ona bakmayacağını söylüyor."
+
+#. ses: sak0919_rin_0100  (Rin)
+#: 桜ルート九日目-19.ks:325
+msgctxt "page35.0"
+msgid "“[line3]I see. So that’s how it was, Rider?”"
+msgstr "“[line3]Anlıyorum. Demek böyleymiş, Rider?”"
+
+#. ses: sak0919_rad_0030  (rad)
+#: 桜ルート九日目-19.ks:328
+msgctxt "page35.1"
+msgid "“Your guess is correct, Archer’s Master."
+msgstr "“Tahminin doğru, Archer’ın Efendisi."
+
+#. ses: sak0919_rad_0040  (rad)
+#: 桜ルート九日目-19.ks:330
+msgctxt "page35.2"
+msgid "You already knew, did you not?”"
+msgstr "Zaten biliyordun, değil mi?”"
+
+#. ses: sak0919_rin_0110  (Rin)
+#: 桜ルート九日目-19.ks:334
+msgctxt "page36.0"
+msgid "“…Yeah. I knew it was strange."
+msgstr "“…Evet. Bir tuhaflık olduğunu biliyordum."
+
+#. ses: sak0919_rin_0120  (Rin)
+#: 桜ルート九日目-19.ks:336
+msgctxt "page36.1"
+msgid "There’s no way one of the Matous would be chosen as a Master. Their bloodline has grown thin, so no magi should be born to them.”"
+msgstr "Matou’lardan birinin Efendi seçilmesi mümkün değil. Soyları incelmiş, onlardan büyücü doğmaması gerekir.”"
+
+#. ses: sak0919_rin_0130  (Rin)
+#: 桜ルート九日目-19.ks:340
+msgctxt "page37.0"
+msgid "“So it shouldn’t be possible for Shinji, one of the Matou family, to become a Master. But Rider was summoned, and a person from the Matou household was chosen as a Master.”"
+msgstr "“Yani Matou ailesinden Shinji’nin Efendi olması mümkün olmamalı. Ama Rider çağrıldı ve Matou hanesinden biri Efendi seçildi.”"
+
+#. ses: sak0919_rin_0140  (Rin)
+#: 桜ルート九日目-19.ks:345
+msgctxt "page38.0"
+msgid "“…Yes. I thought Matou Zouken summoned you and entrusted you to Shinji."
+msgstr "“…Evet. Seni Matou Zouken’in çağırıp Shinji’ye emanet ettiğini sanmıştım."
+
+#. ses: sak0919_rin_0150  (Rin)
+#: 桜ルート九日目-19.ks:347
+msgctxt "page38.1"
+msgid "But it’s actually much more simple. Zouken doesn’t need to do anything. Because the most appropriate person in the Matou household to be a Master is[line3]”"
+msgstr "Ama aslında çok daha basit. Zouken’in bir şey yapmasına gerek yok. Çünkü Matou hanesinde Efendi olmaya en uygun kişi[line3]”"
+
+#: 桜ルート九日目-19.ks:351
+msgctxt "page39.0"
+msgid "Tohsaka isn’t looking at Rider."
+msgstr "Tohsaka, Rider’a bakmıyor."
+
+#: 桜ルート九日目-19.ks:352
+msgctxt "page39.1"
+msgid "She is only looking at…"
+msgstr "Sadece şuna bakıyor…"
+
+#. ses: sak0919_rin_0160  (Rin)
+#: 桜ルート九日目-19.ks:356
+msgctxt "page39.2"
+msgid "“[line3]The legitimate successor of Matou."
+msgstr "“[line3]Matou’nun meşru varisine."
+
+#. ses: sak0919_rin_0170  (Rin)
+#: 桜ルート九日目-19.ks:358
+msgctxt "page39.3"
+msgid "This generation’s magus of the Matou line. It’s you, Sakura.”"
+msgstr "Matou soyunun bu neslin büyücüsüne. Sensin, Sakura.”"
+
+#: 桜ルート九日目-19.ks:364
+msgctxt "page39.4"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート九日目-19.ks:365
+msgctxt "page39.5"
+msgid "She’s looking straight at Sakura."
+msgstr "Doğrudan Sakura’ya bakıyor."
+
+#. ses: sak0919_shi_0110  (Shirou)
+#: 桜ルート九日目-19.ks:369
+msgctxt "page40.0"
+msgid "“[line8]Huh?”"
+msgstr "“[line8]Hı?”"
+
+#: 桜ルート九日目-19.ks:371
+msgctxt "page40.1"
+msgid "I can’t say anything."
+msgstr "Hiçbir şey söyleyemiyorum."
+
+#: 桜ルート九日目-19.ks:383
+msgctxt "page40.2"
+msgid "Tohsaka and Sakura."
+msgstr "Tohsaka ve Sakura."
+
+#: 桜ルート九日目-19.ks:384
+msgctxt "page40.3"
+msgid "I can only look at them alternately and try to figure out what was just said."
+msgstr "Yalnızca sırayla ikisine bakıp az önce söylenenleri anlamaya çalışabiliyorum."
+
+#: 桜ルート九日目-19.ks:387
+msgctxt "page41.0"
+msgid "…My left hand hurts."
+msgstr "…Sol elim acıyor."
+
+#: 桜ルート九日目-19.ks:388
+msgctxt "page41.1"
+msgid "My relaxed mind finally starts to inform me of the pain on my hand."
+msgstr "Gevşeyen zihnim sonunda elimdeki acıyı bana bildirmeye başlıyor."
+
+#: 桜ルート九日目-19.ks:397
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:398
+msgctxt "page42.1"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: 桜ルート九日目-19.ks:399
+msgctxt "page42.2"
+msgid "It seems my mind is calm."
+msgstr "Zihnim sakin görünüyor."
+
+#: 桜ルート九日目-19.ks:400
+msgctxt "page42.3"
+msgid "Tohsaka’s words and the sight of the Command Spell on Sakura’s left hand have numbed my senses, but[line3]my mind isn’t surprised at all."
+msgstr "Tohsaka’nın sözleri ve Sakura’nın sol elindeki Komut Büyüsünü görmek duyularımı uyuşturdu ama[line3]zihnim hiç şaşırmadı."
+
+#: 桜ルート九日目-19.ks:403
+msgctxt "page43.0"
+msgid "Only… why?"
+msgstr "Sadece… neden?"
+
+#: 桜ルート九日目-19.ks:404
+msgctxt "page43.1"
+msgid "Why did such a thing happen[line4]?"
+msgstr "Neden böyle bir şey oldu[line4]?"
+
+#: 桜ルート九日目-19.ks:407
+msgctxt "page44.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート九日目-19.ks:408
+msgctxt "page44.1"
+msgid "Sakura is hanging her head as if trying to hide."
+msgstr "Sakura saklanmaya çalışır gibi başını eğmiş."
+
+#: 桜ルート九日目-19.ks:409
+msgctxt "page44.2"
+msgid "Judging by her body language, she didn’t want me to know."
+msgstr "Vücut diline bakılırsa bilmemi istememişti."
+
+#. ses: mute  (?)
+#: 桜ルート九日目-19.ks:416
+msgctxt "page45.0"
+msgid "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.凛[1]\"]“[endif]…Transfer of a Command Spell. A Command Spell ordering her to obey Matou Shinji, huh?"
+msgstr "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.凛[1]\"]“[endif]…Komut Büyüsünün devri. Matou Shinji’ye itaat etmesini emreden bir Komut Büyüsü, ha?"
+
+#: 桜ルート九日目-19.ks:417
+msgctxt "page45.1"
+msgid "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.凛[1]\"]Rider became Shinji’s Servant with that, and you lost your right as a Master at the same time, becoming an ordinary magus. …So when I first had you show me your arm, you’d already given your Command Spell to Shinji.[else]Rider became Shinji’s Servant with that, and Sakura lost her right as a Master at the same time, becoming an ordinary magus. …So when Tohsaka first had Sakura show her her arm, she’d already given her Command Spell to Shinji.[endif][if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.凛[1]\"]“[endif]"
+msgstr "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.凛[1]\"]Rider bununla Shinji’nin Hizmetkarı oldu ve sen aynı anda Efendilik hakkını kaybedip sıradan bir büyücü oldun. …Yani sana kolunu ilk gösterttiğimde Komut Büyüsünü zaten Shinji’ye vermiştin.[else]Rider bununla Shinji’nin Hizmetkarı oldu ve Sakura aynı anda Efendilik hakkını kaybedip sıradan bir büyücü oldu. …Yani Tohsaka, Sakura’ya kolunu ilk gösterttiğinde Sakura Komut Büyüsünü zaten Shinji’ye vermişti.[endif][if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.凛[1]\"]“[endif]"
+
+#: 桜ルート九日目-19.ks:420
+msgctxt "page46.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート九日目-19.ks:421
+msgctxt "page46.1"
+msgid "Sakura[if exp=sf.gtext!='realta'] doesn’t answer and[endif] bites her lips."
+msgstr "Sakura[if exp=sf.gtext!='realta'] cevap vermiyor ve[endif] dudaklarını ısırıyor."
+
+#: 桜ルート九日目-19.ks:424
+msgctxt "page47.0"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: sak0919_sin_0170  (sin)
+#: 桜ルート九日目-19.ks:428
+msgctxt "page47.1"
+msgid "“Damn, again, Sakura! [if exp=sf.gmature]You have to give[else]Give[endif] me the right to control her again!”"
+msgstr "“Kahretsin, yine mi, Sakura! [if exp=sf.gmature]Ona yine hükmetme hakkını bana vermelisin![else]Ona yine hükmetme hakkını bana ver![endif]”"
+
+#: 桜ルート九日目-19.ks:430
+msgctxt "page47.2"
+msgid "Shinji runs to her as if begging her."
+msgstr "Shinji ona yalvarırcasına koşuyor."
+
+#: 桜ルート九日目-19.ks:433
+msgctxt "page48.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: sak0919_sin_0180  (sin)
+#: 桜ルート九日目-19.ks:439
+msgctxt "page48.1"
+msgid "“Hey, say something! You don’t want to fight, right? You said you didn’t want to be a Master, so that’s why I took over in your place!"
+msgstr "“Hey, bir şey söyle! Savaşmak istemiyorsun, değil mi? Efendi olmak istemediğini söyledin, o yüzden senin yerine ben devraldım!"
+
+#. ses: sak0919_sin_0190  (sin)
+#: 桜ルート九日目-19.ks:441
+msgctxt "page48.2"
+msgid "Why are you pretending to be a good girl now…!?”"
+msgstr "Şimdi neden uslu kız rolü yapıyorsun…!?”"
+
+#: 桜ルート九日目-19.ks:448
+msgctxt "page49.0"
+msgid "[if exp=sf.gmature]Shinji raises his arm.[else]His disguise as a brother is starting to fall apart.[endif]"
+msgstr "[if exp=sf.gmature]Shinji kolunu kaldırıyor.[else]Ağabey maskesi dağılmaya başlıyor.[endif]"
+
+#: 桜ルート九日目-19.ks:449
+msgctxt "page49.1"
+msgid "His fury is overflowing… but there’s no need for me to stop him."
+msgstr "Öfkesi taşıyor… ama onu durdurmama gerek yok."
+
+#. ses: sak0919_sin_0200  (sin)
+#: 桜ルート九日目-19.ks:456
+msgctxt "page49.2"
+msgid "“R-Rider[line3]are you going to disobey me?”"
+msgstr "“R-Rider[line3]bana karşı mı geliyorsun?”"
+
+#. ses: sak0919_rad_0050  (rad)
+#: 桜ルート九日目-19.ks:458
+msgctxt "page49.3"
+msgid "“You are not my Master, Shinji. Even if you are her brother, if you intend to harm Sakura, I will kill you.”"
+msgstr "“Sen benim Efendim değilsin, Shinji. Onun ağabeyi olsan bile, Sakura’ya zarar vermeye kalkarsan seni öldürürüm.”"
+
+#: 桜ルート九日目-19.ks:462
+msgctxt "page50.0"
+msgid "Rider releases him."
+msgstr "Rider onu bırakıyor."
+
+#: 桜ルート九日目-19.ks:463
+msgctxt "page50.1"
+msgid "Shinji backs away, clutching his arm where Rider gripped it."
+msgstr "Shinji, Rider’ın kavradığı kolunu tutarak geri çekiliyor."
+
+#. ses: sak0919_sin_0210  (sin)
+#: 桜ルート九日目-19.ks:468
+msgctxt "page51.0"
+msgid "“Ha, haha[line4]I see. You’ll regret that, Rider. No matter what you say, everything will be back to normal when Sakura makes another book."
+msgstr "“Ha, haha[line4]Anlıyorum. Pişman olacaksın, Rider. Ne dersen de, Sakura yeni bir kitap yapınca her şey eski haline dönecek."
+
+#. ses: sak0919_sin_0220  (sin)
+#: 桜ルート九日目-19.ks:470
+msgctxt "page51.1"
+msgid "Do you know what’ll happen to you once you become my Servant again[line4]?”"
+msgstr "Yeniden Hizmetkarım olduğunda başına ne geleceğini biliyor musun[line4]?”"
+
+#. ses: sak0919_rin_0180  (Rin)
+#: 桜ルート九日目-19.ks:475
+msgctxt "page52.0"
+msgid "“It’s useless, Shinji. It’s almost impossible to entrust a Servant to a human, and someone that’s not a magus at that. The transfer using the Command Spell made it possible.”"
+msgstr "“Boşuna, Shinji. Bir Hizmetkarı bir insana, üstelik büyücü olmayan birine emanet etmek neredeyse imkânsız. Komut Büyüsüyle yapılan devir bunu mümkün kıldı.”"
+
+#. ses: sak0919_sin_0230  (sin)
+#: 桜ルート九日目-19.ks:479
+msgctxt "page53.0"
+msgid "“Y-Yeah. There’s one more Command Spell."
+msgstr "“E-Evet. Bir Komut Büyüsü daha var."
+
+#. ses: sak0919_sin_0240  (sin)
+#: 桜ルート九日目-19.ks:481
+msgctxt "page53.1"
+msgid "Sakura [if exp=sf.gmature]won’t disobey[else]will listen to[endif] me, so…”"
+msgstr "Sakura bana [if exp=sf.gmature]karşı gelmez[else]itaat eder[endif], o yüzden…”"
+
+#. ses: sak0919_rin_0190  (Rin)
+#: 桜ルート九日目-19.ks:485
+msgctxt "page54.0"
+msgid "“That’s why this is it. Sakura only has one more Command Spell. If you use it, you’ll have no way to control Rider."
+msgstr "“İşte bu yüzden bu kadar. Sakura’nın sadece bir Komut Büyüsü kaldı. Onu kullanırsan Rider’ı kontrol etmenin yolu kalmaz."
+
+#. ses: sak0919_rin_0200  (Rin)
+#: 桜ルート九日目-19.ks:487
+msgctxt "page54.1"
+msgid "Rider would be freed. You can’t bind a Servant with a fake right made with a Command Spell. It’ll just burn your book like earlier even if you order Rider.”"
+msgstr "Rider özgür kalır. Bir Hizmetkarı, Komut Büyüsüyle yapılmış sahte bir hakla bağlayamazsın. Rider’a emretsen bile kitabın az önceki gibi yanar.”"
+
+#. ses: sak0919_sin_0250  (sin)
+#: 桜ルート九日目-19.ks:492
+msgctxt "page55.0"
+msgid "“Wha[line4] Then I’m…”"
+msgstr "“Ne[line4] O zaman ben…”"
+
+#. ses: sak0919_rin_0210  (Rin)
+#: 桜ルート九日目-19.ks:495
+msgctxt "page55.1"
+msgid "“Yes. You lost your chance to be a Master."
+msgstr "“Evet. Efendi olma şansını kaybettin."
+
+#. ses: sak0919_rin_0220  (Rin)
+#: 桜ルート九日目-19.ks:497
+msgctxt "page55.2"
+msgid "No, you were never a Master as you were only controlling her using a fake Command Spell.”"
+msgstr "Hayır, sen hiçbir zaman Efendi olmadın; onu sadece sahte bir Komut Büyüsüyle kontrol ediyordun.”"
+
+#: 桜ルート九日目-19.ks:501
+msgctxt "page56.0"
+msgid "…A crack runs through."
+msgstr "…Bir çatlak yayılıyor."
+
+#: 桜ルート九日目-19.ks:502
+msgctxt "page56.1"
+msgid "With a sound, the existence of Matou Shinji breaks."
+msgstr "Bir sesle birlikte Matou Shinji’nin varlığı kırılıyor."
+
+#. ses: sak0919_sin_0260  (sin)
+#: 桜ルート九日目-19.ks:511
+msgctxt "page57.0"
+msgid "“Ha[line4]Ha. I see, so it was impossible from the beginning. I have no talent. The old man cast me aside as a failure, and I was pitied by my sister."
+msgstr "“Ha[line4]Ha. Anlıyorum, demek en başından imkânsızmış. Yeteneğim yok. İhtiyar beni başarısız diye kenara attı, kız kardeşim de bana acıdı."
+
+#. ses: sak0919_sin_0270  (sin)
+#: 桜ルート九日目-19.ks:513
+msgctxt "page57.1"
+msgid "…Yeah, it’s only natural. I knew it, I knew it, I knew it, I knew it, I knew it…! I knew from the beginning that I’m not suited!”"
+msgstr "…Evet, çok doğal. Biliyordum, biliyordum, biliyordum, biliyordum, biliyordum…! En başından beri uygun olmadığımı biliyordum!”"
+
+#. ses: sak0919_sak_0020  (Sakura)
+#: 桜ルート九日目-19.ks:522
+msgctxt "page58.0"
+msgid "“[line4]Nii-san.”"
+msgstr "“[line4]Nii-san.”"
+
+#. ses: sak0919_sin_0280  (sin)
+#: 桜ルート九日目-19.ks:525
+msgctxt "page58.1"
+msgid "“No, don’t worry about it, Sakura. This was all just a farce. I knew that I have no talent. You’re the family’s heir. There was no need for me to butt in.”"
+msgstr "“Hayır, takma kafana, Sakura. Hepsi sadece bir maskaralıktı. Yeteneksiz olduğumu biliyordum. Ailenin varisi sensin. Benim araya girmeme gerek yoktu.”"
+
+#. ses: sak0919_sak_0030  (Sakura)
+#: 桜ルート九日目-19.ks:530
+msgctxt "page59.0"
+msgid "“Nii-san.”"
+msgstr "“Nii-san.”"
+
+#. ses: sak0919_sin_0290  (sin)
+#: 桜ルート九日目-19.ks:532
+msgctxt "page59.1"
+msgid "“Yeah, I know, I know."
+msgstr "“Evet, biliyorum, biliyorum."
+
+#. ses: sak0919_sin_0300  (sin)
+#: 桜ルート九日目-19.ks:535
+msgctxt "page59.2"
+msgid "So, Sakura[line4]you continue.”"
+msgstr "O zaman Sakura[line4]sen devam et.”"
+
+#. ses: sak0919_sak_0040  (Sakura)
+#: 桜ルート九日目-19.ks:540
+msgctxt "page60.0"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#. ses: sak0919_sin_0310  (sin)
+#: 桜ルート九日目-19.ks:543
+msgctxt "page60.1"
+msgid "“Fight them in my place![shock count=-3 hmax=30 time=400] Look, Sakura, Emiya and Tohsaka are enemies. If you’re the successor of Matou, then you know what you have to do now…!”"
+msgstr "“Benim yerime onlarla savaş![shock count=-3 hmax=30 time=400] Bak, Sakura, Emiya ve Tohsaka düşman. Matou’nun varisiysen şimdi ne yapman gerektiğini biliyorsun…!”"
+
+#. ses: sak0919_rin_0230  (Rin)
+#: 桜ルート九日目-19.ks:548
+msgctxt "page61.0"
+msgid "“Shinji[line3]haven’t you heard a thing I’ve said?"
+msgstr "“Shinji[line3]söylediklerimden hiçbir şey duymadın mı?"
+
+#. ses: sak0919_rin_0240  (Rin)
+#: 桜ルート九日目-19.ks:550
+msgctxt "page61.1"
+msgid "Sakura won’t fight, and you have no right. We won’t attack you, since you don’t have Rider anymore. Just stay in hiding until the Holy Grail War ends.”"
+msgstr "Sakura savaşmayacak ve senin hakkın yok. Artık Rider’ın olmadığına göre sana saldırmayacağız. Kutsal Kase Savaşı bitene kadar saklanmaya devam et.”"
+
+#. ses: sak0919_sin_0320  (sin)
+#: 桜ルート九日目-19.ks:554
+msgctxt "page62.0"
+msgid "“I’m not asking you. [line3]Come on, Sakura. [if exp=sf.gmature]I’m telling you. You’re going to obey me like always[else]Listen to me. You’re my dear sister[endif], right?”"
+msgstr "“Sana sormuyorum. [line3]Hadi, Sakura. [if exp=sf.gmature]Sana söylüyorum. Her zamanki gibi bana itaat edeceksin[else]Beni dinle. Sen benim sevgili kız kardeşimsin[endif], değil mi?”"
+
+#: 桜ルート九日目-19.ks:558
+msgctxt "page63.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート九日目-19.ks:559
+msgctxt "page63.1"
+msgid "There’s no reply."
+msgstr "Cevap yok."
+
+#: 桜ルート九日目-19.ks:560
+msgctxt "page63.2"
+msgid "Sakura clenches her fists, turns her back to Shinji,"
+msgstr "Sakura yumruklarını sıkıp Shinji’ye sırtını dönüyor,"
+
+#. ses: sak0919_sak_0050  (Sakura)
+#: 桜ルート九日目-19.ks:564
+msgctxt "page63.3"
+msgid "“…I don’t want to. Let’s stop, Nii-san.”"
+msgstr "“…İstemiyorum. Bırakalım, Nii-san.”"
+
+#: 桜ルート九日目-19.ks:566
+msgctxt "page63.4"
+msgid "and clearly refuses his order."
+msgstr "ve emrini açıkça reddediyor."
+
+#. ses: sak0919_sin_0330  (sin)
+#: 桜ルート九日目-19.ks:571
+msgctxt "page64.0"
+msgid "“[line4]Sakura. What did you just say?”"
+msgstr "“[line4]Sakura. Az önce ne dedin?”"
+
+#. ses: sak0919_sak_0060  (Sakura)
+#: 桜ルート九日目-19.ks:574
+msgctxt "page64.1"
+msgid "“…I don’t want to. You broke your promise. You said you wouldn’t kill Senpai, but you broke our promise."
+msgstr "“…İstemiyorum. Sözünü bozdun. Senpai’yi öldürmeyeceğini söylemiştin ama sözümüzü bozdun."
+
+#. ses: sak0919_sak_0070  (Sakura)
+#: 桜ルート九日目-19.ks:576
+msgctxt "page64.2"
+msgid "So[line4]”"
+msgstr "Yani[line4]”"
+
+#: 桜ルート九日目-19.ks:580
+msgctxt "page65.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:581
+msgctxt "page65.1"
+msgid "Sakura doesn’t turn to look at Shinji."
+msgstr "Sakura dönüp Shinji’ye bakmıyor."
+
+#: 桜ルート九日目-19.ks:582
+msgctxt "page65.2"
+msgid "Shinji looks at it like someone else’s matter and laughs."
+msgstr "Shinji bunu başkasının meselesiymiş gibi izleyip gülüyor."
+
+#: 桜ルート九日目-19.ks:589
+msgctxt "page66.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:590
+msgctxt "page66.1"
+msgid "I feel a chill, and in that instant…"
+msgstr "İçimden bir ürperti geçiyor ve o anda…"
+
+#. ses: sak0919_sin_0340  (sin)
+#: 桜ルート九日目-19.ks:597
+msgctxt "page66.2"
+msgid "[if exp=sf.gmature]“[line3]All right. Then you can die.”[else]“[line3]Then I’ll let you have it your way.”[endif]"
+msgstr "[if exp=sf.gmature]“[line3]Pekâlâ. O zaman öl.”[else]“[line3]O zaman istediğin gibi olsun.”[endif]"
+
+#: 桜ルート九日目-19.ks:600
+msgctxt "page66.3"
+msgid "I hear the sound of [if exp=sf.gmature]glass breaking[else]something breaking near Sakura[endif]."
+msgstr "[if exp=sf.gmature]Cam kırılması[else]Sakura’nın yakınında bir şeyin kırılması[endif] gibi bir ses duyuyorum."
+
+#. ses: sak0919_sak_0080  (Sakura)
+#: 桜ルート九日目-19.ks:608
+msgctxt "page67.0"
+msgid "“Ahh[line4]!”"
+msgstr "“Ahh[line4]!”"
+
+#: 桜ルート九日目-19.ks:613
+msgctxt "page67.1"
+msgid "Sakura falls."
+msgstr "Sakura düşüyor."
+
+#: 桜ルート九日目-19.ks:614
+msgctxt "page67.2"
+msgid "Her knees lose strength and she falls to the ground."
+msgstr "Dizlerinin gücü kesiliyor ve yere yığılıyor."
+
+#. ses: sak0919_sin_0350  (sin)
+#: 桜ルート九日目-19.ks:619
+msgctxt "page68.0"
+msgid "[if exp=sf.gmature]“Hah, bye, Sakura! If you’re going to hold a grudge, don’t hold it at me, but hold it against that old man for making your body like that. Well, you were gonna end up like that anyway. It’s better for you to be freed from the pain now[line4]!”[else]“Bye, Sakura. If you’re going to hold a grudge, don’t hold it at me, but hold it against that old man. Well, if you were gonna end up like that anyway, maybe it’s better for you to be freed from the pain now[line4]!”[endif]"
+msgstr "[if exp=sf.gmature]“Hah, hoşça kal, Sakura! Kin güdeceksen bana değil, bedenini öyle yapan o ihtiyara güt. Zaten eninde sonunda öyle olacaktın. Şimdi acıdan kurtulman senin için daha iyi[line4]!”[else]“Hoşça kal, Sakura. Kin güdeceksen bana değil, o ihtiyara güt. Zaten eninde sonunda öyle olacaksan, belki şimdi acıdan kurtulman daha iyidir[line4]!”[endif]"
+
+#: 桜ルート九日目-19.ks:625
+msgctxt "page68.1"
+msgid "Shinji runs away."
+msgstr "Shinji kaçıyor."
+
+#. ses: sak0919_sak_0090  (Sakura)
+#: 桜ルート九日目-19.ks:633
+msgctxt "page69.0"
+msgid "“Ah[line4]ha, ah[line4]!”"
+msgstr "“Ah[line4]ha, ah[line4]!”"
+
+#: 桜ルート九日目-19.ks:635
+msgctxt "page69.1"
+msgid "Sakura [if exp=sf.gmature]tears at[else]clutches[endif] her chest."
+msgstr "Sakura göğsünü [if exp=sf.gmature]parçalarcasına tutuyor[else]kavrıyor[endif]."
+
+#: 桜ルート九日目-19.ks:636
+msgctxt "page69.2"
+msgid "[line3]Her earring breaks and chemical-like liquid is pouring out of it."
+msgstr "[line3]Küpesi kırılmış ve içinden kimyasal gibi bir sıvı akıyor."
+
+#. ses: sak0919_sak_0100  (Sakura)
+#: 桜ルート九日目-19.ks:640
+msgctxt "page70.0"
+msgid "“Ah[line4]no[line4]no……!”"
+msgstr "“Ah[line4]hayır[line4]hayır……!”"
+
+#: 桜ルート九日目-19.ks:643
+msgctxt "page70.1"
+msgid "She goes into convulsions."
+msgstr "Çırpınmaya başlıyor."
+
+#: 桜ルート九日目-19.ks:644
+msgctxt "page70.2"
+msgid "No, it’s worse."
+msgstr "Hayır, daha kötüsü."
+
+#: 桜ルート九日目-19.ks:646
+msgctxt "page70.3"
+msgid "Sakura shakes, on her knees."
+msgstr "Sakura dizlerinin üstünde titriyor."
+
+#: 桜ルート九日目-19.ks:648
+msgctxt "page70.4"
+msgid "[if exp=sf.gmature]Sakura’s[else]She’s[endif] shaking so bad that it seems like she’s going to crumble like a building in an earthquake."
+msgstr "[if exp=sf.gmature]Sakura[else]O[endif] o kadar şiddetle titriyor ki depremde çöken bir bina gibi yıkılacakmış gibi görünüyor."
+
+#. ses: sak0919_shi_0120  (Shirou)
+#: 桜ルート九日目-19.ks:657
+msgctxt "page71.0"
+msgid "“Sakura…!”"
+msgstr "“Sakura…!”"
+
+#: 桜ルート九日目-19.ks:658
+msgctxt "page71.1"
+msgid "I don’t get what’s going on."
+msgstr "Neler olduğunu anlamıyorum."
+
+#: 桜ルート九日目-19.ks:659
+msgctxt "page71.2"
+msgid "In my worry, I run to her."
+msgstr "Endişeyle ona koşuyorum."
+
+#. ses: sak0919_arc_0000  (Archer)
+#: 桜ルート九日目-19.ks:665
+msgctxt "page72.0"
+msgid "“Fool[line4]! Don’t you understand what’s going on!?”"
+msgstr "“Aptal[line4]! Neler olduğunu anlamıyor musun!?”"
+
+#. ses: sak0919_shi_0130  (Shirou)
+#: 桜ルート九日目-19.ks:667
+msgctxt "page72.1"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート九日目-19.ks:668
+msgctxt "page72.2"
+msgid "Someone stops me."
+msgstr "Biri beni durduruyor."
+
+#: 桜ルート九日目-19.ks:669
+msgctxt "page72.3"
+msgid "I don’t know when he got here, but Archer is grabbing my shoulder."
+msgstr "Ne zaman geldiğini bilmiyorum ama Archer omzumu kavrıyor."
+
+#. ses: sak0919_arc_0010  (Archer)
+#: 桜ルート九日目-19.ks:680
+msgctxt "page73.0"
+msgid "“Get away from here. You will not be able to restore her if you feed her without care.”"
+msgstr "“Buradan uzaklaş. Ona özensizce yem verirsen onu eski haline getiremezsin.”"
+
+#: 桜ルート九日目-19.ks:682
+msgctxt "page73.1"
+msgid "Archer pushes me back and says something strange."
+msgstr "Archer beni geri itip tuhaf bir şey söylüyor."
+
+#. ses: sak0919_shi_0140  (Shirou)
+#: 桜ルート九日目-19.ks:686
+msgctxt "page74.0"
+msgid "“Feed her…? What do you mean[line4]?”"
+msgstr "“Ona yem vermek mi…? Ne demek istiyorsun[line4]?”"
+
+#: 桜ルート九日目-19.ks:691
+msgctxt "page74.1"
+msgid "The question dies in my throat."
+msgstr "Soru boğazımda kalıyor."
+
+#: 桜ルート九日目-19.ks:694
+msgctxt "page75.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:695
+msgctxt "page75.1"
+msgid "The hallway tints red."
+msgstr "Koridor kırmızıya boyanıyor."
+
+#: 桜ルート九日目-19.ks:696
+msgctxt "page75.2"
+msgid "The air becomes a mist, moistening our skin, and every wall starts to sweat like honey."
+msgstr "Hava sise dönüşüp tenimizi nemlendiriyor ve bütün duvarlar bal gibi terlemeye başlıyor."
+
+#. ses: sak0919_shi_0150  (Shirou)
+#: 桜ルート九日目-19.ks:701
+msgctxt "page76.0"
+msgid "“Ow, guh[line4]!?”"
+msgstr "“Ay, guh[line4]!?”"
+
+#: 桜ルート九日目-19.ks:702
+msgctxt "page76.1"
+msgid "…My chest is burning."
+msgstr "…Göğsüm yanıyor."
+
+#: 桜ルート九日目-19.ks:703
+msgctxt "page76.2"
+msgid "This air."
+msgstr "Bu hava."
+
+#: 桜ルート九日目-19.ks:704
+msgctxt "page76.3"
+msgid "This red world is a different world made by magic."
+msgstr "Bu kırmızı dünya, büyüyle yaratılmış farklı bir dünya."
+
+#: 桜ルート九日目-19.ks:705
+msgctxt "page76.4"
+msgid "This must be a boundary field that melts everything within its framework, on this premise."
+msgstr "Bu, çerçevesi içindeki her şeyi bu varsayımla eriten bir Sınır Alanı olmalı."
+
+#. ses: sak0919_shi_0160  (Shirou)
+#: 桜ルート九日目-19.ks:709
+msgctxt "page77.0"
+msgid "“Tohsaka, this is[line4]”"
+msgstr "“Tohsaka, bu[line4]”"
+
+#: 桜ルート九日目-19.ks:710
+msgctxt "page77.1"
+msgid "I can’t breathe."
+msgstr "Nefes alamıyorum."
+
+#: 桜ルート九日目-19.ks:711
+msgctxt "page77.2"
+msgid "No, the mist clogs my throat and burns me from the inside when I breathe."
+msgstr "Hayır, sis boğazımı tıkıyor ve nefes aldıkça beni içten yakıyor."
+
+#. ses: sak0919_rin_0250  (Rin)
+#: 桜ルート九日目-19.ks:716
+msgctxt "page78.0"
+msgid "“…It’s the boundary field Shinji set up here."
+msgstr "“…Shinji’nin buraya kurduğu Sınır Alanı."
+
+#. ses: sak0919_rin_0260  (Rin)
+#: 桜ルート九日目-19.ks:718
+msgctxt "page78.1"
+msgid "But it’s much stronger now that Sakura is Rider’s Master.”"
+msgstr "Ama Sakura artık Rider’ın Efendisi olduğu için çok daha güçlü.”"
+
+#. ses: sak0919_shi_0170  (Shirou)
+#: 桜ルート九日目-19.ks:720
+msgctxt "page78.2"
+msgid "“Wha[line6]”"
+msgstr "“Ne[line6]”"
+
+#: 桜ルート九日目-19.ks:728
+msgctxt "page79.0"
+msgid "I look."
+msgstr "Bakıyorum."
+
+#: 桜ルート九日目-19.ks:729
+msgctxt "page79.1"
+msgid "…On the other side of the hallway is Sakura, clawing at her chest in agony,"
+msgstr "…Koridorun diğer ucunda Sakura, acıyla göğsünü tırmalıyor,"
+
+#: 桜ルート九日目-19.ks:732
+msgctxt "page79.2"
+msgid "and Rider, who is confronting Archer to protect Sakura."
+msgstr "ve Sakura’yı korumak için Archer’ın karşısında duran Rider’ı görüyorum."
+
+#. ses: sak0919_arc_0020  (Archer)
+#: 桜ルート九日目-19.ks:737
+msgctxt "page80.0"
+msgid "“[line4]Move aside, Rider. Your master is running wild. She will be addicted to it unless she is stopped before she gets a taste of another’s magical energy.”"
+msgstr "“[line4]Çekil, Rider. Efendin kontrolden çıkmış durumda. Başkasının büyü enerjisini tadmadan durdurulmazsa buna bağımlı olacak.”"
+
+#. ses: sak0919_rad_0060  (rad)
+#: 桜ルート九日目-19.ks:739
+msgctxt "page80.1"
+msgid "“I refuse. My role is to protect my Master. I cannot let you through as long as you are trying to kill Sakura.”"
+msgstr "“Reddediyorum. Görevim Efendimi korumak. Sakura’yı öldürmeye çalıştığın sürece geçmene izin veremem.”"
+
+#. ses: sak0919_arc_0030  (Archer)
+#: 桜ルート九日目-19.ks:744
+msgctxt "page81.0"
+msgid "“…Oh. So you will stand there and let your master die? Your Master is using up magical energy at a high rate. Do you understand that she will certainly die if you leave her alone?”"
+msgstr "“…Ha. Yani Efendin ölürken öylece duracaksın? Efendin büyü enerjisini yüksek hızda tüketiyor. Onu kendi haline bırakırsan kesinlikle öleceğini anlıyor musun?”"
+
+#. ses: sak0919_rad_0070  (rad)
+#: 桜ルート九日目-19.ks:749
+msgctxt "page82.0"
+msgid "“No. She can avoid death if she takes in more magical energy than she loses."
+msgstr "“Hayır. Kaybettiğinden fazla büyü enerjisi alırsa ölümden kurtulabilir."
+
+#. ses: sak0919_rad_0080  (rad)
+#: 桜ルート九日目-19.ks:751
+msgctxt "page82.1"
+msgid "Fortunately, there are two magi here. Shinji escaped, but they cannot escape now. I shall take your Master before Sakura is consumed.”"
+msgstr "Neyse ki burada iki büyücü var. Shinji kaçtı ama onlar şimdi kaçamaz. Sakura tükenmeden önce Efendini alacağım.”"
+
+#. ses: sak0919_arc_0040  (Archer)
+#: 桜ルート九日目-19.ks:756
+msgctxt "page83.0"
+msgid "“Heh[line3]so your character doesn’t change even with a new Master, huh?"
+msgstr "“Heh[line3]yani yeni bir Efendiyle de karakterin değişmiyor, ha?"
+
+#. ses: sak0919_arc_0050  (Archer)
+#: 桜ルート九日目-19.ks:758
+msgctxt "page83.1"
+msgid "It seems you value yourself over other people’s lives.”"
+msgstr "Görünüşe göre kendini başkalarının canından üstün tutuyorsun.”"
+
+#. ses: sak0919_rad_0090  (rad)
+#: 桜ルート九日目-19.ks:760
+msgctxt "page83.2"
+msgid "“That goes for you too. You are trying to protect your Master by ignoring mine.”"
+msgstr "“Bu senin için de geçerli. Benimkini görmezden gelerek kendi Efendini korumaya çalışıyorsun.”"
+
+#. ses: sak0919_arc_0060  (Archer)
+#: 桜ルート九日目-19.ks:762
+msgctxt "page83.3"
+msgid "“I see[line3]then there’s no need for either one of us to hold back[line3]!”[wsay canskip=1]"
+msgstr "“Anlıyorum[line3]o halde ikimizin de çekinmesine gerek yok[line3]!”[wsay canskip=1]"
+
+#: 桜ルート九日目-19.ks:769
+msgctxt "page84.0"
+msgid "Archer charges."
+msgstr "Archer saldırıyor."
+
+#: 桜ルート九日目-19.ks:770
+msgctxt "page84.1"
+msgid "…Without heed for the corrosive boundary field, he rushes at where Sakura still crouches on the ground."
+msgstr "…Aşındırıcı Sınır Alanına aldırmadan Sakura’nın hâlâ yerde çömeldiği yere saldırıyor."
+
+#: 桜ルート九日目-19.ks:787
+msgctxt "page84.2"
+msgid "And he clashes with Rider as she blocks his way."
+msgstr "Ve yolunu kesen Rider’la çarpışıyor."
+
+#. ses: sak0919_shi_0180  (Shirou)
+#: 桜ルート九日目-19.ks:795
+msgctxt "page85.0"
+msgid "“Hey[line3]are you okay with this, Tohsaka!? He started fighting with Rider…!”"
+msgstr "“Hey[line3]buna razı mısın, Tohsaka!? Rider’la dövüşmeye başladı…!”"
+
+#. ses: sak0919_rin_0270  (Rin)
+#: 桜ルート九日目-19.ks:798
+msgctxt "page85.1"
+msgid "“…Of course they have to fight. We won’t last like this. …And as a fellow magus, I have to prevent Sakura from becoming a heretic.”"
+msgstr "“…Tabii ki dövüşmeleri gerek. Böyle dayanamayız. …Ve bir büyücü olarak Sakura’nın sapkına dönüşmesini engellemem gerek.”"
+
+#. ses: sak0919_shi_0190  (Shirou)
+#: 桜ルート九日目-19.ks:803
+msgctxt "page86.0"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 桜ルート九日目-19.ks:804
+msgctxt "page86.1"
+msgid "Heretic…?"
+msgstr "Sapkın…?"
+
+#: 桜ルート九日目-19.ks:805
+msgctxt "page86.2"
+msgid "Are those people who use magic against the law of the Association, or people who cannot stop the Magic Circuit and destroy themselves…?"
+msgstr "Bunlar Birliğin yasasına karşı büyü kullananlar mı, yoksa Büyü Devrelerini durduramayıp kendilerini yok edenler mi…?"
+
+#. ses: sak0919_shi_0200  (Shirou)
+#: 桜ルート九日目-19.ks:810
+msgctxt "page87.0"
+msgid "“[line4]Wait. What is that? Why Sakura?”"
+msgstr "“[line4]Dur. O da ne? Neden Sakura?”"
+
+#. ses: sak0919_rin_0280  (Rin)
+#: 桜ルート九日目-19.ks:813
+msgctxt "page87.1"
+msgid "“She’s running wild. Rider made this boundary field, but Sakura’s the one maintaining it. I don’t know what Shinji did, but Sakura’s attacking indiscriminately now.”"
+msgstr "“Kontrolden çıktı. Bu Sınır Alanını Rider yarattı ama onu sürdüren Sakura. Shinji ne yaptı bilmiyorum ama Sakura şimdi ayrım gözetmeden saldırıyor.”"
+
+#. ses: sak0919_rin_0290  (Rin)
+#: 桜ルート九日目-19.ks:818
+msgctxt "page88.0"
+msgid "“…I bet Sakura is like us. It’s just painful and she just wants air, so she’s sucking on other people’s air, or magical energy in this case. [line3]I can’t leave her be as the supervisor of Fuyuki.”"
+msgstr "“…Sanırım Sakura da bizim gibi. Sadece acı çekiyor ve hava istiyor, o yüzden başkalarının havasını, yani bu durumda büyü enerjisini emiyor. [line3]Fuyuki’nin gözetmeni olarak onu kendi haline bırakamam.”"
+
+#. ses: sak0919_shi_0210  (Shirou)
+#: 桜ルート九日目-19.ks:823
+msgctxt "page89.0"
+msgid "“Wha[line4]? You can’t leave her be? What are you going to do to Sakura!?”"
+msgstr "“Ne[line4]? Kendi haline bırakamaz mısın? Sakura’ya ne yapacaksın!?”"
+
+#. ses: sak0919_rin_0300  (Rin)
+#: 桜ルート九日目-19.ks:826
+msgctxt "page89.1"
+msgid "“…Ask Archer. I only know of one way to stop a magus like that. But Archer might know of some other way.”"
+msgstr "“…Archer’a sor. Böyle bir büyücüyü durdurmanın tek yolunu biliyorum. Ama Archer başka bir yol biliyor olabilir.”"
+
+#. ses: sak0919_rin_0310  (Rin)
+#: 桜ルート九日目-19.ks:831
+msgctxt "page90.0"
+msgid "“…Well, we have to do something about Rider before that anyway. From what I can see, Archer is the stronger of the two, but it seems his output is down.”"
+msgstr "“…Neyse, ondan önce Rider’ı halletmemiz gerek. Gördüğüm kadarıyla ikisinden güçlü olan Archer ama gücü düşmüş gibi.”"
+
+#. ses: sak0919_shi_0220  (Shirou)
+#: 桜ルート九日目-19.ks:833
+msgctxt "page90.1"
+msgid "“…Output is down?”"
+msgstr "“…Gücü mü düştü?”"
+
+#: 桜ルート九日目-19.ks:840
+msgctxt "page91.0"
+msgid "I look back at the hallway."
+msgstr "Koridora geri bakıyorum."
+
+#: 桜ルート九日目-19.ks:846
+msgctxt "page91.1"
+msgid "Archer is overwhelming, even in my eyes."
+msgstr "Archer benim gözümde bile ezici."
+
+#: 桜ルート九日目-19.ks:847
+msgctxt "page91.2"
+msgid "In terms of pure power, he is stronger. There’s no way that Rider can hold him back."
+msgstr "Saf güç olarak o daha güçlü. Rider’ın onu durdurması imkânsız."
+
+#: 桜ルート九日目-19.ks:855
+msgctxt "page92.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:856
+msgctxt "page92.1"
+msgid "But."
+msgstr "Ama."
+
+#: 桜ルート九日目-19.ks:857
+msgctxt "page92.2"
+msgid "It’s strange."
+msgstr "Tuhaf."
+
+#: 桜ルート九日目-19.ks:860
+msgctxt "page93.0"
+msgid "Rider’s strength is her agility."
+msgstr "Rider’ın gücü çevikliği."
+
+#: 桜ルート九日目-19.ks:861
+msgctxt "page93.1"
+msgid "She shouldn’t be good at fights where she has to protect someone."
+msgstr "Birini korumak zorunda kaldığı dövüşlerde iyi olmamalı."
+
+#: 桜ルート九日目-19.ks:863
+msgctxt "page93.2"
+msgid "Being forced to protect someone should put her at a disadvantage."
+msgstr "Birini korumaya zorlanması onu dezavantajlı kılmalı."
+
+#: 桜ルート九日目-19.ks:864
+msgctxt "page93.3"
+msgid "Archer should’ve already defeated her and moved on to Sakura."
+msgstr "Archer onu çoktan yenip Sakura’ya geçmiş olmalıydı."
+
+#: 桜ルート九日目-19.ks:865
+msgctxt "page93.4"
+msgid "But that’s not the case[line4]so could Rider be overwhelming him…?"
+msgstr "Ama öyle değil[line4]yoksa Archer’ı ezen Rider mı…?"
+
+#. ses: sak0919_rad_0100  (rad)
+#: 桜ルート九日目-19.ks:869
+msgctxt "page94.0"
+msgid "“Fu[line4]!”"
+msgstr "“Fu[line4]!”"
+
+#: 桜ルート九日目-19.ks:883
+msgctxt "page94.1"
+msgid "Archer’s sword swings through empty air."
+msgstr "Archer’ın kılıcı boşlukta savruluyor."
+
+#: 桜ルート九日目-19.ks:884
+msgctxt "page94.2"
+msgid "Her hair flowing as she moves, Rider arches back and avoids the attack, then steps in and slashes at Archer."
+msgstr "Saçları hareketiyle akan Rider geriye eğilip saldırıdan kaçıyor, sonra adım atıp Archer’a kılıç savuruyor."
+
+#: 桜ルート九日目-19.ks:898
+msgctxt "page95.0"
+msgid "But Rider isn’t the only one who attacks and defends at the same time."
+msgstr "Ama aynı anda hem saldırıp hem savunan yalnızca Rider değil."
+
+#: 桜ルート九日目-19.ks:899
+msgctxt "page95.1"
+msgid "Archer repels Rider’s dagger with his other sword and pushes her back."
+msgstr "Archer, Rider’ın hançerini diğer kılıcıyla savuşturup onu geri itiyor."
+
+#: 桜ルート九日目-19.ks:902
+msgctxt "page96.0"
+msgid "[line4]Advance and retreat."
+msgstr "[line4]İleri, geri."
+
+#: 桜ルート九日目-19.ks:904
+msgctxt "page96.1"
+msgid "They are evenly matched. Archer cannot press forward, Rider cannot force him back, and they consequently clash swords without any progress."
+msgstr "Dengedeler. Archer ilerleyemiyor, Rider onu geri püskürtemiyor ve sonuç olarak kılıçlar ilerleme olmadan çarpışıyor."
+
+#. ses: sak0919_arc_0070  (Archer)
+#: 桜ルート九日目-19.ks:913
+msgctxt "page97.0"
+msgid "“Kuh[line4]”"
+msgstr "“Kuh[line4]”"
+
+#: 桜ルート九日目-19.ks:918
+msgctxt "page97.1"
+msgid "The impatient one is Archer."
+msgstr "Sabırsızlanan Archer."
+
+#: 桜ルート九日目-19.ks:919
+msgctxt "page97.2"
+msgid "Though his enemy is weaker than him, he cannot repel her, and the boundary field is slowly taking his energy."
+msgstr "Düşmanı ondan zayıf olduğu halde onu püskürtemiyor ve Sınır Alanı yavaş yavaş enerjisini alıyor."
+
+#: 桜ルート九日目-19.ks:922
+msgctxt "page98.0"
+msgid "And to add, Tohsaka and I are at our limits."
+msgstr "Üstelik Tohsaka ve ben sınırlarımızdayız."
+
+#: 桜ルート九日目-19.ks:923
+msgctxt "page98.1"
+msgid "Just stopping our breaths is painful, so being in the hallway stabs at our minds."
+msgstr "Sadece nefesimizi tutmak bile acı verici, koridorda bulunmak zihnimizi bıçak gibi deliyor."
+
+#: 桜ルート九日目-19.ks:924
+msgctxt "page98.2"
+msgid "At this pace, we’ll fall before Archer defeats Rider."
+msgstr "Bu gidişle Archer, Rider’ı yenmeden biz yıkılacağız."
+
+#. ses: sak0919_arc_0080  (Archer)
+#: 桜ルート九日目-19.ks:932
+msgctxt "page99.0"
+msgid "“Damn[line4]”"
+msgstr "“Lanet olsun[line4]”"
+
+#: 桜ルート九日目-19.ks:933
+msgctxt "page99.1"
+msgid "Archer clucks his tongue in annoyance."
+msgstr "Archer sinirle dilini şaklatıyor."
+
+#: 桜ルート九日目-19.ks:934
+msgctxt "page99.2"
+msgid "There."
+msgstr "Orada."
+
+#. ses: sak0919_rad_0110  (rad)
+#: 桜ルート九日目-19.ks:941
+msgctxt "page99.3"
+msgid "“[line3]I understand your power."
+msgstr "“[line3]Gücünü anlıyorum."
+
+#. ses: sak0919_rad_0120  (rad)
+#: 桜ルート九日目-19.ks:943
+msgctxt "page99.4"
+msgid "I am sorry, but you cannot defeat me.”"
+msgstr "Üzgünüm ama beni yenemezsin.”"
+
+#: 桜ルート九日目-19.ks:945
+msgctxt "page99.5"
+msgid "Rider stops and makes an announcement in a regretful voice."
+msgstr "Rider durup pişman bir sesle duyuruyor."
+
+#. ses: sak0919_arc_0090  (Archer)
+#: 桜ルート九日目-19.ks:949
+msgctxt "page100.0"
+msgid "“What…?”"
+msgstr "“Ne…?”"
+
+#. ses: sak0919_rad_0130  (rad)
+#: 桜ルート九日目-19.ks:952
+msgctxt "page100.1"
+msgid "“I said you cannot beat me. You are not using your Noble Phantasm. I do not know if your Master has forbidden you from doing so or if you are concerned for Sakura’s safety."
+msgstr "“Beni yenemezsin dedim. Asil İmgeni kullanmıyorsun. Efendin sana bunu yasakladı mı yoksa Sakura’nın güvenliği için mi endişeleniyorsun bilmiyorum."
+
+#. ses: sak0919_rad_0140  (rad)
+#: 桜ルート九日目-19.ks:954
+msgctxt "page100.2"
+msgid "Regardless, if you will not use it, this is it. You cannot defeat me.”"
+msgstr "Her halükârda kullanmayacaksan bu kadar. Beni yenemezsin.”"
+
+#: 桜ルート九日目-19.ks:957
+msgctxt "page101.0"
+msgid "Planting her feet, her only weapon, Rider confronts Archer."
+msgstr "Tek silahı olan ayaklarını yere basarak Rider, Archer’ın karşısına çıkıyor."
+
+#: 桜ルート九日目-19.ks:958
+msgctxt "page101.1"
+msgid "…She looks so defenseless that the match could be decided if Archer attacked her now."
+msgstr "…O kadar savunmasız görünüyor ki Archer şimdi saldırsa maç belli olabilir."
+
+#. ses: sak0919_arc_0100  (Archer)
+#: 桜ルート九日目-19.ks:962
+msgctxt "page102.0"
+msgid "“…Hah. I’m not worried for your Master. I just think that there is no need."
+msgstr "“…Hah. Senin Efendin için endişelenmiyorum. Sadece buna gerek olmadığını düşünüyorum."
+
+#. ses: sak0919_arc_0110  (Archer)
+#: 桜ルート九日目-19.ks:964
+msgctxt "page102.1"
+msgid "And you cannot use your Noble Phantasm either. Matou Shinji was your Master until just now, so you do not have enough magical energy stocked up to use it.”"
+msgstr "Sen de Asil İmgeni kullanamazsın. Matou Shinji az önceye kadar Efendindi, o yüzden onu kullanacak kadar büyü enerjisi biriktirmedin.”"
+
+#. ses: sak0919_rad_0150  (rad)
+#: 桜ルート九日目-19.ks:969
+msgctxt "page103.0"
+msgid "“Yes. Shinji could not give me magical energy. So I cannot use my Noble Phantasm right now.”"
+msgstr "“Evet. Shinji bana büyü enerjisi veremedi. O yüzden şu anda Asil İmgemi kullanamam.”"
+
+#. ses: sak0919_arc_0120  (Archer)
+#: 桜ルート九日目-19.ks:973
+msgctxt "page104.0"
+msgid "“…That’s right. There’s no need to waste my magical energy against an opponent who will not use it. I will slash you with my next attack, proceed and slash that girl, and everything will end.”"
+msgstr "“…Doğru. Kullanmayacak bir rakibe karşı büyü enerjimi harcamama gerek yok. Bir sonraki saldırımda seni keseceğim, ilerleyip o kızı keseceğim ve her şey bitecek.”"
+
+#. ses: sak0919_rad_0160  (rad)
+#: 桜ルート九日目-19.ks:978
+msgctxt "page105.0"
+msgid "“Yes. Let’s say that’s how it will be."
+msgstr "“Evet. Öyle olacağını varsayalım."
+
+#. ses: sak0919_rad_0170  (rad)
+#: 桜ルート九日目-19.ks:980
+msgctxt "page105.1"
+msgid "It will be easier for me to kill you if that is the case.”"
+msgstr "O durumda seni öldürmem daha kolay olur.”"
+
+#: 桜ルート九日目-19.ks:981
+msgctxt "page105.2"
+msgid "Rider answers calmly."
+msgstr "Rider sakin bir şekilde cevap veriyor."
+
+#: 桜ルート九日目-19.ks:984
+msgctxt "page106.0"
+msgid "[line3]What does she intend to do?"
+msgstr "[line3]Ne yapmayı düşünüyor?"
+
+#: 桜ルート九日目-19.ks:985
+msgctxt "page106.1"
+msgid "Without even readying her weapon, Rider stands against Archer…"
+msgstr "Silahını bile hazırlamadan Rider, Archer’ın karşısında duruyor…"
+
+#. ses: sak0919_sak_0110  (Sakura)
+#: 桜ルート九日目-19.ks:988
+msgctxt "page106.2"
+msgid "“…No, Rider…!”"
+msgstr "“…Hayır, Rider…!”"
+
+#: 桜ルート九日目-19.ks:990
+msgctxt "page106.3"
+msgid "…but stops when she hears the voice."
+msgstr "…ama sesi duyunca duruyor."
+
+#. ses: sak0919_rad_0180  (rad)
+#: 桜ルート九日目-19.ks:994
+msgctxt "page107.0"
+msgid "“Please endure there, Sakura. I will solve everything.”"
+msgstr "“Lütfen orada dayan, Sakura. Her şeyi ben çözeceğim.”"
+
+#. ses: sak0919_sak_0120  (Sakura)
+#: 桜ルート九日目-19.ks:996
+msgctxt "page107.1"
+msgid "“Stop[line3]please stop, Rider. I didn’t call for you for something like this.”"
+msgstr "“Dur[line3]lütfen dur, Rider. Seni böyle bir şey için çağırmadım.”"
+
+#. ses: sak0919_rad_0190  (rad)
+#: 桜ルート九日目-19.ks:998
+msgctxt "page107.2"
+msgid "“…I cannot follow that order. Your life takes priority above all else.”"
+msgstr "“…Bu emre uyamam. Senin hayatın her şeyden önce gelir.”"
+
+#: 桜ルート九日目-19.ks:1002
+msgctxt "page108.0"
+msgid "Rider raises her arm."
+msgstr "Rider kolunu kaldırıyor."
+
+#: 桜ルート九日目-19.ks:1003
+msgctxt "page108.1"
+msgid "There’s four meters between her and Archer."
+msgstr "Onunla Archer arasında dört metre var."
+
+#: 桜ルート九日目-19.ks:1004
+msgctxt "page108.2"
+msgid "Maintaining that distance, the black Servant puts her hand on her face and…"
+msgstr "Bu mesafeyi koruyarak kara Hizmetkar elini yüzüne götürüyor ve…"
+
+#. ses: sak0919_rad_0200  (rad)
+#: 桜ルート九日目-19.ks:1007
+msgctxt "page108.3"
+msgid "“[line3]Also…"
+msgstr "“[line3]Ayrıca…"
+
+#. ses: sak0919_rad_0210  (rad)
+#: 桜ルート九日目-19.ks:1009
+msgctxt "page108.4"
+msgid "This is what you wished for, Sakura.”"
+msgstr "Bunu sen istedin, Sakura.”"
+
+#: 桜ルート九日目-19.ks:1011
+msgctxt "page108.5"
+msgid "…She releases the black seal."
+msgstr "…Kara mührü serbest bırakıyor."
+
+#. ortali metin (@align)
+#: 桜ルート九日目-19.ks:1035
+msgctxt "page109.0"
+msgid "[line4]Everything solidifies at that instant."
+msgstr "[line4]O anda her şey katılaşıyor."
+
+#: 桜ルート九日目-19.ks:1046
+msgctxt "page109.1"
+msgid "Rider’s naked eyes."
+msgstr "Rider’ın çıplak gözleri."
+
+#: 桜ルート九日目-19.ks:1047
+msgctxt "page109.2"
+msgid "They are inhuman eyes, one of the highest rank among numerous mystic eyes."
+msgstr "İnsan dışı gözler, sayısız mistik göz arasında en üst rütbelerden biri."
+
+#: 桜ルート九日目-19.ks:1050
+msgctxt "page109.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:1051
+msgctxt "page109.4"
+msgid "Grey eyes."
+msgstr "Gri gözler."
+
+#: 桜ルート九日目-19.ks:1052
+msgctxt "page109.5"
+msgid "They look like crystals, and they are too abnormal to be called eyeballs."
+msgstr "Kristale benziyorlar ve göz küresi denemeyecek kadar anormaller."
+
+#: 桜ルート九日目-19.ks:1057
+msgctxt "page109.6"
+msgid "The corneas do not take in light."
+msgstr "Korneaları ışığı almıyor."
+
+#: 桜ルート九日目-19.ks:1058
+msgctxt "page109.7"
+msgid "The pupil sees the world through a square."
+msgstr "Gözbebeği dünyayı bir kare içinden görüyor."
+
+#: 桜ルート九日目-19.ks:1059
+msgctxt "page109.8"
+msgid "The iris is solidified, not allowing the eyes to close."
+msgstr "Iris katılaşmış, gözlerin kapanmasına izin vermiyor."
+
+#: 桜ルート九日目-19.ks:1060
+msgctxt "page109.9"
+msgid "The millions of cells that make up the retina are composed of ether."
+msgstr "Retinayı oluşturan milyonlarca hücre eterden meydana gelmiş."
+
+#: 桜ルート九日目-19.ks:1067
+msgctxt "page109.10"
+msgid "[line3]Are they art that the gods admired, or are they nature that the gods cursed?"
+msgstr "[line3]Tanrıların hayran olduğu bir sanat mı, yoksa tanrıların lanetlediği bir doğa mı?"
+
+#: 桜ルート九日目-19.ks:1069
+msgctxt "page109.11"
+msgid "Rider’s gray eyes are abnormal, and at the same time, too beautiful for any human to have."
+msgstr "Rider’ın gri gözleri anormal ve aynı zamanda hiçbir insanın sahip olamayacağı kadar güzel."
+
+#. ses: sak0919_arc_0130  (Archer)
+#: 桜ルート九日目-19.ks:1076
+msgctxt "page109.12"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート九日目-19.ks:1078
+msgctxt "page109.13"
+msgid "Archer is frozen in place."
+msgstr "Archer olduğu yerde donmuş."
+
+#: 桜ルート九日目-19.ks:1079
+msgctxt "page109.14"
+msgid "…It must be because he saw her eyes from such close range."
+msgstr "…Gözlerini bu kadar yakından gördüğü için olmalı."
+
+#: 桜ルート九日目-19.ks:1080
+msgctxt "page109.15"
+msgid "His eyes are frozen even if he wants to close them, and his arms are frozen even if he wants to cover his eyes."
+msgstr "Kapamak istese de gözleri donmuş, gözlerini örtmek istese de kolları donmuş."
+
+#: 桜ルート九日目-19.ks:1081
+msgctxt "page109.16"
+msgid "He tries to charge forward and slash at Rider, but his legs are already petrified up to his knees."
+msgstr "İleri atılıp Rider’a kılıç savurmaya çalışıyor ama bacakları dizlerine kadar taşlaşmış bile."
+
+#. ses: sak0919_rin_0320  (Rin)
+#: 桜ルート九日目-19.ks:1086
+msgctxt "page110.0"
+msgid "“No way, mystic eyes of petrification…!?”"
+msgstr "“Yok artık, taşlaştıran mistik gözler…!?”"
+
+#: 桜ルート九日目-19.ks:1088
+msgctxt "page110.1"
+msgid "Tohsaka’s voice is almost a scream."
+msgstr "Tohsaka’nın sesi neredeyse bir çığlık."
+
+#: 桜ルート九日目-19.ks:1089
+msgctxt "page110.2"
+msgid "…I can’t tell what kind of face she’s making."
+msgstr "…Nasıl bir yüz yaptığını anlayamıyorum."
+
+#: 桜ルート九日目-19.ks:1090
+msgctxt "page110.3"
+msgid "My eyes are also captivated by Rider’s mystic eyes, and I can’t look away."
+msgstr "Benim gözlerim de Rider’ın mistik gözlerine esir olmuş, bakışlarımı çeviremiyorum."
+
+#: 桜ルート九日目-19.ks:1092
+msgctxt "page110.4"
+msgid "My blood is thickening."
+msgstr "Kanım koyulaşıyor."
+
+#: 桜ルート九日目-19.ks:1093
+msgctxt "page110.5"
+msgid "The flow is solidified, and my senses are ceased."
+msgstr "Akış katılaşıyor ve duyularım duruyor."
+
+#: 桜ルート九日目-19.ks:1105
+msgctxt "page111.0"
+msgid "[line4]Mystic eyes."
+msgstr "[line4]Mistik gözler."
+
+#: 桜ルート九日目-19.ks:1106
+msgctxt "page111.1"
+msgid "A single action magic that magi have."
+msgstr "Büyücülerin sahip olduğu tek eylemlik bir büyü."
+
+#: 桜ルート九日目-19.ks:1110
+msgctxt "page112.0"
+msgid "It takes the eyes, passive receptors of the world, and makes them function actively to influence the world."
+msgstr "Dünyanın pasif alıcıları olan gözleri alıp dünyayı etkilemek için aktif çalıştırır."
+
+#: 桜ルート九日目-19.ks:1111
+msgctxt "page112.1"
+msgid "It indiscriminately casts its magic upon anyone within sight, though the effect is vastly increased if the target meets your gaze."
+msgstr "Görüş alanındaki herkese ayrım gözetmeden büyüsünü uygular, ama hedef bakışınızla karşılaşırsa etkisi çok artar."
+
+#: 桜ルート九日目-19.ks:1112
+msgctxt "page112.2"
+msgid "In short, it’s something not to be looked at, and it is a frightening magical nature that entraps anyone that looks at them."
+msgstr "Kısacası bakılmaması gereken bir şeydir ve kendisine bakan herkesi tuzağa düşüren korkunç bir büyü doğasıdır."
+
+#: 桜ルート九日目-19.ks:1116
+msgctxt "page113.0"
+msgid "Their abilities and concealable nature make the mystic eyes proof of a first-rate magus."
+msgstr "Yetenekleri ve gizlenebilir doğası mistik gözleri birinci sınıf bir büyücünün kanıtı yapar."
+
+#: 桜ルート九日目-19.ks:1117
+msgctxt "page113.1"
+msgid "The technique to make one’s own eyes into a Magic Circuit is close to that of a Magic Crest."
+msgstr "Kişinin kendi gözlerini bir Büyü Devresine dönüştürme tekniği, Büyü Mührününkine yakındır."
+
+#: 桜ルート九日目-19.ks:1121
+msgctxt "page114.0"
+msgid "But then, artificial mystic eyes only have strong enough powers to cast Charm or Whisper."
+msgstr "Ama yapay mistik gözlerin gücü ancak Büyüleme ya da Fısıldama yapmaya yeter."
+
+#: 桜ルート九日目-19.ks:1122
+msgctxt "page114.1"
+msgid "Possessors of truly powerful mystic eyes are always born with them."
+msgstr "Gerçekten güçlü mistik gözlerin sahipleri onlarla doğar."
+
+#: 桜ルート九日目-19.ks:1126
+msgctxt "page115.0"
+msgid "Binding. Coercion. Contract. Burning. Illusion. Extreme luck."
+msgstr "Bağlama. Zorlama. Sözleşme. Yakma. İllüzyon. Aşırı şans."
+
+#: 桜ルート九日目-19.ks:1128
+msgctxt "page115.1"
+msgid "Mystic eyes that directly intervene with another’s fate are called Noble Color, and among the highest-ranked of them are the eyes of petrification."
+msgstr "Başkasının kaderine doğrudan müdahale eden mistik gözlere Noble Color denir ve bunların en üst rütbelilerinden biri taşlaştıran gözlerdir."
+
+#: 桜ルート九日目-19.ks:1132
+msgctxt "page116.0"
+msgid "No magus of this age possesses these eyes."
+msgstr "Bu çağda hiçbir büyücü bu gözlere sahip değil."
+
+#: 桜ルート九日目-19.ks:1133
+msgctxt "page116.1"
+msgid "There are only a few magi that make petrification magic possible."
+msgstr "Taşlaştırma büyüsünü mümkün kılan sadece birkaç büyücü var."
+
+#: 桜ルート九日目-19.ks:1134
+msgctxt "page116.2"
+msgid "How great a miracle is it to be possible to petrify others just by looking?"
+msgstr "Sadece bakarak başkalarını taşlaştırabilmek ne büyük bir mucize?"
+
+#: 桜ルート九日目-19.ks:1139
+msgctxt "page117.0"
+msgid "…Breaker Gorgon."
+msgstr "…Breaker Gorgon."
+
+#: 桜ルート九日目-19.ks:1141
+msgctxt "page117.1"
+msgid "It is the curse of the gods sealed by the powers of shrines."
+msgstr "Tapınakların güçleriyle mühürlenmiş tanrıların laneti."
+
+#: 桜ルート九日目-19.ks:1142
+msgctxt "page117.2"
+msgid "It is said that such evil eyes were only possessed by evil beasts and spirits in the age of the gods."
+msgstr "Bu tür kötü gözlerin tanrılar çağında yalnızca kötü canavarlara ve ruhlara ait olduğu söylenir."
+
+#: 桜ルート九日目-19.ks:1144
+msgctxt "page117.3"
+msgid "The magical Noble Phantasm that can petrify people with its glance, the symbol of the heroic spirit Medusa[line4]!"
+msgstr "Bakışıyla insanları taşlaştırabilen büyülü Asil İmge, Kahraman Ruh Medusa’nın sembolü[line4]!"
+
+#. ses: sak0919_arc_0140  (Archer)
+#: 桜ルート九日目-19.ks:1158
+msgctxt "page118.0"
+msgid "“[line3]Get away, Rin! The real attack is coming…!”"
+msgstr "“[line3]Uzaklaş, Rin! Asıl saldırı geliyor…!”"
+
+#: 桜ルート九日目-19.ks:1160
+msgctxt "page118.1"
+msgid "Archer screams, his body now petrified up to his waist."
+msgstr "Archer bağırıyor, bedeni artık beline kadar taşlaşmış."
+
+#: 桜ルート九日目-19.ks:1161
+msgctxt "page118.2"
+msgid "…Beyond him…"
+msgstr "…Onun ötesinde…"
+
+#: 桜ルート九日目-19.ks:1162
+msgctxt "page118.3"
+msgid "A dark-red wave is expanding from within Rider, who has released her mystic eyes."
+msgstr "Mistik gözlerini serbest bırakan Rider’ın içinden koyu kırmızı bir dalga yayılıyor."
+
+#. ses: sak0919_rin_0330  (Rin)
+#: 桜ルート九日目-19.ks:1166
+msgctxt "page119.0"
+msgid "“Wait… even if you tell me…!”"
+msgstr "“Bekle… sen söyleyince…!”"
+
+#: 桜ルート九日目-19.ks:1168
+msgctxt "page119.1"
+msgid "Tohsaka is moving too slowly."
+msgstr "Tohsaka çok yavaş hareket ediyor."
+
+#: 桜ルート九日目-19.ks:1169
+msgctxt "page119.2"
+msgid "Something terrible is flowing forth from the other side of the hallway."
+msgstr "Koridorun diğer ucundan korkunç bir şey akıyor."
+
+#: 桜ルート九日目-19.ks:1170
+msgctxt "page119.3"
+msgid "The wave becomes sharp like a spear and aims straight at Tohsaka."
+msgstr "Dalga bir mızrak gibi keskinleşip doğrudan Tohsaka’yı hedef alıyor."
+
+#: 桜ルート九日目-19.ks:1173
+msgctxt "page120.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-19.ks:1174
+msgctxt "page120.1"
+msgid "She’ll die."
+msgstr "Ölecek."
+
+#: 桜ルート九日目-19.ks:1175
+msgctxt "page120.2"
+msgid "Tohsaka must be more entranced than me, as she cannot even move a step."
+msgstr "Tohsaka benden de çok büyülenmiş olmalı, bir adım bile atamıyor."
+
+#: 桜ルート九日目-19.ks:1177
+msgctxt "page120.3"
+msgid "Unable to dodge, she will be impaled by the spear."
+msgstr "Kaçamayınca mızrakla delinecek."
+
+#: 桜ルート九日目-19.ks:1178
+msgctxt "page120.4"
+msgid "With the scene of several seconds in the future in mind, I…"
+msgstr "Saniyeler sonrasının manzarasını aklımda tutarak, ben…"
+

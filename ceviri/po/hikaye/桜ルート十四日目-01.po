@@ -1,0 +1,686 @@
+# Fate/stay night Realta Nua - 桜ルート十四日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十四日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1401_shi_0000  (Shirou)
+#: 桜ルート十四日目-01.ks:14
+msgctxt "page0.0"
+msgid "“[line8]What?”"
+msgstr "“[line8]Ne?”"
+
+#: 桜ルート十四日目-01.ks:16
+msgctxt "page0.1"
+msgid "The first thing I feel after returning home is an icy chill."
+msgstr "Eve döndükten sonra hissettiğim ilk şey buz gibi bir ürperti."
+
+#: 桜ルート十四日目-01.ks:17
+msgctxt "page0.2"
+msgid "Nothing’s wrong, and there’s no sign of danger."
+msgstr "Bir sorun yok, tehlike belirtisi de yok."
+
+#: 桜ルート十四日目-01.ks:18
+msgctxt "page0.3"
+msgid "But I have a bad feeling."
+msgstr "Ama içimde kötü bir his var."
+
+#: 桜ルート十四日目-01.ks:23
+msgctxt "page1.0"
+msgid "There’s nobody in the living room."
+msgstr "Oturma odasında kimse yok."
+
+#: 桜ルート十四日目-01.ks:24
+msgctxt "page1.1"
+msgid "Illya is sleeping in her room."
+msgstr "Illya odasında uyuyor."
+
+#: 桜ルート十四日目-01.ks:25
+msgctxt "page1.2"
+msgid "Tohsaka is preparing for the projection in her room."
+msgstr "Tohsaka odasında yansıtma için hazırlanıyor."
+
+#: 桜ルート十四日目-01.ks:27
+msgctxt "page1.3"
+msgid "Sakura is[line4]"
+msgstr "Sakura[line4]"
+
+#. ses: sak1401_shi_0010  (Shirou)
+#: 桜ルート十四日目-01.ks:32
+msgctxt "page2.0"
+msgid "“I’m coming in, Sakura.”"
+msgstr "“Giriyorum, Sakura.”"
+
+#: 桜ルート十四日目-01.ks:33
+msgctxt "page2.1"
+msgid "I call out and place my hand on the doorknob."
+msgstr "Seslenip elimi kapı koluna koyuyorum."
+
+#: 桜ルート十四日目-01.ks:35
+msgctxt "page2.2"
+msgid "[line3]I feel a cold sensation on my back."
+msgstr "[line3]Sırtımda soğuk bir his duyuyorum."
+
+#: 桜ルート十四日目-01.ks:37
+msgctxt "page2.3"
+msgid "I shake off my uneasiness and open the door."
+msgstr "Huzursuzluğumu silkeleyip kapıyı açıyorum."
+
+#. ses: sak1401_shi_0020  (Shirou)
+#: 桜ルート十四日目-01.ks:46
+msgctxt "page3.0"
+msgid "“Sakura.”"
+msgstr "“Sakura.”"
+
+#. ses: sak1401_shi_0030  (Shirou)
+#: 桜ルート十四日目-01.ks:54
+msgctxt "page3.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十四日目-01.ks:55
+msgctxt "page3.2"
+msgid "I see Rider for a second, but her figure disappears."
+msgstr "Bir an Rider'ı görüyorum ama figürü kayboluyor."
+
+#: 桜ルート十四日目-01.ks:56
+msgctxt "page3.3"
+msgid "Behind her…"
+msgstr "Arkasında…"
+
+#: 桜ルート十四日目-01.ks:57
+msgctxt "page3.4"
+msgid "The bed which Sakura should be in is empty."
+msgstr "Sakura'nın içinde olması gereken yatak boş."
+
+#. ses: sak1401_shi_0040  (Shirou)
+#: 桜ルート十四日目-01.ks:66
+msgctxt "page4.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十四日目-01.ks:67
+msgctxt "page4.1"
+msgid "The light turns on."
+msgstr "Işık yanıyor."
+
+#. ses: sak1401_shi_0050  (Shirou)
+#: 桜ルート十四日目-01.ks:69
+msgctxt "page4.2"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十四日目-01.ks:75
+msgctxt "page4.3"
+msgid "I look around in surprise."
+msgstr "Şaşkınlıkla etrafıma bakıyorum."
+
+#. ses: sak1401_rin_0000  (Rin)
+#: 桜ルート十四日目-01.ks:82
+msgctxt "page4.4"
+msgid "“Welcome back. I won’t ask where you were, but you certainly took your time.”"
+msgstr "“Hoş geldin. Nerede olduğunu sormayacağım ama epey oyalandın.”"
+
+#. ses: sak1401_shi_0060  (Shirou)
+#: 桜ルート十四日目-01.ks:87
+msgctxt "page5.0"
+msgid "“Tohsaka…? What is this[line4]?”"
+msgstr "“Tohsaka…? Bu da ne[line4]?”"
+
+#. ses: sak1401_rin_0010  (Rin)
+#: 桜ルート十四日目-01.ks:89
+msgctxt "page5.1"
+msgid "“Isn’t it obvious? Sakura went out by herself, and Rider has been glaring at me until now."
+msgstr "“Belli değil mi? Sakura tek başına dışarı çıktı ve Rider şimdiye kadar bana dik dik baktı."
+
+#. ses: sak1401_rin_0020  (Rin)
+#: 桜ルート十四日目-01.ks:91
+msgctxt "page5.2"
+msgid "…I guess she’s under orders not to hurt you. She switched to spirit form and ran out as soon as you came in.”"
+msgstr "…Sanırım sana zarar vermemesi için emir almış. Sen girer girmez ruh haline geçip dışarı koştu.”"
+
+#. ses: sak1401_shi_0070  (Shirou)
+#: 桜ルート十四日目-01.ks:95
+msgctxt "page6.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十四日目-01.ks:96
+msgctxt "page6.1"
+msgid "Tohsaka sounds calm."
+msgstr "Tohsaka sakin konuşuyor."
+
+#: 桜ルート十四日目-01.ks:97
+msgctxt "page6.2"
+msgid "…No, that’s not it."
+msgstr "…Hayır, öyle değil."
+
+#: 桜ルート十四日目-01.ks:98
+msgctxt "page6.3"
+msgid "Her voice doesn’t sound calm."
+msgstr "Sesi sakin gelmiyor."
+
+#: 桜ルート十四日目-01.ks:99
+msgctxt "page6.4"
+msgid "Her tone is one of cold disinterest, as if she’s given up on something."
+msgstr "Tonu, bir şeyden vazgeçmiş gibi soğuk bir ilgisizlik taşıyor."
+
+#. ses: sak1401_shi_0080  (Shirou)
+#: 桜ルート十四日目-01.ks:103
+msgctxt "page7.0"
+msgid "“[line4]Tohsaka. Sakura really went out…?”"
+msgstr "“[line4]Tohsaka. Sakura gerçekten dışarı mı çıktı…?”"
+
+#. ses: sak1401_rin_0030  (Rin)
+#: 桜ルート十四日目-01.ks:105
+msgctxt "page7.1"
+msgid "“It’s true. She was gone before you left, so it’s already been two hours."
+msgstr "“Doğru. Sen çıkmadan önce gitmişti, yani çoktan iki saat oldu."
+
+#. ses: sak1401_rin_0040  (Rin)
+#: 桜ルート十四日目-01.ks:107
+msgctxt "page7.2"
+msgid "I don’t know what her intentions are, but I guess she doesn’t want to follow our directions. She had Rider stop me from going after her, so she must not want us to know what she’s doing.”"
+msgstr "Niyetinin ne olduğunu bilmiyorum ama sanırım talimatlarımıza uymak istemiyor. Peşinden gitmemi Rider'a engelletti, yani ne yaptığını bilmemizi istemiyor olmalı.”"
+
+#. ses: sak1401_shi_0090  (Shirou)
+#: 桜ルート十四日目-01.ks:111
+msgctxt "page8.0"
+msgid "“Don’t be stupid…! Sakura wouldn’t hide things… from… us[line4]”"
+msgstr "“Saçmalama…! Sakura bir şey saklamaz… bizden[line4]”"
+
+#: 桜ルート十四日目-01.ks:113
+msgctxt "page8.1"
+msgid "I can’t say for certain."
+msgstr "Emin olarak söyleyemiyorum."
+
+#: 桜ルート十四日目-01.ks:114
+msgctxt "page8.2"
+msgid "…Sakura’s nightmare."
+msgstr "…Sakura'nın kâbusu."
+
+#: 桜ルート十四日目-01.ks:115
+msgctxt "page8.3"
+msgid "I have no idea what Sakura thought about her deteriorating body."
+msgstr "Sakura'nın bozulan bedeni hakkında ne düşündüğüne dair hiçbir fikrim yok."
+
+#. ses: sak1401_shi_0100  (Shirou)
+#: 桜ルート十四日目-01.ks:119
+msgctxt "page9.0"
+msgid "“We have to bring her back…! If we leave her alone, it’ll…”"
+msgstr "“Onu geri getirmeliyiz…! Yalnız bırakırsak…”"
+
+#. ses: sak1401_rin_0050  (Rin)
+#: 桜ルート十四日目-01.ks:121
+msgctxt "page9.1"
+msgid "“There may be victims. She might drain magical energy from anyone she sees, like when she attacked me at school."
+msgstr "“Kurbanlar olabilir. Okulda bana saldırdığı gibi gördüğü herkesten büyü enerjisi emebilir."
+
+#. ses: sak1401_rin_0060  (Rin)
+#: 桜ルート十四日目-01.ks:123
+msgctxt "page9.2"
+msgid "No one was attacked by the shadow last night, right? So she must be hungry.”"
+msgstr "Dün gece kimseye gölge saldırmadı, değil mi? O yüzden aç olmalı.”"
+
+#. ses: sak1401_shi_0110  (Shirou)
+#: 桜ルート十四日目-01.ks:127
+msgctxt "page10.0"
+msgid "“[line12]Tohsaka.”"
+msgstr "“[line12]Tohsaka.”"
+
+#: 桜ルート十四日目-01.ks:129
+msgctxt "page10.1"
+msgid "Tohsaka looks away and swallows her words."
+msgstr "Tohsaka başka tarafa bakıp sözlerini yutuyor."
+
+#: 桜ルート十四日目-01.ks:130
+msgctxt "page10.2"
+msgid "Her eyes say to give up,"
+msgstr "Gözleri vazgeç diyor,"
+
+#: 桜ルート十四日目-01.ks:131
+msgctxt "page10.3"
+msgid "telling me it’s all over."
+msgstr "her şeyin bittiğini söylüyor bana."
+
+#. ses: sak1401_shi_0120  (Shirou)
+#: 桜ルート十四日目-01.ks:135
+msgctxt "page11.0"
+msgid "“Tohsaka, you…”"
+msgstr "“Tohsaka, sen…”"
+
+#. ses: sak1401_rin_0070  (Rin)
+#: 桜ルート十四日目-01.ks:138
+msgctxt "page11.1"
+msgid "“We can look for Sakura. I agree with that."
+msgstr "“Sakura'yı arayabiliriz. Buna katılıyorum."
+
+#. ses: sak1401_rin_0080  (Rin)
+#: 桜ルート十四日目-01.ks:140
+msgctxt "page11.2"
+msgid "But[line3]once we find her… You know what to do if Sakura isn’t herself anymore, right?”"
+msgstr "Ama[line3]onu bulduktan sonra… Sakura artık kendisi değilse ne yapman gerektiğini biliyorsun, değil mi?”"
+
+#. ses: sak1401_shi_0130  (Shirou)
+#: 桜ルート十四日目-01.ks:144
+msgctxt "page12.0"
+msgid "“[line3]That’s not possible. Sakura will always be Sakura.”"
+msgstr "“[line3]Bu mümkün değil. Sakura her zaman Sakura olacak.”"
+
+#. ses: sak1401_rin_0090  (Rin)
+#: 桜ルート十四日目-01.ks:147
+msgctxt "page12.1"
+msgid "“Are you insane? Can’t you tell she’s at her limit? Give up already, Shirou. If you keep protecting her, you’ll be the first one to die[line4]”"
+msgstr "“Delirdin mi? Sınırında olduğunu göremiyor musun? Artık vazgeç, Shirou. Onu korumaya devam edersen ilk ölen sen olacaksın[line4]”"
+
+#. ses: sak1401_shi_0140  (Shirou)
+#: 桜ルート十四日目-01.ks:151
+msgctxt "page13.0"
+msgid "“We can make stupid speculations later. We need to find Sakura and bring her home right now. After that I’ll argue with you as long as you like, so shut up for now…!”"
+msgstr "“Aptalca tahminleri sonra yürütebiliriz. Şimdi Sakura'yı bulup eve getirmemiz gerek. Ondan sonra istediğin kadar seninle tartışırım, o yüzden şimdilik sus…!”"
+
+#. ses: sak1401_rin_0100  (Rin)
+#: 桜ルート十四日目-01.ks:154
+msgctxt "page13.1"
+msgid "“Hey, wait, Shirou[line4]!”"
+msgstr "“Hey, dur, Shirou[line4]!”"
+
+#: 桜ルート十四日目-01.ks:169
+msgctxt "page14.0"
+msgid "I run through the hallway."
+msgstr "Koridordan koşuyorum."
+
+#: 桜ルート十四日目-01.ks:170
+msgctxt "page14.1"
+msgid "I don’t have time to wonder where Sakura went."
+msgstr "Sakura'nın nereye gittiğini düşünecek vaktim yok."
+
+#. ses: sak1401_rin_0110  (Rin)
+#: 桜ルート十四日目-01.ks:173
+msgctxt "page14.2"
+msgid "‘[line4]It’s over now, Shirou.’[r][wsay canskip=1]"
+msgstr "‘[line4]Artık bitti, Shirou.’[r][wsay canskip=1]"
+
+#: 桜ルート十四日目-01.ks:175
+msgctxt "page14.3"
+msgid "I run outside at full speed, as if denying her words."
+msgstr "Sözlerini inkâr edercesine tüm hızımla dışarı koşuyorum."
+
+#. ses: sak1401_iri_0000  (Illya)
+#: 桜ルート十四日目-01.ks:179
+msgctxt "page15.0"
+msgid "“Shirou. Are you going to go look for Sakura?”"
+msgstr "“Shirou. Sakura'yı aramaya mı gidiyorsun?”"
+
+#: 桜ルート十四日目-01.ks:181
+msgctxt "page15.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十四日目-01.ks:182
+msgctxt "page15.2"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート十四日目-01.ks:183
+msgctxt "page15.3"
+msgid "Someone unexpected calls to me from behind."
+msgstr "Arkamdan beklenmedik biri sesleniyor."
+
+#: 桜ルート十四日目-01.ks:192
+msgctxt "page16.0"
+msgid "…When did she come here?"
+msgstr "…Buraya ne zaman geldi?"
+
+#: 桜ルート十四日目-01.ks:193
+msgctxt "page16.1"
+msgid "Illya is watching me from a distance, as if there’s a wall between us."
+msgstr "Illya aramızda bir duvar varmış gibi uzaktan bana bakıyor."
+
+#. ses: sak1401_shi_0150  (Shirou)
+#: 桜ルート十四日目-01.ks:197
+msgctxt "page17.0"
+msgid "“…Illya.”"
+msgstr "“…Illya.”"
+
+#. ses: sak1401_iri_0010  (Illya)
+#: 桜ルート十四日目-01.ks:199
+msgctxt "page17.1"
+msgid "“Tell me, Shirou. Are you going to go look for Sakura?”"
+msgstr "“Söyle bana, Shirou. Sakura'yı aramaya mı gidiyorsun?”"
+
+#: 桜ルート十四日目-01.ks:200
+msgctxt "page17.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-01.ks:201
+msgctxt "page17.3"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#: 桜ルート十四日目-01.ks:202
+msgctxt "page17.4"
+msgid "Illya’s voice is tense."
+msgstr "Illya'nın sesi gergin."
+
+#: 桜ルート十四日目-01.ks:203
+msgctxt "page17.5"
+msgid "The despair in her voice is different from Tohsaka’s. As a Holy Grail, Illya must understand what condition Sakura is in."
+msgstr "Sesindeki umutsuzluk Tohsaka'nınkinden farklı. Bir Kutsal Kase olarak Illya, Sakura'nın ne durumda olduğunu anlıyor olmalı."
+
+#. ses: sak1401_iri_0020  (Illya)
+#: 桜ルート十四日目-01.ks:207
+msgctxt "page18.0"
+msgid "“I see. But Shirou, Sakura went outside by herself because she didn’t want you to see her. She’s scared and doesn’t want to die, but she still chose to end herself in order to protect you."
+msgstr "“Anlıyorum. Ama Shirou, Sakura tek başına dışarı çıktı çünkü onu görmeni istemiyordu. Korkuyor ve ölmek istemiyor ama yine de seni korumak için kendini bitirmeyi seçti."
+
+#. ses: sak1401_iri_0030  (Illya)
+#: 桜ルート十四日目-01.ks:209
+msgctxt "page18.1"
+msgid "The Sakura you like doesn’t exist anymore. She went out by herself to eliminate herself.”"
+msgstr "Sevdiğin Sakura artık yok. Kendini ortadan kaldırmak için tek başına dışarı çıktı.”"
+
+#: 桜ルート十四日目-01.ks:212
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-01.ks:213
+msgctxt "page19.1"
+msgid "Illya looks straight at me."
+msgstr "Illya dosdoğru bana bakıyor."
+
+#: 桜ルート十四日目-01.ks:214
+msgctxt "page19.2"
+msgid "I meet her gaze and shake my head."
+msgstr "Bakışlarına karşılık verip başımı sallıyorum."
+
+#: 桜ルート十四日目-01.ks:215
+msgctxt "page19.3"
+msgid "I won’t let that happen."
+msgstr "Buna izin vermeyeceğim."
+
+#: 桜ルート十四日目-01.ks:216
+msgctxt "page19.4"
+msgid "Even if Sakura isn’t Sakura anymore, there’s only one thing I’m going to do."
+msgstr "Sakura artık Sakura olmasa bile yapacağım tek bir şey var."
+
+#. ses: sak1401_iri_0040  (Illya)
+#: 桜ルート十四日目-01.ks:220
+msgctxt "page20.0"
+msgid "“……I see. But Shirou. Both Sakura and I have another self in us. It’s probably not the Illya you know, and it’s not the Sakura you know."
+msgstr "“……Anlıyorum. Ama Shirou. Hem Sakura'nın hem de benim içimde başka bir benlik var. Muhtemelen tanıdığın Illya değil ve tanıdığın Sakura da değil."
+
+#. ses: sak1401_iri_0050  (Illya)
+#: 桜ルート十四日目-01.ks:222
+msgctxt "page20.1"
+msgid "Sakura won’t come back. She’ll just be a different person after she changes."
+msgstr "Sakura geri gelmeyecek. Değiştikten sonra sadece başka biri olacak."
+
+#. ses: sak1401_iri_0060  (Illya)
+#: 桜ルート十四日目-01.ks:224
+msgctxt "page20.2"
+msgid "But you still refuse to kill her?”"
+msgstr "Ama yine de onu öldürmeyi reddediyor musun?”"
+
+#: 桜ルート十四日目-01.ks:227
+msgctxt "page21.0"
+msgid "A quiet question."
+msgstr "Sessiz bir soru."
+
+#: 桜ルート十四日目-01.ks:228
+msgctxt "page21.1"
+msgid "This is what Illya really means."
+msgstr "Illya'nın gerçekten kastettiği bu."
+
+#: 桜ルート十四日目-01.ks:229
+msgctxt "page21.2"
+msgid "The Holy Grail is made with the premise of it breaking down."
+msgstr "Kutsal Kase bozulacağı varsayımıyla yapılır."
+
+#: 桜ルート十四日目-01.ks:230
+msgctxt "page21.3"
+msgid "So I don’t need to hesitate about destroying it."
+msgstr "Yani onu yok etmekten çekinmeme gerek yok."
+
+#: 桜ルート十四日目-01.ks:231
+msgctxt "page21.4"
+msgid "But to me, it sounds like she’s talking about herself rather than about Sakura."
+msgstr "Ama bana kalırsa Sakura'dan çok kendisinden bahsediyor gibi geliyor."
+
+#. ses: sak1401_iri_0070  (Illya)
+#: 桜ルート十四日目-01.ks:235
+msgctxt "page22.0"
+msgid "“Shirou. Let me ask you one more time."
+msgstr "“Shirou. Sana bir kez daha soracağım."
+
+#. ses: sak1401_iri_0080  (Illya)
+#: 桜ルート十四日目-01.ks:237
+msgctxt "page22.1"
+msgid "Are you still going to go look for Sakura?”"
+msgstr "Hâlâ Sakura'yı aramaya mı gideceksin?”"
+
+#: 桜ルート十四日目-01.ks:238
+msgctxt "page22.2"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十四日目-01.ks:239
+msgctxt "page22.3"
+msgid "I don’t know how much emotion her question carries."
+msgstr "Sorusunun ne kadar duygu taşıdığını bilmiyorum."
+
+#: 桜ルート十四日目-01.ks:240
+msgctxt "page22.4"
+msgid "So I honestly tell her the path I chose."
+msgstr "O yüzden seçtiğim yolu dürüstçe söylüyorum."
+
+#. ses: sak1401_shi_0160  (Shirou)
+#: 桜ルート十四日目-01.ks:244
+msgctxt "page23.0"
+msgid "“Yes, I’m going to go look for her. Sakura will always be Sakura to me. The same goes for you. Even if you turn into a mysterious thing like a Holy Grail, you’ll still be Illya.”"
+msgstr "“Evet, onu aramaya gideceğim. Sakura benim için her zaman Sakura olacak. Senin için de aynı. Kutsal Kase gibi gizemli bir şeye dönüşsen bile Illya olarak kalacaksın.”"
+
+#. ses: sak1401_shi_0161  (Shirou)
+#: 桜ルート十四日目-01.ks:248
+msgctxt "page24.0"
+msgid "“…No matter how much you may have changed."
+msgstr "“…Ne kadar değişmiş olursan ol."
+
+#. ses: sak1401_shi_0162  (Shirou)
+#: 桜ルート十四日目-01.ks:250
+msgctxt "page24.1"
+msgid "If Illya is inside you, you’ll be the Illya I know.”"
+msgstr "İçinde Illya varsa, tanıdığım Illya olacaksın.”"
+
+#: 桜ルート十四日目-01.ks:254
+msgctxt "page25.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#. ses: sak1401_shi_0170  (Shirou)
+#: 桜ルート十四日目-01.ks:256
+msgctxt "page25.1"
+msgid "“I don’t know about difficult things. That’s all I care about.”"
+msgstr "“Zor şeyleri bilmem. Önemsediğim tek şey bu.”"
+
+#: 桜ルート十四日目-01.ks:263
+msgctxt "page26.0"
+msgid "I put my hand on the door."
+msgstr "Elimi kapıya koyuyorum."
+
+#. ses: sak1401_iri_0110  (Illya)
+#: 桜ルート十四日目-01.ks:265
+msgctxt "page26.1"
+msgid "“…It’s Zouken’s place. That’s the only place Sakura would go to.”"
+msgstr "“…Zouken'in yeri. Sakura'nın gideceği tek yer orası.”"
+
+#: 桜ルート十四日目-01.ks:266
+msgctxt "page26.2"
+msgid "I hear her behind me."
+msgstr "Onu arkamdan duyuyorum."
+
+#. ses: sak1401_shi_0180  (Shirou)
+#: 桜ルート十四日目-01.ks:268
+msgctxt "page26.3"
+msgid "“All right. Please wait here, Illya. I’ll go find Sakura and bring her back right away.”"
+msgstr "“Tamam. Lütfen burada bekle, Illya. Sakura'yı bulup hemen geri getireceğim.”"
+
+#: 桜ルート十四日目-01.ks:272
+msgctxt "page27.0"
+msgid "I leave."
+msgstr "Çıkıyorum."
+
+#: 桜ルート十四日目-01.ks:274
+msgctxt "page27.1"
+msgid "Illya stays standing in the hallway, as if seeing off something very far away."
+msgstr "Illya, çok uzaklardaki bir şeyi uğurlar gibi koridorda dikilip kalıyor."
+
+#: 桜ルート十四日目-01.ks:281
+msgctxt "page28.0"
+msgid "I reach the Matou household."
+msgstr "Matou evine varıyorum."
+
+#: 桜ルート十四日目-01.ks:282
+msgctxt "page28.1"
+msgid "I’m not out of breath."
+msgstr "Nefes nefese değilim."
+
+#: 桜ルート十四日目-01.ks:283
+msgctxt "page28.2"
+msgid "My body has to be tired from all the running, but it doesn’t complain to me at all."
+msgstr "Bunca koşudan sonra bedenim yorgun olmalı ama bana hiç şikâyet etmiyor."
+
+#. ses: sak1401_shi_0190  (Shirou)
+#: 桜ルート十四日目-01.ks:287
+msgctxt "page29.0"
+msgid "“…It’s open.”"
+msgstr "“…Açık.”"
+
+#: 桜ルート十四日目-01.ks:288
+msgctxt "page29.1"
+msgid "I stop before I ring the doorbell."
+msgstr "Zili çalmadan önce duruyorum."
+
+#: 桜ルート十四日目-01.ks:289
+msgctxt "page29.2"
+msgid "…Did someone go in or come out?"
+msgstr "…Biri girdi mi, çıktı mı?"
+
+#: 桜ルート十四日目-01.ks:290
+msgctxt "page29.3"
+msgid "The front door is half open, and it’s dead quiet inside."
+msgstr "Ön kapı yarı açık ve içerisi ölüm sessizliğinde."
+
+#: 桜ルート十四日目-01.ks:298
+msgctxt "page30.0"
+msgid "I don’t feel any human presence."
+msgstr "Hiçbir insan varlığı hissetmiyorum."
+
+#: 桜ルート十四日目-01.ks:299
+msgctxt "page30.1"
+msgid "The Matou household is gloomier than yesterday."
+msgstr "Matou evi dünden daha kasvetli."
+
+#: 桜ルート十四日目-01.ks:302
+msgctxt "page31.0"
+msgid "There’s nobody on the first floor."
+msgstr "Birinci katta kimse yok."
+
+#: 桜ルート十四日目-01.ks:303
+msgctxt "page31.1"
+msgid "My footsteps echo through the hallway."
+msgstr "Ayak seslerim koridorda yankılanıyor."
+
+#: 桜ルート十四日目-01.ks:304
+msgctxt "page31.2"
+msgid "The floor creaks as I make my way to the stairs."
+msgstr "Merdivenlere doğru ilerlerken zemin gıcırdıyor."
+
+#: 桜ルート十四日目-01.ks:313
+msgctxt "page32.0"
+msgid "There’s nobody on the second floor."
+msgstr "İkinci katta kimse yok."
+
+#: 桜ルート十四日目-01.ks:314
+msgctxt "page32.1"
+msgid "I see the sky through the glass above the landing."
+msgstr "Sahanlığın üstündeki camdan gökyüzünü görüyorum."
+
+#: 桜ルート十四日目-01.ks:315
+msgctxt "page32.2"
+msgid "Once I make my way to the top, I’m able to tell that there’s no living person on the second floor."
+msgstr "En üste çıktığımda ikinci katta yaşayan kimsenin olmadığını anlayabiliyorum."
+
+#: 桜ルート十四日目-01.ks:318
+msgctxt "page33.0"
+msgid "I turn to go back downstairs, but I stop."
+msgstr "Aşağı inmek için dönüyorum ama duruyorum."
+
+#: 桜ルート十四日目-01.ks:319
+msgctxt "page33.1"
+msgid "A living person."
+msgstr "Yaşayan biri."
+
+#: 桜ルート十四日目-01.ks:320
+msgctxt "page33.2"
+msgid "The strange feeling makes me head to the room with a slightly-opened door."
+msgstr "Garip his beni kapısı hafifçe aralık odaya yönlendiriyor."
+
+#: 桜ルート十四日目-01.ks:329
+msgctxt "page34.0"
+msgid "[line4]It’s Sakura’s room."
+msgstr "[line4]Sakura'nın odası."
+
+#: 桜ルート十四日目-01.ks:331
+msgctxt "page34.1"
+msgid "I’ve seen it once before."
+msgstr "Bir kez görmüştüm."
+
+#: 桜ルート十四日目-01.ks:332
+msgctxt "page34.2"
+msgid "But I’ve never actually gone in there before."
+msgstr "Ama daha önce hiç içeri girmemiştim."
+
+#: 桜ルート十四日目-01.ks:333
+msgctxt "page34.3"
+msgid "It’s because Sakura pushed us out with a red face when Shinji led me here."
+msgstr "Çünkü Shinji beni buraya getirdiğinde Sakura kızarmış yüzle bizi dışarı itmişti."
+
+#: 桜ルート十四日目-01.ks:336
+msgctxt "page35.0"
+msgid "I think that was two years ago."
+msgstr "Sanırım iki yıl önceydi."
+
+#: 桜ルート十四日目-01.ks:337
+msgctxt "page35.1"
+msgid "Nothing’s changed."
+msgstr "Hiçbir şey değişmemiş."
+
+#: 桜ルート十四日目-01.ks:338
+msgctxt "page35.2"
+msgid "A girl’s room. It’s a simple room suited for Sakura."
+msgstr "Bir kız odası. Sakura'ya yakışan sade bir oda."
+
+#: 桜ルート十四日目-01.ks:339
+msgctxt "page35.3"
+msgid "And on the bed…"
+msgstr "Ve yatağın üstünde…"
+
+#. ses: sak1401_shi_0200  (Shirou)
+#: 桜ルート十四日目-01.ks:343
+msgctxt "page35.4"
+msgid "“[line4]Shinji.”"
+msgstr "“[line4]Shinji.”"
+
+#: 桜ルート十四日目-01.ks:345
+msgctxt "page35.5"
+msgid "…Is the corpse of Matou Shinji."
+msgstr "…Matou Shinji'nin cesedi var."
+

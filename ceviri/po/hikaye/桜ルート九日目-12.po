@@ -1,0 +1,33 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0912_rin_0000  (Rin)
+#: 桜ルート九日目-12.ks:10
+msgctxt "page0.0"
+msgid "“I see. So you will give me your absolute obedience?”"
+msgstr "“Anladım. Yani bana mutlak itaat edeceksin?”"
+
+#. ses: sak0912_shi_0000  (Shirou)
+#: 桜ルート九日目-12.ks:14
+msgctxt "page1.0"
+msgid "“[line4]Mm.”"
+msgstr "“[line4]Mm.”"
+
+#: 桜ルート九日目-12.ks:16
+msgctxt "page1.1"
+msgid "Tohsaka says something dangerous[if exp=sf.gtext!='realta'] with an evil smile[endif]."
+msgstr "Tohsaka[if exp=sf.gtext!='realta'] kötü bir gülümsemeyle[endif] tehlikeli bir şey söylüyor."
+
+#: 桜ルート九日目-12.ks:17
+msgctxt "page1.2"
+msgid "That seems to be the final question, but[line4]"
+msgstr "Sanırım bu son soruydu ama[line4]"
+

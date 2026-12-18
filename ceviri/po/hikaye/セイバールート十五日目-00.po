@@ -1,0 +1,594 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-00.ks:15
+msgctxt "page0.0"
+msgid "When I wake up, the sun is already way up."
+msgstr "Uyandığımda güneş çoktan epey yükselmiş."
+
+#: セイバールート十五日目-00.ks:16
+msgctxt "page0.1"
+msgid "The[if exp=sf.gtext!='realta'] sunlight coming in from outside is faint, and the[endif] room is dim."
+msgstr "Oda[if exp=sf.gtext!='realta'], dışarıdan süzülen güneş ışığı zayıf olduğu için[endif] loş."
+
+#: セイバールート十五日目-00.ks:18
+msgctxt "page0.2"
+msgid "I feel like it’s still last night and shake my head violently."
+msgstr "Hâlâ dün geceymiş gibi hissediyorum ve başımı sertçe sallıyorum."
+
+#. ses: sav1500_shi_0000  (Shirou)
+#: セイバールート十五日目-00.ks:22
+msgctxt "page1.0"
+msgid "“…It’s cloudy outside. No wonder I didn’t wake up.”"
+msgstr "“…Dışarısı bulutlu. Uyanamamama şaşmamalı.”"
+
+#: セイバールート十五日目-00.ks:23
+msgctxt "page1.1"
+msgid "It seems my sleep-deprived body caught up on sleep, taking advantage of the darkness of the room."
+msgstr "Görünüşe göre uykusuz kalan bedenim, odanın karanlığından faydalanıp uyku açığını kapatmış."
+
+#: セイバールート十五日目-00.ks:24
+msgctxt "page1.2"
+msgid "It seems it’s already past 1 o’clock."
+msgstr "Saat şimdiden biri geçmiş gibi görünüyor."
+
+#: セイバールート十五日目-00.ks:25
+msgctxt "page1.3"
+msgid "Oversleeping this much can’t just be called “sleeping in”."
+msgstr "Bu kadar fazla uyumaya sadece “uyuyakalmak” denemez."
+
+#. ses: sav1500_shi_0010  (Shirou)
+#: セイバールート十五日目-00.ks:29
+msgctxt "page2.0"
+msgid "“Saber, are you awake…?”"
+msgstr "“Saber, uyanık mısın…?”"
+
+#: セイバールート十五日目-00.ks:30
+msgctxt "page2.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート十五日目-00.ks:31
+msgctxt "page2.2"
+msgid "There’s no answer."
+msgstr "Cevap yok."
+
+#: セイバールート十五日目-00.ks:32
+msgctxt "page2.3"
+msgid "Saber is sleeping next to me, slightly curled."
+msgstr "Saber yanımda hafifçe kıvrılmış uyuyor."
+
+#: セイバールート十五日目-00.ks:33
+msgctxt "page2.4"
+msgid "I wake up when I’m not sleepy anymore, but Saber has to recover her magical energy. Considering how long she’s slept before, she probably won’t wake up until dinner."
+msgstr "Ben uykum açılınca uyanıyorum ama Saber'ın Büyü Enerjisini yenilemesi gerek. Daha önce ne kadar uyuduğunu düşünürsek muhtemelen akşam yemeğine kadar uyanmaz."
+
+#: セイバールート十五日目-00.ks:38
+msgctxt "page3.0"
+msgid "I leave the room, trying not to wake Saber up."
+msgstr "Saber'ı uyandırmamaya çalışarak odadan çıkıyorum."
+
+#: セイバールート十五日目-00.ks:39
+msgctxt "page3.1"
+msgid "There’s no need to wake her up right now."
+msgstr "Onu şu an uyandırmaya gerek yok."
+
+#: セイバールート十五日目-00.ks:40
+msgctxt "page3.2"
+msgid "The contest begins at night."
+msgstr "Mücadele gece başlar."
+
+#: セイバールート十五日目-00.ks:41
+msgctxt "page3.3"
+msgid "I don’t think Lancer or Gilgamesh will appear during the day."
+msgstr "Lancer'ın ya da Gilgamesh'in gündüz vakti ortaya çıkacağını sanmıyorum."
+
+#: セイバールート十五日目-00.ks:44
+msgctxt "page4.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十五日目-00.ks:45
+msgctxt "page4.1"
+msgid "So I have to come up with a plan."
+msgstr "Bu yüzden bir plan bulmak zorundayım."
+
+#: セイバールート十五日目-00.ks:46
+msgctxt "page4.2"
+msgid "Putting Lancer aside, Gilgamesh will certainly come again tonight."
+msgstr "Lancer'ı bir kenara bırakırsak, Gilgamesh bu gece kesinlikle tekrar gelecek."
+
+#: セイバールート十五日目-00.ks:47
+msgctxt "page4.3"
+msgid "I don’t even need to think about it considering his personality and the murderous intent he showed last night."
+msgstr "Kişiliğini ve dün gece gösterdiği öldürme niyetini düşününce buna kafa yormama bile gerek yok."
+
+#: セイバールート十五日目-00.ks:50
+msgctxt "page5.0"
+msgid "…But what should I do?"
+msgstr "…Ama ne yapmalıyım?"
+
+#: セイバールート十五日目-00.ks:51
+msgctxt "page5.1"
+msgid "He has an infinite supply of Noble Phantasms, and one of them even exceeds Saber’s Excalibur."
+msgstr "Sonsuz sayıda Asil İmgesi var ve bunlardan biri Saber'ın Excalibur'unu bile aşıyor."
+
+#: セイバールート十五日目-00.ks:52
+msgctxt "page5.2"
+msgid "Berserker was a difficult enemy to defeat, but we still could fight him even though we were inferior."
+msgstr "Berserker yenmesi zor bir düşmandı ama zayıf kalsak da onunla yine de savaşabiliyorduk."
+
+#: セイバールート十五日目-00.ks:53
+msgctxt "page5.3"
+msgid "We could look for a chance for a comeback even when he was pushing us."
+msgstr "Bizi köşeye sıkıştırdığında bile geri dönüş için bir fırsat arayabiliyorduk."
+
+#: セイバールート十五日目-00.ks:56
+msgctxt "page6.0"
+msgid "But he’s different."
+msgstr "Ama o farklı."
+
+#: セイバールート十五日目-00.ks:57
+msgctxt "page6.1"
+msgid "It won’t even be a fight right now."
+msgstr "Şu an bir savaş bile olmayacak."
+
+#: セイバールート十五日目-00.ks:58
+msgctxt "page6.2"
+msgid "If he uses that Noble Phantasm called Ea, we will all die."
+msgstr "Ea dediği o Asil İmgeyi kullanırsa hepimiz ölürüz."
+
+#. ses: sav1500_shi_0020  (Shirou)
+#: セイバールート十五日目-00.ks:62
+msgctxt "page7.0"
+msgid "“[line2]I have to find a way. There isn’t long before sunset.”"
+msgstr "“[line2]Bir yolunu bulmalıyım. Gün batımına çok kalmadı.”"
+
+#: セイバールート十五日目-00.ks:64
+msgctxt "page7.1"
+msgid "There’s no solution if I think on my own."
+msgstr "Tek başıma düşünürsem çözüm yok."
+
+#: セイバールート十五日目-00.ks:65
+msgctxt "page7.2"
+msgid "If Saber, Tohsaka, and I can’t think of a plan, then[line2]"
+msgstr "Saber, Tohsaka ve ben bir plan bulamıyorsak, o zaman[line2]"
+
+#. ses: sav1500_shi_0030  (Shirou)
+#: セイバールート十五日目-00.ks:69
+msgctxt "page8.0"
+msgid "“…The church. As supervisor, he might know.”"
+msgstr "“…Kilise. Gözetmen olarak o biliyor olabilir.”"
+
+#: セイバールート十五日目-00.ks:70
+msgctxt "page8.1"
+msgid "He might know a way to overcome this situation."
+msgstr "Bu durumun üstesinden gelmenin bir yolunu biliyor olabilir."
+
+#: セイバールート十五日目-00.ks:72
+msgctxt "page8.2"
+msgid "King of heroes, Gilgamesh."
+msgstr "Kahramanlar kralı, Gilgamesh."
+
+#: セイバールート十五日目-00.ks:73
+msgctxt "page8.3"
+msgid "Kotomine Kirei said that he would find some measure against that survivor of the last Holy Grail War."
+msgstr "Kotomine Kirei, son Kutsal Kase Savaşı'ndan sağ kalan o kişiye karşı bir önlem bulacağını söylemişti."
+
+#: セイバールート十五日目-00.ks:74
+msgctxt "page8.4"
+msgid "We can’t find a counter-measure, but that priest might have already come up with a plan."
+msgstr "Biz bir karşı hamle bulamıyoruz ama o rahip çoktan bir plan yapmış olabilir."
+
+#: セイバールート十五日目-00.ks:84
+msgctxt "page9.0"
+msgid "…I go up the hill."
+msgstr "…Tepeyi çıkıyorum."
+
+#: セイバールート十五日目-00.ks:85
+msgctxt "page9.1"
+msgid "The sky is filled with gray clouds."
+msgstr "Gökyüzü gri bulutlarla kaplı."
+
+#: セイバールート十五日目-00.ks:90
+msgctxt "page10.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-00.ks:91
+msgctxt "page10.1"
+msgid "The church is the only thing at the top of the hill."
+msgstr "Tepenin zirvesindeki tek şey kilise."
+
+#: セイバールート十五日目-00.ks:92
+msgctxt "page10.2"
+msgid "There’s no one in sight, not even the sound of birds."
+msgstr "Görünürde kimse yok, kuş sesi bile duyulmuyor."
+
+#: セイバールート十五日目-00.ks:93
+msgctxt "page10.3"
+msgid "Is it because of the dark sky?"
+msgstr "Karanlık gökyüzünden dolayı mı?"
+
+#: セイバールート十五日目-00.ks:94
+msgctxt "page10.4"
+msgid "It looks more ominous than holy."
+msgstr "Kutsaldan çok uğursuz görünüyor."
+
+#: セイバールート十五日目-00.ks:95
+msgctxt "page10.5"
+msgid "Metaphorically, it feels like a gallows."
+msgstr "Mecazi olarak, bir darağacı gibi hissettiriyor."
+
+#: セイバールート十五日目-00.ks:96
+msgctxt "page10.6"
+msgid "Going up the long hill, through the large courtyard, prosecuted before God, and falling to hell."
+msgstr "Uzun yokuşu çıkıp geniş avludan geçerek Tanrı'nın huzurunda yargılanmak ve cehenneme düşmek."
+
+#. ses: sav1500_shi_0040  (Shirou)
+#: セイバールート十五日目-00.ks:100
+msgctxt "page11.0"
+msgid "“What am I talking about? That’s not just a metaphor.”"
+msgstr "“Ne saçmalıyorum ben? Bu sadece bir mecaz değil.”"
+
+#: セイバールート十五日目-00.ks:102
+msgctxt "page11.1"
+msgid "From the beginning, a church is a place where people die."
+msgstr "En başından beri kilise insanların öldüğü bir yerdir."
+
+#: セイバールート十五日目-00.ks:103
+msgctxt "page11.2"
+msgid "A hospital is a place where they try to prolong life, but at the same time, it is also a place where people face death."
+msgstr "Hastane hayatı uzatmaya çalıştıkları bir yerdir ama aynı zamanda insanların ölümle yüzleştiği bir yerdir."
+
+#: セイバールート十五日目-00.ks:104
+msgctxt "page11.3"
+msgid "A church is the same."
+msgstr "Kilise de aynıdır."
+
+#: セイバールート十五日目-00.ks:105
+msgctxt "page11.4"
+msgid "In those terms, no place has more deaths than here."
+msgstr "Bu açıdan bakıldığında, hiçbir yerde buradan daha fazla ölüm yaşanmaz."
+
+#: セイバールート十五日目-00.ks:108
+msgctxt "page12.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-00.ks:111
+msgctxt "page12.1"
+msgid "The wind is cold."
+msgstr "Rüzgar soğuk."
+
+#: セイバールート十五日目-00.ks:112
+msgctxt "page12.2"
+msgid "Fastening my collar, I go up the stairs to the church."
+msgstr "Yakamı ilikleyip kilisenin merdivenlerini çıkıyorum."
+
+#. ses: sav1500_shi_0050  (Shirou)
+#: セイバールート十五日目-00.ks:124
+msgctxt "page13.0"
+msgid "“Kotomine, I came to talk.”"
+msgstr "“Kotomine, konuşmaya geldim.”"
+
+#: セイバールート十五日目-00.ks:126
+msgctxt "page13.1"
+msgid "I enter the chapel."
+msgstr "Şapele giriyorum."
+
+#: セイバールート十五日目-00.ks:127
+msgctxt "page13.2"
+msgid "There is no one in here either."
+msgstr "Burada da kimse yok."
+
+#. ses: sav1500_shi_0060  (Shirou)
+#: セイバールート十五日目-00.ks:131
+msgctxt "page14.0"
+msgid "“[line2]Kotomine?”"
+msgstr "“[line2]Kotomine?”"
+
+#: セイバールート十五日目-00.ks:133
+msgctxt "page14.1"
+msgid "Is he in the back again?"
+msgstr "Yine arkada mı?"
+
+#: セイバールート十五日目-00.ks:135
+msgctxt "page14.2"
+msgid "Walking between the chairs, I walk to the altar."
+msgstr "Sandalyelerin arasından geçerek sunağa doğru yürüyorum."
+
+#: セイバールート十五日目-00.ks:139
+msgctxt "page15.0"
+msgid "Pat, pat, pat, pat."
+msgstr "Tak, tak, tak, tak."
+
+#: セイバールート十五日目-00.ks:141
+msgctxt "page15.1"
+msgid "A dry sound echoes through the chapel."
+msgstr "Şapelin içinde kuru bir ses yankılanıyor."
+
+#: セイバールート十五日目-00.ks:142
+msgctxt "page15.2"
+msgid "It must be designed for echoes as one person’s footsteps fill the room."
+msgstr "Yankı yapacak şekilde tasarlanmış olmalı, çünkü tek bir kişinin ayak sesleri bütün odayı dolduruyor."
+
+#. ses: sav1500_shi_0070  (Shirou)
+#: セイバールート十五日目-00.ks:147
+msgctxt "page16.0"
+msgid "“…Kotomine? Are you not here?”"
+msgstr "“…Kotomine? Burada değil misin?”"
+
+#: セイバールート十五日目-00.ks:149
+msgctxt "page16.1"
+msgid "I call out in a soft voice."
+msgstr "Alçak bir sesle sesleniyorum."
+
+#: セイバールート十五日目-00.ks:150
+msgctxt "page16.2"
+msgid "…It’s certainly strange."
+msgstr "…Gerçekten tuhaf."
+
+#: セイバールート十五日目-00.ks:151
+msgctxt "page16.3"
+msgid "I should be calling out in a loud voice if I’m calling for someone."
+msgstr "Birini çağırıyorsam yüksek sesle seslenmem gerekir."
+
+#: セイバールート十五日目-00.ks:152
+msgctxt "page16.4"
+msgid "I know he’s somewhere in the back, so I should be calling out in a loud voice."
+msgstr "Arkada bir yerlerde olduğunu biliyorum, o yüzden yüksek sesle seslenmeliyim."
+
+#: セイバールート十五日目-00.ks:153
+msgctxt "page16.5"
+msgid "But I advance keeping my voice quiet, my footsteps quiet, and suppressing my presence."
+msgstr "Ama sesimi kısık, ayak seslerimi sessiz tutarak ve varlığımı bastırarak ilerliyorum."
+
+#: セイバールート十五日目-00.ks:156
+msgctxt "page17.0"
+msgid "…Is it because the chapel is so magnificent?"
+msgstr "…Şapel bu kadar görkemli olduğu için mi?"
+
+#: セイバールート十五日目-00.ks:157
+msgctxt "page17.1"
+msgid "I feel like as soon as I reveal my presence, something will surround me and cut my head off for disgracing God or something[line2]"
+msgstr "Varlığımı belli ettiğim an bir şeylerin etrafımı sarıp Tanrı'ya saygısızlık ettiğim için kafamı keseceğini falan hissediyorum[line2]"
+
+#: セイバールート十五日目-00.ks:162
+msgctxt "page18.0"
+msgid "I pass through the chapel and get out into the courtyard."
+msgstr "Şapelden geçip avluya çıkıyorum."
+
+#. ses: sav1500_shi_0080  (Shirou)
+#: セイバールート十五日目-00.ks:164
+msgctxt "page18.1"
+msgid "“…I think Kotomine’s room is[line2]”"
+msgstr "“…Sanırım Kotomine'nin odası[line2]”"
+
+#: セイバールート十五日目-00.ks:165
+msgctxt "page18.2"
+msgid "I advance with quiet footsteps."
+msgstr "Sessiz adımlarla ilerliyorum."
+
+#: セイバールート十五日目-00.ks:166
+msgctxt "page18.3"
+msgid "The church is complicated and I don’t know where Kotomine’s room is."
+msgstr "Kilise karmaşık bir yapıya sahip ve Kotomine'nin odasının nerede olduğunu bilmiyorum."
+
+#: セイバールート十五日目-00.ks:167
+msgctxt "page18.4"
+msgid "My memory is vague, so I know I won’t be able to get there."
+msgstr "Hafızam bulanık, o yüzden oraya ulaşamayacağımı biliyorum."
+
+#: セイバールート十五日目-00.ks:171
+msgctxt "page19.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-00.ks:176
+msgctxt "page20.0"
+msgid "[align anchor=0.85 text=Something…]"
+msgstr "[align anchor=0.85 text=\"Bir şey…\"]"
+
+#: セイバールート十五日目-00.ks:178
+msgctxt "page20.1"
+msgid "I control my breathing."
+msgstr "Nefesimi kontrol ediyorum."
+
+#: セイバールート十五日目-00.ks:179
+msgctxt "page20.2"
+msgid "My throat is dry and it’s hard to breathe."
+msgstr "Boğazım kuru ve nefes almak zor."
+
+#: セイバールート十五日目-00.ks:182
+msgctxt "page20.3"
+msgid "[align anchor=0.85 text=Why…]"
+msgstr "[align anchor=0.85 text=Neden…]"
+
+#: セイバールート十五日目-00.ks:184
+msgctxt "page20.4"
+msgid "Even though the hallway is cool, sweat forms on my brow."
+msgstr "Koridor serin olmasına rağmen alnımda ter birikiyor."
+
+#: セイバールート十五日目-00.ks:185
+msgctxt "page20.5"
+msgid "I stop calling out and examine the surroundings with all my senses."
+msgstr "Seslenmeyi bırakıp tüm duyularımla etrafı inceliyorum."
+
+#: セイバールート十五日目-00.ks:188
+msgctxt "page20.6"
+msgid "[align anchor=0.88 text=\"…Do I have such…\"]"
+msgstr "[align anchor=0.88 text=\"…İçimde böyle bir…\"]"
+
+#: セイバールート十五日目-00.ks:190
+msgctxt "page20.7"
+msgid "…I don’t know why."
+msgstr "…Nedenini bilmiyorum."
+
+#: セイバールート十五日目-00.ks:191
+msgctxt "page20.8"
+msgid "Why I’m walking silently, why my heart’s beating so fast, why[line2]"
+msgstr "Neden sessizce yürüdüğümü, kalbimin neden bu kadar hızlı attığını, neden[line2]"
+
+#. ortali metin (@align)
+#: セイバールート十五日目-00.ks:194
+msgctxt "page20.9"
+msgid "…An ominous feeling in this place?"
+msgstr "…Bu yerde uğursuz bir his mi var?"
+
+#: セイバールート十五日目-00.ks:198
+msgctxt "page21.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-00.ks:200
+msgctxt "page21.1"
+msgid "The same words repeat in my head."
+msgstr "Aynı sözler kafamda tekrarlanıp duruyor."
+
+#: セイバールート十五日目-00.ks:201
+msgctxt "page21.2"
+msgid "Go back. Go back. Go back. Go back."
+msgstr "Geri dön. Geri dön. Geri dön. Geri dön."
+
+#: セイバールート十五日目-00.ks:202
+msgctxt "page21.3"
+msgid "Kotomine isn’t here. So you don’t have anything to do here. Go home since you’re by yourself. Your decision is a mistake. Your actions are a mistake. Your chill is a mistake. Go back. Go back."
+msgstr "Kotomine burada değil. Yani burada yapacak hiçbir işin yok. Tek başına olduğuna göre eve git. Kararın bir hata. Yaptıkların bir hata. Ürpermen bir hata. Geri dön. Geri dön."
+
+#: セイバールート十五日目-00.ks:203
+msgctxt "page21.4"
+msgid "Go back. This isn’t bad. There’s nothing bad here. There is nothing here, so go home[line2]!"
+msgstr "Geri dön. Bu kötü değil. Burada kötü hiçbir şey yok. Burada hiçbir şey yok, o yüzden eve git[line2]!"
+
+#. ses: sav1500_shi_0090  (Shirou)
+#: セイバールート十五日目-00.ks:214
+msgctxt "page22.0"
+msgid "“[line2]! Haa[line2]!”"
+msgstr "“[line2]! Haa[line2]!”"
+
+#: セイバールート十五日目-00.ks:216
+msgctxt "page22.1"
+msgid "I feel sick."
+msgstr "Midem bulanıyor."
+
+#: セイバールート十五日目-00.ks:217
+msgctxt "page22.2"
+msgid "I feel nauseous."
+msgstr "İçim dışıma çıkacak gibi."
+
+#: セイバールート十五日目-00.ks:218
+msgctxt "page22.3"
+msgid "At times like this, my chill is correct."
+msgstr "Böyle zamanlarda ürpertim doğru çıkar."
+
+#: セイバールート十五日目-00.ks:219
+msgctxt "page22.4"
+msgid "My sense for danger is good enough for an amateur magus."
+msgstr "Amatör bir büyücüye göre tehlike sezim yeterince iyidir."
+
+#: セイバールート十五日目-00.ks:221
+msgctxt "page22.5"
+msgid "That’s why I can’t stop."
+msgstr "Bu yüzden duramıyorum."
+
+#: セイバールート十五日目-00.ks:222
+msgctxt "page22.6"
+msgid "Suppressing my pounding heart, I look for Kotomine’s room."
+msgstr "Küt küt atan kalbimi bastırarak Kotomine'nin odasını arıyorum."
+
+#: セイバールート十五日目-00.ks:226
+msgctxt "page23.0"
+msgid "And in that way, I run into the darkness."
+msgstr "Ve bu şekilde, karanlığa rastlıyorum."
+
+#. ses: sav1500_shi_0100  (Shirou)
+#: セイバールート十五日目-00.ks:229
+msgctxt "page23.1"
+msgid "“[line2]Underground…?”"
+msgstr "“[line2]Yeraltı mı…?”"
+
+#: セイバールート十五日目-00.ks:231
+msgctxt "page23.2"
+msgid "I see stairs in the darkness."
+msgstr "Karanlıkta merdivenler görüyorum."
+
+#: セイバールート十五日目-00.ks:232
+msgctxt "page23.3"
+msgid "In a small indent between the walls one would normally miss because of the shadows is a narrow staircase."
+msgstr "Normalde gölgeler yüzünden gözden kaçacak, duvarlar arasındaki küçük bir girintide dar bir merdiven var."
+
+#: セイバールート十五日目-00.ks:235
+msgctxt "page24.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-00.ks:236
+msgctxt "page24.1"
+msgid "I shouldn’t go down there."
+msgstr "Aşağı inmemeliyim."
+
+#: セイバールート十五日目-00.ks:237
+msgctxt "page24.2"
+msgid "I’d bet money on it."
+msgstr "Bunun üzerine bahse girerim."
+
+#: セイバールート十五日目-00.ks:239
+msgctxt "page24.3"
+msgid "Kotomine won’t be down there."
+msgstr "Kotomine aşağıda olmayacak."
+
+#: セイバールート十五日目-00.ks:241
+msgctxt "page24.4"
+msgid "No one will be down there."
+msgstr "Aşağıda kimse olmayacak."
+
+#: セイバールート十五日目-00.ks:243
+msgctxt "page24.5"
+msgid "There can’t be        down there."
+msgstr "Aşağıda          olamaz."
+
+#: セイバールート十五日目-00.ks:245
+msgctxt "page24.6"
+msgid "There can’t be co      down there."
+msgstr "Aşağıda ce       olamaz."
+
+#: セイバールート十五日目-00.ks:247
+msgctxt "page24.7"
+msgid "There can’t be     ses down there."
+msgstr "Aşağıda      ler olamaz."
+
+#: セイバールート十五日目-00.ks:248
+msgctxt "page24.8"
+msgid "There can’t be   rp    down there."
+msgstr "Aşağıda   set    olamaz."
+
+#: セイバールート十五日目-00.ks:251
+msgctxt "page24.9"
+msgid "I shouldn’t go in there[line2]!"
+msgstr "Oraya girmemeliyim[line2]!"
+
+#. ses: sav1500_shi_0110  (Shirou)
+#: セイバールート十五日目-00.ks:256
+msgctxt "page25.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-00.ks:257
+msgctxt "page25.1"
+msgid "My neck stiffens."
+msgstr "Ensem kasılıyor."
+
+#: セイバールート十五日目-00.ks:259
+msgctxt "page25.2"
+msgid "I[line2]"
+msgstr "Ben[line2]"
+

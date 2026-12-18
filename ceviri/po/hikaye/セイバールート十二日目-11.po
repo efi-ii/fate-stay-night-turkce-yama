@@ -1,0 +1,442 @@
+# Fate/stay night Realta Nua - セイバールート十二日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十二日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十二日目-11.ks:11
+msgctxt "page0.0"
+msgid "So."
+msgstr "İşte."
+
+#: セイバールート十二日目-11.ks:12
+msgctxt "page0.1"
+msgid "After she makes me drink various medicine, she makes me practice simple “strengthening” to check on my health."
+msgstr "Bana türlü türlü ilaçlar içirdikten sonra, sağlığımı kontrol etmek için basit bir “güçlendirme” pratiği yaptırıyor."
+
+#: セイバールート十二日目-11.ks:13
+msgctxt "page0.2"
+msgid "Like checking if there’s anything wrong with my body by channeling magical energy through it, and so on."
+msgstr "Vücudumda bir sorun olup olmadığını anlamak için içimden Büyü Enerjisi geçirerek kontrol etmek gibi şeyler."
+
+#: セイバールート十二日目-11.ks:14
+msgctxt "page0.3"
+msgid "Tohsaka is more like a doctor than a teacher today."
+msgstr "Tohsaka bugün bir öğretmenden çok bir doktor gibi."
+
+#. ses: sav1211_rin_0000  (Rin)
+#: セイバールート十二日目-11.ks:19
+msgctxt "page1.0"
+msgid "“[line2]All right. There doesn’t seem to be any problem. You don’t need to come tomorrow.”"
+msgstr "“[line2]Pekala. Bir sorun yok gibi görünüyor. Yarın gelmene gerek yok.”"
+
+#. ses: sav1211_shi_0000  (Shirou)
+#: セイバールート十二日目-11.ks:21
+msgctxt "page1.1"
+msgid "“Huh[line2]?”"
+msgstr "“Ha[line2]?”"
+
+#: セイバールート十二日目-11.ks:24
+msgctxt "page2.0"
+msgid "I’m surprised."
+msgstr "Şaşırıyorum."
+
+#: セイバールート十二日目-11.ks:25
+msgctxt "page2.1"
+msgid "That means[line2]"
+msgstr "Bu demek oluyor ki[line2]"
+
+#. ses: sav1211_rin_0010  (Rin)
+#: セイバールート十二日目-11.ks:30
+msgctxt "page3.0"
+msgid "“It’s only natural. There’s nothing I can teach you in this situation. If you really want to learn magic, you should do so after this war is over."
+msgstr "“Bu son derece doğal. Bu durumda sana öğretebileceğim hiçbir şey yok. Eğer gerçekten büyü öğrenmek istiyorsan, bunu bu savaş bittikten sonra yapmalısın."
+
+#. ses: sav1211_rin_0020  (Rin)
+#: セイバールート十二日目-11.ks:33
+msgctxt "page3.1"
+msgid "And Archer isn’t here anymore, right? My cooperation with you is finished.”"
+msgstr "Hem Archer da artık burada değil, değil mi? Seninle olan iş birliğimiz sona erdi.”"
+
+#. ses: sav1211_shi_0010  (Shirou)
+#: セイバールート十二日目-11.ks:37
+msgctxt "page4.0"
+msgid "“Wha[line2]?”"
+msgstr "“Ne[line2]?”"
+
+#: セイバールート十二日目-11.ks:38
+msgctxt "page4.1"
+msgid "Being told that, I finally realize."
+msgstr "Bunu duyunca nihayet fark ediyorum."
+
+#: セイバールート十二日目-11.ks:39
+msgctxt "page4.2"
+msgid "From the beginning, we cooperated to fight Berserker."
+msgstr "En başından beri Berserker’la savaşmak için iş birliği yapmıştık."
+
+#: セイバールート十二日目-11.ks:43
+msgctxt "page5.0"
+msgid "Berserker is gone, and Tohsaka has lost her Servant."
+msgstr "Berserker gitti ve Tohsaka Hizmetkarını kaybetti."
+
+#: セイバールート十二日目-11.ks:44
+msgctxt "page5.1"
+msgid "So[line2]this should all have ended yesterday."
+msgstr "Yani[line2]bütün bunlar dün bitmiş olmalıydı."
+
+#. ses: sav1211_shi_0011  (Shirou)
+#: セイバールート十二日目-11.ks:48
+msgctxt "page6.0"
+msgid "“[line2]Then what are you going to do now? Will you go to Kotomine?”"
+msgstr "“[line2]Peki şimdi ne yapacaksın? Kotomine’ye mi gideceksin?”"
+
+#: セイバールート十二日目-11.ks:50
+msgctxt "page6.1"
+msgid "…That would only be natural."
+msgstr "…En doğal olanı bu olurdu."
+
+#: セイバールート十二日目-11.ks:51
+msgctxt "page6.2"
+msgid "Tohsaka and Kotomine are close, so it should be fine for her to request his protection."
+msgstr "Tohsaka ile Kotomine yakınlar, o yüzden ondan koruma istemesi sorun olmaz."
+
+#. ses: sav1211_rin_0040  (Rin)
+#: セイバールート十二日目-11.ks:59
+msgctxt "page7.0"
+msgid "“Why? I won’t go there when I haven’t lost yet. It’s not like I can’t fight because I don’t have my Servant anymore."
+msgstr "“Neden? Henüz kaybetmemişken oraya gitmem. Artık Hizmetkarım yok diye savaşamayacak değilim."
+
+#. ses: sav1211_rin_0050  (Rin)
+#: セイバールート十二日目-11.ks:61
+msgctxt "page7.1"
+msgid "And it’s not like me to quit this halfway. Once I’ve decided to fight, it’s my responsibility to see it through to the end.”"
+msgstr "Hem bir şeyi yarıda bırakmak benim tarzım değil. Bir kez savaşmaya karar verdim mi, bunu sonuna kadar götürmek benim sorumluluğumdur.”"
+
+#: セイバールート十二日目-11.ks:65
+msgctxt "page8.0"
+msgid "As if it’s only natural."
+msgstr "Sanki dünyanın en doğal şeyiymiş gibi."
+
+#: セイバールート十二日目-11.ks:66
+msgctxt "page8.1"
+msgid "Tohsaka says it confidently."
+msgstr "Tohsaka bunu kendinden emin bir şekilde söylüyor."
+
+#: セイバールート十二日目-11.ks:69
+msgctxt "page9.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十二日目-11.ks:70
+msgctxt "page9.1"
+msgid "I’m stunned."
+msgstr "Afallıyorum."
+
+#: セイバールート十二日目-11.ks:71
+msgctxt "page9.2"
+msgid "…No, I’m not surprised."
+msgstr "…Hayır, şaşırmadım."
+
+#: セイバールート十二日目-11.ks:72
+msgctxt "page9.3"
+msgid "I already knew Tohsaka was this kind of a person."
+msgstr "Tohsaka’nın böyle biri olduğunu zaten biliyordum."
+
+#: セイバールート十二日目-11.ks:74
+msgctxt "page9.4"
+msgid "She is really firm,"
+msgstr "Gerçekten kararlı,"
+
+#: セイバールート十二日目-11.ks:75
+msgctxt "page9.5"
+msgid "and amazingly selfish,"
+msgstr "inanılmaz derecede bencil,"
+
+#: セイバールート十二日目-11.ks:76
+msgctxt "page9.6"
+msgid "and so fascinatingly brilliant."
+msgstr "ve büyüleyici derecede parlak biri."
+
+#. ses: sav1211_shi_0020  (Shirou)
+#: セイバールート十二日目-11.ks:80
+msgctxt "page10.0"
+msgid "“But what will you do? Are you going to continue by yourself?"
+msgstr "“Ama ne yapacaksın? Tek başına mı devam edeceksin?"
+
+#. ses: sav1211_shi_0030  (Shirou)
+#: セイバールート十二日目-11.ks:82
+msgctxt "page10.1"
+msgid "There are still Masters and Servants left.”"
+msgstr "Hâlâ geriye kalan Efendiler ve Hizmetkarlar var.”"
+
+#. ses: sav1211_rin_0060  (Rin)
+#: セイバールート十二日目-11.ks:87
+msgctxt "page11.0"
+msgid "“Yeah. So I’ll gather information here for a while."
+msgstr "“Evet. O yüzden bir süre burada bilgi toplayacağım."
+
+#. ses: sav1211_rin_0070  (Rin)
+#: セイバールート十二日目-11.ks:89
+msgctxt "page11.1"
+msgid "I have to resume my research about Ryuudou Temple as well.”"
+msgstr "Ryuudou Tapınağı hakkındaki araştırmama da kaldığım yerden devam etmem gerekiyor.”"
+
+#. ses: sav1211_shi_0040  (Shirou)
+#: セイバールート十二日目-11.ks:91
+msgctxt "page11.2"
+msgid "“Stay here for a while[line2]is that all right!?"
+msgstr "“Bir süre burada kalmak mı[line2]bu gerçekten uygun mu!?"
+
+#. ses: sav1211_shi_0050  (Shirou)
+#: セイバールート十二日目-11.ks:93
+msgctxt "page11.3"
+msgid "That’ll be helpful, but our cooperation has ended, right? So[line2]”"
+msgstr "İşimize yarar ama iş birliğimiz sona ermişti, değil mi? O yüzden[line2]”"
+
+#. ses: sav1211_rin_0080  (Rin)
+#: セイバールート十二日目-11.ks:98
+msgctxt "page12.0"
+msgid "“What are you saying? You were able to beat Berserker because of Archer. Our cooperation is over, but you still owe me for that. It’s only natural for you to keep me here until you finish returning the favor.”"
+msgstr "“Ne diyorsun sen? Berserker’ı yenebilmeni Archer’a borçlusun. İş birliğimiz bitti ama o konuda bana hâlâ borçlusun. İyiliğimin karşılığını ödeyene kadar beni burada tutman son derece doğal.”"
+
+#. ses: sav1211_rin_0090  (Rin)
+#: セイバールート十二日目-11.ks:103
+msgctxt "page13.0"
+msgid "“…And I told you, I’m responsible right to the very end."
+msgstr "“…Ayrıca sana söyledim, en sonuna kadar sorumluluk alırım."
+
+#. ses: sav1211_rin_0100  (Rin)
+#: セイバールート十二日目-11.ks:105
+msgctxt "page13.1"
+msgid "We became student and teacher, even if it was a short while. I can’t leave you alone or I’ll be too worried to concentrate on the Holy Grail War.”"
+msgstr "Kısa bir süreliğine de olsa öğrenci ve öğretmen olduk. Seni kendi haline bırakamam, yoksa Kutsal Kase Savaşına odaklanamayacak kadar endişelenirim.”"
+
+#: セイバールート十二日目-11.ks:108
+msgctxt "page14.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十二日目-11.ks:110
+msgctxt "page14.1"
+msgid "In other words, this is it."
+msgstr "Başka bir deyişle, mesele bu."
+
+#: セイバールート十二日目-11.ks:113
+msgctxt "page14.2"
+msgid "…Yes."
+msgstr "…Evet."
+
+#: セイバールート十二日目-11.ks:116
+msgctxt "page14.3"
+msgid "It feels like ages ago, but the Tohsaka Rin that Emiya Shirou admired was a girl like this."
+msgstr "Yıllar önceymiş gibi geliyor ama Emiya Shirou’nun hayran olduğu Tohsaka Rin tam da böyle bir kızdı."
+
+#: セイバールート十二日目-11.ks:120
+msgctxt "page15.0"
+msgid "That’s why I’m happy."
+msgstr "Bu yüzden mutluyum."
+
+#: セイバールート十二日目-11.ks:121
+msgctxt "page15.1"
+msgid "Tohsaka has to be like this."
+msgstr "Tohsaka böyle olmalı."
+
+#: セイバールート十二日目-11.ks:123
+msgctxt "page15.2"
+msgid "After all, I wouldn’t know what to believe in if such a stubborn girl decided to give up."
+msgstr "Sonuçta, bu kadar inatçı bir kız bile pes etmeye karar verirse neye inanacağımı bilemezdim."
+
+#. ses: sav1211_shi_0060  (Shirou)
+#: セイバールート十二日目-11.ks:128
+msgctxt "page16.0"
+msgid "“[line2]Yeah. Please give me your best regards, Tohsaka."
+msgstr "“[line2]Evet. Bundan sonra da sana güveniyorum, Tohsaka."
+
+#. ses: sav1211_shi_0070  (Shirou)
+#: セイバールート十二日目-11.ks:130
+msgctxt "page16.1"
+msgid "I don’t know right from left if you’re not around. We need you, Tohsaka.”"
+msgstr "Sen etrafta olmasan sağımı solumu bilemem. Sana ihtiyacımız var, Tohsaka.”"
+
+#. ses: sav1211_rin_0110  (Rin)
+#: セイバールート十二日目-11.ks:135
+msgctxt "page17.0"
+msgid "“…That’s fine. But you shouldn’t use that expression. It’s okay that you’re stupidly honest, but there might be some misunderstandings if you’re not careful.”"
+msgstr "“…Sorun değil. Ama o ifadeyi kullanmamalısın. Aptalca derecede dürüst olman tamam da, dikkat etmezsen yanlış anlaşılmalar olabilir.”"
+
+#: セイバールート十二日目-11.ks:139
+msgctxt "page18.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十二日目-11.ks:140
+msgctxt "page18.1"
+msgid "I don’t quite understand why Tohsaka would get mad at that."
+msgstr "Tohsaka’nın buna neden kızdığını pek anlamıyorum."
+
+#. ses: sav1211_shi_0080  (Shirou)
+#: セイバールート十二日目-11.ks:142
+msgctxt "page18.2"
+msgid "“Tohsaka, what kind of misunderstanding?”"
+msgstr "“Tohsaka, ne tür bir yanlış anlaşılma?”"
+
+#: セイバールート十二日目-11.ks:145
+msgctxt "page18.3"
+msgid "I ask since I’m curious."
+msgstr "Merak ettiğim için soruyorum."
+
+#. ses: sav1211_rin_0120  (Rin)
+#: セイバールート十二日目-11.ks:151
+msgctxt "page19.0"
+msgid "“Hold it. You let something slip out. My attitude should tell you not to ask, so asking me is against the rules.”"
+msgstr "“Kes şunu. Ağzından bir şey kaçırdın. Tavrım sana bunu sormaman gerektiğini anlatıyor olmalı, o yüzden bana sorman kurallara aykırı.”"
+
+#: セイバールート十二日目-11.ks:152
+msgctxt "page19.1"
+msgid "Hm."
+msgstr "Hım."
+
+#: セイバールート十二日目-11.ks:153
+msgctxt "page19.2"
+msgid "It seems Tohsaka knows a rule I don’t know about."
+msgstr "Görünüşe göre Tohsaka benim bilmediğim bir kural biliyor."
+
+#. ses: sav1211_rin_0130  (Rin)
+#: セイバールート十二日目-11.ks:161
+msgctxt "page20.0"
+msgid "“I’m shocked. It must be upsetting for Saber if you’re like this."
+msgstr "“Şok oldum. Sen böyleysen Saber için epey can sıkıcı olmalı."
+
+#. ses: sav1211_rin_0140  (Rin)
+#: セイバールート十二日目-11.ks:163
+msgctxt "page20.1"
+msgid "…Well, maybe you two are fine like that. It could be pretty bad if you’re not both a bit numb to it.”"
+msgstr "…Neyse, belki ikiniz bu halinizle iyisinizdir. İkiniz de buna karşı biraz duyarsız olmasanız durum epey fena olabilirdi.”"
+
+#. ses: sav1211_shi_0090  (Shirou)
+#: セイバールート十二日目-11.ks:168
+msgctxt "page21.0"
+msgid "“…Hmmm. I don’t quite get it, but I can’t ignore your comment about upsetting Saber. Why would she be upset, Tohsaka?”"
+msgstr "“…Hımm. Pek anlamadım ama Saber’ın canını sıkmakla ilgili yorumunu görmezden gelemem. Neden canı sıkılsın ki, Tohsaka?”"
+
+#. ses: sav1211_rin_0150  (Rin)
+#: セイバールート十二日目-11.ks:173
+msgctxt "page22.0"
+msgid "“I’m saying that aspect of you is upsetting. I bet you haven’t even noticed the change in Saber.”"
+msgstr "“İşte bu yönün can sıkıcı diyorum. Eminim Saber’daki değişikliği fark etmemişsindir bile.”"
+
+#. ses: sav1211_shi_0100  (Shirou)
+#: セイバールート十二日目-11.ks:178
+msgctxt "page23.0"
+msgid "“Change in Saber…?”"
+msgstr "“Saber’daki değişiklik mi…?”"
+
+#: セイバールート十二日目-11.ks:179
+msgctxt "page23.1"
+msgid "That’s… not a change on the outside, is it?"
+msgstr "Bu… dış görünüşünde bir değişiklik değil, değil mi?"
+
+#: セイバールート十二日目-11.ks:180
+msgctxt "page23.2"
+msgid "If anything has changed about Saber, it’s[line2]"
+msgstr "Saber’da değişen bir şey varsa, o da[line2]"
+
+#. ses: sav1211_shi_0110  (Shirou)
+#: セイバールート十二日目-11.ks:184
+msgctxt "page24.0"
+msgid "“…Oh yeah. She has been acting rather strangely since this morning."
+msgstr "“…Ah, doğru ya. Bu sabahtan beri epey tuhaf davranıyor."
+
+#. ses: sav1211_shi_0120  (Shirou)
+#: セイバールート十二日目-11.ks:186
+msgctxt "page24.1"
+msgid "Well, I think she is just in a bad mood since Illya is here, but even now, she just sits there all quiet and when I ask her what’s wrong, she just tells me she had a dream and leaves.”"
+msgstr "Şey, Illya burada olduğu için keyfi kaçık sanıyorum ama şimdi bile orada sessizce oturuyor; neyi olduğunu sorduğumda da sadece bir rüya gördüğünü söyleyip gidiyor.”"
+
+#: セイバールート十二日目-11.ks:190
+msgctxt "page25.0"
+msgid "…I forgot about it since I was busy with Illya."
+msgstr "…Illya’yla meşgul olduğum için bunu unutmuştum."
+
+#: セイバールート十二日目-11.ks:191
+msgctxt "page25.1"
+msgid "Come to think of it, Saber was acting weird like she was half-asleep or something."
+msgstr "Düşününce, Saber sanki yarı uykuluymuş gibi tuhaf davranıyordu."
+
+#. ses: sav1211_rin_0160  (Rin)
+#: セイバールート十二日目-11.ks:196
+msgctxt "page26.0"
+msgid "“[line2]Saber had a dream?”"
+msgstr "“[line2]Saber bir rüya mı görmüş?”"
+
+#. ses: sav1211_shi_0130  (Shirou)
+#: セイバールート十二日目-11.ks:198
+msgctxt "page26.1"
+msgid "“Huh? Is that really the surprising part?”"
+msgstr "“Ha? Şaşırtıcı olan kısım gerçekten bu mu?”"
+
+#: セイバールート十二日目-11.ks:200
+msgctxt "page26.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十二日目-11.ks:201
+msgctxt "page26.3"
+msgid "Oh, she’s ignoring me."
+msgstr "Ah, beni görmezden geliyor."
+
+#. ses: sav1211_shi_0140  (Shirou)
+#: セイバールート十二日目-11.ks:205
+msgctxt "page27.0"
+msgid "“Hey, don’t be quiet and say something. It makes me feel uneasy when you make a face like that.”"
+msgstr "“Hey, öyle susup durma da bir şey söyle. Böyle bir surat ifadesi takınınca huzursuz oluyorum.”"
+
+#. ses: sav1211_rin_0170  (Rin)
+#: セイバールート十二日目-11.ks:208
+msgctxt "page27.1"
+msgid "“Huh…? Oh, it’s nothing major."
+msgstr "“Ha…? Ah, önemli bir şey değil."
+
+#. ses: sav1211_rin_0180  (Rin)
+#: セイバールート十二日目-11.ks:210
+msgctxt "page27.2"
+msgid "It’s just that Servants don’t dream.”"
+msgstr "Sadece, Hizmetkarlar rüya görmezler.”"
+
+#: セイバールート十二日目-11.ks:211
+msgctxt "page27.3"
+msgid "“[line2]?”"
+msgstr "“[line2]?”"
+
+#: セイバールート十二日目-11.ks:212
+msgctxt "page27.4"
+msgid "Servants don’t dream…?"
+msgstr "Hizmetkarlar rüya görmez mi…?"
+
+#. ses: sav1211_rin_0190  (Rin)
+#: セイバールート十二日目-11.ks:217
+msgctxt "page28.0"
+msgid "“That’s right. Servants don’t have dreams."
+msgstr "“Öyle. Hizmetkarların rüyaları olmaz."
+
+#. ses: sav1211_rin_0200  (Rin)
+#: セイバールート十二日目-11.ks:219
+msgctxt "page28.1"
+msgid "But if they say they saw one, it wasn’t a dream. They just caught a glimpse of someone’s memory.”"
+msgstr "Ama bir tane gördüklerini söylüyorlarsa, o bir rüya değildir. Sadece birisinin anısından bir kesit görmüşlerdir.”"
+
+#: セイバールート十二日目-11.ks:223
+msgctxt "page29.0"
+msgid "…Tohsaka must have had the same experience."
+msgstr "…Tohsaka da aynı deneyimi yaşamış olmalı."
+
+#: セイバールート十二日目-11.ks:224
+msgctxt "page29.1"
+msgid "She says so with a coldness, totally different from her earlier cheerfulness."
+msgstr "Bunu, az önceki neşesinden tamamen farklı bir soğuklukla söylüyor."
+

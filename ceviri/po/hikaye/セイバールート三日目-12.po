@@ -1,0 +1,458 @@
+# Fate/stay night Realta Nua - セイバールート三日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート三日目-12.ks:15
+msgctxt "page0.0"
+msgid "There’s a sound."
+msgstr "Bir ses var."
+
+#: セイバールート三日目-12.ks:16
+msgctxt "page0.1"
+msgid "It’s hard to determine if the sound is someone crying or something being dragged."
+msgstr "Birinin ağlama sesi mi, yoksa bir şeyin sürüklenme sesi mi, ayırt etmek zor."
+
+#: セイバールート三日目-12.ks:17
+msgctxt "page0.2"
+msgid "The sound is all there is."
+msgstr "Sadece ses var."
+
+#: セイバールート三日目-12.ks:18
+msgctxt "page0.3"
+msgid "There are only decaying things here."
+msgstr "Burada yalnızca çürüyen şeyler var."
+
+#: セイバールート三日目-12.ks:19
+msgctxt "page0.4"
+msgid "The stone walls are fragile like rotten trees,"
+msgstr "Taş duvarlar çürük ağaçlar gibi kırılgan,"
+
+#: セイバールート三日目-12.ks:20
+msgctxt "page0.5"
+msgid "and the air is sweet like honey."
+msgstr "hava ise bal gibi tatlı."
+
+#: セイバールート三日目-12.ks:21
+msgctxt "page0.6"
+msgid "The living things on the floor are melted like ripe fruit, and even time is rotten and meaningless here."
+msgstr "Zemindeki canlılar olgun meyve gibi erimiş durumda ve burada zaman bile çürümüş ve anlamsız."
+
+#: セイバールート三日目-12.ks:25
+msgctxt "page1.0"
+msgid "This space is worn out after a long period of time."
+msgstr "Bu mekân uzun bir zamanın ardından yıpranmış."
+
+#: セイバールート三日目-12.ks:26
+msgctxt "page1.1"
+msgid "This darkness is the grave of all that were not mourned for, because of the tenacity of a certain bloodline."
+msgstr "Bu karanlık, belli bir soyun inadı yüzünden yası tutulmayan her şeyin mezarı."
+
+#. ses: sav0312_zok_0000  (zok)
+#: セイバールート三日目-12.ks:36
+msgctxt "page2.0"
+msgid "“[line3]It seems all seven have gathered.”"
+msgstr "“[line3]Görünüşe göre yedisi de toplandı.”"
+
+#: セイバールート三日目-12.ks:40
+msgctxt "page3.0"
+msgid "In the center of the darkness wiggles the largest decay."
+msgstr "Karanlığın ortasında en büyük çürüme kıpırdanıyor."
+
+#: セイバールート三日目-12.ks:41
+msgctxt "page3.1"
+msgid "The sound of worms and [if exp=sf.gmature]the smell of rotten meat[else]an unpleasant smell[endif]."
+msgstr "Solucan sesleri ve [if exp=sf.gmature]çürük et kokusu[else]hoş olmayan bir koku[endif]."
+
+#: セイバールート三日目-12.ks:42
+msgctxt "page3.2"
+msgid "The master of this basement room is [if exp=sf.gmature]rotten[else]decayed[endif] but alive, and swarmed by the otherworldly worms."
+msgstr "Bu bodrum odasının efendisi [if exp=sf.gmature]çürümüş[else]bozulmuş[endif] ama yaşıyor ve öte dünyadan gelen solucanlarla sarılmış."
+
+#: セイバールート三日目-12.ks:43
+msgctxt "page3.3"
+msgid "The worms that crawl up his feet suck on the skin at the ankles and use their suckers to consume the meat and burrow into it."
+msgstr "Ayaklarından tırmanan solucanlar bileklerindeki deriyi emiyor, vantuzlarıyla eti yiyip içine gömülüyor."
+
+#: セイバールート三日目-12.ks:47
+msgctxt "page4.0"
+msgid "There aren’t merely a hundred or so of these swarming worms."
+msgstr "Bu kaynaşan solucanlar yüz tane falan değil."
+
+#: セイバールート三日目-12.ks:48
+msgctxt "page4.1"
+msgid "If any living thing were swarmed by this black carpet, they would not even last a minute."
+msgstr "Herhangi bir canlı bu siyah halıyla sarılsa, bir dakika bile dayanamaz."
+
+#: セイバールート三日目-12.ks:49
+msgctxt "page4.2"
+msgid "[if exp=sf.gmature]A human would have all their meat and bones taken by the worms and would crumble as a boneless skin[else]Though the outward appearance of the body would remain the same, all the innards would be replaced with worms[endif]."
+msgstr "[if exp=sf.gmature]Bir insanın tüm eti ve kemikleri solucanlar tarafından alınır ve kemiksiz bir deri olarak çökerdi[else]Bedenin dış görünüşü aynı kalsa da tüm iç organlar solucanlarla değişirdi[endif]."
+
+#. ses: sav0312_zok_0010  (zok)
+#: セイバールート三日目-12.ks:59
+msgctxt "page5.0"
+msgid "“Not enough. These worms need to be replaced soon.”"
+msgstr "“Yetersiz. Bu solucanların yakında değiştirilmesi gerek.”"
+
+#: セイバールート三日目-12.ks:63
+msgctxt "page6.0"
+msgid "But the thing does not crumble."
+msgstr "Ama o şey çökmüyor."
+
+#: セイバールート三日目-12.ks:64
+msgctxt "page6.1"
+msgid "No, the more the worms enter his body through the ankles, the more complete his body becomes."
+msgstr "Hayır, solucanlar bileklerinden bedenine girdikçe bedeni daha da tamamlanıyor."
+
+#: セイバールート三日目-12.ks:65
+msgctxt "page6.2"
+msgid "[line3]That thing is not being consumed by the worms."
+msgstr "[line3]O şey solucanlar tarafından yenmiyor."
+
+#: セイバールート三日目-12.ks:66
+msgctxt "page6.3"
+msgid "The worms swarming the room are the ones being eaten."
+msgstr "Odada kaynaşan solucanlar yenen taraf."
+
+#: セイバールート三日目-12.ks:67
+msgctxt "page6.4"
+msgid "The amount stored will last a hundred years."
+msgstr "Depolanan miktar yüz yıl yetecek."
+
+#: セイバールート三日目-12.ks:68
+msgctxt "page6.5"
+msgid "If this is something that eats only worms, it means that much more life is already guaranteed."
+msgstr "Sadece solucan yiyen bir şeyse, bu kadar daha fazla yaşamın zaten garanti olduğu anlamına geliyor."
+
+#. ses: sav0312_zok_0020  (zok)
+#: セイバールート三日目-12.ks:78
+msgctxt "page7.0"
+msgid "“There are still more chances to come. It does not mean this is the last chance. If the conditions aren’t perfect, I should restrict myself to just watching, but…”"
+msgstr "“Daha çok fırsat gelecek. Bu son şans demek değil. Koşullar mükemmel değilse, sadece izlemekle yetinmeliyim, ama…”"
+
+#: セイバールート三日目-12.ks:82
+msgctxt "page8.0"
+msgid "“Well,” says the figure with a smile."
+msgstr "“Neyse,” diyor figür gülümseyerek."
+
+#: セイバールート三日目-12.ks:83
+msgctxt "page8.1"
+msgid "The “place” this time is far from perfect."
+msgstr "Bu seferki “mekân” mükemmelden çok uzak."
+
+#: セイバールート三日目-12.ks:84
+msgctxt "page8.2"
+msgid "The hole is opening less than ten years after the last battle."
+msgstr "Delik, son savaştan on yıldan kısa bir süre sonra açılıyor."
+
+#: セイバールート三日目-12.ks:85
+msgctxt "page8.3"
+msgid "The supervisor, the priest, has two Servants, and the Servant residing at the Ryuudou Temple has summoned a Servant herself."
+msgstr "Gözetmen olan rahibin iki Hizmetkarı var ve Ryuudou Tapınağı'nda ikamet eden Hizmetkar kendisi bir Hizmetkar çağırmış."
+
+#: セイバールート三日目-12.ks:86
+msgctxt "page8.4"
+msgid "The conditions are not good."
+msgstr "Koşullar iyi değil."
+
+#: セイバールート三日目-12.ks:87
+msgctxt "page8.5"
+msgid "The grail that would be filled in such an unstable battle would be far from perfect."
+msgstr "Böyle dengesiz bir savaşta dolacak kase mükemmelden çok uzak olurdu."
+
+#: セイバールート三日目-12.ks:88
+msgctxt "page8.6"
+msgid "Even if the gate is opened, it would not be possible to reach inside it."
+msgstr "Kapı açılsa bile, içine ulaşmak mümkün olmazdı."
+
+#. ses: sav0312_zok_0030  (zok)
+#: セイバールート三日目-12.ks:98
+msgctxt "page9.0"
+msgid "“Then I should just restrict myself to observing, but unfortunately, the pieces I have are well-suited.”"
+msgstr "“O zaman sadece gözlemle yetinmeliyim, ama ne yazık ki elimdeki taşlar çok uygun.”"
+
+#: セイバールート三日目-12.ks:102
+msgctxt "page10.0"
+msgid "The condition to fight for the Holy Grail is terrible."
+msgstr "Kutsal Kase için savaşmanın koşulları berbat."
+
+#: セイバールート三日目-12.ks:103
+msgctxt "page10.1"
+msgid "But one thing[line3]that “thing” created after a lot of work has been completed perfectly."
+msgstr "Ama bir şey[line3]çok emek verilerek yaratılan o “şey” kusursuzca tamamlandı."
+
+#: セイバールート三日目-12.ks:104
+msgctxt "page10.2"
+msgid "It shall reach it once it is open."
+msgstr "Açıldığında ona ulaşacak."
+
+#: セイバールート三日目-12.ks:105
+msgctxt "page10.3"
+msgid "It shall definitely reach the Holy Grail if it makes no mistake in the procedure."
+msgstr "Prosedürde hata yapmazsa Kutsal Kaseye kesinlikle ulaşacak."
+
+#: セイバールート三日目-12.ks:106
+msgctxt "page10.4"
+msgid "After all, it has had the content of the Holy Grail planted within it."
+msgstr "Sonuçta içine Kutsal Kasenin içeriği yerleştirildi."
+
+#: セイバールート三日目-12.ks:107
+msgctxt "page10.5"
+msgid "It is a cellular tool that has been contaminated by the Holy Grail for the past ten years."
+msgstr "Son on yıldır Kutsal Kase tarafından kirletilmiş hücresel bir alet."
+
+#: セイバールート三日目-12.ks:108
+msgctxt "page10.6"
+msgid "So as things with the same origin, it is only natural they will attract each other."
+msgstr "Aynı kökenden olan şeyler olarak birbirlerini çekmeleri çok doğal."
+
+#. ses: sav0312_zok_0040  (zok)
+#: セイバールート三日目-12.ks:118
+msgctxt "page11.0"
+msgid "“…Heh, there is a next time for me, but that thing won’t last long. I received it as an afterbirth, but I never thought it would turn out this well.”"
+msgstr "“…Heh, benim için bir sonraki sefer var, ama o şey uzun dayanmaz. Onu plasenta olarak aldım, ama bu kadar iyi çıkacağını hiç düşünmemiştim.”"
+
+#: セイバールート三日目-12.ks:122
+msgctxt "page12.0"
+msgid "That thing prepared as an experiment is so suitable you could call it perfect."
+msgstr "Deney olarak hazırlanan o şey mükemmel denebilecek kadar uygun."
+
+#: セイバールート三日目-12.ks:123
+msgctxt "page12.1"
+msgid "It was planned to be disposable, but if it can be used, it should be."
+msgstr "Atılabilir olması planlanmıştı, ama kullanılabiliyorsa kullanılmalı."
+
+#: セイバールート三日目-12.ks:124
+msgctxt "page12.2"
+msgid "Either way, it is something that was planned to be disposed of."
+msgstr "Nasıl olsa atılması planlanmış bir şey."
+
+#: セイバールート三日目-12.ks:125
+msgctxt "page12.3"
+msgid "Even if it is destroyed in battle, it does not change the fact that it will be disposed."
+msgstr "Savaşta yok edilse bile atılacak olması değişmez."
+
+#. ses: sav0312_zok_0050  (zok)
+#: セイバールート三日目-12.ks:135
+msgctxt "page13.0"
+msgid "“[line3][indent]Then, there is only one problem."
+msgstr "“[line3][indent]O zaman geriye tek bir sorun kalıyor."
+
+#. ses: sav0312_zok_0060  (zok)
+#: セイバールート三日目-12.ks:137
+msgctxt "page13.1"
+msgid "How I will motivate it.”"
+msgstr "Onu nasıl harekete geçireceğim.”"
+
+#: セイバールート三日目-12.ks:141
+msgctxt "page14.0"
+msgid "The prepared “compatible work” hates conflict."
+msgstr "Hazırlanan “uyumlu eser” çatışmadan nefret ediyor."
+
+#: セイバールート三日目-12.ks:142
+msgctxt "page14.1"
+msgid "It would be simple if its mind could be taken over, but the work’s mental barrier is stronger than expected."
+msgstr "Zihni ele geçirilebilseydi basit olurdu, ama eserin zihinsel bariyeri beklenenden güçlü."
+
+#: セイバールート三日目-12.ks:143
+msgctxt "page14.2"
+msgid "Well, one with a strong Magic Circuit was what was wished for."
+msgstr "Neyse, istenen güçlü bir Büyü Devresi olan biriydi."
+
+#: セイバールート三日目-12.ks:144
+msgctxt "page14.3"
+msgid "So it is only natural for it to be strong against a poison that tries to violate the self."
+msgstr "Dolayısıyla benliği ihlal etmeye çalışan zehre Karşı Güçlü olması çok doğal."
+
+#: セイバールート三日目-12.ks:145
+msgctxt "page14.4"
+msgid "Should it be the obedient doll or the superior pupil?"
+msgstr "Uysal bir kukla mı olmalı, yoksa üstün bir öğrenci mi?"
+
+#: セイバールート三日目-12.ks:146
+msgctxt "page14.5"
+msgid "As long as the latter is decided, controlling it is out of the question."
+msgstr "İkincisi seçildiği sürece onu kontrol etmek söz konusu bile olamaz."
+
+#. ses: sav0312_zok_0070  (zok)
+#: セイバールート三日目-12.ks:156
+msgctxt "page15.0"
+msgid "“[line3]Once is fine. If there is a small opening, it will seek the Holy Grail on its own, but…”"
+msgstr "“[line3]Bir kez yeter. Küçük bir açıklık olursa, Kutsal Kaseyi kendi başına arayacak, ama…”"
+
+#: セイバールート三日目-12.ks:160
+msgctxt "page16.0"
+msgid "Creating that small opening is the hard part."
+msgstr "O küçük açıklığı yaratmak zor kısım."
+
+#: セイバールート三日目-12.ks:161
+msgctxt "page16.1"
+msgid "It does not have a mentality that will break down under external pressure."
+msgstr "Dış baskı altında çökecek bir zihniyeti yok."
+
+#: セイバールート三日目-12.ks:162
+msgctxt "page16.2"
+msgid "If it did, it would have broken already eleven years ago."
+msgstr "Olsaydı, on bir yıl önce çoktan kırılmıştı."
+
+#: セイバールート三日目-12.ks:163
+msgctxt "page16.3"
+msgid "That thing is the strongest fortress that has no blade to strike back."
+msgstr "O şey, karşılık verecek bıçağı olmayan en güçlü kale."
+
+#: セイバールート三日目-12.ks:164
+msgctxt "page16.4"
+msgid "Then, what will break it must come from within."
+msgstr "O zaman onu kıracak şey içeriden gelmeli."
+
+#: セイバールート三日目-12.ks:165
+msgctxt "page16.5"
+msgid "Its emotions will become the key to change it."
+msgstr "Duyguları onu değiştirecek anahtar olacak."
+
+#. ses: sav0312_zok_0080  (zok)
+#: セイバールート三日目-12.ks:176
+msgctxt "page17.0"
+msgid "“[line3]You’re here. Then I shall create that small opening.”"
+msgstr "“[line3]Geldin. O hâlde o küçük açıklığı ben yaratacağım.”"
+
+#: セイバールート三日目-12.ks:180
+msgctxt "page18.0"
+msgid "Footsteps echo through the darkness."
+msgstr "Karanlıkta ayak sesleri yankılanıyor."
+
+#: セイバールート三日目-12.ks:181
+msgctxt "page18.1"
+msgid "The appearing person walks to the worms in the middle of the decay, and…"
+msgstr "Beliren kişi çürümenin ortasındaki solucanlara doğru yürüyor ve…"
+
+#: セイバールート三日目-12.ks:183
+msgctxt "page18.2"
+msgid "“Do I have to kill every Master?”"
+msgstr "“Her Efendiyi öldürmem gerekiyor mu?”"
+
+#: セイバールート三日目-12.ks:185
+msgctxt "page18.3"
+msgid "…asks the anticipated question."
+msgstr "…beklenen soruyu soruyor."
+
+#: セイバールート三日目-12.ks:194
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“――――――――”"
+
+#: セイバールート三日目-12.ks:198
+msgctxt "page20.0"
+msgid "Of course, it does not need to answer such a question."
+msgstr "Elbette böyle bir soruya cevap vermesine gerek yok."
+
+#: セイバールート三日目-12.ks:199
+msgctxt "page20.1"
+msgid "All Masters must be killed."
+msgstr "Tüm Efendiler öldürülmeli."
+
+#: セイバールート三日目-12.ks:200
+msgctxt "page20.2"
+msgid "We must take away all Servants."
+msgstr "Tüm Hizmetkarlar alınmalı."
+
+#: セイバールート三日目-12.ks:201
+msgctxt "page20.3"
+msgid "That is the idea swirling in this basement."
+msgstr "Bu bodrumda dönüp duran düşünce bu."
+
+#: セイバールート三日目-12.ks:202
+msgctxt "page20.4"
+msgid "But pushing that aside…"
+msgstr "Ama onu bir kenara iterek…"
+
+#. ses: sav0312_zok_0090  (zok)
+#: セイバールート三日目-12.ks:212
+msgctxt "page21.0"
+msgid "“If you say so, it cannot be helped. Then I shall restrict myself to observation this time.”"
+msgstr "“Öyle diyorsan elden bir şey gelmez. O zaman bu sefer gözlemle yetineceğim.”"
+
+#: セイバールート三日目-12.ks:216
+msgctxt "page22.0"
+msgid "The thing says so."
+msgstr "O şey böyle diyor."
+
+#: セイバールート三日目-12.ks:217
+msgctxt "page22.1"
+msgid "A voice of relief and a relaxed air."
+msgstr "Rahatlamış bir ses ve gevşek bir hava."
+
+#: セイバールート三日目-12.ks:218
+msgctxt "page22.2"
+msgid "After giving a kind smile that has no intention of fighting,"
+msgstr "Savaşmaya hiç niyeti olmayan nazik bir gülümsemeden sonra,"
+
+#. ses: sav0312_zok_0100  (zok)
+#: セイバールート三日目-12.ks:228
+msgctxt "page23.0"
+msgid "“But it is a bit annoying if that is the case. Out of all the Masters, the daughter of Tohsaka is pretty well-made. If there is a winner, it will probably be her.”"
+msgstr "“Ama öyleyse biraz sinir bozucu. Tüm Efendiler arasında Tohsaka'nın kızı oldukça iyi yetişmiş. Bir kazanan olacaksa muhtemelen o olur.”"
+
+#: セイバールート三日目-12.ks:232
+msgctxt "page24.0"
+msgid "It murmurs disappointedly."
+msgstr "Hayal kırıklığıyla mırıldanıyor."
+
+#: セイバールート三日目-12.ks:234
+msgctxt "page24.1"
+msgid "“[line8]”"
+msgstr "“――――――――”"
+
+#: セイバールート三日目-12.ks:236
+msgctxt "page24.2"
+msgid "The slack air returns."
+msgstr "Gevşek hava geri geliyor."
+
+#: セイバールート三日目-12.ks:237
+msgctxt "page24.3"
+msgid "A small change[line3]a faint emotion of evil fills the room."
+msgstr "Küçük bir değişim[line3]hafif bir kötülük duygusu odayı dolduruyor."
+
+#: セイバールート三日目-12.ks:238
+msgctxt "page24.4"
+msgid "The one that disliked conflict was moved by that one word."
+msgstr "Çatışmadan hoşlanmayan, o tek söze kıpırdadı."
+
+#: セイバールート三日目-12.ks:239
+msgctxt "page24.5"
+msgid "It is built on that small movement."
+msgstr "O küçük kıpırdanışın üzerine kurulu."
+
+#: セイバールート三日目-12.ks:240
+msgctxt "page24.6"
+msgid "A small crack."
+msgstr "Küçük bir çatlak."
+
+#: セイバールート三日目-12.ks:241
+msgctxt "page24.7"
+msgid "A small opening that should not be opened, which the thing itself does not notice."
+msgstr "Açılmaması gereken, o şeyin kendisinin bile fark etmediği küçük bir açıklık."
+
+#. ses: sav0312_zok_0110  (zok)
+#: セイバールート三日目-12.ks:251
+msgctxt "page25.0"
+msgid "“[line3]Kuh.”"
+msgstr "“[line3]Kuh.”"
+
+#: セイバールート三日目-12.ks:255
+msgctxt "page26.0"
+msgid "[if exp=sf.gmature]The rotten meat[else]It[endif] laughs."
+msgstr "[if exp=sf.gmature]Çürük et[else]O[endif] gülüyor."
+
+#: セイバールート三日目-12.ks:256
+msgctxt "page26.1"
+msgid "Swarmed by worms and still rotting, it continues to laugh, still holding a human shape."
+msgstr "Solucanlarla sarılmış ve hâlâ çürürken, insan şeklini koruyarak gülmeye devam ediyor."
+

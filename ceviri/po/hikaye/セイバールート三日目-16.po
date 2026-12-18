@@ -1,0 +1,2145 @@
+# Fate/stay night Realta Nua - セイバールート三日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0316_shi_0000  (Shirou)
+#: セイバールート三日目-16.ks:14
+msgctxt "page0.0"
+msgid "“Ah… guh.”"
+msgstr "“Ah… guh.”"
+
+#: セイバールート三日目-16.ks:15
+msgctxt "page0.1"
+msgid "I wake up."
+msgstr "Uyandım."
+
+#: セイバールート三日目-16.ks:19
+msgctxt "page0.2"
+msgid "I feel sick. My whole body is in pain, and I have a sharp headache each time my heart throbs."
+msgstr "Midem bulanıyordu. Bütün vücudum ağrıyordu ve kalbim her attığında keskin bir baş ağrısı saplanıyordu."
+
+#. ses: sav0316_shi_0010  (Shirou)
+#: セイバールート三日目-16.ks:27
+msgctxt "page1.0"
+msgid "“What… happened?”"
+msgstr "“Ne… oldu?”"
+
+#: セイバールート三日目-16.ks:29
+msgctxt "page1.1"
+msgid "I can’t remember because of the sharp headache."
+msgstr "Keskin baş ağrısından dolayı hatırlayamıyordum."
+
+#: セイバールート三日目-16.ks:30
+msgctxt "page1.2"
+msgid "My body is cold, probably from lying on the floor for a long time."
+msgstr "Vücudum buz gibiydi, muhtemelen uzun süre yerde yattığım içindi."
+
+#: セイバールート三日目-16.ks:31
+msgctxt "page1.3"
+msgid "The only certain thing is my ripped uniform, and my own blood on the floor."
+msgstr "Tek kesin olan, yırtılmış üniformam ve yerdeki kendi kanımdı."
+
+#. ses: sav0316_shi_0020  (Shirou)
+#: セイバールート三日目-16.ks:39
+msgctxt "page2.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート三日目-16.ks:41
+msgctxt "page2.1"
+msgid "I get up with a hazy head."
+msgstr "Bulanık bir kafayla kalktım."
+
+#: セイバールート三日目-16.ks:42
+msgctxt "page2.2"
+msgid "The spot where I was lying looks like a murder scene."
+msgstr "Yattığım yer bir cinayet mahalline benziyordu."
+
+#. ses: sav0316_shi_0030  (Shirou)
+#: セイバールート三日目-16.ks:46
+msgctxt "page3.0"
+msgid "“…Damn, I really…”"
+msgstr "“…Lanet olsun, ben gerçekten…”"
+
+#: セイバールート三日目-16.ks:48
+msgctxt "page3.1"
+msgid "…Had my chest pierced?"
+msgstr "…Göğsümden mi delinmiştim?"
+
+#. ses: sav0316_shi_0040  (Shirou)
+#: セイバールート三日目-16.ks:52
+msgctxt "page4.0"
+msgid "“…Hah… guh…”"
+msgstr "“…Hah… guh…”"
+
+#: セイバールート三日目-16.ks:57
+msgctxt "page4.1"
+msgid "Bearing the pain, I enter the closest classroom."
+msgstr "Acıya katlanarak en yakın sınıfa girdim."
+
+#: セイバールート三日目-16.ks:58
+msgctxt "page4.2"
+msgid "Moving to the locker with unsteady steps, I take out a mop and a bucket."
+msgstr "Sendeleyen adımlarla dolaba yürüyüp bir paspas ve bir kova çıkardım."
+
+#. ses: sav0316_shi_0050  (Shirou)
+#: セイバールート三日目-16.ks:62
+msgctxt "page5.0"
+msgid "“…Huh… what am I doing…?”"
+msgstr "“…Ha… ben ne yapıyorum…?”"
+
+#: セイバールート三日目-16.ks:64
+msgctxt "page5.1"
+msgid "I’m still confused."
+msgstr "Hâlâ kafam karışıktı."
+
+#: セイバールート三日目-16.ks:65
+msgctxt "page5.2"
+msgid "Why do I still[if exp=sf.gtext!='realta'] think I[endif] have to clean up, when I’ve just met something totally outrageous and been killed instantly? Am I an idiot?"
+msgstr "Tamamen akıl almaz bir şeyle karşılaşıp anında öldürülmüşken neden hâlâ[if exp=sf.gtext!='realta'] temizlemem gerektiğini düşünüyorum[endif]? Aptal mıyım ben?"
+
+#. ses: sav0316_shi_0060  (Shirou)
+#: セイバールート三日目-16.ks:70
+msgctxt "page6.0"
+msgid "“…Haa… haa… damn, it won’t come off…”"
+msgstr "“…Haa… haa… lanet olsun, çıkmıyor…”"
+
+#: セイバールート三日目-16.ks:73
+msgctxt "page6.1"
+msgid "…I wipe the floor with the mop."
+msgstr "…Zemini paspasla sildim."
+
+#: セイバールート三日目-16.ks:74
+msgctxt "page6.2"
+msgid "With unsteady hands, I manage to get the blood wiped off, and pick up any trash lying around and put it into my pocket."
+msgstr "Titreyen ellerle kanı silmeyi başardım, etrafta duran ne çöp varsa toplayıp cebime koydum."
+
+#: セイバールート三日目-16.ks:75
+msgctxt "page6.3"
+msgid "…Maybe I’m destroying the evidence."
+msgstr "…Belki delilleri yok ediyorum."
+
+#: セイバールート三日目-16.ks:76
+msgctxt "page6.4"
+msgid "I’m still in a daze, so perhaps that’s why I’m doing something so absurd."
+msgstr "Hâlâ sersemdim, belki de bu yüzden böyle saçma bir şey yapıyordum."
+
+#. ses: sav0316_shi_0070  (Shirou)
+#: セイバールート三日目-16.ks:81
+msgctxt "page7.0"
+msgid "“…Ah… haa… haa… haa…”"
+msgstr "“…Ah… haa… haa… haa…”"
+
+#: セイバールート三日目-16.ks:83
+msgctxt "page7.1"
+msgid "I put back the mop and bucket, and leave the school like a zombie."
+msgstr "Paspası ve kovayı yerine koydum, okuldan bir zombi gibi çıktım."
+
+#: セイバールート三日目-16.ks:84
+msgctxt "page7.2"
+msgid "…I get hotter as I walk."
+msgstr "…Yürüdükçe daha çok ısınıyordum."
+
+#: セイバールート三日目-16.ks:85
+msgctxt "page7.3"
+msgid "The air is so cold, but it feels like my body is burning."
+msgstr "Hava çok soğuktu ama vücudum yanıyor gibiydi."
+
+#: セイバールート三日目-16.ks:100
+msgctxt "page8.0"
+msgid "…When I get home, the day has already changed."
+msgstr "…Eve geldiğimde gün çoktan değişmişti."
+
+#: セイバールート三日目-16.ks:101
+msgctxt "page8.1"
+msgid "There’s no one home."
+msgstr "Evde kimse yoktu."
+
+#: セイバールート三日目-16.ks:102
+msgctxt "page8.2"
+msgid "Neither Fuji-nee nor Sakura is around now."
+msgstr "Şu an ne Fuji-nee ne de Sakura buradaydı."
+
+#. ses: sav0316_shi_0080  (Shirou)
+#: セイバールート三日目-16.ks:106
+msgctxt "page9.0"
+msgid "“…Ah… haa, haa, haa.”"
+msgstr "“…Ah… haa, haa, haa.”"
+
+#: セイバールート三日目-16.ks:108
+msgctxt "page9.1"
+msgid "I collapse to the floor."
+msgstr "Yere yığıldım."
+
+#: セイバールート三日目-16.ks:109
+msgctxt "page9.2"
+msgid "I lie on the ground and finally calm down."
+msgstr "Yerde yatıp sonunda sakinleştim."
+
+#. ses: sav0316_shi_0090  (Shirou)
+#: セイバールート三日目-16.ks:111
+msgctxt "page9.3"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:112
+msgctxt "page9.4"
+msgid "I take a deep breath."
+msgstr "Derin bir nefes aldım."
+
+#: セイバールート三日目-16.ks:119
+msgctxt "page10.0"
+msgid "When I inhale, my heart cries in pain as if cracking apart."
+msgstr "Nefes çektiğimde kalbim, çatırdayıp ayrılıyormuş gibi acıyla feryat etti."
+
+#: セイバールート三日目-16.ks:120
+msgctxt "page10.1"
+msgid "…No, that’s wrong."
+msgstr "…Hayır, yanlış."
+
+#: セイバールート三日目-16.ks:121
+msgctxt "page10.2"
+msgid "It wasn’t just cracked."
+msgstr "Sadece çatlamamıştı."
+
+#: セイバールート三日目-16.ks:122
+msgctxt "page10.3"
+msgid "It had a hole in it, but it healed, and the wound tries to open up again when I inhale."
+msgstr "İçinde bir delik vardı ama iyileşmişti ve nefes aldığımda yara yeniden açılmaya çalışıyordu."
+
+#. ses: sav0316_shi_0100  (Shirou)
+#: セイバールート三日目-16.ks:126
+msgctxt "page11.0"
+msgid "“…So it’s true that I was almost killed.”"
+msgstr "“…Demek az kalsın öldürüleceğim doğruydu.”"
+
+#: セイバールート三日目-16.ks:127
+msgctxt "page11.1"
+msgid "No, that’s wrong too."
+msgstr "Hayır, bu da yanlış."
+
+#: セイバールート三日目-16.ks:128
+msgctxt "page11.2"
+msgid "I wasn’t almost killed… I was actually killed."
+msgstr "Az kalsın öldürülmedim… gerçekten öldürüldüm."
+
+#: セイバールート三日目-16.ks:129
+msgctxt "page11.3"
+msgid "But I’m still alive in spite of that, because someone saved me."
+msgstr "Ama buna rağmen hâlâ hayattayım, çünkü biri beni kurtardı."
+
+#. ses: sav0316_shi_0110  (Shirou)
+#: セイバールート三日目-16.ks:133
+msgctxt "page12.0"
+msgid "“…I wonder who it was. I should at least thank them.”"
+msgstr "“…Kimdi acaba. En azından teşekkür etmeliyim.”"
+
+#: セイバールート三日目-16.ks:134
+msgctxt "page12.1"
+msgid "Since the person was there, that person might have something to do with them."
+msgstr "O kişi orada olduğuna göre, onlarla bir ilgisi olabilir."
+
+#: セイバールート三日目-16.ks:135
+msgctxt "page12.2"
+msgid "But that makes no difference to the fact that the person saved me. I have to thank them one of these days."
+msgstr "Ama bu, o kişinin beni kurtardığı gerçeğini değiştirmez. Bir gün ona teşekkür etmeliyim."
+
+#. ses: sav0316_shi_0120  (Shirou)
+#: セイバールート三日目-16.ks:146
+msgctxt "page13.0"
+msgid "“Ah… guh…!”"
+msgstr "“Ah… guh…!”"
+
+#: セイバールート三日目-16.ks:148
+msgctxt "page13.1"
+msgid "The moment I let my guard down, the pain returns."
+msgstr "Tam gardımı indirdiğim anda acı geri geldi."
+
+#: セイバールート三日目-16.ks:149
+msgctxt "page13.2"
+msgid "At the same time, I feel like vomiting."
+msgstr "Aynı anda kusacak gibi oldum."
+
+#. ses: sav0316_shi_0130  (Shirou)
+#: セイバールート三日目-16.ks:152
+msgctxt "page13.3"
+msgid "“Ah… hah, guh…!”"
+msgstr "“Ah… hah, guh…!”"
+
+#: セイバールート三日目-16.ks:153
+msgctxt "page13.4"
+msgid "I sit up and resist the sickness."
+msgstr "Doğrulup bulantıya direndim."
+
+#. ses: sav0316_shi_0140  (Shirou)
+#: セイバールート三日目-16.ks:155
+msgctxt "page13.5"
+msgid "“…Huh…”"
+msgstr "“…Hah…”"
+
+#: セイバールート三日目-16.ks:156
+msgctxt "page13.6"
+msgid "I place my hand on my bare chest where the uniform is ripped."
+msgstr "Elimi üniformanın yırtık olduğu çıplak göğsüme koydum."
+
+#: セイバールート三日目-16.ks:157
+msgctxt "page13.7"
+msgid "Even though I was saved, I did have a hole in my chest."
+msgstr "Kurtarılmış olsam da göğsümde gerçekten bir delik vardı."
+
+#: セイバールート三日目-16.ks:159
+msgctxt "page13.8"
+msgid "That feeling."
+msgstr "O his."
+
+#: セイバールート三日目-16.ks:160
+msgctxt "page13.9"
+msgid "Such an unpleasant feeling, a spearhead entering my body, isn’t something I can forget easily."
+msgstr "Bir mızrak ucunun bedenime girmesi gibi nahoş bir his, kolay kolay unutabileceğim bir şey değil."
+
+#. ses: sav0316_shi_0150  (Shirou)
+#: セイバールート三日目-16.ks:163
+msgctxt "page13.10"
+msgid "“…Damn, I’ll have nightmares about this for a while.”"
+msgstr "“…Lanet olsun, bir süre bundan kâbus göreceğim.”"
+
+#: セイバールート三日目-16.ks:165
+msgctxt "page13.11"
+msgid "If I close my eyes, it feels like the lance is still in me."
+msgstr "Gözlerimi kapatsam mızrak hâlâ içimdeymiş gibi hissediyordum."
+
+#: セイバールート三日目-16.ks:166
+msgctxt "page13.12"
+msgid "I shake off that illusion and try to calm down."
+msgstr "O yanılsamayı silkeleyip sakinleşmeye çalıştım."
+
+#. ses: sav0316_shi_0160  (Shirou)
+#: セイバールート三日目-16.ks:177
+msgctxt "page13.13"
+msgid "“…All right, I’m starting to calm down.”"
+msgstr "“…Tamam, sakinleşmeye başladım.”"
+
+#: セイバールート三日目-16.ks:178
+msgctxt "page13.14"
+msgid "The result of all that training every night."
+msgstr "Her gece yaptığım o antrenmanların sonucu."
+
+#: セイバールート三日目-16.ks:179
+msgctxt "page13.15"
+msgid "Just taking a few deep breaths clears my mind, and the heat and nausea vanish from my body."
+msgstr "Birkaç derin nefes almak bile kafamı topluyordu ve vücudumdaki sıcaklık ile bulantı yok oluyordu."
+
+#. ses: sav0316_shi_0170  (Shirou)
+#: セイバールート三日目-16.ks:184
+msgctxt "page14.0"
+msgid "“So, about those guys…”"
+msgstr "“Peki, şu adamlar…”"
+
+#: セイバールート三日目-16.ks:186
+msgctxt "page14.1"
+msgid "A man in blue and a man in red."
+msgstr "Mavi giyinmiş bir adam ve kırmızı giyinmiş bir adam."
+
+#: セイバールート三日目-16.ks:187
+msgctxt "page14.2"
+msgid "They looked human, but I don’t think they were."
+msgstr "İnsana benziyorlardı ama sanmıyorum ki insandılar."
+
+#: セイバールート三日目-16.ks:190
+msgctxt "page15.0"
+msgid "Were they like ghosts or something?"
+msgstr "Hayalet gibi bir şey miydiler?"
+
+#: セイバールート三日目-16.ks:191
+msgctxt "page15.1"
+msgid "But I’ve never heard of ghosts with form, able to associate directly with people."
+msgstr "Ama insanlarla doğrudan ilişki kurabilen, bir bedeni olan hayaletleri hiç duymamıştım."
+
+#: セイバールート三日目-16.ks:192
+msgctxt "page15.2"
+msgid "And they were talking too. If they have their own will, it’s hard for me to think of them as ghosts."
+msgstr "Üstelik konuşuyorlardı da. Kendi iradeleri varsa onları hayalet olarak düşünmek zor."
+
+#: セイバールート三日目-16.ks:193
+msgctxt "page15.3"
+msgid "…I’ve heard that the only ghosts with a body are spirits, but aren’t they shaped differently from humans…?"
+msgstr "…Bedeni olan tek hayaletlerin ruhlar olduğunu duymuştum ama onlar insanlardan farklı biçimde değil mi…?"
+
+#. ses: sav0316_shi_0180  (Shirou)
+#: セイバールート三日目-16.ks:197
+msgctxt "page16.0"
+msgid "“…No, that’s not the problem.”"
+msgstr "“…Hayır, sorun bu değil.”"
+
+#: セイバールート三日目-16.ks:199
+msgctxt "page16.1"
+msgid "There’s another fundamental problem."
+msgstr "Başka, daha temel bir sorun var."
+
+#: セイバールート三日目-16.ks:207
+msgctxt "page17.0"
+msgid "…Those two who were killing each other."
+msgstr "…Birbirlerini öldürmeye çalışan o ikisi."
+
+#: セイバールート三日目-16.ks:208
+msgctxt "page17.1"
+msgid "…The murderous burglar that has appeared in the neighborhood."
+msgstr "…Mahallede ortaya çıkan katil hırsız."
+
+#: セイバールート三日目-16.ks:209
+msgctxt "page17.2"
+msgid "…The ongoing ominous events in Fuyuki City."
+msgstr "…Fuyuki Şehri’nde devam eden uğursuz olaylar."
+
+#: セイバールート三日目-16.ks:213
+msgctxt "page18.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:214
+msgctxt "page18.1"
+msgid "All I can tell with such thoughts is that it’s way out of my league."
+msgstr "Böyle düşüncelerle anlayabildiğim tek şey, bunun benim harcım olmadığıydı."
+
+#. ses: sav0316_shi_0190  (Shirou)
+#: セイバールート三日目-16.ks:218
+msgctxt "page19.0"
+msgid "“…If Father was still alive…”"
+msgstr "“…Babam hayatta olsaydı…”"
+
+#: セイバールート三日目-16.ks:220
+msgctxt "page19.1"
+msgid "Perhaps because the wound on my chest is so vivid, I complain about things I shouldn’t."
+msgstr "Belki göğsümdeki yara bu kadar canlı olduğu için, söylememem gereken şeylerden yakınıyordum."
+
+#. ses: sav0316_shi_0200  (Shirou)
+#: セイバールート三日目-16.ks:224
+msgctxt "page20.0"
+msgid "“…Idiot. I’ve already decided to do whatever I can, even when I don’t understand.”"
+msgstr "“…Aptal. Anlamasam bile elimden geleni yapmaya çoktan karar vermiştim.”"
+
+#: セイバールート三日目-16.ks:226
+msgctxt "page20.1"
+msgid "Complaining comes later."
+msgstr "Yakınmak sonra gelir."
+
+#: セイバールート三日目-16.ks:227
+msgctxt "page20.2"
+msgid "First, I have to decide whether or not it’s my concern."
+msgstr "Önce bunun beni ilgilendirip ilgilendirmediğine karar vermeliyim."
+
+#. ses: sav0316_shi_0210  (Shirou)
+#: セイバールート三日目-16.ks:237
+msgctxt "page20.3"
+msgid "“…!?”"
+msgstr "“…!?”"
+
+#: セイバールート三日目-16.ks:240
+msgctxt "page21.0"
+msgid "The bell hung from the ceiling rings."
+msgstr "Tavandan sarkan çan çaldı."
+
+#: セイバールート三日目-16.ks:241
+msgctxt "page21.1"
+msgid "This is a magus’s house, even if only a poor one."
+msgstr "Burası bir büyücünün evi, zavallı biri olsa bile."
+
+#: セイバールート三日目-16.ks:242
+msgctxt "page21.2"
+msgid "There is a boundary field that alerts me when a stranger enters the property."
+msgstr "Yabancı biri arazimize girdiğinde beni uyaran bir Sınır Alanı var."
+
+#. ses: sav0316_shi_0220  (Shirou)
+#: セイバールート三日目-16.ks:246
+msgctxt "page22.0"
+msgid "“A burglar, at a time like this…?”"
+msgstr "“Böyle bir zamanda bir hırsız mı…?”"
+
+#: セイバールート三日目-16.ks:248
+msgctxt "page22.1"
+msgid "As I speak, I realize my foolishness."
+msgstr "Konuşurken aptallığımı fark ettim."
+
+#: セイバールート三日目-16.ks:249
+msgctxt "page22.2"
+msgid "That can’t be it."
+msgstr "Hırsız olamaz."
+
+#: セイバールート三日目-16.ks:252
+msgctxt "page23.0"
+msgid "With this timing, right after that strange incident, that can’t be it."
+msgstr "Bu zamanlamayla, o garip olayın hemen ardından, hırsız olamaz."
+
+#: セイバールート三日目-16.ks:253
+msgctxt "page23.1"
+msgid "There’s an intruder."
+msgstr "Bir davetsiz misafir var."
+
+#: セイバールート三日目-16.ks:254
+msgctxt "page23.2"
+msgid "Not a burglar, but an assassin who’s here for my life."
+msgstr "Hırsız değil, canımı almaya gelmiş bir suikastçı."
+
+#: セイバールート三日目-16.ks:255
+msgctxt "page23.3"
+msgid "Because I remember that guy saying…"
+msgstr "Çünkü o herifin şöyle dediğini hatırlıyorum…"
+
+#: セイバールート三日目-16.ks:257
+msgctxt "page23.4"
+msgid "‘You saw us, so die.’"
+msgstr "‘Bizi gördün, öyleyse öl.’"
+
+#: セイバールート三日目-16.ks:261
+msgctxt "page24.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:262
+msgctxt "page24.1"
+msgid "The house is filled with silence."
+msgstr "Ev sessizliğe gömüldü."
+
+#: セイバールート三日目-16.ks:263
+msgctxt "page24.2"
+msgid "In the silent darkness, the murderous intent I felt at school is slowly drawing closer."
+msgstr "Sessiz karanlıkta, okulda hissettiğim öldürme niyeti yavaşça yaklaşıyordu."
+
+#. ses: sav0316_shi_0230  (Shirou)
+#: セイバールート三日目-16.ks:268
+msgctxt "page25.0"
+msgid "“…!!”"
+msgstr "“…!!”"
+
+#: セイバールート三日目-16.ks:269
+msgctxt "page25.1"
+msgid "My throat gulps."
+msgstr "Yutkundum."
+
+#: セイバールート三日目-16.ks:270
+msgctxt "page25.2"
+msgid "I feel a sharp chill running down my spine."
+msgstr "Omurgamdan aşağı keskin bir ürperti indi."
+
+#: セイバールート三日目-16.ks:271
+msgctxt "page25.3"
+msgid "I will be instantly pierced if I move from this room."
+msgstr "Bu odadan çıkarsam anında delinirim."
+
+#. ses: sav0316_shi_0240  (Shirou)
+#: セイバールート三日目-16.ks:276
+msgctxt "page26.0"
+msgid "“…!!”"
+msgstr "“…!!”"
+
+#: セイバールート三日目-16.ks:277
+msgctxt "page26.1"
+msgid "I frantically contain the scream about to escape my mouth."
+msgstr "Ağzımdan kaçmak üzere olan çığlığı çaresizce bastırdım."
+
+#: セイバールート三日目-16.ks:278
+msgctxt "page26.2"
+msgid "The instant I release it, the assassin will happily jump in and take the opportunity to kill me."
+msgstr "Onu bıraktığım an suikastçı sevinçle atılıp beni öldürmek için fırsatı değerlendirecekti."
+
+#: セイバールート三日目-16.ks:281
+msgctxt "page27.0"
+msgid "…If that happens, it will be just like before."
+msgstr "…Öyle olursa tıpkı daha önceki gibi olacak."
+
+#: セイバールート三日目-16.ks:282
+msgctxt "page27.1"
+msgid "Unprepared, I will be pierced by that lance again."
+msgstr "Hazırlıksız, yine o mızrakla delinecektim."
+
+#. ses: sav0316_shi_0250  (Shirou)
+#: セイバールート三日目-16.ks:286
+msgctxt "page28.0"
+msgid "“…Ah… haa, ah…”"
+msgstr "“…Ah… haa, ah…”"
+
+#: セイバールート三日目-16.ks:288
+msgctxt "page28.1"
+msgid "The moment I think about it, my breathing goes wild."
+msgstr "Bunu düşündüğüm an nefesim çığrından çıktı."
+
+#: セイバールート三日目-16.ks:289
+msgctxt "page28.2"
+msgid "Damn it."
+msgstr "Kahretsin."
+
+#: セイバールート三日目-16.ks:290
+msgctxt "page28.3"
+msgid "I’m ashamed that I’m about to give up my saved life so easily and that I’m afraid."
+msgstr "Kurtarılan hayatımdan bu kadar kolay vazgeçmek üzere olduğum ve korktuğum için utanıyorum."
+
+#. ses: sav0316_shi_0260  (Shirou)
+#: セイバールート三日目-16.ks:295
+msgctxt "page29.0"
+msgid "“Guh.”"
+msgstr "“Guh.”"
+
+#: セイバールート三日目-16.ks:297
+msgctxt "page29.1"
+msgid "Gritting my teeth and holding my chest, I try to restrain myself."
+msgstr "Dişlerimi sıkıp göğsümü tutarak kendimi tutmaya çalıştım."
+
+#: セイバールート三日目-16.ks:300
+msgctxt "page30.0"
+msgid "I should get used to it."
+msgstr "Alışmalıyım."
+
+#: セイバールート三日目-16.ks:301
+msgctxt "page30.1"
+msgid "This is the second time."
+msgstr "Bu ikinci sefer."
+
+#: セイバールート三日目-16.ks:302
+msgctxt "page30.2"
+msgid "This is the second time I’m about to be killed."
+msgstr "İkinci kez öldürülmek üzereyim."
+
+#: セイバールート三日目-16.ks:303
+msgctxt "page30.3"
+msgid "That alone is enough to make me want it to end differently from last time. Besides, I’m a magus."
+msgstr "Sadece bu bile bu sefer sonucun öncekinden farklı olmasını istemem için yeter. Üstelik ben bir büyücüyüm."
+
+#: セイバールート三日目-16.ks:304
+msgctxt "page30.4"
+msgid "What have I been learning for the past eight years, if I can’t even protect my own life?"
+msgstr "Kendi hayatımı bile koruyamıyorsam son sekiz yıldır ne öğreniyordum?"
+
+#. ses: sav0316_shi_0270  (Shirou)
+#: セイバールート三日目-16.ks:309
+msgctxt "page31.0"
+msgid "“…All right, let’s do it.”"
+msgstr "“…Pekâlâ, yapalım şunu.”"
+
+#: セイバールート三日目-16.ks:311
+msgctxt "page31.1"
+msgid "Enough thinking."
+msgstr "Düşünmek yeter."
+
+#: セイバールート三日目-16.ks:312
+msgctxt "page31.2"
+msgid "Right now, I just have to counter the intruder."
+msgstr "Şimdi yapmam gereken tek şey davetsiz misafire karşılık vermek."
+
+#. ses: sav0316_shi_0280  (Shirou)
+#: セイバールート三日目-16.ks:316
+msgctxt "page32.0"
+msgid "“…First of all, I need a weapon.”"
+msgstr "“…Önce bir silaha ihtiyacım var.”"
+
+#: セイバールート三日目-16.ks:318
+msgctxt "page32.1"
+msgid "Even though I’m a magus, all I can do is “strengthen” something that could be a weapon."
+msgstr "Büyücü olsam da yapabildiğim tek şey silah olabilecek bir şeyi “güçlendirmek”."
+
+#: セイバールート三日目-16.ks:319
+msgctxt "page32.2"
+msgid "To fight, I need a weapon."
+msgstr "Dövüşmek için bir silaha ihtiyacım var."
+
+#: セイバールート三日目-16.ks:320
+msgctxt "page32.3"
+msgid "The shed has lots of things that could become weapons, but it’s too far away."
+msgstr "Depoda silah olabilecek bir sürü şey var ama çok uzakta."
+
+#: セイバールート三日目-16.ks:321
+msgctxt "page32.4"
+msgid "If I’m attacked when I leave the living room, it will just be a repeat of what happened earlier."
+msgstr "Salondan çıkarken saldırıya uğrarsam az önce olanların tekrarı olur."
+
+#: セイバールート三日目-16.ks:324
+msgctxt "page33.0"
+msgid "…It’ll be difficult, but I have to find a weapon here."
+msgstr "…Zor olacak ama silahı burada bulmam gerek."
+
+#: セイバールート三日目-16.ks:325
+msgctxt "page33.1"
+msgid "Something long and thin would be best. My opponent’s weapon is a lance, so something like a knife won’t do."
+msgstr "En iyisi uzun ve ince bir şey olurdu. Rakibimin silahı bir mızrak, bıçak gibi bir şey işe yaramaz."
+
+#: セイバールート三日目-16.ks:326
+msgctxt "page33.2"
+msgid "It would be great if there were a wooden sword or something, but of course, there’s nothing."
+msgstr "Tahta bir kılıç falan olsa harika olurdu ama tabii ki yok."
+
+#: セイバールート三日目-16.ks:327
+msgctxt "page33.3"
+msgid "If anything here could be a weapon, it’s…"
+msgstr "Burada silah olabilecek bir şey varsa o da…"
+
+#. ses: sav0316_shi_0290  (Shirou)
+#: セイバールート三日目-16.ks:332
+msgctxt "page34.0"
+msgid "“Man… only the poster Fuji-nee left here…”"
+msgstr "“Off… Fuji-nee’nin burada bıraktığı afişten başka bir şey yok…”"
+
+#: セイバールート三日目-16.ks:334
+msgctxt "page34.1"
+msgid "I’m disappointed."
+msgstr "Hayal kırıklığına uğradım."
+
+#: セイバールート三日目-16.ks:335
+msgctxt "page34.2"
+msgid "But despite that, I’m determined even in this hopeless situation."
+msgstr "Ama buna rağmen, bu umutsuz durumda bile kararlıydım."
+
+#: セイバールート三日目-16.ks:336
+msgctxt "page34.3"
+msgid "Things are already as bad as they can be, so they can’t get any worse."
+msgstr "İşler zaten olabileceği kadar kötü, daha da kötüye gidemez."
+
+#: セイバールート三日目-16.ks:337
+msgctxt "page34.4"
+msgid "So all I have to do is run forward until I run out of energy."
+msgstr "Yani tek yapmam gereken enerjim tükenene kadar ileri koşmak."
+
+#. ses: sav0316_shi_0300  (Shirou)
+#: セイバールート三日目-16.ks:345
+msgctxt "page35.0"
+msgid "“[line4]Trace, on.”"
+msgstr "“[line4]İz sür.”"
+
+#: セイバールート三日目-16.ks:347
+msgctxt "page35.1"
+msgid "With the words that suggest my reconstruction, I channel magical energy into the 60cm long poster."
+msgstr "Yeniden inşamı çağrıştıran sözlerle 60 cm uzunluğundaki afişe büyü enerjisi aktardım."
+
+#: セイバールート三日目-16.ks:348
+msgctxt "page35.2"
+msgid "I have to turn it into something that can repel that lance, so I need to channel magical energy into every corner and solidify it."
+msgstr "Onu o mızrağı püskürtebilecek bir şeye dönüştürmem gerek, bu yüzden her köşesine büyü enerjisi aktarıp sağlamlaştırmalıyım."
+
+#. ses: sav0316_shi_0310  (Shirou)
+#: セイバールート三日目-16.ks:354
+msgctxt "page36.0"
+msgid "“Basic quality, analyze.”"
+msgstr "“Temel yapı, analiz.”"
+
+#: セイバールート三日目-16.ks:356
+msgctxt "page36.1"
+msgid "I extend my consciousness."
+msgstr "Bilincimi uzattım."
+
+#: セイバールート三日目-16.ks:357
+msgctxt "page36.2"
+msgid "As if soaking my blood into the poster through my skin, I permeate magical energy into it."
+msgstr "Kanımı derimden afişe sızdırıyormuşum gibi içine büyü enerjisi işledim."
+
+#. ses: sav0316_shi_0320  (Shirou)
+#: セイバールート三日目-16.ks:361
+msgctxt "page37.0"
+msgid "“Basic quality, reinforce.”"
+msgstr "“Temel yapı, güçlendir.”"
+
+#: セイバールート三日目-16.ks:363
+msgctxt "page37.1"
+msgid "A sense that I’ve hit the bottom."
+msgstr "Dibe vurduğuma dair bir his."
+
+#: セイバールート三日目-16.ks:364
+msgctxt "page37.2"
+msgid "Right before the magical energy overflows from it…"
+msgstr "Büyü enerjisi taşmadan hemen önce…"
+
+#. ses: sav0316_shi_0330  (Shirou)
+#: セイバールート三日目-16.ks:371
+msgctxt "page37.3"
+msgid "“Trace, off.”"
+msgstr "“İz bitti.”"
+
+#: セイバールート三日目-16.ks:373
+msgctxt "page37.4"
+msgid "I cut off all connection with the poster and shudder at the feeling of success."
+msgstr "Afişle tüm bağlantımı kestim ve başarının hissiyle ürperdim."
+
+#: セイバールート三日目-16.ks:377
+msgctxt "page38.0"
+msgid "The poster is now as hard as metal."
+msgstr "Afiş artık metal kadar sertti."
+
+#: セイバールート三日目-16.ks:378
+msgctxt "page38.1"
+msgid "But it is as light as it was before, so I couldn’t ask for a better sword."
+msgstr "Ama eskisi kadar hafifti, bundan daha iyi bir kılıç isteyemezdim."
+
+#. ses: sav0316_shi_0340  (Shirou)
+#: セイバールート三日目-16.ks:382
+msgctxt "page39.0"
+msgid "“I… did it.”"
+msgstr "“Ben… başardım.”"
+
+#: セイバールート三日目-16.ks:384
+msgctxt "page39.1"
+msgid "How many years has it been since I last succeeded the strengthening magic?"
+msgstr "Güçlendirme büyüsünü en son kaç yıl önce başarmıştım?"
+
+#: セイバールート三日目-16.ks:385
+msgctxt "page39.2"
+msgid "It’s kind of ironic. The magic I’ve never been able to achieve since Kiritsugu died is finally working in this kind of a situation."
+msgstr "Biraz ironik. Kiritsugu öldüğünden beri hiç başaramadığım büyü, nihayet böyle bir durumda işe yarıyor."
+
+#. ses: sav0316_shi_0350  (Shirou)
+#: セイバールート三日目-16.ks:389
+msgctxt "page40.0"
+msgid "“Anyways, now…”"
+msgstr "“Neyse, şimdi…”"
+
+#: セイバールート三日目-16.ks:391
+msgctxt "page40.1"
+msgid "I might be able to do something."
+msgstr "Belki bir şey yapabilirim."
+
+#: セイバールート三日目-16.ks:392
+msgctxt "page40.2"
+msgid "I have some knowledge of how to use a sword."
+msgstr "Kılıç kullanmaya dair biraz bilgim var."
+
+#: セイバールート三日目-16.ks:393
+msgctxt "page40.3"
+msgid "I hold the poster with both hands and stand up."
+msgstr "Afişi iki elimle kavrayıp ayağa kalktım."
+
+#: セイバールート三日目-16.ks:396
+msgctxt "page41.0"
+msgid "I’ll die anyway if I stay here, and I don’t think I would be able to flee even if I escaped this house."
+msgstr "Burada kalırsam nasılsa ölürüm ve bu evden kaçsam bile kaçabileceğimi sanmıyorum."
+
+#: セイバールート三日目-16.ks:397
+msgctxt "page41.1"
+msgid "So all I can do is to run straight to the shed and make a stronger weapon."
+msgstr "O yüzden yapabileceğim tek şey doğruca depoya koşup daha güçlü bir silah yapmak."
+
+#. ses: sav0316_shi_0360  (Shirou)
+#: セイバールート三日目-16.ks:401
+msgctxt "page42.0"
+msgid "“Phew.”"
+msgstr "“Fiuh.”"
+
+#: セイバールート三日目-16.ks:403
+msgctxt "page42.1"
+msgid "Come if you’re going to come, it won’t be like before. And the instant I think that…"
+msgstr "Geliyorsan gel, bu sefer eskisi gibi olmayacak. Ve bunu düşündüğüm anda…"
+
+#: セイバールート三日目-16.ks:411
+msgctxt "page42.2"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート三日目-16.ks:413
+msgctxt "page42.3"
+msgid "My whole spine shivers."
+msgstr "Bütün omurgam titredi."
+
+#: セイバールート三日目-16.ks:424
+msgctxt "page43.0"
+msgid "When did he arrive?"
+msgstr "Ne zaman gelmişti?"
+
+#: セイバールート三日目-16.ks:425
+msgctxt "page43.1"
+msgid "Appearing from the ceiling, the guy drops straight at me."
+msgstr "Tavandan beliren herif doğrudan üzerime düştü."
+
+#. ses: sav0316_shi_0370  (Shirou)
+#: セイバールート三日目-16.ks:429
+msgctxt "page44.0"
+msgid "“Wha… huh?”"
+msgstr "“Ne… ha?”"
+
+#: セイバールート三日目-16.ks:430
+msgctxt "page44.1"
+msgid "Silver light descends upon me."
+msgstr "Üzerime gümüş bir ışık indi."
+
+#: セイバールート三日目-16.ks:431
+msgctxt "page44.2"
+msgid "The guy that seems to have come straight through the ceiling descends to pierce my head."
+msgstr "Doğrudan tavandan geçip gelmiş gibi görünen herif, kafamı delmek için aşağı indi."
+
+#. ses: sav0316_shi_0380  (Shirou)
+#: セイバールート三日目-16.ks:434
+msgctxt "page44.3"
+msgid "“You…!!”"
+msgstr "“Seni…!!”"
+
+#: セイバールート三日目-16.ks:436
+msgctxt "page44.4"
+msgid "I frantically escape by rolling forward."
+msgstr "Çaresizce öne yuvarlanarak kaçtım."
+
+#: セイバールート三日目-16.ks:448
+msgctxt "page45.0"
+msgid "He lands softly while I keep rolling."
+msgstr "Ben yuvarlanmaya devam ederken o yumuşakça yere indi."
+
+#: セイバールート三日目-16.ks:449
+msgctxt "page45.1"
+msgid "But I stop rolling and stand with my freshly-made sword in hand."
+msgstr "Ama yuvarlanmayı bırakıp yeni yapılmış kılıcımı elimde tutarak ayağa kalktım."
+
+#: セイバールート三日目-16.ks:457
+msgctxt "page46.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:458
+msgctxt "page46.1"
+msgid "He turns to face me, looking bored."
+msgstr "Sıkılmış bir halde bana döndü."
+
+#. ses: sav0316_ran_0000  (ran)
+#: セイバールート三日目-16.ks:462
+msgctxt "page47.0"
+msgid "“…You’re causing unnecessary troubles. I was being considerate by killing you before you noticed me.”"
+msgstr "“…Gereksiz sorunlar çıkarıyorsun. Beni fark etmeden seni öldürerek düşünceli davranıyordum.”"
+
+#: セイバールート三日目-16.ks:463
+msgctxt "page47.1"
+msgid "He raises his lance again, seemingly uninterested."
+msgstr "İlgisiz görünerek mızrağını yeniden kaldırdı."
+
+#: セイバールート三日目-16.ks:466
+msgctxt "page48.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:467
+msgctxt "page48.1"
+msgid "I don’t know why, but he lacks the spirit he had at the school grounds."
+msgstr "Nedenini bilmiyorum ama okul bahçesindeki o ruhtan yoksundu."
+
+#: セイバールート三日目-16.ks:468
+msgctxt "page48.2"
+msgid "In that case, I might be able to outwit him…!"
+msgstr "Öyleyse onu atlatabilirim…!"
+
+#. ses: sav0316_ran_0010  (ran)
+#: セイバールート三日目-16.ks:473
+msgctxt "page49.0"
+msgid "“…Geez. I never thought I’d kill the same person twice in one day. I guess it just means the human world is always filled with bloodshed.”"
+msgstr "“…Off. Aynı kişiyi bir günde iki kez öldüreceğimi hiç düşünmezdim. Herhalde insan dünyası hep kanla dolu demek.”"
+
+#: セイバールート三日目-16.ks:474
+msgctxt "page49.1"
+msgid "The man is complaining as if he thinks nothing of me."
+msgstr "Adam beni hiçe sayarak söyleniyordu."
+
+#: セイバールート三日目-16.ks:477
+msgctxt "page50.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート三日目-16.ks:478
+msgctxt "page50.1"
+msgid "I slowly move backwards."
+msgstr "Yavaşça geriye doğru hareket ettim."
+
+#: セイバールート三日目-16.ks:479
+msgctxt "page50.2"
+msgid "It’s about three more meters to the window."
+msgstr "Pencereye daha üç metre kalmıştı."
+
+#: セイバールート三日目-16.ks:480
+msgctxt "page50.3"
+msgid "Once out the window, it’s about twenty meters to the shed."
+msgstr "Pencereden çıkınca depoya yaklaşık yirmi metre var."
+
+#: セイバールート三日目-16.ks:481
+msgctxt "page50.4"
+msgid "Then, I can run off this instant…"
+msgstr "O zaman hemen kaçabilirim…"
+
+#. ses: sav0316_ran_0020  (ran)
+#: セイバールート三日目-16.ks:485
+msgctxt "page51.0"
+msgid "“See ya. Don’t come back this time, kid.”"
+msgstr "“Görüşürüz. Bu sefer geri gelme, ufaklık.”"
+
+#: セイバールート三日目-16.ks:487
+msgctxt "page51.1"
+msgid "He says blankly, as if sighing it out."
+msgstr "Boş bir sesle, içini çeker gibi söyledi."
+
+#. ses: sav0316_shi_0390  (Shirou)
+#: セイバールート三日目-16.ks:505
+msgctxt "page52.0"
+msgid "“Ahhh!?”"
+msgstr "“Ahhh!?”"
+
+#: セイバールート三日目-16.ks:506
+msgctxt "page52.1"
+msgid "Pain assails my right arm."
+msgstr "Sağ koluma bir acı saplandı."
+
+#. ses: sav0316_ran_0030  (ran)
+#: セイバールート三日目-16.ks:508
+msgctxt "page52.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート三日目-16.ks:509
+msgctxt "page52.3"
+msgid "It happened in an instant."
+msgstr "Bir anda oldu."
+
+#: セイバールート三日目-16.ks:510
+msgctxt "page52.4"
+msgid "The man’s lance is thrust, without time for me to react."
+msgstr "Adamın mızrağı, tepki vermeme fırsat tanımadan saplandı."
+
+#: セイバールート三日目-16.ks:513
+msgctxt "page53.0"
+msgid "…I would have faced my second death with that blow."
+msgstr "…O darbeyle ikinci ölümümle yüzleşecektim."
+
+#: セイバールート三日目-16.ks:514
+msgctxt "page53.1"
+msgid "But what prevented it was my newly-made sword."
+msgstr "Ama onu engelleyen, yeni yaptığım kılıcımdı."
+
+#: セイバールート三日目-16.ks:515
+msgctxt "page53.2"
+msgid "He must have thought it was just paper."
+msgstr "Herhalde onun sadece kâğıt olduğunu düşünmüştü."
+
+#: セイバールート三日目-16.ks:516
+msgctxt "page53.3"
+msgid "The lance, thrust as if the poster wasn’t there, was deflected by it and only skimmed my right arm."
+msgstr "Afiş yokmuş gibi saplanan mızrak kılıç tarafından saptırıldı ve sağ koluma sadece sıyırdı."
+
+#. ses: sav0316_ran_0040  (ran)
+#: セイバールート三日目-16.ks:521
+msgctxt "page54.0"
+msgid "“…Wow. That’s a strange technique you’ve got there.”"
+msgstr "“…Vay. Garip bir tekniğin varmış.”"
+
+#: セイバールート三日目-16.ks:523
+msgctxt "page54.1"
+msgid "The man’s expression goes away."
+msgstr "Adamın yüzündeki ifade silindi."
+
+#: セイバールート三日目-16.ks:524
+msgctxt "page54.2"
+msgid "His carelessness disappears, and he’s now staring at me with beast-like eyes."
+msgstr "Özensizliği kayboldu ve şimdi bana bir canavarın gözleriyle bakıyordu."
+
+#. ses: sav0316_shi_0400  (Shirou)
+#: セイバールート三日目-16.ks:529
+msgctxt "page55.0"
+msgid "“Agh.”"
+msgstr "“Agh.”"
+
+#: セイバールート三日目-16.ks:530
+msgctxt "page55.1"
+msgid "I screwed up. I was just being stupidly optimistic when I thought I could do something."
+msgstr "Batırdım. Bir şey yapabileceğimi düşünürken aptalca iyimserdim."
+
+#: セイバールート三日目-16.ks:532
+msgctxt "page55.2"
+msgid "The thing before me is a monster beyond belief."
+msgstr "Karşımdaki şey inanılmaz bir canavardı."
+
+#: セイバールート三日目-16.ks:534
+msgctxt "page55.3"
+msgid "Painfully, I realize my foolishness for letting my guard down even slightly against him."
+msgstr "Ona karşı bir an bile olsa gardımı düşürdüğüm için aptallığımı acıyla fark ettim."
+
+#: セイバールート三日目-16.ks:537
+msgctxt "page56.0"
+msgid "…That’s right."
+msgstr "…Evet, öyle."
+
+#: セイバールート三日目-16.ks:538
+msgctxt "page56.1"
+msgid "If I’d been really desperate, I should have ran frantically to the window as soon as I miraculously avoided his first attack…!"
+msgstr "Gerçekten çaresiz olsaydım, ilk saldırısından mucizevi biçimde kaçtığım anda deli gibi pencereye koşmalıydım…!"
+
+#. ses: sav0316_ran_0050  (ran)
+#: セイバールート三日目-16.ks:543
+msgctxt "page57.0"
+msgid "“I thought you were just a kid, but I see… I do feel some magical energy from you, even though it’s weak. That must be why you’re alive even after I stabbed you through the heart.”"
+msgstr "“Sadece bir çocuk sanmıştım ama anlıyorum… Zayıf da olsa sende biraz büyü enerjisi hissediyorum. Kalbinden bıçaklamama rağmen hayatta olmanın nedeni bu olmalı.”"
+
+#: セイバールート三日目-16.ks:544
+msgctxt "page57.1"
+msgid "He points his lance at me."
+msgstr "Mızrağını bana doğrulttu."
+
+#: セイバールート三日目-16.ks:547
+msgctxt "page58.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:548
+msgctxt "page58.1"
+msgid "I won’t be able to block it."
+msgstr "Engelleyemeyeceğim."
+
+#: セイバールート三日目-16.ks:549
+msgctxt "page58.2"
+msgid "I can’t possibly block that lightning-fast blow."
+msgstr "O yıldırım hızındaki darbeyi engellemem mümkün değil."
+
+#: セイバールート三日目-16.ks:550
+msgctxt "page58.3"
+msgid "If his weapon were a sword, I might have been able to at least prepare for it."
+msgstr "Silahı kılıç olsaydı en azından hazırlanabilirdim."
+
+#: セイバールート三日目-16.ks:551
+msgctxt "page58.4"
+msgid "But that’s a lance."
+msgstr "Ama bu bir mızrak."
+
+#: セイバールート三日目-16.ks:552
+msgctxt "page58.5"
+msgid "A sword follows a line, but a lance has a point."
+msgstr "Kılıç bir çizgiyi izler ama mızrağın bir ucu vardır."
+
+#: セイバールート三日目-16.ks:553
+msgctxt "page58.6"
+msgid "How am I supposed to block a blow from a point that I can’t even see coming?"
+msgstr "Geldiğini göremediğim bir noktadan gelen darbeyi nasıl engelleyecektim?"
+
+#. ses: sav0316_ran_0060  (ran)
+#: セイバールート三日目-16.ks:558
+msgctxt "page59.0"
+msgid "“Good, it looks like I might be able to have a little fun.”"
+msgstr "“Güzel, biraz eğlenebilirim gibi görünüyor.”"
+
+#: セイバールート三日目-16.ks:563
+msgctxt "page59.1"
+msgid "The man’s body descends."
+msgstr "Adamın bedeni alçaldı."
+
+#: セイバールート三日目-16.ks:564
+msgctxt "page59.2"
+msgid "In that instant…"
+msgstr "O anda…"
+
+#: セイバールート三日目-16.ks:574
+msgctxt "page59.3"
+msgid "His lance is swung, sideways."
+msgstr "Mızrağı yandan savruldu."
+
+#: セイバールート三日目-16.ks:592
+msgctxt "page60.0"
+msgid "I block the lance coming at my face with just my instincts."
+msgstr "Yüzüme gelen mızrağı sadece içgüdülerimle engelledim."
+
+#. ses: sav0316_shi_0410  (Shirou)
+#: セイバールート三日目-16.ks:596
+msgctxt "page61.0"
+msgid "“Guh…!?”"
+msgstr "“Guh…!?”"
+
+#. ses: sav0316_ran_0070  (ran)
+#: セイバールート三日目-16.ks:598
+msgctxt "page61.1"
+msgid "“Good boy. Here comes the next one…!”"
+msgstr "“Aferin. İşte sıradaki geliyor…!”"
+
+#: セイバールート三日目-16.ks:601
+msgctxt "page62.0"
+msgid "There’s a huge whirlwind."
+msgstr "Büyük bir kasırga koptu."
+
+#: セイバールート三日目-16.ks:602
+msgctxt "page62.1"
+msgid "I don’t know how he’s moving the lance in this small room, but it makes a beautiful arc and…"
+msgstr "Mızrağı bu küçük odada nasıl oynattığını bilmiyorum ama güzel bir yay çizdi ve…"
+
+#. ses: sav0316_shi_0420  (Shirou)
+#: セイバールート三日目-16.ks:612
+msgctxt "page62.2"
+msgid "“…!!!”"
+msgstr "“…!!!”"
+
+#: セイバールート三日目-16.ks:614
+msgctxt "page62.3"
+msgid "…Comes to attack my body from the other side…!"
+msgstr "…Diğer taraftan bedenime saldırmaya geldi…!"
+
+#. ses: sav0316_shi_0430  (Shirou)
+#: セイバールート三日目-16.ks:635
+msgctxt "page63.0"
+msgid "“Gah…!!?”"
+msgstr "“Gah…!!?”"
+
+#: セイバールート三日目-16.ks:636
+msgctxt "page63.1"
+msgid "My constructed sword, moved to stop it, bends."
+msgstr "Durdurmak için oynattığım yapılmış kılıcım büküldü."
+
+#: セイバールート三日目-16.ks:637
+msgctxt "page63.2"
+msgid "Is he using a hammer!?"
+msgstr "Çekiç mi kullanıyor!?"
+
+#: セイバールート三日目-16.ks:638
+msgctxt "page63.3"
+msgid "Damn, this numbness feels like I’ve broken the bones in my arm!"
+msgstr "Kahretsin, bu uyuşukluk kolumdaki kemikleri kırmışım gibi hissettiriyor!"
+
+#. ses: sav0316_shi_0440  (Shirou)
+#: セイバールート三日目-16.ks:642
+msgctxt "page64.0"
+msgid "“Damn, you…!”"
+msgstr "“Kahretsin, seni…!”"
+
+#. ses: sav0316_ran_0080  (ran)
+#: セイバールート三日目-16.ks:648
+msgctxt "page64.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: セイバールート三日目-16.ks:649
+msgctxt "page64.2"
+msgid "I swing the sword instinctively."
+msgstr "Kılıcı içgüdüsel olarak savurdum."
+
+#: セイバールート三日目-16.ks:650
+msgctxt "page64.3"
+msgid "He must take me lightly as he hasn’t pulled back his lance, so I flick away the shaft with my sword!"
+msgstr "Beni hafife alıyor olmalı, mızrağını geri çekmemişti; ben de kılıcımla sapını savurup uzaklaştırdım!"
+
+#. ses: sav0316_shi_0450  (Shirou)
+#: セイバールート三日目-16.ks:664
+msgctxt "page65.0"
+msgid "“Guh…!”"
+msgstr "“Guh…!”"
+
+#: セイバールート三日目-16.ks:665
+msgctxt "page65.1"
+msgid "The arms that hit it go numb."
+msgstr "Çarpan kollarım uyuştu."
+
+#: セイバールート三日目-16.ks:666
+msgctxt "page65.2"
+msgid "The sword bends even more, and the man’s lance only moves slightly."
+msgstr "Kılıç daha da büküldü ve adamın mızrağı sadece biraz kıpırdadı."
+
+#. ses: sav0316_ran_0090  (ran)
+#: セイバールート三日目-16.ks:671
+msgctxt "page66.0"
+msgid "“…You’re useless. I gave you a chance, but you didn’t do anything worthwhile. Well, I guess it’s asking too much to expect a good armed fight from a magus…”"
+msgstr "“…Bir işe yaramıyorsun. Sana bir şans verdim ama değerli hiçbir şey yapmadın. Neyse, bir büyücüden iyi bir silahlı dövüş beklemek fazla olsa gerek…”"
+
+#: セイバールート三日目-16.ks:674
+msgctxt "page67.0"
+msgid "The man was just playing with me."
+msgstr "Adam sadece benimle oynuyordu."
+
+#: セイバールート三日目-16.ks:675
+msgctxt "page67.1"
+msgid "He let me hit him once, since I blocked him twice."
+msgstr "İki kez engellediğim için bana bir kez vurmama izin vermişti."
+
+#: セイバールート三日目-16.ks:676
+msgctxt "page67.2"
+msgid "…But I used up my one and only chance for just a makeshift attack."
+msgstr "…Ama tek ve biricik şansımı sırf derme çatma bir saldırı için harcamıştım."
+
+#: セイバールート三日目-16.ks:678
+msgctxt "page67.3"
+msgid "That’s why he sees no point in fighting me anymore."
+msgstr "Bu yüzden benimle savaşmanın artık bir anlamı olmadığını düşünüyor."
+
+#. ses: sav0316_ran_0100  (ran)
+#: セイバールート三日目-16.ks:683
+msgctxt "page68.0"
+msgid "“[line3]You’ve let me down. I’ll just kill you now, kid.”"
+msgstr "“[line3]Beni hayal kırıklığına uğrattın. Seni şimdi öldüreceğim, ufaklık.”"
+
+#: セイバールート三日目-16.ks:685
+msgctxt "page68.1"
+msgid "He readies his lance again."
+msgstr "Mızrağını yeniden hazırladı."
+
+#. ses: sav0316_shi_0460  (Shirou)
+#: セイバールート三日目-16.ks:688
+msgctxt "page68.2"
+msgid "“Say…”"
+msgstr "“Şey…”"
+
+#: セイバールート三日目-16.ks:690
+msgctxt "page68.3"
+msgid "During that small unnecessary movement…"
+msgstr "O küçük gereksiz hareket sırasında…"
+
+#. ses: sav0316_shi_0470  (Shirou)
+#: セイバールート三日目-16.ks:693
+msgctxt "page68.4"
+msgid "“…What you want, you idiot!”"
+msgstr "“…Ne istersen söyle, aptal!”"
+
+#: セイバールート三日目-16.ks:694
+msgctxt "page68.5"
+msgid "Without looking behind me, I jump out the window[if exp=sf.gtext=='realta'].[else]…![endif]"
+msgstr "Arkama bakmadan pencereden atladım[if exp=sf.gtext=='realta'].[else]…![endif]"
+
+#. ses: sav0316_shi_0480  (Shirou)
+#: セイバールート三日目-16.ks:709
+msgctxt "page69.0"
+msgid "“Haa, haa, ha…”"
+msgstr "“Haa, haa, ha…”"
+
+#: セイバールート三日目-16.ks:710
+msgctxt "page69.1"
+msgid "I break the window with my back and roll outside."
+msgstr "Pencereyi sırtımla kırıp dışarı yuvarlandım."
+
+#: セイバールート三日目-16.ks:711
+msgctxt "page69.2"
+msgid "I roll a few times, get up, and…"
+msgstr "Birkaç kez yuvarlanıp kalktım ve…"
+
+#. ses: sav0316_shi_0490  (Shirou)
+#: セイバールート三日目-16.ks:714
+msgctxt "page69.3"
+msgid "“Haa!”"
+msgstr "“Haa!”"
+
+#: セイバールート三日目-16.ks:724
+msgctxt "page69.4"
+msgid "Without a thought, I turn and swing behind me."
+msgstr "Düşünmeden dönüp arkama savurdum."
+
+#. ses: sav0316_ran_0110  (ran)
+#: セイバールート三日目-16.ks:734
+msgctxt "page70.0"
+msgid "“Hmh…!”"
+msgstr "“Hmh…!”"
+
+#: セイバールート三日目-16.ks:736
+msgctxt "page70.1"
+msgid "The man hesitates a moment, as I deflected his lance thrust."
+msgstr "Mızrak hamlesini saptırdığım için adam bir an duraksadı."
+
+#: セイバールート三日目-16.ks:737
+msgctxt "page70.2"
+msgid "As I expected."
+msgstr "Tam beklediğim gibi."
+
+#: セイバールート三日目-16.ks:738
+msgctxt "page70.3"
+msgid "If I jumped out the window, he would definitely come after me."
+msgstr "Pencereden atlarsam kesinlikle peşimden gelecekti."
+
+#: セイバールート三日目-16.ks:739
+msgctxt "page70.4"
+msgid "And he would kill me even before I could get up."
+msgstr "Ve ben ayağa kalkamadan beni öldürecekti."
+
+#: セイバールート三日目-16.ks:742
+msgctxt "page71.0"
+msgid "That’s why I expected the fatal blow and swung at it."
+msgstr "Bu yüzden ölümcül darbeyi bekleyip ona doğru savurdum."
+
+#: セイバールート三日目-16.ks:743
+msgctxt "page71.1"
+msgid "It was a bold plan. I would have died if it was a second too late or a second too early. But considering the difference in our skill, I could never have been too early."
+msgstr "Cesur bir plandı. Bir saniye geç ya da bir saniye erken olsaydı ölürdüm. Ama aramızdaki beceri farkı düşünülürse asla erken olamazdım."
+
+#: セイバールート三日目-16.ks:746
+msgctxt "page72.0"
+msgid "So all I had to do was get up as fast as possible and swing at what was coming behind me."
+msgstr "O yüzden tek yapmam gereken olabildiğince hızlı kalkıp arkamdan gelene savurmaktı."
+
+#: セイバールート三日目-16.ks:747
+msgctxt "page72.1"
+msgid "The result was perfect. I won my bet and deflected the man’s lance…!"
+msgstr "Sonuç mükemmeldi. Bahsi kazandım ve adamın mızrağını saptırdım…!"
+
+#. ses: sav0316_shi_0500  (Shirou)
+#: セイバールート三日目-16.ks:751
+msgctxt "page73.0"
+msgid "“Ha, ah…!”"
+msgstr "“Ha, ah…!”"
+
+#: セイバールート三日目-16.ks:752
+msgctxt "page73.1"
+msgid "I quickly regain my balance."
+msgstr "Hızla dengemi topladım."
+
+#: セイバールート三日目-16.ks:753
+msgctxt "page73.2"
+msgid "Now, I have to make it to the shed before he recovers!"
+msgstr "Şimdi o toparlanmadan depoya ulaşmalıyım!"
+
+#. ses: sav0316_ran_0120  (ran)
+#: セイバールート三日目-16.ks:756
+msgctxt "page73.3"
+msgid "“…Fly.”"
+msgstr "“…Uç.”"
+
+#. ses: sav0316_shi_0510  (Shirou)
+#: セイバールート三日目-16.ks:768
+msgctxt "page74.0"
+msgid "“Huh…?”"
+msgstr "“Ha…?”"
+
+#: セイバールート三日目-16.ks:769
+msgctxt "page74.1"
+msgid "The man who supposedly had his lance knocked away comes up to me empty-handed and…"
+msgstr "Mızrağı savrulmuş olması gereken adam eli boş yanıma geldi ve…"
+
+#: セイバールート三日目-16.ks:772
+msgctxt "page74.2"
+msgid "…Spins and executes a roundhouse kick."
+msgstr "…Dönüp bir dönme tekmesi savurdu."
+
+#: セイバールート三日目-16.ks:787
+msgctxt "page75.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:788
+msgctxt "page75.1"
+msgid "The scenery flies past me."
+msgstr "Manzara yanımdan uçup geçti."
+
+#: セイバールート三日目-16.ks:789
+msgctxt "page75.2"
+msgid "My battered chest is numb and I cannot breathe."
+msgstr "Hırpalanmış göğsüm uyuştu ve nefes alamıyordum."
+
+#: セイバールート三日目-16.ks:790
+msgctxt "page75.3"
+msgid "No, what’s more surprising is, I’m flying."
+msgstr "Hayır, daha şaşırtıcı olan, uçuyor olmamdı."
+
+#: セイバールート三日目-16.ks:791
+msgctxt "page75.4"
+msgid "I never in my dreams thought that I would be sent flying by a mere roundhouse ki[line4]"
+msgstr "Sıradan bir dönme tekmesiyle uçacağımı rüyamda bile düşünmezdim[line4]"
+
+#. ses: sav0316_shi_0520  (Shirou)
+#: セイバールート三日目-16.ks:803
+msgctxt "page76.0"
+msgid "“Guh…!”"
+msgstr "“Guh…!”"
+
+#: セイバールート三日目-16.ks:804
+msgctxt "page76.1"
+msgid "I fall to the ground from my back."
+msgstr "Sırtımın üzerine yere düştüm."
+
+#: セイバールート三日目-16.ks:805
+msgctxt "page76.2"
+msgid "I hit a wall and come crashing down."
+msgstr "Bir duvara çarpıp yığıldım."
+
+#. ses: sav0316_shi_0530  (Shirou)
+#: セイバールート三日目-16.ks:810
+msgctxt "page77.0"
+msgid "“Guha, ah…!”"
+msgstr "“Guha, ah…!”"
+
+#: セイバールート三日目-16.ks:815
+msgctxt "page77.1"
+msgid "I can’t breathe."
+msgstr "Nefes alamıyordum."
+
+#: セイバールート三日目-16.ks:816
+msgctxt "page77.2"
+msgid "My vision is blurred."
+msgstr "Görüşüm bulanıktı."
+
+#: セイバールート三日目-16.ks:817
+msgctxt "page77.3"
+msgid "I manage to stand, supporting myself against the wall of my destination, the shed."
+msgstr "Gideceğim yer olan deponun duvarına yaslanarak güçlükle ayağa kalktım."
+
+#. ses: sav0316_shi_0540  (Shirou)
+#: セイバールート三日目-16.ks:825
+msgctxt "page78.0"
+msgid "“Haa, haa.”"
+msgstr "“Haa, haa.”"
+
+#: セイバールート三日目-16.ks:826
+msgctxt "page78.1"
+msgid "I track the man with my blurry vision."
+msgstr "Bulanık görüşümle adamı takip ettim."
+
+#: セイバールート三日目-16.ks:827
+msgctxt "page78.2"
+msgid "…I must have been kicked twenty meters."
+msgstr "…Yirmi metre kadar tekmelenmiş olmalıydım."
+
+#: セイバールート三日目-16.ks:828
+msgctxt "page78.3"
+msgid "The man approaches, lance in hand."
+msgstr "Adam mızrak elinde yaklaşıyordu."
+
+#. ses: sav0316_shi_0550  (Shirou)
+#: セイバールート三日目-16.ks:832
+msgctxt "page79.0"
+msgid "“Guh…!”"
+msgstr "“Guh…!”"
+
+#: セイバールート三日目-16.ks:833
+msgctxt "page79.1"
+msgid "I’ll be killed."
+msgstr "Öldürülecektim."
+
+#: セイバールート三日目-16.ks:834
+msgctxt "page79.2"
+msgid "I’ll definitely be killed."
+msgstr "Kesinlikle öldürülecektim."
+
+#: セイバールート三日目-16.ks:835
+msgctxt "page79.3"
+msgid "The man will be here in a second."
+msgstr "Adam bir saniye içinde burada olacak."
+
+#: セイバールート三日目-16.ks:836
+msgctxt "page79.4"
+msgid "If I don’t want to die now, I have to get up and face… him…"
+msgstr "Şimdi ölmek istemiyorsam kalkıp onunla… yüzleşmeliyim…"
+
+#: セイバールート三日目-16.ks:848
+msgctxt "page80.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:849
+msgctxt "page80.1"
+msgid "The lance comes out at me."
+msgstr "Mızrak bana doğru uzandı."
+
+#: セイバールート三日目-16.ks:850
+msgctxt "page80.2"
+msgid "I can’t even turn around fully, and my collapsing body faces the man’s lance."
+msgstr "Tam dönemiyordum bile, yıkılan bedenim adamın mızrağıyla yüz yüzeydi."
+
+#. ses: sav0316_ran_0130  (ran)
+#: セイバールート三日目-16.ks:863
+msgctxt "page81.0"
+msgid "“Damn, if you’re a man, keep yourself together…!”"
+msgstr "“Kahretsin, erkeksen kendini topla…!”"
+
+#: セイバールート三日目-16.ks:864
+msgctxt "page81.1"
+msgid "How fortunate."
+msgstr "Ne şans."
+
+#: セイバールート三日目-16.ks:865
+msgctxt "page81.2"
+msgid "I got lucky as I couldn’t hold myself up and my knees collapsed."
+msgstr "Kendimi tutamayıp dizlerim çözüldüğü için şanslıydım."
+
+#: セイバールート三日目-16.ks:866
+msgctxt "page81.3"
+msgid "The lance goes over my head and hits the door of the shed, opening it."
+msgstr "Mızrak başımın üzerinden geçip deponun kapısına çarptı ve kapıyı açtı."
+
+#. ses: sav0316_shi_0560  (Shirou)
+#: セイバールート三日目-16.ks:871
+msgctxt "page82.0"
+msgid "“Oh…”"
+msgstr "“Oh…”"
+
+#: セイバールート三日目-16.ks:872
+msgctxt "page82.1"
+msgid "So, this is my last chance."
+msgstr "Demek bu benim son şansım."
+
+#: セイバールート三日目-16.ks:873
+msgctxt "page82.2"
+msgid "If I go in the shed, there should be something that I could use as a weapon…"
+msgstr "Depoya girersem silah olarak kullanabileceğim bir şey olmalı…"
+
+#. ses: sav0316_shi_0570  (Shirou)
+#: セイバールート三日目-16.ks:877
+msgctxt "page83.0"
+msgid "“Guh…!”"
+msgstr "“Guh…!”"
+
+#: セイバールート三日目-16.ks:885
+msgctxt "page83.1"
+msgid "I enter the shed on all fours."
+msgstr "Depoya emekleyerek girdim."
+
+#: セイバールート三日目-16.ks:886
+msgctxt "page83.2"
+msgid "There…"
+msgstr "Orada…"
+
+#. ses: sav0316_ran_0140  (ran)
+#: セイバールート三日目-16.ks:889
+msgctxt "page83.3"
+msgid "“Here, this is it!”"
+msgstr "“İşte, bu!”"
+
+#: セイバールート三日目-16.ks:895
+msgctxt "page83.4"
+msgid "A fatal, inescapable blow is thrust."
+msgstr "Kaçınılmaz, ölümcül bir darbe saplandı."
+
+#. ses: sav0316_shi_0580  (Shirou)
+#: セイバールート三日目-16.ks:899
+msgctxt "page84.0"
+msgid "“Youuuuuuuu!”"
+msgstr "“Seniiiiiiii!”"
+
+#: セイバールート三日目-16.ks:907
+msgctxt "page84.1"
+msgid "And I block it."
+msgstr "Ve ben onu engelledim."
+
+#: セイバールート三日目-16.ks:908
+msgctxt "page84.2"
+msgid "I unroll the poster and make it into a one-time shield."
+msgstr "Afişi açıp tek kullanımlık bir kalkana çevirdim."
+
+#. ses: sav0316_ran_0150  (ran)
+#: セイバールート三日目-16.ks:912
+msgctxt "page85.0"
+msgid "“Hmm…!?”"
+msgstr "“Hmm…!?”"
+
+#: セイバールート三日目-16.ks:913
+msgctxt "page85.1"
+msgid "A huge impact."
+msgstr "Muazzam bir darbe."
+
+#: セイバールート三日目-16.ks:914
+msgctxt "page85.2"
+msgid "The opened-up poster did block the lance, but it was not strong enough."
+msgstr "Açılan afiş mızrağı engelledi ama yeterince güçlü değildi."
+
+#: セイバールート三日目-16.ks:915
+msgctxt "page85.3"
+msgid "It’s pierced through and transforms back into its original paper."
+msgstr "Delinip eski kâğıt haline döndü."
+
+#. ses: sav0316_shi_0590  (Shirou)
+#: セイバールート三日目-16.ks:927
+msgctxt "page86.0"
+msgid "“Ah, Guh…!”"
+msgstr "“Ah, Guh…!”"
+
+#: セイバールート三日目-16.ks:928
+msgctxt "page86.1"
+msgid "Hit by the impact of the thrust lance, I’m flung to the wall."
+msgstr "Saplanan mızrağın darbesiyle duvara fırlatıldım."
+
+#. ses: sav0316_shi_0600  (Shirou)
+#: セイバールート三日目-16.ks:932
+msgctxt "page87.0"
+msgid "“Agh…”"
+msgstr "“Agh…”"
+
+#: セイバールート三日目-16.ks:933
+msgctxt "page87.1"
+msgid "I fall on my butt and recover myself."
+msgstr "Kıçımın üstüne düşüp kendimi topladım."
+
+#: セイバールート三日目-16.ks:934
+msgctxt "page87.2"
+msgid "When I raise my head to try to find a weapon…"
+msgstr "Silah aramak için başımı kaldırdığımda…"
+
+#. ses: sav0316_ran_0160  (ran)
+#: セイバールート三日目-16.ks:941
+msgctxt "page87.3"
+msgid "“Checkmate. That was a pretty surprising move, kid.”"
+msgstr "“Şah mat. Oldukça şaşırtıcı bir hamleydi, ufaklık.”"
+
+#: セイバールート三日目-16.ks:943
+msgctxt "page87.4"
+msgid "The man is pointing the lance at me."
+msgstr "Adam mızrağı bana doğrultmuştu."
+
+#: セイバールート三日目-16.ks:947
+msgctxt "page88.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: セイバールート三日目-16.ks:948
+msgctxt "page88.1"
+msgid "This is it."
+msgstr "İşte bu."
+
+#: セイバールート三日目-16.ks:949
+msgctxt "page88.2"
+msgid "The man’s lance is pointed directly at my heart."
+msgstr "Adamın mızrağı doğrudan kalbime doğrultulmuştu."
+
+#: セイバールート三日目-16.ks:950
+msgctxt "page88.3"
+msgid "I know this…"
+msgstr "Bunu biliyorum…"
+
+#: セイバールート三日目-16.ks:951
+msgctxt "page88.4"
+msgid "This is the smell of death I felt just a few hours ago."
+msgstr "Bu, sadece birkaç saat önce hissettiğim ölüm kokusu."
+
+#. ses: sav0316_ran_0170  (ran)
+#: セイバールート三日目-16.ks:960
+msgctxt "page89.0"
+msgid "“…But I don’t understand. You’re quick-witted, but you suck at magic. It seems like you have talent, but I guess you’re just too young.”"
+msgstr "“…Ama anlamıyorum. Çabuk kafalısın ama büyüde berbatsın. Yeteneğin var gibi görünüyor ama herhalde sadece çok gençsin.”"
+
+#: セイバールート三日目-16.ks:963
+msgctxt "page90.0"
+msgid "…I can’t hear him."
+msgstr "…Onu duymuyordum."
+
+#: セイバールート三日目-16.ks:964
+msgctxt "page90.1"
+msgid "My mind is focused only on the weapon in front of me."
+msgstr "Aklım sadece önümdeki silaha odaklanmıştı."
+
+#: セイバールート三日目-16.ks:965
+msgctxt "page90.2"
+msgid "It’s only natural."
+msgstr "Doğal olarak."
+
+#: セイバールート三日目-16.ks:966
+msgctxt "page90.3"
+msgid "Because I’ll die when that thing is thrust."
+msgstr "Çünkü o şey saplandığında öleceğim."
+
+#: セイバールート三日目-16.ks:967
+msgctxt "page90.4"
+msgid "[if exp=sf.gtext!='realta']So everything else is gone from my mind. [endif]What else can I think about now that things have ended up like this?"
+msgstr "[if exp=sf.gtext!='realta']Bu yüzden aklımdan başka her şey silinmişti. [endif]İşler bu hale geldikten sonra başka ne düşünebilirdim ki?"
+
+#. ses: sav0316_ran_0180  (ran)
+#: セイバールート三日目-16.ks:971
+msgctxt "page91.0"
+msgid "“It’s unlikely, but maybe you were the seventh one."
+msgstr "“Pek olası değil ama belki yedinci sen olabilirsin."
+
+#. ses: sav0316_ran_0190  (ran)
+#: セイバールート三日目-16.ks:973
+msgctxt "page91.1"
+msgid "Well, this is it for you even if that’s the case.”"
+msgstr "Gerçi öyle olsa bile senin sonun bu.”"
+
+#: セイバールート三日目-16.ks:975
+msgctxt "page91.2"
+msgid "The man’s arm moves."
+msgstr "Adamın kolu hareket etti."
+
+#: セイバールート三日目-16.ks:976
+msgctxt "page91.3"
+msgid "The movement I couldn’t even see before looks like it’s in slow-motion now."
+msgstr "Daha önce göremediğim hareket şimdi ağır çekimde gibi görünüyordu."
+
+#: セイバールート三日目-16.ks:984
+msgctxt "page92.0"
+msgid "The running silver light."
+msgstr "Koşan gümüş ışık."
+
+#: セイバールート三日目-16.ks:985
+msgctxt "page92.1"
+msgid "The spearhead moves straight for my heart."
+msgstr "Mızrağın ucu doğruca kalbime ilerliyordu."
+
+#: セイバールート三日目-16.ks:986
+msgctxt "page92.2"
+msgid "It will spill blood in the next second."
+msgstr "Bir sonraki saniyede kan dökecekti."
+
+#: セイバールート三日目-16.ks:987
+msgctxt "page92.3"
+msgid "I know this feeling."
+msgstr "Bu hissi biliyorum."
+
+#: セイバールート三日目-16.ks:988
+msgctxt "page92.4"
+msgid "The feeling of metal running into me…"
+msgstr "İçime giren metalin hissi…"
+
+#: セイバールート三日目-16.ks:989
+msgctxt "page92.5"
+msgid "The taste of blood coming up my throat…"
+msgstr "Boğazımdan yükselen kanın tadı…"
+
+#: セイバールート三日目-16.ks:990
+msgctxt "page92.6"
+msgid "The sense of the world around me disappearing…"
+msgstr "Çevremdeki dünyanın yok oluşu hissi…"
+
+#: セイバールート三日目-16.ks:991
+msgctxt "page92.7"
+msgid "I felt all of it earlier."
+msgstr "Hepsini az önce yaşamıştım."
+
+#: セイバールート三日目-16.ks:992
+msgctxt "page92.8"
+msgid "…And I have to experience it again? Really?"
+msgstr "…Ve bunu yeniden mi yaşamam gerekiyor? Gerçekten mi?"
+
+#: セイバールート三日目-16.ks:993
+msgctxt "page92.9"
+msgid "I don’t understand. Why do I have to go through this?"
+msgstr "Anlamıyorum. Neden bunları yaşamak zorundayım?"
+
+#: セイバールート三日目-16.ks:996
+msgctxt "page93.0"
+msgid "…This is bullshit."
+msgstr "…Saçmalık bu."
+
+#: セイバールート三日目-16.ks:997
+msgctxt "page93.1"
+msgid "I can’t accept this. I can’t just die here meaninglessly."
+msgstr "Bunu kabul edemem. Burada anlamsızca ölemem."
+
+#: セイバールート三日目-16.ks:998
+msgctxt "page93.2"
+msgid "I was saved. I was saved, so I can’t die so easily."
+msgstr "Kurtarıldım. Kurtarıldım, o yüzden bu kadar kolay ölemem."
+
+#: セイバールート三日目-16.ks:999
+msgctxt "page93.3"
+msgid "I have to live and fulfill my obligations. If I die, I can’t do that."
+msgstr "Yaşayıp yükümlülüklerimi yerine getirmeliyim. Ölürsem bunu yapamam."
+
+#: セイバールート三日目-16.ks:1008
+msgctxt "page94.0"
+msgid "But the lance will pierce me."
+msgstr "Ama mızrak beni delecek."
+
+#: セイバールート三日目-16.ks:1009
+msgctxt "page94.1"
+msgid "The spearhead will cut into my flesh and pierce my heart."
+msgstr "Mızrağın ucu etimi kesip kalbimi delecek."
+
+#: セイバールート三日目-16.ks:1012
+msgctxt "page95.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート三日目-16.ks:1013
+msgctxt "page95.1"
+msgid "It pisses me off."
+msgstr "Sinirimi bozuyor."
+
+#: セイバールート三日目-16.ks:1014
+msgctxt "page95.2"
+msgid "It’s ridiculous to kill someone that easily."
+msgstr "Birini bu kadar kolay öldürmek saçma."
+
+#: セイバールート三日目-16.ks:1015
+msgctxt "page95.3"
+msgid "It’s ridiculous for me to die so easily."
+msgstr "Benim bu kadar kolay ölmem saçma."
+
+#: セイバールート三日目-16.ks:1016
+msgctxt "page95.4"
+msgid "Dying twice in one day, that’s ridiculous as well."
+msgstr "Bir günde iki kez ölmek de saçma."
+
+#: セイバールート三日目-16.ks:1017
+msgctxt "page95.5"
+msgid "Damn, everything is so screwed up that I can’t contain it all and…"
+msgstr "Kahretsin, her şey o kadar berbat ki hepsini içimde tutamıyorum ve…"
+
+#. ses: sav0316_shi_0610  (Shirou)
+#: セイバールート三日目-16.ks:1023
+msgctxt "page96.0"
+msgid "“Damn it, I…”"
+msgstr "“Lanet olsun, ben…”"
+
+#: セイバールート三日目-16.ks:1025
+msgctxt "page96.1"
+msgid "Won’t be killed meaninglessly…"
+msgstr "Anlamsızca öldürülmeyeceğim…"
+
+#: セイバールート三日目-16.ks:1026
+msgctxt "page96.2"
+msgid "by someone like you[line3]!!!!!!!"
+msgstr "senin gibi biri tarafından[line3]!!!!!!!"
+
+#. ses: sav0316_shi_0620  (Shirou)
+#: セイバールート三日目-16.ks:1041
+msgctxt "page97.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: セイバールート三日目-16.ks:1043
+msgctxt "page97.1"
+msgid "Truly, it…"
+msgstr "Gerçekten, o…"
+
+#. ses: sav0316_ran_0200  (ran)
+#: セイバールート三日目-16.ks:1046
+msgctxt "page97.2"
+msgid "“What…!?”"
+msgstr "“Ne…!?”"
+
+#: セイバールート三日目-16.ks:1048
+msgctxt "page97.3"
+msgid "appeared like magic."
+msgstr "sanki büyüyle belirmişti."
+
+#: セイバールート三日目-16.ks:1052
+msgctxt "page98.0"
+msgid "In a blinding light, it appears from behind me."
+msgstr "Göz kamaştırıcı bir ışıkla arkamda belirdi."
+
+#: セイバールート三日目-16.ks:1054
+msgctxt "page98.1"
+msgid "My mind stops."
+msgstr "Aklım durdu."
+
+#: セイバールート三日目-16.ks:1055
+msgctxt "page98.2"
+msgid "All I know is that the figure who appeared is a girl."
+msgstr "Tek bildiğim, beliren siluetin bir kız olduğuydu."
+
+#: セイバールート三日目-16.ks:1068
+msgctxt "page99.0"
+msgid "The moment it appears, it repels the lance thrust at my heart and steps up to the enemy without hesitation."
+msgstr "Belirdiği anda kalbime saplanan mızrağı püskürttü ve tereddütsüz düşmana doğru atıldı."
+
+#. ses: sav0316_ran_0210  (ran)
+#: セイバールート三日目-16.ks:1073
+msgctxt "page99.1"
+msgid "“…Can it be!? The seventh Servant..!?”"
+msgstr "“…Olamaz! Yedinci Hizmetkar mı..!?”"
+
+#: セイバールート三日目-16.ks:1075
+msgctxt "page99.2"
+msgid "The man readies his deflected lance, and the girl swings something she is holding."
+msgstr "Adam saptırılan mızrağını hazırladı ve kız elindeki şeyi savurdu."
+
+#: セイバールート三日目-16.ks:1090
+msgctxt "page100.0"
+msgid "Sparks fly twice."
+msgstr "İki kez kıvılcım uçuştu."
+
+#: セイバールート三日目-16.ks:1091
+msgctxt "page100.1"
+msgid "A strong swing."
+msgstr "Güçlü bir savuruş."
+
+#: セイバールート三日目-16.ks:1092
+msgctxt "page100.2"
+msgid "The man hesitates, receiving a heavy blow from the girl."
+msgstr "Adam kızdan ağır bir darbe alarak duraksadı."
+
+#. ses: sav0316_ran_0220  (ran)
+#: セイバールート三日目-16.ks:1095
+msgctxt "page100.3"
+msgid "“Kuh!”"
+msgstr "“Kuh!”"
+
+#: セイバールート三日目-16.ks:1100
+msgctxt "page100.4"
+msgid "He must have realized he is at a disadvantage, as he jumps out of the shed with bestial speed."
+msgstr "Dezavantajlı olduğunu anlamış olmalı, hayvani bir hızla depodan dışarı atladı."
+
+#: セイバールート三日目-16.ks:1101
+msgctxt "page100.5"
+msgid "While keeping her guard up against the man, she quietly turns to me."
+msgstr "Adama karşı gardını korurken sessizce bana döndü."
+
+#: セイバールート三日目-16.ks:1115
+msgctxt "page101.0"
+msgid "The wind is strong today."
+msgstr "Bugün rüzgâr güçlüydü."
+
+#: セイバールート三日目-16.ks:1116
+msgctxt "page101.1"
+msgid "The clouds drift and the moon appears for a brief moment."
+msgstr "Bulutlar sürüklendi ve ay kısa bir an için belirdi."
+
+#: セイバールート三日目-16.ks:1117
+msgctxt "page101.2"
+msgid "The silver light that shines into the shed lights up the girl in knightly form."
+msgstr "Depoya vuran gümüş ışık şövalyevari duruşlu kızı aydınlattı."
+
+#: セイバールート三日目-16.ks:1120
+msgctxt "page102.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:1121
+msgctxt "page102.1"
+msgid "I’m speechless."
+msgstr "Dilim tutulmuştu."
+
+#: セイバールート三日目-16.ks:1122
+msgctxt "page102.2"
+msgid "Not because I’m confused by the sudden turn of events."
+msgstr "Durumun ani değişimi kafamı karıştırdığı için değil."
+
+#: セイバールート三日目-16.ks:1123
+msgctxt "page102.3"
+msgid "I’m at a loss for words because of this girl’s overwhelming beauty."
+msgstr "Bu kızın ezici güzelliğinden dolayı söyleyecek söz bulamıyordum."
+
+#: セイバールート三日目-16.ks:1133
+msgctxt "page103.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート三日目-16.ks:1134
+msgctxt "page103.1"
+msgid "The girl stares at me emotionlessly with her jewel-like eyes."
+msgstr "Kız mücevher gibi gözleriyle bana duygusuzca baktı."
+
+#. ses: sav0316_sav_0000  (sav)
+#: セイバールート三日目-16.ks:1137
+msgctxt "page103.2"
+msgid "“[line3]I ask of you. Are you my Master?”"
+msgstr "“[line3]Sana soruyorum. Sen benim Efendim misin?”"
+
+#: セイバールート三日目-16.ks:1139
+msgctxt "page103.3"
+msgid "She says in a valiant voice."
+msgstr "Yiğit bir sesle söyledi."
+
+#. ses: sav0316_shi_0630  (Shirou)
+#: セイバールート三日目-16.ks:1143
+msgctxt "page104.0"
+msgid "“Huh… Ma… ster…?”"
+msgstr "“Ha… Efen… di…?”"
+
+#: セイバールート三日目-16.ks:1144
+msgctxt "page104.1"
+msgid "I only repeat back her words."
+msgstr "Sadece sözlerini tekrarladım."
+
+#: セイバールート三日目-16.ks:1145
+msgctxt "page104.2"
+msgid "I don’t know who she is or what she’s talking about."
+msgstr "Kim olduğunu ya da neden bahsettiğini bilmiyordum."
+
+#: セイバールート三日目-16.ks:1146
+msgctxt "page104.3"
+msgid "All I know is that this small girl is the same kind of being as the man outside."
+msgstr "Tek bildiğim, bu küçük kızın dışarıdaki adamla aynı türden bir varlık olduğuydu."
+
+#: セイバールート三日目-16.ks:1162
+msgctxt "page105.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-16.ks:1163
+msgctxt "page105.1"
+msgid "The girl says nothing and just stares at me silently."
+msgstr "Kız bir şey demedi ve sessizce bana baktı."
+
+#: セイバールート三日目-16.ks:1165
+msgctxt "page105.2"
+msgid "[line3]How can I put this?"
+msgstr "[line3]Nasıl anlatsam?"
+
+#: セイバールート三日目-16.ks:1167
+msgctxt "page105.3"
+msgid "The figure in front of me is so special that I forget the situation, that the man outside could come and attack at any second."
+msgstr "Önümdeki siluet o kadar özeldi ki durumu, dışarıdaki adamın her an gelip saldırabileceğini unuttum."
+
+#: セイバールート三日目-16.ks:1170
+msgctxt "page106.0"
+msgid "It feels like time has stopped just around me."
+msgstr "Sanki sadece etrafımda zaman durmuştu."
+
+#: セイバールート三日目-16.ks:1171
+msgctxt "page106.1"
+msgid "The fear of death has disappeared and only the girl fills my vision."
+msgstr "Ölüm korkusu yok olmuş, görüşümü sadece kız doldurmuştu."
+
+#. ses: sav0316_sav_0010  (sav)
+#: セイバールート三日目-16.ks:1176
+msgctxt "page107.0"
+msgid "“I, Servant Saber, have come forth in response to your summons."
+msgstr "“Ben, Hizmetkar Saber, çağrına karşılık vermek için geldim."
+
+#. ses: sav0316_sav_0020  (sav)
+#: セイバールート三日目-16.ks:1178
+msgctxt "page107.1"
+msgid "Please give me an order, Master.”"
+msgstr "Lütfen bana bir emir ver, Efendi.”"
+
+#: セイバールート三日目-16.ks:1180
+msgctxt "page107.2"
+msgid "She speaks again."
+msgstr "Yeniden konuştu."
+
+#: セイバールート三日目-16.ks:1181
+msgctxt "page107.3"
+msgid "The instant I hear the words Master and Servant…"
+msgstr "Efendi ve Hizmetkar sözlerini duyduğum anda…"
+
+#. ses: sav0316_shi_0640  (Shirou)
+#: セイバールート三日目-16.ks:1190
+msgctxt "page108.0"
+msgid "“…!!”"
+msgstr "“…!!”"
+
+#: セイバールート三日目-16.ks:1191
+msgctxt "page108.1"
+msgid "A pain shoots through my left hand."
+msgstr "Sol elime bir sızı saplandı."
+
+#: セイバールート三日目-16.ks:1192
+msgctxt "page108.2"
+msgid "It’s like a hot iron has been placed on my hand."
+msgstr "Elime kızgın bir demir konmuş gibiydi."
+
+#: セイバールート三日目-16.ks:1195
+msgctxt "page109.0"
+msgid "I grab my left hand instinctively."
+msgstr "İçgüdüsel olarak sol elimi kavradım."
+
+#: セイバールート三日目-16.ks:1196
+msgctxt "page109.1"
+msgid "That must have been the signal, as the girl quietly nods her lovely face."
+msgstr "İşaret bu olmalı, çünkü kız sevimli yüzüyle sessizce başını salladı."
+
+#. ses: sav0316_sav_0030  (sav)
+#: セイバールート三日目-16.ks:1204
+msgctxt "page110.0"
+msgid "“From this time forth, my sword shall be with you and your fate shall be with me."
+msgstr "“Bu andan itibaren kılıcım seninle, kaderin de benimle olacak."
+
+#. ses: sav0316_sav_0040  (sav)
+#: セイバールート三日目-16.ks:1206
+msgctxt "page110.1"
+msgid "[line3]Now, our contract is complete.”"
+msgstr "[line3]İşte, sözleşmemiz tamamlandı.”"
+
+#. ses: sav0316_shi_0650  (Shirou)
+#: セイバールート三日目-16.ks:1210
+msgctxt "page111.0"
+msgid "“Contract? What are you talking about…!?”"
+msgstr "“Sözleşme mi? Ne diyorsun sen…!?”"
+
+#: セイバールート三日目-16.ks:1211
+msgctxt "page111.1"
+msgid "Even I have some knowledge of magic. I understand what that word means."
+msgstr "Benim bile büyüden biraz haberim var. O kelimenin ne anlama geldiğini anlıyorum."
+
+#: セイバールート三日目-16.ks:1212
+msgctxt "page111.2"
+msgid "But the girl doesn’t answer me and looks away with the same grace she had when she nodded."
+msgstr "Ama kız bana cevap vermedi ve başını sallarkenki zarafetle gözlerini kaçırdı."
+
+#: セイバールート三日目-16.ks:1221
+msgctxt "page112.0"
+msgid "[line4][indent]She looks at the door of the shed."
+msgstr "[line4][indent]Deponun kapısına baktı."
+
+#: セイバールート三日目-16.ks:1222
+msgctxt "page112.1"
+msgid "There stands the man, his lance ready in his hand."
+msgstr "Orada adam, elinde hazır mızrağıyla duruyordu."
+

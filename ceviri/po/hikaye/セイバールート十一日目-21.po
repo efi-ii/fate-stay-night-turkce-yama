@@ -1,0 +1,208 @@
+# Fate/stay night Realta Nua - セイバールート十一日目-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十一日目-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1121_dtg_0000  (dtg)
+#: セイバールート十一日目-21.ks:17
+msgctxt "page0.0"
+msgid "Osu! This is the training area that saves you people heading straight to cat hell because you made a trivial mistake, the Tiger Dojo!"
+msgstr "Osu! Önemsiz bir hata yaptığınız için doğruca kedi cehennemine giden sizleri kurtaran eğitim alanı, Kaplan Dojo!"
+
+#. ses: sav1121_dir_0000  (dir)
+#: セイバールート十一日目-21.ks:35
+msgctxt "page0.1"
+msgid "Osu. I am the senior student, in perfect condition and pumped up!"
+msgstr "Osu. Ben kıdemli öğrenci, harika durumdayım ve çok gazlıyım!"
+
+#. ses: sav1121_dtg_0010  (dtg)
+#: セイバールート十一日目-21.ks:62
+msgctxt "page0.2"
+msgid "Cat and heaven!"
+msgstr "Kedi ve cennet!"
+
+#: セイバールート十一日目-21.ks:64
+msgctxt "page0.3"
+msgid "Splatter house!"
+msgstr "Kan banyosu!"
+
+#. ses: sav1121_dir_0010  (dir)
+#: セイバールート十一日目-21.ks:74
+msgctxt "page0.4"
+msgid "Auuu…! Why did you do a full swing on me, Taiga!?[r][wsay canskip=1]"
+msgstr "Auuu…! Niye bana tam güç savurdun, Taiga!?[r][wsay canskip=1]"
+
+#. ses: sav1121_dir_0020  (dir)
+#: セイバールート十一日目-21.ks:77
+msgctxt "page0.5"
+msgid "Did I do something bad!?"
+msgstr "Kötü bir şey mi yaptım!?"
+
+#. ses: sav1121_dtg_0020  (dtg)
+#: セイバールート十一日目-21.ks:82
+msgctxt "page0.6"
+msgid "Shut up! This is the eighth Tiger Dojo, but you’ve killed Shirou five times already!"
+msgstr "Kapa çeneni! Bu sekizinci Kaplan Dojo ama sen şimdiden Shirou’yu beş kez öldürdün!"
+
+#. ses: sav1121_dtg_0030  (dtg)
+#: セイバールート十一日目-21.ks:84
+msgctxt "page0.7"
+msgid "There’s a limit to murder too, you know!?"
+msgstr "Cinayetin de bir sınırı var, biliyorsun değil mi!?"
+
+#. ses: sav1121_dir_0030  (dir)
+#: セイバールート十一日目-21.ks:89
+msgctxt "page0.8"
+msgid "What? This is still on the cute side."
+msgstr "Ne? Bu hâlâ sevimli tarafta kalıyor."
+
+#. ses: sav1121_dir_0040  (dir)
+#: セイバールート十一日目-21.ks:92
+msgctxt "page0.9"
+msgid "Because in the end, the one who kills Shirou the most is…"
+msgstr "Çünkü en sonunda Shirou’yu en çok öldüren kişi…"
+
+#. ses: sav1121_dtg_0040  (dtg)
+#: セイバールート十一日目-21.ks:100
+msgctxt "page0.10"
+msgid "Hiya, Spoiler Prohibition Sword."
+msgstr "Hiyaa, Spoiler Yasağı Kılıcı."
+
+#. ses: sav1121_dir_0050  (dir)
+#: セイバールート十一日目-21.ks:114
+msgctxt "page0.11"
+msgid "Heh, such an attack won’t affect me."
+msgstr "Heh, böyle bir saldırı bana işlemez."
+
+#. ses: sav1121_dir_0060  (dir)
+#: セイバールート十一日目-21.ks:116
+msgctxt "page0.12"
+msgid "Anyways, I’m at the bottom of the list."
+msgstr "Her neyse, listenin en altındayım."
+
+#. ses: sav1121_dir_0070  (dir)
+#: セイバールート十一日目-21.ks:118
+msgctxt "page0.13"
+msgid "See, look at this notebook."
+msgstr "Bak, şu deftere bir göz at."
+
+#. ses: sav1121_dtg_0050  (dtg)
+#: セイバールート十一日目-21.ks:133
+msgctxt "page0.14"
+msgid "Wow, I didn’t know such a list of killers existed."
+msgstr "Vay be, böyle bir katiller listesi olduğunu bilmiyordum."
+
+#. ses: sav1121_dtg_0060  (dtg)
+#: セイバールート十一日目-21.ks:135
+msgctxt "page0.15"
+msgid "…Oh, you’re right. Hey, what are these lies?"
+msgstr "…Ah, haklısın. Hey, ne bu yalanlar?"
+
+#. ses: sav1121_dtg_0070  (dtg)
+#: セイバールート十一日目-21.ks:137
+msgctxt "page0.16"
+msgid "Why do you get the “good girl award”?"
+msgstr "Neden sen “uslu kız ödülü” alıyorsun?"
+
+#. ses: sav1121_dir_0080  (dir)
+#: セイバールート十一日目-21.ks:143
+msgctxt "page0.17"
+msgid "It’s because my actions are so graceful."
+msgstr "Çünkü hareketlerim çok zarif."
+
+#. ses: sav1121_dir_0090  (dir)
+#: セイバールート十一日目-21.ks:145
+msgctxt "page0.18"
+msgid "People with enough time should check out all of the ends where I kill Shirou."
+msgstr "Yeterince vakti olanlar benim Shirou’yu öldürdüğüm tüm sonlara bir bakmalı."
+
+#. ses: sav1121_dir_0100  (dir)
+#: セイバールート十一日目-21.ks:148
+msgctxt "page0.19"
+msgid "You’ll notice that it’s a bit different from the ones by the winner of the most kills award."
+msgstr "En çok öldürme ödülünü kazananın sonlarından biraz farklı olduğunu fark edeceksiniz."
+
+#. ses: sav1121_dtg_0080  (dtg)
+#: セイバールート十一日目-21.ks:154
+msgctxt "page0.20"
+msgid "A bit different…? Well, enough about trivial things."
+msgstr "Biraz farklı mı…? Neyse, bu kadar önemsiz şey yeter."
+
+#. ses: sav1121_dtg_0090  (dtg)
+#: セイバールート十一日目-21.ks:156
+msgctxt "page0.21"
+msgid "Thinking tires me out."
+msgstr "Düşünmek beni yoruyor."
+
+#. ses: sav1121_dtg_0100  (dtg)
+#: セイバールート十一日目-21.ks:160
+msgctxt "page0.22"
+msgid "Well, about this Tiger Dojo."
+msgstr "Eh, bu Kaplan Dojo’ya gelirsek."
+
+#. ses: sav1121_dtg_0110  (dtg)
+#: セイバールート十一日目-21.ks:162
+msgctxt "page0.23"
+msgid "I don’t think the choice was wrong, so why did it end up like this, senior student?"
+msgstr "Seçimin yanlış olduğunu sanmıyorum, o halde neden böyle bitti, kıdemli öğrenci?"
+
+#. ses: sav1121_dir_0110  (dir)
+#: セイバールート十一日目-21.ks:167
+msgctxt "page0.24"
+msgid "It’s just lack of magical energy."
+msgstr "Sadece Büyü Enerjisi eksikliği."
+
+#. ses: sav1121_dir_0120  (dir)
+#: セイバールート十一日目-21.ks:169
+msgctxt "page0.25"
+msgid "Saber recovered enough magical energy to be able to use Excalibur, but she didn’t have enough to spend on her Noble Phantasm."
+msgstr "Saber, Excalibur’u kullanabilecek kadar Büyü Enerjisi topladı ama Asil İmgesine harcayacak kadar enerjisi yoktu."
+
+#. ses: sav1121_dir_0130  (dir)
+#: セイバールート十一日目-21.ks:172
+msgctxt "page0.26"
+msgid "I don’t know if that weak Excalibur could take off even two of Berserker’s lives."
+msgstr "O zayıf Excalibur’un Berserker’ın iki canını bile alıp alamayacağını bilmiyorum."
+
+#. ses: sav1121_dtg_0120  (dtg)
+#: セイバールート十一日目-21.ks:177
+msgctxt "page0.27"
+msgid "I see. So this time, one lost because of a smart choice?"
+msgstr "Anlıyorum. Yani bu sefer zekice bir seçim yüzünden mi kaybettik?"
+
+#. ses: sav1121_dir_0140  (dir)
+#: セイバールート十一日目-21.ks:182
+msgctxt "page0.28"
+msgid "Osu. This is a cruel tightrope where you die if you go on the defensive and if you go on the offensive."
+msgstr "Osu. Bu, savunmaya geçsen de öleceğin, saldırıya geçsen de öleceğin acımasız bir ip cambazlığı."
+
+#. ses: sav1121_dtg_0130  (dtg)
+#: セイバールート十一日目-21.ks:187
+msgctxt "page0.29"
+msgid "It’s a difficult balance as usual."
+msgstr "Her zamanki gibi zor bir denge."
+
+#. ses: sav1121_dir_0150  (dir)
+#: セイバールート十一日目-21.ks:192
+msgctxt "page0.30"
+msgid "It feels more like a checkmate than a balance, considering the character abilities."
+msgstr "Karakter yeteneklerini düşününce dengeden çok şah mat gibi hissettiriyor."
+
+#. ses: sav1121_dtg_0140  (dtg)
+#: セイバールート十一日目-21.ks:197
+msgctxt "page0.31"
+msgid "I see. Then this dojo is finished."
+msgstr "Anlıyorum. O halde bu dojo sona erdi."
+
+#. ses: sav1121_dtg_0150  (dtg)
+#: セイバールート十一日目-21.ks:199
+msgctxt "page0.32"
+msgid "So go back to the previous choice and try choosing the immature, reckless choice!"
+msgstr "Öyleyse önceki seçime dönün ve olgunlaşmamış, pervasız seçeneği seçmeyi deneyin!"
+

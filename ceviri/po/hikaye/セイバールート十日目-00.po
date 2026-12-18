@@ -1,0 +1,1316 @@
+# Fate/stay night Realta Nua - セイバールート十日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ortali metin (@align)
+#: セイバールート十日目-00.ks:21
+msgctxt "page0.0"
+msgid "I’m having a bad dream."
+msgstr "Kötü bir rüya görüyorum."
+
+#: セイバールート十日目-00.ks:25
+msgctxt "page1.0"
+msgid "My injured body wants to sleep deeply [if exp=sf.gtext=='classic']to get as much rest as it can[endif]."
+msgstr "Yaralı bedenim[if exp=sf.gtext=='classic'] olabildiğince dinlenmek için[endif] derin bir uyku çekmek istiyor."
+
+#: セイバールート十日目-00.ks:26
+msgctxt "page1.1"
+msgid "But my mind is still buried in that scene, and I can’t fall into a deep sleep."
+msgstr "Ama zihnim hâlâ o sahneye gömülü olduğundan derin bir uykuya dalamıyorum."
+
+#: セイバールート十日目-00.ks:27
+msgctxt "page1.2"
+msgid "My still-injured body is burning, and my mind that cannot mourn enough is still burning too."
+msgstr "Hâlâ yaralı olan bedenim yanıyor, yeterince yas tutamayan zihnim de yanmaya devam ediyor."
+
+#: セイバールート十日目-00.ks:31
+msgctxt "page2.0"
+msgid "I might be having a nightmare."
+msgstr "Belki de kabus görüyorumdur."
+
+#: セイバールート十日目-00.ks:32
+msgctxt "page2.1"
+msgid "As I doze, I see a dream in my unclear mind."
+msgstr "Uyuklarken, bulanık zihnimde bir rüya görüyorum."
+
+#: セイバールート十日目-00.ks:37
+msgctxt "page3.0"
+msgid "…How many victims were there?"
+msgstr "…Kaç kurban vardı?"
+
+#: セイバールート十日目-00.ks:38
+msgctxt "page3.1"
+msgid "Tohsaka said nobody died, but that is only from the outside."
+msgstr "Tohsaka kimsenin ölmediğini söyledi, ama bu sadece dışarıdan bakıldığında böyle."
+
+#: セイバールート十日目-00.ks:39
+msgctxt "page3.2"
+msgid "Having had their life sucked out by force, there will certainly be after-effects."
+msgstr "Yaşam güçleri zorla emildiğine göre, kesinlikle kalıcı etkileri olacaktır."
+
+#: セイバールート十日目-00.ks:40
+msgctxt "page3.3"
+msgid "Long-term physical disabilities and mental damage from lack of oxygen."
+msgstr "Oksijen yetersizliğinden kaynaklanan uzun süreli fiziksel engeller ve zihinsel hasarlar."
+
+#: セイバールート十日目-00.ks:41
+msgctxt "page3.4"
+msgid "There were even students that had [if exp=sf.gmature]their skin melted[else]serious injuries[endif]."
+msgstr "[if exp=sf.gmature]Derileri eriyen[else]Ağır yaralanan[endif] öğrenciler bile vardı."
+
+#: セイバールート十日目-00.ks:42
+msgctxt "page3.5"
+msgid "That scar is something that will stay with them for the rest of their lives even if it heals."
+msgstr "İyileşse bile o yara izi hayatlarının sonuna kadar onlarla kalacak bir şey."
+
+#: セイバールート十日目-00.ks:56
+msgctxt "page4.0"
+msgid "…My body hurts."
+msgstr "…Vücudum ağrıyor."
+
+#: セイバールート十日目-00.ks:57
+msgctxt "page4.1"
+msgid "My almost dead[line2]no, my absolutely dead body convulses."
+msgstr "Neredeyse ölmüş[line2]hayır, kesinlikle ölmüş olan bedenim kasılmalarla sarsılıyor."
+
+#: セイバールート十日目-00.ks:58
+msgctxt "page4.2"
+msgid "It was unfortunate for everyone involved, but you still did well."
+msgstr "Olaya karışan herkes için talihsizlikti, ama yine de iyi iş çıkardın."
+
+#: セイバールート十日目-00.ks:59
+msgctxt "page4.3"
+msgid "You were able to stop the disaster in exchange for a wound you would normally die from."
+msgstr "Normalde seni öldürecek bir yara karşılığında felaketi durdurmayı başardın."
+
+#: セイバールート十日目-00.ks:60
+msgctxt "page4.4"
+msgid "So there is nothing to mourn or to be ashamed of."
+msgstr "O yüzden yas tutacak ya da utanacak hiçbir şey yok."
+
+#: セイバールート十日目-00.ks:61
+msgctxt "page4.5"
+msgid "The pain tells me to quietly fall asleep for now."
+msgstr "Acı bana şimdilik sessizce uykuya dalmamı söylüyor."
+
+#: セイバールート十日目-00.ks:74
+msgctxt "page5.0"
+msgid "No."
+msgstr "Hayır."
+
+#: セイバールート十日目-00.ks:75
+msgctxt "page5.1"
+msgid "I can’t deceive myself with such reasoning."
+msgstr "Böyle bir mantıkla kendimi kandıramam."
+
+#: セイバールート十日目-00.ks:79
+msgctxt "page6.0"
+msgid "It makes no difference to the fact that the disaster occurred while I was there, but I couldn’t do anything."
+msgstr "Ben oradayken o felaketin yaşanmış olması ve benim hiçbir şey yapamamış olmam gerçeğini değiştirmiyor."
+
+#: セイバールート十日目-00.ks:80
+msgctxt "page6.1"
+msgid "I say I saved lives, but…"
+msgstr "Hayat kurtardım diyorum ama…"
+
+#: セイバールート十日目-00.ks:81
+msgctxt "page6.2"
+msgid "…At the same time, I couldn’t save anybody."
+msgstr "…Aynı zamanda kimseyi kurtaramadım."
+
+#: セイバールート十日目-00.ks:82
+msgctxt "page6.3"
+msgid "If that was just a mistake, if it had never happened[line2]I bet my mind and my body could go to sleep peacefully."
+msgstr "Eğer bu sadece bir hata olsaydı, hiç yaşanmamış olsaydı[line2]eminim zihnim de bedenim de huzurla uykuya dalabilirdi."
+
+#: セイバールート十日目-00.ks:87
+msgctxt "page7.0"
+msgid "…I’m pissed off."
+msgstr "…Sinirlerim bozuluyor."
+
+#: セイバールート十日目-00.ks:88
+msgctxt "page7.1"
+msgid "It’s ridiculous for my mind to grumble about such a thing."
+msgstr "Zihnimin böyle bir şey yüzünden sızlanması saçmalık."
+
+#: セイバールート十日目-00.ks:101
+msgctxt "page8.0"
+msgid "There are no miracles like that."
+msgstr "Öyle mucizeler yok."
+
+#. ortali metin (@align)
+#: セイバールート十日目-00.ks:103
+msgctxt "page8.1"
+msgid "There are no miracles like that."
+msgstr "Öyle mucizeler yok."
+
+#: セイバールート十日目-00.ks:108
+msgctxt "page9.0"
+msgid "It’s a great insult to want to go back and redo things, just because I think they’re inconvenient and disastrous."
+msgstr "Sırf bana uygunsuz ve feci geliyor diye geriye dönüp her şeyi yeniden yapmak istemek büyük bir hakaret."
+
+#: セイバールート十日目-00.ks:109
+msgctxt "page9.1"
+msgid "It’s impossible to take something that has already happened and make it so that it “didn’t happen”."
+msgstr "Çoktan yaşanmış bir şeyi alıp “hiç yaşanmamış” gibi yapmak imkansız."
+
+#: セイバールート十日目-00.ks:110
+msgctxt "page9.2"
+msgid "It’s impossible, and more importantly, it shouldn’t be done."
+msgstr "İmkansız, ve daha da önemlisi, yapılmaması gereken bir şey."
+
+#: セイバールート十日目-00.ks:114
+msgctxt "page10.0"
+msgid "…That’s why I can’t pretend the event didn’t happen."
+msgstr "…İşte bu yüzden o olay hiç yaşanmamış gibi davranamam."
+
+#: セイバールート十日目-00.ks:115
+msgctxt "page10.1"
+msgid "There’s only one thing I can do[line2]if I hate the scene I still see even now. I should just act to prevent it from ever happening again."
+msgstr "Yapabileceğim tek bir şey var[line2]eğer şu an bile gördüğüm bu sahneden nefret ediyorsam, bir daha asla yaşanmaması için harekete geçmeliyim."
+
+#: セイバールート十日目-00.ks:122
+msgctxt "page11.0"
+msgid "Sleep ends here."
+msgstr "Uyku burada biter."
+
+#: セイバールート十日目-00.ks:123
+msgctxt "page11.1"
+msgid "My body comes later."
+msgstr "Bedenim sonra gelir."
+
+#: セイバールート十日目-00.ks:124
+msgctxt "page11.2"
+msgid "If my body moves, get up and run."
+msgstr "Bedenim hareket edebiliyorsa, kalk ve koş."
+
+#: セイバールート十日目-00.ks:125
+msgctxt "page11.3"
+msgid "If no one getting hurt is the ideal I aim for, I should do so until the point of my death[line2]"
+msgstr "Eğer kimsenin zarar görmemesi ulaşmak istediğim idealse, ölümüme kadar bunun için çabalamalıyım[line2]"
+
+#: セイバールート十日目-00.ks:135
+msgctxt "page12.0"
+msgid "I open my eyes."
+msgstr "Gözlerimi açıyorum."
+
+#: セイバールート十日目-00.ks:136
+msgctxt "page12.1"
+msgid "I take a deep breath and draw air into my lungs."
+msgstr "Derin bir nefes alıp ciğerlerimi havayla dolduruyorum."
+
+#. ses: sav1000_shi_0000  (Shirou)
+#: セイバールート十日目-00.ks:140
+msgctxt "page13.0"
+msgid "“[line2]Phew.”"
+msgstr "“[line2]Pfff.”"
+
+#: セイバールート十日目-00.ks:141
+msgctxt "page13.1"
+msgid "The cold winter air takes away my drowsiness and uneasiness."
+msgstr "Soğuk kış havası uykumu ve huzursuzluğumu alıp götürüyor."
+
+#: セイバールート十日目-00.ks:142
+msgctxt "page13.2"
+msgid "Habit is a great thing. It’s only a bit past six o’clock."
+msgstr "Alışkanlık harika bir şey. Saat altıyı henüz biraz geçmiş."
+
+#: セイバールート十日目-00.ks:143
+msgctxt "page13.3"
+msgid "Maybe my body has healed quite well already as I’m awake at my usual time."
+msgstr "Her zamanki saatimde uyandığıma göre bedenim şimdiden epey iyileşmiş olmalı."
+
+#. ses: sav1000_shi_0010  (Shirou)
+#: セイバールート十日目-00.ks:147
+msgctxt "page14.0"
+msgid "“[line2]All right.”"
+msgstr "“[line2]Pekala.”"
+
+#: セイバールート十日目-00.ks:148
+msgctxt "page14.1"
+msgid "I get up and fold up the futon."
+msgstr "Kalkıp futonu katlıyorum."
+
+#: セイバールート十日目-00.ks:149
+msgctxt "page14.2"
+msgid "During that normal action…"
+msgstr "Bu sıradan hareket esnasında…"
+
+#: セイバールート十日目-00.ks:155
+msgctxt "page14.3"
+msgid "A sharp pain runs through my left arm as if there’s a crack in my bone."
+msgstr "Sol kolumdan sanki kemiğimde bir çatlak varmış gibi keskin bir acı geçiyor."
+
+#. ses: sav1000_shi_0020  (Shirou)
+#: セイバールート十日目-00.ks:160
+msgctxt "page15.0"
+msgid "“…! Well, of course. There’s no way it would be healed already.”"
+msgstr "“…! Eh, elbette. Şimdiden iyileşmiş olmasına imkan yok.”"
+
+#: セイバールート十日目-00.ks:161
+msgctxt "page15.1"
+msgid "But all that’s left is this pain."
+msgstr "Ama geriye kalan tek şey bu acı."
+
+#: セイバールート十日目-00.ks:162
+msgctxt "page15.2"
+msgid "It’s much better than when I got my stomach slashed by Berserker a few days ago."
+msgstr "Birkaç gün önce Berserker tarafından karnımın yarıldığı zamankinden çok daha iyi."
+
+#: セイバールート十日目-00.ks:163
+msgctxt "page15.3"
+msgid "At that time, my body was so weak that the nausea was worse than the pain."
+msgstr "O zaman bedenim o kadar zayıf düşmüştü ki mide bulantısı acıdan bile beterdi."
+
+#: セイバールート十日目-00.ks:168
+msgctxt "page16.0"
+msgid "I go out into the hallway."
+msgstr "Koridora çıkıyorum."
+
+#: セイバールート十日目-00.ks:169
+msgctxt "page16.1"
+msgid "The sunlight is gloomy and offers no energy."
+msgstr "Güneş ışığı kasvetli ve hiç enerji vermiyor."
+
+#: セイバールート十日目-00.ks:170
+msgctxt "page16.2"
+msgid "The weather is very cloudy like it’s going to rain."
+msgstr "Hava, yağmur yağacakmış gibi kapkara bulutlarla kaplı."
+
+#. ses: sav1000_sav_0000  (sav)
+#: セイバールート十日目-00.ks:175
+msgctxt "page17.0"
+msgid "“Shirou, you have awakened…?”"
+msgstr "“Shirou, uyandın mı…?”"
+
+#. ses: sav1000_shi_0030  (Shirou)
+#: セイバールート十日目-00.ks:177
+msgctxt "page17.1"
+msgid "“Yeah, I just woke up. You’re up early today. You’re usually asleep at this time.”"
+msgstr "“Evet, yeni uyandım. Bugün erken kalkmışsın. Normalde bu saatte uyuyor olursun.”"
+
+#: セイバールート十日目-00.ks:179
+msgctxt "page17.2"
+msgid "Yeah, it’s unusual for Saber to be awake before breakfast is ready."
+msgstr "Evet, Saber’ın kahvaltı hazırlanmadan önce uyanık olması alışıldık bir şey değil."
+
+#. ses: sav1000_sav_0010  (sav)
+#: セイバールート十日目-00.ks:184
+msgctxt "page18.0"
+msgid "“…Shirou. I am not sleeping because I want to. I think I have told you already that I am sleeping until breakfast to save my magical energy."
+msgstr "“…Shirou. İstediğim için uyumuyorum. Büyü Enerjimi korumak için kahvaltıya kadar uyuduğumu sana daha önce de söylemiştim sanırım."
+
+#. ses: sav1000_sav_0020  (sav)
+#: セイバールート十日目-00.ks:186
+msgctxt "page18.1"
+msgid "Um, I wish you would not make it sound like I am always sleeping in.”"
+msgstr "Şey, sanki sürekli uyuyakalıyormuşum gibi konuşmazsan sevinirim.”"
+
+#. ses: sav1000_shi_0040  (Shirou)
+#: セイバールート十日目-00.ks:190
+msgctxt "page19.0"
+msgid "“…? Why? I didn’t intend to make it sound like that."
+msgstr "“…? Neden? Öyle bir şey kastetmemiştim ki."
+
+#. ses: sav1000_shi_0050  (Shirou)
+#: セイバールート十日目-00.ks:192
+msgctxt "page19.1"
+msgid "I was just wondering if it was okay for you to wake up this early.”"
+msgstr "Sadece bu kadar erken uyanman senin için sorun olur mu diye merak etmiştim.”"
+
+#. ses: sav1000_sav_0030  (sav)
+#: セイバールート十日目-00.ks:195
+msgctxt "page19.2"
+msgid "“…Oh, I see. So you are saying it is strange for me to wake up early?”"
+msgstr "“…Ah, anladım. Yani erken uyanmamı tuhaf mı buluyorsun?”"
+
+#: セイバールート十日目-00.ks:198
+msgctxt "page20.0"
+msgid "Saber sounds cranky."
+msgstr "Saber’ın sesi huysuz çıkıyor."
+
+#: セイバールート十日目-00.ks:199
+msgctxt "page20.1"
+msgid "…Is it just me?"
+msgstr "…Bana mı öyle geliyor?"
+
+#: セイバールート十日目-00.ks:200
+msgctxt "page20.2"
+msgid "It seems Saber is stricter today, or should I say she’s unreserved?"
+msgstr "Bugün Saber daha sert, ya da çekincesiz mi desem, öyle görünüyor."
+
+#. ses: sav1000_shi_0060  (Shirou)
+#: セイバールート十日目-00.ks:204
+msgctxt "page21.0"
+msgid "“No, not strange, but I’m wondering if it’s all right."
+msgstr "“Hayır, tuhaf değil, sadece senin için uygun mu diye soruyordum."
+
+#. ses: sav1000_shi_0070  (Shirou)
+#: セイバールート十日目-00.ks:206
+msgctxt "page21.1"
+msgid "It’s my fault that you have to sleep a lot, right? [if exp=sf.gtext=='realta']So[else]I know that, so[endif] shouldn’t you be sleeping as long as you possibly can?”"
+msgstr "Çok uyumak zorunda kalman benim hatam, değil mi? [if exp=sf.gtext=='realta']Bu yüzden[else]Bunu biliyorum, bu yüzden[endif] elinden geldiğince uzun süre uyuman gerekmiyor mu?”"
+
+#. ses: sav1000_sav_0040  (sav)
+#: セイバールート十日目-00.ks:211
+msgctxt "page22.0"
+msgid "“Of course. But that is only when I am on standby. I was sleeping in anticipation of an emergency. I do not think it is logical for me to sleep in this situation.”"
+msgstr "“Elbette. Ama bu yalnızca bekleme halinde olduğum zamanlar için geçerli. Acil bir durum ihtimaline karşı uyuyordum. Bu durumda uyumamın mantıklı olduğunu düşünmüyorum.”"
+
+#. ses: sav1000_shi_0080  (Shirou)
+#: セイバールート十日目-00.ks:215
+msgctxt "page23.0"
+msgid "“…? Why isn’t it logical? We’re not fighting anyone, nor is anyone attacking us right now.”"
+msgstr "“…? Neden mantıklı olmasın? Şu an kimseyle savaşmıyoruz, bize saldıran biri de yok.”"
+
+#. ses: sav1000_sav_0050  (sav)
+#: セイバールート十日目-00.ks:218
+msgctxt "page23.1"
+msgid "“Eh… no, I mean, that is…”"
+msgstr "“Şey… hayır, yani, demek istediğim…”"
+
+#: セイバールート十日目-00.ks:219
+msgctxt "page23.2"
+msgid "Saber is unclear as if there’s something she doesn’t want to say."
+msgstr "Saber sanki söylemek istemediği bir şey varmış gibi geveliyor."
+
+#. ses: sav1000_shi_0090  (Shirou)
+#: セイバールート十日目-00.ks:223
+msgctxt "page24.0"
+msgid "“Oh well. It’s not an emergency right now, so you should sleep until we head out."
+msgstr "“Neyse. Şu an acil bir durum yok, o yüzden dışarı çıkana kadar uyumalısın."
+
+#. ses: sav1000_shi_0100  (Shirou)
+#: セイバールート十日目-00.ks:225
+msgctxt "page24.1"
+msgid "I’ll come and get you when breakfast’s ready, so save your powers until then. I’m going to need your powers all day.”"
+msgstr "Kahvaltı hazır olunca gelip seni çağırırım, o zamana kadar gücünü koru. Bugün bütün gün gücüne ihtiyacım olacak.”"
+
+#: セイバールート十日目-00.ks:227
+msgctxt "page24.2"
+msgid "I head towards the kitchen."
+msgstr "Mutfağa doğru yöneliyorum."
+
+#. ses: sav1000_sav_0060  (sav)
+#: セイバールート十日目-00.ks:232
+msgctxt "page25.0"
+msgid "“[line2]Hold on, Shirou.”"
+msgstr "“[line2]Bekle, Shirou.”"
+
+#. ses: sav1000_shi_0110  (Shirou)
+#: セイバールート十日目-00.ks:234
+msgctxt "page25.1"
+msgid "“…? What, is there something else[line2]”"
+msgstr "“…? Ne oldu, başka bir şey mi var[line2]”"
+
+#: セイバールート十日目-00.ks:238
+msgctxt "page26.0"
+msgid "“"
+msgstr "“"
+
+#. ses: sav1000_sav_0070  (sav)
+#: セイバールート十日目-00.ks:241
+msgctxt "page26.1"
+msgid "I cannot ignore what you have just said."
+msgstr "Az önce söylediğin şeyi görmezden gelemem."
+
+#. ses: sav1000_sav_0080  (sav)
+#: セイバールート十日目-00.ks:244
+msgctxt "page26.2"
+msgid "What did you just say you are going to do?”"
+msgstr "Az önce ne yapacağını söyledin sen?”"
+
+#: セイバールート十日目-00.ks:247
+msgctxt "page27.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十日目-00.ks:248
+msgctxt "page27.1"
+msgid "I gasp without realizing."
+msgstr "Farkında olmadan nefesimi tutuyorum."
+
+#: セイバールート十日目-00.ks:249
+msgctxt "page27.2"
+msgid "Even though she’s asking me a question, Saber glares at me as if not letting me answer."
+msgstr "Bana soru sorduğu halde, Saber sanki cevap vermeme izin vermeyecekmiş gibi dik dik gözlerime bakıyor."
+
+#. ses: sav1000_sav_0090  (sav)
+#: セイバールート十日目-00.ks:257
+msgctxt "page28.0"
+msgid "“Your body should rest first."
+msgstr "“Önce bedenin dinlenmeli."
+
+#. ses: sav1000_sav_0100  (sav)
+#: セイバールート十日目-00.ks:259
+msgctxt "page28.1"
+msgid "Rin will prepare breakfast. What you should be doing is resting in your room and healing your body. I will not let you claim you do not understand this fact.”"
+msgstr "Kahvaltıyı Rin hazırlayacak. Senin yapman gereken odanda dinlenip bedenini iyileştirmek. Bu gerçeği anlamadığını iddia etmene izin vermeyeceğim.”"
+
+#. ses: sav1000_shi_0120  (Shirou)
+#: セイバールート十日目-00.ks:263
+msgctxt "page29.0"
+msgid "“…Saber.”"
+msgstr "“…Saber.”"
+
+#: セイバールート十日目-00.ks:264
+msgctxt "page29.1"
+msgid "Saber sounds strict because she’s concerned about my body."
+msgstr "Saber bedenim için endişelendiği için bu kadar sert konuşuyor."
+
+#. ses: sav1000_sav_0110  (sav)
+#: セイバールート十日目-00.ks:269
+msgctxt "page30.0"
+msgid "“Please return to your room, Shirou. You are the one who needs sleep.”"
+msgstr "“Lütfen odana dön, Shirou. Uykuya ihtiyacı olan sensin.”"
+
+#: セイバールート十日目-00.ks:270
+msgctxt "page30.1"
+msgid "…She might be able to read my mind as she glares at me even harder."
+msgstr "…Aklımı okuyabiliyor olmalı ki bana daha da sert bakıyor."
+
+#: セイバールート十日目-00.ks:271
+msgctxt "page30.2"
+msgid "But still[line2]I can’t let Shinji go."
+msgstr "Ama yine de[line2]Shinji’yi kendi haline bırakamam."
+
+#. ses: sav1000_shi_0130  (Shirou)
+#: セイバールート十日目-00.ks:275
+msgctxt "page31.0"
+msgid "“No, I won’t go back to my room. I’m already well rested, and there’s something we have to do. Let’s go out into town when we’re ready, Saber, we have to find Shinji before the day is over.”"
+msgstr "“Hayır, odama dönmeyeceğim. Yeterince dinlendim zaten, ayrıca yapmamız gereken bir şey var. Hazırlanınca şehre inelim Saber, gün bitmeden Shinji’yi bulmamız gerekiyor.”"
+
+#. ses: sav1000_sav_0120  (sav)
+#: セイバールート十日目-00.ks:280
+msgctxt "page32.0"
+msgid "“Why is that? There is no reason to find Rider’s Master before the day is over. If we are going to fight, we should wait until your wounds have healed. It will not be too late then.”"
+msgstr "“Neden? Rider’ın Efendisini gün bitmeden bulmak için hiçbir sebep yok. Eğer savaşacaksak, yaraların iyileşene kadar beklemeliyiz. O zaman bile geç kalmış olmayız.”"
+
+#. ses: sav1000_shi_0140  (Shirou)
+#: セイバールート十日目-00.ks:282
+msgctxt "page32.1"
+msgid "“[line2]That’s wrong, Saber. If you’re talking about importance, my body comes later.”"
+msgstr "“[line2]Yanılıyorsun, Saber. Önem sırasından bahsediyorsan, benim bedenim sonra gelir.”"
+
+#. ses: sav1000_sav_0130  (sav)
+#: セイバールート十日目-00.ks:287
+msgctxt "page33.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#. ses: sav1000_shi_0150  (Shirou)
+#: セイバールート十日目-00.ks:289
+msgctxt "page33.1"
+msgid "“We don’t have any time. You should know what Shinji will do. I’m going to separate him from Rider before he puts up another boundary field like that. He won’t be able to do anything without a Servant.”"
+msgstr "“Vaktimiz yok. Shinji’nin ne yapacağını biliyor olmalısın. O tür bir Sınır Alanı daha kurmadan onu Rider’dan ayıracağım. Bir Hizmetkarı olmadan hiçbir şey yapamaz.”"
+
+#. ses: sav1000_sav_0140  (sav)
+#: セイバールート十日目-00.ks:294
+msgctxt "page34.0"
+msgid "“…So you are saying you do not want victims like yesterday. You are fighting for that reason, and not to defeat Rider’s Master?”"
+msgstr "“…Yani dün olduğu gibi yeni kurbanlar istemediğini mi söylüyorsun? Rider’ın Efendisini yenmek için değil, bu yüzden mi savaşıyorsun?”"
+
+#. ses: sav1000_shi_0160  (Shirou)
+#: セイバールート十日目-00.ks:298
+msgctxt "page35.0"
+msgid "“That’s not true. I’ll have Shinji take responsibility. It’s just that we need to defeat Rider for that."
+msgstr "“Öyle değil. Shinji’ye yaptıklarının sorumluluğunu aldıracağım. Sadece bunun için Rider’ı yenmemiz gerekiyor."
+
+#. ses: sav1000_shi_0170  (Shirou)
+#: セイバールート十日目-00.ks:300
+msgctxt "page35.1"
+msgid "And anyway, it’s only natural to act to prevent any victims. That’s something that comes way before the reason to fight.”"
+msgstr "Hem zaten yeni kurbanlar verilmesini önlemek için harekete geçmek son derece doğal. Bu, savaşma sebebinden çok daha önce gelen bir şey.”"
+
+#. ses: sav1000_sav_0150  (sav)
+#: セイバールート十日目-00.ks:305
+msgctxt "page36.0"
+msgid "“…I see."
+msgstr "“…Anlıyorum."
+
+#. ses: sav1000_sav_0160  (sav)
+#: セイバールート十日目-00.ks:307
+msgctxt "page36.1"
+msgid "If my Master says so, I will only obey.”"
+msgstr "Efendim böyle diyorsa, bana sadece itaat etmek düşer.”"
+
+#: セイバールート十日目-00.ks:313
+msgctxt "page36.2"
+msgid "Saber shuts her mouth."
+msgstr "Saber susuyor."
+
+#. ses: sav1000_rin_0000  (Rin)
+#: セイバールート十日目-00.ks:322
+msgctxt "page37.0"
+msgid "“Look for Shinji…? I don’t mind, but you’re saying this because you have some chance of winning, right?”"
+msgstr "“Shinji’yi aramak mı…? Bana uyar ama bunu bir kazanma şansın olduğu için söylüyorsun, değil mi?”"
+
+#: セイバールート十日目-00.ks:327
+msgctxt "page38.0"
+msgid "After breakfast."
+msgstr "Kahvaltıdan sonra."
+
+#: セイバールート十日目-00.ks:328
+msgctxt "page38.1"
+msgid "Tohsaka reacts as soon as I declare that I can’t let Shinji go."
+msgstr "Shinji’yi bırakamayacağımı ilan ettiğim anda Tohsaka tepki veriyor."
+
+#. ses: sav1000_shi_0180  (Shirou)
+#: セイバールート十日目-00.ks:332
+msgctxt "page39.0"
+msgid "“Huh…? You mean a chance of winning against Shinji…?”"
+msgstr "“Ha…? Shinji’ye karşı kazanma şansı mı demek istiyorsun…?”"
+
+#. ses: sav1000_rin_0010  (Rin)
+#: セイバールート十日目-00.ks:335
+msgctxt "page39.1"
+msgid "“Yeah. I’ll warn you, but if you tell me you were going to go after a Master without any hope of winning, I’ll laugh at you.”"
+msgstr "“Evet. Şimdiden uyarayım, hiçbir kazanma umudun olmadan bir Efendinin peşine düşeceğini söylersen sana gülerim.”"
+
+#. ses: sav1000_shi_0190  (Shirou)
+#: セイバールート十日目-00.ks:339
+msgctxt "page40.0"
+msgid "“Ah… hm.”"
+msgstr "“Ah… hım.”"
+
+#: セイバールート十日目-00.ks:340
+msgctxt "page40.1"
+msgid "…Dammit."
+msgstr "…Kahretsin."
+
+#: セイバールート十日目-00.ks:341
+msgctxt "page40.2"
+msgid "Now that she says that, I’ve only thought about stopping Shinji and never about how to do so."
+msgstr "O böyle söyleyince fark ediyorum da, şimdiye kadar sadece Shinji’yi durdurmayı düşündüm, bunu nasıl yapacağımı hiç düşünmedim."
+
+#. ses: sav1000_rin_0020  (Rin)
+#: セイバールート十日目-00.ks:346
+msgctxt "page41.0"
+msgid "“…Whoa. Are you serious, Emiya-kun?”"
+msgstr "“…Vay canına. Ciddi misin sen, Emiya-kun?”"
+
+#. ses: sav1000_shi_0200  (Shirou)
+#: セイバールート十日目-00.ks:348
+msgctxt "page41.1"
+msgid "“Ugh[line2]sorry, laugh at me if you want.”"
+msgstr "“Öf[line2]kusura bakma, istiyorsan gül.”"
+
+#. ses: sav1000_rin_0030  (Rin)
+#: セイバールート十日目-00.ks:351
+msgctxt "page41.2"
+msgid "“…Whoa. Sorry, but that joke isn’t funny at all.”"
+msgstr "“…Vay canına. Kusura bakma ama bu şaka hiç komik değil.”"
+
+#: セイバールート十日目-00.ks:354
+msgctxt "page42.0"
+msgid "…Ugh. If she reacts like that, she’ll make me realize how stupid I am."
+msgstr "…Öf. Böyle tepki verirse ne kadar aptal olduğumu yüzüme vurmuş olacak."
+
+#. ses: sav1000_rin_0040  (Rin)
+#: セイバールート十日目-00.ks:359
+msgctxt "page43.0"
+msgid "“Saber. Your Master’s like this, but what about you? You don’t have any objection to fighting Rider?”"
+msgstr "“Saber. Efendin böyle ama sen ne diyorsun? Rider’la savaşmaya bir itirazın yok mu?”"
+
+#. ses: sav1000_sav_0170  (sav)
+#: セイバールート十日目-00.ks:364
+msgctxt "page44.0"
+msgid "“There should be no problem if I am only to fight against Rider. I have already gauged her ability."
+msgstr "“Sadece Rider’la savaşacaksam bir sorun olmamalı. Yeteneklerini şimdiden ölçtüm."
+
+#. ses: sav1000_sav_0180  (sav)
+#: セイバールート十日目-00.ks:366
+msgctxt "page44.1"
+msgid "I believe Shirou knows as well. He has actually faced Rider himself after all.”"
+msgstr "Shirou’nun da bildiğine inanıyorum. Sonuçta Rider’la bizzat karşı karşıya geldi.”"
+
+#. ses: sav1000_rin_0050  (Rin)
+#: セイバールート十日目-00.ks:371
+msgctxt "page45.0"
+msgid "“Oh yeah. So Shirou knows how strong she is as well?”"
+msgstr "“Ah, doğru ya. Yani Shirou da onun ne kadar güçlü olduğunu biliyor mu?”"
+
+#: セイバールート十日目-00.ks:372
+msgctxt "page45.1"
+msgid "Tohsaka inquires with her eyes."
+msgstr "Tohsaka gözleriyle sorguluyor."
+
+#: セイバールート十日目-00.ks:374
+msgctxt "page45.2"
+msgid "She must be asking about Rider’s strength."
+msgstr "Rider’ın gücünü soruyor olmalı."
+
+#: セイバールート十日目-00.ks:378
+msgctxt "page46.0"
+msgid "Certainly, I have a grasp of it."
+msgstr "Elbette, az çok kavramış durumdayım."
+
+#: セイバールート十日目-00.ks:379
+msgctxt "page46.1"
+msgid "I don’t know if it’s because I have a contract with a Servant or because of my Command Spell."
+msgstr "Bir Hizmetkarla anlaşmam olduğundan mı yoksa Komut Büyüm yüzünden mi bilmiyorum."
+
+#: セイバールート十日目-00.ks:380
+msgctxt "page46.2"
+msgid "But even though she’s not my Servant, if I see her fight, I can put numbers to her abilities."
+msgstr "Ama benim Hizmetkarım olmasa bile, dövüşmesini gördüğümde yeteneklerini sayısal olarak kavrayabiliyorum."
+
+#: セイバールート十日目-00.ks:381
+msgctxt "page46.3"
+msgid "Rider herself wasn’t a superior Servant."
+msgstr "Rider’ın kendisi çok üstün bir Hizmetkar değildi."
+
+#. ses: sav1000_shi_0210  (Shirou)
+#: セイバールート十日目-00.ks:385
+msgctxt "page47.0"
+msgid "“Rider isn’t as strong as Saber. I don’t think she’ll win, fighting one-on-one.”"
+msgstr "“Rider, Saber kadar güçlü değil. Bire bir dövüşte kazanabileceğini sanmıyorum.”"
+
+#. ses: sav1000_rin_0060  (Rin)
+#: セイバールート十日目-00.ks:390
+msgctxt "page48.0"
+msgid "“I see. Then you do have a chance of winning."
+msgstr "“Anladım. O halde bir kazanma şansınız var."
+
+#. ses: sav1000_rin_0070  (Rin)
+#: セイバールート十日目-00.ks:392
+msgctxt "page48.1"
+msgid "Shinji isn’t a magus, so Rider won’t receive support from her Master. Inevitably, the fight will be a one-on-one with Saber and Rider.”"
+msgstr "Shinji bir büyücü değil, bu yüzden Rider Efendisinden destek alamayacak. İster istemez, dövüş Saber ile Rider arasında bire bir bir mücadele olacak.”"
+
+#: セイバールート十日目-00.ks:395
+msgctxt "page49.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十日目-00.ks:396
+msgctxt "page49.1"
+msgid "Just like Tohsaka says."
+msgstr "Tıpkı Tohsaka’nın dediği gibi."
+
+#: セイバールート十日目-00.ks:397
+msgctxt "page49.2"
+msgid "As long as Shinji is her Master, Rider has to fight by herself."
+msgstr "Shinji onun Efendisi olduğu sürece, Rider tek başına savaşmak zorunda."
+
+#: セイバールート十日目-00.ks:398
+msgctxt "page49.3"
+msgid "There should be no disadvantage for Saber[line2]"
+msgstr "Saber için hiçbir dezavantaj olmamalı[line2]"
+
+#. ses: sav1000_rin_0080  (Rin)
+#: セイバールート十日目-00.ks:403
+msgctxt "page50.0"
+msgid "“Why that grave face? Are there any[if exp=sf.gtext!='realta'] other[endif] problems?”"
+msgstr "“Neden o kadar ciddi bir surat astın? Var mı[if exp=sf.gtext!='realta'] başka[endif] bir sorun?”"
+
+#. ses: sav1000_shi_0220  (Shirou)
+#: セイバールート十日目-00.ks:409
+msgctxt "page51.0"
+msgid "“…Yeah. Look, Tohsaka. Even though Rider was cornered by Saber, who was far superior, she was able to escape with Shinji."
+msgstr "“…Evet. Bak, Tohsaka. Rider kendisinden çok daha üstün olan Saber tarafından köşeye sıkıştırıldığı halde Shinji’yle birlikte kaçmayı başardı."
+
+#. ses: sav1000_shi_0230  (Shirou)
+#: セイバールート十日目-00.ks:411
+msgctxt "page51.1"
+msgid "I think it was Rider’s Noble Phantasm……”"
+msgstr "Sanırım o, Rider’ın Asil İmgesiydi……”"
+
+#: セイバールート十日目-00.ks:414
+msgctxt "page52.0"
+msgid "The arrow of light that trampled through the hallway."
+msgstr "Koridoru ezip geçen o ışık oku."
+
+#: セイバールート十日目-00.ks:415
+msgctxt "page52.1"
+msgid "A wave of destruction, that would have surely disintegrated my body without trace if Saber didn’t knock me aside."
+msgstr "Saber beni kenara itmeseydi bedenimi hiç iz bırakmadan kesinlikle parçalayacak olan bir yıkım dalgası."
+
+#: セイバールート十日目-00.ks:416
+msgctxt "page52.2"
+msgid "If that was Rider’s secret move, we can’t be optimistic even if Rider herself is weak."
+msgstr "Eğer o, Rider’ın gizli kozuysa, Rider’ın kendisi zayıf olsa bile iyimser olamayız."
+
+#: セイバールート十日目-00.ks:419
+msgctxt "page52.3"
+msgid "No, more than not being optimistic, I feel like we shouldn’t even challenge her[line2]"
+msgstr "Hayır, iyimser olmamaktan da öte, ona meydan bile okumamalıymışız gibi hissediyorum[line2]"
+
+#. ses: sav1000_rin_0090  (Rin)
+#: セイバールート十日目-00.ks:425
+msgctxt "page53.0"
+msgid "“…Hmm. So that means Rider is the type whose Noble Phantasm is superior to her own abilities.”"
+msgstr "“…Hım. Yani bu, Rider’ın kendi yeteneklerinden daha üstün bir Asil İmgeye sahip tiplerden olduğu anlamına geliyor.”"
+
+#. ses: sav1000_rin_0100  (Rin)
+#: セイバールート十日目-00.ks:430
+msgctxt "page54.0"
+msgid "“So, Saber. You should have been able to tell what Rider’s Noble Phantasm was, right? You should have some idea since it was used right in front of you.”"
+msgstr "“Peki, Saber. Sen Rider’ın Asil İmgesinin ne olduğunu anlayabilmişsindir, değil mi? Tam gözünün önünde kullanıldığına göre bir fikrin olmalı.”"
+
+#. ses: sav1000_sav_0190  (sav)
+#: セイバールート十日目-00.ks:435
+msgctxt "page55.0"
+msgid "“…I am sorry. I was too concentrated on protecting Shirou, I was not able to tell what it was."
+msgstr "“…Üzgünüm. Shirou’yu korumaya fazla odaklandığım için ne olduğunu anlayamadım."
+
+#. ses: sav1000_sav_0200  (sav)
+#: セイバールート十日目-00.ks:437
+msgctxt "page55.1"
+msgid "If I had worried about such a thing, we would have been engulfed by it.”"
+msgstr "Öyle bir şeye kafa yorsaydım, ikimizi de yutup yok ederdi.”"
+
+#. ses: sav1000_rin_0110  (Rin)
+#: セイバールート十日目-00.ks:442
+msgctxt "page56.0"
+msgid "“Engulfed… what, is Rider’s Noble Phantasm a projectile weapon?”"
+msgstr "“Yutup yok etmek mi… ne yani, Rider’ın Asil İmgesi bir menzilli silah mı?”"
+
+#. ses: sav1000_sav_0210  (sav)
+#: セイバールート十日目-00.ks:447
+msgctxt "page57.0"
+msgid "“It was something close to it. Its classification is close to the magic you use. It could not have been an anti-personnel Noble Phantasm, like my sword or Lancer’s lance.”"
+msgstr "“Ona yakın bir şeydi. Sınıflandırması senin kullandığın büyüye benziyor. Benim kılıcım ya da Lancer’ın mızrağı gibi kişiye yönelik bir Asil İmge olamazdı.”"
+
+#. ses: sav1000_rin_0120  (Rin)
+#: セイバールート十日目-00.ks:452
+msgctxt "page58.0"
+msgid "“It’s even stranger if it’s like my magic."
+msgstr "“Benim büyüm gibiyse bu daha da tuhaf."
+
+#. ses: sav1000_rin_0130  (Rin)
+#: セイバールート十日目-00.ks:454
+msgctxt "page58.1"
+msgid "Your magic resistance is godly. No magic in the present day can hurt you. If there is a magic even you have to avoid, that would be…”"
+msgstr "Senin büyü direncin tanrısal düzeyde. Günümüzdeki hiçbir büyü sana zarar veremez. Senin bile kaçınmak zorunda kaldığın bir büyü varsa, o ancak…”"
+
+#. ses: sav1000_sav_0220  (sav)
+#: セイバールート十日目-00.ks:459
+msgctxt "page59.0"
+msgid "“[line2]Yes. Divine mysteries are nullified by even stronger ones."
+msgstr "“[line2]Evet. İlahi gizemler, yalnızca kendilerinden daha güçlü olanlarla etkisiz hale getirilebilir."
+
+#. ses: sav1000_sav_0230  (sav)
+#: セイバールート十日目-00.ks:461
+msgctxt "page59.1"
+msgid "A divine mystery that can strike through my armor is what you people call ‘sorcery’ or a fantastic race with divinity.”"
+msgstr "Zırhımı delip geçebilecek bir ilahi gizem, sizin ‘Gerçek Büyü’ dediğiniz şey ya da ilahiliğe sahip efsanevi bir ırk olabilir.”"
+
+#. ses: sav1000_rin_0140  (Rin)
+#: セイバールート十日目-00.ks:464
+msgctxt "page59.2"
+msgid "“Sorcery[line2]are you saying Rider is a magus…!?”"
+msgstr "“Gerçek Büyü mü[line2]Rider’ın bir büyücü olduğunu mu söylüyorsun…!?”"
+
+#. ses: sav1000_sav_0240  (sav)
+#: セイバールート十日目-00.ks:469
+msgctxt "page60.0"
+msgid "“No, I did not feel so much magical energy from her."
+msgstr "“Hayır, ondan o kadar fazla Büyü Enerjisi hissetmedim."
+
+#. ses: sav1000_sav_0250  (sav)
+#: セイバールート十日目-00.ks:471
+msgctxt "page60.1"
+msgid "She is of class Rider. If there is a magus, it could only be Caster. I believe Rider’s Noble Phantasm is something else.”"
+msgstr "O, Rider sınıfından. Eğer bir büyücü varsa, o ancak Caster olabilir. Rider’ın Asil İmgesinin başka bir şey olduğuna inanıyorum.”"
+
+#: セイバールート十日目-00.ks:475
+msgctxt "page61.0"
+msgid "Tohsaka gives a relieved sigh at Saber’s answer."
+msgstr "Saber’ın cevabı üzerine Tohsaka rahatlamış bir iç çekiyor."
+
+#: セイバールート十日目-00.ks:476
+msgctxt "page61.1"
+msgid "But I don’t quite get it."
+msgstr "Ama ben pek anlayamadım."
+
+#. ses: sav1000_shi_0240  (Shirou)
+#: セイバールート十日目-00.ks:480
+msgctxt "page62.0"
+msgid "“Saber. Is your armor that strong? If you say only sorcery can go through it, then that would make Lancer’s Gae Bolg a sorcery as well.”"
+msgstr "“Saber. Zırhın o kadar güçlü mü? Sadece Gerçek Büyü delebilir diyorsan, o zaman Lancer’ın Gae Bolg’u da bir Gerçek Büyü olmuş olur.”"
+
+#. ses: sav1000_sav_0260  (sav)
+#: セイバールート十日目-00.ks:485
+msgctxt "page63.0"
+msgid "“Eh…? Yes, Lancer’s Gae Bolg is certainly a ‘curse’ close to sorcery, but… Rin, could you please explain to Shirou?”"
+msgstr "“Ha…? Evet, Lancer’ın Gae Bolg’u kesinlikle Gerçek Büyüye yakın bir ‘lanet’, ama… Rin, Shirou’ya açıklayabilir misin lütfen?”"
+
+#. ses: sav1000_rin_0150  (Rin)
+#: セイバールート十日目-00.ks:490
+msgctxt "page64.0"
+msgid "“Me? …Well, okay. So in short, you are misinterpreting that Saber can be only hurt using sorcery, right?”"
+msgstr "“Ben mi? …Eh, peki. Kısacası, Saber’a sadece Gerçek Büyü kullanılarak zarar verilebileceğini sanıp yanlış anladın, değil mi?”"
+
+#. ses: sav1000_shi_0250  (Shirou)
+#: セイバールート十日目-00.ks:495
+msgctxt "page65.0"
+msgid "“Uh, no… that’s not exactly what I meant."
+msgstr "“Şey, hayır… tam olarak onu kastetmedim."
+
+#. ses: sav1000_shi_0260  (Shirou)
+#: セイバールート十日目-00.ks:497
+msgctxt "page65.1"
+msgid "I just thought it was amazing if the armor is that strong.”"
+msgstr "Sadece zırhı o kadar güçlüyse ne müthiş diye düşündüm.”"
+
+#. ses: sav1000_rin_0160  (Rin)
+#: セイバールート十日目-00.ks:502
+msgctxt "page66.0"
+msgid "“Of course it’s amazing. Not just Saber, but all the Servants are heroic spirits. There’s the fact that they’re spirits, but they can’t be hurt by normal means. That’s because Servants themselves are divine mysteries.”"
+msgstr "“Elbette müthiş. Sadece Saber değil, tüm Hizmetkarlar birer Kahraman Ruh. Ruh olmaları bir yana, normal yollarla yaralanamazlar. Çünkü Hizmetkarların kendileri birer ilahi gizemdir.”"
+
+#. ses: sav1000_rin_0170  (Rin)
+#: セイバールート十日目-00.ks:507
+msgctxt "page67.0"
+msgid "“The only ones that can physically hurt the Servants are other Servants, heroic spirits like them. So in other words, if a Servant was using it, even a paper knife could hurt Saber.”"
+msgstr "“Hizmetkarlara fiziksel olarak zarar verebilecek tek kişiler, kendileri gibi Kahraman Ruh olan diğer Hizmetkarlardır. Başka bir deyişle, kullanan kişi bir Hizmetkar olduğu sürece, bir mektup açacağı bile Saber’a zarar verebilir.”"
+
+#. ses: sav1000_shi_0270  (Shirou)
+#: セイバールート十日目-00.ks:511
+msgctxt "page68.0"
+msgid "“…So that means Saber’s armor isn’t that strong against a Servant?”"
+msgstr "“…Yani Saber’ın zırhı bir Hizmetkara karşı o kadar da güçlü değil mi?”"
+
+#. ses: sav1000_rin_0180  (Rin)
+#: セイバールート十日目-00.ks:516
+msgctxt "page69.0"
+msgid "“Yeah. But Saber herself is skilled in combat, so it is pretty much impossible to hurt her in a hand-to-hand combat."
+msgstr "“Evet. Ama Saber’ın kendisi dövüşte çok usta olduğu için yakın dövüşte ona zarar vermek neredeyse imkansız."
+
+#. ses: sav1000_rin_0190  (Rin)
+#: セイバールート十日目-00.ks:518
+msgctxt "page69.1"
+msgid "The remaining means would be attacking using magic from a distance, but since Saber has unbelievable magic resistance for a knight, she’ll repel most magic.”"
+msgstr "Geriye uzaktan büyüyle saldırmak kalıyor ama Saber bir şövalye için inanılmaz bir büyü direncine sahip olduğundan çoğu büyüyü geri püskürtür.”"
+
+#. ses: sav1000_rin_0200  (Rin)
+#: セイバールート十日目-00.ks:522
+msgctxt "page70.0"
+msgid "“Curses like bad luck won’t touch her, and direct intervention like shooting an arrow of magical energy is useless."
+msgstr "“Şanssızlık gibi lanetler ona işlemez ve Büyü Enerjisi oku atmak gibi doğrudan müdahaleler de işe yaramaz."
+
+#. ses: sav1000_rin_0210  (Rin)
+#: セイバールート十日目-00.ks:524
+msgctxt "page70.1"
+msgid "So if one wishes to defeat Saber, one must fight her head on.”"
+msgstr "Yani biri Saber’ı yenmek istiyorsa, onunla göğüs göğüse çarpışmak zorunda.”"
+
+#: セイバールート十日目-00.ks:530
+msgctxt "page70.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十日目-00.ks:534
+msgctxt "page71.0"
+msgid "Saber is listening quietly to Tohsaka’s explanation."
+msgstr "Saber, Tohsaka’nın açıklamasını sessizce dinliyor."
+
+#: セイバールート十日目-00.ks:535
+msgctxt "page71.1"
+msgid "She probably is not interrupting because it’s all true."
+msgstr "Hepsi doğru olduğu için sözünü kesmiyor olsa gerek."
+
+#. ses: sav1000_shi_0280  (Shirou)
+#: セイバールート十日目-00.ks:539
+msgctxt "page72.0"
+msgid "“Hey, that’s cheating."
+msgstr "“Hey, bu hile ama."
+
+#. ses: sav1000_shi_0290  (Shirou)
+#: セイバールート十日目-00.ks:541
+msgctxt "page72.1"
+msgid "They’re attacking with magic because they can’t beat her in combat, but if magic is useless against her, what are they supposed to do?"
+msgstr "Yakın dövüşte onu yenemedikleri için büyüyle saldırıyorlar, ama büyü de ona işlemiyorsa ne yapmaları gerekiyor?"
+
+#. ses: sav1000_shi_0300  (Shirou)
+#: セイバールート十日目-00.ks:543
+msgctxt "page72.2"
+msgid "That’s really unfair.”"
+msgstr "Bu gerçekten haksızlık.”"
+
+#. ses: sav1000_rin_0230  (Rin)
+#: セイバールート十日目-00.ks:548
+msgctxt "page73.0"
+msgid "“Yup. But that doesn’t mean Saber can never be defeated in combat, right?"
+msgstr "“Öyle. Ama bu, Saber’ın yakın dövüşte asla yenilemeyeceği anlamına gelmez, değil mi?"
+
+#. ses: sav1000_rin_0240  (Rin)
+#: セイバールート十日目-00.ks:550
+msgctxt "page73.1"
+msgid "Berserker surpasses Saber in strength, and Lancer has his fatal lance in combat."
+msgstr "Berserker güç konusunda Saber’ı aşar, Lancer’ın da yakın dövüşte ölümcül bir mızrağı var."
+
+#. ses: sav1000_rin_0250  (Rin)
+#: セイバールート十日目-00.ks:552
+msgctxt "page73.2"
+msgid "As we were just saying, Rider too has a Noble Phantasm that can even kill Saber, so it doesn’t mean Saber is perfect.”"
+msgstr "Az önce dediğimiz gibi, Rider’ın bile Saber’ı öldürebilecek bir Asil İmgesi var; yani Saber kusursuz demek değil bu.”"
+
+#. ses: sav1000_rin_0260  (Rin)
+#: セイバールート十日目-00.ks:557
+msgctxt "page74.0"
+msgid "“There are ways for even us to defeat Saber."
+msgstr "“Bizim bile Saber’ı yenmemizin yolları var."
+
+#. ses: sav1000_rin_0270  (Rin)
+#: セイバールート十日目-00.ks:559
+msgctxt "page74.1"
+msgid "We just need to use magic that exceeds Saber’s magic resistance, or use the weapon she uses and cut her neck while she’s asleep. Servants’ weapons are in spirit form like them, so they should be able to hurt them.”"
+msgstr "Sadece Saber’ın büyü direncini aşan bir büyü kullanmamız ya da kendi kullandığı silahı alıp o uyurken boynunu kesmemiz yeterli. Hizmetkarların silahları da kendileri gibi ruh formunda olduğundan, onlara zarar verebilirler.”"
+
+#. ses: sav1000_shi_0310  (Shirou)
+#: セイバールート十日目-00.ks:563
+msgctxt "page75.0"
+msgid "“…Hmm.”"
+msgstr "“…Hmm.”"
+
+#: セイバールート十日目-00.ks:564
+msgctxt "page75.1"
+msgid "It’s a scary example, but I understand."
+msgstr "Korkutucu bir örnek ama anladım."
+
+#: セイバールート十日目-00.ks:566
+msgctxt "page75.2"
+msgid "[line2]Hold on, Tohsaka."
+msgstr "[line2]Bir dakika, Tohsaka."
+
+#: セイバールート十日目-00.ks:567
+msgctxt "page75.3"
+msgid "You can’t talk like that in front of Saber herself."
+msgstr "Bizzat Saber’ın karşısında böyle şeyler konuşamazsın."
+
+#. ses: sav1000_shi_0320  (Shirou)
+#: セイバールート十日目-00.ks:571
+msgctxt "page76.0"
+msgid "“I-I see."
+msgstr "“A-anladım."
+
+#. ses: sav1000_shi_0330  (Shirou)
+#: セイバールート十日目-00.ks:573
+msgctxt "page76.1"
+msgid "Then, it must be that Rider’s Noble Phantasm is not especially strong, but that Saber went into defense because it was an attack from a Servant?”"
+msgstr "O zaman Rider’ın Asil İmgesi özellikle güçlü olduğu için değil de, bir Hizmetkarın saldırısı olduğu için mi Saber savunmaya geçti?”"
+
+#. ses: sav1000_rin_0280  (Rin)
+#: セイバールート十日目-00.ks:578
+msgctxt "page77.0"
+msgid "“Of course not. If Saber concentrated on defense, Rider herself couldn’t do anything to finish Saber. If Rider herself isn’t a superior heroic spirit, the Noble Phantasm she uses won’t be strong either."
+msgstr "“Elbette hayır. Saber savunmaya odaklansaydı, Rider’ın kendisi Saber’ın işini bitirecek hiçbir şey yapamazdı. Rider’ın kendisi üstün bir Kahraman Ruh değilse, kullandığı Asil İmge de güçlü olmaz."
+
+#. ses: sav1000_rin_0290  (Rin)
+#: セイバールート十日目-00.ks:584
+msgctxt "page77.1"
+msgid "Isn’t that right, Saber? Rider’s Noble Phantasm is unrelated to her ability, right?”"
+msgstr "Öyle değil mi, Saber? Rider’ın Asil İmgesi onun kendi yeteneklerinden bağımsız, değil mi?”"
+
+#. ses: sav1000_sav_0270  (sav)
+#: セイバールート十日目-00.ks:589
+msgctxt "page78.0"
+msgid "“Probably. I believe it is an automatic weapon that does not rely on Rider’s skill or magical energy, or something that has an effect on the Noble Phantasm itself."
+msgstr "“Muhtemelen. Bunun, Rider’ın becerisine ya da Büyü Enerjisine dayanmayan otomatik bir silah ya da doğrudan Asil İmgenin kendisine işlenmiş bir etki olduğuna inanıyorum."
+
+#. ses: sav1000_sav_0280  (sav)
+#: セイバールート十日目-00.ks:591
+msgctxt "page78.1"
+msgid "Magic or a fantastic race."
+msgstr "Bir büyü ya da efsanevi bir ırk."
+
+#. ses: sav1000_sav_0290  (sav)
+#: セイバールート十日目-00.ks:593
+msgctxt "page78.2"
+msgid "Either way, the thing released from that magic circle was overwhelming. I do not think any Servant would be able to survive if it received a direct blow.”"
+msgstr "Her halükarda, o büyü çemberinden salınan şey eziciydi. Doğrudan bir darbe alırsa herhangi bir Hizmetkarın hayatta kalabileceğini sanmıyorum.”"
+
+#. ses: sav1000_rin_0300  (Rin)
+#: セイバールート十日目-00.ks:598
+msgctxt "page79.0"
+msgid "“Really? How is it, level-wise?”"
+msgstr "“Gerçekten mi? Seviye olarak ne düzeyde?”"
+
+#. ses: sav1000_sav_0300  (sav)
+#: セイバールート十日目-00.ks:600
+msgctxt "page79.1"
+msgid "“Putting it your way, I would say about an A+. It is just a speculation, so I cannot be certain.”"
+msgstr "“Sizin tabirinizle söylemek gerekirse, aşağı yukarı A+ diyebilirim. Bu sadece bir tahmin, o yüzden kesin konuşamam.”"
+
+#. ses: sav1000_rin_0310  (Rin)
+#: セイバールート十日目-00.ks:605
+msgctxt "page80.0"
+msgid "“A+!? What is that!? That’s almost at the level of sorcery…!"
+msgstr "“A+ mı!? O da ne öyle!? Bu neredeyse Gerçek Büyü seviyesinde…!"
+
+#. ses: sav1000_rin_0320  (Rin)
+#: セイバールート十日目-00.ks:607
+msgctxt "page80.1"
+msgid "Whoa, I’m surprised the school didn’t get blown away if something like that was used.”"
+msgstr "Vay canına, öyle bir şey kullanıldıysa okulun havaya uçmamasına şaşırdım.”"
+
+#. ses: sav1000_sav_0310  (sav)
+#: セイバールート十日目-00.ks:612
+msgctxt "page81.0"
+msgid "“I believe it is not a Noble Phantasm that simply destroys. Perhaps it is a Noble Phantasm that has some other use.”"
+msgstr "“Sadece yıkım yaratan bir Asil İmge olmadığına inanıyorum. Belki de başka bir kullanım amacı olan bir Asil İmgedir.”"
+
+#. ses: sav1000_rin_0330  (Rin)
+#: セイバールート十日目-00.ks:617
+msgctxt "page82.0"
+msgid "“…I see. But that’s a problem. According to Saber, it’s beyond an A rank, and her immediate attack power might be the strongest of all the Servants.”"
+msgstr "“…Anladım. Ama bu bir sorun. Saber’ın dediğine göre A derecesinin üzerinde ve anlık saldırı gücü tüm Hizmetkarlar arasındaki en güçlüsü olabilir.”"
+
+#. ses: sav1000_sav_0320  (sav)
+#: セイバールート十日目-00.ks:622
+msgctxt "page83.0"
+msgid "“…Hmm. Well, it did seem like a Noble Phantasm superior in both attack and defense. …But my Noble Phantasm is more…”"
+msgstr "“…Hım. Eh, hem saldırıda hem savunmada üstün bir Asil İmge gibi görünüyordu. …Ama benim Asil İmgem daha…”"
+
+#: セイバールート十日目-00.ks:624
+msgctxt "page83.1"
+msgid "Saber comments to Tohsaka, who goes into pondering."
+msgstr "Saber, derin düşüncelere dalan Tohsaka’ya yorumda bulunuyor."
+
+#: セイバールート十日目-00.ks:628
+msgctxt "page84.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十日目-00.ks:629
+msgctxt "page84.1"
+msgid "What is it?"
+msgstr "Ne demek istiyor?"
+
+#: セイバールート十日目-00.ks:630
+msgctxt "page84.2"
+msgid "Saber doesn’t seem to be enjoying this conversation."
+msgstr "Saber bu sohbetten pek keyif alıyor gibi görünmüyor."
+
+#. ses: sav1000_shi_0340  (Shirou)
+#: セイバールート十日目-00.ks:634
+msgctxt "page85.0"
+msgid "“…Saber? Is something Tohsaka said worrying you?”"
+msgstr "“…Saber? Tohsaka’nın söylediği bir şey seni endişelendirdi mi?”"
+
+#. ses: sav1000_sav_0330  (sav)
+#: セイバールート十日目-00.ks:637
+msgctxt "page85.1"
+msgid "“Eh…? Um, no, that is not correct… yes, I believe it is inappropriate for a knight to inquire into who is the strongest…”"
+msgstr "“Ha…? Şey, hayır, öyle değil… evet, bir şövalyenin kimin en güçlü olduğunu sorgulamasının uygunsuz olduğuna inanıyorum…”"
+
+#: セイバールート十日目-00.ks:640
+msgctxt "page86.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート十日目-00.ks:641
+msgctxt "page86.1"
+msgid "She’s acting suspiciously."
+msgstr "Şüpheli davranıyor."
+
+#: セイバールート十日目-00.ks:642
+msgctxt "page86.2"
+msgid "Saber mumbles on as if ashamed of what she’s saying."
+msgstr "Saber sanki söylediğinden utanmış gibi mırıldanıp duruyor."
+
+#. ses: sav1000_shi_0350  (Shirou)
+#: セイバールート十日目-00.ks:646
+msgctxt "page87.0"
+msgid "“…Oh well. But weren’t you saying something weird earlier? Something about your and Lancer’s weapons being anti-personnel Noble Phantasms?”"
+msgstr "“…Neyse. Ama az önce tuhaf bir şey söylememiş miydin? Senin ve Lancer’ın silahlarının kişiye yönelik Asil İmgeler olduğu hakkında bir şey?”"
+
+#. ses: sav1000_sav_0340  (sav)
+#: セイバールート十日目-00.ks:651
+msgctxt "page88.0"
+msgid "“Anti-personnel Noble Phantasm…? It means what it says. My ‘Invisible Air’ and Lancer’s Gae Bolg are only weapons to defeat people."
+msgstr "“Kişiye yönelik Asil İmge mi…? Tam olarak adı üstünde. Benim ‘Invisible Air’im ve Lancer’ın Gae Bolg’u yalnızca insanları yenmeye yönelik silahlardır."
+
+#. ses: sav1000_sav_0350  (sav)
+#: セイバールート十日目-00.ks:653
+msgctxt "page88.1"
+msgid "No matter how strong the magical energy or curse it wields, it does not go beyond the level of defeating other beings.”"
+msgstr "Taşıdığı Büyü Enerjisi ya da lanet ne kadar güçlü olursa olsun, diğer varlıkları alt etme seviyesinin ötesine geçmez.”"
+
+#: セイバールート十日目-00.ks:657
+msgctxt "page89.0"
+msgid "…Well, that is true."
+msgstr "…Eh, bu doğru."
+
+#: セイバールート十日目-00.ks:658
+msgctxt "page89.1"
+msgid "Saber’s invisible sword is certainly an advantage in battle."
+msgstr "Saber’ın görünmez kılıcı dövüşte kesinlikle bir avantaj."
+
+#: セイバールート十日目-00.ks:661
+msgctxt "page90.0"
+msgid "But that is only in the case of man versus man."
+msgstr "Ama bu yalnızca insana karşı insan durumunda geçerli."
+
+#: セイバールート十日目-00.ks:662
+msgctxt "page90.1"
+msgid "There would be no difference in speed, even if you used an invisible sword to chop wood."
+msgstr "Odun kesmek için görünmez bir kılıç kullansan bile hızda hiçbir fark olmazdı."
+
+#: セイバールート十日目-00.ks:663
+msgctxt "page90.2"
+msgid "Lancer’s Gae Bolg is the same."
+msgstr "Lancer’ın Gae Bolg’u da aynı."
+
+#: セイバールート十日目-00.ks:664
+msgctxt "page90.3"
+msgid "Even with a cursed lance that will strike the heart, if the opponent is a rock or a house, it is no more than a strong lance."
+msgstr "Kalbi mutlaka deşen lanetli bir mızrak olsa bile, rakip bir kaya ya da bir evse, güçlü bir mızraktan fazlası değildir."
+
+#. ses: sav1000_shi_0360  (Shirou)
+#: セイバールート十日目-00.ks:668
+msgctxt "page91.0"
+msgid "“…I see, so that’s why it’s an anti-personnel Noble Phantasm."
+msgstr "“…Anladım, demek bu yüzden kişiye yönelik Asil İmge deniyor."
+
+#. ses: sav1000_shi_0370  (Shirou)
+#: セイバールート十日目-00.ks:670
+msgctxt "page91.1"
+msgid "Then Rider’s Noble Phantasm is[line2]”"
+msgstr "O zaman Rider’ın Asil İmgesi de[line2]”"
+
+#. ses: sav1000_rin_0340  (Rin)
+#: セイバールート十日目-00.ks:675
+msgctxt "page92.0"
+msgid "“I would say that it’s an anti-army Noble Phantasm. Come to think of it, I heard from my father that there are Noble Phantasms specialized against others, and Noble Phantasms specialized against armies.”"
+msgstr "“Buna orduya yönelik bir Asil İmge derdim. Düşününce, babamdan bireylere karşı özelleşmiş Asil İmgeler ve ordulara karşı özelleşmiş Asil İmgeler olduğunu duymuştum.”"
+
+#. ses: sav1000_rin_0350  (Rin)
+#: セイバールート十日目-00.ks:680
+msgctxt "page93.0"
+msgid "“To put it simply, the anti-personnel Noble Phantasms are guns with unlimited ammo, and the anti-army Noble Phantasms are one-time missiles."
+msgstr "“Basitçe anlatmak gerekirse, kişiye yönelik Asil İmgeler sınırsız mermili tabancalar, orduya yönelik Asil İmgeler ise tek kullanımlık füzelerdir."
+
+#. ses: sav1000_rin_0360  (Rin)
+#: セイバールート十日目-00.ks:682
+msgctxt "page93.1"
+msgid "Rider’s Noble Phantasm is powerful, but it’s not a continuous Noble Phantasm like Saber’s sword, which is always invisible.”"
+msgstr "Rider’ın Asil İmgesi güçlü, ama Saber’ın her zaman görünmez olan kılıcı gibi sürekli aktif bir Asil İmge değil.”"
+
+#. ses: sav1000_shi_0380  (Shirou)
+#: セイバールート十日目-00.ks:687
+msgctxt "page94.0"
+msgid "“Wha[line2]”"
+msgstr "“Ne[line2]”"
+
+#: セイバールート十日目-00.ks:689
+msgctxt "page94.1"
+msgid "Hold on."
+msgstr "Dur bir dakika."
+
+#: セイバールート十日目-00.ks:690
+msgctxt "page94.2"
+msgid "A gun would be no match for a missile."
+msgstr "Bir tabanca, bir füzeye denk olamaz."
+
+#: セイバールート十日目-00.ks:691
+msgctxt "page94.3"
+msgid "It’s true that Saber’s invisible sword is an awesome sword, but it’ll be blown away before she could swing it against such a ridiculous Noble Phantasm[line2]"
+msgstr "Saber’ın görünmez kılıcının müthiş bir kılıç olduğu doğru, ama öylesine saçma bir Asil İmgeye karşı onu savurmaya bile fırsat bulamadan havaya uçar[line2]"
+
+#. ses: sav1000_shi_0390  (Shirou)
+#: セイバールート十日目-00.ks:695
+msgctxt "page95.0"
+msgid "“…So in short, if we’re going to fight her, you’re saying we should defeat Rider before she uses her Noble Phantasm?”"
+msgstr "“…Yani kısacası, onunla savaşacaksak, Rider’ı Asil İmgesini kullanmadan önce yenmemiz gerektiğini mi söylüyorsun?”"
+
+#. ses: sav1000_rin_0370  (Rin)
+#: セイバールート十日目-00.ks:700
+msgctxt "page96.0"
+msgid "“I would think so. You’ll have no chance of winning if it comes down to the Noble Phantasm."
+msgstr "“Öyle düşünüyorum. İş Asil İmgelere kalırsa hiç kazanma şansınız olmaz."
+
+#. ses: sav1000_rin_0380  (Rin)
+#: セイバールート十日目-00.ks:702
+msgctxt "page96.1"
+msgid "Remember if you’re going to go look for Shinji and Rider,"
+msgstr "Shinji ile Rider’ı aramaya çıkacaksanız şunu unutmayın,"
+
+#. ses: sav1000_rin_0390  (Rin)
+#: セイバールート十日目-00.ks:704
+msgctxt "page96.2"
+msgid "the biggest requirement is to defeat Rider before she has a chance to use her Noble Phantasm."
+msgstr "en büyük şart, Rider’ı Asil İmgesini kullanma fırsatı bulmadan yenmek."
+
+#. ses: sav1000_rin_0400  (Rin)
+#: セイバールート十日目-00.ks:706
+msgctxt "page96.3"
+msgid "It’ll be to your disadvantage if you let the fight last longer.”"
+msgstr "Dövüşün uzamasına izin verirseniz sizin aleyhinize olur.”"
+
+#. ses: sav1000_sav_0360  (sav)
+#: セイバールート十日目-00.ks:711
+msgctxt "page97.0"
+msgid "“Or you can just defeat Rider’s Master while I am fighting. He has no means of fighting, so that might be more certain.”"
+msgstr "“Ya da ben savaşırken sen doğrudan Rider’ın Efendisini alt edebilirsin. Dövüşmek için hiçbir aracı yok, o yüzden bu daha kesin bir yol olabilir.”"
+
+#: セイバールート十日目-00.ks:715
+msgctxt "page98.0"
+msgid "That’s the conclusion."
+msgstr "Varılan sonuç bu."
+
+#: セイバールート十日目-00.ks:717
+msgctxt "page98.1"
+msgid "We don’t know what Rider’s Noble Phantasm is, and additionally, it is too powerful."
+msgstr "Rider’ın Asil İmgesinin ne olduğunu bilmiyoruz ve üstelik fazlasıyla güçlü."
+
+#: セイバールート十日目-00.ks:719
+msgctxt "page98.2"
+msgid "As we have no countermeasure, we can only beat her before she has a chance to use it."
+msgstr "Hiçbir karşı önlemimiz olmadığı için, onu ancak bunu kullanma fırsatı bulmadan yenebiliriz."
+
+#: セイバールート十日目-00.ks:720
+msgctxt "page98.3"
+msgid "So whatever the Noble Phantasms of the other Servants are, we cannot compete in Noble Phantasms against Rider."
+msgstr "Yani diğer Hizmetkarların Asil İmgeleri ne olursa olsun, Rider’a karşı Asil İmge konusunda yarışamayız."
+
+#. ses: sav1000_shi_0400  (Shirou)
+#: セイバールート十日目-00.ks:725
+msgctxt "page99.0"
+msgid "“…Your advice was helpful, Tohsaka."
+msgstr "“…Tavsiyen çok yardımcı oldu, Tohsaka."
+
+#. ses: sav1000_shi_0410  (Shirou)
+#: セイバールート十日目-00.ks:727
+msgctxt "page99.1"
+msgid "We’ll be going to go look for Shinji, but what about you? Will you stay here?”"
+msgstr "Biz Shinji’yi aramaya çıkacağız, peki ya sen? Burada mı kalacaksın?”"
+
+#. ses: sav1000_rin_0410  (Rin)
+#: セイバールート十日目-00.ks:732
+msgctxt "page100.0"
+msgid "“…Yeah, if you say so, we can go look for Shinji as well[line2]but I guess we won’t."
+msgstr "“…Evet, öyle dersen biz de Shinji’yi aramaya gelebiliriz[line2]ama sanırım gelmeyeceğiz."
+
+#. ses: sav1000_rin_0420  (Rin)
+#: セイバールート十日目-00.ks:734
+msgctxt "page100.1"
+msgid "Rider isn’t our only enemy. And we originally cooperated to fight against Berserker."
+msgstr "Tek düşmanımız Rider değil. Hem biz en başta Berserker’a karşı savaşmak için iş birliği yapmıştık."
+
+#. ses: sav1000_rin_0430  (Rin)
+#: セイバールート十日目-00.ks:736
+msgctxt "page100.2"
+msgid "I have something I need to do as well while you guys are looking for Shinji.”"
+msgstr "Siz Shinji’yi ararken benim de halletmem gereken bir iş var.”"
+
+#: セイバールート十日目-00.ks:740
+msgctxt "page101.0"
+msgid "Tohsaka stands up with a cold smile on her face."
+msgstr "Tohsaka yüzünde soğuk bir gülümsemeyle ayağa kalkıyor."
+
+#. ses: sav1000_rin_0440  (Rin)
+#: セイバールート十日目-00.ks:743
+msgctxt "page101.1"
+msgid "“See you. I’ll be expecting good results.”"
+msgstr "“Görüşürüz. İyi sonuçlar bekliyorum.”"
+

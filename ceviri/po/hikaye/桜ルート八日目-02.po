@@ -1,0 +1,65 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート八日目-02.ks:17
+msgctxt "page0.0"
+msgid "[line3]The town falls asleep."
+msgstr "[line3]Kasaba uykuya dalıyor."
+
+#: 桜ルート八日目-02.ks:18
+msgctxt "page0.1"
+msgid "It’s just past ten o’clock, but it seems like it’s midnight."
+msgstr "Saat daha yeni ondan geçti ama sanki gece yarısı gibi."
+
+#: 桜ルート八日目-02.ks:19
+msgctxt "page0.2"
+msgid "It must be because of all the unexplained comas."
+msgstr "Açıklanamayan komalar yüzünden olmalı."
+
+#: 桜ルート八日目-02.ks:20
+msgctxt "page0.3"
+msgid "There are no lights, and nobody is walking about."
+msgstr "Işık yok, ortalıkta yürüyen kimse yok."
+
+#. ses: sak0802_sav_0000  (sav)
+#: 桜ルート八日目-02.ks:25
+msgctxt "page1.0"
+msgid "“Finding the shadow and investigating it[line4]Archer’s Master has given us quite the reckless request.”"
+msgstr "“Gölgeyi bulup araştırmak[line4]Archer’ın Efendisi bize epey pervasız bir istekte bulundu.”"
+
+#. ses: sak0802_shi_0000  (Shirou)
+#: 桜ルート八日目-02.ks:27
+msgctxt "page1.1"
+msgid "“Yeah. But we have to do it. Are you against it, Saber?”"
+msgstr "“Evet. Ama yapmamız gerek. Karşı mısın, Saber?”"
+
+#. ses: sak0802_sav_0010  (sav)
+#: 桜ルート八日目-02.ks:36
+msgctxt "page2.0"
+msgid "“…I told you my opinion this morning."
+msgstr "“…Fikrimi bu sabah söylemiştim."
+
+#. ses: sak0802_sav_0020  (sav)
+#: 桜ルート八日目-02.ks:38
+msgctxt "page2.1"
+msgid "So, do you have any clues? We might find ourselves being the target if we wander about aimlessly.”"
+msgstr "Peki, bir ipucun var mı? Amaçsızca dolaşırsak kendimizi hedef olarak bulabiliriz.”"
+
+#: 桜ルート八日目-02.ks:42
+msgctxt "page3.0"
+msgid "…A clue, huh?"
+msgstr "…İpucu, ha?"
+
+#: 桜ルート八日目-02.ks:43
+msgctxt "page3.1"
+msgid "I’m not positive, but[line4]"
+msgstr "Emin değilim ama[line4]"
+

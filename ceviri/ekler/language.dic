@@ -1,0 +1,16 @@
+%[
+ "fontFiles" => ["calibri.ttf", "SabonNextLTPro-Display_0.ttf", "BernhardModernStd-Roman.ttf", "FZST.ttf"],
+ // Turkce: bernhardmodernstd-roman.ttf ve fzst.ttf'e eksik harfler eklendi (fsnceviri font-tamamla).
+ // Eksik Turkce glifleri olan fontlar (Helvetica Light, Zapf Humanist 601, Tomes New Roman, Sabon, FZShuTi, MS Gothic) uygun yedek fonttan cizilir.
+ "special_characters" => %[
+  ",Calibri" => [["♪", "～", "〜", "「", "」", "『", "』", "　", "■", "＊", "＃", "《", "》", "☆", "／", "℃", "・"], "MS Gothic"],
+  "MS UI Gothic" => [["’", "ğ", "Ğ", "ş", "Ş", "ı", "İ"], ",Calibri"],
+  "ＭＳ ゴシック" => [["’", "ğ", "Ğ", "ş", "Ş", "ı", "İ"], ",Calibri"],
+  "MS Gothic" => [["’", "ğ", "Ğ", "ş", "Ş", "ı", "İ"], ",Calibri"],
+  "Helvetica Light" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], ",Calibri"],
+  "Zapf Humanist 601" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], ",Calibri"],
+  "Tomes New Roman" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], "Times New Roman"],
+  ",Sabon Next LT Pro Display" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], "Times New Roman"],
+  ",FZShuTi" => [["’", "ğ", "Ğ"], ",Bernhard Modern Std Roman"]
+ ],
+]

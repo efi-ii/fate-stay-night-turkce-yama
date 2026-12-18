@@ -1,0 +1,240 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-22.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-22.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート九日目-22.ks:9
+msgctxt "page0.0"
+msgid "[line3]My legs won’t move."
+msgstr "[line3]Bacaklarım kıpırdamıyor."
+
+#: 桜ルート九日目-22.ks:10
+msgctxt "page0.1"
+msgid "I can’t move and can only watch as the black spear pierces Tohsaka…"
+msgstr "Kıpırdayamıyorum ve siyah mızrağın Tohsaka’yı delişini sadece izleyebiliyorum…"
+
+#. ses: sak0922_shi_0000  (Shirou)
+#: 桜ルート九日目-22.ks:14
+msgctxt "page0.2"
+msgid "“[line4]What?”"
+msgstr "“[line4]Ne?”"
+
+#: 桜ルート九日目-22.ks:16
+msgctxt "page0.3"
+msgid "And I see it change its course at the last second."
+msgstr "Ve son saniyede rotasını değiştirdiğini görüyorum."
+
+#: 桜ルート九日目-22.ks:21
+msgctxt "page1.0"
+msgid "[line3]The weapon wavers."
+msgstr "[line3]Silah titriyor."
+
+#: 桜ルート九日目-22.ks:23
+msgctxt "page1.1"
+msgid "The weapon that came flying at Tohsaka changes its direction at the very last moment."
+msgstr "Tohsaka’ya doğru uçan silah son anda yönünü değiştiriyor."
+
+#: 桜ルート九日目-22.ks:24
+msgctxt "page1.2"
+msgid "The black spear rotates."
+msgstr "Siyah mızrak dönüyor."
+
+#: 桜ルート九日目-22.ks:25
+msgctxt "page1.3"
+msgid "As if it has found better prey, it lances towards me."
+msgstr "Sanki daha iyi bir av bulmuş gibi bana doğru saplanıyor."
+
+#. ses: sak0922_shi_0010  (Shirou)
+#: 桜ルート九日目-22.ks:43
+msgctxt "page2.0"
+msgid "“[line4]Ow.”"
+msgstr "“[line4]Ay.”"
+
+#: 桜ルート九日目-22.ks:45
+msgctxt "page2.1"
+msgid "A dull piercing sound."
+msgstr "Donuk bir delinme sesi."
+
+#: 桜ルート九日目-22.ks:59
+msgctxt "page2.2"
+msgid "…My body is burning."
+msgstr "…Bedenim yanıyor."
+
+#: 桜ルート九日目-22.ks:60
+msgctxt "page2.3"
+msgid "My vision is wavering as if I have a high fever."
+msgstr "Görüşüm yüksek ateşim varmış gibi titriyor."
+
+#. ses: sak0922_sak_0000  (Sakura)
+#: 桜ルート九日目-22.ks:68
+msgctxt "page2.4"
+msgid "“[line4]Senpai?”"
+msgstr "“[line4]Senpai?”"
+
+#: 桜ルート九日目-22.ks:70
+msgctxt "page2.5"
+msgid "…A familiar voice from a distance."
+msgstr "…Uzaktan tanıdık bir ses."
+
+#: 桜ルート九日目-22.ks:71
+msgctxt "page2.6"
+msgid "My sense of reality is fading."
+msgstr "Gerçeklik duyum siliniyor."
+
+#: 桜ルート九日目-22.ks:72
+msgctxt "page2.7"
+msgid "My mind whites out and my left arm bleeds red, mixing like paint."
+msgstr "Zihnim bembeyaz oluyor ve sol kolum kırmızı kanıyor, boya gibi karışıyor."
+
+#. ses: sak0922_sak_0010  (Sakura)
+#: 桜ルート九日目-22.ks:80
+msgctxt "page2.8"
+msgid "“[line4]No.”"
+msgstr "“[line4]Hayır.”"
+
+#: 桜ルート九日目-22.ks:82
+msgctxt "page2.9"
+msgid "I see Sakura staring at me as I fall to the floor."
+msgstr "Yere düşerken Sakura’nın bana baktığını görüyorum."
+
+#. ses: sak0922_sak_0020  (Sakura)
+#: 桜ルート九日目-22.ks:90
+msgctxt "page2.10"
+msgid "“Nooooooo…!!!”"
+msgstr "“Hayıııııır…!!!”"
+
+#: 桜ルート九日目-22.ks:92
+msgctxt "page2.11"
+msgid "And she falls to the ground like a puppet with its strings cut."
+msgstr "Ve ipleri kesilmiş bir kukla gibi yere yığılıyor."
+
+#. ses: sak0922_rin_0000  (Rin)
+#: 桜ルート九日目-22.ks:113
+msgctxt "page2.12"
+msgid "“How do you feel? Have you calmed down?”"
+msgstr "“Nasıl hissediyorsun? Sakinleştin mi?”"
+
+#: 桜ルート九日目-22.ks:114
+msgctxt "page2.13"
+msgid "“[line9]”"
+msgstr "“[line9]”"
+
+#: 桜ルート九日目-22.ks:115
+msgctxt "page2.14"
+msgid "Sitting on the church’s long bench, I nod silently."
+msgstr "Kilisenin uzun bankında oturup sessizce başımı sallıyorum."
+
+#. ses: sak0922_rin_0010  (Rin)
+#: 桜ルート九日目-22.ks:120
+msgctxt "page3.0"
+msgid "“I see. Then there’s no need for treatment. Your wounds should all heal as your energy recovers, so just rest for now.”"
+msgstr "“Anlıyorum. O zaman tedaviye gerek yok. Enerjin geri geldikçe yaraların iyileşecek, şimdilik sadece dinlen.”"
+
+#: 桜ルート九日目-22.ks:124
+msgctxt "page4.0"
+msgid "Tohsaka sits a bit away from me."
+msgstr "Tohsaka benden biraz uzağa oturuyor."
+
+#: 桜ルート九日目-22.ks:125
+msgctxt "page4.1"
+msgid "…The distance between our minds is much greater than this."
+msgstr "…Zihinlerimiz arasındaki mesafe bundan çok daha büyük."
+
+#: 桜ルート九日目-22.ks:126
+msgctxt "page4.2"
+msgid "There’s no idle conversation as we wait for Kotomine."
+msgstr "Kotomine’yi beklerken boş bir sohbet yok."
+
+#. ses: sak0922_shi_0020  (Shirou)
+#: 桜ルート九日目-22.ks:130
+msgctxt "page5.0"
+msgid "“[line7]!”"
+msgstr "“[line7]!”"
+
+#: 桜ルート九日目-22.ks:131
+msgctxt "page5.1"
+msgid "My left hand screams with pain when I clench it."
+msgstr "Sol elimi sıktığımda acıyla çığlık atıyor."
+
+#: 桜ルート九日目-22.ks:132
+msgctxt "page5.2"
+msgid "It feels like there’s a nail driven through my palm."
+msgstr "Avucuma çivi çakılmış gibi hissediyorum."
+
+#: 桜ルート九日目-22.ks:133
+msgctxt "page5.3"
+msgid "The cut from grabbing the knife hurts more than the bruises from Rider or the stab wound from Sakura."
+msgstr "Bıçağı kavramaktan olan kesik, Rider’ın bıraktığı morluklardan ya da Sakura’nın saplama yarasından daha çok acıyor."
+
+#: 桜ルート九日目-22.ks:139
+msgctxt "page6.0"
+msgid "The dark clouds block the view of the night sky."
+msgstr "Kara bulutlar gece gökyüzünün görüntüsünü kapatıyor."
+
+#: 桜ルート九日目-22.ks:140
+msgctxt "page6.1"
+msgid "The rain clouds tell me that it’s going to rain soon."
+msgstr "Yağmur bulutları yakında yağmur yağacağını söylüyor."
+
+#: 桜ルート九日目-22.ks:143
+msgctxt "page7.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート九日目-22.ks:144
+msgctxt "page7.1"
+msgid "…I guess the spear-like thing that attacked Tohsaka was Sakura’s magic."
+msgstr "…Sanırım Tohsaka’ya saldıran mızrak benzeri şey Sakura’nın büyüsüydü."
+
+#: 桜ルート九日目-22.ks:148
+msgctxt "page8.0"
+msgid "The magical nature that the Matou household inherits is “absorption”."
+msgstr "Matou ailesinin miras aldığı büyü doğası “emilim”."
+
+#: 桜ルート九日目-22.ks:149
+msgctxt "page8.1"
+msgid "When lack of magical energy made Sakura suffer, she unconsciously cast the spell."
+msgstr "Büyü enerjisi eksikliği Sakura’yı acı çektirince, farkında olmadan büyüyü yaptı."
+
+#: 桜ルート九日目-22.ks:150
+msgctxt "page8.2"
+msgid "It stabbed and entangled around my arm because Sakura needed help, and it sucked all the magical energy out of me."
+msgstr "Sakura’nın yardıma ihtiyacı olduğu için koluma saplanıp dolandı ve bütün büyü enerjimi emdi."
+
+#: 桜ルート九日目-22.ks:154
+msgctxt "page9.0"
+msgid "Magical energy is life force."
+msgstr "Büyü enerjisi yaşam gücüdür."
+
+#: 桜ルート九日目-22.ks:155
+msgctxt "page9.1"
+msgid "It’s natural for me to lose consciousness when it’s sucked out of me."
+msgstr "Benden emildiğinde bilincimi kaybetmem doğal."
+
+#: 桜ルート九日目-22.ks:156
+msgctxt "page9.2"
+msgid "I’d already used up my energy when I fought Rider, so I easily fell unconscious, and Tohsaka brought me to the church after that."
+msgstr "Rider’la savaşırken enerjimi zaten tüketmiştim, o yüzden kolayca bayıldım ve Tohsaka sonrasında beni kiliseye getirdi."
+
+#: 桜ルート九日目-22.ks:157
+msgctxt "page9.3"
+msgid "…I hear Sakura fainted when she saw me fall."
+msgstr "…Sakura’nın beni düşerken görünce bayıldığını duydum."
+
+#. ses: sak0922_rin_0020  (Rin)
+#: 桜ルート九日目-22.ks:162
+msgctxt "page10.0"
+msgid "“[line3]She attacked herself.”"
+msgstr "“[line3]Kendine saldırdı.”"
+
+#: 桜ルート九日目-22.ks:164
+msgctxt "page10.1"
+msgid "Tohsaka murmurs and explains to me that she’s getting treated in the back right now."
+msgstr "Tohsaka mırıldanıp şu an arkada tedavi gördüğünü açıklıyor."
+

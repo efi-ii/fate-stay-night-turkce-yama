@@ -1,0 +1,740 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1111_sin_0000  (sin)
+#: 桜ルート十一日目-11.ks:16
+msgctxt "page0.0"
+msgid "“I’m coming in, Sakura.”"
+msgstr "“Giriyorum, Sakura.”"
+
+#: 桜ルート十一日目-11.ks:22
+msgctxt "page0.1"
+msgid "He opens the door without waiting for a reply."
+msgstr "Cevap beklemeden kapıyı açıyor."
+
+#: 桜ルート十一日目-11.ks:23
+msgctxt "page0.2"
+msgid "He has never waited for his younger sister’s reply before opening this door."
+msgstr "Bu kapıyı açmadan önce küçük kız kardeşinin cevabını hiç beklememiştir."
+
+#. ses: sak1111_sin_0010  (sin)
+#: 桜ルート十一日目-11.ks:28
+msgctxt "page1.0"
+msgid "“What, she’s not home yet? [if exp=sf.gmature]What a slug[else]She really is a problem[endif].”"
+msgstr "“Ne, hâlâ eve gelmemiş mi? [if exp=sf.gmature]Ne salyangoz[else]Gerçekten başımıza bela[endif].”"
+
+#: 桜ルート十一日目-11.ks:30
+msgctxt "page1.1"
+msgid "He clucks his tongue and walks into the room."
+msgstr "Dilini şaklatıp odaya giriyor."
+
+#: 桜ルート十一日目-11.ks:31
+msgctxt "page1.2"
+msgid "Scratching at the wall, Matou Shinji wanders through his sister’s room like a blind dog."
+msgstr "Duvarı tırmalayarak, Matou Shinji kız kardeşinin odasında kör bir köpek gibi dolaşıyor."
+
+#. ses: sak1111_sin_0020  (sin)
+#: 桜ルート十一日目-11.ks:36
+msgctxt "page2.0"
+msgid "“Sakura. Are you in the basement again? What’re you doing down there, ignoring me?”"
+msgstr "“Sakura. Yine mi bodrumdasın? Beni yok sayıp orada ne yapıyorsun?”"
+
+#: 桜ルート十一日目-11.ks:38
+msgctxt "page2.1"
+msgid "He keeps asking questions that will not be answered."
+msgstr "Cevaplanmayacak sorular sormaya devam ediyor."
+
+#: 桜ルート十一日目-11.ks:39
+msgctxt "page2.2"
+msgid "There is no one in the room."
+msgstr "Odada kimse yok."
+
+#: 桜ルート十一日目-11.ks:40
+msgctxt "page2.3"
+msgid "His sister has not been home the past few days."
+msgstr "Kız kardeşi son birkaç gündür eve gelmedi."
+
+#: 桜ルート十一日目-11.ks:41
+msgctxt "page2.4"
+msgid "It is obvious that the master of this room is not here, but Shinji wanders through it all the same."
+msgstr "Bu odanın sahibinin burada olmadığı apaçık ama Shinji yine de içinde dolaşıyor."
+
+#. ses: sak1111_sin_0030  (sin)
+#: 桜ルート十一日目-11.ks:46
+msgctxt "page3.0"
+msgid "“It’s just like always. Haha, it really is like always!”"
+msgstr "“Her zamanki gibi. Haha, gerçekten her zamanki gibi!”"
+
+#: 桜ルート十一日目-11.ks:50
+msgctxt "page3.1"
+msgid "He throws the clock that touches his hand."
+msgstr "Eline değen saati fırlatıyor."
+
+#: 桜ルート十一日目-11.ks:51
+msgctxt "page3.2"
+msgid "The sound of shattering glass is more annoying than he thought."
+msgstr "Kırılan camın sesi düşündüğünden daha sinir bozucu."
+
+#. ses: sak1111_sin_0040  (sin)
+#: 桜ルート十一日目-11.ks:56
+msgctxt "page4.0"
+msgid "“Where the hell are you? Keeping a secret from your brother[if exp=sf.gmature]? Why the hell is everyone doing as they please…!?[else]…[endif]”"
+msgstr "“Nerdesin lan? Kardeşinden sır saklıyorsun[if exp=sf.gmature]? Herkes neden kafasına göre davranıyor lan…!?[else]…[endif]”"
+
+#: 桜ルート十一日目-11.ks:62
+msgctxt "page4.1"
+msgid "He starts throwing things [if exp=sf.gmature]like mad[else]as if to vent his anger[endif]."
+msgstr "Bir şeyler fırlatmaya başlıyor, [if exp=sf.gmature]çılgın gibi[else]öfkesini boşaltırcasına[endif]."
+
+#: 桜ルート十一日目-11.ks:65
+msgctxt "page4.2"
+msgid "…This is like always too."
+msgstr "…Bu da her zamanki gibi."
+
+#: 桜ルート十一日目-11.ks:66
+msgctxt "page4.3"
+msgid "This outlet has been his daily routine for the past few years."
+msgstr "Bu çıkış yolu, son birkaç yıldır günlük rutini."
+
+#: 桜ルート十一日目-11.ks:67
+msgctxt "page4.4"
+msgid "It is his best opposition that began three years ago when he found out the truth."
+msgstr "Gerçeği öğrendiği üç yıl önce başlayan en iyi muhalefeti bu."
+
+#: 桜ルート十一日目-11.ks:82
+msgctxt "page5.0"
+msgid "[line4]The Matou bloodline came to an end when he was born."
+msgstr "[line4]Matou kan bağı o doğduğunda sona erdi."
+
+#: 桜ルート十一日目-11.ks:86
+msgctxt "page6.0"
+msgid "The noble family lost its power, becoming mere humans."
+msgstr "Asil aile gücünü kaybetti, sıradan insanlara dönüştü."
+
+#: 桜ルート十一日目-11.ks:87
+msgctxt "page6.1"
+msgid "The only special thing is the accumulated knowledge."
+msgstr "Tek özel şey birikmiş bilgi."
+
+#: 桜ルート十一日目-11.ks:88
+msgctxt "page6.2"
+msgid "The once noble family of magi is fated to perish in this Far East country."
+msgstr "Bir zamanlar asil büyücü olan aile, bu Uzak Doğu ülkesinde yok olmaya mahkum."
+
+#: 桜ルート十一日目-11.ks:93
+msgctxt "page7.0"
+msgid "He has known this since he was young."
+msgstr "Bunu küçüklüğünden beri biliyor."
+
+#: 桜ルート十一日目-11.ks:94
+msgctxt "page7.1"
+msgid "The Matou family was a family that passed down secret techniques."
+msgstr "Matou ailesi gizli teknikleri aktaran bir aileydi."
+
+#: 桜ルート十一日目-11.ks:95
+msgctxt "page7.2"
+msgid "But it is all in past tense now."
+msgstr "Ama hepsi artık geçmiş zaman."
+
+#: 桜ルート十一日目-11.ks:96
+msgctxt "page7.3"
+msgid "As the Matou are no longer able to use magic, they are to blend into society as ordinary people."
+msgstr "Matou'lar artık büyü yapamadığı için sıradan insanlar olarak topluma karışacaklar."
+
+#: 桜ルート十一日目-11.ks:100
+msgctxt "page8.0"
+msgid "But he did not think so."
+msgstr "Ama o öyle düşünmüyordu."
+
+#: 桜ルート十一日目-11.ks:101
+msgctxt "page8.1"
+msgid "Their Magic Circuit faded away, leaving them unable to perform their secret techniques."
+msgstr "Büyü Devreleri soldu ve gizli tekniklerini uygulayamaz hale geldiler."
+
+#: 桜ルート十一日目-11.ks:102
+msgctxt "page8.2"
+msgid "The bloodline of magi ended for Matou in his father’s generation, and he knows that he does not have the right to succeed the Matou name."
+msgstr "Büyücü kan bağı Matou için babası kuşağında sona erdi ve Matou adını devralma hakkı olmadığını biliyor."
+
+#: 桜ルート十一日目-11.ks:104
+msgctxt "page8.3"
+msgid "But the Matou family still has the records."
+msgstr "Ama Matou ailesinin hâlâ kayıtları var."
+
+#: 桜ルート十一日目-11.ks:105
+msgctxt "page8.4"
+msgid "The bloodline perished, but the accumulated knowledge is not lost."
+msgstr "Kan bağı yok oldu ama birikmiş bilgi kaybolmadı."
+
+#: 桜ルート十一日目-11.ks:110
+msgctxt "page9.0"
+msgid "[line4]That itself is “special” enough for the boy."
+msgstr "[line4]Bu başlı başına çocuk için yeterince “özel”."
+
+#: 桜ルート十一日目-11.ks:112
+msgctxt "page9.1"
+msgid "He thinks he is different from others."
+msgstr "Kendini başkalarından farklı sanıyor."
+
+#: 桜ルート十一日目-11.ks:113
+msgctxt "page9.2"
+msgid "The Matou family have been chosen."
+msgstr "Matou ailesi seçilmiş."
+
+#: 桜ルート十一日目-11.ks:114
+msgctxt "page9.3"
+msgid "That will not change, even if they lose their power and cease to be magi."
+msgstr "Güçlerini kaybedip büyücü olmaktan çıksalar bile bu değişmeyecek."
+
+#: 桜ルート十一日目-11.ks:115
+msgctxt "page9.4"
+msgid "He was proud of himself because he was born into a special family to be raised in a special way."
+msgstr "Özel bir ailede özel bir şekilde yetiştirilmek üzere doğduğu için kendisiyle gurur duyuyordu."
+
+#: 桜ルート十一日目-11.ks:116
+msgctxt "page9.5"
+msgid "Even if he is a failure as a magus, he is a child born into the chosen family."
+msgstr "Büyücü olarak başarısız olsa da seçilmiş ailenin çocuğu olarak doğdu."
+
+#: 桜ルート十一日目-11.ks:133
+msgctxt "page10.0"
+msgid "…But a new child slipped into the chosen family."
+msgstr "…Ama seçilmiş aileye yeni bir çocuk sızdı."
+
+#: 桜ルート十一日目-11.ks:134
+msgctxt "page10.1"
+msgid "His father adopted a girl who had none of her own."
+msgstr "Babası, kendi çocuğu olmayan bir kızı evlat edindi."
+
+#: 桜ルート十一日目-11.ks:135
+msgctxt "page10.2"
+msgid "It all happened more than ten years ago."
+msgstr "Hepsi on yıldan fazla önce oldu."
+
+#: 桜ルート十一日目-11.ks:145
+msgctxt "page10.3"
+msgid "The girl named Sakura became his little sister from that day on."
+msgstr "Sakura adlı kız o günden beri onun küçük kız kardeşi oldu."
+
+#: 桜ルート十一日目-11.ks:149
+msgctxt "page11.0"
+msgid "At first, he hated his new sibling."
+msgstr "Başta yeni kardeşinden nefret ediyordu."
+
+#: 桜ルート十一日目-11.ks:150
+msgctxt "page11.1"
+msgid "He did not want any outsiders coming into the special Matou household."
+msgstr "Özel Matou hanesine hiçbir yabancının girmesini istemiyordu."
+
+#: 桜ルート十一日目-11.ks:151
+msgctxt "page11.2"
+msgid "But the boy started to accept his sister day by day."
+msgstr "Ama çocuk her geçen gün kız kardeşini kabullenmeye başladı."
+
+#: 桜ルート十一日目-11.ks:152
+msgctxt "page11.3"
+msgid "The girl named Sakura was silent and ordinary, no more capable than a guard dog."
+msgstr "Sakura adlı kız sessiz ve sıradandı, bir bekçi köpeğinden fazla yeteneği yoktu."
+
+#: 桜ルート十一日目-11.ks:153
+msgctxt "page11.4"
+msgid "It is a waste of time to be hostile against someone like that, and [if exp=sf.gmature]it is more charming if one is to consider her a servant[else]to a degree it is more charming for her to be that stupid[endif]."
+msgstr "Böyle birine düşmanlık beslemek zaman kaybı ve [if exp=sf.gmature]onu bir hizmetçi olarak görmek daha çekici[else]belli ölçüde bu kadar aptal olması daha çekici[endif]."
+
+#: 桜ルート十一日目-11.ks:158
+msgctxt "page12.0"
+msgid "He looked through books, memorizing magic he could not use, to remind himself that he was the Matou heir."
+msgstr "Matou varisi olduğunu kendine hatırlatmak için kullanamadığı büyüleri ezberleyerek kitapları karıştırırdı."
+
+#: 桜ルート十一日目-11.ks:159
+msgctxt "page12.1"
+msgid "He was the only one who could enter the study."
+msgstr "Çalışma odasına girebilen tek kişi oydu."
+
+#: 桜ルート十一日目-11.ks:160
+msgctxt "page12.2"
+msgid "His adopted sister could never be named the successor, so she had no right to trespass there."
+msgstr "Evlat edinilen kız kardeşi asla varis olarak anılamazdı, o yüzden oraya girmeye hakkı yoktu."
+
+#: 桜ルート十一日目-11.ks:161
+msgctxt "page12.3"
+msgid "His sister would live as a normal human being, never being taught the family’s surviving knowledge."
+msgstr "Kız kardeşi ailenin kalan bilgisi hiç öğretilmeden normal bir insan olarak yaşayacaktı."
+
+#: 桜ルート十一日目-11.ks:162
+msgctxt "page12.4"
+msgid "This fact greatly satisfied his pride."
+msgstr "Bu gerçek gururunu büyük ölçüde tatmin etti."
+
+#: 桜ルート十一日目-11.ks:166
+msgctxt "page13.0"
+msgid "A family of magi has only one successor."
+msgstr "Bir büyücü ailesinin tek bir varisi olur."
+
+#: 桜ルート十一日目-11.ks:167
+msgctxt "page13.1"
+msgid "He knew that, so he did not question their separate upbringings."
+msgstr "Bunu bildiği için ayrı yetiştirilmelerini sorgulamadı."
+
+#: 桜ルート十一日目-11.ks:168
+msgctxt "page13.2"
+msgid "Only one could learn magic."
+msgstr "Sadece biri büyü öğrenebilirdi."
+
+#: 桜ルート十一日目-11.ks:169
+msgctxt "page13.3"
+msgid "Then it was only natural that his sister be raised apart."
+msgstr "O halde kız kardeşinin ayrı yetiştirilmesi doğaldı."
+
+#: 桜ルート十一日目-11.ks:174
+msgctxt "page14.0"
+msgid "Yes."
+msgstr "Evet."
+
+#: 桜ルート十一日目-11.ks:175
+msgctxt "page14.1"
+msgid "He felt sympathy for his sister."
+msgstr "Kız kardeşine karşı sempati duyuyordu."
+
+#: 桜ルート十一日目-11.ks:176
+msgctxt "page14.2"
+msgid "They lived in the same house and had the same parents, but he was the only one who could call himself special, and he pitied his sister for not being chosen."
+msgstr "Aynı evde yaşıyorlar ve aynı ebeveynlere sahiplerdi ama kendisine özel diyebilen tek kişi oydu ve kız kardeşinin seçilmemiş olmasına acıyordu."
+
+#: 桜ルート十一日目-11.ks:177
+msgctxt "page14.3"
+msgid "It is like a compassion of a superior being looking down onto others[line3]and it is his most reliable pride[if exp=!sf.gmature] as an older brother[endif]."
+msgstr "Bu, başkalarına yukarıdan bakan üstün bir varlığın merhameti gibi[line3]ve en güvenilir gururu[if exp=!sf.gmature] bir ağabey olarak[endif]."
+
+#: 桜ルート十一日目-11.ks:181
+msgctxt "page15.0"
+msgid "[if exp=sf.gmature]The brother treated his sister as a failure.[else]Before long, the brother became affectionate towards his sister out of pity.[endif]"
+msgstr "[if exp=sf.gmature]Ağabey, kız kardeşine başarısız biri gibi davrandı.[else]Çok geçmeden ağabey, acımadan dolayı kız kardeşine şefkat duymaya başladı.[endif]"
+
+#: 桜ルート十一日目-11.ks:183
+msgctxt "page15.1"
+msgid "[if exp=sf.gmature]The sister feared her brother and always looked down, as if avoiding his gaze.[else]The sister always looked down, as if avoiding her brother’s gaze.[endif]"
+msgstr "[if exp=sf.gmature]Kız kardeş ağabeyinden korkuyordu ve bakışlarından kaçınırmış gibi hep yere bakıyordu.[else]Kız kardeş, ağabeyinin bakışlarından kaçınırmış gibi hep yere bakıyordu.[endif]"
+
+#: 桜ルート十一日目-11.ks:185
+msgctxt "page15.2"
+msgid "[if exp=sf.gmature]He thought it was because of shame, and he despised and loved her for it at the same time.[else]He thought it was because of shame, and he loved his helpless sister.[endif]"
+msgstr "[if exp=sf.gmature]Bunun utançtan olduğunu sanıyor ve bu yüzden ondan hem nefret ediyor hem de onu seviyordu.[else]Bunun utançtan olduğunu sanıyor ve çaresiz kız kardeşini seviyordu.[endif]"
+
+#: 桜ルート十一日目-11.ks:187
+msgctxt "page15.3"
+msgid "Until he found out the truth."
+msgstr "Gerçeği öğrenene kadar."
+
+#. ses: sak1111_sin_0050  (sin)
+#: 桜ルート十一日目-11.ks:197
+msgctxt "page16.0"
+msgid "“What[line8]?”[r][wsay canskip=1]"
+msgstr "“Ne[line8]?”[r][wsay canskip=1]"
+
+#: 桜ルート十一日目-11.ks:199
+msgctxt "page16.1"
+msgid "That was all he could manage when he accidentally found the room."
+msgstr "Odayı tesadüfen bulduğunda yapabildiği tek şey bu oldu."
+
+#: 桜ルート十一日目-11.ks:203
+msgctxt "page17.0"
+msgid "A room he has never been told about."
+msgstr "Hiç söz edilmemiş bir oda."
+
+#: 桜ルート十一日目-11.ks:204
+msgctxt "page17.1"
+msgid "Knowledge that was not taught to him."
+msgstr "Ona öğretilmemiş bilgi."
+
+#: 桜ルート十一日目-11.ks:205
+msgctxt "page17.2"
+msgid "Talent that was not given to him."
+msgstr "Ona verilmemiş yetenek."
+
+#: 桜ルート十一日目-11.ks:206
+msgctxt "page17.3"
+msgid "Everything was in the room."
+msgstr "Her şey odadaydı."
+
+#: 桜ルート十一日目-11.ks:207
+msgctxt "page17.4"
+msgid "[if exp=sf.gmature]A naked girl lay in the middle of the room.[else]A girl lay in the middle of the room.[endif]"
+msgstr "[if exp=sf.gmature]Odanın ortasında çıplak bir kız yatıyordu.[else]Odanın ortasında bir kız yatıyordu.[endif]"
+
+#: 桜ルート十一日目-11.ks:208
+msgctxt "page17.5"
+msgid "[if exp=sf.gmature]Around her were swarms of black worms and his terrifying grandfather.[else]Around her were swarms of black squirming things and his terrifying grandfather.[endif]"
+msgstr "[if exp=sf.gmature]Çevresinde kara solucan sürüleri ve korkunç büyükbabası vardı.[else]Çevresinde kara, kıvranan şeylerden oluşan sürüler ve korkunç büyükbabası vardı.[endif]"
+
+#: 桜ルート十一日目-11.ks:209
+msgctxt "page17.6"
+msgid "And his father glared at the boy as if he was a nuisance, an attitude he had never taken towards him."
+msgstr "Ve babası ona hiç göstermediği bir tavırla, başına bela bir şeymiş gibi çocuğa sert sert baktı."
+
+#: 桜ルート十一日目-11.ks:214
+msgctxt "page18.0"
+msgid "And that ended it."
+msgstr "Ve her şey bitti."
+
+#: 桜ルート十一日目-11.ks:215
+msgctxt "page18.1"
+msgid "Everything he believed in, everything that constructed him was turned upside-down."
+msgstr "İnandığı her şey, onu oluşturan her şey altüst oldu."
+
+#: 桜ルート十一日目-11.ks:223
+msgctxt "page19.0"
+msgid "It was not him that was special."
+msgstr "Özel olan o değildi."
+
+#: 桜ルート十一日目-11.ks:224
+msgctxt "page19.1"
+msgid "It was not his sister that was kept at a distance."
+msgstr "Uzak tutulan kız kardeşi değildi."
+
+#: 桜ルート十一日目-11.ks:225
+msgctxt "page19.2"
+msgid "It was not her that was pitiable."
+msgstr "Acınası olan o değildi."
+
+#: 桜ルート十一日目-11.ks:226
+msgctxt "page19.3"
+msgid "And it was not her that was looking down on the other person[line4]"
+msgstr "Ve karşısındakine tepeden bakan o değildi[line4]"
+
+#: 桜ルート十一日目-11.ks:234
+msgctxt "page20.0"
+msgid "His life completely changed."
+msgstr "Hayatı tamamen değişti."
+
+#: 桜ルート十一日目-11.ks:235
+msgctxt "page20.1"
+msgid "Since he no longer needed to hide anything, his father took a defiant attitude towards his son. He started spending more time with the boy’s sister instead."
+msgstr "Artık hiçbir şey saklamasına gerek kalmadığı için babası oğluna meydan okuyan bir tavır takındı. Bunun yerine çocuğun kız kardeşiyle daha çok zaman geçirmeye başladı."
+
+#: 桜ルート十一日目-11.ks:236
+msgctxt "page20.2"
+msgid "His sister did not say anything, but would just hang her head like always."
+msgstr "Kız kardeşi hiçbir şey söylemiyordu, sadece her zamanki gibi başını eğiyordu."
+
+#: 桜ルート十一日目-11.ks:237
+msgctxt "page20.3"
+msgid "She still acted as though running away from his gaze when she would say…"
+msgstr "Yine de bakışlarından kaçıyormuş gibi davranarak şunu söylerdi…"
+
+#. ses: sak1111_sak_0000  (Sakura)
+#: 桜ルート十一日目-11.ks:241
+msgctxt "page20.4"
+msgid "“I’m sorry, Nii-san.”"
+msgstr "“Özür dilerim, Nii-san.”"
+
+#: 桜ルート十一日目-11.ks:243
+msgctxt "page20.5"
+msgid "…As if pitying him. She said it with the emotion that he once felt for his sister."
+msgstr "…Ona acırcasına. Bunu bir zamanlar kız kardeşine karşı hissettiği duyguyla söylüyordu."
+
+#. ses: sak1111_sin_0060  (sin)
+#: 桜ルート十一日目-11.ks:260
+msgctxt "page21.0"
+msgid "“Ha[line4]Haha, hahahahahahahahahahahahahahahahahahahahaha!!!!!!”"
+msgstr "“Ha[line4]Haha, hahahahahahahahahahahahahahahahahahahahaha!!!!!!”"
+
+#: 桜ルート十一日目-11.ks:264
+msgctxt "page22.0"
+msgid "He laughed."
+msgstr "Güldü."
+
+#: 桜ルート十一日目-11.ks:265
+msgctxt "page22.1"
+msgid "It was funny."
+msgstr "Komikti."
+
+#: 桜ルート十一日目-11.ks:266
+msgctxt "page22.2"
+msgid "It was so funny that he wanted to [if exp=sf.gmature]kill[else]break everything[endif]."
+msgstr "O kadar komikti ki [if exp=sf.gmature]öldürmek[else]her şeyi kırmak[endif] istiyordu."
+
+#: 桜ルート十一日目-11.ks:267
+msgctxt "page22.3"
+msgid "The one he had thought was his pet was actually his master, and he was just a fool."
+msgstr "Evcil hayvanı sandığı kişi aslında efendisiydi ve o sadece bir aptaldı."
+
+#: 桜ルート十一日目-11.ks:268
+msgctxt "page22.4"
+msgid "Which one is the funny one?"
+msgstr "Hangisi komik olan?"
+
+#: 桜ルート十一日目-11.ks:269
+msgctxt "page22.5"
+msgid "It must be both."
+msgstr "İkisi de olmalı."
+
+#: 桜ルート十一日目-11.ks:270
+msgctxt "page22.6"
+msgid "At that time, as he went back to the mansion with unsteady steps, he realized."
+msgstr "O sırada, düzensiz adımlarla malikaneye dönerken fark etti."
+
+#: 桜ルート十一日目-11.ks:274
+msgctxt "page23.0"
+msgid "The world had not been turned upside-down."
+msgstr "Dünya altüst olmamıştı."
+
+#: 桜ルート十一日目-11.ks:275
+msgctxt "page23.1"
+msgid "It had been like this all along."
+msgstr "Hep böyleydi."
+
+#: 桜ルート十一日目-11.ks:276
+msgctxt "page23.2"
+msgid "The inverted one[line3]the one who was misunderstood was him."
+msgstr "Ters olan[line3]yanlış anlaşılan oydu."
+
+#: 桜ルート十一日目-11.ks:277
+msgctxt "page23.3"
+msgid "It is just that he finally realized his own miserableness."
+msgstr "Sadece kendi sefilliğini nihayet fark etmişti."
+
+#: 桜ルート十一日目-11.ks:282
+msgctxt "page24.0"
+msgid "The three years after that were only pain for him."
+msgstr "Ondan sonraki üç yıl onun için sadece acıydı."
+
+#: 桜ルート十一日目-11.ks:283
+msgctxt "page24.1"
+msgid "His father died, and his grandfather only cared about Sakura."
+msgstr "Babası öldü ve büyükbabası yalnızca Sakura'yı umursadı."
+
+#: 桜ルート十一日目-11.ks:284
+msgctxt "page24.2"
+msgid "Matou Shinji became just like air in his house."
+msgstr "Matou Shinji kendi evinde hava gibi oldu."
+
+#: 桜ルート十一日目-11.ks:285
+msgctxt "page24.3"
+msgid "He was treated as an object whose existence did not matter, and that truly was the case."
+msgstr "Varlığı önemsiz bir nesne gibi muamele gördü ve gerçekten de öyleydi."
+
+#: 桜ルート十一日目-11.ks:289
+msgctxt "page25.0"
+msgid "She pitied the air."
+msgstr "O havaya acıdı."
+
+#: 桜ルート十一日目-11.ks:290
+msgctxt "page25.1"
+msgid "She apologized."
+msgstr "Özür diledi."
+
+#: 桜ルート十一日目-11.ks:291
+msgctxt "page25.2"
+msgid "Though she never spoke the words aloud, she apologized every time she saw him."
+msgstr "Sözleri yüksek sesle söylemese de onu her gördüğünde özür diledi."
+
+#: 桜ルート十一日目-11.ks:292
+msgctxt "page25.3"
+msgid "She apologized for taking Matou Shinji’s place."
+msgstr "Matou Shinji'nin yerini aldığı için özür diledi."
+
+#. ses: sak1111_sin_0070  (sin)
+#. ortali metin (@align)
+#: 桜ルート十一日目-11.ks:303
+msgctxt "page26.0"
+msgid "“Why are you apologizing[line4]?”"
+msgstr "“Neden özür diliyorsun[line4]?”"
+
+#: 桜ルート十一日目-11.ks:307
+msgctxt "page27.0"
+msgid "[if exp=sf.gmature]She could’ve just ignored him.[else]He would have been at ease if she had just ignored him.[endif]"
+msgstr "[if exp=sf.gmature]Onu görmezden gelebilirdi.[else]Onu görmezden gelseydi rahat ederdi.[endif]"
+
+#: 桜ルート十一日目-11.ks:308
+msgctxt "page27.1"
+msgid "[if exp=sf.gmature]Then he wouldn’t have hated her, wouldn’t have clung to hope.[else]Then he could have thrown away his pride as the older brother, and wouldn’t have clung to hope.[endif]"
+msgstr "[if exp=sf.gmature]O zaman ondan nefret etmez, umuda tutunmazdı.[else]O zaman ağabey olarak gururunu bir kenara atabilir ve umuda tutunmazdı.[endif]"
+
+#: 桜ルート十一日目-11.ks:309
+msgctxt "page27.2"
+msgid "Sakura apologized."
+msgstr "Sakura özür diledi."
+
+#: 桜ルート十一日目-11.ks:310
+msgctxt "page27.3"
+msgid "[if exp=sf.gmature]Apologizing means submitting something.[else]So he didn’t know where he should release his fury.[endif]"
+msgstr "[if exp=sf.gmature]Özür dilemek bir şeye boyun eğmek demektir.[else]Bu yüzden öfkesini nereye boşaltacağını bilmiyordu.[endif]"
+
+#: 桜ルート十一日目-11.ks:313
+msgctxt "page27.4"
+msgid "Then[line4]"
+msgstr "O halde[line4]"
+
+#. ses: sak1111_sin_0080  (sin)
+#: 桜ルート十一日目-11.ks:326
+msgctxt "page28.0"
+msgid "“[line4]Then you’re mine from now on.”"
+msgstr "“[line4]O zaman bundan sonra sen benimsin.”"
+
+#: 桜ルート十一日目-11.ks:328
+msgctxt "page28.1"
+msgid "“[line4]I’m your kind older brother."
+msgstr "“[line4]Ben senin şefkatli ağabeyinim."
+
+#. ses: sak1111_sin_0081  (sin)
+#: 桜ルート十一日目-11.ks:330
+msgctxt "page28.2"
+msgid "The person whom you can rely on more than anyone else, your one and only older brother.”"
+msgstr "Herkesten çok güvenebileceğin kişi, tek ve biricik ağabeyin.”"
+
+#: 桜ルート十一日目-11.ks:335
+msgctxt "page29.0"
+msgid "[if exp=sf.gmature]Considering all the contempt he had endured, he saw nothing wrong in accepting this.[else]Considering the magnitude of this insult, he saw nothing wrong in imposing this much.[endif]"
+msgstr "[if exp=sf.gmature]Katlandığı onca küçümsemeyi düşününce bunu kabul etmekte bir sakınca görmedi.[else]Bu hakaretin büyüklüğünü düşününce bu kadarını dayatmakta bir sakınca görmedi.[endif]"
+
+#. ses: sak1111_sin_0090  (sin)
+#: 桜ルート十一日目-11.ks:346
+msgctxt "page30.0"
+msgid "“Hah[line4]is she still over at Emiya’s?"
+msgstr "“Hah[line4]hâlâ Emiya'nın evinde mi?"
+
+#. ses: sak1111_sin_0100  (sin)
+#: 桜ルート十一日目-11.ks:348
+msgctxt "page30.1"
+msgid "You’re the successor of Matou. You’re the successor of Matou. The noble successor of Matou[line4]!”"
+msgstr "Sen Matou'nun varisisin. Sen Matou'nun varisisin. Matou'nun asil varisi[line4]!”"
+
+#: 桜ルート十一日目-11.ks:354
+msgctxt "page31.0"
+msgid "The room shows no signs of life."
+msgstr "Odada yaşam belirtisi yok."
+
+#: 桜ルート十一日目-11.ks:355
+msgctxt "page31.1"
+msgid "But that is to be expected."
+msgstr "Ama bu beklenen bir şey."
+
+#: 桜ルート十一日目-11.ks:356
+msgctxt "page31.2"
+msgid "Matou Sakura’s “room” is the underground[if exp=sf.gmature] worm’s[endif] nest, and this is merely for show."
+msgstr "Matou Sakura'nın “odası” yeraltındaki [if exp=sf.gmature]solucan [endif]yuvası ve burası sadece gösteriş için."
+
+#: 桜ルート十一日目-11.ks:357
+msgctxt "page31.3"
+msgid "The master of the room does not care how much he breaks the things in this room."
+msgstr "Odanın sahibi buradaki eşyaları ne kadar kırdığını umursamıyor."
+
+#: 桜ルート十一日目-11.ks:358
+msgctxt "page31.4"
+msgid "This room is no different from the doorplate that hangs at the entrance."
+msgstr "Bu oda, girişte asılı duran kapı levhasından farklı değil."
+
+#. ses: sak1111_sin_0110  (sin)
+#: 桜ルート十一日目-11.ks:363
+msgctxt "page32.0"
+msgid "[if exp=sf.gmature]“Yeah, but you still apologize…! ‘I’m sorry, I’m sorry’…!? Don’t disobey me if you think you’re sorry…! If you feel guilty, keep compensating for it! If you know you’ve been sold out to this house, be mine…!”[else]“Yeah, but you still apologize…! ‘I’m sorry, I’m sorry’…! Then just do as I say if you think you’re sorry…! You feel guilty? What do I care. If you know you’re a Matou, then it’s natural for you to listen to your older brother if you’re the younger sister…!”[endif]"
+msgstr "[if exp=sf.gmature]“Evet ama yine de özür diliyorsun…! ‘Özür dilerim, özür dilerim’…!? Üzgünsen bana karşı gelme…! Suçluluk duyuyorsan telafi etmeye devam et! Bu eve satıldığını biliyorsan benim ol…!”[else]“Evet ama yine de özür diliyorsun…! ‘Özür dilerim, özür dilerim’…! O zaman üzgünsen dediğimi yap…! Suçluluk mu duyuyorsun? Bana ne. Matou olduğunu biliyorsan küçük kız kardeş olarak ağabeyini dinlemen doğal…!”[endif]"
+
+#: 桜ルート十一日目-11.ks:367
+msgctxt "page32.1"
+msgid "He scratches the sheets."
+msgstr "Çarşafları tırmalıyor."
+
+#: 桜ルート十一日目-11.ks:368
+msgctxt "page32.2"
+msgid "[if exp=sf.gmature]Something that was his.[else]Something that he monopolized.[endif]"
+msgstr "[if exp=sf.gmature]Ona ait olan bir şey.[else]Tekeline aldığı bir şey.[endif]"
+
+#: 桜ルート十一日目-11.ks:369
+msgctxt "page32.3"
+msgid "[if exp=sf.gmature]Why did a doll that did not think or resist leave him?[else]Why did Sakura, who did not think or resist, leave him?[endif]"
+msgstr "[if exp=sf.gmature]Düşünmeyen ve direnmeyen bir bebek neden onu terk etti?[else]Düşünmeyen ve direnmeyen Sakura neden onu terk etti?[endif]"
+
+#. ses: sak1111_sin_0120  (sin)
+#: 桜ルート十一日目-11.ks:374
+msgctxt "page33.0"
+msgid "“[line4]You… you took her, Emiya.”"
+msgstr "“[line4]Sen… onu aldın, Emiya.”"
+
+#: 桜ルート十一日目-11.ks:376
+msgctxt "page33.1"
+msgid "That was his miscalculation."
+msgstr "Bu onun hesap hatasıydı."
+
+#: 桜ルート十一日目-11.ks:377
+msgctxt "page33.2"
+msgid "He knew she was attracted to Emiya Shirou."
+msgstr "Sakura'nın Emiya Shirou'ya ilgi duyduğunu biliyordu."
+
+#: 桜ルート十一日目-11.ks:378
+msgctxt "page33.3"
+msgid "That thing that held no interest in anything started to have opinions after getting to know him."
+msgstr "Hiçbir şeye ilgi duymayan o şey, onu tanıdıktan sonra fikirler edinmeye başladı."
+
+#: 桜ルート十一日目-11.ks:379
+msgctxt "page33.4"
+msgid "She gradually regained herself, and in the end, she left him."
+msgstr "Yavaş yavaş kendine geldi ve sonunda onu terk etti."
+
+#: 桜ルート十一日目-11.ks:383
+msgctxt "page34.0"
+msgid "[if exp=sf.gmature]He trained her to never disobey him, but now she chooses a total stranger over her own brother[line4][else]He played the role of the kind brother for so long, but now Sakura chooses a total stranger over him[line4][endif]"
+msgstr "[if exp=sf.gmature]Ona asla karşı gelmemesi için onu eğitmişti ama şimdi kendi ağabeyi yerine tamamen yabancı birini seçiyor[line4][else]Bunca zaman şefkatli ağabey rolünü oynadı ama şimdi Sakura onun yerine tamamen yabancı birini seçiyor[line4][endif]"
+
+#. ses: sak1111_sin_0130  (sin)
+#: 桜ルート十一日目-11.ks:388
+msgctxt "page35.0"
+msgid "“That’s why I said it wasn’t safe to have her over at Emiya’s. But that old bastard spouted some bullshit about keeping watch on that house[line4]!”"
+msgstr "“Bu yüzden onun Emiya'nın evinde kalmasının güvenli olmadığını söyledim. Ama o ihtiyar o evi gözetlemekle ilgili saçmalıklar savurdu[line4]!”"
+
+#: 桜ルート十一日目-11.ks:390
+msgctxt "page35.1"
+msgid "His grandfather does not even try to [if exp=sf.gmature]take Sakura back[else]bring Sakura back to the Matou house[endif]."
+msgstr "Büyükbabası [if exp=sf.gmature]Sakura'yı geri almaya[else]Sakura'yı Matou evine geri getirmeye[endif] çalışmıyor bile."
+
+#: 桜ルート十一日目-11.ks:391
+msgctxt "page35.2"
+msgid "He said it is fine as is, and moreover, confined him to this house."
+msgstr "Böyle olması sorun değil dedi ve üstelik onu bu eve hapsetti."
+
+#. ses: sak1111_sin_0140  (sin)
+#: 桜ルート十一日目-11.ks:396
+msgctxt "page36.0"
+msgid "“[line4]You watch. I’m going to make you pay for this, [if exp=sf.gmature]Sakura. You should never disobey me[else]Emiya. I’ll tear you to pieces while Sakura watches[endif][line4]”"
+msgstr "“[line4]Bekle de gör. Bunun bedelini ödeteceğim, [if exp=sf.gmature]Sakura. Bana asla karşı gelmemeliydin[else]Emiya. Sakura izlerken seni parçalara ayıracağım[endif][line4]”"
+
+#: 桜ルート十一日目-11.ks:398
+msgctxt "page36.1"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十一日目-11.ks:399
+msgctxt "page36.2"
+msgid "[if exp=sf.gmature]If a doll is disobedient, he’ll just reset the relationship to be like it was before.[else]If Sakura has slipped out of his hands, he’ll just reset the relationship to be like it was before.[endif]"
+msgstr "[if exp=sf.gmature]Bebek itaatsizse ilişkiyi eskisi gibi sıfırlayacak.[else]Sakura elinden kaydıysa ilişkiyi eskisi gibi sıfırlayacak.[endif]"
+
+#: 桜ルート十一日目-11.ks:400
+msgctxt "page36.3"
+msgid "[if exp=sf.gmature]If she gained hope to become human…[else]If she left the Matou house because of Emiya Shirou…[endif]"
+msgstr "[if exp=sf.gmature]İnsan olma umudu edindiyse…[else]Emiya Shirou yüzünden Matou evinden ayrıldıysa…[endif]"
+
+#. ses: sak1111_sin_0150  (sin)
+#: 桜ルート十一日目-11.ks:405
+msgctxt "page38.0"
+msgid "“…Yeah. I just have to [if exp=sf.gmature]destroy her hope again, just[else]make things like before again. Just[endif] like before.”"
+msgstr "“…Evet. Sadece eskisi gibi [if exp=sf.gmature]umudunu yeniden yok etmem gerek, tıpkı[else]yapmam gerek. Tıpkı[endif] eskisi gibi.”"
+
+#: 桜ルート十一日目-11.ks:407
+msgctxt "page38.1"
+msgid "He laughs."
+msgstr "Gülüyor."
+
+#: 桜ルート十一日目-11.ks:408
+msgctxt "page38.2"
+msgid "The clouded window reflects a face as ghastly as a skull."
+msgstr "Buğulanmış cam, bir kafatası kadar korkunç bir yüzü yansıtıyor."
+

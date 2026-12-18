@@ -1,0 +1,235 @@
+# Fate/stay night Realta Nua - 凛ルート五日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート五日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート五日目-03.ks:12
+msgctxt "page0.0"
+msgid "[line4]I’ll go wake Fuji-nee up."
+msgstr "[line4]Gidip Fuji-nee'yi uyandırayım."
+
+#: 凛ルート五日目-03.ks:14
+msgctxt "page0.1"
+msgid "I know I’m making an absurd choice, but I want to find out what happened last night."
+msgstr "Saçma bir seçim yaptığımı biliyorum ama dün gece ne olduğunu öğrenmek istiyorum."
+
+#: 凛ルート五日目-03.ks:15
+msgctxt "page0.2"
+msgid "In the worst possible case, Fuji-nee and Sakura would have made fun of Saber to make her angry, and I’m sure Sakura is mad about Saber staying."
+msgstr "En kötü ihtimalle Fuji-nee ve Sakura, Saber ile dalga geçip onu kızdırmışlardır; üstelik Sakura'nın da Saber'ın kalmasına kızgın olduğuna eminim."
+
+#: 凛ルート五日目-03.ks:18
+msgctxt "page1.0"
+msgid "I don’t even have to think how troubling it would be to have Saber mad. And Sakura’s pretty stubborn too."
+msgstr "Saber'ın sinirlenmesinin ne kadar dert olacağını düşünmeme bile gerek yok. Sakura da epey inatçıdır."
+
+#: 凛ルート五日目-03.ks:19
+msgctxt "page1.1"
+msgid "So I’m sure it’d be best to ask Fuji-nee, since she’s the one who’ll be over it if they did have a fight last night!"
+msgstr "O yüzden en iyisi Fuji-nee'ye sormak, çünkü dün gece kavga ettilerse bile bunu çoktan atlatmış olan kişi odur!"
+
+#: 凛ルート五日目-03.ks:27
+msgctxt "page2.0"
+msgid "I roll up my sleeves and stand in front of the door."
+msgstr "Kollarımı sıvayıp kapının önünde duruyorum."
+
+#: 凛ルート五日目-03.ks:28
+msgctxt "page2.1"
+msgid "…It seems Sakura and Saber are awake and in the living room and the dojo."
+msgstr "…Görünüşe göre Sakura ve Saber uyanmış, oturma odasında ve dojodalar."
+
+#. ses: rin0503_shi_0000  (Shirou)
+#: 凛ルート五日目-03.ks:32
+msgctxt "page3.0"
+msgid "“[line3]Here I go. Fuji-nee, it’s morning!”"
+msgstr "“[line3]İşte başlıyoruz. Fuji-nee, sabah oldu!”"
+
+#: 凛ルート五日目-03.ks:34
+msgctxt "page3.1"
+msgid "I slide open the shouji."
+msgstr "Shoji'yi kaydırarak açıyorum."
+
+#: 凛ルート五日目-03.ks:39
+msgctxt "page3.2"
+msgid "And I step into the tiger’s den."
+msgstr "Ve kaplanın inine adım atıyorum."
+
+#: 凛ルート五日目-03.ks:67
+msgctxt "page3.3"
+msgid "And I’m flung outside."
+msgstr "Ve dışarı fırlatılıyorum."
+
+#. ses: rin0503_tig_0000  (Taiga)
+#: 凛ルート五日目-03.ks:79
+msgctxt "page4.0"
+msgid "“Shirou? What are you doing there? It’s almost time for breakfast, you know?”"
+msgstr "“Shirou? Orada ne yapıyorsun? Neredeyse kahvaltı vakti, biliyorsun değil mi?”"
+
+#: 凛ルート五日目-03.ks:82
+msgctxt "page5.0"
+msgid "She plays innocent as soon as she appears."
+msgstr "Görünür görünmez masumu oynuyor."
+
+#: 凛ルート五日目-03.ks:83
+msgctxt "page5.1"
+msgid "I see, I see."
+msgstr "Anlıyorum, anlıyorum."
+
+#: 凛ルート五日目-03.ks:84
+msgctxt "page5.2"
+msgid "So she doesn’t remember grabbing me, rolling three times, and throwing me, huh?"
+msgstr "Yani beni yakalayıp üç kere yuvarlayıp fırlattığını hatırlamıyor, ha?"
+
+#. ses: rin0503_shi_0010  (Shirou)
+#: 凛ルート五日目-03.ks:88
+msgctxt "page6.0"
+msgid "“I’m not lying here because I want to."
+msgstr "“Keyfimden yatmıyorum burada."
+
+#. ses: rin0503_shi_0020  (Shirou)
+#: 凛ルート五日目-03.ks:90
+msgctxt "page6.1"
+msgid "If you have any memory of it, at least help me up.”"
+msgstr "Birazcık bile hatırlıyorsan bari kalkmama yardım et.”"
+
+#. ses: rin0503_tig_0010  (Taiga)
+#: 凛ルート五日目-03.ks:93
+msgctxt "page6.2"
+msgid "“Hm? Oh, I think I remember doing a special attack against this super robot that came to invade Earth.”"
+msgstr "“Hm? Ah, Dünya'yı istila etmeye gelen bir süper robota özel saldırı yaptığımı hatırlıyor gibiyim.”"
+
+#: 凛ルート五日目-03.ks:105
+msgctxt "page7.0"
+msgid "Fuji-nee opens and closes her hand."
+msgstr "Fuji-nee elini açıp kapatıyor."
+
+#: 凛ルート五日目-03.ks:106
+msgctxt "page7.1"
+msgid "The question marks appearing beside her make me think that she might recall the event, but she probably won’t."
+msgstr "Yanında beliren soru işaretleri olayı hatırlayabileceğini düşündürüyor ama muhtemelen hatırlamayacak."
+
+#. ses: rin0503_tig_0020  (Taiga)
+#: 凛ルート五日目-03.ks:111
+msgctxt "page8.0"
+msgid "“Oh well. Let’s hurry and go eat breakfast. I can’t have Sakura-chan and Saber-chan waiting.”"
+msgstr "“Aman neyse. Acele edip kahvaltıya gidelim. Sakura-chan ve Saber-chan'ı bekletemem.”"
+
+#: 凛ルート五日目-03.ks:113
+msgctxt "page8.1"
+msgid "Dismissing what happened with a mere “oh well” is inexcusable."
+msgstr "Olan biteni basit bir “aman neyse” ile geçiştirmesi affedilemez."
+
+#: 凛ルート五日目-03.ks:114
+msgctxt "page8.2"
+msgid "I’ll get her back for this someday, but there’s something I need to ask her first."
+msgstr "Bunun acısını bir gün ondan çıkaracağım ama önce ona sormam gereken bir şey var."
+
+#. ses: rin0503_shi_0030  (Shirou)
+#: 凛ルート五日目-03.ks:118
+msgctxt "page9.0"
+msgid "“Wait up, tiger. What do you mean by ‘Saber-chan’?”"
+msgstr "“Dur bakalım, kaplan. ‘Saber-chan’ da ne demek oluyor?”"
+
+#. ses: rin0503_tig_0030  (Taiga)
+#: 凛ルート五日目-03.ks:121
+msgctxt "page9.1"
+msgid "“Hm? Saber-chan is Saber-chan. Sakura-chan, Saber-chan, and I are an alliance of girls that spent the night together!”"
+msgstr "“Hm? Saber-chan, Saber-chan'dır işte. Sakura-chan, Saber-chan ve ben geceyi birlikte geçiren kızlar ittifakıyız!”"
+
+#. ses: rin0503_shi_0040  (Shirou)
+#: 凛ルート五日目-03.ks:123
+msgctxt "page9.2"
+msgid "“That’s a big lie. There are only two girls.”"
+msgstr "“Büyük yalan. Orada sadece iki kız var.”"
+
+#. ses: rin0503_shi_0050  (Shirou)
+#: 凛ルート五日目-03.ks:137
+msgctxt "page10.0"
+msgid "“……!!!???”"
+msgstr "“……!!!???”"
+
+#: 凛ルート五日目-03.ks:139
+msgctxt "page10.1"
+msgid "H-How was I hit when we were at least ten feet apart…!?"
+msgstr "A-Aramızda en az üç metre varken nasıl vuruldum ben…!?"
+
+#. ses: rin0503_tig_0040  (Taiga)
+#: 凛ルート五日目-03.ks:148
+msgctxt "page11.0"
+msgid "“This is the alliance of girls, over.”"
+msgstr "“Burası kızlar ittifakı, tamam.”"
+
+#. ses: rin0503_shi_0060  (Shirou)
+#: 凛ルート五日目-03.ks:150
+msgctxt "page11.1"
+msgid "“O-Over…”"
+msgstr "“T-Tamam…”"
+
+#: 凛ルート五日目-03.ks:151
+msgctxt "page11.2"
+msgid "…I see, she rushed in here in a flash. As expected from a black belt. I keep forgetting, but Fuji-nee was a well-known swordsman back in her student days."
+msgstr "…Anlıyorum, göz açıp kapayıncaya kadar buraya atıldı. Kara kuşaktan beklendiği gibi. Hep unutuyorum ama Fuji-nee öğrencilik günlerinde tanınmış bir kılıç ustasıydı."
+
+#. ses: rin0503_shi_0070  (Shirou)
+#: 凛ルート五日目-03.ks:156
+msgctxt "page12.0"
+msgid "“…Oh well. But you guys got along well? …I thought Sakura wouldn’t approve of her stay.”"
+msgstr "“…Aman neyse. Ama iyi anlaştınız mı? …Sakura'nın onun kalmasını onaylamayacağını düşünmüştüm.”"
+
+#. ses: rin0503_tig_0050  (Taiga)
+#: 凛ルート五日目-03.ks:163
+msgctxt "page12.1"
+msgid "“Hm? Oh, I see now. You’re pretty kind, Shirou. You were worried that Sakura-chan and Saber-chan wouldn’t get along well, right?”"
+msgstr "“Hm? Ah, şimdi anladım. Çok düşüncelisin, Shirou. Sakura-chan ile Saber-chan iyi anlaşamaz diye endişeleniyordun, değil mi?”"
+
+#. ses: rin0503_shi_0080  (Shirou)
+#: 凛ルート五日目-03.ks:167
+msgctxt "page13.0"
+msgid "“…Of course I’ll worry. I decided on Saber’s stay without her consent, so I’m sure she doesn’t like it."
+msgstr "“…Elbette endişelenirim. Onun rızasını almadan Saber'ın kalmasına karar verdim, o yüzden hoşuna gitmediğine eminim."
+
+#. ses: rin0503_shi_0090  (Shirou)
+#: 凛ルート五日目-03.ks:169
+msgctxt "page13.1"
+msgid "…I don’t like it if she hates me for it, but I can endure it. But I don’t like it if Saber and Sakura feel bad.”"
+msgstr "…Bu yüzden benden nefret ederse hoşuma gitmez ama buna katlanabilirim. Fakat Saber ve Sakura'nın kendilerini kötü hissetmelerini istemiyorum.”"
+
+#. ses: rin0503_tig_0060  (Taiga)
+#: 凛ルート五日目-03.ks:174
+msgctxt "page14.0"
+msgid "“It’s fine. Sakura-chan and I found out that Saber-chan’s a good girl."
+msgstr "“Sorun yok. Sakura-chan ve ben, Saber-chan'ın iyi bir kız olduğunu anladık."
+
+#. ses: rin0503_tig_0070  (Taiga)
+#: 凛ルート五日目-03.ks:177
+msgctxt "page14.1"
+msgid "Well, Sakura-chan isn’t used to her yet since Saber-chan’s kind don’t get along with her kind. But they’ve made peace, so there’s nothing for you to worry about.”"
+msgstr "Gerçi Sakura-chan ona henüz alışmadı, çünkü Saber-chan gibiler onun gibilerle pek anlaşamaz. Ama barıştılar, yani endişelenecek bir şeyin yok.”"
+
+#: 凛ルート五日目-03.ks:181
+msgctxt "page15.0"
+msgid "I don’t know what she’s so happy about as she makes her way back to the house."
+msgstr "Eve doğru geri dönerken neye bu kadar sevindiğini bilmiyorum."
+
+#: 凛ルート五日目-03.ks:182
+msgctxt "page15.1"
+msgid "Well, I’m happy too since the problem here is solved now."
+msgstr "Neyse, buradaki sorun çözüldüğüne göre ben de mutluyum."
+
+#. ses: rin0503_shi_0100  (Shirou)
+#: 凛ルート五日目-03.ks:186
+msgctxt "page16.0"
+msgid "“…Fuji-nee left her student lying on the ground…”"
+msgstr "“…Fuji-nee öğrencisini yerde yatarken bırakıp gitti…”"
+
+#: 凛ルート五日目-03.ks:187
+msgctxt "page16.1"
+msgid "What can I do? I can’t stand up after hitting the ground so hard…"
+msgstr "Ne yapabilirim ki? Yere bu kadar sert çarptıktan sonra ayağa kalkamıyorum…"
+

@@ -1,0 +1,201 @@
+# Fate/stay night Realta Nua - 凛ルート十二日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十二日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十二日目-01.ks:9
+msgctxt "page0.0"
+msgid "[line4]I’ll go find Tohsaka."
+msgstr "[line4]Tohsaka'yı bulmaya gideceğim."
+
+#: 凛ルート十二日目-01.ks:11
+msgctxt "page0.1"
+msgid "She told me to forfeit."
+msgstr "Bana pes etmemi söyledi."
+
+#: 凛ルート十二日目-01.ks:12
+msgctxt "page0.2"
+msgid "If I’m going to ignore her advice and fight, I have to make her realize…"
+msgstr "Tavsiyesini görmezden gelip savaşacaksam, ona şunu anlatmalıyım…"
+
+#: 凛ルート十二日目-01.ks:13
+msgctxt "page0.3"
+msgid "That I’m not going to give up, and that we’re still cooperating."
+msgstr "Pes etmeyeceğimi ve hâlâ iş birliği yaptığımızı."
+
+#: 凛ルート十二日目-01.ks:14
+msgctxt "page0.4"
+msgid "And[line4]"
+msgstr "Ve[line4]"
+
+#: 凛ルート十二日目-01.ks:20
+msgctxt "page1.0"
+msgid "I can’t let her fight by herself."
+msgstr "Onun tek başına savaşmasına izin veremem."
+
+#: 凛ルート十二日目-01.ks:22
+msgctxt "page1.1"
+msgid "I owe her bigtime."
+msgstr "Ona çok şey borçluyum."
+
+#: 凛ルート十二日目-01.ks:23
+msgctxt "page1.2"
+msgid "I can’t forfeit until I repay her for that."
+msgstr "Bunu ödemeden pes edemem."
+
+#. ses: rin1201_shi_0000  (Shirou)
+#: 凛ルート十二日目-01.ks:28
+msgctxt "page2.0"
+msgid "“…And she always screws up at the crucial moment… And she’s so unreliable that I can’t let her be alone.”"
+msgstr "“…Üstelik hep en kritik anda hata yapıyor… Ve o kadar güvenilmez ki onu yalnız bırakamam.”"
+
+#: 凛ルート十二日目-01.ks:30
+msgctxt "page2.1"
+msgid "I adjust the shinai bag on my shoulder."
+msgstr "Omzumdaki shinai çantasını düzeltiyorum."
+
+#: 凛ルート十二日目-01.ks:31
+msgctxt "page2.2"
+msgid "…I know I won’t be of much help and that she will object."
+msgstr "…Pek yardımı dokunmayacağımı ve itiraz edeceğini biliyorum."
+
+#: 凛ルート十二日目-01.ks:32
+msgctxt "page2.3"
+msgid "But I can’t obtain peace of mind until I see Tohsaka’s face."
+msgstr "Ama Tohsaka'nın yüzünü görmeden içim rahat etmeyecek."
+
+#: 凛ルート十二日目-01.ks:36
+msgctxt "page3.0"
+msgid "…This is just a what-if…"
+msgstr "…Bu sadece bir varsayım…"
+
+#: 凛ルート十二日目-01.ks:37
+msgctxt "page3.1"
+msgid "But if she gets injured away from me, I can’t even be there to help her[line3]"
+msgstr "Ama benden uzakta yaralanırsa yanında olup yardım bile edemem[line3]"
+
+#. ses: rin1201_shi_0010  (Shirou)
+#: 凛ルート十二日目-01.ks:49
+msgctxt "page4.0"
+msgid "“[line5]Phew.”"
+msgstr "“[line5]Huh.”"
+
+#: 凛ルート十二日目-01.ks:51
+msgctxt "page4.1"
+msgid "I sit down on a bench and rest my burning body."
+msgstr "Bir banka oturup yanan bedenimi dinlendiriyorum."
+
+#: 凛ルート十二日目-01.ks:52
+msgctxt "page4.2"
+msgid "It’s past noon."
+msgstr "Öğleni geçiyor."
+
+#: 凛ルート十二日目-01.ks:53
+msgctxt "page4.3"
+msgid "I’ve searched all around Shinto, but I haven’t found anything."
+msgstr "Shinto'nun her yerini aradım ama hiçbir şey bulamadım."
+
+#. ses: rin1201_shi_0020  (Shirou)
+#: 凛ルート十二日目-01.ks:57
+msgctxt "page5.0"
+msgid "“…Damn. I knew it wasn’t going to be easy, but I didn’t think I would find nothing.”"
+msgstr "“…Lanet olsun. Kolay olmayacağını biliyordum ama hiçbir şey bulamayacağımı düşünmemiştim.”"
+
+#: 凛ルート十二日目-01.ks:58
+msgctxt "page5.1"
+msgid "I knew from the start that I had no way to find Tohsaka."
+msgstr "Başından beri Tohsaka'yı bulmanın bir yolu olmadığını biliyordum."
+
+#: 凛ルート十二日目-01.ks:59
+msgctxt "page5.2"
+msgid "I let my luck take over and searched through the town, but I couldn’t find her, nor any traces of her."
+msgstr "Şansıma güvenip kasabayı taradım ama ne onu ne de izlerini bulabildim."
+
+#. ses: rin1201_shi_0030  (Shirou)
+#: 凛ルート十二日目-01.ks:63
+msgctxt "page6.0"
+msgid "“…The other Masters aren’t coming out either… I guess there’s no need to attack me now that I don’t have my Command Spell.”"
+msgstr "“…Diğer Efendiler de ortaya çıkmıyor… Komut Büyüm olmadığına göre bana saldırmaya gerek kalmadı sanırım.”"
+
+#: 凛ルート十二日目-01.ks:64
+msgctxt "page6.1"
+msgid "I sigh and lay back."
+msgstr "İç çekip arkama yaslanıyorum."
+
+#: 凛ルート十二日目-01.ks:67
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十二日目-01.ks:68
+msgctxt "page7.1"
+msgid "I’m making no progress like this."
+msgstr "Böyle ilerleme kaydedemiyorum."
+
+#: 凛ルート十二日目-01.ks:69
+msgctxt "page7.2"
+msgid "Tohsaka hasn’t left any trace, and my last resort of using myself as bait to lure out other Masters is failing so far."
+msgstr "Tohsaka hiçbir iz bırakmadı ve diğer Efendileri dışarı çekmek için kendimi yem olarak kullanma son çarem şimdilik başarısız oluyor."
+
+#: 凛ルート十二日目-01.ks:77
+msgctxt "page8.0"
+msgid "…I get a bit uneasy."
+msgstr "…Biraz tedirgin oluyorum."
+
+#: 凛ルート十二日目-01.ks:78
+msgctxt "page8.1"
+msgid "I might not be able to find Tohsaka, and I might not be able to save Saber."
+msgstr "Tohsaka'yı bulamayabilirim ve Saber'ı kurtaramayabilirim."
+
+#: 凛ルート十二日目-01.ks:79
+msgctxt "page8.2"
+msgid "They might already be in a terrible situation by the time I find them[line4]"
+msgstr "Onları bulduğumda çoktan korkunç bir durumda olabilirler[line4]"
+
+#. ses: rin1201_shi_0040  (Shirou)
+#: 凛ルート十二日目-01.ks:84
+msgctxt "page9.0"
+msgid "“[line4]It’s still noon. I won’t let that happen so easily.”"
+msgstr "“[line4]Daha öğlen. Bunun bu kadar kolay olmasına izin vermeyeceğim.”"
+
+#: 凛ルート十二日目-01.ks:86
+msgctxt "page9.1"
+msgid "I get back up."
+msgstr "Tekrar ayağa kalkıyorum."
+
+#: 凛ルート十二日目-01.ks:87
+msgctxt "page9.2"
+msgid "I ignore the renewed throbbing in my shoulder and leave the park."
+msgstr "Omzumda yeniden başlayan zonklamayı görmezden gelip parktan çıkıyorum."
+
+#: 凛ルート十二日目-01.ks:93
+msgctxt "page10.0"
+msgid "I’ll search one more time."
+msgstr "Bir kez daha arayacağım."
+
+#: 凛ルート十二日目-01.ks:94
+msgctxt "page10.1"
+msgid "I’m sure that she’s in Shinto."
+msgstr "Eminim Shinto'da."
+
+#: 凛ルート十二日目-01.ks:95
+msgctxt "page10.2"
+msgid "It’s just like last night."
+msgstr "Tıpkı dün gece gibi."
+
+#: 凛ルート十二日目-01.ks:96
+msgctxt "page10.3"
+msgid "I don’t know why, but I can feel that “he” is around here."
+msgstr "Nedenini bilmiyorum ama “onun” buralarda olduğunu hissedebiliyorum."
+
+#: 凛ルート十二日目-01.ks:98
+msgctxt "page10.4"
+msgid "It’s not something ambiguous like a premonition. This is a certain knowledge, like a conviction."
+msgstr "Bu bir önsezi gibi belirsiz bir şey değil. Bir inanç gibi kesin bir bilgi."
+

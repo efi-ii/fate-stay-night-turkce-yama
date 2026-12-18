@@ -1,0 +1,418 @@
+# Fate/stay night Realta Nua - 凛ルート三日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート三日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート三日目-05.ks:7
+msgctxt "page0.0"
+msgid "…The battle continues."
+msgstr "…Savaş devam ediyor."
+
+#: 凛ルート三日目-05.ks:8
+msgctxt "page0.1"
+msgid "Saber is fighting to protect me."
+msgstr "Saber beni korumak için savaşıyor."
+
+#: 凛ルート三日目-05.ks:10
+msgctxt "page0.2"
+msgid "Then[line3]I should go even if there’s nothing I can do."
+msgstr "Öyleyse[line3] yapabileceğim hiçbir şey olmasa bile gitmeliyim."
+
+#: 凛ルート三日目-05.ks:14
+msgctxt "page1.0"
+msgid "The two Command Spells engraved on my hand…"
+msgstr "Elime kazınmış iki Komut Büyüsü…"
+
+#: 凛ルート三日目-05.ks:15
+msgctxt "page1.1"
+msgid "I am standing here after swearing to fight as a Master and shaking hands with Saber."
+msgstr "Bir Efendi olarak savaşmaya yemin edip Saber ile el sıkıştıktan sonra burada duruyorum."
+
+#. ses: rin0305_shi_0000  (Shirou)
+#: 凛ルート三日目-05.ks:19
+msgctxt "page2.0"
+msgid "“Geez[line4]What am I doing…!?”"
+msgstr "“Of[line4] Ne yapıyorum ben…!?”"
+
+#: 凛ルート三日目-05.ks:23
+msgctxt "page2.1"
+msgid "I run, ignoring all hesitation and fear."
+msgstr "Tüm tereddüt ve korkuyu görmezden gelerek koşuyorum."
+
+#: 凛ルート三日目-05.ks:24
+msgctxt "page2.2"
+msgid "[line3]I’ll be killed if I go after them."
+msgstr "[line3]Peşlerinden gidersem öldürülürüm."
+
+#: 凛ルート三日目-05.ks:25
+msgctxt "page2.3"
+msgid "I suppress my trembling body with force and obstinacy, and I run up the hill."
+msgstr "Titreyen bedenimi zorla ve inatla bastırarak tepeden yukarı koşuyorum."
+
+#. ses: rin0305_rin_0000  (Rin)
+#: 凛ルート三日目-05.ks:38
+msgctxt "page3.0"
+msgid "“Get back, Emiya-kun. You’ll get in Saber’s way if you go any farther.”"
+msgstr "“Geri çekil, Emiya-kun. Daha ileri gidersen Saber'ın yoluna çıkarsın.”"
+
+#: 凛ルート三日目-05.ks:40
+msgctxt "page3.1"
+msgid "I stop as she grabs my shoulder."
+msgstr "Omzumu yakalamasıyla duruyorum."
+
+#. ses: rin0305_rin_0010  (Rin)
+#: 凛ルート三日目-05.ks:45
+msgctxt "page4.0"
+msgid "“Did you hear me? I told you that you should keep quiet and watch since Saber’s going to win. …Well, I think[se file=se275 nowait=true][quake hmax=10 time=1000 vmax=15] you can tell that yourself though.”"
+msgstr "“Beni duymadın mı? Saber kazanacağı için sessizce durup izlemeni söylemiştim. …Gerçi, sanırım[se file=se275 nowait=true][quake hmax=10 time=1000 vmax=15] bunu kendin de anlayabiliyorsundur.”"
+
+#: 凛ルート三日目-05.ks:46
+msgctxt "page4.1"
+msgid "She must have been hiding behind a tree, as she calls out to me with a calm voice."
+msgstr "Bir ağacın arkasına saklanıyor olmalı, bana sakin bir sesle sesleniyor."
+
+#. ses: rin0305_shi_0010  (Shirou)
+#: 凛ルート三日目-05.ks:50
+msgctxt "page5.0"
+msgid "“Huh? Saber will win…?”"
+msgstr "“Ha? Saber mı kazanacak…?”"
+
+#: 凛ルート三日目-05.ks:51
+msgctxt "page5.1"
+msgid "Against that monster?"
+msgstr "O canavara karşı mı?"
+
+#: 凛ルート三日目-05.ks:52
+msgctxt "page5.2"
+msgid "Saber will win against that giant she couldn’t even match until now?"
+msgstr "Saber şimdiye kadar boy ölçüşemediği o deve karşı mı kazanacak?"
+
+#. ses: rin0305_rin_0020  (Rin)
+#: 凛ルート三日目-05.ks:57
+msgctxt "page6.0"
+msgid "“Heh. You look like you don’t believe me."
+msgstr "“Heh. Bana inanmıyormuş gibi görünüyorsun."
+
+#. ses: rin0305_rin_0030  (Rin)
+#: 凛ルート三日目-05.ks:61
+msgctxt "page6.1"
+msgid "Why don’t you take a look? I don’t want to admit this, but your Servant is great in all aspects. Saber should be able to beat Berserker.”"
+msgstr "Neden bir bakmıyorsun? Bunu kabul etmek istemiyorum ama senin Hizmetkarın her açıdan harika. Saber, Berserker'ı yenebilmeli.”"
+
+#: 凛ルート三日目-05.ks:63
+msgctxt "page6.2"
+msgid "Tohsaka snorts and hides behind the tree."
+msgstr "Tohsaka homurdanıp ağacın arkasına saklanıyor."
+
+#: 凛ルート三日目-05.ks:84
+msgctxt "page7.0"
+msgid "[line4]Clashing swords."
+msgstr "[line4]Çarpışan kılıçlar."
+
+#: 凛ルート三日目-05.ks:86
+msgctxt "page7.1"
+msgid "Berserker’s attacks smash through empty space and only destroy his surroundings."
+msgstr "Berserker'ın saldırıları boşluğu parçalıyor ve sadece etrafını yıkıp döküyor."
+
+#: 凛ルート三日目-05.ks:87
+msgctxt "page7.2"
+msgid "Between the attacks…"
+msgstr "Saldırıların arasında…"
+
+#: 凛ルート三日目-05.ks:88
+msgctxt "page7.3"
+msgid "Within the swinging whirlwind, flying clods, and the rain of broken gravestones, Saber rushes in without even dirtying her armor and attacks Berserker."
+msgstr "Savrulan kasırganın, uçuşan toprak parçalarının ve kırık mezar taşı yağmurunun içinde Saber zırhını bile kirletmeden ileri atılıp Berserker'a saldırıyor."
+
+#: 凛ルート三日目-05.ks:91
+msgctxt "page8.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート三日目-05.ks:93
+msgctxt "page8.1"
+msgid "It is a divine work of utmost excellence."
+msgstr "En üst düzeyde ilahi bir ustalık."
+
+#: 凛ルート三日目-05.ks:94
+msgctxt "page8.2"
+msgid "My fear has disappeared, seeing this battle that is totally impossible for mere humans."
+msgstr "Sıradan insanlar için tamamen imkansız olan bu savaşı görünce korkum kayboldu."
+
+#: 凛ルート三日目-05.ks:95
+msgctxt "page8.3"
+msgid "Instead, I am fascinated."
+msgstr "Onun yerine büyülenmiş durumdayım."
+
+#: 凛ルート三日目-05.ks:99
+msgctxt "page9.0"
+msgid "I could not believe I was in this Holy Grail War thing, and I also had some uneasiness."
+msgstr "Bu Kutsal Kase Savaşı denen şeyin içinde olduğuma inanamıyordum ve içimde bir huzursuzluk da vardı."
+
+#: 凛ルート三日目-05.ks:100
+msgctxt "page9.1"
+msgid "But all that is blown away when I see her."
+msgstr "Ama onu görünce tüm bunlar uçup gidiyor."
+
+#: 凛ルート三日目-05.ks:141
+msgctxt "page10.0"
+msgid "Dancing swords."
+msgstr "Dans eden kılıçlar."
+
+#: 凛ルート三日目-05.ks:142
+msgctxt "page10.1"
+msgid "Within the whirlwind of fatal destruction, the knight challenges the enemy without hesitation."
+msgstr "Ölümcül yıkımın kasırgası içinde şövalye, tereddüt etmeden düşmana meydan okuyor."
+
+#: 凛ルート三日目-05.ks:147
+msgctxt "page11.0"
+msgid "…Maybe this scene made me accept everything."
+msgstr "…Belki de bu sahne her şeyi kabullenmemi sağladı."
+
+#: 凛ルート三日目-05.ks:148
+msgctxt "page11.1"
+msgid "No matter what may befall us in the future…"
+msgstr "Gelecekte başımıza ne gelirse gelsin…"
+
+#: 凛ルート三日目-05.ks:149
+msgctxt "page11.2"
+msgid "I will be able to match even a fierce god if I have Saber with me."
+msgstr "Yanımda Saber varsa azgın bir tanrıyla bile boy ölçüşebilirim."
+
+#. ses: rin0305_rin_0040  (Rin)
+#: 凛ルート三日目-05.ks:156
+msgctxt "page12.0"
+msgid "“…I thought so. It was strange, but she blocked Berserker’s sword on purpose.”"
+msgstr "“…Tahmin ettiğim gibi. Garip gelmişti ama Berserker'ın kılıcını bilerek karşıladı.”"
+
+#: 凛ルート三日目-05.ks:159
+msgctxt "page12.1"
+msgid "Tohsaka murmurs without emotion."
+msgstr "Tohsaka duygusuzca mırıldanıyor."
+
+#. ses: rin0305_shi_0020  (Shirou)
+#: 凛ルート三日目-05.ks:163
+msgctxt "page13.0"
+msgid "“…Was that to lure Berserker here?”"
+msgstr "“…Berserker'ı buraya çekmek için miydi?”"
+
+#. ses: rin0305_rin_0050  (Rin)
+#: 凛ルート三日目-05.ks:166
+msgctxt "page13.1"
+msgid "“Yup. It’s suicidal to fight Berserker in a place without cover. That’s why Saber chose this place as the battleground. She did it naturally, too. She got Berserker away from you, all the while she pretended to be cornered.”"
+msgstr "“Aynen. Siper olmayan bir yerde Berserker ile dövüşmek intihardır. Bu yüzden Saber savaş alanı olarak burayı seçti. Üstelik bunu çok doğal yaptı. Köşeye sıkışmış gibi davranırken bir yandan da Berserker'ı senden uzaklaştırdı.”"
+
+#: 凛ルート三日目-05.ks:169
+msgctxt "page14.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-05.ks:170
+msgctxt "page14.1"
+msgid "…Then…"
+msgstr "…O zaman…"
+
+#: 凛ルート三日目-05.ks:171
+msgctxt "page14.2"
+msgid "Saber must have determined that this place was a suitable battlefield when we were walking down the hill."
+msgstr "Saber tepeden aşağı yürürken buranın uygun bir savaş alanı olduğuna karar vermiş olmalı."
+
+#. ses: rin0305_rin_0060  (Rin)
+#: 凛ルート三日目-05.ks:176
+msgctxt "page15.0"
+msgid "“But you can’t expect backup in a battle like this."
+msgstr "“Ama böyle bir savaşta destek bekleyemezsin."
+
+#. ses: rin0305_rin_0070  (Rin)
+#: 凛ルート三日目-05.ks:180
+msgctxt "page15.1"
+msgid "Our enemy is a monster that even nullifies Archer’s arrows."
+msgstr "Düşmanımız, Archer'ın oklarını bile etkisiz hale getiren bir canavar."
+
+#. ses: rin0305_rin_0080  (Rin)
+#: 凛ルート三日目-05.ks:182
+msgctxt "page15.2"
+msgid "Backup was meaningless from the start.”"
+msgstr "Destek en başından beri anlamsızdı.”"
+
+#: 凛ルート三日目-05.ks:184
+msgctxt "page15.3"
+msgid "Tohsaka murmurs as she watches the battle between Saber and Berserker."
+msgstr "Tohsaka, Saber ile Berserker arasındaki savaşı izlerken mırıldanıyor."
+
+#. ses: rin0305_shi_0030  (Shirou)
+#: 凛ルート三日目-05.ks:188
+msgctxt "page16.0"
+msgid "“…Archer’s arrows…”"
+msgstr "“…Archer'ın okları…”"
+
+#: 凛ルート三日目-05.ks:189
+msgctxt "page16.1"
+msgid "But those words catch my attention."
+msgstr "Ama o sözler dikkatimi çekiyor."
+
+#: 凛ルート三日目-05.ks:190
+msgctxt "page16.2"
+msgid "Archer isn’t here."
+msgstr "Archer burada değil."
+
+#: 凛ルート三日目-05.ks:191
+msgctxt "page16.3"
+msgid "If he really is an archer, he should not fight hand-to-hand, but[line4]"
+msgstr "Eğer gerçekten bir okçuysa yakın dövüşe girmemeli, ama[line4]"
+
+#. ses: rin0305_rin_0090  (Rin)
+#: 凛ルート三日目-05.ks:250
+msgctxt "page17.0"
+msgid "“She got him[line4]!”"
+msgstr "“İndirdi onu[line4]!”"
+
+#: 凛ルート三日目-05.ks:252
+msgctxt "page17.1"
+msgid "Tohsaka snaps her fingers."
+msgstr "Tohsaka parmaklarını şıklatıyor."
+
+#: 凛ルート三日目-05.ks:253
+msgctxt "page17.2"
+msgid "Just as she said… Saber’s sword must have hit Berserker, or Berserker must have lost his footing."
+msgstr "Tam dediği gibi… Saber'ın kılıcı Berserker'a isabet etmiş ya da Berserker ayağını kaydırmış olmalı."
+
+#: 凛ルート三日目-05.ks:254
+msgctxt "page17.3"
+msgid "Berserker’s body, holding firm until now, loses its balance."
+msgstr "Şimdiye kadar sapasağlam duran Berserker'ın bedeni dengesini kaybediyor."
+
+#: 凛ルート三日目-05.ks:277
+msgctxt "page18.0"
+msgid "“[wacky len=9][line7]”"
+msgstr "“[wacky len=9][line7]”"
+
+#: 凛ルート三日目-05.ks:280
+msgctxt "page18.1"
+msgid "The beast lashes out desperately."
+msgstr "Canavar çaresizce savuruyor."
+
+#: 凛ルート三日目-05.ks:281
+msgctxt "page18.2"
+msgid "Saber dodges it by jumping back, and holds her sword with both hands."
+msgstr "Saber geriye sıçrayarak bundan kurtuluyor ve kılıcını iki eliyle kavrıyor."
+
+#: 凛ルート三日目-05.ks:286
+msgctxt "page19.0"
+msgid "[line4]This is it."
+msgstr "[line4]İşte bu."
+
+#: 凛ルート三日目-05.ks:288
+msgctxt "page19.1"
+msgid "As his desperate attack was dodged, Berserker loses his balance even more,"
+msgstr "Çaresiz saldırısı boşa çıkınca Berserker dengesini daha da kaybediyor,"
+
+#: 凛ルート三日目-05.ks:289
+msgctxt "page19.2"
+msgid "and Saber bends her knees to charge in with all her power."
+msgstr "ve Saber tüm gücüyle atılmak için dizlerini büküyor."
+
+#: 凛ルート三日目-05.ks:292
+msgctxt "page20.0"
+msgid "Right then…"
+msgstr "Tam o anda…"
+
+#. ses: rin0305_rin_0100  (Rin)
+#: 凛ルート三日目-05.ks:295
+msgctxt "page20.1"
+msgid "“[line4]Archer…? What do you mean, get away…?”"
+msgstr "“[line4]Archer…? Uzaklaş derken ne demek istiyorsun…?”"
+
+#: 凛ルート三日目-05.ks:301
+msgctxt "page20.2"
+msgid "I notice Tohsaka’s confused voice and sense an intent to kill aimed from a faraway place."
+msgstr "Tohsaka'nın şaşkın sesini fark ediyorum ve çok uzak bir yerden yöneltilen bir öldürme niyeti hissediyorum."
+
+#: 凛ルート三日目-05.ks:309
+msgctxt "page21.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-05.ks:311
+msgctxt "page21.1"
+msgid "Behind me."
+msgstr "Arkamda."
+
+#: 凛ルート三日目-05.ks:312
+msgctxt "page21.2"
+msgid "I see the knight in red standing on a rooftop hundreds of meters away, readying his bow."
+msgstr "Yüzlerce metre ötedeki bir çatıda duran kızıl şövalyenin yayını gerdiğini görüyorum."
+
+#. ses: rin0305_shi_0040  (Shirou)
+#: 凛ルート三日目-05.ks:325
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-05.ks:327
+msgctxt "page22.1"
+msgid "It’s either nausea or a chill."
+msgstr "Bu ya mide bulantısı ya da bir ürperti."
+
+#: 凛ルート三日目-05.ks:328
+msgctxt "page22.2"
+msgid "He’s readying a bow."
+msgstr "Bir yay geriyor."
+
+#: 凛ルート三日目-05.ks:329
+msgctxt "page22.3"
+msgid "A bow that’s not any different from before."
+msgstr "Öncekinden hiç de farklı olmayan bir yay."
+
+#: 凛ルート三日目-05.ks:330
+msgctxt "page22.4"
+msgid "It cannot even scratch Berserker, even with a direct hit."
+msgstr "Doğrudan isabet etse bile Berserker'ı çizemez bile."
+
+#: 凛ルート三日目-05.ks:332
+msgctxt "page22.5"
+msgid "So there is no need to feel any threat from it[line4]"
+msgstr "Yani bundan herhangi bir tehdit hissetmeye gerek yok[line4]"
+
+#: 凛ルート三日目-05.ks:339
+msgctxt "page23.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-05.ks:341
+msgctxt "page23.1"
+msgid "[line3]I feel a chill."
+msgstr "[line3]İçim ürperiyor."
+
+#: 凛ルート三日目-05.ks:342
+msgctxt "page23.2"
+msgid "What he is readying in his bow is not an “arrow”, but something completely different."
+msgstr "Yayına yerleştirdiği şey bir “ok” değil, bambaşka bir şey."
+
+#: 凛ルート三日目-05.ks:344
+msgctxt "page23.3"
+msgid "And his intent to kill isn’t just directed at Berserker."
+msgstr "Ve öldürme niyeti sadece Berserker'a yönelik değil."
+
+#. ses: rin0305_shi_0050  (Shirou)
+#: 凛ルート三日目-05.ks:357
+msgctxt "page24.0"
+msgid "“Sab[line4]”"
+msgstr "“Sab[line4]”"
+
+#: 凛ルート三日目-05.ks:359
+msgctxt "page24.1"
+msgid "I act instantly."
+msgstr "Anında harekete geçiyorum."
+
+#: 凛ルート三日目-05.ks:361
+msgctxt "page24.2"
+msgid "I[line3]"
+msgstr "Ben[line3]"
+

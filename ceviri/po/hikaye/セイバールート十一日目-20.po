@@ -1,0 +1,191 @@
+# Fate/stay night Realta Nua - セイバールート十一日目-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十一日目-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1120_dir_0000  (dir)
+#: セイバールート十一日目-20.ks:17
+msgctxt "page0.0"
+msgid "Hi. I don’t think I need to tell you now, but this is the place that comforts you at bad ends, the drop of water in the desert… the Tiger Dojo."
+msgstr "Selam. Artık söylememe gerek yok sanırım ama burası kötü sonlarda seni teselli eden yer, çöldeki bir damla su… Kaplan Dojo."
+
+#. ses: sav1120_dir_0010  (dir)
+#: セイバールート十一日目-20.ks:21
+msgctxt "page0.1"
+msgid "This time is the commemorative lucky number seven."
+msgstr "Bu seferki, hatıra niteliğindeki uğurlu yedi numara."
+
+#. ses: sav1120_dir_0020  (dir)
+#: セイバールート十一日目-20.ks:25
+msgctxt "page0.2"
+msgid "This is the memorable day of when Shirou finally became mine!"
+msgstr "Bugün, Shirou’nun nihayet benim olduğu o unutulmaz gün!"
+
+#. ses: sav1120_dir_0030  (dir)
+#: セイバールート十一日目-20.ks:28
+msgctxt "page0.3"
+msgid "Please clap, everyone!"
+msgstr "Herkes alkışlasın lütfen!"
+
+#. ses: sav1120_dtg_0000  (dtg)
+#: セイバールート十一日目-20.ks:36
+msgctxt "page0.4"
+msgid "Yay. Congratulations, Illya-chan."
+msgstr "Yaşasın. Tebrikler, Illya-chan."
+
+#. ses: sav1120_dtg_0010  (dtg)
+#: セイバールート十一日目-20.ks:50
+msgctxt "page0.5"
+msgid "We won’t congratulate you, you devil child[line2]!"
+msgstr "Seni tebrik etmeyeceğiz, seni şeytan çocuk[line2]!"
+
+#. ses: sav1120_dtg_0020  (dtg)
+#: セイバールート十一日目-20.ks:59
+msgctxt "page0.6"
+msgid "Geez! What happened to that talk from last time about getting depressed [if exp=sf.gtext=='realta']about always being the tour guide on Shirou’s trip through hell[else]because you made Shirou yours by force[endif]!?"
+msgstr "Of ya! Geçen sefer [if exp=sf.gtext=='realta']Shirou’nun cehennem yolculuğunda hep rehberlik yaptığın için[else]Shirou’yu zorla kendinin yaptığın için[endif] bunalıma girdiğin o laflara ne oldu!?"
+
+#. ses: sav1120_dir_0040  (dir)
+#: セイバールート十一日目-20.ks:64
+msgctxt "page0.7"
+msgid "What? Shirou accepted my offer willingly this time, so it’s not my fault."
+msgstr "Ne? Bu sefer Shirou teklifimi kendi isteğiyle kabul etti, o yüzden benim suçum değil."
+
+#. ses: sav1120_dir_0050  (dir)
+#: セイバールート十一日目-20.ks:71
+msgctxt "page0.8"
+msgid "And I bet Shirou is happy too. Because Shirou, Sella, Liz, and I are all going to live together happily ever after."
+msgstr "Hem eminim Shirou da mutludur. Çünkü Shirou, Sella, Liz ve ben sonsuza dek hep birlikte mutlu mesut yaşayacağız."
+
+#. ses: sav1120_dtg_0030  (dtg)
+#: セイバールート十一日目-20.ks:76
+msgctxt "page0.9"
+msgid "Hm. Now that you say that, it seems like a paradise."
+msgstr "Hım. Öyle deyince kulağa cennet gibi geliyor."
+
+#. ses: sav1120_dtg_0040  (dtg)
+#: セイバールート十一日目-20.ks:78
+msgctxt "page0.10"
+msgid "Captured by a young princess… could that be beautiful and good?"
+msgstr "Genç bir prenses tarafından esir alınmak… bu güzel ve hoş bir şey olabilir mi?"
+
+#. ses: sav1120_dir_0060  (dir)
+#: セイバールート十一日目-20.ks:88
+msgctxt "page0.11"
+msgid "Yes. It’s a privilege that I alone have, that you and Sakura lack."
+msgstr "Evet. Sadece benim sahip olduğum, senin ve Sakura’nın mahrum olduğu bir ayrıcalık bu."
+
+#. ses: sav1120_dir_0070  (dir)
+#: セイバールート十一日目-20.ks:93
+msgctxt "page0.12"
+msgid "So, Shirou and I end up going on a corrupted honeymoon!"
+msgstr "Böylece Shirou ve ben yozlaşmış bir balayına çıkıyoruz!"
+
+#. ses: sav1120_drn_0000  (drn)
+#: セイバールート十一日目-20.ks:98
+msgctxt "page0.13"
+msgid "Well, [if exp=sf.gecchitext]the H-scene[else]simply put, it[endif] was discarded though."
+msgstr "Gerçi [if exp=sf.gecchitext]H-sahnesi[else]kısacası o kısım[endif] çöpe atıldı ama."
+
+#. ses: sav1120_dir_0080  (dir)
+#: セイバールート十一日目-20.ks:104
+msgctxt "page0.14"
+msgid "Ugh… that hurts, Senpai. I thought you promised not to mention that."
+msgstr "Ugh… bu acıttı, Senpai. Bundan bahsetmeyeceğine söz verdin sanıyordum."
+
+#. ses: sav1120_drn_0010  (drn)
+#: セイバールート十一日目-20.ks:108
+msgctxt "page0.15"
+msgid "Don’t be conceited, buruma."
+msgstr "Kendini beğenme, buruma."
+
+#. ses: sav1120_dtg_0050  (dtg)
+#: セイバールート十一日目-20.ks:117
+msgctxt "page0.16"
+msgid "Oh. Hey, you there, don’t pick on my senior student!"
+msgstr "A. Hey, sen oradaki, kıdemli öğrencime sataşma!"
+
+#. ses: sav1120_dtg_0060  (dtg)
+#: セイバールート十一日目-20.ks:129
+msgctxt "page0.17"
+msgid "Kuh, she got away again… who is she anyway?"
+msgstr "Kıh, yine kaçtı… kim bu kadın zaten?"
+
+#. ses: sav1120_dtg_0070  (dtg)
+#: セイバールート十一日目-20.ks:131
+msgctxt "page0.18"
+msgid "Oh, are you all right, Illya-chan?"
+msgstr "Ah, iyi misin, Illya-chan?"
+
+#. ses: sav1120_dir_0090  (dir)
+#: セイバールート十一日目-20.ks:136
+msgctxt "page0.19"
+msgid "Osu, it filled me with spirit. Senpai’s words are always profound."
+msgstr "Osu, ruhum şevkle doldu. Senpai’nin sözleri her zaman çok derindir."
+
+#. ses: sav1120_dtg_0080  (dtg)
+#: セイバールート十一日目-20.ks:141
+msgctxt "page0.20"
+msgid "…It feels like they have more of a relationship of mutual trust than master and student do."
+msgstr "…Usta ile öğrenciden çok, aralarında karşılıklı bir güven ilişkisi varmış gibi hissettiriyor."
+
+#. ses: sav1120_dtg_0090  (dtg)
+#: セイバールート十一日目-20.ks:143
+msgctxt "page0.21"
+msgid "Oh, by the way. You say “doll” a lot, but, um… not that doll, right……?"
+msgstr "Ah, bu arada. Çok sık “oyuncak bebek” diyorsun ama, şey… o oyuncak bebek değil, değil mi……?"
+
+#. ses: sav1120_dir_0100  (dir)
+#: セイバールート十一日目-20.ks:148
+msgctxt "page0.22"
+msgid "Oh. You don’t like scary stories, Taiga? Do you like stories about dolls that are alive?"
+msgstr "Aa. Korkunç hikâyelerden hoşlanmıyor musun, Taiga? Canlı oyuncak bebeklerle ilgili hikâyeleri sever misin?"
+
+#. ses: sav1120_dtg_0100  (dtg)
+#: セイバールート十一日目-20.ks:153
+msgctxt "page0.23"
+msgid "So everyone, this Tiger Dojo is finished!"
+msgstr "Öyleyse herkes, bu Kaplan Dojo burada bitti!"
+
+#. ses: sav1120_dtg_0110  (dtg)
+#: セイバールート十一日目-20.ks:157
+msgctxt "page0.24"
+msgid "You made the wrong choice again this time, so go back and choose the other one!"
+msgstr "Bu sefer yine yanlış seçimi yaptın, o yüzden geri dön ve diğerini seç!"
+
+#. ses: sav1120_dir_0110  (dir)
+#: セイバールート十一日目-20.ks:162
+msgctxt "page0.25"
+msgid "Hey, you’re trying to change the subject. Master, I think you should listen to what your student has to say!"
+msgstr "Hey, konuyu değiştirmeye çalışıyorsun. Usta, bence öğrencinin söyleyeceklerini dinlemelisin!"
+
+#. ses: sav1120_dtg_0120  (dtg)
+#: セイバールート十一日目-20.ks:167
+msgctxt "page0.26"
+msgid "No! I hate scary stories and horse racing stories!"
+msgstr "Hayır! Korkunç hikâyelerden ve at yarışı hikâyelerinden nefret ederim!"
+
+#. ses: sav1120_dir_0120  (dir)
+#: セイバールート十一日目-20.ks:172
+msgctxt "page0.27"
+msgid "Geez. It’s fine, this is just a normal stuffed toy."
+msgstr "Of ya. Sorun yok, bu sadece sıradan bir pelüş oyuncak."
+
+#. ses: sav1120_dir_0130  (dir)
+#: セイバールート十一日目-20.ks:176
+msgctxt "page0.28"
+msgid "The thing about the doll will come up later on, so I’ll explain it to you then."
+msgstr "Oyuncak bebek meselesi daha sonra tekrar gündeme gelecek, o zaman sana açıklarım."
+
+#. ses: sav1120_dir_0140  (dir)
+#: セイバールート十一日目-20.ks:180
+msgctxt "page0.29"
+msgid "Everyone, please be patient until then and keep Saber and Rin company!"
+msgstr "Herkes, o zamana kadar lütfen sabırlı olun ve Saber ile Rin’e eşlik edin!"
+

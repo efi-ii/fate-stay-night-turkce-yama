@@ -1,0 +1,1330 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin0410_shi_0000  (Shirou)
+#: 凛ルート四日目-10.ks:12
+msgctxt "page0.0"
+msgid "“Going back to our conversation, Saber."
+msgstr "“Konuşmamıza dönersek, Saber."
+
+#. ses: rin0410_shi_0010  (Shirou)
+#: 凛ルート四日目-10.ks:14
+msgctxt "page0.1"
+msgid "…Oh, I’ll ask formally. Can I call you Saber?”"
+msgstr "…Ha, resmî olarak soracağım. Sana Saber diyebilir miyim?”"
+
+#. ses: rin0410_sav_0000  (sav)
+#: 凛ルート四日目-10.ks:19
+msgctxt "page1.0"
+msgid "“Yes. Since I have formed a contract with you as a Servant, I am your sword. I shall follow your orders, defeat your enemies, and protect you.”"
+msgstr "“Evet. Seninle bir Hizmetkar olarak sözleşme yaptığıma göre senin kılıcınım. Emirlerine uyacak, düşmanlarını yenecek ve seni koruyacağım.”"
+
+#: 凛ルート四日目-10.ks:20
+msgctxt "page1.1"
+msgid "Saber says so without the slightest hesitation."
+msgstr "Saber bunu zerre kadar tereddüt etmeden söylüyor."
+
+#: 凛ルート四日目-10.ks:21
+msgctxt "page1.2"
+msgid "There’s no room for me to question her about it."
+msgstr "Ona bunu sorgulayacak bir boşluk yok."
+
+#. ses: rin0410_shi_0020  (Shirou)
+#: 凛ルート四日目-10.ks:25
+msgctxt "page2.0"
+msgid "“Become my sword, huh? Is that to win this Holy Grail War?”"
+msgstr "“Kılıcım olmak, ha? Bu Kutsal Kase Savaşı’nı kazanmak için mi?”"
+
+#. ses: rin0410_sav_0010  (sav)
+#: 凛ルート四日目-10.ks:28
+msgctxt "page2.1"
+msgid "“…? Is that not why you have summoned me?”"
+msgstr "“…? Beni bunun için çağırmadın mı?”"
+
+#. ses: rin0410_shi_0030  (Shirou)
+#: 凛ルート四日目-10.ks:32
+msgctxt "page3.0"
+msgid "“No. I only summoned you by chance."
+msgstr "“Hayır. Seni sadece tesadüfen çağırdım."
+
+#. ses: rin0410_shi_0040  (Shirou)
+#: 凛ルート四日目-10.ks:34
+msgctxt "page3.1"
+msgid "As you know, I’m only an amateur magus. I’m sorry, but I don’t have the knowledge nor the power of a Master."
+msgstr "Bildiğin gibi ben sadece amatör bir büyücüyüm. Üzgünüm ama bir Efendinin bilgisine de gücüne de sahip değilim."
+
+#. ses: rin0410_shi_0050  (Shirou)
+#: 凛ルート四日目-10.ks:36
+msgctxt "page3.2"
+msgid "But I’ve decided to fight, so I’ll fight. I’m an unskilled Master, but are you okay with that?”"
+msgstr "Ama savaşmaya karar verdim, o yüzden savaşacağım. Beceriksiz bir Efendiyim ama bu sorun olur mu?”"
+
+#. ses: rin0410_sav_0020  (sav)
+#: 凛ルート四日目-10.ks:41
+msgctxt "page4.0"
+msgid "“Of course. You are my Master, Shirou."
+msgstr "“Tabii ki hayır. Sen benim Efendimsin, Shirou."
+
+#. ses: rin0410_sav_0030  (sav)
+#: 凛ルート四日目-10.ks:43
+msgctxt "page4.1"
+msgid "This fact will not change. A Servant does not have the freedom to choose its Master.”"
+msgstr "Bu gerçek değişmeyecek. Bir Hizmetkarın Efendisini seçme özgürlüğü yoktur.”"
+
+#: 凛ルート四日目-10.ks:44
+msgctxt "page4.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:45
+msgctxt "page4.3"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート四日目-10.ks:46
+msgctxt "page4.4"
+msgid "Then I should try to respond to her to the best of my ability."
+msgstr "O zaman ona elimden gelenin en iyisiyle karşılık vermeye çalışmalıyım."
+
+#. ses: rin0410_shi_0060  (Shirou)
+#: 凛ルート四日目-10.ks:50
+msgctxt "page5.0"
+msgid "“…All right. So you’re content that I’m your Master?”"
+msgstr "“…Peki. Yani benim Efendin olmamdan memnunsun?”"
+
+#. ses: rin0410_sav_0040  (sav)
+#: 凛ルート四日目-10.ks:55
+msgctxt "page6.0"
+msgid "“Yes. But Shirou, I shall not allow defeat for my Master."
+msgstr "“Evet. Ama Shirou, Efendimin yenilmesine izin vermeyeceğim."
+
+#. ses: rin0410_sav_0050  (sav)
+#: 凛ルート四日目-10.ks:57
+msgctxt "page6.1"
+msgid "If you have no chance of victory, I shall make one for you. I will use any means possible to have you obtain the Holy Grail."
+msgstr "Eğer zafer şansın yoksa, senin için bir şans yaratacağım. Kutsal Kaseyi elde etmen için mümkün olan her yolu kullanacağım."
+
+#. ses: rin0410_sav_0060  (sav)
+#: 凛ルート四日目-10.ks:59
+msgctxt "page6.2"
+msgid "We Servants do not serve the Masters without compensation. We serve because we also desire the Holy Grail.”"
+msgstr "Biz Hizmetkarlar, Efendilere karşılıksız hizmet etmeyiz. Biz de Kutsal Kaseyi arzuladığımız için hizmet ederiz.”"
+
+#. ses: rin0410_shi_0070  (Shirou)
+#: 凛ルート四日目-10.ks:63
+msgctxt "page7.0"
+msgid "“Huh[line3]? Hold on. The Holy Grail, you mean you want it too…!?”"
+msgstr "“Ha[line3]? Dur bir dakika. Kutsal Kaseyi, yani sen de mi istiyorsun…!?”"
+
+#. ses: rin0410_sav_0070  (sav)
+#: 凛ルート四日目-10.ks:68
+msgctxt "page8.0"
+msgid "“Of course. After all, the only ones who can touch the Holy Grail in spirit form are we Servants, who are also spirits."
+msgstr "“Tabii ki. Sonuçta ruh hâlinde Kutsal Kaseye dokunabilecek tek varlık, yine ruh olan biz Hizmetkarlarız."
+
+#. ses: rin0410_sav_0080  (sav)
+#: 凛ルート四日目-10.ks:70
+msgctxt "page8.1"
+msgid "The Master that wins the Holy Grail War will obtain the Holy Grail through the medium of their Servant. After that, the Servant will have its wish granted in compensation."
+msgstr "Kutsal Kase Savaşı'nı kazanan Efendi, Hizmetkarı aracılığıyla Kutsal Kaseyi elde eder. Ardından karşılığında Hizmetkarın dileği gerçekleştirilir."
+
+#. ses: rin0410_sav_0090  (sav)
+#: 凛ルート四日目-10.ks:72
+msgctxt "page8.2"
+msgid "[line3]That is the relationship between Masters and Servants.”"
+msgstr "[line3]Efendiler ile Hizmetkarlar arasındaki ilişki budur.”"
+
+#: 凛ルート四日目-10.ks:76
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:77
+msgctxt "page9.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート四日目-10.ks:78
+msgctxt "page9.2"
+msgid "Now that she says it, it’s obvious something like a “heroic spirit” would never obey a mere human being."
+msgstr "Şimdi söyleyince, bir “Kahraman Ruh”un sıradan bir insana asla itaat etmeyeceği açık."
+
+#: 凛ルート四日目-10.ks:79
+msgctxt "page9.3"
+msgid "Since they have their own objectives, they serve the Master in exchange."
+msgstr "Kendi amaçları olduğu için karşılığında Efendiye hizmet ediyorlar."
+
+#: 凛ルート四日目-10.ks:82
+msgctxt "page10.0"
+msgid "…Then that means Saber has a wish she wants granted."
+msgstr "…O halde Saber'ın gerçekleşmesini istediği bir dileği var demek."
+
+#: 凛ルート四日目-10.ks:83
+msgctxt "page10.1"
+msgid "That is why Saber has no doubts."
+msgstr "Bu yüzden Saber’ın hiç şüphesi yok."
+
+#: 凛ルート四日目-10.ks:85
+msgctxt "page10.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak0406_shi_0290  (Shirou)
+#: 凛ルート四日目-10.ks:89
+msgctxt "page11.0"
+msgid "“…Hold on, Saber. You said any means possible, right? Does that mean you don’t care what measures you take to win the war?"
+msgstr "“…Dur bir dakika, Saber. Mümkün olan her yolu kullanacağım dedin, değil mi? Bu, savaşı kazanmak için hangi yöntemlere başvurduğunu umursamadığın anlamına mı geliyor?"
+
+#. ses: sak0406_shi_0300  (Shirou)
+#: 凛ルート四日目-10.ks:91
+msgctxt "page11.1"
+msgid "For example[line3]”"
+msgstr "Örneğin[line3]”"
+
+#: 凛ルート四日目-10.ks:95
+msgctxt "page12.0"
+msgid "Doing something like what that priest said."
+msgstr "O rahibin söylediği gibi bir şey yapmak."
+
+#: 凛ルート四日目-10.ks:96
+msgctxt "page12.1"
+msgid "Involving innocent people and creating a disaster like what happened ten years ago[line4]"
+msgstr "Masum insanları işin içine katıp on yıl önce yaşanan gibi bir felaket yaratmak[line4]"
+
+#. ses: rin0410_sav_0100  (sav)
+#: 凛ルート四日目-10.ks:101
+msgctxt "page13.0"
+msgid "“Shirou, that is not a possibility."
+msgstr "“Shirou, bu mümkün değil."
+
+#. ses: rin0410_sav_0110  (sav)
+#: 凛ルート四日目-10.ks:103
+msgctxt "page13.1"
+msgid "I can only do things I allow myself to do. I cannot betray my beliefs. It is against the knight’s oath to hurt those who are unarmed.”"
+msgstr "Yalnızca kendime izin verdiğim şeyleri yapabilirim. İnançlarıma ihanet edemem. Silahsız olanlara zarar vermek şövalye yeminine aykırıdır.”"
+
+#. ses: rin0410_sav_0120  (sav)
+#: 凛ルート四日目-10.ks:108
+msgctxt "page14.0"
+msgid "“But I must obey if you order so. In that case, you will have to use one of your Command Spells to compensate for treading inside me.”"
+msgstr "Ama sen emredersen itaat etmek zorundayım. O durumda, içime girmenin bedelini ödemek için Komut Büyülerinden birini kullanman gerekecek.”"
+
+#: 凛ルート四日目-10.ks:109
+msgctxt "page14.1"
+msgid "I am overwhelmed by her angered voice."
+msgstr "Öfkeli sesi beni bunalttı."
+
+#: 凛ルート四日目-10.ks:113
+msgctxt "page15.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:114
+msgctxt "page15.1"
+msgid "But still, I’m happy and relieved."
+msgstr "Ama yine de mutlu ve rahatlamıştım."
+
+#: 凛ルート四日目-10.ks:115
+msgctxt "page15.2"
+msgid "Her lack of doubt gave her the image of a cold fighting machine, but I know now that she is not a cold-blooded killer."
+msgstr "Şüphe duymaması ona soğuk bir savaş makinesi imajı vermişti ama artık soğukkanlı bir katil olmadığını biliyorum."
+
+#. ses: sav0406_shi_0410  (Shirou)
+#: 凛ルート四日目-10.ks:119
+msgctxt "page16.0"
+msgid "“[line3]Yeah, I won’t let you do such a thing."
+msgstr "“[line3]Evet, böyle bir şey yapmana izin vermeyeceğim."
+
+#. ses: sav0406_shi_0420  (Shirou)
+#: 凛ルート四日目-10.ks:121
+msgctxt "page16.1"
+msgid "Like you said, we have to do our best with what we can do. …I’m really sorry. I insulted you without realizing it.”"
+msgstr "Dediğin gibi, elimizden gelenin en iyisini yapmalıyız. …Gerçekten özür dilerim. Farkında olmadan sana hakaret ettim.”"
+
+#. ses: rin0410_sav_0130  (sav)
+#: 凛ルート四日目-10.ks:126
+msgctxt "page17.0"
+msgid "“Ah… no, I leapt to a hasty conclusion without knowing your intentions. You are not at fault, so please raise your head…”"
+msgstr "“Ah… hayır, niyetini bilmeden aceleci bir sonuca vardım. Senin bir suçun yok, lütfen başını kaldır…”"
+
+#. ses: sav0406_shi_0430  (Shirou)
+#: 凛ルート四日目-10.ks:128
+msgctxt "page17.1"
+msgid "“Huh? Oh, sorry, I apologized without realizing it.”"
+msgstr "“Ha? Ah, kusura bakma, farkında olmadan özür dilemişim.”"
+
+#: 凛ルート四日目-10.ks:129
+msgctxt "page17.2"
+msgid "I raise my head."
+msgstr "Başımı kaldırdım."
+
+#: 凛ルート四日目-10.ks:136
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:138
+msgctxt "page18.1"
+msgid "I don’t know what’s so funny, but Saber has a small smile on her face."
+msgstr "Bu kadar komik olan ne bilmiyorum ama Saber’ın yüzünde küçük bir gülümseme var."
+
+#: 凛ルート四日目-10.ks:139
+msgctxt "page18.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 凛ルート四日目-10.ks:140
+msgctxt "page18.3"
+msgid "Well, I’m glad she’s smiling, so I won’t ask her about it."
+msgstr "Neyse, gülümsemesine sevindim, o yüzden sormayacağım."
+
+#. ses: sav0405_shi_0311  (Shirou)
+#: 凛ルート四日目-10.ks:144
+msgctxt "page19.0"
+msgid "“…All right. Then can I ask you something else?"
+msgstr "“…Peki. O zaman sana başka bir şey sorabilir miyim?"
+
+#. ses: sav0405_shi_0320  (Shirou)
+#: 凛ルート四日目-10.ks:146
+msgctxt "page19.1"
+msgid "A Master is a magus that summons Servants, right?"
+msgstr "Efendi, Hizmetkarları çağıran büyücüdür, değil mi?"
+
+#. ses: sav0405_shi_0330  (Shirou)
+#: 凛ルート四日目-10.ks:148
+msgctxt "page19.2"
+msgid "That’s fine, but I don’t quite understand you guys. Like, Saber and Lancer, I know those aren’t your real names.”"
+msgstr "Orası tamam ama sizi pek anlamıyorum. Mesela Saber ve Lancer, bunların gerçek isimleriniz olmadığını biliyorum.”"
+
+#. ses: rin0410_sav_0140  (sav)
+#: 凛ルート四日目-10.ks:156
+msgctxt "page20.0"
+msgid "“Yes, those are only the names of the classes given to us. …All right, I shall describe it briefly since we have the chance.”"
+msgstr "“Evet, bunlar bize verilen sınıf adlarından ibaret. …Peki, fırsat varken kısaca anlatayım.”"
+
+#. ses: rin0410_sav_0150  (sav)
+#: 凛ルート四日目-10.ks:161
+msgctxt "page21.0"
+msgid "“We Servants are heroic spirits."
+msgstr "“Biz Hizmetkarlar Kahraman Ruhlarız."
+
+#. ses: rin0410_sav_0160  (sav)
+#: 凛ルート四日目-10.ks:163
+msgctxt "page21.1"
+msgid "We have each won fame during our lives or have accomplished some great deed beyond human ability. Whatever the means, we are beings that have reached the rank of gods with our own strength.”"
+msgstr "Her birimiz yaşarken şöhret kazanmış ya da insan gücünü aşan büyük bir iş başarmışızdır. Yöntem ne olursa olsun, kendi gücümüzle tanrıların mertebesine ulaşmış varlıklarız.”"
+
+#: 凛ルート四日目-10.ks:167
+msgctxt "page22.0"
+msgid "That doesn’t even need to be said."
+msgstr "Bunun söylenmesine bile gerek yok."
+
+#: 凛ルート四日目-10.ks:168
+msgctxt "page22.1"
+msgid "Heroic spirits are heroes that had supernatural abilities while they were alive, who are worshipped after their deaths, and are promoted into the ranks of spirits instead of becoming ghosts."
+msgstr "Kahraman Ruhlar, yaşarken doğaüstü yeteneklere sahip olan, ölümlerinden sonra kendilerine tapınılan ve hayalet olmak yerine ruhlar mertebesine yükseltilen kahramanlardır."
+
+#. ses: rin0410_sav_0170  (sav)
+#: 凛ルート四日目-10.ks:173
+msgctxt "page23.0"
+msgid "“But that is also to our disadvantage. As we are heroes, our weaknesses have been recorded."
+msgstr "“Ama bu aynı zamanda bizim dezavantajımız. Kahraman olduğumuz için zayıflıklarımız kayıt altına alınmış."
+
+#. ses: rin0410_sav_0180  (sav)
+#: 凛ルート四日目-10.ks:175
+msgctxt "page23.1"
+msgid "Revealing our names, revealing our identities, means revealing our weaknesses."
+msgstr "İsimlerimizi açığa çıkarmak, kimliklerimizi açığa çıkarmak, zayıflıklarımızı açığa çıkarmak demektir."
+
+#. ses: rin0410_sav_0190  (sav)
+#: 凛ルート四日目-10.ks:177
+msgctxt "page23.2"
+msgid "It will not be a problem if we are fighting a lower spirit, but each of us is a spirit capable of killing the other. If our weaknesses are revealed, the enemy will take advantage of them to defeat us.”"
+msgstr "Daha alt düzey bir ruhla savaşıyorsak sorun olmaz ama her birimiz diğerini öldürebilecek güçte birer ruhuz. Zayıflıklarımız ortaya çıkarsa düşman bizi yenmek için bundan faydalanır.”"
+
+#. ses: sav0405_shi_0340  (Shirou)
+#: 凛ルート四日目-10.ks:181
+msgctxt "page24.0"
+msgid "“…I see. Heroes usually do have opponents they’re weak against. That’s why you’re hiding your real name and using the name Saber?”"
+msgstr "“…Anlıyorum. Kahramanların genelde zayıf oldukları rakipler olur. Bu yüzden mi gerçek ismini gizleyip Saber adını kullanıyorsun?”"
+
+#. ses: rin0410_sav_0200  (sav)
+#: 凛ルート四日目-10.ks:186
+msgctxt "page25.0"
+msgid "“Yes. However, I am not called Saber only for that reason."
+msgstr "“Evet. Ancak bana Saber denmesinin tek sebebi bu değil."
+
+#. ses: rin0410_sav_0210  (sav)
+#: 凛ルート四日目-10.ks:188
+msgctxt "page25.1"
+msgid "There are seven Servants called forth by the Holy Grail, and every one of these is selected according to class.”"
+msgstr "Kutsal Kase tarafından çağrılan yedi Hizmetkar vardır ve bunların her biri sınıfına göre seçilir.”"
+
+#. ses: sav0405_shi_0350  (Shirou)
+#: 凛ルート四日目-10.ks:192
+msgctxt "page26.0"
+msgid "“Class…? You mean like Saber and Archer?”"
+msgstr "“Sınıf…? Saber ve Archer gibi mi?”"
+
+#. ses: rin0410_sav_0220  (sav)
+#: 凛ルート四日目-10.ks:195
+msgctxt "page26.1"
+msgid "“Yes. Summoning a true heroic spirit is already almost a miracle. To summon seven is too much even for the Holy Grail."
+msgstr "“Evet. Gerçek bir Kahraman Ruhu çağırmak zaten neredeyse bir mucize. Yedi tanesini çağırmak Kutsal Kase için bile fazla."
+
+#. ses: rin0410_sav_0230  (sav)
+#: 凛ルート四日目-10.ks:197
+msgctxt "page26.2"
+msgid "As a solution, the Holy Grail prepares seven vessels in advance and only calls forth heroic spirits compatible with these vessels."
+msgstr "Çözüm olarak Kutsal Kase önceden yedi kap hazırlar ve yalnızca bu kaplarla uyumlu Kahraman Ruhları çağırır."
+
+#. ses: rin0410_sav_0240  (sav)
+#: 凛ルート四日目-10.ks:199
+msgctxt "page26.3"
+msgid "Those are the seven classes."
+msgstr "Bunlar yedi sınıftır."
+
+#. ses: rin0410_sav_0250  (sav)
+#: 凛ルート四日目-10.ks:211
+msgctxt "page27.0"
+msgid "Saber."
+msgstr "Saber."
+
+#. ses: rin0410_sav_0260  (sav)
+#: 凛ルート四日目-10.ks:219
+msgctxt "page27.1"
+msgid "Lancer."
+msgstr "Lancer."
+
+#. ses: rin0410_sav_0270  (sav)
+#: 凛ルート四日目-10.ks:227
+msgctxt "page27.2"
+msgid "Archer."
+msgstr "Archer."
+
+#. ses: rin0410_sav_0280  (sav)
+#: 凛ルート四日目-10.ks:235
+msgctxt "page27.3"
+msgid "Rider."
+msgstr "Rider."
+
+#. ses: rin0410_sav_0290  (sav)
+#: 凛ルート四日目-10.ks:243
+msgctxt "page27.4"
+msgid "Caster."
+msgstr "Caster."
+
+#. ses: rin0410_sav_0300  (sav)
+#: 凛ルート四日目-10.ks:251
+msgctxt "page27.5"
+msgid "Assassin."
+msgstr "Assassin."
+
+#. ses: rin0410_sav_0310  (sav)
+#: 凛ルート四日目-10.ks:259
+msgctxt "page27.6"
+msgid "Berserker."
+msgstr "Berserker."
+
+#. ses: rin0410_sav_0320  (sav)
+#: 凛ルート四日目-10.ks:270
+msgctxt "page28.0"
+msgid "“The Holy Grail calls forth from all times the heroic spirits, with abilities corresponding to each of these classes."
+msgstr "“Kutsal Kase, bu sınıfların her birine karşılık gelen yeteneklere sahip Kahraman Ruhları tüm zamanlardan çağırır."
+
+#. ses: rin0410_sav_0330  (sav)
+#: 凛ルート四日目-10.ks:272
+msgctxt "page28.1"
+msgid "And those who receive these classes are called Servants.”"
+msgstr "Ve bu sınıfları alanlara Hizmetkar denir.”"
+
+#. ses: sav0405_shi_0360  (Shirou)
+#: 凛ルート四日目-10.ks:276
+msgctxt "page29.0"
+msgid "“…I see. You were a heroic spirit skilled with swords, so you were summoned as Saber?”"
+msgstr "“…Anlıyorum. Kılıçta usta bir Kahraman Ruhsun, o yüzden Saber olarak çağrıldın?”"
+
+#. ses: rin0410_sav_0340  (sav)
+#: 凛ルート四日目-10.ks:278
+msgctxt "page29.1"
+msgid "“Yes. There are heroic spirits that have multiple attributes, but I believe I am the best when it comes to swords.”"
+msgstr "“Evet. Birden fazla niteliğe sahip Kahraman Ruhlar var ama kılıç konusunda en iyisinin ben olduğuna inanıyorum.”"
+
+#. ses: rin0410_sav_0350  (sav)
+#: 凛ルート四日目-10.ks:283
+msgctxt "page30.0"
+msgid "“But that is also the weakness of the Saber class."
+msgstr "“Ama bu aynı zamanda Saber sınıfının zayıflığı."
+
+#. ses: rin0410_sav_0360  (sav)
+#: 凛ルート四日目-10.ks:285
+msgctxt "page30.1"
+msgid "Since I am not a magus, I can only defeat your enemies as your sword.”"
+msgstr "Büyücü olmadığım için düşmanlarını yalnızca kılıcın olarak yenebilirim.”"
+
+#. ses: sav0405_shi_0370  (Shirou)
+#: 凛ルート四日目-10.ks:287
+msgctxt "page30.2"
+msgid "“So you’re not well-suited to trickery. No, I don’t think that’s a weakness. You’re that powerful, so that should be enough, right?”"
+msgstr "“Yani hile işlerine pek uygun değilsin. Yok, bunun zayıflık olduğunu sanmıyorum. O kadar güçlüsün ki bu yeterli olmalı, değil mi?”"
+
+#. ses: rin0410_sav_0370  (sav)
+#: 凛ルート四日目-10.ks:292
+msgctxt "page31.0"
+msgid "“Shirou, you cannot win this war just by being strong in battle."
+msgstr "“Shirou, bu savaşı yalnızca savaşta güçlü olarak kazanamazsın."
+
+#. ses: rin0410_sav_0380  (sav)
+#: 凛ルート四日目-10.ks:294
+msgctxt "page31.1"
+msgid "For instance, if your enemy is stronger than you in combat, what will you do?”"
+msgstr "Mesela düşmanın savaşta senden güçlüyse ne yapacaksın?”"
+
+#. ses: sav0405_shi_0380  (Shirou)
+#: 凛ルート四日目-10.ks:298
+msgctxt "page32.0"
+msgid "“Huh? Well… if I knew I couldn’t beat them in combat, I’d have to do something without fighting[line3]”"
+msgstr "“Ha? Şey… onları çarpışmada yenemeyeceğimi bilseydim, savaşmadan bir şeyler yapmam gerekirdi[line3]”"
+
+#: 凛ルート四日目-10.ks:301
+msgctxt "page32.1"
+msgid "Having said that much, I understand."
+msgstr "Bu kadarını söyleyince anlıyorum."
+
+#: 凛ルート四日目-10.ks:302
+msgctxt "page32.2"
+msgid "If the enemies are strong, you wouldn’t fight a proper battle."
+msgstr "Düşmanlar güçlüyse düzgün bir savaşa girmezsin."
+
+#: 凛ルート四日目-10.ks:303
+msgctxt "page32.3"
+msgid "Beating opponents with your sword isn’t the only way to fight."
+msgstr "Rakipleri kılıçla yenmek tek savaş yolu değil."
+
+#: 凛ルート四日目-10.ks:304
+msgctxt "page32.4"
+msgid "If you can’t beat an enemy with your sword, all you have to do is beat them some other way."
+msgstr "Bir düşmanı kılıçla yenemiyorsan, yapman gereken tek şey onu başka bir yolla yenmek."
+
+#. ses: rin0410_sav_0390  (sav)
+#: 凛ルート四日目-10.ks:309
+msgctxt "page33.0"
+msgid "“Exactly. If your enemy discovers you are skilled in combat, your enemy will most likely not challenge you in combat. …And in that sense, Servants that lack ability will use any means possible.”"
+msgstr "“Tam olarak öyle. Düşmanın senin çarpışmada usta olduğunu keşfederse, büyük ihtimalle sana doğrudan meydan okumayacaktır. …Ve bu anlamda, yetenek bakımından eksik olan Hizmetkarlar mümkün olan her yola başvurur.”"
+
+#. ses: rin0410_sav_0400  (sav)
+#: 凛ルート四日目-10.ks:313
+msgctxt "page34.0"
+msgid "“The Servant Assassin has low attributes, but has [if exp=sf.gtext=='realta']an[else]a special[endif] ability to hide its presence, and the Servant Caster is versed in magic that does not exist in this age."
+msgstr "“Assassin Hizmetkarının nitelikleri düşük ama varlığını gizleme konusunda [if exp=sf.gtext=='realta']bir[else]özel bir[endif] yeteneği var, Caster Hizmetkarı ise bu çağda var olmayan büyülerde ustadır."
+
+#. ses: rin0410_sav_0410  (sav)
+#: 凛ルート四日目-10.ks:315
+msgctxt "page34.1"
+msgid "You cannot be optimistic because of a mere difference in power. And on top of that, we have our ‘Noble Phantasms’. No matter what kind of Servant we are, as heroic spirits, we have our guaranteed fatal attack.”"
+msgstr "Salt güç farkıyla iyimser olamazsın. Üstüne üstlük bizim ‘Asil İmgelerimiz’ var. Nasıl bir Hizmetkar olursak olalım, Kahraman Ruhlar olarak ölümcül saldırımız garantidir.”"
+
+#. ses: sav0405_shi_0390  (Shirou)
+#: 凛ルート四日目-10.ks:319
+msgctxt "page35.0"
+msgid "“Noble Phantasm[line3]?”"
+msgstr "“Asil İmge[line3]?”"
+
+#: 凛ルート四日目-10.ks:321
+msgctxt "page35.1"
+msgid "That’s not a term I’ve heard before."
+msgstr "Bu daha önce duyduğum bir terim değil."
+
+#: 凛ルート四日目-10.ks:322
+msgctxt "page35.2"
+msgid "I think I might know what it means from the sound of it, though…"
+msgstr "Ama sesinden ne demek olduğunu tahmin edebilirim sanırım…"
+
+#. ses: rin0410_sav_0420  (sav)
+#: 凛ルート四日目-10.ks:327
+msgctxt "page36.0"
+msgid "“Noble Phantasms are special weapons carried by Servants."
+msgstr "“Asil İmgeler, Hizmetkarların taşıdığı özel silahlardır."
+
+#. ses: rin0410_sav_0430  (sav)
+#: 凛ルート四日目-10.ks:329
+msgctxt "page36.1"
+msgid "Weapons like Lancer’s lance, Archer’s bow, and my sword are such."
+msgstr "Lancer'ın mızrağı, Archer'ın yayı ve benim kılıcım gibi silahlar bunlardır."
+
+#. ses: rin0410_sav_0440  (sav)
+#: 凛ルート四日目-10.ks:331
+msgctxt "page36.2"
+msgid "Heroes are not called heroes by themselves. Heroes have the weapons that symbolize them and make them a hero.”"
+msgstr "Kahramanlara sırf kendileri oldukları için kahraman denmez. Kahramanların onları simgeleyen ve kahraman yapan silahları vardır.”"
+
+#. ses: rin0410_sav_0450  (sav)
+#: 凛ルート四日目-10.ks:335
+msgctxt "page37.0"
+msgid "“The hero and his weapon are one. So those who became heroic spirits each wield a powerful weapon."
+msgstr "“Kahraman ve silahı birdir. Bu yüzden Kahraman Ruh olanların her biri güçlü bir silah taşır."
+
+#. ses: rin0410_sav_0460  (sav)
+#: 凛ルート四日目-10.ks:337
+msgctxt "page37.1"
+msgid "That is the ‘Noble Phantasm’[line3]the trump card for Servants, and the thing we must take the most care of.”"
+msgstr "İşte ‘Asil İmge’[line3]Hizmetkarların koz kartı ve en çok özen göstermemiz gereken şey.”"
+
+#: 凛ルート四日目-10.ks:341
+msgctxt "page38.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:342
+msgctxt "page38.1"
+msgid "…Saber says that Noble Phantasms are weapons that heroes wielded when they were alive."
+msgstr "…Saber, Asil İmgelerin kahramanların yaşarken kullandığı silahlar olduğunu söylüyor."
+
+#: 凛ルート四日目-10.ks:350
+msgctxt "page39.0"
+msgid "I recall that blue knight."
+msgstr "Şu mavi şövalyeyi hatırlıyorum."
+
+#: 凛ルート四日目-10.ks:351
+msgctxt "page39.1"
+msgid "The lance that absorbed magical energy from the air and pierced Saber’s chest with incredible movements."
+msgstr "Havadaki büyü enerjisini emen ve inanılmaz hareketlerle Saber'ın göğsünü delen mızrak."
+
+#: 凛ルート四日目-10.ks:352
+msgctxt "page39.2"
+msgid "That was certainly not something fit for humans."
+msgstr "O kesinlikle insanlara yakışır bir şey değildi."
+
+#: 凛ルート四日目-10.ks:353
+msgctxt "page39.3"
+msgid "That lance itself carried a strong curse, but I also felt an overwhelming amount of magical energy in the word Lancer said back then."
+msgstr "O mızrağın kendisi güçlü bir lanet taşıyordu ama Lancer’ın o zaman söylediği sözde de ezici miktarda Büyü Enerjisi hissetmiştim."
+
+#: 凛ルート四日目-10.ks:355
+msgctxt "page39.4"
+msgid "Then could it be…?"
+msgstr "O halde yoksa…?"
+
+#. ses: sav0405_shi_0400  (Shirou)
+#: 凛ルート四日目-10.ks:360
+msgctxt "page40.0"
+msgid "“Saber. Are Noble Phantasms magic?"
+msgstr "“Saber. Asil İmgeler büyü müdür?"
+
+#. ses: sav0405_shi_0410  (Shirou)
+#: 凛ルート四日目-10.ks:362
+msgctxt "page40.1"
+msgid "Lancer’s lance certainly seemed like a lance with history, but the lance itself wasn’t extraordinary."
+msgstr "Lancer'ın mızrağı kesinlikle tarihi olan bir mızrağa benziyordu ama mızrağın kendisi olağanüstü değildi."
+
+#. ses: sav0405_shi_0420  (Shirou)
+#: 凛ルート四日目-10.ks:364
+msgctxt "page40.2"
+msgid "But that lance went beyond the realm of weapons with his words. Isn’t that some sort of magic?”"
+msgstr "Ama o mızrak sözleriyle silah sınırlarını aştı. Bu bir tür büyü değil mi?”"
+
+#. ses: rin0410_sav_0470  (sav)
+#: 凛ルート四日目-10.ks:369
+msgctxt "page41.0"
+msgid "“Yes, Noble Phantasms are certainly similar to magic."
+msgstr "“Evet, Asil İmgeler kesinlikle büyüye benzer."
+
+#. ses: rin0410_sav_0480  (sav)
+#: 凛ルート四日目-10.ks:371
+msgctxt "page41.1"
+msgid "For example, Lancer’s lance. The lance itself is a Noble Phantasm, but it demonstrates its full potential only when he puts magical energy into it and says its true name.”"
+msgstr "Örneğin Lancer'ın mızrağı. Mızrağın kendisi bir Asil İmge ama tüm potansiyelini yalnızca içine büyü enerjisi koyup gerçek ismini söylediğinde gösterir.”"
+
+#. ses: rin0410_sav_0490  (sav)
+#: 凛ルート四日目-10.ks:375
+msgctxt "page42.0"
+msgid "“A Noble Phantasm could be called a materialized divine mystery."
+msgstr "“Asil İmge, somutlaşmış ilahi bir gizem olarak adlandırılabilir."
+
+#. ses: rin0410_sav_0500  (sav)
+#: 凛ルート四日目-10.ks:377
+msgctxt "page42.1"
+msgid "As spells are necessary to activate magic, recitation of the true name is necessary to awaken and to activate the Noble Phantasm."
+msgstr "Büyüyü etkinleştirmek için büyü sözleri nasıl gerekliyse, Asil İmgeyi uyandırmak ve etkinleştirmek için de Gerçek İsim’i okumak gereklidir."
+
+#. ses: rin0410_sav_0510  (sav)
+#: 凛ルート四日目-10.ks:379
+msgctxt "page42.2"
+msgid "But there is also a danger in that. By saying the true name of their Noble Phantasm, the identity of the Servant is revealed.”"
+msgstr "Ama bunda bir tehlike de var. Asil İmgesinin gerçek ismini söylemekle Hizmetkarın kimliği açığa çıkar.”"
+
+#. ses: sav0405_shi_0430  (Shirou)
+#: 凛ルート四日目-10.ks:383
+msgctxt "page43.0"
+msgid "“…Oh yeah. Heroes and their weapons are one. If you know the weapon’s name, you naturally know the identity of the owner.”"
+msgstr "“…Ha doğru. Kahramanlar ve silahları birdir. Silahın adını bilirsen doğal olarak sahibinin kimliğini de bilirsin.”"
+
+#: 凛ルート四日目-10.ks:385
+msgctxt "page43.1"
+msgid "Saber nods silently."
+msgstr "Saber sessizce başını sallıyor."
+
+#: 凛ルート四日目-10.ks:390
+msgctxt "page44.0"
+msgid "That is why the Noble Phantasm is a trump card."
+msgstr "Asil İmgenin koz kart olması bu yüzden."
+
+#: 凛ルート四日目-10.ks:391
+msgctxt "page44.1"
+msgid "In exchange for revealing the name, it launches an unavoidable fatal blow."
+msgstr "İsmi ifşa etmek karşılığında kaçınılmaz bir ölümcül darbe indiriyor."
+
+#: 凛ルート四日目-10.ks:393
+msgctxt "page44.2"
+msgid "But when it does not prove fatal… the Servant will expose all its weaknesses."
+msgstr "Ama ölümcül olmazsa… Hizmetkar tüm zayıflıklarını ortaya koymuş olur."
+
+#. ses: sav0405_shi_0440  (Shirou)
+#: 凛ルート四日目-10.ks:397
+msgctxt "page45.0"
+msgid "“Then, Saber. Is your Noble Phantasm that invisible sword?”"
+msgstr "“O zaman, Saber. Senin Asil İmgen şu görünmez kılıç mı?”"
+
+#. ses: rin0410_sav_0520  (sav)
+#: 凛ルート四日目-10.ks:404
+msgctxt "page45.1"
+msgid "“…Yes. But I have not revealed its identity yet. No Servants should know my true name at this point.”"
+msgstr "“…Evet. Ama kimliğini henüz açığa çıkarmadım. Bu noktada hiçbir Hizmetkar gerçek ismimi bilmemeli.”"
+
+#: 凛ルート四日目-10.ks:406
+msgctxt "page45.2"
+msgid "Saying that, Saber looks down awkwardly for a second."
+msgstr "Bunu söyleyen Saber, bir an beceriksizce aşağı bakıyor."
+
+#. ses: rin0410_sav_0530  (sav)
+#: 凛ルート四日目-10.ks:411
+msgctxt "page46.0"
+msgid "“Shirou. I have a request about that matter.”"
+msgstr "“Shirou. Bu konuyla ilgili bir ricam var.”"
+
+#. ses: sav0405_shi_0450  (Shirou)
+#: 凛ルート四日目-10.ks:413
+msgctxt "page46.1"
+msgid "“Huh? What kind of a request?”"
+msgstr "“Ha? Nasıl bir rica?”"
+
+#. ses: sav0405_sav_0620  (sav)
+#: 凛ルート四日目-10.ks:417
+msgctxt "page47.0"
+msgid "“About my real name. Usually, Servants give their true names to their Master only, to determine future plans."
+msgstr "“Gerçek ismim hakkında. Normalde Hizmetkarlar gerçek isimlerini yalnızca Efendilerine verir, ileriki planları belirlemek için."
+
+#. ses: sav0405_sav_0630  (sav)
+#: 凛ルート四日目-10.ks:419
+msgctxt "page47.1"
+msgid "But you are inexperienced as a magus."
+msgstr "Ama sen büyücü olarak tecrübesizsin."
+
+#. ses: sav0405_sav_0640  (sav)
+#: 凛ルート四日目-10.ks:421
+msgctxt "page47.2"
+msgid "A superior magus would be able to read your mind, so[line3]”"
+msgstr "Üstün bir büyücü zihnini okuyabilir, o yüzden[line3]”"
+
+#. ses: sav0405_shi_0460  (Shirou)
+#: 凛ルート四日目-10.ks:425
+msgctxt "page48.0"
+msgid "“Oh, so you can’t tell me your real name? …Yeah, you’re right. Like hypnotism, suggestion, or… well, I don’t think there’d be any, but if any other Master had mystic eyes, I might just start babbling about it."
+msgstr "“Ha, yani bana gerçek ismini söyleyemezsin? …Evet, haklısın. Hipnoz, telkin ya da… şey, olacağını sanmıyorum ama başka bir Efendide mistik gözler olursa, belki ben de ağzımdan kaçırırım."
+
+#. ses: sav0405_shi_0470  (Shirou)
+#: 凛ルート四日目-10.ks:427
+msgctxt "page48.1"
+msgid "[line3]All right. Let’s do that. I’ll rely on you to decide when to use your Noble Phantasm.”"
+msgstr "[line3]Pekâlâ. Öyle yapalım. Asil İmgeni ne zaman kullanacağına karar vermeyi sana bırakıyorum.”"
+
+#. ses: sav0405_sav_0650  (sav)
+#: 凛ルート四日目-10.ks:432
+msgctxt "page49.0"
+msgid "“Uh[line3]um, can you really decide that so quickly?”"
+msgstr "“Şey[line3]gerçekten bu kadar çabuk karar verebilir misin?”"
+
+#. ses: sav0405_shi_0480  (Shirou)
+#: 凛ルート四日目-10.ks:434
+msgctxt "page49.1"
+msgid "“It wasn’t easy. I thought it through."
+msgstr "“Kolay olmadı. İyice düşündüm."
+
+#. ses: sav0405_shi_0490  (Shirou)
+#: 凛ルート四日目-10.ks:436
+msgctxt "page49.2"
+msgid "I agreed after thinking about it, so don’t worry.”"
+msgstr "Düşünüp kabul ettim, o yüzden merak etme.”"
+
+#: 凛ルート四日目-10.ks:437
+msgctxt "page49.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:445
+msgctxt "page50.0"
+msgid "…Well."
+msgstr "…Neyse."
+
+#: 凛ルート四日目-10.ks:446
+msgctxt "page50.1"
+msgid "I get most of this stuff, but I still don’t have a grasp of the situation."
+msgstr "Bu şeylerin çoğunu anlıyorum ama durumu hâlâ kavrayamıyorum."
+
+#: 凛ルート四日目-10.ks:449
+msgctxt "page51.0"
+msgid "This is strange, now that I think about it."
+msgstr "Düşününce bu tuhaf."
+
+#: 凛ルート四日目-10.ks:450
+msgctxt "page51.1"
+msgid "Even though I’ve decided to fight, the only enemy I know is Tohsaka, and I don’t intend to fight her."
+msgstr "Savaşmaya karar vermiş olsam da bildiğim tek düşman Tohsaka ve onunla savaşmaya niyetim yok."
+
+#: 凛ルート四日目-10.ks:452
+msgctxt "page51.2"
+msgid "Well, I shouldn’t be thinking like that because Tohsaka is ready to fight me any day."
+msgstr "Gerçi böyle düşünmemeliyim çünkü Tohsaka her an benimle savaşmaya hazır."
+
+#. ses: rin0410_shi_0310  (Shirou)
+#: 凛ルート四日目-10.ks:457
+msgctxt "page52.0"
+msgid "“Hey Saber, do Servants and Masters have some sort of a mark? I don’t really know what I should be doing.”"
+msgstr "“Hey Saber, Hizmetkarların ve Efendilerin bir tür işareti var mı? Ne yapmam gerektiğini pek bilmiyorum.”"
+
+#. ses: rin0410_sav_0580  (sav)
+#: 凛ルート四日目-10.ks:462
+msgctxt "page53.0"
+msgid "“No. Unfortunately, there is no clear way to distinguish them."
+msgstr "“Hayır. Maalesef onları ayırt etmenin net bir yolu yok."
+
+#. ses: rin0410_sav_0590  (sav)
+#: 凛ルート四日目-10.ks:464
+msgctxt "page53.1"
+msgid "But if other Servants are near, Servants are able to sense them. All the more if they are materialized. Servants themselves are powerful magic."
+msgstr "Ama başka Hizmetkarlar yakındaysa, Hizmetkarlar onları hissedebilir. Hele ki cisimleşmişlerse. Hizmetkarların kendileri güçlü birer büyüdür."
+
+#. ses: rin0410_sav_0600  (sav)
+#: 凛ルート四日目-10.ks:466
+msgctxt "page53.2"
+msgid "I am sure you felt Berserker’s presence.”"
+msgstr "Berserker'ın varlığını hissetmişsindir.”"
+
+#. ses: rin0410_shi_0320  (Shirou)
+#: 凛ルート四日目-10.ks:470
+msgctxt "page54.0"
+msgid "“Ugh[line3]that is true. But it’s bad to be able to tell only when you’re attacked. I need to at least know before they approach, so I can take some sort of countermeasure.”"
+msgstr "“Of[line3]bu doğru. Ama bunu ancak saldırıya uğradığında anlayabilmek kötü. En azından yaklaşmadan önce bilmeliyim ki bir tür karşı önlem alabileyim.”"
+
+#. ses: rin0410_sav_0610  (sav)
+#: 凛ルート四日目-10.ks:475
+msgctxt "page55.0"
+msgid "“Then, how about searching for the Master’s presence? Masters are magi. Since they use magic for a living, they will leak magical energy. If you search for that, you may be able to determine the Masters in this town.”"
+msgstr "“O halde Efendilerin varlığını aramaya ne dersin? Efendiler büyücüdür. Büyüyü geçim kaynağı olarak kullandıklarından büyü enerjisi sızdırırlar. Bunu ararsan bu kasabadaki Efendileri belirleyebilirsin.”"
+
+#. ses: rin0410_shi_0330  (Shirou)
+#: 凛ルート四日目-10.ks:477
+msgctxt "page55.1"
+msgid "“…Sorry. Unfortunately, I can’t do that sort of thing.”"
+msgstr "“…Üzgünüm. Maalesef böyle bir şey yapamıyorum.”"
+
+#: 凛ルート四日目-10.ks:480
+msgctxt "page56.0"
+msgid "After all, I didn’t even realize the real identity of Tohsaka, who goes to the same school as I do."
+msgstr "Sonuçta aynı okula giden Tohsaka'nın gerçek kimliğini bile fark etmemiştim."
+
+#: 凛ルート四日目-10.ks:481
+msgctxt "page56.1"
+msgid "We were in the same building for two years, and on top of that, I’ve seen her several times."
+msgstr "İki yıl aynı binadaydık, üstüne onu birkaç kez de görmüştüm."
+
+#. ses: rin0410_shi_0340  (Shirou)
+#: 凛ルート四日目-10.ks:485
+msgctxt "page57.0"
+msgid "“[line3]Geez. No wonder people call me an amateur. The only evidence I’m even a Master is this Command Spell. It seems there’ll be lots of difficulties ahead.”"
+msgstr "“[line3]Off. Bana amatör demelerine şaşmamalı. Efendi olduğuma dair tek kanıtım bu Komut Büyüsü. İleride çok zorluk olacak gibi.”"
+
+#: 凛ルート四日目-10.ks:486
+msgctxt "page57.1"
+msgid "I sigh."
+msgstr "İç çekiyorum."
+
+#: 凛ルート四日目-10.ks:488
+msgctxt "page57.2"
+msgid "[line3]And then."
+msgstr "[line3]Ve sonra."
+
+#. ses: rin0410_sav_0620  (sav)
+#: 凛ルート四日目-10.ks:493
+msgctxt "page58.0"
+msgid "“Shirou. Could you close your eyes for a moment?”"
+msgstr "“Shirou. Bir an gözlerini kapatır mısın?”"
+
+#: 凛ルート四日目-10.ks:494
+msgctxt "page58.1"
+msgid "Saber speaks with a serious face."
+msgstr "Saber ciddi bir yüzle konuşuyor."
+
+#. ses: rin0410_shi_0350  (Shirou)
+#: 凛ルート四日目-10.ks:496
+msgctxt "page58.2"
+msgid "“…? Close my eyes? Why?”"
+msgstr "“…? Gözlerimi mi kapatayım? Neden?”"
+
+#. ses: rin0410_sav_0630  (sav)
+#: 凛ルート四日目-10.ks:498
+msgctxt "page58.3"
+msgid "“To prove that you are a Master. Just close your eyes and breathe normally.”"
+msgstr "“Efendi olduğunu kanıtlamak için. Sadece gözlerini kapat ve normal nefes al.”"
+
+#: 凛ルート四日目-10.ks:501
+msgctxt "page59.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-10.ks:503
+msgctxt "page59.1"
+msgid "…I close my eyes."
+msgstr "…Gözlerimi kapatıyorum."
+
+#: 凛ルート四日目-10.ks:504
+msgctxt "page59.2"
+msgid "I feel something slightly touching my forehead."
+msgstr "Alnıma hafifçe bir şeyin değdiğini hissediyorum."
+
+#: 凛ルート四日目-10.ks:506
+msgctxt "page59.3"
+msgid "[line3]Hey, it’s prickling. Could this be the end of her sword[line3]!?"
+msgstr "[line3]Hey, batıyor. Yoksa bu kılıcının ucu mu[line3]!?"
+
+#. ses: rin0410_shi_0360  (Shirou)
+#: 凛ルート四日目-10.ks:510
+msgctxt "page60.0"
+msgid "“[line3]Saber? Hold on, are you doing something weird?”"
+msgstr "“[line3]Saber? Bir dakika, tuhaf bir şey mi yapıyorsun?”"
+
+#. ses: rin0410_sav_0640  (sav)
+#: 凛ルート四日目-10.ks:512
+msgctxt "page60.1"
+msgid "“…Master, please stay silent and concentrate on my fingertip. If you are a magus, you should be able to feel my magical energy.”"
+msgstr "“…Efendi, lütfen sessiz kal ve parmak ucuma odaklan. Büyücüysen büyü enerjimi hissedebilmen gerekir.”"
+
+#. ses: rin0410_shi_0370  (Shirou)
+#: 凛ルート四日目-10.ks:516
+msgctxt "page61.0"
+msgid "“[line3]Hm.”"
+msgstr "“[line3]Hm.”"
+
+#: 凛ルート四日目-10.ks:517
+msgctxt "page61.1"
+msgid "I see, so it’s Saber’s finger that’s touching me."
+msgstr "Anlıyorum, bana değen Saber'ın parmağı."
+
+#: 凛ルート四日目-10.ks:518
+msgctxt "page61.2"
+msgid "I pull myself together and calm down."
+msgstr "Kendimi toparlayıp sakinleşiyorum."
+
+#: 凛ルート四日目-10.ks:524
+msgctxt "page62.0"
+msgid "[line3]Then."
+msgstr "—O halde."
+
+#: 凛ルート四日目-10.ks:525
+msgctxt "page62.1"
+msgid "What is this?"
+msgstr "Bu da ne?"
+
+#. ses: rin0410_shi_0380  (Shirou)
+#: 凛ルート四日目-10.ks:558
+msgctxt "page63.0"
+msgid "“Saber, what was that?”"
+msgstr "“Saber, bu neydi?”"
+
+#. ses: rin0410_sav_0650  (sav)
+#: 凛ルート四日目-10.ks:561
+msgctxt "page63.1"
+msgid "“It is not something you should be asking me. You and I are connected by our contract, so it is only natural for you to be able to understand my status.”"
+msgstr "“Bunu bana sorman gerekmez. Sen ve ben sözleşmemizle birbirimize bağlıyız, bu yüzden benim durumumu anlayabilmen son derece doğal.”"
+
+#. ses: rin0410_shi_0390  (Shirou)
+#: 凛ルート四日目-10.ks:565
+msgctxt "page64.0"
+msgid "“[line3]Understand? You mean, what happened just now?”"
+msgstr "“[line3]Anlamak mı? Yani az önce olan şeyi mi kastediyorsun?”"
+
+#. ses: rin0410_sav_0660  (sav)
+#: 凛ルート四日目-10.ks:567
+msgctxt "page64.1"
+msgid "“I do not know how you saw it. It is your standard that measures the Servant’s ability. Some Masters classify according to color, and some classify according to animals.”"
+msgstr "“Sen onu nasıl gördün bilmiyorum. Hizmetkarın yeteneğini ölçen senin ölçütündür. Bazı Efendiler renge göre, bazıları hayvanlara göre sınıflandırır.”"
+
+#. ses: rin0410_sav_0670  (sav)
+#: 凛ルート四日目-10.ks:572
+msgctxt "page65.0"
+msgid "“So in other words, you perceive it in a way most comprehensible for you."
+msgstr "“Yani başka bir deyişle, onu senin için en anlaşılır şekilde algılarsın."
+
+#. ses: rin0410_sav_0680  (sav)
+#: 凛ルート四日目-10.ks:574
+msgctxt "page65.1"
+msgid "This is a standard concept for a Master, so please check frequently. Like me, once you see someone, you shall understand their details.”"
+msgstr "Bu bir Efendi için standart bir kavram, o yüzden sık sık kontrol et. Benim gibi birini gördüğünde ayrıntılarını anlayacaksın.”"
+
+#: 凛ルート四日目-10.ks:578
+msgctxt "page66.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート四日目-10.ks:579
+msgctxt "page66.1"
+msgid "I was a bit surprised since it was so sudden, but I might be able to act a bit like a Master now."
+msgstr "Çok ani olduğu için biraz şaşırdım ama artık biraz Efendi gibi davranabilirim."
+
+#. ses: rin0410_sav_0690  (sav)
+#: 凛ルート四日目-10.ks:584
+msgctxt "page67.0"
+msgid "“[line3]Master. I have simplified things, but that is all the explanation I can give you.”"
+msgstr "“[line3]Efendi. İşleri basitleştirdim ama verebileceğim açıklama bu kadar.”"
+
+#. ses: rin0410_shi_0400  (Shirou)
+#: 凛ルート四日目-10.ks:586
+msgctxt "page67.1"
+msgid "“Okay. It was quick, but I get it now. Sorry, Saber.”"
+msgstr "“Tamam. Hızlıydı ama şimdi anladım. Üzgünüm, Saber.”"
+
+#. ses: rin0410_sav_0700  (sav)
+#: 凛ルート四日目-10.ks:595
+msgctxt "page68.0"
+msgid "“…You should not be ‘sorry.’"
+msgstr "“…‘Üzgünüm’ dememelisin."
+
+#. ses: rin0410_sav_0710  (sav)
+#: 凛ルート四日目-10.ks:597
+msgctxt "page68.1"
+msgid "If you understand the situation, you should be deciding what to do from now on.”"
+msgstr "Durumu anladıysan, bundan sonra ne yapacağına karar vermelisin.”"
+
+#: 凛ルート四日目-10.ks:600
+msgctxt "page69.0"
+msgid "She asks me, leaning forward."
+msgstr "Öne eğilerek soruyor."
+
+#: 凛ルート四日目-10.ks:601
+msgctxt "page69.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート四日目-10.ks:602
+msgctxt "page69.2"
+msgid "Saber is the same type as Tohsaka: attack first."
+msgstr "Saber, Tohsaka'yla aynı türden: önce saldır."
+
+#. ses: rin0410_shi_0410  (Shirou)
+#: 凛ルート四日目-10.ks:606
+msgctxt "page70.0"
+msgid "“Well, we won’t be doing anything different."
+msgstr "“Şey, farklı bir şey yapmayacağız."
+
+#. ses: rin0410_shi_0420  (Shirou)
+#: 凛ルート四日目-10.ks:608
+msgctxt "page70.1"
+msgid "I don’t have the will to go out and beat other Masters like Tohsaka.”"
+msgstr "Tohsaka gibi çıkıp diğer Efendileri yenme isteğim yok.”"
+
+#. ses: rin0410_sav_0720  (sav)
+#: 凛ルート四日目-10.ks:619
+msgctxt "page71.0"
+msgid "“[line3]Shirou, that does not make sense. Do you not have the will to obtain the Holy Grail as a Master?”"
+msgstr "“[line3]Shirou, bu mantıklı değil. Efendi olarak Kutsal Kaseyi elde etme isteğin yok mu?”"
+
+#: 凛ルート四日目-10.ks:620
+msgctxt "page71.1"
+msgid "…Saber narrows her eyes."
+msgstr "…Saber gözlerini kısıyor."
+
+#: 凛ルート四日目-10.ks:621
+msgctxt "page71.2"
+msgid "They are the calm eyes of a swordsman who allows no disagreement."
+msgstr "Karşı çıkılmasına izin vermeyen bir kılıç ustasının sakin gözleri bunlar."
+
+#: 凛ルート四日目-10.ks:622
+msgctxt "page71.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-10.ks:623
+msgctxt "page71.4"
+msgid "I stare back, trying not to lose, and clearly tell her my intentions."
+msgstr "Kaybetmemeye çalışarak bakışına karşılık veriyorum ve niyetimi net bir şekilde söylüyorum."
+
+#. ses: rin0410_shi_0430  (Shirou)
+#: 凛ルート四日目-10.ks:627
+msgctxt "page72.0"
+msgid "“I do. But that’s only because I don’t want anyone evil obtaining it. I have no reason to want the Holy Grail for myself.”"
+msgstr "“Var. Ama bu sadece kötü birinin onu ele geçirmesini istemediğim için. Kendim için Kutsal Kaseyi isteme sebebim yok.”"
+
+#. ses: rin0410_sav_0730  (sav)
+#: 凛ルート四日目-10.ks:630
+msgctxt "page72.1"
+msgid "“[line3]!”"
+msgstr "“[line3]!”"
+
+#. ses: rin0410_shi_0440  (Shirou)
+#: 凛ルート四日目-10.ks:634
+msgctxt "page73.0"
+msgid "“But that doesn’t mean I will not fight."
+msgstr "“Ama bu savaşmayacağım anlamına gelmiyor."
+
+#. ses: rin0410_shi_0450  (Shirou)
+#: 凛ルート四日目-10.ks:636
+msgctxt "page73.1"
+msgid "I’m a magus, even if I’m an amateur. I understand I can’t back out of this now. I know I can’t survive this without doing anything.”"
+msgstr "Amatör de olsam bir büyücüyüm. Artık bundan çekilemeyeceğimi anlıyorum. Hiçbir şey yapmadan hayatta kalamayacağımı biliyorum.”"
+
+#. ses: rin0410_sav_0740  (sav)
+#: 凛ルート四日目-10.ks:640
+msgctxt "page74.0"
+msgid "“Then you are saying you are fighting not to obtain the Holy Grail, but rather to prevent the conflict resulting from the Holy Grail?”"
+msgstr "“O halde Kutsal Kaseyi elde etmek için değil, Kutsal Kaseden kaynaklanan çatışmayı önlemek için savaştığını mı söylüyorsun?”"
+
+#. ses: rin0410_shi_0460  (Shirou)
+#: 凛ルート四日目-10.ks:644
+msgctxt "page75.0"
+msgid "“…? …Yeah, I guess you could put it like that. Yeah, I think that’s what I mean. I can’t put it into clear words, but such a fight is worth something, right?”"
+msgstr "“…? …Evet, öyle diyebilirsin sanırım. Evet, kastettiğim bu sanırım. Net sözlere dökemiyorum ama böyle bir savaşın bir değeri var, değil mi?”"
+
+#: 凛ルート四日目-10.ks:647
+msgctxt "page76.0"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 凛ルート四日目-10.ks:648
+msgctxt "page76.1"
+msgid "I don’t feel anything toward the Holy Grail."
+msgstr "Kutsal Kaseye karşı hiçbir şey hissetmiyorum."
+
+#: 凛ルート四日目-10.ks:649
+msgctxt "page76.2"
+msgid "But for a reason like that, I think I can fight with all my power and with pride."
+msgstr "Ama böyle bir sebeple tüm gücümle ve gururla savaşabileceğimi düşünüyorum."
+
+#. ses: rin0410_sav_0750  (sav)
+#: 凛ルート四日目-10.ks:654
+msgctxt "page77.0"
+msgid "“…I do not understand. You say that you are a magus. Then you should desire the almighty Holy Grail. Do magi not master magic because they have a wish they cannot make come true?”"
+msgstr "“…Anlamıyorum. Bir büyücü olduğunu söylüyorsun. O halde her şeye kadir Kutsal Kaseyi arzulaman gerekir. Büyücüler gerçekleştiremedikleri bir dilekleri olduğu için büyücülükte ustalaşmazlar mı?”"
+
+#. ses: rin0410_shi_0470  (Shirou)
+#: 凛ルート四日目-10.ks:658
+msgctxt "page78.0"
+msgid "“What are you saying? I have no unfulfillable wishes. I do have lots of things I have to do though.”"
+msgstr "“Ne diyorsun? Gerçekleşmesi imkansız dileğim yok. Yapmam gereken çok şey var gerçi.”"
+
+#: 凛ルート四日目-10.ks:660
+msgctxt "page78.1"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 凛ルート四日目-10.ks:661
+msgctxt "page78.2"
+msgid "So for now, I should try my hardest not to involve any unnecessary people."
+msgstr "O yüzden şimdilik gereksiz insanları işe karıştırmamak için elimden geleni yapmalıyım."
+
+#. ses: rin0410_sav_0760  (sav)
+#: 凛ルート四日目-10.ks:666
+msgctxt "page79.0"
+msgid "“[line3]Then are you saying you do not want the Holy Grail? That you will not fight to obtain it?”"
+msgstr "“[line3]O halde Kutsal Kaseyi istemediğini, onu elde etmek için savaşmayacağını mı söylüyorsun?”"
+
+#. ses: rin0410_shi_0480  (Shirou)
+#: 凛ルート四日目-10.ks:668
+msgctxt "page79.1"
+msgid "“I didn’t say that. Since I’m fighting, I do intend to obtain the Holy Grail.”"
+msgstr "“Bunu söylemedim. Savaştığıma göre Kutsal Kaseyi elde etmeyi de düşünüyorum.”"
+
+#. ses: rin0410_sav_0770  (sav)
+#: 凛ルート四日目-10.ks:673
+msgctxt "page80.0"
+msgid "“That is a contradiction. Why do you desire something that you have no need for, going so far as fighting?”"
+msgstr "“Bu bir çelişki. İhtiyacın olmayan bir şeyi neden savaşmaya varacak kadar arzuluyorsun?”"
+
+#: 凛ルート四日目-10.ks:674
+msgctxt "page80.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 凛ルート四日目-10.ks:675
+msgctxt "page80.2"
+msgid "Well, because…"
+msgstr "Şey, çünkü…"
+
+#: 凛ルート四日目-10.ks:676
+msgctxt "page80.3"
+msgid "Winning means obtaining the Holy Grail, and most of all…"
+msgstr "Kazanmak Kutsal Kaseyi elde etmek demek ve en önemlisi…"
+
+#. ses: rin0410_shi_0490  (Shirou)
+#: 凛ルート四日目-10.ks:681
+msgctxt "page81.0"
+msgid "“You need it, right? So we have to obtain it.”"
+msgstr "“Sana lazım, değil mi? O yüzden onu elde etmeliyiz.”"
+
+#: 凛ルート四日目-10.ks:683
+msgctxt "page81.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin0410_shi_0500  (Shirou)
+#: 凛ルート四日目-10.ks:688
+msgctxt "page82.0"
+msgid "“Yeah, I don’t know what kind of people the other Masters are."
+msgstr "“Evet, diğer Efendilerin nasıl insanlar olduğunu bilmiyorum."
+
+#. ses: rin0410_shi_0510  (Shirou)
+#: 凛ルート四日目-10.ks:690
+msgctxt "page82.1"
+msgid "Some of them may be really good people."
+msgstr "Bazıları gerçekten çok iyi insanlar olabilir."
+
+#. ses: rin0410_shi_0520  (Shirou)
+#: 凛ルート四日目-10.ks:692
+msgctxt "page82.2"
+msgid "But I’ve decided to be your ally. So if you say you want the Holy Grail, it’s only natural to help you with all my power, right?”"
+msgstr "Ama senin müttefikin olmaya karar verdim. Yani Kutsal Kaseyi istediğini söylüyorsan, tüm gücümle yardım etmem çok doğal, değil mi?”"
+
+#: 凛ルート四日目-10.ks:694
+msgctxt "page82.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin0410_shi_0530  (Shirou)
+#: 凛ルート四日目-10.ks:698
+msgctxt "page83.0"
+msgid "“…Well, it’s only an opinion that I received from my father, but he said I should be selfish to become a superhero."
+msgstr "“…Şey, bu sadece babamdan aldığım bir fikir ama bir kahraman olmak için bencil olmam gerektiğini söyledi."
+
+#. ses: rin0410_shi_0540  (Shirou)
+#: 凛ルート四日目-10.ks:700
+msgctxt "page83.1"
+msgid "It’s pointless to support everybody, so he told me to only ally with people I like and trust.”"
+msgstr "Herkesi desteklemenin anlamı yok, o yüzden sadece sevdiğim ve güvendiğim insanlarla müttefik olmamı söylemişti.”"
+
+#. ses: rin0410_shi_0550  (Shirou)
+#: 凛ルート四日目-10.ks:704
+msgctxt "page84.0"
+msgid "“I never thought that way before, but I think that’s how I should be now."
+msgstr "“Daha önce hiç böyle düşünmemiştim ama şimdi öyle yapmam gerektiğini düşünüyorum."
+
+#. ses: sav0405_shi_0750  (Shirou)
+#: 凛ルート四日目-10.ks:706
+msgctxt "page84.1"
+msgid "I can’t do something like fight for myself."
+msgstr "Kendim için savaşmak gibi bir şey yapamam."
+
+#. ses: rin0410_shi_0570  (Shirou)
+#: 凛ルート四日目-10.ks:708
+msgctxt "page84.2"
+msgid "But if I can fight for you, then that’s good.”"
+msgstr "Ama senin için savaşabilirsem, bu iyi.”"
+
+#: 凛ルート四日目-10.ks:711
+msgctxt "page85.0"
+msgid "And to be honest."
+msgstr "Ve dürüst olmak gerekirse."
+
+#: 凛ルート四日目-10.ks:712
+msgctxt "page85.1"
+msgid "If this girl seriously yearns for it, it’s only natural to want to obtain it for her."
+msgstr "Bu kız bunu ciddi ciddi arzuluyorsa, onun için elde etmek istemek çok doğal."
+
+#: 凛ルート四日目-10.ks:714
+msgctxt "page85.2"
+msgid "…Well, I am a guy, you know."
+msgstr "…Neyse, ben de bir erkeğim, biliyorsun."
+
+#. ses: rin0410_sav_0780  (sav)
+#: 凛ルート四日目-10.ks:721
+msgctxt "page86.0"
+msgid "“Then are you saying you will not fight if I give up the Holy Grail?”"
+msgstr "“O halde Kutsal Kaseden vazgeçersem savaşmayacağını mı söylüyorsun?”"
+
+#. ses: rin0410_shi_0580  (Shirou)
+#: 凛ルート四日目-10.ks:723
+msgctxt "page86.1"
+msgid "“[line3]Hm.”"
+msgstr "“[line3]Hm.”"
+
+#: 凛ルート四日目-10.ks:724
+msgctxt "page86.2"
+msgid "That’s a problem."
+msgstr "Bu bir sorun."
+
+#: 凛ルート四日目-10.ks:725
+msgctxt "page86.3"
+msgid "If Saber says that, all my premises will crumble."
+msgstr "Saber bunu söylerse, bütün varsayımlarım çökecek."
+
+#. ses: rin0410_shi_0590  (Shirou)
+#: 凛ルート四日目-10.ks:729
+msgctxt "page87.0"
+msgid "“…No, it would still be the same. I said I’ll fight."
+msgstr "“…Yok, yine de aynı olurdu. Savaşacağımı söyledim."
+
+#. ses: rin0410_shi_0600  (Shirou)
+#: 凛ルート四日目-10.ks:731
+msgctxt "page87.1"
+msgid "So I won’t run. That is for sure, Saber.”"
+msgstr "O yüzden kaçmayacağım. Bu kesin, Saber.”"
+
+#: 凛ルート四日目-10.ks:732
+msgctxt "page87.2"
+msgid "I declare while looking at her in the eyes."
+msgstr "Gözlerinin içine bakarak ilan ediyorum."
+
+#: 凛ルート四日目-10.ks:737
+msgctxt "page87.3"
+msgid "Saber does not answer immediately, but looks up at me after letting out a deep breath."
+msgstr "Saber hemen cevap vermiyor ama derin bir nefes verdikten sonra başını kaldırıp bana bakıyor."
+
+#. ses: rin0410_sav_0790  (sav)
+#: 凛ルート四日目-10.ks:742
+msgctxt "page88.0"
+msgid "“I understand. If you say so as a Master, I will only obey. My goal is the Holy Grail, and even if your goal is to stop the conflict, our destinations are the same."
+msgstr "“Anlıyorum. Bunu bir Efendi olarak söylüyorsan ben sadece itaat ederim. Amacım Kutsal Kase ve senin amacın çatışmayı durdurmak olsa bile hedefimiz aynı."
+
+#. ses: rin0410_sav_0800  (sav)
+#: 凛ルート四日目-10.ks:744
+msgctxt "page88.1"
+msgid "[line3]But, Shirou.”"
+msgstr "[line3]Ama, Shirou.”"
+
+#: 凛ルート四日目-10.ks:747
+msgctxt "page89.0"
+msgid "Saber stops."
+msgstr "Saber duruyor."
+
+#: 凛ルート四日目-10.ks:748
+msgctxt "page89.1"
+msgid "With eyes that seem to be gazing upon something far away,"
+msgstr "Çok uzaklarda bir şeye bakıyormuş gibi gözlerle,"
+
+#. ses: rin0410_sav_0810  (sav)
+#: 凛ルート四日目-10.ks:752
+msgctxt "page89.2"
+msgid "“I cannot clearly put this into words, but you will regret it later on. …You will surely regret it.”"
+msgstr "“Bunu net sözlere dökemiyorum ama ileride pişman olacaksın. …Kesinlikle pişman olacaksın.”"
+
+#: 凛ルート四日目-10.ks:754
+msgctxt "page89.3"
+msgid "She says those words."
+msgstr "Bu sözleri söylüyor."
+

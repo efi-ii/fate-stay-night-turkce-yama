@@ -1,0 +1,157 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート九日目-00.ks:18
+msgctxt "page0.0"
+msgid "It’s lunchtime."
+msgstr "Öğle yemeği zamanı."
+
+#: 桜ルート九日目-00.ks:19
+msgctxt "page0.1"
+msgid "In accordance with our agreement, I meet up with Tohsaka on the rooftop and tell her what happened last night."
+msgstr "Anlaşmamız gereği çatıda Tohsaka'yla buluşup dün gece olanları anlatıyorum."
+
+#: 桜ルート九日目-00.ks:21
+msgctxt "page0.2"
+msgid "[line4]And the result is…"
+msgstr "[line4]Ve sonuç…"
+
+#. ses: sak0900_rin_0000  (Rin)
+#: 桜ルート九日目-00.ks:30
+msgctxt "page1.0"
+msgid "“Then what!?"
+msgstr "“Yani ne!?"
+
+#. ses: sak0900_rin_0010  (Rin)
+#: 桜ルート九日目-00.ks:32
+msgctxt "page1.1"
+msgid "Matou Zouken is Assassin’s Master, and he tried to kill you and not Saber!?”"
+msgstr "Matou Zouken Assassin'in Efendisi ve Saber'ı değil seni öldürmeye mi çalıştı!?”"
+
+#: 桜ルート九日目-00.ks:34
+msgctxt "page1.2"
+msgid "…Tohsaka getting really angry."
+msgstr "…Tohsaka gerçekten çok kızıyor."
+
+#. ses: sak0900_shi_0000  (Shirou)
+#: 桜ルート九日目-00.ks:38
+msgctxt "page2.0"
+msgid "“T-That’s right. What’s with you all of a sudden?”"
+msgstr "“E-Evet, öyle. Birden sana ne oldu?”"
+
+#. ses: sak0900_rin_0020  (Rin)
+#: 桜ルート九日目-00.ks:44
+msgctxt "page2.1"
+msgid "“It’s not sudden!"
+msgstr "“Birden değil!"
+
+#. ses: sak0900_rin_0030  (Rin)
+#: 桜ルート九日目-00.ks:46
+msgctxt "page2.2"
+msgid "From what I heard, Zouken tried to kill you after Saber was defeated. That’s strange. The process is wrong no matter how you look at it!”"
+msgstr "Duyduğuma göre Zouken, Saber yenildikten sonra seni öldürmeye çalışmış. Bu tuhaf. Nereden bakarsan bak süreç yanlış!”"
+
+#: 桜ルート九日目-00.ks:49
+msgctxt "page3.0"
+msgid "Tohsaka leans forward and glares at me."
+msgstr "Tohsaka öne eğilip bana ters ters bakıyor."
+
+#: 桜ルート九日目-00.ks:50
+msgctxt "page3.1"
+msgid "I back up just a few centimeters because of her attitude, but we’re sitting in our spot behind the water tower."
+msgstr "Tavrından dolayı sadece birkaç santim geri çekiliyorum ama su kulesinin arkasındaki yerimizde oturuyoruz."
+
+#. ses: sak0900_rin_0040  (Rin)
+#: 桜ルート九日目-00.ks:55
+msgctxt "page4.0"
+msgid "“Hey. Are you listening to me, Emiya-kun? Didn’t you think something was strange about what you told me?”"
+msgstr "“Hey. Beni dinliyor musun, Emiya-kun? Bana anlattıklarında tuhaf bir şey fark etmedin mi?”"
+
+#: 桜ルート九日目-00.ks:56
+msgctxt "page4.1"
+msgid "Tohsaka Rin glares at me in dissatisfaction."
+msgstr "Tohsaka Rin memnuniyetsizce bana ters ters bakıyor."
+
+#. ses: sak0900_shi_0010  (Shirou)
+#: 桜ルート九日目-00.ks:60
+msgctxt "page5.0"
+msgid "“Ugh.”"
+msgstr "“Ugh.”"
+
+#: 桜ルート九日目-00.ks:61
+msgctxt "page5.1"
+msgid "…As if her attitude wasn’t bad enough, now she’s getting right in my face."
+msgstr "…Tavrı yetmezmiş gibi şimdi de tam yüzümün dibine giriyor."
+
+#: 桜ルート九日目-00.ks:62
+msgctxt "page5.2"
+msgid "This space is small, so there’s no room for me to back up."
+msgstr "Bu alan küçük, geri çekilecek yerim yok."
+
+#: 桜ルート九日目-00.ks:63
+msgctxt "page5.3"
+msgid "I’m like a mouse in a trap. There’s nowhere for me to run."
+msgstr "Tuzağa düşmüş bir fare gibiyim. Kaçacak yerim yok."
+
+#. ses: sak0900_shi_0020  (Shirou)
+#: 桜ルート九日目-00.ks:67
+msgctxt "page6.0"
+msgid "“Umm…… What was strange?”"
+msgstr "“Şey…… Tuhaf olan neydi?”"
+
+#. ses: sak0900_rin_0050  (Rin)
+#: 桜ルート九日目-00.ks:70
+msgctxt "page6.1"
+msgid "“It’s the priorities. Zouken didn’t try to kill you, even though you two were alone."
+msgstr "“Öncelikler. Zouken, baş başa olduğunuz halde seni öldürmeye çalışmadı."
+
+#. ses: sak0900_rin_0060  (Rin)
+#: 桜ルート九日目-00.ks:72
+msgctxt "page6.2"
+msgid "It was fortunate that Assassin was able to beat Saber, but there was also a chance of Assassin’s defeat. Zouken should’ve tried to kill you, Saber’s Master, as quickly as possible.”"
+msgstr "Assassin'in Saber'ı yenebilmesi şanslıydı ama Assassin'in yenilme ihtimali de vardı. Zouken, Saber'ın Efendisi olan seni mümkün olduğunca çabuk öldürmeye çalışmalıydı.”"
+
+#. ses: sak0900_shi_0030  (Shirou)
+#: 桜ルート九日目-00.ks:76
+msgctxt "page7.0"
+msgid "“…Well, that’s true."
+msgstr "“…Şey, bu doğru."
+
+#. ses: sak0900_shi_0040  (Shirou)
+#: 桜ルート九日目-00.ks:78
+msgctxt "page7.1"
+msgid "But maybe Zouken was confident that Assassin could beat Saber.”"
+msgstr "Ama belki Zouken Assassin'in Saber'ı yenebileceğinden emindi.”"
+
+#. ses: sak0900_rin_0070  (Rin)
+#: 桜ルート九日目-00.ks:83
+msgctxt "page8.0"
+msgid "“No way. Even you could tell that Assassin was weaker, right? Then Zouken definitely wouldn’t gamble like that."
+msgstr "“İmkânı yok. Sen bile Assassin'in daha zayıf olduğunu anlayabildin, değil mi? O halde Zouken kesinlikle böyle bir kumar oynamazdı."
+
+#. ses: sak0900_rin_0080  (Rin)
+#: 桜ルート九日目-00.ks:85
+msgctxt "page8.1"
+msgid "…I bet he had a reason not to kill you."
+msgstr "…Bence seni öldürmemesi için bir sebebi vardı."
+
+#. ses: sak0900_rin_0090  (Rin)
+#: 桜ルート九日目-00.ks:87
+msgctxt "page8.2"
+msgid "Well, I can think of two reasons.”"
+msgstr "Şey, iki sebep düşünebiliyorum.”"
+
+#. ses: sak0900_shi_0050  (Shirou)
+#: 桜ルート九日目-00.ks:96
+msgctxt "page9.0"
+msgid "“Two…? So that’s…”"
+msgstr "“İki mi…? Yani şu…”"
+

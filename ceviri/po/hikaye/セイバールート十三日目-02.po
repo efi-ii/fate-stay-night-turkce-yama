@@ -1,0 +1,476 @@
+# Fate/stay night Realta Nua - セイバールート十三日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十三日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十三日目-02.ks:9
+msgctxt "page0.0"
+msgid "It’s clear who the enemy is."
+msgstr "Düşmanın kim olduğu açık."
+
+#: セイバールート十三日目-02.ks:10
+msgctxt "page0.1"
+msgid "If the enemy Servant… if Caster is attacking with troops, there’s only one thing to do."
+msgstr "Eğer düşman Hizmetkar… eğer Caster askerlerle saldırıyorsa, yapılacak tek bir şey var."
+
+#. ses: sav1302_shi_0000  (Shirou)
+#: セイバールート十三日目-02.ks:15
+msgctxt "page1.0"
+msgid "“…It’s no good just staying here. Saber, come with me. Tohsaka, protect Illya.”"
+msgstr "“…Burada kalmanın bir faydası yok. Saber, benimle gel. Tohsaka, Illya’yı koru.”"
+
+#. ses: sav1302_iri_0000  (Illya)
+#: セイバールート十三日目-02.ks:18
+msgctxt "page1.1"
+msgid "“What!? No, I don’t want to look after Rin!”"
+msgstr "“Ne!? Hayır, ben Rin’e göz kulak olmak istemiyorum!”"
+
+#. ses: sav1302_rin_0000  (Rin)
+#: セイバールート十三日目-02.ks:23
+msgctxt "page2.0"
+msgid "“I don’t like it either. But you said you’d listen to what Shirou says. So obey him politely.”"
+msgstr "“Benim de hoşuma gitmiyor. Ama Shirou’nun dediklerini dinleyeceğini söylemiştin. O yüzden efendi gibi itaat et.”"
+
+#. ses: sav1302_iri_0010  (Illya)
+#: セイバールート十三日目-02.ks:31
+msgctxt "page3.0"
+msgid "“I don’t care!"
+msgstr "“Umurumda değil!"
+
+#. ses: sav1302_iri_0020  (Illya)
+#: セイバールート十三日目-02.ks:33
+msgctxt "page3.1"
+msgid "I’ll be more helpful than Saber[line2]”"
+msgstr "Ben Saber’dan daha çok işe yararım[line2]”"
+
+#: セイバールート十三日目-02.ks:35
+msgctxt "page3.2"
+msgid "Tohsaka binds Illya’s arm behind her back and puts her hand over Illya’s mouth."
+msgstr "Tohsaka, Illya’nın kolunu arkadan kıvırıp elini ağzının üstüne kapatıyor."
+
+#. ses: sav1302_iri_0030  (Illya)
+#: セイバールート十三日目-02.ks:39
+msgctxt "page4.0"
+msgid "“…! …!!!! …!!!!!”"
+msgstr "“…! …!!!! …!!!!!”"
+
+#: セイバールート十三日目-02.ks:40
+msgctxt "page4.1"
+msgid "Illya continues to throw out insults."
+msgstr "Illya hakaretler savurmaya devam ediyor."
+
+#. ses: sav1302_rin_0010  (Rin)
+#: セイバールート十三日目-02.ks:45
+msgctxt "page5.0"
+msgid "“I know, I’ll protect Illya. You two go and get Caster while I do so.”"
+msgstr "“Anladım, Illya’yı koruyacağım. Ben bunu yaparken siz ikiniz gidip Caster’ı halledin.”"
+
+#. ses: sav1302_shi_0010  (Shirou)
+#: セイバールート十三日目-02.ks:49
+msgctxt "page6.0"
+msgid "“I’m depending on you. But don’t work too hard. Think more about escaping than beating the enemy.”"
+msgstr "“Sana güveniyorum. Ama kendini fazla zorlama. Düşmanı yenmekten çok kaçmayı düşün.”"
+
+#: セイバールート十三日目-02.ks:50
+msgctxt "page6.1"
+msgid "Tohsaka nods back, telling me I don’t even need to say it."
+msgstr "Tohsaka, bunu söylememe bile gerek olmadığını anlatırcasına başını sallıyor."
+
+#: セイバールート十三日目-02.ks:51
+msgctxt "page6.2"
+msgid "Turning my back on Tohsaka, I hurry out to the hallway leading to the porch."
+msgstr "Tohsaka’ya sırtımı dönüp verandaya çıkan koridora doğru aceleyle koşuyorum."
+
+#. ses: sav1302_rin_0011  (Rin)
+#: セイバールート十三日目-02.ks:56
+msgctxt "page7.0"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#. ses: sav1302_sav_0000  (sav)
+#: セイバールート十三日目-02.ks:59
+msgctxt "page7.1"
+msgid "“I know. I will protect Shirou.”"
+msgstr "“Biliyorum. Shirou’yu koruyacağım.”"
+
+#: セイバールート十三日目-02.ks:60
+msgctxt "page7.2"
+msgid "Nodding back to Tohsaka, Saber follows me."
+msgstr "Tohsaka’ya başıyla onay veren Saber beni takip ediyor."
+
+#: セイバールート十三日目-02.ks:69
+msgctxt "page8.0"
+msgid "In that moment."
+msgstr "Tam o anda."
+
+#: セイバールート十三日目-02.ks:70
+msgctxt "page8.1"
+msgid "I doubt my own eyes."
+msgstr "Kendi gözlerimden şüphe ediyorum."
+
+#: セイバールート十三日目-02.ks:78
+msgctxt "page9.0"
+msgid "A sword is swung down on me."
+msgstr "Üzerime bir kılıç iniyor."
+
+#: セイバールート十三日目-02.ks:79
+msgctxt "page9.1"
+msgid "An unavoidable strike attacks me, aiming for my open head."
+msgstr "Savunmasız başımı hedef alan, kaçınılmaz bir darbe bana saldırıyor."
+
+#. ses: sav1302_shi_0030  (Shirou)
+#: セイバールート十三日目-02.ks:92
+msgctxt "page10.0"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十三日目-02.ks:93
+msgctxt "page10.1"
+msgid "I avoid it by twisting my body and parrying instantly with my wooden sword."
+msgstr "Bedenimi yana bükerek ondan kaçınıyor ve tahta kılıcımla anında savuşturuyorum."
+
+#: セイバールート十三日目-02.ks:94
+msgctxt "page10.2"
+msgid "I can’t believe it myself."
+msgstr "Ben bile buna inanamıyorum."
+
+#: セイバールート十三日目-02.ks:95
+msgctxt "page10.3"
+msgid "My body reacted as soon as my mind understood I was going to die."
+msgstr "Zihnim öleceğimi anladığı anda bedenim kendiliğinden tepki verdi."
+
+#: セイバールート十三日目-02.ks:103
+msgctxt "page11.0"
+msgid "It attacks me the second time without hesitation."
+msgstr "Hiç tereddüt etmeden ikinci kez saldırıyor."
+
+#: セイバールート十三日目-02.ks:104
+msgctxt "page11.1"
+msgid "A smooth, mechanical movement."
+msgstr "Akıcı, mekanik bir hareket."
+
+#: セイバールート十三日目-02.ks:105
+msgctxt "page11.2"
+msgid "A wasteless, accurate attack."
+msgstr "Gereksiz hiçbir parçası olmayan, isabetli bir saldırı."
+
+#: セイバールート十三日目-02.ks:106
+msgctxt "page11.3"
+msgid "[line2]But that’s all."
+msgstr "[line2]Ama hepsi bu."
+
+#: セイバールート十三日目-02.ks:107
+msgctxt "page11.4"
+msgid "It’s just accurate and it’s not refined nor scary."
+msgstr "Sadece isabetli; ne incelikli ne de korkutucu."
+
+#: セイバールート十三日目-02.ks:108
+msgctxt "page11.5"
+msgid "The attack looks foolish compared to those of Saber, and it feels like the touch of a feather compared to Berserker’s."
+msgstr "Bu saldırı Saber’ınkilerle kıyaslandığında aptalca görünüyor, Berserker’ınkilerle kıyaslandığında ise bir tüy dokunuşu gibi hissettiriyor."
+
+#. ses: sav1302_shi_0040  (Shirou)
+#: セイバールート十三日目-02.ks:122
+msgctxt "page12.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十三日目-02.ks:123
+msgctxt "page12.1"
+msgid "I repel the attack with my back to the wall."
+msgstr "Sırtımı duvara vererek saldırıyı geri püskürtüyorum."
+
+#: セイバールート十三日目-02.ks:124
+msgctxt "page12.2"
+msgid "And in the space I retreated through,"
+msgstr "Ve geri çekildiğim o boşluğa,"
+
+#: セイバールート十三日目-02.ks:136
+msgctxt "page12.3"
+msgid "Saber’s lightning strike smashes down."
+msgstr "Saber’ın yıldırım gibi darbesi iniyor."
+
+#. ses: sav1302_sav_0010  (sav)
+#: セイバールート十三日目-02.ks:146
+msgctxt "page13.0"
+msgid "“Shirou, are you all right?”"
+msgstr "“Shirou, iyi misin?”"
+
+#. ses: sav1302_shi_0050  (Shirou)
+#: セイバールート十三日目-02.ks:148
+msgctxt "page13.1"
+msgid "“As you can see. I was scared, but I made it.”"
+msgstr "“Gördüğün gibi. Korktum ama başardım.”"
+
+#. ses: sav1302_sav_0020  (sav)
+#: セイバールート十三日目-02.ks:157
+msgctxt "page14.0"
+msgid "“Do not say ‘you made it’. You must follow me in a situation like this. Please be cautious from now on.”"
+msgstr "“‘Başardım’ deme. Böyle bir durumda beni takip etmelisin. Lütfen bundan sonra dikkatli ol.”"
+
+#: セイバールート十三日目-02.ks:158
+msgctxt "page14.1"
+msgid "Saber scolds my carelessness."
+msgstr "Saber dikkatsizliğimi azarlıyor."
+
+#: セイバールート十三日目-02.ks:159
+msgctxt "page14.2"
+msgid "She’s right, but I just didn’t want to be following after her."
+msgstr "Haklı ama ben sadece onun arkasından gitmek istememiştim."
+
+#. ses: sav1302_sav_0021  (sav)
+#: セイバールート十三日目-02.ks:164
+msgctxt "page15.0"
+msgid "“Shirou? Are you listening to me?”"
+msgstr "“Shirou? Beni dinliyor musun?”"
+
+#. ses: sav1302_shi_0061  (Shirou)
+#: セイバールート十三日目-02.ks:166
+msgctxt "page15.1"
+msgid "“Yeah, I’m listening… But what was that[line2]?”"
+msgstr "“Evet, dinliyorum… Ama o da neydi öyle[line2]?”"
+
+#: セイバールート十三日目-02.ks:169
+msgctxt "page16.0"
+msgid "There’s nothing in the hallway."
+msgstr "Koridorda hiçbir şey yok."
+
+#: セイバールート十三日目-02.ks:170
+msgctxt "page16.1"
+msgid "The strange thing that was blown away by Saber’s attack has vanished like an illusion."
+msgstr "Saber’ın saldırısıyla havaya uçan o tuhaf şey bir yanılsama gibi yok olmuş."
+
+#. ses: sav1302_sav_0040  (sav)
+#: セイバールート十三日目-02.ks:175
+msgctxt "page17.0"
+msgid "“As Illyasviel said, they are warriors made by using a monster’s body as a catalyst. It seems more like a golem than an automaton, but the quality is low. There should be no problem even if we are surrounded by such things[line2]”"
+msgstr "“Illyasviel’in dediği gibi, bir canavarın bedenini katalizör olarak kullanarak yapılmış savaşçılar bunlar. Bir otomattan çok bir goleme benziyor ama kaliteleri düşük. Böyle şeylerle kuşatılsak bile bir sorun olmamalı[line2]”"
+
+#. ses: sav1302_shi_0070  (Shirou)
+#: セイバールート十三日目-02.ks:199
+msgctxt "page18.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート十三日目-02.ks:201
+msgctxt "page18.1"
+msgid "Where were they hiding… no, when did they get this far in?"
+msgstr "Nerede saklanıyorlardı… hayır, ne ara bu kadar içeri girdiler?"
+
+#: セイバールート十三日目-02.ks:202
+msgctxt "page18.2"
+msgid "Those things, like bad building blocks, are gathering with spider-like movements."
+msgstr "Kötü dizilmiş yapı bloklarına benzeyen o şeyler, örümcek gibi hareketlerle toplanıyorlar."
+
+#: セイバールート十三日目-02.ks:203
+msgctxt "page18.3"
+msgid "And on top of that, they aren’t the only presence I feel."
+msgstr "Üstelik hissettiğim tek varlık onlar da değil."
+
+#: セイバールート十三日目-02.ks:204
+msgctxt "page18.4"
+msgid "Many more bones are surrounding this mansion[line2]"
+msgstr "Çok daha fazla iskelet bu evi kuşatmış durumda[line2]"
+
+#. ses: sav1302_sav_0050  (sav)
+#: セイバールート十三日目-02.ks:208
+msgctxt "page19.0"
+msgid "“Shirou, to your side!”"
+msgstr "“Shirou, yanına dikkat!”"
+
+#. ses: sav1302_shi_0080  (Shirou)
+#: セイバールート十三日目-02.ks:210
+msgctxt "page19.1"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十三日目-02.ks:211
+msgctxt "page19.2"
+msgid "I jump away from the wall instantly."
+msgstr "Anında duvardan uzağa sıçrıyorum."
+
+#. ses: sav1302_shi_0090  (Shirou)
+#: セイバールート十三日目-02.ks:225
+msgctxt "page19.3"
+msgid "“Ku, damn[line2]!”"
+msgstr "“Ku, kahretsin[line2]!”"
+
+#: セイバールート十三日目-02.ks:227
+msgctxt "page19.4"
+msgid "I slash at the bones sidling up on me."
+msgstr "Yanımdan yaklaşan iskeletlere kılıcımı savuruyorum."
+
+#: セイバールート十三日目-02.ks:258
+msgctxt "page19.5"
+msgid "After that, Saber smashes away the bones to protect my back…!"
+msgstr "Ardından Saber, sırtımı korumak için iskeletleri ezip savuruyor…!"
+
+#: セイバールート十三日目-02.ks:269
+msgctxt "page20.0"
+msgid "The bones move in with loose movements and all attack in the same way."
+msgstr "İskeletler gevşek hareketlerle içeri doluşuyor ve hepsi aynı şekilde saldırıyor."
+
+#: セイバールート十三日目-02.ks:270
+msgctxt "page20.1"
+msgid "It’s not hard to repel them, but the house gets destroyed by every attack."
+msgstr "Onları geri püskürtmek zor değil ama her saldırıda ev biraz daha yıkılıyor."
+
+#: セイバールート十三日目-02.ks:271
+msgctxt "page20.2"
+msgid "[if exp=sf.gtext=='realta']And[else]No, and[endif] I only have a wooden sword."
+msgstr "[if exp=sf.gtext=='realta']Ayrıca[else]Hayır, ayrıca[endif] elimde sadece tahta bir kılıç var."
+
+#: セイバールート十三日目-02.ks:272
+msgctxt "page20.3"
+msgid "Even with the “strengthening” magic on it, it won’t last too much longer."
+msgstr "Üzerinde “güçlendirme” büyüsü olsa bile, daha fazla dayanamayacaktır."
+
+#: セイバールート十三日目-02.ks:276
+msgctxt "page21.0"
+msgid "…And I don’t want to think about it, but the number of these bone creatures might be infinite."
+msgstr "…Düşünmek istemiyorum ama bu kemik yaratıkların sayısı sonsuz olabilir."
+
+#: セイバールート十三日目-02.ks:277
+msgctxt "page21.1"
+msgid "We might continue this skirmish until we collapse[line2]"
+msgstr "Yığılıp kalana kadar bu çarpışmayı sürdürmek zorunda kalabiliriz[line2]"
+
+#. ses: sav1302_shi_0100  (Shirou)
+#: セイバールート十三日目-02.ks:300
+msgctxt "page22.0"
+msgid "“Damn, where the hell are they coming from…!?”"
+msgstr "“Kahretsin, nereden çıkıyor bunlar be…!?”"
+
+#: セイバールート十三日目-02.ks:302
+msgctxt "page22.1"
+msgid "I complain with my back to Saber."
+msgstr "Saber’la sırt sırta vermiş halde söyleniyorum."
+
+#: セイバールート十三日目-02.ks:303
+msgctxt "page22.2"
+msgid "Not many bone creatures are coming for me."
+msgstr "Benim üstüme çok fazla kemik yaratık gelmiyor."
+
+#: セイバールート十三日目-02.ks:304
+msgctxt "page22.3"
+msgid "They must be coming from inside the house as well, but most of them are coming in from the yard."
+msgstr "Evin içinden de geliyor olmalılar ama çoğu bahçeden içeri doluşuyor."
+
+#: セイバールート十三日目-02.ks:305
+msgctxt "page22.4"
+msgid "Saber is slashing away the ones coming in from there."
+msgstr "Saber oradan gelenleri biçip duruyor."
+
+#: セイバールート十三日目-02.ks:309
+msgctxt "page23.0"
+msgid "…Their goal is the living room."
+msgstr "…Hedefleri oturma odası."
+
+#: セイバールート十三日目-02.ks:310
+msgctxt "page23.1"
+msgid "As Illya and Tohsaka are in the living room, Saber is busy dealing with the ones heading there[line2]"
+msgstr "Illya ve Tohsaka oturma odasında olduğu için Saber oraya yönelenlerle uğraşmakla meşgul[line2]"
+
+#: セイバールート十三日目-02.ks:324
+msgctxt "page24.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十三日目-02.ks:325
+msgctxt "page24.1"
+msgid "Saber readies her sword again."
+msgstr "Saber kılıcını yeniden hazırlıyor."
+
+#: セイバールート十三日目-02.ks:327
+msgctxt "page24.2"
+msgid "Her sword isn’t invisible now."
+msgstr "Kılıcı artık görünmez değil."
+
+#: セイバールート十三日目-02.ks:329
+msgctxt "page24.3"
+msgid "Maybe there’s no need to hide it now, but the golden sword is [if exp=sf.gtext=='realta']trying to show its true power[else]glowing to show off its true powers[endif]."
+msgstr "Artık saklamaya gerek kalmadığından mıdır bilinmez, altın kılıç [if exp=sf.gtext=='realta']gerçek gücünü göstermeye çalışıyor[else]gerçek güçlerini sergilemek için parlıyor[endif]."
+
+#. ses: sav1302_shi_0110  (Shirou)
+#: セイバールート十三日目-02.ks:333
+msgctxt "page25.0"
+msgid "“[line2]H-Hold on, Saber! Don’t use Excalibur! I don’t care if my house gets blown awa… well, I do mind, but there’re other houses around here. You should know what’ll happen if you use it here…!”"
+msgstr "“[line2]B-Bir dakika, Saber! Excalibur’u kullanma! Evimin havaya uçması umurumda de… yani, umurumda ama etrafta başka evler de var. Bunu burada kullanırsan ne olacağını biliyor olmalısın…!”"
+
+#: セイバールート十三日目-02.ks:341
+msgctxt "page25.1"
+msgid "I yell while parrying away bones in front of me."
+msgstr "Önümdeki iskeletleri savuştururken bağırıyorum."
+
+#. ses: sav1302_sav_0060  (sav)
+#: セイバールート十三日目-02.ks:350
+msgctxt "page26.0"
+msgid "“…I will obey if it is your order, but[line2]it is too troublesome to face such a great number of enemies. We shall be put in danger if we do not sweep them all away.”"
+msgstr "“…Senin emrinse itaat ederim ama[line2]bu kadar çok sayıda düşmanla yüzleşmek fazlasıyla zahmetli. Hepsini birden süpürüp atmazsak tehlikeye düşeriz.”"
+
+#. ses: sav1302_shi_0120  (Shirou)
+#: セイバールート十三日目-02.ks:362
+msgctxt "page26.1"
+msgid "“I know. They’re like familiars, right? Then we’ll get the whole army if we get the one controlling them. Saber, can you search for Caster’s presence?”"
+msgstr "“Biliyorum. Bunlar yoldaş gibi bir şey, değil mi? O zaman onları kontrol edeni yakalarsak bütün orduyu halletmiş oluruz. Saber, Caster’ın varlığını hissedebiliyor musun?”"
+
+#. ses: sav1302_sav_0070  (sav)
+#: セイバールート十三日目-02.ks:376
+msgctxt "page27.0"
+msgid "“I do not even need to search. Caster is out in the yard."
+msgstr "“Aramama bile gerek yok. Caster dışarıda, bahçede."
+
+#. ses: sav1302_sav_0080  (sav)
+#: セイバールート十三日目-02.ks:378
+msgctxt "page27.1"
+msgid "…It seems Caster is luring us as the presence is not concealed.”"
+msgstr "…Varlığını gizlemediğine göre Caster bizi tuzağa çekiyor gibi görünüyor.”"
+
+#. ses: sav1302_shi_0130  (Shirou)
+#: セイバールート十三日目-02.ks:382
+msgctxt "page28.0"
+msgid "“I don’t care. Let’s fall for the temptation. We’ll tire out first if we continue like this.”"
+msgstr "“Umurumda değil. O tuzağa düşelim. Böyle devam edersek önce biz yorulacağız.”"
+
+#. ses: sav1302_sav_0090  (sav)
+#: セイバールート十三日目-02.ks:394
+msgctxt "page28.1"
+msgid "“I do not mind. Then we shall go to attack Caster?”"
+msgstr "“Benim için sakıncası yok. Öyleyse Caster’a saldırmaya mı gidiyoruz?”"
+
+#: セイバールート十三日目-02.ks:397
+msgctxt "page29.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十三日目-02.ks:399
+msgctxt "page29.1"
+msgid "The yard is right there."
+msgstr "Bahçe hemen orada."
+
+#: セイバールート十三日目-02.ks:400
+msgctxt "page29.2"
+msgid "If Caster’s in the yard, it shouldn’t be too hard to get there."
+msgstr "Caster bahçedeyse, oraya ulaşmak o kadar da zor olmamalı."
+
+#: セイバールート十三日目-02.ks:403
+msgctxt "page30.0"
+msgid "But that means losing the defense."
+msgstr "Ama bu, savunmayı kaybetmek anlamına geliyor."
+
+#: セイバールート十三日目-02.ks:404
+msgctxt "page30.1"
+msgid "It’s fine now since Saber’s here, but the defenses holding the bone creatures off will go away once Saber goes out to the yard."
+msgstr "Saber burada olduğu için şimdilik sorun yok, ama Saber bahçeye çıktığı anda kemik yaratıkları durduran savunma ortadan kalkacak."
+
+#: セイバールート十三日目-02.ks:407
+msgctxt "page30.2"
+msgid "I should[line2]"
+msgstr "Yapmam gereken[line2]"
+

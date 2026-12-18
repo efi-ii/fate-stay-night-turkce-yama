@@ -1,0 +1,633 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート四日目-07.ks:14
+msgctxt "page0.0"
+msgid "The club ends when the sun starts setting."
+msgstr "Güneş batmaya başladığında kulüp sona eriyor."
+
+#: 凛ルート四日目-07.ks:15
+msgctxt "page0.1"
+msgid "The sun sets earlier in the wintertime, and they must also take into account the dangerous events happening recently."
+msgstr "Kışın güneş daha erken batıyor, ayrıca son zamanlarda yaşanan tehlikeli olayları da hesaba katmaları gerekiyor."
+
+#. ses: rin0407_shi_0000  (Shirou)
+#: 凛ルート四日目-07.ks:19
+msgctxt "page1.0"
+msgid "“Oh, where’s Shinji? I haven’t seen him today.”"
+msgstr "“Aa, Shinji nerede? Bugün onu hiç görmedim.”"
+
+#. ses: rin0407_mit_0000  (mit)
+#: 凛ルート四日目-07.ks:22
+msgctxt "page1.1"
+msgid "“He’s skipping the club. He might have a new girlfriend, as he’s like this recently.”"
+msgstr "“Kulübü ekiyor. Son zamanlarda hep böyle olduğuna göre yeni bir kız arkadaşı falan vardır.”"
+
+#: 凛ルート四日目-07.ks:24
+msgctxt "page1.2"
+msgid "Mitsuzuri says this as if it’s nothing, and walks to the school building."
+msgstr "Mitsuzuri bunu önemsiz bir şeymiş gibi söyleyip okul binasına doğru yürüyor."
+
+#. ses: rin0407_mit_0010  (mit)
+#: 凛ルート四日目-07.ks:29
+msgctxt "page2.0"
+msgid "“See ya. I have business in the teacher’s office.”"
+msgstr "“Görüşürüz. Öğretmenler odasında işim var.”"
+
+#: 凛ルート四日目-07.ks:31
+msgctxt "page2.1"
+msgid "Holding the key in her hand, the archery club captain leaves."
+msgstr "Elinde anahtarı tutan okçuluk kulübü kaptanı oradan ayrılıyor."
+
+#: 凛ルート四日目-07.ks:37
+msgctxt "page3.0"
+msgid "[line3]We’re at the front gate."
+msgstr "[line3]Ön kapıdayız."
+
+#: 凛ルート四日目-07.ks:38
+msgctxt "page3.1"
+msgid "Fuji-nee, Sakura, Saber, and I part with everyone else here."
+msgstr "Fuji-nee, Sakura, Saber ve ben burada diğerlerinden ayrılıyoruz."
+
+#. ses: rin0407_ote_0000  (ote)
+#: 凛ルート四日目-07.ks:43
+msgctxt "page4.0"
+msgid "“Goodbye, Sensei!”"
+msgstr "“Hoşça kalın, Sensei!”"
+
+#. ses: rin0407_ote_0010  (ote)
+#: 凛ルート四日目-07.ks:45
+msgctxt "page4.1"
+msgid "“Don’t tease Emiya, Tiger!”"
+msgstr "“Emiya'yla uğraşma, Tiger!”"
+
+#: 凛ルート四日目-07.ks:47
+msgctxt "page4.2"
+msgid "We start going down the hill with those voices in the background."
+msgstr "Arka plandaki bu sesler eşliğinde yokuştan aşağı inmeye başlıyoruz."
+
+#: 凛ルート四日目-07.ks:52
+msgctxt "page5.0"
+msgid "We keep walking."
+msgstr "Yürümeye devam ediyoruz."
+
+#: 凛ルート四日目-07.ks:58
+msgctxt "page5.1"
+msgid "Sakura and Fuji-nee are beside me, and Saber is following behind us."
+msgstr "Sakura ve Fuji-nee benim yanımda, Saber ise arkamızdan geliyor."
+
+#. ses: rin0407_tig_0000  (Taiga)
+#: 凛ルート四日目-07.ks:63
+msgctxt "page6.0"
+msgid "“[line3]Hm? Why is that girl following us?”"
+msgstr "“[line3]Hm? Şu kız neden bizi takip ediyor?”"
+
+#: 凛ルート四日目-07.ks:64
+msgctxt "page6.1"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 凛ルート四日目-07.ks:65
+msgctxt "page6.2"
+msgid "It seems she only realized it now."
+msgstr "Görünüşe göre bunu ancak şimdi fark etmiş."
+
+#. ses: rin0407_tig_0010  (Taiga)
+#: 凛ルート四日目-07.ks:70
+msgctxt "page7.0"
+msgid "“Hey, do you know her, Shirou?”"
+msgstr "“Hey, onu tanıyor musun, Shirou?”"
+
+#: 凛ルート四日目-07.ks:71
+msgctxt "page7.1"
+msgid "It’s the second time today I’ve heard that question. Thanks to Mitsuzuri letting me practice…"
+msgstr "Bugün bu soruyu ikinci kez duyuyorum. Mitsuzuri'nin bana pratik yaptırması sayesinde…"
+
+#. ses: rin0407_shi_0010  (Shirou)
+#: 凛ルート四日目-07.ks:73
+msgctxt "page7.2"
+msgid "“Yeah. I brought her here, so it’s natural for me to know her, right?”"
+msgstr "“Evet. Onu buraya ben getirdim, yani tanımam doğal, değil mi?”"
+
+#: 凛ルート四日目-07.ks:74
+msgctxt "page7.3"
+msgid "…I’m able to answer without hesitation."
+msgstr "…Hiç tereddüt etmeden cevap verebiliyorum."
+
+#. ses: rin0407_sak_0000  (Sakura)
+#: 凛ルート四日目-07.ks:79
+msgctxt "page8.0"
+msgid "“Y-Yeah… So what kind of a relationship do you have with her…?”"
+msgstr "“E-Evet… Peki onunla nasıl bir ilişkin var…?”"
+
+#. ses: rin0407_tig_0020  (Taiga)
+#: 凛ルート四日目-07.ks:82
+msgctxt "page8.1"
+msgid "“Yeah. I never heard of Shirou having a foreign friend.”"
+msgstr "“Aynen. Shirou'nun yabancı bir arkadaşı olduğunu hiç duymamıştım.”"
+
+#. ses: rin0407_shi_0020  (Shirou)
+#: 凛ルート四日目-07.ks:86
+msgctxt "page9.0"
+msgid "“No, she’s not my friend, but an acquaintance of my father. I guess she’s the daughter of a friend of my father.”"
+msgstr "“Hayır, arkadaşım değil, babamın bir tanıdığı. Sanırım babamın bir arkadaşının kızı.”"
+
+#. ses: rin0407_tig_0030  (Taiga)
+#: 凛ルート四日目-07.ks:88
+msgctxt "page9.1"
+msgid "“Kiritsugu-san? Then this girl came to visit Kiritsugu-san?”"
+msgstr "“Kiritsugu-san'ın mı? O zaman bu kız Kiritsugu-san'ı ziyarete mi geldi?”"
+
+#. ses: rin0407_shi_0030  (Shirou)
+#: 凛ルート四日目-07.ks:92
+msgctxt "page10.0"
+msgid "“Yeah. She’ll be staying at my place for a while, so please give her your best regards.”"
+msgstr "“Evet. Bir süreliğine bende kalacak, o yüzden ona iyi davranın lütfen.”"
+
+#. ses: rin0407_twf_0000  (twf)
+#: 凛ルート四日目-07.ks:99
+msgctxt "page10.1"
+msgid "““[line4]Huh?”“"
+msgstr "““[line4]Ha?”“"
+
+#: 凛ルート四日目-07.ks:102
+msgctxt "page11.0"
+msgid "Sakura and Fuji-nee give the same reaction at the same time."
+msgstr "Sakura ve Fuji-nee aynı anda aynı tepkiyi veriyorlar."
+
+#: 凛ルート四日目-07.ks:103
+msgctxt "page11.1"
+msgid "Well, it’s natural for them to be surprised."
+msgstr "Eh, şaşırmaları normal."
+
+#. ses: rin0407_tig_0040  (Taiga)
+#: 凛ルート四日目-07.ks:112
+msgctxt "page12.0"
+msgid "“Wait[line4]Shirou, are you going to be living with her[line4]!?”"
+msgstr "“Bekle[line4]Shirou, onunla birlikte mi yaşayacaksın[line4]!?”"
+
+#. ses: rin0407_shi_0040  (Shirou)
+#: 凛ルート四日目-07.ks:116
+msgctxt "page13.0"
+msgid "“No. Saber’s only staying for a short while. I’m only letting her stay here, like in a hotel. It’s nothing to be surprised about, right?”"
+msgstr "“Hayır. Saber sadece kısa bir süreliğine kalıyor. Sadece otel gibi burada kalmasına izin veriyorum. Şaşıracak bir şey yok, değil mi?”"
+
+#. ses: rin0407_sak_0020  (Sakura)
+#: 凛ルート四日目-07.ks:121
+msgctxt "page14.0"
+msgid "“…Um. She’s called Saber-san, Senpai?”"
+msgstr "“…Şey. Adı Saber-san mı, Senpai?”"
+
+#. ses: rin0407_shi_0050  (Shirou)
+#: 凛ルート四日目-07.ks:125
+msgctxt "page15.0"
+msgid "“Yeah, I know it’s [if exp=sf.gtext=='realta']an unusual[else]a strange[endif] name. I think she has some strange aspects, considering she’s not used to Japan. …Oh, she might seem a bit blunt, but she’s actually really kind. It’ll help me out if you can be friends with her, Sakura.”"
+msgstr "“Evet, [if exp=sf.gtext=='realta']alışılmadık[else]tuhaf[endif] bir isim olduğunu biliyorum. Japonya'ya alışkın olmadığı için biraz tuhaf yanları var bence. …Aa, biraz dobra görünebilir ama aslında gerçekten nazik biridir. Onunla arkadaş olursan bana çok yardımcı olursun, Sakura.”"
+
+#. ses: rin0407_sak_0030  (Sakura)
+#: 凛ルート四日目-07.ks:130
+msgctxt "page16.0"
+msgid "“…………Okay. That’s fine, but…”"
+msgstr "“…………Tamam. Sorun değil ama…”"
+
+#: 凛ルート四日目-07.ks:132
+msgctxt "page16.1"
+msgid "Sakura looks away from me and looks at Fuji-nee as if asking for help."
+msgstr "Sakura bakışlarını benden kaçırıp yardım ister gibi Fuji-nee'ye bakıyor."
+
+#. ses: rin0407_sak_0040  (Sakura)
+#: 凛ルート四日目-07.ks:137
+msgctxt "page17.0"
+msgid "“Fujimura-sensei. Will you permit Saber-san’s stay?”"
+msgstr "“Fujimura-sensei. Saber-san'ın burada kalmasına izin verecek misiniz?”"
+
+#. ses: rin0407_tig_0050  (Taiga)
+#: 凛ルート四日目-07.ks:142
+msgctxt "page18.0"
+msgid "“Hmm. I can’t approve of it as a teacher, but I can’t just ignore someone who came depending on Kiritsugu-san. …She looks dependable, so I don’t think anything will happen. Right, Shirou?”"
+msgstr "“Hmm. Bir öğretmen olarak bunu onaylayamam ama Kiritsugu-san'a güvenip gelen birini de görmezden gelemem. …Güvenilir birine benziyor, o yüzden bir şey olacağını sanmıyorum. Değil mi, Shirou?”"
+
+#: 凛ルート四日目-07.ks:144
+msgctxt "page18.1"
+msgid "Fuji-nee glances at me and asks me an impolite question."
+msgstr "Fuji-nee bana yan gözle bakıp patavatsız bir soru soruyor."
+
+#. ses: rin0407_shi_0060  (Shirou)
+#: 凛ルート四日目-07.ks:148
+msgctxt "page19.0"
+msgid "“O-Of course. She’s my guest if she’s my father’s guest. I can’t do anything impolite to her. First of all, she’s like my sister.”"
+msgstr "“E-Elbette. Babamın misafiriyse benim de misafirimdir. Ona karşı saygısızca bir şey yapamam. Her şeyden önce, o benim ablam gibi.”"
+
+#. ses: rin0407_tig_0060  (Taiga)
+#: 凛ルート四日目-07.ks:151
+msgctxt "page19.1"
+msgid "“Hmm. How old is she? She looks younger than Sakura-chan.”"
+msgstr "“Hmm. Kaç yaşında ki? Sakura-chan'dan daha küçük görünüyor.”"
+
+#. ses: rin0407_shi_0070  (Shirou)
+#: 凛ルート四日目-07.ks:155
+msgctxt "page20.0"
+msgid "“Huh? Um, I guess so.”"
+msgstr "“Ha? Şey, sanırım öyle.”"
+
+#. ses: rin0407_tig_0070  (Taiga)
+#: 凛ルート四日目-07.ks:158
+msgctxt "page20.1"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: 凛ルート四日目-07.ks:160
+msgctxt "page20.2"
+msgid "She stares at my face."
+msgstr "Gözlerini yüzüme dikiyor."
+
+#: 凛ルート四日目-07.ks:161
+msgctxt "page20.3"
+msgid "Then, once we come to the bottom of the hill…"
+msgstr "Sonra, yokuşun dibine vardığımızda…"
+
+#. ses: rin0407_tig_0080  (Taiga)
+#. ortali metin (@align)
+#: 凛ルート四日目-07.ks:171
+msgctxt "page21.0"
+msgid "“Do you like her, Shirou?”"
+msgstr "“Ondan hoşlanıyor musun, Shirou?”"
+
+#: 凛ルート四日目-07.ks:174
+msgctxt "page22.0"
+msgid "She suddenly gets me with a surprise attack."
+msgstr "Aniden sürpriz bir saldırıyla beni gafil avlıyor."
+
+#. ses: rin0407_shi_0080  (Shirou)
+#: 凛ルート四日目-07.ks:178
+msgctxt "page23.0"
+msgid "“……!!! I-I don’t know! I just met her too, so I can’t answer a question like that!!”"
+msgstr "“……!!! B-Bilmiyorum! Ben de onunla daha yeni tanıştım, böyle bir soruya cevap veremem!!”"
+
+#: 凛ルート四日目-07.ks:179
+msgctxt "page23.1"
+msgid "…Ugh, my face is burning. I bet my face is all red right now."
+msgstr "…Of, yüzüm yanıyor. Şu an yüzümün kıpkırmızı olduğuna bahse girerim."
+
+#. ses: rin0407_tig_0090  (Taiga)
+#: 凛ルート四日目-07.ks:184
+msgctxt "page24.0"
+msgid "“Hm. You’re telling the truth, but it might be possible in the future, huh?”"
+msgstr "“Hm. Doğruyu söylüyorsun ama gelecekte olabilir, ha?”"
+
+#: 凛ルート四日目-07.ks:186
+msgctxt "page24.1"
+msgid "…I don’t know what she read off of me."
+msgstr "…Yüzümden ne okuduğunu bilmiyorum."
+
+#: 凛ルート四日目-07.ks:187
+msgctxt "page24.2"
+msgid "Fuji-nee crosses her arms and grows quiet as if she’s pondering something."
+msgstr "Fuji-nee kollarını kavuşturuyor ve bir şey düşünüyormuş gibi sessizleşiyor."
+
+#: 凛ルート四日目-07.ks:196
+msgctxt "page25.0"
+msgid "To sum things up, Saber’s stay was approved."
+msgstr "Özetle, Saber'ın kalması onaylandı."
+
+#. ses: rin0407_tig_0100  (Taiga)
+#: 凛ルート四日目-07.ks:204
+msgctxt "page26.0"
+msgid "“I guess it’s fine. It’ll be a good experience if we consider this as a homestay. This place has lots of empty rooms, you know?”"
+msgstr "“Sanırım sorun yok. Bunu bir aile yanı konaklama gibi düşünürsek güzel bir deneyim olur. Bu evde bir sürü boş oda var, biliyorsun değil mi?”"
+
+#: 凛ルート四日目-07.ks:208
+msgctxt "page27.0"
+msgid "Fuji-nee makes up her mind."
+msgstr "Fuji-nee kararını veriyor."
+
+#: 凛ルート四日目-07.ks:209
+msgctxt "page27.1"
+msgid "Sakura was silent the whole time, but…"
+msgstr "Sakura tüm bu süre boyunca sessizdi ama…"
+
+#. ses: rin0407_sak_0050  (Sakura)
+#: 凛ルート四日目-07.ks:212
+msgctxt "page27.2"
+msgid "“Okay. It’s not something I can protest about.”"
+msgstr "“Tamam. Benim itiraz edebileceğim bir şey değil.”"
+
+#: 凛ルート四日目-07.ks:213
+msgctxt "page27.3"
+msgid "…It seems she understood in the end."
+msgstr "…Görünüşe göre sonunda anlayışla karşıladı."
+
+#: 凛ルート四日目-07.ks:221
+msgctxt "page28.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-07.ks:222
+msgctxt "page28.1"
+msgid "So, it’s dinnertime now."
+msgstr "Ve şimdi akşam yemeği vakti."
+
+#: 凛ルート四日目-07.ks:223
+msgctxt "page28.2"
+msgid "I put extra effort into it, as a welcome party for Saber and as thanks for last night."
+msgstr "Saber için bir hoş geldin yemeği ve dün gece için bir teşekkür olarak ekstra özen gösterdim."
+
+#: 凛ルート四日目-07.ks:226
+msgctxt "page29.0"
+msgid "I began by preparing a minced bonito salad, then fried chicken with a zesty spring onion sauce, a classic meat-and-potato stew, and to top it all off, a variety of tempura including shrimp."
+msgstr "İşe doğranmış palamut salatasıyla başladım, ardından lezzetli taze soğan soslu kızarmış tavuk, klasik bir etli patates yemeği ve hepsinin üstüne karidesli olanlar da dâhil çeşit çeşit tempura hazırladım."
+
+#: 凛ルート四日目-07.ks:227
+msgctxt "page29.1"
+msgid "I went all-out on this meal, to the point that the variety of dishes is downright sinful, but…"
+msgstr "Bu yemekte tüm hünerimi sergiledim, öyle ki yemek çeşitliliği resmen günah derecesinde ama…"
+
+#: 凛ルート四日目-07.ks:231
+msgctxt "page30.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 凛ルート四日目-07.ks:247
+msgctxt "page30.1"
+msgid "…It ended without anyone saying anything."
+msgstr "…Kimse tek kelime etmeden sona erdi."
+
+#. ses: rin0407_shi_0090  (Shirou)
+#: 凛ルート四日目-07.ks:256
+msgctxt "page31.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 凛ルート四日目-07.ks:258
+msgctxt "page31.1"
+msgid "I wash the dishes in the kitchen."
+msgstr "Mutfakta bulaşıkları yıkıyorum."
+
+#: 凛ルート四日目-07.ks:259
+msgctxt "page31.2"
+msgid "It’s not like I was hoping for a cheerful dinner from the very first day, but couldn’t there have been a bit more conversation?"
+msgstr "Daha ilk günden neşeli bir akşam yemeği umduğumdan değil ama biraz daha sohbet edilemez miydi?"
+
+#: 凛ルート四日目-07.ks:262
+msgctxt "page32.0"
+msgid "I think today’s tempura was really well made."
+msgstr "Bence bugünkü tempura gerçekten çok güzel olmuştu."
+
+#: 凛ルート四日目-07.ks:263
+msgctxt "page32.1"
+msgid "They weren't curled up, and the batter was crispy."
+msgstr "Hiç kıvrılmamışlardı ve hamuru çıtır çıtırdı."
+
+#: 凛ルート四日目-07.ks:264
+msgctxt "page32.2"
+msgid "It was perfectly made, so they should’ve at least said something."
+msgstr "Kusursuz yapılmıştı, o yüzden en azından bir şey söylemeleri gerekirdi."
+
+#. ses: rin0407_shi_0100  (Shirou)
+#: 凛ルート四日目-07.ks:268
+msgctxt "page33.0"
+msgid "“…But they did finish all of it. What’s up with ‘more, please’ (3 times) being the only thing that was said?”"
+msgstr "“…Ama hepsini bitirdiler. Tek söylenen şeyin ‘bir tabak daha, lütfen’ (3 kez) olması da neyin nesi?”"
+
+#: 凛ルート四日目-07.ks:270
+msgctxt "page33.1"
+msgid "……"
+msgstr "……"
+
+#: 凛ルート四日目-07.ks:271
+msgctxt "page33.2"
+msgid "Cleaning up after four people takes a bit of effort."
+msgstr "Dört kişinin arkasını toplamak biraz zahmetli oluyor."
+
+#: 凛ルート四日目-07.ks:272
+msgctxt "page33.3"
+msgid "Actually… Could there be a meaning behind the fact that Sakura is not coming to help me tonight?"
+msgstr "Aslında… Sakura'nın bu gece bana yardım etmeye gelmemesinin ardında bir anlam olabilir mi?"
+
+#. ses: rin0407_shi_0110  (Shirou)
+#: 凛ルート四日目-07.ks:285
+msgctxt "page34.0"
+msgid "“Well. Dinner’s over, so I guess it’s time now.”"
+msgstr "“Eh. Akşam yemeği bitti, sanırım artık vakit geldi.”"
+
+#: 凛ルート四日目-07.ks:289
+msgctxt "page34.1"
+msgid "Fuji-nee looks at the clock while drinking her tea."
+msgstr "Fuji-nee çayını içerken saate bakıyor."
+
+#: 凛ルート四日目-07.ks:291
+msgctxt "page34.2"
+msgid "It’s past nine o’clock."
+msgstr "Saat dokuzu geçmiş."
+
+#: 凛ルート四日目-07.ks:292
+msgctxt "page34.3"
+msgid "They usually go home around this time."
+msgstr "Genellikle bu saatlerde eve dönerler."
+
+#. ses: rin0407_shi_0120  (Shirou)
+#: 凛ルート四日目-07.ks:301
+msgctxt "page35.0"
+msgid "“Fuji-nee. Can you walk Sakura home if you’re gonna go home?”"
+msgstr "“Fuji-nee. Eve gideceksen Sakura'ya evine kadar eşlik edebilir misin?”"
+
+#: 凛ルート四日目-07.ks:303
+msgctxt "page35.1"
+msgid "I call out to her while doing the dishes in the kitchen."
+msgstr "Mutfakta bulaşıkları yıkarken ona sesleniyorum."
+
+#: 凛ルート四日目-07.ks:304
+msgctxt "page35.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-07.ks:305
+msgctxt "page35.3"
+msgid "There’s no reply."
+msgstr "Cevap yok."
+
+#: 凛ルート四日目-07.ks:306
+msgctxt "page35.4"
+msgid "Fuji-nee is watching TV like she didn’t hear me."
+msgstr "Fuji-nee beni duymamış gibi televizyon izliyor."
+
+#. ses: rin0407_shi_0130  (Shirou)
+#: 凛ルート四日目-07.ks:315
+msgctxt "page36.0"
+msgid "“…Hello? Didn’t you hear me, Fujimura-sensei?”"
+msgstr "“…Alo? Beni duymadın mı, Fujimura-sensei?”"
+
+#: 凛ルート四日目-07.ks:317
+msgctxt "page36.1"
+msgid "I go to the living room and tap her head."
+msgstr "Oturma odasına geçip kafasına hafifçe dokunuyorum."
+
+#: 凛ルート四日目-07.ks:318
+msgctxt "page36.2"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: rin0407_tig_0110  (Taiga)
+#: 凛ルート四日目-07.ks:321
+msgctxt "page36.3"
+msgid "“I’m sorry, but I can’t do that. I won’t be able to take Sakura-chan home for a while.”"
+msgstr "“Üzgünüm ama bunu yapamam. Bir süreliğine Sakura-chan'ı eve götüremeyeceğim.”"
+
+#. ses: rin0407_shi_0140  (Shirou)
+#: 凛ルート四日目-07.ks:325
+msgctxt "page37.0"
+msgid "“Why? Do you have to do something?”"
+msgstr "“Neden? Yapman gereken bir iş mi var?”"
+
+#. ses: rin0407_tig_0120  (Taiga)
+#: 凛ルート四日目-07.ks:328
+msgctxt "page37.1"
+msgid "“Um. No, it’s because I’ll be staying here starting tonight.”"
+msgstr "“Şey. Hayır, çünkü bu geceden itibaren burada kalacağım.”"
+
+#: 凛ルート四日目-07.ks:330
+msgctxt "page37.2"
+msgid "It’s as if it’s already decided."
+msgstr "Sanki bu çoktan kararlaştırılmış gibi."
+
+#. ses: rin0407_shi_0150  (Shirou)
+#: 凛ルート四日目-07.ks:334
+msgctxt "page38.0"
+msgid "“[line8]Excuse me?”"
+msgstr "“[line8]Efendim?”"
+
+#. ses: rin0407_tig_0130  (Taiga)
+#: 凛ルート四日目-07.ks:340
+msgctxt "page38.1"
+msgid "“How about you join us, Sakura-chan? I can contact your place if you want. It’s more fun for all of us to be here, right?”"
+msgstr "“Sen de bize katılmaya ne dersin, Sakura-chan? İstersen senin evini arayıp haber verebilirim. Hepimizin burada olması daha eğlenceli, değil mi?”"
+
+#. ses: rin0407_sak_0060  (Sakura)
+#: 凛ルート四日目-07.ks:350
+msgctxt "page39.0"
+msgid "“Oh…… Y-Yes, please! You’re really dependable, Fujimura-sensei!”"
+msgstr "“Aa…… E-Evet, lütfen! Gerçekten çok güvenilirsiniz, Fujimura-sensei!”"
+
+#: 凛ルート四日目-07.ks:351
+msgctxt "page39.1"
+msgid "Wait."
+msgstr "Bekle."
+
+#: 凛ルート四日目-07.ks:352
+msgctxt "page39.2"
+msgid "Why is Sakura so enthusiastic?"
+msgstr "Sakura neden bu kadar hevesli?"
+
+#. ses: rin0407_tig_0140  (Taiga)
+#: 凛ルート四日目-07.ks:357
+msgctxt "page40.0"
+msgid "“All right. We can use the tatami room in the back! There’s enough futons for all of us! That’s fine with you, right, Saber-chan?”"
+msgstr "“Pekâlâ. Arkadaki tatami odasını kullanabiliriz! Hepimize yetecek kadar futon var! Senin için de sorun yok, değil mi, Saber-chan?”"
+
+#: 凛ルート四日目-07.ks:358
+msgctxt "page40.1"
+msgid "Is it just me or does it sound more like an order?"
+msgstr "Bana mı öyle geliyor yoksa bu daha çok bir emir gibi mi duyuluyor?"
+
+#: 凛ルート四日目-07.ks:365
+msgctxt "page41.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート四日目-07.ks:367
+msgctxt "page41.1"
+msgid "Saber’s looking at me as if asking for help."
+msgstr "Saber yardım ister gibi bana bakıyor."
+
+#. ses: rin0407_sav_0000  (sav)
+#: 凛ルート四日目-07.ks:372
+msgctxt "page42.0"
+msgid "“…This will be a problem, Shirou. I am to protect you. I cannot do so if I am in the same room as them. And I would not know how to interact with them.”"
+msgstr "“…Bu bir sorun olacak, Shirou. Seni korumam gerekiyor. Onlarla aynı odada olursam bunu yapamam. Ayrıca onlarla nasıl iletişim kuracağımı da bilmiyorum.”"
+
+#. ses: rin0407_shi_0160  (Shirou)
+#: 凛ルート四日目-07.ks:376
+msgctxt "page43.0"
+msgid "“…Sorry. I can’t stop Fuji-nee."
+msgstr "“…Üzgünüm. Fuji-nee'yi durduramam."
+
+#. ses: rin0407_shi_0170  (Shirou)
+#: 凛ルート四日目-07.ks:378
+msgctxt "page43.1"
+msgid "And it sounds like Fuji-nee’s using this proposal as an exchange."
+msgstr "Hem Fuji-nee bu teklifi bir takas gibi kullanıyor sanki."
+
+#. ses: rin0407_shi_0180  (Shirou)
+#: 凛ルート四日目-07.ks:380
+msgctxt "page43.2"
+msgid "She’ll probably take back letting you stay here if I refuse. We’ll end up sleeping in the streets if that happens.”"
+msgstr "Reddedersem burada kalmana izin vermekten vazgeçer muhtemelen. Öyle olursa sokaklarda yatmak zorunda kalırız.”"
+
+#. ses: rin0407_sav_0010  (sav)
+#: 凛ルート四日目-07.ks:385
+msgctxt "page44.0"
+msgid "“…That is a problem as well. The boundary field here is excellent. This location is a good base. You are well prepared here for any surprise attack.”"
+msgstr "“…Bu da bir sorun. Buradaki Sınır Alanı mükemmel. Bu konum iyi bir üs. Herhangi bir sürpriz saldırıya karşı burada iyi hazırlanmış durumdasın.”"
+
+#. ses: rin0407_shi_0190  (Shirou)
+#: 凛ルート四日目-07.ks:389
+msgctxt "page45.0"
+msgid "“…I see. Then please just hang in there for that reason. We should be able to meet up quickly as long as we’re here."
+msgstr "“…Anlıyorum. O zaman lütfen sırf bu sebeple biraz dayan. Burada olduğumuz sürece hızla buluşabiliriz."
+
+#. ses: rin0407_shi_0200  (Shirou)
+#: 凛ルート四日目-07.ks:391
+msgctxt "page45.1"
+msgid "…Um, it’s hard work to keep Fuji-nee company, but just say you don’t understand Japanese if she troubles you.”"
+msgstr "…Şey, Fuji-nee'ye eşlik etmek zor iştir ama canını sıkarsa Japonca anlamadığını söyle gitsin.”"
+
+#. ses: rin0407_tig_0150  (Taiga)
+#: 凛ルート四日目-07.ks:401
+msgctxt "page46.0"
+msgid "“Hey, stop whispering over there."
+msgstr "“Hey, orada fısıldaşmayı kesin."
+
+#. ses: rin0407_tig_0160  (Taiga)
+#: 凛ルート四日目-07.ks:403
+msgctxt "page46.1"
+msgid "Come this way, Saber-chan. Shirou’s a boy, so he can be by himself, right?”"
+msgstr "Bu tarafa gel, Saber-chan. Shirou erkek, tek başına kalabilir, değil mi?”"
+
+#: 凛ルート四日目-07.ks:412
+msgctxt "page46.2"
+msgid "Fuji-nee pulls Saber to her."
+msgstr "Fuji-nee, Saber'ı kendine doğru çekiyor."
+
+#: 凛ルート四日目-07.ks:415
+msgctxt "page47.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-07.ks:416
+msgctxt "page47.1"
+msgid "It’s all decided."
+msgstr "Her şey kararlaştırıldı."
+
+#: 凛ルート四日目-07.ks:417
+msgctxt "page47.2"
+msgid "Saber’s stay is approved, Fuji-nee is staying, and Sakura is going to keep them company as well."
+msgstr "Saber'ın kalması onaylandı, Fuji-nee burada kalıyor ve Sakura da onlara eşlik edecek."
+
+#: 凛ルート四日目-07.ks:418
+msgctxt "page47.3"
+msgid "The population here has increased drastically in just one day."
+msgstr "Buradaki nüfus sadece bir günde ciddi şekilde arttı."
+
+#: 凛ルート四日目-07.ks:420
+msgctxt "page47.4"
+msgid "Hmm… This place really is like a hotel now…"
+msgstr "Hmm… Burası artık gerçekten de bir otel gibi oldu…"
+

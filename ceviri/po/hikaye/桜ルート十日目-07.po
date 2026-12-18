@@ -1,0 +1,646 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1007_shi_0000  (Shirou)
+#: 桜ルート十日目-07.ks:12
+msgctxt "page0.0"
+msgid "“Let’s get back on topic. About our future course of action… First of all, you’re not to go out of this house, Sakura. It’s too dangerous for you to meet Zouken. I’ll handle him.”"
+msgstr "“Konuya dönelim. Gelecekteki hareket planımız… Önce, Sakura, sen bu evden çıkmayacaksın. Zouken'le karşılaşman çok tehlikeli. Onunla ben ilgileneceğim.”"
+
+#. ses: sak1007_rad_0000  (rad)
+#: 桜ルート十日目-07.ks:17
+msgctxt "page1.0"
+msgid "“That is a proper approach. But how will you defeat that magus? Do you have any thoughts?”"
+msgstr "“Bu yerinde bir yaklaşım. Ama o büyücüyü nasıl yeneceksiniz? Bir fikriniz var mı?”"
+
+#: 桜ルート十日目-07.ks:18
+msgctxt "page1.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-07.ks:19
+msgctxt "page1.2"
+msgid "…I hesitate to answer if she asks me like that."
+msgstr "…Böyle sorarsa cevap vermekte tereddüt ediyorum."
+
+#: 桜ルート十日目-07.ks:20
+msgctxt "page1.3"
+msgid "There are several possibilities, but I haven’t put any thought into them."
+msgstr "Birkaç ihtimal var ama üzerine pek düşünmedim."
+
+#. ses: sak1007_shi_0010  (Shirou)
+#: 桜ルート十日目-07.ks:25
+msgctxt "page2.0"
+msgid "“That’s[line4]”"
+msgstr "“Bu[line4]”"
+
+#: 桜ルート十日目-07.ks:26
+msgctxt "page2.1"
+msgid "…The choice will likely determine our fate."
+msgstr "…Seçim muhtemelen kaderimizi belirleyecek."
+
+#: 桜ルート十日目-07.ks:27
+msgctxt "page2.2"
+msgid "There are many choices."
+msgstr "Birçok seçenek var."
+
+#: 桜ルート十日目-07.ks:28
+msgctxt "page2.3"
+msgid "Of them all, the most realistic and reliable method would be…"
+msgstr "Hepsi içinde en gerçekçi ve güvenilir yöntem…"
+
+#. ses: sak1007_shi_0020  (Shirou)
+#: 桜ルート十日目-07.ks:32
+msgctxt "page3.0"
+msgid "“[line4]I think I should cooperate with another Master."
+msgstr "“[line4]Bence başka bir Efendiyle iş birliği yapmalıyım."
+
+#. ses: sak1007_shi_0030  (Shirou)
+#: 桜ルート十日目-07.ks:34
+msgctxt "page3.1"
+msgid "She may not become our ally, but she may help us defeat Zouken if we tell her about the current situation.”"
+msgstr "Müttefikimiz olmayabilir ama mevcut durumu anlatırsak Zouken'i yenmemize yardım edebilir.”"
+
+#. ses: sak1007_sak_0000  (Sakura)
+#: 桜ルート十日目-07.ks:39
+msgctxt "page4.0"
+msgid "“Another Master… Do you mean Tohsaka-senpai?”"
+msgstr "“Başka bir Efendi… Tohsaka-senpai'yi mi kastediyorsunuz?”"
+
+#. ses: sak1007_shi_0040  (Shirou)
+#: 桜ルート十日目-07.ks:41
+msgctxt "page4.1"
+msgid "“Eh? No, it’s not Tohsaka. I know Berserker’s Master. Her name’s Illya, and I know she’ll listen to me if I go to her and talk.”"
+msgstr "“Ha? Hayır, Tohsaka değil. Berserker'ın Efendisini tanıyorum. Adı Illya ve yanına gidip konuşursam beni dinleyeceğini biliyorum.”"
+
+#: 桜ルート十日目-07.ks:45
+msgctxt "page5.0"
+msgid "…And to be honest, I can’t leave her all by herself."
+msgstr "…Dürüst olmak gerekirse onu tek başına bırakamam."
+
+#: 桜ルート十日目-07.ks:46
+msgctxt "page5.1"
+msgid "Leaving Tohsaka aside, I don’t know what Zouken will do."
+msgstr "Tohsaka bir yana, Zouken'in ne yapacağını bilmiyorum."
+
+#: 桜ルート十日目-07.ks:47
+msgctxt "page5.2"
+msgid "He’s the kind of guy that would implant a worm in Sakura and force her to fight."
+msgstr "Sakura'ya bir kurt yerleştirip savaşmaya zorlayacak türden biri o."
+
+#: 桜ルート十日目-07.ks:48
+msgctxt "page5.3"
+msgid "Illya and Berserker should be many times stronger than Zouken in combat, but we’re talking about that monster. I’m sure he will use any means possible precisely because he can’t beat them in combat."
+msgstr "Illya ve Berserker savaşta Zouken'den kat kat güçlü olmalı ama konu o canavar. Savaşta yenemeyeceği için tam da her yolu deneyeceğine eminim."
+
+#: 桜ルート十日目-07.ks:49
+msgctxt "page5.4"
+msgid "So even those two should be careful."
+msgstr "Yani o ikisi bile dikkatli olmalı."
+
+#. ses: sak1007_rad_0010  (rad)
+#: 桜ルート十日目-07.ks:54
+msgctxt "page6.0"
+msgid "“Berserker… You believe that mad warrior will become our ally?”"
+msgstr "“Berserker… O deli savaşçının müttefikimiz olacağına mı inanıyorsunuz?”"
+
+#. ses: sak1007_shi_0050  (Shirou)
+#: 桜ルート十日目-07.ks:56
+msgctxt "page6.1"
+msgid "“They may not become our ally, but they should at least overlook us for a while. And even if we can’t cooperate, I want to warn them at the very least.”"
+msgstr "“Müttefik olmayabilirler ama en azından bir süre bizi görmezden gelmeliler. İş birliği yapamasak bile en azından onları uyarmak istiyorum.”"
+
+#: 桜ルート十日目-07.ks:59
+msgctxt "page7.0"
+msgid "The girl that came to this town alone."
+msgstr "Bu şehre tek başına gelen kız."
+
+#: 桜ルート十日目-07.ks:60
+msgctxt "page7.1"
+msgid "Illya was raised as a Master and crowned with the name Einzbern, so she’s not a total stranger to me."
+msgstr "Illya bir Efendi olarak yetiştirilmiş ve Einzbern adıyla taçlandırılmış, yani bana tamamen yabancı değil."
+
+#. ses: sak1007_sak_0010  (Sakura)
+#: 桜ルート十日目-07.ks:65
+msgctxt "page8.0"
+msgid "“…I see. But Senpai, do you know where this Illya person is?”"
+msgstr "“…Anlıyorum. Ama Senpai, bu Illya denen kişinin nerede olduğunu biliyor musunuz?”"
+
+#. ses: sak1007_shi_0060  (Shirou)
+#: 桜ルート十日目-07.ks:67
+msgctxt "page8.1"
+msgid "“Yeah, she showed me once before. I remember the way. It’s a big forest, so I don’t think it’ll go exactly as planned, but I should make it in half a day.”"
+msgstr "“Evet, bir keresinde bana göstermişti. Yolu hatırlıyorum. Büyük bir orman, o yüzden tam planlandığı gibi gitmez sanırım ama yarım günde varmalıyım.”"
+
+#. ses: sak1007_sak_0020  (Sakura)
+#: 桜ルート十日目-07.ks:72
+msgctxt "page9.0"
+msgid "“Half a day… That means you’re going to set out now?”"
+msgstr "“Yarım gün… Yani şimdi yola çıkacaksınız?”"
+
+#. ses: sak1007_shi_0070  (Shirou)
+#: 桜ルート十日目-07.ks:74
+msgctxt "page9.1"
+msgid "“Yeah. They say to strike while the iron’s hot, and if I head out now, I should be back by nightfall.”"
+msgstr "“Evet. Demir tavında dövülür derler, şimdi çıkarsam akşama kadar dönmüş olurum.”"
+
+#: 桜ルート十日目-07.ks:82
+msgctxt "page10.0"
+msgid "I was pressed to make a decision, but this is good."
+msgstr "Karar vermeye zorlanmıştım ama bu iyi."
+
+#: 桜ルート十日目-07.ks:83
+msgctxt "page10.1"
+msgid "Illya helped me yesterday, so I want to thank her for that."
+msgstr "Illya dün bana yardım etti, bu yüzden ona teşekkür etmek istiyorum."
+
+#: 桜ルート十日目-07.ks:86
+msgctxt "page11.0"
+msgid "…And."
+msgstr "…Ve."
+
+#: 桜ルート十日目-07.ks:87
+msgctxt "page11.1"
+msgid "It might prove fatal for her if I don’t tell her about Matou Zouken and that mysterious shadow."
+msgstr "Ona Matou Zouken'i ve o gizemli gölgeyi anlatmazsam bu onun için ölümcül olabilir."
+
+#. ses: sak1007_shi_0080  (Shirou)
+#: 桜ルート十日目-07.ks:91
+msgctxt "page12.0"
+msgid "“I’m gonna get going. I’ll come back as quickly as possible, so you rest in your room.”"
+msgstr "“Ben gidiyorum. Mümkün olduğunca çabuk döneceğim, sen odanda dinlen.”"
+
+#. ses: sak1007_sak_0030  (Sakura)
+#: 桜ルート十日目-07.ks:94
+msgctxt "page12.1"
+msgid "“[line3]Okay, Senpai. Then please, at least take Rider with you. She can protect you from anything that might happen.”"
+msgstr "“[line3]Tamam, Senpai. O hâlde lütfen en azından Rider'ı yanınıza alın. Olabilecek her şeyden sizi koruyabilir.”"
+
+#. ses: sak1007_shi_0090  (Shirou)
+#: 桜ルート十日目-07.ks:98
+msgctxt "page13.0"
+msgid "“Oh, yeah. That’s safer for me.”"
+msgstr "“Ah, evet. Bu benim için daha güvenli.”"
+
+#: 桜ルート十日目-07.ks:99
+msgctxt "page13.1"
+msgid "…But I can’t agree to that."
+msgstr "…Ama buna razı olamam."
+
+#: 桜ルート十日目-07.ks:100
+msgctxt "page13.2"
+msgid "Sakura is also in danger."
+msgstr "Sakura da tehlikede."
+
+#: 桜ルート十日目-07.ks:101
+msgctxt "page13.3"
+msgid "No, she’s in greater danger because she can’t oppose Zouken if she meets him."
+msgstr "Hayır, o daha büyük tehlikede çünkü Zouken'le karşılaşırsa ona karşı koyamaz."
+
+#. ses: sak1007_shi_0100  (Shirou)
+#: 桜ルート十日目-07.ks:105
+msgctxt "page14.0"
+msgid "“No, you protect Sakura, Rider."
+msgstr "“Hayır, Sakura'yı sen koru, Rider."
+
+#. ses: sak1007_shi_0110  (Shirou)
+#: 桜ルート十日目-07.ks:107
+msgctxt "page14.1"
+msgid "If Zouken comes, try to avoid battle since that uses your magical energy. Instead, carry Sakura and run away. I’m sure they can’t catch up to you.”"
+msgstr "Zouken gelirse savaşmaktan kaçın, çünkü bu büyü enerjini tüketir. Bunun yerine Sakura'yı taşıyıp kaç. Seni yakalayamayacaklarına eminim.”"
+
+#: 桜ルート十日目-07.ks:109
+msgctxt "page14.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-07.ks:110
+msgctxt "page14.3"
+msgid "Rider nods obediently, apparently thinking the same thing."
+msgstr "Rider itaatkârca başını sallıyor, görünüşe göre aynı şeyi düşünüyor."
+
+#. ses: sak1007_shi_0120  (Shirou)
+#: 桜ルート十日目-07.ks:114
+msgctxt "page15.0"
+msgid "“See, Rider’s saying the same thing. You’ll be staying home for today.”"
+msgstr "“Gördün mü, Rider de aynı şeyi söylüyor. Bugün evde kalacaksın.”"
+
+#. ses: sak1007_sak_0040  (Sakura)
+#: 桜ルート十日目-07.ks:117
+msgctxt "page15.1"
+msgid "“……But it’s dangerous for you too. That forest right now is…”"
+msgstr "“……Ama sizin için de tehlikeli. Şu an o orman…”"
+
+#. ses: sak1007_shi_0130  (Shirou)
+#: 桜ルート十日目-07.ks:119
+msgctxt "page15.2"
+msgid "“Don’t worry. I’ll run away if I think it’s dangerous. And Illya isn’t interested in anyone that’s not a Master. It’s not dangerous for me since I’m not a Master anymore.”"
+msgstr "“Merak etme. Tehlikeli olduğunu düşünürsem kaçarım. Hem Illya, Efendi olmayan kimseyle ilgilenmez. Artık Efendi olmadığım için bana tehlike yok.”"
+
+#: 桜ルート十日目-07.ks:126
+msgctxt "page16.0"
+msgid "I pat her on the shoulder and leave the living room."
+msgstr "Omzuna hafifçe vurup oturma odasından çıkıyorum."
+
+#: 桜ルート十日目-07.ks:129
+msgctxt "page16.1"
+msgid "[line3]Well."
+msgstr "[line3]Neyse."
+
+#: 桜ルート十日目-07.ks:130
+msgctxt "page16.2"
+msgid "I’ll go to the shed first and find something I can use as a weapon."
+msgstr "Önce depoya gidip silah olarak kullanabileceğim bir şey bulacağım."
+
+#: 桜ルート十日目-07.ks:139
+msgctxt "page17.0"
+msgid "Sakura sees me off as I go."
+msgstr "Giderken Sakura beni uğurluyor."
+
+#: 桜ルート十日目-07.ks:140
+msgctxt "page17.1"
+msgid "A shinai bag with two wooden swords inside and another bag filled with light food are the only things I’m carrying."
+msgstr "İçinde iki tahta kılıç olan bir shinai çantası ve hafif yiyecekle dolu başka bir çanta, taşıdığım tek şeyler."
+
+#: 桜ルート十日目-07.ks:141
+msgctxt "page17.2"
+msgid "I didn’t bring a map or a compass."
+msgstr "Harita ya da pusula getirmedim."
+
+#: 桜ルート十日目-07.ks:142
+msgctxt "page17.3"
+msgid "It’s a route Illya showed me with her magic. So all I can rely on is my memory and my instinct."
+msgstr "Illya'nın büyüsüyle bana gösterdiği bir güzergâh. O yüzden güvenebileceğim tek şey hafızam ve içgüdüm."
+
+#. ses: sak1007_shi_0140  (Shirou)
+#: 桜ルート十日目-07.ks:146
+msgctxt "page18.0"
+msgid "“…It’s before ten. An hour on the taxi, and four hours on foot…”"
+msgstr "“…Saat ona gelmeden. Taksiyle bir saat, yayan dört saat…”"
+
+#: 桜ルート十日目-07.ks:147
+msgctxt "page18.1"
+msgid "I hope that’s all the time it’ll take."
+msgstr "Umarım sadece o kadar sürer."
+
+#: 桜ルート十日目-07.ks:150
+msgctxt "page19.0"
+msgid "I’ll ask the taxi driver to go slow and find the entrance to the forest."
+msgstr "Taksi şoföründen yavaş gitmesini isteyip ormanın girişini bulacağım."
+
+#: 桜ルート十日目-07.ks:151
+msgctxt "page19.1"
+msgid "I’ll get off the taxi when I find the entrance, and continue on foot from there."
+msgstr "Girişi bulunca taksiden inip oradan yayan devam edeceğim."
+
+#: 桜ルート十日目-07.ks:152
+msgctxt "page19.2"
+msgid "[line3]I’ll make it to Illya’s castle before sunset if I take the shortest route."
+msgstr "[line3]En kısa yoldan gidersem gün batmadan Illya'nın şatosuna varırım."
+
+#: 桜ルート十日目-07.ks:153
+msgctxt "page19.3"
+msgid "I’ll figure out what to do next once I’ve met Illya."
+msgstr "Illya'yla görüştükten sonra ne yapacağımı düşünürüm."
+
+#. ses: sak1007_rad_0020  (rad)
+#: 桜ルート十日目-07.ks:158
+msgctxt "page20.0"
+msgid "“[line4]Shirou.”"
+msgstr "“[line4]Shirou.”"
+
+#. ses: sak1007_shi_0150  (Shirou)
+#: 桜ルート十日目-07.ks:160
+msgctxt "page20.1"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 桜ルート十日目-07.ks:161
+msgctxt "page20.2"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 桜ルート十日目-07.ks:162
+msgctxt "page20.3"
+msgid "I hear a familiar voice from behind me."
+msgstr "Arkamdan tanıdık bir ses duyuyorum."
+
+#: 桜ルート十日目-07.ks:163
+msgctxt "page20.4"
+msgid "It sounds practical, and cold depending on how you hear it."
+msgstr "Pratik ve nasıl duyduğuna bağlı olarak soğuk bir ses."
+
+#: 桜ルート十日目-07.ks:164
+msgctxt "page20.5"
+msgid "But my name is said politely, with as much intimacy as she can show."
+msgstr "Ama adım, gösterebildiği kadar yakınlıkla, nazikçe söyleniyor."
+
+#. ses: sak1007_shi_0160  (Shirou)
+#: 桜ルート十日目-07.ks:168
+msgctxt "page21.0"
+msgid "“[line4]Sab…”"
+msgstr "“[line4]Sab…”"
+
+#: 桜ルート十日目-07.ks:169
+msgctxt "page21.1"
+msgid "I almost say the name, voicing my impossible wish."
+msgstr "Neredeyse o ismi söylüyorum, imkânsız dileğimi dile getiriyorum."
+
+#. ses: sak1007_rad_0030  (rad)
+#: 桜ルート十日目-07.ks:177
+msgctxt "page21.2"
+msgid "“Wait. I must speak with you before you leave.”"
+msgstr "“Bekleyin. Gitmeden önce sizinle konuşmam gerek.”"
+
+#. ses: sak1007_shi_0170  (Shirou)
+#: 桜ルート十日目-07.ks:182
+msgctxt "page22.0"
+msgid "“[line4]Ri… der.”"
+msgstr "“[line4]Ri… der.”"
+
+#: 桜ルート十日目-07.ks:183
+msgctxt "page22.1"
+msgid "I turn around and accept reality."
+msgstr "Dönüp gerçeği kabulleniyorum."
+
+#: 桜ルート十日目-07.ks:184
+msgctxt "page22.2"
+msgid "Rider is in front of me."
+msgstr "Rider önümde duruyor."
+
+#: 桜ルート十日目-07.ks:185
+msgctxt "page22.3"
+msgid "The girl who used to call me with that tone is no longer in this world."
+msgstr "Bana o tonla seslenen kız artık bu dünyada değil."
+
+#. ses: sak1007_shi_0180  (Shirou)
+#: 桜ルート十日目-07.ks:189
+msgctxt "page23.0"
+msgid "“Fine, but what is it? I’m in a hurry, so please make it short.”"
+msgstr "“Peki, ne var? Acelem var, lütfen kısa kes.”"
+
+#. ses: sak1007_rad_0040  (rad)
+#: 桜ルート十日目-07.ks:192
+msgctxt "page23.1"
+msgid "“I only have one question. You said you will protect Sakura. But I have not heard your reasons for doing so, Emiya Shirou.”"
+msgstr "“Yalnızca bir sorum var. Sakura'yı koruyacağınızı söylediniz. Ama bunun nedenlerini duymadım, Emiya Shirou.”"
+
+#. ses: sak1007_shi_0190  (Shirou)
+#: 桜ルート十日目-07.ks:196
+msgctxt "page24.0"
+msgid "“Are you saying you can’t trust me?”"
+msgstr "“Bana güvenemediğini mi söylüyorsun?”"
+
+#. ses: sak1007_rad_0050  (rad)
+#: 桜ルート十日目-07.ks:198
+msgctxt "page24.1"
+msgid "“Correct. I do not know you as well as Sakura does.”"
+msgstr "“Doğru. Sizi Sakura kadar iyi tanımıyorum.”"
+
+#: 桜ルート十日目-07.ks:199
+msgctxt "page24.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-07.ks:202
+msgctxt "page25.0"
+msgid "That’s a natural question."
+msgstr "Doğal bir soru."
+
+#: 桜ルート十日目-07.ks:203
+msgctxt "page25.1"
+msgid "Rider protects Sakura, not me."
+msgstr "Rider Sakura'yı koruyor, beni değil."
+
+#: 桜ルート十日目-07.ks:204
+msgctxt "page25.2"
+msgid "As a potential ally, she just wants to know my intentions."
+msgstr "Olası bir müttefik olarak sadece niyetimi bilmek istiyor."
+
+#. ses: sak1007_shi_0200  (Shirou)
+#: 桜ルート十日目-07.ks:208
+msgctxt "page26.0"
+msgid "“……Phew. I’ll only say this once, so don’t ask me about this again. It’s not that I’m putting undue importance on it. It’s just not something to go around telling people.”"
+msgstr "“……Off. Bunu sadece bir kez söyleyeceğim, o yüzden tekrar sorma. Gereksiz önem verdiğimden değil. Sadece etrafa anlatılacak bir şey değil.”"
+
+#: 桜ルート十日目-07.ks:210
+msgctxt "page26.1"
+msgid "“………”"
+msgstr "“………”"
+
+#. ses: sak1007_shi_0210  (Shirou)
+#: 桜ルート十日目-07.ks:214
+msgctxt "page27.0"
+msgid "“[line3]Look. I like Sakura. Not only that."
+msgstr "“[line3]Bak. Sakura'dan hoşlanıyorum. Sadece bu da değil."
+
+#. ses: sak1007_shi_0220  (Shirou)
+#: 桜ルート十日目-07.ks:216
+msgctxt "page27.1"
+msgid "[if exp=sf.ghentai]I had sex with her last night.”[else]Last night, I gave her my magical energy[line4]”[endif]"
+msgstr "[if exp=sf.ghentai]Dün gece onunla seks yaptım.”[else]Dün gece ona büyü enerjimi verdim[line4]”[endif]"
+
+#. ses: sak1007_rad_0060  (rad)
+#: 桜ルート十日目-07.ks:218
+msgctxt "page27.2"
+msgid "“…It seems so. Sakura’s magical energy was stable this morning. Sakura would have been sick again if she did not get outside provision."
+msgstr "“…Öyle görünüyor. Sakura'nın büyü enerjisi bu sabah kararlıydı. Dışarıdan destek almasaydı Sakura yine hastalanırdı."
+
+#. ses: sak1007_rad_0070  (rad)
+#: 桜ルート十日目-07.ks:220
+msgctxt "page27.3"
+msgid "[line3]What of it?”"
+msgstr "[line3]Ne olmuş yani?”"
+
+#. ses: sak1007_shi_0230  (Shirou)
+#: 桜ルート十日目-07.ks:224
+msgctxt "page28.0"
+msgid "[if exp=sf.ghentai]“That’s all. I like Sakura, and I made love to her. That’s the only reason I’m protecting her. It’s natural for a man to protect the woman he loves, right?”[else]“That’s all. I like Sakura. That’s the only reason I’m protecting her. It’s natural for a man to protect the woman he loves, right?”[endif]"
+msgstr "[if exp=sf.ghentai]“Hepsi bu. Sakura'dan hoşlanıyorum ve onunla seviştim. Onu korumamın tek nedeni bu. Bir erkeğin sevdiği kadını korumasının doğal olduğunu düşünüyorum, değil mi?”[else]“Hepsi bu. Sakura'dan hoşlanıyorum. Onu korumamın tek nedeni bu. Bir erkeğin sevdiği kadını korumasının doğal olduğunu düşünüyorum, değil mi?”[endif]"
+
+#: 桜ルート十日目-07.ks:226
+msgctxt "page28.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: sak1007_rad_0080  (rad)
+#: 桜ルート十日目-07.ks:231
+msgctxt "page29.0"
+msgid "“…Then you are fighting for Sakura? Your goal is to save Sakura. You have no intention of letting her obtain the Holy Grail for your benefit?”"
+msgstr "“…O hâlde Sakura için mi savaşıyorsunuz? Amacınız Sakura'yı kurtarmak. Kendi çıkarınız için Kutsal Kaseyi elde etmesine izin vermeyi düşünmüyorsunuz?”"
+
+#. ses: sak1007_shi_0240  (Shirou)
+#: 桜ルート十日目-07.ks:235
+msgctxt "page30.0"
+msgid "“Well, I am planning to use it. I don’t know what the Holy Grail is, but if it can bring Sakura happiness, I’m going to make full use of it.”"
+msgstr "“Şey, kullanmayı planlıyorum. Kutsal Kasenin ne olduğunu bilmiyorum ama Sakura'ya mutluluk getirebiliyorsa onu sonuna kadar kullanacağım.”"
+
+#. ses: sak1007_rad_0090  (rad)
+#: 桜ルート十日目-07.ks:238
+msgctxt "page30.1"
+msgid "“[line4]Bring Sakura happiness?”"
+msgstr "“[line4]Sakura'ya mutluluk getirmek mi?”"
+
+#. ses: sak1007_shi_0250  (Shirou)
+#: 桜ルート十日目-07.ks:240
+msgctxt "page30.2"
+msgid "“Yeah. I’ve made Sakura suffer until now. So I want to compensate for that by making her happy.”"
+msgstr "“Evet. Şimdiye kadar Sakura'yı acı çektirdim. Bunu onu mutlu ederek telafi etmek istiyorum.”"
+
+#: 桜ルート十日目-07.ks:244
+msgctxt "page31.0"
+msgid "Rider just stands there without saying anything."
+msgstr "Rider hiçbir şey söylemeden öylece duruyor."
+
+#: 桜ルート十日目-07.ks:245
+msgctxt "page31.1"
+msgid "…It seems she understands why I’m embarrassed to tell people about this."
+msgstr "…Sanırım bunu anlatmaktan neden utandığımı anlıyor."
+
+#. ses: sak1007_shi_0260  (Shirou)
+#: 桜ルート十日目-07.ks:249
+msgctxt "page32.0"
+msgid "“[line3]All right. I answered your question, so it’s my turn. I have a request to ask of you.”"
+msgstr "“[line3]Tamam. Sorunu cevapladım, şimdi sıra bende. Senden bir isteğim var.”"
+
+#. ses: sak1007_rad_0100  (rad)
+#: 桜ルート十日目-07.ks:252
+msgctxt "page32.1"
+msgid "“O-Okay, I shall answer it to the best of my ability.”"
+msgstr "“T-Tamam, elimden geldiğince cevaplarım.”"
+
+#. ses: sak1007_shi_0270  (Shirou)
+#: 桜ルート十日目-07.ks:256
+msgctxt "page33.0"
+msgid "[if exp=sf.gtext=='classic']“It’s easy. Can you not say my name with that accent you just used? Can you pronounce it properly? It’s Shirou. Don’t drop the ‘u’ and pronounce it clearly.”[else]“It’s easy. Can you say my name with a different accent than the one you just used?”[endif]"
+msgstr "[if exp=sf.gtext=='classic']“Kolay. Az önce kullandığın aksanla adımı söylemeyebilir misin? Doğru telaffuz edebilir misin? Shirou. ‘u’yu yutma, net söyle.”[else]“Kolay. Adımı az önce kullandığın aksandan farklı bir aksanla söyleyebilir misin?”[endif]"
+
+#. ses: sak1007_rad_0110  (rad)
+#: 桜ルート十日目-07.ks:260
+msgctxt "page34.0"
+msgid "“…? …I-I understand. Shirou is fine?”"
+msgstr "“…? …A-Anladım. Shirou doğru mu?”"
+
+#. ses: sak1007_shi_0280  (Shirou)
+#: 桜ルート十日目-07.ks:262
+msgctxt "page34.1"
+msgid "[if exp=sf.gtext=='classic']“That still sounds weird. You don’t have to put any unusual accents on it.”[else]“Ah. No, that still sounds weird. Can you make it a little more, uh…”[endif]"
+msgstr "[if exp=sf.gtext=='classic']“Bu hâlâ tuhaf geliyor. Alışılmadık aksanlar koymana gerek yok.”[else]“Ah. Hayır, bu hâlâ tuhaf geliyor. Biraz daha, şey, yapabilir misin…”[endif]"
+
+#. ses: sak1007_rad_0120  (rad)
+#: 桜ルート十日目-07.ks:265
+msgctxt "page34.2"
+msgid "“Um, S-Shirou. Shirou. Shirou. Shirou, no, Shirou.”"
+msgstr "“Şey, S-Shirou. Shirou. Shirou. Shirou, hayır, Shirou.”"
+
+#: 桜ルート十日目-07.ks:268
+msgctxt "page35.0"
+msgid "Rider struggles as she practices pronouncing my name."
+msgstr "Rider adımı telaffuz etmeye çalışırken çabalıyor."
+
+#: 桜ルート十日目-07.ks:270
+msgctxt "page35.1"
+msgid "……Yeah."
+msgstr "……Evet."
+
+#: 桜ルート十日目-07.ks:272
+msgctxt "page35.2"
+msgid "…Guess this won’t work. I pushed her too hard and troubled her."
+msgstr "…Sanırım olmayacak. Onu fazla zorlayıp başını derde soktum."
+
+#: 桜ルート十日目-07.ks:273
+msgctxt "page35.3"
+msgid "She has a sharp image because of her blindfold and her black clothing, but Rider is actually sociable."
+msgstr "Göz bağı ve siyah kıyafetleri yüzünden keskin bir görüntüsü var ama Rider aslında girişken."
+
+#: 桜ルート十日目-07.ks:274
+msgctxt "page35.4"
+msgid "I’m just guessing, but I think Rider is a klutz in her private life."
+msgstr "Sadece tahmin ediyorum ama Rider özel hayatında beceriksiz biri."
+
+#. ses: sak1007_shi_0281  (Shirou)
+#: 桜ルート十日目-07.ks:279
+msgctxt "page36.0"
+msgid "“Sorry, the way it was is fine.”"
+msgstr "“Üzgünüm, eskisi gibi de olur.”"
+
+#. ses: sak1007_rad_0130  (rad)
+#: 桜ルート十日目-07.ks:281
+msgctxt "page36.1"
+msgid "“[line3]Shirou. …Hm, so is this the correct pronunciation, Shirou?”"
+msgstr "“[line3]Shirou. …Hm, doğru telaffuz bu mu, Shirou?”"
+
+#. ses: sak1007_shi_0290  (Shirou)
+#: 桜ルート十日目-07.ks:283
+msgctxt "page36.2"
+msgid "“Yeah, it’s perfect. I’m sorry I asked you a selfish request.”"
+msgstr "“Evet, mükemmel. Bencilce bir istekte bulunduğum için özür dilerim.”"
+
+#. ses: sak1007_rad_0140  (rad)
+#: 桜ルート十日目-07.ks:287
+msgctxt "page37.0"
+msgid "“Selfish…? You did not like to be called with the accent I used, right? Then I believe it is right for you to correct me.”"
+msgstr "“Bencilce mi…? Kullandığım aksanla çağrılmaktan hoşlanmadınız, değil mi? O hâlde beni düzeltmenizin doğru olduğuna inanıyorum.”"
+
+#. ses: sak1007_shi_0300  (Shirou)
+#: 桜ルート十日目-07.ks:289
+msgctxt "page37.1"
+msgid "“[line4]You’re wrong. I did like the way you called me.”"
+msgstr "“[line4]Yanılıyorsun. Çağırış biçimini sevdim.”"
+
+#: 桜ルート十日目-07.ks:292
+msgctxt "page38.0"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十日目-07.ks:293
+msgctxt "page38.1"
+msgid "I liked it, so I don’t want anyone else saying it the same way."
+msgstr "Sevdim, bu yüzden kimsenin aynı şekilde söylemesini istemiyorum."
+
+#: 桜ルート十日目-07.ks:294
+msgctxt "page38.2"
+msgid "I know it’s a stupid thing to care about, but she was the only one I wanted to hear call me like that."
+msgstr "Önemsemenin aptalca bir şey olduğunu biliyorum ama beni öyle çağırmasını duymak istediğim tek kişi oydu."
+
+#. ses: sak1007_shi_0310  (Shirou)
+#: 桜ルート十日目-07.ks:298
+msgctxt "page39.0"
+msgid "“It’s really just something selfish. It’s not that you’re at fault.”"
+msgstr "“Gerçekten sadece bencilce bir şey. Senin hatan değil.”"
+
+#. ses: sak1007_rad_0150  (rad)
+#: 桜ルート十日目-07.ks:301
+msgctxt "page39.1"
+msgid "“I understand. I shall not inquire about it if you say so.”"
+msgstr "“Anlıyorum. Siz öyle diyorsanız sormayacağım.”"
+
+#. ses: sak1007_shi_0320  (Shirou)
+#: 桜ルート十日目-07.ks:303
+msgctxt "page39.2"
+msgid "“Okay, then I’m going. I’m leaving Sakura to you, Rider!”"
+msgstr "“Tamam, o zaman gidiyorum. Sakura'yı sana emanet ediyorum, Rider!”"
+
+#: 桜ルート十日目-07.ks:310
+msgctxt "page40.0"
+msgid "I wave to Rider and start running."
+msgstr "Rider'a el sallayıp koşmaya başlıyorum."
+
+#: 桜ルート十日目-07.ks:311
+msgctxt "page40.1"
+msgid "I’ll go to the intersection and catch a cab."
+msgstr "Kavşağa gidip bir taksi tutacağım."
+
+#: 桜ルート十日目-07.ks:312
+msgctxt "page40.2"
+msgid "Then I’ll go to the suburbs and look for the forest entrance that I only saw once."
+msgstr "Sonra banliyöye gidip yalnızca bir kez gördüğüm orman girişini arayacağım."
+

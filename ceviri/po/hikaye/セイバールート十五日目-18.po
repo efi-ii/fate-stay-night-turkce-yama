@@ -1,0 +1,1082 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-18.ks:18
+msgctxt "page0.0"
+msgid "When she wakes up,[if exp=sf.gtext=='realta'] Emiya[endif] Shirou cannot be found."
+msgstr "Uyandığında[if exp=sf.gtext=='realta'] Emiya[endif] Shirou hiçbir yerde yoktur."
+
+#: セイバールート十五日目-18.ks:19
+msgctxt "page0.1"
+msgid "She thought he might be preparing a late lunch, so she makes her way to the living room, but she can find neither Shirou nor any lunch."
+msgstr "Geç bir öğle yemeği hazırlıyor olabileceğini düşünerek oturma odasına geçer ama ne Shirou'yu ne de bir yemek bulabilir."
+
+#. ses: sav1518_sav_0000  (sav)
+#: セイバールート十五日目-18.ks:24
+msgctxt "page1.0"
+msgid "“…He has gone out alone again? I told him to tell me if he does so. Why does he not listen to me?”"
+msgstr "“…Yine tek başına dışarı mı çıktı? Öyle yaparsa bana haber vermesini söylemiştim. Neden beni dinlemiyor?”"
+
+#: セイバールート十五日目-18.ks:25
+msgctxt "page1.1"
+msgid "She complains to herself and sits by the porch."
+msgstr "Kendi kendine söylenip engawaya oturur."
+
+#. ses: sav1518_sav_0010  (sav)
+#: セイバールート十五日目-18.ks:30
+msgctxt "page2.0"
+msgid "“…Honestly. I know he likes to walk alone, but that takes away the whole meaning of our cooperation.”"
+msgstr "“…Gerçekten de. Yalnız yürümeyi sevdiğini biliyorum ama bu, iş birliğimizin bütün anlamını ortadan kaldırıyor.”"
+
+#: セイバールート十五日目-18.ks:31
+msgctxt "page2.1"
+msgid "She swings her legs, not knowing what to do."
+msgstr "Ne yapacağını bilemeden bacaklarını sallar."
+
+#: セイバールート十五日目-18.ks:32
+msgctxt "page2.2"
+msgid "She soon loses interest in that and looks up as if pondering."
+msgstr "Çok geçmeden bundan da sıkılır ve düşünceli bir hâlde yukarı bakar."
+
+#: セイバールート十五日目-18.ks:41
+msgctxt "page3.0"
+msgid "The whole sky is shaded in gray."
+msgstr "Tüm gökyüzü griye bürünmüştür."
+
+#: セイバールート十五日目-18.ks:42
+msgctxt "page3.1"
+msgid "The canopy of clouds is drifting slowly and an opening can be seen in the distant sky."
+msgstr "Bulut örtüsü yavaşça sürüklenmektedir ve uzak gökyüzünde bir açıklık görülebilmektedir."
+
+#: セイバールート十五日目-18.ks:43
+msgctxt "page3.2"
+msgid "It should be a clear sky tonight."
+msgstr "Bu gece gökyüzü açık olmalı."
+
+#: セイバールート十五日目-18.ks:44
+msgctxt "page3.3"
+msgid "Once the stars can be seen, tomorrow can be predicted."
+msgstr "Yıldızlar göründüğünde yarın öngörülebilir."
+
+#: セイバールート十五日目-18.ks:45
+msgctxt "page3.4"
+msgid "She still remembers how to read the stars, something she learned from her magus."
+msgstr "Büyücüsünden öğrendiği yıldızları okuma sanatını hâlâ hatırlamaktadır."
+
+#: セイバールート十五日目-18.ks:49
+msgctxt "page4.0"
+msgid "She only used it to ask if her way was right, but she thinks about predicting a certain person’s future, just for tonight."
+msgstr "Bunu yalnızca kendi yolunun doğru olup olmadığını sormak için kullanmıştı ama sadece bu gecelik, belli bir kişinin geleceğini öngörmeyi düşünür."
+
+#: セイバールート十五日目-18.ks:51
+msgctxt "page4.1"
+msgid "And if possible, a bright future."
+msgstr "Ve mümkünse, aydınlık bir gelecek."
+
+#: セイバールート十五日目-18.ks:53
+msgctxt "page4.2"
+msgid "She wants to predict the dangers ahead and guide him in the proper direction."
+msgstr "Önündeki tehlikeleri öngörüp onu doğru yöne yönlendirmek ister."
+
+#: セイバールート十五日目-18.ks:54
+msgctxt "page4.3"
+msgid "The one she worries about is so reckless that she cannot sleep unless she does so."
+msgstr "Endişelendiği kişi o kadar pervasızdır ki bunu yapmadıkça uyuyamaz."
+
+#. ses: sav1518_sav_0020  (sav)
+#: セイバールート十五日目-18.ks:59
+msgctxt "page5.0"
+msgid "“[line2]Well. The problem is the stars that can be seen from this town…”"
+msgstr "“[line2]Pekâlâ. Sorun, bu kasabadan görülebilen yıldızlar…”"
+
+#: セイバールート十五日目-18.ks:61
+msgctxt "page5.1"
+msgid "Come to think of it, she has never looked up at the sky until this day."
+msgstr "Düşününce, bugüne kadar gökyüzüne hiç başını kaldırıp bakmamıştır."
+
+#: セイバールート十五日目-18.ks:62
+msgctxt "page5.2"
+msgid "All she cared about was winning the Holy Grail War, and not reading stars for someone else."
+msgstr "Tek umursadığı Kutsal Kase Savaşı'nı kazanmaktı; bir başkası için yıldızları okumak değil."
+
+#: セイバールート十五日目-18.ks:63
+msgctxt "page5.3"
+msgid "She knows it’s not like her."
+msgstr "Bunun kendisine hiç benzemediğini bilir."
+
+#: セイバールート十五日目-18.ks:64
+msgctxt "page5.4"
+msgid "But she still tries to read the stars, and she waits for nightfall to come."
+msgstr "Ama yine de yıldızları okumaya çalışır ve gecenin çökmesini bekler."
+
+#: セイバールート十五日目-18.ks:66
+msgctxt "page5.5"
+msgid "…Honestly, this is a big change in her thinking."
+msgstr "…Doğrusu, bu onun düşüncelerinde büyük bir değişikliktir."
+
+#: セイバールート十五日目-18.ks:67
+msgctxt "page5.6"
+msgid "She continues to stare at the sky, thinking it’s just like the young girls in love she has read about in stories."
+msgstr "Hikâyelerde okuduğu âşık genç kızlara benzediğini düşünerek gökyüzünü izlemeye devam eder."
+
+#. ses: sav1518_rin_0000  (Rin)
+#: セイバールート十五日目-18.ks:77
+msgctxt "page6.0"
+msgid "“Oh, Saber. Do you know where Shirou went?”"
+msgstr "“Aa, Saber. Shirou'nun nereye gittiğini biliyor musun?”"
+
+#: セイバールート十五日目-18.ks:80
+msgctxt "page6.1"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-18.ks:81
+msgctxt "page6.2"
+msgid "Then."
+msgstr "Sonra."
+
+#: セイバールート十五日目-18.ks:82
+msgctxt "page6.3"
+msgid "Suddenly, Tohsaka Rin appears."
+msgstr "Aniden Tohsaka Rin belirir."
+
+#. ses: sav1518_sav_0030  (sav)
+#: セイバールート十五日目-18.ks:96
+msgctxt "page7.0"
+msgid "“R-Rin…!”"
+msgstr "“R-Rin…!”"
+
+#: セイバールート十五日目-18.ks:97
+msgctxt "page7.1"
+msgid "She gets up like a robot."
+msgstr "Bir robot gibi ayağa kalkar."
+
+#. ses: sav1518_sav_0040  (sav)
+#: セイバールート十五日目-18.ks:99
+msgctxt "page7.2"
+msgid "“W-What is it? I-It is not like I am surrendering to Shirou…!”"
+msgstr "“N-Ne oldu? S-Shirou'ya teslim oluyormuşum gibi bir durum yok…!”"
+
+#: セイバールート十五日目-18.ks:100
+msgctxt "page7.3"
+msgid "She says so with a red face."
+msgstr "Kızarmış bir yüzle söyler bunu."
+
+#. ses: sav1518_rin_0010  (Rin)
+#: セイバールート十五日目-18.ks:104
+msgctxt "page7.4"
+msgid "“Oh? Was I interrupting you?”"
+msgstr "“Öyle mi? Yoksa böldüm mü?”"
+
+#: セイバールート十五日目-18.ks:106
+msgctxt "page7.5"
+msgid "Rin smiles in an evil manner."
+msgstr "Rin muzipçe gülümser."
+
+#: セイバールート十五日目-18.ks:110
+msgctxt "page8.0"
+msgid "She’s living under the same roof, but even without that, Emiya Shirou and Saber’s reactions are easy to understand."
+msgstr "Aynı çatı altında yaşamaktadırlar ama o olmasa bile Emiya Shirou ve Saber'ın tepkilerini anlamak kolaydır."
+
+#: セイバールート十五日目-18.ks:111
+msgctxt "page8.1"
+msgid "She’s sharp when it comes to others, so she already knows about them."
+msgstr "Başkaları söz konusu olduğunda gözü keskindir, bu yüzden aralarındakini çoktan bilmektedir."
+
+#: セイバールート十五日目-18.ks:112
+msgctxt "page8.2"
+msgid "So of course, she’s aware of what happened last night."
+msgstr "Dolayısıyla dün gece ne olduğunun da elbette farkındadır."
+
+#: セイバールート十五日目-18.ks:115
+msgctxt "page8.3"
+msgid "No. They were in the same bed when she went to wake them up, so it was pretty obvious."
+msgstr "Hayır. Onları uyandırmaya gittiğinde aynı yataktaydılar, yani fazlasıyla açıktı."
+
+#. ses: sav1518_rin_0020  (Rin)
+#: セイバールート十五日目-18.ks:122
+msgctxt "page9.0"
+msgid "“[line2]Well, I’ll make fun of you later. Seriously, do you know where Shirou is? I was thinking about asking for his help since Illya’s fever seems to be rising.”"
+msgstr "“[line2]Neyse, seninle sonra dalga geçerim. Cidden, Shirou'nun nerede olduğunu biliyor musun? Illya'nın ateşi yükseliyor gibi, ondan yardım istemeyi düşünüyordum.”"
+
+#. ses: sav1518_sav_0050  (sav)
+#: セイバールート十五日目-18.ks:124
+msgctxt "page9.1"
+msgid "“Illyasviel…? Did she not recover?”"
+msgstr "“Illyasviel…? İyileşmedi mi?”"
+
+#. ses: sav1518_rin_0030  (Rin)
+#: セイバールート十五日目-18.ks:133
+msgctxt "page10.0"
+msgid "“…No. I didn’t tell Shirou, but she’s almost at her limit. She won’t be back to normal until the ritual of the Holy Grail War ends. Her capacity is extraordinary, but it’s still filling up."
+msgstr "“…Hayır. Shirou'ya söylemedim ama neredeyse sınırına ulaştı. Kutsal Kase Savaşı ritüeli bitene kadar normale dönmeyecek. Kapasitesi olağanüstü ama yine de doluyor."
+
+#. ses: sav1518_rin_0040  (Rin)
+#: セイバールート十五日目-18.ks:135
+msgctxt "page10.1"
+msgid "There’s still a bit of capacity left, so unimportant functions are still working. But once it’s full, she will have to discard her least important function, which is her ability to be human. Illyasviel is made to break down more and more as the Holy Grail War progresses.”"
+msgstr "Hâlâ biraz kapasitesi kaldığı için önemsiz işlevleri çalışmaya devam ediyor. Ama tamamen dolduğunda en önemsiz işlevini, yani insan olma yetisini terk etmek zorunda kalacak. Illyasviel, Kutsal Kase Savaşı ilerledikçe daha da bozulacak şekilde yapılmış.”"
+
+#: セイバールート十五日目-18.ks:137
+msgctxt "page10.2"
+msgid "Rin speaks annoyingly, but Saber does not understand what she is trying to say."
+msgstr "Rin can sıkıcı bir şekilde konuşur ama Saber onun ne demeye çalıştığını anlamaz."
+
+#. ses: sav1518_rin_0050  (Rin)
+#: セイバールート十五日目-18.ks:143
+msgctxt "page11.0"
+msgid "“[line2]Oh, it’s fine. I said it in a way you wouldn’t understand. Let’s put Illya aside for now. It’s about Lancer. I found out who his Master is.”"
+msgstr "“[line2]Ah, boş ver. Senin anlamayacağın bir şekilde söyledim. Illya'yı şimdilik bir kenara bırakalım. Konu Lancer. Efendisinin kim olduğunu öğrendim.”"
+
+#. ses: sav1518_sav_0060  (sav)
+#: セイバールート十五日目-18.ks:146
+msgctxt "page11.1"
+msgid "“…! Lancer’s Master has been identified?”"
+msgstr "“…! Lancer'ın Efendisi tespit mi edildi?”"
+
+#. ses: sav1518_rin_0060  (Rin)
+#: セイバールート十五日目-18.ks:149
+msgctxt "page11.2"
+msgid "“Yeah, well… I found out, or more like I knew it…"
+msgstr "“Evet, yani… öğrendim, ya da daha doğrusu zaten biliyordum…"
+
+#. ses: sav1518_rin_0070  (Rin)
+#: セイバールート十五日目-18.ks:151
+msgctxt "page11.3"
+msgid "Lancer’s Master was a foreigner dispatched by the Magic Association. I already knew that and I finally found her secret base earlier, but…”"
+msgstr "Lancer'ın Efendisi, Büyücüler Birliği tarafından gönderilen bir yabancıydı. Bunu zaten biliyordum ve az önce sonunda gizli üssünü buldum ama…”"
+
+#. ses: sav1518_sav_0070  (sav)
+#: セイバールート十五日目-18.ks:156
+msgctxt "page12.0"
+msgid "“Rin. You should avoid such dangerous activities. If you found their base, you should have told me.”"
+msgstr "“Rin. Bu tür tehlikeli işlerden kaçınmalısın. Üslerini bulduysan bana söylemeliydin.”"
+
+#. ses: sav1518_rin_0081  (Rin)
+#: セイバールート十五日目-18.ks:159
+msgctxt "page12.1"
+msgid "“I was going to. But it seemed strange from the outside. I went in thinking it was empty. All I found were traces of blood and a left arm with no Command Spell."
+msgstr "“Söyleyecektim. Ama dışarıdan tuhaf görünüyordu. Boş olduğunu düşünerek içeri girdim. Bulduğum tek şey kan izleri ve üzerinde Komut Büyüsü olmayan bir sol koldu."
+
+#. ses: sav1518_rin_0090  (Rin)
+#: セイバールート十五日目-18.ks:162
+msgctxt "page12.2"
+msgid "There was nothing else. [if exp=sf.gmature]I think the arm was cut off, but[else]The command spells were taken, and[endif] based on how much blood there was, I don’t think the Master’s alive. …Lancer’s Master is already dead.”"
+msgstr "Başka hiçbir şey yoktu. [if exp=sf.gmature]Sanırım kolu kesilmiş ama[else]Komut Büyüleri alınmış ve[endif] ne kadar kan olduğuna bakılırsa Efendinin hayatta olduğunu sanmıyorum. …Lancer'ın Efendisi çoktan ölmüş.”"
+
+#. ses: sav1518_sav_0080  (sav)
+#: セイバールート十五日目-18.ks:167
+msgctxt "page13.0"
+msgid "“[line2]? Then Lancer does not exist anymore? They were defeated by another Servant after Shirou was attacked ten days ago?”"
+msgstr "“[line2]? O hâlde Lancer artık yok mu? On gün önce Shirou saldırıya uğradıktan sonra başka bir Hizmetkar tarafından mı yenildiler?”"
+
+#. ses: sav1518_rin_0100  (Rin)
+#: セイバールート十五日目-18.ks:170
+msgctxt "page13.1"
+msgid "“…I wish that’s the case, but the bloodstains were older than that. Do you know what that means…?”"
+msgstr "“…Keşke öyle olsaydı ama kan lekeleri ondan daha eskiydi. Bunun ne anlama geldiğini biliyor musun…?”"
+
+#. ses: sav1518_sav_0090  (sav)
+#: セイバールート十五日目-18.ks:175
+msgctxt "page14.0"
+msgid "“[line2]The Servant was not killed, and the Master was killed first."
+msgstr "“[line2]Hizmetkar öldürülmedi, önce Efendi öldürüldü."
+
+#. ses: sav1518_sav_0100  (sav)
+#: セイバールート十五日目-18.ks:177
+msgctxt "page14.1"
+msgid "So a Master took the[if exp=sf.gmature] arm… the[endif] Command Spell, and formed a contract with Lancer?"
+msgstr "Yani bir Efendi[if exp=sf.gmature] o kolu…[endif] Komut Büyüsünü aldı ve Lancer ile sözleşme mi yaptı?"
+
+#. ses: sav1518_sav_0110  (sav)
+#: セイバールート十五日目-18.ks:179
+msgctxt "page14.2"
+msgid "But[line2]”"
+msgstr "Ama[line2]”"
+
+#. ses: sav1518_rin_0110  (Rin)
+#: セイバールート十五日目-18.ks:185
+msgctxt "page15.0"
+msgid "“Shirou and I are the only remaining Masters, right? But Lancer still remains."
+msgstr "“Geriye kalan tek Efendiler Shirou ve benim, değil mi? Ama Lancer hâlâ ortada."
+
+#. ses: sav1518_rin_0120  (Rin)
+#: セイバールート十五日目-18.ks:187
+msgctxt "page15.1"
+msgid "Then that means a magus who’s not a Master became one after stealing the Command Spell… but is that even possible, Saber?”"
+msgstr "O zaman bu, Efendi olmayan bir büyücünün Komut Büyüsünü çalarak Efendi olduğu anlamına gelir… ama böyle bir şey mümkün mü, Saber?”"
+
+#. ses: sav1518_sav_0120  (sav)
+#: セイバールート十五日目-18.ks:189
+msgctxt "page15.2"
+msgid "“No. The transfer of the Command Spell can only be between Masters and Servants. No matter how superior the magus, he cannot become a Master by stealing the Command Spell.”"
+msgstr "“Hayır. Komut Büyüsü aktarımı yalnızca Efendiler ve Hizmetkarlar arasında gerçekleşebilir. Bir büyücü ne kadar üstün olursa olsun, Komut Büyüsünü çalarak Efendi olamaz.”"
+
+#. ses: sav1518_rin_0130  (Rin)
+#: セイバールート十五日目-18.ks:195
+msgctxt "page16.0"
+msgid "“…I see. Then, one more question. Is a Master still a Master if they have their Command Spell and their Servant, even after the Holy Grail disappears?”"
+msgstr "“…Anlıyorum. O hâlde bir soru daha. Bir Efendi, Kutsal Kase ortadan kaybolduktan sonra bile Komut Büyüsüne ve Hizmetkarına sahipse hâlâ Efendi sayılır mı?”"
+
+#. ses: sav1518_sav_0130  (sav)
+#: セイバールート十五日目-18.ks:197
+msgctxt "page16.1"
+msgid "“Eh… i-it is just as you say. As long as the Command Spell and the Servant remain, that magus retains the rights of a Master even after the Holy Grail War[line2]”"
+msgstr "“Ha… d-dediğin gibi. Komut Büyüsü ve Hizmetkar kaldığı sürece o büyücü, Kutsal Kase Savaşı'ndan sonra bile Efendi haklarını korur[line2]”"
+
+#: セイバールート十五日目-18.ks:202
+msgctxt "page17.0"
+msgid "Saber realizes the meaning of Rin’s question and swallows her words."
+msgstr "Saber, Rin'in sorusunun anlamını kavrar ve sözlerini yutar."
+
+#. ses: sav1518_sav_0140  (sav)
+#: セイバールート十五日目-18.ks:205
+msgctxt "page17.1"
+msgid "“Then you think that… the one who killed Lancer’s Master and formed a contract with Lancer is…”"
+msgstr "“O hâlde… Lancer'ın Efendisini öldürüp Lancer ile sözleşme yapan kişinin…”"
+
+#. ses: sav1518_rin_0140  (Rin)
+#: セイバールート十五日目-18.ks:208
+msgctxt "page17.2"
+msgid "“…Yeah. I can’t think of anything else. In that case, Lancer’s actions make sense."
+msgstr "“…Evet. Başka bir ihtimal aklıma gelmiyor. Bu durumda Lancer'ın hareketleri de anlam kazanıyor."
+
+#. ses: sav1518_rin_0150  (Rin)
+#: セイバールート十五日目-18.ks:210
+msgctxt "page17.3"
+msgid "He seemed like his role was to inspect other Servants, right? Usually, they expose their true identity when they fight, but he wasn’t even hiding his."
+msgstr "Rolü diğer Hizmetkarları incelemek gibi görünüyordu, değil mi? Genellikle savaşırken gerçek kimliklerini açığa çıkarırlar ama o kendi kimliğini gizlemeye bile çalışmadı."
+
+#. ses: sav1518_rin_0160  (Rin)
+#: セイバールート十五日目-18.ks:212
+msgctxt "page17.4"
+msgid "So that must mean he was only there to collect information.”"
+msgstr "Bu da onun sadece bilgi toplamak için orada olduğu anlamına gelmeli.”"
+
+#. ses: sav1518_sav_0150  (sav)
+#: セイバールート十五日目-18.ks:217
+msgctxt "page18.0"
+msgid "“[line2]I feel the same way. He did not fight to the end even when he fought with me. Once they have used a Noble Phantasm, it should be a rule for the Servant to kill their enemy.”"
+msgstr "“[line2]Ben de aynı fikirdeyim. Benimle dövüştüğünde bile sonuna kadar savaşmadı. Bir Hizmetkar Asil İmgesini bir kez kullandıktan sonra düşmanını öldürmesi kuraldır.”"
+
+#. ses: sav1518_rin_0170  (Rin)
+#: セイバールート十五日目-18.ks:223
+msgctxt "page19.0"
+msgid "“Right. So Lancer’s Master has another Servant. He collected information using Lancer and attacks with this other unknown Servant. It’s a great strategy."
+msgstr "“Doğru. Demek ki Lancer'ın Efendisinin başka bir Hizmetkarı daha var. Lancer'ı kullanarak bilgi topladı ve bu diğer bilinmeyen Hizmetkarla saldırıyor. Harika bir strateji."
+
+#. ses: sav1518_rin_0180  (Rin)
+#: セイバールート十五日目-18.ks:226
+msgctxt "page19.1"
+msgid "…Well, I’m sure it was a pain for Lancer. He had to fight six Servants, study their techniques, and return to his Master."
+msgstr "…Gerçi Lancer için zahmetli olduğuna eminim. Altı Hizmetkarla dövüşmek, tekniklerini incelemek ve Efendisine geri dönmek zorunda kaldı."
+
+#. ses: sav1518_rin_0190  (Rin)
+#: セイバールート十五日目-18.ks:228
+msgctxt "page19.2"
+msgid "Fighting all six Servants to a draw… he’s quite outrageous in a way.”"
+msgstr "Altı Hizmetkarın hepsiyle berabere kalmak… bir bakıma oldukça akıl almaz biri.”"
+
+#: セイバールート十五日目-18.ks:233
+msgctxt "page20.0"
+msgid "Rin grows quiet and ponders."
+msgstr "Rin sessizleşir ve derin düşüncelere dalar."
+
+#: セイバールート十五日目-18.ks:234
+msgctxt "page20.1"
+msgid "Did she follow suit?"
+msgstr "O da mı aynı şeyi yapmıştır?"
+
+#. ses: sav1518_sav_0160  (sav)
+#: セイバールート十五日目-18.ks:236
+msgctxt "page20.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-18.ks:237
+msgctxt "page20.3"
+msgid "Saber feels a chill for no reason."
+msgstr "Saber nedensiz yere bir ürperti hisseder."
+
+#: セイバールート十五日目-18.ks:238
+msgctxt "page20.4"
+msgid "Lancer’s Master has already been killed."
+msgstr "Lancer'ın Efendisi çoktan öldürülmüştür."
+
+#: セイバールート十五日目-18.ks:239
+msgctxt "page20.5"
+msgid "An unknown Master who uses a heroic spirit of that degree just to collect information."
+msgstr "O derecede bir Kahraman Ruhu yalnızca bilgi toplamak için kullanan bilinmeyen bir Efendi."
+
+#: セイバールート十五日目-18.ks:244
+msgctxt "page21.0"
+msgid "…And as the Master planned, the only Servants remaining are Lancer and Saber."
+msgstr "…Ve o Efendinin planladığı gibi, geriye kalan tek Hizmetkarlar Lancer ve Saber'dır."
+
+#: セイバールート十五日目-18.ks:245
+msgctxt "page21.1"
+msgid "If the enemy is such a person, is it not dangerous to leave Shirou by himself even during daytime?"
+msgstr "Eğer düşman böyle biriyse, Shirou'yu gündüz vakti bile tek başına bırakmak tehlikeli değil midir?"
+
+#: セイバールート十五日目-18.ks:247
+msgctxt "page21.2"
+msgid "There were several enemies before."
+msgstr "Daha önce birden fazla düşman vardı."
+
+#: セイバールート十五日目-18.ks:248
+msgctxt "page21.3"
+msgid "But there are no other enemies now."
+msgstr "Ama artık başka düşman yok."
+
+#: セイバールート十五日目-18.ks:249
+msgctxt "page21.4"
+msgid "If they only have to defeat Shirou, the enemy might not follow their previous plan[line2]"
+msgstr "Eğer tek yapmaları gereken Shirou'yu yenmekse, düşman önceki planına sadık kalmayabilir[line2]"
+
+#. ses: sav1518_sav_0170  (sav)
+#: セイバールート十五日目-18.ks:254
+msgctxt "page22.0"
+msgid "“Rin. Do you know where Shirou would be?”"
+msgstr "“Rin. Shirou'nun nerede olabileceğini biliyor musun?”"
+
+#: セイバールート十五日目-18.ks:256
+msgctxt "page22.1"
+msgid "Once she starts thinking like that, it will not stop."
+msgstr "Bir kez böyle düşünmeye başlayınca duramaz."
+
+#: セイバールート十五日目-18.ks:257
+msgctxt "page22.2"
+msgid "She cannot leave Shirou alone."
+msgstr "Shirou'yu yalnız bırakamaz."
+
+#: セイバールート十五日目-18.ks:258
+msgctxt "page22.3"
+msgid "Even now, Shirou might be in a danger."
+msgstr "Shirou şu anda bile tehlikede olabilir."
+
+#. ses: sav1518_rin_0200  (Rin)
+#: セイバールート十五日目-18.ks:264
+msgctxt "page23.0"
+msgid "“…Eh? …Hmm, I don’t know. I asked you because I didn’t know, but he might be at Kirei’s. He went off to talk to him before too.”"
+msgstr "“…Ha? …Hmm, bilmiyorum. Bilmediğim için sana sordum ama Kirei'nin yanında olabilir. Daha önce de onunla konuşmaya gitmişti.”"
+
+#. ses: sav1518_sav_0180  (sav)
+#: セイバールート十五日目-18.ks:266
+msgctxt "page23.1"
+msgid "“To that church[line2]?”"
+msgstr "“O kiliseye mi[line2]?”"
+
+#. ses: sav1518_rin_0210  (Rin)
+#: セイバールート十五日目-18.ks:269
+msgctxt "page23.2"
+msgid "“Hm? What’s wrong, Saber? Do you have something against that church?”"
+msgstr "“Hm? Ne oldu, Saber? O kiliseyle ilgili bir sorunun mu var?”"
+
+#. ses: sav1518_sav_0190  (sav)
+#: セイバールート十五日目-18.ks:271
+msgctxt "page23.3"
+msgid "“…No. It is not that, but…”"
+msgstr "“…Hayır. Öyle değil ama…”"
+
+#: セイバールート十五日目-18.ks:275
+msgctxt "page24.0"
+msgid "That church is not a holy place."
+msgstr "O kilise kutsal bir yer değildir."
+
+#: セイバールート十五日目-18.ks:276
+msgctxt "page24.1"
+msgid "It is stagnated with death to the same level as the Ryuudou Temple."
+msgstr "Ryuudou Tapınağı ile aynı düzeyde ölümle kokuşmuştur."
+
+#: セイバールート十五日目-18.ks:277
+msgctxt "page24.2"
+msgid "The instant she regrets that Shirou might be there by himself…"
+msgstr "Shirou'nun orada tek başına olabileceğinden pişmanlık duyduğu an…"
+
+#: セイバールート十五日目-18.ks:290
+msgctxt "page24.3"
+msgid "A vision of some other place pops into her head."
+msgstr "Başka bir yerin görüntüsü zihninde belirir."
+
+#: セイバールート十五日目-18.ks:298
+msgctxt "page25.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート十五日目-18.ks:299
+msgctxt "page25.1"
+msgid "[line2]She glares into the distance."
+msgstr "[line2]Uzaklara diker gözlerini."
+
+#: セイバールート十五日目-18.ks:300
+msgctxt "page25.2"
+msgid "She looks in one direction, towards Kotomine church on top of the hill."
+msgstr "Tek bir yöne, tepenin başındaki Kotomine Kilisesi'ne doğru bakar."
+
+#: セイバールート十五日目-18.ks:307
+msgctxt "page25.3"
+msgid "There is no time."
+msgstr "Vakit yoktur."
+
+#: セイバールート十五日目-18.ks:308
+msgctxt "page25.4"
+msgid "Saber leaps out to the yard and jumps onto the wall."
+msgstr "Saber bahçeye fırlar ve duvarın üzerine sıçrar."
+
+#. ses: sav1518_rin_0220  (Rin)
+#: セイバールート十五日目-18.ks:313
+msgctxt "page26.0"
+msgid "“H-Hey, Saber! What are you doing…!?”"
+msgstr "“H-Hey, Saber! Ne yapıyorsun…!?”"
+
+#. ses: sav1518_sav_0200  (sav)
+#: セイバールート十五日目-18.ks:315
+msgctxt "page26.1"
+msgid "“[line2]I am going to the church. Please take care of this place, Rin.”"
+msgstr "“[line2]Kiliseye gidiyorum. Lütfen burayla ilgilen, Rin.”"
+
+#: セイバールート十五日目-18.ks:317
+msgctxt "page26.2"
+msgid "Without even turning to Rin, she jumps off."
+msgstr "Rin'e dönüp bakmadan bile aşağı atlar."
+
+#: セイバールート十五日目-18.ks:318
+msgctxt "page26.3"
+msgid "She runs like a bullet."
+msgstr "Bir kurşun gibi koşar."
+
+#: セイバールート十五日目-18.ks:329
+msgctxt "page27.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十五日目-18.ks:330
+msgctxt "page27.1"
+msgid "She reaches the place without stopping or slowing down."
+msgstr "Durmadan, yavaşlamadan o yere ulaşır."
+
+#: セイバールート十五日目-18.ks:331
+msgctxt "page27.2"
+msgid "If anybody saw her, it would have just looked like a sudden gust of wind."
+msgstr "Birisi onu görseydi, ani bir rüzgâr esintisi gibi görünürdü sadece."
+
+#: セイバールート十五日目-18.ks:332
+msgctxt "page27.3"
+msgid "The wind is clad in silver and blue armor."
+msgstr "Rüzgâr, gümüş ve mavi bir zırha bürünmüştür."
+
+#: セイバールート十五日目-18.ks:333
+msgctxt "page27.4"
+msgid "Saber is armed as soon as she sees the enemy’s territory."
+msgstr "Saber düşman bölgesini gördüğü anda silahlanır."
+
+#: セイバールート十五日目-18.ks:337
+msgctxt "page28.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-18.ks:339
+msgctxt "page28.1"
+msgid "She did not intend to arm herself."
+msgstr "Silahlanmayı kendi niyet etmemiştir."
+
+#: セイバールート十五日目-18.ks:340
+msgctxt "page28.2"
+msgid "She had decided to arm herself once she entered the church."
+msgstr "Kiliseye girdikten sonra silahlanmaya karar vermişti."
+
+#: セイバールート十五日目-18.ks:341
+msgctxt "page28.3"
+msgid "But she could not help it."
+msgstr "Ama elinde değildi."
+
+#: セイバールート十五日目-18.ks:342
+msgctxt "page28.4"
+msgid "As soon as she saw the church, her mind burned up and made her arm herself."
+msgstr "Kiliseyi gördüğü anda zihni alev almış ve onu silahlanmaya itmişti."
+
+#: セイバールート十五日目-18.ks:351
+msgctxt "page29.0"
+msgid "[line2]Her chest is burning."
+msgstr "[line2]Göğsü yanmaktadır."
+
+#: セイバールート十五日目-18.ks:353
+msgctxt "page29.1"
+msgid "The nausea that has been assaulting her is not hers."
+msgstr "Kendisine saldıran mide bulantısı kendisine ait değildir."
+
+#: セイバールート十五日目-18.ks:354
+msgctxt "page29.2"
+msgid "It is the chill coming from her Master, a hopeless scent of death."
+msgstr "Bu, Efendisinden gelen ürperti, umutsuz bir ölüm kokusudur."
+
+#: セイバールート十五日目-18.ks:356
+msgctxt "page29.3"
+msgid "She does not know what is going on."
+msgstr "Neler olduğunu bilmez."
+
+#: セイバールート十五日目-18.ks:357
+msgctxt "page29.4"
+msgid "The only sure thing is that Emiya Shirou is on the verge of death."
+msgstr "Kesin olan tek şey, Emiya Shirou'nun ölümün eşiğinde olduğudur."
+
+#: セイバールート十五日目-18.ks:361
+msgctxt "page30.0"
+msgid "And there is no time."
+msgstr "Ve vakit yoktur."
+
+#: セイバールート十五日目-18.ks:362
+msgctxt "page30.1"
+msgid "His wound could cause him to die at any second."
+msgstr "Yarası yüzünden her an ölebilir."
+
+#: セイバールート十五日目-18.ks:363
+msgctxt "page30.2"
+msgid "That pain and the chill going around her body cause a sickening nausea."
+msgstr "O acı ve bedeninde dolaşan o ürperti, midesini altüst eden bir bulantıya yol açar."
+
+#: セイバールート十五日目-18.ks:365
+msgctxt "page30.3"
+msgid "It is less than a thousandth of the pain Emiya Shirou is feeling."
+msgstr "Bu, Emiya Shirou'nun hissettiği acının binde biri bile değildir."
+
+#: セイバールート十五日目-18.ks:368
+msgctxt "page30.4"
+msgid "But she still cannot stop her nausea."
+msgstr "Ama yine de mide bulantısını durduramaz."
+
+#: セイバールート十五日目-18.ks:369
+msgctxt "page30.5"
+msgid "Her Master is wounded that badly."
+msgstr "Efendisi o kadar ağır yaralanmıştır."
+
+#: セイバールート十五日目-18.ks:374
+msgctxt "page31.0"
+msgid "…He will not live."
+msgstr "…Yaşayamayacaktır."
+
+#: セイバールート十五日目-18.ks:375
+msgctxt "page31.1"
+msgid "She will not make it even if she rushes with godspeed."
+msgstr "Tanrısal bir hızla koşsa bile yetişemeyecektir."
+
+#: セイバールート十五日目-18.ks:377
+msgctxt "page31.2"
+msgid "He is dying right now, and she might lose her Master in front of her eyes[line2]"
+msgstr "Şu anda ölmektedir ve Efendisini gözlerinin önünde kaybedebilir[line2]"
+
+#: セイバールート十五日目-18.ks:381
+msgctxt "page32.0"
+msgid "The instant she imagines that, her rationality vanishes."
+msgstr "Bunu hayal ettiği anda aklı başından gider."
+
+#: セイバールート十五日目-18.ks:382
+msgctxt "page32.1"
+msgid "She just has to rush to her master as fast as possible."
+msgstr "Sadece Efendisine olabildiğince hızlı koşmalıdır."
+
+#: セイバールート十五日目-18.ks:383
+msgctxt "page32.2"
+msgid "If godspeed is not fast enough, she just has to break through the reason of God."
+msgstr "Eğer tanrısal hız bile yeterince hızlı değilse, Tanrı'nın mantığını yarıp geçmelidir."
+
+#: セイバールート十五日目-18.ks:386
+msgctxt "page32.3"
+msgid "And fortunately, this is God’s house and her enemy is God’s messenger."
+msgstr "Ve neyse ki burası Tanrı'nın evi, düşmanı ise Tanrı'nın elçisidir."
+
+#: セイバールート十五日目-18.ks:391
+msgctxt "page33.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート十五日目-18.ks:393
+msgctxt "page33.1"
+msgid "Her angry glare stares down the church."
+msgstr "Öfkeli bakışları kiliseyi deler geçer."
+
+#: セイバールート十五日目-18.ks:404
+msgctxt "page33.2"
+msgid "She crashes through the door and enters the chapel."
+msgstr "Kapıyı kırıp geçerek şapele girer."
+
+#: セイバールート十五日目-18.ks:405
+msgctxt "page33.3"
+msgid "She does not see the chairs."
+msgstr "Sandalyeleri görmez bile."
+
+#: セイバールート十五日目-18.ks:407
+msgctxt "page33.4"
+msgid "She ignores the path, goes through the chapel, through the courtyard, and down the stairs leading underground."
+msgstr "Yolu umursamaz; şapelden geçer, avludan geçer ve yeraltına inen merdivenlerden aşağı iner."
+
+#: セイバールート十五日目-18.ks:413
+msgctxt "page34.0"
+msgid "[line2]All that’s left are the demolished walls and floor of the church."
+msgstr "[line2]Geriye kalan tek şey kilisenin yıkılmış duvarları ve zeminidir."
+
+#: セイバールート十五日目-18.ks:415
+msgctxt "page34.1"
+msgid "Incidentally, she is not that violent."
+msgstr "Bu arada, normalde o kadar şiddet yanlısı değildir."
+
+#: セイバールート十五日目-18.ks:416
+msgctxt "page34.2"
+msgid "She tried to open the door softly and did not put that much magical energy into her legs when she kicked off the ground."
+msgstr "Kapıyı yavaşça açmaya çalışmış ve yerden sıçrarken bacaklarına o kadar da fazla Büyü Enerjisi aktarmamıştır."
+
+#: セイバールート十五日目-18.ks:417
+msgctxt "page34.3"
+msgid "She merely could not control them."
+msgstr "Sadece bunları kontrol edememiştir."
+
+#: セイバールート十五日目-18.ks:418
+msgctxt "page34.4"
+msgid "She goes down the stairs and reaches the underground temple."
+msgstr "Merdivenlerden inip yeraltı tapınağına ulaşır."
+
+#: セイバールート十五日目-18.ks:424
+msgctxt "page35.0"
+msgid "[line2]The sense of death is near."
+msgstr "[line2]Ölüm hissi yakındır."
+
+#: セイバールート十五日目-18.ks:425
+msgctxt "page35.1"
+msgid "Actually seeing it, her anger goes over the limit."
+msgstr "Bunu bizzat gördüğünde öfkesi sınırını aşar."
+
+#: セイバールート十五日目-18.ks:426
+msgctxt "page35.2"
+msgid "Anger toward herself and anger toward the enemy who did such a thing."
+msgstr "Kendisine duyduğu öfke ve böyle bir şeyi yapan düşmana duyduğu öfke."
+
+#. ses: sav1518_ran_0000  (ran)
+#: セイバールート十五日目-18.ks:429
+msgctxt "page35.3"
+msgid "“[line2]Yo. I’m sorry, but this is it, Saber.”"
+msgstr "“[line2]Selam. Kusura bakma ama buraya kadar, Saber.”"
+
+#: セイバールート十五日目-18.ks:431
+msgctxt "page35.4"
+msgid "She cannot even hear the voice of Lancer blocking her way."
+msgstr "Yolunu kesen Lancer'ın sesini bile duyamaz."
+
+#: セイバールート十五日目-18.ks:432
+msgctxt "page35.5"
+msgid "She is straining at her limits, and it seems she cannot loosen up no matter what happens."
+msgstr "Sınırlarını zorlamaktadır ve ne olursa olsun gevşeyemeyecek gibidir."
+
+#: セイバールート十五日目-18.ks:440
+msgctxt "page36.0"
+msgid "Her master is down in the darkness."
+msgstr "Efendisi karanlığın içinde yerde yatmaktadır."
+
+#: セイバールート十五日目-18.ks:441
+msgctxt "page36.1"
+msgid "In the back room."
+msgstr "Arka odada."
+
+#: セイバールート十五日目-18.ks:442
+msgctxt "page36.2"
+msgid "In the middle of the room full of live corpses, he is on his stomach."
+msgstr "Canlı cesetlerle dolu odanın ortasında, yüzüstü yatmaktadır."
+
+#: セイバールート十五日目-18.ks:443
+msgctxt "page36.3"
+msgid "…Blood is pouring out of him, and his gasping can be heard even in this temple."
+msgstr "…Üzerinden kan boşalmaktadır ve hırıltılı nefesleri bu tapınaktan bile duyulabilmektedir."
+
+#: セイバールート十五日目-18.ks:444
+msgctxt "page36.4"
+msgid "…He is alive."
+msgstr "…Hayattadır."
+
+#: セイバールート十五日目-18.ks:445
+msgctxt "page36.5"
+msgid "All the while she is relieved, she shakes from having left him for so long in that state."
+msgstr "Bir yandan rahatlamışken, bir yandan da onu o hâlde bu kadar uzun süre yalnız bıraktığı için titrer."
+
+#. ses: sav1518_sav_0210  (sav)
+#: セイバールート十五日目-18.ks:450
+msgctxt "page37.0"
+msgid "“Shirou[line4]”"
+msgstr "“Shirou[line4]”"
+
+#: セイバールート十五日目-18.ks:452
+msgctxt "page37.1"
+msgid "Saber heads to the back room."
+msgstr "Saber arka odaya yönelir."
+
+#: セイバールート十五日目-18.ks:453
+msgctxt "page37.2"
+msgid "But there’s a guard in front of it."
+msgstr "Ama önünde bir muhafız vardır."
+
+#: セイバールート十五日目-18.ks:454
+msgctxt "page37.3"
+msgid "Holding his lance behind him, the blue spearman looks at Saber with fearless eyes."
+msgstr "Mızrağını arkasında tutan mavi mızrakçı, korkusuz gözlerle Saber'a bakar."
+
+#. ses: sav1518_ran_0010  (ran)
+#: セイバールート十五日目-18.ks:461
+msgctxt "page38.0"
+msgid "“Yo. I’m sorry, but this is it, Saber.”"
+msgstr "“Selam. Kusura bakma ama buraya kadar, Saber.”"
+
+#: セイバールート十五日目-18.ks:462
+msgctxt "page38.1"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-18.ks:464
+msgctxt "page38.2"
+msgid "She does not hear his voice."
+msgstr "Sesini duymaz."
+
+#: セイバールート十五日目-18.ks:465
+msgctxt "page38.3"
+msgid "So she does not stop."
+msgstr "Bu yüzden durmaz."
+
+#. ses: sav1518_ran_0020  (ran)
+#: セイバールート十五日目-18.ks:484
+msgctxt "page38.4"
+msgid "“…! You! Ignoring me, huh…!?”"
+msgstr "“…! Seni! Beni görmezden mi geliyorsun ha…!?”"
+
+#: セイバールート十五日目-18.ks:486
+msgctxt "page38.5"
+msgid "It is as one would expect from him to block it while he was talking."
+msgstr "Konuşurken bile saldırıyı savuşturması ondan beklenecek bir şeydir."
+
+#: セイバールート十五日目-18.ks:487
+msgctxt "page38.6"
+msgid "Lancer blocks Saber’s surprise attack, but could not defeat its power as he retreats to the wall."
+msgstr "Lancer, Saber'ın ani saldırısını bloklar ama gücüne karşı koyamayarak duvara doğru geriler."
+
+#: セイバールート十五日目-18.ks:491
+msgctxt "page39.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-18.ks:493
+msgctxt "page39.1"
+msgid "But that makes the hindrance go away."
+msgstr "Ama bu, engeli ortadan kaldırır."
+
+#: セイバールート十五日目-18.ks:494
+msgctxt "page39.2"
+msgid "There is no time to fight Lancer now."
+msgstr "Şu an Lancer ile dövüşecek vakit yoktur."
+
+#: セイバールート十五日目-18.ks:495
+msgctxt "page39.3"
+msgid "She has to save her master who is on the verge of death."
+msgstr "Ölümün eşiğindeki Efendisini kurtarmalıdır."
+
+#. ses: sav1518_ran_0030  (ran)
+#: セイバールート十五日目-18.ks:502
+msgctxt "page40.0"
+msgid "“Heh, is that kid that important to you?"
+msgstr "“Heh, o çocuk senin için o kadar mı önemli?"
+
+#. ses: sav1518_ran_0040  (ran)
+#: セイバールート十五日目-18.ks:504
+msgctxt "page40.1"
+msgid "I don’t mind[line2]but in that case, you really can’t leave me alone.”"
+msgstr "Benim için sorun yok[line2]ama madem öyle, beni gerçekten de kendi hâlime bırakamazsın.”"
+
+#: セイバールート十五日目-18.ks:506
+msgctxt "page40.2"
+msgid "Saber stops at the entrance."
+msgstr "Saber girişte durur."
+
+#. ses: sav1518_sav_0220  (sav)
+#: セイバールート十五日目-18.ks:511
+msgctxt "page41.0"
+msgid "“[line2]What do you mean by that, Lancer?”"
+msgstr "“[line2]Bununla ne demek istiyorsun, Lancer?”"
+
+#. ses: sav1518_ran_0050  (ran)
+#: セイバールート十五日目-18.ks:515
+msgctxt "page41.1"
+msgid "“Well. I’m the one that stabbed him, but this is actually the second time I did it. He stayed alive the last time I did for some reason, so I ‘pierced’ him for sure this time.”"
+msgstr "“Şey. Onu bıçaklayan bendim ama aslında bunu ikinci kez yaptım. Geçen sefer nedense hayatta kaldı, o yüzden bu sefer kesin olsun diye onu ‘deştim’.”"
+
+#. ses: sav1518_sav_0230  (sav)
+#: セイバールート十五日目-18.ks:525
+msgctxt "page42.0"
+msgid "“You[line2]You used Gae Bolg on Shirou…!?”"
+msgstr "“Sen[line2]Shirou'ya karşı Gae Bolg'u mu kullandın…!?”"
+
+#. ses: sav1518_ran_0060  (ran)
+#: セイバールート十五日目-18.ks:527
+msgctxt "page42.1"
+msgid "“Don’t worry. I didn’t hit his heart. But the curse is still there."
+msgstr "“Merak etme. Kalbini vurmadım. Ama laneti hâlâ duruyor."
+
+#. ses: sav1518_ran_0070  (ran)
+#: セイバールート十五日目-18.ks:529
+msgctxt "page42.2"
+msgid "[line2]Even you should know the curse of this lance. This is the ‘lance of cause and effect’, that reverses the cause and the effect. The one cursed by this thing cannot change their fate unless they have great luck.”"
+msgstr "[line2]Bu mızrağın lanetini sen bile biliyor olmalısın. Bu, sebep ve sonucu tersine çeviren ‘sebep ve sonuç mızrağı’dır. Bununla lanetlenen kişi, büyük bir şansı yoksa kaderini değiştiremez.”"
+
+#. ses: sav1518_ran_0080  (ran)
+#: セイバールート十五日目-18.ks:538
+msgctxt "page43.0"
+msgid "“To put it simply, the wound made by the Gae Bolg cannot be healed."
+msgstr "“Basitçe söylemek gerekirse, Gae Bolg'un açtığı yara iyileşemez."
+
+#. ses: sav1518_ran_0090  (ran)
+#: セイバールート十五日目-18.ks:540
+msgctxt "page43.1"
+msgid "The one cursed cannot heal and bears the wound until they die. [line2]As long as this lance exists.”"
+msgstr "Lanetlenen kişi iyileşemez ve ölene kadar o yarayı taşır. [line2]Bu mızrak var olduğu sürece.”"
+
+#: セイバールート十五日目-18.ks:544
+msgctxt "page44.0"
+msgid "That changes the air."
+msgstr "Bu, havayı değiştirir."
+
+#: セイバールート十五日目-18.ks:545
+msgctxt "page44.1"
+msgid "Saber’s eyes[if exp=sf.gtext!='realta'] finally[endif] regain intelligence."
+msgstr "Saber'ın gözleri[if exp=sf.gtext!='realta'] sonunda[endif] yeniden sağduyusuna kavuşur."
+
+#. ses: sav1518_ran_0100  (ran)
+#: セイバールート十五日目-18.ks:550
+msgctxt "page44.2"
+msgid "“[line2]Ha. You finally understand? You want to save that kid, right? Then you’ll have to settle your match with me first.”"
+msgstr "“[line2]Ha. Sonunda anladın mı? O çocuğu kurtarmak istiyorsun, değil mi? O zaman önce benimle olan hesabını görmen gerekecek.”"
+
+#: セイバールート十五日目-18.ks:552
+msgctxt "page44.3"
+msgid "Lancer’s beast-like killing intent comes at Saber."
+msgstr "Lancer'ın vahşi bir hayvanı andıran öldürme arzusu Saber'a yönelir."
+
+#: セイバールート十五日目-18.ks:553
+msgctxt "page44.4"
+msgid "It is true that Lancer is serious."
+msgstr "Lancer'ın ciddi olduğu doğrudur."
+
+#: セイバールート十五日目-18.ks:554
+msgctxt "page44.5"
+msgid "But[line2]"
+msgstr "Ama[line2]"
+
+#. ses: sav1518_sav_0240  (sav)
+#: セイバールート十五日目-18.ks:563
+msgctxt "page45.0"
+msgid "“Are you insane, Lancer? A lancer would fight a swordsman in this small room? I cannot believe such a foolish idea would come from you."
+msgstr "“Delirdin mi, Lancer? Bir mızrakçı bu küçücük odada bir kılıç ustasıyla mı dövüşecek? Senden bu kadar aptalca bir fikir çıkacağına inanamıyorum."
+
+#. ses: sav1518_sav_0250  (sav)
+#: セイバールート十五日目-18.ks:565
+msgctxt "page45.1"
+msgid "…I shall let you go if you leave now. Leave that lance and disappear."
+msgstr "…Şimdi çekilirsen gitmene izin veririm. O mızrağı bırak ve ortadan kaybol."
+
+#. ses: sav1518_sav_0260  (sav)
+#: セイバールート十五日目-18.ks:567
+msgctxt "page45.2"
+msgid "I do not want to slay you in such an undesirable battle.”"
+msgstr "Seni böylesine istenmeyen bir savaşta katletmek istemiyorum.”"
+
+#. ses: sav1518_ran_0110  (ran)
+#: セイバールート十五日目-18.ks:572
+msgctxt "page46.0"
+msgid "“Isn’t that a more foolish idea? What kind of heroic spirit would discard their partner?"
+msgstr "“Asıl bu daha aptalca bir fikir değil mi? Hangi Kahraman Ruh ortağını terk eder ki?"
+
+#. ses: sav1518_ran_0120  (ran)
+#: セイバールート十五日目-18.ks:574
+msgctxt "page46.1"
+msgid "I didn’t pierce him to make some kind of a deal."
+msgstr "Onu bir çeşit pazarlık yapmak için deşmedim."
+
+#. ses: sav1518_ran_0130  (ran)
+#: セイバールート十五日目-18.ks:578
+msgctxt "page46.2"
+msgid "[line2]I’m here to fight you, Saber.”"
+msgstr "[line2]Burada seninle savaşmak için varım, Saber.”"
+
+#: セイバールート十五日目-18.ks:582
+msgctxt "page47.0"
+msgid "There is no dishonesty in his words."
+msgstr "Sözlerinde hiçbir sahtekârlık yoktur."
+
+#: セイバールート十五日目-18.ks:583
+msgctxt "page47.1"
+msgid "Lancer does not intend to let either of them leave here alive."
+msgstr "Lancer ikisinden de birinin buradan sağ çıkmasına izin vermeye niyetli değildir."
+
+#: セイバールート十五日目-18.ks:584
+msgctxt "page47.2"
+msgid "For him, this is the first and last battle where he can go full strength."
+msgstr "Onun için bu, tüm gücüyle savaşabileceği ilk ve son savaştır."
+
+#: セイバールート十五日目-18.ks:588
+msgctxt "page48.0"
+msgid "Lancer’s wish is not for the Holy Grail."
+msgstr "Lancer'ın dileği Kutsal Kase için değildir."
+
+#: セイバールート十五日目-18.ks:589
+msgctxt "page48.1"
+msgid "He wishes only for battles appropriate to heroic spirits."
+msgstr "Yalnızca Kahraman Ruhlara yaraşır savaşlar dilemektedir."
+
+#: セイバールート十五日目-18.ks:590
+msgctxt "page48.2"
+msgid "Such a simple wish that should have been easily granted to a normal Servant was never granted him until now."
+msgstr "Normal bir Hizmetkarın kolayca elde etmesi gereken böylesine basit bir dilek, ona şimdiye kadar hiç nasip olmamıştır."
+
+#: セイバールート十五日目-18.ks:592
+msgctxt "page48.3"
+msgid "Therefore[line2]he has no intention of losing out on what might be his last chance."
+msgstr "Bu yüzden[line2]son şansı olabilecek bu fırsatı kaçırmaya hiç niyeti yoktur."
+
+#: セイバールート十五日目-18.ks:593
+msgctxt "page48.4"
+msgid "Even if it happens to be an unfavorable situation for him."
+msgstr "Kendisi için elverişsiz bir durum olsa bile."
+
+#. ses: sav1518_sav_0270  (sav)
+#: セイバールート十五日目-18.ks:600
+msgctxt "page49.0"
+msgid "“[line2]All right. Then I shall just slash away that lance along with you.”"
+msgstr "“[line2]Pekâlâ. O hâlde o mızrağı seninle birlikte biçip geçeceğim.”"
+
+#: セイバールート十五日目-18.ks:602
+msgctxt "page49.1"
+msgid "Saber readies her invisible sword and faces the blue knight."
+msgstr "Saber görünmez kılıcını hazırlar ve mavi şövalyenin karşısına geçer."
+
+#. ses: sav1518_ran_0140  (ran)
+#: セイバールート十五日目-18.ks:606
+msgctxt "page49.2"
+msgid "“Well said. To be honest, I’m glad you’re the one that’s left, Saber…!”"
+msgstr "“Güzel söyledin. Dürüst olmak gerekirse, geriye kalanın sen olmasına sevindim, Saber…!”"
+
+#: セイバールート十五日目-18.ks:630
+msgctxt "page50.0"
+msgid "Lancer’s lance runs like a flash of light."
+msgstr "Lancer'ın mızrağı bir ışık parıltısı gibi ileri atılır."
+
+#: セイバールート十五日目-18.ks:631
+msgctxt "page50.1"
+msgid "Saber confronts it straight on."
+msgstr "Saber onu doğrudan karşılar."
+
+#: セイバールート十五日目-18.ks:633
+msgctxt "page50.2"
+msgid "The rematch begins with both of them executing powerful blows."
+msgstr "Rövanş, ikisinin de güçlü darbeler savurmasıyla başlar."
+

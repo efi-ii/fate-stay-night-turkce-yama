@@ -1,0 +1,49 @@
+# Fate/stay night Realta Nua - 凛ルート九日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート九日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート九日目-01.ks:9
+msgctxt "page0.0"
+msgid "[line3]We can’t do this."
+msgstr "[line3]Bunu yapamayız."
+
+#: 凛ルート九日目-01.ks:10
+msgctxt "page0.1"
+msgid "This method is too violent…!"
+msgstr "Bu yöntem fazla şiddetli…!"
+
+#. ses: rin0901_shi_0000  (Shirou)
+#: 凛ルート九日目-01.ks:14
+msgctxt "page1.0"
+msgid "“Hold on, Tohsaka…! This is too reckless…!”"
+msgstr "“Dur, Tohsaka…! Bu çok pervasızca…!”"
+
+#. ses: rin0901_rin_0000  (Rin)
+#: 凛ルート九日目-01.ks:16
+msgctxt "page1.1"
+msgid "“It’s too late! I can’t quit now!”"
+msgstr "“Artık çok geç! Şimdi bırakamam!”"
+
+#. ses: rin0901_shi_0010  (Shirou)
+#: 凛ルート九日目-01.ks:18
+msgctxt "page1.2"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート九日目-01.ks:22
+msgctxt "page2.0"
+msgid "Tohsaka sticks out her left hand."
+msgstr "Tohsaka sol elini uzatıyor."
+
+#: 凛ルート九日目-01.ks:23
+msgctxt "page2.1"
+msgid "A black shot is released with an ear-ringing sound."
+msgstr "Kulakları sağır eden bir sesle siyah bir atış fırlıyor."
+

@@ -1,0 +1,634 @@
+# Fate/stay night Realta Nua - セイバールート十日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十日目-01.ks:11
+msgctxt "page0.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十日目-01.ks:12
+msgctxt "page0.1"
+msgid "I can’t just watch."
+msgstr "Öylece izleyemem."
+
+#: セイバールート十日目-01.ks:13
+msgctxt "page0.2"
+msgid "Perhaps because it’s a battle with no footholds, Saber is unable to overwhelm Rider like before."
+msgstr "Belki de basacak yer olmayan bir savaş olduğu için, Saber eskisi gibi Rider’ı alt edemiyor."
+
+#: セイバールート十日目-01.ks:14
+msgctxt "page0.3"
+msgid "The two’s conflict moves slowly up towards the rooftop."
+msgstr "İkisinin çarpışması yavaş yavaş çatı katına doğru yükseliyor."
+
+#. ses: sav1001_shi_0000  (Shirou)
+#: セイバールート十日目-01.ks:18
+msgctxt "page1.0"
+msgid "“Oh, rooftop[line3]!”"
+msgstr "“Ah, çatı katı[line3]!”"
+
+#: セイバールート十日目-01.ks:20
+msgctxt "page1.1"
+msgid "If Rider came from the rooftop, chances are Shinji is there…!"
+msgstr "Eğer Rider çatı katından geldiyse, Shinji’nin de orada olma ihtimali yüksek…!"
+
+#: セイバールート十日目-01.ks:23
+msgctxt "page2.0"
+msgid "There are two conditions to fighting Rider."
+msgstr "Rider’la savaşmanın iki koşulu var."
+
+#: セイバールート十日目-01.ks:24
+msgctxt "page2.1"
+msgid "Beating Rider before she has a chance to use her Noble Phantasm, or get Shinji before that."
+msgstr "Rider’ı Asil İmgesini kullanma fırsatı bulamadan yenmek ya da ondan önce Shinji’yi yakalamak."
+
+#: セイバールート十日目-01.ks:25
+msgctxt "page2.2"
+msgid "Since Saber is fighting Rider, there’s only one thing I can do[line2]!"
+msgstr "Saber Rider’la savaştığına göre benim yapabileceğim tek bir şey var[line2]!"
+
+#: セイバールート十日目-01.ks:45
+msgctxt "page3.0"
+msgid "The two shadows running up."
+msgstr "Yukarı doğru koşan iki gölge."
+
+#: セイバールート十日目-01.ks:46
+msgctxt "page3.1"
+msgid "The ground is already far away, and the clashes occur at higher and higher altitudes."
+msgstr "Zemin çoktan çok aşağıda kaldı ve çarpışmalar giderek daha yüksek irtifalarda gerçekleşiyor."
+
+#: セイバールート十日目-01.ks:47
+msgctxt "page3.2"
+msgid "The two need no footholds as they fly higher by kicking off the walls of the building."
+msgstr "İkisi de basacak yere ihtiyaç duymuyor; binanın duvarlarından tekmeleyerek daha yükseğe fırlıyorlar."
+
+#: セイバールート十日目-01.ks:79
+msgctxt "page4.0"
+msgid "In the process."
+msgstr "Bu süreçte."
+
+#: セイバールート十日目-01.ks:80
+msgctxt "page4.1"
+msgid "In the instant it takes them to move to the rooftop, they clash numerous times."
+msgstr "Çatı katına çıkmaları için geçen o kısacık anda sayısız kez çarpışıyorlar."
+
+#: セイバールート十日目-01.ks:81
+msgctxt "page4.2"
+msgid "If there were anyone watching them from the ground, they would think it looks like pinball."
+msgstr "Yerden onları izleyen biri olsaydı bunun bir langırt oyununa benzediğini düşünürdü."
+
+#: セイバールート十日目-01.ks:82
+msgctxt "page4.3"
+msgid "But then again, they cannot be perceived with the naked eye."
+msgstr "Gerçi çıplak gözle algılanmaları zaten mümkün değil."
+
+#: セイバールート十日目-01.ks:90
+msgctxt "page4.4"
+msgid "Only their tracks are barely visible, and they are a circus of death invisible to any normal beings."
+msgstr "Sadece geride bıraktıkları izler zar zor seçilebiliyor; sıradan varlıkların gözüne görünmeyen bir ölüm sirki bu."
+
+#. ses: sav1001_sav_0000  (sav)
+#: セイバールート十日目-01.ks:95
+msgctxt "page5.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十日目-01.ks:97
+msgctxt "page5.1"
+msgid "But this circus is not what Saber wanted."
+msgstr "Ancak bu sirk, Saber’ın istediği bir şey değil."
+
+#: セイバールート十日目-01.ks:98
+msgctxt "page5.2"
+msgid "Even if she is a Servant, she cannot fly through the sky."
+msgstr "Bir Hizmetkar olsa bile gökyüzünde uçamaz."
+
+#: セイバールート十日目-01.ks:99
+msgctxt "page5.3"
+msgid "She can run up a wall, but that’s it."
+msgstr "Bir duvar boyunca yukarı koşabilir ama hepsi bu."
+
+#: セイバールート十日目-01.ks:103
+msgctxt "page6.0"
+msgid "This is no different from freefall."
+msgstr "Bunun serbest düşüşten hiçbir farkı yok."
+
+#: セイバールート十日目-01.ks:104
+msgctxt "page6.1"
+msgid "It is just the difference between rising until she loses her speed, rather than falling."
+msgstr "Tek fark, düşmek yerine hızını kaybedene kadar yükselmesi."
+
+#: セイバールート十日目-01.ks:105
+msgctxt "page6.2"
+msgid "[if exp=sf.gtext=='realta']The[else]So the[endif] expression ‘falling into the sky’ isn’t that far off."
+msgstr "[if exp=sf.gtext=='realta']‘Gökyüzüne düşmek’[else]Yani ‘gökyüzüne düşmek’[endif] ifadesi pek de uzak sayılmaz."
+
+#: セイバールート十日目-01.ks:106
+msgctxt "page6.3"
+msgid "Since she has started, she has to continue to the final destination of the rooftop."
+msgstr "Bir kez başladığına göre son durak olan çatı katına kadar devam etmek zorunda."
+
+#: セイバールート十日目-01.ks:107
+msgctxt "page6.4"
+msgid "If she takes any blows from her opponent in the process, she will just fall miserably to the ground."
+msgstr "Bu sırada rakibinden herhangi bir darbe alırsa acınası bir şekilde yere çakılacaktır."
+
+#: セイバールート十日目-01.ks:111
+msgctxt "page7.0"
+msgid "[line2]But."
+msgstr "[line2]Ama."
+
+#: セイバールート十日目-01.ks:113
+msgctxt "page7.1"
+msgid "Those rules do not apply to the opponent Saber has to defeat."
+msgstr "Bu kurallar, Saber’ın yenmesi gereken rakip için geçerli değil."
+
+#: セイバールート十日目-01.ks:132
+msgctxt "page8.0"
+msgid "A trace of purple attacks Saber, who is just heading for the rooftop."
+msgstr "Sadece çatı katına yönelmiş olan Saber’a mor bir iz saldırıyor."
+
+#: セイバールート十日目-01.ks:133
+msgctxt "page8.1"
+msgid "Attacking from both sides and from above, arcing from every direction, Rider is not bound by gravity."
+msgstr "İki yandan ve yukarıdan saldırarak her yönde kavisler çizen Rider, yerçekimine bağlı değil."
+
+#: セイバールート十日目-01.ks:134
+msgctxt "page8.2"
+msgid "Her long hair sways like a comet’s tail, and her figure is like a snake encircling a tree."
+msgstr "Uzun saçları bir kuyruklu yıldızın kuyruğu gibi savruluyor, silüeti ise bir ağaca dolanan yılanı andırıyor."
+
+#. ses: sav1001_sav_0010  (sav)
+#: セイバールート十日目-01.ks:137
+msgctxt "page8.3"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート十日目-01.ks:139
+msgctxt "page8.4"
+msgid "Saber’s feet touch the building."
+msgstr "Saber’ın ayakları binaya değiyor."
+
+#: セイバールート十日目-01.ks:140
+msgctxt "page8.5"
+msgid "Tilting her body to the side, she kicks off the building to head around to its side."
+msgstr "Bedenini yana eğerek binadan kuvvet alıp yan cephesine doğru fırlıyor."
+
+#: セイバールート十日目-01.ks:155
+msgctxt "page9.0"
+msgid "Saber’s path that had headed directly towards the rooftop changes direction perpendicularly."
+msgstr "Doğrudan çatı katına yönelmiş olan Saber’ın rotası dik açıyla yön değiştiriyor."
+
+#: セイバールート十日目-01.ks:156
+msgctxt "page9.1"
+msgid "[line2]The flowing attacks go away."
+msgstr "[line2]Akıcı saldırılar boşa çıkıyor."
+
+#: セイバールート十日目-01.ks:157
+msgctxt "page9.2"
+msgid "Rider cannot match Saber in instantaneous bursts."
+msgstr "Rider, anlık patlamalarda Saber’a yetişemez."
+
+#: セイバールート十日目-01.ks:158
+msgctxt "page9.3"
+msgid "Saber shakes Rider off with one kick and, reaching the side of the building, kicks upwards again."
+msgstr "Saber tek bir tekmeyle Rider’ı silkip atıyor ve binanın yan cephesine ulaştığında yeniden yukarı doğru sıçrıyor."
+
+#: セイバールート十日目-01.ks:160
+msgctxt "page9.4"
+msgid "Up to the rooftop this time."
+msgstr "Bu kez çatı katına doğru."
+
+#: セイバールート十日目-01.ks:161
+msgctxt "page9.5"
+msgid "If Rider is a snake wrapped around the building, Saber is almost an exploding firework."
+msgstr "Eğer Rider binaya dolanan bir yılansa, Saber neredeyse patlayan bir havai fişektir."
+
+#: セイバールート十日目-01.ks:164
+msgctxt "page9.6"
+msgid "But maybe Rider expected even that."
+msgstr "Ama belki de Rider bunu bile öngörmüştür."
+
+#: セイバールート十日目-01.ks:165
+msgctxt "page9.7"
+msgid "The distance between the two does not change."
+msgstr "İkisinin arasındaki mesafe değişmiyor."
+
+#: セイバールート十日目-01.ks:166
+msgctxt "page9.8"
+msgid "Rider doesn’t let Saber get away as she runs to the side and attacks in the opening as Saber kicks off the building[line2]!"
+msgstr "Rider, Saber’ın kaçmasına izin vermeden yana doğru koşuyor ve Saber binadan sıçradığı andaki açıklığa saldırıyor[line2]!"
+
+#. ses: sav1001_sav_0020  (sav)
+#: セイバールート十日目-01.ks:190
+msgctxt "page9.9"
+msgid "“Kuh…!”"
+msgstr "“Kıh…!”"
+
+#: セイバールート十日目-01.ks:192
+msgctxt "page9.10"
+msgid "She flicks Rider away with her sword and jumps into the open area."
+msgstr "Kılıcıyla Rider’ı savuşturup açık alana sıçrıyor."
+
+#: セイバールート十日目-01.ks:193
+msgctxt "page9.11"
+msgid "There is a limit to how much she can block Rider’s attacks in the air."
+msgstr "Havada Rider’ın saldırılarını engellemesinin bir sınırı var."
+
+#: セイバールート十日目-01.ks:197
+msgctxt "page10.0"
+msgid "The skills that were not even a match before are finally matched on this battlefield."
+msgstr "Daha önce yanına bile yaklaşamayan beceriler, bu savaş alanında nihayet denk düşüyor."
+
+#: セイバールート十日目-01.ks:198
+msgctxt "page10.1"
+msgid "There are no decisive blows in this battle."
+msgstr "Bu savaşta kesin sonuç getirecek darbeler yok."
+
+#: セイバールート十日目-01.ks:199
+msgctxt "page10.2"
+msgid "No, Rider herself is avoiding them most of all."
+msgstr "Hayır, bunlardan en çok kaçınan bizzat Rider."
+
+#: セイバールート十日目-01.ks:200
+msgctxt "page10.3"
+msgid "When Saber jumps at Rider with determination, Rider only defends and shows no intention of countering."
+msgstr "Saber kararlılıkla Rider’ın üzerine atıldığında, Rider yalnızca savunma yapıyor ve karşı saldırıya geçme niyeti göstermiyor."
+
+#: セイバールート十日目-01.ks:201
+msgctxt "page10.4"
+msgid "Rider is just keeping Saber in check as she runs to the rooftop."
+msgstr "Rider çatı katına doğru koşarken Saber’ı sadece oyalayıp kontrol altında tutuyor."
+
+#. ses: sav1001_sav_0030  (sav)
+#: セイバールート十日目-01.ks:206
+msgctxt "page11.0"
+msgid "“Kuh[line2]are you unwilling to fight, Rider…!?”"
+msgstr "“Kıh[line2] savaşmaya niyetin yok mu, Rider…!?”"
+
+#: セイバールート十日目-01.ks:208
+msgctxt "page11.1"
+msgid "Saber yells at her cowardly opponent."
+msgstr "Saber korkak rakibine haykırıyor."
+
+#: セイバールート十日目-01.ks:209
+msgctxt "page11.2"
+msgid "As a knight, this kind of a fight is an insult."
+msgstr "Bir şövalye için böylesi bir dövüş hakarettir."
+
+#: セイバールート十日目-01.ks:210
+msgctxt "page11.3"
+msgid "A battle determines the victor by exchanging blows with full force."
+msgstr "Bir savaşta galip, tüm güçle yapılan darbe alışverişiyle belirlenir."
+
+#: セイバールート十日目-01.ks:211
+msgctxt "page11.4"
+msgid "According to that belief, Rider’s behavior is only an insult."
+msgstr "Bu inanca göre Rider’ın davranışı düpedüz bir hakaretten ibarettir."
+
+#. ses: sav1001_rad_0000  (rad)
+#: セイバールート十日目-01.ks:216
+msgctxt "page12.0"
+msgid "“Fufu[line2]it seems you don’t like high places, Saber.”"
+msgstr "“Fufu[line2] yüksek yerleri pek sevmiyorsun anlaşılan, Saber.”"
+
+#: セイバールート十日目-01.ks:218
+msgctxt "page12.1"
+msgid "Rider only replies in a cool voice."
+msgstr "Rider yalnızca soğukkanlı bir sesle karşılık veriyor."
+
+#: セイバールート十日目-01.ks:219
+msgctxt "page12.2"
+msgid "As she says, Saber is inexperienced in air battles."
+msgstr "Dediği gibi, Saber hava savaşlarında deneyimsiz."
+
+#: セイバールート十日目-01.ks:220
+msgctxt "page12.3"
+msgid "One could say tonight is the first time she has engaged in such a battle."
+msgstr "Bu gecenin böyle bir savaşa ilk kez giriştiği söylenebilir."
+
+#: セイバールート十日目-01.ks:222
+msgctxt "page12.4"
+msgid "After all, a knight runs on the ground."
+msgstr "Ne de olsa şövalyeler yerde koşar."
+
+#: セイバールート十日目-01.ks:223
+msgctxt "page12.5"
+msgid "They are not the type to stick to walls like the woman in front of Saber."
+msgstr "Saber’ın önündeki kadın gibi duvarlara yapışan türden değildirler."
+
+#. ses: sav1001_rad_0010  (rad)
+#: セイバールート十日目-01.ks:235
+msgctxt "page13.0"
+msgid "“Your famous sword is useless here, right? But do not worry as I will allow you comfort soon.”"
+msgstr "“O meşhur kılıcın burada işe yaramıyor, değil mi? Ama merak etme, seni yakında rahata kavuşturacağım.”"
+
+#: セイバールート十日目-01.ks:237
+msgctxt "page13.1"
+msgid "Rider moves higher as if to tempt Saber."
+msgstr "Rider, Saber’ı kışkırtırcasına daha da yükseğe çıkıyor."
+
+#: セイバールート十日目-01.ks:238
+msgctxt "page13.2"
+msgid "She is deliberately constructing this situation."
+msgstr "Bu durumu kasten kurguluyor."
+
+#: セイバールート十日目-01.ks:242
+msgctxt "page14.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十日目-01.ks:244
+msgctxt "page14.1"
+msgid "Saber acknowledges that as well."
+msgstr "Saber da bunun farkında."
+
+#: セイバールート十日目-01.ks:245
+msgctxt "page14.2"
+msgid "The final stop of this circus."
+msgstr "Bu sirkin son durağı."
+
+#: セイバールート十日目-01.ks:246
+msgctxt "page14.3"
+msgid "Rider’s ideal position must await at that point."
+msgstr "Rider’ın ideal konumu o noktada bekliyor olmalı."
+
+#: セイバールート十日目-01.ks:250
+msgctxt "page15.0"
+msgid "Rider’s trump cannot be used readily."
+msgstr "Rider’ın kozu öyle kolayca kullanılabilecek bir şey değil."
+
+#: セイバールート十日目-01.ks:251
+msgctxt "page15.1"
+msgid "That is why she is luring her enemy somewhere where nothing will interrupt them, as she is determined to settle this match with her strongest blow."
+msgstr "Bu yüzden düşmanını hiçbir şeyin araya giremeyeceği bir yere çekiyor; bu karşılaşmayı en güçlü darbesiyle sonuçlandırmaya kararlı."
+
+#: セイバールート十日目-01.ks:253
+msgctxt "page15.2"
+msgid "If Saber continues on to the rooftop, she will be in trouble."
+msgstr "Saber çatı katına devam ederse başı derde girecek."
+
+#: セイバールート十日目-01.ks:254
+msgctxt "page15.3"
+msgid "If Rider’s Noble Phantasm is as Saber believes, there is no way to defend against it."
+msgstr "Eğer Rider’ın Asil İmgesi Saber’ın tahmin ettiği gibiyse, ona karşı savunma yapmanın bir yolu yok."
+
+#: セイバールート十日目-01.ks:258
+msgctxt "page16.0"
+msgid "But there is no turning back now."
+msgstr "Ama artık geri dönüş de yok."
+
+#: セイバールート十日目-01.ks:259
+msgctxt "page16.1"
+msgid "She cannot let Rider or Rider’s Master be."
+msgstr "Rider’ı ya da Rider’ın Efendisini serbest bırakamaz."
+
+#: セイバールート十日目-01.ks:261
+msgctxt "page16.2"
+msgid "Not because it is the principle of the Holy Grail War to defeat one’s enemies."
+msgstr "Kutsal Kase Savaşı’nın ilkesi düşmanları yenmek olduğu için değil."
+
+#: セイバールート十日目-01.ks:263
+msgctxt "page16.3"
+msgid "Saber must defeat Rider right here to protect her Master."
+msgstr "Saber, Efendisini korumak için Rider’ı tam burada yenmek zorunda."
+
+#: セイバールート十日目-01.ks:267
+msgctxt "page17.0"
+msgid "…Because it cannot be helped."
+msgstr "…Çünkü elde değil."
+
+#: セイバールート十日目-01.ks:268
+msgctxt "page17.1"
+msgid "Saber herself is amazed."
+msgstr "Saber bile kendine şaşırıyor."
+
+#: セイバールート十日目-01.ks:269
+msgctxt "page17.2"
+msgid "But she has thought, at least once, that she does not want to push her honest Master."
+msgstr "Ama en azından bir kez olsun, dürüst Efendisini zorlamak istemediğini düşünmüştü."
+
+#: セイバールート十日目-01.ks:284
+msgctxt "page18.0"
+msgid "[line2]The two gain altitude."
+msgstr "[line2]İkisi de irtifa kazanıyor."
+
+#: セイバールート十日目-01.ks:285
+msgctxt "page18.1"
+msgid "Continuing their momentous clashes, the battle is about to reach its final destination."
+msgstr "Şiddetli çarpışmalarını sürdürerek savaş nihai durağına ulaşmak üzere."
+
+#. ses: sav1001_shi_0010  (Shirou)
+#: セイバールート十日目-01.ks:301
+msgctxt "page19.0"
+msgid "“Dammit, why does it only go up to the fortieth floor…!?”"
+msgstr "“Lanet olsun, neden sadece kırkıncı kata kadar çıkıyor bu…!?”"
+
+#: セイバールート十日目-01.ks:303
+msgctxt "page19.1"
+msgid "I run up the stairs while cursing."
+msgstr "Küfürler ederek merdivenlerden yukarı koşuyorum."
+
+#: セイバールート十日目-01.ks:304
+msgctxt "page19.2"
+msgid "Even though I was able to enter the building through the back door, the elevator didn’t go to the rooftop."
+msgstr "Binaya arka kapıdan girmeyi başarmış olsam da asansör çatı katına kadar çıkmıyordu."
+
+#: セイバールート十日目-01.ks:305
+msgctxt "page19.3"
+msgid "I have to run up the remaining ten floors on my own feet."
+msgstr "Kalan on katı kendi ayaklarımla koşarak çıkmak zorundayım."
+
+#. ses: sav1001_shi_0020  (Shirou)
+#: セイバールート十日目-01.ks:309
+msgctxt "page20.0"
+msgid "“Ha[line2]Haa, haa, ha…!”"
+msgstr "“Ha[line2] Haa, haa, ha…!”"
+
+#: セイバールート十日目-01.ks:311
+msgctxt "page20.1"
+msgid "I run up the stairs full speed."
+msgstr "Merdivenlerden son hızla yukarı koşuyorum."
+
+#: セイバールート十日目-01.ks:312
+msgctxt "page20.2"
+msgid "I don’t know how long it’s been since Saber left me."
+msgstr "Saber benden ayrılalı ne kadar zaman geçti bilmiyorum."
+
+#: セイバールート十日目-01.ks:313
+msgctxt "page20.3"
+msgid "I don’t think it’s been ten minutes yet, but that’s still too long."
+msgstr "Henüz on dakika olmamıştır herhalde ama bu bile fazlasıyla uzun."
+
+#: セイバールート十日目-01.ks:316
+msgctxt "page21.0"
+msgid "Nobody knows what can end a battle."
+msgstr "Bir savaşı neyin bitireceğini kimse bilemez."
+
+#: セイバールート十日目-01.ks:317
+msgctxt "page21.1"
+msgid "Saber isn’t perfect."
+msgstr "Saber kusursuz değil."
+
+#: セイバールート十日目-01.ks:318
+msgctxt "page21.2"
+msgid "It’s possible that she could make a big mistake and be cornered, in big trouble."
+msgstr "Büyük bir hata yapıp köşeye sıkışması, başının büyük derde girmesi mümkün."
+
+#: セイバールート十日目-01.ks:319
+msgctxt "page21.3"
+msgid "So before that happens[line2]if I can find Shinji and make him use up his Command Spell, there should be no need for us to fight against Rider."
+msgstr "O yüzden bu olmadan önce[line2] Shinji’yi bulup Komut Büyüsünü harcamasını sağlayabilirsem Rider’la savaşmamıza gerek kalmaz."
+
+#. ses: sav1001_shi_0030  (Shirou)
+#: セイバールート十日目-01.ks:324
+msgctxt "page22.0"
+msgid "“Kuh[line2]haa, ha…!”"
+msgstr "“Kıh[line2] haa, ha…!”"
+
+#: セイバールート十日目-01.ks:326
+msgctxt "page22.1"
+msgid "…My convalescent body aches the more I run up the stairs."
+msgstr "…Merdivenlerden koştukça henüz iyileşmekte olan bedenim daha da çok sızlıyor."
+
+#: セイバールート十日目-01.ks:327
+msgctxt "page22.2"
+msgid "Running around the building and up the stairs has run me out of breath."
+msgstr "Binanın etrafında dolaşıp merdivenlerden koşmak nefesimi tüketti."
+
+#: セイバールート十日目-01.ks:328
+msgctxt "page22.3"
+msgid "I don’t slow down, but rather speed up."
+msgstr "Yavaşlamıyor, aksine daha da hızlanıyorum."
+
+#: セイバールート十日目-01.ks:332
+msgctxt "page23.0"
+msgid "I have a bad feeling."
+msgstr "İçimde kötü bir his var."
+
+#: セイバールート十日目-01.ks:333
+msgctxt "page23.1"
+msgid "I don’t know why I feel it, but my heart is in pain."
+msgstr "Neden böyle hissettiğimi bilmiyorum ama kalbim acıyor."
+
+#: セイバールート十日目-01.ks:334
+msgctxt "page23.2"
+msgid "It’s not a pain in my body, just something that tells me of danger."
+msgstr "Bu bedenimdeki bir acı değil, sadece bana tehlikeyi haber veren bir şey."
+
+#: セイバールート十日目-01.ks:342
+msgctxt "page24.0"
+msgid "…Saber cannot win."
+msgstr "…Saber kazanamaz."
+
+#: セイバールート十日目-01.ks:343
+msgctxt "page24.1"
+msgid "On the rooftop is something that must not be confronted."
+msgstr "Çatı katında yüzleşilmemesi gereken bir şey var."
+
+#: セイバールート十日目-01.ks:347
+msgctxt "page25.0"
+msgid "Trying to shake off the bad feeling, I continue up the stairs full speed."
+msgstr "Bu kötü hissi üzerimden atmaya çalışarak son hızla merdivenlerden çıkmaya devam ediyorum."
+
+#: セイバールート十日目-01.ks:356
+msgctxt "page26.0"
+msgid "[line2]The wind is strong."
+msgstr "[line2]Rüzgâr sert esiyor."
+
+#: セイバールート十日目-01.ks:358
+msgctxt "page26.1"
+msgid "As soon as I open the door, the scenery of the night town surrounds me."
+msgstr "Kapıyı açtığım anda gece vakti şehrin manzarası etrafımı sarıyor."
+
+#: セイバールート十日目-01.ks:359
+msgctxt "page26.2"
+msgid "The concrete ground is burned up here and there."
+msgstr "Beton zemin yer yer yanmış."
+
+#: セイバールート十日目-01.ks:362
+msgctxt "page26.3"
+msgid "It’s like an iron plate from a barbeque, making sizzling sounds."
+msgstr "Sanki mangalın üzerindeki bir demir levha gibi cızırtılı sesler çıkarıyor."
+
+#: セイバールート十日目-01.ks:367
+msgctxt "page27.0"
+msgid "In the center."
+msgstr "Tam ortada."
+
+#: セイバールート十日目-01.ks:368
+msgctxt "page27.1"
+msgid "In the middle of the burned up rooftop is her figure, down on her knees."
+msgstr "Yanmış çatı katının orta yerinde dizlerinin üzerine çökmüş silüeti duruyor."
+
+#. ses: sav1001_shi_0040  (Shirou)
+#: セイバールート十日目-01.ks:372
+msgctxt "page28.0"
+msgid "“Saber…!”"
+msgstr "“Saber…!”"
+
+#. ses: sav1001_sav_0040  (sav)
+#: セイバールート十日目-01.ks:375
+msgctxt "page28.1"
+msgid "“Shirou…!? Why are you here[line2]!?”"
+msgstr "“Shirou…!? Neden buradasın[line2]!?”"
+
+#: セイバールート十日目-01.ks:379
+msgctxt "page29.0"
+msgid "Saber has nothing to spare, breathing with her shoulders."
+msgstr "Saber’ın hiç mecali kalmamış, omuzlarını kaldırıp indirerek soluk alıyor."
+
+#: セイバールート十日目-01.ks:380
+msgctxt "page29.1"
+msgid "The instant I try to run to her[line2]I notice something strange floating up in the sky."
+msgstr "Ona doğru koşmaya çalıştığım anda[line2] gökyüzünde süzülen tuhaf bir şey fark ediyorum."
+
+#: セイバールート十日目-01.ks:383
+msgctxt "page29.2"
+msgid "No."
+msgstr "Hayır."
+
+#: セイバールート十日目-01.ks:384
+msgctxt "page29.3"
+msgid "The overwhelming amount of magical energy forced me to recognize it."
+msgstr "Ezici miktardaki Büyü Enerjisi beni onu fark etmeye zorladı."
+
+#. ses: sav1001_shi_0050  (Shirou)
+#: セイバールート十日目-01.ks:388
+msgctxt "page30.0"
+msgid "“Wha[line2]?”"
+msgstr "“Ne[line2]?”"
+
+#: セイバールート十日目-01.ks:390
+msgctxt "page30.1"
+msgid "I stare up at the sky."
+msgstr "Gözlerimi gökyüzüne dikiyorum."
+
+#: セイバールート十日目-01.ks:396
+msgctxt "page30.2"
+msgid "The sound of wings flapping."
+msgstr "Kanat çırpma sesi."
+
+#: セイバールート十日目-01.ks:397
+msgctxt "page30.3"
+msgid "There’s something whiter than the hazy white moon."
+msgstr "Puslu beyaz aydan bile daha beyaz bir şey var orada."
+
+#: セイバールート十日目-01.ks:417
+msgctxt "page31.0"
+msgid "…It is…"
+msgstr "…Bu…"
+
+#: セイバールート十日目-01.ks:418
+msgctxt "page31.1"
+msgid "…A legendary “divine mystery” spoken of only in myths."
+msgstr "…Yalnızca mitlerde adı geçen efsanevi bir “ilahi gizem”."
+

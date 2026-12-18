@@ -1,0 +1,160 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-10.ks:9
+msgctxt "page0.0"
+msgid "I guess I’ll have Fuji-nee ask Sakura."
+msgstr "Sanırım Sakura'ya Fuji-nee'nin sormasını sağlayacağım."
+
+#: 桜ルート五日目-10.ks:10
+msgctxt "page0.1"
+msgid "She’s older than all of us, so she might be able to talk Sakura into staying here."
+msgstr "Hepimizden büyük, belki Sakura'yı burada kalması için ikna edebilir."
+
+#. ses: sak0510_shi_0000  (Shirou)
+#: 桜ルート五日目-10.ks:15
+msgctxt "page1.0"
+msgid "“Fuji-nee. Can you ask Sakura to stay over at my place?”"
+msgstr "“Fuji-nee. Sakura'dan benim evimde kalmasını isteyebilir misin?”"
+
+#. ses: sak0510_tig_0000  (Taiga)
+#: 桜ルート五日目-10.ks:18
+msgctxt "page1.1"
+msgid "“Why? There’s no way I’m getting involved with what’s between you two."
+msgstr "“Neden? İkinizin arasındakine karışmam mümkün değil."
+
+#. ses: sak0510_tig_0010  (Taiga)
+#: 桜ルート五日目-10.ks:20
+msgctxt "page1.2"
+msgid "You’re the one who came up with the idea, so you go ask her.”"
+msgstr "Fikri ortaya atan sensin, sen git sor.”"
+
+#. ses: sak0510_shi_0010  (Shirou)
+#: 桜ルート五日目-10.ks:24
+msgctxt "page2.0"
+msgid "“Hey, I want to ask her myself, but I’m sure she’ll refuse."
+msgstr "“Hey, kendim sormak isterim ama eminim reddeder."
+
+#. ses: sak0510_shi_0020  (Shirou)
+#: 桜ルート五日目-10.ks:26
+msgctxt "page2.1"
+msgid "I bet she’ll be troubled if a guy asks her to stay over at his place."
+msgstr "Bir erkek kendi evinde kalmasını isterse eminim sıkılır."
+
+#. ses: sak0510_shi_0030  (Shirou)
+#: 桜ルート五日目-10.ks:28
+msgctxt "page2.2"
+msgid "…Normally it wouldn’t bother me if she refused, but I can’t afford to screw up this time. I need her to stay over here for a while.”"
+msgstr "…Normalde reddetmesi beni rahatsız etmezdi ama bu sefer işi batıramam. Bir süre burada kalması gerek.”"
+
+#. ses: sak0510_tig_0020  (Taiga)
+#: 桜ルート五日目-10.ks:33
+msgctxt "page3.0"
+msgid "“……Geez. You’re always so dense."
+msgstr "“……Ya. Hep böyle kalın kafalısın."
+
+#. ses: sak0510_tig_0030  (Taiga)
+#: 桜ルート五日目-10.ks:36
+msgctxt "page3.1"
+msgid "All right, I’ll ask Sakura-chan. So, should I have her stay over for like a week?”"
+msgstr "Tamam, Sakura-chan'a ben sorarım. Peki, bir hafta kadar mı kalsın?”"
+
+#. ses: sak0510_shi_0040  (Shirou)
+#: 桜ルート五日目-10.ks:38
+msgctxt "page3.2"
+msgid "“Yeah. I think things will calm down by then.”"
+msgstr "“Evet. O zamana kadar işlerin yatışacağını düşünüyorum.”"
+
+#: 桜ルート五日目-10.ks:47
+msgctxt "page4.0"
+msgid "[line3]Oh."
+msgstr "[line3]Ah."
+
+#: 桜ルート五日目-10.ks:48
+msgctxt "page4.1"
+msgid "The doorbell rings at just the right moment."
+msgstr "Kapı zili tam zamanında çalıyor."
+
+#. ses: sak0510_sak_0000  (Sakura)
+#: 桜ルート五日目-10.ks:52
+msgctxt "page5.0"
+msgid "“Excuse me.”"
+msgstr "“Müsaade eder misiniz.”"
+
+#: 桜ルート五日目-10.ks:53
+msgctxt "page5.1"
+msgid "I hear Sakura’s voice."
+msgstr "Sakura'nın sesini duyuyorum."
+
+#. ses: sak0510_tig_0040  (Taiga)
+#: 桜ルート五日目-10.ks:56
+msgctxt "page5.2"
+msgid "“I’m going to go ask her. You go prepare dinner, okay?”"
+msgstr "“Gidip ona soracağım. Sen git akşam yemeğini hazırla, tamam mı?”"
+
+#: 桜ルート五日目-10.ks:58
+msgctxt "page5.3"
+msgid "Fuji-nee unenthusiastically goes to greet Sakura."
+msgstr "Fuji-nee isteksizce Sakura'yı karşılamaya gidiyor."
+
+#: 桜ルート五日目-10.ks:59
+msgctxt "page5.4"
+msgid "…Hmm."
+msgstr "…Hmm."
+
+#: 桜ルート五日目-10.ks:60
+msgctxt "page5.5"
+msgid "Did I choose the wrong person for the job?"
+msgstr "Bu iş için yanlış kişiyi mi seçtim?"
+
+#. ses: sak0510_tig_0050  (Taiga)
+#: 桜ルート五日目-10.ks:70
+msgctxt "page6.0"
+msgid "“Sakura-chan agreed. I showed her to the guest room and she’ll be here in a minute.”"
+msgstr "“Sakura-chan kabul etti. Onu misafir odasına götürdüm, birazdan gelir.”"
+
+#: 桜ルート五日目-10.ks:71
+msgctxt "page6.1"
+msgid "She says this rather carelessly as she sits down by the table."
+msgstr "Bunu oldukça umursamazca söyleyerek masanın yanına oturuyor."
+
+#. ses: sak0510_shi_0050  (Shirou)
+#: 桜ルート五日目-10.ks:75
+msgctxt "page7.0"
+msgid "“Huh[line3]Sakura agreed to stay over?”"
+msgstr "“Ha[line3]Sakura kalmayı kabul etti mi?”"
+
+#. ses: sak0510_tig_0060  (Taiga)
+#: 桜ルート五日目-10.ks:78
+msgctxt "page7.1"
+msgid "“Of course she did, you blockhead.”"
+msgstr "“Tabii ki etti, kalın kafalı.”"
+
+#: 桜ルート五日目-10.ks:80
+msgctxt "page7.2"
+msgid "She answers while peeling a mandarin."
+msgstr "Mandalina soyarak cevap veriyor."
+
+#: 桜ルート五日目-10.ks:83
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-10.ks:84
+msgctxt "page8.1"
+msgid "Okay."
+msgstr "Tamam."
+
+#: 桜ルート五日目-10.ks:85
+msgctxt "page8.2"
+msgid "I don’t know how Fuji-nee did it, but I guess asking her was the right thing to do."
+msgstr "Fuji-nee nasıl yaptı bilmiyorum ama sanırım ona sormak doğru olmuş."
+

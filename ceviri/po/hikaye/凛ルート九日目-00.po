@@ -1,0 +1,290 @@
+# Fate/stay night Realta Nua - 凛ルート九日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート九日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート九日目-00.ks:13
+msgctxt "page0.0"
+msgid "It’s seven o’clock."
+msgstr "Saat yedi."
+
+#: 凛ルート九日目-00.ks:14
+msgctxt "page0.1"
+msgid "Tohsaka comes right on time."
+msgstr "Tohsaka tam zamanında geliyor."
+
+#. ses: rin0900_rin_0000  (Rin)
+#: 凛ルート九日目-00.ks:19
+msgctxt "page1.0"
+msgid "“Sorry to keep you waiting. I took time since I was getting the necessary things."
+msgstr "“Beklettiğim için üzgünüm. Gerekli şeyleri toplarken vakit aldım."
+
+#. ses: rin0900_rin_0010  (Rin)
+#: 凛ルート九日目-00.ks:21
+msgctxt "page1.1"
+msgid "How’s your preparation?”"
+msgstr "Hazırlığın nasıl?”"
+
+#: 凛ルート九日目-00.ks:22
+msgctxt "page1.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-00.ks:23
+msgctxt "page1.3"
+msgid "I show her the wooden sword bag."
+msgstr "Ona tahta kılıç çantasını gösteriyorum."
+
+#: 凛ルート九日目-00.ks:24
+msgctxt "page1.4"
+msgid "There’s one wooden sword in here."
+msgstr "İçinde tek bir tahta kılıç var."
+
+#: 凛ルート九日目-00.ks:25
+msgctxt "page1.5"
+msgid "This is about all the preparation I can do."
+msgstr "Yapabileceğim hazırlık aşağı yukarı bu kadar."
+
+#. ses: rin0900_rin_0020  (Rin)
+#: 凛ルート九日目-00.ks:30
+msgctxt "page2.0"
+msgid "“…Well, I guess it can’t be helped. First of all, we have Saber for hand-to-hand combat. It might be that you’ll just end up watching.”"
+msgstr "“…Neyse, elden bir şey gelmez. Yakın dövüş için öncelikle Saber var. Belki sen sadece izlemekle kalırsın.”"
+
+#. ses: rin0900_shi_0000  (Shirou)
+#: 凛ルート九日目-00.ks:35
+msgctxt "page3.0"
+msgid "“Yeah. I guess I’ll just back Saber up since she’s here.”"
+msgstr "“Evet. Saber burada olduğuna göre ben sadece onu destekleyeceğim sanırım.”"
+
+#: 凛ルート九日目-00.ks:36
+msgctxt "page3.1"
+msgid "…Well, I can’t think of a situation where I’ll be helping out Saber."
+msgstr "…Neyse, Saber'a yardım edeceğim bir durum aklıma gelmiyor."
+
+#. ses: rin0900_sav_0000  (sav)
+#: 凛ルート九日目-00.ks:41
+msgctxt "page4.0"
+msgid "“Rin. Why is Archer not here?”"
+msgstr "“Rin. Archer neden burada değil?”"
+
+#: 凛ルート九日目-00.ks:42
+msgctxt "page4.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート九日目-00.ks:43
+msgctxt "page4.2"
+msgid "Saber asks with a serious expression."
+msgstr "Saber ciddi bir ifadeyle soruyor."
+
+#. ses: rin0900_shi_0010  (Shirou)
+#: 凛ルート九日目-00.ks:47
+msgctxt "page5.0"
+msgid "“Huh…? You didn’t bring Archer, Tohsaka?”"
+msgstr "“Ha…? Archer'ı getirmedin mi, Tohsaka?”"
+
+#. ses: rin0900_rin_0030  (Rin)
+#: 凛ルート九日目-00.ks:49
+msgctxt "page5.1"
+msgid "“[line3]No, I left him at home. We’re doing a surprise attack today, so we won’t need him if we have Saber, right? To be honest, I don’t want to let him see Caster.”"
+msgstr "“[line3]Hayır, onu evde bıraktım. Bugün baskın yapıyoruz, Saber varsa ona ihtiyacımız olmaz, değil mi? Dürüst olmak gerekirse, Caster'ı görmesini istemiyorum.”"
+
+#: 凛ルート九日目-00.ks:56
+msgctxt "page6.0"
+msgid "Tohsaka starts walking."
+msgstr "Tohsaka yürümeye başladı."
+
+#: 凛ルート九日目-00.ks:57
+msgctxt "page6.1"
+msgid "…I don’t know what she’s thinking, but I guess we won’t be getting Archer’s help."
+msgstr "…Ne düşündüğünü bilmiyorum ama Archer'ın yardımını alamayacağız sanırım."
+
+#: 凛ルート九日目-00.ks:65
+msgctxt "page7.0"
+msgid "…Time passes."
+msgstr "…Zaman geçiyor."
+
+#: 凛ルート九日目-00.ks:66
+msgctxt "page7.1"
+msgid "One has to pass this intersection if one is to go from the school to the Ryuudou Temple."
+msgstr "Okuldan Ryuudou Tapınağı'na gitmek isteyen biri bu kavşaktan geçmek zorunda."
+
+#: 凛ルート九日目-00.ks:69
+msgctxt "page8.0"
+msgid "It’s already been an hour since we got here."
+msgstr "Buraya geleli çoktan bir saat oldu."
+
+#: 凛ルート九日目-00.ks:70
+msgctxt "page8.1"
+msgid "A boundary field has been created here[line3]"
+msgstr "Burada bir Sınır Alanı oluşturuldu[line3]"
+
+#. ses: rin0900_rin_0040  (Rin)
+#: 凛ルート九日目-00.ks:74
+msgctxt "page8.2"
+msgid "“It’s over if we’re seen, but the soundproofing is perfect."
+msgstr "“Görülürsek her şey biter ama ses yalıtımı mükemmel."
+
+#. ses: rin0900_rin_0050  (Rin)
+#: 凛ルート九日目-00.ks:76
+msgctxt "page8.3"
+msgid "Nobody would notice even if a missile is shot here.”"
+msgstr "Burada füze atılsa bile kimse fark etmez.”"
+
+#: 凛ルート九日目-00.ks:79
+msgctxt "page8.4"
+msgid "[line3]According to Tohsaka."
+msgstr "[line3]Tohsaka'ya göre."
+
+#: 凛ルート九日目-00.ks:82
+msgctxt "page9.0"
+msgid "It’s so quiet around us."
+msgstr "Etrafımız çok sessiz."
+
+#: 凛ルート九日目-00.ks:83
+msgctxt "page9.1"
+msgid "I guess it’s because Tohsaka’s boundary field is working, but the town is too lifeless."
+msgstr "Sanırım Tohsaka'nın Sınır Alanı çalıştığı için ama kasaba fazla cansız."
+
+#: 凛ルート九日目-00.ks:85
+msgctxt "page9.2"
+msgid "[line3]It’s already been seven days since the Holy Grail War started."
+msgstr "[line3]Kutsal Kase Savaşı başlayalı çoktan yedi gün oldu."
+
+#: 凛ルート九日目-00.ks:87
+msgctxt "page9.3"
+msgid "It seems the town is having its spirit slowly drained without anyone noticing."
+msgstr "Kasabanın ruhu kimse fark etmeden yavaş yavaş emiliyor gibi."
+
+#. ses: rin0900_rin_0060  (Rin)
+#: 凛ルート九日目-00.ks:91
+msgctxt "page10.0"
+msgid "“[line4]He’s coming. Hide, Emiya-kun.”"
+msgstr "“[line4]Geliyor. Saklan, Emiya-kun.”"
+
+#. ses: rin0900_shi_0020  (Shirou)
+#: 凛ルート九日目-00.ks:93
+msgctxt "page10.1"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート九日目-00.ks:94
+msgctxt "page10.2"
+msgid "I move to the wall."
+msgstr "Duvara doğru kayıyorum."
+
+#: 凛ルート九日目-00.ks:95
+msgctxt "page10.3"
+msgid "…I can’t even hear footsteps."
+msgstr "…Ayak seslerini bile duyamıyorum."
+
+#: 凛ルート九日目-00.ks:96
+msgctxt "page10.4"
+msgid "I see a shadow under the streetlight."
+msgstr "Sokak lambasının altında bir gölge görüyorum."
+
+#: 凛ルート九日目-00.ks:99
+msgctxt "page11.0"
+msgid "A tall and lean figure…"
+msgstr "Uzun boylu ve zayıf bir siluet…"
+
+#: 凛ルート九日目-00.ks:100
+msgctxt "page11.1"
+msgid "The familiar figure is definitely that of Kuzuki Souichirou."
+msgstr "Aşina olduğum siluet kesinlikle Kuzuki Souichirou'nun."
+
+#: 凛ルート九日目-00.ks:101
+msgctxt "page11.2"
+msgid "Kuzuki-sensei passes us with his usual ordered steps."
+msgstr "Kuzuki-sensei her zamanki düzenli adımlarıyla yanımızdan geçiyor."
+
+#: 凛ルート九日目-00.ks:104
+msgctxt "page12.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-00.ks:105
+msgctxt "page12.1"
+msgid "He’s too defenseless."
+msgstr "Fazla savunmasız."
+
+#: 凛ルート九日目-00.ks:106
+msgctxt "page12.2"
+msgid "I’m suddenly attacked by the feeling that Kuzuki-sensei might be innocent."
+msgstr "Birden Kuzuki-sensei'nin masum olabileceği hissi bana saldırıyor."
+
+#. ses: rin0900_shi_0030  (Shirou)
+#: 凛ルート九日目-00.ks:110
+msgctxt "page13.0"
+msgid "“…Hey, Tohsaka. Don’t you think Kuzuki-sensei is innocent?”"
+msgstr "“…Hey, Tohsaka. Sence Kuzuki-sensei masum değil mi?”"
+
+#. ses: rin0900_rin_0070  (Rin)
+#: 凛ルート九日目-00.ks:112
+msgctxt "page13.1"
+msgid "“……Well, we’ll find out for sure after we try.”"
+msgstr "“……Neyse, denedikten sonra kesin olarak öğreniriz.”"
+
+#: 凛ルート九日目-00.ks:113
+msgctxt "page13.2"
+msgid "It seems Tohsaka is in doubt as well."
+msgstr "Anlaşılan Tohsaka da şüphede."
+
+#: 凛ルート九日目-00.ks:114
+msgctxt "page13.3"
+msgid "I guess she’s still going with the plan, as she points her index finger at Kuzuki-sensei."
+msgstr "İşaret parmağını Kuzuki-sensei'ye doğrulttuğuna göre planla devam ediyor sanırım."
+
+#: 凛ルート九日目-00.ks:117
+msgctxt "page14.0"
+msgid "[line4]Gandr."
+msgstr "[line4]Gandr."
+
+#: 凛ルート九日目-00.ks:119
+msgctxt "page14.1"
+msgid "It is a “curse” to reduce the target’s physical ability, considered to be the simplest magic."
+msgstr "Hedefin fiziksel yeteneğini azaltan bir “lanet”, en basit büyü sayılır."
+
+#: 凛ルート九日目-00.ks:120
+msgctxt "page14.2"
+msgid "Tohsaka’s Gandr shot is more like a gunshot, but I’m sure she’ll go easy this time."
+msgstr "Tohsaka'nın Gandr atışı daha çok bir silah sesi gibi ama bu sefer eminim hafif tutacak."
+
+#. ses: rin0900_rin_0080  (Rin)
+#: 凛ルート九日目-00.ks:125
+msgctxt "page15.0"
+msgid "“[line4]Are you ready, Emiya-kun?”"
+msgstr "“[line4]Hazır mısın, Emiya-kun?”"
+
+#: 凛ルート九日目-00.ks:126
+msgctxt "page15.1"
+msgid "She murmurs."
+msgstr "Mırıldanıyor."
+
+#: 凛ルート九日目-00.ks:129
+msgctxt "page16.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート九日目-00.ks:130
+msgctxt "page16.1"
+msgid "I’ll still make it."
+msgstr "Yine de yapacağım."
+
+#: 凛ルート九日目-00.ks:131
+msgctxt "page16.2"
+msgid "There is a possibility that Kuzuki Souichirou is innocent."
+msgstr "Kuzuki Souichirou'nun masum olma ihtimali var."
+
+#: 凛ルート九日目-00.ks:132
+msgctxt "page16.3"
+msgid "Isn’t there another way to check if he’s a Master or not[line4]?"
+msgstr "Efendi olup olmadığını kontrol etmenin başka bir yolu yok mu[line4]?"
+

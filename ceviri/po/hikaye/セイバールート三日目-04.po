@@ -1,0 +1,1350 @@
+# Fate/stay night Realta Nua - セイバールート三日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート三日目-04.ks:12
+msgctxt "page0.0"
+msgid "…I can’t approve of this."
+msgstr "…Bunu onaylayamam."
+
+#: セイバールート三日目-04.ks:13
+msgctxt "page0.1"
+msgid "Such dirty killings are wrong."
+msgstr "Böyle kirli cinayetler yanlış."
+
+#. ses: sav0304_kot_0000  (Kotomine)
+#: セイバールート三日目-04.ks:18
+msgctxt "page1.0"
+msgid "“What’s wrong? Will you fight or not? State now, Emiya Shirou.”"
+msgstr "“Ne oldu? Savaşacak mısın, savaşmayacak mısın? Şimdi söyle, Emiya Shirou.”"
+
+#: セイバールート三日目-04.ks:19
+msgctxt "page1.1"
+msgid "…He doesn’t even need to ask me."
+msgstr "…Bana sormasına bile gerek yok."
+
+#: セイバールート三日目-04.ks:20
+msgctxt "page1.2"
+msgid "I[line4]"
+msgstr "Ben[line4]"
+
+#. ses: sav0304_shi_0000  (Shirou)
+#: セイバールート三日目-04.ks:27
+msgctxt "page1.3"
+msgid "“[line4]I won’t fight. I’ll abandon my right as a Master.”"
+msgstr "“[line4]Savaşmayacağım. Efendilik hakkımdan vazgeçiyorum.”"
+
+#: セイバールート三日目-04.ks:34
+msgctxt "page1.4"
+msgid "I look directly at the priest and answer."
+msgstr "Doğrudan rahibe bakıp cevap veriyorum."
+
+#. ses: sav0304_kot_0010  (Kotomine)
+#: セイバールート三日目-04.ks:39
+msgctxt "page2.0"
+msgid "“I see. I’m disappointed, but it is the Master’s will. Emiya Shirou has abandoned his rights as a Master and withdrawn from the Holy Grail War. [line4]Is that acceptable, Rin?”"
+msgstr "“Anlıyorum. Hayal kırıklığına uğradım ama bu Efendinin iradesi. Emiya Shirou Efendilik hakkından vazgeçti ve Kutsal Kase Savaşı'ndan çekildi. [line4]Bu kabul edilebilir mi, Rin?”"
+
+#. ses: sav0304_shi_0010  (Shirou)
+#: セイバールート三日目-04.ks:41
+msgctxt "page2.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート三日目-04.ks:42
+msgctxt "page2.2"
+msgid "The priest addresses Tohsaka and not me."
+msgstr "Rahip bana değil, Tohsaka'ya sesleniyor."
+
+#: セイバールート三日目-04.ks:46
+msgctxt "page3.0"
+msgid "Tohsaka answers,"
+msgstr "Tohsaka cevap veriyor:"
+
+#. ses: sav0304_rin_0000  (Rin)
+#: セイバールート三日目-04.ks:54
+msgctxt "page3.1"
+msgid "“I don’t care. If that’s Emiya-kun’s choice, I can’t say anything about it.”"
+msgstr "“Umurumda değil. Emiya-kun'un seçimi buysa buna bir şey diyemem.”"
+
+#. ses: sav0304_kot_0020  (Kotomine)
+#: セイバールート三日目-04.ks:57
+msgctxt "page3.2"
+msgid "“…Hmm. I’ll take that sense of guilt as a yield."
+msgstr "“…Hmm. O suçluluk duygusunu bir teslimiyet olarak kabul edeceğim."
+
+#. ses: sav0304_kot_0030  (Kotomine)
+#: セイバールート三日目-04.ks:60
+msgctxt "page3.3"
+msgid "“Then let us begin right away, Emiya Shirou. Put out your left arm.”"
+msgstr "“O hâlde hemen başlayalım, Emiya Shirou. Sol kolunu uzat.”"
+
+#. ses: sav0304_shi_0020  (Shirou)
+#: セイバールート三日目-04.ks:65
+msgctxt "page4.0"
+msgid "“…Fine, but what are you going to do?”"
+msgstr "“…Peki ama ne yapacaksın?”"
+
+#. ses: sav0304_kot_0040  (Kotomine)
+#: セイバールート三日目-04.ks:68
+msgctxt "page4.1"
+msgid "“It should be quick. I am merely erasing the Command Spell on your arm."
+msgstr "“Çabuk olmalı. Sadece kolundaki Komut Büyüsünü siliyorum."
+
+#. ses: sav0304_kot_0050  (Kotomine)
+#: セイバールート三日目-04.ks:70
+msgctxt "page4.2"
+msgid "There are two factors causing Masters to be Masters."
+msgstr "Efendileri Efendi yapan iki etken var."
+
+#. ses: sav0304_kot_0060  (Kotomine)
+#: セイバールート三日目-04.ks:72
+msgctxt "page4.3"
+msgid "One is the contract with the Servant, and the other is the Command Spell on your arm."
+msgstr "Biri Hizmetkarla yapılan sözleşme, diğeri kolundaki Komut Büyüsü."
+
+#. ses: sav0304_kot_0070  (Kotomine)
+#: セイバールート三日目-04.ks:74
+msgctxt "page4.4"
+msgid "You will be freed from the Holy Grail War if you lose both of these.”"
+msgstr "İkisini de kaybedersen Kutsal Kase Savaşı'ndan kurtulursun.”"
+
+#: セイバールート三日目-04.ks:78
+msgctxt "page5.0"
+msgid "The priest takes my left arm and,"
+msgstr "Rahip sol kolumu tutuyor ve,"
+
+#. ses: sav0304_kot_0080  (Kotomine)
+#: セイバールート三日目-04.ks:82
+msgctxt "page5.1"
+msgid "“[line3]This will hurt. Try to relax.”"
+msgstr "“[line3]Canın yanacak. Gevşemeye çalış.”"
+
+#: セイバールート三日目-04.ks:84
+msgctxt "page5.2"
+msgid "With a plunge."
+msgstr "Bir saplayışla."
+
+#: セイバールート三日目-04.ks:85
+msgctxt "page5.3"
+msgid "[if exp=sf.gmature]Rips off my arm with his bare hands.[else]He sinks his fingers mercilessly into my arm[line4][endif]"
+msgstr "[if exp=sf.gmature]Kolumu çıplak elleriyle söküp alıyor.[else]Parmaklarını acımasızca koluma gömüyor[line4][endif]"
+
+#. ses: sav0304_shi_0030  (Shirou)
+#: セイバールート三日目-04.ks:97
+msgctxt "page6.0"
+msgid "“GII[line3]!!!!!?”"
+msgstr "“GII[line3]!!!!!?”"
+
+#: セイバールート三日目-04.ks:98
+msgctxt "page6.1"
+msgid "My body jerks in pain."
+msgstr "Bedenim acıyla seğiriyor."
+
+#: セイバールート三日目-04.ks:99
+msgctxt "page6.2"
+msgid "With a sound, someone’s fingers enter my arm."
+msgstr "Bir sesle birinin parmakları koluma giriyor."
+
+#. ses: sav0304_shi_0040  (Shirou)
+#: セイバールート三日目-04.ks:104
+msgctxt "page7.0"
+msgid "“Guh[line3]!?”"
+msgstr "“Guh[line3]!?”"
+
+#: セイバールート三日目-04.ks:105
+msgctxt "page7.1"
+msgid "It is not an illusion."
+msgstr "Bu bir yanılsama değil."
+
+#: セイバールート三日目-04.ks:106
+msgctxt "page7.2"
+msgid "If there were an illusion, it was that of my arm being [if exp=sf.gmature]ripped off[else]broken[endif]."
+msgstr "Bir yanılsama varsa, o da kolumun [if exp=sf.gmature]sökülüp alınması[else]kırılması[endif] yanılsamasıydı."
+
+#: セイバールート三日目-04.ks:107
+msgctxt "page7.3"
+msgid "In reality, there isn’t a scratch on my arm."
+msgstr "Gerçekte kolumda tek bir çizik bile yok."
+
+#: セイバールート三日目-04.ks:112
+msgctxt "page7.4"
+msgid "A stranger’s fingers move through my flesh."
+msgstr "Yabancı birinin parmakları etimin içinde ilerliyor."
+
+#: セイバールート三日目-04.ks:113
+msgctxt "page7.5"
+msgid "This is… yes, it’s just that the priest’s fingers, which are transparent like a ghost, are sinking into my arm."
+msgstr "Bu… evet, hayalet gibi saydam olan rahibin parmakları koluma batıyor."
+
+#. ses: sav0304_kot_0090  (Kotomine)
+#: セイバールート三日目-04.ks:124
+msgctxt "page8.0"
+msgid "“[line3]Done. The operation was successful.”"
+msgstr "“[line3]Bitti. Operasyon başarılı geçti.”"
+
+#. ses: sav0304_shi_0050  (Shirou)
+#: セイバールート三日目-04.ks:126
+msgctxt "page8.1"
+msgid "“…Uh, huh[line3]?”"
+msgstr "“…Ha[line3]?”"
+
+#: セイバールート三日目-04.ks:128
+msgctxt "page8.2"
+msgid "I look at my left arm."
+msgstr "Sol koluma bakıyorum."
+
+#: セイバールート三日目-04.ks:129
+msgctxt "page8.3"
+msgid "…There are no wounds on my arm and only pain remains."
+msgstr "…Kolumda hiç yara yok ve yalnızca acı kalmış."
+
+#: セイバールート三日目-04.ks:130
+msgctxt "page8.4"
+msgid "In exchange for that unpleasantness…"
+msgstr "Bu tatsızlığın karşılığında…"
+
+#: セイバールート三日目-04.ks:133
+msgctxt "page8.5"
+msgid "The Command Spell on my hand has changed shape."
+msgstr "Elimdeki Komut Büyüsünün şekli değişmiş."
+
+#. ses: sav0304_shi_0060  (Shirou)
+#: セイバールート三日目-04.ks:138
+msgctxt "page9.0"
+msgid "“[line4]The shape’s changed… no, is it that there’s fewer strokes on it now…?”"
+msgstr "“[line4]Şekli değişmiş… hayır, çizgileri mi azalmış…?”"
+
+#. ses: sav0304_rin_0010  (Rin)
+#: セイバールート三日目-04.ks:141
+msgctxt "page9.1"
+msgid "“Yes. There are three strokes for the Command Spell. Kirei took two of those out from you. Like a spiritual doctor who removes the infected part without hurting the body.”"
+msgstr "“Evet. Komut Büyüsü üç çizgiden oluşur. Kirei bunlardan ikisini senden aldı. Bedene zarar vermeden enfekte bölgeyi çıkaran ruhsal bir doktor gibi.”"
+
+#. ses: sav0304_shi_0070  (Shirou)
+#: セイバールート三日目-04.ks:146
+msgctxt "page10.0"
+msgid "“Spiritual doctor…?”"
+msgstr "“Ruhsal doktor…?”"
+
+#: セイバールート三日目-04.ks:147
+msgctxt "page10.1"
+msgid "I think that’s a special magi who heals the body by treating the spirit."
+msgstr "Ruhu tedavi ederek bedeni iyileştiren özel bir büyücü türü olduğunu düşünüyorum."
+
+#: セイバールート三日目-04.ks:148
+msgctxt "page10.2"
+msgid "I hear their magic is a “curse” that can remove the infected part without using a single surgical knife on the body…"
+msgstr "Büyücülüklerinin, bedende tek bir cerrah bıçağı kullanmadan enfekte bölgeyi çıkarabilen bir “lanet” olduğunu duyuyorum…"
+
+#. ses: sav0304_shi_0080  (Shirou)
+#: セイバールート三日目-04.ks:152
+msgctxt "page11.0"
+msgid "“…I’m surprised. Spiritual treatment is an unusual act used in uncivilized areas. It’s not something a man of the church should know.”"
+msgstr "“…Şaşırdım. Ruhsal tedavi, medeniyetten uzak bölgelerde kullanılan alışılmadık bir uygulama. Kilise adamının bilmesi gereken bir şey değil.”"
+
+#. ses: sav0304_kot_0100  (Kotomine)
+#: セイバールート三日目-04.ks:155
+msgctxt "page11.1"
+msgid "“Don’t say that. I was unfit to be a priest the moment I took up magic."
+msgstr "“Öyle deme. Büyüyü eline aldığım anda rahip olmaya uygunsuz hâle geldim."
+
+#. ses: sav0304_kot_0110  (Kotomine)
+#: セイバールート三日目-04.ks:157
+msgctxt "page11.2"
+msgid "So it should not matter if the kind of magic I know is unfit for a priest. Do not worry about the type.”"
+msgstr "O yüzden bildiğim büyü türünün bir rahibe uygun olmaması fark etmez. Türü dert etme.”"
+
+#. ses: sav0304_kot_0120  (Kotomine)
+#: セイバールート三日目-04.ks:162
+msgctxt "page12.0"
+msgid "“It was the only thing I was good at. I learned many magics, but this was the only one that fit me."
+msgstr "“Yapabildiğim tek şey buydu. Pek çok büyücülük öğrendim ama bana uyan tek bu oldu."
+
+#. ses: sav0304_kot_0130  (Kotomine)
+#: セイバールート三日目-04.ks:164
+msgctxt "page12.1"
+msgid "My magical attribute is specialized in “opening wounds”, for good or for bad. Thanks to that, I am inferior to even my student over there.”"
+msgstr "Büyü niteliğim iyi ya da kötü “yaraları açmakta” uzmanlaşmış. Bunun sayesinde şuradaki öğrencimden bile daha aşağıyım.”"
+
+#. ses: sav0304_rin_0020  (Rin)
+#: セイバールート三日目-04.ks:169
+msgctxt "page13.0"
+msgid "“For good or for bad? Of course it’s good."
+msgstr "“İyi ya da kötü mü? Tabii ki iyi."
+
+#. ses: sav0304_rin_0030  (Rin)
+#: セイバールート三日目-04.ks:171
+msgctxt "page13.1"
+msgid "There aren’t many spiritual doctors as good as you in the Association, and there are only a few in the church that can handle spirits as well as you do.”"
+msgstr "Birlikte senin kadar iyi ruhsal doktor çok yok ve kilisede ruhlarla senin kadar iyi başa çıkabilenler de azdır.”"
+
+#. ses: sav0304_kot_0140  (Kotomine)
+#: セイバールート三日目-04.ks:176
+msgctxt "page14.0"
+msgid "“Who knows. No matter how great this healing method is, the spirit is only a contact treatment relying on the body."
+msgstr "“Kim bilir. Bu iyileştirme yöntemi ne kadar harika olursa olsun, ruh yalnızca bedene dayanan bir temas tedavisi."
+
+#. ses: sav0304_kot_0150  (Kotomine)
+#: セイバールート三日目-04.ks:178
+msgctxt "page14.1"
+msgid "It is nothing close to a miracle that allows connection with the “soul”, the proof of existence independent of the body[line3]"
+msgstr "Bedenden bağımsız varoluşun kanıtı olan “ruh”la bağlantıya izin veren bir mucizeye yakın bile değil[line3]"
+
+#. ses: sav0304_kot_0160  (Kotomine)
+#: セイバールート三日目-04.ks:181
+msgctxt "page14.2"
+msgid "[line3]But anyways, the treatment is complete."
+msgstr "[line3]Neyse, tedavi tamam."
+
+#. ses: sav0304_kot_0170  (Kotomine)
+#: セイバールート三日目-04.ks:183
+msgctxt "page14.3"
+msgid "The rest is up to you, Emiya Shirou. Use your last Command Spell to cut the contract between you and your Servant.”"
+msgstr "Gerisi sana kalmış, Emiya Shirou. Son Komut Büyüsünü kullanarak seninle Hizmetkarın arasındaki sözleşmeyi kes.”"
+
+#. ses: sav0304_shi_0090  (Shirou)
+#: セイバールート三日目-04.ks:187
+msgctxt "page15.0"
+msgid "“…? Cut the contract with my Servant…?”"
+msgstr "“…? Hizmetkarla sözleşmeyi kesmek mi…?”"
+
+#. ses: sav0304_rin_0040  (Rin)
+#: セイバールート三日目-04.ks:190
+msgctxt "page15.1"
+msgid "“Yes. Request abolition of contract before Saber, who’s waiting outside. …I’m sure she won’t accept it, so Kirei left you a Command Spell to force her to agree.”"
+msgstr "“Evet. Dışarıda bekleyen Saber'dan sözleşmenin feshedilmesini iste. …Eminim kabul etmeyecek, bu yüzden Kirei seni onu zorla kabul ettirmek için bir Komut Büyüsü ile bıraktı.”"
+
+#. ses: sav0304_kot_0180  (Kotomine)
+#: セイバールート三日目-04.ks:195
+msgctxt "page16.0"
+msgid "“That is correct. By using up your Command Spell and abolishing the contract with your Servant, you present to the other Masters that you are ‘harmless’."
+msgstr "“Doğru. Komut Büyüsünü tüketip Hizmetkarla sözleşmeyi feshederek diğer Efendilere ‘zararsız’ olduğunu gösteriyorsun."
+
+#. ses: sav0304_kot_0190  (Kotomine)
+#: セイバールート三日目-04.ks:198
+msgctxt "page16.1"
+msgid "Then you are openly freed. A sane Master would not think of attacking a powerless Master."
+msgstr "O zaman açıkça serbest kalırsın. Aklı başında bir Efendi güçsüz bir Efendiye saldırmayı düşünmez."
+
+#. ses: sav0304_kot_0200  (Kotomine)
+#: セイバールート三日目-04.ks:200
+msgctxt "page16.2"
+msgid "By relinquishing a power you have gained by chance, you will regain your peaceful life.”"
+msgstr "Tesadüfen kazandığın bir gücü bırakarak huzurlu hayatına geri döneceksin.”"
+
+#: セイバールート三日目-04.ks:204
+msgctxt "page17.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-04.ks:205
+msgctxt "page17.1"
+msgid "I will break the contract with Saber by choice."
+msgstr "Saber'la olan sözleşmeyi kendi isteğimle bozacağım."
+
+#: セイバールート三日目-04.ks:206
+msgctxt "page17.2"
+msgid "…That’s betraying her."
+msgstr "…Bu ona ihanet etmek."
+
+#: セイバールート三日目-04.ks:207
+msgctxt "page17.3"
+msgid "Even if it was by chance, I called for her and she protected me."
+msgstr "Tesadüf olsa bile onu çağırdım ve o beni korudu."
+
+#: セイバールート三日目-04.ks:213
+msgctxt "page17.4"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-04.ks:214
+msgctxt "page17.5"
+msgid "…Have I made the wrong choice?"
+msgstr "…Yanlış seçim mi yaptım?"
+
+#: セイバールート三日目-04.ks:215
+msgctxt "page17.6"
+msgid "I cannot approve of Masters killing each other."
+msgstr "Efendilerin birbirini öldürmesini onaylayamam."
+
+#: セイバールート三日目-04.ks:216
+msgctxt "page17.7"
+msgid "I can’t approve of it, but if I can’t overlook it either, then[line3]"
+msgstr "Onaylayamam ama görmezden de gelemiyorsam o zaman[line3]"
+
+#. ses: sav0304_kot_0210  (Kotomine)
+#: セイバールート三日目-04.ks:221
+msgctxt "page18.0"
+msgid "“What are you doing? No incantations are necessary to activate the Command Spell. All you have to do is to put your mind to it and order your Servant."
+msgstr "“Ne yapıyorsun? Komut Büyüsünü etkinleştirmek için büyü sözü gerekmez. Tek yapman gereken aklını ona verip Hizmetkarına emretmek."
+
+#. ses: sav0304_kot_0220  (Kotomine)
+#: セイバールート三日目-04.ks:223
+msgctxt "page18.1"
+msgid "You can tell her directly or you can just cut the contract here. Choose whichever you like.”"
+msgstr "Ona doğrudan söyleyebilirsin ya da sözleşmeyi burada kesebilirsin. Hangisini istersen seç.”"
+
+#: セイバールート三日目-04.ks:224
+msgctxt "page18.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-04.ks:225
+msgctxt "page18.3"
+msgid "[line3]No."
+msgstr "[line3]Hayır."
+
+#: セイバールート三日目-04.ks:226
+msgctxt "page18.4"
+msgid "I’ve made my decision."
+msgstr "Kararımı verdim."
+
+#: セイバールート三日目-04.ks:227
+msgctxt "page18.5"
+msgid "I can’t take anything back now, and the priest probably wouldn’t allow it."
+msgstr "Şimdi hiçbir şeyi geri alamam ve rahip muhtemelen buna izin vermez."
+
+#. ses: sav0304_shi_0100  (Shirou)
+#: セイバールート三日目-04.ks:231
+msgctxt "page19.0"
+msgid "“…I’ll go and settle this directly with Saber. Then I won’t be a Master, right?”"
+msgstr "“…Gidip bunu Saber'la doğrudan halledeceğim. O zaman Efendi olmayacağım, değil mi?”"
+
+#. ses: sav0304_rin_0050  (Rin)
+#: セイバールート三日目-04.ks:234
+msgctxt "page19.1"
+msgid "“Directly with Saber… Emiya-kun, that’s…”"
+msgstr "“Doğrudan Saber'la… Emiya-kun, bu…”"
+
+#. ses: sav0304_kot_0230  (Kotomine)
+#: セイバールート三日目-04.ks:240
+msgctxt "page19.2"
+msgid "“Yes, I guarantee that. [line3]Go and inform your Servant of the parting. After that, I shall welcome you into the church as subject to protection.”"
+msgstr "“Evet, bunu garanti ederim. [line3]Git ve Hizmetkarına ayrılığı bildir. Sonrasında seni korunan biri olarak kiliseye kabul edeceğim.”"
+
+#: セイバールート三日目-04.ks:244
+msgctxt "page20.0"
+msgid "The priest welcomes me, but I don’t know how serious he is."
+msgstr "Rahip beni karşılıyor ama ne kadar ciddi olduğunu bilmiyorum."
+
+#: セイバールート三日目-04.ks:245
+msgctxt "page20.1"
+msgid "…Anyways, I have no intention of putting myself in his care."
+msgstr "…Neyse, kendimi onun himayesine bırakmaya niyetim yok."
+
+#: セイバールート三日目-04.ks:246
+msgctxt "page20.2"
+msgid "I will only abandon my right as a Master: I will not ask for his help after that."
+msgstr "Yalnızca Efendilik hakkımdan vazgeçeceğim: sonrasında ondan yardım istemeyeceğim."
+
+#. ses: sav0304_shi_0110  (Shirou)
+#: セイバールート三日目-04.ks:250
+msgctxt "page21.0"
+msgid "“I refuse that. I won’t need your help. I’ll settle things with Saber and after I use up my Command Spell, I’m going home."
+msgstr "“Bunu reddediyorum. Yardımına ihtiyacım olmayacak. Saber'la işi halledip Komut Büyümü tükettikten sonra eve gidiyorum."
+
+#. ses: sav0304_shi_0120  (Shirou)
+#: セイバールート三日目-04.ks:252
+msgctxt "page21.1"
+msgid "That’ll be it. I will never see you again.”"
+msgstr "Bu kadar. Seni bir daha asla görmeyeceğim.”"
+
+#. ses: sav0304_kot_0240  (Kotomine)
+#: セイバールート三日目-04.ks:257
+msgctxt "page22.0"
+msgid "“I see. …Well, certainly, we shall never meet again."
+msgstr "“Anlıyorum. …Evet, kesinlikle bir daha buluşmayacağız."
+
+#. ses: sav0304_kot_0250  (Kotomine)
+#: セイバールート三日目-04.ks:259
+msgctxt "page22.1"
+msgid "[line3]Farewell, Emiya Shirou. It is the path you have chosen yourself. Take pride in it.”"
+msgstr "[line3]Elveda, Emiya Shirou. Kendi seçtiğin yol bu. Onunla gurur duy.”"
+
+#: セイバールート三日目-04.ks:268
+msgctxt "page23.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート三日目-04.ks:269
+msgctxt "page23.1"
+msgid "He doesn’t need to tell me that."
+msgstr "Bunu bana söylemesine gerek yok."
+
+#: セイバールート三日目-04.ks:270
+msgctxt "page23.2"
+msgid "I turn my back on him and leave the church."
+msgstr "Ona sırtımı dönüp kiliseden çıkıyorum."
+
+#: セイバールート三日目-04.ks:276
+msgctxt "page24.0"
+msgid "…I exit the church."
+msgstr "…Kiliseden çıkıyorum."
+
+#: セイバールート三日目-04.ks:277
+msgctxt "page24.1"
+msgid "She is there in the stone-paved plaza, under the tall sky."
+msgstr "O orada, taş döşeli meydanda, yüksek gökyüzünün altında."
+
+#. ses: sav0304_sav_0000  (sav)
+#: セイバールート三日目-04.ks:282
+msgctxt "page25.0"
+msgid "“Have you finished your conversation, Master?”"
+msgstr "“Konuşman bitti mi, Efendim?”"
+
+#. ses: sav0304_shi_0130  (Shirou)
+#: セイバールート三日目-04.ks:284
+msgctxt "page25.1"
+msgid "“Yeah, I learned what this Holy Grail War thing is."
+msgstr "“Evet, bu Kutsal Kase Savaşı denen şeyin ne olduğunu öğrendim."
+
+#. ses: sav0304_shi_0140  (Shirou)
+#: セイバールート三日目-04.ks:286
+msgctxt "page25.2"
+msgid "…And taking that into consideration, I decided. Saber, I withdraw from being a Master.”"
+msgstr "…Ve bunu göz önünde bulundurarak karar verdim. Saber, Efendilikten çekiliyorum.”"
+
+#: セイバールート三日目-04.ks:287
+msgctxt "page25.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート三日目-04.ks:288
+msgctxt "page25.4"
+msgid "Saber’s brow does not even twitch."
+msgstr "Saber'ın kaşı bile seğirmiyor."
+
+#: セイバールート三日目-04.ks:289
+msgctxt "page25.5"
+msgid "Her green eyes seem to accept my decision, as if it were natural."
+msgstr "Yeşil gözleri kararımı sanki doğalmış gibi kabul ediyor gibi görünüyor."
+
+#. ses: sav0304_sav_0010  (sav)
+#: セイバールート三日目-04.ks:293
+msgctxt "page26.0"
+msgid "“[line4]Does that mean you will be abandoning the contract with me?”"
+msgstr "“[line4]Bu, benimle olan sözleşmeyi bırakacağın anlamına mı geliyor?”"
+
+#. ses: sav0304_shi_0150  (Shirou)
+#: セイバールート三日目-04.ks:295
+msgctxt "page26.1"
+msgid "“That’s right. I’m not fit to be a Master. …And you too, Saber. It would be better for you to form a contract with a proper Master, not one like me.”"
+msgstr "“Doğru. Efendi olmaya uygun değilim. …Sen de Saber, benim gibi biriyle değil, uygun bir Efendiyle sözleşme yapsan daha iyi olur.”"
+
+#. ses: sav0304_sav_0020  (sav)
+#: セイバールート三日目-04.ks:299
+msgctxt "page27.0"
+msgid "“[line4]Yes. If I am after a better winning chance in battle, I should form a contract with another magus. Archer’s Master should be able to draw out my full potential.”"
+msgstr "“[line4]Evet. Savaşta daha iyi bir kazanma şansı arıyorsam başka bir büyücüyle sözleşme yapmalıyım. Archer'ın Efendisi tam potansiyelimi ortaya çıkarabilmeli.”"
+
+#. ses: sav0304_shi_0160  (Shirou)
+#: セイバールート三日目-04.ks:301
+msgctxt "page27.1"
+msgid "“…I see. Then I can abandon our contract now, right?"
+msgstr "“…Anlıyorum. O zaman sözleşmemizi şimdi bırakabilirim, değil mi?"
+
+#. ses: sav0304_shi_0170  (Shirou)
+#: セイバールート三日目-04.ks:303
+msgctxt "page27.2"
+msgid "I’ll use the Command Spell to cancel the contract, so you will be free.”"
+msgstr "Sözleşmeyi iptal etmek için Komut Büyüsünü kullanacağım, böylece özgür olacaksın.”"
+
+#. ses: sav0304_sav_0030  (sav)
+#: セイバールート三日目-04.ks:307
+msgctxt "page28.0"
+msgid "“[line4]Shirou, I will ask you only once."
+msgstr "“[line4]Shirou, sana yalnızca bir kez soracağım."
+
+#. ses: sav0304_sav_0040  (sav)
+#: セイバールート三日目-04.ks:309
+msgctxt "page28.1"
+msgid "Will you not change your mind about your intention not to be a Master?”"
+msgstr "Efendi olmama niyetinden vazgeçmeyecek misin?”"
+
+#. ses: sav0304_shi_0180  (Shirou)
+#: セイバールート三日目-04.ks:311
+msgctxt "page28.2"
+msgid "“I will not change my mind. I have no intention to kill others.”"
+msgstr "“Fikrimi değiştirmeyeceğim. Başkalarını öldürmeye niyetim yok.”"
+
+#: セイバールート三日目-04.ks:312
+msgctxt "page28.3"
+msgid "I say so, looking directly at Saber."
+msgstr "Bunu Saber'a doğrudan bakarak söylüyorum."
+
+#: セイバールート三日目-04.ks:313
+msgctxt "page28.4"
+msgid "…And at that time."
+msgstr "…Ve tam o sırada."
+
+#: セイバールート三日目-04.ks:315
+msgctxt "page28.5"
+msgid "The raincoat Saber is wearing sways."
+msgstr "Saber'ın giydiği yağmurluk sallanıyor."
+
+#. ses: sav0304_shi_0190  (Shirou)
+#: セイバールート三日目-04.ks:326
+msgctxt "page29.0"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#: セイバールート三日目-04.ks:327
+msgctxt "page29.1"
+msgid "I blankly stare at the death in front of me."
+msgstr "Önümdeki ölüme boş boş bakıyorum."
+
+#: セイバールート三日目-04.ks:328
+msgctxt "page29.2"
+msgid "In the time it takes me to blink, Saber runs towards me,"
+msgstr "Göz kırpma süremde Saber bana doğru koşuyor,"
+
+#. ses: sav0304_shi_0200  (Shirou)
+#: セイバールート三日目-04.ks:336
+msgctxt "page29.3"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: セイバールート三日目-04.ks:338
+msgctxt "page29.4"
+msgid "…sweeps my legs out from under me and knocks me over."
+msgstr "…ayaklarımı altımdan süpürüp beni yere deviriyor."
+
+#. ses: sav0304_shi_0210  (Shirou)
+#: セイバールート三日目-04.ks:344
+msgctxt "page30.0"
+msgid "“Ugh[line4]!?”"
+msgstr "“Ugh[line4]!?”"
+
+#: セイバールート三日目-04.ks:345
+msgctxt "page30.1"
+msgid "Pain runs through my legs after a moment."
+msgstr "Bir an sonra bacaklarımdan acı geçiyor."
+
+#: セイバールート三日目-04.ks:346
+msgctxt "page30.2"
+msgid "T-There’s no blood. I still have my feet."
+msgstr "K-Kan yok. Ayaklarım hâlâ yerinde."
+
+#. ses: sav0304_shi_0220  (Shirou)
+#: セイバールート三日目-04.ks:350
+msgctxt "page31.0"
+msgid "“Agh…”"
+msgstr "“Agh…”"
+
+#: セイバールート三日目-04.ks:351
+msgctxt "page31.1"
+msgid "I’m relieved that I still have my legs."
+msgstr "Bacaklarımın hâlâ yerinde olmasına seviniyorum."
+
+#: セイバールート三日目-04.ks:352
+msgctxt "page31.2"
+msgid "…Thank God. She only swept me with a metal rod."
+msgstr "…Çok şükür. Beni yalnızca bir metal çubukla süpürmüş."
+
+#: セイバールート三日目-04.ks:353
+msgctxt "page31.3"
+msgid "My legs hurt like they’re about to tear off, but it’s much better than having them cut off[line4]"
+msgstr "Bacaklarım kopacakmış gibi acıyor ama kesilmelerinden çok daha iyi[line4]"
+
+#. ses: sav0304_sav_0050  (sav)
+#: セイバールート三日目-04.ks:358
+msgctxt "page32.0"
+msgid "“Shirou. A magus who is no longer a Master will be killed by his Servant. No matter how inexperienced you are[if exp=sf.gtext!='realta'] as a magus[endif], you have the power to keep me in this world as you have called for me."
+msgstr "“Shirou. Artık Efendi olmayan bir büyücü, Hizmetkarı tarafından öldürülür. [if exp=sf.gtext!='realta']Bir büyücü olarak [endif]ne kadar tecrübesiz olursan ol, beni çağırdığın için beni bu dünyada tutacak güce sahipsin."
+
+#. ses: sav0304_sav_0060  (sav)
+#: セイバールート三日目-04.ks:360
+msgctxt "page32.1"
+msgid "…A Servant needs a Master."
+msgstr "…Bir Hizmetkarın Efendiye ihtiyacı vardır."
+
+#. ses: sav0304_sav_0070  (sav)
+#: セイバールート三日目-04.ks:362
+msgctxt "page32.2"
+msgid "If you break your contract, I will kill you and take that body."
+msgstr "Sözleşmeni bozarsan seni öldürüp o bedeni alırım."
+
+#. ses: sav0304_sav_0080  (sav)
+#: セイバールート三日目-04.ks:364
+msgctxt "page32.3"
+msgid "Do you still say you will abandon your rights as a Master?”"
+msgstr "Hâlâ Efendilik haklarından vazgeçeceğini mi söylüyorsun?”"
+
+#: セイバールート三日目-04.ks:367
+msgctxt "page33.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-04.ks:368
+msgctxt "page33.1"
+msgid "I look up at Saber, concentrating my fading consciousness."
+msgstr "Solan bilincimi toplayarak Saber'a bakıyorum."
+
+#: セイバールート三日目-04.ks:369
+msgctxt "page33.2"
+msgid "There is no enmity or murderous intent in Saber’s expression."
+msgstr "Saber'ın ifadesinde ne düşmanlık ne de öldürme niyeti var."
+
+#: セイバールート三日目-04.ks:370
+msgctxt "page33.3"
+msgid "As natural as it is to breathe,"
+msgstr "Nefes almak kadar doğal bir şekilde,"
+
+#: セイバールート三日目-04.ks:371
+msgctxt "page33.4"
+msgid "Saber would kill me without emotion to stay in this world."
+msgstr "Saber bu dünyada kalmak için beni duygusuzca öldürürdü."
+
+#: セイバールート三日目-04.ks:373
+msgctxt "page33.5"
+msgid "But still[line4]"
+msgstr "Ama yine de[line4]"
+
+#. ses: sav0304_shi_0230  (Shirou)
+#: セイバールート三日目-04.ks:377
+msgctxt "page34.0"
+msgid "“[line3]That’s right. Even if I were to change my mind, I can’t do it. Not because I only have one Command Spell left."
+msgstr "“[line3]Doğru. Fikrimi değiştirsem bile yapamam. Yalnızca bir Komut Büyüm kaldığı için değil."
+
+#. ses: sav0304_shi_0240  (Shirou)
+#: セイバールート三日目-04.ks:379
+msgctxt "page34.1"
+msgid "…I refused to fight. I refused to become a Master. …Having such a person as your Master would only result in defeat.”"
+msgstr "…Savaşmayı reddettim. Efendi olmayı reddettim. …Böyle birinin senin Efendin olması yalnızca yenilgiyle sonuçlanır.”"
+
+#: セイバールート三日目-04.ks:382
+msgctxt "page35.0"
+msgid "…No matter how it came about, my mind gave up."
+msgstr "…Nasıl olduysa, zihnim pes etti."
+
+#: セイバールート三日目-04.ks:383
+msgctxt "page35.1"
+msgid "If I have refused battle once, the second time must be the same."
+msgstr "Bir kez savaşı reddettimse ikinci kez de aynı olmalı."
+
+#: セイバールート三日目-04.ks:384
+msgctxt "page35.2"
+msgid "I would lament, every time I face danger, that I should not have entered the battle."
+msgstr "Her tehlikeyle karşılaştığımda savaşa girmemem gerektiğinden yakınırdım."
+
+#: セイバールート三日目-04.ks:385
+msgctxt "page35.3"
+msgid "It would be bad for both you and me to make such a person your Master."
+msgstr "Böyle birini Efendin yapmak hem senin hem benim için kötü olur."
+
+#. ses: sav0304_sav_0090  (sav)
+#: セイバールート三日目-04.ks:389
+msgctxt "page36.0"
+msgid "“Then you do not mind being killed by me here?"
+msgstr "“O zaman burada benim tarafımdan öldürülmekte sakınca görmüyorsun?"
+
+#. ses: sav0304_sav_0100  (sav)
+#: セイバールート三日目-04.ks:391
+msgctxt "page36.1"
+msgid "…I cannot be a spirit. If I cannot absorb your soul, your body will face a painful death. You are going to accept that…?”"
+msgstr "…Ben ruh olamam. Ruhunu özümseyemezsem bedenin acı dolu bir ölümle karşılaşacak. Bunu kabul edecek misin…?”"
+
+#. ses: sav0304_shi_0250  (Shirou)
+#: セイバールート三日目-04.ks:395
+msgctxt "page37.0"
+msgid "“…Of course not. I don’t like fighting, but I like being killed even less. …I know it won’t help, but I’ll resist until the last second and flee.”"
+msgstr "“…Tabii ki hayır. Savaşmayı sevmem ama öldürülmeyi daha da az severim. …İşe yaramayacağını biliyorum ama son saniyeye kadar direnip kaçacağım.”"
+
+#: セイバールート三日目-04.ks:396
+msgctxt "page37.1"
+msgid "I gather my courage and glare back at Saber, not allowing myself to be overwhelmed by her."
+msgstr "Cesaretimi toplayıp Saber'a dik dik bakıyorum; onun tarafından ezilmeme izin vermiyorum."
+
+#: セイバールート三日目-04.ks:400
+msgctxt "page38.0"
+msgid "…And then."
+msgstr "…Ve sonra."
+
+#. ses: sav0304_shi_0260  (Shirou)
+#: セイバールート三日目-04.ks:402
+msgctxt "page38.1"
+msgid "“Saber…?”"
+msgstr "“Saber…?”"
+
+#. ses: sav0304_sav_0110  (sav)
+#: セイバールート三日目-04.ks:405
+msgctxt "page38.2"
+msgid "“[line3]I understand. Use your Command Spell, Shirou. It is your decision. I have no right to intervene.”"
+msgstr "“[line3]Anlıyorum. Komut Büyüsünü kullan, Shirou. Bu senin kararın. Müdahale etme hakkım yok.”"
+
+#. ses: sav0304_shi_0270  (Shirou)
+#: セイバールート三日目-04.ks:407
+msgctxt "page38.3"
+msgid "“[line3]Huh?”"
+msgstr "“[line3]Hı?”"
+
+#. ses: sav0304_sav_0120  (sav)
+#: セイバールート三日目-04.ks:412
+msgctxt "page39.0"
+msgid "“Do not worry. It is just the case that I could not establish trust with my Master this time. If you abolish the contract with your Command Spell, I will be free. …I should only be able to maintain this body for about two hours, but I will just find a new Master in that time.”"
+msgstr "“Merak etme. Bu sefer Efendimle güven oluşturamadım, hepsi bu. Sözleşmeyi Komut Büyünle feshedersen özgür olacağım. …Bu bedeni yalnızca yaklaşık iki saat sürdürebilmeliyim ama o sürede yeni bir Efendi bulurum.”"
+
+#: セイバールート三日目-04.ks:415
+msgctxt "page40.0"
+msgid "Saber says so plainly."
+msgstr "Saber bunu sade bir şekilde söylüyor."
+
+#: セイバールート三日目-04.ks:416
+msgctxt "page40.1"
+msgid "Spurred by those words,"
+msgstr "Bu sözlerin dürtüsüyle,"
+
+#: セイバールート三日目-04.ks:425
+msgctxt "page40.2"
+msgid "I pray to the Command Spell on my left hand to abolish the contract."
+msgstr "Sol elimdeki Komut Büyüsüne sözleşmeyi feshetmesi için dua ediyorum."
+
+#. ses: sav0304_sav_0130  (sav)
+#: セイバールート三日目-04.ks:430
+msgctxt "page41.0"
+msgid "“You are now free. It was only a short union, but your magical energy was pleasant."
+msgstr "“Artık özgürsün. Yalnızca kısa bir birliktelikti ama büyü enerjin hoştu."
+
+#. ses: sav0304_sav_0140  (sav)
+#: セイバールート三日目-04.ks:432
+msgctxt "page41.1"
+msgid "…I shall not see you again, but I shall pray that you safely survive this battle.”"
+msgstr "…Seni bir daha görmeyeceğim ama bu savaştan sağ çıkman için dua edeceğim.”"
+
+#: セイバールート三日目-04.ks:440
+msgctxt "page42.0"
+msgid "The silver armor recedes."
+msgstr "Gümüş zırh geri çekiliyor."
+
+#. ses: sav0304_shi_0280  (Shirou)
+#: セイバールート三日目-04.ks:442
+msgctxt "page42.1"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート三日目-04.ks:443
+msgctxt "page42.2"
+msgid "Without realizing, I almost try to call after her, but I stop myself before I do such a stupid thing."
+msgstr "Farkına varmadan ardından seslenmeye yeltendim ama böyle aptalca bir şey yapmadan önce kendimi durdurdum."
+
+#: セイバールート三日目-04.ks:446
+msgctxt "page43.0"
+msgid "I am not permitted to call out her name."
+msgstr "Adını seslenmeye iznim yok."
+
+#: セイバールート三日目-04.ks:447
+msgctxt "page43.1"
+msgid "…She did not blame me for selfishly abandoning the contract, and she cared for my safety to the end."
+msgstr "…Sözleşmeyi bencilce bıraktığım için beni suçlamadı ve sonuna kadar güvenliğimi düşündü."
+
+#: セイバールート三日目-04.ks:448
+msgctxt "page43.2"
+msgid "Since I have rejected her and backed out of the Holy Grail War, I cannot call out and stop her[line2]"
+msgstr "Onu reddedip Kutsal Kase Savaşı'ndan çekildiğime göre ona seslenip onu durduramam[line2]"
+
+#: セイバールート三日目-04.ks:459
+msgctxt "page44.0"
+msgid "It is a silent night."
+msgstr "Sessiz bir gece."
+
+#: セイバールート三日目-04.ks:460
+msgctxt "page44.1"
+msgid "Even though it’s past midnight, the town is too silent."
+msgstr "Gece yarısını geçmiş olsa da kasaba fazla sessiz."
+
+#: セイバールート三日目-04.ks:461
+msgctxt "page44.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート三日目-04.ks:462
+msgctxt "page44.3"
+msgid "To be honest, it’s eerie."
+msgstr "Dürüst olmak gerekirse ürkütücü."
+
+#: セイバールート三日目-04.ks:463
+msgctxt "page44.4"
+msgid "I don’t think I’m exaggerating. I think that word is very suitable for this atmosphere."
+msgstr "Abarttığımı sanmıyorum. Bu kelimenin bu atmosfere çok uygun olduğunu düşünüyorum."
+
+#. ses: sav0304_shi_0290  (Shirou)
+#: セイバールート三日目-04.ks:467
+msgctxt "page45.0"
+msgid "“[line3]Man. I wonder when it started to be like this?”"
+msgstr "“[line3]Off. Ne zaman böyle olmaya başladı acaba?”"
+
+#: セイバールート三日目-04.ks:468
+msgctxt "page45.1"
+msgid "It’s obvious."
+msgstr "Belli."
+
+#: セイバールート三日目-04.ks:469
+msgctxt "page45.2"
+msgid "The Holy Grail War. The secret battle between the six magi is stealing the life out of this town."
+msgstr "Kutsal Kase Savaşı. Altı büyücü arasındaki gizli savaş bu kasabanın hayatını çalıyor."
+
+#. ses: sav0304_shi_0300  (Shirou)
+#: セイバールート三日目-04.ks:474
+msgctxt "page46.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート三日目-04.ks:475
+msgctxt "page46.1"
+msgid "My chest starts to hurt."
+msgstr "Göğsüm ağrımaya başlıyor."
+
+#: セイバールート三日目-04.ks:476
+msgctxt "page46.2"
+msgid "The chest that was stabbed by Lancer only a few hours ago is aching."
+msgstr "Sadece birkaç saat önce Lancer tarafından delinen göğsüm sızlıyor."
+
+#. ses: sav0304_shi_0310  (Shirou)
+#: セイバールート三日目-04.ks:480
+msgctxt "page47.0"
+msgid "“[line3]Let’s go home. What good will it do to go back to the church now?”"
+msgstr "“[line3]Eve gidelim. Şimdi kiliseye geri dönmenin ne faydası olur?”"
+
+#: セイバールート三日目-04.ks:481
+msgctxt "page47.1"
+msgid "Enduring the pain in my chest, I head home."
+msgstr "Göğsümdeki acıya katlanarak eve yöneliyorum."
+
+#: セイバールート三日目-04.ks:482
+msgctxt "page47.2"
+msgid "I’ll think about what I should do once I’m home."
+msgstr "Ne yapmam gerektiğini eve gelince düşüneceğim."
+
+#: セイバールート三日目-04.ks:483
+msgctxt "page47.3"
+msgid "I should be able to calm down if I go home, take a bath, and relax a bit[line3]"
+msgstr "Eve gidip banyo yapıp biraz dinlenirsem sakinleşebilmeliyim[line3]"
+
+#: セイバールート三日目-04.ks:494
+msgctxt "page48.0"
+msgid "But."
+msgstr "Ama."
+
+#: セイバールート三日目-04.ks:496
+msgctxt "page48.1"
+msgid "‘[line3]I’ll think about what I should do when I get home.’"
+msgstr "‘[line3]Ne yapmam gerektiğini eve gelince düşüneceğim.’"
+
+#: セイバールート三日目-04.ks:498
+msgctxt "page48.2"
+msgid "That thought itself was a mistake."
+msgstr "Bu düşüncenin kendisi bir hataydı."
+
+#. ses: sav0304_shi_0320  (Shirou)
+#: セイバールート三日目-04.ks:506
+msgctxt "page49.0"
+msgid "“Huh[line5]?”"
+msgstr "“Hı[line5]?”"
+
+#: セイバールート三日目-04.ks:507
+msgctxt "page49.1"
+msgid "Like a bad dream, it tells me that there is no road ahead of me."
+msgstr "Kötü bir rüya gibi, önümde hiçbir yol olmadığını söylüyor."
+
+#. ses: sav0304_iri_0000  (Illya)
+#: セイバールート三日目-04.ks:514
+msgctxt "page50.0"
+msgid "“I see. You’re alone now, Onii-chan.”"
+msgstr "“Anlıyorum. Artık yalnızsın, Onii-chan.”"
+
+#: セイバールート三日目-04.ks:516
+msgctxt "page50.1"
+msgid "I raise my head at the girl’s voice."
+msgstr "Kızın sesiyle başımı kaldırıyorum."
+
+#: セイバールート三日目-04.ks:517
+msgctxt "page50.2"
+msgid "Under the blue moon."
+msgstr "Mavi ayın altında."
+
+#: セイバールート三日目-04.ks:523
+msgctxt "page50.3"
+msgid "On top of the hill that should lead me back home,"
+msgstr "Beni eve götürmesi gereken tepenin üstünde,"
+
+#: セイバールート三日目-04.ks:529
+msgctxt "page50.4"
+msgid "are a girl and a strange figure."
+msgstr "bir kız ve tuhaf bir figür var."
+
+#. ses: sav0304_shi_0330  (Shirou)
+#: セイバールート三日目-04.ks:547
+msgctxt "page51.0"
+msgid "“Gi[line4]”"
+msgstr "“Gi[line4]”"
+
+#: セイバールート三日目-04.ks:548
+msgctxt "page51.1"
+msgid "And they burst."
+msgstr "Ve patladılar."
+
+#: セイバールート三日目-04.ks:549
+msgctxt "page51.2"
+msgid "I didn’t even have a chance to see it, scream, nor turn and run."
+msgstr "Görmeye, çığlık atmaya ya da dönüp kaçmaya bile fırsatım olmadı."
+
+#: セイバールート三日目-04.ks:552
+msgctxt "page52.0"
+msgid "The black giant standing there swings his weapon upwards, and just the sheer force of the weapon moving [if exp=sf.gmature]causes my arm to[else]takes m[endif][line4]"
+msgstr "Orada duran siyah dev silahını yukarı doğru savuruyor ve silahın hareketinin salt gücü [if exp=sf.gmature]kolumun[else]beni[endif][line4]"
+
+#. ses: sav0304_shi_0340  (Shirou)
+#: セイバールート三日目-04.ks:555
+msgctxt "page52.1"
+msgid "“[line5]AAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH!?”"
+msgstr "“[line5]AAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH!?”"
+
+#. ses: sav0304_shi_0350  (Shirou)
+#: セイバールート三日目-04.ks:566
+msgctxt "page53.0"
+msgid "“AH, AHHHHHHHH, AH, AH[line3]!”"
+msgstr "“AH, AHHHHHHHH, AH, AH[line3]!”"
+
+#: セイバールート三日目-04.ks:567
+msgctxt "page53.1"
+msgid "It flew off. It flew off. [if exp=sf.gmature]One of my arms flew off.[else]Something flew off. From the base[line4][endif]"
+msgstr "Uçtu. Uçtu. [if exp=sf.gmature]Bir kolum uçtu.[else]Bir şey uçtu. Kökünden[line4][endif]"
+
+#: セイバールート三日目-04.ks:568
+msgctxt "page53.2"
+msgid "[if exp=sf.gmature]It flew off from my shoulder and blood is spilling out like crazy and the road behind me is red like red paint’s smeared on it… and bones, bones are sticking out of my shoulder, and…[else]The road behind me is slick with a downpour of redness and the broken part is light pink and there’s slowly seeping blood and intense pain and horror and…[endif]"
+msgstr "[if exp=sf.gmature]Omzumdan uçtu ve kan deli gibi akıyor, arkamdaki yol kırmızı boya sürülmüş gibi kıpkırmızı… ve kemikler, omzumdan kemikler çıkıyor ve…[else]Arkamdaki yol kırmızılığın sağanağıyla kaygan ve kopan kısım açık pembe, yavaşça sızan kan, dayanılmaz acı ve dehşet ve…[endif]"
+
+#. ses: sav0304_iri_0010  (Illya)
+#: セイバールート三日目-04.ks:572
+msgctxt "page54.0"
+msgid "“Berserker, I don’t feel like playing chase, so just squash him.”"
+msgstr "“Berserker, kovalamaca oynamak içimden gelmiyor, ezip geç şunu.”"
+
+#. ses: sav0304_shi_0360  (Shirou)
+#: セイバールート三日目-04.ks:593
+msgctxt "page54.1"
+msgid "“Gu, AHHHHHHHHHHHHHHHHHHHHH…!!!!”"
+msgstr "“Gu, AHHHHHHHHHHHHHHHHHHHHH…!!!!”"
+
+#: セイバールート三日目-04.ks:595
+msgctxt "page54.2"
+msgid "I roll."
+msgstr "Yuvarlanıyorum."
+
+#: セイバールート三日目-04.ks:596
+msgctxt "page54.3"
+msgid "Both of my legs are bent as if sitting Japanese-style."
+msgstr "Her iki bacağım da Japon usulü oturur gibi bükülmüş."
+
+#: セイバールート三日目-04.ks:597
+msgctxt "page54.4"
+msgid "But they are both bending the wrong way, with my feet bending forward from my knees down."
+msgstr "Ama ikisi de yanlış yöne bükülüyor, dizlerimden aşağısı öne doğru kıvrılıyor."
+
+#. ses: sav0304_shi_0370  (Shirou)
+#: セイバールート三日目-04.ks:601
+msgctxt "page55.0"
+msgid "“Ha… a, ah…!?”"
+msgstr "“Ha… a, ah…!?”"
+
+#: セイバールート三日目-04.ks:602
+msgctxt "page55.1"
+msgid "My thoughts cannot catch up to the events."
+msgstr "Düşüncelerim olaylara yetişemiyor."
+
+#: セイバールート三日目-04.ks:603
+msgctxt "page55.2"
+msgid "My thoughts cannot catch up to the events due to the pain."
+msgstr "Acı yüzünden düşüncelerim olaylara yetişemiyor."
+
+#: セイバールート三日目-04.ks:604
+msgctxt "page55.3"
+msgid "[line3]Berserker."
+msgstr "[line3]Berserker."
+
+#: セイバールート三日目-04.ks:605
+msgctxt "page55.4"
+msgid "I definitely heard that."
+msgstr "Bunu kesinlikle duydum."
+
+#: セイバールート三日目-04.ks:606
+msgctxt "page55.5"
+msgid "Then, the monster in front of me[line3]"
+msgstr "Öyleyse önümdeki canavar[line3]"
+
+#. ses: sav0304_iri_0020  (Illya)
+#: セイバールート三日目-04.ks:611
+msgctxt "page56.0"
+msgid "“Heehee, you’re well-mannered, Onii-chan. I know that, it’s that thing called assisted suicide, right? My grandfather said that Japanese people [if exp=sf.gmature]are a neck-cutting tribe who die by having their necks cut off while sitting Japanese-style[else]sit politely in the Japanese style when they die[endif].”"
+msgstr "“Hihi, terbiyelisin Onii-chan. Biliyorum, yardımlı intihar denen şey bu, değil mi? Büyükbabam Japonların [if exp=sf.gmature]Japon usulü otururken boynu kesilerek ölen bir boyun kesme kabilesi olduğunu[else]öldüklerinde Japon usulü nazikçe oturduklarını[endif] söylemişti.”"
+
+#: セイバールート三日目-04.ks:614
+msgctxt "page56.1"
+msgid "[line3]I begin to pass out."
+msgstr "[line3]Bayılmaya başlıyorum."
+
+#: セイバールート三日目-04.ks:615
+msgctxt "page56.2"
+msgid "The girl’s innocent voice doesn’t match this situation."
+msgstr "Kızın masum sesi bu duruma hiç uymuyor."
+
+#. ses: sav0304_shi_0380  (Shirou)
+#: セイバールート三日目-04.ks:619
+msgctxt "page57.0"
+msgid "“Ah[line3], don…”"
+msgstr "“Ah[line3], yapma…”"
+
+#: セイバールート三日目-04.ks:620
+msgctxt "page57.1"
+msgid "I look up."
+msgstr "Yukarı bakıyorum."
+
+#: セイバールート三日目-04.ks:621
+msgctxt "page57.2"
+msgid "I can’t breathe."
+msgstr "Nefes alamıyorum."
+
+#: セイバールート三日目-04.ks:622
+msgctxt "page57.3"
+msgid "[if exp=sf.gmature]My lung. One of my lungs has been blown about fifty meters behind me.[else]Half of my chest has been blown behind me, leaving a hole.[endif]"
+msgstr "[if exp=sf.gmature]Ciğerim. Ciğerlerimden biri arkama yaklaşık elli metre uzağa fırlamış.[else]Göğsümün yarısı arkama fırlayıp bir delik bırakmış.[endif]"
+
+#: セイバールート三日目-04.ks:632
+msgctxt "page58.0"
+msgid "I fall onto the ground on my back."
+msgstr "Sırtüstü yere düşüyorum."
+
+#: セイバールート三日目-04.ks:633
+msgctxt "page58.1"
+msgid "Both my legs have become like caterpillars. And they’re broken, so they can’t move."
+msgstr "İki bacağım tırtıl gibi olmuş. Ve kırık oldukları için kıpırdayamıyorlar."
+
+#: セイバールート三日目-04.ks:634
+msgctxt "page58.2"
+msgid "So I use my [if exp=sf.gmature]remaining left arm to[else]working arm to grip the asphalt and[endif] drag myself away,"
+msgstr "Bu yüzden [if exp=sf.gmature]kalan sol kolumla[else]çalışan koluma asfalta tutunarak[endif] kendimi sürükleyerek uzaklaşıyorum,"
+
+#. ses: sav0304_iri_0030  (Illya)
+#: セイバールート三日目-04.ks:643
+msgctxt "page59.0"
+msgid "“Oh, you can still move? But I’m so sorry. You can’t run away now. And besides, it’s useless even if you do get away."
+msgstr "“Ah, hâlâ kıpırdayabiliyor musun? Ama çok üzgünüm. Artık kaçamazsın. Ayrıca kaçsan bile işe yaramaz."
+
+#. ses: sav0304_iri_0040  (Illya)
+#: セイバールート三日目-04.ks:645
+msgctxt "page59.1"
+msgid "[line3]Because even if you do, that body of yours will die in a matter of seconds.”"
+msgstr "[line3]Çünkü kaçsan bile o bedenin birkaç saniye içinde ölecek.”"
+
+#. ses: sav0304_shi_0390  (Shirou)
+#: セイバールート三日目-04.ks:649
+msgctxt "page60.0"
+msgid "“Ha[line4]”"
+msgstr "“Ha[line4]”"
+
+#: セイバールート三日目-04.ks:650
+msgctxt "page60.1"
+msgid "My body feels light."
+msgstr "Bedenim hafif hissediyor."
+
+#: セイバールート三日目-04.ks:651
+msgctxt "page60.2"
+msgid "I’ve lost over half my blood already."
+msgstr "Kanımın yarısından fazlasını çoktan kaybettim."
+
+#: セイバールート三日目-04.ks:652
+msgctxt "page60.3"
+msgid "It’s amazing I’m still conscious."
+msgstr "Hâlâ bilincimin yerinde olması şaşırtıcı."
+
+#: セイバールート三日目-04.ks:653
+msgctxt "page60.4"
+msgid "My brain is starved of oxygen, and it should have stopped already-"
+msgstr "Beynim oksijensiz kalmış, çoktan durması gerekirdi-"
+
+#. ses: sav0304_iri_0050  (Illya)
+#: セイバールート三日目-04.ks:660
+msgctxt "page61.0"
+msgid "“But you can be relieved. It’s no fun if you die that easily, right? So I gave you a small hand!"
+msgstr "“Ama içini rahat tut. Bu kadar kolay ölürsen eğlenceli olmaz, değil mi? O yüzden sana küçük bir el verdim!"
+
+#. ses: sav0304_iri_0060  (Illya)
+#: セイバールート三日目-04.ks:663
+msgctxt "page61.1"
+msgid "Onii-chan will stay conscious no matter how much it hurts or how much of you gets destroyed until I crush your head."
+msgstr "Onii-chan, ne kadar acıyırsa acısın ve ne kadar çok yok edilirse edilsin, ben başını ezene kadar bilinci yerinde kalacak."
+
+#. ses: sav0304_iri_0070  (Illya)
+#: セイバールート三日目-04.ks:666
+msgctxt "page61.2"
+msgid "So[line3]even if I do this, you’ll be able to writhe like a living thing.”"
+msgstr "Yani[line3]bunu yapsam bile canlı bir şey gibi kıvranabileceksin.”"
+
+#. ses: sav0304_shi_0400  (Shirou)
+#: セイバールート三日目-04.ks:679
+msgctxt "page62.0"
+msgid "“GI, AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH!!!!!!!!!!!!!!!!!!!”"
+msgstr "“GI, AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH!!!!!!!!!!!!!!!!!!!”"
+
+#: セイバールート三日目-04.ks:683
+msgctxt "page63.0"
+msgid "I’m crushed."
+msgstr "Eziliyorum."
+
+#: セイバールート三日目-04.ks:684
+msgctxt "page63.1"
+msgid "[if exp=sf.gmature]By that shockwave of his weapon like a printing press, my lower half is crushed from the waist down.[else]I’m crushed by that shockwave of his weapon like a printing press.[endif]"
+msgstr "[if exp=sf.gmature]Silahının matbaa presi gibi şok dalgasıyla belimden aşağısı eziliyor.[else]Matbaa presi gibi o silahın şok dalgasıyla eziliyorum.[endif]"
+
+#: セイバールート三日目-04.ks:685
+msgctxt "page63.2"
+msgid "[if exp=sf.gmature]Things that used to be my legs and meat and bones are beautifully turned into two-dimensional objects.[else]My lower body becomes a two-dimensional object, unbelievably flat.[endif]"
+msgstr "[if exp=sf.gmature]Bir zamanlar bacaklarım, et ve kemik olan şeyler güzelce iki boyutlu nesnelere dönüşüyor.[else]Alt bedenim iki boyutlu bir nesneye dönüşüyor, inanılmaz derecede yassı.[endif]"
+
+#. ses: sav0304_shi_0410  (Shirou)
+#: セイバールート三日目-04.ks:692
+msgctxt "page64.0"
+msgid "“AH, AHHH, AH…”"
+msgstr "“AH, AHHH, AH…”"
+
+#: セイバールート三日目-04.ks:693
+msgctxt "page64.1"
+msgid "I can’t die."
+msgstr "Ölemiyorum."
+
+#: セイバールート三日目-04.ks:694
+msgctxt "page64.2"
+msgid "There is only blood left in my head and my body does not function, and my nerves are wanting to die and escape the pain, but my consciousness will not go away."
+msgstr "Kafamda yalnızca kan kaldı ve bedenim işlemiyor, sinirlerim acıdan kurtulmak için ölmek istiyor ama bilincim gitmiyor."
+
+#. ses: sav0304_shi_0420  (Shirou)
+#: セイバールート三日目-04.ks:699
+msgctxt "page65.0"
+msgid "“…”"
+msgstr "“…”"
+
+#: セイバールート三日目-04.ks:700
+msgctxt "page65.1"
+msgid "My throat sounds like a flute."
+msgstr "Boğazım flüt gibi ses çıkarıyor."
+
+#: セイバールート三日目-04.ks:701
+msgctxt "page65.2"
+msgid "It echoes inside my skull."
+msgstr "Kafatasımın içinde yankılanıyor."
+
+#: セイバールート三日目-04.ks:702
+msgctxt "page65.3"
+msgid "[line3]My thoughts are still confused."
+msgstr "[line3]Düşüncelerim hâlâ karışık."
+
+#: セイバールート三日目-04.ks:703
+msgctxt "page65.4"
+msgid "But wanting to escape this pain,"
+msgstr "Ama bu acıdan kaçmak isteyerek,"
+
+#. ses: sav0304_shi_0430  (Shirou)
+#: セイバールート三日目-04.ks:707
+msgctxt "page65.5"
+msgid "“Ah[line3]you’re wrong. I’m not… a Master… any… more.”"
+msgstr "“Ah[line3]yanılıyorsun. Ben artık… Efendi… değilim.”"
+
+#: セイバールート三日目-04.ks:709
+msgctxt "page65.6"
+msgid "I tell the girl, as if asking for help."
+msgstr "Kıza yardım ister gibi söylüyorum."
+
+#: セイバールート三日目-04.ks:714
+msgctxt "page66.0"
+msgid "…An instant of hope."
+msgstr "…Bir anlık umut."
+
+#: セイバールート三日目-04.ks:715
+msgctxt "page66.1"
+msgid "The girl gasps as if being surprised,"
+msgstr "Kız şaşırmış gibi nefesini tutuyor,"
+
+#. ses: sav0304_iri_0080  (Illya)
+#: セイバールート三日目-04.ks:719
+msgctxt "page66.2"
+msgid "“[line3]Yes, so what?”"
+msgstr "“[line3]Evet, e ne olmuş?”"
+
+#: セイバールート三日目-04.ks:722
+msgctxt "page66.3"
+msgid "She says with an angelic smile."
+msgstr "Meleksi bir gülümsemeyle söylüyor."
+
+#. ses: sav0304_shi_0440  (Shirou)
+#: セイバールート三日目-04.ks:731
+msgctxt "page67.0"
+msgid "“Ah[line3]ha.”"
+msgstr "“Ah[line3]ha.”"
+
+#: セイバールート三日目-04.ks:732
+msgctxt "page67.1"
+msgid "My senses freeze."
+msgstr "Duyularım donuyor."
+
+#: セイバールート三日目-04.ks:733
+msgctxt "page67.2"
+msgid "I will not be saved no matter what."
+msgstr "Ne olursa olsun kurtarılmayacağım."
+
+#: セイバールート三日目-04.ks:734
+msgctxt "page67.3"
+msgid "I fully understand that I will be killed here."
+msgstr "Burada öldürüleceğimi tamamen anlıyorum."
+
+#. ses: sav0304_iri_0090  (Illya)
+#: セイバールート三日目-04.ks:745
+msgctxt "page68.0"
+msgid "“Hm, maybe you’re small enough for me to pick up now."
+msgstr "“Hm, belki artık seni kaldıracak kadar küçüksün."
+
+#. ses: sav0304_iri_0100  (Illya)
+#: セイバールート三日目-04.ks:753
+msgctxt "page68.1"
+msgid "Then I’ll invite you to my castle, Onii-chan."
+msgstr "O zaman seni şatoma davet edeceğim, Onii-chan."
+
+#. ses: sav0304_iri_0110  (Illya)
+#: セイバールート三日目-04.ks:755
+msgctxt "page68.2"
+msgid "There are lots of tools once we get there, so let’s continue this there.”"
+msgstr "Oraya gidince bir sürü alet var, buna orada devam edelim.”"
+
+#: セイバールート三日目-04.ks:759
+msgctxt "page69.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート三日目-04.ks:760
+msgctxt "page69.1"
+msgid "My senses will not die no matter how much I am hurt."
+msgstr "Duyularım ne kadar acı çekersem çekeyim ölmeyecek."
+
+#: セイバールート三日目-04.ks:761
+msgctxt "page69.2"
+msgid "They will not die, so rationality freezes."
+msgstr "Ölmedikleri için sağduyu donuyor."
+
+#: セイバールート三日目-04.ks:762
+msgctxt "page69.3"
+msgid "I don’t know how much longer the head will last,"
+msgstr "Kafanın ne kadar daha dayanacağını bilmiyorum,"
+
+#: セイバールート三日目-04.ks:764
+msgctxt "page69.4"
+msgid "But at this moment, Emiya Shirou gives up all hope."
+msgstr "Ama bu anda Emiya Shirou bütün umudunu bırakıyor."
+

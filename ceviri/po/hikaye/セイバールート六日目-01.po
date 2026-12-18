@@ -1,0 +1,415 @@
+# Fate/stay night Realta Nua - セイバールート六日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート六日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート六日目-01.ks:8
+msgctxt "page0.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-01.ks:9
+msgctxt "page0.1"
+msgid "…I won’t cooperate with such an approach."
+msgstr "…Böyle bir yaklaşıma ortak olmam."
+
+#: セイバールート六日目-01.ks:10
+msgctxt "page0.2"
+msgid "No, I can’t."
+msgstr "Hayır, olamam."
+
+#: セイバールート六日目-01.ks:11
+msgctxt "page0.3"
+msgid "If Shinji really wants to protect himself, he should talk to Tohsaka too and not just me."
+msgstr "Shinji gerçekten kendini korumak istiyorsa sadece benimle değil Tohsaka'yla da konuşmalı."
+
+#: セイバールート六日目-01.ks:13
+msgctxt "page0.4"
+msgid "And[line2]"
+msgstr "Ve[line2]"
+
+#. ses: sav0601_shi_0000  (Shirou)
+#: セイバールート六日目-01.ks:17
+msgctxt "page1.0"
+msgid "“Shinji. Do you know that there’s someone who supervises the Holy Grail War?”"
+msgstr "“Shinji. Kutsal Kase Savaşı'nı denetleyen biri olduğunu biliyor musun?”"
+
+#. ses: sav0601_sin_0000  (sin)
+#: セイバールート六日目-01.ks:23
+msgctxt "page2.0"
+msgid "“Yeah, that priest at the church, I hear. They say he’s a survivor of the last war, but I didn’t go see him because he seems annoying."
+msgstr "“Evet, kilisedeki o rahip diyorlar. Geçen savaştan sağ kalan biriymiş ama sinir bozucu göründüğü için görmeye gitmedim."
+
+#. ses: sav0601_sin_0010  (sin)
+#: セイバールート六日目-01.ks:25
+msgctxt "page2.1"
+msgid "I’m not a magus, so it’s a bother to be forced to follow the magi’s rules.”"
+msgstr "Ben büyücü değilim, büyücülerin kurallarına uymak zorunda kalmak baş belası.”"
+
+#: セイバールート六日目-01.ks:28
+msgctxt "page3.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-01.ks:29
+msgctxt "page3.1"
+msgid "That’s contradictory."
+msgstr "Bu çelişkili."
+
+#: セイバールート六日目-01.ks:30
+msgctxt "page3.2"
+msgid "If he wants to really stop fighting, he should go and see Kotomine first."
+msgstr "Gerçekten savaşı durdurmak istiyorsa önce Kotomine'yi görmeye gitmeli."
+
+#. ses: sav0601_shi_0010  (Shirou)
+#: セイバールート六日目-01.ks:34
+msgctxt "page4.0"
+msgid "“[line3]Shinji. Do you know about the boundary field set up at our school?”"
+msgstr "“[line3]Shinji. Okulumuza kurulan Sınır Alanını biliyor musun?”"
+
+#. ses: sav0601_sin_0020  (sin)
+#: セイバールート六日目-01.ks:36
+msgctxt "page4.1"
+msgid "“I know. I can’t tell, but Rider told me. What about it?”"
+msgstr "“Biliyorum. Ben anlayamıyorum ama Rider söyledi. Ne olmuş?”"
+
+#. ses: sav0601_shi_0020  (Shirou)
+#: セイバールート六日目-01.ks:40
+msgctxt "page5.0"
+msgid "“…Isn’t it your doing? Tohsaka said it was the work of a Master at our school.”"
+msgstr "“…Senin işin değil mi? Tohsaka, bunun okulumuzdaki bir Efendinin işi olduğunu söyledi.”"
+
+#. ses: sav0601_sin_0030  (sin)
+#: セイバールート六日目-01.ks:44
+msgctxt "page6.0"
+msgid "“No, it’s not me. There’s certainly another Master at that school, so it must be him.”"
+msgstr "“Hayır, ben değilim. O okulda kesinlikle başka bir Efendi var, o olmalı.”"
+
+#. ses: sav0601_shi_0030  (Shirou)
+#: セイバールート六日目-01.ks:46
+msgctxt "page6.1"
+msgid "“…? Tohsaka said there was only one other.”"
+msgstr "“…? Tohsaka sadece bir tane daha olduğunu söyledi.”"
+
+#. ses: sav0601_sin_0040  (sin)
+#: セイバールート六日目-01.ks:50
+msgctxt "page7.0"
+msgid "“You trust Tohsaka too much. Well, putting that aside, Tohsaka is wrong."
+msgstr "“Tohsaka'ya fazla güveniyorsun. Neyse, onu bir kenara bırak, Tohsaka yanılıyor."
+
+#. ses: sav0601_sin_0050  (sin)
+#: セイバールート六日目-01.ks:52
+msgctxt "page7.1"
+msgid "The presence she can feel is that Magic Circuit thing, right?"
+msgstr "Hissedebildiği varlık o Büyü Devresi denen şey, değil mi?"
+
+#. ses: sav0601_sin_0060  (sin)
+#: セイバールート六日目-01.ks:54
+msgctxt "page7.2"
+msgid "Then I’m not a Master she can perceive, because I don’t have a Magic Circuit to begin with."
+msgstr "O zaman ben onun algılayabileceği bir Efendi değilim, çünkü benim zaten Büyü Devrem yok."
+
+#. ses: sav0601_sin_0070  (sin)
+#: セイバールート六日目-01.ks:56
+msgctxt "page7.3"
+msgid "From the beginning, we’re people that go under the radars of the normal Masters.”"
+msgstr "Baştan beri biz, normal Efendilerin radarının altından geçen insanlarız.”"
+
+#: セイバールート六日目-01.ks:59
+msgctxt "page8.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: セイバールート六日目-01.ks:60
+msgctxt "page8.1"
+msgid "The presence of a magus, the presence of the Command Spell… they are both things activated by magical energy."
+msgstr "Bir büyücünün varlığı, Komut Büyüsünün varlığı… ikisi de büyü enerjisiyle etkinleşen şeyler."
+
+#: セイバールート六日目-01.ks:63
+msgctxt "page9.0"
+msgid "Then[line3]if someone without magical energy becomes a Master, the only way to identify them is to actually see them."
+msgstr "O zaman[line3]büyü enerjisi olmayan biri Efendi olursa, onu tespit etmenin tek yolu gerçekten görmek."
+
+#: セイバールート六日目-01.ks:64
+msgctxt "page9.1"
+msgid "Tohsaka’s method of searching for people with magical energy would not only overlook Shinji as a Master, but she wouldn’t even notice him at all."
+msgstr "Tohsaka'nın büyü enerjisi olanları arama yöntemi Shinji'yi bir Efendi olarak gözden kaçırmakla kalmaz, onu hiç fark bile etmez."
+
+#: セイバールート六日目-01.ks:65
+msgctxt "page9.2"
+msgid "It’s because Shinji does not have the presence of a Master that Tohsaka is searching for."
+msgstr "Çünkü Shinji'de Tohsaka'nın aradığı Efendi varlığı yok."
+
+#. ses: sav0601_shi_0040  (Shirou)
+#: セイバールート六日目-01.ks:69
+msgctxt "page10.0"
+msgid "“…I see. Then there must be another Master that Tohsaka is sensing.”"
+msgstr "“…Anlıyorum. O zaman Tohsaka'nın hissettiği başka bir Efendi olmalı.”"
+
+#: セイバールート六日目-01.ks:71
+msgctxt "page10.1"
+msgid "I should go home and warn Tohsaka about that."
+msgstr "Eve gidip Tohsaka'yı bu konuda uyarmalıyım."
+
+#: セイバールート六日目-01.ks:72
+msgctxt "page10.2"
+msgid "Then there’s no reason to stay here anymore."
+msgstr "O zaman burada kalmanın bir sebebi kalmadı."
+
+#. ses: sav0601_sin_0080  (sin)
+#: セイバールート六日目-01.ks:76
+msgctxt "page11.0"
+msgid "“…! Hey Emiya, what about the cooperation thing?”"
+msgstr "“…! Hey Emiya, işbirliği meselesi ne olacak?”"
+
+#. ses: sav0601_shi_0050  (Shirou)
+#: セイバールート六日目-01.ks:80
+msgctxt "page12.0"
+msgid "“I refuse. I won’t participate in beating Tohsaka or anything like that."
+msgstr "“Reddediyorum. Tohsaka'yı yenmek gibi bir şeye katılmayacağım."
+
+#. ses: sav0601_shi_0060  (Shirou)
+#: セイバールート六日目-01.ks:82
+msgctxt "page12.1"
+msgid "First of all, she hasn’t done anything."
+msgstr "Her şeyden önce, o hiçbir şey yapmadı."
+
+#. ses: sav0601_shi_0070  (Shirou)
+#: セイバールート六日目-01.ks:84
+msgctxt "page12.2"
+msgid "Eventually… I will end up fighting her, but she can be trusted right now, and I want to trust her.”"
+msgstr "Sonunda… onunla dövüşeceğim ama şu an ona güvenilebilir ve ona güvenmek istiyorum.”"
+
+#. ses: sav0601_sin_0090  (sin)
+#: セイバールート六日目-01.ks:88
+msgctxt "page13.0"
+msgid "“…Heh, I think it’ll be too late when something happens. But if you say so, fine. I’ll wait and see.”"
+msgstr "“…Heh, bir şey olduğunda çok geç olur diye düşünüyorum. Ama öyle diyorsan peki. Bekleyip göreceğim.”"
+
+#: セイバールート六日目-01.ks:96
+msgctxt "page14.0"
+msgid "Surprisingly, Shinji seems to have given up."
+msgstr "Şaşırtıcı biçimde Shinji pes etmiş görünüyor."
+
+#: セイバールート六日目-01.ks:97
+msgctxt "page14.1"
+msgid "He doesn’t try to stop me from going home, and he doesn’t try to make Rider attack me."
+msgstr "Eve gitmemi engellemeye çalışmıyor, Rider'a bana saldırtmaya da çalışmıyor."
+
+#: セイバールート六日目-01.ks:104
+msgctxt "page15.0"
+msgid "…He’s a really difficult person."
+msgstr "…Gerçekten zor biri."
+
+#: セイバールート六日目-01.ks:105
+msgctxt "page15.1"
+msgid "He acts like this, but he seems to try to be fair in his own way."
+msgstr "Böyle davranıyor ama kendi tarzında adil olmaya çalışıyor gibi."
+
+#. ses: sav0601_shi_0080  (Shirou)
+#: セイバールート六日目-01.ks:109
+msgctxt "page16.0"
+msgid "“…Hey Shinji. I might be persistent, but does Sakura know about you?”"
+msgstr "“…Hey Shinji. Israrcı olabilirim ama Sakura seni biliyor mu?”"
+
+#. ses: sav0601_sin_0100  (sin)
+#: セイバールート六日目-01.ks:114
+msgctxt "page17.0"
+msgid "“She doesn’t, and I have no intention of telling her. I’m the successor of the Matou family. I’ll let her be my sister and not know anything.”"
+msgstr "“Bilmiyor, ona söylemeye de niyetim yok. Ben Matou ailesinin varisiyim. Kız kardeşim olsun, hiçbir şey bilmesin.”"
+
+#. ses: sav0601_shi_0090  (Shirou)
+#: セイバールート六日目-01.ks:118
+msgctxt "page18.0"
+msgid "“[line3]That’ll help. I want Sakura to stay like that.”"
+msgstr "“[line3]Bu işime yarar. Sakura'nın öyle kalmasını istiyorum.”"
+
+#. ses: sav0601_sin_0110  (sin)
+#: セイバールート六日目-01.ks:123
+msgctxt "page19.0"
+msgid "“Huh[line3]"
+msgstr "“Ha[line3]"
+
+#. ses: sav0601_sin_0120  (sin)
+#: セイバールート六日目-01.ks:126
+msgctxt "page19.1"
+msgid "I see. If you’re worried about Sakura that much, I should thank you as her brother. …All right then, I’ll tell you something good, Emiya."
+msgstr "Anlıyorum. Sakura için bu kadar endişeleniyorsan, kardeşi olarak sana teşekkür etmeliyim. …Pekâlâ, sana iyi bir şey söyleyeyim, Emiya."
+
+#. ses: sav0601_sin_0130  (sin)
+#: セイバールート六日目-01.ks:128
+msgctxt "page19.2"
+msgid "I don’t know who it is, but one of the Masters is nesting at the temple.”"
+msgstr "Kim olduğunu bilmiyorum ama Efendilerden biri tapınakta yuvalanmış.”"
+
+#. ses: sav0601_shi_0100  (Shirou)
+#: セイバールート六日目-01.ks:132
+msgctxt "page20.0"
+msgid "“[line3]!? Temple… you mean Ryuudou Temple!?”"
+msgstr "“[line3]!? Tapınak… Ryuudou Tapınağı'nı mı diyorsun!?”"
+
+#. ses: sav0601_sin_0140  (sin)
+#: セイバールート六日目-01.ks:134
+msgctxt "page20.1"
+msgid "“Yeah. As my Servant puts it, there’s a witch up there. She is supposedly collecting souls on a large scale, so it’ll be a problem if we don’t do something about it fast.”"
+msgstr "“Evet. Hizmetkarımın deyişiyle orada bir cadı var. Güya büyük çapta ruh topluyormuş, o yüzden çabuk bir şey yapmazsak sorun olur.”"
+
+#. ses: sav0601_shi_0110  (Shirou)
+#: セイバールート六日目-01.ks:138
+msgctxt "page21.0"
+msgid "“Wha[line3]”"
+msgstr "“Ne[line3]”"
+
+#: セイバールート六日目-01.ks:139
+msgctxt "page21.1"
+msgid "If that’s true, that is the fifth one."
+msgstr "Bu doğruysa, beşincisi o."
+
+#: セイバールート六日目-01.ks:140
+msgctxt "page21.2"
+msgid "And if that one is collecting souls on a large scale, there’s a high probability that it is the cause of the story on this morning’s news."
+msgstr "Ve o büyük çapta ruh topluyorsa, bu sabahki haberlerdeki olayın sebebi olma ihtimali yüksek."
+
+#. ses: sav0601_sin_0150  (sin)
+#: セイバールート六日目-01.ks:145
+msgctxt "page22.0"
+msgid "“That’s all."
+msgstr "“Hepsi bu."
+
+#. ses: sav0601_sin_0160  (sin)
+#: セイバールート六日目-01.ks:147
+msgctxt "page22.1"
+msgid "Well Rider, see him off. Emiya is on our side, so don’t hurt him.”"
+msgstr "Neyse Rider, onu geçir. Emiya bizim tarafımızda, ona zarar verme.”"
+
+#: セイバールート六日目-01.ks:153
+msgctxt "page22.2"
+msgid "So ordered by Shinji, Rider approaches me."
+msgstr "Shinji'nin emriyle Rider bana yaklaşıyor."
+
+#. ses: sav0601_shi_0120  (Shirou)
+#: セイバールート六日目-01.ks:157
+msgctxt "page23.0"
+msgid "“Uh… no, that’s…”"
+msgstr "“Şey… hayır, bu…”"
+
+#. ses: sav0601_sin_0170  (sin)
+#: セイバールート六日目-01.ks:161
+msgctxt "page24.0"
+msgid "“Don’t be so reserved. You’re my responsibility until you leave the house, so it’ll be troublesome if you got hurt."
+msgstr "“Bu kadar çekingen olma. Evden çıkana kadar benim sorumluluğumdasın, yaralanırsan sorun olur."
+
+#. ses: sav0601_sin_0180  (sin)
+#: セイバールート六日目-01.ks:163
+msgctxt "page24.1"
+msgid "Oh Rider, you only have to see him to the front door. He has nothing to do with me once he exits, so treat him well until then.”"
+msgstr "Ha Rider, sadece ön kapıya kadar geçirmen yeter. Çıktığında benimle işi kalmıyor, o zamana kadar ona iyi davran.”"
+
+#: セイバールート六日目-01.ks:165
+msgctxt "page24.2"
+msgid "Shinji retreats into the back room."
+msgstr "Shinji arka odaya çekiliyor."
+
+#: セイバールート六日目-01.ks:168
+msgctxt "page25.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート六日目-01.ks:169
+msgctxt "page25.1"
+msgid "I look silently at Rider."
+msgstr "Sessizce Rider'a bakıyorum."
+
+#: セイバールート六日目-01.ks:173
+msgctxt "page26.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート六日目-01.ks:174
+msgctxt "page26.1"
+msgid "Rider, covered in black clothes, doesn’t say anything."
+msgstr "Siyah giysilere bürünmüş Rider hiçbir şey söylemiyor."
+
+#: セイバールート六日目-01.ks:175
+msgctxt "page26.2"
+msgid "But surprisingly[line3]looking at her closely, I notice that she has clean features."
+msgstr "Ama şaşırtıcı biçimde[line3]ona yakından bakınca güzel hatları olduğunu fark ediyorum."
+
+#: セイバールート六日目-01.ks:178
+msgctxt "page27.0"
+msgid "The long purple hair reaching to the ground only reminds me of the smell of blood, but at the same time, I understand it’s really beautiful."
+msgstr "Yere kadar uzanan uzun mor saçlar bana yalnızca kan kokusunu hatırlatıyor ama aynı zamanda gerçekten güzel olduğunu da anlıyorum."
+
+#: セイバールート六日目-01.ks:179
+msgctxt "page27.1"
+msgid "…She’s wearing this outfit, so it’s embarrassing to directly stare at her, but can it be that her outfit doesn’t match her face?"
+msgstr "…Bu kıyafetle olduğu için doğrudan bakmak utanç verici ama kıyafeti yüzüne uymuyor olabilir mi?"
+
+#: セイバールート六日目-01.ks:182
+msgctxt "page28.0"
+msgid "To put it into a phrase, she’s a shrine maiden covered in blood."
+msgstr "Tek cümleyle ifade edersem, kana bulanmış bir tapınak rahibesi."
+
+#: セイバールート六日目-01.ks:183
+msgctxt "page28.1"
+msgid "That contradictory appearance of one who is both holy and evil is this Servant called Rider."
+msgstr "Hem kutsal hem şeytani olan bu çelişkili görünüş, Rider denen bu Hizmetkar."
+
+#. ses: sav0601_shi_0130  (Shirou)
+#: セイバールート六日目-01.ks:187
+msgctxt "page29.0"
+msgid "“…But…”"
+msgstr "“…Ama…”"
+
+#: セイバールート六日目-01.ks:189
+msgctxt "page29.1"
+msgid "Are all heroic spirits beautiful?"
+msgstr "Bütün Kahraman Ruhlar güzel mi?"
+
+#: セイバールート六日目-01.ks:190
+msgctxt "page29.2"
+msgid "I think so while looking up at Rider’s face out of curiosit[line3]hey, Rider’s tall for a girl."
+msgstr "Merakla Rider'ın yüzüne bakarken bunu düşünüyorum, ama he[line3]y, Rider bir kız için uzun."
+
+#: セイバールート六日目-01.ks:191
+msgctxt "page29.3"
+msgid "Rider must be at least 170 centimeters tall."
+msgstr "Rider en az 170 santim boyunda olmalı."
+
+#. ses: sav0601_shi_0140  (Shirou)
+#: セイバールート六日目-01.ks:195
+msgctxt "page30.0"
+msgid "“…Hmm”"
+msgstr "“…Hmm”"
+
+#: セイバールート六日目-01.ks:196
+msgctxt "page30.1"
+msgid "This is no time to calmly observe Rider."
+msgstr "Rider'ı sakin sakin incelemenin sırası değil."
+
+#: セイバールート六日目-01.ks:197
+msgctxt "page30.2"
+msgid "It’s a problem to be alone with Rider, so I should get out of this place quickly."
+msgstr "Rider'la baş başa olmak sorun, bu yüzden buradan çabucak çıkmalıyım."
+
+#: セイバールート六日目-01.ks:204
+msgctxt "page31.0"
+msgid "Rider really follows me out to the entrance."
+msgstr "Rider gerçekten beni girişe kadar takip ediyor."
+
+#: セイバールート六日目-01.ks:205
+msgctxt "page31.1"
+msgid "…I wonder."
+msgstr "…Acaba."
+
+#: セイバールート六日目-01.ks:206
+msgctxt "page31.2"
+msgid "She doesn’t feel alive, but she might answer me if I talk to her."
+msgstr "Canlı hissettirmiyor ama konuşursam cevap verebilir."
+

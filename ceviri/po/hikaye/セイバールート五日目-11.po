@@ -1,0 +1,345 @@
+# Fate/stay night Realta Nua - セイバールート五日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート五日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート五日目-11.ks:9
+msgctxt "page0.0"
+msgid "That giant[line3]"
+msgstr "O dev[line3]"
+
+#: セイバールート五日目-11.ks:16
+msgctxt "page0.1"
+msgid "I should ask about the Servant Berserker, who overwhelmed Saber."
+msgstr "Saber'ı bunaltan Hizmetkar Berserker'ı sormalıyım."
+
+#: セイバールート五日目-11.ks:17
+msgctxt "page0.2"
+msgid "According to Saber and Tohsaka, he should be the strongest in battle[line3]"
+msgstr "Saber'a ve Tohsaka'ya göre savaşta en güçlüsü o olmalı[line3]"
+
+#. ses: sav0511_shi_0000  (Shirou)
+#: セイバールート五日目-11.ks:26
+msgctxt "page1.0"
+msgid "“Saber, what would happen if you fought Berserker again? …Um, will you be unable to win as long as I’m your Master…?”"
+msgstr "“Saber, Berserker'la tekrar dövüşsen ne olur? …Şey, ben Efendin olduğum sürece kazanamayacak mısın…?”"
+
+#: セイバールート五日目-11.ks:28
+msgctxt "page1.1"
+msgid "The greatest burden for Saber."
+msgstr "Saber için en büyük yük."
+
+#: セイバールート五日目-11.ks:29
+msgctxt "page1.2"
+msgid "I ask her about the weakness that prevents her from using her powers at their full potential, just because she made a contract with an immature Master like me."
+msgstr "Benim gibi acemi bir Efendiyle sözleşme yaptığı için gücünü tam kapasiteyle kullanmasını engelleyen zayıflığı soruyorum."
+
+#. ses: sav0511_sav_0000  (sav)
+#: セイバールート五日目-11.ks:34
+msgctxt "page2.0"
+msgid "“That is incorrect, Shirou."
+msgstr "“Bu yanlış, Shirou."
+
+#. ses: sav0511_sav_0010  (sav)
+#: セイバールート五日目-11.ks:36
+msgctxt "page2.1"
+msgid "Even if you were a mature Master, it would make no difference to the fact that Berserker is a powerful opponent. You do not need to condemn your own inexperience for this fact.”"
+msgstr "Olgun bir Efendi olsaydın bile Berserker'ın güçlü bir rakip olduğu gerçeği değişmezdi. Bunun için kendi deneyimsizliğini suçlamana gerek yok.”"
+
+#. ses: sav0511_shi_0010  (Shirou)
+#: セイバールート五日目-11.ks:40
+msgctxt "page3.0"
+msgid "“…Hm. That might be true, but it’s a burden on you, right?"
+msgstr "“…Hm. Doğru olabilir ama yine de sana yük oluyorum, değil mi?"
+
+#. ses: sav0511_shi_0020  (Shirou)
+#: セイバールート五日目-11.ks:42
+msgctxt "page3.1"
+msgid "So, if you were the original Saber…”"
+msgstr "Yani asıl Saber olsaydın…”"
+
+#. ses: sav0511_sav_0020  (sav)
+#: セイバールート五日目-11.ks:47
+msgctxt "page4.0"
+msgid "“No. Even if I was at my full potential, it would be difficult to defeat Berserker. …No, it may be impossible for any Servant to beat that giant.”"
+msgstr "“Hayır. Tam gücümde olsam bile Berserker'ı yenmek zor olurdu. …Hayır, o devi hiçbir Hizmetkarın yenememesi bile mümkün.”"
+
+#. ses: sav0511_sav_0030  (sav)
+#: セイバールート五日目-11.ks:52
+msgctxt "page5.0"
+msgid "“Shirou, do you remember the battle that night? Berserker repelled Rin’s magic as if it was nothing. He does not have magic resistance like I do."
+msgstr "“Shirou, o geceki savaşı hatırlıyor musun? Berserker, Rin'in büyüsünü hiçmiş gibi savuşturdu. Benim gibi büyü direnci yok."
+
+#. ses: sav0511_sav_0040  (sav)
+#: セイバールート五日目-11.ks:54
+msgctxt "page5.1"
+msgid "He just nullified the magic with his own physical strength.”"
+msgstr "Büyüyü yalnızca kendi fiziksel gücüyle etkisiz kıldı.”"
+
+#. ses: sav0511_shi_0030  (Shirou)
+#: セイバールート五日目-11.ks:58
+msgctxt "page6.0"
+msgid "“Hmm… I saw that, but is it something to be that surprised about?"
+msgstr "“Hmm… gördüm ama bu o kadar şaşırılacak bir şey mi?"
+
+#. ses: sav0511_shi_0040  (Shirou)
+#: セイバールート五日目-11.ks:60
+msgctxt "page6.1"
+msgid "That just means Berserker’s body is tough, right?”"
+msgstr "Berserker'ın bedeninin sağlam olduğu anlamına geliyor, değil mi?”"
+
+#. ses: sav0511_sav_0050  (sav)
+#: セイバールート五日目-11.ks:64
+msgctxt "page7.0"
+msgid "“No. Berserker did not endure Rin’s magic, but he repelled it. The difference is substantial."
+msgstr "“Hayır. Berserker, Rin'in büyüsüne dayanmadı, onu savuşturdu. Fark çok büyük."
+
+#. ses: sav0511_sav_0060  (sav)
+#: セイバールート五日目-11.ks:66
+msgctxt "page7.1"
+msgid "If one endures an attack, the armor will break if that spot is attacked repeatedly. But it is different if it is repelled. Rin’s magic did not even reach Berserker to begin with.”"
+msgstr "Bir saldırıya dayanılırsa, o noktaya tekrar tekrar saldırıldığında zırh kırılır. Ama savuşturulursa durum farklıdır. Rin'in büyüsü Berserker'a daha en başta ulaşmadı bile.”"
+
+#. ses: sav0511_shi_0050  (Shirou)
+#: セイバールート五日目-11.ks:70
+msgctxt "page8.0"
+msgid "“Didn’t reach him…? You mean he nullifies magic like you do?”"
+msgstr "“Ulaşmadı mı…? Yani senin gibi büyüyü etkisiz mi kılıyor?”"
+
+#. ses: sav0511_sav_0070  (sav)
+#: セイバールート五日目-11.ks:73
+msgctxt "page8.1"
+msgid "“Yes. But like I said earlier, Berserker does not have the skill of magic resistance. If that is the case, I can only assume that his Noble Phantasm repelled the magic.”"
+msgstr "“Evet. Ama az önce söylediğim gibi, Berserker'ın büyü direnci yeteneği yok. Öyleyse büyüyü Asil İmgesinin savuşturduğunu varsaymaktan başka çare yok.”"
+
+#. ses: sav0511_sav_0080  (sav)
+#: セイバールート五日目-11.ks:78
+msgctxt "page9.0"
+msgid "“…This is only a speculation, but Berserker’s Noble Phantasm may be ‘armor’. It is not a simple armor, and it could be close to a theoretical magical concept called a conceptual weapon."
+msgstr "“…Bu sadece bir tahmin ama Berserker'ın Asil İmgesi bir ‘zırh’ olabilir. Basit bir zırh değil, kavramsal silah denen kuramsal bir büyü kavramına yakın olabilir."
+
+#. ses: sav0511_sav_0090  (sav)
+#: セイバールート五日目-11.ks:80
+msgctxt "page9.1"
+msgid "Perhaps[line3]Berserker has an ability that nullifies all attacks that are below a certain level. That must be why my sword and Rin’s magic were useless against him.”"
+msgstr "Belki de[line3]Berserker'ın belli bir seviyenin altındaki tüm saldırıları etkisiz kılan bir yeteneği var. Kılıcımın ve Rin'in büyüsünün ona karşı işe yaramamasının sebebi bu olmalı.”"
+
+#. ses: sav0511_sav_0100  (sav)
+#: セイバールート五日目-11.ks:84
+msgctxt "page10.0"
+msgid "“If Berserker’s true identity is the great hero of Greece, his abilities are mostly rank A. If we want to injure him, I believe we have to use an attack value that is at least of the same rank.”"
+msgstr "“Berserker'ın gerçek kimliği Yunanistan'ın büyük kahramanıysa yeteneklerinin çoğu A rütbesindedir. Ona zarar vermek istiyorsak en az aynı rütbede bir saldırı değeri kullanmamız gerektiğine inanıyorum.”"
+
+#. ses: sav0511_shi_0060  (Shirou)
+#: セイバールート五日目-11.ks:88
+msgctxt "page11.0"
+msgid "“…Attack value of the same rank…? So in other words…”"
+msgstr "“…Aynı rütbede saldırı değeri mi…? Yani…”"
+
+#. ses: sav0511_sav_0110  (sav)
+#: セイバールート五日目-11.ks:91
+msgctxt "page11.1"
+msgid "“…Yes. It is difficult to say, but I believe any attack that is below A rank will be nullified, whether normal attack or Noble Phantasm."
+msgstr "“…Evet. Söylemesi zor ama A rütbesinin altındaki her saldırının, ister normal saldırı ister Asil İmge olsun, etkisiz kılınacağına inanıyorum."
+
+#. ses: sav0511_sav_0120  (sav)
+#: セイバールート五日目-11.ks:93
+msgctxt "page11.2"
+msgid "If we want to defeat that giant, we would need a normal attack power of at least an A rank, and a Noble Phantasm that exceeds even that.”"
+msgstr "O devi yenmek istiyorsak en az A rütbesinde normal saldırı gücüne ve bundan da öte bir Asil İmgeye ihtiyacımız var.”"
+
+#: セイバールート五日目-11.ks:97
+msgctxt "page12.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート五日目-11.ks:98
+msgctxt "page12.1"
+msgid "I close my eyes and recall Saber’s abilities."
+msgstr "Gözlerimi kapatıp Saber'ın yeteneklerini hatırlıyorum."
+
+#: セイバールート五日目-11.ks:111
+msgctxt "page12.2"
+msgid "Saber’s strength… her normal attack power is B rank, and her Noble Phantasm is C rank."
+msgstr "Saber'ın gücü… normal saldırı gücü B rütbesi, Asil İmgesi C rütbesi."
+
+#: セイバールート五日目-11.ks:114
+msgctxt "page13.0"
+msgid "…God."
+msgstr "…Tanrım."
+
+#: セイバールート五日目-11.ks:115
+msgctxt "page13.1"
+msgid "If what Saber says is right, not only is it impossible to defeat Berserker, but we don’t even have a way to hurt him…!"
+msgstr "Saber'ın dediği doğruysa Berserker'ı yenmek bir yana, ona zarar verecek bir yolumuz bile yok…!"
+
+#. ses: sav0511_shi_0070  (Shirou)
+#: セイバールート五日目-11.ks:119
+msgctxt "page14.0"
+msgid "“H-Hold on…! Um, aren’t strength and Noble Phantasms measured differently?"
+msgstr "“D-Dur…! Şey, güç ve Asil İmgeler farklı ölçülmüyor mu?"
+
+#. ses: sav0511_shi_0080  (Shirou)
+#: セイバールート五日目-11.ks:121
+msgctxt "page14.1"
+msgid "No matter how low the rank is, a Noble Phantasm is a powerful weapon, right? So if you measure it in terms of strength, shouldn’t it be at least A rank?”"
+msgstr "Rütbe ne kadar düşük olursa olsun Asil İmge güçlü bir silah, değil mi? Yani güç açısından ölçersek en az A rütbesi olmalı, değil mi?”"
+
+#. ses: sav0511_sav_0130  (sav)
+#: セイバールート五日目-11.ks:126
+msgctxt "page15.0"
+msgid "“Yes. Noble Phantasms are incomparable to normal attacks. A Noble Phantasm of a C rank, when converted to a normal ability, would have A or A+ rank."
+msgstr "“Evet. Asil İmgeler normal saldırılarla kıyaslanamaz. C rütbesindeki bir Asil İmge, normal yeteneğe çevrildiğinde A ya da A+ rütbesinde olurdu."
+
+#. ses: sav0511_sav_0140  (sav)
+#: セイバールート五日目-11.ks:129
+msgctxt "page15.1"
+msgid "…But the ‘refusal’ that protects Berserker goes beyond the rules of reality.”"
+msgstr "…Ama Berserker'ı koruyan ‘ret’ gerçeğin kurallarını aşıyor.”"
+
+#. ses: sav0511_sav_0150  (sav)
+#: セイバールート五日目-11.ks:133
+msgctxt "page16.0"
+msgid "“That thing is a concept that can nullify even a Noble Phantasm that destroys the world, if it is below an A ranking."
+msgstr "“O şey, A rütbesinin altındaysa dünyayı yok eden bir Asil İmgeyi bile etkisiz kılabilen bir kavram."
+
+#. ses: sav0511_sav_0160  (sav)
+#: セイバールート五日目-11.ks:137
+msgctxt "page16.1"
+msgid "Berserker… Heracles is a heroic spirit with divinity."
+msgstr "Berserker… Herakles, ilahi özelliği olan bir Kahraman Ruh."
+
+#. ses: sav0511_sav_0170  (sav)
+#: セイバールート五日目-11.ks:139
+msgctxt "page16.2"
+msgid "One can only affect a heroic spirit who has received the blood of gods with a divine mystery of the same level."
+msgstr "Tanrıların kanını almış bir Kahraman Ruha ancak aynı seviyede bir ilahi gizemle etki edilebilir."
+
+#: セイバールート五日目-11.ks:141
+msgctxt "page16.3"
+msgid "”"
+msgstr "”"
+
+#. ses: sav0511_shi_0090  (Shirou)
+#: セイバールート五日目-11.ks:145
+msgctxt "page17.0"
+msgid "“[line3]Then, the next time we’re attacked…”"
+msgstr "“[line3]O zaman bir dahaki saldırıda…”"
+
+#: セイバールート五日目-11.ks:147
+msgctxt "page17.1"
+msgid "…Will be our last?"
+msgstr "…Sonumuz mu olacak?"
+
+#. ses: sav0511_sav_0180  (sav)
+#: セイバールート五日目-11.ks:152
+msgctxt "page18.0"
+msgid "“No. Whatever kind of a heroic spirit he is, a weakness must exist. At the very least, Berserker does not have an attack method on the anti-castle level. So we can avoid getting all of us killed in one blow, even if we are attacked."
+msgstr "“Hayır. Nasıl bir Kahraman Ruh olursa olsun bir zayıflığı mutlaka vardır. En azından Berserker'ın kale karşıtı seviyede bir saldırı yöntemi yok. Yani saldırıya uğrasak bile hepimizin tek hamlede ölmesinden kaçınabiliriz."
+
+#. ses: sav0511_sav_0190  (sav)
+#: セイバールート五日目-11.ks:154
+msgctxt "page18.1"
+msgid "When my wound heals, a matched one-on-one fight is possible. You could escape during that time, or I might be able to find a chance of victory if I have some form of backup.”"
+msgstr "Yaram iyileştiğinde eşit bir birebir dövüş mümkün. O sırada sen kaçabilirsin ya da destek olursa bir zafer şansı bulabilirim.”"
+
+#. ses: sav0511_shi_0100  (Shirou)
+#: セイバールート五日目-11.ks:158
+msgctxt "page19.0"
+msgid "“…So we need to stay away from them[if exp=sf.gtext!='realta'] for now[endif], huh? So, somehow we have to find Berserker’s weakness by then…"
+msgstr "“…Yani onlardan uzak durmamız lazım[if exp=sf.gtext!='realta'] şimdilik[endif], ha? O zamana kadar bir şekilde Berserker'ın zayıflığını bulmalıyız…"
+
+#. ses: sav0511_shi_0110  (Shirou)
+#: セイバールート五日目-11.ks:160
+msgctxt "page19.1"
+msgid "So. Saber, what do you mean an attack method of an anti-castle level?”"
+msgstr "Peki. Saber, kale karşıtı seviyede saldırı yöntemi ne demek?”"
+
+#. ses: sav0511_sav_0200  (sav)
+#: セイバールート五日目-11.ks:164
+msgctxt "page20.0"
+msgid "“I am talking about the attack level of the Noble Phantasm."
+msgstr "“Asil İmgenin saldırı seviyesinden söz ediyorum."
+
+#. ses: sav0511_sav_0210  (sav)
+#: セイバールート五日目-11.ks:166
+msgctxt "page20.1"
+msgid "Anti-personnel Noble Phantasms exhibit their true power in one-on-one combat."
+msgstr "Kişi karşıtı Asil İmgeler gerçek güçlerini birebir dövüşte gösterir."
+
+#. ses: sav0511_sav_0220  (sav)
+#: セイバールート五日目-11.ks:168
+msgctxt "page20.2"
+msgid "Anti-army Noble Phantasms exhibit their power in group combat."
+msgstr "Ordu karşıtı Asil İmgeler gücünü grup savaşında gösterir."
+
+#. ses: sav0511_sav_0230  (sav)
+#: セイバールート五日目-11.ks:170
+msgctxt "page20.3"
+msgid "And the anti-castle Noble Phantasms decides everything in a single blow."
+msgstr "Kale karşıtı Asil İmgeler ise her şeyi tek hamlede belirler."
+
+#. ses: sav0511_sav_0240  (sav)
+#: セイバールート五日目-11.ks:172
+msgctxt "page20.4"
+msgid "The Noble Phantasms largely fall into these three categories.”"
+msgstr "Asil İmgeler genel olarak bu üç kategoriye ayrılır.”"
+
+#: セイバールート五日目-11.ks:175
+msgctxt "page21.0"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: セイバールート五日目-11.ks:176
+msgctxt "page21.1"
+msgid "As the names suggest, anti-castle and anti-army, if we were attacked with such missile-like assaults, Tohsaka and I would be blown away in a single strike."
+msgstr "İsimlerinden de anlaşıldığı gibi, kale karşıtı ve ordu karşıtı, füze gibi saldırılara uğrarsak Tohsaka ve ben tek darbede uçup gideriz."
+
+#: セイバールート五日目-11.ks:177
+msgctxt "page21.2"
+msgid "Fortunately, Berserker doesn’t have an attack method that attacks such a wide range."
+msgstr "Neyse ki Berserker'ın bu kadar geniş alana saldıran bir yöntemi yok."
+
+#. ses: sav0511_sav_0250  (sav)
+#: セイバールート五日目-11.ks:182
+msgctxt "page22.0"
+msgid "“…But the Master compensates that weakness."
+msgstr "“…Ama Efendi bu zayıflığı telafi ediyor."
+
+#. ses: sav0511_sav_0260  (sav)
+#: セイバールート五日目-11.ks:184
+msgctxt "page22.1"
+msgid "Illyasviel was a great mass of magical energy. If she is an excellent magus and concentrates on protecting Berserker… I will not be able to protect you.”"
+msgstr "Illyasviel büyük bir büyü enerjisi kütlesiydi. Eğer mükemmel bir büyücüyse ve Berserker'ı korumaya odaklanırsa… seni koruyamayacağım.”"
+
+#: セイバールート五日目-11.ks:187
+msgctxt "page23.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート五日目-11.ks:192
+msgctxt "page23.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: セイバールート五日目-11.ks:193
+msgctxt "page23.2"
+msgid "Berserker is not the only concern."
+msgstr "Endişe yalnızca Berserker değil."
+
+#: セイバールート五日目-11.ks:194
+msgctxt "page23.3"
+msgid "Master and Servant are one."
+msgstr "Efendi ve Hizmetkar tek bir bütün."
+
+#: セイバールート五日目-11.ks:195
+msgctxt "page23.4"
+msgid "I am Saber’s burden in that regard as well[line3]"
+msgstr "Bu bakımdan ben de Saber'ın yüküyüm[line3]"
+

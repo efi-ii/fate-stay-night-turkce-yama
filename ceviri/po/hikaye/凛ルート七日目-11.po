@@ -1,0 +1,540 @@
+# Fate/stay night Realta Nua - 凛ルート七日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート七日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin0711_shi_0000  (Shirou)
+#: 凛ルート七日目-11.ks:19
+msgctxt "page0.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 凛ルート七日目-11.ks:21
+msgctxt "page0.1"
+msgid "When I come to, I’m in a strange place."
+msgstr "Kendime geldiğimde garip bir yerdeyim."
+
+#: 凛ルート七日目-11.ks:22
+msgctxt "page0.2"
+msgid "The barren land is endless, and I can’t see past the horizon no matter how hard I try."
+msgstr "Çorak topraklar uçsuz bucaksız, ne kadar uğraşsam da ufkun ötesini göremiyorum."
+
+#: 凛ルート七日目-11.ks:23
+msgctxt "page0.3"
+msgid "The unceasing wind stirs up the golden sand, stinging my eyes."
+msgstr "Dinmeyen rüzgâr altın rengi kumu savuruyor, gözlerimi yakıyor."
+
+#: 凛ルート七日目-11.ks:26
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート七日目-11.ks:27
+msgctxt "page1.1"
+msgid "I stand absent-mindedly in it all."
+msgstr "Bütün bunların ortasında dalgın dalgın duruyorum."
+
+#: 凛ルート七日目-11.ks:28
+msgctxt "page1.2"
+msgid "There’s no need to hurry."
+msgstr "Acele etmeye gerek yok."
+
+#: 凛ルート七日目-11.ks:29
+msgctxt "page1.3"
+msgid "I know this scenery."
+msgstr "Bu manzarayı tanıyorum."
+
+#: 凛ルート七日目-11.ks:30
+msgctxt "page1.4"
+msgid "I remember seeing it in a dream before."
+msgstr "Daha önce rüyada gördüğümü hatırlıyorum."
+
+#: 凛ルート七日目-11.ks:31
+msgctxt "page1.5"
+msgid "So I understand this is a dream and wait for the dream to end."
+msgstr "Bu yüzden bunun bir rüya olduğunu anlayıp rüyanın bitmesini bekliyorum."
+
+#: 凛ルート七日目-11.ks:39
+msgctxt "page2.0"
+msgid "“[line4]?”"
+msgstr "“[line4]?”"
+
+#: 凛ルート七日目-11.ks:40
+msgctxt "page2.1"
+msgid "I suddenly feel something strange on my arm."
+msgstr "Birden kolumda tuhaf bir şey hissediyorum."
+
+#: 凛ルート七日目-11.ks:41
+msgctxt "page2.2"
+msgid "A metallic sound."
+msgstr "Metalik bir ses."
+
+#: 凛ルート七日目-11.ks:42
+msgctxt "page2.3"
+msgid "[if exp=sf.gtext=='realta']I roll up my sleeve, and…[else]I wonder what it could be and roll up my sleeve.[endif]"
+msgstr "[if exp=sf.gtext=='realta']Kolumu sıvıyorum ve…[else]Ne olduğunu merak edip kolumu sıvıyorum.[endif]"
+
+#: 凛ルート七日目-11.ks:49
+msgctxt "page2.4"
+msgid "There is my arm, as a sword itself."
+msgstr "Orada kolum, bir kılıcın ta kendisi olarak duruyor."
+
+#. ses: rin0711_shi_0010  (Shirou)
+#: 凛ルート七日目-11.ks:61
+msgctxt "page3.0"
+msgid "“Uwaaaaaaaaaaa!!!!!”"
+msgstr "“Uwaaaaaaaaaaa!!!!!”"
+
+#: 凛ルート七日目-11.ks:62
+msgctxt "page3.1"
+msgid "I jump out of my futon."
+msgstr "Futonumdan fırlıyorum."
+
+#: 凛ルート七日目-11.ks:63
+msgctxt "page3.2"
+msgid "I check my right arm even before I notice I’m in my room."
+msgstr "Odamda olduğumu fark etmeden bile önce sağ kolumu kontrol ediyorum."
+
+#. ses: rin0711_shi_0020  (Shirou)
+#: 凛ルート七日目-11.ks:67
+msgctxt "page4.0"
+msgid "“Ah[line4]eh?”"
+msgstr "“Ah[line4]hı?”"
+
+#: 凛ルート七日目-11.ks:68
+msgctxt "page4.1"
+msgid "…It’s fine."
+msgstr "…Sorun yok."
+
+#: 凛ルート七日目-11.ks:69
+msgctxt "page4.2"
+msgid "My right arm is my right arm."
+msgstr "Sağ kolum sağ kolum."
+
+#: 凛ルート七日目-11.ks:70
+msgctxt "page4.3"
+msgid "It’s not steel, nor is it a sword."
+msgstr "Çelik değil, kılıç da değil."
+
+#. ses: rin0711_shi_0030  (Shirou)
+#: 凛ルート七日目-11.ks:74
+msgctxt "page5.0"
+msgid "“[line4]It was a dream.”"
+msgstr "“[line4]Rüyaymış.”"
+
+#: 凛ルート七日目-11.ks:75
+msgctxt "page5.1"
+msgid "I sigh with relief."
+msgstr "Rahatlayarak iç çekiyorum."
+
+#: 凛ルート七日目-11.ks:76
+msgctxt "page5.2"
+msgid "I don’t know why I saw a dream like that, but it might have to do with me making a contract with Saber."
+msgstr "Neden böyle bir rüya gördüğümü bilmiyorum ama Saber'la sözleşme yapmamla ilgisi olabilir."
+
+#. ses: rin0711_shi_0040  (Shirou)
+#: 凛ルート七日目-11.ks:80
+msgctxt "page6.0"
+msgid "“…I guess I’ll ask Tohsaka when I get the chance. More importantly, I have to go prepare breakfast now.”"
+msgstr "“…Fırsat bulunca Tohsaka'ya soracağım sanırım. Daha önemlisi, şimdi kahvaltıyı hazırlamam lazım.”"
+
+#: 凛ルート七日目-11.ks:81
+msgctxt "page6.1"
+msgid "It’s before six o’clock."
+msgstr "Saat altıdan önce."
+
+#: 凛ルート七日目-11.ks:82
+msgctxt "page6.2"
+msgid "Even though Sakura won’t be here, Saber and Fuji-nee are still here."
+msgstr "Sakura burada olmayacak ama Saber ve Fuji-nee hâlâ burada."
+
+#: 凛ルート七日目-11.ks:83
+msgctxt "page6.3"
+msgid "It’s too late if I’m going to make breakfast for three."
+msgstr "Üç kişilik kahvaltı hazırlayacaksam geç kaldım."
+
+#: 凛ルート七日目-11.ks:88
+msgctxt "page7.0"
+msgid "I head to the living room quietly."
+msgstr "Sessizce oturma odasına gidiyorum."
+
+#. ses: rin0711_shi_0050  (Shirou)
+#: 凛ルート七日目-11.ks:90
+msgctxt "page7.1"
+msgid "“……Hm.”"
+msgstr "“……Hm.”"
+
+#: 凛ルート七日目-11.ks:91
+msgctxt "page7.2"
+msgid "I stop and try to figure out how they’re doing on the other side of this shouji."
+msgstr "Duruyorum ve bu shoji'nin öbür tarafında ne yaptıklarını anlamaya çalışıyorum."
+
+#: 凛ルート七日目-11.ks:92
+msgctxt "page7.3"
+msgid "…I hear Fuji-nee’s half-asleep breathing and Saber’s regular breathing."
+msgstr "…Fuji-nee'nin yarı uykulu nefesini ve Saber'ın düzenli nefesini duyuyorum."
+
+#. ses: rin0711_shi_0060  (Shirou)
+#: 凛ルート七日目-11.ks:96
+msgctxt "page8.0"
+msgid "“[line8]Uh.”"
+msgstr "“[line8]Ugh.”"
+
+#: 凛ルート七日目-11.ks:97
+msgctxt "page8.1"
+msgid "I must have let my guard down, as I try to imagine how it looks in there."
+msgstr "Gardımı indirmiş olmalıyım, çünkü içeride nasıl göründüklerini hayal etmeye çalışıyorum."
+
+#: 凛ルート七日目-11.ks:98
+msgctxt "page8.2"
+msgid "I hide my blushing face with my hand and breathe in the cold air."
+msgstr "Kızaran yüzümü elimle gizleyip soğuk havayı içime çekiyorum."
+
+#. ses: rin0711_shi_0070  (Shirou)
+#: 凛ルート七日目-11.ks:102
+msgctxt "page9.0"
+msgid "“…I need more training. I’ll just go cook breakfast now.”"
+msgstr "“…Daha çok antrenman yapmam lazım. Ben şimdi gidip kahvaltıyı pişireyim.”"
+
+#: 凛ルート七日目-11.ks:103
+msgctxt "page9.1"
+msgid "I shake my head and walk away."
+msgstr "Başımı sallayıp uzaklaşıyorum."
+
+#: 凛ルート七日目-11.ks:104
+msgctxt "page9.2"
+msgid "…But…"
+msgstr "…Ama…"
+
+#: 凛ルート七日目-11.ks:105
+msgctxt "page9.3"
+msgid "It’s not good for my mental health to have girls staying in the same house as me…"
+msgstr "Kızların benimle aynı evde kalması akıl sağlığım için pek iyi değil…"
+
+#. ses: rin0711_tig_0000  (Taiga)
+#: 凛ルート七日目-11.ks:116
+msgctxt "page10.0"
+msgid "“I’m going ahead now. Don’t be late even if you’re by yourself, okay?”"
+msgstr "“Ben önden gidiyorum. Tek başına da olsan geç kalma, tamam mı?”"
+
+#. ses: rin0711_shi_0080  (Shirou)
+#: 凛ルート七日目-11.ks:118
+msgctxt "page10.1"
+msgid "“Yeah, yeah. You do your best on your morning work too.”"
+msgstr "“Evet, evet. Sen de sabah işinde elinden geleni yap.”"
+
+#. ses: rin0711_tig_0010  (Taiga)
+#: 凛ルート七日目-11.ks:121
+msgctxt "page10.2"
+msgid "“Yeah. Thanks. Shirou, your food was really good.”"
+msgstr "“Evet. Sağ ol. Shirou, yemeklerin gerçekten çok güzeldi.”"
+
+#: 凛ルート七日目-11.ks:123
+msgctxt "page10.3"
+msgid "Fuji-nee bows and heads to school."
+msgstr "Fuji-nee eğilip selam veriyor ve okula gidiyor."
+
+#. ses: rin0711_shi_0090  (Shirou)
+#: 凛ルート七日目-11.ks:127
+msgctxt "page11.0"
+msgid "“[line4]Well.”"
+msgstr "“[line4]Pekâlâ.”"
+
+#: 凛ルート七日目-11.ks:128
+msgctxt "page11.1"
+msgid "I still have about thirty minutes."
+msgstr "Hâlâ otuz dakikam var."
+
+#: 凛ルート七日目-11.ks:129
+msgctxt "page11.2"
+msgid "I’m already done cleaning up, so I’ll act on the decision I made yesterday."
+msgstr "Temizliği çoktan bitirdim, bu yüzden dün verdiğim karara göre hareket edeceğim."
+
+#: 凛ルート七日目-11.ks:138
+msgctxt "page12.0"
+msgid "The wounds and bruises from last night have healed."
+msgstr "Dün geceden kalan yaralar ve çürükler iyileşti."
+
+#: 凛ルート七日目-11.ks:139
+msgctxt "page12.1"
+msgid "I have some time, so I go and train with Saber."
+msgstr "Biraz vaktim olduğu için Saber'la antrenman yapmaya gidiyorum."
+
+#. ses: rin0711_shi_0100  (Shirou)
+#: 凛ルート七日目-11.ks:143
+msgctxt "page13.0"
+msgid "“Ha[line4]guh[line4]!”"
+msgstr "“Ha[line4]guh[line4]!”"
+
+#: 凛ルート七日目-11.ks:144
+msgctxt "page13.1"
+msgid "The sounds of our shinai echo."
+msgstr "Shinai seslerimiz yankılanıyor."
+
+#: 凛ルート七日目-11.ks:145
+msgctxt "page13.2"
+msgid "The clashings sound rather impressive."
+msgstr "Çarpışma sesleri oldukça etkileyici."
+
+#: 凛ルート七日目-11.ks:146
+msgctxt "page13.3"
+msgid "I guess I can’t take the phrase “learning by watching others” too lightly."
+msgstr "Sanırım “başkalarını izleyerek öğrenmek” sözünü hafife almamak gerek."
+
+#: 凛ルート七日目-11.ks:147
+msgctxt "page13.4"
+msgid "Just imagining a role model makes my shinai lighter and easier to handle."
+msgstr "Sadece bir rol model hayal etmek bile shinai'mi hafifletiyor ve kullanmayı kolaylaştırıyor."
+
+#: 凛ルート七日目-11.ks:151
+msgctxt "page14.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート七日目-11.ks:153
+msgctxt "page14.1"
+msgid "As usual, Saber is repelling my attacks without losing her breath."
+msgstr "Her zamanki gibi Saber nefesi bile kesilmeden saldırılarımı püskürtüyor."
+
+#: 凛ルート七日目-11.ks:156
+msgctxt "page15.0"
+msgid "But is something wrong with her this morning?"
+msgstr "Ama bu sabah onda bir sorun mu var?"
+
+#: 凛ルート七日目-11.ks:157
+msgctxt "page15.1"
+msgid "Until yesterday, I would’ve received a counter-attack and been knocked unconscious the instant she parried me. But her counters are avoidable today if I become desperate."
+msgstr "Düne kadar onun savuşturduğu an karşı saldırı yiyip bayılırdım. Ama bugün çaresizce uğraşırsam karşı saldırılarından kaçınabiliyorum."
+
+#: 凛ルート七日目-11.ks:158
+msgctxt "page15.2"
+msgid "…Well, by avoidable, I mean I don’t get knocked unconscious. Saber’s counters are still very effective."
+msgstr "…Yani, kaçınabiliyorum derken bayılmıyorum demek istiyorum. Saber'ın karşı saldırıları hâlâ çok etkili."
+
+#. ses: rin0711_shi_0110  (Shirou)
+#: 凛ルート七日目-11.ks:164
+msgctxt "page16.0"
+msgid "“[line4]Phew.”"
+msgstr "“[line4]Off.”"
+
+#: 凛ルート七日目-11.ks:165
+msgctxt "page16.1"
+msgid "I put my shinai down and take a breath."
+msgstr "Shinai'mi bırakıp nefes alıyorum."
+
+#: 凛ルート七日目-11.ks:166
+msgctxt "page16.2"
+msgid "The clock is already pointing at eight o’clock."
+msgstr "Saat çoktan sekizi gösteriyor."
+
+#: 凛ルート七日目-11.ks:167
+msgctxt "page16.3"
+msgid "It’s been an hour since I started fighting Saber."
+msgstr "Saber'la dövüşmeye başlayalı bir saat oldu."
+
+#: 凛ルート七日目-11.ks:168
+msgctxt "page16.4"
+msgid "It’s true that Saber wasn’t up to par, but I could react better to Saber’s attacks and I was so into it that I forgot about time."
+msgstr "Saber'ın tam formda olmadığı doğru ama onun saldırılarına daha iyi tepki verebildim ve kendimi o kadar kaptırdım ki zamanı unuttum."
+
+#. ses: rin0711_shi_0120  (Shirou)
+#: 凛ルート七日目-11.ks:172
+msgctxt "page17.0"
+msgid "“Wow, I’ve let out some good sweat. …But what’s wrong with you this morning, Saber? I’m less scared of your attacks today compared to yesterday.”"
+msgstr "“Vay, güzel bir ter attım. …Ama bu sabah sana ne oldu, Saber? Bugün saldırılarından dünkine kıyasla daha az korkuyorum.”"
+
+#. ses: rin0711_sav_0000  (sav)
+#: 凛ルート七日目-11.ks:177
+msgctxt "page18.0"
+msgid "“That is not true. I have fought you like I did yesterday. If you think I went easier, it must be that you are improving.”"
+msgstr "“Bu doğru değil. Seninle dün dövüştüğüm gibi dövüştüm. Daha hafif davrandığımı düşünüyorsan, gelişiyor olmalısın.”"
+
+#. ses: rin0711_shi_0130  (Shirou)
+#: 凛ルート七日目-11.ks:181
+msgctxt "page19.0"
+msgid "“Huh? I’ve improved?”"
+msgstr "“Ha? Gelişmiş miyim?”"
+
+#: 凛ルート七日目-11.ks:183
+msgctxt "page19.1"
+msgid "Saber nods."
+msgstr "Saber başını sallıyor."
+
+#: 凛ルート七日目-11.ks:184
+msgctxt "page19.2"
+msgid "…It doesn’t seem like flattery, and Saber’s not one who would say such things…"
+msgstr "…Pohpohlama gibi durmuyor, Saber de böyle şeyler söyleyecek biri değil…"
+
+#. ses: rin0711_shi_0140  (Shirou)
+#: 凛ルート七日目-11.ks:188
+msgctxt "page20.0"
+msgid "“Really?”"
+msgstr "“Gerçekten mi?”"
+
+#. ses: rin0711_sav_0010  (sav)
+#: 凛ルート七日目-11.ks:191
+msgctxt "page20.1"
+msgid "“I am surprised. Your technique is so different from yesterday’s.”"
+msgstr "“Şaşırdım. Tekniğin dünkünden çok farklı.”"
+
+#: 凛ルート七日目-11.ks:194
+msgctxt "page20.2"
+msgid "She declares so."
+msgstr "Böyle ilan ediyor."
+
+#. ses: rin0711_shi_0150  (Shirou)
+#: 凛ルート七日目-11.ks:199
+msgctxt "page21.0"
+msgid "“……Really? No, that can’t be true. It must be that you’re not doing so good today. All teachers would lose their jobs if someone could get better in a day or two.”"
+msgstr "“……Gerçekten mi? Yok, bu doğru olamaz. Bugün sen formda değilsin herhalde. Biri bir iki günde gelişebilseydi bütün öğretmenler işini kaybederdi.”"
+
+#. ses: rin0711_sav_0020  (sav)
+#: 凛ルート七日目-11.ks:204
+msgctxt "page22.0"
+msgid "“I feel the same way… But, let me see. To put it clearly, there are less unnecessary movements in you now. Your body is already fit, so you can improve just by learning proper techniques.”"
+msgstr "“Ben de aynı fikirdeyim… Ama bakalım. Açıkça söylemek gerekirse, artık hareketlerinde gereksiz olanlar daha az. Bedenin zaten formda, bu yüzden sadece doğru teknikleri öğrenerek gelişebilirsin.”"
+
+#. ses: rin0711_shi_0160  (Shirou)
+#: 凛ルート七日目-11.ks:208
+msgctxt "page23.0"
+msgid "“There’s less unnecessary movement…?”"
+msgstr "“Gereksiz hareketler daha mı az…?”"
+
+#: 凛ルート七日目-11.ks:209
+msgctxt "page23.1"
+msgid "Come to think of it, my body did move well this morning."
+msgstr "Aklıma gelmişken, bu sabah bedenim gerçekten iyi hareket etti."
+
+#: 凛ルート七日目-11.ks:210
+msgctxt "page23.2"
+msgid "It felt like my shinai automatically parried Saber’s, even though my body couldn’t react to it."
+msgstr "Bedenim tepki veremese de shinai'm Saber'ınkini kendiliğinden savuşturuyor gibiydi."
+
+#. ses: rin0711_shi_0170  (Shirou)
+#: 凛ルート七日目-11.ks:214
+msgctxt "page24.0"
+msgid "“…Hmm. I only copied him…”"
+msgstr "“…Hmm. Ben sadece onu taklit ettim…”"
+
+#: 凛ルート七日目-11.ks:216
+msgctxt "page24.1"
+msgid "I murmur."
+msgstr "Mırıldanıyorum."
+
+#. ses: rin0711_sav_0030  (sav)
+#: 凛ルート七日目-11.ks:220
+msgctxt "page24.2"
+msgid "“As I thought. You ask me for teaching, but you copy Archer’s technique, huh?”"
+msgstr "“Tahmin etmiştim. Benden öğretmemi istiyorsun ama Archer'ın tekniğini kopyalıyorsun, öyle mi?”"
+
+#: 凛ルート七日目-11.ks:223
+msgctxt "page24.3"
+msgid "She must have already known, and she glares at me."
+msgstr "Zaten biliyor olmalı, bana ters ters bakıyor."
+
+#. ses: rin0711_shi_0180  (Shirou)
+#: 凛ルート七日目-11.ks:228
+msgctxt "page25.0"
+msgid "“Huh? Wow, you can tell!?”"
+msgstr "“Ha? Vay, anlayabiliyor musun!?”"
+
+#. ses: rin0711_sav_0040  (sav)
+#: 凛ルート七日目-11.ks:231
+msgctxt "page25.1"
+msgid "“Of course. You did not have a basic style before. Anyone could tell if one base entered your style.”"
+msgstr "“Elbette. Daha önce temel bir tarzın yoktu. Tarzına bir temel girse herkes fark ederdi.”"
+
+#: 凛ルート七日目-11.ks:234
+msgctxt "page25.2"
+msgid "She looks away as if she’s disappointed."
+msgstr "Hayal kırıklığına uğramış gibi gözlerini çeviriyor."
+
+#. ses: rin0711_shi_0190  (Shirou)
+#: 凛ルート七日目-11.ks:240
+msgctxt "page26.0"
+msgid "“Uh… Um, it’s not like I ignored you. I guess you can say his figure got engraved in my mind because I was with him all yesterday[line4]”"
+msgstr "“Şey… Yani, seni görmezden gelmedim. Dün bütün gün onunla birlikte olduğum için figürü zihnime kazınmış olmalı[line4]”"
+
+#. ses: rin0711_sav_0050  (sav)
+#: 凛ルート七日目-11.ks:243
+msgctxt "page26.1"
+msgid "“No, you do not need to ask for my permission. I have no complaints if you are to become stronger.”"
+msgstr "“Hayır, benden izin istemene gerek yok. Güçleneceksen şikâyetim yok.”"
+
+#: 凛ルート七日目-11.ks:244
+msgctxt "page26.2"
+msgid "…Liar."
+msgstr "…Yalancı."
+
+#: 凛ルート七日目-11.ks:245
+msgctxt "page26.3"
+msgid "What is with that disappointed face?"
+msgstr "O hayal kırıklığı dolu yüz de ne?"
+
+#. ses: rin0711_shi_0200  (Shirou)
+#: 凛ルート七日目-11.ks:249
+msgctxt "page27.0"
+msgid "“I’m telling you I’m sorry. …Even if I wanted to use you as my model, I can’t even see how you’re attacking. We have different physiques, so it’s impossible to copy you.”"
+msgstr "“Özür dilediğimi söylüyorum. …Seni örnek almak istesem bile nasıl saldırdığını göremiyorum bile. Bedenlerimiz farklı, seni kopyalamak imkânsız.”"
+
+#. ses: rin0711_sav_0060  (sav)
+#: 凛ルート七日目-11.ks:253
+msgctxt "page28.0"
+msgid "“You are certainly right. So I am just your training partner, huh?”"
+msgstr "“Haklısın elbette. Yani ben sadece antrenman ortağınım, öyle mi?”"
+
+#: 凛ルート七日目-11.ks:254
+msgctxt "page28.1"
+msgid "…Ugh."
+msgstr "…Ugh."
+
+#: 凛ルート七日目-11.ks:255
+msgctxt "page28.2"
+msgid "I feel like I’ve gotten myself into a deep hole."
+msgstr "Kendimi derin bir çukura düşürmüş gibi hissediyorum."
+
+#. ses: rin0711_shi_0210  (Shirou)
+#: 凛ルート七日目-11.ks:259
+msgctxt "page29.0"
+msgid "“[line3]No, let’s not talk too much about this."
+msgstr "“[line3]Hayır, bunun hakkında fazla konuşmayalım."
+
+#. ses: rin0711_shi_0220  (Shirou)
+#: 凛ルート七日目-11.ks:261
+msgctxt "page29.1"
+msgid "Anyways, I can fight a bit now.”"
+msgstr "Neyse, artık biraz dövüşebiliyorum.”"
+
+#. ses: rin0711_sav_0070  (sav)
+#: 凛ルート七日目-11.ks:266
+msgctxt "page30.0"
+msgid "“What are you saying? Your technique did improve, but it is on the level of barely being able to fight."
+msgstr "“Ne diyorsun? Tekniğin gelişti ama sadece zar zor dövüşebilecek seviyede."
+
+#. ses: rin0711_sav_0080  (sav)
+#: 凛ルート七日目-11.ks:268
+msgctxt "page30.1"
+msgid "It is not something that can match Archer or Berserker, so please do not challenge them by yourself under any condition.”"
+msgstr "Archer'a ya da Berserker'a denk bir şey değil, bu yüzden ne olursa olsun onlara tek başına meydan okuma.”"
+
+#: 凛ルート七日目-11.ks:271
+msgctxt "page31.0"
+msgid "Saber declares so."
+msgstr "Saber bunu beyan ediyor."
+
+#: 凛ルート七日目-11.ks:272
+msgctxt "page31.1"
+msgid "It seems like she’s a master that’s remonstrating an elated student, and it brings a smile to my face."
+msgstr "Sanki kendinden geçmiş bir öğrenciyi azarlayan bir usta gibi, bu da yüzümde bir gülümseme bırakıyor."
+
+#: 凛ルート七日目-11.ks:273
+msgctxt "page31.2"
+msgid "How charming can this cute master be?"
+msgstr "Bu şirin usta ne kadar sevimli olabilir?"
+

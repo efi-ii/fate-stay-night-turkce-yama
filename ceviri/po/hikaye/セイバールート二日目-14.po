@@ -1,0 +1,371 @@
+# Fate/stay night Realta Nua - セイバールート二日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート二日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート二日目-14.ks:8
+msgctxt "page0.0"
+msgid "I return to Miyama City."
+msgstr "Miyama Şehri’ne dönüyorum."
+
+#: セイバールート二日目-14.ks:9
+msgctxt "page0.1"
+msgid "Unlike Shinto, it’s really quiet here as if it were midnight already."
+msgstr "Shinto’nun aksine burası sanki çoktan gece yarısıymış gibi gerçekten sessiz."
+
+#. ses: sav0214_shi_0000  (Shirou)
+#: セイバールート二日目-14.ks:13
+msgctxt "page1.0"
+msgid "“I wonder if Sakura’s okay.”"
+msgstr "“Sakura iyi mi acaba?”"
+
+#: セイバールート二日目-14.ks:14
+msgctxt "page1.1"
+msgid "She seemed to be feeling better, but since she came to my place to make dinner, I think I’ve made her push herself again."
+msgstr "Kendini daha iyi hissediyor gibiydi ama yemek yapmak için bana geldiği için onu yine zorlamış olabilirim."
+
+#. ses: sav0214_shi_0010  (Shirou)
+#: セイバールート二日目-14.ks:18
+msgctxt "page2.0"
+msgid "“I guess I’ll go check on her.”"
+msgstr "“Gidip bir bakayım.”"
+
+#: セイバールート二日目-14.ks:19
+msgctxt "page2.1"
+msgid "It’s not like I’ll achieve anything by going to her house now, but it should make me feel better than doing nothing."
+msgstr "Şimdi evine gitmekle bir şey başaracak değilim ama hiçbir şey yapmamaktan daha iyi hissettirmeli."
+
+#: セイバールート二日目-14.ks:28
+msgctxt "page3.0"
+msgid "There’s nothing wrong at her house."
+msgstr "Evinde bir sorun yok."
+
+#: セイバールート二日目-14.ks:29
+msgctxt "page3.1"
+msgid "There’s no sign of the “strange foreigner” Sakura was talking about, and the lights are on only in Sakura and Shinji’s rooms as usual."
+msgstr "Sakura’nın bahsettiği “tuhaf yabancı”dan eser yok ve ışıklar her zamanki gibi yalnızca Sakura ve Shinji’nin odalarında yanıyor."
+
+#. ses: sav0214_shi_0020  (Shirou)
+#: セイバールート二日目-14.ks:33
+msgctxt "page4.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: セイバールート二日目-14.ks:34
+msgctxt "page4.1"
+msgid "…Wait a minute."
+msgstr "…Bir dakika."
+
+#: セイバールート二日目-14.ks:35
+msgctxt "page4.2"
+msgid "Then what was that light yesterday?"
+msgstr "O zaman dünkü ışık neydi?"
+
+#: セイバールート二日目-14.ks:36
+msgctxt "page4.3"
+msgid "Was there someone other than Sakura and Shinji in the house?"
+msgstr "Evde Sakura ve Shinji’den başka biri mi vardı?"
+
+#. ses: sav0214_zok_0000  (zok)
+#: セイバールート二日目-14.ks:41
+msgctxt "page5.0"
+msgid "“Excuse me. Do you need something?”"
+msgstr "“Affedersiniz. Bir şeye mi ihtiyacınız var?”"
+
+#. ses: sav0214_shi_0030  (Shirou)
+#: セイバールート二日目-14.ks:44
+msgctxt "page5.1"
+msgid "“…!?”"
+msgstr "“…!?”"
+
+#: セイバールート二日目-14.ks:49
+msgctxt "page5.2"
+msgid "I spin around."
+msgstr "Arkamı dönüyorum."
+
+#: セイバールート二日目-14.ks:50
+msgctxt "page5.3"
+msgid "…In the darkness of the night, as if hiding in the sound of the bugs, a figure is standing."
+msgstr "…Gecenin karanlığında, sanki böceklerin sesinde saklanıyormuş gibi bir silüet duruyor."
+
+#: セイバールート二日目-14.ks:54
+msgctxt "page6.0"
+msgid "He’s an unfamiliar old man."
+msgstr "Tanımadığım yaşlı bir adam."
+
+#: セイバールート二日目-14.ks:55
+msgctxt "page6.1"
+msgid "He must be really old, but he has sharp eyes and a presence that doesn’t match his small body."
+msgstr "Gerçekten yaşlı olmalı ama keskin gözleri ve küçük bedenine uymayan bir varlığı var."
+
+#: セイバールート二日目-14.ks:56
+msgctxt "page6.2"
+msgid "Perhaps it is the difference in the years we have lived, but he has a dignity that pressures me."
+msgstr "Belki de yaşadığımız yılların farkından, ama beni baskı altına alan bir vakarı var."
+
+#. ses: sav0214_zok_0010  (zok)
+#: セイバールート二日目-14.ks:61
+msgctxt "page7.0"
+msgid "“What is wrong, young one, why don’t you answer? If you don’t answer, I shall jump to conclusions. Hmm, so, can I assume you’re the stranger Sakura was talking about?”"
+msgstr "“Ne oldu, genç adam, neden cevap vermiyorsun? Cevap vermezsen kendi sonucuma varırım. Hmm, öyleyse Sakura’nın bahsettiği yabancı sen olduğunu varsayabilir miyim?”"
+
+#: セイバールート二日目-14.ks:62
+msgctxt "page7.1"
+msgid "Sakura…?"
+msgstr "Sakura…?"
+
+#: セイバールート二日目-14.ks:63
+msgctxt "page7.2"
+msgid "…Then, could this person be…"
+msgstr "…O zaman bu kişi…"
+
+#. ses: sav0214_zok_0020  (zok)
+#: セイバールート二日目-14.ks:68
+msgctxt "page8.0"
+msgid "“Geez. Since it is my granddaughter’s wish, I can’t just let you go. I’m sorry, but I will have to hurt you a bit."
+msgstr "“Hay aksi. Torunumun isteği olduğuna göre seni öylece bırakamam. Üzgünüm ama sana biraz zarar vermem gerekecek."
+
+#. ses: sav0214_zok_0030  (zok)
+#: セイバールート二日目-14.ks:70
+msgctxt "page8.1"
+msgid "Just to be sure, you don’t intend to hand yourself over to the police graciously?”"
+msgstr "Emin olmak için soruyorum, kendini kibarca polise teslim etmeyi düşünmüyorsun, değil mi?”"
+
+#: セイバールート二日目-14.ks:73
+msgctxt "page9.0"
+msgid "The unknown old man asks me such a question."
+msgstr "Bilmediğim yaşlı adam bana böyle bir soru soruyor."
+
+#: セイバールート二日目-14.ks:74
+msgctxt "page9.1"
+msgid "T-There’s no mistake."
+msgstr "H-Hiç şüphe yok."
+
+#: セイバールート二日目-14.ks:75
+msgctxt "page9.2"
+msgid "This is the first time I’ve met him, but he must be…"
+msgstr "Onunla ilk kez karşılaşıyorum ama o olmalı…"
+
+#. ses: sav0214_shi_0040  (Shirou)
+#: セイバールート二日目-14.ks:80
+msgctxt "page10.0"
+msgid "“Ah… no, you’ve got it wrong…! My name is Emiya Shirou. I’m in the same class as Shinji, and I’m an acquaintance of Sakura, and I just came to see how they were doing…!”"
+msgstr "“Ah… hayır, yanlış anladınız…! Adım Emiya Shirou. Shinji’yle aynı sınıftayım, Sakura’nın da tanıdığıyım ve sadece nasıl olduklarına bakmaya geldim…!”"
+
+#. ses: sav0214_zok_0040  (zok)
+#: セイバールート二日目-14.ks:85
+msgctxt "page11.0"
+msgid "“Oh. I see, you’re their friend. Then I’m sorry for stopping you. Well, I can go and get them. Or would you like to have dinner with us?”"
+msgstr "“Ha. Anlıyorum, arkadaşlarıymışsın. O zaman seni durdurduğum için özür dilerim. Gidip onları çağırabilirim. Ya da bizimle akşam yemeği yemek ister misin?”"
+
+#. ses: sav0214_shi_0050  (Shirou)
+#: セイバールート二日目-14.ks:89
+msgctxt "page12.0"
+msgid "“N-No, I was just stopping by, so I’ll be going. By the way, is Sakura home already?”"
+msgstr "“H-Hayır, sadece uğramıştım, gideceğim. Bu arada Sakura çoktan eve geldi mi?”"
+
+#. ses: sav0214_zok_0050  (zok)
+#: セイバールート二日目-14.ks:92
+msgctxt "page12.1"
+msgid "“Zouken.”"
+msgstr "“Zouken.”"
+
+#: セイバールート二日目-14.ks:93
+msgctxt "page12.2"
+msgid "The old man says an unfamiliar word."
+msgstr "Yaşlı adam tanıdık olmayan bir kelime söylüyor."
+
+#. ses: sav0214_shi_0060  (Shirou)
+#: セイバールート二日目-14.ks:97
+msgctxt "page13.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: sav0214_zok_0060  (zok)
+#: セイバールート二日目-14.ks:99
+msgctxt "page13.1"
+msgid "“Matou Zouken. It is wrong for me to not name myself when you have done so.”"
+msgstr "“Matou Zouken. Sen kendini tanıttığın hâlde benim isim vermemem yanlış olur.”"
+
+#: セイバールート二日目-14.ks:101
+msgctxt "page13.2"
+msgid "Matou Zouken says so and walks toward the entrance."
+msgstr "Matou Zouken bunu söyleyip girişe doğru yürüyor."
+
+#: セイバールート二日目-14.ks:102
+msgctxt "page13.3"
+msgid "It seems like he doesn’t care about me anymore."
+msgstr "Artık benimle ilgilenmiyor gibi."
+
+#: セイバールート二日目-14.ks:103
+msgctxt "page13.4"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート二日目-14.ks:104
+msgctxt "page13.5"
+msgid "Overwhelmed, I see him off without a word."
+msgstr "Şaşkına dönmüş hâlde, onu tek kelime etmeden uğurluyorum."
+
+#: セイバールート二日目-14.ks:107
+msgctxt "page14.0"
+msgid "[line3]And then."
+msgstr "[line3]Ve sonra."
+
+#. ses: sav0214_zok_0070  (zok)
+#: セイバールート二日目-14.ks:110
+msgctxt "page14.1"
+msgid "“Sakura is home."
+msgstr "“Sakura evde."
+
+#. ses: sav0214_zok_0080  (zok)
+#: セイバールート二日目-14.ks:112
+msgctxt "page14.2"
+msgid "More importantly, Emiya Shirou. Is the daughter of the Einzberns doing well?”"
+msgstr "Daha önemlisi, Emiya Shirou. Einzbern’lerin kızı iyi mi?”"
+
+#. ses: sav0214_shi_0070  (Shirou)
+#: セイバールート二日目-14.ks:116
+msgctxt "page15.0"
+msgid "“…Huh? Ein-what?”"
+msgstr "“…Ha? Ein-ne?”"
+
+#. ses: sav0214_zok_0090  (zok)
+#: セイバールート二日目-14.ks:118
+msgctxt "page15.1"
+msgid "“Do not play dumb. It is natural for the daughter of the Einzberns to go and see Emiya. I am asking you how well it is this time around.”"
+msgstr "“Bilmezden gelme. Einzbern’lerin kızının Emiya’yı görmeye gitmesi doğal. Bu sefer ne kadar iyi gittiğini soruyorum.”"
+
+#: セイバールート二日目-14.ks:119
+msgctxt "page15.2"
+msgid "“…???”"
+msgstr "“…???”"
+
+#: セイバールート二日目-14.ks:120
+msgctxt "page15.3"
+msgid "Um, I don’t understand at all."
+msgstr "Şey, hiçbir şey anlamıyorum."
+
+#: セイバールート二日目-14.ks:121
+msgctxt "page15.4"
+msgid "…I’m sorry Sakura, but your old man is pretty hard to deal with."
+msgstr "…Üzgünüm Sakura ama ihtiyar baban baş etmesi oldukça zor biri."
+
+#. ses: sav0214_zok_0100  (zok)
+#: セイバールート二日目-14.ks:130
+msgctxt "page16.0"
+msgid "“……Hm, it seems you really don’t know.”"
+msgstr "“……Hm, gerçekten bilmiyorsun gibi.”"
+
+#: セイバールート二日目-14.ks:131
+msgctxt "page16.1"
+msgid "Zouken sighs."
+msgstr "Zouken iç çekiyor."
+
+#: セイバールート二日目-14.ks:132
+msgctxt "page16.2"
+msgid "He looks so shocked that I feel kind of sorry for him."
+msgstr "O kadar şok olmuş görünüyor ki ona biraz üzülüyorum."
+
+#. ses: sav0214_shi_0080  (Shirou)
+#: セイバールート二日目-14.ks:136
+msgctxt "page17.0"
+msgid "“…Well, I don’t really understand, but I’m sorry.”"
+msgstr "“…Pek anlamadım ama üzgünüm.”"
+
+#. ses: sav0214_zok_0110  (zok)
+#: セイバールート二日目-14.ks:139
+msgctxt "page17.1"
+msgid "“No, no, it’s nothing you should feel bad about. It was a mistake on my part. I’m sorry to bore you with such things."
+msgstr "“Yok yok, kötü hissetmen gereken bir şey değil. Benim hatamdı. Seni böyle şeylerle sıktığım için özür dilerim."
+
+#. ses: sav0214_zok_0120  (zok)
+#: セイバールート二日目-14.ks:141
+msgctxt "page17.2"
+msgid "Here, if you want to see my grandchildren, do not hesitate. The old man will go away, so please do not reserve yourself.”"
+msgstr "Al, torunlarımı görmek istiyorsan çekinme. İhtiyar gidecek, o yüzden lütfen kendini sıkma.”"
+
+#. ses: sav0214_shi_0090  (Shirou)
+#: セイバールート二日目-14.ks:145
+msgctxt "page18.0"
+msgid "“Um, no, I really just stopped by today. …But, um… do you live here?”"
+msgstr "“Şey, hayır, bugün gerçekten sadece uğradım. …Ama şey… siz burada mı yaşıyorsunuz?”"
+
+#. ses: sav0214_zok_0130  (zok)
+#: セイバールート二日目-14.ks:148
+msgctxt "page18.1"
+msgid "“I do. But as you can see, I am old. So I just lie in the rear tatami room all the time.”"
+msgstr "“Evet. Ama gördüğün gibi yaşlıyım. O yüzden hep arka tatami odasında yatıyorum.”"
+
+#: セイバールート二日目-14.ks:152
+msgctxt "page19.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート二日目-14.ks:153
+msgctxt "page19.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: セイバールート二日目-14.ks:154
+msgctxt "page19.2"
+msgid "I came to their house until about a year ago, but it seemed then that no one other than Sakura and Shinji lived there."
+msgstr "Yaklaşık bir yıl öncesine kadar onların evine geliyordum ama o zaman Sakura ve Shinji’den başka kimse yaşamıyor gibiydi."
+
+#. ses: sav0214_zok_0140  (zok)
+#: セイバールート二日目-14.ks:159
+msgctxt "page20.0"
+msgid "“Then excuse me, Emiya Shirou. Please stay friends with my grandchildren.”"
+msgstr "“O zaman müsaadenle, Emiya Shirou. Lütfen torunlarımla arkadaş kalın.”"
+
+#: セイバールート二日目-14.ks:161
+msgctxt "page20.1"
+msgid "Despite his appearance, he leaves with light footsteps."
+msgstr "Görünüşüne rağmen hafif adımlarla uzaklaşıyor."
+
+#: セイバールート二日目-14.ks:163
+msgctxt "page20.2"
+msgid "There is no change in the house."
+msgstr "Evde hiçbir değişiklik yok."
+
+#: セイバールート二日目-14.ks:164
+msgctxt "page20.3"
+msgid "But the sound of the bugs has suddenly stopped."
+msgstr "Ama böceklerin sesi birden kesildi."
+
+#: セイバールート二日目-14.ks:175
+msgctxt "page21.0"
+msgid "…The day ends."
+msgstr "…Gün sona eriyor."
+
+#: セイバールート二日目-14.ks:177
+msgctxt "page21.1"
+msgid "Finishing a rowdy dinner and seeing Fuji-nee off, I take a bath."
+msgstr "Gürültülü bir akşam yemeğini bitirip Fuji-nee’yi uğurladıktan sonra banyo yapıyorum."
+
+#: セイバールート二日目-14.ks:178
+msgctxt "page21.2"
+msgid "After that, I practice my daily routine in the shed."
+msgstr "Ardından depoda günlük rutinimi uyguluyorum."
+
+#: セイバールート二日目-14.ks:179
+msgctxt "page21.3"
+msgid "I complete it as usual and go to sleep."
+msgstr "Her zamanki gibi tamamlayıp uyuyorum."
+
+#: セイバールート二日目-14.ks:180
+msgctxt "page21.4"
+msgid "It is one in the morning."
+msgstr "Saat gece bir."
+
+#: セイバールート二日目-14.ks:181
+msgctxt "page21.5"
+msgid "The day ends peacefully with no troubles."
+msgstr "Gün hiçbir sorun yaşanmadan huzurla sona eriyor."
+

@@ -1,0 +1,354 @@
+# Fate/stay night Realta Nua - 凛ルート十日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十日目-02.ks:10
+msgctxt "page0.0"
+msgid "Hmm, I guess I’ll go talk to Saber."
+msgstr "Hmm, sanırım gidip Saber'la konuşacağım."
+
+#. ses: rin1002_sav_0000  (sav)
+#: 凛ルート十日目-02.ks:19
+msgctxt "page1.0"
+msgid "“Hm. What I like to eat?”"
+msgstr "“Hm. Ne yemekten hoşlandığımı mı?”"
+
+#: 凛ルート十日目-02.ks:20
+msgctxt "page1.1"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#: 凛ルート十日目-02.ks:24
+msgctxt "page2.0"
+msgid "Even though I came to the dojo, my body’s still numb."
+msgstr "Dojo'ya gelmiş olsam da bedenim hâlâ uyuşuk."
+
+#: 凛ルート十日目-02.ks:25
+msgctxt "page2.1"
+msgid "I can’t train with Saber, and I don’t feel like discussing dangerous things right now, so I ask her about her food preferences."
+msgstr "Saber'la antrenman yapamıyorum ve şu an tehlikeli şeyleri konuşmak da içimden gelmiyor, bu yüzden ona yemek tercihlerini soruyorum."
+
+#: 凛ルート十日目-02.ks:26
+msgctxt "page2.2"
+msgid "Well, it’s just that I want to know about Saber."
+msgstr "Yani, sadece Saber hakkında bir şeyler bilmek istiyorum."
+
+#. ses: rin1002_sav_0010  (sav)
+#: 凛ルート十日目-02.ks:31
+msgctxt "page3.0"
+msgid "“…You are asking me a strange question. I do not understand, but is this question important…?”"
+msgstr "“…Bana garip bir soru soruyorsun. Anlamıyorum ama bu soru önemli mi…?”"
+
+#. ses: rin1002_shi_0000  (Shirou)
+#: 凛ルート十日目-02.ks:35
+msgctxt "page4.0"
+msgid "“Huh? No, it’s nothing big. I was just worried if you like my food or not since you don’t say what you like or dislike."
+msgstr "“Ha? Yok, büyük bir şey değil. Neyi sevip neyi sevmediğini söylemediğin için yemeklerimi beğenip beğenmediğini merak ediyordum."
+
+#. ses: rin1002_shi_0010  (Shirou)
+#: 凛ルート十日目-02.ks:37
+msgctxt "page4.1"
+msgid "I can avoid things you don’t like if you tell me, right?”"
+msgstr "Söylersen sevmediklerinden kaçınabilirim, değil mi?”"
+
+#. ses: rin1002_sav_0020  (sav)
+#: 凛ルート十日目-02.ks:42
+msgctxt "page5.0"
+msgid "“…Hm. That is a misunderstanding, Shirou. There is no problem in the food you prepare."
+msgstr "“…Hm. Bu bir yanlış anlaşılma, Shirou. Hazırladığın yemeklerde sorun yok."
+
+#. ses: rin1002_sav_0030  (sav)
+#: 凛ルート十日目-02.ks:44
+msgctxt "page5.1"
+msgid "I am satisfied, and I do not think it is possible, but even if you make a mistake with your cooking, I will still have no complaints.”"
+msgstr "Memnunum ve mümkün olduğunu sanmıyorum ama yemek pişirirken hata yapsan bile hiçbir şikâyetim olmayacak.”"
+
+#: 凛ルート十日目-02.ks:47
+msgctxt "page6.0"
+msgid "Saber completely changes and watches me seriously."
+msgstr "Saber tamamen değişip beni ciddiyetle izliyor."
+
+#: 凛ルート十日目-02.ks:48
+msgctxt "page6.1"
+msgid "…Well, it seemed like Saber was enjoying my food, so I’m glad to hear that. But…"
+msgstr "…Yani, yemeklerimden hoşlanıyor gibiydi, bunu duyduğuma sevindim. Ama…"
+
+#. ses: rin1002_shi_0020  (Shirou)
+#: 凛ルート十日目-02.ks:52
+msgctxt "page7.0"
+msgid "“Yeah, but you won’t like it if I make something you don’t like, right? I want you to enjoy the meal, and I also want to know about your weak points.”"
+msgstr "“Evet ama sevmediğin bir şey yaparsam hoşlanmazsın, değil mi? Yemekten keyif almanı istiyorum, ayrıca zayıf noktalarını da bilmek istiyorum.”"
+
+#. ses: rin1002_sav_0040  (sav)
+#: 凛ルート十日目-02.ks:57
+msgctxt "page8.0"
+msgid "“…Hm. Why do you need to know my weak points, Shirou?”"
+msgstr "“…Hm. Zayıf noktalarımı neden bilmen gerekiyor, Shirou?”"
+
+#. ses: rin1002_shi_0030  (Shirou)
+#: 凛ルート十日目-02.ks:59
+msgctxt "page8.1"
+msgid "“I’ll remember it as reference. I don’t think you have allergies to anything, but it doesn’t hurt to ask.”"
+msgstr "“Referans olarak aklımda tutacağım. Herhangi bir şeye alerjin olduğunu sanmıyorum ama sormakta zarar yok.”"
+
+#. ses: rin1002_sav_0050  (sav)
+#: 凛ルート十日目-02.ks:63
+msgctxt "page9.0"
+msgid "“…Hmm. I do not understand, but would answering you improve the quality of the meals in the future?”"
+msgstr "“…Hmm. Anlamıyorum ama sana cevap vermek gelecekteki yemeklerin kalitesini artıracak mı?”"
+
+#. ses: rin1002_shi_0040  (Shirou)
+#: 凛ルート十日目-02.ks:67
+msgctxt "page10.0"
+msgid "“Yeah. If I know what you like and dislike, it’ll be easier for me to decide on the menu, and I’m sure it’ll taste better as well.”"
+msgstr "“Evet. Neyi sevip neyi sevmediğini bilirsem menüye karar vermek kolaylaşır, eminim lezzeti de daha iyi olur.”"
+
+#. ses: rin1002_sav_0060  (sav)
+#: 凛ルート十日目-02.ks:73
+msgctxt "page10.1"
+msgid "“[line3]I shall cooperate, Master. Please ask away without hesitation.”"
+msgstr "“[line3]İş birliği yapacağım, Efendim. Lütfen çekinmeden sor.”"
+
+#: 凛ルート十日目-02.ks:75
+msgctxt "page10.2"
+msgid "Saber sits Japanese-style."
+msgstr "Saber seiza oturuyor."
+
+#. ses: rin1002_shi_0050  (Shirou)
+#: 凛ルート十日目-02.ks:79
+msgctxt "page11.0"
+msgid "“……Uh.”"
+msgstr "“……Uh.”"
+
+#: 凛ルート十日目-02.ks:80
+msgctxt "page11.1"
+msgid "…She’s pumped up as if she’s about to start a match."
+msgstr "…Sanki bir maça başlamak üzereymiş gibi gergin."
+
+#. ses: rin1002_sav_0070  (sav)
+#: 凛ルート十日目-02.ks:85
+msgctxt "page12.0"
+msgid "“Please, Shirou. I am ready.”"
+msgstr "“Lütfen, Shirou. Hazırım.”"
+
+#: 凛ルート十日目-02.ks:94
+msgctxt "page12.1"
+msgid "She urges me silently."
+msgstr "Sessizce beni sıkıştırıyor."
+
+#: 凛ルート十日目-02.ks:95
+msgctxt "page12.2"
+msgid "…This is unexpected, but I also sit down Japanese-style to face Saber."
+msgstr "…Bu beklenmedik ama ben de Saber'la yüz yüze gelmek için seiza oturuyorum."
+
+#. ses: rin1002_shi_0060  (Shirou)
+#: 凛ルート十日目-02.ks:99
+msgctxt "page13.0"
+msgid "“Then I’ll start with the broad picture. Do you dislike sweet stuff?”"
+msgstr "“O halde genel çerçeveyle başlayayım. Tatlı şeylerden hoşlanmıyor musun?”"
+
+#. ses: rin1002_sav_0080  (sav)
+#: 凛ルート十日目-02.ks:102
+msgctxt "page13.1"
+msgid "“It is not a problem. I rather like it.”"
+msgstr "“Sorun değil. Hatta severim.”"
+
+#. ses: rin1002_shi_0070  (Shirou)
+#: 凛ルート十日目-02.ks:104
+msgctxt "page13.2"
+msgid "“I see. Then how about spicy stuff?”"
+msgstr "“Anlıyorum. Peki ya acı şeyler?”"
+
+#. ses: rin1002_sav_0090  (sav)
+#: 凛ルート十日目-02.ks:106
+msgctxt "page13.3"
+msgid "“That is not a problem either. I like the stimulation after a workout.”"
+msgstr "“Bu da sorun değil. Antrenmandan sonra o uyarıcı etkiyi severim.”"
+
+#. ses: rin1002_shi_0080  (Shirou)
+#: 凛ルート十日目-02.ks:110
+msgctxt "page14.0"
+msgid "“Hm, so you’re fine with sweet and spicy stuff. All right, I’ll be more specific. Do you like vegetables?”"
+msgstr "“Hm, yani tatlı ve acı şeylerde sorun yok. Peki, daha spesifik olayım. Sebzeleri sever misin?”"
+
+#. ses: rin1002_sav_0100  (sav)
+#: 凛ルート十日目-02.ks:115
+msgctxt "page15.0"
+msgid "“Yes. I am not a vegetarian, but ripe vegetables are a must in a meal.”"
+msgstr "“Evet. Vejetaryen değilim ama olgun sebzeler bir yemekte olmazsa olmaz.”"
+
+#. ses: rin1002_shi_0090  (Shirou)
+#: 凛ルート十日目-02.ks:117
+msgctxt "page15.1"
+msgid "“Hm. Then how about meat? Tell me if you don’t like anything: chicken, pork, beef. And tell me if you like a certain method of cooking them.”"
+msgstr "“Hm. Peki ya et? Hoşlanmadığın bir şey varsa söyle: tavuk, domuz, dana. Pişirme yöntemlerinden birini seviyorsan onu da söyle.”"
+
+#. ses: rin1002_sav_0110  (sav)
+#: 凛ルート十日目-02.ks:122
+msgctxt "page16.0"
+msgid "“I will not ask for much. Meat is the primary part of the meal."
+msgstr "“Çok şey istemeyeceğim. Et, yemeğin ana parçasıdır."
+
+#. ses: rin1002_sav_0120  (sav)
+#: 凛ルート十日目-02.ks:124
+msgctxt "page16.1"
+msgid "Everything you have cooked was splendid, so I would like for you to keep cooking the way you like.”"
+msgstr "Pişirdiğin her şey harikaydı, bu yüzden istediğin gibi pişirmeye devam etmeni isterim.”"
+
+#. ses: rin1002_shi_0100  (Shirou)
+#: 凛ルート十日目-02.ks:128
+msgctxt "page17.0"
+msgid "“I-I see. …This is off-topic, but how was the cooking where you’re from?”"
+msgstr "“A-Anlıyorum. …Konu dışı ama senin memleketinde yemekler nasıldı?”"
+
+#: 凛ルート十日目-02.ks:134
+msgctxt "page17.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート十日目-02.ks:135
+msgctxt "page17.2"
+msgid "Hey."
+msgstr "Hey."
+
+#: 凛ルート十日目-02.ks:136
+msgctxt "page17.3"
+msgid "Why do you have to think it over?"
+msgstr "Neden bu kadar düşünmen gerekiyor?"
+
+#. ses: rin1002_shi_0110  (Shirou)
+#: 凛ルート十日目-02.ks:140
+msgctxt "page18.0"
+msgid "“…Oh, well. Um, how about you just tell me if it was good or not?”"
+msgstr "“…Ah, neyse. Şey, sadece iyi miydi değil miydi söylesen?”"
+
+#: 凛ルート十日目-02.ks:150
+msgctxt "page19.0"
+msgid "“…………[say storage=rin1002_sav_0130]It was roughly made.”"
+msgstr "“…………[say storage=rin1002_sav_0130]Kabaca yapılmıştı.”"
+
+#: 凛ルート十日目-02.ks:151
+msgctxt "page19.1"
+msgid "She murmurs."
+msgstr "Mırıldanıyor."
+
+#: 凛ルート十日目-02.ks:152
+msgctxt "page19.2"
+msgid "An opinion filled with hatred comes out of her."
+msgstr "Ağzından nefretle dolu bir görüş çıkıyor."
+
+#: 凛ルート十日目-02.ks:153
+msgctxt "page19.3"
+msgid "An evil emotion unsuited to Saber, a dissatisfaction with incompetent people and self-loathing for being unable to correct them."
+msgstr "Saber'a yakışmayan kötü bir duygu; beceriksiz insanlara duyulan hoşnutsuzluk ve onları düzeltememenin getirdiği kendinden nefret."
+
+#. ses: rin1002_shi_0120  (Shirou)
+#: 凛ルート十日目-02.ks:162
+msgctxt "page20.0"
+msgid "“I-I see. Um…… I’m sorry."
+msgstr "“A-Anlıyorum. Şey…… Özür dilerim."
+
+#. ses: rin1002_shi_0130  (Shirou)
+#: 凛ルート十日目-02.ks:164
+msgctxt "page20.1"
+msgid "Let’s return to the subject. Then, how about fish? I’ve cooked a lot of fish, but you haven’t had any shellfish yet, right?”"
+msgstr "Konuya geri dönelim. O halde balık nasıl? Çok balık pişirdim ama henüz kabuklu deniz ürünü yememiştin, değil mi?”"
+
+#. ses: rin1002_sav_0140  (sav)
+#: 凛ルート十日目-02.ks:169
+msgctxt "page21.0"
+msgid "“I have not eaten much, but seafood is good for your body. If you do not consider the labor required to cook it, I rather like it.”"
+msgstr "“Çok yemedim ama deniz ürünleri bedene iyi gelir. Pişirmek için gereken emeği hesaba katmazsan hoşuma gider.”"
+
+#: 凛ルート十日目-02.ks:173
+msgctxt "page22.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート十日目-02.ks:174
+msgctxt "page22.1"
+msgid "So you like sweet and spicy things, and stuff like vegetables, meat, and fish, huh?"
+msgstr "Yani tatlı ve acı şeyleri, sebze, et ve balık gibi şeyleri seviyorsun, ha?"
+
+#. ses: rin1002_shi_0140  (Shirou)
+#: 凛ルート十日目-02.ks:178
+msgctxt "page23.0"
+msgid "“[line4]I think I asked you in the wrong way. Do you have anything you can’t eat?”"
+msgstr "“[line4]Sanırım sorumu yanlış sordum. Yiyemediğin bir şey var mı?”"
+
+#. ses: rin1002_sav_0150  (sav)
+#: 凛ルート十日目-02.ks:181
+msgctxt "page23.1"
+msgid "“No, that is needless worry, Shirou. There is nothing that I dislike.”"
+msgstr "“Hayır, bu gereksiz bir endişe, Shirou. Hoşlanmadığım hiçbir şey yok.”"
+
+#: 凛ルート十日目-02.ks:184
+msgctxt "page24.0"
+msgid "…Well."
+msgstr "…Neyse."
+
+#: 凛ルート十日目-02.ks:185
+msgctxt "page24.1"
+msgid "I don’t want to say this after I asked her so much, but I’m beginning to feel like these questions were meaningless."
+msgstr "Ona bu kadar çok soru sorduktan sonra bunu söylemek istemiyorum ama bu soruların anlamsız olduğunu hissetmeye başlıyorum."
+
+#. ses: rin1002_shi_0150  (Shirou)
+#: 凛ルート十日目-02.ks:189
+msgctxt "page25.0"
+msgid "“I see. So, um. You can eat anything?”"
+msgstr "“Anlıyorum. Yani şey. Her şeyi yiyebiliyor musun?”"
+
+#. ses: rin1002_sav_0160  (sav)
+#: 凛ルート十日目-02.ks:195
+msgctxt "page25.1"
+msgid "“Yes. I can eat anything that tastes good."
+msgstr "“Evet. Lezzetli olan her şeyi yiyebilirim."
+
+#. ses: rin1002_sav_0170  (sav)
+#: 凛ルート十日目-02.ks:197
+msgctxt "page25.2"
+msgid "I have no weakness when it comes to food.”"
+msgstr "Yemek konusunda zayıf noktam yok.”"
+
+#: 凛ルート十日目-02.ks:198
+msgctxt "page25.3"
+msgid "Saber puffs with pride."
+msgstr "Saber gururla göğsünü kabartıyor."
+
+#: 凛ルート十日目-02.ks:201
+msgctxt "page26.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-02.ks:202
+msgctxt "page26.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 凛ルート十日目-02.ks:203
+msgctxt "page26.2"
+msgid "These questions seemed meaningless, but I figured out one important fact."
+msgstr "Bu sorular anlamsız görünüyordu ama önemli bir gerçeği anladım."
+
+#: 凛ルート十日目-02.ks:206
+msgctxt "page27.0"
+msgid "…Um, it’s that I don’t know how angry Saber will get if I get lazy and make a sloppy meal."
+msgstr "…Şey, tembellik edip baştan savma bir yemek yaparsam Saber'ın ne kadar kızacağını bilmiyorum."
+
+#: 凛ルート十日目-02.ks:214
+msgctxt "page28.0"
+msgid "[line3]Well."
+msgstr "[line3]Neyse."
+
+#: 凛ルート十日目-02.ks:215
+msgctxt "page28.1"
+msgid "I have to get myself together and go talk to Tohsaka about the serious matter."
+msgstr "Kendimi toparlayıp ciddi mesele hakkında Tohsaka'yla konuşmaya gitmeliyim."
+

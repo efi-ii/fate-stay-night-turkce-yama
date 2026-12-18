@@ -1,0 +1,794 @@
+# Fate/stay night Realta Nua - 桜ルート十六日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十六日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十六日目-16.ks:14
+msgctxt "page0.0"
+msgid "Her vision spreads out."
+msgstr "Görüş alanı genişliyor."
+
+#: 桜ルート十六日目-16.ks:15
+msgctxt "page0.1"
+msgid "The instant Tohsaka Rin escapes the darkness, she forgets that she’s deep underground."
+msgstr "Tohsaka Rin karanlıktan kurtulduğu an yerin çok altında olduğunu unutuyor."
+
+#: 桜ルート十六日目-16.ks:24
+msgctxt "page1.0"
+msgid "The impossibly high canopy and black sun."
+msgstr "İmkansız derecede yüksek bir kubbe ve siyah bir güneş."
+
+#: 桜ルート十六日目-16.ks:25
+msgctxt "page1.1"
+msgid "The huge cavern isn’t a cave, but a desolate land."
+msgstr "Devasa mağara bir in değil, ıssız bir diyar."
+
+#: 桜ルート十六日目-16.ks:26
+msgctxt "page1.2"
+msgid "There should be two, no, three kilometers across."
+msgstr "İki, hayır, üç kilometre genişliğinde olmalı."
+
+#: 桜ルート十六日目-16.ks:27
+msgctxt "page1.3"
+msgid "In the distance stands a monolithic wall."
+msgstr "Uzakta yekpare bir duvar yükseliyor."
+
+#: 桜ルート十六日目-16.ks:28
+msgctxt "page1.4"
+msgid "…This is the start and the end of this war."
+msgstr "…Bu savaşın başlangıcı ve sonu burası."
+
+#: 桜ルート十六日目-16.ks:29
+msgctxt "page1.5"
+msgid "There should be a giant crater above the cliff."
+msgstr "Uçurumun üzerinde dev bir krater olmalı."
+
+#: 桜ルート十六日目-16.ks:30
+msgctxt "page1.6"
+msgid "Up there is the system that has been activated for two hundred years."
+msgstr "Orada, iki yüz yıldır aktif halde olan sistem duruyor."
+
+#: 桜ルート十六日目-16.ks:34
+msgctxt "page2.0"
+msgid "The massive rock that holds a large magic circle, the Great Holy Grail, belches black fire from its mortar-shaped center."
+msgstr "Büyük bir büyü çemberini barındıran devasa kaya, Büyük Kutsal Kase, havan şeklindeki merkezinden siyah ateşler püskürtüyor."
+
+#: 桜ルート十六日目-16.ks:44
+msgctxt "page3.0"
+msgid "The embryonic movements of the black shadow."
+msgstr "Siyah gölgenin embriyonik hareketleri."
+
+#: 桜ルート十六日目-16.ks:45
+msgctxt "page3.1"
+msgid "The light illuminating the desert is a wave of magical energy."
+msgstr "Çölü aydınlatan ışık, bir Büyü Enerjisi dalgası."
+
+#: 桜ルート十六日目-16.ks:46
+msgctxt "page3.2"
+msgid "…According to Tohsaka’s records, this is what you’d call the altar of the beginning."
+msgstr "…Tohsaka kayıtlarına göre, başlangıç sunağı denen yer burası."
+
+#: 桜ルート十六日目-16.ks:48
+msgctxt "page3.3"
+msgid "The middle that leads to the middle."
+msgstr "Ortaya çıkan orta."
+
+#: 桜ルート十六日目-16.ks:49
+msgctxt "page3.4"
+msgid "The circular circuit, the world of heart, Heaven’s Feel."
+msgstr "Dairesel devre, kalbin dünyası, Heaven's Feel."
+
+#: 桜ルート十六日目-16.ks:51
+msgctxt "page3.5"
+msgid "It has immeasurable magical energy, creating an alien world that lives up to its name."
+msgstr "Ölçülemez bir Büyü Enerjisine sahip ve adına yaraşır yabancı bir dünya yaratıyor."
+
+#. ses: sak1616_rin_0000  (Rin)
+#: 桜ルート十六日目-16.ks:56
+msgctxt "page4.0"
+msgid "“That’s Angra Mainyu… So the name ‘all evils of this world’ isn’t just for show, huh?”"
+msgstr "“Demek Angra Mainyu bu… ‘Bu dünyanın tüm kötülükleri’ adı sadece gösteriş değilmiş, ha?”"
+
+#: 桜ルート十六日目-16.ks:58
+msgctxt "page4.1"
+msgid "Rin talks lightly as she makes her way to the altar."
+msgstr "Rin sunağa doğru ilerlerken hafif bir sesle konuşuyor."
+
+#: 桜ルート十六日目-16.ks:59
+msgctxt "page4.2"
+msgid "…She’s worried about Shirou and Rider, but her situation isn’t too good either."
+msgstr "…Shirou ve Rider için endişeleniyor ama kendi durumu da pek parlak değil."
+
+#: 桜ルート十六日目-16.ks:60
+msgctxt "page4.3"
+msgid "The magical energy in the Great Holy Grail isn’t something a human can handle."
+msgstr "Büyük Kutsal Kasedeki Büyü Enerjisi bir insanın başa çıkabileceği bir şey değil."
+
+#: 桜ルート十六日目-16.ks:64
+msgctxt "page5.0"
+msgid "The vortex of magical energy can be called infinite."
+msgstr "Bu Büyü Enerjisi girdabına sonsuz denebilir."
+
+#: 桜ルート十六日目-16.ks:65
+msgctxt "page5.1"
+msgid "There’s so much that it won’t run out, not even if all the magi in the world come here and use whatever magic they wish."
+msgstr "O kadar çok ki, dünyadaki tüm büyücüler buraya gelip diledikleri büyüyü kullansa bile tükenmez."
+
+#: 桜ルート十六日目-16.ks:66
+msgctxt "page5.2"
+msgid "It’s more than anyone can use in a lifetime, and therefore can be called infinite."
+msgstr "Kimsenin bir ömür boyu kullanamayacağından daha fazla, dolayısıyla sonsuz olarak adlandırılabilir."
+
+#. ses: sak1616_rin_0010  (Rin)
+#: 桜ルート十六日目-16.ks:71
+msgctxt "page6.0"
+msgid "“…Nothing is impossible, huh? That Holy Grail really can make any wish come true.”"
+msgstr "“…Hiçbir şey imkansız değil, ha? O Kutsal Kase gerçekten her dileği gerçekleştirebilir.”"
+
+#: 桜ルート十六日目-16.ks:73
+msgctxt "page6.1"
+msgid "Her determination almost breaks, faced with the numbing premonition of death."
+msgstr "Uyuşturucu bir ölüm önsezisiyle yüzleşirken kararlılığı neredeyse kırılıyor."
+
+#: 桜ルート十六日目-16.ks:74
+msgctxt "page6.2"
+msgid "Keeping her spirits up with idle talk, she walks on."
+msgstr "Boş laflarla moralini yüksek tutarak yürümeye devam ediyor."
+
+#: 桜ルート十六日目-16.ks:78
+msgctxt "page7.0"
+msgid "[line3]The ones she’s watching out for are Assassin and Matou Zouken."
+msgstr "[line3]Dikkat ettiği kişiler Assassin ve Matou Zouken."
+
+#: 桜ルート十六日目-16.ks:79
+msgctxt "page7.1"
+msgid "Matou Sakura isn’t a threat."
+msgstr "Matou Sakura bir tehdit değil."
+
+#: 桜ルート十六日目-16.ks:80
+msgctxt "page7.2"
+msgid "She has lost her mind, and Rin sees no danger from her."
+msgstr "Aklını yitirmiş durumda ve Rin ondan bir tehlike beklemiyor."
+
+#: 桜ルート十六日目-16.ks:81
+msgctxt "page7.3"
+msgid "She’s just Zouken’s puppet, after all."
+msgstr "Ne de olsa o sadece Zouken'in kuklası."
+
+#: 桜ルート十六日目-16.ks:82
+msgctxt "page7.4"
+msgid "Rin’s greatest enemy is Matou Zouken."
+msgstr "Rin'in en büyük düşmanı Matou Zouken."
+
+#: 桜ルート十六日目-16.ks:83
+msgctxt "page7.5"
+msgid "The fight against Matou Sakura isn’t important."
+msgstr "Matou Sakura'ya karşı olan dövüş önemli değil."
+
+#. ses: sak1616_rin_0020  (Rin)
+#: 桜ルート十六日目-16.ks:88
+msgctxt "page8.0"
+msgid "“……Strange. I can make it to the altar.”"
+msgstr "“……Tuhaf. Sunağa kadar ulaşabiliyorum.”"
+
+#: 桜ルート十六日目-16.ks:90
+msgctxt "page8.1"
+msgid "Zouken shouldn’t allow an intruder to trespass this far."
+msgstr "Zouken, izinsiz giren birinin bu kadar ileri gelmesine izin vermemeliydi."
+
+#: 桜ルート十六日目-16.ks:91
+msgctxt "page8.2"
+msgid "If he’s planning to attack her, it’ll be on the way to the altar."
+msgstr "Ona saldırmayı planlıyorsa, bu sunağa giden yolda olurdu."
+
+#: 桜ルート十六日目-16.ks:92
+msgctxt "page8.3"
+msgid "But it’s not happening, and Rin’s about to reach her destination."
+msgstr "Ama öyle olmuyor ve Rin hedefine ulaşmak üzere."
+
+#: 桜ルート十六日目-16.ks:96
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-16.ks:98
+msgctxt "page9.1"
+msgid "She thinks."
+msgstr "Düşünüyor."
+
+#: 桜ルート十六日目-16.ks:99
+msgctxt "page9.2"
+msgid "Why is there no interference from Zouken? Why can’t she feel his or Assassin’s presence?"
+msgstr "Neden Zouken'den hiçbir müdahale yok? Neden ne onun ne de Assassin'in varlığını hissedebiliyor?"
+
+#: 桜ルート十六日目-16.ks:100
+msgctxt "page9.3"
+msgid "She makes a guess."
+msgstr "Bir tahminde bulunuyor."
+
+#: 桜ルート十六日目-16.ks:101
+msgctxt "page9.4"
+msgid "She denies the possibility, but easily accepts it."
+msgstr "Bu ihtimali reddediyor ama kolayca kabulleniyor."
+
+#: 桜ルート十六日目-16.ks:102
+msgctxt "page9.5"
+msgid "No, she’s forced to accept it."
+msgstr "Hayır, kabullenmeye zorlanıyor."
+
+#: 桜ルート十六日目-16.ks:104
+msgctxt "page9.6"
+msgid "Because…"
+msgstr "Çünkü…"
+
+#. ses: sak1616_sak_0000  (Sakura)
+#: 桜ルート十六日目-16.ks:115
+msgctxt "page10.0"
+msgid "“[line3]I’m glad, Nee-san. You came here instead of running away.”"
+msgstr "“[line3]Sevindim, Nee-san. Kaçmak yerine buraya geldin.”"
+
+#: 桜ルート十六日目-16.ks:125
+msgctxt "page11.0"
+msgid "…Her guess turns out to be true."
+msgstr "…Tahmini doğru çıkıyor."
+
+#: 桜ルート十六日目-16.ks:156
+msgctxt "page12.0"
+msgid "She looks up."
+msgstr "Yukarı bakıyor."
+
+#: 桜ルート十六日目-16.ks:157
+msgctxt "page12.1"
+msgid "On top of the cliff."
+msgstr "Uçurumun tepesinde."
+
+#: 桜ルート十六日目-16.ks:158
+msgctxt "page12.2"
+msgid "With the black sun behind her, Matou Sakura welcomes her older sister."
+msgstr "Arkasında siyah güneşle birlikte Matou Sakura, ablasını karşılıyor."
+
+#. ses: sak1616_rin_0030  (Rin)
+#: 桜ルート十六日目-16.ks:171
+msgctxt "page13.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート十六日目-16.ks:173
+msgctxt "page13.1"
+msgid "Rin retreats a little, overwhelmed by the pressure."
+msgstr "Rin baskı altında ezilerek biraz geri çekiliyor."
+
+#: 桜ルート十六日目-16.ks:174
+msgctxt "page13.2"
+msgid "…The girl has been transfigured further than Rin expected."
+msgstr "…Kız, Rin'in beklediğinden çok daha fazla değişime uğramış."
+
+#: 桜ルート十六日目-16.ks:175
+msgctxt "page13.3"
+msgid "Angra Mainyu is a Servant without form."
+msgstr "Angra Mainyu biçimi olmayan bir Hizmetkardır."
+
+#: 桜ルート十六日目-16.ks:176
+msgctxt "page13.4"
+msgid "It’s only a shadow that takes form using people’s wishes."
+msgstr "Yalnızca insanların dileklerini kullanarak biçim alan bir gölgedir."
+
+#: 桜ルート十六日目-16.ks:177
+msgctxt "page13.5"
+msgid "Therefore, its powers depend on its Master."
+msgstr "Dolayısıyla güçleri Efendisine bağlıdır."
+
+#: 桜ルート十六日目-16.ks:181
+msgctxt "page14.0"
+msgid "Matou Sakura is now Angra Mainyu."
+msgstr "Matou Sakura artık Angra Mainyu."
+
+#: 桜ルート十六日目-16.ks:182
+msgctxt "page14.1"
+msgid "“All evils of this world”, the function to emit the curse is the girl called Matou Sakura."
+msgstr "“Bu dünyanın tüm kötülükleri”, laneti yayma işlevi, Matou Sakura denen kızın ta kendisi."
+
+#. ses: sak1616_rin_0040  (Rin)
+#: 桜ルート十六日目-16.ks:187
+msgctxt "page15.0"
+msgid "“…Crap. If Kirei were here, I bet he’d call it a messenger from God.”"
+msgstr "“…Kahretsin. Kirei burada olsaydı, bahse girerim buna Tanrı'nın elçisi derdi.”"
+
+#: 桜ルート十六日目-16.ks:189
+msgctxt "page15.1"
+msgid "Rin looks up at Sakura, who has turned into a bottomless well of magical energy, and releases her gem sword."
+msgstr "Rin, dipsiz bir Büyü Enerjisi kuyusuna dönüşmüş olan Sakura'ya bakıyor ve mücevher kılıcını çıkarıyor."
+
+#: 桜ルート十六日目-16.ks:191
+msgctxt "page15.2"
+msgid "[line3]But is it something that can match the being above her?"
+msgstr "[line3]Ama bu, yukarısındaki varlıkla boy ölçüşebilecek bir şey mi?"
+
+#: 桜ルート十六日目-16.ks:201
+msgctxt "page16.0"
+msgid "There are two functions for weapons that support magic and ceremonial equipment that assist in rituals."
+msgstr "Büyüyü destekleyen silahların ve ritüellere yardımcı olan törensel ekipmanların iki işlevi vardır."
+
+#: 桜ルート十六日目-16.ks:203
+msgctxt "page16.1"
+msgid "One function is to amplify."
+msgstr "Birinci işlev güçlendirmedir."
+
+#: 桜ルート十六日目-16.ks:204
+msgctxt "page16.2"
+msgid "It’s a backup, increasing and supplementing one’s magical energy and strengthening the spell itself."
+msgstr "Kişinin Büyü Enerjisini artıran, takviye eden ve büyünün kendisini güçlendiren bir destektir."
+
+#: 桜ルート十六日目-16.ks:205
+msgctxt "page16.3"
+msgid "These items are considered orthodox support equipment, and magi carry at least one. Rin’s jewels are classified in this group."
+msgstr "Bu eşyalar geleneksel destek ekipmanı sayılır ve büyücüler en az bir tane taşır. Rin'in mücevherleri bu gruba girer."
+
+#: 桜ルート十六日目-16.ks:209
+msgctxt "page17.0"
+msgid "Another is a limited function."
+msgstr "Diğeri ise sınırlı işlevdir."
+
+#: 桜ルート十六日目-16.ks:210
+msgctxt "page17.1"
+msgid "It’s a special magical item where the weapon itself becomes magic."
+msgstr "Silahın kendisinin büyüye dönüştüğü özel bir büyülü eşyadır."
+
+#: 桜ルート十六日目-16.ks:211
+msgctxt "page17.2"
+msgid "It’s activated using the magical energy of the magus and performs a predetermined divine mystery."
+msgstr "Büyücünün Büyü Enerjisi kullanılarak etkinleştirilir ve önceden belirlenmiş bir ilahi gizemi gerçekleştirir."
+
+#: 桜ルート十六日目-16.ks:212
+msgctxt "page17.3"
+msgid "Its greatest advantage is that it enables the magus to use magic she’s not capable of ordinarily."
+msgstr "En büyük avantajı, büyücünün normalde yapamayacağı bir büyüyü kullanmasını sağlamasıdır."
+
+#: 桜ルート十六日目-16.ks:216
+msgctxt "page18.0"
+msgid "It only has one application and thus lacks versatility, but for that reason, its power is immense."
+msgstr "Tek bir uygulama alanı vardır ve bu yüzden çok yönlülükten yoksundur ama tam da bu sebeple gücü muazzamdır."
+
+#: 桜ルート十六日目-16.ks:217
+msgctxt "page18.1"
+msgid "A lance that always pierces the heart,"
+msgstr "Her zaman kalbi delen bir mızrak,"
+
+#: 桜ルート十六日目-16.ks:218
+msgctxt "page18.2"
+msgid "a bridle that enslaves holy beasts,"
+msgstr "kutsal canavarları köleleştiren bir dizgin,"
+
+#: 桜ルート十六日目-16.ks:219
+msgctxt "page18.3"
+msgid "a dagger that cancels any magical effect."
+msgstr "her türlü büyü etkisini iptal eden bir hançer."
+
+#: 桜ルート十六日目-16.ks:220
+msgctxt "page18.4"
+msgid "Noble Phantasms of Servants are usually classified in this group."
+msgstr "Hizmetkarların Asil İmgeleri genellikle bu gruba girer."
+
+#: 桜ルート十六日目-16.ks:224
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-16.ks:226
+msgctxt "page19.1"
+msgid "So, which is the gem sword?"
+msgstr "Peki, mücevher kılıcı hangisi?"
+
+#: 桜ルート十六日目-16.ks:227
+msgctxt "page19.2"
+msgid "Is it support equipment that gives magical energy to the user,"
+msgstr "Kullanıcıya Büyü Enerjisi veren bir destek ekipmanı mı,"
+
+#: 桜ルート十六日目-16.ks:228
+msgctxt "page19.3"
+msgid "or is it a limited weapon that defeats the enemy with its unique ability?"
+msgstr "yoksa eşsiz yeteneğiyle düşmanı yenen sınırlı bir silah mı?"
+
+#: 桜ルート十六日目-16.ks:230
+msgctxt "page19.4"
+msgid "…But."
+msgstr "…Ama."
+
+#: 桜ルート十六日目-16.ks:231
+msgctxt "page19.5"
+msgid "No matter which it may be, nothing should be able to match Matou Sakura."
+msgstr "Hangisi olursa olsun, hiçbir şey Matou Sakura ile boy ölçüşememeli."
+
+#: 桜ルート十六日目-16.ks:235
+msgctxt "page20.0"
+msgid "The difference in their magical energy is too vast."
+msgstr "Aralarındaki Büyü Enerjisi farkı çok büyük."
+
+#: 桜ルート十六日目-16.ks:236
+msgctxt "page20.1"
+msgid "No matter what kind of a magic it may be, Matou Sakura should be able to drive it back in one breath."
+msgstr "Ne tür bir büyü olursa olsun, Matou Sakura onu tek bir nefeste geri püskürtebilmeli."
+
+#. ses: sak1616_sak_0010  (Sakura)
+#: 桜ルート十六日目-16.ks:246
+msgctxt "page21.0"
+msgid "“What’s wrong, why are you trembling, Nee-san? …Fufu, don’t tell me you’ve suddenly lost your nerve.”"
+msgstr "“Ne oldu, neden titriyorsun, Nee-san? …Fufu, sakın bana bir anda cesaretini kaybettiğini söyleme.”"
+
+#. ses: sak1616_rin_0050  (Rin)
+#: 桜ルート十六日目-16.ks:248
+msgctxt "page21.1"
+msgid "“…Well said. Where’s your guardian? You’re a coward, so doesn’t it bother you that he’s not by your side?”"
+msgstr "“…İyi dedin. Koruyucun nerede? Ödleksin, onun yanında olmaması seni rahatsız etmiyor mu?”"
+
+#: 桜ルート十六日目-16.ks:254
+msgctxt "page21.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-16.ks:256
+msgctxt "page21.3"
+msgid "…The air freezes."
+msgstr "…Hava donuyor."
+
+#: 桜ルート十六日目-16.ks:257
+msgctxt "page21.4"
+msgid "Hostile tension mixes into the warm air in the cavern."
+msgstr "Mağaranın ılık havasına düşmanca bir gerginlik karışıyor."
+
+#. ses: sak1616_sak_0020  (Sakura)
+#: 桜ルート十六日目-16.ks:263
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-16.ks:264
+msgctxt "page22.1"
+msgid "The black girl bites her lip and sighs."
+msgstr "Siyah kız dudağını ısırıp iç çekiyor."
+
+#. ses: sak1616_sak_0030  (Sakura)
+#: 桜ルート十六日目-16.ks:273
+msgctxt "page22.2"
+msgid "“Grandfather’s gone. He was a bother, so I crushed him along with Assassin.”"
+msgstr "“Büyükbaba gitti. Baş belasıydı, ben de onu Assassin'le birlikte ezdim.”"
+
+#: 桜ルート十六日目-16.ks:275
+msgctxt "page22.3"
+msgid "She smiles gracefully."
+msgstr "Zarifçe gülümsüyor."
+
+#: 桜ルート十六日目-16.ks:285
+msgctxt "page23.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十六日目-16.ks:287
+msgctxt "page23.1"
+msgid "She doesn’t need to ask."
+msgstr "Sormasına gerek yok."
+
+#: 桜ルート十六日目-16.ks:288
+msgctxt "page23.2"
+msgid "Matou Zouken was killed by Matou Sakura."
+msgstr "Matou Zouken, Matou Sakura tarafından öldürüldü."
+
+#: 桜ルート十六日目-16.ks:289
+msgctxt "page23.3"
+msgid "…It’s natural that he hasn’t shown himself."
+msgstr "…Kendini göstermemesi doğal."
+
+#: 桜ルート十六日目-16.ks:290
+msgctxt "page23.4"
+msgid "The old magus was eaten by his own pet dog."
+msgstr "Yaşlı büyücü, kendi evcil köpeği tarafından yenildi."
+
+#. ses: sak1616_rin_0060  (Rin)
+#: 桜ルート十六日目-16.ks:295
+msgctxt "page24.0"
+msgid "“I see, so you’re completely free. Zouken bound you in a good way and a bad way."
+msgstr "“Anlıyorum, demek tamamen özgürsün. Zouken seni hem iyi hem de kötü anlamda bağlıyordu."
+
+#. ses: sak1616_rin_0070  (Rin)
+#: 桜ルート十六日目-16.ks:297
+msgctxt "page24.1"
+msgid "You don’t have anything to fear now that you killed him.”"
+msgstr "Onu öldürdüğüne göre artık korkacak hiçbir şeyin kalmadı.”"
+
+#. ses: sak1616_sak_0040  (Sakura)
+#: 桜ルート十六日目-16.ks:299
+msgctxt "page24.2"
+msgid "“Not quite. Not yet, Nee-san."
+msgstr "“Tam sayılmaz. Henüz değil, Nee-san."
+
+#. ses: sak1616_sak_0050  (Sakura)
+#: 桜ルート十六日目-16.ks:301
+msgctxt "page24.3"
+msgid "Killing my grandfather isn’t enough. I’m this strong and I can do anything, but I’m still bound.”"
+msgstr "Büyükbabamı öldürmek yetmez. Bu kadar güçlüyüm ve her şeyi yapabilirim ama hala bağlıyım.”"
+
+#. ses: sak1616_sak_0060  (Sakura)
+#: 桜ルート十六日目-16.ks:306
+msgctxt "page25.0"
+msgid "“…Geez. Nee-san, you’re so insignificant, but you won’t disappear from within me. You still torment me in my mind."
+msgstr "“…Of ya. Nee-san, o kadar önemsizsin ki ama yine de içimden kaybolmuyorsun. Zihnimde bana hala eziyet ediyorsun."
+
+#. ses: sak1616_sak_0070  (Sakura)
+#: 桜ルート十六日目-16.ks:308
+msgctxt "page25.1"
+msgid "So[line4]as long as you live, I can’t be free.”"
+msgstr "Bu yüzden[line4]sen yaşadığın sürece özgür olamam.”"
+
+#: 桜ルート十六日目-16.ks:312
+msgctxt "page26.0"
+msgid "Her voice is a light singsong, but the words are heavy as slime."
+msgstr "Sesi hafif, şarkı söyler gibi ama sözleri balçık kadar ağır."
+
+#: 桜ルート十六日目-16.ks:313
+msgctxt "page26.1"
+msgid "The contradiction proves her madness."
+msgstr "Bu çelişki onun deliliğini kanıtlıyor."
+
+#: 桜ルート十六日目-16.ks:314
+msgctxt "page26.2"
+msgid "The hostility in the cavern is a rhapsody of superiority and awe."
+msgstr "Mağaradaki düşmanlık, üstünlük ve huşu dolu bir rapsodi."
+
+#. ses: sak1616_rin_0080  (Rin)
+#: 桜ルート十六日目-16.ks:319
+msgctxt "page27.0"
+msgid "“…Oh. But you seem happy in spite of that. You killed Zouken and Assassin, so I should assume you killed Kirei as well."
+msgstr "“…Oh. Ama buna rağmen mutlu görünüyorsun. Zouken ve Assassin'i öldürdün, o halde Kirei'yi de öldürdüğünü varsaymalıyım."
+
+#. ses: sak1616_rin_0090  (Rin)
+#: 桜ルート十六日目-16.ks:321
+msgctxt "page27.1"
+msgid "What a performance for someone who hated killing… are you getting used to murder now?”"
+msgstr "Öldürmekten nefret eden biri için ne performans… artık cinayete alışıyor musun?”"
+
+#. ses: sak1616_sak_0080  (Sakura)
+#: 桜ルート十六日目-16.ks:326
+msgctxt "page28.0"
+msgid "“Yes. Crushing people and eating them are no different."
+msgstr "“Evet. İnsanları ezmekle onları yemek arasında hiçbir fark yok."
+
+#. ses: sak1616_sak_0090  (Sakura)
+#: 桜ルート十六日目-16.ks:328
+msgctxt "page28.1"
+msgid "For people, it’s boring and meaningless if you don’t have fun, and [if exp=sf.gmature]it’s painful if you don’t eat[else]you get thirsty if you don’t drink[endif], right?"
+msgstr "İnsanlar için eğlenmezsen her şey sıkıcı ve anlamsız olur ve [if exp=sf.gmature]yemek yemezsen acı çekersin[else]su içmezsen susarsın[endif], değil mi?"
+
+#. ses: sak1616_sak_0100  (Sakura)
+#: 桜ルート十六日目-16.ks:330
+msgctxt "page28.2"
+msgid "It’s just the same. I’m the same as you. I’m just doing what everyone else’s doing.”"
+msgstr "Tıpkı onun gibi. Ben de seninle aynıyım. Sadece diğer herkesin yaptığını yapıyorum.”"
+
+#. ses: sak1616_rin_0100  (Rin)
+#: 桜ルート十六日目-16.ks:335
+msgctxt "page29.0"
+msgid "“[line3]Wait. Do you really mean that twisted logic?”"
+msgstr "“[line3]Bekle. Bu çarpık mantıkta gerçekten ciddi misin?”"
+
+#. ses: sak1616_sak_0110  (Sakura)
+#: 桜ルート十六日目-16.ks:337
+msgctxt "page29.1"
+msgid "“It’s not twisted logic. I’m not wrong."
+msgstr "“Çarpık mantık değil. Yanlış değilim."
+
+#. ses: sak1616_sak_0120  (Sakura)
+#: 桜ルート十六日目-16.ks:339
+msgctxt "page29.2"
+msgid "It’s different because I’ve gotten strong. I’m strong, so I’m different now.”"
+msgstr "Güçlendiğim için farklı. Güçlüyüm, o yüzden artık farklıyım.”"
+
+#. ses: sak1616_sak_0130  (Sakura)
+#: 桜ルート十六日目-16.ks:344
+msgctxt "page30.0"
+msgid "“I[line4]I’m strong. Everything’s forgiven if you’re strong."
+msgstr "“Ben[line4]Ben güçlüyüm. Güçlüysen her şey affedilir."
+
+#. ses: sak1616_sak_0140  (Sakura)
+#: 桜ルート十六日目-16.ks:346
+msgctxt "page30.1"
+msgid "…Yes. If I’m strong and no one can beat me, everything I’ve done will be forgiven. If I’m not myself, everything I’ve done couldn’t be helped…!”"
+msgstr "…Evet. Eğer güçlüysem ve kimse beni yenemezse, yaptığım her şey affedilecektir. Eğer kendim değilsem, yaptığım her şeyin önüne geçilemezdi…!”"
+
+#: 桜ルート十六日目-16.ks:350
+msgctxt "page31.0"
+msgid "A scream of rage."
+msgstr "Öfke dolu bir çığlık."
+
+#: 桜ルート十六日目-16.ks:351
+msgctxt "page31.1"
+msgid "It’s the complaint of a petulant child who can’t escape unless she believes in it."
+msgstr "Buna inanmadıkça kaçamayan hırçın bir çocuğun yakınması bu."
+
+#. ses: sak1616_sak_0150  (Sakura)
+#: 桜ルート十六日目-16.ks:356
+msgctxt "page32.0"
+msgid "“Do you understand, Nee-san? That’s what I’m going to become. That’s why I can kill anyone. It’s natural for me.”"
+msgstr "“Anlıyor musun, Nee-san? Olacağım şey bu. Bu yüzden herkesi öldürebilirim. Benim için doğal bu.”"
+
+#. ses: sak1616_rin_0110  (Rin)
+#: 桜ルート十六日目-16.ks:358
+msgctxt "page32.1"
+msgid "“……I see. So you’re going to take it out on everything you see? But what about Shirou? He still believes he can save you. Are you going to kill him too?”"
+msgstr "“……Anlıyorum. Demek hıncını gördüğün her şeyden çıkaracaksın? Peki ya Shirou? Seni kurtarabileceğine hala inanıyor. Onu da mı öldüreceksin?”"
+
+#. ses: sak1616_sak_0160  (Sakura)
+#: 桜ルート十六日目-16.ks:364
+msgctxt "page33.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十六日目-16.ks:366
+msgctxt "page33.1"
+msgid "The girl stiffens."
+msgstr "Kız donakalıyor."
+
+#: 桜ルート十六日目-16.ks:367
+msgctxt "page33.2"
+msgid "Rin’s question is her last obstacle."
+msgstr "Rin'in sorusu onun son engeli."
+
+#: 桜ルート十六日目-16.ks:368
+msgctxt "page33.3"
+msgid "…Her excitement cools down."
+msgstr "…Heyecanı yatışıyor."
+
+#: 桜ルート十六日目-16.ks:369
+msgctxt "page33.4"
+msgid "Thinking about him, she regains her [if exp=sf.gmature]sanity[else]hold on herself[endif]."
+msgstr "Onu düşününce [if exp=sf.gmature]akıl sağlığını[else]kendine hakimiyetini[endif] geri kazanıyor."
+
+#: 桜ルート十六日目-16.ks:373
+msgctxt "page34.0"
+msgid "A serene smile crosses her face."
+msgstr "Yüzünden dingin bir gülümseme geçiyor."
+
+#. ses: sak1616_sak_0170  (Sakura)
+#: 桜ルート十六日目-16.ks:376
+msgctxt "page34.1"
+msgid "“Yes. Senpai’s no exception."
+msgstr "“Evet. Senpai de bir istisna değil."
+
+#. ses: sak1616_sak_0180  (Sakura)
+#: 桜ルート十六日目-16.ks:378
+msgctxt "page34.2"
+msgid "No[line3]he’s the only one I want to kill, Nee-san."
+msgstr "Hayır[line3]öldürmek istediğim tek kişi o, Nee-san."
+
+#. ses: sak1616_sak_0190  (Sakura)
+#: 桜ルート十六日目-16.ks:380
+msgctxt "page34.3"
+msgid "…Yes. I quickly[line4]”"
+msgstr "…Evet. Bir an önce[line4]”"
+
+#. ses: sak1616_sak_0200  (Sakura)
+#. ortali metin (@align)
+#: 桜ルート十六日目-16.ks:395
+msgctxt "page35.0"
+msgid "[line4]Want to swallow Senpai too."
+msgstr "[line4]Senpai'yi de yutmak istiyorum."
+
+#: 桜ルート十六日目-16.ks:404
+msgctxt "page36.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-16.ks:405
+msgctxt "page36.1"
+msgid "Matou Sakura’s reply shows that she is beyond help."
+msgstr "Matou Sakura'nın cevabı, artık kurtarılamayacak noktada olduğunu gösteriyor."
+
+#: 桜ルート十六日目-16.ks:406
+msgctxt "page36.2"
+msgid "Rin grips the gem sword and gauges the distance between them."
+msgstr "Rin mücevher kılıcını kavrıyor ve aralarındaki mesafeyi ölçüyor."
+
+#. ses: sak1616_rin_0120  (Rin)
+#: 桜ルート十六日目-16.ks:411
+msgctxt "page37.0"
+msgid "“…Hmph. What about taking Angra Mainyu with you?"
+msgstr "“…Hıh. Peki ya Angra Mainyu'yu da yanında götürmeye ne dersin?"
+
+#. ses: sak1616_rin_0130  (Rin)
+#: 桜ルート十六日目-16.ks:413
+msgctxt "page37.1"
+msgid "I knew you were stupid, but I didn’t think you were this stupid. You let yourself be swallowed, and you’ve already stopped being human.”"
+msgstr "Aptal olduğunu biliyordum ama bu kadar aptal olduğunu sanmıyordum. Kendini yutulmaya bıraktın ve insan olmaktan çoktan çıktın.”"
+
+#: 桜ルート十六日目-16.ks:415
+msgctxt "page37.2"
+msgid "A voice filled with clear hostility."
+msgstr "Açık bir düşmanlıkla dolu bir ses."
+
+#: 桜ルート十六日目-16.ks:416
+msgctxt "page37.3"
+msgid "As the supervisor of this land, Tohsaka Rin acknowledges her own sister as “evil”."
+msgstr "Bu toprakların gözetmeni olarak Tohsaka Rin, kendi kız kardeşini “kötülük” olarak kabul ediyor."
+
+#. ses: sak1616_sak_0210  (Sakura)
+#: 桜ルート十六日目-16.ks:422
+msgctxt "page38.0"
+msgid "“[line4]Fuh. You’re bluffing. Please be honest with yourself, Nee-san."
+msgstr "“[line4]Fuh. Blöf yapıyorsun. Lütfen kendine karşı dürüst ol, Nee-san."
+
+#. ses: sak1616_sak_0220  (Sakura)
+#: 桜ルート十六日目-16.ks:424
+msgctxt "page38.1"
+msgid "You’re envious of this great power, right? You’re jealous, right? That’s why you came to kill me even though you can’t."
+msgstr "Bu büyük gücü kıskanıyorsun, değil mi? İmreniyorsun, değil mi? Yapamayacağın halde beni öldürmeye gelmenin sebebi bu."
+
+#. ses: sak1616_sak_0230  (Sakura)
+#: 桜ルート十六日目-16.ks:426
+msgctxt "page38.2"
+msgid "……Yes. You’re going to take him away from me so you can keep the happiness to yourself.”"
+msgstr "……Evet. Mutluluğu kendine saklayabilmek için onu benden alacaksın.”"
+
+#: 桜ルート十六日目-16.ks:448
+msgctxt "page39.0"
+msgid "The shadows stand up."
+msgstr "Gölgeler ayağa kalkıyor."
+
+#: 桜ルート十六日目-16.ks:449
+msgctxt "page39.1"
+msgid "A magic of absorption, a bundle of magical energy that matches a Servant’s Noble Phantasm."
+msgstr "Bir emilim büyüsü, bir Hizmetkarın Asil İmgesine denk bir Büyü Enerjisi demeti."
+
+#: 桜ルート十六日目-16.ks:450
+msgctxt "page39.2"
+msgid "Not one, but many rise up to attack."
+msgstr "Tek bir tane değil, pek çoğu saldırmak için yükseliyor."
+
+#. ses: sak1616_sak_0240  (Sakura)
+#: 桜ルート十六日目-16.ks:463
+msgctxt "page40.0"
+msgid "“I won’t give it to you. This is my power. All I’m going to give you is regret and despair."
+msgstr "“Onu sana vermeyeceğim. Bu benim gücüm. Sana vereceğim tek şey pişmanlık ve umutsuzluk."
+
+#. ses: sak1616_sak_0250  (Sakura)
+#: 桜ルート十六日目-16.ks:465
+msgctxt "page40.1"
+msgid "I’ll slowly show you what I mean.”"
+msgstr "Ne demek istediğimi sana yavaşça göstereceğim.”"
+
+#: 桜ルート十六日目-16.ks:476
+msgctxt "page40.2"
+msgid "There are four figures."
+msgstr "Dört figür var."
+
+#: 桜ルート十六日目-16.ks:477
+msgctxt "page40.3"
+msgid "They reach out for the small person beneath them like giants protecting the girl."
+msgstr "Kızı koruyan devler gibi altlarındaki küçük insana doğru uzanıyorlar."
+
+#. ses: sak1616_sak_0260  (Sakura)
+#: 桜ルート十六日目-16.ks:493
+msgctxt "page41.0"
+msgid "“[line4]I’ll show you the difference in our powers, Nee-san."
+msgstr "“[line4]Sana güçlerimiz arasındaki farkı göstereceğim, Nee-san."
+
+#. ses: sak1616_sak_0270  (Sakura)
+#: 桜ルート十六日目-16.ks:495
+msgctxt "page41.1"
+msgid "Nobody’s going to come help you this time. You can drown in me like a bug in a lake.”"
+msgstr "Bu sefer kimse yardımına gelmeyecek. Bir göldeki böcek gibi içimde boğulabilirsin.”"
+
+#: 桜ルート十六日目-16.ks:503
+msgctxt "page41.2"
+msgid "The towering shadows attack her."
+msgstr "Devasa gölgeler ona saldırıyor."
+
+#: 桜ルート十六日目-16.ks:504
+msgctxt "page41.3"
+msgid "A titanic power that can neither be blocked nor dodged swallows Tohsaka Rin."
+msgstr "Ne engellenebilen ne de kaçınılabilen muazzam bir güç, Tohsaka Rin'i yutuyor."
+

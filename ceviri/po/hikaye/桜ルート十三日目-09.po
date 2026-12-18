@@ -1,0 +1,617 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十三日目-09.ks:11
+msgctxt "page0.0"
+msgid "The clock ticks."
+msgstr "Saat tik taklıyor."
+
+#: 桜ルート十三日目-09.ks:12
+msgctxt "page0.1"
+msgid "It’s past nine o’clock."
+msgstr "Saat dokuzu geçmiş."
+
+#: 桜ルート十三日目-09.ks:13
+msgctxt "page0.2"
+msgid "It’s been two hours since I carried Sakura in from where she’d collapsed by the entrance."
+msgstr "Sakura'yı girişte yığıldığı yerden içeri taşıyalı iki saat oldu."
+
+#: 桜ルート十三日目-09.ks:14
+msgctxt "page0.3"
+msgid "Function is finally returning to my numbed mind."
+msgstr "Uyuşmuş zihnim sonunda işlev kazanıyor."
+
+#. ses: sak1309_iri_0000  (Illya)
+#: 桜ルート十三日目-09.ks:19
+msgctxt "page1.0"
+msgid "“Have you calmed down, Shirou?”"
+msgstr "“Sakinleştin mi, Shirou?”"
+
+#. ses: sak1309_shi_0000  (Shirou)
+#: 桜ルート十三日目-09.ks:21
+msgctxt "page1.1"
+msgid "“[line4]Yeah, I’m fine now. I’m sorry for worrying you, Illya. I don’t remember what happened the last two hours, so I don’t remember what kind of stupid things I may have done.”"
+msgstr "“[line4]Evet, şimdi iyiyim. Seni endişelendirdiğim için özür dilerim, Illya. Son iki saatte ne olduğunu hatırlamıyorum, o yüzden ne gibi aptalca şeyler yapmış olabileceğimi de hatırlamıyorum.”"
+
+#. ses: sak1309_iri_0010  (Illya)
+#: 桜ルート十三日目-09.ks:26
+msgctxt "page2.0"
+msgid "“Hmm, you didn’t do anything. You carried Sakura inside, then held her hand while Rin treated her. [if exp=sf.gmature]She didn’t have any external wounds, and[else]Then[endif] you just sat down once you found out it was only a high fever.”"
+msgstr "“Hmm, hiçbir şey yapmadın. Sakura'yı içeri taşıdın, sonra Rin onu tedavi ederken elini tuttun. [if exp=sf.gmature]Dışarıdan hiçbir yarası yoktu ve[else]Sonra[endif] sadece yüksek ateş olduğunu öğrenince oturdun.”"
+
+#. ses: sak1309_shi_0010  (Shirou)
+#: 桜ルート十三日目-09.ks:30
+msgctxt "page3.0"
+msgid "“I see. Where’s Tohsaka? I think she took Sakura to her room.”"
+msgstr "“Anlıyorum. Tohsaka nerede? Sakura'yı odasına götürmüş olmalı.”"
+
+#. ses: sak1309_iri_0020  (Illya)
+#: 桜ルート十三日目-09.ks:33
+msgctxt "page3.1"
+msgid "“Rin was checking out the closet earlier."
+msgstr "“Rin biraz önce dolaba bakıyordu."
+
+#. ses: sak1309_iri_0030  (Illya)
+#: 桜ルート十三日目-09.ks:36
+msgctxt "page3.2"
+msgid "Oh, she must’ve been looking for Sakura’s clothes. She was dirty, so you have to change her clothes before you can put her to bed.”"
+msgstr "Oh, Sakura'nın kıyafetlerini arıyor olmalı. Kirliydi, yatağa yatırmadan önce kıyafetlerini değiştirmek gerek.”"
+
+#: 桜ルート十三日目-09.ks:39
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-09.ks:40
+msgctxt "page4.1"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: 桜ルート十三日目-09.ks:41
+msgctxt "page4.2"
+msgid "It makes sense, now that she says it."
+msgstr "Söyleyince mantıklı geliyor."
+
+#: 桜ルート十三日目-09.ks:42
+msgctxt "page4.3"
+msgid "…Then I must still be in the living room because…"
+msgstr "…O zaman hâlâ oturma odasında olmamın sebebi…"
+
+#. ses: sak1309_rin_0000  (Rin)
+#: 桜ルート十三日目-09.ks:53
+msgctxt "page4.4"
+msgid "“Hey. Why are you following us when I’m about to change her clothes?”"
+msgstr "“Hey. Ben kıyafetlerini değiştirecekken neden peşimizden geliyorsun?”"
+
+#: 桜ルート十三日目-09.ks:61
+msgctxt "page4.5"
+msgid "Tohsaka probably said something like that to me."
+msgstr "Tohsaka muhtemelen bana böyle bir şey söylemiştir."
+
+#. ses: sak1309_shi_0020  (Shirou)
+#: 桜ルート十三日目-09.ks:66
+msgctxt "page5.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: 桜ルート十三日目-09.ks:67
+msgctxt "page5.1"
+msgid "Sakura and I are[if exp=sf.gtext=='realta'], well… closer than her and Tohsaka in a sense[else] in a relationship[endif], so I should be able to change her clothes."
+msgstr "Sakura ve ben[if exp=sf.gtext=='realta'], şey… bir bakıma onun ve Tohsaka'nın olduğundan daha yakınız[else] ilişki içindeyiz[endif], yani kıyafetlerini ben de değiştirebilirim."
+
+#: 桜ルート十三日目-09.ks:68
+msgctxt "page5.2"
+msgid "I can, but I think it’s different to get naked out of your will and having someone take your clothes off when you’re unconscious."
+msgstr "Değiştirebilirim ama kendi isteğinle soyunmakla baygınken birinin kıyafetlerini çıkarması farklı bir şey diye düşünüyorum."
+
+#: 桜ルート十三日目-09.ks:69
+msgctxt "page5.3"
+msgid "I’d be embarrassed if somebody changed my clothes while I was sleeping, so Tohsaka’s completely right."
+msgstr "Uyurken biri kıyafetlerimi değiştirse utanırdım, o yüzden Tohsaka'nın tamamen haklı."
+
+#. ses: sak1309_shi_0030  (Shirou)
+#: 桜ルート十三日目-09.ks:74
+msgctxt "page6.0"
+msgid "“[line4]So I’ve been waiting for two hours, huh? I might’ve been in a panic, but…”"
+msgstr "“[line4]Yani iki saattir bekliyorum, ha? Panikte olmuş olabilirim ama…”"
+
+#: 桜ルート十三日目-09.ks:76
+msgctxt "page6.1"
+msgid "I feel very stupid."
+msgstr "Kendimi çok aptal hissediyorum."
+
+#: 桜ルート十三日目-09.ks:77
+msgctxt "page6.2"
+msgid "What’s going on?"
+msgstr "Neler oluyor?"
+
+#: 桜ルート十三日目-09.ks:78
+msgctxt "page6.3"
+msgid "There are many things I have to think about."
+msgstr "Düşünmem gereken birçok şey var."
+
+#: 桜ルート十三日目-09.ks:79
+msgctxt "page6.4"
+msgid "Sakura’s well-being."
+msgstr "Sakura'nın iyiliği."
+
+#: 桜ルート十三日目-09.ks:80
+msgctxt "page6.5"
+msgid "The big meal the enemy had last night."
+msgstr "Düşmanın dün gece yediği büyük öğün."
+
+#: 桜ルート十三日目-09.ks:84
+msgctxt "page7.0"
+msgid "…No, that can come later."
+msgstr "…Hayır, o sonra olabilir."
+
+#: 桜ルート十三日目-09.ks:85
+msgctxt "page7.1"
+msgid "I should be thinking about why Sakura was collapsed outside when we went to sleep together[line4]"
+msgstr "Birlikte uyumaya gittiğimizde Sakura'nın neden dışarıda yığıldığını düşünmeliyim[line4]"
+
+#: 桜ルート十三日目-09.ks:97
+msgctxt "page8.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十三日目-09.ks:98
+msgctxt "page8.1"
+msgid "I feel sick."
+msgstr "Midem bulanıyor."
+
+#: 桜ルート十三日目-09.ks:99
+msgctxt "page8.2"
+msgid "My mind refuses to think."
+msgstr "Aklım düşünmeyi reddediyor."
+
+#: 桜ルート十三日目-09.ks:100
+msgctxt "page8.3"
+msgid "The blank two hours."
+msgstr "Boş iki saat."
+
+#: 桜ルート十三日目-09.ks:101
+msgctxt "page8.4"
+msgid "My body remembers that I’ve been pondering that problem for all that time."
+msgstr "Bedenim bunca zaman o sorunu düşünüp durduğumu hatırlıyor."
+
+#. ses: sak1309_iri_0040  (Illya)
+#: 桜ルート十三日目-09.ks:106
+msgctxt "page9.0"
+msgid "“Shirou. Don’t try to remember something you can’t."
+msgstr "“Shirou. Hatırlayamayacağın şeyi hatırlamaya çalışma."
+
+#. ses: sak1309_iri_0050  (Illya)
+#: 桜ルート十三日目-09.ks:108
+msgctxt "page9.1"
+msgid "You didn’t forget it, but it went away. There’s only pain even if you try to find what’s not there.”"
+msgstr "Onu unutmadın, o gitti. Orada olmayanı bulmaya çalışırsan sadece acı çekersin.”"
+
+#. ses: sak1309_shi_0040  (Shirou)
+#: 桜ルート十三日目-09.ks:114
+msgctxt "page9.2"
+msgid "“Eh[line4]Illya?”"
+msgstr "“Ha[line4]Illya?”"
+
+#. ses: sak1309_iri_0060  (Illya)
+#: 桜ルート十三日目-09.ks:117
+msgctxt "page9.3"
+msgid "“…It’s nothing. I was just talking to myself, so forget it.”"
+msgstr "“…Bir şey değil. Sadece kendi kendime konuşuyordum, unut gitsin.”"
+
+#: 桜ルート十三日目-09.ks:119
+msgctxt "page9.4"
+msgid "Illya looks away and shuts her mouth."
+msgstr "Illya başka tarafa bakıp susuyor."
+
+#: 桜ルート十三日目-09.ks:122
+msgctxt "page10.0"
+msgid "A few minutes after that."
+msgstr "Bunun birkaç dakika sonrası."
+
+#: 桜ルート十三日目-09.ks:123
+msgctxt "page10.1"
+msgid "When the clock is about to strike ten…"
+msgstr "Saat ona vurmak üzereyken…"
+
+#. ses: sak1309_rin_0010  (Rin)
+#: 桜ルート十三日目-09.ks:129
+msgctxt "page10.2"
+msgid "“Thanks for waiting. Sakura’s awake now.”"
+msgstr "“Beklettiğim için sağ ol. Sakura uyandı.”"
+
+#: 桜ルート十三日目-09.ks:130
+msgctxt "page10.3"
+msgid "Tohsaka enters, acting like nothing’s happened."
+msgstr "Tohsaka hiçbir şey olmamış gibi davranarak içeri giriyor."
+
+#. ses: sak1309_shi_0050  (Shirou)
+#: 桜ルート十三日目-09.ks:134
+msgctxt "page11.0"
+msgid "“…Tohsaka. Is Sakura all right?”"
+msgstr "“…Tohsaka. Sakura iyi mi?”"
+
+#. ses: sak1309_rin_0020  (Rin)
+#: 桜ルート十三日目-09.ks:137
+msgctxt "page11.1"
+msgid "“I don’t know. You should go ask her yourself. There’s nothing for me to say.”"
+msgstr "“Bilmiyorum. Git kendin sor. Benim söyleyecek bir şeyim yok.”"
+
+#. ses: sak1309_shi_0060  (Shirou)
+#: 桜ルート十三日目-09.ks:140
+msgctxt "page11.2"
+msgid "“…All right. I’m going.”"
+msgstr "“…Tamam. Gidiyorum.”"
+
+#: 桜ルート十三日目-09.ks:141
+msgctxt "page11.3"
+msgid "I get up."
+msgstr "Kalktım."
+
+#: 桜ルート十三日目-09.ks:142
+msgctxt "page11.4"
+msgid "I leave Illya and Tohsaka in the living room and head to Sakura’s room."
+msgstr "Illya ve Tohsaka'yı oturma odasında bırakıp Sakura'nın odasına gidiyorum."
+
+#. ses: sak1309_sak_0000  (Sakura)
+#: 桜ルート十三日目-09.ks:156
+msgctxt "page12.0"
+msgid "“Good. You’re here, Senpai.”"
+msgstr "“İyi. Geldin, Senpai.”"
+
+#: 桜ルート十三日目-09.ks:157
+msgctxt "page12.1"
+msgid "Sakura is breathing hard."
+msgstr "Sakura güçlükle nefes alıyor."
+
+#: 桜ルート十三日目-09.ks:158
+msgctxt "page12.2"
+msgid "But she speaks the instant she sees me."
+msgstr "Ama beni gördüğü an konuşuyor."
+
+#. ses: sak1309_shi_0070  (Shirou)
+#: 桜ルート十三日目-09.ks:162
+msgctxt "page13.0"
+msgid "“Of course I’ll come, you idiot. I’ll go anywhere for you if you collapse. Tohsaka got the job this time, but it’s me that should be treating you.”"
+msgstr "“Tabii ki gelirim, aptal. Sen yığılırsan her yere gelirim. Bu sefer işi Tohsaka aldı ama seni tedavi etmesi gereken bendim.”"
+
+#: 桜ルート十三日目-09.ks:165
+msgctxt "page14.0"
+msgid "I get the chair and sit down."
+msgstr "Sandalyeyi alıp oturuyorum."
+
+#: 桜ルート十三日目-09.ks:166
+msgctxt "page14.1"
+msgid "I try to sit level with Sakura, who’s lying on the bed."
+msgstr "Yatakta uzanan Sakura'yla aynı hizada oturmaya çalışıyorum."
+
+#. ses: sak1309_shi_0080  (Shirou)
+#: 桜ルート十三日目-09.ks:170
+msgctxt "page15.0"
+msgid "“So, how are you doing? Tohsaka didn’t tell me anything.”"
+msgstr "“Peki, nasılsın? Tohsaka bana bir şey söylemedi.”"
+
+#. ses: sak1309_sak_0010  (Sakura)
+#: 桜ルート十三日目-09.ks:172
+msgctxt "page15.1"
+msgid "“Oh, I see. So Nee-san is keeping quiet.”"
+msgstr "“Oh, anlıyorum. Demek Nee-san sessiz kalıyor.”"
+
+#. ses: sak1309_shi_0090  (Shirou)
+#: 桜ルート十三日目-09.ks:176
+msgctxt "page16.0"
+msgid "“No. She said I should ask you. She’s being considerate, huh?”"
+msgstr "“Hayır. Sana sormam gerektiğini söyledi. Düşünceli davranıyor, ha?”"
+
+#. ses: sak1309_sak_0020  (Sakura)
+#: 桜ルート十三日目-09.ks:178
+msgctxt "page16.1"
+msgid "“Oh, you seem happy, Senpai. I thought so for a while, but you like the strict part of Nee-san, right?”"
+msgstr "“Oh, mutlu görünüyorsun, Senpai. Bir süredir düşünüyordum, sen Nee-san'ın o sert tarafını seviyorsun, değil mi?”"
+
+#. ses: sak1309_shi_0100  (Shirou)
+#: 桜ルート十三日目-09.ks:182
+msgctxt "page17.0"
+msgid "“[line4]Y-You idiot, that’s not true!"
+msgstr "“[line4]S-Sen aptal, öyle bir şey yok!"
+
+#. ses: sak1309_shi_0110  (Shirou)
+#: 桜ルート十三日目-09.ks:184
+msgctxt "page17.1"
+msgid "Tohsaka’s a steady girl, but I don’t want to deal with that all the time. First of all, we can’t manage unless she’s considerate at times like these.”"
+msgstr "Tohsaka sağlam bir kız ama sürekli onunla uğraşmak istemem. Her şeyden önce, böyle zamanlarda düşünceli olmazsa idare edemeyiz.”"
+
+#: 桜ルート十三日目-09.ks:187
+msgctxt "page18.0"
+msgid "Sakura nods, smiling."
+msgstr "Sakura gülümseyerek başını sallıyor."
+
+#: 桜ルート十三日目-09.ks:188
+msgctxt "page18.1"
+msgid "Her satisfied expression dispels my uneasiness somewhat."
+msgstr "Memnun ifadesi huzursuzluğumu bir ölçüde dağıtıyor."
+
+#. ses: sak1309_shi_0120  (Shirou)
+#: 桜ルート十三日目-09.ks:193
+msgctxt "page19.0"
+msgid "“…Good. I guess you’re all right. What was Tohsaka saying, Sakura?”"
+msgstr "“…İyi. Sanırım iyisin. Tohsaka ne diyordu, Sakura?”"
+
+#. ses: sak1309_sak_0030  (Sakura)
+#: 桜ルート十三日目-09.ks:195
+msgctxt "page19.1"
+msgid "“Um, I’m just exhausted and malnourished, with a light fever."
+msgstr "“Şey, sadece bitkinim ve yetersiz beslenmişim, hafif ateşim var."
+
+#. ses: sak1309_sak_0040  (Sakura)
+#: 桜ルート十三日目-09.ks:197
+msgctxt "page19.2"
+msgid "There’s nothing to worry about if I’m resting, so she told me I have to stay in bed all day.”"
+msgstr "Dinlenirsem endişelenecek bir şey yok, o yüzden gün boyu yatakta kalmam gerektiğini söyledi.”"
+
+#: 桜ルート十三日目-09.ks:200
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-09.ks:201
+msgctxt "page20.1"
+msgid "She’s still breathing hard."
+msgstr "Hâlâ güçlükle nefes alıyor."
+
+#: 桜ルート十三日目-09.ks:202
+msgctxt "page20.2"
+msgid "…Just lying there must be painful."
+msgstr "…Sadece uzanmak bile acı verici olmalı."
+
+#: 桜ルート十三日目-09.ks:203
+msgctxt "page20.3"
+msgid "She’s probably trying to breathe normally so she doesn’t worry me."
+msgstr "Muhtemelen beni endişelendirmemek için normal nefes almaya çalışıyor."
+
+#. ses: sak1309_shi_0130  (Shirou)
+#: 桜ルート十三日目-09.ks:207
+msgctxt "page21.0"
+msgid "“I see. Then keep resting. Um, you have enough magical energy, right?”"
+msgstr "“Anlıyorum. O zaman dinlenmeye devam et. Şey, büyü enerjin yeterli, değil mi?”"
+
+#. ses: sak1309_sak_0050  (Sakura)
+#: 桜ルート十三日目-09.ks:211
+msgctxt "page21.1"
+msgid "“Oh… y-yes! U-Um, [if exp=sf.ghentai]you were amazing last night, so I have enough[else]thanks to you, I’m fine[endif].”"
+msgstr "“Oh… e-evet! Ş-Şey, [if exp=sf.ghentai]dün gece harikaydın, o yüzden yeterli[else]sayende iyiyim[endif].”"
+
+#: 桜ルート十三日目-09.ks:214
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-09.ks:215
+msgctxt "page22.1"
+msgid "Even though I’m the one that asked, I still blush."
+msgstr "Soran ben olsam da yine de kızarıyorum."
+
+#: 桜ルート十三日目-09.ks:216
+msgctxt "page22.2"
+msgid "…But this is something I have to know."
+msgstr "…Ama bunu bilmem gerek."
+
+#. ses: sak1309_shi_0140  (Shirou)
+#: 桜ルート十三日目-09.ks:220
+msgctxt "page23.0"
+msgid "“Then you’ll get well right away if you eat something good and nutritious. I’ll put in my best efforts for today’s lunch.”"
+msgstr "“O zaman güzel ve besleyici bir şey yersen hemen iyileşirsin. Bugünkü öğle yemeği için elimden geleni yapacağım.”"
+
+#: 桜ルート十三日目-09.ks:221
+msgctxt "page23.1"
+msgid "I roll up my sleeve in a show of confidence."
+msgstr "Kendinden emin görünmek için kolumu sıvıyorum."
+
+#: 桜ルート十三日目-09.ks:222
+msgctxt "page23.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak1309_sak_0060  (Sakura)
+#: 桜ルート十三日目-09.ks:228
+msgctxt "page24.0"
+msgid "“…I’m sorry. I should be cooking for you."
+msgstr "“…Özür dilerim. Sana yemek yapması gereken benim."
+
+#. ses: sak1309_sak_0070  (Sakura)
+#: 桜ルート十三日目-09.ks:230
+msgctxt "page24.1"
+msgid "…If I could just stand up, I could help you. I hate that I can’t even do that.”"
+msgstr "…Ayağa kalkabilsem sana yardım edebilirdim. Bunu bile yapamamaktan nefret ediyorum.”"
+
+#: 桜ルート十三日目-09.ks:231
+msgctxt "page24.2"
+msgid "…It seems my words hurt her."
+msgstr "…Sözlerim onu incitmiş gibi."
+
+#: 桜ルート十三日目-09.ks:234
+msgctxt "page25.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-09.ks:235
+msgctxt "page25.1"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十三日目-09.ks:236
+msgctxt "page25.2"
+msgid "Sakura is concerned about her role."
+msgstr "Sakura rolü konusunda endişeli."
+
+#: 桜ルート十三日目-09.ks:237
+msgctxt "page25.3"
+msgid "She knows she can’t do anything, so she just tries to be the normal Matou Sakura."
+msgstr "Hiçbir şey yapamayacağını biliyor, o yüzden sadece normal Matou Sakura olmaya çalışıyor."
+
+#: 桜ルート十三日目-09.ks:238
+msgctxt "page25.4"
+msgid "But she can’t even manage something as simple as that."
+msgstr "Ama bu kadar basit bir şeyi bile başaramıyor."
+
+#. ses: sak1309_shi_0150  (Shirou)
+#: 桜ルート十三日目-09.ks:242
+msgctxt "page26.0"
+msgid "“Well, just bear it for now. A sick person has to rest like one. After all, I’m going to leave you in charge of breakfast, lunch, and dinner once you get well. You’ll regret not resting more then.”"
+msgstr "“Şey, şimdilik katlan. Hasta biri hasta gibi dinlenmeli. Sonuçta iyileştiğinde kahvaltı, öğle ve akşam yemeğini sana bırakacağım. O zaman daha çok dinlenmediğine pişman olursun.”"
+
+#: 桜ルート十三日目-09.ks:245
+msgctxt "page27.0"
+msgid "I jokingly say what I plan to do."
+msgstr "Yapmayı planladığım şeyi şaka yollu söylüyorum."
+
+#: 桜ルート十三日目-09.ks:246
+msgctxt "page27.1"
+msgid "…Yeah."
+msgstr "…Evet."
+
+#: 桜ルート十三日目-09.ks:247
+msgctxt "page27.2"
+msgid "I can leave her in charge of cooking for about half a year if that’ll please her."
+msgstr "Onu mutlu edecekse yarım yıl kadar yemek işini ona bırakabilirim."
+
+#. ses: sak1309_sak_0080  (Sakura)
+#: 桜ルート十三日目-09.ks:252
+msgctxt "page28.0"
+msgid "“[line4]Really? You can’t take it back later, okay?”"
+msgstr "“[line4]Gerçekten mi? Sonra geri alamazsın, tamam mı?”"
+
+#. ses: sak1309_shi_0160  (Shirou)
+#: 桜ルート十三日目-09.ks:254
+msgctxt "page28.1"
+msgid "“I’m serious. I won’t do anything for at least half a year."
+msgstr "“Ciddiyim. En az yarım yıl hiçbir şey yapmayacağım."
+
+#. ses: sak1309_shi_0170  (Shirou)
+#: 桜ルート十三日目-09.ks:256
+msgctxt "page28.2"
+msgid "Well, I’d like to at least keep watch on the food on the gas burner when you need help.”"
+msgstr "Şey, yardıma ihtiyacın olduğunda en azından ocaktaki yemeğe göz kulak olmak isterim.”"
+
+#: 桜ルート十三日目-09.ks:257
+msgctxt "page28.3"
+msgid "I’ve been standing in the kitchen for eight years."
+msgstr "Sekiz yıldır mutfakta duruyorum."
+
+#: 桜ルート十三日目-09.ks:258
+msgctxt "page28.4"
+msgid "I don’t feel at ease unless I’m holding a pan or something."
+msgstr "Elimde bir tava falan olmadan rahat hissetmiyorum."
+
+#. ses: sak1309_sak_0090  (Sakura)
+#: 桜ルート十三日目-09.ks:262
+msgctxt "page29.0"
+msgid "“Okay, then it’s a promise. Please eat my meals once I get well.”"
+msgstr "“Tamam, o zaman söz. İyileştiğimde yemeklerimi yersin lütfen.”"
+
+#. ses: sak1309_shi_0180  (Shirou)
+#: 桜ルート十三日目-09.ks:264
+msgctxt "page29.1"
+msgid "“Yeah. I’ll promise you all you want.”"
+msgstr "“Evet. İstediğin kadar söz veririm.”"
+
+#: 桜ルート十三日目-09.ks:268
+msgctxt "page30.0"
+msgid "I get up."
+msgstr "Kalktım."
+
+#: 桜ルート十三日目-09.ks:269
+msgctxt "page30.1"
+msgid "I can’t keep talking to her and tire her."
+msgstr "Onunla konuşmaya devam edip yoramam."
+
+#: 桜ルート十三日目-09.ks:270
+msgctxt "page30.2"
+msgid "We were able to talk, and I know Sakura’s doing fine."
+msgstr "Konuşabildik ve Sakura'nın iyi olduğunu biliyorum."
+
+#: 桜ルート十三日目-09.ks:271
+msgctxt "page30.3"
+msgid "I should let her rest now."
+msgstr "Şimdi dinlenmesine izin vermeliyim."
+
+#. ses: sak1309_shi_0190  (Shirou)
+#: 桜ルート十三日目-09.ks:276
+msgctxt "page31.0"
+msgid "“Then I’ll see you later. I’ll come here again during lunch, so sleep until then.”"
+msgstr "“O zaman sonra görüşürüz. Öğle yemeğinde yine geleceğim, o zamana kadar uyu.”"
+
+#: 桜ルート十三日目-09.ks:277
+msgctxt "page31.1"
+msgid "I step away from the bed."
+msgstr "Yataktan uzaklaşıyorum."
+
+#: 桜ルート十三日目-09.ks:278
+msgctxt "page31.2"
+msgid "Sakura nods silently."
+msgstr "Sakura sessizce başını sallıyor."
+
+#. ses: sak1309_shi_0200  (Shirou)
+#: 桜ルート十三日目-09.ks:282
+msgctxt "page32.0"
+msgid "“Oh yeah, Sakura.”"
+msgstr "“Oh evet, Sakura.”"
+
+#: 桜ルート十三日目-09.ks:283
+msgctxt "page32.1"
+msgid "I stop at the door and call out to her without turning around."
+msgstr "Kapıda durup arkamı dönmeden ona sesleniyorum."
+
+#. ses: sak1309_sak_0100  (Sakura)
+#: 桜ルート十三日目-09.ks:287
+msgctxt "page33.0"
+msgid "“Yes? What is it, Senpai?”"
+msgstr "“Evet? Ne oldu, Senpai?”"
+
+#. ses: sak1309_shi_0210  (Shirou)
+#: 桜ルート十三日目-09.ks:289
+msgctxt "page33.1"
+msgid "“Oh, I was wondering why you were collapsed in front of the house."
+msgstr "“Oh, evin önünde neden yığılmış olduğunu merak ediyordum."
+
+#. ses: sak1309_shi_0220  (Shirou)
+#: 桜ルート十三日目-09.ks:291
+msgctxt "page33.2"
+msgid "You were sleeping in my room, right?”"
+msgstr "Benim odamda uyuyordun, değil mi?”"
+
+#: 桜ルート十三日目-09.ks:293
+msgctxt "page33.3"
+msgid "I try to ask as naturally as I can."
+msgstr "Olabildiğince doğal sormaya çalışıyorum."
+
+#: 桜ルート十三日目-09.ks:294
+msgctxt "page33.4"
+msgid "After a faint gasp…"
+msgstr "Hafif bir soluktan sonra…"
+
+#. ses: sak1309_sak_0110  (Sakura)
+#: 桜ルート十三日目-09.ks:298
+msgctxt "page34.0"
+msgid "“I was taking a morning walk. I woke up early, so I went outside, but then I collapsed."
+msgstr "“Sabah yürüyüşüne çıkmıştım. Erken uyandım, dışarı çıktım ama sonra yığıldım."
+
+#. ses: sak1309_sak_0120  (Sakura)
+#: 桜ルート十三日目-09.ks:300
+msgctxt "page34.1"
+msgid "Nee-san’s right. I shouldn’t be going outside right now.”"
+msgstr "Nee-san haklı. Şu an dışarı çıkmamam gerek.”"
+
+#: 桜ルート十三日目-09.ks:302
+msgctxt "page34.2"
+msgid "…She replies as naturally as I asked her."
+msgstr "…Tıpkı sorduğum kadar doğal cevap veriyor."
+

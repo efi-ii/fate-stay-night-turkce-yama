@@ -1,0 +1,86 @@
+﻿FATE/STAY NIGHT RÉALTA NUA — TÜRKÇE YAMA
+=========================================
+Türkçe yama: efi Discord:efi_ii
+
+Hikâyenin tamamı (88.238 satır), menüler, arayüz ve oyun içi görseller Türkçedir.
+
+GEREKENLER
+----------
+Fate/stay night Réalta Nua (Ultimate Edition) kurulu olmalı. Oyunun nerede olduğu
+fark etmez: Steam klasörü, masaüstü, başka bir disk...
+Yama, oyunun 1.1.4 sürümüyle denenmiştir.
+
+Oyun klasörünü tanımak için: içinde şu dosyalar bulunur
+    Fate.exe, data.xp3, patch.xp3, patch_hd*.xp3, patch_lang_english.xp3
+
+
+KOLAY KURULUM (önerilen)
+------------------------
+1. Zip dosyasını bir klasöre çıkarın (zip'in içinden doğrudan çalıştırmayın).
+2. Kurulum.exe'yi çalıştırın.
+3. Kurucu oyunu bilgisayarınızda kendisi arar ve listeye koyar.
+   Bulamazsa oyun klasörünü (Fate.exe'nin olduğu klasör) kurucu penceresine
+   sürükleyip bırakın ya da "Gözat..." ile seçin.
+   (Oyun klasörünü veya Fate.exe'yi doğrudan Kurulum.exe'nin üstüne sürüklemek de olur.)
+4. "Türkçe Yamayı Kur" düğmesine basın.
+
+Windows "Bilinmeyen yayımcı / Windows bilgisayarınızı korudu" uyarısı verirse:
+"Ek bilgi" → "Yine de çalıştır". Kurucu yalnızca patch_lang_turkish.xp3 dosyasını
+oyun klasörüne kopyalar, başka hiçbir şeye dokunmaz.
+"Yazma izni yok" derse: Kurulum.exe'ye sağ tık → "Yönetici olarak çalıştır".
+
+
+ELLE KURULUM (sürükle-bırak)
+----------------------------
+patch_lang_turkish.xp3 dosyasını oyun klasörüne (Fate.exe ve data.xp3'ün yanına)
+sürükleyip bırakın. Hepsi bu.
+
+
+OYUNU TÜRKÇE BAŞLATMA
+---------------------
+Oyunu her zamanki gibi açın (Fate.exe ya da Steam'den Oyna).
+- Windows diliniz Türkçe ise oyun kendiliğinden Türkçe açılır.
+- Değilse: oyun penceresinin üstündeki menü çubuğundan  Language → Türkçe  seçin.
+  Tam ekranda menü çubuğu için F10'a basın veya fareyi ekranın en üstüne götürün.
+- Dili ana menüdeyken değiştirmeniz önerilir.
+- Yazı tipi ayarı dile göre ayrı tutulur; isterseniz Türkçe için yeniden seçin.
+
+
+ANDROID (Kirikiroid2 ile)
+-------------------------
+AYRINTILI ANLATIM: Android klasöründeki ANDROID_KURULUM.txt dosyasını okuyun.
+Android emülatöründe (Android 11) denendi ve çalıştı; gerçek telefonda sorun çıkarsa bildirin.
+Android 10 veya üstü gerekir.
+1. Android klasöründeki Kirikiroid2.apk dosyasını telefona kopyalayıp kurun.
+   Sonra telefon ayarlarından Kirikiroid2'ye "Tüm dosyaları yönetme" iznini verin.
+2. Oyun klasörünü (Fate.exe, data.xp3 ... olan klasör) telefona kopyalayın.
+   Yer kazanmak için patch_hd_1600.xp3 ve patch_hd_1920.xp3 dosyalarını kopyalamayabilirsiniz.
+3. Bu paketteki "Android" klasörünün İÇİNDEKİ xp3filter.tjs dosyasını oyun klasörüne koyun.
+4. patch_lang_turkish.xp3 dosyasını oyun klasörüne koyun ve adını
+       patch_lang_portuguese.xp3
+   olarak değiştirin. (Oyun, Android'de yalnızca belirli dil adlarını tanıyor; Türkçe bu adla
+   görünür. Menüde yine "Türkçe" yazar.)
+5. Kirikiroid2'yi açın, oyun klasöründeki data.xp3 dosyasını seçin.
+6. Oyun ilk açılışta Japonca başlar; dili şöyle değiştirin:
+   sağ alttaki ≡ düğmesi → soldaki menü simgesi → 言語(&Language) → &Türkçe
+   Oyun kendini yeniden başlatır ve Türkçe açılır. Bu ayar bir kez yapılır.
+   PC'deki kayıtlarınızla devam etmek isterseniz: PC'deki oyun klasöründe bulunan
+   faterealtanua_savedata klasörünün İÇİNDEKİLERİ telefondaki oyun klasörünün içindeki
+   savedata klasörüne kopyalayın (klasör yoksa oluşturun). Sonra dili yine bu menüden seçin.
+   Oyun yavaş çalışırsa Kirikiroid2 ayarlarında "Dec XP3" seçeneğini açın.
+
+iOS (iPhone / iPad): Bu oyunu çalıştıran bir uygulama yok; yama iOS'ta kullanılamaz.
+
+NOT: Yama, Fate/stay night Réalta Nua Ultimate Edition (Ultimate Patch v1.1.4) içindir.
+Diğer sürümlerde denenmemiştir.
+Steam'de satılan "Fate/stay night REMASTERED" ile çalışmaz.
+
+KALDIRMA
+--------
+Kurulum.exe → "Yamayı Kaldır"  veya oyun klasöründen patch_lang_turkish.xp3 dosyasını silin.
+Kayıt dosyalarınız etkilenmez.
+
+
+EK DOSYA
+----------
+EK: Akis_Semasi_TR.pdf = oyunun akış şemasının (Flowchart.pdf) Türkçe hali. Kurulum gerektirmez, istediğiniz yerde açabilirsiniz.

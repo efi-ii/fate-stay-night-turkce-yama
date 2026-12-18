@@ -1,0 +1,468 @@
+# Fate/stay night Realta Nua - 凛ルート十一日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十一日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十一日目-15.ks:16
+msgctxt "page0.0"
+msgid "The sun sets."
+msgstr "Güneş batıyor."
+
+#: 凛ルート十一日目-15.ks:17
+msgctxt "page0.1"
+msgid "The sun, which wasn’t even visible, sets and the dark sky gets even darker."
+msgstr "Zaten görünmeyen güneş batıyor ve karanlık gökyüzü daha da kararıyor."
+
+#. ses: rin1115_arc_0000  (Archer)
+#: 凛ルート十一日目-15.ks:22
+msgctxt "page1.0"
+msgid "“[line3]I see. So Saber got taken away.”"
+msgstr "“[line3]Anlıyorum. Yani Saber alınıp götürüldü.”"
+
+#: 凛ルート十一日目-15.ks:24
+msgctxt "page1.1"
+msgid "That’s the only response Archer gave."
+msgstr "Archer'ın verdiği tek tepki bu."
+
+#: 凛ルート十一日目-15.ks:25
+msgctxt "page1.2"
+msgid "His master, Tohsaka Rin, simply stated the facts, but he states it even more matter-of-factly."
+msgstr "Efendisi Tohsaka Rin olguları sadece aktardı ama o daha da sakin bir şekilde aktarıyor."
+
+#. ses: rin1115_rin_0000  (Rin)
+#: 凛ルート十一日目-15.ks:30
+msgctxt "page2.0"
+msgid "“…That’s all? There are two Servants under Caster now. Don’t you have anything else to say?”"
+msgstr "“…Hepsi bu mu? Artık Caster'ın elinde iki Hizmetkar var. Söyleyecek başka bir şeyin yok mu?”"
+
+#. ses: rin1115_arc_0010  (Archer)
+#: 凛ルート十一日目-15.ks:32
+msgctxt "page2.1"
+msgid "“I cannot think of a way to beat her at the moment. But we should consider it fortunate that we know her Noble Phantasm now."
+msgstr "“Şu an onu yenmenin bir yolunu düşünemiyorum. Ama Asil İmgesini artık bildiğimiz için şanslı sayılmalıyız."
+
+#. ses: rin1115_arc_0020  (Archer)
+#: 凛ルート十一日目-15.ks:34
+msgctxt "page2.2"
+msgid "[line3]Break the contract between the Servant and the Master, huh? We should be able to do better if we know that ahead of time.”"
+msgstr "[line3]Hizmetkar ile Efendi arasındaki sözleşmeyi bozmak, ha? Bunu önceden bilirsek daha iyisini yapabiliriz.”"
+
+#. ses: rin1115_rin_0010  (Rin)
+#: 凛ルート十一日目-15.ks:36
+msgctxt "page2.3"
+msgid "“That is true."
+msgstr "“Doğru."
+
+#. ses: rin1115_rin_0020  (Rin)
+#: 凛ルート十一日目-15.ks:38
+msgctxt "page2.4"
+msgid "…But you sure sound uninterested, Archer. Weren’t you supporting Saber?”"
+msgstr "…Ama ilgisiz görünüyorsun, Archer. Saber'ı desteklemiyor muydun?”"
+
+#. ses: rin1115_arc_0030  (Archer)
+#: 凛ルート十一日目-15.ks:43
+msgctxt "page3.0"
+msgid "“[line3]I don’t think I ever showed interest in her. What makes you think so, Rin?”"
+msgstr "“[line3]Ona hiç ilgi gösterdiğimi sanmıyorum. Böyle düşünmene ne sebep oldu, Rin?”"
+
+#. ses: rin1115_rin_0030  (Rin)
+#: 凛ルート十一日目-15.ks:45
+msgctxt "page3.1"
+msgid "“Let’s see. Would woman’s intuition be a good enough reason?”"
+msgstr "“Bakalım. Kadın sezgisi yeterli bir sebep olur mu?”"
+
+#. ses: rin1115_arc_0040  (Archer)
+#: 凛ルート十一日目-15.ks:47
+msgctxt "page3.2"
+msgid "“No. You are not of an age to be called a woman. First of all, you do not have enough charm."
+msgstr "“Hayır. Kadın denilecek yaşta değilsin. Her şeyden önce yeterince çekici değilsin."
+
+#. ses: rin1115_arc_0050  (Archer)
+#: 凛ルート十一日目-15.ks:49
+msgctxt "page3.3"
+msgid "You lack elegance as well."
+msgstr "Zarafetin de yok."
+
+#. ses: rin1115_arc_0060  (Archer)
+#: 凛ルート十一日目-15.ks:51
+msgctxt "page3.4"
+msgid "And most of all[line3]yes, this is fatal… your charm is hard to understand.”"
+msgstr "Ve en önemlisi[line3]evet, bu ölümcül… çekiciliğin anlaşılması zor.”"
+
+#. ses: rin1115_rin_0040  (Rin)
+#: 凛ルート十一日目-15.ks:56
+msgctxt "page4.0"
+msgid "“[line4]Heh. I see. You’re finally back to par now.”"
+msgstr "“[line4]Heh. Anlıyorum. Sonunda eski haline döndün.”"
+
+#: 凛ルート十一日目-15.ks:58
+msgctxt "page4.1"
+msgid "She smiles pleasantly."
+msgstr "Hoş bir şekilde gülümsüyor."
+
+#: 凛ルート十一日目-15.ks:59
+msgctxt "page4.2"
+msgid "Archer has to be like this."
+msgstr "Archer'ın böyle olması gerek."
+
+#: 凛ルート十一日目-15.ks:60
+msgctxt "page4.3"
+msgid "An unemotional person isn’t the partner Rin trusts."
+msgstr "Duygusuz biri, Rin'in güvendiği ortak değil."
+
+#: 凛ルート十一日目-15.ks:61
+msgctxt "page4.4"
+msgid "Her partner has to always be composed and has to speak cynically against anyone."
+msgstr "Ortağı her zaman soğukkanlı olmalı ve herkese karşı alaycı konuşmalı."
+
+#: 凛ルート十一日目-15.ks:65
+msgctxt "page5.0"
+msgid "Rin knows that is the kindness of this knight."
+msgstr "Rin bunun bu şövalyenin nezaketi olduğunu biliyor."
+
+#: 凛ルート十一日目-15.ks:66
+msgctxt "page5.1"
+msgid "Speaking cynically is like indirectly telling others to fix that part of them."
+msgstr "Alaycı konuşmak, başkalarına o yanlarını düzeltmelerini dolaylı yoldan söylemek gibi."
+
+#. ses: rin1115_rin_0050  (Rin)
+#: 凛ルート十一日目-15.ks:71
+msgctxt "page6.0"
+msgid "“I see. Then here’s the first proof."
+msgstr "“Anlıyorum. O zaman işte ilk kanıt."
+
+#. ses: rin1115_rin_0060  (Rin)
+#: 凛ルート十一日目-15.ks:73
+msgctxt "page6.1"
+msgid "You went easy on Saber the first time you met her."
+msgstr "Saber'la ilk karşılaştığında ona karşı yumuşak davrandın."
+
+#. ses: rin1115_rin_0070  (Rin)
+#: 凛ルート十一日目-15.ks:75
+msgctxt "page6.2"
+msgid "Even though Saber may be strong, I don’t think you, the one good at defending, would be beaten in one blow.”"
+msgstr "Saber güçlü olabilir ama savunmada iyi olan senin tek hamlede yenileceğini sanmıyorum.”"
+
+#. ses: rin1115_arc_0070  (Archer)
+#: 凛ルート十一日目-15.ks:80
+msgctxt "page7.0"
+msgid "“That was a surprise attack. I am weak against unexpected things, like you are.”"
+msgstr "“O bir sürpriz saldırıydı. Senin gibi ben de beklenmedik şeylere karşı zayıfım.”"
+
+#. ses: rin1115_rin_0080  (Rin)
+#: 凛ルート十一日目-15.ks:82
+msgctxt "page7.1"
+msgid "“Heh, shut up. So, here’s the next proof."
+msgstr "“Heh, kapa çeneni. İşte bir sonraki kanıt."
+
+#. ses: rin1115_rin_0090  (Rin)
+#: 凛ルート十一日目-15.ks:84
+msgctxt "page7.2"
+msgid "You provoked Saber after the incident with Rider."
+msgstr "Rider olayından sonra Saber'ı kışkırttın."
+
+#. ses: rin1115_rin_0100  (Rin)
+#: 凛ルート十一日目-15.ks:86
+msgctxt "page7.3"
+msgid "That wasn’t like you at all."
+msgstr "Bu hiç sana benzemiyordu."
+
+#. ses: rin1115_rin_0110  (Rin)
+#: 凛ルート十一日目-15.ks:88
+msgctxt "page7.4"
+msgid "I realized after I looked at it from a different angle. You were scolding Saber back then, right?”"
+msgstr "Farklı bir açıdan bakınca fark ettim. O zaman Saber'ı azarlıyordun, değil mi?”"
+
+#: 凛ルート十一日目-15.ks:92
+msgctxt "page8.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#. ses: rin1115_rin_0120  (Rin)
+#: 凛ルート十一日目-15.ks:94
+msgctxt "page8.1"
+msgid "“Oh, am I right? I thought so. I don’t know if you knew her from your previous life, but it’s rare for you to act so coldly.”"
+msgstr "“Ah, haklı mıyım? Öyle düşünmüştüm. Onu önceki hayatından tanıyor muydun bilmiyorum ama bu kadar soğuk davranman nadir.”"
+
+#. ses: rin1115_arc_0080  (Archer)
+#: 凛ルート十一日目-15.ks:96
+msgctxt "page8.2"
+msgid "“Really? I think I act that way towards everyone.”"
+msgstr "“Gerçekten mi? Bence herkese karşı öyle davranıyorum.”"
+
+#. ses: rin1115_rin_0130  (Rin)
+#: 凛ルート十一日目-15.ks:98
+msgctxt "page8.3"
+msgid "“You’re the only one who thinks so. I think you’re really clumsy when it comes to anything that concerns you. Everyone’s tricked because you’re not clumsy towards others.”"
+msgstr "“Böyle düşünen tek kişi sensin. Seni ilgilendiren her şeyde gerçekten beceriksizsin bence. Başkalarına karşı beceriksiz olmadığın için herkes kandırılıyor.”"
+
+#: 凛ルート十一日目-15.ks:102
+msgctxt "page9.0"
+msgid "Archer frowns."
+msgstr "Archer kaşlarını çatıyor."
+
+#: 凛ルート十一日目-15.ks:103
+msgctxt "page9.1"
+msgid "He must have been self-conscious of it."
+msgstr "Bunun farkında olmalı."
+
+#: 凛ルート十一日目-15.ks:104
+msgctxt "page9.2"
+msgid "The knight in red ponders with a troubled expression, and his master looks at him in pleasure."
+msgstr "Kırmızılı şövalye sıkıntılı bir ifadeyle düşünüyor ve efendisi keyifle ona bakıyor."
+
+#: 凛ルート十一日目-15.ks:105
+msgctxt "page9.3"
+msgid "And suddenly…"
+msgstr "Ve birden…"
+
+#. ses: rin1115_rin_0140  (Rin)
+#: 凛ルート十一日目-15.ks:108
+msgctxt "page9.4"
+msgid "“So, do you remember which hero you are now? If you’re related to Saber, you must be a hero from around that age, right?”"
+msgstr "“Peki, şimdi hangi kahraman olduğunu hatırlıyor musun? Saber'la bağlantın varsa o çağdan bir kahraman olmalısın, değil mi?”"
+
+#: 凛ルート十一日目-15.ks:110
+msgctxt "page9.5"
+msgid "She says so as if testing something."
+msgstr "Bunu bir şeyi test eder gibi söylüyor."
+
+#. ses: rin1115_arc_0090  (Archer)
+#: 凛ルート十一日目-15.ks:115
+msgctxt "page10.0"
+msgid "“[line4]No, my past is still hazy."
+msgstr "“[line4]Hayır, geçmişim hâlâ bulanık."
+
+#. ses: rin1115_arc_0100  (Archer)
+#: 凛ルート十一日目-15.ks:117
+msgctxt "page10.1"
+msgid "But I do remember Saber as you say. She doesn’t seem to know me, so I guess we didn’t have a deep connection.”"
+msgstr "Ama Saber'ı senin dediğin gibi hatırlıyorum. Beni tanımıyor gibi görünüyor, o halde derin bir bağımız yoktu sanırım.”"
+
+#. ses: rin1115_rin_0150  (Rin)
+#: 凛ルート十一日目-15.ks:119
+msgctxt "page10.2"
+msgid "“Hm. So I guess you two weren’t friends or lovers."
+msgstr "“Hm. Yani arkadaş ya da sevgili değildiniz sanırım."
+
+#. ses: rin1115_rin_0160  (Rin)
+#: 凛ルート十一日目-15.ks:121
+msgctxt "page10.3"
+msgid "That’s too bad. I would’ve found out Saber’s true identity if that were the case.”"
+msgstr "Yazık. Öyle olsaydı Saber'ın gerçek kimliğini öğrenmiş olurdum.”"
+
+#: 凛ルート十一日目-15.ks:123
+msgctxt "page10.4"
+msgid "She doesn’t sound disappointed."
+msgstr "Hayal kırıklığına uğramış gibi konuşmuyor."
+
+#: 凛ルート十一日目-15.ks:124
+msgctxt "page10.5"
+msgid "It’s just an offhanded remark."
+msgstr "Sadece gelişigüzel bir söz."
+
+#. ses: rin1115_arc_0110  (Archer)
+#: 凛ルート十一日目-15.ks:129
+msgctxt "page11.0"
+msgid "“Well, I’ll remember eventually."
+msgstr "“Şey, eninde sonunda hatırlarım."
+
+#. ses: rin1115_arc_0120  (Archer)
+#: 凛ルート十一日目-15.ks:131
+msgctxt "page11.1"
+msgid "By the way, Rin. How is the one you brought here doing? Is that one doing fine?”"
+msgstr "Bu arada, Rin. Buraya getirdiğin kişi nasıl? İyi mi?”"
+
+#. ses: rin1115_rin_0170  (Rin)
+#: 凛ルート十一日目-15.ks:136
+msgctxt "page12.0"
+msgid "“…Yeah, he survived. His wounds healed up automatically until yesterday, but this wound isn’t healing at all. I think Saber’s self-healing powers went away when the contract came to an end."
+msgstr "“…Evet, hayatta kaldı. Yaraları dün gece kadar otomatik iyileşti ama bu yara hiç iyileşmiyor. Sözleşme sona erince Saber'ın kendini iyileştirme gücü gitmiş sanırım."
+
+#. ses: rin1115_rin_0180  (Rin)
+#: 凛ルート十一日目-15.ks:138
+msgctxt "page12.1"
+msgid "But he survived. Fortunately, he didn’t get hit in any vital points, so he should be able to get up and eat in about three days.”"
+msgstr "Ama hayatta kaldı. Neyse ki hayati noktalara darbe almadı, yaklaşık üç gün içinde kalkıp yemek yiyebilmeli.”"
+
+#. ses: rin1115_arc_0130  (Archer)
+#: 凛ルート十一日目-15.ks:143
+msgctxt "page13.0"
+msgid "“No, not that one. I meant the other person.”"
+msgstr "“Hayır, o değil. Diğer kişiyi kastettim.”"
+
+#. ses: rin1115_rin_0190  (Rin)
+#: 凛ルート十一日目-15.ks:145
+msgctxt "page13.1"
+msgid "“Huh? Oh, Fujimura-sensei? I let her sleep in the guest room. Caster used a sleeping magic on her, but she’s still doing really well. I did treat her, so it shouldn’t be a problem even if she sleeps for a week.”"
+msgstr "“Ha? Ah, Fujimura-sensei mi? Misafir odasında uyutuyorum. Caster ona uyku büyüsü yapmış ama yine de gayet iyi. Tedavi ettim, bir hafta uyusa bile sorun olmaz.”"
+
+#. ses: rin1115_arc_0140  (Archer)
+#: 凛ルート十一日目-15.ks:150
+msgctxt "page14.0"
+msgid "“[line4]I see. But she might turn into a sleeping beauty with Caster’s magic. That woman’s spells are more like curses. The simplest way to dispel her is to kill Caster.”"
+msgstr "“[line4]Anlıyorum. Ama Caster'ın büyüsüyle uyuyan güzele dönüşebilir. O kadının büyüleri daha çok lanete benziyor. Onu bozmanın en basit yolu Caster'ı öldürmek.”"
+
+#. ses: rin1115_rin_0200  (Rin)
+#: 凛ルート十一日目-15.ks:152
+msgctxt "page14.1"
+msgid "“Yeah. Either way, the Holy Grail War won’t last much longer. We’re going to beat Caster as fast as possible, and knowing Fujimura-sensei, she might wake up on her own.”"
+msgstr "“Evet. Her halükârda Kutsal Kase Savaşı çok uzun sürmeyecek. Caster'ı olabildiğince çabuk yeneceğiz ve Fujimura-sensei'yi bildiğim kadarıyla kendi kendine uyanabilir.”"
+
+#: 凛ルート十一日目-15.ks:154
+msgctxt "page14.2"
+msgid "Archer nods."
+msgstr "Archer başını sallıyor."
+
+#: 凛ルート十一日目-15.ks:155
+msgctxt "page14.3"
+msgid "And after a brief pause in the conversation…"
+msgstr "Ve konuşmada kısa bir duraklamadan sonra…"
+
+#. ses: rin1115_arc_0150  (Archer)
+#: 凛ルート十一日目-15.ks:160
+msgctxt "page15.0"
+msgid "“Beating Caster comes first. Even though there is one less Master now, Saber still exists. …We do not have time to spare, Rin.”"
+msgstr "“Caster'ı yenmek önce geliyor. Artık bir Efendi eksik olsa da Saber hâlâ var. …Harcayacak vaktimiz yok, Rin.”"
+
+#. ses: rin1115_rin_0210  (Rin)
+#: 凛ルート十一日目-15.ks:162
+msgctxt "page15.1"
+msgid "“I know. We’ll go out to town immediately."
+msgstr "“Biliyorum. Hemen kasabaya çıkacağız."
+
+#. ses: rin1115_rin_0220  (Rin)
+#: 凛ルート十一日目-15.ks:164
+msgctxt "page15.2"
+msgid "Even Caster should take some time to completely control Saber. If possible, we have to beat Caster before Saber is fully controlled.”"
+msgstr "Caster bile Saber'ı tamamen kontrol etmek için biraz zamana ihtiyaç duyacak. Mümkünse Saber tamamen kontrol edilmeden Caster'ı yenmeliyiz.”"
+
+#. ses: rin1115_arc_0160  (Archer)
+#: 凛ルート十一日目-15.ks:169
+msgctxt "page16.0"
+msgid "“All right. [line4]So the contract about that kid ends here, huh?”"
+msgstr "“Peki. [line4]Yani o çocukla ilgili sözleşme burada bitiyor, ha?”"
+
+#. ses: rin1115_rin_0230  (Rin)
+#: 凛ルート十一日目-15.ks:171
+msgctxt "page16.1"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#. ses: rin1115_arc_0170  (Archer)
+#: 凛ルート十一日目-15.ks:173
+msgctxt "page16.2"
+msgid "“Emiya Shirou isn’t a Master anymore, right?"
+msgstr "“Emiya Shirou artık Efendi değil, değil mi?"
+
+#. ses: rin1115_arc_0180  (Archer)
+#: 凛ルート十一日目-15.ks:175
+msgctxt "page16.3"
+msgid "Then he will be of no help and there will be no need to protect him. The second Command Spell can be lifted off me now, right?”"
+msgstr "O halde işe yaramaz ve onu korumaya gerek kalmaz. İkinci Komut Büyüsü artık benden kaldırılabilir, değil mi?”"
+
+#: 凛ルート十一日目-15.ks:176
+msgctxt "page16.4"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin1115_arc_0190  (Archer)
+#: 凛ルート十一日目-15.ks:178
+msgctxt "page16.5"
+msgid "“What? Don’t tell me you’ll take care of him because he cooperated with you.”"
+msgstr "“Ne? Seninle işbirliği yaptığı için ona sahip çıkacağını söyleme sakın.”"
+
+#. ses: rin1115_rin_0240  (Rin)
+#: 凛ルート十一日目-15.ks:180
+msgctxt "page16.6"
+msgid "“[line4]Of course not. I’m not that good a person.”"
+msgstr "“[line4]Tabii ki hayır. O kadar iyi biri değilim.”"
+
+#. ses: rin1115_arc_0200  (Archer)
+#: 凛ルート十一日目-15.ks:185
+msgctxt "page17.0"
+msgid "“Then…”"
+msgstr "“O zaman…”"
+
+#. ses: rin1115_rin_0250  (Rin)
+#: 凛ルート十一日目-15.ks:187
+msgctxt "page17.1"
+msgid "“But it’s not over yet. I won’t break the promise until he himself says he’s out of this war."
+msgstr "“Ama henüz bitmedi. Kendisi bu savaştan çıktığını söyleyene kadar sözümü bozmayacağım."
+
+#. ses: rin1115_rin_0260  (Rin)
+#: 凛ルート十一日目-15.ks:189
+msgctxt "page17.2"
+msgid "…I’ll try to get him out, but we can’t end it until he gives up.”"
+msgstr "…Onu dışarı çıkarmaya çalışacağım ama o pes edene kadar bunu bitiremeyiz.”"
+
+#: 凛ルート十一日目-15.ks:191
+msgctxt "page17.3"
+msgid "She declares stubbornly."
+msgstr "İnatla ilan ediyor."
+
+#: 凛ルート十一日目-15.ks:192
+msgctxt "page17.4"
+msgid "What can he reply to that?"
+msgstr "Buna ne cevap verebilir ki?"
+
+#. ses: rin1115_rin_0270  (Rin)
+#: 凛ルート十一日目-15.ks:197
+msgctxt "page18.0"
+msgid "“That’s my course of action. Do you have any objections, Archer?”"
+msgstr "“Benim izleyeceğim yol bu. İtirazın var mı, Archer?”"
+
+#. ses: rin1115_arc_0210  (Archer)
+#: 凛ルート十一日目-15.ks:199
+msgctxt "page18.1"
+msgid "“[line4]It cannot be helped. I’m fully aware that you are like that.”"
+msgstr "“[line4]Elden bir şey gelmez. Senin böyle biri olduğunun tamamen farkındayım.”"
+
+#: 凛ルート十一日目-15.ks:200
+msgctxt "page18.2"
+msgid "His voice sounds cynical."
+msgstr "Sesi alaycı geliyor."
+
+#: 凛ルート十一日目-15.ks:201
+msgctxt "page18.3"
+msgid "She just laughs it off and makes an order."
+msgstr "O ise sadece gülüp geçiyor ve emir veriyor."
+
+#. ses: rin1115_rin_0280  (Rin)
+#: 凛ルート十一日目-15.ks:204
+msgctxt "page18.4"
+msgid "“Let’s go, Archer. I don’t know why, but Caster isn’t back at the Ryuudou Temple."
+msgstr "“Gidelim, Archer. Nedenini bilmiyorum ama Caster Ryuudou Tapınağı'na dönmemiş."
+
+#. ses: rin1115_rin_0290  (Rin)
+#: 凛ルート十一日目-15.ks:206
+msgctxt "page18.5"
+msgid "Then[line4]let’s find her and defeat her before she goes back to the temple.”"
+msgstr "O halde[line4]tapınağa dönmeden önce onu bulup yenelim.”"
+
+#: 凛ルート十一日目-15.ks:208
+msgctxt "page18.6"
+msgid "There’s no need to answer."
+msgstr "Cevap vermeye gerek yok."
+
+#: 凛ルート十一日目-15.ks:209
+msgctxt "page18.7"
+msgid "The knight in red nods and follows his master."
+msgstr "Kırmızılı şövalye başını sallayıp efendisini izliyor."
+
+#: 凛ルート十一日目-15.ks:219
+msgctxt "page19.0"
+msgid "Gloomy clouds are still overhead."
+msgstr "Kasvetli bulutlar hâlâ tepemizde."
+
+#: 凛ルート十一日目-15.ks:220
+msgctxt "page19.1"
+msgid "A moonless night. She departs with Archer to take aim at her target."
+msgstr "Aysız bir gece. Hedefini almak için Archer'la yola çıkıyor."
+

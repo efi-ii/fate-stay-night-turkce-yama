@@ -1,0 +1,229 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-16.ks:14
+msgctxt "page0.0"
+msgid "The lights go out."
+msgstr "Işıklar sönüyor."
+
+#: 桜ルート五日目-16.ks:15
+msgctxt "page0.1"
+msgid "It’s eleven o’clock, and the town is going to sleep."
+msgstr "Saat on bir ve kasaba uykuya dalıyor."
+
+#. ses: sak0516_sav_0000  (sav)
+#: 桜ルート五日目-16.ks:20
+msgctxt "page1.0"
+msgid "“[line3]So there is a Master at the Ryuudou Temple?”"
+msgstr "“—Yani Ryuudou Tapınağı'nda bir Efendi var, öyle mi?”"
+
+#. ses: sak0516_shi_0000  (Shirou)
+#: 桜ルート五日目-16.ks:22
+msgctxt "page1.1"
+msgid "“According to Tohsaka. She said we shouldn’t fight them because they are troublesome enemies, but it seems the coma incidents in town are their doing. …I don’t know if it’s true or not, but we have to find out.”"
+msgstr "“Tohsaka'ya göre öyle. Başımıza dert olacak düşmanlar olduğu için onlarla dövüşmememiz gerektiğini söyledi ama kasabadaki koma vakalarının arkasında onlar var gibi görünüyor. …Doğru mu değil mi bilmiyorum ama öğrenmemiz gerek.”"
+
+#. ses: sak0516_sav_0010  (sav)
+#: 桜ルート五日目-16.ks:27
+msgctxt "page2.0"
+msgid "“…You are right. I do feel something intentional in the ley line pointing to the Ryuudou Temple. I am sure that a Master is on that mountain.”"
+msgstr "“…Haklısın. Ryuudou Tapınağı'nı gösteren ley hattında kasıtlı bir şey sezinliyorum. O dağda bir Efendi olduğundan eminim.”"
+
+#. ses: sak0516_shi_0010  (Shirou)
+#: 桜ルート五日目-16.ks:29
+msgctxt "page2.1"
+msgid "“…? What’s wrong, Saber? You seem like you’re not up for it. You have less spirit than last night.”"
+msgstr "“…? Ne oldu, Saber? Pek istekli görünmüyorsun. Dünkü geceye göre daha isteksizsin.”"
+
+#. ses: sak0516_sav_0020  (sav)
+#: 桜ルート五日目-16.ks:34
+msgctxt "page3.0"
+msgid "“[line3]You are right. That mountain is an ominous place for Servants."
+msgstr "“—Haklısın. O dağ Hizmetkarlar için uğursuz bir yer."
+
+#. ses: sak0516_sav_0030  (sav)
+#: 桜ルート五日目-16.ks:36
+msgctxt "page3.1"
+msgid "I would like to avoid careless attacks.”"
+msgstr "Düşünmeden saldırmaktan kaçınmak isterim.”"
+
+#. ses: sak0516_shi_0020  (Shirou)
+#: 桜ルート五日目-16.ks:40
+msgctxt "page4.0"
+msgid "“…Hm. Should we just patrol the town tonight and put off attacking the Ryuudou Temple until we get more information? It is reckless to go attack them when we don’t know anything about our enemy.”"
+msgstr "“…Hm. Peki bu gece sadece kasabada devriye gezip Ryuudou Tapınağı'na saldırmayı daha fazla bilgi toplayana kadar ertelesek mi? Düşmanımız hakkında hiçbir şey bilmeden saldırmak pervasızlık olur.”"
+
+#. ses: sak0516_sav_0040  (sav)
+#: 桜ルート五日目-16.ks:45
+msgctxt "page5.0"
+msgid "“No, there is no need for that. A Master that would set up his base in the Ryuudou Temple would not readily reveal his identity. If we are to quickly defeat him, we must face them straight on and power through.”"
+msgstr "“Hayır, buna gerek yok. Üssünü Ryuudou Tapınağı'nda kuran bir Efendi kimliğini kolay kolay açık etmez. Onu çabucak yenmek istiyorsak karşısına dosdoğru çıkıp üzerine yürümeliyiz.”"
+
+#: 桜ルート五日目-16.ks:50
+msgctxt "page6.0"
+msgid "Saber is determined."
+msgstr "Saber kararlı."
+
+#: 桜ルート五日目-16.ks:52
+msgctxt "page6.1"
+msgid "…She must believe we have a chance. Either way, if the Master at the temple is responsible for all the recent coma victims, we have to do something."
+msgstr "…Bir şansımız olduğuna inanıyor olmalı. Ne olursa olsun, tapınaktaki Efendi son zamanlardaki tüm koma vakalarından sorumluysa bir şey yapmamız gerek."
+
+#. ses: sak0516_shi_0030  (Shirou)
+#: 桜ルート五日目-16.ks:56
+msgctxt "page7.0"
+msgid "“[line3]All right, let’s go to the Ryuudou Temple."
+msgstr "“—Pekâlâ, Ryuudou Tapınağı'na gidelim."
+
+#. ses: sak0516_shi_0040  (Shirou)
+#: 桜ルート五日目-16.ks:58
+msgctxt "page7.1"
+msgid "But we’re only going to investigate tonight."
+msgstr "Ama bu gece sadece keşif yapacağız."
+
+#. ses: sak0516_shi_0050  (Shirou)
+#: 桜ルート五日目-16.ks:60
+msgctxt "page7.2"
+msgid "We’ll retreat once we find out who the Master is and what Servant he has. I’d like to do more, but I can’t support you, so I want to be cautious.”"
+msgstr "Efendinin kim olduğunu ve hangi Hizmetkara sahip olduğunu öğrenir öğrenmez geri çekileceğiz. Daha fazlasını yapmak isterdim ama sana destek olamam, o yüzden temkinli olmak istiyorum.”"
+
+#: 桜ルート五日目-16.ks:63
+msgctxt "page8.0"
+msgid "I can’t allow Saber to get hurt, just like the fight with Berserker."
+msgstr "Berserker'la olan dövüşteki gibi Saber'ın yaralanmasına izin veremem."
+
+#: 桜ルート五日目-16.ks:64
+msgctxt "page8.1"
+msgid "If I can’t help her directly, I have to protect her in some other way."
+msgstr "Ona doğrudan yardım edemiyorsam onu başka bir yolla korumalıyım."
+
+#. ses: sak0516_sav_0050  (sav)
+#: 桜ルート五日目-16.ks:69
+msgctxt "page9.0"
+msgid "“……Understood. I shall entrust you with the final judgment. Please decide then if we are to retreat or fight.”"
+msgstr "“……Anlaşıldı. Son kararı sana bırakıyorum. Geri çekilip çekilmeyeceğimize ya da savaşıp savaşmayacağımıza o zaman sen karar ver.”"
+
+#. ses: sak0516_shi_0060  (Shirou)
+#: 桜ルート五日目-16.ks:71
+msgctxt "page9.1"
+msgid "“…Hm. I’m glad to hear that, but it’s also scary. I might wuss out even if the enemy is weak.”"
+msgstr "“…Hm. Bunu duymak sevindirici ama aynı zamanda korkutucu. Düşman zayıf olsa bile korkağın teki gibi geri adım atabilirim.”"
+
+#. ses: sak0516_sav_0060  (sav)
+#: 桜ルート五日目-16.ks:76
+msgctxt "page10.0"
+msgid "“I see. That is certainly a possibility, since you have little experience in battle.”"
+msgstr "“Anlıyorum. Savaş tecrübenin az olduğu düşünülürse bu kesinlikle mümkün.”"
+
+#. ses: sak0516_shi_0070  (Shirou)
+#: 桜ルート五日目-16.ks:78
+msgctxt "page10.1"
+msgid "“Yeah, that’s right. I want to avoid heading into a minefield, so please warn me.”"
+msgstr "“Evet, doğru. Mayın tarlasına girmekten kaçınmak istiyorum, o yüzden beni uyar lütfen.”"
+
+#. ses: sak0516_sav_0070  (sav)
+#: 桜ルート五日目-16.ks:83
+msgctxt "page11.0"
+msgid "“Understood. Then I shall do so if you make a wrong choice."
+msgstr "“Anlaşıldı. O halde yanlış bir seçim yaparsan bunu yapacağım."
+
+#. ses: sak0516_sav_0080  (sav)
+#: 桜ルート五日目-16.ks:85
+msgctxt "page11.1"
+msgid "You will learn little if I merely warn you, so I shall impose a penalty if you make a mistake.”"
+msgstr "Sadece uyarırsam pek bir şey öğrenmezsin, o yüzden hata yaparsan bir ceza vereceğim.”"
+
+#. ses: sak0516_shi_0080  (Shirou)
+#: 桜ルート五日目-16.ks:87
+msgctxt "page11.2"
+msgid "“…Hey, what do you mean by ‘penalty’?”"
+msgstr "“…Hey, ‘ceza’ derken ne demek istiyorsun?”"
+
+#. ses: sak0516_sav_0090  (sav)
+#: 桜ルート五日目-16.ks:92
+msgctxt "page12.0"
+msgid "“Where would the enjoyment be in telling you? I shall keep it a secret, since this is one of the few pleasures I have.”"
+msgstr "“Sana söylersem eğlencesi ne kalır? Sahip olduğum az sayıdaki zevkten biri olduğu için bunu bir sır olarak saklayacağım.”"
+
+#: 桜ルート五日目-16.ks:93
+msgctxt "page12.1"
+msgid "…Ugh."
+msgstr "…Ugh."
+
+#: 桜ルート五日目-16.ks:94
+msgctxt "page12.2"
+msgid "That joke isn’t very Saber-like. It must be Fuji-nee’s influence."
+msgstr "Bu şaka pek Saber'a göre değil. Fuji-nee'nin etkisi olmalı."
+
+#: 桜ルート五日目-16.ks:95
+msgctxt "page12.3"
+msgid "I really do hope it’s just a joke."
+msgstr "Umarım gerçekten sadece şakadır."
+
+#. ses: sak0516_sav_0100  (sav)
+#: 桜ルート五日目-16.ks:100
+msgctxt "page13.0"
+msgid "“But putting that aside, Shirou… will Sakura be all right? She seemed unusually distressed.”"
+msgstr "“Ama bunu bir kenara bırakırsak, Shirou… Sakura iyi olacak mı? Alışılmadık derecede sıkıntılı görünüyordu.”"
+
+#. ses: sak0516_shi_0090  (Shirou)
+#: 桜ルート五日目-16.ks:102
+msgctxt "page13.1"
+msgid "“I thought so too, but I didn’t see anything unusual when I took her temperature. I’ll let her get a good night’s sleep and see how she is tomorrow.”"
+msgstr "“Ben de öyle düşündüm ama ateşini ölçtüğümde olağandışı bir şey görmedim. İyice uyumasına izin verip yarın nasıl olduğuna bakacağım.”"
+
+#. ses: sak0516_sav_0110  (sav)
+#: 桜ルート五日目-16.ks:107
+msgctxt "page14.0"
+msgid "“I see. Then we can head out into battle without worry.”"
+msgstr "“Anlıyorum. O halde endişe etmeden savaşa çıkabiliriz.”"
+
+#: 桜ルート五日目-16.ks:109
+msgctxt "page14.1"
+msgid "I nod and look at the outbuilding."
+msgstr "Başımla onaylayıp ek binaya bakıyorum."
+
+#: 桜ルート五日目-16.ks:110
+msgctxt "page14.2"
+msgid "Sakura’s room is on the second floor."
+msgstr "Sakura'nın odası ikinci katta."
+
+#: 桜ルート五日目-16.ks:111
+msgctxt "page14.3"
+msgid "I have to leave without her noticing, and I have to come back as if nothing has happened."
+msgstr "Onun fark etmeyeceği şekilde çıkmalıyım ve hiçbir şey olmamış gibi geri dönmeliyim."
+
+#. ses: sak0516_shi_0100  (Shirou)
+#: 桜ルート五日目-16.ks:115
+msgctxt "page15.0"
+msgid "“[line4]Let’s go, Saber. I have to act like a Master now. I won’t think about anything else.”"
+msgstr "“—Gidelim, Saber. Şimdi bir Efendi gibi davranmam gerek. Başka hiçbir şey düşünmeyeceğim.”"
+
+#: 桜ルート五日目-16.ks:124
+msgctxt "page16.0"
+msgid "I leave with Saber at my side."
+msgstr "Saber yanımda olacak şekilde yola çıkıyorum."
+
+#: 桜ルート五日目-16.ks:125
+msgctxt "page16.1"
+msgid "High overhead, clouds pass before the moon, and the darkness deepens."
+msgstr "Tepemizde bulutlar ayın önünden geçiyor ve karanlık derinleşiyor."
+
+#: 桜ルート五日目-16.ks:127
+msgctxt "page16.2"
+msgid "[line4]The wind is blowing the overhead clouds."
+msgstr "—Rüzgâr tepedeki bulutları sürüklüyor."
+
+#: 桜ルート五日目-16.ks:129
+msgctxt "page16.3"
+msgid "Lit by fading moonlight, we start running towards enemy territory."
+msgstr "Solan ay ışığıyla aydınlanan halde düşman topraklarına doğru koşmaya başlıyoruz."
+

@@ -1,0 +1,751 @@
+# Fate/stay night Realta Nua - セイバールート十三日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十三日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十三日目-13.ks:11
+msgctxt "page0.0"
+msgid "I listen to the rain in Tohsaka’s room."
+msgstr "Tohsaka’nın odasında yağmuru dinliyorum."
+
+#: セイバールート十三日目-13.ks:12
+msgctxt "page0.1"
+msgid "Today, we performed a fake physical examination like yesterday. I just took the medicine Tohsaka prepared for me and checked the Magic Circuit throughout my body."
+msgstr "Bugün de dün olduğu gibi sözde bir sağlık muayenesi yaptık. Sadece Tohsaka’nın benim için hazırladığı ilacı içtim ve vücudumdaki Büyü Devresini kontrol ettim."
+
+#: セイバールート十三日目-13.ks:15
+msgctxt "page0.2"
+msgid "I guess it really is impossible to do any more here, since it’ll require a more appropriate environment."
+msgstr "Sanırım burada bundan fazlasını yapmak gerçekten imkansız, çünkü daha uygun bir ortam gerekecektir."
+
+#: セイバールート十三日目-13.ks:19
+msgctxt "page1.0"
+msgid "…I don’t care about that, but I don’t want to just sit here doing nothing."
+msgstr "…Bunu umursamıyorum ama burada öylece oturup hiçbir şey yapmadan durmak da istemiyorum."
+
+#: セイバールート十三日目-13.ks:20
+msgctxt "page1.1"
+msgid "She told me not to move for a while to see the results, but I bet I can still talk."
+msgstr "Sonuçları görmek için bir süre kıpırdamamamı söyledi ama konuşabilirim herhalde."
+
+#. ses: sav1313_shi_0000  (Shirou)
+#: セイバールート十三日目-13.ks:24
+msgctxt "page2.0"
+msgid "“Tohsaka, may I?”"
+msgstr "“Tohsaka, bir şey sorabilir miyim?”"
+
+#: セイバールート十三日目-13.ks:25
+msgctxt "page2.1"
+msgid "I call out to her, still meditating."
+msgstr "Hala meditasyon yaparken ona sesleniyorum."
+
+#. ses: sav1313_rin_0000  (Rin)
+#: セイバールート十三日目-13.ks:30
+msgctxt "page3.0"
+msgid "“Hm? Fine, what is it?”"
+msgstr "“Hm? Olur, nedir?”"
+
+#. ses: sav1313_shi_0010  (Shirou)
+#: セイバールート十三日目-13.ks:32
+msgctxt "page3.1"
+msgid "“It’s about Saber."
+msgstr "“Saber hakkında."
+
+#. ses: sav1313_shi_0020  (Shirou)
+#: セイバールート十三日目-13.ks:34
+msgctxt "page3.2"
+msgid "I don’t know how I should put this, but…”"
+msgstr "Bunu nasıl ifade etmeliyim bilmiyorum ama…”"
+
+#: セイバールート十三日目-13.ks:38
+msgctxt "page4.0"
+msgid "Saying that, I realize I haven’t thought this through at all."
+msgstr "Bunu söylerken, konuyu hiç etraflıca düşünmediğimi fark ediyorum."
+
+#: セイバールート十三日目-13.ks:39
+msgctxt "page4.1"
+msgid "It’s not even ‘what can I do for Saber’."
+msgstr "Mesele ‘Saber için ne yapabilirim’ bile değil."
+
+#: セイバールート十三日目-13.ks:40
+msgctxt "page4.2"
+msgid "I haven’t even thought about what I want to do with Saber."
+msgstr "Saber ile ne yapmak istediğimi bile düşünmemişim."
+
+#. ses: sav1313_shi_0030  (Shirou)
+#: セイバールート十三日目-13.ks:44
+msgctxt "page5.0"
+msgid "“…Um, well, I’m just wondering what she wants to do."
+msgstr "“…Şey, yani, onun ne yapmak istediğini merak ediyorum sadece."
+
+#. ses: sav1313_shi_0040  (Shirou)
+#: セイバールート十三日目-13.ks:46
+msgctxt "page5.1"
+msgid "Come to think of it, she never did anything because she wanted to, right? So[line2]”"
+msgstr "Düşününce, hiçbir zaman kendi istediği için bir şey yapmadı, değil mi? Yani[line2]”"
+
+#. ses: sav1313_rin_0010  (Rin)
+#: セイバールート十三日目-13.ks:51
+msgctxt "page6.0"
+msgid "“You don’t know what Saber’s thinking about?”"
+msgstr "“Saber’ın ne düşündüğünü bilmiyor musun?”"
+
+#. ses: sav1313_shi_0050  (Shirou)
+#: セイバールート十三日目-13.ks:53
+msgctxt "page6.1"
+msgid "“[line2]No, that’s not it. I just don’t understand why she’s so unselfish."
+msgstr "“[line2]Hayır, öyle değil. Sadece neden bu kadar fedakar olduğunu anlayamıyorum."
+
+#. ses: sav1313_shi_0060  (Shirou)
+#: セイバールート十三日目-13.ks:55
+msgctxt "page6.2"
+msgid "…Yeah, I don’t know what to do about that.”"
+msgstr "…Evet, bu konuda ne yapacağımı bilmiyorum.”"
+
+#. ses: sav1313_rin_0020  (Rin)
+#: セイバールート十三日目-13.ks:60
+msgctxt "page7.0"
+msgid "“Hmm… well, you’re right. The only thing she’s done voluntarily is protecting you. It’s only natural for a Servant to do that, but it’s hard to understand when it’s so thorough."
+msgstr "“Hmm… haklısın aslında. Kendi isteğiyle yaptığı tek şey seni korumak. Bir Hizmetkarın bunu yapması doğaldır ama bu kadar uç noktada olunca anlamak zor."
+
+#. ses: sav1313_rin_0030  (Rin)
+#: セイバールート十三日目-13.ks:62
+msgctxt "page7.1"
+msgid "But that doesn’t mean she’s totally unselfish."
+msgstr "Ama bu, tamamen bencil olmadığı anlamına gelmez."
+
+#. ses: sav1313_rin_0040  (Rin)
+#: セイバールート十三日目-13.ks:64
+msgctxt "page7.2"
+msgid "Because Saber is protecting you for her own objectives.”"
+msgstr "Çünkü Saber seni kendi amaçları uğruna koruyor.”"
+
+#. ses: sav1313_shi_0070  (Shirou)
+#: セイバールート十三日目-13.ks:68
+msgctxt "page8.0"
+msgid "“[line2]Oh.”"
+msgstr "“[line2]Ha.”"
+
+#: セイバールート十三日目-13.ks:69
+msgctxt "page8.1"
+msgid "That’s right. I forgot about the reason she became a Servant."
+msgstr "Doğru ya. Onun bir Hizmetkar olma sebebini unutmuşum."
+
+#. ses: sav1313_shi_0080  (Shirou)
+#: セイバールート十三日目-13.ks:73
+msgctxt "page9.0"
+msgid "“…I see. Saber’s goal is to obtain the Holy Grail. So it’s not like she has no objectives.”"
+msgstr "“…Anlıyorum. Saber’ın amacı Kutsal Kaseyi elde etmek. Yani hiç amacı yok değil.”"
+
+#: セイバールート十三日目-13.ks:76
+msgctxt "page10.0"
+msgid "And that Holy Grail will grant the wishes of its possessor."
+msgstr "Ve o Kutsal Kase, sahibinin dileklerini gerçekleştirecek."
+
+#: セイバールート十三日目-13.ks:77
+msgctxt "page10.1"
+msgid "So Saber at least has a ‘wish’ she wants granted."
+msgstr "Demek ki Saber’ın en azından gerçekleşmesini istediği bir ‘dileği’ var."
+
+#: セイバールート十三日目-13.ks:78
+msgctxt "page10.2"
+msgid "I don’t know what it is, but it’s a wish she wants granted even if it means becoming a Servant."
+msgstr "Ne olduğunu bilmiyorum ama bir Hizmetkar olmayı göze alacak kadar gerçekleşmesini istediği bir dilek."
+
+#: セイバールート十三日目-13.ks:79
+msgctxt "page10.3"
+msgid "Surely the “wish” must be to save herself."
+msgstr "O “dilek” kesinlikle kendini kurtarmak olmalı."
+
+#: セイバールート十三日目-13.ks:83
+msgctxt "page11.0"
+msgid "Yeah, for example."
+msgstr "Evet, mesela."
+
+#: セイバールート十三日目-13.ks:84
+msgctxt "page11.1"
+msgid "She’s here in this time, so she can stay here and live a second life with the power of the Holy Grail."
+msgstr "Şu an bu çağda bulunuyor, öyleyse Kutsal Kasenin gücüyle burada kalıp ikinci bir hayat yaşayabilir."
+
+#: セイバールート十三日目-13.ks:86
+msgctxt "page11.2"
+msgid "No, rather, she has to go that far to make up for her sad end[line2]"
+msgstr "Hayır, hatta o hüzünlü sonunu telafi etmek için bu kadarını yapması gerek[line2]"
+
+#. ses: sav1313_shi_0090  (Shirou)
+#: セイバールート十三日目-13.ks:92
+msgctxt "page12.0"
+msgid "“Oh[line2]then this is all so easy!”"
+msgstr "“Ah[line2]öyleyse her şey çok basit!”"
+
+#. ses: sav1313_rin_0050  (Rin)
+#: セイバールート十三日目-13.ks:95
+msgctxt "page12.1"
+msgid "“…? You’re weird, suddenly getting all energetic. Was the conversation that exciting?”"
+msgstr "“…? Garipsin, birdenbire enerjin yerine geldi. Sohbet o kadar heyecan verici miydi?”"
+
+#. ses: sav1313_shi_0100  (Shirou)
+#: セイバールート十三日目-13.ks:99
+msgctxt "page13.0"
+msgid "“Yeah, it gave me energy. Yeah, she wouldn’t fight so hard unless it was for that."
+msgstr "“Evet, bana enerji verdi. Evet, bunun için olmasaydı bu kadar canla başla savaşmazdı."
+
+#. ses: sav1313_shi_0110  (Shirou)
+#: セイバールート十三日目-13.ks:101
+msgctxt "page13.1"
+msgid "Because Saber has to fight for her own wishes!”"
+msgstr "Çünkü Saber kendi dilekleri için savaşmak zorunda!”"
+
+#: セイバールート十三日目-13.ks:104
+msgctxt "page14.0"
+msgid "I nod to myself."
+msgstr "Kendi kendime başımı sallıyorum."
+
+#: セイバールート十三日目-13.ks:105
+msgctxt "page14.1"
+msgid "Tohsaka must have been shocked by my reaction."
+msgstr "Tohsaka bu tepkime şaşırmış olmalı."
+
+#. ses: sav1313_rin_0060  (Rin)
+#: セイバールート十三日目-13.ks:110
+msgctxt "page15.0"
+msgid "“[line2]Emiya-kun. I’m sorry to interrupt while you’re so happy, but you’re wrong. Saber wouldn’t fight for herself."
+msgstr "“[line2]Emiya-kun. Bu kadar sevinmişken sözünü kestiğim için üzgünüm ama yanılıyorsun. Saber kendisi için savaşmaz."
+
+#. ses: sav1313_rin_0070  (Rin)
+#: セイバールート十三日目-13.ks:116
+msgctxt "page16.0"
+msgid "You know that too, right? Saber isn’t like that. She doesn’t seek the Holy Grail for her own benefit.”"
+msgstr "Bunu sen de biliyorsun, değil mi? Saber öyle biri değil. Kutsal Kaseyi kendi menfaati için aramıyor.”"
+
+#. ses: sav1313_shi_0120  (Shirou)
+#: セイバールート十三日目-13.ks:120
+msgctxt "page17.0"
+msgid "“W-What are you basing…”"
+msgstr "“B-Bunu neye dayanarak…”"
+
+#: セイバールート十三日目-13.ks:121
+msgctxt "page17.1"
+msgid "…That on… I can’t finish."
+msgstr "…Söylüyorsun… cümlemi tamamlayamıyorum."
+
+#: セイバールート十三日目-13.ks:123
+msgctxt "page17.2"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: セイバールート十三日目-13.ks:124
+msgctxt "page17.3"
+msgid "Her last moment was a lonely one because she had no wishes for herself."
+msgstr "Kendisi için hiçbir dileği olmadığı için son anı yapayalnız geçmişti."
+
+#: セイバールート十三日目-13.ks:126
+msgctxt "page17.4"
+msgid "So Saber cannot be seeking her own salvation."
+msgstr "Demek ki Saber kendi kurtuluşunun peşinde olamaz."
+
+#. ses: sav1313_shi_0130  (Shirou)
+#: セイバールート十三日目-13.ks:130
+msgctxt "page18.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート十三日目-13.ks:131
+msgctxt "page18.1"
+msgid "But still."
+msgstr "Ama yine de."
+
+#: セイバールート十三日目-13.ks:132
+msgctxt "page18.2"
+msgid "I wanted to think that, so I distorted her personality for a moment."
+msgstr "Öyle düşünmek istedim, bu yüzden bir anlığına onun kişiliğini çarpıttım."
+
+#: セイバールート十三日目-13.ks:135
+msgctxt "page19.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-13.ks:140
+msgctxt "page19.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-13.ks:141
+msgctxt "page19.2"
+msgid "The conversation stops."
+msgstr "Konuşma kesiliyor."
+
+#: セイバールート十三日目-13.ks:142
+msgctxt "page19.3"
+msgid "…As soon as I start to think that the heavy silence will continue…"
+msgstr "…Tam bu ağır sessizliğin devam edeceğini düşünmeye başlarken…"
+
+#. ses: sav1313_rin_0080  (Rin)
+#: セイバールート十三日目-13.ks:150
+msgctxt "page20.0"
+msgid "“It’s boring, but Archer said the same things as you.”"
+msgstr "“Sıkıcı ama Archer da seninle aynı şeyleri söylemişti.”"
+
+#. ses: sav1313_shi_0140  (Shirou)
+#: セイバールート十三日目-13.ks:152
+msgctxt "page20.1"
+msgid "“…Huh? Archer… you mean, that Archer?”"
+msgstr "“…Ha? Archer… yani, o Archer mı?”"
+
+#. ses: sav1313_rin_0090  (Rin)
+#: セイバールート十三日目-13.ks:157
+msgctxt "page21.0"
+msgid "“Yeah. I asked him what his wish was too."
+msgstr "“Evet. Ona da dileğinin ne olduğunu sormuştum."
+
+#. ses: sav1313_rin_0100  (Rin)
+#: セイバールート十三日目-13.ks:159
+msgctxt "page21.1"
+msgid "What do you think he said?”"
+msgstr "Sence ne dedi?”"
+
+#. ses: sav1313_shi_0150  (Shirou)
+#: セイバールート十三日目-13.ks:163
+msgctxt "page22.0"
+msgid "“Eh… uh, it’s no good asking me that.”"
+msgstr "“Ha… şey, bunu bana sormanın bir faydası yok.”"
+
+#: セイバールート十三日目-13.ks:164
+msgctxt "page22.1"
+msgid "I don’t know anything about him."
+msgstr "Onun hakkında hiçbir şey bilmiyorum."
+
+#: セイバールート十三日目-13.ks:165
+msgctxt "page22.2"
+msgid "As Archer said that we’d eventually be enemies, he made no effort to talk to me or Saber."
+msgstr "Archer eninde sonunda düşman olacağımızı söylediği için benimle ya da Saber’la konuşmaya hiç çaba göstermemişti."
+
+#: セイバールート十三日目-13.ks:166
+msgctxt "page22.3"
+msgid "…But still."
+msgstr "…Ama yine de."
+
+#: セイバールート十三日目-13.ks:167
+msgctxt "page22.4"
+msgid "He was sarcastic a lot, but[if exp=sf.gtext!='realta'] I know[endif] he wouldn’t have a stupid objective."
+msgstr "Çok alaycıydı ama[if exp=sf.gtext!='realta'] biliyorum ki[endif] aptalca bir amacı olmazdı."
+
+#. ses: sav1313_rin_0110  (Rin)
+#: セイバールート十三日目-13.ks:176
+msgctxt "page23.0"
+msgid "“You’ll laugh when you hear this. When I asked him what his wish was, he said this."
+msgstr "“Bunu duyunca güleceksin. Ona dileğinin ne olduğunu sorduğumda şöyle dedi."
+
+#. ses: sav1313_arc_0000  (Archer)
+#: セイバールート十三日目-13.ks:183
+msgctxt "page23.1"
+msgid "‘Hmm. How about world peace?’"
+msgstr "‘Hmm. Dünya barışına ne dersin?’"
+
+#. ses: sav1313_rin_0120  (Rin)
+#: セイバールート十三日目-13.ks:190
+msgctxt "page23.2"
+msgid "I just burst out laughing."
+msgstr "Ben de kahkahayı bastım."
+
+#. ses: sav1313_rin_0130  (Rin)
+#: セイバールート十三日目-13.ks:192
+msgctxt "page23.3"
+msgid "Then he got timid and said, ‘I knew you would laugh. Well, there is no meaning in salvation by the deeds of others. Let’s just call this a funny story.’”"
+msgstr "Sonra biraz çekindi ve ‘Güleceğini biliyordum. Eh, başkalarının yaptıklarıyla gelen kurtuluşun bir anlamı yoktur. Bunu sadece komik bir hikaye sayalım.’ dedi.”"
+
+#. ses: sav1313_rin_0140  (Rin)
+#: セイバールート十三日目-13.ks:200
+msgctxt "page24.0"
+msgid "“…I just thought, he became a heroic spirit and got summoned by someone like me because that’s the way he is.”"
+msgstr "“…O an düşündüm ki, tam da böyle biri olduğu için bir Kahraman Ruh olmuş ve benim gibi biri tarafından çağrılmış.”"
+
+#: セイバールート十三日目-13.ks:203
+msgctxt "page25.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十三日目-13.ks:204
+msgctxt "page25.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: セイバールート十三日目-13.ks:205
+msgctxt "page25.2"
+msgid "He didn’t look like it, but he was a fine knight."
+msgstr "Öyle görünmüyordu ama harika bir şövalyeydi."
+
+#. ses: sav1313_rin_0150  (Rin)
+#: セイバールート十三日目-13.ks:210
+msgctxt "page26.0"
+msgid "“But don’t get me wrong. If the Holy Grail will truly grant any wish, permanent world peace is the worst wish ever."
+msgstr "“Ama beni yanlış anlama. Eğer Kutsal Kase gerçekten her dileği yerine getirecekse, kalıcı dünya barışı gelmiş geçmiş en berbat dilektir."
+
+#. ses: sav1313_rin_0160  (Rin)
+#: セイバールート十三日目-13.ks:212
+msgctxt "page26.1"
+msgid "It means there’s nothing, right? A world without conflict is dead. If things aren’t moving, all they do is rot.”"
+msgstr "Hiçbir şey olmaması demek, değil mi? Çatışmanın olmadığı bir dünya ölüdür. Her şey devinimini yitirirse, tek yaptığı çürümektir.”"
+
+#. ses: sav1313_shi_0160  (Shirou)
+#: セイバールート十三日目-13.ks:216
+msgctxt "page27.0"
+msgid "“…Hmm. Did you say that to Archer as well?”"
+msgstr "“…Hmm. Bunu Archer’a da söyledin mi?”"
+
+#. ses: sav1313_rin_0170  (Rin)
+#: セイバールート十三日目-13.ks:219
+msgctxt "page27.1"
+msgid "“I did. And he said, ‘That is how the wise think."
+msgstr "“Söyledim. O da, ‘Bilgeler böyle düşünür."
+
+#. ses: sav1313_rin_0180  (Rin)
+#: セイバールート十三日目-13.ks:221
+msgctxt "page27.2"
+msgid "I feel the same way, but I am still chasing a foolish dream.’”"
+msgstr "Ben de aynı şekilde hissediyorum ama yine de aptalca bir rüyanın peşinden koşuyorum.’ dedi.”"
+
+#. ses: sav1313_rin_0190  (Rin)
+#: セイバールート十三日目-13.ks:225
+msgctxt "page28.0"
+msgid "“Well, I asked him if he had any other wishes, and he said something like ‘I do, but it is not a wish to use the Holy Grail on. I shall let you grant your wish in my place’"
+msgstr "“Neyse, başka bir dileği olup olmadığını sordum, o da ‘Var, ama Kutsal Kaseyi harcayacağım bir dilek değil. Kendi yerime senin dileğini gerçekleştirmeni sağlayacağım’ gibi bir şey söyledi."
+
+#. ses: sav1313_rin_0200  (Rin)
+#: セイバールート十三日目-13.ks:228
+msgctxt "page28.1"
+msgid "He was so snobbish, right? I bet he was a skirt chaser when he was alive.”"
+msgstr "Çok kibirliydi, değil mi? Yaşarken kesin çapkının tekiydi.”"
+
+#. ses: sav1313_shi_0170  (Shirou)
+#: セイバールート十三日目-13.ks:232
+msgctxt "page29.0"
+msgid "“Hm. I didn’t get that impression of him. So, what about it?”"
+msgstr "“Hm. Ben ondan öyle bir izlenim almadım. Ee, ne olmuş yani?”"
+
+#. ses: sav1313_rin_0210  (Rin)
+#: セイバールート十三日目-13.ks:235
+msgctxt "page29.1"
+msgid "“Nothing. I just meant that there are all different kinds of Servants.”"
+msgstr "“Hiç. Sadece her türden farklı Hizmetkar olduğunu söylemek istedim.”"
+
+#: セイバールート十三日目-13.ks:239
+msgctxt "page30.0"
+msgid "Oh, I see."
+msgstr "Ha, anlıyorum."
+
+#: セイバールート十三日目-13.ks:240
+msgctxt "page30.1"
+msgid "…Well, I think it’s a good reference, so it did help me out a bit."
+msgstr "…Eh, iyi bir örnek olduğunu düşünüyorum, yani bana biraz yardımı dokundu."
+
+#. ses: sav1313_rin_0220  (Rin)
+#: セイバールート十三日目-13.ks:245
+msgctxt "page31.0"
+msgid "“Well then, now it’s my turn."
+msgstr "“Öyleyse şimdi sıra bende."
+
+#. ses: sav1313_rin_0230  (Rin)
+#: セイバールート十三日目-13.ks:247
+msgctxt "page31.1"
+msgid "I’m going to talk about Saber as well, though.”"
+msgstr "Gerçi ben de Saber hakkında konuşacağım.”"
+
+#. ses: sav1313_shi_0180  (Shirou)
+#: セイバールート十三日目-13.ks:251
+msgctxt "page32.0"
+msgid "“…? Oh yeah, you were saying this morning that you wanted to talk to me about something.”"
+msgstr "“…? Doğru ya, bu sabah bana bir şey hakkında konuşmak istediğini söylemiştin.”"
+
+#. ses: sav1313_rin_0240  (Rin)
+#: セイバールート十三日目-13.ks:259
+msgctxt "page33.0"
+msgid "“Yeah. It’s nothing big, but I’m just wondering about it."
+msgstr "“Evet. Büyük bir şey değil ama sadece aklıma takıldı."
+
+#. ses: sav1313_rin_0250  (Rin)
+#: セイバールート十三日目-13.ks:261
+msgctxt "page33.1"
+msgid "Do you know the legend of King Arthur?”"
+msgstr "Kral Arthur efsanesini biliyor musun?”"
+
+#: セイバールート十三日目-13.ks:263
+msgctxt "page33.2"
+msgid "[line2]The legend of King Arthur."
+msgstr "[line2]Kral Arthur efsanesi."
+
+#: セイバールート十三日目-13.ks:264
+msgctxt "page33.3"
+msgid "I’ve had it forced upon me more than enough in the past few days."
+msgstr "Son birkaç gündür istemediğim kadar zorla gözüme sokuldu."
+
+#. ses: sav1313_shi_0190  (Shirou)
+#: セイバールート十三日目-13.ks:268
+msgctxt "page34.0"
+msgid "“I know what most people do. …Well, I didn’t know that King Arthur was actually a girl.”"
+msgstr "“Çoğu insanın bildiği kadarını biliyorum. …Gerçi Kral Arthur’un aslında bir kız olduğunu bilmiyordum.”"
+
+#. ses: sav1313_rin_0260  (Rin)
+#: セイバールート十三日目-13.ks:273
+msgctxt "page35.0"
+msgid "“Yeah, but sex doesn’t matter here."
+msgstr "“Evet, ama burada cinsiyetin bir önemi yok."
+
+#. ses: sav1313_rin_0270  (Rin)
+#: セイバールート十三日目-13.ks:275
+msgctxt "page35.1"
+msgid "Even if King Arthur was a girl, it makes no difference to the legend. If King Arthur hid that fact from everyone around her, she would be treated as a man even if she wasn’t one.”"
+msgstr "Kral Arthur bir kız olsa bile efsanede bir şey değişmez. Kral Arthur bu gerçeği etrafındaki herkesten sakladıysa, erkek olmasa bile erkek muamelesi görürdü.”"
+
+#. ses: sav1313_rin_0280  (Rin)
+#: セイバールート十三日目-13.ks:280
+msgctxt "page36.0"
+msgid "“Fortunately, King Arthur had a magus called Merlin. He was a crossbreed with an Incubus, so it must have been a piece of cake for him to disguise King Arthur’s sex or to arrange for a child that should never have been born.”"
+msgstr "“Neyse ki Kral Arthur’un Merlin adında bir büyücüsü varmış. Kendisi bir Incubus melezi olduğu için Kral Arthur’un cinsiyetini gizlemek ya da asla doğmaması gereken bir çocuk ayarlamak onun için çocuk oyuncağı olmuş olmalı.”"
+
+#. ses: sav1313_shi_0200  (Shirou)
+#: セイバールート十三日目-13.ks:284
+msgctxt "page37.0"
+msgid "“…I bet. So?”"
+msgstr "“…Öyledir herhalde. Ee?”"
+
+#. ses: sav1313_rin_0290  (Rin)
+#: セイバールート十三日目-13.ks:287
+msgctxt "page37.1"
+msgid "“What concerns me is the discrepancy between the legend and Saber."
+msgstr "“Beni düşündüren şey, efsane ile Saber arasındaki çelişki."
+
+#. ses: sav1313_rin_0300  (Rin)
+#: セイバールート十三日目-13.ks:289
+msgctxt "page37.2"
+msgid "Emiya-kun. Do you know what Excalibur is?”"
+msgstr "Emiya-kun. Excalibur’un ne olduğunu biliyor musun?”"
+
+#. ses: sav1313_shi_0210  (Shirou)
+#: セイバールート十三日目-13.ks:293
+msgctxt "page38.0"
+msgid "“Why ask now? Excalibur is the symbol of King Arthur. It’s a great sword, a gift from the fairies, that can cut through anything.”"
+msgstr "“Bunu şimdi neden soruyorsun? Excalibur, Kral Arthur’un sembolüdür. Perilerin armağanı olan, her şeyi kesebilen muazzam bir kılıç.”"
+
+#. ses: sav1313_rin_0310  (Rin)
+#: セイバールート十三日目-13.ks:296
+msgctxt "page38.1"
+msgid "“That’s what I thought.”"
+msgstr "“Ben de öyle tahmin etmiştim.”"
+
+#: セイバールート十三日目-13.ks:297
+msgctxt "page38.2"
+msgid "For some reason, Tohsaka acts like she’s won."
+msgstr "Nedense Tohsaka kazanmış gibi davranıyor."
+
+#. ses: sav1313_shi_0220  (Shirou)
+#: セイバールート十三日目-13.ks:301
+msgctxt "page39.0"
+msgid "“…Hm. Did I say something strange?”"
+msgstr "“…Hm. Tuhaf bir şey mi söyledim?”"
+
+#. ses: sav1313_rin_0320  (Rin)
+#: セイバールート十三日目-13.ks:304
+msgctxt "page39.1"
+msgid "“You did. And that means you made the same mistake as King Arthur. If Merlin was here, he’d yell at you for being foolish.”"
+msgstr "“Söyledin. Bu da Kral Arthur ile aynı hatayı yaptığın anlamına geliyor. Merlin burada olsaydı aptallık ettiğin için sana bağırırdı.”"
+
+#. ses: sav1313_shi_0230  (Shirou)
+#: セイバールート十三日目-13.ks:308
+msgctxt "page40.0"
+msgid "“Why?"
+msgstr "“Neden?"
+
+#. ses: sav1313_shi_0240  (Shirou)
+#: セイバールート十三日目-13.ks:310
+msgctxt "page40.1"
+msgid "…Um, the sword in the stone wasn’t Excalibur, right? That sword broke. He later received a sword from the lady of the lake and that was Excalibur, right?”"
+msgstr "…Şey, taştaki kılıç Excalibur değildi, değil mi? O kılıç kırılmıştı. Daha sonra Gölün Hanımı’ndan bir kılıç aldı ve Excalibur oydu, değil mi?”"
+
+#. ses: sav1313_rin_0330  (Rin)
+#: セイバールート十三日目-13.ks:315
+msgctxt "page41.0"
+msgid "“Yup. When King Arthur received Excalibur, Merlin asked this question."
+msgstr "“Aynen öyle. Kral Arthur, Excalibur’u aldığında Merlin ona şu soruyu sormuş."
+
+#. ses: sav1313_rin_0340  (Rin)
+#: セイバールート十三日目-13.ks:321
+msgctxt "page41.1"
+msgid "‘Your highness. Which do you like better?"
+msgstr "‘Majesteleri. Hangisini daha çok beğendiniz?"
+
+#. ses: sav1313_rin_0350  (Rin)
+#: セイバールート十三日目-13.ks:323
+msgctxt "page41.2"
+msgid "The sword or the sheath?’”"
+msgstr "Kılıcı mı, yoksa kınını mı?’”"
+
+#. ses: sav1313_rin_0360  (Rin)
+#: セイバールート十三日目-13.ks:331
+msgctxt "page42.0"
+msgid "“King Arthur answers without hesitation that he likes the sword, but Merlin scolds him."
+msgstr "“Kral Arthur hiç tereddüt etmeden kılıcı beğendiğini söyler, ama Merlin onu azarlar."
+
+#. ses: sav1313_rin_0370  (Rin)
+#: セイバールート十三日目-13.ks:337
+msgctxt "page42.1"
+msgid "‘Please make no mistake here. The sword slashes the enemy, but the sheath protects you. As long as you have the sheath on you, you will spill no blood and take no wounds. You should truly value the sheath, not the sword.’”"
+msgstr "‘Lütfen burada yanılmayın. Kılıç düşmanı biçer, ancak kın sizi korur. Kın yanınızda olduğu sürece ne kan dökersiniz ne de yara alırsınız. Asıl değer vermeniz gereken kılıç değil, kındır.’”"
+
+#: セイバールート十三日目-13.ks:344
+msgctxt "page43.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-13.ks:345
+msgctxt "page43.1"
+msgid "Tohsaka imitates King Arthur and Merlin skillfully."
+msgstr "Tohsaka, Kral Arthur ve Merlin’in taklidini ustalıkla yapıyor."
+
+#. ses: sav1313_shi_0250  (Shirou)
+#: セイバールート十三日目-13.ks:353
+msgctxt "page44.0"
+msgid "“Hmm, you’re pretty into this."
+msgstr "“Hmm, bayağı kaptırmışsın kendini."
+
+#. ses: sav1313_shi_0260  (Shirou)
+#: セイバールート十三日目-13.ks:355
+msgctxt "page44.1"
+msgid "[line2]So, what are you trying to say?”"
+msgstr "[line2]Peki, ne demeye çalışıyorsun?”"
+
+#. ses: sav1313_rin_0380  (Rin)
+#: セイバールート十三日目-13.ks:363
+msgctxt "page45.0"
+msgid "“Y-You don’t understand when I’ve told you this much!? In other words, King Arthur is immortal! Excalibur is a perfect Noble Phantasm, both in offense and defense."
+msgstr "“B-Bu kadarını anlattığım halde anlamıyor musun!? Başka bir deyişle, Kral Arthur ölümsüz! Excalibur hem saldırıda hem savunmada kusursuz bir Asil İmge."
+
+#. ses: sav1313_rin_0390  (Rin)
+#: セイバールート十三日目-13.ks:365
+msgctxt "page45.1"
+msgid "So really, Saber should heal right away even if she gets hurt!”"
+msgstr "Yani normalde Saber yaralansa bile anında iyileşmeli!”"
+
+#. ses: sav1313_shi_0270  (Shirou)
+#: セイバールート十三日目-13.ks:369
+msgctxt "page46.0"
+msgid "“…Tohsaka. Saber’s wounds have all been healing.”"
+msgstr "“…Tohsaka. Saber’ın yaralarının hepsi iyileşiyordu zaten.”"
+
+#. ses: sav1313_rin_0400  (Rin)
+#: セイバールート十三日目-13.ks:374
+msgctxt "page47.0"
+msgid "“…That’s true, but… it seems like her healing comes from using a great amount of magical energy… anyways, it doesn’t seem to match the sheath of Excalibur in the legend.”"
+msgstr "“…Öyle ama… onun iyileşmesi muazzam miktarda Büyü Enerjisi kullanmasından kaynaklanıyor gibi… her neyse, efsanedeki Excalibur’un kınıyla örtüşmüyor gibi görünüyor.”"
+
+#. ses: sav1313_shi_0280  (Shirou)
+#: セイバールート十三日目-13.ks:378
+msgctxt "page48.0"
+msgid "“[line2]I see. Well, if you say so…"
+msgstr "“[line2]Anlıyorum. Şey, sen öyle diyorsan…"
+
+#. ses: sav1313_shi_0290  (Shirou)
+#: セイバールート十三日目-13.ks:380
+msgctxt "page48.1"
+msgid "Then, I have a question."
+msgstr "O halde benim bir sorum var."
+
+#. ses: sav1313_shi_0300  (Shirou)
+#: セイバールート十三日目-13.ks:382
+msgctxt "page48.2"
+msgid "You say King Arthur is immortal. So then, how did he die? The legend ends with King Arthur’s death, right?”"
+msgstr "Kral Arthur ölümsüz diyorsun. Peki o zaman nasıl öldü? Efsane Kral Arthur’un ölümüyle bitiyor, değil mi?”"
+
+#. ses: sav1313_rin_0410  (Rin)
+#: セイバールート十三日目-13.ks:387
+msgctxt "page49.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: セイバールート十三日目-13.ks:388
+msgctxt "page49.1"
+msgid "Tohsaka opens her mouth, dumbfounded."
+msgstr "Tohsaka afallamış bir halde ağzını açıyor."
+
+#: セイバールート十三日目-13.ks:389
+msgctxt "page49.2"
+msgid "After freezing for a few seconds, she grits her teeth and looks away."
+msgstr "Birkaç saniye donakaldıktan sonra dişlerini sıkıp bakışlarını kaçırıyor."
+
+#. ses: sav1313_rin_0420  (Rin)
+#: セイバールート十三日目-13.ks:394
+msgctxt "page50.0"
+msgid "“…That’s right… the sheath of Excalibur was stolen…”"
+msgstr "“…Doğru ya… Excalibur’un kını çalınmıştı…”"
+
+#: セイバールート十三日目-13.ks:396
+msgctxt "page50.1"
+msgid "Yeah, that’s a simple mistake."
+msgstr "Evet, basit bir hata."
+
+#: セイバールート十三日目-13.ks:397
+msgctxt "page50.2"
+msgid "I forgot about it too, but the fall of King Arthur started when he lost the sheath he should never have lost."
+msgstr "Ben de unutmuştum ama Kral Arthur’un düşüşü, asla kaybetmemesi gereken o kını kaybettiğinde başlamıştı."
+
+#. ses: sav1313_shi_0310  (Shirou)
+#: セイバールート十三日目-13.ks:401
+msgctxt "page51.0"
+msgid "“So. Are you convinced now, Tohsaka?”"
+msgstr "“Ee. Şimdi ikna oldun mu, Tohsaka?”"
+
+#. ses: sav1313_rin_0430  (Rin)
+#: セイバールート十三日目-13.ks:404
+msgctxt "page51.1"
+msgid "“…Yeah. You can laugh at me if you want.”"
+msgstr "“…Evet. İstersen bana gülebilirsin.”"
+
+#: セイバールート十三日目-13.ks:407
+msgctxt "page52.0"
+msgid "She’s lying."
+msgstr "Yalan söylüyor."
+
+#: セイバールート十三日目-13.ks:408
+msgctxt "page52.1"
+msgid "I can tell she intends to axe kick me if I laugh."
+msgstr "Gülersem bana balta tekmesi atmaya niyetli olduğunu anlayabiliyorum."
+
+#. ses: sav1313_shi_0320  (Shirou)
+#: セイバールート十三日目-13.ks:412
+msgctxt "page53.0"
+msgid "“It’s fine if you understand. But why were you worried about it? It should be no concern of yours whether Saber can get hurt or not.”"
+msgstr "“Anladıysan sorun yok. Ama bunu neden dert ettin ki? Saber’ın yaralanıp yaralanmaması seni ilgilendiren bir mesele olmasa gerek.”"
+
+#. ses: sav1313_rin_0440  (Rin)
+#: セイバールート十三日目-13.ks:417
+msgctxt "page54.0"
+msgid "“S-Shut up! I just lost myself thinking she’d be invincible if that was the case."
+msgstr "“K-Kapa çeneni! Eğer öyle olsaydı yenilmez olurdu diye düşünüp kendimi kaptırdım sadece."
+
+#. ses: sav1313_rin_0450  (Rin)
+#: セイバールート十三日目-13.ks:419
+msgctxt "page54.1"
+msgid "Even I make mistakes once in a while.”"
+msgstr "Arada sırada ben bile hata yaparım.”"
+
+#: セイバールート十三日目-13.ks:423
+msgctxt "page55.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十三日目-13.ks:424
+msgctxt "page55.1"
+msgid "…This is hard."
+msgstr "…Bu zor bir karar."
+
+#: セイバールート十三日目-13.ks:425
+msgctxt "page55.2"
+msgid "Would it be good for her if I correct her and point out that she makes mistakes often, not just once in a while?"
+msgstr "Onu düzeltip sadece arada sırada değil, sık sık hata yaptığını yüzüne vurmam onun iyiliğine olur mu acaba?"
+

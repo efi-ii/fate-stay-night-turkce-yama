@@ -1,0 +1,70 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-00.ks:14
+msgctxt "page0.0"
+msgid "I go up the stairs."
+msgstr "Merdivenlerden çıkıyorum."
+
+#: 桜ルート五日目-00.ks:15
+msgctxt "page0.1"
+msgid "Leaving Saber to watch the house, I end up at school, but I’m still a little gloomy."
+msgstr "Saber'ı evi gözetlemesi için bırakıp okula geliyorum ama hâlâ biraz kasvetliyim."
+
+#. ses: sak0500_rin_0000  (Rin)
+#: 桜ルート五日目-00.ks:23
+msgctxt "page1.0"
+msgid "“…Emiya-kun!?”"
+msgstr "“…Emiya-kun!?”"
+
+#. ses: sak0500_shi_0000  (Shirou)
+#: 桜ルート五日目-00.ks:26
+msgctxt "page1.1"
+msgid "“[line4]Oh.”"
+msgstr "“[line4]Ah.”"
+
+#: 桜ルート五日目-00.ks:28
+msgctxt "page1.2"
+msgid "[line4]She’s here."
+msgstr "[line4]O burada."
+
+#: 桜ルート五日目-00.ks:29
+msgctxt "page1.3"
+msgid "The one person I can discuss anything with appears out of nowhere. It’s almost too good to be true."
+msgstr "Her şeyi konuşabildiğim tek kişi birdenbire karşıma çıkıyor. Neredeyse gerçek olamayacak kadar iyi."
+
+#. ses: sak0500_rin_0010  (Rin)
+#: 桜ルート五日目-00.ks:34
+msgctxt "page2.0"
+msgid "“[line4]I see."
+msgstr "“[line4]Anlıyorum."
+
+#. ses: sak0500_rin_0020  (Rin)
+#: 桜ルート五日目-00.ks:36
+msgctxt "page2.1"
+msgid "You must think I’m soft.”"
+msgstr "Beni yumuşak sanıyor olmalısın.”"
+
+#: 桜ルート五日目-00.ks:37
+msgctxt "page2.2"
+msgid "She must have something to tell me as well, since she stops and talks to me."
+msgstr "Onun da bana söyleyecek bir şeyi olmalı, çünkü durup benimle konuşuyor."
+
+#: 桜ルート五日目-00.ks:42
+msgctxt "page2.3"
+msgid "How fortunate for me!"
+msgstr "Ne şanslıyım!"
+
+#: 桜ルート五日目-00.ks:43
+msgctxt "page2.4"
+msgid "I’ll[line4]"
+msgstr "Ben[line4]"
+

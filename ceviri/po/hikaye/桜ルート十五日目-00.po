@@ -1,0 +1,261 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ortali metin (@align)
+#: 桜ルート十五日目-00.ks:21
+msgctxt "page0.0"
+msgid "[line3]Let’s make the final decision."
+msgstr "[line3]Son kararı verelim."
+
+#: 桜ルート十五日目-00.ks:25
+msgctxt "page1.0"
+msgid "The outcome of the battle is decided."
+msgstr "Savaşın sonucu belirlendi."
+
+#: 桜ルート十五日目-00.ks:26
+msgctxt "page1.1"
+msgid "Or more accurately, it was decided a long time ago."
+msgstr "Daha doğrusu, çok uzun zaman önce belirlendi."
+
+#: 桜ルート十五日目-00.ks:27
+msgctxt "page1.2"
+msgid "This end has been determined ever since you lost Saber."
+msgstr "Bu son, Saber'ı kaybettiğin andan beri kesinleşmiş durumda."
+
+#. ses: sak1500_sav_0000  (sav)
+#: 桜ルート十五日目-00.ks:43
+msgctxt "page2.0"
+msgid "‘…But Shirou. To oppose that thing is to go down the most difficult path."
+msgstr "‘…Ama Shirou. O şeye karşı koymak, en zorlu yola girmek demektir."
+
+#. ses: sak1500_sav_0010  (sav)
+#: 桜ルート十五日目-00.ks:45
+msgctxt "page2.1"
+msgid "Please keep that in mind.’"
+msgstr "Lütfen bunu aklında tut.’"
+
+#: 桜ルート十五日目-00.ks:50
+msgctxt "page3.0"
+msgid "That was said by the girl who fought with you as your sword until the very end."
+msgstr "Bunu, son ana kadar senin kılıcın olarak yanında savaşan kız söyledi."
+
+#: 桜ルート十五日目-00.ks:51
+msgctxt "page3.1"
+msgid "The night you parted with her."
+msgstr "Ondan ayrıldığın gece."
+
+#: 桜ルート十五日目-00.ks:52
+msgctxt "page3.2"
+msgid "You promised to keep fighting by yourself, stop the shadow, and end the war."
+msgstr "Tek başına savaşmaya devam edeceğine, gölgeyi durduracağına ve savaşı bitireceğine söz verdin."
+
+#: 桜ルート十五日目-00.ks:61
+msgctxt "page4.0"
+msgid "There was hell."
+msgstr "Orada cehennem vardı."
+
+#: 桜ルート十五日目-00.ks:62
+msgctxt "page4.1"
+msgid "There has to be a meaning to why you survived that hell."
+msgstr "O cehennemden sağ çıkmanın bir anlamı olmalı."
+
+#: 桜ルート十五日目-00.ks:63
+msgctxt "page4.2"
+msgid "There has to be a meaning to why you must keep living."
+msgstr "Yaşamaya devam etmek zorunda olmanın bir anlamı olmalı."
+
+#: 桜ルート十五日目-00.ks:64
+msgctxt "page4.3"
+msgid "It’s not that you miraculously survived while everyone else died."
+msgstr "Herkes ölürken senin mucize eseri hayatta kalman değil bu."
+
+#: 桜ルート十五日目-00.ks:65
+msgctxt "page4.4"
+msgid "It’s merely that one person was saved by the sacrifice of everyone else."
+msgstr "Sadece, diğer herkesin feda olmasıyla tek bir kişinin kurtulması."
+
+#: 桜ルート十五日目-00.ks:69
+msgctxt "page5.0"
+msgid "You hated that."
+msgstr "Bundan nefret ettin."
+
+#: 桜ルート十五日目-00.ks:70
+msgctxt "page5.1"
+msgid "To break through reality, all you could do was become a superhero that can save anyone."
+msgstr "Gerçekliği aşmak için yapabileceğin tek şey, herkesi kurtarabilecek bir süper kahraman olmaktı."
+
+#: 桜ルート十五日目-00.ks:80
+msgctxt "page6.0"
+msgid "I don’t know what those tears were."
+msgstr "O gözyaşlarının ne olduğunu bilmiyorum."
+
+#: 桜ルート十五日目-00.ks:81
+msgctxt "page6.1"
+msgid "He destroyed the Holy Grail, denied his battle because it was wrong, and frantically searched for any survivors."
+msgstr "Kutsal Kaseyi yok etti, yanlış olduğu için kendi savaşını reddetti ve çılgınca hayatta kalan birilerini aradı."
+
+#: 桜ルート十五日目-00.ks:82
+msgctxt "page6.2"
+msgid "No matter what his intentions were, his tears saved you, and you were able to start walking on a new path with him."
+msgstr "Niyeti ne olursa olsun, gözyaşları seni kurtardı ve onunla birlikte yeni bir yolda yürümeye başlayabildin."
+
+#: 桜ルート十五日目-00.ks:88
+msgctxt "page7.0"
+msgid "But you were left alone on the path."
+msgstr "Ama o yolda yapayalnız bırakıldın."
+
+#: 桜ルート十五日目-00.ks:89
+msgctxt "page7.1"
+msgid "The man who led the way died, leaving the dream to you."
+msgstr "Öncülük eden adam, hayalini sana bırakarak öldü."
+
+#. ses: sak1500_kir_0000  (Kiritsugu)
+#: 桜ルート十五日目-00.ks:93
+msgctxt "page7.2"
+msgid "‘Yeah[line3]I’m relieved.’[r][wsay canskip=1]"
+msgstr "‘Evet[line3]içim rahatladı.’[r][wsay canskip=1]"
+
+#: 桜ルート十五日目-00.ks:95
+msgctxt "page7.3"
+msgid "Emiya Kiritsugu swallowed the sins for which he couldn’t atone and left this world."
+msgstr "Emiya Kiritsugu, kefaretini ödeyemediği günahları yuttu ve bu dünyadan ayrıldı."
+
+#: 桜ルート十五日目-00.ks:103
+msgctxt "page8.0"
+msgid "[line3]He couldn’t save anyone."
+msgstr "[line3]Hiç kimseyi kurtaramadı."
+
+#: 桜ルート十五日目-00.ks:104
+msgctxt "page8.1"
+msgid "So he wanted you to be able to save someone."
+msgstr "Bu yüzden senin birilerini kurtarabilmeni istedi."
+
+#. ses: sak1500_arc_0000  (Archer)
+#: 桜ルート十五日目-00.ks:122
+msgctxt "page9.0"
+msgid "[align anchor=center indent=true text=\"‘If you are to deny everything you’ve done.\"]"
+msgstr "[align anchor=center indent=true text=\"‘Eğer yaptığın her şeyi inkar edeceksen.\"]"
+
+#. ses: sak1500_arc_0010  (Archer)
+#: 桜ルート十五日目-00.ks:124
+msgctxt "page9.1"
+msgid "The crime will judge you[line3]’"
+msgstr "Suçun seni yargılayacak[line3]’"
+
+#: 桜ルート十五日目-00.ks:129
+msgctxt "page10.0"
+msgid "…I know."
+msgstr "…Biliyorum."
+
+#: 桜ルート十五日目-00.ks:130
+msgctxt "page10.1"
+msgid "I know what it means, and I have to atone for it using all my life."
+msgstr "Bunun ne anlama geldiğini biliyorum ve tüm hayatımla bunun kefaretini ödemek zorundayım."
+
+#: 桜ルート十五日目-00.ks:131
+msgctxt "page10.2"
+msgid "I killed the me that I believed in for ten years."
+msgstr "On yıl boyunca inandığım kendimi öldürdüm."
+
+#: 桜ルート十五日目-00.ks:132
+msgctxt "page10.3"
+msgid "The me that was killed will feed on me."
+msgstr "Öldürülen benliğim benden beslenecek."
+
+#: 桜ルート十五日目-00.ks:142
+msgctxt "page11.0"
+msgid "And this is the embodiment of that crime."
+msgstr "Ve bu da o suçun somutlaşmış hali."
+
+#: 桜ルート十五日目-00.ks:143
+msgctxt "page11.1"
+msgid "A saint’s shield is useless."
+msgstr "Bir azizin kalkanı işe yaramaz."
+
+#: 桜ルート十五日目-00.ks:144
+msgctxt "page11.2"
+msgid "Archer’s arm will eat away at me, forcing me to atone for my sins."
+msgstr "Archer'ın kolu beni kemirecek, günahlarımın kefaretini ödemeye zorlayacak."
+
+#: 桜ルート十五日目-00.ks:145
+msgctxt "page11.3"
+msgid "It will bring an end far worse than death."
+msgstr "Ölümden çok daha beter bir son getirecek."
+
+#: 桜ルート十五日目-00.ks:155
+msgctxt "page12.0"
+msgid "That’s right."
+msgstr "Doğru."
+
+#: 桜ルート十五日目-00.ks:156
+msgctxt "page12.1"
+msgid "It’s only one arm. Now that you survived, you won’t die even if you [if exp=sf.gmature]cut it off[else]lose it[endif]."
+msgstr "Sadece tek bir kol. Madem hayatta kaldın, onu [if exp=sf.gmature]kessen[else]kaybetsen[endif] bile ölmezsin."
+
+#: 桜ルート十五日目-00.ks:158
+msgctxt "page12.2"
+msgid "So why?"
+msgstr "Peki neden?"
+
+#. ses: sak1500_iri_0000  (Illya)
+#: 桜ルート十五日目-00.ks:180
+msgctxt "page13.0"
+msgid "‘You know it too, right? You can’t choose all, and you can only save one.’"
+msgstr "‘Sen de biliyorsun, değil mi? Hepsini seçemezsin ve sadece birini kurtarabilirsin.’"
+
+#: 桜ルート十五日目-00.ks:185
+msgctxt "page14.0"
+msgid "A girl that longed for her father, but lived seeking revenge."
+msgstr "Babasına hasret duyan, ama intikam peşinde yaşayan bir kız."
+
+#: 桜ルート十五日目-00.ks:186
+msgctxt "page14.1"
+msgid "She almost cried, but smiled and swallowed her words so that we could live together."
+msgstr "Neredeyse ağlayacaktı, ama birlikte yaşayabilelim diye gülümsedi ve sözlerini yuttu."
+
+#: 桜ルート十五日目-00.ks:188
+msgctxt "page14.2"
+msgid "Saying we can’t do such a thing."
+msgstr "Böyle bir şey yapamayacağımızı söyleyerek."
+
+#: 桜ルート十五日目-00.ks:189
+msgctxt "page14.3"
+msgid "We can’t live long together."
+msgstr "Birlikte uzun süre yaşayamayız."
+
+#: 桜ルート十五日目-00.ks:190
+msgctxt "page14.4"
+msgid "So…"
+msgstr "Yani…"
+
+#. ses: sak1500_iri_0010  (Illya)
+#. ortali metin (@align)
+#: 桜ルート十五日目-00.ks:202
+msgctxt "page15.0"
+msgid "‘[line3]Goodbye. It was fun, Onii-chan.’"
+msgstr "‘[line3]Hoşça kal. Eğlenceliydi, Onii-chan.’"
+
+#. ortali metin (@align)
+#: 桜ルート十五日目-00.ks:223
+msgctxt "page16.0"
+msgid "[line12]."
+msgstr "[line12]."
+
+#: 桜ルート十五日目-00.ks:235
+msgctxt "page17.0"
+msgid "This is the final decision."
+msgstr "Bu son karar."
+
+#: 桜ルート十五日目-00.ks:236
+msgctxt "page17.1"
+msgid "You"
+msgstr "Sen"
+

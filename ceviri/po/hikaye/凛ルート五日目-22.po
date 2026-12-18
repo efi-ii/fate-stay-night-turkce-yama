@@ -1,0 +1,822 @@
+# Fate/stay night Realta Nua - 凛ルート五日目-22.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート五日目-22.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin0522_rin_0000  (Rin)
+#: 凛ルート五日目-22.ks:12
+msgctxt "page0.0"
+msgid "“Well, I’ll go get us some tea. Do you want some milk or sugar in your tea?”"
+msgstr "“Pekala, gidip bize biraz çay getireyim. Çayına süt ya da şeker ister misin?”"
+
+#. ses: rin0522_shi_0000  (Shirou)
+#: 凛ルート五日目-22.ks:14
+msgctxt "page0.1"
+msgid "“Uh[line4]I don’t want either. …Can you tell me one thing before that, Tohsaka?”"
+msgstr "“Şey[line4]ikisini de istemem. …Ondan önce bana bir şey söyleyebilir misin, Tohsaka?”"
+
+#. ses: rin0522_rin_0010  (Rin)
+#: 凛ルート五日目-22.ks:19
+msgctxt "page1.0"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: rin0522_shi_0010  (Shirou)
+#: 凛ルート五日目-22.ks:21
+msgctxt "page1.1"
+msgid "“It’s about what you said before. You said something about there being another Master at our school.”"
+msgstr "“Daha önce söylediğin şeyle ilgili. Okulumuzda başka bir Efendi daha olduğundan bahsetmiştin.”"
+
+#. ses: rin0522_rin_0020  (Rin)
+#: 凛ルート五日目-22.ks:25
+msgctxt "page2.0"
+msgid "“Oh, that? Oh yeah, you wouldn’t notice the boundary field set up there, huh? …To put it simply, there’s another Master at school who’s doing things like what we just saw.”"
+msgstr "“Ha, o mu? Doğru ya, oraya kurulan Sınır Alanını fark etmezdin, değil mi? …Basitçe söylemek gerekirse, okulda az önce gördüğümüz gibi şeyler yapan başka bir Efendi daha var.”"
+
+#: 凛ルート五日目-22.ks:28
+msgctxt "page3.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-22.ks:29
+msgctxt "page3.1"
+msgid "…I recall the female student."
+msgstr "…O kız öğrenciyi hatırlıyorum."
+
+#: 凛ルート五日目-22.ks:30
+msgctxt "page3.2"
+msgid "She was pale, and Tohsaka said she would’ve died if we hadn’t found her."
+msgstr "Benzi solmuştu ve Tohsaka onu bulamasaydık öleceğini söylemişti."
+
+#. ses: rin0522_shi_0020  (Shirou)
+#: 凛ルート五日目-22.ks:34
+msgctxt "page4.0"
+msgid "“…So Masters don’t only go after other Masters, huh?"
+msgstr "“…Demek Efendiler sadece diğer Efendilerin peşine düşmüyor, ha?"
+
+#. ses: rin0522_shi_0030  (Shirou)
+#: 凛ルート五日目-22.ks:36
+msgctxt "page4.1"
+msgid "It’s like that priest said, but why would they do such a thing?”"
+msgstr "O rahibin dediği gibi, ama neden böyle bir şey yapsınlar ki?”"
+
+#. ses: rin0522_rin_0030  (Rin)
+#: 凛ルート五日目-22.ks:41
+msgctxt "page5.0"
+msgid "“To win the Holy Grail War, of course. Servants can acquire more magical energy the more they feed on human minds."
+msgstr "“Kutsal Kase Savaşı'nı kazanmak için elbette. Hizmetkarlar insan zihinlerinden beslendikçe daha fazla büyü enerjisi kazanabilirler."
+
+#. ses: rin0522_rin_0040  (Rin)
+#: 凛ルート五日目-22.ks:43
+msgctxt "page5.1"
+msgid "The Master at our school wants to use everyone as sacrifices to make his or her Servant stronger.”"
+msgstr "Okulumuzdaki Efendi, Hizmetkarını güçlendirmek için herkesi kurban olarak kullanmak istiyor.”"
+
+#. ses: rin0522_shi_0040  (Shirou)
+#: 凛ルート五日目-22.ks:47
+msgctxt "page6.0"
+msgid "“Wha[line3]using the students as sacrifices… Is that Master insane!?”"
+msgstr "“Ne[line3]öğrencileri kurban olarak kullanmak mı… O Efendi deli mi!?”"
+
+#. ses: rin0522_rin_0050  (Rin)
+#: 凛ルート五日目-22.ks:50
+msgctxt "page6.1"
+msgid "“Who knows? But there’s a boundary field set up at our school."
+msgstr "“Kim bilir? Ama okulumuza bir Sınır Alanı kurulmuş durumda."
+
+#. ses: rin0522_rin_0060  (Rin)
+#: 凛ルート五日目-22.ks:52
+msgctxt "page6.2"
+msgid "It’s not complete, but everyone inside will weaken and die once it’s activated. Well, it’s not like I’m going to let that happen.”"
+msgstr "Henüz tamamlanmadı, ama bir kez etkinleştirildiğinde içerideki herkes güçten düşüp ölecek. Gerçi buna izin verecek değilim.”"
+
+#: 凛ルート五日目-22.ks:56
+msgctxt "page7.0"
+msgid "Tohsaka explains with a cool voice."
+msgstr "Tohsaka sakin bir sesle açıklıyor."
+
+#: 凛ルート五日目-22.ks:57
+msgctxt "page7.1"
+msgid "…This must be something she’s known for days."
+msgstr "…Bu, günlerdir bildiği bir şey olmalı."
+
+#: 凛ルート五日目-22.ks:58
+msgctxt "page7.2"
+msgid "She knew what she had to do and went to school, even though she told me not to."
+msgstr "Bana gelmememi söylemesine rağmen yapması gerekeni biliyor ve okula geliyordu."
+
+#: 凛ルート五日目-22.ks:59
+msgctxt "page7.3"
+msgid "She knew it’s dangerous to be there, but she still went to stop the Master who set up the boundary field."
+msgstr "Orada olmanın tehlikeli olduğunu biliyordu ama yine de Sınır Alanını kuran Efendiyi durdurmak için gitti."
+
+#: 凛ルート五日目-22.ks:62
+msgctxt "page8.0"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: 凛ルート五日目-22.ks:64
+msgctxt "page8.1"
+msgid "“?”"
+msgstr "“?”"
+
+#: 凛ルート五日目-22.ks:67
+msgctxt "page9.0"
+msgid "…I’m ashamed of myself."
+msgstr "…Kendimden utanıyorum."
+
+#: 凛ルート五日目-22.ks:68
+msgctxt "page9.1"
+msgid "It’s only natural for Tohsaka to get mad at me, who came to school without thought."
+msgstr "Hiç düşünmeden okula gelen bana Tohsaka'nın kızması son derece doğal."
+
+#: 凛ルート五日目-22.ks:69
+msgctxt "page9.2"
+msgid "I wasn’t prepared for anything, as I was trying to continue my peaceful everyday life."
+msgstr "Huzurlu günlük hayatıma devam etmeye çalışırken hiçbir şeye hazırlıklı değildim."
+
+#. ses: rin0522_rin_0070  (Rin)
+#: 凛ルート五日目-22.ks:74
+msgctxt "page10.0"
+msgid "“Hey, what’s wrong? Why are you depressed? Did I say something bad…?”"
+msgstr "“Hey, ne oldu? Neden moralin bozuldu? Kötü bir şey mi söyledim…?”"
+
+#: 凛ルート五日目-22.ks:75
+msgctxt "page10.1"
+msgid "She looks at me uneasily."
+msgstr "Bana huzursuzca bakıyor."
+
+#: 凛ルート五日目-22.ks:76
+msgctxt "page10.2"
+msgid "…I bet she’s misunderstanding again."
+msgstr "…Eminim yine yanlış anlıyordur."
+
+#. ses: rin0522_shi_0050  (Shirou)
+#: 凛ルート五日目-22.ks:80
+msgctxt "page11.0"
+msgid "“No, you’re wrong. I just thought that I’d never be able to beat you.”"
+msgstr "“Hayır, yanılıyorsun. Sadece seni asla yenemeyeceğimi düşündüm.”"
+
+#: 凛ルート五日目-22.ks:81
+msgctxt "page11.1"
+msgid "I think it’s wrong for me to apologize, so I try to tell her how I feel."
+msgstr "Özür dilememin yanlış olacağını düşündüğüm için ona hislerimi söylemeye çalışıyorum."
+
+#: 凛ルート五日目-22.ks:90
+msgctxt "page12.0"
+msgid "Tohsaka stares at me."
+msgstr "Tohsaka gözlerini bana dikiyor."
+
+#. ses: rin0522_shi_0060  (Shirou)
+#: 凛ルート五日目-22.ks:93
+msgctxt "page12.1"
+msgid "“…W-What? T-This isn’t about that previous fight[line4]”"
+msgstr "“…N-Ne? B-Bu az önceki kavgayla ilgili değil[line4]”"
+
+#. ses: rin0522_rin_0080  (Rin)
+#: 凛ルート五日目-22.ks:98
+msgctxt "page13.0"
+msgid "“I know. Emiya-kun, do you want to make peace for now?”"
+msgstr "“Biliyorum. Emiya-kun, şimdilik ateşkes yapmak ister misin?”"
+
+#: 凛ルート五日目-22.ks:99
+msgctxt "page13.1"
+msgid "[line3]Then."
+msgstr "—O halde."
+
+#: 凛ルート五日目-22.ks:100
+msgctxt "page13.2"
+msgid "She attacks me with a smile that makes my heart jump."
+msgstr "Kalbimi yerinden hoplatan bir gülümsemeyle bana saldırıyor."
+
+#. ses: rin0522_shi_0070  (Shirou)
+#: 凛ルート五日目-22.ks:104
+msgctxt "page14.0"
+msgid "“You mean a truce between us?”"
+msgstr "“İkimiz arasında bir ateşkes mi demek istiyorsun?”"
+
+#. ses: rin0522_rin_0090  (Rin)
+#: 凛ルート五日目-22.ks:107
+msgctxt "page14.1"
+msgid "“Yup. The Master at our school is ill-natured, and the enemy now knows about you. I personally want to take care of this other Master before you. So do you want to cooperate and look for this other Master?”"
+msgstr "“Aynen. Okulumuzdaki Efendi kötü niyetli ve düşman artık senden haberdar. Ben şahsen senden önce bu diğer Efendinin icabına bakmak istiyorum. O yüzden iş birliği yapıp bu diğer Efendiyi aramak ister misin?”"
+
+#: 凛ルート五日目-22.ks:110
+msgctxt "page15.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-22.ks:111
+msgctxt "page15.1"
+msgid "I’m taken aback, but I think calmly."
+msgstr "Şaşırıyorum ama sakince düşünüyorum."
+
+#: 凛ルート五日目-22.ks:112
+msgctxt "page15.2"
+msgid "No, there’s no need to think."
+msgstr "Hayır, düşünmeye gerek yok."
+
+#: 凛ルート五日目-22.ks:113
+msgctxt "page15.3"
+msgid "What Tohsaka said is correct, and more than that, I cannot ignore this Master."
+msgstr "Tohsaka'nın söyledikleri doğru ve bundan da öte, bu Efendiyi görmezden gelemem."
+
+#: 凛ルート五日目-22.ks:114
+msgctxt "page15.4"
+msgid "First of all, I decided to fight so that I can stop Masters that will hurt innocent people."
+msgstr "Her şeyden önce, masum insanlara zarar verecek Efendileri durdurabilmek için savaşmaya karar verdim."
+
+#. ses: rin0522_rin_0100  (Rin)
+#: 凛ルート五日目-22.ks:119
+msgctxt "page16.0"
+msgid "“How about it? I don’t think it’s a bad proposal.”"
+msgstr "“Ne dersin? Bence kötü bir teklif değil.”"
+
+#. ses: rin0522_shi_0080  (Shirou)
+#: 凛ルート五日目-22.ks:121
+msgctxt "page16.1"
+msgid "“Yeah, it’ll be great if you can help me.”"
+msgstr "“Evet, bana yardım edebilirsen harika olur.”"
+
+#: 凛ルート五日目-22.ks:124
+msgctxt "page16.2"
+msgid "I nod while staring back into her eyes."
+msgstr "Gözlerinin içine bakarak başımı sallıyorum."
+
+#. ses: rin0522_rin_0110  (Rin)
+#: 凛ルート五日目-22.ks:130
+msgctxt "page17.0"
+msgid "“Hold on. It doesn’t mean I’ll be helping you. We’re just promising that we won’t attack each other.”"
+msgstr "“Dur bakalım. Bu sana yardım edeceğim anlamına gelmiyor. Sadece birbirimize saldırmayacağımıza söz veriyoruz.”"
+
+#. ses: rin0522_shi_0090  (Shirou)
+#: 凛ルート五日目-22.ks:132
+msgctxt "page17.1"
+msgid "“…I see. So it doesn’t mean an enemy of an enemy is your ally, huh?”"
+msgstr "“…Anladım. Yani düşmanımın düşmanı dostumdur anlamına gelmiyor, ha?”"
+
+#. ses: rin0522_rin_0120  (Rin)
+#: 凛ルート五日目-22.ks:137
+msgctxt "page18.0"
+msgid "“Nope. But you can trust me for now. I’ll help you as long as you don’t betray me.”"
+msgstr "“Hayır. Ama şimdilik bana güvenebilirsin. Bana ihanet etmediğin sürece sana yardım ederim.”"
+
+#: 凛ルート五日目-22.ks:138
+msgctxt "page18.1"
+msgid "She declares so."
+msgstr "Bunu kesin bir dille ilan ediyor."
+
+#: 凛ルート五日目-22.ks:139
+msgctxt "page18.2"
+msgid "This is so like her, and I am honestly thankful for this fortune that’s been brought upon me."
+msgstr "Bu tam ona yakışır bir tavır ve başıma konan bu şans için gerçekten minnettarım."
+
+#. ses: rin0522_shi_0100  (Shirou)
+#: 凛ルート五日目-22.ks:143
+msgctxt "page19.0"
+msgid "“[line3]Great, then you’ll be my ally forever. Please give me your best regards, Tohsaka.”"
+msgstr "“[line3]Harika, o zaman sonsuza dek müttefikim olacaksın. İyi anlaşalım, Tohsaka.”"
+
+#: 凛ルート五日目-22.ks:144
+msgctxt "page19.1"
+msgid "I nod and hold out my right hand."
+msgstr "Başımı sallayıp sağ elimi uzatıyorum."
+
+#. ses: rin0522_rin_0130  (Rin)
+#: 凛ルート五日目-22.ks:151
+msgctxt "page19.2"
+msgid "“[line4]H-Heh. I’m sure it won’t last a long time, so at least be of some use to me, okay?”"
+msgstr "“[line4]H-Heh. Uzun sürmeyeceğinden eminim, o yüzden bari biraz işime yara, tamam mı?”"
+
+#: 凛ルート五日目-22.ks:155
+msgctxt "page20.0"
+msgid "Tohsaka sounds ungracious."
+msgstr "Tohsaka'nın sesi kaba çıkıyor."
+
+#: 凛ルート五日目-22.ks:156
+msgctxt "page20.1"
+msgid "But I won’t be tricked by it."
+msgstr "Ama buna kanmayacağım."
+
+#: 凛ルート五日目-22.ks:157
+msgctxt "page20.2"
+msgid "Because she puts out her right hand, and most of all, because she firmly shakes my hand."
+msgstr "Çünkü sağ elini uzatıyor ve hepsinden önemlisi, elimi sıkıca sıkıyor."
+
+#. ses: rin0522_rin_0140  (Rin)
+#: 凛ルート五日目-22.ks:171
+msgctxt "page21.0"
+msgid "“…I see. No wonder I thought it was strange. So you’re not an official successor, huh? Your dad died before he handed down the Magic Crest to you, right?”"
+msgstr "“…Anladım. Tuhaf bulmama şaşmamalı. Demek resmi bir varis değilsin, ha? Baban Büyü Mührünü sana devretmeden önce öldü, değil mi?”"
+
+#. ses: rin0522_shi_0110  (Shirou)
+#: 凛ルート五日目-22.ks:175
+msgctxt "page22.0"
+msgid "“I don’t know. I don’t think my father wanted to pass his Magic Crest on to me, and he was also against the fact that I wanted to be a magus.”"
+msgstr "“Bilmiyorum. Babamın Büyü Mührünü bana devretmek istediğini sanmıyorum, zaten büyücü olmak istememe de karşıydı.”"
+
+#. ses: rin0522_rin_0150  (Rin)
+#: 凛ルート五日目-22.ks:178
+msgctxt "page22.1"
+msgid "“But he taught you magic, right? Isn’t that contradictory?”"
+msgstr "“Ama sana büyücülük öğretti, değil mi? Bu çelişkili değil mi?”"
+
+#. ses: rin0522_shi_0120  (Shirou)
+#: 凛ルート五日目-22.ks:182
+msgctxt "page23.0"
+msgid "“Maybe. It seemed like he taught me magic because I wouldn’t give up. He also told me from the beginning to be a magic user and not a magus.”"
+msgstr "“Belki. Vazgeçmeyeceğim için bana büyücülük öğretmiş gibi görünüyor. Ayrıca en başından beri bana bir büyücü değil, büyü kullanıcısı olmamı söyledi.”"
+
+#: 凛ルート五日目-22.ks:190
+msgctxt "page24.0"
+msgid "We talk about unimportant stuff for a while."
+msgstr "Bir süre önemsiz şeylerden konuşuyoruz."
+
+#. ses: rin0522_rin_0160  (Rin)
+#: 凛ルート五日目-22.ks:193
+msgctxt "page24.1"
+msgid "“Since we’re cooperating, I want to know about your family.”"
+msgstr "“İş birliği yaptığımıza göre, ailen hakkında bilgi edinmek istiyorum.”"
+
+#: 凛ルート五日目-22.ks:195
+msgctxt "page24.2"
+msgid "Tohsaka asked me that question, and it’s now getting into how I learned magic."
+msgstr "Tohsaka bana o soruyu sordu ve konu şimdi büyücülüğü nasıl öğrendiğime geliyor."
+
+#: 凛ルート五日目-22.ks:199
+msgctxt "page25.0"
+msgid "Emiya Kiritsugu was a lone-wolf magus that came from the outside."
+msgstr "Emiya Kiritsugu, dışarıdan gelmiş yalnız kurt bir büyücüydü."
+
+#: 凛ルート五日目-22.ks:200
+msgctxt "page25.1"
+msgid "In contrast, Tohsaka’s family has proper lineage and supervises this land."
+msgstr "Buna karşılık Tohsaka'nın ailesi köklü bir soya sahip ve bu toprakları yönetiyor."
+
+#: 凛ルート五日目-22.ks:201
+msgctxt "page25.2"
+msgid "Normally, a magus from outside must show good faith to the supervisor of the land, but Kiritsugu didn’t do so."
+msgstr "Normalde dışarıdan gelen bir büyücünün bölgenin yöneticisine iyi niyetini göstermesi gerekir, ama Kiritsugu bunu yapmamış."
+
+#: 凛ルート五日目-22.ks:202
+msgctxt "page25.3"
+msgid "Actually, he hid the fact that he was a magus."
+msgstr "Aslında büyücü olduğunu bile gizlemiş."
+
+#: 凛ルート五日目-22.ks:206
+msgctxt "page26.0"
+msgid "As Tohsaka Rin is the head of the Tohsaka family, she is the supervisor of this land even though she’s young."
+msgstr "Tohsaka Rin, Tohsaka ailesinin reisi olduğu için genç yaşına rağmen bu toprakların yöneticisi."
+
+#: 凛ルート五日目-22.ks:207
+msgctxt "page26.1"
+msgid "She was entrusted with the supervision ten years ago, and it’s only recently that she actually became able to protect the land."
+msgstr "Yönetim ona on yıl önce emanet edilmiş ve bu toprakları gerçekten koruyabilecek hale ancak yakın zamanda gelmiş."
+
+#: 凛ルート五日目-22.ks:211
+msgctxt "page27.0"
+msgid "Well, that’s why the Tohsaka family never knew about Kiritsugu’s existence, and why they didn’t know about his son, who is a magus."
+msgstr "İşte bu yüzden Tohsaka ailesi Kiritsugu'nun varlığını hiç bilmemiş ve büyücü olan oğlundan da haberdar olmamış."
+
+#. ses: rin0522_rin_0170  (Rin)
+#: 凛ルート五日目-22.ks:216
+msgctxt "page28.0"
+msgid "“…A magic user, huh? Then you really are an amateur. You don’t have any knowledge other than the magic you can use, right?”"
+msgstr "“…Bir büyü kullanıcısı, ha? O zaman gerçekten de amatörsün. Kullanabildiğin büyü dışında hiçbir bilgin yok, değil mi?”"
+
+#. ses: rin0522_shi_0130  (Shirou)
+#: 凛ルート五日目-22.ks:220
+msgctxt "page29.0"
+msgid "“That’s right. I can only use the ‘strengthening’ magic. I only know a bit of other things. What I did before was just casting the strengthening magic on a desk to use as a shield. And that was the best magic I’ve ever done.”"
+msgstr "“Öyle. Sadece ‘güçlendirme’ büyüsünü kullanabiliyorum. Diğer şeylerden ancak biraz anlarım. Az önce yaptığım da kalkan olarak kullanmak için bir sıraya güçlendirme büyüsü yapmaktı. Ve bu şimdiye kadar yaptığım en iyi büyüydü.”"
+
+#. ses: rin0522_rin_0180  (Rin)
+#: 凛ルート五日目-22.ks:225
+msgctxt "page30.0"
+msgid "“Huh[line3]a-are you serious!? Why are you telling me something like that!?”"
+msgstr "“Ha[line3]c-ciddi misin!? Bana böyle bir şeyi neden anlatıyorsun!?”"
+
+#: 凛ルート五日目-22.ks:227
+msgctxt "page30.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート五日目-22.ks:228
+msgctxt "page30.2"
+msgid "She gets mad like it’s her own affair."
+msgstr "Sanki kendi meselesiymiş gibi öfkeleniyor."
+
+#. ses: rin0522_shi_0140  (Shirou)
+#: 凛ルート五日目-22.ks:232
+msgctxt "page31.0"
+msgid "“Wait, is that something to be angry about?”"
+msgstr "“Bekle, bu kızılacak bir şey mi?”"
+
+#. ses: rin0522_rin_0190  (Rin)
+#: 凛ルート五日目-22.ks:235
+msgctxt "page31.1"
+msgid "“H-Hey now… Look, Emiya-kun."
+msgstr "“H-Hey ama… Bak, Emiya-kun."
+
+#. ses: rin0522_rin_0200  (Rin)
+#: 凛ルート五日目-22.ks:237
+msgctxt "page31.2"
+msgid "We are cooperating, but there are things we should still keep secret, right?"
+msgstr "İş birliği yapıyoruz, ama yine de sır olarak saklamamız gereken şeyler var, değil mi?"
+
+#. ses: rin0522_rin_0210  (Rin)
+#: 凛ルート五日目-22.ks:239
+msgctxt "page31.3"
+msgid "We should be hiding the scope of our power, and first of all, a magus has to keep his magic hidden at all costs.”"
+msgstr "Gücümüzün kapsamını gizlemeliyiz ve her şeyden önce, bir büyücü büyüsünü ne pahasına olursa olsun gizli tutmalıdır.”"
+
+#. ses: rin0522_shi_0150  (Shirou)
+#: 凛ルート五日目-22.ks:243
+msgctxt "page32.0"
+msgid "“Really? But it’s meaningless to keep it a secret now, right? It’s true that it’s not something to be telling people, but you’re a magus. It’s not a problem to tell you. And Father told me that magic is not something to hide desperately.”"
+msgstr "“Gerçekten mi? Ama artık sır olarak saklamak anlamsız, değil mi? Başkalarına anlatılacak bir şey olmadığı doğru, ama sen bir büyücüsün. Sana söylemekte bir sorun yok. Hem Babam bana büyünün çaresizce saklanacak bir şey olmadığını söyledi.”"
+
+#. ses: rin0522_rin_0220  (Rin)
+#: 凛ルート五日目-22.ks:248
+msgctxt "page33.0"
+msgid "“[line4]What is that? Did your dad really say such a thing?”"
+msgstr "“[line4]O da ne demek? Baban gerçekten böyle bir şey mi söyledi?”"
+
+#. ses: rin0522_shi_0160  (Shirou)
+#: 凛ルート五日目-22.ks:252
+msgctxt "page34.0"
+msgid "“Yeah. I guess he wanted to tell me not to be bound by rules. He always told me that I shouldn’t learn magic and that I could quit any time I wanted.”"
+msgstr "“Evet. Sanırım bana kurallara bağlı kalmamamı anlatmak istiyordu. Bana hep büyücülük öğrenmemem gerektiğini ve ne zaman istersem bırakabileceğimi söylerdi.”"
+
+#. ses: rin0522_rin_0230  (Rin)
+#: 凛ルート五日目-22.ks:260
+msgctxt "page35.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 凛ルート五日目-22.ks:261
+msgctxt "page35.1"
+msgid "Tohsaka grits her teeth."
+msgstr "Tohsaka dişlerini sıkıyor."
+
+#: 凛ルート五日目-22.ks:262
+msgctxt "page35.2"
+msgid "What’s she so irritated about? She’s showing enmity like never before."
+msgstr "Neye bu kadar sinirlendi? Daha önce hiç olmadığı kadar düşmanlık sergiliyor."
+
+#. ses: rin0522_rin_0240  (Rin)
+#: 凛ルート五日目-22.ks:270
+msgctxt "page36.0"
+msgid "“[line3]Don’t be ridiculous."
+msgstr "“[line3]Saçmalama."
+
+#. ses: rin0522_rin_0250  (Rin)
+#: 凛ルート五日目-22.ks:272
+msgctxt "page36.1"
+msgid "Your dad’s not a magus. If you’re taught by such a character, I can’t approve of you as a magus.”"
+msgstr "Senin baban büyücü falan değil. Böyle bir tipten eğitim aldıysan, seni bir büyücü olarak onaylayamam.”"
+
+#. ses: rin0522_shi_0170  (Shirou)
+#: 凛ルート五日目-22.ks:277
+msgctxt "page37.0"
+msgid "“Tohsaka? Calm down. Why are you so mad? Well, I know I’m no magus compared to you, but my father was a great magus.”"
+msgstr "“Tohsaka? Sakin ol. Neden bu kadar kızdın? Tamam, sana kıyasla büyücü sayılmayacağımı biliyorum ama babam harika bir büyücüydü.”"
+
+#. ses: rin0522_rin_0260  (Rin)
+#: 凛ルート五日目-22.ks:282
+msgctxt "page38.0"
+msgid "“[line3]No, that’s not what I want to say. What I can’t forgive is that[line4]”"
+msgstr "“[line3]Hayır, söylemek istediğim o değil. Affedemediğim şey[line4]”"
+
+#: 凛ルート五日目-22.ks:284
+msgctxt "page38.1"
+msgid "That what?"
+msgstr "Affedemediği şey ne?"
+
+#: 凛ルート五日目-22.ks:285
+msgctxt "page38.2"
+msgid "Then, Tohsaka’s enmity disappears as if she’s regained her composure."
+msgstr "Derken Tohsaka'nın düşmanlığı, soğukkanlılığını yeniden kazanmış gibi kayboluyor."
+
+#. ses: rin0522_rin_0270  (Rin)
+#: 凛ルート五日目-22.ks:294
+msgctxt "page39.0"
+msgid "“…I’m sorry. It was my fault. Everyone’s ways are different. I’m proud of myself, so it’s not my place to tell you something.”"
+msgstr "“…Özür dilerim. Benim hatamdı. Herkesin yolu farklıdır. Kendimle gurur duyuyorum, bu yüzden sana bir şey söylemek bana düşmez.”"
+
+#. ses: rin0522_shi_0180  (Shirou)
+#: 凛ルート五日目-22.ks:298
+msgctxt "page40.0"
+msgid "“…I don’t get it. Did something annoy you? Um, like the method Father taught me, or is it my inexperience?”"
+msgstr "“…Anlamıyorum. Seni rahatsız eden bir şey mi oldu? Şey, Babamın bana öğrettiği yöntem mi, yoksa benim deneyimsizliğim mi?”"
+
+#. ses: rin0522_rin_0280  (Rin)
+#: 凛ルート五日目-22.ks:307
+msgctxt "page41.0"
+msgid "“Yeah. I do have complaints about how inexperienced you are."
+msgstr "“Evet. Ne kadar deneyimsiz olduğun konusunda şikayetlerim var."
+
+#. ses: rin0522_rin_0290  (Rin)
+#: 凛ルート五日目-22.ks:309
+msgctxt "page41.1"
+msgid "Like how you only know the strengthening magic after a few years of study, and how you tell me that weakness of yours.”"
+msgstr "Birkaç yıllık çalışmadan sonra sadece güçlendirme büyüsünü bilmen ve bu zayıflığını bana anlatman gibi.”"
+
+#: 凛ルート五日目-22.ks:311
+msgctxt "page41.2"
+msgid "Tohsaka smiles suggestively."
+msgstr "Tohsaka imalı bir şekilde gülümsüyor."
+
+#: 凛ルート五日目-22.ks:312
+msgctxt "page41.3"
+msgid "…Is it just me, or do I feel a chill?"
+msgstr "…Bana mı öyle geliyor yoksa içim mi ürperdi?"
+
+#. ses: rin0522_shi_0190  (Shirou)
+#: 凛ルート五日目-22.ks:316
+msgctxt "page42.0"
+msgid "“Ugh… You’re right, I really regret it now. But I can’t help it, right? I’m only good at strengthening magic, and my father’s dead. I had no way of learning anything else.”"
+msgstr "“Of… Haklısın, şimdi gerçekten pişman oldum. Ama elimden bir şey gelmez, değil mi? Sadece güçlendirme büyüsünde iyiyim ve babam öldü. Başka bir şey öğrenmenin hiçbir yolu yoktu.”"
+
+#. ses: rin0522_rin_0300  (Rin)
+#: 凛ルート五日目-22.ks:321
+msgctxt "page43.0"
+msgid "“Yes, that’s the limit of a single magus. Magi don’t know when they’re going to die, so they leave Magic Crests behind and cooperate with the Association.”"
+msgstr "“Evet, tek bir büyücünün sınırı budur. Büyücüler ne zaman öleceklerini bilemezler, bu yüzden geride Büyü Mühürleri bırakır ve Birlik ile iş birliği yaparlar.”"
+
+#. ses: rin0522_rin_0310  (Rin)
+#: 凛ルート五日目-22.ks:326
+msgctxt "page44.0"
+msgid "“…What I got so angry about was how your dad never did anything against that."
+msgstr "“…Beni bu kadar öfkelendiren şey, babanın buna karşı hiçbir şey yapmamış olması."
+
+#. ses: rin0522_rin_0320  (Rin)
+#: 凛ルート五日目-22.ks:328
+msgctxt "page44.1"
+msgid "‘Magic’ of a magus isn’t just his magic."
+msgstr "Bir büyücünün ‘büyüsü’ sadece kendi büyüsü değildir."
+
+#. ses: rin0522_rin_0330  (Rin)
+#: 凛ルート五日目-22.ks:330
+msgctxt "page44.2"
+msgid "Magic is something passed down from parent to child for many generations. It’s the ‘sum of their life’s work’. The responsibility isn’t just yours.”"
+msgstr "Büyücülük, nesiller boyunca ebeveynden çocuğa aktarılan bir şeydir. Onların ‘hayat boyu verdikleri emeğin toplamı’dır. Sorumluluk sadece sana ait değil.”"
+
+#. ses: rin0522_rin_0340  (Rin)
+#: 凛ルート五日目-22.ks:334
+msgctxt "page45.0"
+msgid "“So the first condition for being taught magic is that you will pass it on to later generations. A child born into a magus’s family instantly becomes a successor and an inheritor."
+msgstr "“Bu yüzden büyücülük öğretilmesinin ilk şartı, onu sonraki nesillere aktarmandır. Bir büyücü ailesinde doğan çocuk, anında bir halef ve mirasçı olur."
+
+#. ses: rin0522_rin_0350  (Rin)
+#: 凛ルート五日目-22.ks:336
+msgctxt "page45.1"
+msgid "[line4]We are born for that reason, and we also die for that reason.”"
+msgstr "[line4]Bu sebeple doğarız ve yine bu sebeple ölürüz.”"
+
+#. ses: rin0522_rin_0360  (Rin)
+#: 凛ルート五日目-22.ks:341
+msgctxt "page46.0"
+msgid "“A magus’s child isn’t human from the start."
+msgstr "“Bir büyücünün çocuğu en başından beri insan değildir."
+
+#. ses: rin0522_rin_0370  (Rin)
+#: 凛ルート五日目-22.ks:343
+msgctxt "page46.1"
+msgid "No, it is the duty of the ‘magus’ to change what is born human into something else through many years and hard training."
+msgstr "Hayır, insan olarak doğanı uzun yıllar ve ağır eğitimlerle başka bir şeye dönüştürmek ‘büyücü’nün görevidir."
+
+#. ses: rin0522_rin_0380  (Rin)
+#: 凛ルート五日目-22.ks:345
+msgctxt "page46.2"
+msgid "…That’s why your dad isn’t a magus. Your dad chose to be a parent over being a magus.”"
+msgstr "…İşte bu yüzden baban bir büyücü değil. Baban büyücü olmak yerine ebeveyn olmayı seçmiş.”"
+
+#: 凛ルート五日目-22.ks:349
+msgctxt "page47.0"
+msgid "She looks away as she says so."
+msgstr "Bunu söylerken bakışlarını kaçırıyor."
+
+#: 凛ルート五日目-22.ks:350
+msgctxt "page47.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート五日目-22.ks:351
+msgctxt "page47.2"
+msgid "I don’t know why Tohsaka’s mad."
+msgstr "Tohsaka'nın neden kızdığını bilmiyorum."
+
+#: 凛ルート五日目-22.ks:352
+msgctxt "page47.3"
+msgid "What Tohsaka thought when she was raised in this house…"
+msgstr "Tohsaka bu evde büyütülürken neler düşündü…"
+
+#: 凛ルート五日目-22.ks:353
+msgctxt "page47.4"
+msgid "How much she sacrificed to train as the daughter of a family of magi…"
+msgstr "Bir büyücü ailesinin kızı olarak eğitim görmek için nelerden fedakarlık etti…"
+
+#: 凛ルート五日目-22.ks:354
+msgctxt "page47.5"
+msgid "I can’t put myself in her place, no matter how hard I try."
+msgstr "Ne kadar uğraşırsam uğraşayım kendimi onun yerine koyamıyorum."
+
+#. ses: rin0522_shi_0200  (Shirou)
+#: 凛ルート五日目-22.ks:358
+msgctxt "page48.0"
+msgid "“[line4]Tohsaka. Is that why you considered me your enemy? Because I don’t have the mindset of a magus?”"
+msgstr "“[line4]Tohsaka. Beni düşmanın olarak görmenin sebebi bu muydu? Bir büyücü zihniyetine sahip olmadığım için mi?”"
+
+#. ses: rin0522_rin_0390  (Rin)
+#: 凛ルート五日目-22.ks:363
+msgctxt "page49.0"
+msgid "“…That’s right. It’s not that I hate you, but I can’t approve of you."
+msgstr "“…Öyle. Senden nefret ettiğimden değil, ama seni onaylayamıyorum."
+
+#. ses: rin0522_rin_0400  (Rin)
+#: 凛ルート五日目-22.ks:365
+msgctxt "page49.1"
+msgid "…That’s why I had to teach you a lesson! Is that bad!?”"
+msgstr "…İşte bu yüzden sana bir ders vermem gerekti! Bu kötü bir şey mi!?”"
+
+#. ses: rin0522_shi_0210  (Shirou)
+#: 凛ルート五日目-22.ks:369
+msgctxt "page50.0"
+msgid "“Well, it is bad[line4]but I appreciate your warnings."
+msgstr "“Eh, kötü bir şey[line4]ama uyarıların için minnettarım."
+
+#. ses: rin0522_shi_0220  (Shirou)
+#: 凛ルート五日目-22.ks:371
+msgctxt "page50.1"
+msgid "I wouldn’t have noticed the Master at our school if it wasn’t for the thing today, and I wouldn’t have been able to cooperate with you.”"
+msgstr "Bugünkü olay olmasaydı okulumuzdaki Efendiyi fark edemezdim ve seninle iş birliği de yapamazdım.”"
+
+#: 凛ルート五日目-22.ks:372
+msgctxt "page50.2"
+msgid "I stare at her for affirmation."
+msgstr "Onay bekleyerek ona bakıyorum."
+
+#: 凛ルート五日目-22.ks:376
+msgctxt "page51.0"
+msgid "Tohsaka ponders for a bit."
+msgstr "Tohsaka bir an düşünüyor."
+
+#. ses: rin0522_rin_0410  (Rin)
+#: 凛ルート五日目-22.ks:379
+msgctxt "page51.1"
+msgid "“Geez, why is a guy like this Saber’s Master!?”"
+msgstr "“Of, neden böyle bir adam Saber'ın Efendisi olur ki!?”"
+
+#: 凛ルート五日目-22.ks:380
+msgctxt "page51.2"
+msgid "She complains about something strange."
+msgstr "Tuhaf bir şeyden yakınıyor."
+
+#: 凛ルート五日目-22.ks:390
+msgctxt "page52.0"
+msgid "We’ve been talking so long, it’s already gotten dark."
+msgstr "O kadar uzun süre konuştuk ki hava çoktan karardı."
+
+#: 凛ルート五日目-22.ks:391
+msgctxt "page52.1"
+msgid "It’s almost seven o’clock. …Saber will get mad if I don’t go home soon."
+msgstr "Saat neredeyse yedi. …Yakında eve dönmezsem Saber kızacak."
+
+#. ses: rin0522_shi_0230  (Shirou)
+#: 凛ルート五日目-22.ks:395
+msgctxt "page53.0"
+msgid "“So we’ll look for the Master at school?”"
+msgstr "“O halde okuldaki Efendiyi arayacağız?”"
+
+#. ses: rin0522_rin_0420  (Rin)
+#: 凛ルート五日目-22.ks:398
+msgctxt "page53.1"
+msgid "“Right. We’ll meet in the hallway after school tomorrow."
+msgstr "“Doğru. Yarın okuldan sonra koridorda buluşuruz."
+
+#. ses: rin0522_rin_0430  (Rin)
+#: 凛ルート五日目-22.ks:400
+msgctxt "page53.2"
+msgid "Oh, I’ll have Archer guard you on your way home. I can’t walk you home since I have things to do, but Archer’s good enough, right?”"
+msgstr "Ha, eve giderken sana Archer'ın eşlik etmesini sağlayacağım. İşlerim olduğu için seni ben geçiremem, ama Archer yeterince iyidir, değil mi?”"
+
+#. ses: rin0522_shi_0240  (Shirou)
+#: 凛ルート五日目-22.ks:404
+msgctxt "page54.0"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#: 凛ルート五日目-22.ks:405
+msgctxt "page54.1"
+msgid "I realize I’ve been forgetting about it all along."
+msgstr "Bunu başından beri unuttuğumu fark ediyorum."
+
+#: 凛ルート五日目-22.ks:406
+msgctxt "page54.2"
+msgid "This is Tohsaka’s house, so it’s not strange for Archer to be here."
+msgstr "Burası Tohsaka'nın evi, bu yüzden Archer'ın burada olması tuhaf değil."
+
+#: 凛ルート五日目-22.ks:413
+msgctxt "page55.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-22.ks:414
+msgctxt "page55.1"
+msgid "The knight in red, Archer, takes form."
+msgstr "Kırmızılı şövalye Archer biçim kazanıyor."
+
+#: 凛ルート五日目-22.ks:415
+msgctxt "page55.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート五日目-22.ks:416
+msgctxt "page55.3"
+msgid "Come to think of it, this is the first time I’ve actually faced him."
+msgstr "Düşününce, onunla ilk kez gerçekten yüz yüze geliyorum."
+
+#: 凛ルート五日目-22.ks:419
+msgctxt "page56.0"
+msgid "The man that almost got his head cut off by Saber that night."
+msgstr "O gece neredeyse Saber tarafından kafası kesilecek olan adam."
+
+#: 凛ルート五日目-22.ks:420
+msgctxt "page56.1"
+msgid "The man that tried to shoot Saber along with Berserker."
+msgstr "Berserker ile birlikte Saber'ı da vurmaya çalışan adam."
+
+#: 凛ルート五日目-22.ks:423
+msgctxt "page57.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 凛ルート五日目-22.ks:424
+msgctxt "page57.1"
+msgid "…Is it because of such things?"
+msgstr "…Bu tür şeyler yüzünden mi?"
+
+#: 凛ルート五日目-22.ks:425
+msgctxt "page57.2"
+msgid "I face him and instinctively feel that…"
+msgstr "Onunla yüzleşiyorum ve içgüdüsel olarak hissediyorum ki…"
+
+#: 凛ルート五日目-22.ks:426
+msgctxt "page57.3"
+msgid "I hate him."
+msgstr "Ondan nefret ediyorum."
+
+#: 凛ルート五日目-22.ks:427
+msgctxt "page57.4"
+msgid "I probably will never be able to accept him."
+msgstr "Muhtemelen onu asla kabullenemeyeceğim."
+
+#: 凛ルート五日目-22.ks:431
+msgctxt "page58.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-22.ks:432
+msgctxt "page58.1"
+msgid "It must be the same for Archer as he stares at me with enmity."
+msgstr "Bana düşmanlıkla baktığına göre Archer için de aynısı geçerli olmalı."
+
+#: 凛ルート五日目-22.ks:433
+msgctxt "page58.2"
+msgid "…Heh, I appreciate that."
+msgstr "…Heh, bunu takdir ediyorum."
+
+#: 凛ルート五日目-22.ks:434
+msgctxt "page58.3"
+msgid "If he hates me, I can hate him back without holding back."
+msgstr "O benden nefret ediyorsa, ben de kendimi tutmadan ondan nefret edebilirim."
+
+#. ses: rin0522_rin_0440  (Rin)
+#: 凛ルート五日目-22.ks:439
+msgctxt "page59.0"
+msgid "“Please do your best, Archer. We’re cooperating now, so don’t attack him.”"
+msgstr "“Elinden geleni yap, Archer. Artık iş birliği yapıyoruz, o yüzden ona saldırma.”"
+
+#. ses: rin0522_arc_0000  (Archer)
+#: 凛ルート五日目-22.ks:442
+msgctxt "page59.1"
+msgid "“[line3]I know. I will follow my Master’s order.”"
+msgstr "“[line3]Biliyorum. Efendimin emrine uyacağım.”"
+
+#: 凛ルート五日目-22.ks:450
+msgctxt "page60.0"
+msgid "Archer disappears."
+msgstr "Archer gözden kayboluyor."
+
+#: 凛ルート五日目-22.ks:451
+msgctxt "page60.1"
+msgid "Since he can’t go out there dressed like he is, it must mean he will guard me in spirit form."
+msgstr "Üzerindekilerle dışarı çıkamayacağına göre, beni ruh biçiminde koruyacak demek ki."
+

@@ -1,0 +1,630 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十三日目-14.ks:17
+msgctxt "page0.0"
+msgid "[line4]The door closes."
+msgstr "[line4]Kapı kapanıyor."
+
+#: 桜ルート十三日目-14.ks:19
+msgctxt "page0.1"
+msgid "The boy, who said he’d protect the girl as if trying to convince himself, left after making sure she fell asleep."
+msgstr "Kendini ikna etmeye çalışır gibi kızı koruyacağını söyleyen çocuk, kızın uyuduğundan emin olduktan sonra gitti."
+
+#. ses: sak1314_sak_0001  (Sakura)
+#: 桜ルート十三日目-14.ks:25
+msgctxt "page1.0"
+msgid "“…………Haa.”"
+msgstr "“…………Haa.”"
+
+#: 桜ルート十三日目-14.ks:27
+msgctxt "page1.1"
+msgid "The girl, Matou Sakura, painfully moans in the darkness."
+msgstr "Kız, Matou Sakura, karanlıkta acıyla inliyor."
+
+#: 桜ルート十三日目-14.ks:28
+msgctxt "page1.2"
+msgid "She is not asleep."
+msgstr "Uyumuyor."
+
+#: 桜ルート十三日目-14.ks:29
+msgctxt "page1.3"
+msgid "She only pretended to be asleep so that the boy, who was more tired than her, can rest."
+msgstr "Kendisinden daha yorgun olan çocuk dinlenebilsin diye sadece uyuyormuş gibi yaptı."
+
+#: 桜ルート十三日目-14.ks:33
+msgctxt "page2.0"
+msgid "And[line3]she cannot afford to sleep anymore."
+msgstr "Ve[line3]artık uyumayı göze alamaz."
+
+#: 桜ルート十三日目-14.ks:34
+msgctxt "page2.1"
+msgid "She’ll see that dream if she sleeps."
+msgstr "Uyursa o rüyayı görecek."
+
+#: 桜ルート十三日目-14.ks:35
+msgctxt "page2.2"
+msgid "She’ll see something similar to her kill people."
+msgstr "Kendisine benzeyen bir şeyin insan öldürdüğünü görecek."
+
+#: 桜ルート十三日目-14.ks:36
+msgctxt "page2.3"
+msgid "It’s frightening."
+msgstr "Bu korkutucu."
+
+#: 桜ルート十三日目-14.ks:37
+msgctxt "page2.4"
+msgid "She doesn’t remember what kind of dream she had last night."
+msgstr "Dün gece nasıl bir rüya gördüğünü hatırlamıyor."
+
+#: 桜ルート十三日目-14.ks:38
+msgctxt "page2.5"
+msgid "She doesn’t remember why she was unconscious outside."
+msgstr "Neden dışarıda baygın olduğunu hatırlamıyor."
+
+#: 桜ルート十三日目-14.ks:42
+msgctxt "page3.0"
+msgid "So[line3]it feels like she will never wake up again if she falls asleep tonight."
+msgstr "Bu yüzden[line3]bu gece uyursa bir daha hiç uyanmayacakmış gibi hissediyor."
+
+#: 桜ルート十三日目-14.ks:44
+msgctxt "page3.1"
+msgid "She will end up betraying the boy who held her close."
+msgstr "Onu yakınında tutan çocuğa ihanet edecek."
+
+#: 桜ルート十三日目-14.ks:45
+msgctxt "page3.2"
+msgid "The boy threw away his self and believed in the weak and sly Matou Sakura."
+msgstr "Çocuk kendi benliğini bir kenara atıp zayıf ve sinsi Matou Sakura’ya inandı."
+
+#: 桜ルート十三日目-14.ks:46
+msgctxt "page3.3"
+msgid "His decision is still hurting her heart, so she will not be able to see him again if she turns out to be like the dream."
+msgstr "Kararı hâlâ kalbini acıtıyor, o yüzden rüyadaki gibi olursa onu bir daha göremeyecek."
+
+#: 桜ルート十三日目-14.ks:50
+msgctxt "page4.0"
+msgid "[line3]Yes."
+msgstr "[line3]Evet."
+
+#: 桜ルート十三日目-14.ks:51
+msgctxt "page4.1"
+msgid "She has destroyed his mind to the point that it cannot be fixed."
+msgstr "Onun zihnini onarılamayacak noktaya kadar yıktı."
+
+#: 桜ルート十三日目-14.ks:53
+msgctxt "page4.2"
+msgid "So she has to bear it."
+msgstr "Bu yüzden buna katlanmak zorunda."
+
+#: 桜ルート十三日目-14.ks:54
+msgctxt "page4.3"
+msgid "She has to stay conscious, not sleep, and never see that dream again."
+msgstr "Bilinçli kalmalı, uyumamalı ve o rüyayı bir daha asla görmemeli."
+
+#: 桜ルート十三日目-14.ks:56
+msgctxt "page4.4"
+msgid "A person exists that will protect her."
+msgstr "Onu koruyacak bir insan var."
+
+#: 桜ルート十三日目-14.ks:58
+msgctxt "page4.5"
+msgid "Even if she may be dirty and cowardly, she has to maintain control with all her might while she still remains."
+msgstr "Kirli ve korkak olsa bile, geriye kalanı varken var gücüyle kontrolü elinde tutmak zorunda."
+
+#. ses: sak1314_sak_0000  (Sakura)
+#: 桜ルート十三日目-14.ks:63
+msgctxt "page5.0"
+msgid "“[line4]I’m fine with that. But…”"
+msgstr "“[line4]Buna razıyım. Ama…”"
+
+#: 桜ルート十三日目-14.ks:65
+msgctxt "page5.1"
+msgid "…There’s something that cannot be returned."
+msgstr "…Geri verilemeyecek bir şey var."
+
+#: 桜ルート十三日目-14.ks:66
+msgctxt "page5.2"
+msgid "She has committed a crime that she cannot atone for with the life that remains to her."
+msgstr "Elinde kalan hayatla telafi edemeyeceği bir suç işledi."
+
+#. ses: sak1314_shi_0010  (Shirou)
+#. ortali metin (@align)
+#: 桜ルート十三日目-14.ks:77
+msgctxt "page6.0"
+msgid "‘[line4]I’ll protect you.’"
+msgstr "‘[line4]Seni koruyacağım.’"
+
+#: 桜ルート十三日目-14.ks:81
+msgctxt "page7.0"
+msgid "He repeated it, knowing there’s no hope or future."
+msgstr "Umut ya da gelecek olmadığını bile bile bunu tekrarladı."
+
+#: 桜ルート十三日目-14.ks:82
+msgctxt "page7.1"
+msgid "Recalling it makes her cry."
+msgstr "Hatırlamak onu ağlatıyor."
+
+#: 桜ルート十三日目-14.ks:83
+msgctxt "page7.2"
+msgid "…Half an hour ago."
+msgstr "…Yarım saat önce."
+
+#: 桜ルート十三日目-14.ks:84
+msgctxt "page7.3"
+msgid "She was determined when he came to her room."
+msgstr "Çocuk odasına geldiğinde kararlıydı."
+
+#: 桜ルート十三日目-14.ks:85
+msgctxt "page7.4"
+msgid "She knows that he came to kill her."
+msgstr "Onu öldürmeye geldiğini biliyor."
+
+#: 桜ルート十三日目-14.ks:86
+msgctxt "page7.5"
+msgid "She’s sensitive to the hostility of others. Even if someone comes to kill her in her sleep, she will notice."
+msgstr "Başkalarının düşmanlığına karşı hassas. Biri uykusunda onu öldürmeye gelse bile fark eder."
+
+#: 桜ルート十三日目-14.ks:90
+msgctxt "page8.0"
+msgid "…But the hostility was empty."
+msgstr "…Ama düşmanlık boştu."
+
+#: 桜ルート十三日目-14.ks:91
+msgctxt "page8.1"
+msgid "It’s not that he’s not feeling anything."
+msgstr "Hiçbir şey hissetmiyor değil."
+
+#: 桜ルート十三日目-14.ks:92
+msgctxt "page8.2"
+msgid "It was a painful emptiness, as if there was a big hole in his chest with cold wind blazing through it."
+msgstr "Sanki göğsünde büyük bir delik varmış ve içinden soğuk rüzgâr esiyormuş gibi acı verici bir boşluktu."
+
+#: 桜ルート十三日目-14.ks:94
+msgctxt "page8.3"
+msgid "That made her accept death."
+msgstr "Bu, ölümü kabullenmesini sağladı."
+
+#: 桜ルート十三日目-14.ks:95
+msgctxt "page8.4"
+msgid "She thought the best possible outcome would be if the boy were the one to stop her."
+msgstr "En iyi sonucun, onu durduranın o çocuk olması olduğunu düşündü."
+
+#. ses: sak1314_sak_0010  (Sakura)
+#: 桜ルート十三日目-14.ks:100
+msgctxt "page9.0"
+msgid "“[line7]y.”"
+msgstr "“[line7]y.”"
+
+#: 桜ルート十三日目-14.ks:102
+msgctxt "page9.1"
+msgid "But she was a coward, as she had known."
+msgstr "Ama bildiği gibi korkaktı."
+
+#: 桜ルート十三日目-14.ks:103
+msgctxt "page9.2"
+msgid "She was ready for death, but she could not stop trembling."
+msgstr "Ölüme hazırdı, ama titremesini durduramıyordu."
+
+#: 桜ルート十三日目-14.ks:105
+msgctxt "page9.3"
+msgid "[line4]And…"
+msgstr "[line4]Ve…"
+
+#: 桜ルート十三日目-14.ks:106
+msgctxt "page9.4"
+msgid "She cornered him by saying something selfishly convenient."
+msgstr "Bencilce uygun bir şey söyleyerek onu köşeye sıkıştırdı."
+
+#. ses: sak1314_sak_0020  (Sakura)
+#: 桜ルート十三日目-14.ks:111
+msgctxt "page10.0"
+msgid "“[line7]rry.”"
+msgstr "“[line7]rry.”"
+
+#: 桜ルート十三日目-14.ks:113
+msgctxt "page10.1"
+msgid "He embraced her."
+msgstr "Ona sarıldı."
+
+#: 桜ルート十三日目-14.ks:114
+msgctxt "page10.2"
+msgid "The boy still embraced her."
+msgstr "Çocuk yine de ona sarıldı."
+
+#: 桜ルート十三日目-14.ks:115
+msgctxt "page10.3"
+msgid "They both knew there was no future."
+msgstr "İkisi de bir gelecek olmadığını biliyordu."
+
+#: 桜ルート十三日目-14.ks:116
+msgctxt "page10.4"
+msgid "But he still put his arms around her, knowing fully well what awaited them in the end."
+msgstr "Ama sonunda onları ne beklediğini çok iyi bilerek yine de kollarını ona doladı."
+
+#: 桜ルート十三日目-14.ks:120
+msgctxt "page11.0"
+msgid "The boy still had determination."
+msgstr "Çocuğun hâlâ kararlılığı vardı."
+
+#: 桜ルート十三日目-14.ks:121
+msgctxt "page11.1"
+msgid "His embracing arms told her that he will accept the crime she committed and will commit."
+msgstr "Saran kolları, onun işlediği ve işleyeceği suçu kabul edeceğini söylüyordu."
+
+#. ses: sak1314_sak_0030  (Sakura)
+#: 桜ルート十三日目-14.ks:126
+msgctxt "page12.0"
+msgid "“…[line6]rry, Senpai[line4]”"
+msgstr "“…[line6]rry, Senpai[line4]”"
+
+#: 桜ルート十三日目-14.ks:128
+msgctxt "page12.1"
+msgid "That’s why it’s sad."
+msgstr "Bu yüzden üzücü."
+
+#: 桜ルート十三日目-14.ks:129
+msgctxt "page12.2"
+msgid "He can do it."
+msgstr "Yapabilir."
+
+#: 桜ルート十三日目-14.ks:130
+msgctxt "page12.3"
+msgid "She knew that from the start."
+msgstr "Bunu en başından beri biliyordu."
+
+#: 桜ルート十三日目-14.ks:132
+msgctxt "page12.4"
+msgid "…The school in the sunset."
+msgstr "…Günbatımındaki okul."
+
+#: 桜ルート十三日目-14.ks:133
+msgctxt "page12.5"
+msgid "The person that kept on running."
+msgstr "Koşmaya devam eden kişi."
+
+#: 桜ルート十三日目-14.ks:134
+msgctxt "page12.6"
+msgid "The boy that changed her voice from “give up” to “keep going”."
+msgstr "Sesini “vazgeç”ten “devam et”e çeviren çocuk."
+
+#: 桜ルート十三日目-14.ks:138
+msgctxt "page13.0"
+msgid "She has wished from that time."
+msgstr "O andan beri diledi."
+
+#: 桜ルート十三日目-14.ks:140
+msgctxt "page13.1"
+msgid "[line3]To be with him."
+msgstr "[line3]Onunla birlikte olmayı."
+
+#: 桜ルート十三日目-14.ks:141
+msgctxt "page13.2"
+msgid "[line3]To be protected by him."
+msgstr "[line3]Onun tarafından korunmayı."
+
+#: 桜ルート十三日目-14.ks:143
+msgctxt "page13.3"
+msgid "Admiring him for no reason, she went to his house like her grandfather told her and made her wish come true."
+msgstr "Sebepsiz yere ona hayranlık duyarak, büyükbabasının söylediği gibi evine gitti ve dileğini gerçekleştirdi."
+
+#. ses: sak1314_shi_0020  (Shirou)
+#: 桜ルート十三日目-14.ks:154
+msgctxt "page14.0"
+msgid "‘[line3]I’ll protect you. I swore to be your superhero.’"
+msgstr "‘[line3]Seni koruyacağım. Senin süper kahramanın olmaya yemin ettim.’"
+
+#. ses: sak1314_sak_0040  (Sakura)
+#: 桜ルート十三日目-14.ks:159
+msgctxt "page15.0"
+msgid "“[line3]……!”"
+msgstr "“[line3]……!”"
+
+#: 桜ルート十三日目-14.ks:161
+msgctxt "page15.1"
+msgid "This is the result."
+msgstr "Sonucu da bu."
+
+#: 桜ルート十三日目-14.ks:162
+msgctxt "page15.2"
+msgid "As his life goes on, he will only continue to break down."
+msgstr "Hayatı devam ettikçe sadece çökmeye devam edecek."
+
+#. ses: sak1314_sak_0050  (Sakura)
+#: 桜ルート十三日目-14.ks:167
+msgctxt "page16.0"
+msgid "“Sorry… I’m sorry, Senpai[line4]”"
+msgstr "“Üzgünüm… üzgünüm, Senpai[line4]”"
+
+#: 桜ルート十三日目-14.ks:169
+msgctxt "page16.1"
+msgid "What she admired…"
+msgstr "Hayran olduğu şey…"
+
+#: 桜ルート十三日目-14.ks:170
+msgctxt "page16.2"
+msgid "She finally understands why."
+msgstr "Sonunda nedenini anlıyor."
+
+#: 桜ルート十三日目-14.ks:172
+msgctxt "page16.3"
+msgid "The boy was beautiful in her eyes."
+msgstr "Çocuk gözlerinde güzeldi."
+
+#: 桜ルート十三日目-14.ks:173
+msgctxt "page16.4"
+msgid "He’s different from her, who is a coward."
+msgstr "Korkak olan kendisinden farklıydı."
+
+#: 桜ルート十三日目-14.ks:174
+msgctxt "page16.5"
+msgid "She wished for him to keep his upstanding character."
+msgstr "Dürüst karakterini korumasını diledi."
+
+#. ses: sak1314_sak_0060  (Sakura)
+#: 桜ルート十三日目-14.ks:179
+msgctxt "page17.0"
+msgid "“But I[line4]”"
+msgstr "“Ama ben[line4]”"
+
+#: 桜ルート十三日目-14.ks:181
+msgctxt "page17.1"
+msgid "…Yes, she remembers."
+msgstr "…Evet, hatırlıyor."
+
+#: 桜ルート十三日目-14.ks:182
+msgctxt "page17.2"
+msgid "She wanted to protect him."
+msgstr "Onu korumak istemişti."
+
+#: 桜ルート十三日目-14.ks:183
+msgctxt "page17.3"
+msgid "She wanted to protect the boy."
+msgstr "O çocuğu korumak istemişti."
+
+#: 桜ルート十三日目-14.ks:184
+msgctxt "page17.4"
+msgid "She wanted to protect the clumsy, but upright boy that she found in the setting sun."
+msgstr "Batan güneşte bulduğu o hantal ama dürüst çocuğu korumak istemişti."
+
+#. ses: sak1314_sak_0070  (Sakura)
+#: 桜ルート十三日目-14.ks:187
+msgctxt "page17.5"
+msgid "“[line4]I broke it.”"
+msgstr "“[line4]Ben bozdum.”"
+
+#: 桜ルート十三日目-14.ks:191
+msgctxt "page18.0"
+msgid "That’s all she wished for."
+msgstr "Dilediği tek şey buydu."
+
+#: 桜ルート十三日目-14.ks:192
+msgctxt "page18.1"
+msgid "So why…"
+msgstr "O halde neden…"
+
+#: 桜ルート十三日目-14.ks:193
+msgctxt "page18.2"
+msgid "Why did it turn out like this[line4]?"
+msgstr "Neden böyle oldu[line4]?"
+
+#: 桜ルート十三日目-14.ks:198
+msgctxt "page19.0"
+msgid "…And then."
+msgstr "…Ve sonra."
+
+#: 桜ルート十三日目-14.ks:199
+msgctxt "page19.1"
+msgid "The girl makes her final resolution."
+msgstr "Kız son kararını veriyor."
+
+#. ses: sak1314_sak_0080  (Sakura)
+#: 桜ルート十三日目-14.ks:204
+msgctxt "page20.0"
+msgid "“You’re there, right, Rider?”"
+msgstr "“Oradasın, değil mi, Rider?”"
+
+#: 桜ルート十三日目-14.ks:206
+msgctxt "page20.1"
+msgid "She calls out into the darkness."
+msgstr "Karanlığa seslenir."
+
+#: 桜ルート十三日目-14.ks:208
+msgctxt "page20.2"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 桜ルート十三日目-14.ks:211
+msgctxt "page20.3"
+msgid "The girl should be the only one here, but a woman appears like a ghost."
+msgstr "Burada yalnızca kız olmalıydı, ama bir kadın hayalet gibi beliriyor."
+
+#: 桜ルート十三日目-14.ks:212
+msgctxt "page20.4"
+msgid "It is Matou Sakura’s Servant, Rider."
+msgstr "Matou Sakura’nın Hizmetkarı, Rider."
+
+#. ses: sak1314_sak_0090  (Sakura)
+#: 桜ルート十三日目-14.ks:217
+msgctxt "page21.0"
+msgid "“…I thought so. Were you guarding me?”"
+msgstr "“…Tahmin etmiştim. Beni mi koruyordun?”"
+
+#. ses: sak1314_rad_0000  (rad)
+#: 桜ルート十三日目-14.ks:219
+msgctxt "page21.1"
+msgid "“Yes. Had he tried to take your life, I would have killed him.”"
+msgstr "“Evet. Canına kastetmeye kalksaydı onu öldürürdüm.”"
+
+#: 桜ルート十三日目-14.ks:220
+msgctxt "page21.2"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十三日目-14.ks:222
+msgctxt "page21.3"
+msgid "…She sighs, thinking it was close."
+msgstr "…Az kalmış diye düşünerek iç çekiyor."
+
+#: 桜ルート十三日目-14.ks:223
+msgctxt "page21.4"
+msgid "Rider puts priority on her master."
+msgstr "Rider önceliği Efendisine veriyor."
+
+#: 桜ルート十三日目-14.ks:224
+msgctxt "page21.5"
+msgid "Her decision is based solely on whether that person will kill her Master, Matou Sakura."
+msgstr "Kararı yalnızca o kişinin Efendisi Matou Sakura’yı öldürüp öldürmeyeceğine bağlı."
+
+#: 桜ルート十三日目-14.ks:225
+msgctxt "page21.6"
+msgid "In that regard, Emiya Shirou was Rider’s enemy back then."
+msgstr "Bu bakımdan Emiya Shirou o zamanlar Rider’ın düşmanıydı."
+
+#. ses: sak1314_sak_0100  (Sakura)
+#: 桜ルート十三日目-14.ks:230
+msgctxt "page22.0"
+msgid "“…Don’t do anything to him, Rider. I won’t forgive you if you hurt him.”"
+msgstr "“…Ona bir şey yapma, Rider. Ona zarar verirsen seni affetmem.”"
+
+#. ses: sak1314_rad_0010  (rad)
+#: 桜ルート十三日目-14.ks:232
+msgctxt "page22.1"
+msgid "“My role is to protect you. If he is to be your enemy, I must fulfill my mission. I will protect you, no matter what you may become.”"
+msgstr "“Görevim seni korumak. Eğer o senin düşmanın olacaksa, görevimi yerine getirmeliyim. Ne olursan ol, seni koruyacağım.”"
+
+#. ses: sak1314_sak_0110  (Sakura)
+#: 桜ルート十三日目-14.ks:234
+msgctxt "page22.2"
+msgid "“…Do you mean that, even if I turn into something other than myself?”"
+msgstr "“…Kendimden başka bir şeye dönüşsem bile mi, demek istiyorsun?”"
+
+#: 桜ルート十三日目-14.ks:238
+msgctxt "page23.0"
+msgid "There’s no reply."
+msgstr "Cevap yok."
+
+#: 桜ルート十三日目-14.ks:239
+msgctxt "page23.1"
+msgid "It’s something she shouldn’t say, the worst possible scenario."
+msgstr "Söylememesi gereken bir şey, olabilecek en kötü senaryo."
+
+#: 桜ルート十三日目-14.ks:241
+msgctxt "page23.2"
+msgid "…Yes."
+msgstr "…Evet."
+
+#: 桜ルート十三日目-14.ks:242
+msgctxt "page23.3"
+msgid "Even if Emiya Shirou sides with Matou Sakura."
+msgstr "Emiya Shirou, Matou Sakura’nın yanında olsa bile."
+
+#: 桜ルート十三日目-14.ks:243
+msgctxt "page23.4"
+msgid "If Matou Sakura recognizes Emiya Shirou as her enemy, he will become a foreign foe that must be defeated."
+msgstr "Matou Sakura, Emiya Shirou’yu düşmanı olarak görürse, o yenilmesi gereken yabancı bir düşman olur."
+
+#: 桜ルート十三日目-14.ks:247
+msgctxt "page24.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十三日目-14.ks:249
+msgctxt "page24.1"
+msgid "The girl raises her body and clenches her fists."
+msgstr "Kız doğrulup yumruklarını sıkıyor."
+
+#: 桜ルート十三日目-14.ks:250
+msgctxt "page24.2"
+msgid "…Rider’s statement hasn’t angered her."
+msgstr "…Rider’ın sözü onu öfkelendirmedi."
+
+#: 桜ルート十三日目-14.ks:251
+msgctxt "page24.3"
+msgid "She’s just scared that the assumption might become a reality."
+msgstr "Sadece bu varsayımın gerçeğe dönüşmesinden korkuyor."
+
+#. ses: sak1314_rad_0020  (rad)
+#: 桜ルート十三日目-14.ks:263
+msgctxt "page25.0"
+msgid "“…Sakura?"
+msgstr "“…Sakura?"
+
+#. ses: sak1314_rad_0030  (rad)
+#: 桜ルート十三日目-14.ks:265
+msgctxt "page25.1"
+msgid "What are you doing? You cannot use magic with that body of yours[line4]!”"
+msgstr "Ne yapıyorsun? O bedenle büyü kullanamazsın[line4]!”"
+
+#: 桜ルート十三日目-14.ks:267
+msgctxt "page25.2"
+msgid "Ignoring Rider, the girl raises her hand in the darkness."
+msgstr "Rider’ı görmezden gelen kız elini karanlıkta kaldırıyor."
+
+#: 桜ルート十三日目-14.ks:272
+msgctxt "page26.0"
+msgid "The magical energy runs through it for only an instant."
+msgstr "Büyü enerjisi içinden yalnızca bir anlığına geçiyor."
+
+#: 桜ルート十三日目-14.ks:273
+msgctxt "page26.1"
+msgid "When the light fades, the only thing different is her left hand."
+msgstr "Işık sönünce tek farklı olan sol eli."
+
+#. ses: sak1314_rad_0040  (rad)
+#: 桜ルート十三日目-14.ks:276
+msgctxt "page26.2"
+msgid "“Sakura.”"
+msgstr "“Sakura.”"
+
+#. ses: sak1314_sak_0120  (Sakura)
+#: 桜ルート十三日目-14.ks:278
+msgctxt "page26.3"
+msgid "“…This is my last Command Spell. Please, Rider. Please protect Senpai until the end, no matter what happens in the future.”"
+msgstr "“…Bu son Komut Büyüm. Lütfen, Rider. Gelecekte ne olursa olsun, Senpai’yi sonuna kadar koru.”"
+
+#: 桜ルート十三日目-14.ks:280
+msgctxt "page26.4"
+msgid "The girl gives her final order."
+msgstr "Kız son emrini veriyor."
+
+#: 桜ルート十三日目-14.ks:281
+msgctxt "page26.5"
+msgid "The Command Spell is gone from Matou Sakura’s hand."
+msgstr "Komut Büyüsü, Matou Sakura’nın elinden gitti."
+
+#. ses: sak1314_sak_0130  (Sakura)
+#: 桜ルート十三日目-14.ks:286
+msgctxt "page27.0"
+msgid "“…I’ll stop Grandfather."
+msgstr "“…Büyükbabamı ben durduracağım."
+
+#. ses: sak1314_sak_0140  (Sakura)
+#: 桜ルート十三日目-14.ks:288
+msgctxt "page27.1"
+msgid "This is a problem between me and the Matou family. …I know it’s too late, but I can’t cause any more trouble.”"
+msgstr "Bu benimle Matou ailesi arasında bir mesele. …Çok geç olduğunu biliyorum, ama daha fazla sorun çıkaramam.”"
+
+#: 桜ルート十三日目-14.ks:290
+msgctxt "page27.2"
+msgid "The girl holds her chest as she coughs."
+msgstr "Kız göğsünü tutarak öksürüyor."
+
+#: 桜ルート十三日目-14.ks:292
+msgctxt "page27.3"
+msgid "…Her eyes light up in the darkness."
+msgstr "…Gözleri karanlıkta parlıyor."
+
+#: 桜ルート十三日目-14.ks:293
+msgctxt "page27.4"
+msgid "They are weak, but they are eyes of determination that belong to a magus."
+msgstr "Zayıf, ama bir büyücüye ait kararlılık dolu gözler."
+

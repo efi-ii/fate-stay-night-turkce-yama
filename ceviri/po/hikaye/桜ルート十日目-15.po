@@ -1,0 +1,113 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-15.ks:10
+msgctxt "page0.0"
+msgid "Tohsaka is closer to the shadow than us."
+msgstr "Tohsaka gölgeye bizden daha yakın."
+
+#: 桜ルート十日目-15.ks:11
+msgctxt "page0.1"
+msgid "Archer is dying, and Tohsaka, still in shock after his injury, cannot move."
+msgstr "Archer ölüyor ve Tohsaka, onun yaralanmasının şokundaki hâliyle kıpırdayamıyor."
+
+#: 桜ルート十日目-15.ks:12
+msgctxt "page0.2"
+msgid "Then I’m the only one who can bring her back…!"
+msgstr "O halde onu geri getirebilecek tek kişi benim…!"
+
+#. ses: sak1015_shi_0000  (Shirou)
+#: 桜ルート十日目-15.ks:20
+msgctxt "page1.0"
+msgid "“Tohsaka[line4]!”"
+msgstr "“Tohsaka[line4]!”"
+
+#: 桜ルート十日目-15.ks:21
+msgctxt "page1.1"
+msgid "I let go of Illya and run towards Tohsaka."
+msgstr "Illya'yı bırakıp Tohsaka'ya doğru koşuyorum."
+
+#: 桜ルート十日目-15.ks:22
+msgctxt "page1.2"
+msgid "I’ll still make it."
+msgstr "Yine de yapacağım."
+
+#: 桜ルート十日目-15.ks:23
+msgctxt "page1.3"
+msgid "There are five meters to Tohsaka, and ten more to the shadow. If I run full-speed and pull her to the side, I’m sure I can manage something[line4]"
+msgstr "Tohsaka'ya beş metre var, gölgeye on metre daha. Bütün hızımla koşup onu yana çekersem eminim bir şeyler başarabilirim[line4]"
+
+#: 桜ルート十日目-15.ks:57
+msgctxt "page2.0"
+msgid "[line3]And that thought proves to be a mistake."
+msgstr "[line3]Ve bu düşünce bir hata olduğunu kanıtlıyor."
+
+#: 桜ルート十日目-15.ks:60
+msgctxt "page3.0"
+msgid "The expanded shadow explodes in an instant."
+msgstr "Genişleyen gölge bir anda patlıyor."
+
+#: 桜ルート十日目-15.ks:61
+msgctxt "page3.1"
+msgid "I don’t even have time to take her hand."
+msgstr "Elini tutacak vaktim bile olmuyor."
+
+#: 桜ルート十日目-15.ks:62
+msgctxt "page3.2"
+msgid "The shadow tramples over the forest under one breath."
+msgstr "Gölge tek nefeste ormanı çiğneyip geçiyor."
+
+#: 桜ルート十日目-15.ks:69
+msgctxt "page3.3"
+msgid "And it mercilessly swallows the prey in its spider’s web."
+msgstr "Ve örümcek ağındaki avı acımasızca yutuyor."
+
+#: 桜ルート十日目-15.ks:72
+msgctxt "page4.0"
+msgid "[line3]My temperature rises."
+msgstr "[line3]Vücut ısım yükseliyor."
+
+#: 桜ルート十日目-15.ks:74
+msgctxt "page4.1"
+msgid "A fatal fever from the tropics destroys my human body."
+msgstr "Tropiklerden gelen ölümcül bir ateş insan bedenimi yok ediyor."
+
+#: 桜ルート十日目-15.ks:81
+msgctxt "page4.2"
+msgid "There’s no vaccine for it,"
+msgstr "Bunun aşısı yok,"
+
+#: 桜ルート十日目-15.ks:88
+msgctxt "page4.3"
+msgid "but my body struggles to get away from the heat,"
+msgstr "ama bedenim sıcaktan kurtulmak için çırpınıyor,"
+
+#: 桜ルート十日目-15.ks:95
+msgctxt "page4.4"
+msgid "[line3]and my mind [if exp=sf.gtext=='realta']dies before my body[else]abandons my body and dies first[endif]."
+msgstr "[line3]ve zihnim [if exp=sf.gtext=='realta']bedenimden önce ölüyor[else]bedenimi terk edip önce ölüyor[endif]."
+
+#: 桜ルート十日目-15.ks:108
+msgctxt "page5.0"
+msgid "Without its soul, the flesh is easily swallowed."
+msgstr "Ruhsuz et kolayca yutuluyor."
+
+#: 桜ルート十日目-15.ks:109
+msgctxt "page5.1"
+msgid "As I melt into the black shadow…"
+msgstr "Siyah gölgenin içinde erirken…"
+
+#. ortali metin (@align)
+#: 桜ルート十日目-15.ks:123
+msgctxt "page6.0"
+msgid "I think I hear the cry of an infant’s birth."
+msgstr "Bir bebeğin doğum çığlığını duyduğumu sanıyorum."
+

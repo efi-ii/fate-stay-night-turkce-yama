@@ -1,0 +1,616 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-04.ks:11
+msgctxt "page0.0"
+msgid "Breakfast is over, and it’s now nine o’clock."
+msgstr "Kahvaltı bitti ve saat şimdi dokuz."
+
+#: 桜ルート十日目-04.ks:12
+msgctxt "page0.1"
+msgid "I skipped school today."
+msgstr "Bugün okulu astım."
+
+#: 桜ルート十日目-04.ks:13
+msgctxt "page0.2"
+msgid "Things are getting serious, so I have no intention of going to school until the Holy Grail War ends."
+msgstr "İşler ciddileşiyor, o yüzden Kutsal Kase Savaşı bitene kadar okula gitmeye niyetim yok."
+
+#: 桜ルート十日目-04.ks:16
+msgctxt "page1.0"
+msgid "My only reason to go to school was to meet Tohsaka."
+msgstr "Okula gitmekteki tek sebebim Tohsaka’yla buluşmaktı."
+
+#: 桜ルート十日目-04.ks:17
+msgctxt "page1.1"
+msgid "Now that the reason is gone, there’s no meaning in going outside, and most of all[line4]"
+msgstr "Sebep ortadan kalktığına göre dışarı çıkmanın anlamı yok ve en önemlisi[line4]"
+
+#: 桜ルート十日目-04.ks:24
+msgctxt "page1.2"
+msgid "It’s too dangerous to have Sakura go outside."
+msgstr "Sakura’nın dışarı çıkması çok tehlikeli."
+
+#: 桜ルート十日目-04.ks:27
+msgctxt "page2.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-04.ks:28
+msgctxt "page2.1"
+msgid "Sakura’s been looking healthy enough, but we don’t know when she’ll collapse like she did yesterday."
+msgstr "Sakura yeterince sağlıklı görünüyor ama dün olduğu gibi ne zaman yığılacağını bilmiyoruz."
+
+#: 桜ルート十日目-04.ks:29
+msgctxt "page2.2"
+msgid "Although she recovered, thanks to Kotomine’s treatment, she’s walking a thin line."
+msgstr "Kotomine’nin tedavisi sayesinde iyileşse de ince bir çizgide yürüyor."
+
+#: 桜ルート十日目-04.ks:32
+msgctxt "page3.0"
+msgid "…I don’t know what Zouken intends to do, but I can’t let Sakura meet him in her unstable condition."
+msgstr "…Zouken’in ne yapmayı planladığını bilmiyorum ama Sakura’yı bu kararsız haliyle onunla buluşturamam."
+
+#: 桜ルート十日目-04.ks:33
+msgctxt "page3.1"
+msgid "If the crest worm is activated, it’ll all be over."
+msgstr "Mühür Kurdu etkinleştirilirse her şey biter."
+
+#: 桜ルート十日目-04.ks:36
+msgctxt "page4.0"
+msgid "Shinji did it using a drug."
+msgstr "Shinji bunu bir ilaçla yaptı."
+
+#: 桜ルート十日目-04.ks:37
+msgctxt "page4.1"
+msgid "But for Zouken, the one who put the crest worm there, it should be easy to activate just by looking at her."
+msgstr "Ama Mühür Kurdunu oraya yerleştiren Zouken için ona bakmak bile onu etkinleştirmeye yetmeli."
+
+#: 桜ルート十日目-04.ks:40
+msgctxt "page5.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-04.ks:41
+msgctxt "page5.1"
+msgid "Kotomine said it too."
+msgstr "Kotomine de söyledi."
+
+#: 桜ルート十日目-04.ks:42
+msgctxt "page5.2"
+msgid "That Sakura won’t last long."
+msgstr "Sakura’nın uzun dayanamayacağını."
+
+#: 桜ルート十日目-04.ks:43
+msgctxt "page5.3"
+msgid "That I’m the only one who knows about this."
+msgstr "Bunu bilen tek kişinin ben olduğumu."
+
+#: 桜ルート十日目-04.ks:44
+msgctxt "page5.4"
+msgid "…I can’t tell Sakura or Tohsaka."
+msgstr "…Sakura’ya ya da Tohsaka’ya söyleyemem."
+
+#: 桜ルート十日目-04.ks:45
+msgctxt "page5.5"
+msgid "I have to end the war before Sakura finds out what I’m doing."
+msgstr "Sakura ne yaptığımı fark etmeden savaşı bitirmeliyim."
+
+#: 桜ルート十日目-04.ks:48
+msgctxt "page6.0"
+msgid "I don’t have the power to save Sakura."
+msgstr "Sakura’yı kurtaracak gücüm yok."
+
+#: 桜ルート十日目-04.ks:49
+msgctxt "page6.1"
+msgid "But the Holy Grail, the thing that is said to grant any wish, should easily be able to save her."
+msgstr "Ama her dileği yerine getirdiği söylenen Kutsal Kase onu kolayca kurtarabilmeli."
+
+#. ses: sak1004_sak_0000  (Sakura)
+#: 桜ルート十日目-04.ks:58
+msgctxt "page7.0"
+msgid "“Senpai? You’re making a scary face and acting strange. We skipped school, so I think we can relax…”"
+msgstr "“Senpai? Korkunç bir yüz yapıyor ve tuhaf davranıyorsun. Okulu astık, rahatlayabiliriz bence…”"
+
+#. ses: sak1004_shi_0000  (Shirou)
+#: 桜ルート十日目-04.ks:62
+msgctxt "page8.0"
+msgid "“No, we should rest after the war. We have to think about how to win now.”"
+msgstr "“Hayır, dinlenmeyi savaştan sonra yaparız. Şimdi nasıl kazanacağımızı düşünmeliyiz.”"
+
+#. ses: sak1004_sak_0010  (Sakura)
+#: 桜ルート十日目-04.ks:65
+msgctxt "page8.1"
+msgid "“…Senpai. You still want to continue?”"
+msgstr "“…Senpai. Hâlâ devam etmek mi istiyorsun?”"
+
+#: 桜ルート十日目-04.ks:66
+msgctxt "page8.2"
+msgid "I’m taken aback by her uneasy tone."
+msgstr "Tedirgin tonu beni şaşırtıyor."
+
+#: 桜ルート十日目-04.ks:69
+msgctxt "page9.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-04.ks:71
+msgctxt "page9.1"
+msgid "…I vaguely understood, but Sakura doesn’t want to fight."
+msgstr "…Belli belirsiz anlamıştım ama Sakura savaşmak istemiyor."
+
+#: 桜ルート十日目-04.ks:72
+msgctxt "page9.2"
+msgid "She should know the Holy Grail is the best way to cure her, but she’s not even considering it."
+msgstr "Kutsal Kasenin onu iyileştirmenin en iyi yolu olduğunu bilmeli ama bunu düşünmüyor bile."
+
+#: 桜ルート十日目-04.ks:75
+msgctxt "page10.0"
+msgid "…Hatred of battle."
+msgstr "…Savaş nefreti."
+
+#: 桜ルート十日目-04.ks:76
+msgctxt "page10.1"
+msgid "Sakura is terrified of harming others."
+msgstr "Sakura başkalarına zarar vermekten dehşete düşüyor."
+
+#: 桜ルート十日目-04.ks:77
+msgctxt "page10.2"
+msgid "She’s right, and I have no intention of contradicting her."
+msgstr "Haklı ve onunla çelişmeye niyetim yok."
+
+#: 桜ルート十日目-04.ks:78
+msgctxt "page10.3"
+msgid "Sakura can stay that way."
+msgstr "Sakura öyle kalabilir."
+
+#: 桜ルート十日目-04.ks:79
+msgctxt "page10.4"
+msgid "I’m the one who’s made her cry all this time. Therefore, it’s my job to fight for her."
+msgstr "Onu bunca zamandır ağlatan benim. Bu yüzden onun için savaşmak benim işim."
+
+#. ses: sak1004_shi_0010  (Shirou)
+#: 桜ルート十日目-04.ks:83
+msgctxt "page11.0"
+msgid "“[line3]Yeah, I’m going to continue fighting. If we could talk it out, I’d do it, but we can’t be saying that. I don’t think Zouken will release you, and I’m sorry, but I can’t give him the Holy Grail."
+msgstr "“[line3]Evet, savaşmaya devam edeceğim. Konuşarak çözebilseydik yapardım ama bunu diyemeyiz. Zouken’in seni bırakacağını sanmıyorum ve üzgünüm ama ona Kutsal Kaseyi veremem."
+
+#. ses: sak1004_shi_0020  (Shirou)
+#: 桜ルート十日目-04.ks:85
+msgctxt "page11.1"
+msgid "…There are four more Masters. I’m going to make you win and have you use the Holy Grail.”"
+msgstr "…Dört Efendi daha var. Seni kazandırıp Kutsal Kaseyi sana kullandıracağım.”"
+
+#. ses: sak1004_sak_0020  (Sakura)
+#: 桜ルート十日目-04.ks:90
+msgctxt "page12.0"
+msgid "“…I’m happy to hear you say that. But… can you fight Tohsaka-senpai?”"
+msgstr "“…Bunu söylediğini duymak beni mutlu ediyor. Ama… Tohsaka-senpai’yle savaşabilecek misin?”"
+
+#. ses: sak1004_shi_0030  (Shirou)
+#: 桜ルート十日目-04.ks:92
+msgctxt "page12.1"
+msgid "“I’ll fight her if she gets in our way… Well, I really want to entrust her with something as dangerous as the Holy Grail. I’m sure she can manage it and save you as well.”"
+msgstr "“Yolumuza çıkarsa onunla savaşırım… Şey, Kutsal Kase kadar tehlikeli bir şeyi gerçekten ona emanet etmek istiyorum. Eminim becerir ve seni de kurtarır.”"
+
+#. ses: sak1004_sak_0030  (Sakura)
+#: 桜ルート十日目-04.ks:97
+msgctxt "page13.0"
+msgid "“…Is… that so? She’s a magus. I don’t think she will think about someone as weak as me.”"
+msgstr "“…Öyle… mi? O bir büyücü. Benim gibi zayıf birini düşüneceğini sanmıyorum.”"
+
+#: 桜ルート十日目-04.ks:100
+msgctxt "page14.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-04.ks:101
+msgctxt "page14.1"
+msgid "I can’t say it’s not true."
+msgstr "Doğru olmadığını söyleyemem."
+
+#: 桜ルート十日目-04.ks:102
+msgctxt "page14.2"
+msgid "…Tohsaka is a nice person. I already know that."
+msgstr "…Tohsaka iyi biri. Bunu zaten biliyorum."
+
+#: 桜ルート十日目-04.ks:103
+msgctxt "page14.3"
+msgid "But with that aside, Tohsaka is a magus."
+msgstr "Ama bunu bir kenara bırakırsak Tohsaka bir büyücü."
+
+#: 桜ルート十日目-04.ks:104
+msgctxt "page14.4"
+msgid "Last night, she said she would kill Sakura."
+msgstr "Dün gece Sakura’yı öldüreceğini söyledi."
+
+#: 桜ルート十日目-04.ks:105
+msgctxt "page14.5"
+msgid "Even though that might’ve been the only choice at the time, she was willing to take it."
+msgstr "O sırada tek seçenek bu olsa bile onu seçmeye razıydı."
+
+#: 桜ルート十日目-04.ks:108
+msgctxt "page15.0"
+msgid "…So."
+msgstr "…Yani."
+
+#: 桜ルート十日目-04.ks:109
+msgctxt "page15.1"
+msgid "If the Holy Grail turns out not to be able to save Sakura, she would surely use the Holy Grail, something far superior to Archer, to kill Sakura."
+msgstr "Kutsal Kasenin Sakura’yı kurtaramayacağı ortaya çıkarsa, Archer’dan çok daha üstün bir şey olan Kutsal Kaseyi Sakura’yı öldürmek için kullanacağı kesin."
+
+#. ses: sak1004_shi_0040  (Shirou)
+#: 桜ルート十日目-04.ks:113
+msgctxt "page16.0"
+msgid "“…You’re right. But still, Tohsaka won’t be able to do it."
+msgstr "“…Haklısın. Ama yine de Tohsaka bunu yapamayacak."
+
+#. ses: sak1004_shi_0050  (Shirou)
+#: 桜ルート十日目-04.ks:115
+msgctxt "page16.1"
+msgid "She can’t kill you.”"
+msgstr "Seni öldüremez.”"
+
+#. ses: sak1004_sak_0040  (Sakura)
+#: 桜ルート十日目-04.ks:118
+msgctxt "page16.2"
+msgid "“Eh…? Why do you think so, Senpai?”"
+msgstr "“Eh…? Neden öyle düşünüyorsun, Senpai?”"
+
+#. ses: sak1004_shi_0060  (Shirou)
+#: 桜ルート十日目-04.ks:122
+msgctxt "page17.0"
+msgid "“Well, I don’t have any proof, but deep down she’s an amazing person. I bet the future she chooses is a really happy one where nobody has to die. So it’s fine."
+msgstr "“Şey, kanıtım yok ama özünde harika biri. Seçeceği geleceğin kimsenin ölmek zorunda kalmadığı gerçekten mutlu bir gelecek olduğuna eminim. O yüzden sorun yok."
+
+#. ses: sak1004_shi_0070  (Shirou)
+#: 桜ルート十日目-04.ks:124
+msgctxt "page17.1"
+msgid "Tohsaka will surely save you in the end.”"
+msgstr "Tohsaka sonunda seni kurtaracak.”"
+
+#. ses: sak1004_sak_0050  (Sakura)
+#: 桜ルート十日目-04.ks:133
+msgctxt "page18.0"
+msgid "“…Um. So about Tohsaka-senpai. You… um…”"
+msgstr "“…Şey. Tohsaka-senpai hakkında. Sen… şey…”"
+
+#. ses: sak1004_shi_0080  (Shirou)
+#: 桜ルート十日目-04.ks:135
+msgctxt "page18.1"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#. ses: sak1004_sak_0060  (Sakura)
+#: 桜ルート十日目-04.ks:138
+msgctxt "page18.2"
+msgid "“…No, it’s nothing. I’ll believe in her if you say so.”"
+msgstr "“…Hayır, önemli değil. Sen öyle diyorsan ona inanacağım.”"
+
+#. ses: sak1004_shi_0090  (Shirou)
+#: 桜ルート十日目-04.ks:142
+msgctxt "page19.0"
+msgid "“Yeah. Then again, it’d be a shame to put everything on her shoulders, and I don’t want to just hand it to her in any case. I want to be the one protecting you.”"
+msgstr "“Evet. Ama her şeyi onun omuzlarına yüklemek de yazık olur ve her halükârda ona öylece vermek istemiyorum. Seni koruyan ben olmak istiyorum.”"
+
+#: 桜ルート十日目-04.ks:143
+msgctxt "page19.1"
+msgid "I chose to lead Sakura’s way, so I can’t give that role to anyone else."
+msgstr "Sakura’nın yolunu göstermeyi seçtim, bu yüzden bu rolü başkasına veremem."
+
+#: 桜ルート十日目-04.ks:144
+msgctxt "page19.2"
+msgid "I’m going to do my best to make Sakura happy."
+msgstr "Sakura’yı mutlu etmek için elimden geleni yapacağım."
+
+#. ses: sak1004_sak_0070  (Sakura)
+#: 桜ルート十日目-04.ks:153
+msgctxt "page20.0"
+msgid "“…Um, Senpai. I appreciate your concern. But I don’t think you’re in a state to fight. Saber-san’s gone, and you’re enemies with Tohsaka-senpai now."
+msgstr "“…Şey, Senpai. Endişen için minnettarım. Ama savaşacak durumda olduğunu sanmıyorum. Saber-san gitti ve artık Tohsaka-senpai’yle düşmansınız."
+
+#. ses: sak1004_sak_0080  (Sakura)
+#: 桜ルート十日目-04.ks:155
+msgctxt "page20.1"
+msgid "There’s no need for you to involve yourself in the Holy Grail War. So please go back to your usual life."
+msgstr "Kendini Kutsal Kase Savaşı’na karıştırmana gerek yok. Lütfen alışılmış hayatına dön."
+
+#. ses: sak1004_sak_0090  (Sakura)
+#: 桜ルート十日目-04.ks:157
+msgctxt "page20.2"
+msgid "…I don’t want you getting hurt because of me.”"
+msgstr "…Benim yüzümden yaralanmanı istemiyorum.”"
+
+#. ses: sak1004_shi_0100  (Shirou)
+#: 桜ルート十日目-04.ks:161
+msgctxt "page21.0"
+msgid "“Idiot. That’s not your fault. I’m doing it because I want to, and it’s not something I can withdraw from now. You should know that too, Sakura.”"
+msgstr "“Aptal. Bu senin suçun değil. İstediğim için yapıyorum ve artık geri çekilebileceğim bir şey değil. Sen de bunu bilmelisin, Sakura.”"
+
+#: 桜ルート十日目-04.ks:165
+msgctxt "page22.0"
+msgid "I participated in this war as Saber’s Master."
+msgstr "Bu savaşa Saber’ın Efendisi olarak katıldım."
+
+#: 桜ルート十日目-04.ks:166
+msgctxt "page22.1"
+msgid "I didn’t become a Master because I was dragged into it. I became a Master by choice."
+msgstr "Sürüklendiğim için Efendi olmadım. Seçerek Efendi oldum."
+
+#: 桜ルート十日目-04.ks:167
+msgctxt "page22.2"
+msgid "Then[line3]I can’t withdraw now."
+msgstr "O zaman[line3]şimdi geri çekilemem."
+
+#: 桜ルート十日目-04.ks:170
+msgctxt "page23.0"
+msgid "I’ll fight, even if I have to do it alone."
+msgstr "Yalnız yapmak zorunda kalsam bile savaşacağım."
+
+#: 桜ルート十日目-04.ks:171
+msgctxt "page23.1"
+msgid "I will see this conflict to its end."
+msgstr "Bu çatışmayı sonuna kadar götüreceğim."
+
+#: 桜ルート十日目-04.ks:172
+msgctxt "page23.2"
+msgid "…This is also my atonement for Saber, who lost her life fighting for my selfish goals."
+msgstr "…Bu aynı zamanda bencil hedeflerim için savaşırken canını kaybeden Saber için kefaretim."
+
+#. ses: sak1004_sak_0100  (Sakura)
+#: 桜ルート十日目-04.ks:177
+msgctxt "page24.0"
+msgid "“…Then no matter what, you will…”"
+msgstr "“…O zaman ne olursa olsun sen…”"
+
+#. ses: sak1004_shi_0110  (Shirou)
+#: 桜ルート十日目-04.ks:179
+msgctxt "page24.1"
+msgid "“I won’t stop. So I think we need to come up with a plan of action. Is that fine with you, Rider?”"
+msgstr "“Durmayacağım. O yüzden bir eylem planı yapmamız gerek diye düşünüyorum. Sana uyar mı, Rider?”"
+
+#. ses: sak1004_rad_0000  (rad)
+#: 桜ルート十日目-04.ks:182
+msgctxt "page24.2"
+msgid "“I do not mind. You are correct. What is your opinion, Sakura?”"
+msgstr "“Sorun değil. Haklısın. Senin fikrin ne, Sakura?”"
+
+#: 桜ルート十日目-04.ks:186
+msgctxt "page25.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十日目-04.ks:187
+msgctxt "page25.1"
+msgid "Sakura agrees with silence."
+msgstr "Sakura sessizlikle onaylıyor."
+
+#: 桜ルート十日目-04.ks:188
+msgctxt "page25.2"
+msgid "…Good, it seems she understands."
+msgstr "…İyi, anlamış gibi görünüyor."
+
+#. ses: sak1004_shi_0120  (Shirou)
+#: 桜ルート十日目-04.ks:192
+msgctxt "page26.0"
+msgid "“All right. We need a plan, but before that…”"
+msgstr "“Pekâlâ. Bir plana ihtiyacımız var ama ondan önce…”"
+
+#: 桜ルート十日目-04.ks:194
+msgctxt "page26.1"
+msgid "I glance at Rider."
+msgstr "Rider’a göz atıyorum."
+
+#: 桜ルート十日目-04.ks:195
+msgctxt "page26.2"
+msgid "…I’m getting used to her presence, but I want to do something about this."
+msgstr "…Varlığına alışıyorum ama şu konuda bir şey yapmak istiyorum."
+
+#. ses: sak1004_rad_0010  (rad)
+#: 桜ルート十日目-04.ks:200
+msgctxt "page27.0"
+msgid "“What is it?”"
+msgstr "“Ne oldu?”"
+
+#. ses: sak1004_shi_0130  (Shirou)
+#: 桜ルート十日目-04.ks:202
+msgctxt "page27.1"
+msgid "“It’s about your eyes. Why don’t you take off your blindfold when you’re in the house?"
+msgstr "“Gözlerinle ilgili. Evdeyken neden gözbağını çıkarmıyorsun?"
+
+#. ses: sak1004_shi_0140  (Shirou)
+#: 桜ルート十日目-04.ks:204
+msgctxt "page27.2"
+msgid "I know about your mystic eyes, so you don’t need to hide them, right?”"
+msgstr "Mistik gözlerini biliyorum, o yüzden saklamana gerek yok, değil mi?”"
+
+#: 桜ルート十日目-04.ks:206
+msgctxt "page27.3"
+msgid "Isn’t it uncomfortable?"
+msgstr "Rahatsız etmiyor mu?"
+
+#. ses: sak1004_rad_0020  (rad)
+#: 桜ルート十日目-04.ks:211
+msgctxt "page28.0"
+msgid "“…So my beauty is being spoiled by its appearance?”"
+msgstr "“…Yani güzelliğim görünüşü yüzünden mi bozuluyor?”"
+
+#. ses: sak1004_shi_0150  (Shirou)
+#: 桜ルート十日目-04.ks:214
+msgctxt "page28.1"
+msgid "“To be frank, yes. Your clothes may be fine, but isn’t it hard to keep that blindfold on? You’re beautiful, so why don’t you take off that sultry thing?”"
+msgstr "“Açıkçası evet. Kıyafetlerin iyi olabilir ama o gözbağını takmak zor değil mi? Güzelsin, neden o baştan çıkarıcı şeyi çıkarmıyorsun?”"
+
+#. ses: sak1004_rad_0030  (rad)
+#: 桜ルート十日目-04.ks:216
+msgctxt "page28.2"
+msgid "“That is what he says, Master. I shall consider it, depending on what you say.”"
+msgstr "“Bu söylüyor, Efendim. Senin söylediklerine göre düşüneceğim.”"
+
+#. ses: sak1004_sak_0110  (Sakura)
+#: 桜ルート十日目-04.ks:228
+msgctxt "page29.0"
+msgid "“No!"
+msgstr "“Hayır!"
+
+#. ses: sak1004_sak_0120  (Sakura)
+#: 桜ルート十日目-04.ks:230
+msgctxt "page29.1"
+msgid "Absolutely not!!”"
+msgstr "Kesinlikle olmaz!!”"
+
+#. ses: sak1004_shi_0160  (Shirou)
+#: 桜ルート十日目-04.ks:236
+msgctxt "page30.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 桜ルート十日目-04.ks:237
+msgctxt "page30.1"
+msgid "…Wait."
+msgstr "…Dur."
+
+#: 桜ルート十日目-04.ks:238
+msgctxt "page30.2"
+msgid "Why is Sakura objecting so desperately?"
+msgstr "Sakura neden bu kadar çaresizce itiraz ediyor?"
+
+#. ses: sak1004_shi_0170  (Shirou)
+#: 桜ルート十日目-04.ks:243
+msgctxt "page31.0"
+msgid "“Why? Doesn’t it trouble you to have Rider walking around blindfolded?”"
+msgstr "“Neden? Rider’ın gözleri bağlı dolaşması seni rahatsız etmiyor mu?”"
+
+#. ses: sak1004_sak_0130  (Sakura)
+#: 桜ルート十日目-04.ks:251
+msgctxt "page32.0"
+msgid "“N-not at all! First of all, she has mystic eyes. What would you do if you’re affected by them on accident?”"
+msgstr "“H-hiç değil! Her şeyden önce mistik gözleri var. Kazara etkilenirsen ne yapacaksın?”"
+
+#. ses: sak1004_shi_0180  (Shirou)
+#: 桜ルート十日目-04.ks:253
+msgctxt "page32.1"
+msgid "“Hm. Would such a thing ever happen, Rider?”"
+msgstr "“Hm. Böyle bir şey olur mu, Rider?”"
+
+#. ses: sak1004_rad_0040  (rad)
+#: 桜ルート十日目-04.ks:258
+msgctxt "page33.0"
+msgid "“Yes. My eyes are more like evil eyes."
+msgstr "“Evet. Gözlerim daha çok kötü göze benziyor."
+
+#. ses: sak1004_rad_0050  (rad)
+#: 桜ルート十日目-04.ks:260
+msgctxt "page33.1"
+msgid "It would be difficult to keep from targeting you even if I saved my magical energy.”"
+msgstr "Büyü enerjimi tasarruf etsem bile seni hedef almaktan kaçınmak zor olur.”"
+
+#. ses: sak1004_shi_0190  (Shirou)
+#: 桜ルート十日目-04.ks:262
+msgctxt "page33.2"
+msgid "“Whoa, are you serious? You can’t control your own eyes?”"
+msgstr "“Vay, ciddi misin? Kendi gözlerini kontrol edemiyor musun?”"
+
+#. ses: sak1004_rad_0060  (rad)
+#: 桜ルート十日目-04.ks:267
+msgctxt "page34.0"
+msgid "“No. Hence my title."
+msgstr "“Hayır. Unvanım da bu yüzden."
+
+#. ses: sak1004_rad_0070  (rad)
+#: 桜ルート十日目-04.ks:269
+msgctxt "page34.1"
+msgid "…But I cannot hope for an effect equaling yesterday. You now know that my eyes are mystic eyes of petrification. This recognition weakens the effect that a surprise attack has, so you should petrify at a slower rate.”"
+msgstr "…Ama dünkü etkiyi beklemeyin. Artık gözlerimin taşlaştıran mistik gözler olduğunu biliyorsun. Bu farkındalık sürpriz saldırının etkisini zayıflatıyor, o yüzden daha yavaş taşlaşmalısın.”"
+
+#. ses: sak1004_shi_0200  (Shirou)
+#: 桜ルート十日目-04.ks:274
+msgctxt "page35.0"
+msgid "“I see. So my body won’t suddenly go numb like yesterday?”"
+msgstr "“Anlıyorum. Yani dün olduğu gibi bedenim birden uyuşmayacak mı?”"
+
+#. ses: sak1004_rad_0080  (rad)
+#: 桜ルート十日目-04.ks:276
+msgctxt "page35.1"
+msgid "“It would depend on the situation. The effect will be magnified if you let your guard down.”"
+msgstr "“Duruma bağlı. Gardını indirirsen etki büyür.”"
+
+#. ses: sak1004_shi_0210  (Shirou)
+#: 桜ルート十日目-04.ks:280
+msgctxt "page36.0"
+msgid "“Hm. So I just have to not let my guard down, right? Then there’s no problem. Even if I’m captivated, you’re on my side, so you can dispel me right away.”"
+msgstr "“Hm. Yani sadece gardımı indirmemem lazım, değil mi? O zaman sorun yok. Büyülensem bile sen benim tarafımdasın, o yüzden hemen bozabilirsin.”"
+
+#. ses: sak1004_rad_0090  (rad)
+#: 桜ルート十日目-04.ks:285
+msgctxt "page37.0"
+msgid "“Yes. I will not take your life. In that regard, there is no danger.”"
+msgstr "“Evet. Canını almayacağım. Bu konuda tehlike yok.”"
+
+#. ses: sak1004_sak_0140  (Sakura)
+#: 桜ルート十日目-04.ks:291
+msgctxt "page37.1"
+msgid "“No, no, I said no…! Rider’s eyes aren’t just to petrify others!”"
+msgstr "“Hayır, hayır, hayır dedim…! Rider’ın gözleri sadece başkalarını taşlaştırmak için değil!”"
+
+#. ses: sak1004_rad_0100  (rad)
+#: 桜ルート十日目-04.ks:296
+msgctxt "page38.0"
+msgid "“You are right. Then I shall keep them sealed.”"
+msgstr "“Haklısın. O zaman mühürlü tutacağım.”"
+
+#: 桜ルート十日目-04.ks:301
+msgctxt "page38.1"
+msgid "Sakura lets out a sigh of relief."
+msgstr "Sakura rahat bir nefes veriyor."
+
+#: 桜ルート十日目-04.ks:304
+msgctxt "page39.0"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 桜ルート十日目-04.ks:305
+msgctxt "page39.1"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 桜ルート十日目-04.ks:306
+msgctxt "page39.2"
+msgid "I don’t really understand, but it seems Rider’s going to keep her blindfold on."
+msgstr "Pek anlamıyorum ama görünüşe göre Rider gözbağını takmaya devam edecek."
+
+#. ses: sak1004_shi_0220  (Shirou)
+#: 桜ルート十日目-04.ks:311
+msgctxt "page40.0"
+msgid "“…I see. It bothers me, but if that’s what you want, I’ll have to deal with it.”"
+msgstr "“…Anlıyorum. Beni rahatsız ediyor ama istediğin buysa katlanmam gerekecek.”"
+
+#. ses: sak1004_rad_0110  (rad)
+#: 桜ルート十日目-04.ks:314
+msgctxt "page40.1"
+msgid "“Yes, I do not like revealing my face. Please do not bring this up again.”"
+msgstr "“Evet, yüzümü göstermekten hoşlanmıyorum. Lütfen bu konuyu bir daha açma.”"
+
+#: 桜ルート十日目-04.ks:317
+msgctxt "page41.0"
+msgid "Where did her previous lightheartedness go? Rider is suddenly acting cold now."
+msgstr "Önceki hafifliği nereye gitti? Rider şimdi birden soğuk davranıyor."
+
+#: 桜ルート十日目-04.ks:318
+msgctxt "page41.1"
+msgid "…She’s hard to understand."
+msgstr "…Anlaşılması zor."
+
+#: 桜ルート十日目-04.ks:319
+msgctxt "page41.2"
+msgid "I guess I just can’t get along with her all that well."
+msgstr "Sanırım onunla pek anlaşamıyorum."
+

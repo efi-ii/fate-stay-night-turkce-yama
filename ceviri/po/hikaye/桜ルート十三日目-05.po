@@ -1,0 +1,122 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十三日目-05.ks:9
+msgctxt "page0.0"
+msgid "I bring the knife down."
+msgstr "Bıçağı indiriyorum."
+
+#: 桜ルート十三日目-05.ks:10
+msgctxt "page0.1"
+msgid "…Sakura doesn’t move."
+msgstr "…Sakura kıpırdamıyor."
+
+#: 桜ルート十三日目-05.ks:11
+msgctxt "page0.2"
+msgid "Her eyelids are shaking in fear, but she doesn’t try to move away."
+msgstr "Göz kapakları korkudan titriyor ama uzaklaşmaya çalışmıyor."
+
+#: 桜ルート十三日目-05.ks:15
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-05.ks:17
+msgctxt "page1.1"
+msgid "I drop the sharp silver blade onto her white neck."
+msgstr "Keskin gümüş bıçağı beyaz boynuna bırakıyorum."
+
+#: 桜ルート十三日目-05.ks:33
+msgctxt "page1.2"
+msgid "It slices it right open."
+msgstr "Boynu tamamen yarılıyor."
+
+#: 桜ルート十三日目-05.ks:34
+msgctxt "page1.3"
+msgid "Is there a fire?"
+msgstr "Yangın mı var?"
+
+#: 桜ルート十三日目-05.ks:35
+msgctxt "page1.4"
+msgid "[if exp=sf.gmature]The red blood sharply splatters against the wall like a fire hose.[else]The spray of red is more like an explosion than a hose.[endif]"
+msgstr "[if exp=sf.gmature]Kırmızı kan, bir yangın hortumu gibi duvara şiddetle fışkırıyor.[else]Kırmızı fışkırma, hortumdan çok bir patlamaya benziyor.[endif]"
+
+#. ses: sak1305_shi_0000  (Shirou)
+#: 桜ルート十三日目-05.ks:44
+msgctxt "page2.0"
+msgid "“Ha[line4]ah.”"
+msgstr "“Ha[line4]ah.”"
+
+#: 桜ルート十三日目-05.ks:46
+msgctxt "page2.1"
+msgid "I drop to my knees."
+msgstr "Dizlerimin üstüne çöküyorum."
+
+#: 桜ルート十三日目-05.ks:48
+msgctxt "page2.2"
+msgid "…I hear wheezing sounds."
+msgstr "…Hırıltılı sesler duyuyorum."
+
+#: 桜ルート十三日目-05.ks:49
+msgctxt "page2.3"
+msgid "The splashing noise is coming not from Sakura’s throat, but from my own."
+msgstr "Sıçrama sesi Sakura’nın boğazından değil, kendi boğazımdan geliyor."
+
+#: 桜ルート十三日目-05.ks:57
+msgctxt "page3.0"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 桜ルート十三日目-05.ks:58
+msgctxt "page3.1"
+msgid "Even if Sakura has accepted her death, she won’t allow it."
+msgstr "Sakura ölümü kabullenmiş olsa bile buna izin vermeyecek."
+
+#: 桜ルート十三日目-05.ks:60
+msgctxt "page3.2"
+msgid "I tried to use the knife against the defenseless Sakura,"
+msgstr "Savunmasız Sakura’ya karşı bıçağı kullanmaya çalıştım,"
+
+#: 桜ルート十三日目-05.ks:62
+msgctxt "page3.3"
+msgid "and she attacked with her dagger, because I was even more defenseless."
+msgstr "o da hançeriyle saldırdı, çünkü ben daha da savunmasızdım."
+
+#: 桜ルート十三日目-05.ks:68
+msgctxt "page4.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十三日目-05.ks:70
+msgctxt "page4.1"
+msgid "I don’t feel any pain."
+msgstr "Hiç acı hissetmiyorum."
+
+#: 桜ルート十三日目-05.ks:71
+msgctxt "page4.2"
+msgid "Rather, I feel relieved."
+msgstr "Aksine, rahatlamış hissediyorum."
+
+#: 桜ルート十三日目-05.ks:73
+msgctxt "page4.3"
+msgid "…But regret remains [if exp=sf.gmature]like the bloodstain[else]in my final moment[endif]."
+msgstr "…Ama pişmanlık [if exp=sf.gmature]kan lekesi gibi[else]son anımda[endif] kalıyor."
+
+#: 桜ルート十三日目-05.ks:75
+msgctxt "page4.4"
+msgid "After I exit the stage…"
+msgstr "Ben sahneden çekildikten sonra…"
+
+#: 桜ルート十三日目-05.ks:76
+msgctxt "page4.5"
+msgid "Who will atone for Sakura’s sin?"
+msgstr "Sakura’nın günahını kim telafi edecek?"
+

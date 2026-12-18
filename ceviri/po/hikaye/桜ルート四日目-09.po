@@ -1,0 +1,814 @@
+# Fate/stay night Realta Nua - 桜ルート四日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート四日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート四日目-09.ks:11
+msgctxt "page0.0"
+msgid "The church is lit, even though it’s midnight."
+msgstr "Gece yarısı olmasına rağmen kilise aydınlık."
+
+#: 桜ルート四日目-09.ks:12
+msgctxt "page0.1"
+msgid "I took the woman from Saber and entered the church alone."
+msgstr "Kadını Saber'dan alıp kiliseye tek başıma girdim."
+
+#: 桜ルート四日目-09.ks:13
+msgctxt "page0.2"
+msgid "When I yelled for Kotomine, he came out and quickly retreated to the back with the unconscious woman."
+msgstr "Kotomine'ye seslendiğimde dışarı çıktı ve baygın kadınla birlikte hızla arka tarafa çekildi."
+
+#: 桜ルート四日目-09.ks:14
+msgctxt "page0.3"
+msgid "He said that his room was the only place he would be able to treat her."
+msgstr "Onu tedavi edebileceği tek yerin odası olduğunu söyledi."
+
+#. ses: sak0409_shi_0000  (Shirou)
+#: 桜ルート四日目-09.ks:18
+msgctxt "page1.0"
+msgid "“[line4]Phew.”"
+msgstr "“[line4]Off.”"
+
+#: 桜ルート四日目-09.ks:19
+msgctxt "page1.1"
+msgid "I sit down."
+msgstr "Oturuyorum."
+
+#: 桜ルート四日目-09.ks:20
+msgctxt "page1.2"
+msgid "…I’ve done all I could."
+msgstr "…Elimden geleni yaptım."
+
+#: 桜ルート四日目-09.ks:21
+msgctxt "page1.3"
+msgid "Now, it’s up to Kotomine."
+msgstr "Şimdi sıra Kotomine'de."
+
+#: 桜ルート四日目-09.ks:22
+msgctxt "page1.4"
+msgid "I’ll believe in him and wait."
+msgstr "Ona güvenip bekleyeceğim."
+
+#: 桜ルート四日目-09.ks:25
+msgctxt "page2.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート四日目-09.ks:26
+msgctxt "page2.1"
+msgid "…I keep waiting."
+msgstr "…Beklemeye devam ediyorum."
+
+#: 桜ルート四日目-09.ks:27
+msgctxt "page2.2"
+msgid "I’m worried about Saber, who is waiting outside, but I can’t leave."
+msgstr "Dışarıda bekleyen Saber için endişeleniyorum ama ayrılamam."
+
+#: 桜ルート四日目-09.ks:30
+msgctxt "page3.0"
+msgid "And[line4]I want to think by myself for a while."
+msgstr "Ve[line4]bir süre yalnız başıma düşünmek istiyorum."
+
+#: 桜ルート四日目-09.ks:31
+msgctxt "page3.1"
+msgid "The Matou family was a family of magi."
+msgstr "Matou ailesi bir büyücü aileydi."
+
+#: 桜ルート四日目-09.ks:32
+msgctxt "page3.2"
+msgid "Shinji became a Master and obtained a Servant."
+msgstr "Shinji bir Efendi oldu ve bir Hizmetkar edindi."
+
+#: 桜ルート四日目-09.ks:33
+msgctxt "page3.3"
+msgid "Matou Zouken had his successor participate in the Holy Grail War, even though he lost his powers as a magus."
+msgstr "Matou Zouken, büyücü olarak güçlerini yitirmiş olmasına rağmen varisini Kutsal Kase Savaşı'na katılmaya yolladı."
+
+#: 桜ルート四日目-09.ks:36
+msgctxt "page4.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-09.ks:37
+msgctxt "page4.1"
+msgid "The Einzbern family aren’t the only ones obsessed with the Holy Grail."
+msgstr "Kutsal Kaseye takıntılı olanlar yalnızca Einzbern ailesi değil."
+
+#: 桜ルート四日目-09.ks:38
+msgctxt "page4.2"
+msgid "Makiri and Tohsaka."
+msgstr "Makiri ve Tohsaka."
+
+#: 桜ルート四日目-09.ks:39
+msgctxt "page4.3"
+msgid "No, in the first place, the only ones who become Masters are those who cling to the Holy Grail."
+msgstr "Hayır, zaten Efendi olanlar yalnızca Kutsal Kaseye tutunanlar."
+
+#: 桜ルート四日目-09.ks:42
+msgctxt "page5.0"
+msgid "…Saber is no exception."
+msgstr "…Saber de bir istisna değil."
+
+#: 桜ルート四日目-09.ks:43
+msgctxt "page5.1"
+msgid "The Einzbern family has sought the Holy Grail for a thousand years."
+msgstr "Einzbern ailesi bin yıldır Kutsal Kaseyi arıyor."
+
+#: 桜ルート四日目-09.ks:44
+msgctxt "page5.2"
+msgid "Their persistence is not something I can do anything about."
+msgstr "Onların ısrarı konusunda yapabileceğim bir şey yok."
+
+#: 桜ルート四日目-09.ks:45
+msgctxt "page5.3"
+msgid "They can only be saved by the Holy Grail."
+msgstr "Ancak Kutsal Kase onları kurtarabilir."
+
+#: 桜ルート四日目-09.ks:48
+msgctxt "page6.0"
+msgid "My father went against them and destroyed it."
+msgstr "Babam onlara karşı çıkıp onu yok etti."
+
+#: 桜ルート四日目-09.ks:49
+msgctxt "page6.1"
+msgid "But would I be able to pursue my wish to such lengths?"
+msgstr "Ama ben dileğimin peşinden bu kadar ileri gidebilir miydim?"
+
+#: 桜ルート四日目-09.ks:50
+msgctxt "page6.2"
+msgid "Like the Einzbern and Makiri families…"
+msgstr "Einzbern ve Makiri aileleri gibi…"
+
+#: 桜ルート四日目-09.ks:51
+msgctxt "page6.3"
+msgid "Do I have the right to compete against those who have sought the Holy Grail for centuries?"
+msgstr "Yüzyıllardır Kutsal Kaseyi arayanlara karşı yarışma hakkım var mı?"
+
+#. ses: sak0409_kot_0000  (Kotomine)
+#: 桜ルート四日目-09.ks:60
+msgctxt "page7.0"
+msgid "“How surprising. I did say you could bring wounded people here, but I did not think you would bring one on the same exact day.”"
+msgstr "“Ne şaşırtıcı. Yaralıları buraya getirebileceğini söylemiştim ama aynı gün bir tane getireceğini düşünmemiştim.”"
+
+#. ses: sak0409_shi_0010  (Shirou)
+#: 桜ルート四日目-09.ks:63
+msgctxt "page7.1"
+msgid "“Kotomine[line4]”"
+msgstr "“Kotomine[line4]”"
+
+#: 桜ルート四日目-09.ks:64
+msgctxt "page7.2"
+msgid "I raise my head."
+msgstr "Başımı kaldırdım."
+
+#: 桜ルート四日目-09.ks:65
+msgctxt "page7.3"
+msgid "He doesn’t look gloomy."
+msgstr "Kasvetli görünmüyor."
+
+#: 桜ルート四日目-09.ks:66
+msgctxt "page7.4"
+msgid "Then that must mean the treatment was successful."
+msgstr "O hâlde tedavi başarılı geçmiş olmalı."
+
+#. ses: sak0409_shi_0020  (Shirou)
+#: 桜ルート四日目-09.ks:70
+msgctxt "page8.0"
+msgid "“Kotomine. How is the woman doing?”"
+msgstr "“Kotomine. Kadın nasıl?”"
+
+#. ses: sak0409_kot_0010  (Kotomine)
+#: 桜ルート四日目-09.ks:72
+msgctxt "page8.1"
+msgid "“She survived, but the rest is up to her. If you were an hour later, I would’ve had to see her as a priest.”"
+msgstr "“Hayatta kaldı ama gerisi ona kalmış. Bir saat geç kalsaydın, onu bir rahip olarak karşılamak zorunda kalırdım.”"
+
+#. ses: sak0409_shi_0030  (Shirou)
+#: 桜ルート四日目-09.ks:76
+msgctxt "page9.0"
+msgid "“[line3]I see. I’m sorry I troubled you."
+msgstr "“[line3]Anlıyorum. Seni zahmete soktuğum için üzgünüm."
+
+#. ses: sak0409_shi_0040  (Shirou)
+#: 桜ルート四日目-09.ks:78
+msgctxt "page9.1"
+msgid "…Um, I’m glad you were awake.”"
+msgstr "…Şey, uyanık olduğuna sevindim.”"
+
+#. ses: sak0409_kot_0020  (Kotomine)
+#: 桜ルート四日目-09.ks:81
+msgctxt "page9.2"
+msgid "“You’re thanking me? Are you sick? I will listen if something is worrying you.”"
+msgstr "“Bana teşekkür mü ediyorsun? Hasta mısın? Seni endişelendiren bir şey varsa dinlerim.”"
+
+#. ses: sak0409_shi_0050  (Shirou)
+#: 桜ルート四日目-09.ks:85
+msgctxt "page10.0"
+msgid "“…I am worried about many things, and you are the cause of most of them. I’ll pass on another long talk with you.”"
+msgstr "“…Birçok şey için endişeliyim ve çoğunun sebebi sensin. Seninle bir uzun sohbete daha girmeyeceğim.”"
+
+#. ses: sak0409_kot_0030  (Kotomine)
+#: 桜ルート四日目-09.ks:90
+msgctxt "page11.0"
+msgid "“Oh, so our conversation earlier was just a bother? …Hm, I meant to give you a boost, but it only gave you more worries, huh? I should reflect on my actions as well.”"
+msgstr "“Oh, demek az önceki konuşmamız sadece rahatsız ediciydi? …Hm, sana moral vermek istemiştim ama sadece endişelerini artırmış, öyle mi? Ben de davranışlarım üzerine düşünmeliyim.”"
+
+#: 桜ルート四日目-09.ks:91
+msgctxt "page11.1"
+msgid "The priest shuts his mouth, looking regretful."
+msgstr "Rahip pişman bir hâlde susuyor."
+
+#: 桜ルート四日目-09.ks:94
+msgctxt "page12.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-09.ks:95
+msgctxt "page12.1"
+msgid "It’s not that I’m letting him get to me, but…"
+msgstr "Ona kapılmıyorum ama…"
+
+#. ses: sak0409_shi_0060  (Shirou)
+#: 桜ルート四日目-09.ks:97
+msgctxt "page12.2"
+msgid "“……Um."
+msgstr "“……Şey."
+
+#. ses: sak0409_shi_0070  (Shirou)
+#: 桜ルート四日目-09.ks:99
+msgctxt "page12.3"
+msgid "A guy I know turned out to be a Master.”"
+msgstr "Tanıdığım biri Efendi çıktı.”"
+
+#: 桜ルート四日目-09.ks:100
+msgctxt "page12.4"
+msgid "…Not being able to bear it by myself, I just have to say it."
+msgstr "…Tek başıma dayanamayıp söylemekten başka çarem yok."
+
+#: 桜ルート四日目-09.ks:108
+msgctxt "page13.0"
+msgid "The priest says nothing."
+msgstr "Rahip hiçbir şey söylemiyor."
+
+#: 桜ルート四日目-09.ks:109
+msgctxt "page13.1"
+msgid "He just nods."
+msgstr "Sadece başını sallıyor."
+
+#. ses: sak0409_kot_0040  (Kotomine)
+#: 桜ルート四日目-09.ks:113
+msgctxt "page14.0"
+msgid "“So of course you defeated the Master, right?”"
+msgstr "“Yani tabii ki Efendiyi yendin, değil mi?”"
+
+#: 桜ルート四日目-09.ks:114
+msgctxt "page14.1"
+msgid "I nod in response to his short question."
+msgstr "Kısa sorusuna başımı sallayarak karşılık veriyorum."
+
+#. ses: sak0409_kot_0050  (Kotomine)
+#: 桜ルート四日目-09.ks:118
+msgctxt "page15.0"
+msgid "“Then do not regret it. People cannot change the past."
+msgstr "“O hâlde pişman olma. İnsanlar geçmişi değiştiremez."
+
+#. ses: sak0409_kot_0060  (Kotomine)
+#: 桜ルート四日目-09.ks:120
+msgctxt "page15.1"
+msgid "All we can do is to accept our own actions."
+msgstr "Yapabileceğimiz tek şey kendi eylemlerimizi kabul etmek."
+
+#. ses: sak0409_kot_0070  (Kotomine)
+#: 桜ルート四日目-09.ks:122
+msgctxt "page15.2"
+msgid "If you still wish to be burdened with your sins, let it show in your future actions. It is your choice how to perceive something that has already happened.”"
+msgstr "Hâlâ günahlarının yükünü taşımak istiyorsan, bunu gelecekteki eylemlerinde göster. Olmuş bitmiş bir şeyi nasıl algılayacağın senin seçimin.”"
+
+#: 桜ルート四日目-09.ks:125
+msgctxt "page16.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-09.ks:126
+msgctxt "page16.1"
+msgid "His words are plausible."
+msgstr "Sözleri makul."
+
+#: 桜ルート四日目-09.ks:127
+msgctxt "page16.2"
+msgid "…The problem isn’t that Shinji was a Master, that the Matou family is a family of magi, or that the Einzbern family tenaciously pursues the Holy Grail."
+msgstr "…Sorun, Shinji'nin bir Efendi olması, Matou ailesinin büyücü bir aile olması ya da Einzbern ailesinin Kutsal Kasenin peşinde ısrarla olması değil."
+
+#: 桜ルート四日目-09.ks:128
+msgctxt "page16.3"
+msgid "The important thing is what I’m going to do from now on."
+msgstr "Önemli olan, bundan sonra ne yapacağım."
+
+#. ses: sak0409_shi_0080  (Shirou)
+#: 桜ルート四日目-09.ks:133
+msgctxt "page17.0"
+msgid "“[line4]I’m going home. Please take care of that woman.”"
+msgstr "“[line4]Eve gidiyorum. Lütfen o kadınla ilgilen.”"
+
+#: 桜ルート四日目-09.ks:134
+msgctxt "page17.1"
+msgid "I get up to leave the church."
+msgstr "Kiliseden çıkmak için kalkıyorum."
+
+#: 桜ルート四日目-09.ks:135
+msgctxt "page17.2"
+msgid "Saber is waiting for me outside."
+msgstr "Saber dışarıda beni bekliyor."
+
+#: 桜ルート四日目-09.ks:136
+msgctxt "page17.3"
+msgid "There’s no more reason for me to stay here if the woman is all right."
+msgstr "Kadın iyiyse burada kalmam için bir sebep yok."
+
+#. ses: sak0409_kot_0080  (Kotomine)
+#: 桜ルート四日目-09.ks:140
+msgctxt "page18.0"
+msgid "“Hold on, Emiya Shirou. I shall give you one piece of advice.”"
+msgstr "“Dur, Emiya Shirou. Sana bir tavsiye vereceğim.”"
+
+#. ses: sak0409_shi_0090  (Shirou)
+#: 桜ルート四日目-09.ks:142
+msgctxt "page18.1"
+msgid "“…What? I told you I’m not listening to your endless rambling again.”"
+msgstr "“…Ne? Bitmek bilmeyen gevezeliğini yeniden dinlemeyeceğimi söylemiştim.”"
+
+#. ses: sak0409_kot_0090  (Kotomine)
+#: 桜ルート四日目-09.ks:144
+msgctxt "page18.2"
+msgid "“I will be brief, but I deserve some compensation for being asked to treat a woman so late at night.”"
+msgstr "“Kısa keseceğim ama gecenin bu saatinde bir kadını tedavi etmem istendiği için biraz karşılığı hak ediyorum.”"
+
+#: 桜ルート四日目-09.ks:145
+msgctxt "page18.3"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-09.ks:146
+msgctxt "page18.4"
+msgid "I can’t object if he puts it like that."
+msgstr "Böyle söylerse itiraz edemem."
+
+#: 桜ルート四日目-09.ks:147
+msgctxt "page18.5"
+msgid "I reluctantly turn around to see that the priest is right behind me."
+msgstr "İsteksizce dönüyorum ve rahibin tam arkamda olduğunu görüyorum."
+
+#. ses: sak0409_kot_0100  (Kotomine)
+#: 桜ルート四日目-09.ks:155
+msgctxt "page19.0"
+msgid "“It is something I forgot to tell you."
+msgstr "“Sana söylemeyi unuttuğum bir şey var."
+
+#. ses: sak0409_kot_0110  (Kotomine)
+#: 桜ルート四日目-09.ks:157
+msgctxt "page19.1"
+msgid "The Einzbern family has endured for a thousand years in pursuit of their one wish. Yes, it is a serious matter now that I say it. It is natural for you to be overwhelmed.”"
+msgstr "Einzbern ailesi tek bir dilek peşinde bin yıl dayandı. Evet, şimdi söyleyince ciddi bir mesele. Bunaldıysan doğal.”"
+
+#: 桜ルート四日目-09.ks:158
+msgctxt "page19.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-09.ks:159
+msgctxt "page19.3"
+msgid "…This is why I don’t like this guy."
+msgstr "…Bu herifi bu yüzden sevmiyorum."
+
+#: 桜ルート四日目-09.ks:160
+msgctxt "page19.4"
+msgid "He accurately points out my doubts even when I haven’t said anything."
+msgstr "Ben hiçbir şey söylemesem bile şüphelerimi tam isabetle ortaya koyuyor."
+
+#. ses: sak0409_shi_0100  (Shirou)
+#: 桜ルート四日目-09.ks:164
+msgctxt "page20.0"
+msgid "“…Shut up. Are you going to bring that up again?”"
+msgstr "“…Kapa çeneni. Yine mi bunu açacaksın?”"
+
+#. ses: sak0409_kot_0120  (Kotomine)
+#: 桜ルート四日目-09.ks:169
+msgctxt "page21.0"
+msgid "“No. I am telling you that it is nothing to be concerned about."
+msgstr "“Hayır. Bunun endişe edilecek bir şey olmadığını söylüyorum."
+
+#. ses: sak0409_kot_0130  (Kotomine)
+#: 桜ルート四日目-09.ks:171
+msgctxt "page21.1"
+msgid "There is no need to view this as anything special. This war is just a common thing."
+msgstr "Bunu özel bir şey olarak görmene gerek yok. Bu savaş sıradan bir şey."
+
+#. ses: sak0409_kot_0140  (Kotomine)
+#: 桜ルート四日目-09.ks:173
+msgctxt "page21.2"
+msgid "The Holy Grail War is the materialization of our everyday life and people’s happiness. There is no crime in participating.”"
+msgstr "Kutsal Kase Savaşı, gündelik hayatımızın ve insanların mutluluğunun cisimleşmesidir. Katılmakta suç yok.”"
+
+#. ses: sak0409_kot_0150  (Kotomine)
+#: 桜ルート四日目-09.ks:178
+msgctxt "page22.0"
+msgid "“Everyone desires something and people fight for what they want. That is what defines life. It is something shared by all, even if the scale of those desires is different."
+msgstr "“Herkes bir şey arzular ve insanlar istediklerinin uğruna savaşır. Hayatı tanımlayan budur. Arzuların ölçeği farklı olsa da herkesin paylaştığı bir şey."
+
+#. ses: sak0409_kot_0160  (Kotomine)
+#: 桜ルート四日目-09.ks:180
+msgctxt "page22.1"
+msgid "There isn’t a person in this world who does not try to make his wish come true."
+msgstr "Bu dünyada dileğini gerçekleştirmeye çalışmayan kimse yok."
+
+#. ses: sak0409_kot_0170  (Kotomine)
+#: 桜ルート四日目-09.ks:182
+msgctxt "page22.2"
+msgid "The outcome, of course, is another matter. People may live to make their dreams come true, but some of them die before they reach their goals.”"
+msgstr "Sonuç ise elbette başka bir mesele. İnsanlar hayallerini gerçekleştirmek için yaşayabilir ama bazıları hedeflerine ulaşmadan ölür.”"
+
+#. ses: sak0409_kot_0180  (Kotomine)
+#: 桜ルート四日目-09.ks:187
+msgctxt "page23.0"
+msgid "“There is an order to things. An appropriate accumulation of effort is needed to make dreams come true. This is what people call life."
+msgstr "“Şeylerin bir sırası var. Hayalleri gerçekleştirmek için uygun bir çaba birikimi gerekir. İnsanların hayat dediği budur."
+
+#. ses: sak0409_kot_0190  (Kotomine)
+#: 桜ルート四日目-09.ks:189
+msgctxt "page23.1"
+msgid "[line3]The Holy Grail simply removes the need for that effort."
+msgstr "[line3]Kutsal Kase yalnızca bu çabaya duyulan ihtiyacı ortadan kaldırır."
+
+#. ses: sak0409_kot_0200  (Kotomine)
+#: 桜ルート四日目-09.ks:191
+msgctxt "page23.2"
+msgid "It is merely a simplification of life.”"
+msgstr "Hayatın yalnızca basitleştirilmesidir.”"
+
+#. ses: sak0409_kot_0210  (Kotomine)
+#: 桜ルート四日目-09.ks:195
+msgctxt "page24.0"
+msgid "“So there is nothing special about it."
+msgstr "“Yani onda özel bir şey yok."
+
+#. ses: sak0409_kot_0220  (Kotomine)
+#: 桜ルート四日目-09.ks:197
+msgctxt "page24.1"
+msgid "The seven Masters are just trying to reduce the journey undertaken during their lifetimes via the shortcut called the Holy Grail."
+msgstr "Yedi Efendi, ömürleri boyunca katedecekleri yolu Kutsal Kase denen kestirmeyle kısaltmaya çalışıyor."
+
+#. ses: sak0409_kot_0230  (Kotomine)
+#: 桜ルート四日目-09.ks:200
+msgctxt "page24.2"
+msgid "Everything else is the same. It is human nature to paint over others’ wishes with your own."
+msgstr "Gerisi hep aynı. Başkalarının dileklerinin üzerini kendi dileğinle boyamak insan doğası."
+
+#. ses: sak0409_kot_0240  (Kotomine)
+#: 桜ルート四日目-09.ks:202
+msgctxt "page24.3"
+msgid "The Holy Grail War is no different from your life."
+msgstr "Kutsal Kase Savaşı, senin hayatından farklı değil."
+
+#. ses: sak0409_kot_0250  (Kotomine)
+#: 桜ルート四日目-09.ks:204
+msgctxt "page24.4"
+msgid "Do as you please throughout this war and win.”"
+msgstr "Bu savaş boyunca dilediğin gibi davran ve kazan.”"
+
+#: 桜ルート四日目-09.ks:207
+msgctxt "page25.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート四日目-09.ks:208
+msgctxt "page25.1"
+msgid "He says cheerfully…"
+msgstr "Neşeyle söylüyor…"
+
+#: 桜ルート四日目-09.ks:210
+msgctxt "page25.2"
+msgid "There is no difference between a vulgar wish and a noble one."
+msgstr "Bayağı bir dilekle asil bir dilek arasında fark yok."
+
+#: 桜ルート四日目-09.ks:211
+msgctxt "page25.3"
+msgid "The quality of the wish is irrelevant."
+msgstr "Dileğin niteliği önemsiz."
+
+#: 桜ルート四日目-09.ks:212
+msgctxt "page25.4"
+msgid "I just need to trample over the wishes of others[line4]"
+msgstr "Yalnızca başkalarının dileklerini çiğnemem yeterli[line4]"
+
+#: 桜ルート四日目-09.ks:214
+msgctxt "page25.5"
+msgid "…I don’t know if it’s sarcasm or not."
+msgstr "…Bunun alay olup olmadığını bilmiyorum."
+
+#: 桜ルート四日目-09.ks:215
+msgctxt "page25.6"
+msgid "But he is seriously saying even an incomplete Master like me is worthy to fight."
+msgstr "Ama benim gibi eksik bir Efendinin bile savaşmaya layık olduğunu ciddi ciddi söylüyor."
+
+#. ses: sak0409_shi_0110  (Shirou)
+#: 桜ルート四日目-09.ks:219
+msgctxt "page26.0"
+msgid "“…That’s not like you. Why are you suddenly worrying about others?”"
+msgstr "“…Bu sana yakışmıyor. Neden birdenbire başkalarını düşünüyorsun?”"
+
+#. ses: sak0409_kot_0260  (Kotomine)
+#: 桜ルート四日目-09.ks:222
+msgctxt "page26.1"
+msgid "“Well, it is because our talk earlier was not helpful. I cannot call myself a priest if people coming to me because they are worried leave with even more doubts.”"
+msgstr "“Şey, bunun nedeni az önceki konuşmamızın yardımcı olmaması. Endişeyle bana gelen insanlar daha da çok şüpheyle ayrılıyorsa kendime rahip diyemem.”"
+
+#: 桜ルート四日目-09.ks:223
+msgctxt "page26.2"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 桜ルート四日目-09.ks:224
+msgctxt "page26.3"
+msgid "I bet Tohsaka would say he makes a lousy priest to start with."
+msgstr "Tohsaka'nın zaten kötü bir rahip olduğunu söyleyeceğine eminim."
+
+#. ses: sak0409_shi_0120  (Shirou)
+#: 桜ルート四日目-09.ks:228
+msgctxt "page27.0"
+msgid "“Don’t worry about that. Bye, you fake priest.”"
+msgstr "“Bunu dert etme. Hoşça kal, sahte rahip.”"
+
+#. ses: sak0409_kot_0270  (Kotomine)
+#: 桜ルート四日目-09.ks:231
+msgctxt "page27.1"
+msgid "“Yes. Come again if you have not had enough.”"
+msgstr "“Evet. Yetmediyse yine gel.”"
+
+#: 桜ルート四日目-09.ks:237
+msgctxt "page27.2"
+msgid "I snort and walk to the exit."
+msgstr "Burnumdan soluyup çıkışa yürüyorum."
+
+#: 桜ルート四日目-09.ks:238
+msgctxt "page27.3"
+msgid "I leave the church for sure this time."
+msgstr "Bu sefer kesinlikle kiliseden ayrılıyorum."
+
+#: 桜ルート四日目-09.ks:251
+msgctxt "page28.0"
+msgid "Saber is waiting outside."
+msgstr "Saber dışarıda bekliyor."
+
+#: 桜ルート四日目-09.ks:252
+msgctxt "page28.1"
+msgid "…I think it was like this earlier too."
+msgstr "…Sanırım az önce de böyleydi."
+
+#: 桜ルート四日目-09.ks:253
+msgctxt "page28.2"
+msgid "Saber waits for me in the cold winter night without complaining."
+msgstr "Saber beni soğuk kış gecesinde şikâyet etmeden bekliyor."
+
+#: 桜ルート四日目-09.ks:256
+msgctxt "page29.0"
+msgid "A Master and a Servant might have this kind of a relationship, but Saber is by my side because she is concerned for my safety."
+msgstr "Bir Efendi ile Hizmetkar arasında böyle bir ilişki olabilir ama Saber güvenliğim için endişelendiğinden yanımda."
+
+#: 桜ルート四日目-09.ks:257
+msgctxt "page29.1"
+msgid "I believe I have to answer her with the best honesty I have."
+msgstr "Ona sahip olduğum en iyi dürüstlükle cevap vermem gerektiğine inanıyorum."
+
+#. ses: sak0409_shi_0130  (Shirou)
+#: 桜ルート四日目-09.ks:261
+msgctxt "page30.0"
+msgid "“[line3]That woman’s all right thanks to you, Saber.”"
+msgstr "“[line3]O kadın senin sayende iyi, Saber.”"
+
+#. ses: sak0409_sav_0000  (sav)
+#: 桜ルート四日目-09.ks:264
+msgctxt "page30.1"
+msgid "“You do not need to thank me. It was you who tried to save her. I only abided by your decision.”"
+msgstr "“Teşekkür etmene gerek yok. Onu kurtarmaya çalışan sendin. Ben yalnızca kararına uydum.”"
+
+#. ses: sak0409_shi_0140  (Shirou)
+#: 桜ルート四日目-09.ks:266
+msgctxt "page30.2"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート四日目-09.ks:267
+msgctxt "page30.3"
+msgid "Her expression is very gentle."
+msgstr "İfadesi çok yumuşak."
+
+#. ses: sak0409_shi_0150  (Shirou)
+#: 桜ルート四日目-09.ks:271
+msgctxt "page31.0"
+msgid "“Oh… no, that’s not true. You’re the one who saved her. I wouldn’t have made it in time by myself. And most of all[line4]”"
+msgstr "“Ah… hayır, doğru değil. Onu kurtaran sensin. Ben tek başıma yetişemezdim. Ve hepsinden önemlisi[line4]”"
+
+#: 桜ルート四日目-09.ks:274
+msgctxt "page32.0"
+msgid "I think Saber let Matou Zouken go to save that woman."
+msgstr "Bence Saber o kadını kurtarmak için Matou Zouken'i bıraktı."
+
+#: 桜ルート四日目-09.ks:275
+msgctxt "page32.1"
+msgid "We would’ve ended up fighting if we stopped that old man there. She definitely would’ve died."
+msgstr "O yaşlı adamı orada durdursaydık dövüşmek zorunda kalırdık. Kadın kesinlikle ölürdü."
+
+#: 桜ルート四日目-09.ks:276
+msgctxt "page32.2"
+msgid "Saber took that into consideration and let him go."
+msgstr "Saber bunu hesaba katıp onu bıraktı."
+
+#. ses: sak0409_sav_0010  (sav)
+#: 桜ルート四日目-09.ks:281
+msgctxt "page33.0"
+msgid "“W-What is it, Shirou? Um, it seems you are smiling for no reason at all.”"
+msgstr "“N-Ne var, Shirou? Şey, sebepsiz yere gülümsüyormuşsun gibi görünüyor.”"
+
+#. ses: sak0409_shi_0160  (Shirou)
+#: 桜ルート四日目-09.ks:283
+msgctxt "page33.1"
+msgid "“Huh? Oh, I have a reason. I’m glad you’re the person I thought you were. Thank you, Saber, for going along with my unreasonable plan.”"
+msgstr "“Hı? Oh, bir sebebim var. Sandığım kişi olduğuna sevindim. Mantıksız planıma uyduğun için teşekkürler, Saber.”"
+
+#. ses: sak0409_sav_0020  (sav)
+#: 桜ルート四日目-09.ks:292
+msgctxt "page34.0"
+msgid "“W-What are you saying? I do not think your plan is an unreasonable one[line4]”"
+msgstr "“N-Ne diyorsun? Planının mantıksız olduğunu düşünmüyorum[line4]”"
+
+#. ses: sak0409_shi_0170  (Shirou)
+#: 桜ルート四日目-09.ks:296
+msgctxt "page35.0"
+msgid "“Really? You said I was too lenient and too optimistic."
+msgstr "“Gerçekten mi? Fazla yumuşak ve fazla iyimser olduğumu söylemiştin."
+
+#. ses: sak0409_shi_0180  (Shirou)
+#: 桜ルート四日目-09.ks:298
+msgctxt "page35.1"
+msgid "You looked like you might not go along with the plan when the time came.”"
+msgstr "Vakti geldiğinde plana uymayabilirmişsin gibi görünüyordun.”"
+
+#. ses: sak0409_sav_0030  (sav)
+#: 桜ルート四日目-09.ks:303
+msgctxt "page36.0"
+msgid "“I-I never looked that way! I only told you that my own judgment would take priority if you were in danger! How can you doubt me, Shirou?”"
+msgstr "“B-Ben hiç öyle görünmedim! Sadece tehlikede olursan kendi muhakememin öncelikli olacağını söylemiştim! Bana nasıl şüphe edersin, Shirou?”"
+
+#: 桜ルート四日目-09.ks:304
+msgctxt "page36.1"
+msgid "Saber frowns."
+msgstr "Saber kaşlarını çatıyor."
+
+#: 桜ルート四日目-09.ks:307
+msgctxt "page37.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート四日目-09.ks:308
+msgctxt "page37.1"
+msgid "I smile, since her expression is totally different now."
+msgstr "İfadesi artık tamamen farklı olduğu için gülümsüyorum."
+
+#. ses: sak0409_sav_0040  (sav)
+#: 桜ルート四日目-09.ks:313
+msgctxt "page38.0"
+msgid "“Shirou. It seems I will need to teach you some manners one of these days.”"
+msgstr "“Shirou. Görünüşe göre bir gün sana biraz görgü öğretmem gerekecek.”"
+
+#. ses: sak0409_shi_0190  (Shirou)
+#: 桜ルート四日目-09.ks:315
+msgctxt "page38.1"
+msgid "“Yeah, please do if there’s a chance. But Saber… Let’s end this war for now.”"
+msgstr "“Evet, fırsat olursa lütfen öğret. Ama Saber… Şimdilik bu savaşı bitirelim.”"
+
+#. ses: sak0409_sav_0050  (sav)
+#: 桜ルート四日目-09.ks:320
+msgctxt "page39.0"
+msgid "“Shirou…?”"
+msgstr "“Shirou…?”"
+
+#. ses: sak0409_shi_0200  (Shirou)
+#: 桜ルート四日目-09.ks:322
+msgctxt "page39.1"
+msgid "“I didn’t need the Holy Grail like you."
+msgstr "“Ben senin gibi Kutsal Kaseye ihtiyaç duymadım."
+
+#. ses: sak0409_shi_0210  (Shirou)
+#: 桜ルート四日目-09.ks:324
+msgctxt "page39.2"
+msgid "Before, I just wanted to stop the fighting, and then give you the Holy Grail if we survived until the very end. I wondered if an amateur like me was appropriate for you.”"
+msgstr "Daha önce sadece dövüşü durdurmak, sonra da en sona kadar hayatta kalırsak Kutsal Kaseyi sana vermek istiyordum. Benim gibi bir amatörün sana uygun olup olmadığını merak ediyordum.”"
+
+#. ses: sak0409_sav_0060  (sav)
+#: 桜ルート四日目-09.ks:329
+msgctxt "page40.0"
+msgid "“[line3]I see. Then what about now? Tonight, you experienced a battle you chose to start yourself. Have your thoughts changed?”"
+msgstr "“[line3]Anlıyorum. Peki şimdi ne düşünüyorsun? Bu gece kendi başlattığın bir savaşı yaşadın. Düşüncelerin değişti mi?”"
+
+#. ses: sak0409_shi_0220  (Shirou)
+#: 桜ルート四日目-09.ks:333
+msgctxt "page41.0"
+msgid "“No, not at all. I’m still against the Holy Grail War."
+msgstr "“Hayır, hiç değişmedi. Hâlâ Kutsal Kase Savaşı'na karşıyım."
+
+#. ses: sak0409_shi_0230  (Shirou)
+#: 桜ルート四日目-09.ks:335
+msgctxt "page41.1"
+msgid "[line3]But I’ll fight until the end for sure."
+msgstr "[line3]Ama sonuna kadar kesinlikle savaşacağım."
+
+#. ses: sak0409_shi_0240  (Shirou)
+#: 桜ルート四日目-09.ks:337
+msgctxt "page41.2"
+msgid "I have no wish that I need the Holy Grail to grant."
+msgstr "Kutsal Kasenin gerçekleştirmesine ihtiyaç duyduğum bir dileğim yok."
+
+#. ses: sak0409_shi_0250  (Shirou)
+#: 桜ルート四日目-09.ks:339
+msgctxt "page41.3"
+msgid "…But I want to protect others, like a superhero."
+msgstr "…Ama başkalarını, bir süper kahraman gibi korumak istiyorum."
+
+#. ses: sak0409_shi_0260  (Shirou)
+#: 桜ルート四日目-09.ks:341
+msgctxt "page41.4"
+msgid "I don’t think my wish is inferior. So I have to fight against the wishes of others, even if they are five hundred or a thousand years old.”"
+msgstr "Dileğimin aşağı olduğunu düşünmüyorum. Bu yüzden başkalarının dileklerine karşı, beş yüz ya da bin yıllık olsalar bile, savaşmak zorundayım.”"
+
+#. ses: sak0409_sav_0070  (sav)
+#: 桜ルート四日目-09.ks:350
+msgctxt "page42.0"
+msgid "“[line3]I see. That is understandable.”"
+msgstr "“[line3]Anlıyorum. Bu anlaşılabilir.”"
+
+#. ses: sak0409_sav_0080  (sav)
+#: 桜ルート四日目-09.ks:354
+msgctxt "page43.0"
+msgid "“Then I shall swear again."
+msgstr "“O hâlde yeniden yemin edeceğim."
+
+#. ses: sak0409_sav_0090  (sav)
+#: 桜ルート四日目-09.ks:356
+msgctxt "page43.1"
+msgid "I will be your sword for as long as you are a worthy master. As long as you remain yourself, Shirou[line3]I will never betray your trust.”"
+msgstr "Layık bir Efendi olduğun sürece kılıcın olacağım. Kendin olarak kaldığın sürece, Shirou[line3]güvenini asla boşa çıkarmayacağım.”"
+
+#. ses: sak0409_shi_0270  (Shirou)
+#: 桜ルート四日目-09.ks:358
+msgctxt "page43.2"
+msgid "“Oh[line3]yeah, I’ll do my best, Saber.”"
+msgstr "“Ah[line3]evet, elimden geleni yapacağım, Saber.”"
+
+#: 桜ルート四日目-09.ks:368
+msgctxt "page44.0"
+msgid "Her direct smile is embarrassing, so I look up."
+msgstr "Doğrudan gülümsemesi utandırıcı, bu yüzden yukarı bakıyorum."
+
+#: 桜ルート四日目-09.ks:369
+msgctxt "page44.1"
+msgid "The winter’s chill makes the starry sky more beautiful."
+msgstr "Kışın soğuğu yıldızlı gökyüzünü daha da güzelleştiriyor."
+
+#. ses: sak0409_sav_0100  (sav)
+#. ortali metin (@align)
+#: 桜ルート四日目-09.ks:378
+msgctxt "page45.0"
+msgid "‘[line3]I will never betray you.’"
+msgstr "‘[line3]Seni asla ihanete uğratmayacağım.’"
+
+#: 桜ルート四日目-09.ks:382
+msgctxt "page46.0"
+msgid "I look up at the night sky, a world apart from tonight’s events."
+msgstr "Bu geceki olaylardan çok uzak olan gece gökyüzüne bakıyorum."
+
+#: 桜ルート四日目-09.ks:383
+msgctxt "page46.1"
+msgid "The girl that waited for me in this cold weather said that."
+msgstr "Bu soğukta beni bekleyen kız bunu söyledi."
+
+#: 桜ルート四日目-09.ks:384
+msgctxt "page46.2"
+msgid "Then I’ll believe in myself…"
+msgstr "O hâlde kendime güveneceğim…"
+
+#: 桜ルート四日目-09.ks:385
+msgctxt "page46.3"
+msgid "…So that I can always be worthy of her trust."
+msgstr "…Her zaman onun güvenine layık olabilmem için."
+
+#: 桜ルート四日目-09.ks:387
+msgctxt "page46.4"
+msgid "…So that I will be able to look back on my actions without regret."
+msgstr "…Eylemlerime pişmanlıksız bakabilmem için."
+

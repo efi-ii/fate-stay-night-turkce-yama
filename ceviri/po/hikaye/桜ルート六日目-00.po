@@ -1,0 +1,1291 @@
+# Fate/stay night Realta Nua - 桜ルート六日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート六日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート六日目-00.ks:24
+msgctxt "page0.0"
+msgid "[line8]It’s hot."
+msgstr "—————Sıcak."
+
+#: 桜ルート六日目-00.ks:29
+msgctxt "page1.0"
+msgid "Why did it happen?"
+msgstr "Neden böyle oldu?"
+
+#: 桜ルート六日目-00.ks:30
+msgctxt "page1.1"
+msgid "I went to bed, closed my eyes, and said good night… but in the next instant, my world turned red."
+msgstr "Yattım, gözlerimi kapadım, iyi geceler dedim… ama bir sonraki anda dünyam kızıla boyandı."
+
+#: 桜ルート六日目-00.ks:39
+msgctxt "page2.0"
+msgid "[line8]It’s hot."
+msgstr "—————Sıcak."
+
+#: 桜ルート六日目-00.ks:44
+msgctxt "page3.0"
+msgid "My mom woke me up before the loud noises did."
+msgstr "Gürültüler beni uyandırmadan önce annem uyandırmıştı."
+
+#: 桜ルート六日目-00.ks:45
+msgctxt "page3.1"
+msgid "It was bright even though it was night-time."
+msgstr "Gece olmasına rağmen etraf aydınlıktı."
+
+#: 桜ルート六日目-00.ks:46
+msgctxt "page3.2"
+msgid "My dad held me as he ran through the burning hallway."
+msgstr "Babam beni kucağına alıp yanan koridorda koşuyordu."
+
+#: 桜ルート六日目-00.ks:55
+msgctxt "page4.0"
+msgid "[line8]It’s painful."
+msgstr "—————Acıyor."
+
+#: 桜ルート六日目-00.ks:60
+msgctxt "page5.0"
+msgid "I heard my mom’s voice behind us."
+msgstr "Arkamızdan annemin sesini duydum."
+
+#: 桜ルート六日目-00.ks:61
+msgctxt "page5.1"
+msgid "My dad told me I should be fine by myself."
+msgstr "Babam bensiz de iyi olacağını söyledi."
+
+#: 桜ルート六日目-00.ks:62
+msgctxt "page5.2"
+msgid "He patted my head and told me to wait here."
+msgstr "Başımı okşayıp burada beklememi söyledi."
+
+#: 桜ルート六日目-00.ks:63
+msgctxt "page5.3"
+msgid "I nodded and did as I was told."
+msgstr "Başımı sallayıp söyleneni yaptım."
+
+#: 桜ルート六日目-00.ks:75
+msgctxt "page6.0"
+msgid "[line8]It hurts."
+msgstr "—————Canım yanıyor."
+
+#: 桜ルート六日目-00.ks:80
+msgctxt "page7.0"
+msgid "It wasn’t much different outside."
+msgstr "Dışarısı da pek farklı değildi."
+
+#: 桜ルート六日目-00.ks:81
+msgctxt "page7.1"
+msgid "My eyes were hurting because everything was red."
+msgstr "Her şey kızıl olduğu için gözlerim acıyordu."
+
+#: 桜ルート六日目-00.ks:82
+msgctxt "page7.2"
+msgid "That’s why I closed them and ran. I wanted to go to a place that wasn’t hot."
+msgstr "Bu yüzden onları kapatıp koştum. Sıcak olmayan bir yere gitmek istiyordum."
+
+#: 桜ルート六日目-00.ks:83
+msgctxt "page7.3"
+msgid "When I looked back, my house was no longer there."
+msgstr "Arkama baktığımda evim artık yoktu."
+
+#: 桜ルート六日目-00.ks:84
+msgctxt "page7.4"
+msgid "I probably got punished because I didn’t do as I was told to."
+msgstr "Muhtemelen söyleneni yapmadığım için cezalandırıldım."
+
+#. ses: sak0600_shi_0000  (Shirou)
+#: 桜ルート六日目-00.ks:96
+msgctxt "page8.0"
+msgid "[line8]My eyes hurt."
+msgstr "—————Gözlerim acıyor."
+
+#: 桜ルート六日目-00.ks:101
+msgctxt "page9.0"
+msgid "I cried as I walked."
+msgstr "Yürürken ağladım."
+
+#: 桜ルート六日目-00.ks:102
+msgctxt "page9.1"
+msgid "I had to go back to my house and wait."
+msgstr "Evime dönüp beklemem gerekiyordu."
+
+#: 桜ルート六日目-00.ks:103
+msgctxt "page9.2"
+msgid "But I didn’t know where my house was anymore."
+msgstr "Ama evimin nerede olduğunu artık bilmiyordum."
+
+#: 桜ルート六日目-00.ks:104
+msgctxt "page9.3"
+msgid "I raised my head which I’d kept hidden with my hands until now."
+msgstr "Şimdiye dek ellerimle gizlediğim başımı kaldırdım."
+
+#: 桜ルート六日目-00.ks:113
+msgctxt "page10.0"
+msgid "And[line3]I finally confronted the scene."
+msgstr "Ve—sonunda manzarayla yüzleştim."
+
+#: 桜ルート六日目-00.ks:123
+msgctxt "page11.0"
+msgid "The town was burning far away."
+msgstr "Kasaba çok uzakta yanıyordu."
+
+#: 桜ルート六日目-00.ks:124
+msgctxt "page11.1"
+msgid "The fire that cannot be put out was an event that cannot be redone."
+msgstr "Söndürülemeyen ateş, geri alınamayan bir olaydı."
+
+#: 桜ルート六日目-00.ks:125
+msgctxt "page11.2"
+msgid "It happened ten years ago."
+msgstr "On yıl önce olmuştu."
+
+#: 桜ルート六日目-00.ks:127
+msgctxt "page11.3"
+msgid "The fire was far away, not in the sense of distance, but in the sense of time."
+msgstr "Ateş uzaktaydı; mesafe anlamında değil, zaman anlamında."
+
+#. ses: sak0600_shi_0010  (Shirou)
+#: 桜ルート六日目-00.ks:136
+msgctxt "page12.0"
+msgid "“Ahh[line5], guh[line7]”"
+msgstr "“Ahh—————, guh———————”"
+
+#: 桜ルート六日目-00.ks:138
+msgctxt "page12.1"
+msgid "My skin was hurting."
+msgstr "Derim acıyordu."
+
+#: 桜ルート六日目-00.ks:139
+msgctxt "page12.2"
+msgid "My throat hurt when I breathed in."
+msgstr "Nefes aldıkça boğazım yanıyordu."
+
+#: 桜ルート六日目-00.ks:140
+msgctxt "page12.3"
+msgid "My skin creaked by staying alive."
+msgstr "Derim hayatta kaldıkça çatırdıyordu."
+
+#: 桜ルート六日目-00.ks:141
+msgctxt "page12.4"
+msgid "I moved my legs wanting to escape, but something heavy entangled around my legs like shackles."
+msgstr "Kaçmak için bacaklarımı oynattım ama bacaklarıma kelepçe gibi ağır bir şey dolanmıştı."
+
+#: 桜ルート六日目-00.ks:142
+msgctxt "page12.5"
+msgid "I knew that it’s the presence of death wanting to take me."
+msgstr "Bunun beni almak isteyen ölümün varlığı olduğunu biliyordum."
+
+#. ses: sak0600_shi_0020  (Shirou)
+#: 桜ルート六日目-00.ks:151
+msgctxt "page13.0"
+msgid "“H[line4]uh[line4]?”"
+msgstr "“H————uh————?”"
+
+#: 桜ルート六日目-00.ks:153
+msgctxt "page13.1"
+msgid "…But it sure was hot."
+msgstr "…Ama gerçekten de sıcaktı."
+
+#: 桜ルート六日目-00.ks:154
+msgctxt "page13.2"
+msgid "My nails tearing my throat were discolored."
+msgstr "Boğazımı yırtan tırnaklarımın rengi atmıştı."
+
+#: 桜ルート六日目-00.ks:155
+msgctxt "page13.3"
+msgid "The air I breathed in stung my burned esophagus."
+msgstr "Soluduğum hava yanmış yemek borumu yakıyordu."
+
+#: 桜ルート六日目-00.ks:156
+msgctxt "page13.4"
+msgid "My eyes abandoned their function, and my brain was being steamed[if exp=sf.gmature] inside my skull[endif]."
+msgstr "Gözlerim işlevini bıraktı ve beynim buharda pişiyordu[if exp=sf.gmature] kafatasımın içinde[endif]."
+
+#. ses: sak0600_shi_0030  (Shirou)
+#: 桜ルート六日目-00.ks:165
+msgctxt "page14.0"
+msgid "“W[line4]h[line4]y[line4]?”"
+msgstr "“N————e————d————en?”"
+
+#: 桜ルート六日目-00.ks:167
+msgctxt "page14.1"
+msgid "[line3]It’s hot."
+msgstr "—Sıcak."
+
+#: 桜ルート六日目-00.ks:168
+msgctxt "page14.2"
+msgid "It’s hot, it’s hot, it’s hot, it’s hot, it’s hot, it’s hot, it’s hot, it’s hot, it’s hot, it’s hot it’s hot it’s hot it’s hot it’s hot it’s hot it’s hot it’s hot……!!!!"
+msgstr "Sıcak, sıcak, sıcak, sıcak, sıcak, sıcak, sıcak, sıcak, sıcak, sıcak sıcak sıcak sıcak sıcak sıcak sıcak sıcak……!!!!"
+
+#. ses: sak0600_shi_0040  (Shirou)
+#: 桜ルート六日目-00.ks:179
+msgctxt "page15.0"
+msgid "“Ha[line8]aa.”"
+msgstr "“Ha————————aa.”"
+
+#: 桜ルート六日目-00.ks:181
+msgctxt "page15.1"
+msgid "I remember now."
+msgstr "Şimdi hatırlıyorum."
+
+#: 桜ルート六日目-00.ks:183
+msgctxt "page15.2"
+msgid "This place was hot[line3]really hot."
+msgstr "Burası sıcaktı—gerçekten sıcak."
+
+#: 桜ルート六日目-00.ks:184
+msgctxt "page15.3"
+msgid "But it was cold[line3]dreadfully cold."
+msgstr "Ama aynı zamanda soğuktu—korkunç derecede soğuk."
+
+#: 桜ルート六日目-00.ks:188
+msgctxt "page16.0"
+msgid "It passed the boiling point to reach the freezing point."
+msgstr "Kaynama noktasını aşıp donma noktasına ulaşmıştı."
+
+#: 桜ルート六日目-00.ks:189
+msgctxt "page16.1"
+msgid "The burning blood froze up, and everything in my view was inverted."
+msgstr "Yanan kan dondu ve görüş alanımdaki her şey ters döndü."
+
+#: 桜ルート六日目-00.ks:190
+msgctxt "page16.2"
+msgid "Everything was hot."
+msgstr "Her şey sıcaktı."
+
+#: 桜ルート六日目-00.ks:191
+msgctxt "page16.3"
+msgid "That’s why it was cold."
+msgstr "Bu yüzden soğuktu."
+
+#: 桜ルート六日目-00.ks:193
+msgctxt "page16.4"
+msgid "And still, it was ridiculously hot."
+msgstr "Ve yine de saçma derecede sıcaktı."
+
+#: 桜ルート六日目-00.ks:202
+msgctxt "page17.0"
+msgid "[align anchor=center indent=true text=…But. textforlength=\"What was the cause of it?\"]"
+msgstr "[align anchor=center indent=true text=…Ama. textforlength=\"Bunun sebebi neydi?\"]"
+
+#: 桜ルート六日目-00.ks:203
+msgctxt "page17.1"
+msgid "What was the cause of it?"
+msgstr "Bunun sebebi neydi?"
+
+#: 桜ルート六日目-00.ks:211
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート六日目-00.ks:213
+msgctxt "page18.1"
+msgid "A black sun was in the sky."
+msgstr "Gökyüzünde kara bir güneş vardı."
+
+#: 桜ルート六日目-00.ks:214
+msgctxt "page18.2"
+msgid "I didn’t find it strange that the sun was up during night or that the sun was black."
+msgstr "Gece güneşin tepede olmasını ya da güneşin kara olmasını garipsemedim."
+
+#: 桜ルート六日目-00.ks:215
+msgctxt "page18.3"
+msgid "After all, everything was inverted."
+msgstr "Ne de olsa her şey ters dönmüştü."
+
+#: 桜ルート六日目-00.ks:216
+msgctxt "page18.4"
+msgid "So such things should have been normal."
+msgstr "Yani böyle şeyler normal olmalıydı."
+
+#. ses: sak0600_shi_0050  (Shirou)
+#: 桜ルート六日目-00.ks:221
+msgctxt "page19.0"
+msgid "“Ah[line4]Ahh……!”"
+msgstr "“Ah————Ahh……!”"
+
+#: 桜ルート六日目-00.ks:223
+msgctxt "page19.1"
+msgid "But I ran away."
+msgstr "Ama kaçtım."
+
+#: 桜ルート六日目-00.ks:224
+msgctxt "page19.2"
+msgid "I got scared and ran away."
+msgstr "Korktum ve kaçtım."
+
+#: 桜ルート六日目-00.ks:225
+msgctxt "page19.3"
+msgid "I wasn’t afraid of the raging fires."
+msgstr "Kudurmuş alevlerden korkmuyordum."
+
+#: 桜ルート六日目-00.ks:226
+msgctxt "page19.4"
+msgid "Compared to that black shadow, burning up and dying seemed like a human death."
+msgstr "O kara gölgeyle kıyaslanınca, yanarak ölmek insanca bir ölüm gibi geldi."
+
+#: 桜ルート六日目-00.ks:227
+msgctxt "page19.5"
+msgid "That’s why I ran away."
+msgstr "Bu yüzden kaçtım."
+
+#: 桜ルート六日目-00.ks:228
+msgctxt "page19.6"
+msgid "I knew I’d be taken someplace even worse if that thing caught me."
+msgstr "O şey beni yakalarsa çok daha kötü bir yere götürüleceğimi biliyordum."
+
+#: 桜ルート六日目-00.ks:265
+msgctxt "page20.0"
+msgid "[line4]I blankly stared at the sky."
+msgstr "—Boş gözlerle gökyüzüne baktım."
+
+#: 桜ルート六日目-00.ks:267
+msgctxt "page20.1"
+msgid "I found out that it was going to rain soon, and my outstretched hand slowly fell to the ground[line4]"
+msgstr "Yakında yağmur yağacağını fark ettim ve uzattığım elim yavaşça yere düştü—"
+
+#. ses: sak0600_shi_0060  (Shirou)
+#: 桜ルート六日目-00.ks:278
+msgctxt "page21.0"
+msgid "“[line4]Agh.”"
+msgstr "“—Agh.”"
+
+#: 桜ルート六日目-00.ks:280
+msgctxt "page21.1"
+msgid "I slowly open my eyes."
+msgstr "Yavaşça gözlerimi açıyorum."
+
+#: 桜ルート六日目-00.ks:281
+msgctxt "page21.2"
+msgid "I look around my room, my mind still asleep."
+msgstr "Aklım hâlâ uykudayken odama bakınıyorum."
+
+#. ses: sak0600_shi_0070  (Shirou)
+#: 桜ルート六日目-00.ks:285
+msgctxt "page22.0"
+msgid "“[line4]It was a dream.”"
+msgstr "“[line4]Rüyaymış.”"
+
+#: 桜ルート六日目-00.ks:287
+msgctxt "page22.1"
+msgid "I sigh with relief in my futon."
+msgstr "Futonumda rahat bir nefes alıyorum."
+
+#: 桜ルート六日目-00.ks:288
+msgctxt "page22.2"
+msgid "How many years has it been since I sighed with relief after seeing a nightmare?"
+msgstr "Bir kâbustan uyanıp son kez ne zaman rahatlayarak nefes aldım ki?"
+
+#. ses: sak0600_shi_0080  (Shirou)
+#: 桜ルート六日目-00.ks:292
+msgctxt "page23.0"
+msgid "“…But… that was a vivid dream.”"
+msgstr "“…Ama… ne canlı bir rüyaydı.”"
+
+#: 桜ルート六日目-00.ks:293
+msgctxt "page23.1"
+msgid "My temples feel hot."
+msgstr "Şakaklarım yanıyor."
+
+#: 桜ルート六日目-00.ks:294
+msgctxt "page23.2"
+msgid "I used to have this nightmare all the time."
+msgstr "Eskiden hep bu kâbusu görürdüm."
+
+#: 桜ルート六日目-00.ks:297
+msgctxt "page24.0"
+msgid "…It all happened ten years ago."
+msgstr "…Hepsi on yıl önce olmuştu."
+
+#: 桜ルート六日目-00.ks:298
+msgctxt "page24.1"
+msgid "Back then, my memories of the event were still terribly vivid, and I would wander through the fire every time I fell asleep."
+msgstr "O zamanlar olaya dair anılarım hâlâ korkunç derecede canlıydı ve her uykuya daldığımda ateşin içinde dolaşırdım."
+
+#: 桜ルート六日目-00.ks:299
+msgctxt "page24.2"
+msgid "I thought I would never be able to forget about that day."
+msgstr "O günü asla unutamayacağımı düşünürdüm."
+
+#: 桜ルート六日目-00.ks:301
+msgctxt "page24.3"
+msgid "That sky, the smell of the burning air, the surrounding wall of fire… Everything was real again once I fell asleep."
+msgstr "O gökyüzü, yanan havanın kokusu, etrafımı saran ateş duvarı… Uykuya daldığımda her şey yeniden gerçek oluyordu."
+
+#: 桜ルート六日目-00.ks:304
+msgctxt "page25.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート六日目-00.ks:305
+msgctxt "page25.1"
+msgid "That doesn’t change even now."
+msgstr "Bu şimdi bile değişmiyor."
+
+#: 桜ルート六日目-00.ks:306
+msgctxt "page25.2"
+msgid "But the vividness should change."
+msgstr "Ama canlılığı değişmeli."
+
+#: 桜ルート六日目-00.ks:307
+msgctxt "page25.3"
+msgid "Wounds heal, and memories fade."
+msgstr "Yaralar iyileşir, anılar solar."
+
+#: 桜ルート六日目-00.ks:308
+msgctxt "page25.4"
+msgid "For the past few years, all I saw when I had that dream was a field of red."
+msgstr "Son birkaç yıldır o rüyayı gördüğümde tek gördüğüm kızıl bir alandı."
+
+#: 桜ルート六日目-00.ks:309
+msgctxt "page25.5"
+msgid "Why did my dream contain as far as the smell of the burning air[line4]?"
+msgstr "Rüyam neden yanan havanın kokusuna kadar içeriyordu—?"
+
+#: 桜ルート六日目-00.ks:319
+msgctxt "page26.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート六日目-00.ks:320
+msgctxt "page26.1"
+msgid "And what was that?"
+msgstr "Ve o da neydi?"
+
+#: 桜ルート六日目-00.ks:321
+msgctxt "page26.2"
+msgid "I don’t remember such a thing, nor do I recognize it."
+msgstr "Böyle bir şey hatırlamıyorum, tanımıyorum da."
+
+#: 桜ルート六日目-00.ks:322
+msgctxt "page26.3"
+msgid "No, first of all, I did not see such a thing."
+msgstr "Hayır, her şeyden önce, böyle bir şey görmedim."
+
+#. ses: sak0600_shi_0090  (Shirou)
+#: 桜ルート六日目-00.ks:333
+msgctxt "page27.0"
+msgid "“[line7]!”"
+msgstr "“[line7]!”"
+
+#: 桜ルート六日目-00.ks:335
+msgctxt "page27.1"
+msgid "…I feel sick to my stomach."
+msgstr "…Midem bulanıyor."
+
+#: 桜ルート六日目-00.ks:336
+msgctxt "page27.2"
+msgid "I get dizzy when I try to think about it."
+msgstr "Bunu düşünmeye çalışınca başım dönüyor."
+
+#: 桜ルート六日目-00.ks:337
+msgctxt "page27.3"
+msgid "The breaker in my body trips, telling me not to think about it."
+msgstr "Vücudumdaki sigorta atıyor, düşünmememi söylüyor."
+
+#. ses: sak0600_shi_0100  (Shirou)
+#: 桜ルート六日目-00.ks:341
+msgctxt "page28.0"
+msgid "“[line4]I’ll get up. I’ll wash my face and clear my mind.”"
+msgstr "“—Kalkacağım. Yüzümü yıkayıp kafamı toparlayacağım.”"
+
+#: 桜ルート六日目-00.ks:342
+msgctxt "page28.1"
+msgid "My body is sweaty, probably because of the dream."
+msgstr "Vücudum terli, muhtemelen rüyadan."
+
+#: 桜ルート六日目-00.ks:343
+msgctxt "page28.2"
+msgid "My pajamas are damp with my sweat, and my head feels light."
+msgstr "Pijamam terimle nemli ve başım hafif."
+
+#. ses: sak0600_shi_0110  (Shirou)
+#: 桜ルート六日目-00.ks:353
+msgctxt "page29.0"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: 桜ルート六日目-00.ks:354
+msgctxt "page29.1"
+msgid "…My arm feels heavy."
+msgstr "…Kolum ağır geliyor."
+
+#: 桜ルート六日目-00.ks:355
+msgctxt "page29.2"
+msgid "I realize that I don’t even have the strength to get up."
+msgstr "Kalkacak gücüm bile olmadığını fark ediyorum."
+
+#. ses: sak0600_shi_0120  (Shirou)
+#: 桜ルート六日目-00.ks:359
+msgctxt "page30.0"
+msgid "“Hey[line4]what’s going on?”"
+msgstr "“Hey—ne oluyor böyle?”"
+
+#: 桜ルート六日目-00.ks:360
+msgctxt "page30.1"
+msgid "Damn, even talking takes effort."
+msgstr "Kahretsin, konuşmak bile zahmetli."
+
+#: 桜ルート六日目-00.ks:361
+msgctxt "page30.2"
+msgid "When I place my hand on my forehead, I realize that it’s hot."
+msgstr "Elimi alnıma koyduğumda ateşim olduğunu fark ediyorum."
+
+#. ses: sak0600_shi_0130  (Shirou)
+#: 桜ルート六日目-00.ks:365
+msgctxt "page31.0"
+msgid "“…Wow. Did I catch a cold…?”"
+msgstr "“…Vay canına. Üşütmüş müyüm…?”"
+
+#: 桜ルート六日目-00.ks:366
+msgctxt "page31.1"
+msgid "I’m surprised."
+msgstr "Şaşırıyorum."
+
+#: 桜ルート六日目-00.ks:367
+msgctxt "page31.2"
+msgid "This is the first time I’ve caught a cold."
+msgstr "Hayatımda ilk kez üşütüyorum."
+
+#: 桜ルート六日目-00.ks:368
+msgctxt "page31.3"
+msgid "I’ve had bruises pretty often, but I’ve never caught a cold."
+msgstr "Sık sık çürüklerim olmuştur ama hiç üşütmemiştim."
+
+#. ses: sak0600_shi_0140  (Shirou)
+#: 桜ルート六日目-00.ks:372
+msgctxt "page32.0"
+msgid "“…That must be why I had such a dream. My body was hot, so the dream was hot as well.”"
+msgstr "“…Demek bu yüzden böyle bir rüya gördüm. Vücudum sıcaktı, rüya da sıcaktı.”"
+
+#: 桜ルート六日目-00.ks:375
+msgctxt "page33.0"
+msgid "Oh, that makes sense."
+msgstr "Ha, bu mantıklı."
+
+#: 桜ルート六日目-00.ks:376
+msgctxt "page33.1"
+msgid "My head is blank, so it’s natural for me to dream such a[line4]"
+msgstr "Kafam boş, bu yüzden böyle bir rüya görmem doğal—"
+
+#. ses: sak0600_shi_0150  (Shirou)
+#: 桜ルート六日目-00.ks:390
+msgctxt "page33.2"
+msgid "“[line4]Oh.”"
+msgstr "“[line4]Ah.”"
+
+#: 桜ルート六日目-00.ks:392
+msgctxt "page33.3"
+msgid "W-W-W-W-Wait, what am I just lying around for!!!???"
+msgstr "B-B-B-B-Bir dakika, ben ne diye yatıp duruyorum!!!???"
+
+#. ses: sak0600_shi_0160  (Shirou)
+#: 桜ルート六日目-00.ks:396
+msgctxt "page34.0"
+msgid "“Why!? How can this be!?”"
+msgstr "“Neden!? Bu nasıl olabilir!?”"
+
+#: 桜ルート六日目-00.ks:399
+msgctxt "page34.1"
+msgid "I jump up."
+msgstr "Yerimden sıçrıyorum."
+
+#: 桜ルート六日目-00.ks:400
+msgctxt "page34.2"
+msgid "I check inside my futon."
+msgstr "Futonumun içine bakıyorum."
+
+#: 桜ルート六日目-00.ks:401
+msgctxt "page34.3"
+msgid "This isn’t the time to worry about little things like being sick."
+msgstr "Hasta olmak gibi ufak şeyleri dert etmenin sırası değil."
+
+#: 桜ルート六日目-00.ks:404
+msgctxt "page34.4"
+msgid "I have to check something far more important."
+msgstr "Çok daha önemli bir şeyi kontrol etmem gerek."
+
+#: 桜ルート六日目-00.ks:408
+msgctxt "page35.0"
+msgid "If “it” happened, I have to go take a bath, bleach and dry the evidence, or it’ll hinder my future ability to have a say in anything."
+msgstr "“O” olduysa gidip banyo yapmam, kanıtı ağartıp kurutmam lazım yoksa gelecekte herhangi bir konuda söz hakkım kalmaz."
+
+#: 桜ルート六日目-00.ks:409
+msgctxt "page35.1"
+msgid "To put it simply, the value of the Emiya Shirou stock in this house will plummet."
+msgstr "Basitçe söylersek, bu evdeki Emiya Shirou hisselerinin değeri dibe vurur."
+
+#. ses: sak0600_shi_0170  (Shirou)
+#: 桜ルート六日目-00.ks:413
+msgctxt "page36.0"
+msgid "“[line3]Wait. It doesn’t seem like it.”"
+msgstr "“—Dur. Öyle görünmüyor.”"
+
+#: 桜ルート六日目-00.ks:415
+msgctxt "page36.1"
+msgid "…Good."
+msgstr "…Güzel."
+
+#: 桜ルート六日目-00.ks:416
+msgctxt "page36.2"
+msgid "[if exp=sf.gecchitext]There’s no one in my futon with me, and there’s nothing wrong with my body.[else]I’m covered in sweat, but there’s nothing else wrong with my body.[endif]"
+msgstr "[if exp=sf.gecchitext]Futonumda yanımda kimse yok ve vücudumda bir sorun yok.[else]Ter içindeyim ama vücudumda başka bir sorun yok.[endif]"
+
+#. ses: sak0600_shi_0180  (Shirou)
+#: 桜ルート六日目-00.ks:420
+msgctxt "page37.0"
+msgid "“…It was a dream. Yeah, it had to be.”"
+msgstr "“…Rüyaydı. Evet, öyle olmalı.”"
+
+#: 桜ルート六日目-00.ks:422
+msgctxt "page37.1"
+msgid "[if exp=sf.ghentai]…I didn’t go to school in my sleep, nor would Tohsaka ever want to… um… do it with me.[else]…I didn’t go to school in my sleep, and nothing weird happened with Tohsaka.[endif]"
+msgstr "[if exp=sf.ghentai]…Uykumda okula gitmedim, Tohsaka da asla benimle… şey… yapmak istemez.[else]…Uykumda okula gitmedim ve Tohsaka'yla garip bir şey olmadı.[endif]"
+
+#: 桜ルート六日目-00.ks:423
+msgctxt "page37.2"
+msgid "[if exp=sf.gtext=='classic']So it had to be a dream.[else]It had to be a dream.[endif]"
+msgstr "[if exp=sf.gtext=='classic']Yani rüya olmalıydı.[else]Rüya olmalıydı.[endif]"
+
+#: 桜ルート六日目-00.ks:424
+msgctxt "page37.3"
+msgid "I have my pajamas on, and Saber was sleeping in the room next to mine!"
+msgstr "Pijamalarım üstümde ve Saber yan odada uyuyordu!"
+
+#. ses: sak0600_shi_0190  (Shirou)
+#: 桜ルート六日目-00.ks:428
+msgctxt "page38.0"
+msgid "“…Yeah. There’s no way Saber would miss me leaving the house.”"
+msgstr "“…Evet. Saber'ın evden çıktığımı fark etmemesi imkânsız.”"
+
+#: 桜ルート六日目-00.ks:430
+msgctxt "page38.1"
+msgid "[line4]I sigh with relief."
+msgstr "—Rahat bir nefes alıyorum."
+
+#: 桜ルート六日目-00.ks:431
+msgctxt "page38.2"
+msgid "The strength floods out of me, and I fall back to the futon."
+msgstr "Gücüm bedenimden akıp gidiyor ve futona geri yığılıyorum."
+
+#. ses: sak0600_sav_0000  (sav)
+#: 桜ルート六日目-00.ks:435
+msgctxt "page39.0"
+msgid "“Shirou…? What was that sound?”"
+msgstr "“Shirou…? O ses neydi?”"
+
+#: 桜ルート六日目-00.ks:436
+msgctxt "page39.1"
+msgid "I hear Saber’s voice from the other side of the door."
+msgstr "Kapının diğer tarafından Saber'ın sesini duyuyorum."
+
+#: 桜ルート六日目-00.ks:437
+msgctxt "page39.2"
+msgid "…See?"
+msgstr "…Gördün mü?"
+
+#: 桜ルート六日目-00.ks:438
+msgctxt "page39.3"
+msgid "That’s all it takes to alert Saber, so that had to be a dream. It’s a dream. It’s soooooo a dream. I’ll never be able to look Tohsaka in the eye again if it’s not."
+msgstr "Saber'ı alarma geçirmeye bu kadarı yetiyorsa o bir rüyaydı. Rüya. Kesinlikle bir rüya. Değilse Tohsaka'nın yüzüne bir daha asla bakamam."
+
+#. ses: sak0600_sav_0010  (sav)
+#: 桜ルート六日目-00.ks:448
+msgctxt "page40.0"
+msgid "“Shirou?”"
+msgstr "“Shirou?”"
+
+#: 桜ルート六日目-00.ks:450
+msgctxt "page40.1"
+msgid "Saber comes in."
+msgstr "Saber içeri giriyor."
+
+#. ses: sak0600_shi_0200  (Shirou)
+#: 桜ルート六日目-00.ks:453
+msgctxt "page40.2"
+msgid "“[line3]Y-Yo. Good morning, Saber.”"
+msgstr "“—Y-Yo. Günaydın, Saber.”"
+
+#: 桜ルート六日目-00.ks:456
+msgctxt "page40.3"
+msgid "I try to act calm."
+msgstr "Sakin görünmeye çalışıyorum."
+
+#. ses: sak0600_sav_0020  (sav)
+#: 桜ルート六日目-00.ks:462
+msgctxt "page41.0"
+msgid "“What is wrong, Shirou? It is not like you to greet me lying down.”"
+msgstr "“Ne oldu, Shirou? Beni yatarak selamlaman senin tarzın değil.”"
+
+#. ses: sak0600_shi_0210  (Shirou)
+#: 桜ルート六日目-00.ks:464
+msgctxt "page41.1"
+msgid "“Well, something unexpected happened.”"
+msgstr "“Şey, beklenmedik bir şey oldu.”"
+
+#: 桜ルート六日目-00.ks:468
+msgctxt "page42.0"
+msgid "Saber tilts her head in wonder."
+msgstr "Saber şaşkınlıkla başını yana eğiyor."
+
+#: 桜ルート六日目-00.ks:469
+msgctxt "page42.1"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 桜ルート六日目-00.ks:470
+msgctxt "page42.2"
+msgid "It’s great that the whole event was just a dream, but the troubles keep coming."
+msgstr "Bütün olayın sadece bir rüya olması harika ama dertler peşimi bırakmıyor."
+
+#: 桜ルート六日目-00.ks:471
+msgctxt "page42.3"
+msgid "My body feels heavy, and I can’t stand up. How will I make breakfast[line4]?"
+msgstr "Vücudum ağır geliyor ve ayağa kalkamıyorum. Kahvaltıyı nasıl hazırlayacağım—?"
+
+#. ses: sak0600_tig_0000  (Taiga)
+#: 桜ルート六日目-00.ks:486
+msgctxt "page43.0"
+msgid "“37.6 degrees. Wow, it’s rare for you to catch a cold.”"
+msgstr "“37,6 derece. Vay, senin üşütmen nadir görülür.”"
+
+#: 桜ルート六日目-00.ks:488
+msgctxt "page43.1"
+msgid "She gives me her diagnosis after looking at the medical thermometer."
+msgstr "Tıbbi termometreye baktıktan sonra teşhisini koyuyor."
+
+#: 桜ルート六日目-00.ks:489
+msgctxt "page43.2"
+msgid "…Well, that’s about what I expected, but I didn’t know a cold could make your body feel so heavy."
+msgstr "…Neyse, aşağı yukarı beklediğim buydu ama üşütmenin vücudu bu kadar ağırlaştırabileceğini bilmiyordum."
+
+#. ses: sak0600_tig_0010  (Taiga)
+#: 桜ルート六日目-00.ks:494
+msgctxt "page44.0"
+msgid "“So, does it hurt anywhere else? Does your throat or head hurt?”"
+msgstr "“Peki, başka bir yerin ağrıyor mu? Boğazın ya da başın ağrıyor mu?”"
+
+#. ses: sak0600_shi_0220  (Shirou)
+#: 桜ルート六日目-00.ks:496
+msgctxt "page44.1"
+msgid "“…? No, nothing like that. It’s just that my body feels heavy and hot. Is that weird?”"
+msgstr "“…? Hayır, öyle bir şey yok. Sadece vücudum ağır ve sıcak. Garip mi?”"
+
+#. ses: sak0600_tig_0020  (Taiga)
+#: 桜ルート六日目-00.ks:501
+msgctxt "page45.0"
+msgid "“Hmm… I guess we should just be glad that nothing’s hurting."
+msgstr "“Hmm… Hiçbir yerin ağrımıyorsa buna sevinelim herhalde."
+
+#. ses: sak0600_tig_0030  (Taiga)
+#: 桜ルート六日目-00.ks:503
+msgctxt "page45.1"
+msgid "Then again, you might not have noticed the pain because you’re the type who just deals with it. …I’ll have some other medicines ready, just in case.”"
+msgstr "Gerçi sen acıyı kendi başına halleden tiplerdensin, farkına varmamış olabilirsin. …Her ihtimale karşı başka ilaçlar da hazırlayayım.”"
+
+#: 桜ルート六日目-00.ks:506
+msgctxt "page46.0"
+msgid "Fuji-nee takes out some cold medicine and cough drops from the first-aid kit."
+msgstr "Fuji-nee ilk yardım çantasından biraz soğuk algınlığı ilacı ve boğaz pastili çıkarıyor."
+
+#: 桜ルート六日目-00.ks:507
+msgctxt "page46.1"
+msgid "She’s good at treating wounds, but I guess she’s not used to treating sick people."
+msgstr "Yaraları tedavi etmekte iyi ama hasta bakmaya alışkın değil sanırım."
+
+#. ses: sak0600_shi_0230  (Shirou)
+#: 桜ルート六日目-00.ks:511
+msgctxt "page47.0"
+msgid "“Thanks, Fuji-nee. And I’m sorry. I don’t think I can cook breakfast.”"
+msgstr "“Sağ ol, Fuji-nee. Ve özür dilerim. Kahvaltı hazırlayabileceğimi sanmıyorum.”"
+
+#. ses: sak0600_tig_0040  (Taiga)
+#: 桜ルート六日目-00.ks:514
+msgctxt "page47.1"
+msgid "“Don’t say such a stupid thing. Which do you think is more important, food or Shirou? It’s good Saber-chan came and got me. I would’ve been really mad if you tried to make breakfast like that.”"
+msgstr "“Öyle aptalca şeyler söyleme. Sence hangisi daha önemli, yemek mi Shirou mu? İyi ki Saber-chan gelip beni aldı. Öyle bir halde kahvaltı yapmaya kalksaydın gerçekten çok kızardım.”"
+
+#: 桜ルート六日目-00.ks:518
+msgctxt "page48.0"
+msgid "She really is mad."
+msgstr "Gerçekten de kızgın."
+
+#: 桜ルート六日目-00.ks:519
+msgctxt "page48.1"
+msgid "…And she’s right. That should have been obvious."
+msgstr "…Ve haklı. Bu aşikâr olmalıydı."
+
+#. ses: sak0600_tig_0050  (Taiga)
+#: 桜ルート六日目-00.ks:524
+msgctxt "page49.0"
+msgid "“And you don’t have to worry about food. Sakura-chan made some rice porridge for you, so you can eat that when you get hungry.”"
+msgstr "“Yemek için de endişelenme. Sakura-chan senin için pirinç lapası yapmış, acıkınca onu yersin.”"
+
+#. ses: sak0600_shi_0240  (Shirou)
+#: 桜ルート六日目-00.ks:526
+msgctxt "page49.1"
+msgid "“What…? Sakura made some rice porridge…?”"
+msgstr "“Ne…? Sakura pirinç lapası mı yapmış…?”"
+
+#: 桜ルート六日目-00.ks:527
+msgctxt "page49.2"
+msgid "…That must mean she’s feeling better."
+msgstr "…Bu daha iyi olduğu anlamına gelmeli."
+
+#. ses: sak0600_shi_0250  (Shirou)
+#: 桜ルート六日目-00.ks:531
+msgctxt "page50.0"
+msgid "“Are you all right, Sakura? You seemed to be doing worse than me.”"
+msgstr "“İyi misin, Sakura? Benden daha kötü görünüyordun.”"
+
+#. ses: sak0600_sak_0000  (Sakura)
+#: 桜ルート六日目-00.ks:534
+msgctxt "page50.1"
+msgid "“You don’t need to worry since I’ve recovered."
+msgstr "“Merak etmene gerek yok, iyileştim."
+
+#. ses: sak0600_sak_0010  (Sakura)
+#: 桜ルート六日目-00.ks:536
+msgctxt "page50.2"
+msgid "I wasn’t scared at all at night, and I got a good night’s sleep. It’s all thanks to your treatment.”"
+msgstr "Geceleyin hiç korkmadım ve iyi uyudum. Hepsi senin tedaviden dolayı.”"
+
+#: 桜ルート六日目-00.ks:540
+msgctxt "page51.0"
+msgid "…That’s good to know."
+msgstr "…Bunu duyduğuma sevindim."
+
+#: 桜ルート六日目-00.ks:541
+msgctxt "page51.1"
+msgid "I thought she would take longer to get over the cold, but I’m glad she recovered in one night."
+msgstr "Soğuk algınlığını atlatmasının daha uzun süreceğini sanmıştım ama bir gecede iyileşmesine sevindim."
+
+#. ses: sak0600_tig_0060  (Taiga)
+#: 桜ルート六日目-00.ks:546
+msgctxt "page52.0"
+msgid "“Ohhh, I forgot about that. Sakura-chan was the one with the cold yesterday, wasn’t she?”"
+msgstr "“Ohhh, onu unutmuştum. Dün üşüten Sakura-chan'dı, değil mi?”"
+
+#. ses: sak0600_shi_0260  (Shirou)
+#: 桜ルート六日目-00.ks:548
+msgctxt "page52.1"
+msgid "“Huh…? That’s true… but what about it? Stop making that face.”"
+msgstr "“Ha…? Doğru… ama ne olmuş? O suratı yapmayı bırak.”"
+
+#. ses: sak0600_tig_0070  (Taiga)
+#: 桜ルート六日目-00.ks:553
+msgctxt "page53.0"
+msgid "“Ohhhh. So you did something that made you catch her cold?”"
+msgstr "“Ohhhh. Demek onun nezlesini kapacak bir şey yaptın?”"
+
+#. ses: sak0600_shi_0270  (Shirou)
+#: 桜ルート六日目-00.ks:555
+msgctxt "page53.1"
+msgid "“Huh? What do you mean by that?”"
+msgstr "“Ha? Bunu nasıl yani?”"
+
+#. ses: sak0600_tig_0080  (Taiga)
+#: 桜ルート六日目-00.ks:558
+msgctxt "page53.2"
+msgid "“Oh, you don’t get it? Sakura-chan’s recovered, right? Then you must’ve done something. I hear that you recover from a cold if you give it to someone else.”"
+msgstr "“Oh, anlamadın mı? Sakura-chan iyileşti, değil mi? O zaman bir şey yapmış olmalısın. Soğuk algınlığını başkasına bulaştırırsan iyileşirmişsin diye duydum.”"
+
+#: 桜ルート六日目-00.ks:561
+msgctxt "page54.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート六日目-00.ks:562
+msgctxt "page54.1"
+msgid "I look at Sakura in confusion."
+msgstr "Şaşkınlıkla Sakura'ya bakıyorum."
+
+#. ses: sak0600_shi_0280  (Shirou)
+#: 桜ルート六日目-00.ks:574
+msgctxt "page54.2"
+msgid "“[line4]Oh.”"
+msgstr "“[line4]Ah.”"
+
+#: 桜ルート六日目-00.ks:575
+msgctxt "page54.3"
+msgid "And I finally understand what Fuji-nee is talking about."
+msgstr "Ve sonunda Fuji-nee'nin neden bahsettiğini anlıyorum."
+
+#. ses: sak0600_shi_0290  (Shirou)
+#: 桜ルート六日目-00.ks:580
+msgctxt "page55.0"
+msgid "“A-A-A-A-A-A-Are you stupid!? I just gave her some medicine yesterday…! Don’t even joke about it, Fuji-nee! That’s rude to Sakura…!”"
+msgstr "“A-A-A-A-A-A-Aptal mısın!? Dün ona sadece ilaç verdim…! Bunun şakasını bile yapma, Fuji-nee! Sakura'ya saygısızlık bu…!”"
+
+#: 桜ルート六日目-00.ks:581
+msgctxt "page55.1"
+msgid "I can tell that my face is getting red."
+msgstr "Yüzümün kızardığını hissedebiliyorum."
+
+#: 桜ルート六日目-00.ks:582
+msgctxt "page55.2"
+msgid "My temperature shoots up another degree."
+msgstr "Ateşim bir derece daha fırlıyor."
+
+#. ses: sak0600_tig_0090  (Taiga)
+#: 桜ルート六日目-00.ks:587
+msgctxt "page56.0"
+msgid "“I’m kidding. I know you’re not man enough for that.”"
+msgstr "“Şaka yapıyorum. Buna cesaretinin olmadığını biliyorum.”"
+
+#. ses: sak0600_shi_0300  (Shirou)
+#: 桜ルート六日目-00.ks:589
+msgctxt "page56.1"
+msgid "“…That’s offending as well, but I’m glad the misunderstanding has been cleared up.”"
+msgstr "“…Bu da hakaret ama yanlış anlaşılmanın giderilmesine sevindim.”"
+
+#. ses: sak0600_tig_0100  (Taiga)
+#: 桜ルート六日目-00.ks:594
+msgctxt "page57.0"
+msgid "“Good, good. Then I’ll report to the school about your absence, so you’re to rest today. Please take care of Shirou, Saber-chan."
+msgstr "“İyi, iyi. O zaman okula yokluğunu bildiririm, bugün dinleneceksin. Shirou'ya iyi bak, Saber-chan."
+
+#. ses: sak0600_tig_0110  (Taiga)
+#: 桜ルート六日目-00.ks:596
+msgctxt "page57.1"
+msgid "He’ll keep trying to do something if you let him be, so you’d better just tie him to the futon.”"
+msgstr "Kendi haline bırakırsan bir şeyler yapmaya çalışmaya devam eder, onu futona bağlasan iyi olur.”"
+
+#. ses: sak0600_sav_0030  (sav)
+#: 桜ルート六日目-00.ks:601
+msgctxt "page58.0"
+msgid "“That is my intention. I am to look over him so that he does not escape, and feed him appropriately?”"
+msgstr "“Niyetim de bu. Kaçmasın diye gözetleyip düzgünce besleyeceğim, öyle mi?”"
+
+#. ses: sak0600_tig_0120  (Taiga)
+#: 桜ルート六日目-00.ks:608
+msgctxt "page58.1"
+msgid "“Wow, that’s a scary way to put it, but you have the right idea. Please do.”"
+msgstr "“Vay, korkunç bir ifade ama doğru fikre sahipsin. Lütfen öyle yap.”"
+
+#: 桜ルート六日目-00.ks:612
+msgctxt "page59.0"
+msgid "Saber nods silently."
+msgstr "Saber sessizce başını sallıyor."
+
+#: 桜ルート六日目-00.ks:613
+msgctxt "page59.1"
+msgid "…Is it just me, or did I feel a chill run up my spine?"
+msgstr "…Sadece bana mı öyle geldi yoksa omurgamdan aşağı bir ürperti mi indi?"
+
+#. ses: sak0600_tig_0130  (Taiga)
+#: 桜ルート六日目-00.ks:618
+msgctxt "page60.0"
+msgid "“Well, just listen to what Saber-chan tells you until we get home. I’ll buy you something nutritious for dinner, so you’re going to rest today and cure that cold of yours.”"
+msgstr "“Neyse, biz eve dönene kadar Saber-chan'ın dediklerini dinle. Akşam yemeği için besleyici bir şeyler alırım, bu yüzden bugün dinlenip o nezleni atlatacaksın.”"
+
+#: 桜ルート六日目-00.ks:622
+msgctxt "page61.0"
+msgid "Fuji-nee smiles at me while making unreasonable demands."
+msgstr "Fuji-nee makul olmayan taleplerde bulunurken bana gülümsüyor."
+
+#: 桜ルート六日目-00.ks:623
+msgctxt "page61.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート六日目-00.ks:624
+msgctxt "page61.2"
+msgid "I notice Sakura behind her, looking like she wants to say something."
+msgstr "Arkasında Sakura'nın bir şey söylemek ister gibi durduğunu fark ediyorum."
+
+#. ses: sak0600_tig_0140  (Taiga)
+#: 桜ルート六日目-00.ks:638
+msgctxt "page62.0"
+msgid "“We’re leaving. Look forward to my souvenir!”"
+msgstr "“Gidiyoruz. Hediyemi iple çekin!”"
+
+#: 桜ルート六日目-00.ks:641
+msgctxt "page62.1"
+msgid "Fuji-nee waves goodbye and leaves."
+msgstr "Fuji-nee el sallayıp çıkıyor."
+
+#. ses: sak0600_shi_0310  (Shirou)
+#: 桜ルート六日目-00.ks:649
+msgctxt "page63.0"
+msgid "“……Phew.”"
+msgstr "“……Oh be.”"
+
+#: 桜ルート六日目-00.ks:650
+msgctxt "page63.1"
+msgid "Once I’ve seen her off, I return to my futon."
+msgstr "Onu geçirdikten sonra futonuma dönüyorum."
+
+#: 桜ルート六日目-00.ks:651
+msgctxt "page63.2"
+msgid "I only walked out to the porch, but by the time I get back, I’m so tired that I practically collapse into bed."
+msgstr "Sadece verandaya kadar yürüdüm ama döndüğümde o kadar yorgunum ki neredeyse yatağa yığılıyorum."
+
+#: 桜ルート六日目-00.ks:652
+msgctxt "page63.3"
+msgid "…I don’t have a bad cold, but my body is dead tired."
+msgstr "…Kötü bir nezlem yok ama vücudum bitkin."
+
+#: 桜ルート六日目-00.ks:653
+msgctxt "page63.4"
+msgid "I should sleep and get my energy back, or else I won’t be able to do anything."
+msgstr "Uyuyup enerjimi geri kazanmalıyım, yoksa hiçbir şey yapamam."
+
+#: 桜ルート六日目-00.ks:657
+msgctxt "page64.0"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート六日目-00.ks:658
+msgctxt "page64.1"
+msgid "Even though it’s past 7:30, Sakura comes to my room."
+msgstr "Saat yediyi buçuğu geçmesine rağmen Sakura odama geliyor."
+
+#. ses: sak0600_shi_0320  (Shirou)
+#: 桜ルート六日目-00.ks:662
+msgctxt "page65.0"
+msgid "“Sakura? It’s 7:30 already. You won’t make it unless you leave soon.”"
+msgstr "“Sakura? Saat yedi buçuk olmuş bile. Hemen çıkmazsan yetişemezsin.”"
+
+#: 桜ルート六日目-00.ks:666
+msgctxt "page66.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート六日目-00.ks:667
+msgctxt "page66.1"
+msgid "Sakura looks down awkwardly."
+msgstr "Sakura mahcup bir şekilde aşağı bakıyor."
+
+#: 桜ルート六日目-00.ks:668
+msgctxt "page66.2"
+msgid "When I realize she has the same expression as before…"
+msgstr "Öncekiyle aynı ifadeye sahip olduğunu fark ettiğimde…"
+
+#. ses: sak0600_sak_0020  (Sakura)
+#: 桜ルート六日目-00.ks:674
+msgctxt "page66.3"
+msgid "“Um, Senpai. Can I stay here?”"
+msgstr "“Şey, Senpai. Burada kalabilir miyim?”"
+
+#: 桜ルート六日目-00.ks:675
+msgctxt "page66.4"
+msgid "…She raises her head and asks me a question."
+msgstr "…Başını kaldırıp bana bir soru soruyor."
+
+#: 桜ルート六日目-00.ks:678
+msgctxt "page67.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート六日目-00.ks:679
+msgctxt "page67.1"
+msgid "Staying here means she’s not going to school, right?"
+msgstr "Burada kalmak okula gitmeyecek demek, değil mi?"
+
+#. ses: sak0600_shi_0330  (Shirou)
+#: 桜ルート六日目-00.ks:683
+msgctxt "page68.0"
+msgid "“…Oh. Are you still a bit sick?”"
+msgstr "“…Ah. Hâlâ biraz hasta mısın?”"
+
+#. ses: sak0600_sak_0030  (Sakura)
+#: 桜ルート六日目-00.ks:686
+msgctxt "page68.1"
+msgid "“……No, the fever’s gone. But, um…”"
+msgstr "“……Hayır, ateşim düştü. Ama, şey…”"
+
+#: 桜ルート六日目-00.ks:687
+msgctxt "page68.2"
+msgid "Sakura’s words trail off."
+msgstr "Sakura'nın sözleri havada asılı kalıyor."
+
+#: 桜ルート六日目-00.ks:688
+msgctxt "page68.3"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 桜ルート六日目-00.ks:690
+msgctxt "page68.4"
+msgid "She does look a bit pale, and it seems impossible that she could recover in only one night."
+msgstr "Biraz solgun görünüyor ve sadece bir gecede iyileşmesi imkânsız gibi."
+
+#. ses: sak0600_shi_0340  (Shirou)
+#: 桜ルート六日目-00.ks:694
+msgctxt "page69.0"
+msgid "“I see, so you were sick after all. But is it all right?"
+msgstr "“Anlıyorum, demek hâlâ hastasın. Ama sorun olmaz mı?"
+
+#. ses: sak0600_shi_0350  (Shirou)
+#: 桜ルート六日目-00.ks:696
+msgctxt "page69.1"
+msgid "Don’t you have to call the school and let them know?”"
+msgstr "Okula telefon edip haber vermen gerekmiyor mu?”"
+
+#. ses: sak0600_sak_0040  (Sakura)
+#: 桜ルート六日目-00.ks:699
+msgctxt "page69.2"
+msgid "“…No. Um, I’m thinking of skipping.”"
+msgstr "“…Hayır. Şey, okulu asmayı düşünüyorum.”"
+
+#: 桜ルート六日目-00.ks:700
+msgctxt "page69.3"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート六日目-00.ks:701
+msgctxt "page69.4"
+msgid "She’s going to be skipping… school?"
+msgstr "Okulu… asacak mı?"
+
+#. ses: sak0600_shi_0360  (Shirou)
+#: 桜ルート六日目-00.ks:705
+msgctxt "page70.0"
+msgid "“Why? You’re sick, so you’re not skipping school. You have to stay home if you’re not feeling well.”"
+msgstr "“Neden? Hastasın, o yüzden okulu asmıyorsun. Kendini iyi hissetmiyorsan evde kalmalısın.”"
+
+#. ses: sak0600_sak_0050  (Sakura)
+#: 桜ルート六日目-00.ks:710
+msgctxt "page71.0"
+msgid "“…Uh. Um, I feel fine.”"
+msgstr "“…Şey. Ben iyiyim.”"
+
+#: 桜ルート六日目-00.ks:712
+msgctxt "page71.1"
+msgid "Sakura hangs her head even more."
+msgstr "Sakura başını daha da öne eğiyor."
+
+#: 桜ルート六日目-00.ks:714
+msgctxt "page71.2"
+msgid "“…???”"
+msgstr "“…???”"
+
+#: 桜ルート六日目-00.ks:715
+msgctxt "page71.3"
+msgid "I don’t get it."
+msgstr "Anlamıyorum."
+
+#: 桜ルート六日目-00.ks:716
+msgctxt "page71.4"
+msgid "What does Sakura want to tell me?"
+msgstr "Sakura bana ne söylemek istiyor?"
+
+#. ses: sak0600_sak_0060  (Sakura)
+#: 桜ルート六日目-00.ks:721
+msgctxt "page72.0"
+msgid "“U-Um. I think you caught the cold because of me.”"
+msgstr "“Ş-Şey. Bence nezleyi benden kaptın.”"
+
+#. ses: sak0600_shi_0370  (Shirou)
+#: 桜ルート六日目-00.ks:723
+msgctxt "page72.1"
+msgid "“What? You actually believe Fuji-nee’s ridiculous story? Don’t worry, it’s not true. I take walks during the night, so that must’ve been it.”"
+msgstr "“Ne? Fuji-nee'nin saçma hikâyesine gerçekten inanıyor musun? Merak etme, doğru değil. Geceleri yürüyüşe çıkıyorum, bu yüzden olmalı.”"
+
+#. ses: sak0600_sak_0070  (Sakura)
+#: 桜ルート六日目-00.ks:728
+msgctxt "page73.0"
+msgid "“I-I still don’t care. …I’m feeling well, so I want to skip school and take care of you to show my appreciation for what you did for me yesterday…!”"
+msgstr "“Y-Yine de umurumda değil. …Kendimi iyi hissediyorum, o yüzden okulu asıp dün benim için yaptıkların için minnettarlığımı göstermek adına sana bakmak istiyorum…!”"
+
+#: 桜ルート六日目-00.ks:731
+msgctxt "page73.1"
+msgid "She’s so tense that she might shatter if I poke her."
+msgstr "O kadar gergin ki dürtsem paramparça olacak."
+
+#. ses: sak0600_shi_0380  (Shirou)
+#: 桜ルート六日目-00.ks:736
+msgctxt "page74.0"
+msgid "“[line4]Hmm.”"
+msgstr "“—Hmm.”"
+
+#: 桜ルート六日目-00.ks:738
+msgctxt "page74.1"
+msgid "I guess Sakura feels responsible for my cold."
+msgstr "Sanırım Sakura nezlemden kendini sorumlu hissediyor."
+
+#: 桜ルート六日目-00.ks:741
+msgctxt "page75.0"
+msgid "To be honest, it’s relieving to have Sakura here."
+msgstr "Dürüst olmak gerekirse Sakura'nın burada olması rahatlatıcı."
+
+#: 桜ルート六日目-00.ks:742
+msgctxt "page75.1"
+msgid "Saber has to sleep, so it’ll be a big help if she can prepare my medicine and stuff."
+msgstr "Saber'ın uyuması gerekiyor, bu yüzden ilacımı falan hazırlayabilirse büyük yardım olur."
+
+#. ses: sak0600_sak_0080  (Sakura)
+#: 桜ルート六日目-00.ks:747
+msgctxt "page76.0"
+msgid "“Um, Senpai…?”"
+msgstr "“Şey, Senpai…?”"
+
+#. ses: sak0600_shi_0390  (Shirou)
+#: 桜ルート六日目-00.ks:749
+msgctxt "page76.1"
+msgid "“Okay, please do, Sakura.”"
+msgstr "“Tamam, lütfen kal, Sakura.”"
+
+#. ses: sak0600_sak_0090  (Sakura)
+#: 桜ルート六日目-00.ks:752
+msgctxt "page76.2"
+msgid "“Y-You’re right. Saber-san is here, so there’s nothing I can do here[line4]"
+msgstr "“H-Haklısın. Saber-san burada, o yüzden yapabileceğim bir şey yok—"
+
+#. ses: sak0600_sak_0100  (Sakura)
+#: 桜ルート六日目-00.ks:755
+msgctxt "page76.3"
+msgid "Huh, Senpai?”"
+msgstr "Ha, Senpai?”"
+
+#. ses: sak0600_shi_0400  (Shirou)
+#: 桜ルート六日目-00.ks:757
+msgctxt "page76.4"
+msgid "“Yeah. Please take care of me, Sakura.”"
+msgstr "“Evet. Bana göz kulak ol, Sakura.”"
+
+#. ses: sak0600_sak_0110  (Sakura)
+#: 桜ルート六日目-00.ks:762
+msgctxt "page77.0"
+msgid "“Um[line6]You’re talking about me, right?”"
+msgstr "“Şey——————Benden bahsediyorsun, değil mi?”"
+
+#. ses: sak0600_shi_0410  (Shirou)
+#: 桜ルート六日目-00.ks:764
+msgctxt "page77.1"
+msgid "“Yeah. Saber has jetlag, so she sleeps during the day. It’ll be a huge help if you can cook lunch.”"
+msgstr "“Evet. Saber'ın jet lag'ı var, o yüzden gündüz uyuyor. Öğle yemeğini pişirebilirsen çok büyük yardım olur.”"
+
+#. ses: sak0600_sak_0120  (Sakura)
+#: 桜ルート六日目-00.ks:770
+msgctxt "page77.2"
+msgid "“O-Okay!"
+msgstr "“T-Tamam!"
+
+#. ses: sak0600_sak_0130  (Sakura)
+#: 桜ルート六日目-00.ks:772
+msgctxt "page77.3"
+msgid "I-I’ll do my best, Senpai!”"
+msgstr "E-Elimden geleni yapacağım, Senpai!”"
+
+#: 桜ルート六日目-00.ks:776
+msgctxt "page78.0"
+msgid "Her tension gone, Sakura replies with a smile."
+msgstr "Gerginliği geçen Sakura gülümseyerek cevap veriyor."
+
+#: 桜ルート六日目-00.ks:777
+msgctxt "page78.1"
+msgid "…Yeah."
+msgstr "…Evet."
+
+#: 桜ルート六日目-00.ks:778
+msgctxt "page78.2"
+msgid "A smile like this suits Sakura."
+msgstr "Sakura'ya böyle bir gülümseme yakışıyor."
+

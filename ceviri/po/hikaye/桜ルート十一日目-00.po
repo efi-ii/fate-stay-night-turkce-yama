@@ -1,0 +1,134 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十一日目-00.ks:11
+msgctxt "page0.0"
+msgid "I return to my room to rest after lunch."
+msgstr "Öğle yemeğinden sonra dinlenmek için odama dönüyorum."
+
+#: 桜ルート十一日目-00.ks:12
+msgctxt "page0.1"
+msgid "Tohsaka had something to do, so she went to her room with Illya."
+msgstr "Tohsaka'nın yapacak bir işi vardı, o yüzden Illya'yla odasına gitti."
+
+#. ses: sak1100_rin_0000  (Rin)
+#: 桜ルート十一日目-00.ks:23
+msgctxt "page1.0"
+msgid "“I’m going to take measures against Zouken with Illya’s help. It should take some time for the crest to familiarize itself with your body, so you can rest for the whole afternoon."
+msgstr "“Illya'nın yardımıyla Zouken'e karşı önlem alacağım. Mührün bedenine alışması biraz zaman almalı, o yüzden bütün öğleden sonra dinlenebilirsin."
+
+#. ses: sak1100_rin_0010  (Rin)
+#: 桜ルート十一日目-00.ks:25
+msgctxt "page1.1"
+msgid "You’ll just get in our way even if you’re here.”"
+msgstr "Burada olsan bile sadece yolumuza çıkarsın.”"
+
+#: 桜ルート十一日目-00.ks:33
+msgctxt "page2.0"
+msgid "That’s how it is, according to her."
+msgstr "Ona göre durum böyle."
+
+#: 桜ルート十一日目-00.ks:34
+msgctxt "page2.1"
+msgid "We have no way to oppose Zouken right now."
+msgstr "Şu anda Zouken'e karşı koymanın bir yolu yok."
+
+#: 桜ルート十一日目-00.ks:35
+msgctxt "page2.2"
+msgid "So all I can do is to wait for whatever Tohsaka’s preparing."
+msgstr "Bu yüzden yapabileceğim tek şey Tohsaka'nın hazırladığı şeyi beklemek."
+
+#: 桜ルート十一日目-00.ks:38
+msgctxt "page3.0"
+msgid "Sakura has returned to her room."
+msgstr "Sakura odasına döndü."
+
+#: 桜ルート十一日目-00.ks:39
+msgctxt "page3.1"
+msgid "Sakura was feeling dizzy while we were cleaning up after lunch."
+msgstr "Sakura, öğle yemeğinden sonra ortalığı toplarken başı dönüyordu."
+
+#: 桜ルート十一日目-00.ks:40
+msgctxt "page3.2"
+msgid "I wasn’t worried because she seemed well this morning, but Sakura is no different from a sick person."
+msgstr "Bu sabah iyi göründüğü için endişelenmemiştim ama Sakura hasta bir insandan farksız."
+
+#: 桜ルート十一日目-00.ks:41
+msgctxt "page3.3"
+msgid "Tohsaka and I told her to rest if she’s feeling even a bit tired, so Sakura is back in her room now."
+msgstr "Tohsaka ve ben ona azıcık yorgunsa bile dinlenmesini söyledik, bu yüzden Sakura şimdi odasında."
+
+#: 桜ルート十一日目-00.ks:44
+msgctxt "page4.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 桜ルート十一日目-00.ks:45
+msgctxt "page4.1"
+msgid "I check out how my arm’s doing."
+msgstr "Kolumun durumuna bakıyorum."
+
+#: 桜ルート十一日目-00.ks:46
+msgctxt "page4.2"
+msgid "It didn’t move at all before, but I can manage to move my elbow now."
+msgstr "Daha önce hiç hareket etmiyordu ama şimdi dirseğimi oynatabiliyorum."
+
+#: 桜ルート十一日目-00.ks:47
+msgctxt "page4.3"
+msgid "It’s still numb, but I feel no pain."
+msgstr "Hâlâ uyuşuk ama acı hissetmiyorum."
+
+#: 桜ルート十一日目-00.ks:50
+msgctxt "page5.0"
+msgid "If I’m to talk about pain, the crest Tohsaka planted hurts more."
+msgstr "Acıdan söz edecek olursak, Tohsaka'nın yerleştirdiği Mühür daha çok acıtıyor."
+
+#: 桜ルート十一日目-00.ks:51
+msgctxt "page5.1"
+msgid "My shoulder, throat, and belly button."
+msgstr "Omzum, boğazım ve göbeğim."
+
+#: 桜ルート十一日目-00.ks:52
+msgctxt "page5.2"
+msgid "It feels like bolts are in those areas as if I’m Frankenstein."
+msgstr "Sanki Frankenstein'mışım gibi o bölgelerde cıvatalar varmış gibi hissediyorum."
+
+#. ses: sak1100_shi_0000  (Shirou)
+#: 桜ルート十一日目-00.ks:56
+msgctxt "page6.0"
+msgid "“My left arm is borrowed, and my body is held together with bolts, huh?”"
+msgstr "“Sol kolum ödünç, bedenim de cıvatalarla bir arada tutuluyor, ha?”"
+
+#: 桜ルート十一日目-00.ks:58
+msgctxt "page6.1"
+msgid "It reminds me of cyborgs one would see in science fiction movies."
+msgstr "Bilim kurgu filmlerinde görülen sibörglar aklıma geliyor."
+
+#: 桜ルート十一日目-00.ks:59
+msgctxt "page6.2"
+msgid "It’s an interesting idea, but I can’t laugh it off."
+msgstr "İlginç bir fikir ama gülüp geçemiyorum."
+
+#: 桜ルート十一日目-00.ks:60
+msgctxt "page6.3"
+msgid "…I was going to check how my arm’s doing, but I didn’t even stand in front of the mirror."
+msgstr "…Kolumun durumuna bakacaktım ama aynanın önüne bile geçmedim."
+
+#: 桜ルート十一日目-00.ks:64
+msgctxt "page7.0"
+msgid "It’s almost two o’clock."
+msgstr "Saat neredeyse iki."
+
+#: 桜ルート十一日目-00.ks:65
+msgctxt "page7.1"
+msgid "Well[line4]"
+msgstr "Neyse[line4]"
+

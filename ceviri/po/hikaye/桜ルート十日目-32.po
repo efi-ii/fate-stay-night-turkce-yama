@@ -1,0 +1,473 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-32.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-32.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1032_shi_0000  (Shirou)
+#: 桜ルート十日目-32.ks:10
+msgctxt "page0.0"
+msgid "“Oh yeah. Sakura, this is Illya."
+msgstr "“Ha, doğru. Sakura, bu Illya."
+
+#. ses: sak1032_shi_0010  (Shirou)
+#: 桜ルート十日目-32.ks:12
+msgctxt "page0.1"
+msgid "Berserker’s defeated, but we managed to save Illya. We’re going to have her stay here like Tohsaka, but please give her your best regards.”"
+msgstr "Berserker yenildi ama Illya'yı kurtarmayı başardık. Tohsaka gibi onu da burada tutacağız, o yüzden lütfen ona iyi davran.”"
+
+#: 桜ルート十日目-32.ks:13
+msgctxt "page0.2"
+msgid "I introduce Illya to Sakura, and Sakura to Illya."
+msgstr "Illya'yı Sakura'ya, Sakura'yı da Illya'ya tanıtıyorum."
+
+#. ses: sak1032_iri_0000  (Illya)
+#: 桜ルート十日目-32.ks:18
+msgctxt "page1.0"
+msgid "“Hello, Sakura. I hear you’re the daughter of Makiri, but I won’t look down on you. It seems you’re Shirou’s acquaintance, so I’ll specially treat you like a human being.”"
+msgstr "“Merhaba, Sakura. Makiri'nin kızı olduğunu duydum ama seni hor görmeyeceğim. Görünüşe göre Shirou'nun tanıdığısın, o yüzden sana özel olarak insan gibi davranacağım.”"
+
+#. ses: sak1032_sak_0000  (Sakura)
+#: 桜ルート十日目-32.ks:21
+msgctxt "page1.1"
+msgid "“…You’re right. Then I’ll act like you do.”"
+msgstr "“…Haklısın. O zaman ben de senin gibi davranacağım.”"
+
+#: 桜ルート十日目-32.ks:25
+msgctxt "page2.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十日目-32.ks:26
+msgctxt "page2.1"
+msgid "That’s the entirety of their introduction."
+msgstr "Tanışmaları bundan ibaret."
+
+#: 桜ルート十日目-32.ks:27
+msgctxt "page2.2"
+msgid "Illya follows after Tohsaka to the living room."
+msgstr "Illya, Tohsaka'nın ardından oturma odasına gidiyor."
+
+#: 桜ルート十日目-32.ks:28
+msgctxt "page2.3"
+msgid "And…"
+msgstr "Ve…"
+
+#: 桜ルート十日目-32.ks:30
+msgctxt "page2.4"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-32.ks:31
+msgctxt "page2.5"
+msgid "Sakura watches her go with cold eyes."
+msgstr "Sakura onun gidişini soğuk gözlerle izliyor."
+
+#: 桜ルート十日目-32.ks:41
+msgctxt "page3.0"
+msgid "Dinner commenced like a storm."
+msgstr "Akşam yemeği bir fırtına gibi başladı."
+
+#: 桜ルート十日目-32.ks:43
+msgctxt "page3.1"
+msgid "…No, it’s misleading to use the word storm."
+msgstr "…Hayır, fırtına demek yanıltıcı."
+
+#: 桜ルート十日目-32.ks:44
+msgctxt "page3.2"
+msgid "That was more like a calm wind. Since there was no wind, I didn’t feel the passage of time, and dinner ended like that."
+msgstr "Daha çok durgun bir rüzgâr gibiydi. Rüzgâr olmadığı için zamanın geçtiğini hissetmedim ve yemek öyle bitti."
+
+#: 桜ルート十日目-32.ks:45
+msgctxt "page3.3"
+msgid "The atmosphere was painfully tense."
+msgstr "Ortam acı verecek kadar gergindi."
+
+#. ses: sak1032_rin_0000  (Rin)
+#: 桜ルート十日目-32.ks:53
+msgctxt "page4.0"
+msgid "“I’ll cook dinner. It’s like having soba to celebrate a move.”"
+msgstr "“Akşam yemeğini ben yapacağım. Taşınmayı kutlamak için soba yemek gibi.”"
+
+#: 桜ルート十日目-32.ks:55
+msgctxt "page4.1"
+msgid "Tohsaka made dinner by herself after that. I hate to say it, but it tasted better than mine. Sakura might just be even with her in Western food, her specialty."
+msgstr "Tohsaka ondan sonra akşam yemeğini tek başına yaptı. Söylemekten nefret ediyorum ama benimkinden daha lezzetliydi. Uzmanlık alanı olan Batı yemeklerinde Sakura belki onunla başa baş gelir."
+
+#. ses: sak1032_sak_0010  (Sakura)
+#: 桜ルート十日目-32.ks:60
+msgctxt "page5.0"
+msgid "“[line4]Y-You’re good at cooking, Tohsaka-senpai.”"
+msgstr "“[line4]S-Yemek yapmada iyisiniz, Tohsaka-senpai.”"
+
+#: 桜ルート十日目-32.ks:62
+msgctxt "page5.1"
+msgid "Sakura was torn apart in shock, and she started eating silently."
+msgstr "Sakura şokla paramparça oldu ve sessizce yemeye başladı."
+
+#: 桜ルート十日目-32.ks:63
+msgctxt "page5.2"
+msgid "I couldn’t do anything extra because I was worried about things like Tohsaka’s food, the fact that I’m eating Tohsaka’s hand-made meal, Sakura’s dejection, Illya’s tension, and Sakura’s tension."
+msgstr "Tohsaka'nın yemeği, Tohsaka'nın elinden çıkma yemeği yiyor olmam, Sakura'nın morali, Illya'nın gerginliği ve Sakura'nın gerginliği gibi şeyler için endişelendiğimden fazladan bir şey yapamadım."
+
+#: 桜ルート十日目-32.ks:66
+msgctxt "page6.0"
+msgid "As a result, I couldn’t taste how good Tohsaka’s meal was. I was just made to realize how perfect Tohsaka is throughout the hour."
+msgstr "Sonuç olarak Tohsaka'nın yemeğinin ne kadar lezzetli olduğunu tadamadım. Bütün saat boyunca yalnızca Tohsaka'nın ne kadar kusursuz olduğunu fark ettim."
+
+#: 桜ルート十日目-32.ks:70
+msgctxt "page7.0"
+msgid "[line4]So."
+msgstr "[line4]Yani."
+
+#. ses: sak1032_rin_0010  (Rin)
+#: 桜ルート十日目-32.ks:74
+msgctxt "page7.1"
+msgid "“I need to prepare my room, so I’m heading off."
+msgstr "“Odamı hazırlamam gerek, o yüzden gidiyorum."
+
+#. ses: sak1032_rin_0020  (Rin)
+#: 桜ルート十日目-32.ks:76
+msgctxt "page7.2"
+msgid "I’ll give you the details tomorrow morning, so you should rest for tonight.”"
+msgstr "Ayrıntıları yarın sabah vereceğim, bu gece dinlenin.”"
+
+#: 桜ルート十日目-32.ks:79
+msgctxt "page7.3"
+msgid "Tohsaka even washes the dishes perfectly, then heads out."
+msgstr "Tohsaka bulaşıkları bile kusursuzca yıkayıp çıkıyor."
+
+#. ses: sak1032_iri_0010  (Illya)
+#: 桜ルート十日目-32.ks:84
+msgctxt "page8.0"
+msgid "“I’m going to my room too. Everyone who went to the forest is tired, so your body won’t last unless you get some sleep.”"
+msgstr "“Ben de odama gidiyorum. Ormana giden herkes yorgun, biraz uyumazsanız bedeniniz dayanmaz.”"
+
+#: 桜ルート十日目-32.ks:86
+msgctxt "page8.1"
+msgid "…It must be an insinuating remark to Sakura, who stayed at this house today. Illya speaks without looking at Sakura and gets up."
+msgstr "…Bugün bu evde kalan Sakura'ya bir ima olmalı. Illya Sakura'ya bakmadan konuşup ayağa kalkıyor."
+
+#. ses: sak1032_shi_0020  (Shirou)
+#: 桜ルート十日目-32.ks:90
+msgctxt "page9.0"
+msgid "“…Man, what’s up with her?”"
+msgstr "“…Yahu, ona ne oluyor?”"
+
+#: 桜ルート十日目-32.ks:92
+msgctxt "page9.1"
+msgid "Tohsaka is just as expected, but Illya’s acting strange."
+msgstr "Tohsaka beklendiği gibi ama Illya tuhaf davranıyor."
+
+#: 桜ルート十日目-32.ks:93
+msgctxt "page9.2"
+msgid "She’s acting as cold towards Sakura as she did towards me the first time we met."
+msgstr "Sakura'ya, ilk karşılaştığımızda bana davrandığı kadar soğuk davranıyor."
+
+#. ses: sak1032_shi_0030  (Shirou)
+#: 桜ルート十日目-32.ks:97
+msgctxt "page10.0"
+msgid "“Why is Illya so aggressive towards Sakura? Do the Einzbern and Makiri families not get along?”"
+msgstr "“Illya neden Sakura'ya karşı bu kadar saldırgan? Einzbern ve Makiri aileleri geçinemiyor mu?”"
+
+#: 桜ルート十日目-32.ks:100
+msgctxt "page11.0"
+msgid "According to Kotomine, Einzbern, Makiri, and Tohsaka are noble families of magi who started the Holy Grail War."
+msgstr "Kotomine'ye göre Einzbern, Makiri ve Tohsaka, Kutsal Kase Savaşı'nı başlatan soylu büyücü aileler."
+
+#: 桜ルート十日目-32.ks:101
+msgctxt "page11.1"
+msgid "It seems the Einzberns were the highest ranked, so from her point of view, Tohsaka and Sakura must be below her."
+msgstr "Görünüşe göre Einzbernler en üst rütbedeydi, bu yüzden onun bakış açısından Tohsaka ve Sakura aşağıda olmalı."
+
+#. ses: sak1032_shi_0040  (Shirou)
+#: 桜ルート十日目-32.ks:105
+msgctxt "page12.0"
+msgid "“…Man. Don’t misunderstand, okay? Illya’s saying that because she’s moody, but you’ll get along with her if you start talking to her."
+msgstr "“…Yahu. Yanlış anlama, tamam mı? Illya canı sıkkın olduğu için öyle diyor ama onunla konuşmaya başlarsan anlaşırsınız."
+
+#. ses: sak1032_shi_0050  (Shirou)
+#: 桜ルート十日目-32.ks:107
+msgctxt "page12.1"
+msgid "She’s just really shy… Sakura?”"
+msgstr "Sadece gerçekten utangaç… Sakura?”"
+
+#: 桜ルート十日目-32.ks:109
+msgctxt "page12.2"
+msgid "Sakura doesn’t reply."
+msgstr "Sakura cevap vermiyor."
+
+#: 桜ルート十日目-32.ks:110
+msgctxt "page12.3"
+msgid "She shakes her head back and forth, and gradually starts falling back[line4]"
+msgstr "Başını ileri geri sallıyor ve yavaş yavaş geriye düşmeye başlıyor[line4]"
+
+#. ses: sak1032_shi_0060  (Shirou)
+#: 桜ルート十日目-32.ks:118
+msgctxt "page13.0"
+msgid "“Sakura…!”"
+msgstr "“Sakura…!”"
+
+#: 桜ルート十日目-32.ks:123
+msgctxt "page13.1"
+msgid "I grab her shoulders to stop the fall."
+msgstr "Düşmesini engellemek için omuzlarından yakalıyorum."
+
+#. ses: sak1032_sak_0020  (Sakura)
+#: 桜ルート十日目-32.ks:128
+msgctxt "page14.0"
+msgid "“…Huh, Senpai? Why the scary face?”"
+msgstr "“…Ha, Senpai? Neden korkutucu bir yüzünüz var?”"
+
+#: 桜ルート十日目-32.ks:129
+msgctxt "page14.1"
+msgid "…Sakura hasn’t noticed."
+msgstr "…Sakura fark etmemiş."
+
+#: 桜ルート十日目-32.ks:130
+msgctxt "page14.2"
+msgid "She looks at me like nothing happened, completely oblivious to her near-collapse."
+msgstr "Hiçbir şey olmamış gibi bana bakıyor, neredeyse çökeceğinden tamamen habersiz."
+
+#. ses: sak1032_shi_0070  (Shirou)
+#: 桜ルート十日目-32.ks:135
+msgctxt "page15.0"
+msgid "“No, it’s nothing much.”"
+msgstr "“Hayır, önemli bir şey değil.”"
+
+#: 桜ルート十日目-32.ks:136
+msgctxt "page15.1"
+msgid "I let go of her."
+msgstr "Onu bırakıyorum."
+
+#. ses: sak1032_sak_0030  (Sakura)
+#: 桜ルート十日目-32.ks:139
+msgctxt "page15.2"
+msgid "“Oh…”"
+msgstr "“Ah…”"
+
+#: 桜ルート十日目-32.ks:140
+msgctxt "page15.3"
+msgid "That must be why she noticed."
+msgstr "Bu yüzden fark etmiş olmalı."
+
+#. ses: sak1032_sak_0040  (Sakura)
+#: 桜ルート十日目-32.ks:145
+msgctxt "page16.0"
+msgid "“…I’m sorry. I fell asleep because I’m a bit tired.”"
+msgstr "“…Üzgünüm. Biraz yorgun olduğum için uyuyakaldım.”"
+
+#: 桜ルート十日目-32.ks:146
+msgctxt "page16.1"
+msgid "She apologizes for something she doesn’t know about."
+msgstr "Bilmediği bir şey için özür diliyor."
+
+#. ses: sak1032_shi_0080  (Shirou)
+#: 桜ルート十日目-32.ks:151
+msgctxt "page17.0"
+msgid "“…Well, it’s only been a day. You should rest too. Let’s listen to Tohsaka and sleep for today. We don’t have to push ourselves to stay up.”"
+msgstr "“…Şey, daha bir gün oldu. Sen de dinlenmelisin. Tohsaka'yı dinleyip bu gece uyuyalım. Ayakta kalmak için kendimizi zorlamamız gerekmiyor.”"
+
+#. ses: sak1032_sak_0050  (Sakura)
+#: 桜ルート十日目-32.ks:156
+msgctxt "page18.0"
+msgid "“Y-You’re right, I’ll gladly go with that idea. I’ll be up and well tomorrow if I get a good night’s sleep."
+msgstr "“E-Haklısınız, bu fikre seve seve uyarım. İyi bir gece uykusu çekersem yarın ayakta ve iyi olurum."
+
+#. ses: sak1032_sak_0060  (Sakura)
+#: 桜ルート十日目-32.ks:159
+msgctxt "page18.1"
+msgid "I’ll cook breakfast tomorrow since Tohsaka-senpai treated us tonight. I’m going to get back at her by cooking breakfast you’ve trained me in.”"
+msgstr "Bu gece Tohsaka-senpai bizi ağırladığı için yarın kahvaltıyı ben yapacağım. Bana öğrettiğiniz kahvaltıyı yaparak ona karşılık vereceğim.”"
+
+#: 桜ルート十日目-32.ks:163
+msgctxt "page19.0"
+msgid "Sakura smiles jokingly and gets up."
+msgstr "Sakura şakacı bir gülümsemeyle ayağa kalkıyor."
+
+#: 桜ルート十日目-32.ks:164
+msgctxt "page19.1"
+msgid "…She looks to be standing steadily."
+msgstr "…Sağlam duruyor gibi görünüyor."
+
+#: 桜ルート十日目-32.ks:165
+msgctxt "page19.2"
+msgid "It won’t change anything to follow her to the guest room."
+msgstr "Onu misafir odasına kadar takip etmek hiçbir şeyi değiştirmez."
+
+#: 桜ルート十日目-32.ks:166
+msgctxt "page19.3"
+msgid "Sakura seems well, so I have to believe in her."
+msgstr "Sakura iyi görünüyor, ona inanmam gerek."
+
+#. ses: sak1032_shi_0090  (Shirou)
+#: 桜ルート十日目-32.ks:170
+msgctxt "page20.0"
+msgid "“Yeah. Take Tohsaka down a peg."
+msgstr "“Evet. Tohsaka'yı bir güzel haddine bildir."
+
+#. ses: sak1032_shi_0100  (Shirou)
+#: 桜ルート十日目-32.ks:172
+msgctxt "page20.1"
+msgid "You’re our last hope. We’re cornered unless we can strike back here.”"
+msgstr "Son umudumuzsun. Burada karşılık veremezsek köşeye sıkışırız.”"
+
+#. ses: sak1032_sak_0070  (Sakura)
+#: 桜ルート十日目-32.ks:175
+msgctxt "page20.2"
+msgid "“Please leave it to me. I’ll make sure to give her a punch.”"
+msgstr "“Bana bırakın. Ona bir yumruk atacağımdan emin olabilirsiniz.”"
+
+#. ses: sak1032_shi_0110  (Shirou)
+#: 桜ルート十日目-32.ks:179
+msgctxt "page21.0"
+msgid "“I’m glad I can count on you.  …I’ll give you what little help I can."
+msgstr "“Sana güvenebildiğime sevindim. …Elimden gelen azıcık yardımı yapacağım."
+
+#. ses: sak1032_shi_0120  (Shirou)
+#: 桜ルート十日目-32.ks:181
+msgctxt "page21.1"
+msgid "We’ll sleep early today and meet at the kitchen at six o’clock tomorrow. Is that fine?”"
+msgstr "Bugün erken yatacağız ve yarın saat altıda mutfakta buluşacağız. Uygun mu?”"
+
+#. ses: sak1032_sak_0080  (Sakura)
+#: 桜ルート十日目-32.ks:184
+msgctxt "page21.2"
+msgid "“Yes. I’ll be waiting, Senpai.”"
+msgstr "“Evet. Bekliyor olacağım, Senpai.”"
+
+#: 桜ルート十日目-32.ks:188
+msgctxt "page22.0"
+msgid "Sakura bows and heads to the porch."
+msgstr "Sakura eğilip sundurmaya yöneliyor."
+
+#: 桜ルート十日目-32.ks:189
+msgctxt "page22.1"
+msgid "……Then."
+msgstr "……O sırada."
+
+#. ses: sak1032_sak_0090  (Sakura)
+#: 桜ルート十日目-32.ks:193
+msgctxt "page22.2"
+msgid "“[line3]Um, Senpai. Please don’t tell Nee-san about what happened earlier.”"
+msgstr "“[line3]Şey, Senpai. Lütfen az önce olanları Nee-san'a söylemeyin.”"
+
+#: 桜ルート十日目-32.ks:195
+msgctxt "page22.3"
+msgid "Sakura speaks in a tense voice without turning around."
+msgstr "Sakura arkasını dönmeden gergin bir sesle konuşuyor."
+
+#. ses: sak1032_shi_0130  (Shirou)
+#: 桜ルート十日目-32.ks:199
+msgctxt "page23.0"
+msgid "“I know. You just fell asleep, so it’s nothing to tell Tohsaka.”"
+msgstr "“Biliyorum. Sadece uyuyakaldın, Tohsaka'ya söylenecek bir şey değil.”"
+
+#. ses: sak1032_sak_0100  (Sakura)
+#: 桜ルート十日目-32.ks:201
+msgctxt "page23.1"
+msgid "“[line4]Okay. Good night, Senpai.”"
+msgstr "“[line4]Tamam. İyi geceler, Senpai.”"
+
+#: 桜ルート十日目-32.ks:203
+msgctxt "page23.2"
+msgid "…She closes the shouji."
+msgstr "…Shoji'yi kapatıyor."
+
+#: 桜ルート十日目-32.ks:204
+msgctxt "page23.3"
+msgid "Sakura leaves without turning around."
+msgstr "Sakura arkasını dönmeden gidiyor."
+
+#: 桜ルート十日目-32.ks:208
+msgctxt "page24.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-32.ks:209
+msgctxt "page24.1"
+msgid "She must have been talking about the fact that she almost collapsed."
+msgstr "Neredeyse çökecek olmasından bahsediyor olmalı."
+
+#: 桜ルート十日目-32.ks:210
+msgctxt "page24.2"
+msgid "Sakura hasn’t recovered as much as she thinks."
+msgstr "Sakura sandığı kadar iyileşmedi."
+
+#: 桜ルート十日目-32.ks:211
+msgctxt "page24.3"
+msgid "Kotomine said she won’t last more than a few days."
+msgstr "Kotomine birkaç günden fazla dayanamayacağını söyledi."
+
+#: 桜ルート十日目-32.ks:212
+msgctxt "page24.4"
+msgid "Even ignoring what Zouken will do to her, she is unstable."
+msgstr "Zouken'in ona ne yapacağını saymasak bile dengesiz."
+
+#: 桜ルート十日目-32.ks:215
+msgctxt "page25.0"
+msgid "That’s why Sakura’s trying to act fine."
+msgstr "Sakura bu yüzden iyi görünmeye çalışıyor."
+
+#: 桜ルート十日目-32.ks:216
+msgctxt "page25.1"
+msgid "As if telling us…"
+msgstr "Sanki bize şunu söylüyormuş gibi…"
+
+#: 桜ルート十日目-32.ks:217
+msgctxt "page25.2"
+msgid "That she’s all right, and that we don’t need to worry about her."
+msgstr "İyi olduğunu ve onun için endişelenmemize gerek olmadığını."
+
+#. ses: sak1032_shi_0140  (Shirou)
+#: 桜ルート十日目-32.ks:221
+msgctxt "page26.0"
+msgid "“…Nee-san, huh?”"
+msgstr "“…Nee-san, ha?”"
+
+#: 桜ルート十日目-32.ks:223
+msgctxt "page26.1"
+msgid "Sakura says that word only when she’s alone with me."
+msgstr "Sakura o kelimeyi yalnızca benimle baş başayken söyler."
+
+#: 桜ルート十日目-32.ks:224
+msgctxt "page26.2"
+msgid "And only when she’s feeling faint-hearted."
+msgstr "Ve yalnızca yüreği kırıkken."
+
+#: 桜ルート十日目-32.ks:225
+msgctxt "page26.3"
+msgid "…Sakura calls Tohsaka “Nee-san” when she can’t suppress her cries for help."
+msgstr "…Sakura, yardım çığlıklarını bastıramadığında Tohsaka'ya “Nee-san” der."
+
+#: 桜ルート十日目-32.ks:226
+msgctxt "page26.4"
+msgid "Their complicated upbringing created a wall between them."
+msgstr "Karmaşık yetiştirilme biçimleri aralarında bir duvar oluşturdu."
+
+#: 桜ルート十日目-32.ks:229
+msgctxt "page27.0"
+msgid "They may be able to return to being normal sisters if that wall is destroyed."
+msgstr "O duvar yıkılırsa normal kardeşler olmaya geri dönebilirler."
+
+#: 桜ルート十日目-32.ks:230
+msgctxt "page27.1"
+msgid "That might be the best thing I can do for Sakura right now."
+msgstr "Şu an Sakura için yapabileceğim en iyi şey bu olabilir."
+
+#. ses: sak1032_shi_0150  (Shirou)
+#: 桜ルート十日目-32.ks:234
+msgctxt "page28.0"
+msgid "“…Yeah. They’re acting awkward, but they show some hope.”"
+msgstr "“…Evet. Beceriksizce davranıyorlar ama biraz umut gösteriyorlar.”"
+
+#: 桜ルート十日目-32.ks:236
+msgctxt "page28.1"
+msgid "This situation was dumped in our laps, but it may be a good opportunity after all."
+msgstr "Bu durum kucağımıza atıldı ama sonuçta iyi bir fırsat olabilir."
+

@@ -1,0 +1,223 @@
+# Fate/stay night Realta Nua - 凛ルート九日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート九日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート九日目-04.ks:10
+msgctxt "page0.0"
+msgid "[line3]I’ll protect Saber."
+msgstr "[line3]Saber'ı ben korurum."
+
+#: 凛ルート九日目-04.ks:12
+msgctxt "page0.1"
+msgid "Even though she might not be able to defeat him, Tohsaka should have the advantage if she concentrates on running away."
+msgstr "Onu yenemese bile Tohsaka, kaçmaya odaklanırsa avantajlı olmalı."
+
+#: 凛ルート九日目-04.ks:13
+msgctxt "page0.2"
+msgid "There’s about five meters between us."
+msgstr "Aramızda yaklaşık beş metre var."
+
+#: 凛ルート九日目-04.ks:14
+msgctxt "page0.3"
+msgid "If Kuzuki takes another step, Tohsaka should react instantly to avoid Kuzuki’s attack."
+msgstr "Kuzuki bir adım daha atarsa Tohsaka, Kuzuki'nin saldırısından kaçınmak için anında tepki vermeli."
+
+#: 凛ルート九日目-04.ks:17
+msgctxt "page1.0"
+msgid "But Saber’s different."
+msgstr "Ama Saber farklı."
+
+#: 凛ルート九日目-04.ks:18
+msgctxt "page1.1"
+msgid "Her neck is half cut off, and she was smashed back first into a wall."
+msgstr "Boynu yarı yarıya kesilmiş ve sırtüstü bir duvara çarptırılmış."
+
+#: 凛ルート九日目-04.ks:19
+msgctxt "page1.2"
+msgid "Saber is in a terrible situation right now."
+msgstr "Saber şu an berbat bir durumda."
+
+#: 凛ルート九日目-04.ks:20
+msgctxt "page1.3"
+msgid "Even if she may be invincible against magi, Caster could easily defeat her in that state…!"
+msgstr "Büyücülere karşı yenilmez olsa bile Caster o halde onu kolayca yenebilir…!"
+
+#. ses: rin0904_shi_0000  (Shirou)
+#: 凛ルート九日目-04.ks:24
+msgctxt "page2.0"
+msgid "“I’m counting on you, Tohsaka[line4]!”"
+msgstr "“Sana güveniyorum, Tohsaka[line4]!”"
+
+#: 凛ルート九日目-04.ks:29
+msgctxt "page2.1"
+msgid "I ready my wooden sword and charge at Kuzuki."
+msgstr "Tahta kılıcımı hazırlayıp Kuzuki'ye atılıyorum."
+
+#: 凛ルート九日目-04.ks:32
+msgctxt "page3.0"
+msgid "My objective is to reach Saber, who is about to be attacked by Caster."
+msgstr "Amacım, Caster'ın saldırmak üzere olduğu Saber'a ulaşmak."
+
+#: 凛ルート九日目-04.ks:33
+msgctxt "page3.1"
+msgid "I swing my wooden sword at Kuzuki as I pass him."
+msgstr "Yanından geçerken tahta kılıcımı Kuzuki'ye savuruyorum."
+
+#: 凛ルート九日目-04.ks:34
+msgctxt "page3.2"
+msgid "I’m sure he’ll avoid it, but Tohsaka should take advantage of the opening I create…!"
+msgstr "Eminim kaçınacak ama Tohsaka yarattığım açıklıktan faydalanmalı…!"
+
+#: 凛ルート九日目-04.ks:42
+msgctxt "page4.0"
+msgid "I swing my sword."
+msgstr "Kılıcımı savuruyorum."
+
+#. ses: rin0904_shi_0010  (Shirou)
+#: 凛ルート九日目-04.ks:59
+msgctxt "page5.0"
+msgid "“Guh, kuh[line4]!?”"
+msgstr "“Guh, kuh[line4]!?”"
+
+#: 凛ルート九日目-04.ks:61
+msgctxt "page5.1"
+msgid "[line3]It doesn’t even do anything."
+msgstr "[line3]Hiçbir etkisi bile olmuyor."
+
+#: 凛ルート九日目-04.ks:62
+msgctxt "page5.2"
+msgid "The wooden sword is easily destroyed, he [if exp=sf.gmature]blows off[else]deprives me of[endif] my left foot with the returning blow, and…"
+msgstr "Tahta kılıç kolayca parçalanıyor, dönüş darbesiyle sol ayağımı [if exp=sf.gmature]uçuruyor[else]elimden alıyor[endif] ve…"
+
+#: 凛ルート九日目-04.ks:72
+msgctxt "page5.3"
+msgid "…He rushes in at Tohsaka in an instant."
+msgstr "…Bir anda Tohsaka'ya hamle ediyor."
+
+#: 凛ルート九日目-04.ks:76
+msgctxt "page6.0"
+msgid "[line3]Time stops."
+msgstr "[line3]Zaman duruyor."
+
+#: 凛ルート九日目-04.ks:77
+msgctxt "page6.1"
+msgid "Tohsaka’s astonished, but she instantly points her hand at Kuzuki."
+msgstr "Tohsaka şaşkın ama anında elini Kuzuki'ye doğrultuyor."
+
+#: 凛ルート九日目-04.ks:93
+msgctxt "page7.0"
+msgid "But the right hand that almost pierced Saber’s neck…"
+msgstr "Ama Saber'ın boynunu neredeyse delen sağ el…"
+
+#: 凛ルート九日目-04.ks:94
+msgctxt "page7.1"
+msgid "…Is thrust at her chest."
+msgstr "…Onun göğsüne saplanıyor."
+
+#. ses: rin0904_rin_0000  (Rin)
+#: 凛ルート九日目-04.ks:111
+msgctxt "page8.0"
+msgid "“Ah[line4]guh……!”"
+msgstr "“Ah[line4]guh……!”"
+
+#: 凛ルート九日目-04.ks:113
+msgctxt "page8.1"
+msgid "Tohsaka’s breath is stopped at the impact."
+msgstr "Tohsaka'nın nefesi darbeyle kesiliyor."
+
+#: 凛ルート九日目-04.ks:114
+msgctxt "page8.2"
+msgid "Then…"
+msgstr "Ardından…"
+
+#: 凛ルート九日目-04.ks:126
+msgctxt "page8.3"
+msgid "A hammer-like fist strikes her head mercilessly."
+msgstr "Çekiç gibi bir yumruk acımasızca kafasına iniyor."
+
+#. ses: rin0904_shi_0020  (Shirou)
+#: 凛ルート九日目-04.ks:139
+msgctxt "page9.0"
+msgid "“Toh[line4]saka.”"
+msgstr "“Toh[line4]saka.”"
+
+#: 凛ルート九日目-04.ks:140
+msgctxt "page9.1"
+msgid "…I take in my fate seeing her miserable figure."
+msgstr "…Onun zavallı halini görünce kaderimi kabulleniyorum."
+
+#: 凛ルート九日目-04.ks:141
+msgctxt "page9.2"
+msgid "…Tohsaka’s head isn’t there."
+msgstr "…Tohsaka'nın kafası orada değil."
+
+#: 凛ルート九日目-04.ks:142
+msgctxt "page9.3"
+msgid "[if exp=sf.gmature]Anything above her neck doesn’t exist anymore.[else]Nothing remains where Kuzuki’s blow hit its mark.[endif]"
+msgstr "[if exp=sf.gmature]Boynunun üstünde hiçbir şey kalmamış.[else]Kuzuki'nin darbesinin vurduğu yerde hiçbir şey kalmamış.[endif]"
+
+#. ses: rin0904_kuz_0000  (Kuzuki)
+#: 凛ルート九日目-04.ks:150
+msgctxt "page10.0"
+msgid "“You made a wrong decision like Caster did, Emiya.”"
+msgstr "“Caster gibi sen de yanlış bir karar verdin, Emiya.”"
+
+#: 凛ルート九日目-04.ks:151
+msgctxt "page10.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート九日目-04.ks:152
+msgctxt "page10.2"
+msgid "I can’t raise my head."
+msgstr "Başımı kaldıramıyorum."
+
+#: 凛ルート九日目-04.ks:153
+msgctxt "page10.3"
+msgid "…I can’t look at Kuzuki. I am just like a student who’s unable to answer his question in a classroom."
+msgstr "…Kuzuki'ye bakamıyorum. Sınıfta sorusuna cevap veremeyen bir öğrenci gibiyim."
+
+#: 凛ルート九日目-04.ks:154
+msgctxt "page10.4"
+msgid "[if exp=sf.gmature]I stand on one foot like a scarecrow.[else]I can’t even walk. I stand stock still.[endif]"
+msgstr "[if exp=sf.gmature]Bir korkuluk gibi tek ayak üzerinde duruyorum.[else]Yürüyemiyorum bile. Kıpırdamadan duruyorum.[endif]"
+
+#. ses: rin0904_kuz_0010  (Kuzuki)
+#: 凛ルート九日目-04.ks:159
+msgctxt "page11.0"
+msgid "“[line4]This is the second human being I have killed…”"
+msgstr "“[line4]Bu, öldürdüğüm ikinci insan…”"
+
+#: 凛ルート九日目-04.ks:161
+msgctxt "page11.1"
+msgid "A footstep."
+msgstr "Bir ayak sesi."
+
+#: 凛ルート九日目-04.ks:162
+msgctxt "page11.2"
+msgid "A killer called Kuzuki Souichirou slowly makes his way towards me."
+msgstr "Kuzuki Souichirou adlı bir katil yavaş yavaş bana doğru yürüyor."
+
+#. ses: rin0904_kuz_0020  (Kuzuki)
+#: 凛ルート九日目-04.ks:165
+msgctxt "page11.3"
+msgid "“…But I still do not feel anything.”"
+msgstr "“…Ama yine de hiçbir şey hissetmiyorum.”"
+
+#: 凛ルート九日目-04.ks:176
+msgctxt "page11.4"
+msgid "Smack."
+msgstr "Şap."
+
+#: 凛ルート九日目-04.ks:177
+msgctxt "page11.5"
+msgid "With a ridiculous sound, he pierces straight through my chest."
+msgstr "Gülünç bir sesle göğsümü doğrudan deliyor."
+

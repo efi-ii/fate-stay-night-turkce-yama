@@ -1,0 +1,1157 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十四日目-19.ks:34
+msgctxt "page0.0"
+msgid "[line4]The two weapons clash."
+msgstr "[line4]İki silah çarpışıyor."
+
+#: 凛ルート十四日目-19.ks:36
+msgctxt "page0.1"
+msgid "Twin swords and lance: the attacks are executed to take their wielders’ necks."
+msgstr "İkiz kılıçlar ve mızrak: saldırılar sahiplerinin boyunlarını almak için yapılıyor."
+
+#: 凛ルート十四日目-19.ks:38
+msgctxt "page0.2"
+msgid "There’s no hesitation in those attacks."
+msgstr "Bu saldırılarda hiç tereddüt yok."
+
+#: 凛ルート十四日目-19.ks:39
+msgctxt "page0.3"
+msgid "Each strike is meant to kill."
+msgstr "Her darbe öldürmek için."
+
+#: 凛ルート十四日目-19.ks:43
+msgctxt "page1.0"
+msgid "Even Lancer makes no exceptions."
+msgstr "Lancer bile bunun dışında değil."
+
+#: 凛ルート十四日目-19.ks:44
+msgctxt "page1.1"
+msgid "Even though he told Tohsaka Rin, his ally, that he would “go easy”, that becomes secondary once the battle starts."
+msgstr "Müttefiki Tohsaka Rin’e “hafif davranacağını” söylemiş olsa bile savaş başlayınca bu ikinci plana düşüyor."
+
+#: 凛ルート十四日目-19.ks:45
+msgctxt "page1.2"
+msgid "It merely means that if his lance happens to miss Archer’s heart and if it does not kill him instantly, he will refrain from finishing Archer off on the spot."
+msgstr "Bu yalnızca, mızrağı Archer’ın kalbini ıskalarsa ve onu anında öldürmezse, onu orada bitirmekten kaçınacağı anlamına geliyor."
+
+#: 凛ルート十四日目-19.ks:46
+msgctxt "page1.3"
+msgid "Even in that case, his enemy will die[if exp=sf.gtext!='realta'] in due time[endif], but Lancer just needs to drag him to Tohsaka Rin before that happens."
+msgstr "O durumda bile düşmanı[if exp=sf.gtext!='realta'] zamanla[endif] ölecek ama Lancer’ın yalnızca bu olmadan önce onu Tohsaka Rin’e sürüklemesi yetiyor."
+
+#: 凛ルート十四日目-19.ks:47
+msgctxt "page1.4"
+msgid "Lancer does not care what happens after that."
+msgstr "Lancer, sonrasında ne olacağını umursamıyor."
+
+#. ses: rin1419_arc_0000  (Archer)
+#: 凛ルート十四日目-19.ks:104
+msgctxt "page2.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十四日目-19.ks:106
+msgctxt "page2.1"
+msgid "The red demonic lance invades the enemy territory."
+msgstr "Kırmızı iblis mızrağı düşman bölgesine giriyor."
+
+#: 凛ルート十四日目-19.ks:107
+msgctxt "page2.2"
+msgid "The lance breaks through Archer’s defense each time it is thrust."
+msgstr "Mızrak her saplandığında Archer’ın savunmasını deliyor."
+
+#: 凛ルート十四日目-19.ks:108
+msgctxt "page2.3"
+msgid "It is not like that night."
+msgstr "O geceki gibi değil."
+
+#: 凛ルート十四日目-19.ks:109
+msgctxt "page2.4"
+msgid "Archer cannot block Lancer’s attacks now as he could then."
+msgstr "Archer artık Lancer’ın saldırılarını o zamanki gibi savuşturamıyor."
+
+#: 凛ルート十四日目-19.ks:113
+msgctxt "page3.0"
+msgid "It is only natural."
+msgstr "Bu son derece doğaldır."
+
+#: 凛ルート十四日目-19.ks:114
+msgctxt "page3.1"
+msgid "This is their second battle."
+msgstr "Bu, ikinci savaşları."
+
+#: 凛ルート十四日目-19.ks:115
+msgctxt "page3.2"
+msgid "Lancer was under the Command Spell’s bind."
+msgstr "Lancer, Komut Büyüsünün bağı altındaydı."
+
+#: 凛ルート十四日目-19.ks:116
+msgctxt "page3.3"
+msgid "To learn his enemies’ strengths, his Master told Lancer,"
+msgstr "Düşmanlarının güçlü yanlarını öğrenmek için Efendisi Lancer’a şöyle demişti:"
+
+#. ses: rin1419_kot_0000  (Kotomine)
+#: 凛ルート十四日目-19.ks:120
+msgctxt "page3.4"
+msgid "“Fight against everyone. But do not defeat them. Survive your first battle against any opponent.”"
+msgstr "“Herkesle savaş. Ama yenme. Herhangi bir rakibe karşı ilk savaşından sağ çık.”"
+
+#: 凛ルート十四日目-19.ks:123
+msgctxt "page3.5"
+msgid "That is the only order he was given."
+msgstr "Verilen tek emir buydu."
+
+#: 凛ルート十四日目-19.ks:124
+msgctxt "page3.6"
+msgid "He has followed such an unreasonable command, and this is his first “battle without any binds”."
+msgstr "Böyle makul olmayan bir komuta uydu ve bu, onun ilk “bağsız savaşı”."
+
+#: 凛ルート十四日目-19.ks:128
+msgctxt "page4.0"
+msgid "Therefore, it cannot be like the last battle."
+msgstr "Bu yüzden son savaşa benzeyemez."
+
+#: 凛ルート十四日目-19.ks:129
+msgctxt "page4.1"
+msgid "There is nothing binding Lancer, and Archer is now forced to fight the fastest heroic spirit."
+msgstr "Lancer’ı bağlayan hiçbir şey yok ve Archer artık en hızlı Kahraman Ruhla savaşmak zorunda kalıyor."
+
+#. ses: rin1419_arc_0010  (Archer)
+#: 凛ルート十四日目-19.ks:168
+msgctxt "page5.0"
+msgid "“Guh[line4]!”"
+msgstr "“Guh[line4]!”"
+
+#: 凛ルート十四日目-19.ks:170
+msgctxt "page5.1"
+msgid "A strained voice escapes Archer’s mouth."
+msgstr "Archer’ın ağzından gergin bir ses kaçıyor."
+
+#: 凛ルート十四日目-19.ks:171
+msgctxt "page5.2"
+msgid "Even his hawk-like eyes cannot follow Lancer’s spear."
+msgstr "Şahin gibi gözleri bile Lancer’ın mızrağını takip edemiyor."
+
+#: 凛ルート十四日目-19.ks:172
+msgctxt "page5.3"
+msgid "The lance’s movement is a point to start with."
+msgstr "Mızrağın hareketi önce bir nokta."
+
+#: 凛ルート十四日目-19.ks:173
+msgctxt "page5.4"
+msgid "And it is a flash of light now."
+msgstr "Ve şimdi bir ışık çakması."
+
+#: 凛ルート十四日目-19.ks:174
+msgctxt "page5.5"
+msgid "He cannot discern the lance coming at him."
+msgstr "Kendisine gelen mızrağı ayırt edemiyor."
+
+#: 凛ルート十四日目-19.ks:175
+msgctxt "page5.6"
+msgid "Even Lancer’s movements are becoming invisible now."
+msgstr "Lancer’ın hareketleri bile artık görünmez hâle geliyor."
+
+#. ses: rin1419_arc_0020  (Archer)
+#: 凛ルート十四日目-19.ks:191
+msgctxt "page6.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 凛ルート十四日目-19.ks:194
+msgctxt "page6.1"
+msgid "He has been able to block such attacks until now because he had experienced them in a previous battle."
+msgstr "Şimdiye kadar bu tür saldırıları savuşturabildi çünkü onları önceki savaşta deneyimlemişti."
+
+#: 凛ルート十四日目-19.ks:195
+msgctxt "page6.2"
+msgid "He is doing what he can[line3]using his inferiority as a weapon to block Lancer’s furious onslaught."
+msgstr "Elinden geleni yapıyor[line3]aşağılığını silah olarak kullanıp Lancer’ın öfkeli saldırısını savuşturuyor."
+
+#: 凛ルート十四日目-19.ks:197
+msgctxt "page6.3"
+msgid "He is controlling where the attacks come."
+msgstr "Saldırıların nereden geleceğini kontrol ediyor."
+
+#: 凛ルート十四日目-19.ks:198
+msgctxt "page6.4"
+msgid "The knight in red limits the oncoming attacks by leaving fatal openings."
+msgstr "Kırmızılı şövalye, ölümcül açıklar bırakarak gelen saldırıları sınırlıyor."
+
+#: 凛ルート十四日目-19.ks:202
+msgctxt "page7.0"
+msgid "Of course, he will die if he does not dodge the attacks."
+msgstr "Tabii saldırılardan kaçınmazsa ölecek."
+
+#: 凛ルート十四日目-19.ks:203
+msgctxt "page7.1"
+msgid "But if he can choose between instant death and getting slowly cut up, he prefers to risk instant death."
+msgstr "Ama anında ölüm ile yavaş yavaş doğranma arasında seçim yapabiliyorsa, anında ölüm riskini tercih ediyor."
+
+#: 凛ルート十四日目-19.ks:205
+msgctxt "page7.2"
+msgid "Otherwise, it all will have been for nothing."
+msgstr "Aksi takdirde hepsi boşuna olacak."
+
+#: 凛ルート十四日目-19.ks:207
+msgctxt "page7.3"
+msgid "Fortunately, Lancer is still taking Archer lightly."
+msgstr "Neyse ki Lancer hâlâ Archer’ı hafife alıyor."
+
+#: 凛ルート十四日目-19.ks:208
+msgctxt "page7.4"
+msgid "Or rather, he is lost in the joy of battle."
+msgstr "Ya da daha doğrusu, savaşın zevkine kapılmış."
+
+#: 凛ルート十四日目-19.ks:209
+msgctxt "page7.5"
+msgid "If they are to keep on assaulting each other like this, he can think of another thirty ways to “show an opening”."
+msgstr "Birbirlerine böyle saldırmaya devam edecekse, “açık göstermek” için otuz yol daha düşünebilir."
+
+#: 凛ルート十四日目-19.ks:213
+msgctxt "page8.0"
+msgid "Prediction using the information obtained. Planning using cultivated battle experience."
+msgstr "Elde edilen bilgilerle öngörü. Biriktirilmiş savaş deneyimiyle planlama."
+
+#: 凛ルート十四日目-19.ks:214
+msgctxt "page8.1"
+msgid "Those are the nerves of steel, the “mind’s eye” that one obtains through training."
+msgstr "Bunlar çelik sinirler, eğitimle kazanılan “zihin gözü”."
+
+#: 凛ルート十四日目-19.ks:216
+msgctxt "page8.2"
+msgid "This is nothing extraordinary."
+msgstr "Bunda olağanüstü bir şey yok."
+
+#: 凛ルート十四日目-19.ks:217
+msgctxt "page8.3"
+msgid "This is the only skill he possesses."
+msgstr "Sahip olduğu tek beceri bu."
+
+#: 凛ルート十四日目-19.ks:218
+msgctxt "page8.4"
+msgid "It is not innate like Saber’s “instinct”, but it is a simple weapon that anyone can gain through hard work."
+msgstr "Saber’ın “sezgisi” gibi doğuştan değil ama çok çalışarak herkesin kazanabileceği basit bir silah."
+
+#: 凛ルート十四日目-19.ks:249
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:251
+msgctxt "page9.1"
+msgid "Lancer backs off and stops for a bit."
+msgstr "Lancer geri çekilip bir an duruyor."
+
+#: 凛ルート十四日目-19.ks:252
+msgctxt "page9.2"
+msgid "He looks the red archer over, as though dissatisfied."
+msgstr "Memnun olmamış gibi kırmızı okçuyu baştan aşağı süzüyor."
+
+#: 凛ルート十四日目-19.ks:256
+msgctxt "page10.0"
+msgid "It is obvious who is going to win."
+msgstr "Kimin kazanacağı belli."
+
+#: 凛ルート十四日目-19.ks:257
+msgctxt "page10.1"
+msgid "Archer has no chance of victory in hand-to-hand combat."
+msgstr "Archer’ın göğüs göğüse dövüşte kazanma şansı yok."
+
+#: 凛ルート十四日目-19.ks:258
+msgctxt "page10.2"
+msgid "That has been obvious from the start."
+msgstr "Bu en baştan beri belliydi."
+
+#: 凛ルート十四日目-19.ks:259
+msgctxt "page10.3"
+msgid "If Archer is an “archer” like his name states, this cannot be a match unless he’s shooting from a long range."
+msgstr "Archer, adının dediği gibi bir “okçu”ysa, uzak mesafeden ateş etmedikçe bu bir dövüş olamaz."
+
+#: 凛ルート十四日目-19.ks:261
+msgctxt "page10.4"
+msgid "But still, he blocked the attacks."
+msgstr "Ama yine de saldırıları savuşturdu."
+
+#: 凛ルート十四日目-19.ks:262
+msgctxt "page10.5"
+msgid "He is inferior and should not last a few more blows, but he blocked Lancer’s full-force attacks."
+msgstr "Daha aşağıda ve birkaç darbeden fazla dayanmaması gerekirdi ama Lancer’ın tam güçteki saldırılarını savuşturdu."
+
+#: 凛ルート十四日目-19.ks:267
+msgctxt "page11.0"
+msgid "[line3]Is Archer strong, or is Lancer going easy on him?"
+msgstr "[line3]Archer güçlü mü, yoksa Lancer ona kıyak mı geçiyor?"
+
+#: 凛ルート十四日目-19.ks:269
+msgctxt "page11.1"
+msgid "He laughs."
+msgstr "Gülüyor."
+
+#: 凛ルート十四日目-19.ks:271
+msgctxt "page11.2"
+msgid "He already realizes that Archer is a mysterious Servant."
+msgstr "Archer’ın gizemli bir Hizmetkar olduğunu zaten fark ediyor."
+
+#: 凛ルート十四日目-19.ks:273
+msgctxt "page11.3"
+msgid "Archer is a mysterious Servant."
+msgstr "Archer gizemli bir Hizmetkar."
+
+#: 凛ルート十四日目-19.ks:275
+msgctxt "page11.4"
+msgid "He can admit that Archer is strong in that regard."
+msgstr "Bu bakımdan Archer’ın güçlü olduğunu kabul edebilir."
+
+#: 凛ルート十四日目-19.ks:279
+msgctxt "page12.0"
+msgid "But[line4]it is unthinkable for Lancer to be going easy."
+msgstr "Ama[line4]Lancer’ın kıyak geçmesi düşünülemez."
+
+#: 凛ルート十四日目-19.ks:281
+msgctxt "page12.1"
+msgid "The first attack was aimed at the neck to chop his head off."
+msgstr "İlk saldırı, başını uçurmak için boynuna yönelikti."
+
+#: 凛ルート十四日目-19.ks:282
+msgctxt "page12.2"
+msgid "The second attack was aimed at the heart to destroy his body."
+msgstr "İkinci saldırı, bedenini yok etmek için kalbine yönelikti."
+
+#: 凛ルート十四日目-19.ks:283
+msgctxt "page12.3"
+msgid "He cannot be going easy."
+msgstr "Kıyak geçiyor olamaz."
+
+#: 凛ルート十四日目-19.ks:284
+msgctxt "page12.4"
+msgid "He shouldn’t be, but[line4]"
+msgstr "Geçmemesi gerekiyor ama[line4]"
+
+#: 凛ルート十四日目-19.ks:286
+msgctxt "page12.5"
+msgid "[line4]It is certainly true that he wasn’t trying to kill Archer."
+msgstr "[line4]Archer’ı öldürmeye çalışmadığı kesinlikle doğru."
+
+#: 凛ルート十四日目-19.ks:290
+msgctxt "page13.0"
+msgid "How does one know that this sort of fight is serious?"
+msgstr "Böyle bir dövüşün ciddi olduğu nereden anlaşılır?"
+
+#: 凛ルート十四日目-19.ks:291
+msgctxt "page13.1"
+msgid "A battle between Servants is a battle between Noble Phantasms."
+msgstr "Hizmetkarlar arasındaki savaş, Asil İmgeler arasındaki savaştır."
+
+#: 凛ルート十四日目-19.ks:292
+msgctxt "page13.2"
+msgid "The fact that he is fighting Archer without using his is proof that he is going easy on him."
+msgstr "Kendisinin Asil İmgesini kullanmadan Archer’la savaşıyor olması, ona hafif davrandığının kanıtı."
+
+#: 凛ルート十四日目-19.ks:293
+msgctxt "page13.3"
+msgid "The reason behind it…"
+msgstr "Bunun ardındaki sebep…"
+
+#: 凛ルート十四日目-19.ks:294
+msgctxt "page13.4"
+msgid "…Must be the “thanks” he heard earlier."
+msgstr "…Daha önce duyduğu o “teşekkür” olmalı."
+
+#. ses: rin1419_ran_0000  (ran)
+#: 凛ルート十四日目-19.ks:297
+msgctxt "page13.5"
+msgid "“[line4]Damn. Are you kidding me[line3]!?”"
+msgstr "“[line4]Kahretsin. Dalga mı geçiyorsun[line3]!?”"
+
+#. ses: rin1419_arc_0030  (Archer)
+#: 凛ルート十四日目-19.ks:342
+msgctxt "page14.0"
+msgid "“Ku[line4]!”"
+msgstr "“Ku[line4]!”"
+
+#. ses: rin1419_ran_0010  (ran)
+#: 凛ルート十四日目-19.ks:344
+msgctxt "page14.1"
+msgid "“Gu[line4]!”"
+msgstr "“Gu[line4]!”"
+
+#: 凛ルート十四日目-19.ks:346
+msgctxt "page14.2"
+msgid "The weapons clash harder than before."
+msgstr "Silahlar öncekinden daha sert çarpışıyor."
+
+#: 凛ルート十四日目-19.ks:347
+msgctxt "page14.3"
+msgid "The two spring apart in a shower of sparks."
+msgstr "İkisi kıvılcım yağmuru içinde birbirinden ayrılıyor."
+
+#: 凛ルート十四日目-19.ks:348
+msgctxt "page14.4"
+msgid "The full-force attack by Lancer is nullified by the full-force attack by Archer."
+msgstr "Lancer’ın tam güçteki saldırısı, Archer’ın tam güçteki saldırısıyla etkisiz kalıyor."
+
+#: 凛ルート十四日目-19.ks:352
+msgctxt "page15.0"
+msgid "They are about five meters apart."
+msgstr "Aralarında yaklaşık beş metre var."
+
+#: 凛ルート十四日目-19.ks:353
+msgctxt "page15.1"
+msgid "It is a distance Lancer can close in an instant."
+msgstr "Lancer’ın bir anda kapatabileceği bir mesafe."
+
+#. ses: rin1419_ran_0020  (ran)
+#: 凛ルート十四日目-19.ks:362
+msgctxt "page15.2"
+msgid "“[line3]I don’t get it.”"
+msgstr "“[line3]Anlamıyorum.”"
+
+#: 凛ルート十四日目-19.ks:364
+msgctxt "page15.3"
+msgid "The spearman in blue murmurs."
+msgstr "Mavili mızrakçı mırıldanıyor."
+
+#. ses: rin1419_ran_0030  (ran)
+#: 凛ルート十四日目-19.ks:371
+msgctxt "page16.0"
+msgid "“You switched to Caster’s side even though you are this strong? You and Rin would’ve had no trouble with Caster.”"
+msgstr "“Bu kadar güçlüyken Caster’ın tarafına mı geçtin? Sen ve Rin, Caster’la hiç zorlanmazdınız.”"
+
+#: 凛ルート十四日目-19.ks:373
+msgctxt "page16.1"
+msgid "Lancer stops emitting murderous intent, but there’s no opening in his stance."
+msgstr "Lancer öldürme niyetini salmayı bırakıyor ama duruşunda hiçbir açık yok."
+
+#: 凛ルート十四日目-19.ks:374
+msgctxt "page16.2"
+msgid "At that, Archer smiles a bit."
+msgstr "Bunun üzerine Archer hafifçe gülümsüyor."
+
+#. ses: rin1419_arc_0040  (Archer)
+#: 凛ルート十四日目-19.ks:381
+msgctxt "page17.0"
+msgid "“[line3]I’m surprised. You’re still saying such things?"
+msgstr "“[line3]Şaşırdım. Hâlâ böyle şeyler mi söylüyorsun?"
+
+#. ses: rin1419_arc_0050  (Archer)
+#: 凛ルート十四日目-19.ks:383
+msgctxt "page17.1"
+msgid "Lancer. I chose the path that has the highest possibility of victory. I do not care what Rin thinks, but I am sure there is no better plan than this.”"
+msgstr "Lancer. Zafer ihtimali en yüksek yolu seçtim. Rin’in ne düşündüğü umurumda değil ama bundan daha iyi bir plan olmadığına eminim.”"
+
+#: 凛ルート十四日目-19.ks:385
+msgctxt "page17.2"
+msgid "He speaks confidently, with no sign of guilt."
+msgstr "Güvenle, suçluluk belirtisi göstermeden konuşuyor."
+
+#: 凛ルート十四日目-19.ks:386
+msgctxt "page17.3"
+msgid "The knight in red shows no regret about betraying his master."
+msgstr "Kırmızılı şövalye, Efendisine ihanet etmesinden pişmanlık duymuyor."
+
+#. ses: rin1419_ran_0040  (ran)
+#: 凛ルート十四日目-19.ks:393
+msgctxt "page18.0"
+msgid "“I see. I guess it was stupid of me to ask.”"
+msgstr "“Anlıyorum. Sormam aptallıktı sanırım.”"
+
+#: 凛ルート十四日目-19.ks:395
+msgctxt "page18.1"
+msgid "Archer agrees."
+msgstr "Archer onaylıyor."
+
+#: 凛ルート十四日目-19.ks:396
+msgctxt "page18.2"
+msgid "Lancer snorts and slowly raises the tip of his lance."
+msgstr "Lancer burnundan soluyor ve mızrağının ucunu yavaşça kaldırıyor."
+
+#. ses: rin1419_ran_0050  (ran)
+#: 凛ルート十四日目-19.ks:403
+msgctxt "page19.0"
+msgid "“You are certainly good at fighting. Your tactics will get you through many battles."
+msgstr "“Dövüşte gerçekten iyisin. Taktiklerin seni birçok savaştan çıkarır."
+
+#. ses: rin1419_ran_0060  (ran)
+#: 凛ルート十四日目-19.ks:405
+msgctxt "page19.1"
+msgid "[line3]But that is not the right way. Your swords are lacking in pride.”"
+msgstr "[line3]Ama bu doğru yol değil. Kılıçlarında gurur eksik.”"
+
+#: 凛ルート十四日目-19.ks:407
+msgctxt "page19.2"
+msgid "His fighting spirit roars up."
+msgstr "Savaş ruhu gürlüyor."
+
+#: 凛ルート十四日目-19.ks:408
+msgctxt "page19.3"
+msgid "Even faced with this, the archer in red still smiles."
+msgstr "Buna rağmen kırmızılı okçu hâlâ gülümsüyor."
+
+#. ses: rin1419_arc_0060  (Archer)
+#: 凛ルート十四日目-19.ks:415
+msgctxt "page20.0"
+msgid "“Fortunately, I do not have any pride."
+msgstr "“Neyse ki gururum yok."
+
+#. ses: rin1419_arc_0070  (Archer)
+#: 凛ルート十四日目-19.ks:417
+msgctxt "page20.1"
+msgid "But what about it? Will the name of the hero be disgraced? Hah, do not make me laugh, Lancer. You can wash away disgrace with results."
+msgstr "Peki ya? Kahramanın adı lekelenecek mi? Hah, güldürme beni, Lancer. Lekeyi sonuçlarla temizleyebilirsin."
+
+#. ses: rin1419_arc_0080  (Archer)
+#: 凛ルート十四日目-19.ks:419
+msgctxt "page20.2"
+msgid "You can feed your meaningless pride to the dogs.”"
+msgstr "Anlamsız gururunu köpeklere yedirebilirsin.”"
+
+#: 凛ルート十四日目-19.ks:420
+msgctxt "page20.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:428
+msgctxt "page20.4"
+msgid "In an instant."
+msgstr "Bir anda."
+
+#: 凛ルート十四日目-19.ks:429
+msgctxt "page20.5"
+msgid "The slightly relaxed atmosphere changes."
+msgstr "Hafifçe gevşemiş hava değişiyor."
+
+#: 凛ルート十四日目-19.ks:433
+msgctxt "page21.0"
+msgid "[line4]The air freezes."
+msgstr "[line4]Hava donuyor."
+
+#: 凛ルート十四日目-19.ks:435
+msgctxt "page21.1"
+msgid "The magical energy to disturb the order of the world, the demonic lance that inverts cause and effect, is raised."
+msgstr "Dünyanın düzenini bozacak büyü enerjisi, sebep ve sonucu tersine çeviren iblis mızrağı kaldırılıyor."
+
+#: 凛ルート十四日目-19.ks:439
+msgctxt "page22.0"
+msgid "His murderous intent is incomparable to his previous ones."
+msgstr "Öldürme niyeti öncekilerle kıyaslanamaz."
+
+#: 凛ルート十四日目-19.ks:440
+msgctxt "page22.1"
+msgid "Though the tension must make it difficult even to breathe…"
+msgstr "Gerginlik nefes almayı bile zorlaştırıyor olmalı…"
+
+#. ses: rin1419_ran_0070  (ran)
+#: 凛ルート十四日目-19.ks:444
+msgctxt "page22.2"
+msgid "“You said ‘dog’, Archer?”"
+msgstr "“‘Köpek’ mi dedin, Archer?”"
+
+#: 凛ルート十四日目-19.ks:446
+msgctxt "page22.3"
+msgid "The blue-armored spearman growls in a voice that could drive the crows from a battlefield."
+msgstr "Mavi zırhlı mızrakçı, bir savaş alanından kargaları kaçırabilecek bir sesle hırlıyor."
+
+#. ses: rin1419_arc_0090  (Archer)
+#: 凛ルート十四日目-19.ks:451
+msgctxt "page23.0"
+msgid "“Yes, Cu Chulainn. If you have pride as a hero, you should get rid of it right now.”"
+msgstr "“Evet, Cu Chulainn. Kahraman olarak gururun varsa, onu şimdi bırakmalısın.”"
+
+#. ses: rin1419_ran_0080  (ran)
+#: 凛ルート十四日目-19.ks:454
+msgctxt "page23.1"
+msgid "“[line4]Well said. Then you can die first.”"
+msgstr "“[line4]İyi söyledin. O zaman önce sen öl.”"
+
+#: 凛ルート十四日目-19.ks:463
+msgctxt "page24.0"
+msgid "Lancer jumps back a great distance."
+msgstr "Lancer büyük bir mesafe geriye zıplıyor."
+
+#: 凛ルート十四日目-19.ks:464
+msgctxt "page24.1"
+msgid "It is no longer a matter of thrusting his lance."
+msgstr "Artık mızrağını saplamak meselesi değil."
+
+#: 凛ルート十四日目-19.ks:465
+msgctxt "page24.2"
+msgid "There are over a hundred meters between them now."
+msgstr "Aralarında artık yüz metreden fazla var."
+
+#: 凛ルート十四日目-19.ks:466
+msgctxt "page24.3"
+msgid "Lancer leapt back to the entrance of the clearing and crouches on all fours like a beast."
+msgstr "Lancer, açıklığın girişine kadar geri sıçradı ve bir canavar gibi dört ayak üstüne çömelmiş."
+
+#: 凛ルート十四日目-19.ks:470
+msgctxt "page25.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:472
+msgctxt "page25.1"
+msgid "Archer’s senses freeze."
+msgstr "Archer’ın duyuları donuyor."
+
+#: 凛ルート十四日目-19.ks:473
+msgctxt "page25.2"
+msgid "Is it fear or awe?"
+msgstr "Korku mu, saygı mı?"
+
+#: 凛ルート十四日目-19.ks:474
+msgctxt "page25.3"
+msgid "Either way, Archer understands right away…"
+msgstr "Her iki durumda da Archer hemen anlıyor…"
+
+#: 凛ルート十四日目-19.ks:475
+msgctxt "page25.4"
+msgid "The meaning of Lancer’s retreat."
+msgstr "Lancer’ın geri çekilmesinin anlamını."
+
+#: 凛ルート十四日目-19.ks:476
+msgctxt "page25.5"
+msgid "He knows that his enemy’s next attack is literally a fatal attack."
+msgstr "Düşmanının bir sonraki saldırısının kelimenin tam anlamıyla ölümcül bir saldırı olduğunu biliyor."
+
+#. ses: rin1419_ran_0090  (ran)
+#: 凛ルート十四日目-19.ks:481
+msgctxt "page26.0"
+msgid "“You know about Gae Bolg’s ability, right?”"
+msgstr "“Gae Bolg’un yeteneğini biliyorsun, değil mi?”"
+
+#: 凛ルート十四日目-19.ks:483
+msgctxt "page26.1"
+msgid "Lancer, with his limbs on the ground, raises his waist."
+msgstr "Lancer, uzuvları yerde, belini kaldırıyor."
+
+#: 凛ルート十四日目-19.ks:484
+msgctxt "page26.2"
+msgid "It’s just like a sprinter waiting for the signal gun."
+msgstr "Tıpkı start tabancasını bekleyen bir sprinter gibi."
+
+#: 凛ルート十四日目-19.ks:488
+msgctxt "page27.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:490
+msgctxt "page27.1"
+msgid "Archer has no reply to spare."
+msgstr "Archer’ın cevap verecek vakti yok."
+
+#: 凛ルート十四日目-19.ks:491
+msgctxt "page27.2"
+msgid "The knight in red throws away his swords and immerses himself in his own mind."
+msgstr "Kırmızılı şövalye kılıçlarını atıp kendi zihnine gömülüyor."
+
+#: 凛ルート十四日目-19.ks:492
+msgctxt "page27.3"
+msgid "But will he make it?"
+msgstr "Ama başarabilecek mi?"
+
+#: 凛ルート十四日目-19.ks:493
+msgctxt "page27.4"
+msgid "Lancer’s posture…"
+msgstr "Lancer’ın duruşu…"
+
+#: 凛ルート十四日目-19.ks:494
+msgctxt "page27.5"
+msgid "If his demonic lance is just like the legend, a Noble Phantasm to block it cannot be anything superficial."
+msgstr "İblis mızrağı efsanedeki gibiyse, onu engelleyecek Asil İmge yüzeysel bir şey olamaz."
+
+#. ses: rin1419_ran_0100  (ran)
+#: 凛ルート十四日目-19.ks:499
+msgctxt "page28.0"
+msgid "“[line3]Here I come. Take this attack as your farewell gift…!”"
+msgstr "“[line3]Geliyorum. Bu saldırıyı veda hediyem olarak kabul et…!”"
+
+#: 凛ルート十四日目-19.ks:501
+msgctxt "page28.1"
+msgid "The blue panther runs."
+msgstr "Mavi panter koşuyor."
+
+#: 凛ルート十四日目-19.ks:502
+msgctxt "page28.2"
+msgid "Even his after-image is a blur. Lancer speeds to Archer like a whirlwind."
+msgstr "Artçı görüntüsü bile bulanık. Lancer bir kasırga gibi Archer’a doğru hızlanıyor."
+
+#: 凛ルート十四日目-19.ks:506
+msgctxt "page29.0"
+msgid "There are a hundred meters between them."
+msgstr "Aralarında yüz metre var."
+
+#: 凛ルート十四日目-19.ks:507
+msgctxt "page29.1"
+msgid "Lancer is not going to thrust his lance using that whole distance to gain speed."
+msgstr "Lancer, hız kazanmak için bu mesafenin tamamını kullanıp mızrağı saplamayacak."
+
+#: 凛ルート十四日目-19.ks:508
+msgctxt "page29.2"
+msgid "The blue figure crouches."
+msgstr "Mavi figür çömeliyor."
+
+#: 凛ルート十四日目-19.ks:509
+msgctxt "page29.3"
+msgid "After running fifty meters in an instant, the spearman suddenly leaps up from the ground."
+msgstr "Elli metreyi bir anda koştuktan sonra mızrakçı aniden yerden sıçrıyor."
+
+#: 凛ルート十四日目-19.ks:522
+msgctxt "page30.0"
+msgid "His body flies through the air."
+msgstr "Bedeni havada uçuyor."
+
+#: 凛ルート十四日目-19.ks:523
+msgctxt "page30.1"
+msgid "He holds the demonic lance, said to always pierce the heart once it is thrust, over his head."
+msgstr "Saplandığında kalbi mutlaka deldiği söylenen iblis mızrağını başının üstünde tutuyor."
+
+#: 凛ルート十四日目-19.ks:526
+msgctxt "page30.2"
+msgid "Space distorts."
+msgstr "Uzay bükülüyor."
+
+#: 凛ルート十四日目-19.ks:528
+msgctxt "page30.3"
+msgid "[line3]According to legend…"
+msgstr "[line3]Efsaneye göre…"
+
+#: 凛ルート十四日目-19.ks:530
+msgctxt "page30.4"
+msgid "That lance scatters numerous spearheads once it is released."
+msgstr "O mızrak fırlatıldığında sayısız uca bölünür."
+
+#: 凛ルート十四日目-19.ks:531
+msgctxt "page30.5"
+msgid "In other words…"
+msgstr "Yani…"
+
+#. ses: rin1419_ran_0110  (ran)
+#: 凛ルート十四日目-19.ks:536
+msgctxt "page31.0"
+msgid "“[line4]Gae…”"
+msgstr "“[line4]Gae…”"
+
+#: 凛ルート十四日目-19.ks:538
+msgctxt "page31.1"
+msgid "The lance of causality joins with the words to form a tapestry of action."
+msgstr "Nedenselliğin mızrağı sözlerle birleşip bir eylem dokumasına dönüşüyor."
+
+#: 凛ルート十四日目-19.ks:539
+msgctxt "page31.2"
+msgid "The spearman in blue arches his back as if drawing a bow…"
+msgstr "Mavili mızrakçı, yay geriyormuş gibi sırtını kamburlaştırıyor…"
+
+#. ses: rin1419_ran_0120  (ran)
+#: 凛ルート十四日目-19.ks:561
+msgctxt "page31.3"
+msgid "“Bolg[line4]!!!!!!”"
+msgstr "“Bolg[line4]!!!!!!”"
+
+#: 凛ルート十四日目-19.ks:563
+msgctxt "page31.4"
+msgid "…And he smashes down the attack with a roar[line4]"
+msgstr "…Ve saldırıyı bir kükremeyle indiriyor[line4]"
+
+#: 凛ルート十四日目-19.ks:576
+msgctxt "page32.0"
+msgid "…This Noble Phantasm is a throwing attack by nature."
+msgstr "…Bu Asil İmge doğası gereği bir fırlatma saldırısı."
+
+#: 凛ルート十四日目-19.ks:578
+msgctxt "page32.1"
+msgid "A lance that never misses the heart."
+msgstr "Kalbi asla ıskalamayan bir mızrak."
+
+#: 凛ルート十四日目-19.ks:579
+msgctxt "page32.2"
+msgid "A cursed Noble Phantasm that cannot be avoided and will attack the enemy even if it misses."
+msgstr "Kaçınılamayan ve ıskalasa bile düşmana saldıracak lanetli bir Asil İmge."
+
+#: 凛ルート十四日目-19.ks:580
+msgctxt "page32.3"
+msgid "That is Gae Bolg, lance of destruction possessed by the hero that never lost in his lifetime."
+msgstr "Bu, hayatı boyunca hiç yenilmemiş kahramanın sahip olduğu yıkım mızrağı Gae Bolg."
+
+#: 凛ルート十四日目-19.ks:581
+msgctxt "page32.4"
+msgid "As it is hurled using all of Lancer’s magical energy, it can be neither dodged nor blocked."
+msgstr "Lancer’ın bütün büyü enerjisiyle fırlatıldığı için ne savuşturulabilir ne de engellenebilir."
+
+#: 凛ルート十四日目-19.ks:586
+msgctxt "page33.0"
+msgid "[line3]Therefore, it is fatal."
+msgstr "[line3]Bu yüzden ölümcül."
+
+#: 凛ルート十四日目-19.ks:587
+msgctxt "page33.1"
+msgid "There is no way for anyone to survive once they are targeted by the demonic lance…!!"
+msgstr "İblis mızrağının hedefi olan kimsenin hayatta kalma yolu yok…!!"
+
+#: 凛ルート十四日目-19.ks:593
+msgctxt "page34.0"
+msgid "The bullet approaches."
+msgstr "Mermi yaklaşıyor."
+
+#: 凛ルート十四日目-19.ks:594
+msgctxt "page34.1"
+msgid "In a split second, the knight in red closes his eyes as if accepting his death…"
+msgstr "Bir saniyenin kesirinde, kırmızılı şövalye ölümünü kabul ediyormuş gibi gözlerini kapatıyor…"
+
+#. ses: rin1419_arc_0100  (Archer)
+#: 凛ルート十四日目-19.ks:605
+msgctxt "page35.0"
+msgid "“[line4]I am the bone of my sword.”"
+msgstr "“[line4]Kılıcımın kemiğiyim ben.”"
+
+#: 凛ルート十四日目-19.ks:615
+msgctxt "page36.0"
+msgid "The thorn of light blazes forth."
+msgstr "Işıktan diken parlıyor."
+
+#: 凛ルート十四日目-19.ks:616
+msgctxt "page36.1"
+msgid "And right before the thorn of destruction coming from the heavens strikes Archer…"
+msgstr "Ve göklerden gelen yıkım dikeni Archer’a çarpmadan hemen önce…"
+
+#. ses: rin1419_arc_0110  (Archer)
+#: 凛ルート十四日目-19.ks:620
+msgctxt "page36.2"
+msgid "“Rho Aias[line4]!”"
+msgstr "“Rho Aias[line4]!”"
+
+#: 凛ルート十四日目-19.ks:623
+msgctxt "page36.3"
+msgid "Its true name shakes the very air as it is spoken."
+msgstr "Gerçek ismi söylenirken havanın kendisini sarsıyor."
+
+#: 凛ルート十四日目-19.ks:682
+msgctxt "page37.0"
+msgid "The lance crashes into the shield."
+msgstr "Mızrak kalkana çarpıyor."
+
+#: 凛ルート十四日目-19.ks:683
+msgctxt "page37.1"
+msgid "The lance of death that penetrates every wall and outmaneuvers any evasion."
+msgstr "Her duvarı delen ve her kaçınmayı alt eden ölüm mızrağı."
+
+#: 凛ルート十四日目-19.ks:685
+msgctxt "page37.2"
+msgid "That lance has been stopped."
+msgstr "O mızrak durduruldu."
+
+#: 凛ルート十四日目-19.ks:687
+msgctxt "page37.3"
+msgid "Radiating a storm of heat, the lance of sure kill is stopped by Archer’s “Noble Phantasm”."
+msgstr "Sıcaklık fırtınası yayarken kesin öldürme mızrağı, Archer’ın “Asil İmgesi” tarafından durduruluyor."
+
+#: 凛ルート十四日目-19.ks:688
+msgctxt "page37.4"
+msgid "The seven flower petals appear from empty space and shield Archer from the demonic bullet[line4]!"
+msgstr "Yedi çiçek yaprağı boş uzaydan beliriyor ve Archer’ı iblis mermisinden koruyor[line4]!"
+
+#: 凛ルート十四日目-19.ks:692
+msgctxt "page37.5"
+msgid "Who would know?"
+msgstr "Kim bilebilirdi?"
+
+#: 凛ルート十四日目-19.ks:693
+msgctxt "page37.6"
+msgid "This shield is Aias. The only shield said to have repelled the javelin of the great hero in the Trojan War."
+msgstr "Bu kalkan Aias. Truva Savaşı’ndaki büyük kahramanın cirit mızrağını püskürttüğü söylenen tek kalkan."
+
+#: 凛ルート十四日目-19.ks:695
+msgctxt "page37.7"
+msgid "There are seven barriers shaped like flower petals, and each layer is as strong as a castle wall."
+msgstr "Çiçek yaprağı şeklinde yedi bariyer var ve her katman bir kale duvarı kadar güçlü."
+
+#: 凛ルート十四日目-19.ks:696
+msgctxt "page37.8"
+msgid "It is a boundary field Noble Phantasm that is said to be invincible against projectile weapons."
+msgstr "Fırlatma silahlarına karşı yenilmez olduğu söylenen bir Sınır Alanı Asil İmgesi."
+
+#: 凛ルート十四日目-19.ks:700
+msgctxt "page38.0"
+msgid "A thrown lance will be defeated by this shield without penetrating even one of the petals."
+msgstr "Fırlatılan bir mızrak, yapraklardan tek birini bile delemeden bu kalkana yenilir."
+
+#: 凛ルート十四日目-19.ks:701
+msgctxt "page38.1"
+msgid "At the very least, Archer does not know of a lance that can penetrate this shield."
+msgstr "En azından Archer bu kalkanı delebilecek bir mızrak bilmiyor."
+
+#: 凛ルート十四日目-19.ks:721
+msgctxt "page39.0"
+msgid "But."
+msgstr "Ama."
+
+#: 凛ルート十四日目-19.ks:722
+msgctxt "page39.1"
+msgid "The lance of sure kill drills through the shields like it’s nothing."
+msgstr "Kesin öldürme mızrağı kalkanları hiçbir şeymiş gibi deliyor."
+
+#. ses: rin1419_arc_0120  (Archer)
+#: 凛ルート十四日目-19.ks:732
+msgctxt "page40.0"
+msgid "“[line3]……!!!!!”"
+msgstr "“[line3]……!!!!!”"
+
+#: 凛ルート十四日目-19.ks:734
+msgctxt "page40.1"
+msgid "The sixth petal is destroyed."
+msgstr "Altıncı yaprak yok oluyor."
+
+#: 凛ルート十四日目-19.ks:735
+msgctxt "page40.2"
+msgid "Only one remains."
+msgstr "Yalnızca bir tane kalıyor."
+
+#: 凛ルート十四日目-19.ks:736
+msgctxt "page40.3"
+msgid "The demonic lance reaches the seventh layer that has never been broken."
+msgstr "İblis mızrağı hiç kırılmamış yedinci katmana ulaşıyor."
+
+#: 凛ルート十四日目-19.ks:740
+msgctxt "page41.0"
+msgid "The unstoppable thorn of the demonic lance."
+msgstr "İblis mızrağının durdurulamaz dikeni."
+
+#: 凛ルート十四日目-19.ks:741
+msgctxt "page41.1"
+msgid "In the face of that power…"
+msgstr "O gücün karşısında…"
+
+#. ses: rin1419_arc_0130  (Archer)
+#: 凛ルート十四日目-19.ks:761
+msgctxt "page41.2"
+msgid "“Nu[line4]Nuaaaaaaaaaaaaaa……!!!!”"
+msgstr "“Nu[line4]Nuaaaaaaaaaaaaaa……!!!!”"
+
+#: 凛ルート十四日目-19.ks:763
+msgctxt "page41.3"
+msgid "With a roaring spirit, Archer puts all his magical energy into the Noble Phantasm[line4]!"
+msgstr "Kükreyen bir ruhla Archer bütün büyü enerjisini Asil İmgeye veriyor[line4]!"
+
+#: 凛ルート十四日目-19.ks:778
+msgctxt "page42.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:779
+msgctxt "page42.1"
+msgid "After landing, Lancer glares at the Servant in front of him."
+msgstr "Yere indikten sonra Lancer, önündeki Hizmetkara ters ters bakıyor."
+
+#: 凛ルート十四日目-19.ks:781
+msgctxt "page42.2"
+msgid "…Archer has wounds all over his body."
+msgstr "…Archer’ın bütün vücudu yaralarla dolu."
+
+#: 凛ルート十四日目-19.ks:782
+msgctxt "page42.3"
+msgid "His raised arm is [if exp=sf.gmature]barely attached[else]like a rotten branch[endif]."
+msgstr "Kaldırdığı kolu [if exp=sf.gmature]zar zor bağlı[else]çürümüş bir dal gibi[endif]."
+
+#: 凛ルート十四日目-19.ks:783
+msgctxt "page42.4"
+msgid "His face is strained in pain, not only from the wounds on the arm, but also from the agony in his head."
+msgstr "Yüzü yalnızca koldaki yaralardan değil, başındaki acıdan da gerilmiş."
+
+#. ses: rin1419_arc_0140  (Archer)
+#: 凛ルート十四日目-19.ks:788
+msgctxt "page43.0"
+msgid "“[line4]I’m surprised. I did not think there was a weapon that could penetrate the Aias."
+msgstr "“[line4]Şaşırdım. Aias’ı delebilecek bir silah olduğunu sanmıyordum."
+
+#. ses: rin1419_arc_0150  (Archer)
+#: 凛ルート十四日目-19.ks:790
+msgctxt "page43.1"
+msgid "Your lance is stronger than the original Gungnir.”"
+msgstr "Mızrağın orijinal Gungnir’den daha güçlü.”"
+
+#: 凛ルート十四日目-19.ks:792
+msgctxt "page43.2"
+msgid "The knight in red praises the spearman in blue from the bottom of his heart."
+msgstr "Kırmızılı şövalye, mavili mızrakçıyı yüreğinin derinliklerinden övüyor."
+
+#: 凛ルート十四日目-19.ks:796
+msgctxt "page44.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:798
+msgctxt "page44.1"
+msgid "But Lancer does not hear him."
+msgstr "Ama Lancer onu duymuyor."
+
+#: 凛ルート十四日目-19.ks:799
+msgctxt "page44.2"
+msgid "His strongest attack."
+msgstr "En güçlü saldırısı."
+
+#: 凛ルート十四日目-19.ks:800
+msgctxt "page44.3"
+msgid "The attack that made him a hero has been blocked."
+msgstr "Onu kahraman yapan saldırı engellendi."
+
+#: 凛ルート十四日目-19.ks:801
+msgctxt "page44.4"
+msgid "He is so angry that his glare should be able to kill someone."
+msgstr "O kadar öfkeli ki bakışı biri öldürebilir."
+
+#: 凛ルート十四日目-19.ks:805
+msgctxt "page45.0"
+msgid "But the anger is almost erased by his wonder."
+msgstr "Ama öfkesi şaşkınlığıyla neredeyse siliniyor."
+
+#: 凛ルート十四日目-19.ks:806
+msgctxt "page45.1"
+msgid "…This is too strange."
+msgstr "…Bu çok tuhaf."
+
+#: 凛ルート十四日目-19.ks:807
+msgctxt "page45.2"
+msgid "It is true that Archer is a mysterious Servant."
+msgstr "Archer’ın gizemli bir Hizmetkar olduğu doğru."
+
+#: 凛ルート十四日目-19.ks:808
+msgctxt "page45.3"
+msgid "His identity is unknown, he carries twin swords even though he’s an archer, and now he shows a shield that can even block Lancer’s strongest attack."
+msgstr "Kimliği bilinmiyor, okçu olmasına rağmen ikiz kılıç taşıyor ve şimdi Lancer’ın en güçlü saldırısını bile engelleyebilen bir kalkan gösterdi."
+
+#: 凛ルート十四日目-19.ks:810
+msgctxt "page45.4"
+msgid "It is absurd."
+msgstr "Saçma."
+
+#: 凛ルート十四日目-19.ks:811
+msgctxt "page45.5"
+msgid "There is no such hero on this planet."
+msgstr "Bu gezegende böyle bir kahraman yok."
+
+#. ses: rin1419_ran_0130  (ran)
+#: 凛ルート十四日目-19.ks:818
+msgctxt "page46.0"
+msgid "“[line4]Who are you?”"
+msgstr "“[line4]Sen kimsin?”"
+
+#. ses: rin1419_arc_0160  (Archer)
+#: 凛ルート十四日目-19.ks:820
+msgctxt "page46.1"
+msgid "“I’m just an archer. Your analysis was not incorrect.”"
+msgstr "“Sadece bir okçuyum. Analizin yanlış değildi.”"
+
+#. ses: rin1419_ran_0140  (ran)
+#: 凛ルート十四日目-19.ks:822
+msgctxt "page46.2"
+msgid "“Bullshit. An archer would not have a shield to block a Noble Phantasm.”"
+msgstr "“Saçmalık. Bir okçunun Asil İmgeyi engelleyecek kalkanı olmaz.”"
+
+#. ses: rin1419_arc_0170  (Archer)
+#: 凛ルート十四日目-19.ks:824
+msgctxt "page46.3"
+msgid "“I guess you can, under the right circumstances."
+msgstr "“Doğru koşullarda olabilir sanırım."
+
+#. ses: rin1419_arc_0180  (Archer)
+#: 凛ルート十四日目-19.ks:826
+msgctxt "page46.4"
+msgid "But this is the result. I used up most of my magical energy, one of my arms is destroyed, and Aias is shattered."
+msgstr "Ama sonuç bu. Büyü enerjimin çoğunu harcadım, bir kolum yok oldu ve Aias parçalandı."
+
+#. ses: rin1419_arc_0190  (Archer)
+#: 凛ルート十四日目-19.ks:828
+msgctxt "page46.5"
+msgid "…Man, that was the greatest protection I had.”"
+msgstr "…Ah, sahip olduğum en büyük koruma buydu.”"
+
+#: 凛ルート十四日目-19.ks:832
+msgctxt "page47.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十四日目-19.ks:833
+msgctxt "page47.1"
+msgid "Lancer only glares at Archer."
+msgstr "Lancer yalnızca Archer’a ters ters bakıyor."
+
+#: 凛ルート十四日目-19.ks:834
+msgctxt "page47.2"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: rin1419_arc_0200  (Archer)
+#: 凛ルート十四日目-19.ks:838
+msgctxt "page47.3"
+msgid "“More importantly, have you noticed, Lancer?"
+msgstr "“Daha önemlisi, fark ettin mi, Lancer?"
+
+#. ses: rin1419_arc_0210  (Archer)
+#: 凛ルート十四日目-19.ks:840
+msgctxt "page47.4"
+msgid "It seems Caster is in trouble. She is no longer supervising us.”"
+msgstr "Görünüşe göre Caster başı belada. Artık bizi gözetlemiyor.”"
+
+#: 凛ルート十四日目-19.ks:842
+msgctxt "page47.5"
+msgid "Archer raises both his hands as if in surrender."
+msgstr "Archer teslim oluyormuş gibi iki elini kaldırıyor."
+
+#. ses: rin1419_ran_0150  (ran)
+#: 凛ルート十四日目-19.ks:847
+msgctxt "page48.0"
+msgid "“…I see. I knew it. That was your intention from the start, huh?”"
+msgstr "“…Anlıyorum. Bildim. En baştan niyetin buydu, ha?”"
+
+#. ses: rin1419_arc_0220  (Archer)
+#: 凛ルート十四日目-19.ks:849
+msgctxt "page48.1"
+msgid "“Of course. I told you, right? I will only take the route with the greatest chance of success.”"
+msgstr "“Tabii. Sana söylemiştim, değil mi? Yalnızca başarı şansı en yüksek yolu seçerim.”"
+
+#. ses: rin1419_ran_0160  (ran)
+#: 凛ルート十四日目-19.ks:851
+msgctxt "page48.2"
+msgid "“[line3]Heh. I really do hate you.”"
+msgstr "“[line3]Heh. Senden gerçekten nefret ediyorum.”"
+
+#: 凛ルート十四日目-19.ks:855
+msgctxt "page49.0"
+msgid "Saying so, Lancer turns his back to Archer."
+msgstr "Bunu söyleyerek Lancer, Archer’a sırtını dönüyor."
+
+#: 凛ルート十四日目-19.ks:856
+msgctxt "page49.1"
+msgid "…His work is done."
+msgstr "…İşi bitti."
+
+#: 凛ルート十四日目-19.ks:857
+msgctxt "page49.2"
+msgid "His role of keeping Archer busy is meaningless now."
+msgstr "Archer’ı oyalama görevi artık anlamsız."
+
+#: 凛ルート十四日目-19.ks:858
+msgctxt "page49.3"
+msgid "There is no more need for him to side with Tohsaka Rin."
+msgstr "Tohsaka Rin’in yanında durmasına artık gerek yok."
+
+#: 凛ルート十四日目-19.ks:863
+msgctxt "page50.0"
+msgid "The spearman in blue starts to walk away and[line3]"
+msgstr "Mavili mızrakçı yürümeye başlıyor ve[line3]"
+
+#: 凛ルート十四日目-19.ks:866
+msgctxt "page50.1"
+msgid "…Lays down on the grass to wait and see."
+msgstr "…Bekleyip görmek için çimenlere uzanıyor."
+

@@ -1,0 +1,143 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-24.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-24.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0824_dir_0000  (dir)
+#: 桜ルート八日目-24.ks:17
+msgctxt "page0.0"
+msgid "Welcome!"
+msgstr "Hoş geldin!"
+
+#. ses: sak0824_dir_0010  (dir)
+#: 桜ルート八日目-24.ks:19
+msgctxt "page0.1"
+msgid "This is the familiar Tiger Dojo, the place that saves Shirou, who died from a simple bad choice!"
+msgstr "Burası tanıdık Kaplan Dojo, basit bir yanlış seçim yüzünden ölen Shirou’yu kurtaran yer!"
+
+#. ses: sak0824_dir_0020  (dir)
+#: 桜ルート八日目-24.ks:23
+msgctxt "page0.2"
+msgid "This dead end is because you made the wrong decision!"
+msgstr "Bu çıkmaz sokak yanlış karar verdiğin için!"
+
+#. ses: sak0824_dir_0030  (dir)
+#: 桜ルート八日目-24.ks:25
+msgctxt "page0.3"
+msgid "I won’t explain in detail, so go back to the previous choice and choose another[line4]"
+msgstr "Ayrıntılı açıklamayacağım, o yüzden önceki seçime dönüp başka birini seç[line4]"
+
+#. ses: sak0824_dtg_0000  (dtg)
+#: 桜ルート八日目-24.ks:38
+msgctxt "page0.4"
+msgid "There, trespasser!"
+msgstr "Dur bakalım, davetsiz misafir!"
+
+#. ses: sak0824_dir_0040  (dir)
+#: 桜ルート八日目-24.ks:49
+msgctxt "page0.5"
+msgid "Ouch!"
+msgstr "Aah!"
+
+#. ses: sak0824_dtg_0010  (dtg)
+#: 桜ルート八日目-24.ks:53
+msgctxt "page0.6"
+msgid "How ridiculous of you to try to take over!"
+msgstr "Ne kadar saçma, burayı ele geçirmeye kalkmak!"
+
+#. ses: sak0824_dtg_0020  (dtg)
+#: 桜ルート八日目-24.ks:55
+msgctxt "page0.7"
+msgid "What are you doing here while I was gone, former pupil number one!?"
+msgstr "Ben yokken burada ne işin var, bir numaralı eski öğrenci!?"
+
+#. ses: sak0824_dir_0050  (dir)
+#: 桜ルート八日目-24.ks:60
+msgctxt "page0.8"
+msgid "Ouu… I showed up naturally, but you easily saw through it."
+msgstr "Uuu… Doğal bir şekilde ortaya çıktım ama sen kolayca anladın."
+
+#. ses: sak0824_dtg_0030  (dtg)
+#: 桜ルート八日目-24.ks:65
+msgctxt "page0.9"
+msgid "How dare you say that, buruma."
+msgstr "Bunu nasıl söylersin, buruma."
+
+#. ses: sak0824_dtg_0040  (dtg)
+#: 桜ルート八日目-24.ks:68
+msgctxt "page0.10"
+msgid "So, what’s gotten into you?"
+msgstr "Neyse, ne oldu sana?"
+
+#. ses: sak0824_dtg_0050  (dtg)
+#: 桜ルート八日目-24.ks:70
+msgctxt "page0.11"
+msgid "I thought you wouldn’t be coming to the dojo because you’d be busy in the main storyline."
+msgstr "Ana hikâyede meşgul olacağın için dojoya gelmeyeceğini sanıyordum."
+
+#. ses: sak0824_dir_0060  (dir)
+#: 桜ルート八日目-24.ks:75
+msgctxt "page0.12"
+msgid "Eh…ahaha, well, um, the power balance was not what I expected… And, see, I came back, thinking that you might be lonely by yourself."
+msgstr "Ha…ahaha, şey, güç dengesi beklediğim gibi değildi… Ve bak, tek başına yalnız kalırsın diye düşünüp geri geldim."
+
+#. ses: sak0824_dtg_0060  (dtg)
+#: 桜ルート八日目-24.ks:80
+msgctxt "page0.13"
+msgid "………………And?"
+msgstr "………………Ve?"
+
+#. ses: sak0824_dir_0070  (dir)
+#: 桜ルート八日目-24.ks:84
+msgctxt "page0.14"
+msgid "Ah, um… uhh…"
+msgstr "Ah, şey… ııı…"
+
+#. ses: sak0824_dir_0080  (dir)
+#: 桜ルート八日目-24.ks:88
+msgctxt "page0.15"
+msgid "Uwaaa, I’m selling my pride!"
+msgstr "Uvaaa, gururumu satıyorum!"
+
+#. ses: sak0824_dir_0090  (dir)
+#: 桜ルート八日目-24.ks:90
+msgctxt "page0.16"
+msgid "Please, master, I want to be your pupil again!"
+msgstr "Lütfen usta, yeniden öğrencin olmak istiyorum!"
+
+#. ses: sak0824_dtg_0070  (dtg)
+#: 桜ルート八日目-24.ks:95
+msgctxt "page0.17"
+msgid "Okay, I refuse with all my might! Live as a homeless bum, you buruma-girl!"
+msgstr "Tamam, bütün gücümle reddediyorum! Evsiz bir serseri olarak yaşa, seni buruma kız!"
+
+#. ses: sak0824_dir_0100  (dir)
+#: 桜ルート八日目-24.ks:100
+msgctxt "page0.18"
+msgid "All right! That’s why I hate you!"
+msgstr "Pekâlâ! İşte bu yüzden senden nefret ediyorum!"
+
+#. ses: sak0824_dir_0110  (dir)
+#: 桜ルート八日目-24.ks:102
+msgctxt "page0.19"
+msgid "Then I’ll do it by force! You just watch! I’m going to take over this place next time!"
+msgstr "O zaman zorla yaparım! Sen sadece izle! Bir sonraki sefer burayı ele geçireceğim!"
+
+#. ses: sak0824_dtg_0080  (dtg)
+#: 桜ルート八日目-24.ks:112
+msgctxt "page0.20"
+msgid "Wahaha, I’ll take that challenge, you devil-child!"
+msgstr "Vahaha, bu meydan okumayı kabul ediyorum, seni şeytan çocuk!"
+
+#. ses: sak0824_dtg_0090  (dtg)
+#: 桜ルート八日目-24.ks:114
+msgctxt "page0.21"
+msgid "I shall wait and see what you can manage without any magic, gahahahaha!"
+msgstr "Hiç büyü olmadan neler yapabileceğini bekleyip göreceğim, gahahahaha!"
+

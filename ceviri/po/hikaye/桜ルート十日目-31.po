@@ -1,0 +1,745 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-31.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-31.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-31.ks:13
+msgctxt "page0.0"
+msgid "The guests have left."
+msgstr "Misafirler ayrıldı."
+
+#: 桜ルート十日目-31.ks:14
+msgctxt "page0.1"
+msgid "The chapel regains its silence and the priest looks up at the statue."
+msgstr "Şapel sessizliğine kavuşuyor ve rahip heykele bakıyor."
+
+#. ses: sak1031_gil_0001  (Gilgamesh)
+#: 桜ルート十日目-31.ks:17
+msgctxt "page0.2"
+msgid "“[line4]Was it fine to let the Holy Grail go?”"
+msgstr "“[line4]Kutsal Kasenin gitmesine izin vermek doğru muydu?”"
+
+#: 桜ルート十日目-31.ks:19
+msgctxt "page0.3"
+msgid "The voice comes from behind."
+msgstr "Ses arkadan geliyor."
+
+#: 桜ルート十日目-31.ks:20
+msgctxt "page0.4"
+msgid "Where was he hiding? The golden-haired man asks the priest cheerfully."
+msgstr "Nerede saklanıyordu? Altın saçlı adam rahibe neşeyle soruyor."
+
+#. ses: sak1031_kot_0010  (Kotomine)
+#: 桜ルート十日目-31.ks:26
+msgctxt "page1.0"
+msgid "“I do not mind. I never had any attachment to it. I will not stop the Holy Grail from siding with them.”"
+msgstr "“Sorun değil. Ona hiçbir zaman bağlılığım olmadı. Kutsal Kasenin onların tarafını tutmasını engellemeyeceğim.”"
+
+#. ses: sak1031_gil_0000  (Gilgamesh)
+#: 桜ルート十日目-31.ks:28
+msgctxt "page1.1"
+msgid "“You’re right. You had no wish from the start[line4]if your words are true, it would not make sense to stop the Holy Grail.”"
+msgstr "“Haklısın. Baştan beri bir dileğin yoktu[line4]sözlerin doğruysa Kutsal Kaseyi durdurmanın mantığı olmazdı.”"
+
+#: 桜ルート十日目-31.ks:30
+msgctxt "page1.2"
+msgid "The man laughs."
+msgstr "Adam gülüyor."
+
+#: 桜ルート十日目-31.ks:31
+msgctxt "page1.3"
+msgid "The priest’s words…"
+msgstr "Rahibin sözleri…"
+
+#: 桜ルート十日目-31.ks:32
+msgctxt "page1.4"
+msgid "As if to make fun of the fact that he has no wish."
+msgstr "Sanki hiçbir dileği olmamasıyla alay edercesine."
+
+#: 桜ルート十日目-31.ks:36
+msgctxt "page2.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-31.ks:38
+msgctxt "page2.1"
+msgid "He does indeed speak the truth."
+msgstr "Gerçekten de doğruyu söylüyor."
+
+#: 桜ルート十日目-31.ks:39
+msgctxt "page2.2"
+msgid "It is just that the golden-haired man cannot comprehend the fact, but the priest has no wish."
+msgstr "Altın saçlı adam bunu kavrayamıyor, ama rahibin hiçbir dileği yok."
+
+#: 桜ルート十日目-31.ks:40
+msgctxt "page2.3"
+msgid "Kotomine Kirei does not need the power of the Holy Grail."
+msgstr "Kotomine Kirei'nin Kutsal Kasenin gücüne ihtiyacı yok."
+
+#: 桜ルート十日目-31.ks:41
+msgctxt "page2.4"
+msgid "All he has is a thorough inquiry."
+msgstr "Elindeki tek şey kapsamlı bir sorgulama."
+
+#: 桜ルート十日目-31.ks:45
+msgctxt "page3.0"
+msgid "The Holy Grail merely answers one’s wish."
+msgstr "Kutsal Kase yalnızca kişinin dileğine cevap verir."
+
+#: 桜ルート十日目-31.ks:46
+msgctxt "page3.1"
+msgid "It is a machine to create the desired outcome for one’s own question."
+msgstr "Kişinin kendi sorusuna istediği sonucu üreten bir makinedir."
+
+#: 桜ルート十日目-31.ks:47
+msgctxt "page3.2"
+msgid "Is there a meaning in obtaining the answer that one wishes for?"
+msgstr "Dilediği cevabı elde etmenin bir anlamı var mı?"
+
+#. ses: sak1031_gil_0002  (Gilgamesh)
+#: 桜ルート十日目-31.ks:52
+msgctxt "page4.0"
+msgid "“Kotomine. Let me ask again. You really have no interest in the Holy Grail?”"
+msgstr "“Kotomine. Yeniden soruyorum. Kutsal Kaseye gerçekten ilgin yok mu?”"
+
+#. ses: sak1031_kot_0021  (Kotomine)
+#: 桜ルート十日目-31.ks:54
+msgctxt "page4.1"
+msgid "“I have no interest in a machine that grants wishes. The same should go for you, Gilgamesh. Our goals are not our wishes. We are merely seeking pleasure because it is more fun that way."
+msgstr "“Dilek yerine getiren bir makineye ilgim yok. Aynısı senin için de geçerli olmalı, Gilgamesh. Amaçlarımız dileklerimiz değil. Biz yalnızca haz arıyoruz çünkü bu şekilde daha eğlenceli."
+
+#. ses: sak1031_kot_0022  (Kotomine)
+#: 桜ルート十日目-31.ks:56
+msgctxt "page4.2"
+msgid "It is like eating food. A wish is something that is answered. But humans will not be saved if a wish grants itself.”"
+msgstr "Yemek yemek gibi. Dilek, cevaplanan bir şeydir. Ama dilek kendini gerçekleştirirse insanlar kurtulmaz.”"
+
+#: 桜ルート十日目-31.ks:60
+msgctxt "page5.0"
+msgid "The priest keeps staring up at the statue."
+msgstr "Rahip heykele bakmaya devam ediyor."
+
+#: 桜ルート十日目-31.ks:62
+msgctxt "page5.1"
+msgid "[line4]And beyond it."
+msgstr "[line4]Ve onun ötesine."
+
+#: 桜ルート十日目-31.ks:63
+msgctxt "page5.2"
+msgid "To ten years in the past, when he still had a wish."
+msgstr "Henüz bir dileği olduğu on yıl öncesine."
+
+#: 桜ルート十日目-31.ks:75
+msgctxt "page6.0"
+msgid "The man is a child his father was gifted with on a pilgrimage in 1967."
+msgstr "Adam, babasına 1967'de bir hac yolculuğunda bahşedilen bir çocuk."
+
+#: 桜ルート十日目-31.ks:76
+msgctxt "page6.1"
+msgid "The name Kirei is supposedly a word of a prayer."
+msgstr "Kirei adı sözde bir duanın sözcüğü."
+
+#: 桜ルート十日目-31.ks:77
+msgctxt "page6.2"
+msgid "The father named his son in the hope he would be pure and beautiful."
+msgstr "Baba, oğluna saf ve güzel olması umuduyla bu adı verdi."
+
+#: 桜ルート十日目-31.ks:78
+msgctxt "page6.3"
+msgid "The boy grew up according to his expectations. Even as a young child, he had morals and good sense, showing such great insight that people thought he was precocious."
+msgstr "Çocuk, beklentilerine uygun büyüdü. Küçük bir çocukken bile ahlakı ve sağduyusu vardı, insanların onu erken gelişmiş sanmasına yol açacak kadar büyük bir içgörü gösteriyordu."
+
+#: 桜ルート十日目-31.ks:79
+msgctxt "page6.4"
+msgid "The father was delighted to be blessed with a great successor, and the son knew of his father’s delight."
+msgstr "Baba büyük bir halefle kutsanmaktan memnundu ve oğul babasının sevincini biliyordu."
+
+#: 桜ルート十日目-31.ks:80
+msgctxt "page6.5"
+msgid "It is a great pleasure for a parent to know his child is gifted. That must have been why the man considered him valuable."
+msgstr "Bir ebeveyn için çocuğunun yetenekli olduğunu bilmek büyük bir zevktir. Adamın onu değerli bulmasının sebebi bu olmalı."
+
+#: 桜ルート十日目-31.ks:82
+msgctxt "page6.6"
+msgid "[line3]Understanding this, the boy grew just as his father expected."
+msgstr "[line3]Bunu anlayan çocuk, tam babasının beklediği gibi büyüdü."
+
+#: 桜ルート十日目-31.ks:86
+msgctxt "page7.0"
+msgid "There was no doubt."
+msgstr "Hiç şüphe yoktu."
+
+#: 桜ルート十日目-31.ks:87
+msgctxt "page7.1"
+msgid "His inability to love his father was unrelated to meeting the man’s expectations."
+msgstr "Babasını sevememesinin adamın beklentilerini karşılamasıyla ilgisi yoktu."
+
+#: 桜ルート十日目-31.ks:88
+msgctxt "page7.2"
+msgid "The boy named Kirei grew up healthy."
+msgstr "Kirei adındaki çocuk sağlıklı büyüdü."
+
+#: 桜ルート十日目-31.ks:90
+msgctxt "page7.3"
+msgid "……But there was one point."
+msgstr "……Ama bir nokta vardı."
+
+#: 桜ルート十日目-31.ks:91
+msgctxt "page7.4"
+msgid "He could not understand the “beauty” of which his father spoke."
+msgstr "Babasının söz ettiği “güzelliği” anlayamıyordu."
+
+#: 桜ルート十日目-31.ks:97
+msgctxt "page8.0"
+msgid "[line3]One morning, he realized the inconsistency."
+msgstr "[line3]Bir sabah tutarsızlığın farkına vardı."
+
+#: 桜ルート十日目-31.ks:99
+msgctxt "page8.1"
+msgid "He woke up, raised his head, and knew."
+msgstr "Uyandı, başını kaldırdı ve bildi."
+
+#: 桜ルート十日目-31.ks:100
+msgctxt "page8.2"
+msgid "He was not sure why he understood at that moment."
+msgstr "O anda neden anladığından emin değildi."
+
+#: 桜ルート十日目-31.ks:102
+msgctxt "page8.3"
+msgid "No, he wondered why it took him so long to realize."
+msgstr "Hayır, bunu fark etmenin neden bu kadar uzun sürdüğünü merak etti."
+
+#: 桜ルート十日目-31.ks:106
+msgctxt "page9.0"
+msgid "In either case, he knew what he had forgotten."
+msgstr "Her iki durumda da neyi unuttuğunu biliyordu."
+
+#: 桜ルート十日目-31.ks:107
+msgctxt "page9.1"
+msgid "His father prayed for him to be beautiful and named him Kirei."
+msgstr "Babası onun güzel olması için dua etti ve ona Kirei adını verdi."
+
+#: 桜ルート十日目-31.ks:108
+msgctxt "page9.2"
+msgid "That had always been his question."
+msgstr "Bu hep onun sorusu olmuştu."
+
+#: 桜ルート十日目-31.ks:109
+msgctxt "page9.3"
+msgid "The things his father considered beautiful…"
+msgstr "Babasının güzel bulduğu şeyleri…"
+
+#: 桜ルート十日目-31.ks:111
+msgctxt "page9.4"
+msgid "The boy had never considered beautiful."
+msgstr "Çocuk hiçbir zaman güzel bulmamıştı."
+
+#: 桜ルート十日目-31.ks:119
+msgctxt "page10.0"
+msgid "It was as simple as that."
+msgstr "Bu kadar basitti."
+
+#: 桜ルート十日目-31.ks:121
+msgctxt "page10.1"
+msgid "He considered moths beautiful instead of butterflies."
+msgstr "Kelebekler yerine güveleri güzel buluyordu."
+
+#: 桜ルート十日目-31.ks:123
+msgctxt "page10.2"
+msgid "He considered poisonous plants beautiful instead of roses."
+msgstr "Güller yerine zehirli bitkileri güzel buluyordu."
+
+#: 桜ルート十日目-31.ks:125
+msgctxt "page10.3"
+msgid "He considered the evil beautiful instead of the good."
+msgstr "İyiyi değil, kötüyü güzel buluyordu."
+
+#: 桜ルート十日目-31.ks:127
+msgctxt "page10.4"
+msgid "He had a common man’s sense of morality, recognizing that it is correct to be good."
+msgstr "İyi olmanın doğru olduğunu kabul eden sıradan bir insanın ahlak anlayışı vardı."
+
+#: 桜ルート十日目-31.ks:128
+msgctxt "page10.5"
+msgid "But by his nature, the boy was only interested in the exact opposite."
+msgstr "Ama doğası gereği çocuk yalnızca tam tersiyle ilgileniyordu."
+
+#: 桜ルート十日目-31.ks:141
+msgctxt "page11.0"
+msgid "Nobody can understand the agony he felt."
+msgstr "Hissettiği ıstırabı kimse anlayamaz."
+
+#: 桜ルート十日目-31.ks:142
+msgctxt "page11.1"
+msgid "Even Kotomine himself was never certain whether it was agony or not."
+msgstr "Kotomine'nin kendisi bile bunun ıstırap olup olmadığından hiçbir zaman emin olmadı."
+
+#: 桜ルート十日目-31.ks:146
+msgctxt "page12.0"
+msgid "But he worked hard."
+msgstr "Ama çok çabaladı."
+
+#: 桜ルート十日目-31.ks:147
+msgctxt "page12.1"
+msgid "He tried to be pure and beautiful, and pursued something he did not have from the start."
+msgstr "Saf ve güzel olmaya çalıştı, baştan beri sahip olmadığı bir şeyin peşine düştü."
+
+#: 桜ルート十日目-31.ks:148
+msgctxt "page12.2"
+msgid "Shaving away the skin, ripping off the flesh, and dislocating the bones."
+msgstr "Derisini kazıdı, etini yırttı, kemiklerini yerinden çıkardı."
+
+#: 桜ルート十日目-31.ks:149
+msgctxt "page12.3"
+msgid "He even tried looking within his body for what he could not find in his mind."
+msgstr "Zihninde bulamadığını bedeninin içinde aramayı bile denedi."
+
+#: 桜ルート十日目-31.ks:153
+msgctxt "page13.0"
+msgid "His father spent over ten years on his pilgrimage wearing thorned shoes."
+msgstr "Babası, dikenli ayakkabılarla hac yolculuğuna on yıldan fazla zaman harcadı."
+
+#: 桜ルート十日目-31.ks:154
+msgctxt "page13.1"
+msgid "The distance he walked could stretch to the moon."
+msgstr "Yürüdüğü mesafe aya kadar uzayabilirdi."
+
+#: 桜ルート十日目-31.ks:155
+msgctxt "page13.2"
+msgid "It was not for physical pain. For missionaries, the mental pain is far more significant."
+msgstr "Bu fiziksel acı için değildi. Misyonerler için zihinsel acı çok daha önemlidir."
+
+#: 桜ルート十日目-31.ks:156
+msgctxt "page13.3"
+msgid "The boy abstained from eating during their pious act."
+msgstr "Çocuk, dindarca eylemleri sırasında yemekten uzak durdu."
+
+#: 桜ルート十日目-31.ks:157
+msgctxt "page13.4"
+msgid "If he was a sinner by nature, then according to the morals he believed in, he needed to punish himself to maintain balance in the world."
+msgstr "Doğası gereği bir günahkârsa, inandığı ahlaka göre dünyanın dengesini korumak için kendini cezalandırması gerekiyordu."
+
+#: 桜ルート十日目-31.ks:161
+msgctxt "page14.0"
+msgid "Ten years passed."
+msgstr "On yıl geçti."
+
+#: 桜ルート十日目-31.ks:162
+msgctxt "page14.1"
+msgid "Unable to reach the epiphany he sought, he arrived at a single conclusion in its place."
+msgstr "Aradığı aydınlanmaya ulaşamayınca onun yerine tek bir sonuca vardı."
+
+#: 桜ルート十日目-31.ks:163
+msgctxt "page14.2"
+msgid "It was simple."
+msgstr "Basitti."
+
+#: 桜ルート十日目-31.ks:164
+msgctxt "page14.3"
+msgid "In short, he did not have the sense to feel normal happiness."
+msgstr "Kısacası, normal mutluluğu hissedecek duyguya sahip değildi."
+
+#: 桜ルート十日目-31.ks:165
+msgctxt "page14.4"
+msgid "Good matters that people consider right and find happiness in."
+msgstr "İnsanların doğru bulup mutluluk bulduğu iyi şeyler."
+
+#: 桜ルート十日目-31.ks:166
+msgctxt "page14.5"
+msgid "Philanthropy, trust, glory, safety."
+msgstr "İnsan sevgisi, güven, şan, güvenlik."
+
+#: 桜ルート十日目-31.ks:167
+msgctxt "page14.6"
+msgid "Such matters did not delight him, and it’s just that he was born with the deficiency."
+msgstr "Bu tür şeyler onu sevindirmiyordu ve bu eksiklikle doğmuştu."
+
+#: 桜ルート十日目-31.ks:171
+msgctxt "page15.0"
+msgid "All he took pleasure in was the suffering of others."
+msgstr "Zevk aldığı tek şey başkalarının acısıydı."
+
+#: 桜ルート十日目-31.ks:173
+msgctxt "page15.1"
+msgid "Murder by others, love and hatred of others, degradation of others."
+msgstr "Başkalarının cinayeti, başkalarına duyulan sevgi ve nefret, başkalarının alçalması."
+
+#: 桜ルート十日目-31.ks:175
+msgctxt "page15.2"
+msgid "Such negative concepts were the only things that made him feel happiness."
+msgstr "Bu tür olumsuz kavramlar ona mutluluk hissettiren tek şeydi."
+
+#: 桜ルート十日目-31.ks:176
+msgctxt "page15.3"
+msgid "…His misfortune was carrying a sense of morality, even when he had such a mind."
+msgstr "…Talihsizliği, böyle bir zihne sahipken bile bir ahlak duygusu taşımasıydı."
+
+#: 桜ルート十日目-31.ks:180
+msgctxt "page16.0"
+msgid "The child understood at a young age that he was not in accord with the world, and he tried his best to overcome it."
+msgstr "Çocuk, küçük yaşta dünyayla uyumlu olmadığını anladı ve bunu aşmak için elinden geleni yaptı."
+
+#: 桜ルート十日目-31.ks:181
+msgctxt "page16.1"
+msgid "He did not surrender to his condition by indulging in twisted pleasure."
+msgstr "Çarpık hazlara dalarak durumuna teslim olmadı."
+
+#: 桜ルート十日目-31.ks:182
+msgctxt "page16.2"
+msgid "He tried to save himself, one who could not find happiness in any normal way, by turning himself into a normal person."
+msgstr "Normal hiçbir yolla mutluluk bulamayan kendisini, normal bir insana dönüştürerek kurtarmaya çalıştı."
+
+#: 桜ルート十日目-31.ks:186
+msgctxt "page17.0"
+msgid "And the path was his creed; to become a priest and preach life like his father."
+msgstr "Ve yol, inancıydı; babası gibi rahip olup yaşamı vaaz etmek."
+
+#: 桜ルート十日目-31.ks:188
+msgctxt "page17.1"
+msgid "[line4]It is said that God forgives everything."
+msgstr "[line4]Tanrı'nın her şeyi bağışladığı söylenir."
+
+#: 桜ルート十日目-31.ks:190
+msgctxt "page17.2"
+msgid "So he thought God would even save someone “who is not born with it” like himself."
+msgstr "Bu yüzden Tanrı'nın kendisi gibi “bununla doğmamış” birini bile kurtaracağını düşündü."
+
+#: 桜ルート十日目-31.ks:194
+msgctxt "page18.0"
+msgid "But the result was tragic."
+msgstr "Ama sonuç trajikti."
+
+#: 桜ルート十日目-31.ks:195
+msgctxt "page18.1"
+msgid "He abode by the rules of God, followed the law, and lived modestly, but he could not find any pleasure greater than the pain of others."
+msgstr "Tanrı'nın kurallarına uydu, yasaya uydu, alçakgönüllü yaşadı ama başkalarının acısından daha büyük bir haz bulamadı."
+
+#: 桜ルート十日目-31.ks:196
+msgctxt "page18.2"
+msgid "He believed in the church’s teaching that forbade immorality, yet immorality was all he had."
+msgstr "Ahlaksızlığı yasaklayan kilisenin öğretisine inandı, yine de elinde yalnızca ahlaksızlık vardı."
+
+#: 桜ルート十日目-31.ks:200
+msgctxt "page19.0"
+msgid "But there was no anguish there."
+msgstr "Ama orada ıstırap yoktu."
+
+#: 桜ルート十日目-31.ks:201
+msgctxt "page19.1"
+msgid "From the beginning, he sought after something that did not exist."
+msgstr "Baştan beri var olmayan bir şeyin peşindeydi."
+
+#: 桜ルート十日目-31.ks:202
+msgctxt "page19.2"
+msgid "He did not lose something he had, so there was no reason for him to grieve."
+msgstr "Sahip olduğu bir şeyi kaybetmemişti, bu yüzden yas tutması için bir sebep yoktu."
+
+#: 桜ルート十日目-31.ks:203
+msgctxt "page19.3"
+msgid "The only thing that concerned the priest as he matured was the question “why?”"
+msgstr "Rahibi olgunlaşırken ilgilendiren tek şey “neden?” sorusuydu."
+
+#: 桜ルート十日目-31.ks:207
+msgctxt "page20.0"
+msgid "Yes[line3]at every crossroads of his life."
+msgstr "Evet[line3]hayatının her dönemecinde."
+
+#: 桜ルート十日目-31.ks:209
+msgctxt "page20.1"
+msgid "The pleasure of committing crimes."
+msgstr "Suç işlemenin hazzı."
+
+#: 桜ルート十日目-31.ks:210
+msgctxt "page20.2"
+msgid "One could understand if he reveled in his own corruption, satisfying his urges by committing crimes himself."
+msgstr "Kendi yozlaşmasında coşup arzularını bizzat suç işleyerek tatmin etseydi anlaşılabilirdi."
+
+#: 桜ルート十日目-31.ks:212
+msgctxt "page20.3"
+msgid "Wealth gained from evil deeds."
+msgstr "Kötü işlerle kazanılan servet."
+
+#: 桜ルート十日目-31.ks:213
+msgctxt "page20.4"
+msgid "It would make sense if he entrapped others out of greed and obtained wealth."
+msgstr "Açgözlülükle başkalarını tuzağa düşürüp servet elde etseydi mantıklı olurdu."
+
+#: 桜ルート十日目-31.ks:217
+msgctxt "page21.0"
+msgid "But."
+msgstr "Ama."
+
+#: 桜ルート十日目-31.ks:218
+msgctxt "page21.1"
+msgid "What was wrong with him to not even have the option of turning from good to evil?"
+msgstr "İyiden kötüye dönme seçeneği bile olmaması, onda nasıl bir terslikti?"
+
+#: 桜ルート十日目-31.ks:220
+msgctxt "page21.2"
+msgid "Who could possibly be born a defective being and end his life still detached from the world?"
+msgstr "Kusurlu bir varlık olarak doğup yaşamını dünyadan kopuk bitirmek kimin başına gelebilir?"
+
+#: 桜ルート十日目-31.ks:221
+msgctxt "page21.3"
+msgid "Do they not come into this world with the premise that they harm the world?"
+msgstr "Dünyaya zarar verecekleri öncülüyle mi doğuyorlar?"
+
+#: 桜ルート十日目-31.ks:225
+msgctxt "page22.0"
+msgid "Call of good sense."
+msgstr "Sağduyunun çağrısı."
+
+#: 桜ルート十日目-31.ks:226
+msgctxt "page22.1"
+msgid "Acknowledgment of morals."
+msgstr "Ahlakın tanınması."
+
+#: 桜ルート十日目-31.ks:227
+msgctxt "page22.2"
+msgid "Trial of justice."
+msgstr "Adaletin yargılanması."
+
+#: 桜ルート十日目-31.ks:228
+msgctxt "page22.3"
+msgid "Every one of these conclude that evil should not exist."
+msgstr "Bunların hepsi kötülüğün var olmaması gerektiği sonucuna varıyor."
+
+#: 桜ルート十日目-31.ks:230
+msgctxt "page22.4"
+msgid "[line4]But what about it?"
+msgstr "[line4]Peki ya ondan ne?"
+
+#: 桜ルート十日目-31.ks:232
+msgctxt "page22.5"
+msgid "If it should not exist, why are such things created?"
+msgstr "Var olmaması gerekiyorsa neden böyle şeyler yaratılıyor?"
+
+#: 桜ルート十日目-31.ks:236
+msgctxt "page23.0"
+msgid "[line3]That is right."
+msgstr "[line3]Doğru."
+
+#: 桜ルート十日目-31.ks:238
+msgctxt "page23.1"
+msgid "If one has a deficiency, one should not be born."
+msgstr "Eksiği olan doğmamalı."
+
+#: 桜ルート十日目-31.ks:240
+msgctxt "page23.2"
+msgid "The world hates evil and removes the faults."
+msgstr "Dünya kötülükten nefret eder ve kusurları ortadan kaldırır."
+
+#: 桜ルート十日目-31.ks:241
+msgctxt "page23.3"
+msgid "But something that was never wanted was given life."
+msgstr "Ama hiç istenmeyen bir şeye hayat verildi."
+
+#: 桜ルート十日目-31.ks:242
+msgctxt "page23.4"
+msgid "There are beings that exist to be hated and die."
+msgstr "Nefret edilip ölmek için var olan varlıklar var."
+
+#: 桜ルート十日目-31.ks:251
+msgctxt "page24.0"
+msgid "[line4]The man inquired where the crime was."
+msgstr "[line4]Adam, suçun nerede olduğunu sordu."
+
+#: 桜ルート十日目-31.ks:255
+msgctxt "page25.0"
+msgid "His reward for years of anguish and blind devotion was not salvation."
+msgstr "Yıllarca süren ıstırabının ve körü körüne adanmışlığının ödülü kurtuluş olmadı."
+
+#: 桜ルート十日目-31.ks:257
+msgctxt "page25.1"
+msgid "Just… “why?”"
+msgstr "Sadece… “neden?”"
+
+#: 桜ルート十日目-31.ks:259
+msgctxt "page25.2"
+msgid "It is a pure question, and also anger towards something unknown."
+msgstr "Bu saf bir soru ve aynı zamanda bilinmeyen bir şeye duyulan öfke."
+
+#. ses: sak1031_gil_0030  (Gilgamesh)
+#: 桜ルート十日目-31.ks:272
+msgctxt "page26.0"
+msgid "“Then why did you become a Master? You do not need the Holy Grail if you have no wish.”"
+msgstr "“O halde neden Efendi oldun? Dileğin yoksa Kutsal Kaseye ihtiyacın yok.”"
+
+#: 桜ルート十日目-31.ks:273
+msgctxt "page26.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-31.ks:275
+msgctxt "page26.2"
+msgid "The inquiring words bring him back to the present."
+msgstr "Sorgulayan sözler onu şimdiki zamana geri getiriyor."
+
+#: 桜ルート十日目-31.ks:276
+msgctxt "page26.3"
+msgid "The priest[line3]Kotomine Kirei nods in self-derision."
+msgstr "Rahip[line3]Kotomine Kirei, kendisiyle alay ederek başını sallıyor."
+
+#. ses: sak1031_kot_0030  (Kotomine)
+#: 桜ルート十日目-31.ks:281
+msgctxt "page27.0"
+msgid "“I did not need the Holy Grail. I was just interested in what was inside it."
+msgstr "“Kutsal Kaseye ihtiyacım yoktu. Sadece içindekini merak ediyordum."
+
+#. ses: sak1031_kot_0040  (Kotomine)
+#: 桜ルート十日目-31.ks:283
+msgctxt "page27.1"
+msgid "I sought the Holy Grail ten years ago because it tried to exist."
+msgstr "On yıl önce Kutsal Kaseyi, var olmaya çalıştığı için aradım."
+
+#. ses: sak1031_kot_0050  (Kotomine)
+#: 桜ルート十日目-31.ks:285
+msgctxt "page27.2"
+msgid "No matter what it may be, I bless anything that tries to come into existence. That is my job.”"
+msgstr "Ne olursa olsun, var olmaya çalışan her şeyi kutsarım. Benim işim bu.”"
+
+#. ses: sak1031_gil_0040  (Gilgamesh)
+#: 桜ルート十日目-31.ks:290
+msgctxt "page28.0"
+msgid "“Hah. Is that the case even if you have no interest in what is born?”"
+msgstr "“Hah. Doğan şeye ilgin olmasa bile mi?”"
+
+#. ses: sak1031_kot_0060  (Kotomine)
+#: 桜ルート十日目-31.ks:292
+msgctxt "page28.1"
+msgid "“…Of course. Even in the last Holy Grail War, I was not interested in the Holy Grail or its contents. All I had back then was hatred towards a person who was the exact opposite of me.”"
+msgstr "“…Elbette. Son Kutsal Kase Savaşı'nda bile Kutsal Kaseye ya da içindekine ilgim yoktu. O zaman sahip olduğum tek şey, tam zıddım olan bir insana duyduğum nefretti.”"
+
+#: 桜ルート十日目-31.ks:296
+msgctxt "page29.0"
+msgid "But the priest ponders."
+msgstr "Ama rahip düşünüyor."
+
+#: 桜ルート十日目-31.ks:297
+msgctxt "page29.1"
+msgid "He can only find pleasure in others’ suffering, but he is interested in the end of this Holy Grail War."
+msgstr "Yalnızca başkalarının acısında haz bulabiliyor ama bu Kutsal Kase Savaşı'nın sonuyla ilgileniyor."
+
+#: 桜ルート十日目-31.ks:298
+msgctxt "page29.2"
+msgid "Zouken’s actions behind the scenes."
+msgstr "Zouken'in perde arkasındaki eylemleri."
+
+#: 桜ルート十日目-31.ks:299
+msgctxt "page29.3"
+msgid "Another Holy Grail that is about to be born."
+msgstr "Doğmak üzere olan bir başka Kutsal Kase."
+
+#: 桜ルート十日目-31.ks:300
+msgctxt "page29.4"
+msgid "Someone called “all evils of this world” was brought into existence by the people, but not wanted by the people."
+msgstr "“Bu dünyanın tüm kötülükleri” denen biri insanlar tarafından var edildi ama insanlar tarafından istenmedi."
+
+#: 桜ルート十日目-31.ks:302
+msgctxt "page29.5"
+msgid "If it would conceive such a thing, maybe that is[line4]"
+msgstr "Böyle bir şeyi tasarlayabiliyorsa, belki de bu[line4]"
+
+#. ses: sak1031_kot_0070  (Kotomine)
+#: 桜ルート十日目-31.ks:307
+msgctxt "page30.0"
+msgid "“[line4]The whereabouts of good and evil. Something that was stuffed in the shell, but never hatched.”"
+msgstr "“[line4]İyinin ve kötünün bulunduğu yer. Kabuğa doldurulmuş ama hiç çatlamamış bir şey.”"
+
+#: 桜ルート十日目-31.ks:309
+msgctxt "page30.1"
+msgid "The Holy Grail cannot give answers."
+msgstr "Kutsal Kase cevap veremez."
+
+#: 桜ルート十日目-31.ks:310
+msgctxt "page30.2"
+msgid "The wish-granting machine fulfills its owner’s desire."
+msgstr "Dilek yerine getiren makine sahibinin arzusunu yerine getirir."
+
+#: 桜ルート十日目-31.ks:311
+msgctxt "page30.3"
+msgid "So no revelation can be obtained even if someone without a wish obtains it."
+msgstr "Bu yüzden dileği olmayan biri onu elde etse bile hiçbir vahiy edinilemez."
+
+#: 桜ルート十日目-31.ks:313
+msgctxt "page30.4"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#. ses: sak1031_kot_0080  (Kotomine)
+#: 桜ルート十日目-31.ks:318
+msgctxt "page31.0"
+msgid "“What if I do not ask for answers, but instead create something from the Holy Grail that can give the answer?”"
+msgstr "“Ya cevap istemezsem, bunun yerine Kutsal Kaseden cevabı verebilecek bir şey yaratırsam?”"
+
+#. ses: sak1031_gil_0050  (Gilgamesh)
+#: 桜ルート十日目-31.ks:320
+msgctxt "page31.1"
+msgid "“What…?”"
+msgstr "“Ne…?”"
+
+#: 桜ルート十日目-31.ks:322
+msgctxt "page31.2"
+msgid "The man narrows his eyes."
+msgstr "Adam gözlerini kısıyor."
+
+#: 桜ルート十日目-31.ks:323
+msgctxt "page31.3"
+msgid "The priest is smiling in front of the statue."
+msgstr "Rahip heykelin önünde gülümsüyor."
+
+#. ses: sak1031_gil_0060  (Gilgamesh)
+#: 桜ルート十日目-31.ks:326
+msgctxt "page31.4"
+msgid "“[line6]Kotomine.”"
+msgstr "“[line6]Kotomine.”"
+
+#: 桜ルート十日目-31.ks:328
+msgctxt "page31.5"
+msgid "That smile is that of a dying woman."
+msgstr "O gülümseme ölmekte olan bir kadının gülümsemesi."
+
+#: 桜ルート十日目-31.ks:329
+msgctxt "page31.6"
+msgid "That expression is worn by a man with no interest or desire."
+msgstr "O ifadeyi ilgisi ve arzusu olmayan bir adam taşıyor."
+
+#. ses: sak1031_kot_0090  (Kotomine)
+#: 桜ルート十日目-31.ks:334
+msgctxt "page32.0"
+msgid "“…The answer should come soon. If this question is a blasphemy to God…”"
+msgstr "“…Cevap yakında gelmeli. Bu soru Tanrı'ya bir küfürse…”"
+
+#: 桜ルート十日目-31.ks:336
+msgctxt "page32.1"
+msgid "His eyes aren’t showing joy."
+msgstr "Gözleri sevinç göstermiyor."
+
+#: 桜ルート十日目-31.ks:337
+msgctxt "page32.2"
+msgid "The priest, like an angel that fell to the ground…"
+msgstr "Rahip, yeryüzüne düşmüş bir melek gibi…"
+
+#. ses: sak1031_kot_0100  (Kotomine)
+#: 桜ルート十日目-31.ks:340
+msgctxt "page32.3"
+msgid "“[line3]I shall pledge before God."
+msgstr "“[line3]Tanrı'nın huzurunda yemin ederim."
+
+#. ses: sak1031_kot_0110  (Kotomine)
+#: 桜ルート十日目-31.ks:342
+msgctxt "page32.4"
+msgid "With all my might, I shall question the Lord even unto death[line4]”"
+msgstr "Bütün gücümle, ölüme kadar Rab'bi sorgulayacağım[line4]”"
+
+#: 桜ルート十日目-31.ks:344
+msgctxt "page32.5"
+msgid "…Looks up at the distant sky with cursing eyes."
+msgstr "…Lanetli gözlerle uzaktaki gökyüzüne bakıyor."
+

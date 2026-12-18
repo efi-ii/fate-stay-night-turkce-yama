@@ -1,0 +1,325 @@
+# Fate/stay night Realta Nua - セイバールート二日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート二日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート二日目-00.ks:14
+msgctxt "page0.0"
+msgid "…My awakening is dark."
+msgstr "…Uyanışım karanlık."
+
+#: セイバールート二日目-00.ks:15
+msgctxt "page0.1"
+msgid "Perhaps I just don’t dream much, but unless something really special happens, I always seem to have the same dream."
+msgstr "Belki de sadece pek rüya görmüyorumdur ama gerçekten özel bir şey olmadıkça hep aynı rüyayı görüyor gibiyim."
+
+#: セイバールート二日目-00.ks:20
+msgctxt "page1.0"
+msgid "…What I imagine are swords."
+msgstr "…Hayal ettiğim şey kılıçlar."
+
+#: セイバールート二日目-00.ks:21
+msgctxt "page1.1"
+msgid "I don’t know why it is, but this is the only thing that comes into my mind."
+msgstr "Nedenini bilmiyorum ama aklıma gelen tek şey bu."
+
+#: セイバールート二日目-00.ks:22
+msgctxt "page1.2"
+msgid "There’s no meaning or reason to it."
+msgstr "Bunun bir anlamı ya da sebebi yok."
+
+#: セイバールート二日目-00.ks:23
+msgctxt "page1.3"
+msgid "It may just be one of the aspects making up Emiya Shirou."
+msgstr "Emiya Shirou’yu oluşturan yönlerden biri olabilir sadece."
+
+#: セイバールート二日目-00.ks:32
+msgctxt "page2.0"
+msgid "There are no dreams to dream."
+msgstr "Görülecek rüyalar yok."
+
+#: セイバールート二日目-00.ks:33
+msgctxt "page2.1"
+msgid "The only things I recall from sleep are things I was taught a long time ago."
+msgstr "Uykudan hatırladığım tek şeyler çok uzun zaman önce bana öğretilenler."
+
+#: セイバールート二日目-00.ks:34
+msgctxt "page2.2"
+msgid "For example, about magi."
+msgstr "Örneğin büyücüler hakkında."
+
+#: セイバールート二日目-00.ks:35
+msgctxt "page2.3"
+msgid "Even if I’m an amateur, if I’m a magus, it’s only natural for me to understand the kind of world I live in."
+msgstr "Amatör olsam da bir büyücüysem yaşadığım dünyanın nasıl bir yer olduğunu anlamam gayet doğal."
+
+#: セイバールート二日目-00.ks:39
+msgctxt "page3.0"
+msgid "[line3]To put it simply, a magus is an exception in conflict with modern society."
+msgstr "[line3]Basitçe söylemek gerekirse bir büyücü, modern toplumla çatışan bir istisnadır."
+
+#: セイバールート二日目-00.ks:41
+msgctxt "page3.1"
+msgid "Frankly speaking, a magus is an exception who deviates from modern society."
+msgstr "Açıkça söylemek gerekirse bir büyücü, modern toplumdan sapan bir istisnadır."
+
+#: セイバールート二日目-00.ks:43
+msgctxt "page3.2"
+msgid "But even exceptions must band together to survive."
+msgstr "Ama istisnalar bile hayatta kalmak için bir araya gelmek zorundadır."
+
+#: セイバールート二日目-00.ks:44
+msgctxt "page3.3"
+msgid "Father told me that the group of magi is called the “Magic Association”."
+msgstr "Babam bana büyücü topluluğuna “Büyücü Birliği” dendiğini söylemişti."
+
+#: セイバールート二日目-00.ks:45
+msgctxt "page3.4"
+msgid "…He also said that I shouldn’t associate with them."
+msgstr "…Onlarla ilişki kurmamam gerektiğini de söylemişti."
+
+#: セイバールート二日目-00.ks:48
+msgctxt "page4.0"
+msgid "The[if exp=sf.gtext=='classic'] group called the[endif] Magic Association hides magic and organizes magi."
+msgstr "Büyücü Birliği[if exp=sf.gtext=='classic'] denen topluluk[endif] büyüyü gizler ve büyücüleri örgütler."
+
+#: セイバールート二日目-00.ks:49
+msgctxt "page4.1"
+msgid "They basically keep watch to see that magi do not affect society with magic, but the strange part is that they do not prohibit misuse of magic."
+msgstr "Esasen büyücülerin büyüyle topluma etki etmemesini gözetirler ama garip olan, büyünün kötüye kullanılmasını yasaklamamaları."
+
+#: セイバールート二日目-00.ks:52
+msgctxt "page5.0"
+msgid "According to Kiritsugu, the Magic Association is only interested in the concealment of magic."
+msgstr "Kiritsugu’ya göre Büyücü Birliği yalnızca büyünün gizli tutulmasıyla ilgileniyor."
+
+#: セイバールート二日目-00.ks:53
+msgctxt "page5.1"
+msgid "Even if a magus carries out his research at the expense of the lives of many ordinary people, the Magic Association will not punish him."
+msgstr "Bir büyücü araştırmasını çok sayıda sıradan insanın hayatı pahasına yürütse bile Büyücü Birliği onu cezalandırmaz."
+
+#: セイバールート二日目-00.ks:54
+msgctxt "page5.2"
+msgid "Their priority is that magic should not become public, so they do not ban magic."
+msgstr "Önceliği büyünün kamuya açık hâle gelmemesi, o yüzden büyüyü yasaklamıyorlar."
+
+#: セイバールート二日目-00.ks:55
+msgctxt "page5.3"
+msgid "So, they’re crazy people who think you can do anything as long as you don’t get caught."
+msgstr "Yani yakalanmadığın sürece her şeyi yapabileceğini düşünen delilerdir."
+
+#: セイバールート二日目-00.ks:58
+msgctxt "page6.0"
+msgid "Anyway, the surveillance of the Magic Association is thorough."
+msgstr "Her neyse, Büyücü Birliği’nin gözetimi çok kapsamlı."
+
+#: セイバールート二日目-00.ks:59
+msgctxt "page6.1"
+msgid "Most magical research would cost the lives of ordinary people, and as a result, the existence of magic would become public."
+msgstr "Çoğu büyü araştırması sıradan insanların hayatına mal olur ve sonuçta büyünün varlığı açığa çıkar."
+
+#: セイバールート二日目-00.ks:60
+msgctxt "page6.2"
+msgid "So, the Association does not allow research that would harm society."
+msgstr "O yüzden Birlik topluma zarar verecek araştırmalara izin vermez."
+
+#: セイバールート二日目-00.ks:63
+msgctxt "page7.0"
+msgid "So magi stay at home and research quietly, while the normal world carries on unmolested."
+msgstr "Yani büyücüler evlerinde oturup sessizce araştırma yapar, normal dünya da rahatsız edilmeden devam eder."
+
+#: セイバールート二日目-00.ks:64
+msgctxt "page7.1"
+msgid "Hence, magi only try to hide themselves to escape the Association."
+msgstr "Dolayısıyla büyücüler yalnızca Birlik’ten kaçmak için kendilerini saklamaya çalışır."
+
+#: セイバールート二日目-00.ks:65
+msgctxt "page7.2"
+msgid "…So perhaps, I just don’t know it and a magus lives in this town."
+msgstr "…Yani belki de ben bilmiyorum ve bu kasabada bir büyücü yaşıyor."
+
+#: セイバールート二日目-00.ks:68
+msgctxt "page8.0"
+msgid "I hear Fuyuki City is a spiritually excellent area."
+msgstr "Fuyuki Şehri’nin ruhsal açıdan mükemmel bir bölge olduğunu duydum."
+
+#: セイバールート二日目-00.ks:69
+msgctxt "page8.1"
+msgid "Such an area always has a distinguished magus with a history."
+msgstr "Böyle bir bölgede her zaman köklü, seçkin bir büyücü olur."
+
+#: セイバールート二日目-00.ks:70
+msgctxt "page8.2"
+msgid "They are called the “Second Owner”, an elite, and the Association entrusts the area to them."
+msgstr "Onlara “Toprak Sahibi” denir, bir seçkindir ve Birlik bölgeyi onlara emanet eder."
+
+#: セイバールート二日目-00.ks:71
+msgctxt "page8.3"
+msgid "Magi who would live in the area must visit them and obtain their permission to construct a workshop."
+msgstr "Bölgede yaşayacak büyücüler onları ziyaret edip atölye kurmak için izinlerini almak zorundadır."
+
+#: セイバールート二日目-00.ks:74
+msgctxt "page9.0"
+msgid "…Looking at it like that, we’re thieves living here without the permission of the landlord."
+msgstr "…Böyle bakınca, burada ev sahibinin izni olmadan yaşayan hırsızlarız."
+
+#: セイバールート二日目-00.ks:75
+msgctxt "page9.1"
+msgid "Father was an outlaw who cut his ties with the Association and moved here without the consent of the administrator of Fuyuki."
+msgstr "Babam, Birlik’le bağlarını koparıp Fuyuki’nin yöneticisinin onayı olmadan buraya taşınmış bir kanun kaçağıydı."
+
+#: セイバールート二日目-00.ks:78
+msgctxt "page10.0"
+msgid "The Owner doesn’t know that Emiya Kiritsugu was a magus[if exp=sf.gtext!='realta'], and Kiritsugu didn’t know who the Owner was[endif]."
+msgstr "Toprak Sahibi, Emiya Kiritsugu’nun bir büyücü olduğunu bilmiyor[if exp=sf.gtext!='realta'], Kiritsugu da Toprak Sahibi’nin kim olduğunu bilmiyordu[endif]."
+
+#: セイバールート二日目-00.ks:79
+msgctxt "page10.1"
+msgid "With reasoning like that, I think our position is ambiguous."
+msgstr "Böyle bir mantıkla konumumuzun belirsiz olduğunu düşünüyorum."
+
+#: セイバールート二日目-00.ks:82
+msgctxt "page11.0"
+msgid "Father, the real magus, has passed away."
+msgstr "Gerçek büyücü olan Babam vefat etti."
+
+#: セイバールート二日目-00.ks:83
+msgctxt "page11.1"
+msgid "And I, his son and pupil, don’t know the Magic Association and have not the skill to be a magus."
+msgstr "Ben ise onun oğlu ve öğrencisi olarak Büyücü Birliği’ni bilmiyorum ve büyücü olacak yeteneğim yok."
+
+#: セイバールート二日目-00.ks:84
+msgctxt "page11.2"
+msgid "…From the Association’s point of view, they would want to catch an amateur like me doing things, but I’ve seen no movement yet."
+msgstr "…Birlik’in bakış açısından benim gibi bir amatörü iş çevirirken yakalamak isterlerdi ama henüz bir hareket görmedim."
+
+#: セイバールート二日目-00.ks:85
+msgctxt "page11.3"
+msgid "No, I’ve heard that Japan is relatively hidden from the eyes of the Association, so I think I’ve just not been found out."
+msgstr "Hayır, Japonya’nın Birlik’in gözlerinden görece gizli olduğunu duydum, o yüzden sadece fark edilmemişimdir."
+
+#: セイバールート二日目-00.ks:93
+msgctxt "page12.0"
+msgid "[line3]But that doesn’t mean I can let my guard down."
+msgstr "[line3]Ama bu, gardımı indirebileceğim anlamına gelmiyor."
+
+#: セイバールート二日目-00.ks:95
+msgctxt "page12.1"
+msgid "People say that the eyes of the Association are everywhere. On top of that, if you commit a crime with magic, the heretic hunters of the church will come after you."
+msgstr "İnsanlar Birlik’in gözlerinin her yerde olduğunu söyler. Üstelik büyüyle suç işlersen kilisenin sapkın avcıları peşine düşer."
+
+#: セイバールート二日目-00.ks:96
+msgctxt "page12.2"
+msgid "…That just means that whatever you use magic for, lack of care will create enemies."
+msgstr "…Bu, büyüyü ne için kullanırsan kullan, dikkatsizliğin düşman yaratacağı anlamına geliyor."
+
+#: セイバールート二日目-00.ks:97
+msgctxt "page12.3"
+msgid "I, Emiya Shirou, just have to study independently, taking that into account[line4]"
+msgstr "Ben, Emiya Shirou, bunu hesaba katarak bağımsız çalışmalıyım[line4]"
+
+#. ses: sav0200_shi_0000  (Shirou)
+#: セイバールート二日目-00.ks:108
+msgctxt "page13.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: セイバールート二日目-00.ks:109
+msgctxt "page13.1"
+msgid "I wake up to see the sun shining in through the window."
+msgstr "Pencereden giren güneş ışığıyla uyanıyorum."
+
+#: セイバールート二日目-00.ks:110
+msgctxt "page13.2"
+msgid "The sun may have just risen as it’s still a bit dark outside."
+msgstr "Dışarısı hâlâ biraz karanlık olduğuna göre güneş yeni doğmuş olabilir."
+
+#. ses: sav0200_shi_0010  (Shirou)
+#: セイバールート二日目-00.ks:112
+msgctxt "page13.3"
+msgid "“…Hm. I’m really not good in the mornings.”"
+msgstr "“…Hm. Sabahları gerçekten iyi değilim.”"
+
+#: セイバールート二日目-00.ks:113
+msgctxt "page13.4"
+msgid "I get up, trying not to be defeated by the morning chill, and quickly fold up my futon."
+msgstr "Sabah soğuğuna yenilmemeye çalışarak kalkıp futonumu hızla katlıyorum."
+
+#: セイバールート二日目-00.ks:116
+msgctxt "page14.0"
+msgid "It’s five thirty."
+msgstr "Saat beş buçuk."
+
+#: セイバールート二日目-00.ks:117
+msgctxt "page14.1"
+msgid "One of my strengths is waking up at this time, no matter how late I go to sleep. I do sometimes make mistakes and wake up late like yesterday, but I usually wake up early."
+msgstr "Ne kadar geç yatarsam yatayım bu saatte uyanabilmek güçlü yanlarımdan biri. Dün olduğu gibi bazen hata yapıp geç uyanıyorum ama genelde erken kalkarım."
+
+#: セイバールート二日目-00.ks:120
+msgctxt "page14.2"
+msgid "I think alarm clocks are degenerate, so I haven’t used one since I was a kid."
+msgstr "Çalar saatlerin yozlaşmış olduğunu düşünüyorum, o yüzden çocukluğumdan beri kullanmadım."
+
+#. ses: sav0200_shi_0020  (Shirou)
+#: セイバールート二日目-00.ks:125
+msgctxt "page15.0"
+msgid "“Alright, breakfast…”"
+msgstr "“Pekâlâ, kahvaltı…”"
+
+#: セイバールート二日目-00.ks:126
+msgctxt "page15.1"
+msgid "Since I let Sakura do all the work yesterday, I have to return the favor this morning."
+msgstr "Dün bütün işi Sakura’ya yaptırdığım için bu sabah iyiliğini ödemem gerekiyor."
+
+#: セイバールート二日目-00.ks:127
+msgctxt "page15.2"
+msgid "I should finish preparing before Sakura arrives."
+msgstr "Sakura gelmeden hazırlığı bitirmeliyim."
+
+#: セイバールート二日目-00.ks:134
+msgctxt "page16.0"
+msgid "I cook rice and make some miso soup."
+msgstr "Pilav pişirip biraz miso çorbası yapıyorum."
+
+#: セイバールート二日目-00.ks:135
+msgctxt "page16.1"
+msgid "It was radish and carrot yesterday, so I make onion and potato miso soup today."
+msgstr "Dün turp ve havuçtu, bugün soğanlı patatesli miso çorbası yapıyorum."
+
+#: セイバールート二日目-00.ks:136
+msgctxt "page16.2"
+msgid "I also make the usual broth egg and broth boil, and I’m done."
+msgstr "Her zamanki et suyu yumurtasını ve et suyu haşlamasını da yapıp işimi bitiriyorum."
+
+#: セイバールート二日目-00.ks:137
+msgctxt "page16.3"
+msgid "I cut and salt the saury, and stop just before cooking it."
+msgstr "Palamutu kesip tuzluyorum ve pişirmeden hemen önce duruyorum."
+
+#. ses: sav0200_shi_0030  (Shirou)
+#: セイバールート二日目-00.ks:141
+msgctxt "page17.0"
+msgid "“All right, that should do.”"
+msgstr "“Tamam, bu yeter.”"
+
+#: セイバールート二日目-00.ks:143
+msgctxt "page17.1"
+msgid "It’s almost six o’clock."
+msgstr "Saat neredeyse altı."
+
+#: セイバールート二日目-00.ks:144
+msgctxt "page17.2"
+msgid "I finished earlier than expected, so I have some extra time."
+msgstr "Beklediğimden erken bitirdim, biraz fazladan vaktim var."
+
+#: セイバールート二日目-00.ks:145
+msgctxt "page17.3"
+msgid "So, what should I do?"
+msgstr "Peki, ne yapsam?"
+

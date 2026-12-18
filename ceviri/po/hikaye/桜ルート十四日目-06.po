@@ -1,0 +1,963 @@
+# Fate/stay night Realta Nua - 桜ルート十四日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十四日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十四日目-06.ks:17
+msgctxt "page0.0"
+msgid "The girl is looking up at the sky."
+msgstr "Kız gökyüzüne bakıyor."
+
+#: 桜ルート十四日目-06.ks:18
+msgctxt "page0.1"
+msgid "The gray sunlight dulls her silver hair and red eyes."
+msgstr "Gri güneş ışığı gümüş saçlarını ve kırmızı gözlerini donuklaştırıyor."
+
+#. ses: sak1406_iri_0000  (Illya)
+#: 桜ルート十四日目-06.ks:21
+msgctxt "page0.2"
+msgid "“…Yeah. I have to tell Shirou once he comes home.”"
+msgstr "“…Evet. Shirou eve gelince ona söylemeliyim.”"
+
+#: 桜ルート十四日目-06.ks:23
+msgctxt "page0.3"
+msgid "Illyasviel talks to herself."
+msgstr "Illyasviel kendi kendine konuşuyor."
+
+#: 桜ルート十四日目-06.ks:27
+msgctxt "page1.0"
+msgid "The Emiya household is quiet."
+msgstr "Emiya evi sessiz."
+
+#: 桜ルート十四日目-06.ks:28
+msgctxt "page1.1"
+msgid "Shirou and Rin went to find Sakura."
+msgstr "Shirou ve Rin, Sakura’yı bulmaya gitti."
+
+#: 桜ルート十四日目-06.ks:29
+msgctxt "page1.2"
+msgid "Rider, naturally, is nowhere to be seen, leaving Illya as the only one here."
+msgstr "Rider doğal olarak ortalıkta yok ve Illya burada tek başına."
+
+#. ses: sak1406_iri_0010  (Illya)
+#: 桜ルート十四日目-06.ks:32
+msgctxt "page1.3"
+msgid "“[line3]The giant cavern. The promised land built two hundred years ago. From the feel of it, it’s already activated.”"
+msgstr "“[line3]Dev mağara. İki yüz yıl önce inşa edilen vaat edilmiş topraklar. Hissettiğime göre çoktan etkinleşti.”"
+
+#: 桜ルート十四日目-06.ks:34
+msgctxt "page1.4"
+msgid "This is the fifth Holy Grail War in Fuyuki."
+msgstr "Bu, Fuyuki’deki beşinci Kutsal Kase Savaşı."
+
+#: 桜ルート十四日目-06.ks:35
+msgctxt "page1.5"
+msgid "The Holy Grail has been summoned into different places each time, but it has returned to the original site for this war."
+msgstr "Kutsal Kase her seferinde farklı yerlere çağrıldı ama bu savaşta asıl yere geri döndü."
+
+#: 桜ルート十四日目-06.ks:39
+msgctxt "page2.0"
+msgid "It’s only natural."
+msgstr "Doğal olarak."
+
+#: 桜ルート十四日目-06.ks:40
+msgctxt "page2.1"
+msgid "They use one of the gates located at the four compass points, and move on to the next when one fails."
+msgstr "Dört pusula noktasındaki kapılardan birini kullanıyorlar ve biri başarısız olunca sonrakine geçiyorlar."
+
+#: 桜ルート十四日目-06.ks:41
+msgctxt "page2.2"
+msgid "The first was the Ryuudou Temple."
+msgstr "İlki Ryuudou Tapınağı’ydı."
+
+#: 桜ルート十四日目-06.ks:42
+msgctxt "page2.3"
+msgid "The second was the Tohsaka household."
+msgstr "İkincisi Tohsaka evi."
+
+#: 桜ルート十四日目-06.ks:43
+msgctxt "page2.4"
+msgid "The third was the church on top of the hill."
+msgstr "Üçüncüsü tepenin üzerindeki kilise."
+
+#: 桜ルート十四日目-06.ks:44
+msgctxt "page2.5"
+msgid "The fourth was that burned field."
+msgstr "Dördüncüsü o yanmış alan."
+
+#: 桜ルート十四日目-06.ks:45
+msgctxt "page2.6"
+msgid "Then this summoning returns to the site of the first."
+msgstr "Sonra bu çağırma, ilkinin bulunduğu yere dönüyor."
+
+#: 桜ルート十四日目-06.ks:46
+msgctxt "page2.7"
+msgid "The point of origin."
+msgstr "Başlangıç noktası."
+
+#: 桜ルート十四日目-06.ks:47
+msgctxt "page2.8"
+msgid "The false utopia that sets the rules of the Holy Grail War."
+msgstr "Kutsal Kase Savaşı’nın kurallarını belirleyen sahte ütopya."
+
+#. ses: sak1406_iri_0020  (Illya)
+#: 桜ルート十四日目-06.ks:52
+msgctxt "page3.0"
+msgid "“[line4]A Holy Grail filled with the souls of heroic spirits."
+msgstr "“[line4]Kahraman Ruhların ruhlarıyla dolu bir Kutsal Kase."
+
+#. ses: sak1406_iri_0030  (Illya)
+#: 桜ルート十四日目-06.ks:54
+msgctxt "page3.1"
+msgid "Using it to open the gate is the very miracle they aimed for… But I didn’t expect its contents to come out before the gate had been opened.”"
+msgstr "Kapıyı açmak için onu kullanmak, hedefledikleri mucizenin ta kendisi… Ama kapı açılmadan içindekilerin dışarı çıkacağını beklemiyordum.”"
+
+#: 桜ルート十四日目-06.ks:56
+msgctxt "page3.2"
+msgid "Illya murmurs in disbelief."
+msgstr "Illya inanamayarak mırıldanıyor."
+
+#: 桜ルート十四日目-06.ks:57
+msgctxt "page3.3"
+msgid "This is far away from the Einzbern’s dearest wish."
+msgstr "Bu, Einzbern’in en büyük dileğinden çok uzak."
+
+#: 桜ルート十四日目-06.ks:58
+msgctxt "page3.4"
+msgid "They have failed."
+msgstr "Başarısız oldular."
+
+#: 桜ルート十四日目-06.ks:59
+msgctxt "page3.5"
+msgid "The disaster that will be born is a far cry from what they wished for."
+msgstr "Doğacak felaket, dilediklerinden çok farklı."
+
+#. ses: sak1406_iri_0040  (Illya)
+#: 桜ルート十四日目-06.ks:64
+msgctxt "page4.0"
+msgid "“…I can just leave it be. My role is to open it. Nobody told me anything about closing it.”"
+msgstr "“…Kendi hâline bırakabilirim. Benim rolüm onu açmak. Kapatmakla ilgili bana kimse bir şey söylemedi.”"
+
+#: 桜ルート十四日目-06.ks:66
+msgctxt "page4.1"
+msgid "And she couldn’t possibly close it, even if she tried."
+msgstr "Ve denese bile onu kapatması mümkün değil."
+
+#: 桜ルート十四日目-06.ks:67
+msgctxt "page4.2"
+msgid "Matou Sakura excels her in ability as the Holy Grail."
+msgstr "Matou Sakura, Kutsal Kase olarak yetenekte ondan üstün."
+
+#: 桜ルート十四日目-06.ks:68
+msgctxt "page4.3"
+msgid "Einzbern’s Holy Grail cannot do anything to the gate opened by Makiri’s Holy Grail."
+msgstr "Einzbern’in Kutsal Kasesi, Makiri’nin Kutsal Kasesinin açtığı kapıya hiçbir şey yapamaz."
+
+#: 桜ルート十四日目-06.ks:69
+msgctxt "page4.4"
+msgid "Matou Zouken thinks he opened the same gate, but in reality, he opened a completely different one."
+msgstr "Matou Zouken aynı kapıyı açtığını sanıyor ama gerçekte tamamen farklı bir kapı açtı."
+
+#: 桜ルート十四日目-06.ks:70
+msgctxt "page4.5"
+msgid "The only ones aware of this are the Holy Grails: the girl and Matou Sakura."
+msgstr "Bunun farkında olanlar yalnızca Kutsal Kaseler: kız ve Matou Sakura."
+
+#. ses: sak1406_iri_0050  (Illya)
+#: 桜ルート十四日目-06.ks:75
+msgctxt "page5.0"
+msgid "“[line3]Will Shirou make it? I could run away with him if he does.”"
+msgstr "“[line3]Shirou başarabilecek mi? Başarırsa onunla kaçabilirim.”"
+
+#: 桜ルート十四日目-06.ks:77
+msgctxt "page5.1"
+msgid "She looks up at the sky."
+msgstr "Gökyüzüne bakıyor."
+
+#: 桜ルート十四日目-06.ks:78
+msgctxt "page5.2"
+msgid "The girl is wavering."
+msgstr "Kız kararsız."
+
+#: 桜ルート十四日目-06.ks:79
+msgctxt "page5.3"
+msgid "She doesn’t know whether to choose the role imposed on her or the desire born from within her."
+msgstr "Üzerine yüklenen rolü mü yoksa içinden doğan arzuyu mu seçeceğini bilmiyor."
+
+#. ses: sak1406_iri_0060  (Illya)
+#: 桜ルート十四日目-06.ks:84
+msgctxt "page6.0"
+msgid "“But Shirou. It makes no difference to the fact that I’m going to die.”"
+msgstr "“Ama Shirou. Öleceğim gerçeğini değiştirmiyor.”"
+
+#: 桜ルート十四日目-06.ks:86
+msgctxt "page6.1"
+msgid "The result is the same."
+msgstr "Sonuç aynı."
+
+#: 桜ルート十四日目-06.ks:87
+msgctxt "page6.2"
+msgid "Regardless of whether she goes to the gate as the Holy Grail or runs away, she will die."
+msgstr "Kutsal Kase olarak kapıya gitse de kaçsa da ölecek."
+
+#: 桜ルート十四日目-06.ks:88
+msgctxt "page6.3"
+msgid "Which is her true self? She asks the gray sky for an answer."
+msgstr "Gerçek kendisi hangisi? Gri gökyüzünden cevap istiyor."
+
+#: 桜ルート十四日目-06.ks:93
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-06.ks:95
+msgctxt "page7.1"
+msgid "That’s why she doesn’t notice."
+msgstr "Bu yüzden fark etmiyor."
+
+#: 桜ルート十四日目-06.ks:96
+msgctxt "page7.2"
+msgid "The person who came through the door with an “I’m home.”"
+msgstr "Kapıdan “Döndüm.” diyerek giren kişiyi."
+
+#: 桜ルート十四日目-06.ks:97
+msgctxt "page7.3"
+msgid "Did she slip through the boundary field, or did it not consider her a trespasser?"
+msgstr "Sınır Alanından mı süzüldü, yoksa alan onu davetsiz misafir olarak mı görmedi?"
+
+#: 桜ルート十四日目-06.ks:102
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-06.ks:104
+msgctxt "page8.1"
+msgid "Slowly."
+msgstr "Yavaşça."
+
+#: 桜ルート十四日目-06.ks:105
+msgctxt "page8.2"
+msgid "She moves from the living room to the yard without a sound, then reaches out to the girl sitting at the porch."
+msgstr "Oturma odasından avluya hiç ses çıkarmadan geçiyor, sonra sundurmada oturan kıza uzanıyor."
+
+#. ses: sak1406_rin_0000  (Rin)
+#: 桜ルート十四日目-06.ks:112
+msgctxt "page8.3"
+msgid "“[line3]You’re home late, Sakura. Where were you?”"
+msgstr "“[line3]Geç kalmışsın, Sakura. Neredeydin?”"
+
+#. ses: sak1406_sak_0000  (Sakura)
+#: 桜ルート十四日目-06.ks:118
+msgctxt "page9.0"
+msgid "“[line4]Nee-san…”"
+msgstr "“[line4]Nee-san…”"
+
+#: 桜ルート十四日目-06.ks:120
+msgctxt "page9.1"
+msgid "The trespasser, Matou Sakura, stops her hand."
+msgstr "Davetsiz misafir Matou Sakura elini durduruyor."
+
+#: 桜ルート十四日目-06.ks:121
+msgctxt "page9.2"
+msgid "She looks away from Illya and to Tohsaka Rin, who has been waiting for her in the yard."
+msgstr "Illya’dan gözlerini çevirip avluda onu bekleyen Tohsaka Rin’e bakıyor."
+
+#. ses: sak1406_rin_0010  (Rin)
+#: 桜ルート十四日目-06.ks:126
+msgctxt "page10.0"
+msgid "“Get away from Illya. I’ll shoot you down if you get any closer to her.”"
+msgstr "“Illya’dan uzak dur. Ona biraz daha yaklaşırsan seni vururum.”"
+
+#: 桜ルート十四日目-06.ks:127
+msgctxt "page10.1"
+msgid "Everyone here knows it’s no empty threat."
+msgstr "Buradaki herkes bunun boş bir tehdit olmadığını biliyor."
+
+#. ses: sak1406_iri_0070  (Illya)
+#: 桜ルート十四日目-06.ks:131
+msgctxt "page10.2"
+msgid "“[line4]It’s useless. Well, go ahead if it’ll satisfy you, Rin.”"
+msgstr "“[line4]Boşuna. Şey, seni tatmin edecekse devam et, Rin.”"
+
+#: 桜ルート十四日目-06.ks:138
+msgctxt "page10.3"
+msgid "Illyasviel starts walking without showing any surprise."
+msgstr "Illyasviel hiç şaşırmadan yürümeye başlıyor."
+
+#: 桜ルート十四日目-06.ks:139
+msgctxt "page10.4"
+msgid "The girl walks to the edge of the yard, as if to watch over the two’s confrontation."
+msgstr "Kız, ikisinin yüzleşmesini izlemek istercesine avlunun kenarına yürüyor."
+
+#. ses: sak1406_sak_0010  (Sakura)
+#: 桜ルート十四日目-06.ks:148
+msgctxt "page11.0"
+msgid "“…I see. You were waiting here all along, Nee-san. You knew I was coming for Illya-chan.”"
+msgstr "“…Anlıyorum. Bunca zamandır burada beni bekliyordun, Nee-san. Illya-chan’ı almaya geleceğimi biliyordun.”"
+
+#. ses: sak1406_rin_0020  (Rin)
+#: 桜ルート十四日目-06.ks:151
+msgctxt "page11.1"
+msgid "“Yeah. I don’t have a reason to save you, unlike Shirou. It was obvious that you’d come to kidnap Illya when the time came. You’ve done it once before, so I’d be foolish not to keep an eye on her.”"
+msgstr "“Evet. Shirou’nun aksine seni kurtarmak için bir sebebim yok. Zamanı geldiğinde Illya’yı kaçırmaya geleceğin belliydi. Bir kez yaptın, ona göz kulak olmasam aptallık olurdu.”"
+
+#: 桜ルート十四日目-06.ks:156
+msgctxt "page12.0"
+msgid "Sakura’s brows twitch at Shirou’s name."
+msgstr "Sakura’nın kaşları Shirou’nun adı üzerine seğiriyor."
+
+#: 桜ルート十四日目-06.ks:157
+msgctxt "page12.1"
+msgid "Showing unhappiness."
+msgstr "Memnuniyetsizlik gösteriyor."
+
+#: 桜ルート十四日目-06.ks:158
+msgctxt "page12.2"
+msgid "She shows undisguised hatred that would surprise anyone who knew her previous self."
+msgstr "Önceki hâlini tanıyan herkesi şaşırtacak, gizlenmemiş bir nefret sergiliyor."
+
+#. ses: sak1406_sak_0020  (Sakura)
+#: 桜ルート十四日目-06.ks:164
+msgctxt "page13.0"
+msgid "“…That’s terrible. You’re always like that, Nee-san. You always make fun of me. You’re beautiful, so you look down on me because I’m dirty."
+msgstr "“…Bu korkunç. Hep böylesin, Nee-san. Hep benimle dalga geçiyorsun. Sen güzelsin, ben kirli olduğum için bana tepeden bakıyorsun."
+
+#. ses: sak1406_sak_0030  (Sakura)
+#: 桜ルート十四日目-06.ks:166
+msgctxt "page13.1"
+msgid "You’re absolutely hateful. Nee-san. Am I that bad of a person?”"
+msgstr "Kesinlikle nefret edilesisin. Nee-san. O kadar kötü bir insan mıyım?”"
+
+#: 桜ルート十四日目-06.ks:168
+msgctxt "page13.2"
+msgid "Her voice contains no emotion."
+msgstr "Sesinde hiçbir duygu yok."
+
+#: 桜ルート十四日目-06.ks:169
+msgctxt "page13.3"
+msgid "The question alone should send a chill up anyone’s spine."
+msgstr "Yalnızca soru bile herkesin sırtından aşağı ürperti indirmeli."
+
+#. ses: sak1406_rin_0030  (Rin)
+#: 桜ルート十四日目-06.ks:175
+msgctxt "page14.0"
+msgid "“Of course. You’re a big idiot who gave up her chance to be saved the instant she stepped out of this house. You didn’t trust the person that Matou Sakura wanted to protect.”"
+msgstr "“Tabii ki. Bu evden adım attığı an kurtulma şansını feda eden koca bir aptalsın. Matou Sakura’nın korumak istediği kişiye güvenmedin.”"
+
+#: 桜ルート十四日目-06.ks:177
+msgctxt "page14.1"
+msgid "But Tohsaka Rin gives a firm reply."
+msgstr "Ama Tohsaka Rin kararlı bir cevap veriyor."
+
+#. ses: sak1406_sak_0040  (Sakura)
+#: 桜ルート十四日目-06.ks:183
+msgctxt "page15.0"
+msgid "“Oh[line8]”"
+msgstr "“Ah[line8]”"
+
+#: 桜ルート十四日目-06.ks:185
+msgctxt "page15.1"
+msgid "Sakura looks down."
+msgstr "Sakura aşağı bakıyor."
+
+#: 桜ルート十四日目-06.ks:186
+msgctxt "page15.2"
+msgid "As if acknowledging the truth of her mistake."
+msgstr "Sanki hatasının doğruluğunu kabul edercesine."
+
+#. ses: sak1406_sak_0050  (Sakura)
+#: 桜ルート十四日目-06.ks:191
+msgctxt "page16.0"
+msgid "“But I…”"
+msgstr "“Ama ben…”"
+
+#. ses: sak1406_rin_0040  (Rin)
+#: 桜ルート十四日目-06.ks:194
+msgctxt "page16.1"
+msgid "“Don’t say you thought it was for the best. We told you not to go outside. If you had any objections, you should’ve come and talked with us first."
+msgstr "“En iyisi olduğunu düşündüğünü söyleme. Sana dışarı çıkmamanı söyledik. Bir itirazın varsa önce gelip bizimle konuşmalıydın."
+
+#. ses: sak1406_rin_0050  (Rin)
+#: 桜ルート十四日目-06.ks:196
+msgctxt "page16.2"
+msgid "But you went without saying anything. You went alone and made the same mistake you always made."
+msgstr "Ama hiçbir şey söylemeden gittin. Tek başına gittin ve hep yaptığın aynı hatayı yaptın."
+
+#. ses: sak1406_rin_0060  (Rin)
+#: 桜ルート十四日目-06.ks:198
+msgctxt "page16.3"
+msgid "Unbelievable. People take advantage of you because you can’t do something as simple as that.”"
+msgstr "İnanılmaz. İnsanlar bu kadar basit bir şeyi yapamadığın için seni kullanıyor.”"
+
+#. ses: sak1406_sak_0060  (Sakura)
+#: 桜ルート十四日目-06.ks:208
+msgctxt "page17.0"
+msgid "“…You’re right. I was definitely like that until now."
+msgstr "“…Haklısın. Şimdiye kadar kesinlikle böyleydim."
+
+#. ses: sak1406_sak_0070  (Sakura)
+#: 桜ルート十四日目-06.ks:210
+msgctxt "page17.1"
+msgid "But Nee-san. I’m not weak anymore. You’re the one who can stay in the house now. I’ll protect Senpai.”"
+msgstr "Ama Nee-san. Artık zayıf değilim. Şimdi evde kalabilecek olan sensin. Senpai’yi ben koruyacağım.”"
+
+#: 桜ルート十四日目-06.ks:216
+msgctxt "page17.2"
+msgid "Her cold stare, the emitting ominous shadow…"
+msgstr "Soğuk bakışı, yayılan uğursuz gölge…"
+
+#. ses: sak1406_rin_0070  (Rin)
+#: 桜ルート十四日目-06.ks:223
+msgctxt "page17.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-06.ks:224
+msgctxt "page17.4"
+msgid "Realizing that it’s as she feared, Rin takes a step back."
+msgstr "Korktuğu gibi olduğunu fark eden Rin bir adım geri çekiliyor."
+
+#: 桜ルート十四日目-06.ks:234
+msgctxt "page18.0"
+msgid "[line4]Not knowing…"
+msgstr "[line4]Bilmeden…"
+
+#: 桜ルート十四日目-06.ks:235
+msgctxt "page18.1"
+msgid "That her hesitation is the last trigger that drives Matou Sakura."
+msgstr "Tereddüdünün Matou Sakura’yı harekete geçiren son tetik olduğunu."
+
+#. ses: sak1406_sak_0080  (Sakura)
+#: 桜ルート十四日目-06.ks:245
+msgctxt "page19.0"
+msgid "“…What’s wrong, Nee-san? Curling your back like that makes it look like you’re scared of me.”"
+msgstr "“…Ne oldu, Nee-san? Sırtını öyle kamburlaştırman sanki benden korkuyormuşsun gibi gösteriyor.”"
+
+#. ses: sak1406_rin_0080  (Rin)
+#: 桜ルート十四日目-06.ks:249
+msgctxt "page19.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-06.ks:251
+msgctxt "page19.2"
+msgid "It’s too late when she clucks her tongue."
+msgstr "Dilini şaklattığında artık çok geç."
+
+#: 桜ルート十四日目-06.ks:252
+msgctxt "page19.3"
+msgid "……No."
+msgstr "……Hayır."
+
+#: 桜ルート十四日目-06.ks:253
+msgctxt "page19.4"
+msgid "It’s not too late or anything."
+msgstr "Çok geç falan değil."
+
+#: 桜ルート十四日目-06.ks:254
+msgctxt "page19.5"
+msgid "When Sakura reached for Illyasviel, it was already too late."
+msgstr "Sakura, Illyasviel’e uzandığında zaten çok geçti."
+
+#. ses: sak1406_rin_0090  (Rin)
+#: 桜ルート十四日目-06.ks:260
+msgctxt "page20.0"
+msgid "“……I see. So you don’t intend to stay quietly in your room anymore?”"
+msgstr "“……Anlıyorum. Yani artık odanda sessizce kalmaya niyetin yok.”"
+
+#. ses: sak1406_sak_0090  (Sakura)
+#: 桜ルート十四日目-06.ks:263
+msgctxt "page20.1"
+msgid "“No. I won’t listen to what you say anymore.”"
+msgstr "“Hayır. Artık söylediklerini dinlemeyeceğim.”"
+
+#. ses: sak1406_sak_0100  (Sakura)
+#: 桜ルート十四日目-06.ks:277
+msgctxt "page21.0"
+msgid "“[line4]Because I’m stronger.”"
+msgstr "“[line4]Çünkü ben daha güçlüyüm.”"
+
+#: 桜ルート十四日目-06.ks:293
+msgctxt "page22.0"
+msgid "The shadow dances."
+msgstr "Gölge dans ediyor."
+
+#: 桜ルート十四日目-06.ks:294
+msgctxt "page22.1"
+msgid "Many shades of darkness emerge from the ground below Sakura and engulf the yard."
+msgstr "Sakura’nın altındaki yerden çok sayıda karanlık tonu çıkıp avluyu yutuyor."
+
+#: 桜ルート十四日目-06.ks:295
+msgctxt "page22.2"
+msgid "And from the shadow…"
+msgstr "Ve gölgenin içinden…"
+
+#. ses: sak1406_rin_0100  (Rin)
+#: 桜ルート十四日目-06.ks:298
+msgctxt "page22.3"
+msgid "“Sakura, you[line4]”"
+msgstr "“Sakura, sen[line4]”"
+
+#: 桜ルート十四日目-06.ks:304
+msgctxt "page22.4"
+msgid "…Emerges a swordsman who is contaminated in black."
+msgstr "…Siyaha bulanmış bir kılıç ustası çıkıyor."
+
+#. ses: sak1406_sak_0110  (Sakura)
+#: 桜ルート十四日目-06.ks:309
+msgctxt "page23.0"
+msgid "“Saber, capture the Holy Grail. If she tries to resist, go as rough as you like.”"
+msgstr "“Saber, Kutsal Kaseyi ele geçir. Direnmeye çalışırsa istediğin kadar sert ol.”"
+
+#: 桜ルート十四日目-06.ks:311
+msgctxt "page23.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-06.ks:314
+msgctxt "page23.2"
+msgid "Black Saber obeys without a word."
+msgstr "Kara Saber tek kelime etmeden itaat ediyor."
+
+#: 桜ルート十四日目-06.ks:315
+msgctxt "page23.3"
+msgid "…There’s no doubt about it."
+msgstr "…Hiç şüphe yok."
+
+#: 桜ルート十四日目-06.ks:316
+msgctxt "page23.4"
+msgid "What that shadow is."
+msgstr "O gölgenin ne olduğu."
+
+#: 桜ルート十四日目-06.ks:317
+msgctxt "page23.5"
+msgid "Tohsaka Rin bites her lip, seeing what kind of fate awaits a Servant swallowed by the mud."
+msgstr "Tohsaka Rin dudağını ısırıyor; çamura yutulan bir Hizmetkarı nasıl bir kaderin beklediğini görüyor."
+
+#: 桜ルート十四日目-06.ks:324
+msgctxt "page24.0"
+msgid "At that instant."
+msgstr "O anda."
+
+#. ses: sak1406_rin_0110  (Rin)
+#: 桜ルート十四日目-06.ks:344
+msgctxt "page24.1"
+msgid "“!”"
+msgstr "“!”"
+
+#. ses: sak1406_rin_0120  (Rin)
+#: 桜ルート十四日目-06.ks:355
+msgctxt "page24.2"
+msgid "“Hah[line4]!”"
+msgstr "“Hah[line4]!”"
+
+#: 桜ルート十四日目-06.ks:356
+msgctxt "page24.3"
+msgid "A merciless attack."
+msgstr "Acımasız bir saldırı."
+
+#: 桜ルート十四日目-06.ks:357
+msgctxt "page24.4"
+msgid "A shadow with magical energy far surpassing that of Tohsaka Rin is fired."
+msgstr "Tohsaka Rin’inkini fersah fersah aşan büyü enerjisine sahip bir gölge fırlatılıyor."
+
+#. ses: sak1406_rin_0130  (Rin)
+#: 桜ルート十四日目-06.ks:379
+msgctxt "page25.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十四日目-06.ks:380
+msgctxt "page25.1"
+msgid "She rolls as she lands."
+msgstr "Yere inerken yuvarlanıyor."
+
+#: 桜ルート十四日目-06.ks:381
+msgctxt "page25.2"
+msgid "The fired shadow is on the same level as the black shadow."
+msgstr "Fırlatılan gölge, kara gölgeyle aynı seviyede."
+
+#: 桜ルート十四日目-06.ks:382
+msgctxt "page25.3"
+msgid "It’ll be the end if it touches her."
+msgstr "Ona dokunursa her şey biter."
+
+#: 桜ルート十四日目-06.ks:383
+msgctxt "page25.4"
+msgid "If it even grazes her, it will stick to her skin, covering her in an instant."
+msgstr "Sıyırsa bile derisine yapışıp bir anda onu kaplar."
+
+#: 桜ルート十四日目-06.ks:390
+msgctxt "page25.5"
+msgid "[line4]And after that."
+msgstr "[line4]Ve ondan sonrası."
+
+#: 桜ルート十四日目-06.ks:391
+msgctxt "page25.6"
+msgid "If Tohsaka Rin is swallowed by the mud that even a Servant cannot escape, she will be absorbed without hope of resistance."
+msgstr "Tohsaka Rin, bir Hizmetkarın bile kaçamadığı çamura yutulursa direnme umudu olmadan emilecek."
+
+#. ses: sak1406_rin_0140  (Rin)
+#: 桜ルート十四日目-06.ks:436
+msgctxt "page26.0"
+msgid "“Damn……!”"
+msgstr "“Lanet olsun……!”"
+
+#: 桜ルート十四日目-06.ks:438
+msgctxt "page26.1"
+msgid "The black tentacles whip towards her in rapid succession."
+msgstr "Kara dokunaçlar art arda ona doğru kırbaç gibi sallanıyor."
+
+#: 桜ルート十四日目-06.ks:439
+msgctxt "page26.2"
+msgid "Rin realizes that the attacks are not from the black shadow, but a magic Sakura possesses."
+msgstr "Rin, saldırıların kara gölgeden değil, Sakura’nın sahip olduğu bir büyüden geldiğini fark ediyor."
+
+#: 桜ルート十四日目-06.ks:440
+msgctxt "page26.3"
+msgid "That magic of Matou is to bind others."
+msgstr "Matou’nun o büyüsü, başkalarını bağlamak için."
+
+#: 桜ルート十四日目-06.ks:441
+msgctxt "page26.4"
+msgid "But Sakura is originally from the Tohsaka family[line3]a shadow-user with an origin of the imaginary element, the imaginary number."
+msgstr "Ama Sakura aslen Tohsaka ailesinden[line3]kökeni hayali element, yani hayali sayı olan bir gölge kullanıcısı."
+
+#: 桜ルート十四日目-06.ks:442
+msgctxt "page26.5"
+msgid "Matou Sakura is able to embody the black shadow to that degree because she has both of those attributes[line4]!"
+msgstr "Matou Sakura, kara gölgeyi bu kadar somutlaştırabiliyor çünkü her iki niteliğe de sahip[line4]!"
+
+#. ses: sak1406_rin_0150  (Rin)
+#: 桜ルート十四日目-06.ks:455
+msgctxt "page27.0"
+msgid "“……!!!!”"
+msgstr "“……!!!!”"
+
+#: 桜ルート十四日目-06.ks:457
+msgctxt "page27.1"
+msgid "She’s easily cornered."
+msgstr "Kolayca köşeye sıkıştırılıyor."
+
+#: 桜ルート十四日目-06.ks:458
+msgctxt "page27.2"
+msgid "Their magical energy capacities are too unevenly matched."
+msgstr "Büyü enerjisi kapasiteleri fazla dengesiz."
+
+#: 桜ルート十四日目-06.ks:459
+msgctxt "page27.3"
+msgid "Sakura’s magical energy is infinite."
+msgstr "Sakura’nın büyü enerjisi sonsuz."
+
+#: 桜ルート十四日目-06.ks:460
+msgctxt "page27.4"
+msgid "Her capacity reaches a hundred million."
+msgstr "Kapasitesi yüz milyona ulaşıyor."
+
+#: 桜ルート十四日目-06.ks:462
+msgctxt "page27.5"
+msgid "To Rin, whose capacity is a mere three hundred, Sakura is a monster."
+msgstr "Kapasitesi yalnızca üç yüz olan Rin için Sakura bir canavar."
+
+#: 桜ルート十四日目-06.ks:470
+msgctxt "page28.0"
+msgid "She controls both the black shadow and Saber, who has the greatest magical energy out of all the Servants."
+msgstr "Hem kara gölgeyi hem de tüm Hizmetkarlar arasında en büyük büyü enerjisine sahip Saber’ı kontrol ediyor."
+
+#: 桜ルート十四日目-06.ks:471
+msgctxt "page28.1"
+msgid "…Even a Servant will not be able to match such a monstrous magus."
+msgstr "…Bir Hizmetkar bile böyle canavar gibi bir büyücüye denk olamaz."
+
+#. ses: sak1406_rin_0160  (Rin)
+#: 桜ルート十四日目-06.ks:480
+msgctxt "page29.0"
+msgid "“………This is bad. Her magic’s simple, but our energy capacity is too different[line4]”"
+msgstr "“………Bu kötü. Büyüsü basit ama enerji kapasitemiz çok farklı[line4]”"
+
+#: 桜ルート十四日目-06.ks:482
+msgctxt "page29.1"
+msgid "She stares at what Sakura has become, gasping for breath."
+msgstr "Sakura’nın dönüştüğü şeye bakıyor, nefes nefese."
+
+#: 桜ルート十四日目-06.ks:483
+msgctxt "page29.2"
+msgid "…She has no chance of winning, and she cannot escape."
+msgstr "…Kazanma şansı yok ve kaçamaz."
+
+#: 桜ルート十四日目-06.ks:484
+msgctxt "page29.3"
+msgid "It’d be a different story if she had a source of magical energy like the Holy Grail, but she doesn’t have such a thing."
+msgstr "Kutsal Kase gibi bir büyü enerjisi kaynağı olsaydı durum farklı olurdu ama öyle bir şeyi yok."
+
+#. ses: sak1406_rin_0170  (Rin)
+#: 桜ルート十四日目-06.ks:490
+msgctxt "page30.0"
+msgid "“…Well, no magical energy source in the world can match the Holy Grail.”"
+msgstr "“…Şey, dünyada hiçbir büyü enerjisi kaynağı Kutsal Kaseye denk olamaz.”"
+
+#: 桜ルート十四日目-06.ks:492
+msgctxt "page30.1"
+msgid "She suppresses her frustration by grumbling."
+msgstr "Hayal kırıklığını söylenerek bastırıyor."
+
+#. ses: sak1406_sak_0120  (Sakura)
+#: 桜ルート十四日目-06.ks:502
+msgctxt "page30.2"
+msgid "“Oh, you can’t do that, Nee-san. It’s dangerous if you stop there.”"
+msgstr "“Oh, bunu yapamazsın, Nee-san. Orada durursan tehlikeli.”"
+
+#: 桜ルート十四日目-06.ks:504
+msgctxt "page30.3"
+msgid "Sakura points her hand at Rin without hesitation."
+msgstr "Sakura tereddüt etmeden elini Rin’e doğrultuyor."
+
+#: 桜ルート十四日目-06.ks:509
+msgctxt "page31.0"
+msgid "There’s no mercy."
+msgstr "Merhamet yok."
+
+#: 桜ルート十四日目-06.ks:510
+msgctxt "page31.1"
+msgid "Sakura smiles, enjoying the absolute dominance."
+msgstr "Sakura mutlak üstünlüğün tadını çıkararak gülümsüyor."
+
+#. ses: sak1406_sak_0130  (Sakura)
+#: 桜ルート十四日目-06.ks:514
+msgctxt "page31.2"
+msgid "“Now[line4]let’s play more, Nee-san."
+msgstr "“Şimdi[line4]biraz daha oynayalım, Nee-san."
+
+#. ses: sak1406_sak_0140  (Sakura)
+#: 桜ルート十四日目-06.ks:516
+msgctxt "page31.3"
+msgid "I know you’ll be caught in the end, but please keep running until then.”"
+msgstr "Sonunda yakalanacağını biliyorum ama o zamana kadar kaçmaya devam et lütfen.”"
+
+#: 桜ルート十四日目-06.ks:518
+msgctxt "page31.4"
+msgid "She smiles at her beloved sister."
+msgstr "Sevgili ablasına gülümsüyor."
+
+#: 桜ルート十四日目-06.ks:530
+msgctxt "page32.0"
+msgid "The result is as obvious as she says."
+msgstr "Sonuç, söylediği kadar belli."
+
+#: 桜ルート十四日目-06.ks:531
+msgctxt "page32.1"
+msgid "Rin cannot get away from the shadow."
+msgstr "Rin gölgeden kaçamıyor."
+
+#: 桜ルート十四日目-06.ks:532
+msgctxt "page32.2"
+msgid "Sakura can quickly cover the whole house with the shadow if she wishes."
+msgstr "Sakura isterse gölgeyle bütün evi hızla kaplayabilir."
+
+#: 桜ルート十四日目-06.ks:533
+msgctxt "page32.3"
+msgid "As Sakura slowly expands the extent of the shadow, Rin is defeated without being able to do anything."
+msgstr "Sakura gölgenin kapsamını yavaşça genişletirken Rin hiçbir şey yapamadan yenilgiye uğruyor."
+
+#. ses: sak1406_rin_0180  (Rin)
+#: 桜ルート十四日目-06.ks:545
+msgctxt "page33.0"
+msgid "“[line4]Ah, ah[line4]…………”"
+msgstr "“[line4]Ah, ah[line4]…………”"
+
+#: 桜ルート十四日目-06.ks:547
+msgctxt "page33.1"
+msgid "The black shadow covers Tohsaka Rin."
+msgstr "Kara gölge Tohsaka Rin’i kaplıyor."
+
+#: 桜ルート十四日目-06.ks:548
+msgctxt "page33.2"
+msgid "The gel-like mud tightly binds Rin’s body, [if exp=sf.gmature]turning into numerous tongues to invade her Magic Circuit[else]invading her Magic Circuit like parasites creeping through blood vessels[endif]."
+msgstr "Jel gibi çamur Rin’in bedenini sımsıkı bağlıyor, [if exp=sf.gmature]sayısız dile dönüşüp Büyü Devresine giriyor[else]kan damarlarında sürünen asalaklar gibi Büyü Devresine sızıyor[endif]."
+
+#. ses: sak1406_sak_0150  (Sakura)
+#: 桜ルート十四日目-06.ks:561
+msgctxt "page34.0"
+msgid "“Oh, is that all? You’re not as strong as I thought, Nee-san.”"
+msgstr "“Oh, bu kadar mı? Sandığım kadar güçlü değilmişsin, Nee-san.”"
+
+#: 桜ルート十四日目-06.ks:563
+msgctxt "page34.1"
+msgid "She looks down at her helpless sister."
+msgstr "Çaresiz ablasına bakıyor."
+
+#: 桜ルート十四日目-06.ks:564
+msgctxt "page34.2"
+msgid "[line3]Wild breathing and heated cheeks."
+msgstr "[line3]Vahşi nefes alışlar ve ısınmış yanaklar."
+
+#: 桜ルート十四日目-06.ks:565
+msgctxt "page34.3"
+msgid "Her older sister is covered with heavy oil, exciting even Sakura, who is of the same sex."
+msgstr "Ağır yağa bulanmış ablası, aynı cinsiyetten Sakura’yı bile heyecanlandırıyor."
+
+#. ses: sak1406_rin_0190  (Rin)
+#: 桜ルート十四日目-06.ks:571
+msgctxt "page35.0"
+msgid "“[line4]Sa… kura[line4]”"
+msgstr "“[line4]Sa… kura[line4]”"
+
+#: 桜ルート十四日目-06.ks:573
+msgctxt "page35.1"
+msgid "Her face is left uncovered, perhaps because Sakura wants to enjoy her pain."
+msgstr "Yüzü açık bırakılmış, belki de Sakura acısının tadını çıkarmak istediği için."
+
+#. ses: sak1406_rin_0200  (Rin)
+#: 桜ルート十四日目-06.ks:576
+msgctxt "page35.2"
+msgid "“[line4]You[line5]………”"
+msgstr "“[line4]Sen[line5]………”"
+
+#: 桜ルート十四日目-06.ks:578
+msgctxt "page35.3"
+msgid "Rin swallows her contempt and glares back at Sakura."
+msgstr "Rin küçümsemesini yutup Sakura’ya karşı dik dik bakıyor."
+
+#: 桜ルート十四日目-06.ks:579
+msgctxt "page35.4"
+msgid "But that’s only for a few seconds."
+msgstr "Ama bu yalnızca birkaç saniye sürüyor."
+
+#: 桜ルート十四日目-06.ks:580
+msgctxt "page35.5"
+msgid "The mud that stirs her body violates her internal organs."
+msgstr "Bedenini karıştıran çamur iç organlarına tecavüz ediyor."
+
+#. ses: sak1406_rin_0210  (Rin)
+#: 桜ルート十四日目-06.ks:585
+msgctxt "page36.0"
+msgid "“Kuh…! Ahh, haa[line4]………”"
+msgstr "“Kuh…! Ahh, haa[line4]………”"
+
+#. ses: sak1406_sak_0160  (Sakura)
+#: 桜ルート十四日目-06.ks:591
+msgctxt "page36.1"
+msgid "“Fufu. Then I’ll be having you now. I was looking forward to this. This will be the first time I’ve eaten magical energy from a magus.”"
+msgstr "“Fufu. O zaman şimdi seni yiyeceğim. Bunu dört gözle bekliyordum. Bir büyücüden büyü enerjisi yiyeceğim ilk sefer olacak.”"
+
+#: 桜ルート十四日目-06.ks:600
+msgctxt "page36.2"
+msgid "The gel-like shadow tightens around Tohsaka Rin."
+msgstr "Jel gibi gölge Tohsaka Rin’in etrafında sıkılaşıyor."
+
+#: 桜ルート十四日目-06.ks:601
+msgctxt "page36.3"
+msgid "The “meal” doesn’t even last a second."
+msgstr "“Öğün” bir saniye bile sürmüyor."
+
+#. ses: sak1406_rin_0220  (Rin)
+#: 桜ルート十四日目-06.ks:606
+msgctxt "page37.0"
+msgid "“Ah…… Hm[line6]”"
+msgstr "“Ah…… Hm[line6]”"
+
+#. ses: sak1406_sak_0170  (Sakura)
+#: 桜ルート十四日目-06.ks:608
+msgctxt "page37.1"
+msgid "“……It’s good. I’m not full at all, but it helps a bit.”"
+msgstr "“……İyi. Hiç doymadım ama biraz yardımı oldu.”"
+
+#: 桜ルート十四日目-06.ks:610
+msgctxt "page37.2"
+msgid "The last traces of magic fade from Tohsaka Rin."
+msgstr "Büyünün son izleri Tohsaka Rin’den siliniyor."
+
+#: 桜ルート十四日目-06.ks:611
+msgctxt "page37.3"
+msgid "That’s the end."
+msgstr "Bu sondu."
+
+#: 桜ルート十四日目-06.ks:612
+msgctxt "page37.4"
+msgid "Head down and chest heaving, Rin has no power to resist."
+msgstr "Başı eğik, göğsü inip kalkarken Rin’in direnecek gücü kalmıyor."
+
+#: 桜ルート十四日目-06.ks:614
+msgctxt "page37.5"
+msgid "She has no way to fight back, but[line4]"
+msgstr "Karşılık verme yolu yok ama[line4]"
+
+#. ses: sak1406_sak_0180  (Sakura)
+#: 桜ルート十四日目-06.ks:619
+msgctxt "page38.0"
+msgid "“[line4]That won’t do. I have to kill her here, or I…”"
+msgstr "“[line4]Bu olmaz. Onu burada öldürmeliyim yoksa ben…”"
+
+#: 桜ルート十四日目-06.ks:621
+msgctxt "page38.1"
+msgid "Will lose to Nee-san."
+msgstr "Nee-san’a yenileceğim."
+
+#: 桜ルート十四日目-06.ks:622
+msgctxt "page38.2"
+msgid "…It’s a groundless assumption."
+msgstr "…Temelsiz bir varsayım."
+
+#: 桜ルート十四日目-06.ks:623
+msgctxt "page38.3"
+msgid "The difference in their powers will never be overturned."
+msgstr "Güçleri arasındaki fark asla tersine dönmeyecek."
+
+#: 桜ルート十四日目-06.ks:625
+msgctxt "page38.4"
+msgid "But Sakura is firmly convinced that she will lose if they fight again."
+msgstr "Ama Sakura, tekrar savaşırlarsa kaybedeceğinden kesinlikle emin."
+
+#: 桜ルート十四日目-06.ks:629
+msgctxt "page39.0"
+msgid "So she has to kill her here."
+msgstr "Bu yüzden onu burada öldürmeli."
+
+#: 桜ルート十四日目-06.ks:630
+msgctxt "page39.1"
+msgid "Taking her magical energy and leaving her powerless isn’t enough."
+msgstr "Büyü enerjisini alıp onu güçsüz bırakmak yetmez."
+
+#: 桜ルート十四日目-06.ks:631
+msgctxt "page39.2"
+msgid "She has to kill Rin here, just as Rin tried to do to her."
+msgstr "Rin’in ona yapmaya çalıştığı gibi Rin’i burada öldürmeli."
+
+#: 桜ルート十四日目-06.ks:632
+msgctxt "page39.3"
+msgid "She tries to convince herself as she opens her palms."
+msgstr "Avuçlarını açarken kendini ikna etmeye çalışıyor."
+
+#. ses: sak1406_sak_0190  (Sakura)
+#: 桜ルート十四日目-06.ks:637
+msgctxt "page40.0"
+msgid "“Nee-san, you[line4]”"
+msgstr "“Nee-san, sen[line4]”"
+
+#: 桜ルート十四日目-06.ks:639
+msgctxt "page40.1"
+msgid "The shadow doesn’t extend."
+msgstr "Gölge uzamıyor."
+
+#: 桜ルート十四日目-06.ks:640
+msgctxt "page40.2"
+msgid "She trembles, gaze focused on her weakened sister, and…"
+msgstr "Zayıflamış ablasına bakışlarını dikmiş, titriyor ve…"
+
+#. ses: sak1406_shi_0000  (Shirou)
+#: 桜ルート十四日目-06.ks:644
+msgctxt "page40.3"
+msgid "“Sakura[line4]!!!!!!”"
+msgstr "“Sakura[line4]!!!!!!”"
+
+#: 桜ルート十四日目-06.ks:646
+msgctxt "page40.4"
+msgid "The person she least wants to see catches up to her."
+msgstr "Görmeyi en az istediği kişi ona yetişiyor."
+

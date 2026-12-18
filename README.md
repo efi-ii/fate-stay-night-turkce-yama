@@ -1,5 +1,10 @@
 # Fate/stay night [Réalta Nua] — Türkçe Yama
 
+[![Son sürüm](https://img.shields.io/github/v/release/efi-ii/fate-stay-night-turkce-yama?label=s%C3%BCr%C3%BCm)](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases/latest)
+[![İndirme](https://img.shields.io/github/downloads/efi-ii/fate-stay-night-turkce-yama/total?label=indirme)](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-blue)
+[![Lisans: MIT](https://img.shields.io/badge/ara%C3%A7lar-MIT-green)](LICENSE)
+
 **Türkçe yama: efi**
 
 Fate/stay night Réalta Nua **Ultimate Edition** için tam Türkçe çeviri yaması.
@@ -7,17 +12,17 @@ Hikâyenin tamamı (88.238 satır, üç rota: Fate, Unlimited Blade Works, Heave
 menüler, arayüz, oyun içi görseller ve akış şeması Türkçedir.
 
 <p align="center">
-  <img src="ekran/baslik.webp" width="49%" alt="Türkçe başlık ekranı">
-  <img src="ekran/saber.webp" width="49%" alt="Saber: Sen benim Efendim misin?">
+  <img src="docs/ekran/baslik.webp" width="49%" alt="Türkçe başlık ekranı">
+  <img src="docs/ekran/saber.webp" width="49%" alt="Saber: Sen benim Efendim misin?">
 </p>
 <p align="center">
-  <img src="ekran/rin.webp" width="49%" alt="Rin'in büyü sözleri">
-  <img src="ekran/ubw.webp" width="49%" alt="Unlimited Blade Works şiiri">
+  <img src="docs/ekran/rin.webp" width="49%" alt="Rin'in büyü sözleri">
+  <img src="docs/ekran/ubw.webp" width="49%" alt="Unlimited Blade Works şiiri">
 </p>
 
 ## ⬇️ İndir
 
-**[⬇️ Türkçe Yama — en son sürümü indir (456 MB)](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases/latest/download/FateSN.Turkce.Yama.zip)**
+**[⬇️ Türkçe Yama — en son sürümü indir (457 MB)](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases/latest/download/FateSN.Turkce.Yama.zip)**
 
 Tüm sürümler: [Releases](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases)
 
@@ -75,6 +80,7 @@ Zip'teki `Android` klasöründe hazır **Kirikiroid2** uygulaması ve adım adı
 
 PC'deki kayıtlarla devam etmek için `faterealtanua_savedata` klasörünün içindekileri
 telefondaki oyun klasörünün `savedata` klasörüne kopyalayın.
+> Bilinen sorun: PC'den kopyalanan bazı kayıtlar Android'de yüklenirken oyun hata verebiliyor; düzeltmesi bir sonraki sürümde.
 
 Android'de oyun 4:3 oranında çalışır (Kirikiroid2'nin motoru HD/geniş ekran modunu desteklemiyor).
 **iOS** için oyunu çalıştıran bir uygulama yok.
@@ -92,6 +98,64 @@ Kayıt dosyalarınız etkilenmez.
 
 **Hata buldum, nereye bildireyim?** Bu sayfadaki [Issues](../../issues) bölümüne;
 mümkünse ekran görüntüsüyle ve hangi sahne olduğunu yazarak.
+
+## 🤝 Katkıda bulunma
+
+Çeviri hatası, İngilizce kalmış bir görsel veya çökme gördüyseniz [Issues](../../issues) bölümünden bildirin.
+Çeviriyi doğrudan düzeltmek isterseniz `ceviri/po/` altındaki dosyalarda değişiklik yapıp pull request açabilirsiniz;
+ayrıntılar [CONTRIBUTING.md](CONTRIBUTING.md) dosyasında.
+
+## 🛠️ Geliştirme
+
+Yama, bu repodaki araçlarla İngilizce dil paketinden (`patch_lang_english.xp3`) üretilir.
+Oyunun kendi dosyalarına dokunulmaz; çıktı ayrı bir `patch_lang_turkish.xp3` dil paketidir.
+
+### Proje yapısı
+
+```
+ceviri/
+  po/hikaye/        Hikâye metni — senaryo dosyası başına bir .po (732 dosya)
+  po/hikaye/h/      H sahneleri
+  po/arayuz/        Menüler, arayüz, karakter adları
+  ekler/            Pakete eklenen dil ayarları (language.dic)
+  proje.ini         Oyun klasörü, kaynak/hedef dil ayarları
+tool/
+  src/              fsnceviri: XP3 arşiv okuma/yazma, .ks ↔ .po dönüşümü, paket derleme
+  gorsel/           Çevrilmiş görselleri tüm HD çözünürlüklerde üreten araç
+  akis/             Akış şeması PDF'inin çevirisi
+  kurulum/          Kurulum.exe (WinForms) ve kullanıcı belgeleri
+  ajan/             Çeviri iş akışı yardımcısı
+  test/             XP3 gidiş-dönüş ve .po karşılaştırma testleri
+docs/
+  terim_bankasi.txt Terim sözlüğü
+```
+
+### Derleme
+
+Ek bir SDK gerekmez; Windows'taki .NET Framework 4 C# derleyicisi (`csc.exe`) kullanılır.
+
+```powershell
+# 1) Araçları derle
+.\tool\build.ps1
+
+# 2) ceviri\proje.ini içindeki "oyun=" satırını kendi oyun klasörünüzle değiştirin
+
+# 3) Çeviri durumunu ve hataları kontrol et
+.\tool\bin\fsnceviri.exe durum ceviri
+.\tool\bin\fsnceviri.exe kontrol ceviri
+
+# 4) Paketi oluşturup oyuna kur
+.\tool\bin\fsnceviri.exe derle ceviri --kur
+```
+
+> Çevrilmiş görseller ve yazı tipleri oyunun telifli varlıklarından türetildiği için repoda yoktur;
+> bunlar olmadan derlenen paket metinleri Türkçe, görselleri İngilizce olarak içerir.
+> Görsellerle birlikte eksiksiz paket için [Releases](../../releases) sayfasını kullanın.
+
+## 📄 Lisans
+
+`tool/` altındaki kaynak kod [MIT lisansı](LICENSE) ile dağıtılır.
+Çeviri metinleri hayranlar tarafından hazırlanmış, ücretsiz ve ticari olmayan bir çalışmadır.
 
 ## Hakkında
 

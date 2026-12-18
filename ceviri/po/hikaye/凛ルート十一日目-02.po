@@ -1,0 +1,27 @@
+# Fate/stay night Realta Nua - 凛ルート十一日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十一日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十一日目-02.ks:8
+msgctxt "page0.0"
+msgid "…Well, I know who the culprit is."
+msgstr "…Neyse, suçlunun kim olduğunu biliyorum."
+
+#: 凛ルート十一日目-02.ks:9
+msgctxt "page0.1"
+msgid "As the one in charge of cooking, I can’t allow myself to waste precious time questioning her."
+msgstr "Yemekten sorumlu kişi olarak, onu sorgulayarak değerli zamanımı harcamaya izin veremem."
+
+#. ses: rin1102_shi_0000  (Shirou)
+#: 凛ルート十一日目-02.ks:12
+msgctxt "page0.2"
+msgid "“Yeah. I should go buy some tofu if I have such time.”"
+msgstr "“Evet. O kadar vaktim varsa gidip biraz tofu almalıyım.”"
+

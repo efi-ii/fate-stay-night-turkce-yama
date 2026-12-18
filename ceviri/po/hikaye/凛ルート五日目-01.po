@@ -1,0 +1,234 @@
+# Fate/stay night Realta Nua - 凛ルート五日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート五日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート五日目-01.ks:9
+msgctxt "page0.0"
+msgid "I have to go see how Saber’s doing."
+msgstr "Gidip Saber’ın ne durumda olduğuna bakmalıyım."
+
+#: 凛ルート五日目-01.ks:10
+msgctxt "page0.1"
+msgid "It seems Saber is rather sociable, so I think she would’ve been all right with the other two. But still, I’m worried."
+msgstr "Saber oldukça girişken görünüyor, o yüzden diğer ikisiyle idare edebilmiştir diye düşünüyorum. Ama yine de endişeliyim."
+
+#. ses: rin0501_shi_0000  (Shirou)
+#: 凛ルート五日目-01.ks:14
+msgctxt "page1.0"
+msgid "“…I bet Saber’s already awake.”"
+msgstr "“…Bahse girerim Saber çoktan uyanmıştır.”"
+
+#: 凛ルート五日目-01.ks:15
+msgctxt "page1.1"
+msgid "Then there’s only one place she can be."
+msgstr "O zaman olabileceği tek bir yer var."
+
+#: 凛ルート五日目-01.ks:16
+msgctxt "page1.2"
+msgid "Sakura’s in the living room, so Saber should be…"
+msgstr "Sakura oturma odasında, yani Saber da…"
+
+#: 凛ルート五日目-01.ks:23
+msgctxt "page2.0"
+msgid "Saber is in the dojo as I expected."
+msgstr "Saber tahmin ettiğim gibi dojoda."
+
+#. ses: rin0501_sav_0000  (sav)
+#: 凛ルート五日目-01.ks:28
+msgctxt "page3.0"
+msgid "“Shirou…? What is it? I believe it is still too early to wake up.”"
+msgstr "“Shirou…? Ne oldu? Sanırım uyanmak için hala fazla erken.”"
+
+#. ses: rin0501_shi_0010  (Shirou)
+#: 凛ルート五日目-01.ks:30
+msgctxt "page3.1"
+msgid "“Huh? No, this is normal for me since I have to prepare breakfast.”"
+msgstr "“Ha? Hayır, kahvaltıyı hazırlamam gerektiği için bu benim için normal.”"
+
+#. ses: rin0501_sav_0010  (sav)
+#: 凛ルート五日目-01.ks:34
+msgctxt "page4.0"
+msgid "“I see. …I am surprised at how early you wake up.”"
+msgstr "“Anlıyorum. …Bu kadar erken uyanmana şaşırdım.”"
+
+#: 凛ルート五日目-01.ks:35
+msgctxt "page4.1"
+msgid "It must’ve been really unexpected as she looks surprised."
+msgstr "Gerçekten beklenmedik olmalı ki şaşırmış görünüyor."
+
+#. ses: rin0501_shi_0020  (Shirou)
+#: 凛ルート五日目-01.ks:39
+msgctxt "page5.0"
+msgid "“…Hmm. I guess I’m an early riser."
+msgstr "“…Hmm. Sanırım erkenciyimdir."
+
+#. ses: rin0501_shi_0030  (Shirou)
+#: 凛ルート五日目-01.ks:41
+msgctxt "page5.1"
+msgid "But why were you surprised? Did you think I’m the type that sleeps in?”"
+msgstr "Ama neden şaşırdın? Geç kalkan tiplerden olduğumu mu sandın?”"
+
+#. ses: rin0501_sav_0020  (sav)
+#: 凛ルート五日目-01.ks:44
+msgctxt "page5.2"
+msgid "“Oh… Excuse me. Taiga is still sleeping, so I jumped to a hasty conclusion that the Emiya family are not early risers.”"
+msgstr "“Ah… Kusura bakma. Taiga hala uyuduğu için Emiya ailesinin erkenci olmadığı gibi aceleci bir sonuca vardım.”"
+
+#. ses: rin0501_shi_0040  (Shirou)
+#: 凛ルート五日目-01.ks:48
+msgctxt "page6.0"
+msgid "“Oh, I get it. Fuji-nee’s sleeping ability is unparalleled.”"
+msgstr "“Ha, anladım. Fuji-nee’nin uyuma becerisi eşsizdir.”"
+
+#: 凛ルート五日目-01.ks:49
+msgctxt "page6.1"
+msgid "I get it now."
+msgstr "Şimdi anladım."
+
+#: 凛ルート五日目-01.ks:50
+msgctxt "page6.2"
+msgid "Come to think of it, Saber and Sakura were sleeping in the same room with Fuji-nee."
+msgstr "Düşününce, Saber ve Sakura, Fuji-nee ile aynı odada uyuyorlardı."
+
+#: 凛ルート五日目-01.ks:51
+msgctxt "page6.3"
+msgid "I bet it was hard for them to sleep peacefully."
+msgstr "Eminim huzur içinde uyumak onlar için zor olmuştur."
+
+#. ses: rin0501_shi_0050  (Shirou)
+#: 凛ルート五日目-01.ks:55
+msgctxt "page7.0"
+msgid "“By the way, good morning, Saber. Were you able to sleep well?”"
+msgstr "“Bu arada, günaydın Saber. İyi uyuyabildin mi?”"
+
+#. ses: rin0501_sav_0030  (sav)
+#: 凛ルート五日目-01.ks:58
+msgctxt "page7.1"
+msgid "“Yes. There was no battle yesterday, so I do not have any fatigue.”"
+msgstr "“Evet. Dün savaş olmadığı için hiç yorgunluğum yok.”"
+
+#. ses: rin0501_shi_0060  (Shirou)
+#: 凛ルート五日目-01.ks:62
+msgctxt "page8.0"
+msgid "“That’s good. I thought you might not have slept well considering how much Fuji-nee moves in her sleep."
+msgstr "“Bu iyi. Fuji-nee’nin uykusunda ne kadar hareket ettiğini düşünürsek iyi uyuyamamışsındır sanmıştım."
+
+#. ses: rin0501_shi_0070  (Shirou)
+#: 凛ルート五日目-01.ks:64
+msgctxt "page8.1"
+msgid "…It also seemed you guys were up late last night. If it gets too loud, I can tell them to give you a separate room.”"
+msgstr "…Ayrıca dün gece geç saate kadar ayaktaydınız gibi görünüyor. Çok gürültülü oluyorsa onlara sana ayrı bir oda vermelerini söyleyebilirim.”"
+
+#: 凛ルート五日目-01.ks:65
+msgctxt "page8.2"
+msgid "I propose, thinking that Saber might not like being with Fuji-nee."
+msgstr "Saber’ın Fuji-nee ile kalmaktan hoşlanmayabileceğini düşünerek böyle bir öneride bulunuyorum."
+
+#. ses: rin0501_sav_0040  (sav)
+#: 凛ルート五日目-01.ks:69
+msgctxt "page9.0"
+msgid "“No, there is no need for such a thing. As long as there are no problems, I would like to go with Taiga’s proposal.”"
+msgstr "“Hayır, öyle bir şeye gerek yok. Bir sorun çıkmadığı sürece Taiga’nın önerisiyle devam etmek isterim.”"
+
+#. ses: rin0501_shi_0080  (Shirou)
+#: 凛ルート五日目-01.ks:71
+msgctxt "page9.1"
+msgid "“Really? Well, that’ll help me out too.”"
+msgstr "“Gerçekten mi? Eh, bu benim de işime gelir.”"
+
+#: 凛ルート五日目-01.ks:72
+msgctxt "page9.2"
+msgid "Hmm, is it just me or is there intimacy in Saber’s voice?"
+msgstr "Hmm, bana mı öyle geliyor yoksa Saber’ın sesinde bir samimiyet mi var?"
+
+#. ses: rin0501_shi_0090  (Shirou)
+#: 凛ルート五日目-01.ks:76
+msgctxt "page10.0"
+msgid "“Saber. Do you like Fuji-nee?”"
+msgstr "“Saber. Fuji-nee’yi sevdin mi?”"
+
+#. ses: rin0501_sav_0050  (sav)
+#: 凛ルート五日目-01.ks:79
+msgctxt "page10.1"
+msgid "“Yes. Taiga has a good personality. A person with such honesty and open-mindedness is rare. I can understand why you are so honest, having heard that she has raised you.”"
+msgstr "“Evet. Taiga’nın iyi bir kişiliği var. Bu kadar dürüst ve açık fikirli bir insan nadir bulunur. Seni onun yetiştirdiğini duyunca neden bu kadar dürüst olduğunu anlayabiliyorum.”"
+
+#. ses: rin0501_shi_0100  (Shirou)
+#: 凛ルート五日目-01.ks:83
+msgctxt "page11.0"
+msgid "“…Hmm. I don’t know if I should be happy about that or not.”"
+msgstr "“…Hmm. Buna sevinmeli miyim yoksa sevinmemeli miyim bilmiyorum.”"
+
+#. ses: rin0501_sav_0060  (sav)
+#: 凛ルート五日目-01.ks:85
+msgctxt "page11.1"
+msgid "“I am praising her. I have only known her for a short while, but I understand her quite well.”"
+msgstr "“Onu övüyorum. Onu kısa bir süredir tanımama rağmen oldukça iyi anlıyorum.”"
+
+#: 凛ルート五日目-01.ks:88
+msgctxt "page12.0"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: 凛ルート五日目-01.ks:89
+msgctxt "page12.1"
+msgid "I agree that Fuji-nee’s easy to understand."
+msgstr "Fuji-nee’yi anlamanın kolay olduğuna katılıyorum."
+
+#: 凛ルート五日目-01.ks:90
+msgctxt "page12.2"
+msgid "The problem is after that, whether you can understand her logic or not… But that’s a whole different story."
+msgstr "Sorun ondan sonrası, mantığını anlayıp anlayamaman… Ama o bambaşka bir hikaye."
+
+#. ses: rin0501_shi_0110  (Shirou)
+#: 凛ルート五日目-01.ks:94
+msgctxt "page13.0"
+msgid "“Then you were able to get along with Sakura as well, right? Sakura isn’t as bad as Fuji-nee.”"
+msgstr "“O zaman Sakura’yla da iyi anlaşabildin, değil mi? Sakura, Fuji-nee kadar fena değildir.”"
+
+#. ses: rin0501_sav_0070  (sav)
+#: 凛ルート五日目-01.ks:101
+msgctxt "page13.1"
+msgid "“…That is true, but… I still do not fully understand her. It is not enmity, but I feel that she is still on guard.”"
+msgstr "“…Bu doğru, ama… onu hala tam olarak anlayamıyorum. Düşmanlık değil ama hala tetikte olduğunu hissediyorum.”"
+
+#. ses: rin0501_shi_0120  (Shirou)
+#: 凛ルート五日目-01.ks:105
+msgctxt "page14.0"
+msgid "“…Hm. So you haven’t spoken with Sakura yet?”"
+msgstr "“…Hm. Yani Sakura’yla henüz konuşmadın mı?”"
+
+#. ses: rin0501_sav_0080  (sav)
+#: 凛ルート五日目-01.ks:108
+msgctxt "page14.1"
+msgid "“I have made peace with Sakura as well. As you said, she is kind just like Taiga.”"
+msgstr "“Sakura ile de barış yaptım. Dediğin gibi, o da tıpkı Taiga gibi nazik.”"
+
+#. ses: rin0501_shi_0130  (Shirou)
+#: 凛ルート五日目-01.ks:110
+msgctxt "page14.2"
+msgid "“[line4]Oh. Then there shouldn’t be a problem.”"
+msgstr "“[line4]Oh. O zaman bir sorun olmamalı.”"
+
+#: 凛ルート五日目-01.ks:111
+msgctxt "page14.3"
+msgid "I sigh with relief."
+msgstr "Rahatlayarak iç çekiyorum."
+
+#: 凛ルート五日目-01.ks:115
+msgctxt "page15.0"
+msgid "…Um, I don’t want to know why she used the phrase “made peace”, but it seems she became friends with Fuji-nee and Sakura."
+msgstr "…Şey, neden “barış yaptım” ifadesini kullandığını bilmek istemiyorum ama görünüşe göre Fuji-nee ve Sakura’yla arkadaş olmuş."
+
+#: 凛ルート五日目-01.ks:116
+msgctxt "page15.1"
+msgid "I’m sure all the problems in this house are solved now."
+msgstr "Eminim bu evdeki tüm sorunlar artık çözülmüştür."
+

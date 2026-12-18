@@ -1,0 +1,940 @@
+# Fate/stay night Realta Nua - セイバールート六日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート六日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート六日目-08.ks:14
+msgctxt "page0.0"
+msgid "It is a quiet, windless night."
+msgstr "Sessiz, rüzgârsız bir gece."
+
+#: セイバールート六日目-08.ks:15
+msgctxt "page0.1"
+msgid "The time is past midnight."
+msgstr "Gece yarısı çoktan geçti."
+
+#: セイバールート六日目-08.ks:17
+msgctxt "page0.2"
+msgid "There is nothing moving, and every living thing is asleep."
+msgstr "Hiçbir şey kıpırdamıyor, bütün canlılar uykuda."
+
+#: セイバールート六日目-08.ks:20
+msgctxt "page0.3"
+msgid "A settled darkness."
+msgstr "Çökmüş bir karanlık."
+
+#: セイバールート六日目-08.ks:21
+msgctxt "page0.4"
+msgid "The town is like a dark sea that only has moonlight to illuminate it."
+msgstr "Şehir, yalnızca ay ışığıyla aydınlanan karanlık bir deniz gibi."
+
+#: セイバールート六日目-08.ks:25
+msgctxt "page1.0"
+msgid "The clouds are moving."
+msgstr "Bulutlar hareket ediyor."
+
+#: セイバールート六日目-08.ks:26
+msgctxt "page1.1"
+msgid "There is no wind at ground level."
+msgstr "Yer seviyesinde hiç rüzgâr yok."
+
+#: セイバールート六日目-08.ks:27
+msgctxt "page1.2"
+msgid "But way up in the sky, the air is roaring and letting the overlapping clouds flow."
+msgstr "Ama gökyüzünün çok yukarılarında hava gürlüyor, üst üste binmiş bulutları akıtıyor."
+
+#. ses: sav0608_sav_0000  (sav)
+#: セイバールート六日目-08.ks:30
+msgctxt "page1.3"
+msgid "“[line3]There is some wind.”"
+msgstr "“[line3]Biraz rüzgâr var.”"
+
+#: セイバールート六日目-08.ks:32
+msgctxt "page1.4"
+msgid "Maybe she can hear the wind."
+msgstr "Belki de rüzgârı duyabiliyordur."
+
+#: セイバールート六日目-08.ks:33
+msgctxt "page1.5"
+msgid "Looking up at the wind in the sky, she mutters quietly."
+msgstr "Gökyüzündeki rüzgâra bakarak sessizce mırıldanıyor."
+
+#: セイバールート六日目-08.ks:41
+msgctxt "page2.0"
+msgid "The one standing quietly in the yard glaring at the sky is a girl called Saber."
+msgstr "Avluda sessizce durup göğe dik dik bakan kişi, Saber adındaki kız."
+
+#: セイバールート六日目-08.ks:42
+msgctxt "page2.1"
+msgid "Her golden hair is beautiful even in the dark night, and her clear green eyes are watching the appearing and disappearing moon."
+msgstr "Altın saçları karanlık gecede bile güzel, berrak yeşil gözleri belirip kaybolan aya bakıyor."
+
+#: セイバールート六日目-08.ks:44
+msgctxt "page2.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-08.ks:46
+msgctxt "page2.3"
+msgid "She casts a glance to the corner of the yard."
+msgstr "Avlunun köşesine bir göz atıyor."
+
+#: セイバールート六日目-08.ks:53
+msgctxt "page3.0"
+msgid "There is an old shed, and her master is sleeping[if exp=sf.gtext!='realta'] inside it[endif]."
+msgstr "Orada eski bir depo var ve Efendisi[if exp=sf.gtext!='realta'] içinde[endif] uyuyor."
+
+#. ses: sav0608_sav_0010  (sav)
+#: セイバールート六日目-08.ks:62
+msgctxt "page3.1"
+msgid "“[line3]It does not matter if you say you do not want to fight.”"
+msgstr "“[line3]Savaşmak istemediğini söylemen önemli değil.”"
+
+#: セイバールート六日目-08.ks:82
+msgctxt "page3.2"
+msgid "A clang."
+msgstr "Çang."
+
+#: セイバールート六日目-08.ks:83
+msgctxt "page3.3"
+msgid "The echo of steel melts into the night without reaching anyone[if exp=sf.gtext=='realta']’s ears[endif]."
+msgstr "Çeliğin yankısı kimseye ulaşmadan geceye karışıyor[if exp=sf.gtext=='realta'][endif]."
+
+#: セイバールート六日目-08.ks:84
+msgctxt "page3.4"
+msgid "The moon disappears and appears."
+msgstr "Ay kayboluyor, yeniden beliriyor."
+
+#: セイバールート六日目-08.ks:85
+msgctxt "page3.5"
+msgid "In the instant the clouds in the sky float past, the girl’s appearance has completely changed."
+msgstr "Gökteki bulutların süzülüp geçtiği o anda kızın görünümü tamamen değişmiş."
+
+#: セイバールート六日目-08.ks:93
+msgctxt "page4.0"
+msgid "Heavy, hard silver armor."
+msgstr "Ağır, sert gümüş zırh."
+
+#: セイバールート六日目-08.ks:94
+msgctxt "page4.1"
+msgid "Her figure covered in blue clothes is not something you can call a girl now."
+msgstr "Mavi giysilere bürünmüş hali artık bir kız denemez."
+
+#: セイバールート六日目-08.ks:95
+msgctxt "page4.2"
+msgid "Impregnable defenses made from magical energy overpowering others,"
+msgstr "Başkalarını bastıran büyü enerjisinden örülmüş aşılmaz savunma"
+
+#: セイバールート六日目-08.ks:96
+msgctxt "page4.3"
+msgid "and an invisible sword, hidden by magical energy beyond human levels."
+msgstr "ve insanüstü seviyedeki büyü enerjisiyle gizlenmiş görünmez bir kılıç."
+
+#: セイバールート六日目-08.ks:97
+msgctxt "page4.4"
+msgid "That figure, said to be invincible on the battlefield, proves their existence to this day."
+msgstr "Savaş meydanında yenilmez denen o figür, varlığını bugün bile kanıtlıyor."
+
+#: セイバールート六日目-08.ks:102
+msgctxt "page5.0"
+msgid "Even with the invisible sword, her majesty proves that she is an excellent swordsman."
+msgstr "Görünmez kılıçla bile, heybeti onun üstün bir kılıç ustası olduğunu kanıtlıyor."
+
+#: セイバールート六日目-08.ks:103
+msgctxt "page5.1"
+msgid "That is why she is Saber."
+msgstr "İşte bu yüzden o Saber."
+
+#: セイバールート六日目-08.ks:104
+msgctxt "page5.2"
+msgid "The one said to have the greatest power of the seven Servants, the hero of the sword."
+msgstr "Yedi Hizmetkarın en büyük güce sahip olduğu söylenen kişi, kılıcın kahramanı."
+
+#: セイバールート六日目-08.ks:106
+msgctxt "page5.3"
+msgid "A knight among knights, true to decorum, and acting on its master’s order."
+msgstr "Şövalyeler arasında bir şövalye; görgü kurallarına bağlı, Efendisinin emriyle hareket eden biri."
+
+#: セイバールート六日目-08.ks:107
+msgctxt "page5.4"
+msgid "Whatever the other heroic spirits may be, she is an ideal swordsman who will not disobey her master."
+msgstr "Diğer Kahraman Ruhlar ne olursa olsun, o Efendisine karşı gelmeyecek ideal bir kılıç ustası."
+
+#: セイバールート六日目-08.ks:113
+msgctxt "page6.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-08.ks:114
+msgctxt "page6.1"
+msgid "But that ends today."
+msgstr "Ama bu, bugün sona eriyor."
+
+#: セイバールート六日目-08.ks:115
+msgctxt "page6.2"
+msgid "She is hereby disobeying her master’s order."
+msgstr "Efendisinin emrine karşı geliyor."
+
+#: セイバールート六日目-08.ks:116
+msgctxt "page6.3"
+msgid "No[line3]she is not disobeying her master."
+msgstr "Hayır[line3]Efendisine karşı gelmiyor."
+
+#: セイバールート六日目-08.ks:117
+msgctxt "page6.4"
+msgid "She has considered how to make her Master win, and the result of her decision is this."
+msgstr "Efendisini nasıl kazandırabileceğini düşündü ve vardığı karar bu."
+
+#. ses: sav0608_sav_0020  (sav)
+#: セイバールート六日目-08.ks:126
+msgctxt "page7.0"
+msgid "“[line2]He is too easy-going. He will just be killed by another Master like this.”"
+msgstr "“[line2]Fazla rahat biri. Böyle giderse başka bir Efendi tarafından öldürülür.”"
+
+#: セイバールート六日目-08.ks:128
+msgctxt "page7.1"
+msgid "But her Master this time will not be able to fix his personality."
+msgstr "Ama bu seferki Efendisi, kişiliğini düzeltemeyecek."
+
+#: セイバールート六日目-08.ks:129
+msgctxt "page7.2"
+msgid "So it will be her role to devote herself to being heartless."
+msgstr "O hâlde kendini bu acımasızlığa adamak onun görevi olacak."
+
+#: セイバールート六日目-08.ks:130
+msgctxt "page7.3"
+msgid "If the Master is not going to fight, his sword will have to fight."
+msgstr "Efendi savaşmayacaksa, onun kılıcı savaşmak zorunda."
+
+#. ses: sav0608_sav_0030  (sav)
+#: セイバールート六日目-08.ks:140
+msgctxt "page8.0"
+msgid "“The wound has not healed yet. I cannot hope for supply of magical energy from my Master.”"
+msgstr "“Yara henüz iyileşmedi. Efendimden büyü enerjisi ikmali bekleyemem.”"
+
+#: セイバールート六日目-08.ks:142
+msgctxt "page8.1"
+msgid "But still, there will be no hindrance in battle."
+msgstr "Yine de savaşta bir engel olmayacak."
+
+#: セイバールート六日目-08.ks:143
+msgctxt "page8.2"
+msgid "Confirming her own abilities, she returns her gaze to the moon."
+msgstr "Kendi yeteneklerini doğrulayıp bakışlarını yeniden aya çeviriyor."
+
+#: セイバールート六日目-08.ks:144
+msgctxt "page8.3"
+msgid "She has no more interest in the shed her master is sleeping in."
+msgstr "Efendisinin uyuduğu depoya artık hiç ilgisi kalmadı."
+
+#: セイバールート六日目-08.ks:145
+msgctxt "page8.4"
+msgid "As she has taken arms, the only thing in her is the will to defeat her enemy."
+msgstr "Silaha sarıldığına göre içinde yalnızca düşmanını yenme iradesi var."
+
+#: セイバールート六日目-08.ks:154
+msgctxt "page9.0"
+msgid "The moon glooms."
+msgstr "Ay kararıyor."
+
+#: セイバールート六日目-08.ks:155
+msgctxt "page9.1"
+msgid "Just as a large cloud covers the sky, Saber jumps over the wall of the house."
+msgstr "Büyük bir bulut gökyüzünü kaplarken Saber evin duvarını aşıyor."
+
+#: セイバールート六日目-08.ks:170
+msgctxt "page10.0"
+msgid "[line3]She runs through the darkness."
+msgstr "[line3]Karanlığın içinde koşuyor."
+
+#: セイバールート六日目-08.ks:172
+msgctxt "page10.1"
+msgid "The silver knight runs through the sleeping town."
+msgstr "Gümüş şövalye, uyuyan şehrin içinden koşuyor."
+
+#: セイバールート六日目-08.ks:176
+msgctxt "page11.0"
+msgid "There is only one destination. The sacred mountain on the outskirts of town. The Ryuudou Temple located on top of it."
+msgstr "Tek bir varış noktası var. Kasabanın eteklerindeki kutsal dağ. Tepesindeki Ryuudou Tapınağı."
+
+#: セイバールート六日目-08.ks:177
+msgctxt "page11.1"
+msgid "Even Saber understands how hard it will be to single-handedly kill the Master at the temple."
+msgstr "Saber bile tapınaktaki Efendiyi tek başına öldürmenin ne kadar zor olacağını biliyor."
+
+#: セイバールート六日目-08.ks:178
+msgctxt "page11.2"
+msgid "As Shirou says, it is obvious she will suffer great injury. In the worst case, she will be the one killed."
+msgstr "Shirou’nun dediği gibi, ağır yara alacağı belli. En kötü ihtimalle ölen o olacak."
+
+#: セイバールート六日目-08.ks:183
+msgctxt "page12.0"
+msgid "But what kind of a Servant would she be if she couldn’t do something like this?"
+msgstr "Ama böyle bir şeyi yapamayan, nasıl bir Hizmetkar olurdu ki?"
+
+#: セイバールート六日目-08.ks:184
+msgctxt "page12.1"
+msgid "The Servant is supported by their superior abilities and the pride that they have built up."
+msgstr "Hizmetkarı üstün yetenekleri ve biriktirdiği gurur ayakta tutar."
+
+#: セイバールート六日目-08.ks:186
+msgctxt "page12.2"
+msgid "[line2]They have pride as heroes and confidence that they are the strongest, who have fought through many battles."
+msgstr "[line2]Onlarda kahraman olmanın gururu ve sayısız savaştan çıkmış en güçlü olduklarına dair güven var."
+
+#: セイバールート六日目-08.ks:188
+msgctxt "page12.3"
+msgid "She is a heroic spirit passed down and honored from the ancient times, so defeat will not be acceptable no matter who the enemy is."
+msgstr "O, kadim zamanlardan beri anılıp saygı gören bir Kahraman Ruh; bu yüzden düşman kim olursa olsun yenilgi kabul edilemez."
+
+#: セイバールート六日目-08.ks:189
+msgctxt "page12.4"
+msgid "No, even imagining defeat is unforgivable."
+msgstr "Hayır, yenilgiyi hayal etmek bile affedilemez."
+
+#: セイバールート六日目-08.ks:199
+msgctxt "page13.0"
+msgid "Even though some childish parts remain, she is no exception."
+msgstr "Hâlâ çocuksu yanları kalmış olsa da o da bu kuralın dışında değil."
+
+#: セイバールート六日目-08.ks:200
+msgctxt "page13.1"
+msgid "Because she is crowned with the name Saber, she cannot ignore her pride."
+msgstr "Saber adını taşıdığı için gururunu görmezden gelemez."
+
+#: セイバールート六日目-08.ks:201
+msgctxt "page13.2"
+msgid "Her pride will not allow her just to observe when faced with an enemy."
+msgstr "Gururu, bir düşmanla karşılaşınca yalnızca izlemesine izin vermeyecek."
+
+#: セイバールート六日目-08.ks:205
+msgctxt "page14.0"
+msgid "Therefore, she will not falter no matter what kind of trap is waiting, and all she can do is challenge by herself."
+msgstr "Bu yüzden nasıl bir tuzak onu bekliyor olursa olsun sendelemeyecek; tek yapabileceği tek başına meydan okumak."
+
+#: セイバールート六日目-08.ks:206
+msgctxt "page14.1"
+msgid "If they say there is no chance of victory, she will create one with her own sword."
+msgstr "Zafer şansı yok diyorlarsa, onu kendi kılıcıyla yaratacak."
+
+#: セイバールート六日目-08.ks:207
+msgctxt "page14.2"
+msgid "The sword in her hand is a fine sword that has defeated many foes."
+msgstr "Elindeki kılıç, sayısız düşmanı yenmiş nefis bir kılıç."
+
+#: セイバールート六日目-08.ks:208
+msgctxt "page14.3"
+msgid "As she has the Invisible Air, there is nothing for her to fear."
+msgstr "Invisible Air’i olduğuna göre korkacak bir şeyi yok."
+
+#: セイバールート六日目-08.ks:214
+msgctxt "page15.0"
+msgid "She runs through the mountain pass and up the road to the temple."
+msgstr "Dağ geçidinden koşup tapınağa çıkan yola vuruyor."
+
+#: セイバールート六日目-08.ks:215
+msgctxt "page15.1"
+msgid "What awaits her after the mountain pass are great stone stairs."
+msgstr "Geçidin ardında onu bekleyen şey, büyük taş merdivenler."
+
+#. ses: sav0608_sav_0040  (sav)
+#: セイバールート六日目-08.ks:232
+msgctxt "page16.0"
+msgid "“…This is certainly…”"
+msgstr "“…Bu kesinlikle…”"
+
+#: セイバールート六日目-08.ks:233
+msgctxt "page16.1"
+msgid "This is different from the Ryuudou Temple she remembers."
+msgstr "Burası hatırladığı Ryuudou Tapınağı’ndan farklı."
+
+#: セイバールート六日目-08.ks:234
+msgctxt "page16.2"
+msgid "The air is stagnant."
+msgstr "Hava durgun."
+
+#: セイバールート六日目-08.ks:235
+msgctxt "page16.3"
+msgid "The wind is dead."
+msgstr "Rüzgâr ölü."
+
+#: セイバールート六日目-08.ks:236
+msgctxt "page16.4"
+msgid "The ley line of the land is already contaminated."
+msgstr "Toprağın ley hattı çoktan kirlenmiş."
+
+#: セイバールート六日目-08.ks:238
+msgctxt "page16.5"
+msgid "[line2]This place is a land of death."
+msgstr "[line2]Burası bir ölüm diyarı."
+
+#: セイバールート六日目-08.ks:239
+msgctxt "page16.6"
+msgid "Once entered, one will not be able to exit alive."
+msgstr "Bir kez giren, canlı çıkamaz."
+
+#: セイバールート六日目-08.ks:243
+msgctxt "page17.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート六日目-08.ks:248
+msgctxt "page17.1"
+msgid "But there’s no hesitation."
+msgstr "Ama tereddüt yok."
+
+#: セイバールート六日目-08.ks:249
+msgctxt "page17.2"
+msgid "Saber’s speed does not drop one bit as she runs up the steps."
+msgstr "Saber basamakları çıkarken hızından zerre kaybetmiyor."
+
+#: セイバールート六日目-08.ks:258
+msgctxt "page18.0"
+msgid "She runs through the scene."
+msgstr "Manzaranın içinden koşuyor."
+
+#: セイバールート六日目-08.ks:259
+msgctxt "page18.1"
+msgid "The sound of her kicking the stone steps echoes in the air, and the mountain starts to squirm noisily."
+msgstr "Taş basamaklara vuran tekmelerinin sesi havada yankılanıyor, dağ gürültüyle kıpırdanmaya başlıyor."
+
+#: セイバールート六日目-08.ks:265
+msgctxt "page19.0"
+msgid "They are long stairs."
+msgstr "Uzun bir merdiven bu."
+
+#: セイバールート六日目-08.ks:266
+msgctxt "page19.1"
+msgid "The temple gate is far away even for Saber, who is running like an arrow."
+msgstr "Ok gibi koşan Saber için bile tapınak kapısı uzakta."
+
+#: セイバールート六日目-08.ks:267
+msgctxt "page19.2"
+msgid "To run such a long distance without being detected is impossible."
+msgstr "Bu kadar uzun bir mesafeyi fark edilmeden koşmak imkânsız."
+
+#: セイバールート六日目-08.ks:268
+msgctxt "page19.3"
+msgid "There will certainly be a surprise attack."
+msgstr "Kesinlikle bir baskın olacak."
+
+#: セイバールート六日目-08.ks:270
+msgctxt "page19.4"
+msgid "The gate should not be easily reached."
+msgstr "Kapıya kolayca ulaşılmaması gerek."
+
+#: セイバールート六日目-08.ks:272
+msgctxt "page19.5"
+msgid "But no matter what scheme awaits, the only thing to do is defeat it and advance."
+msgstr "Ama nasıl bir plan onu beklerse beklesin, yapılacak tek şey onu yenip ilerlemek."
+
+#: セイバールート六日目-08.ks:282
+msgctxt "page20.0"
+msgid "Nothing can stop her now."
+msgstr "Artık onu hiçbir şey durduramaz."
+
+#: セイバールート六日目-08.ks:284
+msgctxt "page20.1"
+msgid "Even if Berserker appears, she will break through it."
+msgstr "Berserker çıksa bile onu yarıp geçecek."
+
+#: セイバールート六日目-08.ks:286
+msgctxt "page20.2"
+msgid "That is the product of her determination and confidence."
+msgstr "Bu, kararlılığının ve güveninin ürünü."
+
+#: セイバールート六日目-08.ks:289
+msgctxt "page20.3"
+msgid "Saber feels so complete that she can break through any obstacles."
+msgstr "Saber, her engeli aşabilecek kadar kendini bütün hissediyor."
+
+#: セイバールート六日目-08.ks:300
+msgctxt "page21.0"
+msgid "And at the top."
+msgstr "Ve zirvede."
+
+#: セイバールート六日目-08.ks:301
+msgctxt "page21.1"
+msgid "When she is about to reach the temple gates, that obstacle appears."
+msgstr "Tapınağın kapılarına ulaşmak üzereyken o engel beliriyor."
+
+#: セイバールート六日目-08.ks:321
+msgctxt "page22.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: セイバールート六日目-08.ks:322
+msgctxt "page22.1"
+msgid "Saber stops."
+msgstr "Saber duruyor."
+
+#: セイバールート六日目-08.ks:323
+msgctxt "page22.2"
+msgid "Even she, determined to beat any enemy, is surprised by this ‘enemy’."
+msgstr "Her düşmanı yenmeye kararlı olan o bile bu ‘düşman’ karşısında şaşırıyor."
+
+#: セイバールート六日目-08.ks:325
+msgctxt "page22.3"
+msgid "A natural motion."
+msgstr "Doğal bir hareket."
+
+#: セイバールート六日目-08.ks:326
+msgctxt "page22.4"
+msgid "The gallant figure of the man that appears is far too lacking in enmity and unbelievably free of any openings."
+msgstr "Beliren adamın yiğit duruşunda düşmanlık fazlasıyla eksik ve inanılmaz ölçüde açık yok."
+
+#. ses: sav0608_sav_0050  (sav)
+#: セイバールート六日目-08.ks:333
+msgctxt "page23.0"
+msgid "“You[line3]”"
+msgstr "“Sen[line3]”"
+
+#: セイバールート六日目-08.ks:335
+msgctxt "page23.1"
+msgid "Stopping, Saber readies her invisible sword."
+msgstr "Duran Saber görünmez kılıcını hazırlıyor."
+
+#: セイバールート六日目-08.ks:336
+msgctxt "page23.2"
+msgid "The man with the moon at his back wards off Saber’s killing intent as if it were just a light breeze."
+msgstr "Ay ışığını arkasına almış adam, Saber’ın öldürme niyetini hafif bir esinti gibi savuşturuyor."
+
+#. ses: sav0608_sav_0060  (sav)
+#: セイバールート六日目-08.ks:344
+msgctxt "page24.0"
+msgid "“[line3]A samurai?”"
+msgstr "“[line3]Bir samuray mı?”"
+
+#: セイバールート六日目-08.ks:346
+msgctxt "page24.1"
+msgid "She must be surprised by an opponent she has heard of, but never seen before."
+msgstr "Hakkında duyduğu ama hiç görmediği bir rakibe şaşırmış olmalı."
+
+#: セイバールート六日目-08.ks:347
+msgctxt "page24.2"
+msgid "Her second Holy Grail War."
+msgstr "İkinci Kutsal Kase Savaşı’nda."
+
+#: セイバールート六日目-08.ks:348
+msgctxt "page24.3"
+msgid "Even for she who has seen many heroic spirits, this is a first for a Servant like this."
+msgstr "Sayısız Kahraman Ruh görmüş olan o bile böyle bir Hizmetkarı ilk kez görüyor."
+
+#: セイバールート六日目-08.ks:355
+msgctxt "page25.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート六日目-08.ks:357
+msgctxt "page25.1"
+msgid "Sweat forms on Saber’s brow."
+msgstr "Saber’ın alnında ter birikiyor."
+
+#: セイバールート六日目-08.ks:358
+msgctxt "page25.2"
+msgid "Not because of fear, but because it is incomprehensible."
+msgstr "Korkudan değil, anlaşılmaz olduğu için."
+
+#: セイバールート六日目-08.ks:362
+msgctxt "page26.0"
+msgid "It’s not as if there haven’t been strange Servants like him before."
+msgstr "Daha önce onun gibi tuhaf Hizmetkarlar olmadı değil."
+
+#: セイバールート六日目-08.ks:363
+msgctxt "page26.1"
+msgid "There should be no Servant more mysterious and suspicious than Archer from last time."
+msgstr "Geçen seferki Archer’dan daha gizemli ve şüpheli bir Hizmetkar olmamalı."
+
+#: セイバールート六日目-08.ks:364
+msgctxt "page26.2"
+msgid "In comparison to that, the Servant in front of her has no fearful aspects nor a fearful weapon."
+msgstr "Onunla kıyaslandığında önündeki Hizmetkarın ne korkutucu bir yanı ne de korkutucu bir silahı var."
+
+#: セイバールート六日目-08.ks:375
+msgctxt "page27.0"
+msgid "…That is why it is strange."
+msgstr "…Bu yüzden tuhaf."
+
+#: セイバールート六日目-08.ks:376
+msgctxt "page27.1"
+msgid "Nothing can be felt from the man."
+msgstr "Adamdan hiçbir şey hissedilmiyor."
+
+#: セイバールート六日目-08.ks:377
+msgctxt "page27.2"
+msgid "There is no doubt that he is a Servant, but there is no sense of any magical energy nor a hero’s Noble Phantasm."
+msgstr "Bir Hizmetkar olduğuna şüphe yok ama ne büyü enerjisi ne de bir kahramanın Asil İmgesi hissediliyor."
+
+#: セイバールート六日目-08.ks:384
+msgctxt "page28.0"
+msgid "So beating him should be easy."
+msgstr "Yani onu yenmek kolay olmalı."
+
+#: セイバールート六日目-08.ks:385
+msgctxt "page28.1"
+msgid "It is true that this match would be over in one blow."
+msgstr "Bu çarpışmanın tek darbede biteceği doğru."
+
+#: セイバールート六日目-08.ks:386
+msgctxt "page28.2"
+msgid "But her instincts tell her this:"
+msgstr "Ama içgüdüleri ona şunu söylüyor:"
+
+#: セイバールート六日目-08.ks:391
+msgctxt "page28.3"
+msgid "[line2]Do not underestimate him."
+msgstr "[line2]Onu hafife alma."
+
+#: セイバールート六日目-08.ks:392
+msgctxt "page28.4"
+msgid "This Servant has a way to seize a certain kill."
+msgstr "Bu Hizmetkarın kesin bir öldürüşü yakalamanın bir yolu var."
+
+#: セイバールート六日目-08.ks:396
+msgctxt "page29.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: セイバールート六日目-08.ks:401
+msgctxt "page29.1"
+msgid "She cannot approach."
+msgstr "Yaklaşamıyor."
+
+#: セイバールート六日目-08.ks:402
+msgctxt "page29.2"
+msgid "It could be said that the range of the man’s weapon, the Japanese katana, is hard to judge… but above it, Saber’s location is at a disadvantage."
+msgstr "Adamın silahı olan Japon katanasının menzilini kestirmenin zor olduğu söylenebilir… ama bunun da üstünde, Saber’ın konumu dezavantajlı."
+
+#: セイバールート六日目-08.ks:412
+msgctxt "page30.0"
+msgid "Above and below the stairs."
+msgstr "Merdivenlerin üstü ve altı."
+
+#: セイバールート六日目-08.ks:413
+msgctxt "page30.1"
+msgid "There is about five meters between them."
+msgstr "Aralarında yaklaşık beş metre var."
+
+#: セイバールート六日目-08.ks:414
+msgctxt "page30.2"
+msgid "She would certainly receive that sword before she could run up and rush him."
+msgstr "Koşup üstüne atılmadan o kılıcı kesinlikle yiyecek."
+
+#: セイバールート六日目-08.ks:418
+msgctxt "page31.0"
+msgid "…But nothing can be felt from that sword."
+msgstr "…Ama o kılıçtan hiçbir şey hissedilmiyor."
+
+#: セイバールート六日目-08.ks:419
+msgctxt "page31.1"
+msgid "It should be easy to repel it."
+msgstr "Defetmek kolay olmalı."
+
+#: セイバールート六日目-08.ks:420
+msgctxt "page31.2"
+msgid "So she should not hesitate and rush in… but Saber instinctively understands she cannot close in without care."
+msgstr "Yani tereddüt etmeden atılması gerek… ama Saber içgüdüsel olarak dikkatsizce yaklaşamayacağını anlıyor."
+
+#: セイバールート六日目-08.ks:426
+msgctxt "page32.0"
+msgid "She adjusts her stance slightly and glares at the enemy in front of her."
+msgstr "Duruşunu hafifçe ayarlıyor ve önündeki düşmana dik dik bakıyor."
+
+#: セイバールート六日目-08.ks:427
+msgctxt "page32.1"
+msgid "His identity is unknown, but she should at least determine the class of this samurai."
+msgstr "Kimliği meçhul ama en azından bu samurayın sınıfını belirlemeli."
+
+#. ses: sav0608_sav_0070  (sav)
+#: セイバールート六日目-08.ks:430
+msgctxt "page32.2"
+msgid "“…I ask of you. Which Servant are you?”"
+msgstr "“…Sana soruyorum. Hangi Hizmetkarsın?”"
+
+#: セイバールート六日目-08.ks:432
+msgctxt "page32.3"
+msgid "Saber asks, not expecting an answer."
+msgstr "Saber cevap beklemeden soruyor."
+
+#: セイバールート六日目-08.ks:443
+msgctxt "page33.0"
+msgid "With a smile,"
+msgstr "Gülümseyerek,"
+
+#. ses: sav0608_koj_0000  (koj)
+#: セイバールート六日目-08.ks:460
+msgctxt "page34.0"
+msgid "“[line3]Servant Assassin, Sasaki Kojirou.”"
+msgstr "“[line3]Hizmetkar Assassin, Sasaki Kojirou.”"
+
+#: セイバールート六日目-08.ks:464
+msgctxt "page35.0"
+msgid "The Servant says so as if singing."
+msgstr "Hizmetkar bunu şarkı söyler gibi söylüyor."
+
+#. ses: sav0608_sav_0080  (sav)
+#: セイバールート六日目-08.ks:473
+msgctxt "page36.0"
+msgid "“Wha[line3]”"
+msgstr "“Ne[line3]”"
+
+#: セイバールート六日目-08.ks:474
+msgctxt "page36.1"
+msgid "It is only natural for Saber to be surprised."
+msgstr "Saber’ın şaşırması çok doğal."
+
+#: セイバールート六日目-08.ks:475
+msgctxt "page36.2"
+msgid "Servants should hide their identities."
+msgstr "Hizmetkarlar kimliklerini gizlemeli."
+
+#: セイバールート六日目-08.ks:476
+msgctxt "page36.3"
+msgid "Where in the world would you find a Servant that just comes out with it himself[line2]!?"
+msgstr "Kimliğini kendi ağzıyla açık eden bir Hizmetkar dünyanın neresinde görülür[line2]!?"
+
+#. ses: sav0608_sav_0090  (sav)
+#: セイバールート六日目-08.ks:486
+msgctxt "page37.0"
+msgid "“What are you[line3]”"
+msgstr "“Sen de neyin[line3]”"
+
+#. ses: sav0608_koj_0010  (koj)
+#: セイバールート六日目-08.ks:491
+msgctxt "page38.0"
+msgid "“It is rude to ask like that. It is only natural to name oneself before a match, is it not? All the more so if the opponent is a fair one as you are. I would not expect for you to make a face like that.”"
+msgstr "“Öyle sormak kabalık. Bir düellodan önce kendi adını söylemek gayet doğal, değil mi? Hele karşındaki senin gibi dürüst biriyse. O yüzle bakacağını beklemezdim.”"
+
+#: セイバールート六日目-08.ks:493
+msgctxt "page38.1"
+msgid "Assassin[line2]the man who called himself Sasaki Kojirou continues, as if enjoying Saber’s confusion."
+msgstr "Assassin[line2]kendine Sasaki Kojirou diyen adam, Saber’ın şaşkınlığından keyif alıyormuş gibi devam ediyor."
+
+#: セイバールート六日目-08.ks:500
+msgctxt "page39.0"
+msgid "Saber surely does not know."
+msgstr "Saber elbette bilmiyor."
+
+#: セイバールート六日目-08.ks:501
+msgctxt "page39.1"
+msgid "That this Servant is a swordsman who wielded a katana called Monohoshizao, and was often rumored to have no match in this large world."
+msgstr "Bu Hizmetkarın Monohoshizao adlı bir katana kullanan, bu geniş dünyada rakipsiz olduğu sık sık söylenen bir kılıç ustası olduğunu."
+
+#: セイバールート六日目-08.ks:503
+msgctxt "page39.2"
+msgid "[line2]No, what would change even if she knew?"
+msgstr "[line2]Hayır, bilse ne değişirdi ki?"
+
+#: セイバールート六日目-08.ks:505
+msgctxt "page39.3"
+msgid "His birth is unknown, and even his existence is uncertain."
+msgstr "Doğumu meçhul, varlığı bile belirsiz."
+
+#: セイバールート六日目-08.ks:506
+msgctxt "page39.4"
+msgid "His story was only told through word of mouth. There was only one who knew the existence of this swordsman. That being the worthy rival of the rare-skilled swordsman, the one being his only enemy who defeated the man called Sasaki Kojirou."
+msgstr "Hikâyesi yalnızca ağızdan ağıza anlatıldı. Bu kılıç ustasının varlığını bilen tek bir kişi vardı. Ender görülen yetenekteki o kılıç ustasının layık rakibi, Sasaki Kojirou denen adamı yenen tek düşmanı olan o kişi."
+
+#: セイバールート六日目-08.ks:510
+msgctxt "page40.0"
+msgid "One cannot call this person a hero."
+msgstr "O kişiye kahraman denemez."
+
+#: セイバールート六日目-08.ks:511
+msgctxt "page40.1"
+msgid "The Servant Assassin[line2]Sasaki Kojirou is an existence quite unlike Saber."
+msgstr "Hizmetkar Assassin[line2]Sasaki Kojirou, Saber’dan oldukça farklı bir varlık."
+
+#: セイバールート六日目-08.ks:512
+msgctxt "page40.2"
+msgid "What Servant would know the skills of a swordsman who is usually not treated as a hero?"
+msgstr "Normalde kahraman sayılmayan bir kılıç ustasının becerilerini hangi Hizmetkar bilirdi ki?"
+
+#. ses: sav0608_sav_0100  (sav)
+#: セイバールート六日目-08.ks:520
+msgctxt "page41.0"
+msgid "“[line2]But.”"
+msgstr "“[line2]Ama.”"
+
+#: セイバールート六日目-08.ks:522
+msgctxt "page41.1"
+msgid "There are only two truths in front of her right now."
+msgstr "Şu anda önünde yalnızca iki gerçek var."
+
+#: セイバールート六日目-08.ks:523
+msgctxt "page41.2"
+msgid "That this man in front of her is her enemy, and that he has given his name."
+msgstr "Önündeki adamın düşmanı olduğu ve adını söylediği."
+
+#. ses: sav0608_sav_0110  (sav)
+#: セイバールート六日目-08.ks:526
+msgctxt "page41.3"
+msgid "“…You have me. It is the etiquette of a knight for me to introduce myself if I am given your name.”"
+msgstr "“…Haklısın. Adını bana verdiysen, kendimi tanıtmak bir şövalyenin görgü kuralıdır.”"
+
+#: セイバールート六日目-08.ks:534
+msgctxt "page42.0"
+msgid "Saber’s voice in reply is heavy."
+msgstr "Saber’ın cevap veren sesi ağır."
+
+#: セイバールート六日目-08.ks:535
+msgctxt "page42.1"
+msgid "For her, it is too risky to state her true name."
+msgstr "Onun için gerçek ismini söylemek fazla riskli."
+
+#: セイバールート六日目-08.ks:536
+msgctxt "page42.2"
+msgid "She cannot reveal her true name no matter what torture she receives, and she has no intention of revealing it."
+msgstr "Ne işkence görse gerçek ismini açıklayamaz ve açıklamaya da niyeti yok."
+
+#: セイバールート六日目-08.ks:538
+msgctxt "page42.3"
+msgid "[line2]But that is only for the sake of victory."
+msgstr "[line2]Ama bu yalnızca zafer uğruna."
+
+#: セイバールート六日目-08.ks:539
+msgctxt "page42.4"
+msgid "She cannot disgrace the faith of the knight for such a thing."
+msgstr "Böyle bir şey için şövalyenin inancını lekeleyemez."
+
+#. ses: sav0608_sav_0120  (sav)
+#: セイバールート六日目-08.ks:546
+msgctxt "page43.0"
+msgid "“You called yourself Kojirou."
+msgstr "“Kendine Kojirou dedin."
+
+#. ses: sav0608_sav_0130  (sav)
+#: セイバールート六日目-08.ks:548
+msgctxt "page43.1"
+msgid "[line3]Servant Assassin, I am-”"
+msgstr "[line3]Hizmetkar Assassin, ben-”"
+
+#. ses: sav0608_koj_0020  (koj)
+#: セイバールート六日目-08.ks:554
+msgctxt "page43.2"
+msgid "“Stop. I see, you are the kind that must introduce yourself in return if given my name."
+msgstr "“Dur. Anladım, adımı alınca karşılık olarak kendini tanıtmak zorunda hisseden türdensin."
+
+#. ses: sav0608_koj_0030  (koj)
+#: セイバールート六日目-08.ks:556
+msgctxt "page43.3"
+msgid "No, it was I who was rude.”"
+msgstr "Hayır, kaba olan bendim.”"
+
+#: セイバールート六日目-08.ks:558
+msgctxt "page43.4"
+msgid "Clank."
+msgstr "Şangır."
+
+#: セイバールート六日目-08.ks:559
+msgctxt "page43.5"
+msgid "Assassin descends the stairs elegantly and confronts Saber."
+msgstr "Assassin merdivenlerden zarifçe inip Saber’ın karşısına dikiliyor."
+
+#. ses: sav0608_koj_0040  (koj)
+#: セイバールート六日目-08.ks:564
+msgctxt "page44.0"
+msgid "“I do not intend to know my enemy like that. For us, these swords shall be enough to know our enemies."
+msgstr "“Düşmanımı öyle tanımak niyetinde değilim. Bizim için bu kılıçlar düşmanı tanımaya yeter."
+
+#. ses: sav0608_koj_0050  (koj)
+#: セイバールート六日目-08.ks:568
+msgctxt "page44.1"
+msgid "Am I wrong, Servant Saber?”"
+msgstr "Yanılıyor muyum, Hizmetkar Saber?”"
+
+#. ses: sav0608_sav_0140  (sav)
+#: セイバールート六日目-08.ks:570
+msgctxt "page44.2"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#. ses: sav0608_koj_0060  (koj)
+#: セイバールート六日目-08.ks:575
+msgctxt "page45.0"
+msgid "“It should not be that surprising. I do not know what it is you are holding, but the pressure on your body is that of a swordsman."
+msgstr "“Bu kadar şaşırtıcı olmamalı. Elinde ne tuttuğunu bilmiyorum ama bedenindeki baskı bir kılıç ustasınınki."
+
+#. ses: sav0608_koj_0070  (koj)
+#: セイバールート六日目-08.ks:577
+msgctxt "page45.1"
+msgid "…Hm, that dazzlingly beautiful aura of swordsmanship[line2]who else could you be but Saber?”"
+msgstr "…Hm, bu göz kamaştırıcı güzellikteki kılıç ustalığı aurası[line2]Saber’dan başka kim olabilirsin ki?”"
+
+#: セイバールート六日目-08.ks:579
+msgctxt "page45.2"
+msgid "Another step."
+msgstr "Bir adım daha."
+
+#: セイバールート六日目-08.ks:581
+msgctxt "page45.3"
+msgid "Assassin descends the stairs and directs the point of his sword at Saber."
+msgstr "Assassin merdivenlerden inip kılıcının ucunu Saber’a çeviriyor."
+
+#. ses: sav0608_koj_0080  (koj)
+#: セイバールート六日目-08.ks:586
+msgctxt "page46.0"
+msgid "“I do not care about your true name. There will only be the fact that Servant Saber suffered defeat by my sword."
+msgstr "“Gerçek ismin umurumda değil. Geriye yalnızca Hizmetkar Saber’ın kılıcımın önünde yenilgiye uğradığı gerçeği kalacak."
+
+#. ses: sav0608_koj_0090  (koj)
+#: セイバールート六日目-08.ks:588
+msgctxt "page46.1"
+msgid "There is nothing to discuss. [line2]From the beginning, Servants are such beings, are they not?”"
+msgstr "Konuşacak bir şey yok. [line2]Hizmetkarlar baştan beri böyle varlıklar, değil mi?”"
+
+#: セイバールート六日目-08.ks:590
+msgctxt "page46.2"
+msgid "The swordsman smiles happily."
+msgstr "Kılıç ustası mutlu bir şekilde gülümsüyor."
+
+#. ses: sav0608_sav_0150  (sav)
+#: セイバールート六日目-08.ks:601
+msgctxt "page47.0"
+msgid "“[line2]I see. Certainly, that is true.”"
+msgstr "“[line2]Anlıyorum. Doğru, bu gerçekten öyle.”"
+
+#: セイバールート六日目-08.ks:603
+msgctxt "page47.1"
+msgid "Answering, she readies her sword close to her."
+msgstr "Cevap verirken kılıcını yakınında hazırlıyor."
+
+#. ses: sav0608_koj_0100  (koj)
+#: セイバールート六日目-08.ks:612
+msgctxt "page48.0"
+msgid "“That is good."
+msgstr "“Güzel."
+
+#. ses: sav0608_koj_0110  (koj)
+#: セイバールート六日目-08.ks:614
+msgctxt "page48.1"
+msgid "[line2]Then let us duel, Saber."
+msgstr "[line2]O hâlde düello edelim, Saber."
+
+#. ses: sav0608_koj_0120  (koj)
+#: セイバールート六日目-08.ks:616
+msgctxt "page48.2"
+msgid "I must see your sword skills said to be the best among all Servants[line3]”"
+msgstr "Bütün Hizmetkarlar arasında en iyisi denen kılıç ustalığını görmeliyim[line3]”"
+
+#: セイバールート六日目-08.ks:629
+msgctxt "page49.0"
+msgid "[se storage=se111.wav volume=50]The silver light jumps.[se storage=se112.wav volume=50]"
+msgstr "[se storage=se111.wav volume=50]Gümüş ışık sıçrıyor.[se storage=se112.wav volume=50]"
+
+#: セイバールート六日目-08.ks:630
+msgctxt "page49.1"
+msgid "Hardness and softness."
+msgstr "Sertlik ve yumuşaklık."
+
+#: セイバールート六日目-08.ks:631
+msgctxt "page49.2"
+msgid "The fight between two very different swordsmen begins under the moonlight."
+msgstr "İki çok farklı kılıç ustasının dövüşü ay ışığı altında başlıyor."
+

@@ -1,0 +1,679 @@
+# Fate/stay night Realta Nua - セイバールート六日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート六日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート六日目-12.ks:17
+msgctxt "page0.0"
+msgid "The next day."
+msgstr "Ertesi gün."
+
+#: セイバールート六日目-12.ks:19
+msgctxt "page0.1"
+msgid "After a normal morning, I enter the living room to find a complicated breakfast table."
+msgstr "Sıradan bir sabahın ardından oturma odasına girdiğimde karmaşık bir kahvaltı sofrasıyla karşılaşıyorum."
+
+#. ses: sav0612_rin_0000  (Rin)
+#: セイバールート六日目-12.ks:31
+msgctxt "page1.0"
+msgid "“Sorry, Sakura. I can’t eat butter. Pass me that marmalade over there.”"
+msgstr "“Üzgünüm Sakura, ben tereyağı yiyemem. Şu reçeli uzatır mısın?”"
+
+#. ses: sav0612_sak_0000  (Sakura)
+#: セイバールート六日目-12.ks:34
+msgctxt "page1.1"
+msgid "“Really? Tohsaka-senpai, you seemed like you didn’t like sweet things.”"
+msgstr "“Öyle mi? Tohsaka-senpai, tatlıyı sevmiyor gibiydiniz.”"
+
+#. ses: sav0612_rin_0010  (Rin)
+#: セイバールート六日目-12.ks:37
+msgctxt "page1.2"
+msgid "“Nonsense, no such girl exists. It’s not that I don’t like sugar, but I can’t take it. If I let my guard down, I grow where you can’t see, so I can only eat sweets once a week.”"
+msgstr "“Saçmalama, böyle bir kız yok. Şekeri sevmediğimden değil, kaldıramadığımdan. Dikkatsiz davranırsam görünmeyen yerlerde büyüyorum, o yüzden tatlıyı haftada bir kez yiyebiliyorum.”"
+
+#. ses: sav0612_sak_0010  (Sakura)
+#: セイバールート六日目-12.ks:42
+msgctxt "page2.0"
+msgid "“…? But you’re still eating marmalade, Senpai?”"
+msgstr "“…? Ama yine de reçel yiyorsunuz, Senpai?”"
+
+#. ses: sav0612_rin_0020  (Rin)
+#: セイバールート六日目-12.ks:45
+msgctxt "page2.1"
+msgid "“I eat sugar in the mornings. I have to eat at least a bit, or the backlash later on could get scary.”"
+msgstr "“Sabahları şeker yerim. En azından biraz yemezsem sonradan gelen tepki korkunç olabiliyor.”"
+
+#. ses: sav0612_sak_0020  (Sakura)
+#: セイバールート六日目-12.ks:48
+msgctxt "page2.2"
+msgid "“I see. Even if you eat only twice a day, it will get worse if you eat twice as much.”"
+msgstr "“Anlıyorum. Günde sadece iki öğün yeseniz bile, iki kat fazla yerseniz daha kötü olur.”"
+
+#. ses: sav0612_rin_0030  (Rin)
+#: セイバールート六日目-12.ks:51
+msgctxt "page2.3"
+msgid "“That’s right. …Hey, I wasn’t going to say anything, but you eat a lot, Saber. You have a small frame, but you’re eating as much as Sakura.”"
+msgstr "“Aynen öyle. …Hey, söylemeyecektim ama sen çok yiyorsun, Saber. Cüssen küçük ama Sakura kadar yiyorsun.”"
+
+#. ses: sav0612_sav_0000  (sav)
+#: セイバールート六日目-12.ks:56
+msgctxt "page3.0"
+msgid "“Is that so? I think I am average. I believe the bread Sakura is eating is much more substantial than mine.”"
+msgstr "“Öyle mi? Ben kendimi ortalama sayıyorum. Sakura'nın yediği ekmeğin benimkinden çok daha doyurucu olduğunu düşünüyorum.”"
+
+#. ses: sav0612_sak_0030  (Sakura)
+#: セイバールート六日目-12.ks:59
+msgctxt "page3.1"
+msgid "“T-That’s not true…! You, Tohsaka-senpai, and I all have two slices of toast.”"
+msgstr "“Ö-Öyle değil…! Sen, Tohsaka-senpai ve ben, hepimiz ikişer dilim tost yiyoruz.”"
+
+#. ses: sav0612_sav_0010  (sav)
+#: セイバールート六日目-12.ks:62
+msgctxt "page3.2"
+msgid "“But the thickness is different. Ours are one centimeter thick while yours are two, so you are eating a lot. You are in your growing period, so it is good to get energy. How about eating not just one but actually finishing your share, Rin?”"
+msgstr "“Ama kalınlıkları farklı. Bizimkiler bir santim kalınlığında, seninkiler iki santim; yani çok yiyorsun. Büyüme çağındasın, enerji almak iyi. Sen de bir dilimle yetinmeyip payını bitirsene, Rin?”"
+
+#. ses: sav0612_rin_0040  (Rin)
+#: セイバールート六日目-12.ks:67
+msgctxt "page4.0"
+msgid "“I’m telling you I can’t. It’s not like I’m Sakura and all the nutrients go to my chest. If I eat a lot in the morning, it’ll increase. I usually don’t eat breakfast, so I’m compromising already.”"
+msgstr "“Yiyemem dedim ya. Ben Sakura gibi değilim, tüm besinler göğsüme gitmiyor. Sabah çok yersem artacak. Normalde kahvaltı yapmıyorum, yani şimdiden taviz veriyorum.”"
+
+#. ses: sav0612_sak_0040  (Sakura)
+#: セイバールート六日目-12.ks:70
+msgctxt "page4.1"
+msgid "“…Tohsaka-senpai, um, please don’t talk about that in front of Senpai.”"
+msgstr "“…Tohsaka-senpai, şey, lütfen o konuyu Senpai'nin yanında konuşmayın.”"
+
+#. ses: sav0612_sav_0020  (sav)
+#: セイバールート六日目-12.ks:75
+msgctxt "page5.0"
+msgid "“…Hmm. You say ‘it’ will increase, but why do you avoid using specific terms, Rin?”"
+msgstr "“…Hmm. ‘Artacak’ diyorsun ama neden belirli terimleri kullanmaktan kaçınıyorsun, Rin?”"
+
+#. ses: sav0612_rin_0050  (Rin)
+#: セイバールート六日目-12.ks:78
+msgctxt "page5.1"
+msgid "“Well, it’s about those things you can’t see. Oh well, you can see Sakura’s, so you can leave her out of this.”"
+msgstr "“Şey, görünmeyen şeylerden bahsediyoruz. Neyse, Sakura'nınki görünüyor, onu bu işin dışında tutabilirsin.”"
+
+#. ses: sav0612_sak_0050  (Sakura)
+#: セイバールート六日目-12.ks:84
+msgctxt "page5.2"
+msgid "“S-So please don’t talk about it!”"
+msgstr "“B-Bu yüzden lütfen bunu konuşmayın!”"
+
+#: セイバールート六日目-12.ks:89
+msgctxt "page6.0"
+msgid "“[line5]”"
+msgstr "“—————”"
+
+#: セイバールート六日目-12.ks:90
+msgctxt "page6.1"
+msgid "I take a bite of the well-done toast."
+msgstr "İyi pişmiş tostumdan bir ısırık alıyorum."
+
+#: セイバールート六日目-12.ks:91
+msgctxt "page6.2"
+msgid "Perhaps my brain just doesn’t follow what’s going in front of me, but I’m eating toast and not joining the conversation."
+msgstr "Belki de beynim önümde olan biteni kavrayamıyor, tostumu yiyor ve sohbete katılmıyorum."
+
+#: セイバールート六日目-12.ks:92
+msgctxt "page6.3"
+msgid "…Well, there’s no room for me to cut into the conversation."
+msgstr "…Zaten sohbete dahil olabileceğim bir boşluk yok."
+
+#. ses: sav0612_shi_0000  (Shirou)
+#: セイバールート六日目-12.ks:97
+msgctxt "page7.0"
+msgid "“…I guess I didn’t need to worry.”"
+msgstr "“…Sanırım endişelenmeme gerek yokmuş.”"
+
+#: セイバールート六日目-12.ks:98
+msgctxt "page7.1"
+msgid "They seem to have a good relationship for now."
+msgstr "Şimdilik aralarının iyi olduğu anlaşılıyor."
+
+#: セイバールート六日目-12.ks:99
+msgctxt "page7.2"
+msgid "Tohsaka is the same as always, and Saber is more open than she was last night."
+msgstr "Tohsaka her zamanki gibi, Saber de dün geceye göre daha açık."
+
+#: セイバールート六日目-12.ks:100
+msgctxt "page7.3"
+msgid "Sakura is… well, she still seems to be a bit resistant to Saber, but it doesn’t look like she dislikes her."
+msgstr "Sakura ise… şey, Saber'a karşı hâlâ biraz direnç gösteriyor gibi, ama ondan hoşlanmıyor gibi de görünmüyor."
+
+#. ses: sav0612_shi_0010  (Shirou)
+#: セイバールート六日目-12.ks:104
+msgctxt "page8.0"
+msgid "“…I’m worried that Fuji-nee isn’t here, but she should be here tonight……”"
+msgstr "“…Fuji-nee'nin burada olmaması beni endişelendiriyor ama bu akşam burada olmalı……”"
+
+#: セイバールート六日目-12.ks:105
+msgctxt "page8.1"
+msgid "The shock last night must have been a big one."
+msgstr "Dün geceki şok büyük olmalı."
+
+#: セイバールート六日目-12.ks:106
+msgctxt "page8.2"
+msgid "[if exp=sf.gtext=='realta']She[else]Well, she[endif] will probably come and eat dinner, so I’d think she’ll have calmed down by then."
+msgstr "[if exp=sf.gtext=='realta']Muhtemelen[else]Şey, muhtemelen[endif] akşam yemeğine gelip yiyecektir, o zamana kadar sakinleşmiş olur diye düşünüyorum."
+
+#: セイバールート六日目-12.ks:117
+msgctxt "page9.0"
+msgid "Breakfast ends, and I start cleaning up."
+msgstr "Kahvaltı bitiyor ve ben toplamaya başlıyorum."
+
+#. ses: sav0612_sak_0060  (Sakura)
+#: セイバールート六日目-12.ks:120
+msgctxt "page9.1"
+msgid "“Senpai, is it really okay leaving all the cleaning up to you?”"
+msgstr "“Senpai, bütün toplama işini size bırakmam gerçekten sorun olmaz mı?”"
+
+#. ses: sav0612_shi_0020  (Shirou)
+#: セイバールート六日目-12.ks:124
+msgctxt "page10.0"
+msgid "“Yeah, I’ll do it. You have a club to go to."
+msgstr "“Evet, ben hallederim. Gitmen gereken kulüp var."
+
+#. ses: sav0612_shi_0030  (Shirou)
+#: セイバールート六日目-12.ks:126
+msgctxt "page10.1"
+msgid "There was that incident yesterday, so you should go.”"
+msgstr "Dün o olay oldu, gitmelisin.”"
+
+#. ses: sav0612_sak_0070  (Sakura)
+#: セイバールート六日目-12.ks:129
+msgctxt "page10.2"
+msgid "“…Yes. Then I’ll go on ahead, Senpai.”"
+msgstr "“…Evet. O zaman ben öne geçeyim, Senpai.”"
+
+#: セイバールート六日目-12.ks:133
+msgctxt "page11.0"
+msgid "Sakura bows also to Tohsaka and leaves the living room in a hurry."
+msgstr "Sakura, Tohsaka'ya da eğilip selam verdikten sonra aceleyle oturma odasından çıkıyor."
+
+#: セイバールート六日目-12.ks:134
+msgctxt "page11.1"
+msgid "That leaves the three of us."
+msgstr "Geriye üçümüz kalıyoruz."
+
+#: セイバールート六日目-12.ks:135
+msgctxt "page11.2"
+msgid "Which means, once Sakura leaves, the three of us who know the secret remain."
+msgstr "Yani Sakura gidince sırrı bilen üçümüz kalıyoruz."
+
+#. ses: sav0612_sav_0030  (sav)
+#: セイバールート六日目-12.ks:145
+msgctxt "page12.0"
+msgid "“Then I shall excuse myself as well. Please call for me if you need anything.”"
+msgstr "“O halde ben de müsaadenizi isteyeceğim. Bir şeye ihtiyacınız olursa lütfen beni çağırın.”"
+
+#. ses: sav0612_rin_0060  (Rin)
+#: セイバールート六日目-12.ks:147
+msgctxt "page12.1"
+msgid "“See ya, Saber. I’ll look after Shirou, so please take care of this place while we’re gone.”"
+msgstr "“Görüşürüz Saber. Shirou'ya ben göz kulak olurum, biz yokken burayı lütfen sen koru.”"
+
+#. ses: sav0612_sav_0040  (sav)
+#: セイバールート六日目-12.ks:151
+msgctxt "page13.0"
+msgid "“Yes. Please take care of Shirou, Rin.”"
+msgstr "“Evet. Shirou'ya iyi bak, Rin.”"
+
+#: セイバールート六日目-12.ks:153
+msgctxt "page13.1"
+msgid "Bowing lightly to Tohsaka, Saber returns to her room."
+msgstr "Tohsaka'ya hafifçe eğilen Saber odasına dönüyor."
+
+#: セイバールート六日目-12.ks:156
+msgctxt "page14.0"
+msgid "…Well, there’s nothing to do here."
+msgstr "…Şey, burada yapacak bir şey yok zaten."
+
+#: セイバールート六日目-12.ks:157
+msgctxt "page14.1"
+msgid "So she must want to save her energy by sleeping, but……"
+msgstr "Muhtemelen uyuyarak enerjisini korumak istiyor ama……"
+
+#. ses: sav0612_shi_0040  (Shirou)
+#: セイバールート六日目-12.ks:162
+msgctxt "page15.0"
+msgid "“…Geez. Does she only think about fighting?”"
+msgstr "“…Hay aksi. Hep sadece savaşmayı mı düşünüyor?”"
+
+#. ses: sav0612_rin_0070  (Rin)
+#: セイバールート六日目-12.ks:165
+msgctxt "page15.1"
+msgid "“Of course. You should start to show some willingness or Saber will lose patience with you."
+msgstr "“Tabii ki. Sen de biraz istek göstermeye başla, yoksa Saber'ın sabrı taşacak."
+
+#. ses: sav0612_rin_0080  (Rin)
+#: セイバールート六日目-12.ks:167
+msgctxt "page15.2"
+msgid "Even though her wound isn’t healed yet, she’s not one to stay quiet forever, right?”"
+msgstr "Yarası daha iyileşmemiş olsa da sonsuza kadar sessiz kalacak biri değil, değil mi?”"
+
+#: セイバールート六日目-12.ks:176
+msgctxt "page16.0"
+msgid "A clicking sound."
+msgstr "Bir tık sesi."
+
+#: セイバールート六日目-12.ks:177
+msgctxt "page16.1"
+msgid "As she makes a scary comment, Tohsaka turns on the TV."
+msgstr "Tohsaka ürkütücü bir yorum yaparken televizyonu açıyor."
+
+#. ses: sav0612_rin_0090  (Rin)
+#: セイバールート六日目-12.ks:186
+msgctxt "page17.0"
+msgid "“[line3]Hm? This news again.”"
+msgstr "“Hm? Yine bu haber.”"
+
+#: セイバールート六日目-12.ks:187
+msgctxt "page17.1"
+msgid "The morning news streams from the TV."
+msgstr "Sabah haberleri televizyondan akıyor."
+
+#: セイバールート六日目-12.ks:188
+msgctxt "page17.2"
+msgid "I listen to it while washing the dishes in the kitchen."
+msgstr "Mutfakta bulaşıkları yıkarken onu dinliyorum."
+
+#: セイバールート六日目-12.ks:189
+msgctxt "page17.3"
+msgid "…Well."
+msgstr "…Şey."
+
+#: セイバールート六日目-12.ks:190
+msgctxt "page17.4"
+msgid "The content is the same as the news I heard a while ago."
+msgstr "İçerik, az önce duyduğum haberle aynı."
+
+#. ses: sav0612_rin_0100  (Rin)
+#: セイバールート六日目-12.ks:194
+msgctxt "page18.0"
+msgid "“They’re saying there was [if exp=sf.gtext=='realta']a[else]another[endif] gas leak incident over in the Shinto area."
+msgstr "“Shinto bölgesinde [if exp=sf.gtext=='realta']bir[else]bir başka[endif] gaz sızıntısı olayı yaşandığını söylüyorlar."
+
+#. ses: sav0612_rin_0110  (Rin)
+#: セイバールート六日目-12.ks:196
+msgctxt "page18.1"
+msgid "…That’s stupid. That kind of thing is happening here too.”"
+msgstr "…Saçmalık. Burada da aynı şey oluyor.”"
+
+#: セイバールート六日目-12.ks:197
+msgctxt "page18.2"
+msgid "“[line3]?”"
+msgstr "“—?”"
+
+#: セイバールート六日目-12.ks:198
+msgctxt "page18.3"
+msgid "Hold on."
+msgstr "Dur biraz."
+
+#: セイバールート六日目-12.ks:199
+msgctxt "page18.4"
+msgid "Did Tohsaka say something really worrying?"
+msgstr "Tohsaka gerçekten endişe verici bir şey mi söyledi?"
+
+#. ses: sav0612_shi_0050  (Shirou)
+#: セイバールート六日目-12.ks:207
+msgctxt "page19.0"
+msgid "“Tohsaka, what do you mean by that?”"
+msgstr "“Tohsaka, bu ne demek?”"
+
+#. ses: sav0612_rin_0120  (Rin)
+#: セイバールート六日目-12.ks:210
+msgctxt "page19.1"
+msgid "“It’s that the people are weakening with no obvious cause, right? People that have lost consciousness without an obvious cause, carried off to the hospital in a coma."
+msgstr "“İnsanların açık bir sebep olmadan zayıflaması demek, anlıyor musun? Belirgin bir neden olmadan bilincini kaybedip komayla hastaneye kaldırılan insanlar."
+
+#. ses: sav0612_rin_0130  (Rin)
+#: セイバールート六日目-12.ks:212
+msgctxt "page19.2"
+msgid "There must be a lot of them by now. There doesn’t seem to be a danger in the victims’ lives right now, but what happens in the future will depend on what the instigator decides.”"
+msgstr "Şimdiye kadar epey kişi olmuştur. Kurbanların hayatı şu an tehlikede görünmüyor ama gelecekte ne olacağı, azmettiricinin kararına bağlı.”"
+
+#. ses: sav0612_shi_0060  (Shirou)
+#: セイバールート六日目-12.ks:216
+msgctxt "page20.0"
+msgid "“Wha[line3]”"
+msgstr "“Ne—”"
+
+#: セイバールート六日目-12.ks:217
+msgctxt "page20.1"
+msgid "Wait. Wait, wait, wait, wait, wait, wait."
+msgstr "Dur. Dur, dur, dur, dur, dur, dur."
+
+#: セイバールート六日目-12.ks:218
+msgctxt "page20.2"
+msgid "Not only in the neighboring town, but over here too?"
+msgstr "Sadece komşu kasabada değil, burada da mı?"
+
+#: セイバールート六日目-12.ks:219
+msgctxt "page20.3"
+msgid "Comas with no cause?"
+msgstr "Sebepsiz komalar mı?"
+
+#: セイバールート六日目-12.ks:220
+msgctxt "page20.4"
+msgid "Numerous victims?"
+msgstr "Çok sayıda kurban mı?"
+
+#: セイバールート六日目-12.ks:221
+msgctxt "page20.5"
+msgid "No, the problem is[line3]"
+msgstr "Hayır, asıl mesele—"
+
+#. ses: sav0612_shi_0070  (Shirou)
+#: セイバールート六日目-12.ks:225
+msgctxt "page21.0"
+msgid "“Tohsaka, are you saying it’s the work of another Master?”"
+msgstr "“Tohsaka, bunun başka bir Efendinin işi olduğunu mu söylüyorsun?”"
+
+#. ses: sav0612_rin_0140  (Rin)
+#: セイバールート六日目-12.ks:230
+msgctxt "page22.0"
+msgid "“Who else could it be? Please get used to it. You are a Master too, you know.”"
+msgstr "“Başka kim olabilir ki? Lütfen alış artık. Sen de bir Efendisin, biliyorsun.”"
+
+#. ses: sav0612_shi_0080  (Shirou)
+#: セイバールート六日目-12.ks:232
+msgctxt "page22.1"
+msgid "“That’s[line2]true. …But, why didn’t you tell me before, Tohsaka?”"
+msgstr "“Bu—doğru. …Ama neden bana daha önce söylemedin, Tohsaka?”"
+
+#. ses: sav0612_rin_0150  (Rin)
+#: セイバールート六日目-12.ks:237
+msgctxt "page23.0"
+msgid "“This incident isn’t as simple."
+msgstr "“Bu olay o kadar basit değil."
+
+#. ses: sav0612_rin_0160  (Rin)
+#: セイバールート六日目-12.ks:239
+msgctxt "page23.1"
+msgid "The Master that put up the boundary field at school is third class, but this Master is first class. He isn’t killing anyone. He’s just storing power by absorbing half of their lives.”"
+msgstr "Okulda Sınır Alanı kuran Efendi üçüncü sınıf, ama bu Efendi birinci sınıf. Kimseyi öldürmüyor. Sadece yaşamlarının yarısını emerek güç depoluyor.”"
+
+#. ses: sav0612_rin_0170  (Rin)
+#: セイバールート六日目-12.ks:243
+msgctxt "page24.0"
+msgid "“…Well, it is true that the speed is slower, it doesn’t break the rules of magi. And there’s also no need to push oneself. This Master is stealing the simplest form of magical energy, ‘life force’, out of people in the city from a place far away.”"
+msgstr "“…Şey, hızı daha yavaş olsa da büyücülerin kurallarını çiğnemiyor. Üstelik kendini zorlamasına da gerek yok. Bu Efendi, şehirdeki insanlardan en basit büyü enerjisini, yani ‘yaşam gücünü’, çok uzak bir yerden çalıyor.”"
+
+#. ses: sav0612_shi_0090  (Shirou)
+#: セイバールート六日目-12.ks:247
+msgctxt "page25.0"
+msgid "“A place far away… can this person collect magical energy from such a distance?”"
+msgstr "“Çok uzak bir yer… bu kişi büyü enerjisini bu kadar uzaktan toplayabilir mi?”"
+
+#. ses: sav0612_rin_0180  (Rin)
+#: セイバールート六日目-12.ks:250
+msgctxt "page25.1"
+msgid "“It must be a really skilled magus."
+msgstr "“Gerçekten usta bir büyücü olmalı."
+
+#. ses: sav0612_rin_0190  (Rin)
+#: セイバールート六日目-12.ks:252
+msgctxt "page25.2"
+msgid "Both Shinto and Miyama City. Only great magi can create an ‘absorption’ that can cover two towns.”"
+msgstr "Hem Shinto hem Miyama Şehri. İki kasabayı kapsayan bir ‘emilim’ yaratabilmek ancak büyük büyücülerin harcı.”"
+
+#. ses: sav0612_rin_0200  (Rin)
+#: セイバールート六日目-12.ks:257
+msgctxt "page26.0"
+msgid "“…Or maybe the Master has secured a superior spiritual ground. My father was saying something about a ley line in Fuyuki City, so if one took up a position there, it would be easy to collect life force…”"
+msgstr "“…Ya da belki Efendi üstün bir ruhsal zemin ele geçirmiş. Babam Fuyuki Şehri'ndeki bir ley hattından söz ediyordu, orada mevzi kurulursa yaşam gücünü toplamak kolay olur…”"
+
+#. ses: sav0612_shi_0100  (Shirou)
+#: セイバールート六日目-12.ks:261
+msgctxt "page27.0"
+msgid "“…? Hey, Tohsaka.”"
+msgstr "“…? Hey, Tohsaka.”"
+
+#. ses: sav0612_rin_0210  (Rin)
+#: セイバールート六日目-12.ks:264
+msgctxt "page27.1"
+msgid "“There weren’t any references to it in Father’s study, so if there is one, it’ll be in the master’s room… Oh man, that place is so weird even now, so I’d like to stay away from it if I can."
+msgstr "“Babamın çalışma odasında buna dair bir kayıt yoktu, eğer varsa büyücü odasındadır… Ay, orası şimdi bile çok tuhaf, mümkünse uzak durmak isterim."
+
+#. ses: sav0612_rin_0220  (Rin)
+#: セイバールート六日目-12.ks:266
+msgctxt "page27.2"
+msgid "…But then, all I can do is ask Kirei… no, I can’t. I can’t be in debt to him.”"
+msgstr "…Ama o zaman Kirei'ye sormaktan başka çare yok… hayır, olmaz. Ona borçlu kalamam.”"
+
+#. ses: sav0612_shi_0110  (Shirou)
+#: セイバールート六日目-12.ks:270
+msgctxt "page28.0"
+msgid "“Tohsaka, hey[line3]”"
+msgstr "“Tohsaka, hey—”"
+
+#: セイバールート六日目-12.ks:271
+msgctxt "page28.1"
+msgid "There’s no answer."
+msgstr "Cevap yok."
+
+#: セイバールート六日目-12.ks:273
+msgctxt "page28.2"
+msgid "…It’s no good. Tohsaka is immersed in talking to herself."
+msgstr "…Olmuyor. Tohsaka kendi kendine konuşmaya dalmış."
+
+#: セイバールート六日目-12.ks:283
+msgctxt "page29.0"
+msgid "I reach the school gate with Tohsaka halfheartedly."
+msgstr "Tohsaka'yla yarım yamalak sohbet ederek okul kapısına varıyorum."
+
+#: セイバールート六日目-12.ks:284
+msgctxt "page29.1"
+msgid "The front gate has students arriving at school, and the school is starting another normal day."
+msgstr "Ön kapıda okula gelen öğrenciler var, okul sıradan bir güne daha başlıyor."
+
+#: セイバールート六日目-12.ks:287
+msgctxt "page30.0"
+msgid "“[line3]”"
+msgstr "“———”"
+
+#: セイバールート六日目-12.ks:288
+msgctxt "page30.1"
+msgid "But still, there is an odd feel to it."
+msgstr "Yine de tuhaf bir his var."
+
+#: セイバールート六日目-12.ks:289
+msgctxt "page30.2"
+msgid "I went through the front gate without noticing it yesterday, but I can certainly sense it if I look for it."
+msgstr "Dün ön kapıdan fark etmeden geçmiştim ama aramaya kalkarsam kesinlikle hissedebiliyorum."
+
+#: セイバールート六日目-12.ks:290
+msgctxt "page30.3"
+msgid "…How can I put this… it’s so calm that even my instincts go numb."
+msgstr "…Nasıl söylesem… o kadar sakin ki içgüdülerim bile uyuşuyor."
+
+#. ses: sav0612_shi_0120  (Shirou)
+#: セイバールート六日目-12.ks:296
+msgctxt "page31.0"
+msgid "“…You’re right. The air is different from outside. It’s like sweet honey.”"
+msgstr "“…Haklısın. Hava dışarıdakinden farklı. Tatlı bal gibi.”"
+
+#. ses: sav0612_rin_0230  (Rin)
+#: セイバールート六日目-12.ks:299
+msgctxt "page31.1"
+msgid "“Oh, that’s the way you feel it, huh? …You’re unskilled at detecting magical energy, but you might be sensitive to disorders in the world.”"
+msgstr "“Ha, sen böyle mi hissediyorsun? …Büyü enerjisini sezmekte beceriksizsin ama dünyadaki düzensizliklere duyarlı olabilirsin.”"
+
+#: セイバールート六日目-12.ks:301
+msgctxt "page31.2"
+msgid "Tohsaka ponders."
+msgstr "Tohsaka düşünüyor."
+
+#. ses: sav0612_rin_0240  (Rin)
+#: セイバールート六日目-12.ks:306
+msgctxt "page32.0"
+msgid "“But sweet honey, huh? Speaking figuratively, like an insectivorous plant?"
+msgstr "“Ama tatlı bal ha? Mecazi olarak, etobur bitki gibi mi?"
+
+#. ses: sav0612_rin_0250  (Rin)
+#: セイバールート六日目-12.ks:308
+msgctxt "page32.1"
+msgid "Yeah, that’s a good way of putting it.”"
+msgstr "Evet, güzel bir benzetme.”"
+
+#. ses: sav0612_shi_0130  (Shirou)
+#: セイバールート六日目-12.ks:310
+msgctxt "page32.2"
+msgid "“…An insectivorous plant… that image is really bad.”"
+msgstr "“…Etobur bitki… bu imge çok kötü.”"
+
+#. ses: sav0612_rin_0260  (Rin)
+#: セイバールート六日目-12.ks:315
+msgctxt "page33.0"
+msgid "“Really? I don’t think your instinct is off. Because in this school, everyone will be eaten alive when the lid of the boundary field closes.”"
+msgstr "“Öyle mi? Bence içgüdün yanılmıyor. Çünkü bu okulda Sınır Alanının kapağı kapandığında herkes diri diri yenecek.”"
+
+#. ses: sav0612_shi_0140  (Shirou)
+#: セイバールート六日目-12.ks:319
+msgctxt "page34.0"
+msgid "“[line3]!”"
+msgstr "“—!”"
+
+#: セイバールート六日目-12.ks:320
+msgctxt "page34.1"
+msgid "She sees through the aspect I didn’t say, and I gasp."
+msgstr "Söylemediğim yönü sezdi ve nefesim kesiliyor."
+
+#. ses: sav0612_rin_0270  (Rin)
+#: セイバールート六日目-12.ks:323
+msgctxt "page34.2"
+msgid "“As I thought. You’re fun because you’re easy to understand.”"
+msgstr "“Tahmin ettiğim gibi. Anlaşılması kolay olduğun için eğlencelisin.”"
+
+#. ses: sav0612_shi_0150  (Shirou)
+#: セイバールート六日目-12.ks:325
+msgctxt "page34.3"
+msgid "“Whatever. It’s not fun for me.”"
+msgstr "“Her neyse. Benim için eğlenceli değil.”"
+
+#. ses: sav0612_rin_0280  (Rin)
+#: セイバールート六日目-12.ks:330
+msgctxt "page35.0"
+msgid "“Don’t get mad. Don’t worry because I know what you want to say. You’re thinking you don’t want to involve the students here, and I don’t want to use this place as a battlefield. So there’s only one thing to do, right?”"
+msgstr "“Kızma. Ne demek istediğini bildiğim için merak etme. Buradaki öğrencileri işe karıştırmak istemiyorsun, ben de burayı savaş alanı yapmak istemiyorum. Yani yapılacak tek şey var, değil mi?”"
+
+#: セイバールート六日目-12.ks:333
+msgctxt "page36.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート六日目-12.ks:334
+msgctxt "page36.1"
+msgid "These are words to test me."
+msgstr "Bunlar beni sınayan sözler."
+
+#: セイバールート六日目-12.ks:335
+msgctxt "page36.2"
+msgid "Tohsaka is telling me…"
+msgstr "Tohsaka bana şunu söylüyor…"
+
+#: セイバールート六日目-12.ks:336
+msgctxt "page36.3"
+msgid "The Holy Grail War[line3]the “enemy” I said I will fight against, the Master who is willing to drag in innocent people in order to win, is at this school."
+msgstr "Kutsal Kase Savaşı—karşı savaşacağımı söylediğim “düşman”, kazanmak için masum insanları sürüklemeye hazır Efendi, bu okulda."
+
+#. ses: sav0612_shi_0160  (Shirou)
+#: セイバールート六日目-12.ks:340
+msgctxt "page37.0"
+msgid "“I know. We have to find the Master who constructed this boundary field and do something about it. And if he isn’t willing to remove the boundary field, we’ll just beat him.”"
+msgstr "“Biliyorum. Bu Sınır Alanını kuran Efendiyi bulup bir şey yapmalıyız. Sınır Alanını kaldırmaya yanaşmazsa da onu yeneriz.”"
+
+#. ses: sav0612_rin_0290  (Rin)
+#: セイバールート六日目-12.ks:343
+msgctxt "page37.1"
+msgid "“That’s right. I’m glad you understand.”"
+msgstr "“Doğru. Anladığına sevindim.”"
+
+#. ses: sav0612_rin_0300  (Rin)
+#: セイバールート六日目-12.ks:347
+msgctxt "page38.0"
+msgid "“Well then, I’ll look for whoever constructed the boundary field, so you go and check suspicious areas."
+msgstr "“O halde ben Sınır Alanını kuranı arayacağım, sen de şüpheli yerleri kontrol et."
+
+#. ses: sav0612_rin_0310  (Rin)
+#: セイバールート六日目-12.ks:349
+msgctxt "page38.1"
+msgid "I already looked around, but there might have been something I missed. You seem to be good at finding these points, so I’ll let you do it.”"
+msgstr "Ben zaten bir tur attım ama gözümden kaçan bir şey olabilir. Bu noktaları bulmakta iyi görünüyorsun, o yüzden sana bırakıyorum.”"
+
+#: セイバールート六日目-12.ks:351
+msgctxt "page38.2"
+msgid "Tohsaka waves her hand and runs into the school building."
+msgstr "Tohsaka el sallayıp okul binasına koşuyor."
+
+#. ses: sav0612_shi_0170  (Shirou)
+#: セイバールート六日目-12.ks:355
+msgctxt "page39.0"
+msgid "“Hey[line3]Even if you say that, I have no idea…! What kind of places are suspicious ones, Tohsaka!?”"
+msgstr "“Hey—Öyle diyorsun ama hiçbir fikrim yok…! Şüpheli yerler nasıl yerler, Tohsaka!?”"
+
+#. ses: sav0612_rin_0320  (Rin)
+#: セイバールート六日目-12.ks:358
+msgctxt "page39.1"
+msgid "“To put it in your words, somewhere where the air is sweet!"
+msgstr "“Senin tabirinle, havası tatlı olan bir yer!"
+
+#. ses: sav0612_rin_0330  (Rin)
+#: セイバールート六日目-12.ks:360
+msgctxt "page39.2"
+msgid "Just look for a place where the honey is really sweet!”"
+msgstr "Balın gerçekten çok tatlı olduğu bir yer ara yeter!”"
+
+#: セイバールート六日目-12.ks:361
+msgctxt "page39.3"
+msgid "She yells back, running."
+msgstr "Koşarken bağırıyor."
+
+#: セイバールート六日目-12.ks:365
+msgctxt "page40.0"
+msgid "And Tohsaka disappears into the school building."
+msgstr "Ve Tohsaka okul binasında kayboluyor."
+
+#. ses: sav0612_shi_0180  (Shirou)
+#: セイバールート六日目-12.ks:367
+msgctxt "page40.1"
+msgid "“…What is she? Running away suddenly like that, I don’t get what she’s thinkin[line3]”"
+msgstr "“…Bu kız da neyin nesi? Birdenbire kaçıp gitti, ne düşündüğünü anlam—”"
+
+#. ses: sav0612_shi_0190  (Shirou)
+#: セイバールート六日目-12.ks:373
+msgctxt "page41.0"
+msgid "“Oh.”"
+msgstr "“Ah.”"
+
+#: セイバールート六日目-12.ks:374
+msgctxt "page41.1"
+msgid "The bell for homeroom rings."
+msgstr "Sınıf zili çalıyor."
+
+#. ses: sav0612_shi_0200  (Shirou)
+#: セイバールート六日目-12.ks:378
+msgctxt "page42.0"
+msgid "“I-I see[line3]hey, why didn’t she tell me that if she knew…!?”"
+msgstr "“A-Anladım—hey, bildiği halde neden bana söylemedi…!?”"
+
+#: セイバールート六日目-12.ks:380
+msgctxt "page42.1"
+msgid "I hold my bag and run full speed."
+msgstr "Çantamı kavrayıp son hızla koşuyorum."
+
+#: セイバールート六日目-12.ks:381
+msgctxt "page42.2"
+msgid "After that incident yesterday, who knows what Fuji-nee will say if I’m late."
+msgstr "Dünkü olaydan sonra geç kalırsam Fuji-nee ne der kim bilir."
+

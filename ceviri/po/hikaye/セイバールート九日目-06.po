@@ -1,0 +1,136 @@
+# Fate/stay night Realta Nua - セイバールート九日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート九日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0906_shi_0000  (Shirou)
+#: セイバールート九日目-06.ks:10
+msgctxt "page0.0"
+msgid "“Shinji[line2]!”"
+msgstr "“Shinji[line2]!”"
+
+#: セイバールート九日目-06.ks:12
+msgctxt "page0.1"
+msgid "I close in on him."
+msgstr "Ona yaklaşıyorum."
+
+#: セイバールート九日目-06.ks:13
+msgctxt "page0.2"
+msgid "There’re no shadows to protect him."
+msgstr "Onu koruyacak hiçbir gölge yok."
+
+#: セイバールート九日目-06.ks:14
+msgctxt "page0.3"
+msgid "A few more steps, if I close three more meters, I can[line2]"
+msgstr "Birkaç adım daha, üç metre daha yaklaşırsam[line2]"
+
+#. ses: sav0906_sin_0000  (sin)
+#: セイバールート九日目-06.ks:19
+msgctxt "page1.0"
+msgid "“Stop, don’t come near me…!”"
+msgstr "“Dur, yaklaşma bana…!”"
+
+#: セイバールート九日目-06.ks:20
+msgctxt "page1.1"
+msgid "Shinji runs away."
+msgstr "Shinji kaçıyor."
+
+#: セイバールート九日目-06.ks:21
+msgctxt "page1.2"
+msgid "The instant I reach out to his back…"
+msgstr "Sırtına doğru uzandığım an…"
+
+#: セイバールート九日目-06.ks:29
+msgctxt "page1.3"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート九日目-06.ks:31
+msgctxt "page1.4"
+msgid "I feel a chill run through my whole body, and I quickly withdraw my extended arm."
+msgstr "Tüm bedenimden bir ürperti geçiyor ve uzattığım kolumu hızla geri çekiyorum."
+
+#: セイバールート九日目-06.ks:43
+msgctxt "page2.0"
+msgid "Something cuts through the air."
+msgstr "Bir şey havayı yarıyor."
+
+#: セイバールート九日目-06.ks:44
+msgctxt "page2.1"
+msgid "A sharp black edge cuts through the space I was in a moment ago."
+msgstr "Keskin, siyah bir bıçak ağzı az önce bulunduğum boşluğu kesip geçiyor."
+
+#. ses: sav0906_shi_0010  (Shirou)
+#: セイバールート九日目-06.ks:48
+msgctxt "page3.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート九日目-06.ks:49
+msgctxt "page3.1"
+msgid "I stop."
+msgstr "Duruyorum."
+
+#: セイバールート九日目-06.ks:50
+msgctxt "page3.2"
+msgid "I don’t know where it came from, but in front of me…"
+msgstr "Nereden geldiğini bilmiyorum ama tam önümde…"
+
+#: セイバールート九日目-06.ks:54
+msgctxt "page4.0"
+msgid "…Is a woman in black who makes even the red seem faint."
+msgstr "…Kızıllığı bile soluk bırakan, siyahlar içinde bir kadın duruyor."
+
+#. ses: sav0906_shi_0020  (Shirou)
+#: セイバールート九日目-06.ks:65
+msgctxt "page5.0"
+msgid "“Ah[line2]”"
+msgstr "“Ah[line2]”"
+
+#: セイバールート九日目-06.ks:66
+msgctxt "page5.1"
+msgid "My mind stops in fear."
+msgstr "Zihnim korkudan donup kalıyor."
+
+#: セイバールート九日目-06.ks:67
+msgctxt "page5.2"
+msgid "I’ll be killed."
+msgstr "Öldürülecektim."
+
+#: セイバールート九日目-06.ks:68
+msgctxt "page5.3"
+msgid "I don’t want to think about it, but an image of [if exp=sf.gmature]my head being ripped off[else]being brutally killed[endif] pops into my head."
+msgstr "Düşünmek istemiyorum ama [if exp=sf.gmature]kafamın koparıldığı[else]vahşice öldürüldüğüm[endif] görüntüsü zihnimde beliriyor."
+
+#: セイバールート九日目-06.ks:70
+msgctxt "page5.4"
+msgid "[line2]This is…"
+msgstr "[line2]Bu…"
+
+#: セイバールート九日目-06.ks:71
+msgctxt "page5.5"
+msgid "…A sense of death that the previous shadows cannot even compare to."
+msgstr "…Az önceki gölgelerin yanına bile yaklaşamayacağı bir ölüm hissi."
+
+#. ses: sav0906_sin_0010  (sin)
+#: セイバールート九日目-06.ks:80
+msgctxt "page6.0"
+msgid "“G-Good, Rider…! Don’t restrain yourself, you can do what you like with him…!”"
+msgstr "“İ-İşte böyle, Rider…! Kendini tutma, ona ne istersen yapabilirsin…!”"
+
+#: セイバールート九日目-06.ks:88
+msgctxt "page7.0"
+msgid "Rider’s figure becomes vague."
+msgstr "Rider’ın silüeti bulanıklaşıyor."
+
+#: セイバールート九日目-06.ks:89
+msgctxt "page7.1"
+msgid "I[line2]"
+msgstr "Ben[line2]"
+

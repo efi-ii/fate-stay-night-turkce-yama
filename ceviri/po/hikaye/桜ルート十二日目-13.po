@@ -1,0 +1,596 @@
+# Fate/stay night Realta Nua - 桜ルート十二日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十二日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十二日目-13.ks:9
+msgctxt "page0.0"
+msgid "We return home before midnight."
+msgstr "Gece yarısından önce eve dönüyoruz."
+
+#: 桜ルート十二日目-13.ks:10
+msgctxt "page0.1"
+msgid "It’s because there’s nothing we can do, and we can’t afford to waste energy patrolling to no end."
+msgstr "Yapabileceğimiz bir şey olmadığı ve sonsuza kadar devriye gezip enerji harcamayı göze alamayacağımız için."
+
+#: 桜ルート十二日目-13.ks:15
+msgctxt "page1.0"
+msgid "[line4]My feet are heavy."
+msgstr "[line4]Ayaklarım ağır."
+
+#: 桜ルート十二日目-13.ks:17
+msgctxt "page1.1"
+msgid "It seems the fatigue of the training is finally hitting my body."
+msgstr "Antrenmanın yorgunluğu sonunda bedenime vuruyor gibi."
+
+#: 桜ルート十二日目-13.ks:18
+msgctxt "page1.2"
+msgid "My body is like lead, and my eyelids droop if I let my guard down."
+msgstr "Bedenim kurşun gibi, dikkatimi bir bıraksam göz kapaklarım düşüyor."
+
+#: 桜ルート十二日目-13.ks:21
+msgctxt "page2.0"
+msgid "…I’m sleepy."
+msgstr "…Uykum var."
+
+#: 桜ルート十二日目-13.ks:22
+msgctxt "page2.1"
+msgid "My mind must be more tired than my body."
+msgstr "Zihnim bedenimden daha yorgun olmalı."
+
+#: 桜ルート十二日目-13.ks:23
+msgctxt "page2.2"
+msgid "Every part of me craves sleep, and I want to pass out right here in the hallway."
+msgstr "Her yanım uykuyu arzuluyor, tam burada koridorda yığılıp kalmak istiyorum."
+
+#. ses: sak1213_iri_0000  (Illya)
+#: 桜ルート十二日目-13.ks:33
+msgctxt "page3.0"
+msgid "“Welcome back. How was the town, Rin?”"
+msgstr "“Hoş geldiniz. Şehir nasıldı, Rin?”"
+
+#: 桜ルート十二日目-13.ks:34
+msgctxt "page3.1"
+msgid "Illya is waiting in the living room."
+msgstr "Illya oturma odasında bekliyor."
+
+#: 桜ルート十二日目-13.ks:35
+msgctxt "page3.2"
+msgid "…I don’t see Sakura."
+msgstr "…Sakura’yı göremiyorum."
+
+#: 桜ルート十二日目-13.ks:36
+msgctxt "page3.3"
+msgid "That’s natural."
+msgstr "Doğal."
+
+#: 桜ルート十二日目-13.ks:37
+msgctxt "page3.4"
+msgid "Because Sakura is…"
+msgstr "Çünkü Sakura…"
+
+#. ses: sak1213_shi_0000  (Shirou)
+#: 桜ルート十二日目-13.ks:47
+msgctxt "page3.5"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十二日目-13.ks:48
+msgctxt "page3.6"
+msgid "No."
+msgstr "Hayır."
+
+#: 桜ルート十二日目-13.ks:49
+msgctxt "page3.7"
+msgid "Sakura should be sleeping in her room."
+msgstr "Sakura odasında uyuyor olmalı."
+
+#. ses: sak1213_rin_0000  (Rin)
+#: 桜ルート十二日目-13.ks:54
+msgctxt "page4.0"
+msgid "“It was already over. How’s Sakura?”"
+msgstr "“Her şey çoktan bitmişti. Sakura nasıl?”"
+
+#. ses: sak1213_iri_0010  (Illya)
+#: 桜ルート十二日目-13.ks:57
+msgctxt "page4.1"
+msgid "“Nothing happened. She’s sleeping in her bed, and it doesn’t seem like she woke up. I think she’s doing well since she has spare magical energy from Rider not taking form.”"
+msgstr "“Hiçbir şey olmadı. Yatağında uyuyor, uyanmış gibi de görünmüyor. Rider biçim almadığı için fazladan büyü enerjisi olduğundan iyi durumda sanırım.”"
+
+#. ses: sak1213_rin_0010  (Rin)
+#: 桜ルート十二日目-13.ks:62
+msgctxt "page5.0"
+msgid "“I see. But please be careful. It’s over if she goes out of control again.”"
+msgstr "“Anlıyorum. Ama lütfen dikkatli ol. Yine kontrolden çıkarsa her şey biter.”"
+
+#: 桜ルート十二日目-13.ks:64
+msgctxt "page5.1"
+msgid "Tohsaka’s tone is the same as ever."
+msgstr "Tohsaka’nın tonu her zamanki gibi."
+
+#: 桜ルート十二日目-13.ks:66
+msgctxt "page5.2"
+msgid "Even after seeing those empty houses, she’s acting normally."
+msgstr "O boş evleri gördükten sonra bile normal davranıyor."
+
+#. ses: sak1213_rin_0020  (Rin)
+#: 桜ルート十二日目-13.ks:71
+msgctxt "page6.0"
+msgid "“I’m going to sleep since I’m tired. What are you going to do, Illya?”"
+msgstr "“Yorgun olduğum için uyumaya gidiyorum. Sen ne yapacaksın, Illya?”"
+
+#. ses: sak1213_iri_0020  (Illya)
+#: 桜ルート十二日目-13.ks:74
+msgctxt "page6.1"
+msgid "“I’ll rest as well. Tomorrow is iron making. We might fail if I don’t get some good rest.”"
+msgstr "“Ben de dinleneceğim. Yarın demir yapımı var. İyi dinlenmezsem başarısız olabiliriz.”"
+
+#: 桜ルート十二日目-13.ks:76
+msgctxt "page6.2"
+msgid "Illya leaves with a “good night”."
+msgstr "Illya “iyi geceler” diyerek ayrılıyor."
+
+#. ses: sak1213_rin_0030  (Rin)
+#: 桜ルート十二日目-13.ks:81
+msgctxt "page7.0"
+msgid "“Then I guess this is it for today. You should rest too, Shirou. I don’t know if you can tell, but you’re really pale.”"
+msgstr "“O zaman bugünlük bu kadar sanırım. Sen de dinlen, Shirou. Fark edip etmediğini bilmiyorum ama gerçekten çok solgunsun.”"
+
+#: 桜ルート十二日目-13.ks:95
+msgctxt "page8.0"
+msgid "…My body feels heavy."
+msgstr "…Vücudum ağır geliyor."
+
+#: 桜ルート十二日目-13.ks:96
+msgctxt "page8.1"
+msgid "I can still lay out the futon in my current state, probably because it’s a habit."
+msgstr "Bu halimle bile futonu serebiliyorum, muhtemelen alışkanlık olduğu için."
+
+#. ses: sak1213_shi_0010  (Shirou)
+#: 桜ルート十二日目-13.ks:103
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-13.ks:104
+msgctxt "page9.1"
+msgid "I fall onto the futon."
+msgstr "Futonun üzerine yığılıyorum."
+
+#: 桜ルート十二日目-13.ks:105
+msgctxt "page9.2"
+msgid "Looking up at the ceiling gives me enough composure to make me think."
+msgstr "Tavana bakmak düşünebilecek kadar sakinlik veriyor."
+
+#: 桜ルート十二日目-13.ks:109
+msgctxt "page10.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-13.ks:110
+msgctxt "page10.1"
+msgid "I think with my weary mind."
+msgstr "Yorgun zihnimle düşünüyorum."
+
+#: 桜ルート十二日目-13.ks:113
+msgctxt "page11.0"
+msgid "I think about my left arm."
+msgstr "Sol kolumu düşünüyorum."
+
+#: 桜ルート十二日目-13.ks:114
+msgctxt "page11.1"
+msgid "The loosened Shroud."
+msgstr "Gevşemiş Örtü."
+
+#: 桜ルート十二日目-13.ks:115
+msgctxt "page11.2"
+msgid "I was in so much fear and pain last night, but today was like nothing."
+msgstr "Dün gece o kadar korku ve acı içindeydim, ama bugün hiçbir şey yokmuş gibiydi."
+
+#: 桜ルート十二日目-13.ks:116
+msgctxt "page11.3"
+msgid "I have no memory of anything being painful or scary, and the day ended in a flash."
+msgstr "Hiçbir şeyin acı verici ya da korkutucu olduğuna dair anım yok, gün bir anda bitti."
+
+#: 桜ルート十二日目-13.ks:118
+msgctxt "page11.4"
+msgid "The answer’s right there if I seriously think about it."
+msgstr "Ciddi ciddi düşünürsem cevap tam orada."
+
+#: 桜ルート十二日目-13.ks:121
+msgctxt "page12.0"
+msgid "I think about Illya."
+msgstr "Illya’yı düşünüyorum."
+
+#: 桜ルート十二日目-13.ks:122
+msgctxt "page12.1"
+msgid "She said she can’t live with me."
+msgstr "Benimle yaşayamayacağını söyledi."
+
+#: 桜ルート十二日目-13.ks:123
+msgctxt "page12.2"
+msgid "She said she wants to, but can’t."
+msgstr "Yaşamak istediğini ama yapamayacağını söyledi."
+
+#: 桜ルート十二日目-13.ks:124
+msgctxt "page12.3"
+msgid "She said she can’t live long."
+msgstr "Uzun yaşayamayacağını söyledi."
+
+#: 桜ルート十二日目-13.ks:125
+msgctxt "page12.4"
+msgid "She said it as if it were common knowledge."
+msgstr "Bunu sanki herkesin bildiği bir şeymiş gibi söyledi."
+
+#: 桜ルート十二日目-13.ks:128
+msgctxt "page13.0"
+msgid "About that black shadow"
+msgstr "O siyah gölge hakkında"
+
+#: 桜ルート十二日目-13.ks:134
+msgctxt "page14.0"
+msgid "I think about Sakura."
+msgstr "Sakura’yı düşünüyorum."
+
+#: 桜ルート十二日目-13.ks:135
+msgctxt "page14.1"
+msgid "She is losing her freedom with each passing day."
+msgstr "Her geçen gün özgürlüğünü kaybediyor."
+
+#: 桜ルート十二日目-13.ks:136
+msgctxt "page14.2"
+msgid "It’s because the crest worm is sucking the magical energy from her."
+msgstr "Çünkü Mühür Kurdu ondan büyü enerjisini emiyor."
+
+#: 桜ルート十二日目-13.ks:137
+msgctxt "page14.3"
+msgid "It’s not Sakura’s fault."
+msgstr "Sakura’nın suçu değil."
+
+#: 桜ルート十二日目-13.ks:138
+msgctxt "page14.4"
+msgid "It’s not her fault that her body’s like that."
+msgstr "Bedeninin öyle olması onun suçu değil."
+
+#: 桜ルート十二日目-13.ks:139
+msgctxt "page14.5"
+msgid "All I can do is to give my magical energy to her."
+msgstr "Yapabileceğim tek şey ona büyü enerjimi vermek."
+
+#: 桜ルート十二日目-13.ks:140
+msgctxt "page14.6"
+msgid "She should be able to maintain herself if I keep sharing my blood with her and give her plenty of magical energy."
+msgstr "Ona kanımı paylaşmaya devam edersem ve bol bol büyü enerjisi verirsem kendini idare edebilmeli."
+
+#: 桜ルート十二日目-13.ks:144
+msgctxt "page15.0"
+msgid "I close my eyes."
+msgstr "Gözlerimi kapatıyorum."
+
+#: 桜ルート十二日目-13.ks:145
+msgctxt "page15.1"
+msgid "Illya said saving everyone is impossible."
+msgstr "Illya herkesi kurtarmanın imkânsız olduğunu söyledi."
+
+#: 桜ルート十二日目-13.ks:146
+msgctxt "page15.2"
+msgid "I can choose only one."
+msgstr "Sadece birini seçebilirim."
+
+#: 桜ルート十二日目-13.ks:147
+msgctxt "page15.3"
+msgid "I’ve already made my choice."
+msgstr "Seçimimi çoktan yaptım."
+
+#. ses: sak1213s_sak_0000  (Sakura)
+#: 桜ルート十二日目-13.ks:152
+msgctxt "page16.0"
+msgid "“…Senpai? Are you back…?”"
+msgstr "“…Senpai? Döndün mü…?”"
+
+#: 桜ルート十二日目-13.ks:154
+msgctxt "page16.1"
+msgid "I hear a voice from the hallway."
+msgstr "Koridordan bir ses duyuyorum."
+
+#. ses: sak1213_shi_0020  (Shirou)
+#: 桜ルート十二日目-13.ks:158
+msgctxt "page17.0"
+msgid "“I’m awake. Come in, Sakura.”"
+msgstr "“Uyanığım. Gir, Sakura.”"
+
+#: 桜ルート十二日目-13.ks:159
+msgctxt "page17.1"
+msgid "I raise my body. I want to see Sakura even though my head’s not working."
+msgstr "Doğruluyorum. Kafam çalışmasa da Sakura’yı görmek istiyorum."
+
+#. ses: sak1213s_sak_0010  (Sakura)
+#: 桜ルート十二日目-13.ks:164
+msgctxt "page18.0"
+msgid "“Excuse me. I’m sorry, but I came since I heard sounds. …Um, I never told you good night.”"
+msgstr "“İzninle. Kusura bakma, sesleri duyunca geldim. …Şey, sana iyi geceler demedim.”"
+
+#: 桜ルート十二日目-13.ks:167
+msgctxt "page19.0"
+msgid "Sakura is like always."
+msgstr "Sakura her zamanki gibi."
+
+#: 桜ルート十二日目-13.ks:168
+msgctxt "page19.1"
+msgid "She’s reserved, considerate, doesn’t say what she wants, is at a loss, and still smiles at me."
+msgstr "Çekingen, düşünceli, istediğini söylemiyor, şaşkın, ve yine de bana gülümsüyor."
+
+#: 桜ルート十二日目-13.ks:169
+msgctxt "page19.2"
+msgid "She became so surprisingly beautiful in the past year that I want to embrace her when we’re alone. And she’s someone I promised to keep protecting."
+msgstr "Geçen yıl şaşırtıcı derecede güzelleşti, yalnızken ona sarılmak istiyorum. Ve onu korumaya devam edeceğime söz verdiğim biri."
+
+#. ses: sak1213s_sak_0020  (Sakura)
+#: 桜ルート十二日目-13.ks:174
+msgctxt "page20.0"
+msgid "“Um, that’s all. I feel well, thanks to you. I can sleep well tonight, so I wanted to tell you that there’s nothing to worry about.”"
+msgstr "“Şey, hepsi bu. Senin sayende iyiyim. Bu gece iyi uyuyabilirim, bu yüzden endişelenecek bir şey olmadığını söylemek istedim.”"
+
+#: 桜ルート十二日目-13.ks:177
+msgctxt "page21.0"
+msgid "Sakura is like always."
+msgstr "Sakura her zamanki gibi."
+
+#: 桜ルート十二日目-13.ks:178
+msgctxt "page21.1"
+msgid "But that’s just a matter of course."
+msgstr "Ama bu sadece olması gereken."
+
+#: 桜ルート十二日目-13.ks:179
+msgctxt "page21.2"
+msgid "She can’t be different."
+msgstr "Farklı olamaz."
+
+#: 桜ルート十二日目-13.ks:180
+msgctxt "page21.3"
+msgid "It’s not as if she’s blushing and snuggling up to me like before."
+msgstr "Eskisi gibi kızarıp bana sokulmuyor."
+
+#. ses: sak1213s_sak_0030  (Sakura)
+#: 桜ルート十二日目-13.ks:185
+msgctxt "page22.0"
+msgid "“…Senpai? Um, am I disturbing you…?"
+msgstr "“…Senpai? Şey, rahatsız mı ediyorum…?"
+
+#. ses: sak1213s_sak_0040  (Sakura)
+#: 桜ルート十二日目-13.ks:187
+msgctxt "page22.1"
+msgid "You look really tired and sleepy…”"
+msgstr "Çok yorgun ve uykulu görünüyorsun…”"
+
+#. ses: sak1213_shi_0030  (Shirou)
+#: 桜ルート十二日目-13.ks:189
+msgctxt "page22.2"
+msgid "“Sakura. Were you sleeping like I told you?”"
+msgstr "“Sakura. Söylediğim gibi uyuyor muydun?”"
+
+#: 桜ルート十二日目-13.ks:190
+msgctxt "page22.3"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十二日目-13.ks:191
+msgctxt "page22.4"
+msgid "I just ask what’s bothering me."
+msgstr "Sadece aklımı kurcalayanı soruyorum."
+
+#: 桜ルート十二日目-13.ks:192
+msgctxt "page22.5"
+msgid "My tired head can’t think at all."
+msgstr "Yorgun kafam hiç düşünemiyor."
+
+#. ses: sak1213s_sak_0050  (Sakura)
+#: 桜ルート十二日目-13.ks:197
+msgctxt "page23.0"
+msgid "“Yes, I was sound asleep."
+msgstr "“Evet, deliksiz uyuyordum."
+
+#. ses: sak1213s_sak_0060  (Sakura)
+#: 桜ルート十二日目-13.ks:199
+msgctxt "page23.1"
+msgid "I had another scary dream, but I was able to bear it since you were there until I fell asleep.”"
+msgstr "Yine korkunç bir rüya gördüm, ama uyuyana kadar yanımda olduğun için katlanabildim.”"
+
+#: 桜ルート十二日目-13.ks:204
+msgctxt "page24.0"
+msgid "A scary dream."
+msgstr "Korkunç bir rüya."
+
+#: 桜ルート十二日目-13.ks:205
+msgctxt "page24.1"
+msgid "I have to ask her what kind of dream it was, but…"
+msgstr "Ona nasıl bir rüya olduğunu sormam gerek, ama…"
+
+#: 桜ルート十二日目-13.ks:207
+msgctxt "page24.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十二日目-13.ks:209
+msgctxt "page24.3"
+msgid "I can’t say anything, reaching out for her long hair instead."
+msgstr "Hiçbir şey söyleyemiyorum, onun yerine uzun saçlarına uzanıyorum."
+
+#. ses: sak1213s_sak_0070  (Sakura)
+#: 桜ルート十二日目-13.ks:214
+msgctxt "page25.0"
+msgid "“U-Um, Senpai…?”"
+msgstr "“Ş-Şey, Senpai…?”"
+
+#. ses: sak1213_shi_0040  (Shirou)
+#: 桜ルート十二日目-13.ks:216
+msgctxt "page25.1"
+msgid "“[line5]Come here, Sakura.”"
+msgstr "“[line5]Gel buraya, Sakura.”"
+
+#: 桜ルート十二日目-13.ks:222
+msgctxt "page25.2"
+msgid "I lower my hand to her shoulder and pull her to me."
+msgstr "Elimi omzuna indirip onu kendime çekiyorum."
+
+#. ses: sak1213s_sak_0080  (Sakura)
+#: 桜ルート十二日目-13.ks:227
+msgctxt "page26.0"
+msgid "“U-Um, Senpai, I-I-I…!”"
+msgstr "“Ş-Şey, Senpai, b-b-ben…!”"
+
+#. ses: sak1213_shi_0051  (Shirou)
+#: 桜ルート十二日目-13.ks:229
+msgctxt "page26.1"
+msgid "“You don’t want to?”"
+msgstr "“İstemiyor musun?”"
+
+#: 桜ルート十二日目-13.ks:230
+msgctxt "page26.2"
+msgid "I whisper as I hold her in my arms."
+msgstr "Onu kollarımda tutarken fısıldıyorum."
+
+#: 桜ルート十二日目-13.ks:239
+msgctxt "page27.0"
+msgid "Sakura doesn’t fight back, but buries her face in my chest."
+msgstr "Sakura karşı koymuyor, yüzünü göğsüme gömüyor."
+
+#. ses: sak1213s_sak_0090  (Sakura)
+#: 桜ルート十二日目-13.ks:242
+msgctxt "page27.1"
+msgid "“[line4]Yes. I’m very happy.”"
+msgstr "“[line4]Evet. Çok mutluyum.”"
+
+#: 桜ルート十二日目-13.ks:244
+msgctxt "page27.2"
+msgid "She relaxes and leans on me."
+msgstr "Gevşeyip bana yaslanıyor."
+
+#: 桜ルート十二日目-13.ks:250
+msgctxt "page28.0"
+msgid "[line4]."
+msgstr "[line4]."
+
+#: 桜ルート十二日目-13.ks:251
+msgctxt "page28.1"
+msgid "[line8]."
+msgstr "[line8]."
+
+#: 桜ルート十二日目-13.ks:252
+msgctxt "page28.2"
+msgid "[line12]."
+msgstr "[line12]."
+
+#: 桜ルート十二日目-13.ks:253
+msgctxt "page28.3"
+msgid "[line16]."
+msgstr "[line16]."
+
+#: 桜ルート十二日目-13.ks:261
+msgctxt "page29.0"
+msgid "And so I hold Sakura very, very tight."
+msgstr "Ve böylece Sakura’yı çok, çok sıkı tutuyorum."
+
+#: 桜ルート十二日目-13.ks:262
+msgctxt "page29.1"
+msgid "I can’t hold myself back."
+msgstr "Kendimi tutamıyorum."
+
+#. ses: sak1213s_sak_0100  (Sakura)
+#: 桜ルート十二日目-13.ks:266
+msgctxt "page30.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート十二日目-13.ks:268
+msgctxt "page30.1"
+msgid "I just wanted to do this with Sakura."
+msgstr "Sadece Sakura’yla bunu yapmak istemiştim."
+
+#: 桜ルート十二日目-13.ks:269
+msgctxt "page30.2"
+msgid "I wanted to hold Sakura many times until I lose consciousness."
+msgstr "Bilincimi kaybedene kadar Sakura’ya defalarca sarılmak istemiştim."
+
+#: 桜ルート十二日目-13.ks:270
+msgctxt "page30.3"
+msgid "And I actually do."
+msgstr "Ve gerçekten de öyle yapıyorum."
+
+#: 桜ルート十二日目-13.ks:271
+msgctxt "page30.4"
+msgid "Sakura’s voice does not reach my brain."
+msgstr "Sakura’nın sesi beynime ulaşmıyor."
+
+#: 桜ルート十二日目-13.ks:272
+msgctxt "page30.5"
+msgid "I can only hear my own breathing."
+msgstr "Sadece kendi soluğumu duyabiliyorum."
+
+#: 桜ルート十二日目-13.ks:276
+msgctxt "page30.6"
+msgid "If this[line4]if this is enough[line4]"
+msgstr "Eğer bu[line4]eğer bu yeterliyse[line4]"
+
+#: 桜ルート十二日目-13.ks:281
+msgctxt "page31.0"
+msgid "It’s Sakura that needs to be satisfied,"
+msgstr "Doyması gereken Sakura,"
+
+#: 桜ルート十二日目-13.ks:282
+msgctxt "page31.1"
+msgid "but I want it more than her."
+msgstr "ama ben onu ondan da çok istiyorum."
+
+#: 桜ルート十二日目-13.ks:284
+msgctxt "page31.2"
+msgid "There’s no sense of time."
+msgstr "Zaman duygusu yok."
+
+#: 桜ルート十二日目-13.ks:285
+msgctxt "page31.3"
+msgid "I tried to keep having this nightmare until morning, but the power in my body goes off right away."
+msgstr "Bu kâbusu sabaha kadar sürdürmeye çalıştım, ama bedenimdeki güç bir anda kapanıyor."
+
+#: 桜ルート十二日目-13.ks:290
+msgctxt "page32.0"
+msgid "I fall asleep holding Sakura’s hand."
+msgstr "Sakura’nın elini tutarak uykuya dalıyorum."
+
+#. ses: sak1213s_sak_0110  (Sakura)
+#: 桜ルート十二日目-13.ks:294
+msgctxt "page32.1"
+msgid "“Mm, mm………… Senpai, I[line3]”"
+msgstr "“Mm, mm………… Senpai, ben[line3]”"
+
+#: 桜ルート十二日目-13.ks:296
+msgctxt "page32.2"
+msgid "I feel Sakura’s warmth on my hand as I fall asleep."
+msgstr "Uykuya dalarken elimde Sakura’nın sıcaklığını hissediyorum."
+
+#: 桜ルート十二日目-13.ks:301
+msgctxt "page33.0"
+msgid "…And my calm self speaks."
+msgstr "…Ve sakin benliğim konuşuyor."
+
+#: 桜ルート十二日目-13.ks:302
+msgctxt "page33.1"
+msgid "The haze clears from my mind."
+msgstr "Zihnimdeki sis dağılıyor."
+
+#: 桜ルート十二日目-13.ks:313
+msgctxt "page34.0"
+msgid "[line3]What good did this do?"
+msgstr "[line3]Bunun ne faydası oldu?"
+
+#: 桜ルート十二日目-13.ks:315
+msgctxt "page34.1"
+msgid "Maybe all you did was finally confirm a certain unease by indulging in Sakura."
+msgstr "Belki de tek yaptığın Sakura’ya kendini kaptırarak belirli bir huzursuzluğu nihayet doğrulamaktı."
+

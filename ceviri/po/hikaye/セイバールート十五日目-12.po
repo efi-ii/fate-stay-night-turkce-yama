@@ -1,0 +1,1196 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十五日目-12.ks:15
+msgctxt "page0.0"
+msgid "[line2]The moon is distant."
+msgstr "[line2]Ay uzak."
+
+#: セイバールート十五日目-12.ks:17
+msgctxt "page0.1"
+msgid "The clouds have cleared and the darkness has a dim blue glow."
+msgstr "Bulutlar dağılmış, karanlığın üzerinde soluk mavi bir parıltı var."
+
+#: セイバールート十五日目-12.ks:18
+msgctxt "page0.2"
+msgid "Daybreak is close."
+msgstr "Şafak yakın."
+
+#: セイバールート十五日目-12.ks:19
+msgctxt "page0.3"
+msgid "The long night is about to end."
+msgstr "Uzun gece sona ermek üzere."
+
+#: セイバールート十五日目-12.ks:28
+msgctxt "page1.0"
+msgid "[line2]This is the final moment."
+msgstr "[line2]İşte son an."
+
+#: セイバールート十五日目-12.ks:29
+msgctxt "page1.1"
+msgid "Going through the night, Saber and I have reached our final destination."
+msgstr "Geceyi aşarak Saber ve ben nihai varış noktamıza ulaştık."
+
+#. ses: sav1512_sav_0000  (sav)
+#: セイバールート十五日目-12.ks:37
+msgctxt "page2.0"
+msgid "“[line2]Shirou, this is…”"
+msgstr "“[line2]Shirou, bu…”"
+
+#: セイバールート十五日目-12.ks:38
+msgctxt "page2.1"
+msgid "Saber sounds tense."
+msgstr "Saber'ın sesi gergin geliyor."
+
+#: セイバールート十五日目-12.ks:39
+msgctxt "page2.2"
+msgid "I feel the same way."
+msgstr "Ben de aynı şekilde hissediyorum."
+
+#: セイバールート十五日目-12.ks:40
+msgctxt "page2.3"
+msgid "As I nod, I can feel sweat dripping down my neck."
+msgstr "Başımı sallarken boynumdan ter süzüldüğünü hissediyorum."
+
+#: セイバールート十五日目-12.ks:43
+msgctxt "page3.0"
+msgid "…The mountain feels like one big living thing."
+msgstr "…Dağ devasa bir canlı gibi hissettiriyor."
+
+#: セイバールート十五日目-12.ks:45
+msgctxt "page3.1"
+msgid "The wind coming down from the mountain gate is warm, and the shaking trees seem like breathing lungs."
+msgstr "Dağ kapısından aşağı esen rüzgar ılık, sallanan ağaçlar ise nefes alıp veren akciğerler gibi."
+
+#: セイバールート十五日目-12.ks:47
+msgctxt "page3.2"
+msgid "Chills and pressure assail me every time I take a step."
+msgstr "Her adım attığımda ürperti ve baskı üzerime çöküyor."
+
+#: セイバールート十五日目-12.ks:48
+msgctxt "page3.3"
+msgid "No[line2]the air really is thick and wet."
+msgstr "Hayır[line2]hava gerçekten de ağır ve nemli."
+
+#. ses: sav1512_sav_0010  (sav)
+#: セイバールート十五日目-12.ks:52
+msgctxt "page4.0"
+msgid "“…Mana is dense here. This is just like ten years ago. I expect…”"
+msgstr "“…Burada mana çok yoğun. Tıpkı on yıl öncesi gibi. Sanırım…”"
+
+#: セイバールート十五日目-12.ks:53
+msgctxt "page4.1"
+msgid "…The summoning of the Holy Grail has begun or it’s already over."
+msgstr "…Kutsal Kasenin çağrılması ya başlamış ya da çoktan tamamlanmış."
+
+#: セイバールート十五日目-12.ks:54
+msgctxt "page4.2"
+msgid "Either way, that must mean that Lancer has fallen to Gilgamesh."
+msgstr "Her iki durumda da bu, Lancer'ın Gilgamesh'in elinde düştüğü anlamına geliyor."
+
+#. ses: sav1511_shi_0000  (Shirou)
+#: セイバールート十五日目-12.ks:58
+msgctxt "page5.0"
+msgid "“[line2]I’m going to make sure, Saber."
+msgstr "“[line2]Emin olmak için söylüyorum, Saber."
+
+#. ses: sav1511_shi_0010  (Shirou)
+#: セイバールート十五日目-12.ks:60
+msgctxt "page5.1"
+msgid "After we reach the top, all that’s left is to fight. You take care of Gilgamesh, so I’ll take care of his Master[line2]Kotomine."
+msgstr "Zirveye ulaştıktan sonra geriye sadece savaşmak kalıyor. Sen Gilgamesh'le ilgilen, ben de onun Efendisi[line2]Kotomine'yle ilgileneceğim."
+
+#. ses: sav1511_shi_0020  (Shirou)
+#: セイバールート十五日目-12.ks:62
+msgctxt "page5.2"
+msgid "We won’t assist each other. …We just have to beat one of our opponents.”"
+msgstr "Birbirimize yardım etmeyeceğiz. …Sadece karşımızdaki düşmanı yenmemiz gerekiyor.”"
+
+#. ses: sav1512_sav_0020  (sav)
+#: セイバールート十五日目-12.ks:67
+msgctxt "page6.0"
+msgid "“Yes. I will concentrate on my own fight this time. And Kotomine is an enemy you must defeat.”"
+msgstr "“Evet. Bu kez kendi savaşıma odaklanacağım. Kotomine ise senin yenmen gereken bir düşman.”"
+
+#. ses: sav1511_shi_0030  (Shirou)
+#: セイバールート十五日目-12.ks:69
+msgctxt "page6.1"
+msgid "“…Yeah. Leave him to me. You too Saber. Don’t let that guy beat you.”"
+msgstr "“…Evet. Onu bana bırak. Sen de Saber. O herife yenilme sakın.”"
+
+#. ses: sav1512_sav_0030  (sav)
+#: セイバールート十五日目-12.ks:74
+msgctxt "page7.0"
+msgid "“…Yes. I will swear on my pride that he will not defeat me. Not as a Servant, but as a heroic spirit, I cannot allow him to beat me.”"
+msgstr "“…Evet. Gururum üzerine yemin ederim ki beni yenemeyecek. Bir Hizmetkar olarak değil, bir Kahraman Ruh olarak ona yenilmeye izin veremem.”"
+
+#: セイバールート十五日目-12.ks:77
+msgctxt "page8.0"
+msgid "Saber says so strongly without hesitation or distress."
+msgstr "Saber bunu tereddüt ya da kaygı duymadan, kararlılıkla söylüyor."
+
+#: セイバールート十五日目-12.ks:78
+msgctxt "page8.1"
+msgid "So there’s nothing more to say."
+msgstr "Artık söylenecek başka bir şey yok."
+
+#: セイバールート十五日目-12.ks:79
+msgctxt "page8.2"
+msgid "We will go to battle and determine the winner as the last remaining Masters."
+msgstr "Savaşa girecek ve geriye kalan son Efendiler olarak kazananı belirleyeceğiz."
+
+#: セイバールート十五日目-12.ks:81
+msgctxt "page8.3"
+msgid "[line2]Even if in the process…"
+msgstr "[line2]Bu süreçte…"
+
+#: セイバールート十五日目-12.ks:82
+msgctxt "page8.4"
+msgid "If one of us dies, the other need only defeat their enemy."
+msgstr "Birimiz ölse bile diğerinin yapması gereken tek şey kendi düşmanını yenmek."
+
+#: セイバールート十五日目-12.ks:86
+msgctxt "page9.0"
+msgid "Even if I die, if Saber beats Gilgamesh, Kotomine won’t be able to obtain the Holy Grail."
+msgstr "Ben ölsem bile, Saber Gilgamesh'i yenerse Kotomine Kutsal Kaseyi elde edemez."
+
+#: セイバールート十五日目-12.ks:87
+msgctxt "page9.1"
+msgid "At the same time, even if Saber dies[line2]if I defeat Kotomine, Gilgamesh won’t be able to stay in this world."
+msgstr "Aynı şekilde Saber ölse bile[line2]ben Kotomine'yi yenersem Gilgamesh bu dünyada kalamaz."
+
+#: セイバールート十五日目-12.ks:89
+msgctxt "page9.2"
+msgid "…So there’s no need to help each other."
+msgstr "…O yüzden birbirimize yardım etmeye gerek yok."
+
+#: セイバールート十五日目-12.ks:90
+msgctxt "page9.3"
+msgid "Our battles have already gone their separate ways."
+msgstr "Savaşlarımız çoktan ayrı yollara ayrıldı."
+
+#: セイバールート十五日目-12.ks:102
+msgctxt "page10.0"
+msgid "Red light fills the mountaintop."
+msgstr "Kızıl bir ışık dağın zirvesini dolduruyor."
+
+#: セイバールート十五日目-12.ks:103
+msgctxt "page10.1"
+msgid "The blowing wind is getting stronger and it seems the source of it is that light[line2]coming from the back of the grounds."
+msgstr "Esen rüzgar giderek şiddetleniyor ve kaynağı o ışık gibi görünüyor[line2]tapınak alanının arka tarafından gelen o ışık."
+
+#: セイバールート十五日目-12.ks:104
+msgctxt "page10.2"
+msgid "The red phosphorescence scatters on the wind, and the grounds is too bright for nighttime."
+msgstr "Kızıl ışıltı rüzgarla savruluyor, tapınak alanı gece vakti için fazlasıyla aydınlık."
+
+#: セイバールート十五日目-12.ks:107
+msgctxt "page11.0"
+msgid "Stagnant air filled with the presence of death."
+msgstr "Ölümün varlığıyla dolu, durgun bir hava."
+
+#: セイバールート十五日目-12.ks:117
+msgctxt "page11.1"
+msgid "[line5]This is…"
+msgstr "[line5]Bu…"
+
+#: セイバールート十五日目-12.ks:118
+msgctxt "page11.2"
+msgid "Like the fire back then."
+msgstr "O zamanki yangın gibi."
+
+#: セイバールート十五日目-12.ks:121
+msgctxt "page12.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-12.ks:122
+msgctxt "page12.1"
+msgid "But it isn’t like that."
+msgstr "Ama öyle değil."
+
+#: セイバールート十五日目-12.ks:123
+msgctxt "page12.2"
+msgid "Within all this red light, something is about to emerge."
+msgstr "Tüm bu kızıl ışığın içinden bir şey çıkmak üzere."
+
+#: セイバールート十五日目-12.ks:126
+msgctxt "page13.0"
+msgid "…From the back of the building."
+msgstr "…Binanın arka tarafından."
+
+#: セイバールート十五日目-12.ks:127
+msgctxt "page13.1"
+msgid "A black darkness oozing in the bright red."
+msgstr "Parlak kızılın içinde sızan kara bir karanlık."
+
+#: セイバールート十五日目-12.ks:128
+msgctxt "page13.2"
+msgid "If this clearing is like a clear lake, that mud is like an oil spill."
+msgstr "Bu açıklık berrak bir gölse, o çamur da bir petrol sızıntısı gibi."
+
+#. ses: sav1512_gil_0000  (Gilgamesh)
+#: セイバールート十五日目-12.ks:132
+msgctxt "page14.0"
+msgid "“[line2]You are finally here. I have been waiting for you, Saber.”"
+msgstr "“[line2]Sonunda geldin. Seni bekliyordum, Saber.”"
+
+#: セイバールート十五日目-12.ks:135
+msgctxt "page14.1"
+msgid "He is there, within all the rich colors."
+msgstr "Tüm o yoğun renklerin içinde, orada duruyor."
+
+#: セイバールート十五日目-12.ks:136
+msgctxt "page14.2"
+msgid "Ignoring the blood red and the death-stained black."
+msgstr "Kan kızılını ve ölüm lekeli karayı umursamadan."
+
+#: セイバールート十五日目-12.ks:137
+msgctxt "page14.3"
+msgid "The Servant clad in gold is waiting for us[line2]no, for Saber in the middle of this place."
+msgstr "Altın zırha bürünmüş Hizmetkar, bu yerin ortasında bizi[line2]hayır, Saber'ı bekliyor."
+
+#. ses: sav1512_gil_0010  (Gilgamesh)
+#: セイバールート十五日目-12.ks:142
+msgctxt "page15.0"
+msgid "“And the time is about right. The Holy Grail has finally moved into action and the void has just opened."
+msgstr "“Zamanlama da tam yerinde. Kutsal Kase sonunda harekete geçti ve boşluk az önce açıldı."
+
+#. ses: sav1512_gil_0020  (Gilgamesh)
+#: セイバールート十五日目-12.ks:144
+msgctxt "page15.1"
+msgid "This curse is the contents of the Holy Grail, the Third Element which keeps us Servants in this world."
+msgstr "Bu lanet Kutsal Kasenin içeriğidir; biz Hizmetkarları bu dünyada tutan Üçüncü Unsur."
+
+#. ses: sav1512_gil_0030  (Gilgamesh)
+#: セイバールート十五日目-12.ks:146
+msgctxt "page15.2"
+msgid "[line2]This is what you splashed me with ten years ago.”"
+msgstr "[line2]On yıl önce üzerime sıçrattığın şey işte bu.”"
+
+#: セイバールート十五日目-12.ks:149
+msgctxt "page16.0"
+msgid "Gilgamesh is only looking at Saber."
+msgstr "Gilgamesh yalnızca Saber'a bakıyor."
+
+#: セイバールート十五日目-12.ks:150
+msgctxt "page16.1"
+msgid "It goes the same for Saber."
+msgstr "Saber için de durum aynı."
+
+#: セイバールート十五日目-12.ks:151
+msgctxt "page16.2"
+msgid "She takes a step forward and points her sword at the knight in front of her."
+msgstr "Bir adım öne çıkıp kılıcını karşısındaki şövalyeye doğrultuyor."
+
+#. ses: sav1512_gil_0040  (Gilgamesh)
+#: セイバールート十五日目-12.ks:155
+msgctxt "page17.0"
+msgid "“[line2]That is good spirit."
+msgstr "“[line2]Güzel bir irade."
+
+#. ses: sav1512_gil_0050  (Gilgamesh)
+#: セイバールート十五日目-12.ks:157
+msgctxt "page17.1"
+msgid "That strong spirit, even though you know you cannot defeat me. It is indeed suitable to end this party, but[line2]”"
+msgstr "Beni yenemeyeceğini bildiğin halde bu denli güçlü bir irade. Bu şöleni sonlandırmak için gerçekten de uygun, ancak[line2]”"
+
+#. ses: sav1512_gil_0060  (Gilgamesh)
+#: セイバールート十五日目-12.ks:162
+msgctxt "page18.0"
+msgid "“I do not want any intrusions. You lowlife, disappear right now if you want to see Kotomine. He is waiting for you at the altar.”"
+msgstr "“Araya girenleri istemiyorum. Seni sefil, Kotomine'yi görmek istiyorsan derhal gözümden kaybol. Seni sunakta bekliyor.”"
+
+#: セイバールート十五日目-12.ks:166
+msgctxt "page19.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-12.ks:167
+msgctxt "page19.1"
+msgid "Kotomine is waiting."
+msgstr "Kotomine bekliyor."
+
+#: セイバールート十五日目-12.ks:171
+msgctxt "page20.0"
+msgid "…I glance at Saber."
+msgstr "…Saber'a kısa bir bakış atıyorum."
+
+#: セイバールート十五日目-12.ks:172
+msgctxt "page20.1"
+msgid "She nods while looking at Gilgamesh."
+msgstr "Gilgamesh'e bakarken başını sallıyor."
+
+#: セイバールート十五日目-12.ks:175
+msgctxt "page20.2"
+msgid "Her figure tells me…"
+msgstr "Duruşu bana şunu söylüyor…"
+
+#: セイバールート十五日目-12.ks:176
+msgctxt "page20.3"
+msgid "That she is wishing me her best."
+msgstr "Bana en iyisini dilediğini."
+
+#: セイバールート十五日目-12.ks:181
+msgctxt "page21.0"
+msgid "[line2]I turn around."
+msgstr "[line2]Arkamı dönüyorum."
+
+#: セイバールート十五日目-12.ks:182
+msgctxt "page21.1"
+msgid "The one I need to face isn’t here."
+msgstr "Yüzleşmem gereken kişi burada değil."
+
+#: セイバールート十五日目-12.ks:185
+msgctxt "page21.2"
+msgid "Behind me."
+msgstr "Arkamda."
+
+#: セイバールート十五日目-12.ks:186
+msgctxt "page21.3"
+msgid "As I run, I hear the battle start."
+msgstr "Koşarken savaşın başladığını duyuyorum."
+
+#: セイバールート十五日目-12.ks:194
+msgctxt "page22.0"
+msgid "At the back of the building."
+msgstr "Binanın arka tarafında."
+
+#: セイバールート十五日目-12.ks:195
+msgctxt "page22.1"
+msgid "Behind the main temple is a large lake."
+msgstr "Ana tapınağın arkasında büyük bir göl var."
+
+#: セイバールート十五日目-12.ks:201
+msgctxt "page22.2"
+msgid "Untouched by humans, the lake is holy as if a dragon king lives in it."
+msgstr "İnsan eli değmemiş göl, sanki içinde bir ejderha kral yaşıyormuşçasına kutsal."
+
+#: セイバールート十五日目-12.ks:202
+msgctxt "page22.3"
+msgid "The clear blue water is pure and the lake isn’t even murky."
+msgstr "Berrak mavi suyu tertemiz, göl en ufak bir bulanıklık bile taşımıyor."
+
+#: セイバールート十五日目-12.ks:213
+msgctxt "page23.0"
+msgid "But that’s all in the past."
+msgstr "Ama bunların hepsi geçmişte kaldı."
+
+#: セイバールート十五日目-12.ks:214
+msgctxt "page23.1"
+msgid "The lake now has none of these characteristics."
+msgstr "Göl artık bu özelliklerin hiçbirini taşımıyor."
+
+#: セイバールート十五日目-12.ks:216
+msgctxt "page23.2"
+msgid "The red light is in front of my eyes."
+msgstr "Kızıl ışık gözlerimin önünde."
+
+#: セイバールート十五日目-12.ks:217
+msgctxt "page23.3"
+msgid "And the sea of black tar."
+msgstr "Ve kara katran denizi."
+
+#: セイバールート十五日目-12.ks:219
+msgctxt "page23.4"
+msgid "[line2]And[line2]"
+msgstr "[line2]Ve[line2]"
+
+#: セイバールート十五日目-12.ks:232
+msgctxt "page24.0"
+msgid "The “void” created in the air and the girl presented as a sacrifice."
+msgstr "Havada oluşan “boşluk” ve kurban olarak sunulmuş o kız."
+
+#. ses: sav1511_shi_0060  (Shirou)
+#: セイバールート十五日目-12.ks:236
+msgctxt "page25.0"
+msgid "“[line2]Koto… mine…!”"
+msgstr "“[line2]Koto… mine…!”"
+
+#: セイバールート十五日目-12.ks:237
+msgctxt "page25.1"
+msgid "My calm mind instantly goes over the limit."
+msgstr "Sakin aklım anında sınırını aşıyor."
+
+#: セイバールート十五日目-12.ks:238
+msgctxt "page25.2"
+msgid "I stop and glare at my enemy."
+msgstr "Durup düşmanıma dik dik bakıyorum."
+
+#. ses: sav1512_kot_0000  (Kotomine)
+#: セイバールート十五日目-12.ks:245
+msgctxt "page26.0"
+msgid "“Welcome, Emiya Shirou. The last surviving Master.”"
+msgstr "“Hoş geldin, Emiya Shirou. Hayatta kalan son Efendi.”"
+
+#: セイバールート十五日目-12.ks:247
+msgctxt "page26.1"
+msgid "He smiles sarcastically and opens his arms to welcome me."
+msgstr "Alaycı bir şekilde gülümseyip beni karşılamak için kollarını açıyor."
+
+#: セイバールート十五日目-12.ks:248
+msgctxt "page26.2"
+msgid "…This is the site of our battle."
+msgstr "…Savaşacağımız yer burası."
+
+#: セイバールート十五日目-12.ks:249
+msgctxt "page26.3"
+msgid "This is the altar of the summoning in this Holy Grail War."
+msgstr "Bu Kutsal Kase Savaşı'nda çağrının yapıldığı sunak burası."
+
+#. ses: sav1511_shi_0070  (Shirou)
+#: セイバールート十五日目-12.ks:253
+msgctxt "page27.0"
+msgid "“[line2]Let Illya down. I’ll beat you up after that.”"
+msgstr "“[line2]Illya'yı indir. Ondan sonra seni benzeteceğim.”"
+
+#: セイバールート十五日目-12.ks:255
+msgctxt "page27.1"
+msgid "I glare at Kotomine."
+msgstr "Kotomine'ye sertçe bakıyorum."
+
+#: セイバールート十五日目-12.ks:256
+msgctxt "page27.2"
+msgid "…There’s about ten meters between us."
+msgstr "…Aramızda yaklaşık on metre var."
+
+#: セイバールート十五日目-12.ks:257
+msgctxt "page27.3"
+msgid "The fight will begin if I move another step."
+msgstr "Bir adım daha atarsam savaş başlayacak."
+
+#: セイバールート十五日目-12.ks:258
+msgctxt "page27.4"
+msgid "…Once the fight starts, I’ll have to run straight at him and stab him in the chest."
+msgstr "…Savaş başladığında dosdoğru üzerine koşup göğsünden bıçaklamam gerekecek."
+
+#: セイバールート十五日目-12.ks:259
+msgctxt "page27.5"
+msgid "But before that, I have to do something about Illya[line2]"
+msgstr "Ama ondan önce Illya için bir şeyler yapmalıyım[line2]"
+
+#. ses: sav1511_shi_0080  (Shirou)
+#: セイバールート十五日目-12.ks:263
+msgctxt "page28.0"
+msgid "“Hey. Didn’t you hear me? I told you to let Illya down. What’s so fun about torturing a kid?”"
+msgstr "“Hey. Beni duymadın mı? Sana Illya'yı indir dedim. Bir çocuğa işkence etmenin nesi eğlenceli?”"
+
+#. ses: sav1512_kot_0010  (Kotomine)
+#: セイバールート十五日目-12.ks:267
+msgctxt "page29.0"
+msgid "“I understand your feelings, but I cannot do that. The Holy Grail has appeared, but the void is yet unstable."
+msgstr "“Duygularını anlıyorum ama bunu yapamam. Kutsal Kase belirdi ancak boşluk henüz istikrarsız."
+
+#. ses: sav1512_kot_0020  (Kotomine)
+#: セイバールート十五日目-12.ks:269
+msgctxt "page29.1"
+msgid "My wish will not come true unless she bears this until she dies.”"
+msgstr "O ölene kadar buna katlanmadıkça dileğim gerçekleşmeyecek.”"
+
+#: セイバールート十五日目-12.ks:271
+msgctxt "page29.2"
+msgid "Until she dies[line2]then Illya is still alive…!"
+msgstr "Ölene kadar[line2]o zaman Illya hala hayatta…!"
+
+#. ses: sav1511_shi_0090  (Shirou)
+#: セイバールート十五日目-12.ks:275
+msgctxt "page30.0"
+msgid "“…I see. If you have no intention of letting her down, I’ll just have to use force."
+msgstr "“…Anlıyorum. Onu indirmeye niyetin yoksa güç kullanmak zorunda kalacağım."
+
+#. ses: sav1511_shi_0100  (Shirou)
+#: セイバールート十五日目-12.ks:277
+msgctxt "page30.1"
+msgid "I’ll stop your wish[line2]that black mud, right now.”"
+msgstr "Senin dileğini[line2]o kara çamuru hemen şimdi durduracağım.”"
+
+#. ses: sav1512_kot_0030  (Kotomine)
+#: セイバールート十五日目-12.ks:281
+msgctxt "page31.0"
+msgid "“…Oh. So this must appear to be my wish to you. [line2]As expected from the son of Kiritsugu."
+msgstr "“…Oh. Demek bu sana benim dileğim gibi görünüyor. [line2]Kiritsugu'nun oğlundan bekleneceği gibi."
+
+#. ses: sav1512_kot_0040  (Kotomine)
+#: セイバールート十五日目-12.ks:283
+msgctxt "page31.1"
+msgid "I did not expect two generations to make the same mistake.”"
+msgstr "İki kuşağın da aynı hatayı yapacağını beklemezdim.”"
+
+#. ses: sav1511_shi_0110  (Shirou)
+#: セイバールート十五日目-12.ks:285
+msgctxt "page31.2"
+msgid "“Wh[line2]at?”"
+msgstr "“Ne[line2]?”"
+
+#. ses: sav1512_kot_0050  (Kotomine)
+#: セイバールート十五日目-12.ks:290
+msgctxt "page32.0"
+msgid "“There is no reason to explain things to someone who does not understand the Holy Grail. You may fulfill your role as the last Master with that misunderstanding.”"
+msgstr "“Kutsal Kaseyi anlamayan birine bir şeyleri açıklamanın anlamı yok. Son Efendi olarak rolünü bu yanlış anlamayla yerine getirebilirsin.”"
+
+#: セイバールート十五日目-12.ks:292
+msgctxt "page32.1"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-12.ks:303
+msgctxt "page33.0"
+msgid "I jump."
+msgstr "Sıçrıyorum."
+
+#: セイバールート十五日目-12.ks:304
+msgctxt "page33.1"
+msgid "There’s about ten meters between us. Keeping that distance, I jump sideways."
+msgstr "Aramızda yaklaşık on metre var. O mesafeyi koruyarak yana doğru sıçrıyorum."
+
+#: セイバールート十五日目-12.ks:311
+msgctxt "page33.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-12.ks:312
+msgctxt "page33.3"
+msgid "This is the result of my instincts of not wanting to die…"
+msgstr "Bu, ölmeme içgüdümün…"
+
+#: セイバールート十五日目-12.ks:313
+msgctxt "page33.4"
+msgid "…Surpassing my desire to kill him."
+msgstr "…Onu öldürme arzuma üstün gelmesinin sonucu."
+
+#. ses: sav1511_shi_0190  (Shirou)
+#: セイバールート十五日目-12.ks:327
+msgctxt "page34.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-12.ks:328
+msgctxt "page34.1"
+msgid "I roll sideways onto the ground."
+msgstr "Yana doğru yere yuvarlanıyorum."
+
+#: セイバールート十五日目-12.ks:329
+msgctxt "page34.2"
+msgid "I stop instantly and look up."
+msgstr "Anında durup başımı kaldırıyorum."
+
+#. ses: sav1511_shi_0200  (Shirou)
+#: セイバールート十五日目-12.ks:333
+msgctxt "page35.0"
+msgid "“That’s[line2]!”"
+msgstr "“O da[line2]!”"
+
+#: セイバールート十五日目-12.ks:341
+msgctxt "page35.1"
+msgid "I look at the place I was running over."
+msgstr "Az önce koştuğum yere bakıyorum."
+
+#: セイバールート十五日目-12.ks:343
+msgctxt "page35.2"
+msgid "A sound of burning."
+msgstr "Bir yanma sesi."
+
+#: セイバールート十五日目-12.ks:344
+msgctxt "page35.3"
+msgid "The burning sound is coming from the black mud, stretching out from the lake."
+msgstr "Yanma sesi, gölden dışarı uzanan kara çamurdan geliyor."
+
+#: セイバールート十五日目-12.ks:345
+msgctxt "page35.4"
+msgid "…It’s like a black carpet."
+msgstr "…Kara bir halı gibi."
+
+#: セイバールート十五日目-12.ks:346
+msgctxt "page35.5"
+msgid "The mud slashed like a whip, attacking me as I went after Kotomine, and left a mark on the ground."
+msgstr "Çamur bir kırbaç gibi savrulup Kotomine'nin peşinden giderken bana saldırmış ve yerde iz bırakmış."
+
+#. ses: sav1512_kot_0060  (Kotomine)
+#: セイバールート十五日目-12.ks:355
+msgctxt "page36.0"
+msgid "“I forgot to tell you, but you are already within my range. And to add, this thing is sensitive to living beings."
+msgstr "“Sana söylemeyi unuttum, ama çoktan menzilimin içindesin. Dahası, bu şey canlı varlıklara karşı hassastır."
+
+#. ses: sav1512_kot_0070  (Kotomine)
+#: セイバールート十五日目-12.ks:357
+msgctxt "page36.1"
+msgid "[line2]I do not mind you moving, but you will die if you move carelessly.”"
+msgstr "[line2]Hareket etmende sakınca yok, ama dikkatsizce hareket edersen ölürsün.”"
+
+#. ses: sav1511_shi_0210  (Shirou)
+#: セイバールート十五日目-12.ks:368
+msgctxt "page37.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十五日目-12.ks:377
+msgctxt "page37.1"
+msgid "I jump to avoid the black mud mercilessly attacking me."
+msgstr "Bana acımasızca saldıran kara çamurdan kaçınmak için sıçrıyorum."
+
+#: セイバールート十五日目-12.ks:378
+msgctxt "page37.2"
+msgid "Screw moving carelessly. He’s ready to kill me…!"
+msgstr "Dikkatsizce hareket etmekmiş, geç onu. Beni öldürmeye dünden hazır…!"
+
+#. ses: sav1511_shi_0220  (Shirou)
+#: セイバールート十五日目-12.ks:382
+msgctxt "page38.0"
+msgid "“Damn[line2]you fake priest…!”"
+msgstr "“Lanet[line2]sahte rahip…!”"
+
+#: セイバールート十五日目-12.ks:384
+msgctxt "page38.1"
+msgid "I stand up, still keeping watch over the lake."
+msgstr "Gözümü gölden ayırmadan ayağa kalkıyorum."
+
+#: セイバールート十五日目-12.ks:385
+msgctxt "page38.2"
+msgid "…The distance to Kotomine hasn’t changed."
+msgstr "…Kotomine'yle aramızdaki mesafe değişmedi."
+
+#: セイバールート十五日目-12.ks:386
+msgctxt "page38.3"
+msgid "That means this ten meters is as near as he wants me to get."
+msgstr "Demek ki bu on metre, yaklaşmama izin verdiği en yakın mesafe."
+
+#: セイバールート十五日目-12.ks:387
+msgctxt "page38.4"
+msgid "…But that tentacle of mud stretches without limit."
+msgstr "…Ama o çamur dokunacı sınırsızca uzanıyor."
+
+#: セイバールート十五日目-12.ks:388
+msgctxt "page38.5"
+msgid "It will come after me if he wants it to, and I’m sure there are more than one[line2]"
+msgstr "O isterse peşimden gelecek ve eminim bir taneden fazladır[line2]"
+
+#. ses: sav1512_kot_0080  (Kotomine)
+#: セイバールート十五日目-12.ks:393
+msgctxt "page39.0"
+msgid "“Oh, so you are ready to fight. That pleases me."
+msgstr "“Oh, demek savaşmaya hazırsın. Bu beni memnun etti."
+
+#. ses: sav1512_kot_0090  (Kotomine)
+#: セイバールート十五日目-12.ks:395
+msgctxt "page39.1"
+msgid "I could not kill you if you were to run away, but there will be no problem if you attack me."
+msgstr "Kaçacak olsaydın seni öldüremezdim, ama bana saldırırsan hiçbir sorun kalmaz."
+
+#. ses: sav1512_kot_0100  (Kotomine)
+#: セイバールート十五日目-12.ks:397
+msgctxt "page39.2"
+msgid "I serve God, so I cannot kill someone who is pleading for their life.”"
+msgstr "Tanrı'ya hizmet ediyorum, bu yüzden hayatı için yalvaran birini öldüremem.”"
+
+#: セイバールート十五日目-12.ks:412
+msgctxt "page40.0"
+msgid "…The tentacle whips out."
+msgstr "…Dokunaç kırbaç gibi şaklıyor."
+
+#: セイバールート十五日目-12.ks:413
+msgctxt "page40.1"
+msgid "The quivering mud coming from the lake is like a black snake."
+msgstr "Gölden yükselen titreşen çamur kara bir yılan gibi."
+
+#: セイバールート十五日目-12.ks:418
+msgctxt "page41.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-12.ks:419
+msgctxt "page41.1"
+msgid "…I bite my lip."
+msgstr "…Dudağımı ısırıyorum."
+
+#: セイバールート十五日目-12.ks:420
+msgctxt "page41.2"
+msgid "This is the worst situation as I thought."
+msgstr "Tahmin ettiğim gibi en kötü durum bu."
+
+#: セイバールート十五日目-12.ks:421
+msgctxt "page41.3"
+msgid "The number of snakes continues to increase without end."
+msgstr "Yılanların sayısı sonu gelmeden artmaya devam ediyor."
+
+#: セイバールート十五日目-12.ks:422
+msgctxt "page41.4"
+msgid "I don’t know how long I can survive, let alone how I can get close to him[line2]"
+msgstr "Ona nasıl yaklaşacağımı geçtim, ne kadar hayatta kalabileceğimi bile bilmiyorum[line2]"
+
+#. ses: sav1512_kot_0110  (Kotomine)
+#: セイバールート十五日目-12.ks:431
+msgctxt "page42.0"
+msgid "“It is only natural for you to be unable to win."
+msgstr "“Kazanamaman son derece doğal."
+
+#. ses: sav1512_kot_0120  (Kotomine)
+#: セイバールート十五日目-12.ks:433
+msgctxt "page42.1"
+msgid "There is a large difference in the years we have lived. It is a difference you cannot overcome unless you have something major.”"
+msgstr "Yaşadığımız yıllar arasında büyük bir fark var. Olağanüstü bir şeye sahip olmadıkça aşamayacağın bir fark.”"
+
+#: セイバールート十五日目-12.ks:441
+msgctxt "page43.0"
+msgid "The priest raises his hands."
+msgstr "Rahip ellerini kaldırıyor."
+
+#: セイバールート十五日目-12.ks:442
+msgctxt "page43.1"
+msgid "He glares at the heavens as if he is conducting an orchestra."
+msgstr "Bir orkestrayı yönetiyormuşçasına gökyüzüne dik dik bakıyor."
+
+#. ses: sav1512_kot_0130  (Kotomine)
+#: セイバールート十五日目-12.ks:452
+msgctxt "page44.0"
+msgid "“[line2][indent]Put your life on the line."
+msgstr "“[line2][indent]Hayatını ortaya koy."
+
+#. ses: sav1512_kot_0140  (Kotomine)
+#: セイバールート十五日目-12.ks:454
+msgctxt "page44.1"
+msgid "You might be able to reach me if you do so[line3]!”"
+msgstr "Bunu yaparsan belki bana ulaşabilirsin[line3]!”"
+
+#: セイバールート十五日目-12.ks:461
+msgctxt "page45.0"
+msgid "He releases the black snakes."
+msgstr "Kara yılanları salıveriyor."
+
+#. ses: sav1511_shi_0240  (Shirou)
+#: セイバールート十五日目-12.ks:478
+msgctxt "page46.0"
+msgid "“Guh[line2]!”"
+msgstr "“Guh[line2]!”"
+
+#: セイバールート十五日目-12.ks:481
+msgctxt "page46.1"
+msgid "I kick away the mucus around my ankle."
+msgstr "Ayak bileğimin etrafındaki sümüksü tabakayı tekmeleyip atıyorum."
+
+#: セイバールート十五日目-12.ks:482
+msgctxt "page46.2"
+msgid "My clothes are burnt away and my skin is exposed."
+msgstr "Kıyafetlerim yanıp yok olmuş, tenim açığa çıkmış."
+
+#. ses: sav1511_shi_0250  (Shirou)
+#: セイバールート十五日目-12.ks:487
+msgctxt "page47.0"
+msgid "“[line2]Guh, uh[line2]!”"
+msgstr "“[line2]Guh, ah[line2]!”"
+
+#: セイバールート十五日目-12.ks:494
+msgctxt "page47.1"
+msgid "I jump back from the striking tentacle."
+msgstr "Saldıran dokunaçtan geriye sıçrıyorum."
+
+#: セイバールート十五日目-12.ks:495
+msgctxt "page47.2"
+msgid "I can’t feel my right ankle and I can’t even tell if it’s there, but I jump into the open field in front of me."
+msgstr "Sağ ayak bileğimi hissedemiyorum, hala yerinde mi ondan bile emin değilim, ama önümdeki açık alana sıçrıyorum."
+
+#. ses: sav1511_shi_0260  (Shirou)
+#: セイバールート十五日目-12.ks:499
+msgctxt "page48.0"
+msgid "“Ha[line2]Haa, ha, ah[line2]!”"
+msgstr "“Ha[line2]Haa, ha, ah[line2]!”"
+
+#: セイバールート十五日目-12.ks:507
+msgctxt "page48.1"
+msgid "I check my body as I roll."
+msgstr "Yuvarlanırken bedenimi kontrol ediyorum."
+
+#: セイバールート十五日目-12.ks:508
+msgctxt "page48.2"
+msgid "Ankle. All right, it’s still there. I just can’t feel it. If it’s there, I should be able to run."
+msgstr "Ayak bileğim. Tamam, hala yerinde. Sadece hissetmiyorum. Yerindeyse koşabilmeliyim."
+
+#. ses: sav1511_shi_0270  (Shirou)
+#: セイバールート十五日目-12.ks:518
+msgctxt "page49.0"
+msgid "“Ah[line2]haa, haa, ah[line2]!”"
+msgstr "“Ah[line2]haa, haa, ah[line2]!”"
+
+#: セイバールート十五日目-12.ks:519
+msgctxt "page49.1"
+msgid "I jump in a different direction again to avoid the striking mud."
+msgstr "Saldıran çamurdan kaçınmak için tekrar farklı bir yöne sıçrıyorum."
+
+#: セイバールート十五日目-12.ks:526
+msgctxt "page49.2"
+msgid "I hear a splashing sound right next to me."
+msgstr "Hemen yanı başımdan bir sıçrama sesi geliyor."
+
+#: セイバールート十五日目-12.ks:527
+msgctxt "page49.3"
+msgid "The smell of the ground burning forces my dizzy head awake and[line2]"
+msgstr "Yanan toprağın kokusu dönen başımı kendine getiriyor ve[line2]"
+
+#. ses: sav1511_shi_0280  (Shirou)
+#: セイバールート十五日目-12.ks:538
+msgctxt "page50.0"
+msgid "“[line2]!!!!!!”"
+msgstr "“[line2]!!!!!!”"
+
+#: セイバールート十五日目-12.ks:540
+msgctxt "page50.1"
+msgid "Fire runs up my back."
+msgstr "Sırtımdan yukarı ateş yürüyor."
+
+#. ses: sav1511_shi_0290  (Shirou)
+#: セイバールート十五日目-12.ks:542
+msgctxt "page50.2"
+msgid "“Ha, guh, guh[line2]!”"
+msgstr "“Ha, guh, guh[line2]!”"
+
+#: セイバールート十五日目-12.ks:544
+msgctxt "page50.3"
+msgid "I shake it off and jump to an empty space."
+msgstr "Üzerimden silkeleyip boş bir alana sıçrıyorum."
+
+#: セイバールート十五日目-12.ks:547
+msgctxt "page50.4"
+msgid "That must have been the end of this attack."
+msgstr "Bu saldırının sonu bu olmalı."
+
+#: セイバールート十五日目-12.ks:548
+msgctxt "page50.5"
+msgid "The black mud that was surrounding me has disappeared from view for now[line2]"
+msgstr "Etrafımı saran kara çamur şimdilik gözden kayboldu[line2]"
+
+#. ses: sav1511_shi_0300  (Shirou)
+#: セイバールート十五日目-12.ks:553
+msgctxt "page51.0"
+msgid "“Ha[line2]aa…Ah.”"
+msgstr "“Ha[line2]aa… Ah.”"
+
+#: セイバールート十五日目-12.ks:555
+msgctxt "page51.1"
+msgid "…I bite my lip."
+msgstr "…Dudağımı ısırıyorum."
+
+#: セイバールート十五日目-12.ks:556
+msgctxt "page51.2"
+msgid "I ran so much, but in the end…"
+msgstr "O kadar koştum ama sonunda…"
+
+#: セイバールート十五日目-12.ks:561
+msgctxt "page51.3"
+msgid "I’m pushed back to here again."
+msgstr "Yine buraya kadar geri itildim."
+
+#. ses: sav1511_shi_0310  (Shirou)
+#: セイバールート十五日目-12.ks:566
+msgctxt "page52.0"
+msgid "“Ha[line4]haa, haa, ha[line2]”"
+msgstr "“Ha[line4]haa, haa, ha[line2]”"
+
+#: セイバールート十五日目-12.ks:568
+msgctxt "page52.1"
+msgid "I breathe hard and look at him so as not to lose in spirit."
+msgstr "Ağır ağır nefes alıyorum ve ruhen yenilmemek için gözümü ona dikiyorum."
+
+#: セイバールート十五日目-12.ks:569
+msgctxt "page52.2"
+msgid "…Kotomine has not moved at all. He has just watched me run around."
+msgstr "…Kotomine yerinden hiç kıpırdamamış. Sadece etrafta koşturmamı izlemiş."
+
+#. ses: sav1511_shi_0320  (Shirou)
+#: セイバールート十五日目-12.ks:574
+msgctxt "page53.0"
+msgid "“Haa… haa, haa, haa, haa[line2]”"
+msgstr "“Haa… haa, haa, haa, haa[line2]”"
+
+#: セイバールート十五日目-12.ks:576
+msgctxt "page53.1"
+msgid "…No matter how hard I breathe, my heart won’t calm down."
+msgstr "…Ne kadar derin nefes alırsam alayım kalbim sakinleşmiyor."
+
+#: セイバールート十五日目-12.ks:577
+msgctxt "page53.2"
+msgid "It’s saying it’s at its limits and it needs rest. It’s about to go out on its own if I don’t let it rest."
+msgstr "Sınırına ulaştığını ve dinlenmeye ihtiyacı olduğunu söylüyor. Dinlendirmezsem kendiliğinden duracak gibi."
+
+#. ses: sav1511_shi_0330  (Shirou)
+#: セイバールート十五日目-12.ks:581
+msgctxt "page54.0"
+msgid "“Kuh[line2]ha, haa, ha, ah[line2]”"
+msgstr "“Kuh[line2]ha, haa, ha, ah[line2]”"
+
+#: セイバールート十五日目-12.ks:583
+msgctxt "page54.1"
+msgid "I can’t do anything."
+msgstr "Hiçbir şey yapamıyorum."
+
+#: セイバールート十五日目-12.ks:584
+msgctxt "page54.2"
+msgid "I can’t get near Kotomine nor get through that black mud."
+msgstr "Ne Kotomine'ye yaklaşabiliyorum ne de o kara çamuru aşabiliyorum."
+
+#: セイバールート十五日目-12.ks:585
+msgctxt "page54.3"
+msgid "…I’m not going to hold back on using the ‘projection’ magic."
+msgstr "…‘Yansıtma’ büyüsünü kullanmaktan çekinmeyeceğim."
+
+#: セイバールート十五日目-12.ks:588
+msgctxt "page55.0"
+msgid "If I can’t move forward, I can reproduce Saber’s sword again."
+msgstr "İlerleyemiyorsam Saber'ın kılıcını yeniden üretebilirim."
+
+#: セイバールート十五日目-12.ks:589
+msgctxt "page55.1"
+msgid "It’ll surely be able to slice through that black mud and I can go straight for Kotomine."
+msgstr "O kara çamuru kesinlikle kesip geçebilir, ben de dosdoğru Kotomine'nin üzerine gidebilirim."
+
+#. ses: sav1512_kot_0150  (Kotomine)
+#: セイバールート十五日目-12.ks:593
+msgctxt "page56.0"
+msgid "“Hm? Is that all? Tell me if you have given up.”"
+msgstr "“Hm? Hepsi bu kadar mı? Vazgeçtiysen söyle.”"
+
+#: セイバールート十五日目-12.ks:594
+msgctxt "page56.1"
+msgid "The instant he speaks…"
+msgstr "Onun konuştuğu anda…"
+
+#. ses: sav1511_shi_0340  (Shirou)
+#: セイバールート十五日目-12.ks:597
+msgctxt "page56.2"
+msgid "“Haa[line2]ah, ha[line2]!?”"
+msgstr "“Haa[line2]ah, ha[line2]!?”"
+
+#: セイバールート十五日目-12.ks:605
+msgctxt "page56.3"
+msgid "Lots of mud comes splashing toward me, telling me I cannot let myself stop."
+msgstr "Durmama izin vermeyeceğini söylercesine üzerime yığınla çamur sıçrayarak geliyor."
+
+#. ses: sav1511_shi_0350  (Shirou)
+#: セイバールート十五日目-12.ks:609
+msgctxt "page57.0"
+msgid "“Kuh[line2]!”"
+msgstr "“Kuh[line2]!”"
+
+#: セイバールート十五日目-12.ks:620
+msgctxt "page57.1"
+msgid "I raise myself and barely dodge the mud."
+msgstr "Doğrulup çamurdan kıl payı kaçınıyorum."
+
+#: セイバールート十五日目-12.ks:621
+msgctxt "page57.2"
+msgid "…The mud itself isn’t too bad."
+msgstr "…Çamurun kendisi o kadar da kötü değil."
+
+#: セイバールート十五日目-12.ks:622
+msgctxt "page57.3"
+msgid "It’s slow compared to Saber’s shinai, and it only comes where it’s aimed, so it’s easy to dodge."
+msgstr "Saber'ın shinai'sine kıyasla yavaş ve sadece hedeflendiği yere geliyor, o yüzden kaçınmak kolay."
+
+#: セイバールート十五日目-12.ks:626
+msgctxt "page58.0"
+msgid "But that’s only true when there’s only one of them."
+msgstr "Ama bu sadece tek bir tane olduğunda geçerli."
+
+#: セイバールート十五日目-12.ks:627
+msgctxt "page58.1"
+msgid "I can’t deal with tens of mud attacks, the ones that come from behind me the instant I dodge them."
+msgstr "Birinden kaçtığım anda arkamdan gelen onlarca çamur saldırısıyla baş edemem."
+
+#: セイバールート十五日目-12.ks:628
+msgctxt "page58.2"
+msgid "As a result, I can only move around. Even then, mud covers me bit by bit."
+msgstr "Sonuç olarak sadece etrafta hareket edebiliyorum. Öyle bile olsa çamur beni azar azar kaplıyor."
+
+#. ses: sav1511_shi_0360  (Shirou)
+#: セイバールート十五日目-12.ks:650
+msgctxt "page59.0"
+msgid "“Guh, damn[line2]!”"
+msgstr "“Guh, lanet[line2]!”"
+
+#: セイバールート十五日目-12.ks:651
+msgctxt "page59.1"
+msgid "There’s no time to rest."
+msgstr "Dinlenmeye vakit yok."
+
+#: セイバールート十五日目-12.ks:652
+msgctxt "page59.2"
+msgid "I can’t reproduce a sword like this."
+msgstr "Bu haldeyken bir kılıç üretemem."
+
+#: セイバールート十五日目-12.ks:653
+msgctxt "page59.3"
+msgid "“Projection” magic tracing a weapon from the beginning requires at least one minute of concentration."
+msgstr "Bir silahın izini baştan süren “Yansıtma” büyüsü en az bir dakikalık odaklanma gerektirir."
+
+#: セイバールート十五日目-12.ks:654
+msgctxt "page59.4"
+msgid "If I show such an opening, I’ll be melted down to my bones."
+msgstr "Öyle bir açık verirsem kemiklerime kadar eririm."
+
+#. ses: sav1511_shi_0370  (Shirou)
+#: セイバールート十五日目-12.ks:659
+msgctxt "page60.0"
+msgid "“Haa[line2]ha, ha, ha, ah[line2]!”"
+msgstr "“Haa[line2]ha, ha, ha, ah[line2]!”"
+
+#: セイバールート十五日目-12.ks:660
+msgctxt "page60.1"
+msgid "The parts of my body covered with mud have lost sensation."
+msgstr "Vücudumun çamurla kaplanan kısımları hissini kaybetti."
+
+#: セイバールート十五日目-12.ks:662
+msgctxt "page60.2"
+msgid "The only good thing is that I don’t feel any pain, but I won’t know if I’m dead or not when that mud covers my whole body."
+msgstr "Tek iyi yanı acı hissetmemem, ama o çamur tüm vücudumu kapladığında ölü müyüm diri miyim onu bile anlayamayacağım."
+
+#: セイバールート十五日目-12.ks:663
+msgctxt "page60.3"
+msgid "I’m finished when that happens, and most of all[line2]I’ll have melted away by then."
+msgstr "Öyle olduğunda işim biter, hem her şeyden önce[line2]o zamana kadar eriyip gitmiş olurum."
+
+#. ses: sav1511_shi_0380  (Shirou)
+#: セイバールート十五日目-12.ks:668
+msgctxt "page61.0"
+msgid "“Haa[line2]ha, ha, ha, ah[line2]!”"
+msgstr "“Haa[line2]ha, ha, ha, ah[line2]!”"
+
+#: セイバールート十五日目-12.ks:671
+msgctxt "page61.1"
+msgid "For now, all I can do is run."
+msgstr "Şimdilik tek yapabileceğim koşmak."
+
+#: セイバールート十五日目-12.ks:672
+msgctxt "page61.2"
+msgid "If there’s any chance of getting near him, it’ll be when I do something about this mud[line2]"
+msgstr "Ona yaklaşma şansım varsa o da bu çamura bir çare bulduğumda olacak[line2]"
+
+#. ses: sav1511_shi_0390  (Shirou)
+#: セイバールート十五日目-12.ks:675
+msgctxt "page61.3"
+msgid "“Ow[line2]damn, oh[line2]!?”"
+msgstr "“Ah[line2]lanet, oh[line2]!?”"
+
+#: セイバールート十五日目-12.ks:691
+msgctxt "page62.0"
+msgid "“[line5]!”"
+msgstr "“[line5]!”"
+
+#: セイバールート十五日目-12.ks:693
+msgctxt "page62.1"
+msgid "I-I can’t believe it…! Who on earth would trip at a time like this!?"
+msgstr "İ-inanamıyorum…! Böyle bir zamanda kim tökezler ki!?"
+
+#: セイバールート十五日目-12.ks:700
+msgctxt "page63.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十五日目-12.ks:701
+msgctxt "page63.1"
+msgid "Kotomine looks down at me like trash."
+msgstr "Kotomine bana çöp gibi yukarıdan bakıyor."
+
+#: セイバールート十五日目-12.ks:702
+msgctxt "page63.2"
+msgid "He points his finger at me, and many snakes show their veins."
+msgstr "Parmağını bana doğrultuyor ve birçok yılan damarlarını gösteriyor."
+
+#. ses: sav1511_shi_0400  (Shirou)
+#: セイバールート十五日目-12.ks:706
+msgctxt "page64.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート十五日目-12.ks:707
+msgctxt "page64.1"
+msgid "I get up."
+msgstr "Kalktım."
+
+#: セイバールート十五日目-12.ks:708
+msgctxt "page64.2"
+msgid "I try to get up, but fall again."
+msgstr "Kalkmaya çalışıyorum ama tekrar düşüyorum."
+
+#. ses: sav1511_shi_0410  (Shirou)
+#: セイバールート十五日目-12.ks:712
+msgctxt "page64.3"
+msgid "“[line2]Eh?”"
+msgstr "“[line2]Ha?”"
+
+#: セイバールート十五日目-12.ks:717
+msgctxt "page65.0"
+msgid "I fall."
+msgstr "Düştüm."
+
+#: セイバールート十五日目-12.ks:718
+msgctxt "page65.1"
+msgid "I fall."
+msgstr "Düştüm."
+
+#: セイバールート十五日目-12.ks:719
+msgctxt "page65.2"
+msgid "The snakes are coming."
+msgstr "Yılanlar geliyor."
+
+#: セイバールート十五日目-12.ks:724
+msgctxt "page66.0"
+msgid "But I still fall."
+msgstr "Ama yine de düşüyorum."
+
+#: セイバールート十五日目-12.ks:725
+msgctxt "page66.1"
+msgid "Why?"
+msgstr "Neden?"
+
+#: セイバールート十五日目-12.ks:727
+msgctxt "page66.2"
+msgid "Why?"
+msgstr "Neden?"
+
+#: セイバールート十五日目-12.ks:729
+msgctxt "page66.3"
+msgid "Why?"
+msgstr "Neden?"
+
+#: セイバールート十五日目-12.ks:730
+msgctxt "page66.4"
+msgid "Black mud comes for my neck."
+msgstr "Kara çamur boynuma doğru geliyor."
+
+#: セイバールート十五日目-12.ks:732
+msgctxt "page66.5"
+msgid "Why?"
+msgstr "Neden?"
+
+#: セイバールート十五日目-12.ks:734
+msgctxt "page66.6"
+msgid "Oh, I see why."
+msgstr "Ah, nedenini anladım."
+
+#: セイバールート十五日目-12.ks:737
+msgctxt "page66.7"
+msgid "My right ankle is unbelievably black[line2]"
+msgstr "Sağ ayak bileğim inanılmaz derecede kapkara[line2]"
+
+#. ses: sav1512_shi_0340  (Shirou)
+#: セイバールート十五日目-12.ks:742
+msgctxt "page67.0"
+msgid "“[line2]Ah.”"
+msgstr "“[line2]Ah.”"
+
+#: セイバールート十五日目-12.ks:751
+msgctxt "page67.1"
+msgid "Black mud rains down."
+msgstr "Kara çamur sağanak gibi yağıyor."
+
+#: セイバールート十五日目-12.ks:752
+msgctxt "page67.2"
+msgid "It spills onto my body like a rainstorm, melts it, and drowns my despair[line2]"
+msgstr "Bir fırtına gibi bedenime boşalıyor, onu eritiyor ve umutsuzluğumu boğuyor[line2]"
+

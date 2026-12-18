@@ -1,0 +1,897 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-07.ks:9
+msgctxt "page0.0"
+msgid "…Yeah."
+msgstr "…Evet."
+
+#: 桜ルート七日目-07.ks:10
+msgctxt "page0.1"
+msgid "I made her wait out here in the cold, so the least I can do is help her warm up again."
+msgstr "Onu burada soğukta beklettim, o yüzden en azından yeniden ısınmasına yardım edebilirim."
+
+#. ses: sak0707_shi_0000  (Shirou)
+#: 桜ルート七日目-07.ks:14
+msgctxt "page1.0"
+msgid "“I have a proposition, Illya.”"
+msgstr "“Bir teklifim var, Illya.”"
+
+#. ses: sak0707_iri_0000  (Illya)
+#: 桜ルート七日目-07.ks:17
+msgctxt "page1.1"
+msgid "“What? I won’t fall for cheap words.”"
+msgstr "“Ne? Ucuz sözlere kanmam.”"
+
+#. ses: sak0707_shi_0010  (Shirou)
+#: 桜ルート七日目-07.ks:21
+msgctxt "page2.0"
+msgid "“Right. That’s why I’m going to apologize to you with my actions instead."
+msgstr "“Haklısın. Bu yüzden sana özür dileyeceğim ama sözle değil, davranışlarımla."
+
+#. ses: sak0707_shi_0020  (Shirou)
+#: 桜ルート七日目-07.ks:23
+msgctxt "page2.1"
+msgid "Do you want to come to my house? I can treat you to some hot tea and snacks.”"
+msgstr "Bize gelmek ister misin? Sana sıcak çay ve atıştırmalık ikram edebilirim.”"
+
+#. ses: sak0707_iri_0010  (Illya)
+#: 桜ルート七日目-07.ks:31
+msgctxt "page3.0"
+msgid "“Huh[line4]you mean your house!?”"
+msgstr "“Ha[line4]yani senin evine mi!?”"
+
+#. ses: sak0707_shi_0030  (Shirou)
+#: 桜ルート七日目-07.ks:33
+msgctxt "page3.1"
+msgid "“Where else? There’s no one home[line3]well, Saber’s home, but I won’t let her attack you."
+msgstr "“Başka nereye? Evde kimse yok[line3]şey, Saber evde ama sana saldırmasına izin vermem."
+
+#. ses: sak0707_shi_0040  (Shirou)
+#: 桜ルート七日目-07.ks:35
+msgctxt "page3.2"
+msgid "I think drinking tea at home is good once in a while.”"
+msgstr "Ara sıra evde çay içmek bence iyi olur.”"
+
+#. ses: sak0707_iri_0020  (Illya)
+#: 桜ルート七日目-07.ks:46
+msgctxt "page4.0"
+msgid "“Hm… It might be good, but… Can I really go to your house?”"
+msgstr "“Hm… İyi olabilir ama… Gerçekten senin evine gelebilir miyim?”"
+
+#. ses: sak0707_shi_0050  (Shirou)
+#: 桜ルート七日目-07.ks:50
+msgctxt "page5.0"
+msgid "“Of course. Besides, you showed me your castle the other day. It’s my turn today.”"
+msgstr "“Tabii ki. Üstelik geçen gün bana şatonu gösterdin. Bugün sıra bende.”"
+
+#. ses: sak0707_iri_0030  (Illya)
+#: 桜ルート七日目-07.ks:53
+msgctxt "page5.1"
+msgid "“……Yeah. You did say that.”"
+msgstr "“……Evet. Öyle demiştin.”"
+
+#: 桜ルート七日目-07.ks:54
+msgctxt "page5.2"
+msgid "She sounds like she’s trying to convince herself."
+msgstr "Kendini ikna etmeye çalışıyor gibi konuşuyor."
+
+#: 桜ルート七日目-07.ks:57
+msgctxt "page6.0"
+msgid "Then…"
+msgstr "Ardından…"
+
+#. ses: sak0707_iri_0040  (Illya)
+#: 桜ルート七日目-07.ks:64
+msgctxt "page6.1"
+msgid "“Can I really go to your house? I came to kill you and Kiritsugu. Can such a person be allowed to enter your house?”"
+msgstr "“Gerçekten senin evine gelebilir miyim? Seni ve Kiritsugu’yu öldürmeye geldim. Böyle biri evine girebilir mi?”"
+
+#: 桜ルート七日目-07.ks:66
+msgctxt "page6.2"
+msgid "Illya asks me emotionlessly."
+msgstr "Illya bana duygusuzca soruyor."
+
+#: 桜ルート七日目-07.ks:69
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-07.ks:71
+msgctxt "page7.1"
+msgid "I don’t know how much meaning was put into those words."
+msgstr "Bu sözlere ne kadar anlam yüklendiğini bilmiyorum."
+
+#: 桜ルート七日目-07.ks:72
+msgctxt "page7.2"
+msgid "The Einzbern girl who came to kill my father."
+msgstr "Babamı öldürmeye gelen Einzbern kızı."
+
+#: 桜ルート七日目-07.ks:73
+msgctxt "page7.3"
+msgid "Her reason for pursuing Kiritsugu, her reason for wanting to kill me…"
+msgstr "Kiritsugu’nun peşine düşme sebebi, beni öldürmek isteme sebebi…"
+
+#: 桜ルート七日目-07.ks:74
+msgctxt "page7.4"
+msgid "…These things I already know."
+msgstr "…Bunları zaten biliyorum."
+
+#: 桜ルート七日目-07.ks:78
+msgctxt "page8.0"
+msgid "The man that betrayed Einzbern."
+msgstr "Einzbern’e ihanet eden adam."
+
+#: 桜ルート七日目-07.ks:80
+msgctxt "page8.1"
+msgid "Kiritsugu abandoned everything and started living in this town."
+msgstr "Kiritsugu her şeyi bırakıp bu kasabada yaşamaya başladı."
+
+#: 桜ルート七日目-07.ks:82
+msgctxt "page8.2"
+msgid "[line3]I didn’t know about all the sacrifices that made this life possible until I became a Master."
+msgstr "[line3]Bu hayatı mümkün kılan bütün fedakârlıkları, Efendi olana kadar bilmiyordum."
+
+#: 桜ルート七日目-07.ks:85
+msgctxt "page9.0"
+msgid "Illya should not forgive Kiritsugu, and she really must want to kill me."
+msgstr "Illya, Kiritsugu’yu affetmemeli ve beni öldürmek istiyor olmalı."
+
+#: 桜ルート七日目-07.ks:87
+msgctxt "page9.1"
+msgid "I should invite her to my house despite that fact… no, more so because."
+msgstr "Buna rağmen onu evime davet etmeliyim… hayır, tam da bu yüzden."
+
+#. ses: sak0707_shi_0060  (Shirou)
+#: 桜ルート七日目-07.ks:91
+msgctxt "page10.0"
+msgid "“[line3]Yeah. This Master business doesn’t matter right now. I just want you to come over.”"
+msgstr "“[line3]Evet. Bu Efendi meselesi şu an önemli değil. Sadece gelmeni istiyorum.”"
+
+#: 桜ルート七日目-07.ks:92
+msgctxt "page10.1"
+msgid "I answer her while looking straight into her eyes."
+msgstr "Gözlerinin içine bakarak cevap veriyorum."
+
+#. ses: sak0707_iri_0050  (Illya)
+#: 桜ルート七日目-07.ks:98
+msgctxt "page11.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-07.ks:99
+msgctxt "page11.1"
+msgid "Illya gasps, looks at me in astonishment, and…"
+msgstr "Illya nefesini tutuyor, bana şaşkınlıkla bakıyor ve…"
+
+#. ses: sak0707_iri_0060  (Illya)
+#: 桜ルート七日目-07.ks:107
+msgctxt "page11.2"
+msgid "“[line4]Okay! Thanks, Onii-chan!”"
+msgstr "“[line4]Tamam! Teşekkürler, Onii-chan!”"
+
+#: 桜ルート七日目-07.ks:109
+msgctxt "page11.3"
+msgid "She hugs me with a big smile."
+msgstr "Kocaman bir gülümsemeyle bana sarılıyor."
+
+#. ses: sak0707_shi_0070  (Shirou)
+#: 桜ルート七日目-07.ks:119
+msgctxt "page12.0"
+msgid "“[line3]All right. Stay here for a bit, Illya. I have to go convince Saber.”"
+msgstr "“[line3]Pekâlâ. Burada biraz bekle, Illya. Gidip Saber’ı ikna etmem lazım.”"
+
+#: 桜ルート七日目-07.ks:120
+msgctxt "page12.1"
+msgid "I roll up my sleeves and glare at the entrance."
+msgstr "Kollarımı sıvıyor ve girişe dik dik bakıyorum."
+
+#. ses: sak0707_iri_0070  (Illya)
+#: 桜ルート七日目-07.ks:131
+msgctxt "page13.0"
+msgid "“Go ahead, Shirou! Good luck!”"
+msgstr "“Git Shirou! İyi şanslar!”"
+
+#: 桜ルート七日目-07.ks:133
+msgctxt "page13.1"
+msgid "Illya waves her hand and cheers me on."
+msgstr "Illya elini sallayıp beni neşelendiriyor."
+
+#: 桜ルート七日目-07.ks:134
+msgctxt "page13.2"
+msgid "All right!"
+msgstr "Pekâlâ!"
+
+#: 桜ルート七日目-07.ks:135
+msgctxt "page13.3"
+msgid "I have to persuade Saber no matter what."
+msgstr "Ne olursa olsun Saber’ı ikna etmeliyim."
+
+#. ses: sak0707_sav_0000  (sav)
+#: 桜ルート七日目-07.ks:148
+msgctxt "page14.0"
+msgid "“I refuse.”"
+msgstr "“Reddediyorum.”"
+
+#: 桜ルート七日目-07.ks:150
+msgctxt "page14.1"
+msgid "Well, that didn’t take very long."
+msgstr "Şey, çok uzun sürmedi."
+
+#. ses: sak0707_shi_0080  (Shirou)
+#: 桜ルート七日目-07.ks:154
+msgctxt "page15.0"
+msgid "“[line3]! Well, I understand how you feel. I know what you want to say."
+msgstr "“[line3]! Şey, ne hissettiğini anlıyorum. Ne söylemek istediğini biliyorum."
+
+#. ses: sak0707_shi_0090  (Shirou)
+#: 桜ルート七日目-07.ks:156
+msgctxt "page15.1"
+msgid "You want to tell me it’s suicidal to invite Berserker’s Master into our house, right? I understand, I really do. But set that aside for a moment[line4]”"
+msgstr "Berserker’ın Efendisini evimize davet etmenin intihar olduğunu söylemek istiyorsun, değil mi? Anlıyorum, gerçekten anlıyorum. Ama bunu bir an için bir kenara bırak[line4]”"
+
+#. ses: sak0707_sav_0010  (sav)
+#: 桜ルート七日目-07.ks:166
+msgctxt "page16.0"
+msgid "“No, you do not understand! It is Illyasviel we are talking about! A Master of her degree should easily be able to detect the weakness of this place! It should be easy for her to destroy the boundary field! But you want to invite her in!? This is not just inviting in your enemy! You are about to drink poison out of your own will!”"
+msgstr "“Hayır, anlamıyorsun! Söz konusu olan Illyasviel! Onun seviyesinde bir Efendi bu yerin zayıflığını kolayca tespit edebilir. Sınır Alanını yıkması kolay olmalı! Ama sen onu içeri davet etmek istiyorsun!? Bu sadece düşmanını içeri davet etmek değil! Kendi isteğinle zehir içmek üzeresin!”"
+
+#. ses: sak0707_shi_0100  (Shirou)
+#: 桜ルート七日目-07.ks:176
+msgctxt "page16.1"
+msgid "“…B-But Illya promised me she wouldn’t do anything. And she doesn’t have Berserker with her. She said we won’t fight until nighttime. Illya’s just a girl, so don’t get angry about such a trifling matter.”"
+msgstr "“…A-Ama Illya bana hiçbir şey yapmayacağına dair söz verdi. Üstelik yanında Berserker yok. Geceye kadar dövüşmeyeceğimizi söyledi. Illya sadece bir kız, o yüzden böyle önemsiz bir şeye kızma.”"
+
+#. ses: sak0707_sav_0020  (sav)
+#: 桜ルート七日目-07.ks:187
+msgctxt "page17.0"
+msgid "“Her gender does not matter! First of all, what were you doing with Illyasviel behind my back!? You were almost killed by her. And you are showing concern for her? You are not good-natured, but just plain stupid!”"
+msgstr "“Cinsiyeti önemli değil! Her şeyden önce, arkamdan Illyasviel’le ne yapıyordun!? Onun yüzünden neredeyse öldürülüyordun. Üstelik onun için endişe mi duyuyorsun? İyi huylu değilsin, sadece düpedüz aptalsın!”"
+
+#. ses: sak0707_shi_0110  (Shirou)
+#: 桜ルート七日目-07.ks:197
+msgctxt "page17.1"
+msgid "“Ugh… But Illya’s a good girl once you get to know her."
+msgstr "“Öf… Ama Illya tanıyınca iyi bir kız."
+
+#. ses: sak0707_shi_0120  (Shirou)
+#: 桜ルート七日目-07.ks:199
+msgctxt "page17.2"
+msgid "She just doesn’t know good from evil, so we merely have to teach her what’s good and bad…”"
+msgstr "Sadece iyiyle kötüyü bilmiyor, o yüzden ona neyin iyi neyin kötü olduğunu öğretmemiz yeterli…”"
+
+#. ses: sak0707_sav_0030  (sav)
+#: 桜ルート七日目-07.ks:211
+msgctxt "page18.0"
+msgid "“You are too optimistic! Are you simply taking her at her word, Shirou!? Her family exists only to obtain the Holy Grail. She will break her promises to you without a second thought!”"
+msgstr "“Fazla iyimsersin! Onun sözüne mi güveniyorsun, Shirou!? Ailesi yalnızca Kutsal Kaseyi elde etmek için var. Sana verdiği sözleri düşünmeden bozacaktır!”"
+
+#. ses: sak0707_shi_0130  (Shirou)
+#: 桜ルート七日目-07.ks:220
+msgctxt "page18.1"
+msgid "“…! T-That’s not true! You’re going too far, Saber. Illya is Illya. I don’t know what these Einzbern people are like, but don’t treat her like them!”"
+msgstr "“…! B-Bu doğru değil! Çok ileri gidiyorsun, Saber. Illya, Illya’dır. Bu Einzbernlerin nasıl olduğunu bilmiyorum ama ona onlar gibi davranma!”"
+
+#. ses: sak0707_sav_0040  (sav)
+#: 桜ルート七日目-07.ks:230
+msgctxt "page19.0"
+msgid "“…… That is certainly true. You are correct, Shirou.”"
+msgstr "“…… Bu kesinlikle doğru. Haklısın, Shirou.”"
+
+#. ses: sak0707_shi_0140  (Shirou)
+#: 桜ルート七日目-07.ks:232
+msgctxt "page19.1"
+msgid "“[line3]! Saber, then…”"
+msgstr "“[line3]! Saber, o zaman…”"
+
+#. ses: sak0707_sav_0050  (sav)
+#: 桜ルート七日目-07.ks:235
+msgctxt "page19.2"
+msgid "“Well, it did not sound convincing when you suggested it in such a quiet voice.”"
+msgstr "“Yani, bunu o kadar kısık sesle önerdiğinde pek ikna edici gelmedi.”"
+
+#. ses: sak0707_shi_0150  (Shirou)
+#: 桜ルート七日目-07.ks:239
+msgctxt "page20.0"
+msgid "“Uh, um…”"
+msgstr "“Şey, yani…”"
+
+#: 桜ルート七日目-07.ks:240
+msgctxt "page20.1"
+msgid "…Well, it’s just that Saber was that mad."
+msgstr "…Şey, Saber o kadar kızgındı işte."
+
+#. ses: sak0707_sav_0060  (sav)
+#: 桜ルート七日目-07.ks:245
+msgctxt "page21.0"
+msgid "“…I understand. If I continued to protest, you would likely use your Command Spell. I shall trust her, as you have trusted her.”"
+msgstr "“…Anlıyorum. Karşı çıkmaya devam etsem muhtemelen Komut Büyüsünü kullanırdın. Senin ona güvendiğin gibi ben de güveneceğim.”"
+
+#. ses: sak0707_shi_0160  (Shirou)
+#: 桜ルート七日目-07.ks:247
+msgctxt "page21.1"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#. ses: sak0707_sav_0070  (sav)
+#: 桜ルート七日目-07.ks:252
+msgctxt "page22.0"
+msgid "“But I will not see her. I do not think I can stay composed in front of her, and I am sure she will be on guard if I am there.”"
+msgstr "“Ama onu görmeyeceğim. Karşısında soğukkanlılığımı koruyabileceğimi sanmıyorum, üstelik eminim ben oradaysam o tetikte olacaktır.”"
+
+#. ses: sak0707_shi_0170  (Shirou)
+#: 桜ルート七日目-07.ks:256
+msgctxt "page23.0"
+msgid "“Y-Yeah, you’re right. Then what are you going to do?”"
+msgstr "“E-Evet, haklısın. O zaman ne yapacaksın?”"
+
+#. ses: sak0707_sav_0080  (sav)
+#: 桜ルート七日目-07.ks:259
+msgctxt "page23.1"
+msgid "“I shall stand by in the guest room. I shall quickly come to you in case of an emergency, so please do not worry.”"
+msgstr "“Misafir odasında bekleyeceğim. Acil bir durumda hemen yanına gelirim, lütfen endişelenme.”"
+
+#. ses: sak0707_shi_0180  (Shirou)
+#: 桜ルート七日目-07.ks:263
+msgctxt "page24.0"
+msgid "“…Okay. I’m sorry, Saber, but this is…”"
+msgstr "“…Tamam. Üzgünüm Saber ama bu…”"
+
+#. ses: sak0707_sav_0090  (sav)
+#: 桜ルート七日目-07.ks:266
+msgctxt "page24.1"
+msgid "“I know. I am the one who told you about Kiritsugu and the Holy Grail War. I should have been prepared for this.”"
+msgstr "“Biliyorum. Sana Kiritsugu’yu ve Kutsal Kase Savaşını anlatan bendim. Buna hazırlıklı olmalıydım.”"
+
+#: 桜ルート七日目-07.ks:268
+msgctxt "page24.2"
+msgid "Saber lets out a sigh and goes to the guest room."
+msgstr "Saber iç çekip misafir odasına gidiyor."
+
+#: 桜ルート七日目-07.ks:271
+msgctxt "page25.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-07.ks:272
+msgctxt "page25.1"
+msgid "…I see."
+msgstr "…Anlıyorum."
+
+#: 桜ルート七日目-07.ks:273
+msgctxt "page25.2"
+msgid "Saber was my father’s Servant in the last Holy Grail War."
+msgstr "Saber, geçen Kutsal Kase Savaşında babamın Hizmetkarıydı."
+
+#: 桜ルート七日目-07.ks:274
+msgctxt "page25.3"
+msgid "Then[line3]it’s natural for her to know of the relationship between Kiritsugu and Illya."
+msgstr "O hâlde[line3]Kiritsugu ile Illya arasındaki ilişkiyi bilmesi doğal."
+
+#. ses: sak0707_iri_0080  (Illya)
+#: 桜ルート七日目-07.ks:286
+msgctxt "page26.0"
+msgid "“Hello. So this is Shirou’s house.”"
+msgstr "“Merhaba. Demek burası Shirou’nun evi.”"
+
+#: 桜ルート七日目-07.ks:288
+msgctxt "page26.1"
+msgid "In contrast to her energetic voice, Illya enters timidly."
+msgstr "Enerjik sesinin aksine Illya çekingen bir şekilde içeri giriyor."
+
+#. ses: sak0707_shi_0190  (Shirou)
+#: 桜ルート七日目-07.ks:292
+msgctxt "page27.0"
+msgid "“Let’s have some tea first. I’ll show you the living room, so follow me.”"
+msgstr "“Önce biraz çay içelim. Sana oturma odasını göstereceğim, beni takip et.”"
+
+#. ses: sak0707_iri_0090  (Illya)
+#: 桜ルート七日目-07.ks:299
+msgctxt "page27.1"
+msgid "“Okay. Oh, this hallway has a wooden floor. Your house is Japanese, just like I heard.”"
+msgstr "“Tamam. Ah, bu koridorun zemini ahşap. Evin tıpkı duyduğum gibi Japon tarzı.”"
+
+#: 桜ルート七日目-07.ks:301
+msgctxt "page27.2"
+msgid "Illya looks around as she walks."
+msgstr "Illya yürürken etrafına bakıyor."
+
+#: 桜ルート七日目-07.ks:305
+msgctxt "page28.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-07.ks:306
+msgctxt "page28.1"
+msgid "I guess this Japanese-style is unusual for her since she’s living in a castle."
+msgstr "Bir şatoda yaşadığı için bu Japon tarzı ona tuhaf gelmeli."
+
+#. ses: sak0707_shi_0200  (Shirou)
+#: 桜ルート七日目-07.ks:316
+msgctxt "page29.0"
+msgid "“Here you go. I thought about making English tea, but that’s boring and I’m sure you have better ones at your place. I made some Japanese tea. Ah, tell me if it’s too bitter and I’ll water it down for you.”"
+msgstr "“Buyur. İngiliz çayı yapmayı düşündüm ama sıkıcı ve eminim sizde daha iyileri vardır. Japon çayı yaptım. Ah, fazla acı olursa söyle, sulandırırım.”"
+
+#: 桜ルート七日目-07.ks:319
+msgctxt "page30.0"
+msgid "I hand her the cup."
+msgstr "Fincanı ona uzatıyorum."
+
+#: 桜ルート七日目-07.ks:320
+msgctxt "page30.1"
+msgid "I used the best tea I had, so it should taste good. The only potential problem is that it might be too bitter."
+msgstr "Elimdeki en iyi çayı kullandım, lezzetli olmalı. Tek sorun fazla acı olabilmesi."
+
+#. ses: sak0707_iri_0100  (Illya)
+#: 桜ルート七日目-07.ks:325
+msgctxt "page31.0"
+msgid "“Oh, thanks, Shirou.”"
+msgstr "“Ah, sağ ol, Shirou.”"
+
+#: 桜ルート七日目-07.ks:326
+msgctxt "page31.1"
+msgid "She sits Japanese-style and nervously takes a sip."
+msgstr "Seiza oturup tedirgin bir şekilde bir yudum alıyor."
+
+#. ses: sak0707_iri_0110  (Illya)
+#: 桜ルート七日目-07.ks:331
+msgctxt "page32.0"
+msgid "“Uh…”"
+msgstr "“Şey…”"
+
+#: 桜ルート七日目-07.ks:332
+msgctxt "page32.1"
+msgid "Illya freezes."
+msgstr "Illya donup kalıyor."
+
+#: 桜ルート七日目-07.ks:333
+msgctxt "page32.2"
+msgid "…I thought so. I was trying to be considerate, but I guess milk tea would’ve been better."
+msgstr "…Tahmin etmiştim. Düşünceli olmaya çalışmıştım ama sütlü çay daha iyi olurmuş sanırım."
+
+#. ses: sak0707_shi_0210  (Shirou)
+#: 桜ルート七日目-07.ks:337
+msgctxt "page33.0"
+msgid "“I’m sorry. It’s bitter, right? I’ll go make another one, so you don’t have to drink it.”"
+msgstr "“Özür dilerim. Acı, değil mi? Gidip bir tane daha yapayım, bunu içmek zorunda değilsin.”"
+
+#. ses: sak0707_iri_0120  (Illya)
+#: 桜ルート七日目-07.ks:340
+msgctxt "page33.1"
+msgid "“Eh[line3]no, that’s not true. Um, it was very delicious.”"
+msgstr "“Ha[line3]hayır, öyle değil. Şey, çok lezzetliydi.”"
+
+#: 桜ルート七日目-07.ks:343
+msgctxt "page34.0"
+msgid "I don’t know where she learned the manners, but Illya bows."
+msgstr "Bu görgü kurallarını nereden öğrendiğini bilmiyorum ama Illya eğiliyor."
+
+#: 桜ルート七日目-07.ks:345
+msgctxt "page34.1"
+msgid "And she slowly starts to sip on the tea."
+msgstr "Ve çayı yavaş yavaş yudumlamaya başlıyor."
+
+#: 桜ルート七日目-07.ks:348
+msgctxt "page35.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-07.ks:349
+msgctxt "page35.1"
+msgid "…Well, if she wants to drink it, I shouldn’t stop her."
+msgstr "…Şey, içmek istiyorsa onu durdurmamalıyım."
+
+#: 桜ルート七日目-07.ks:350
+msgctxt "page35.2"
+msgid "The Japanese snack, on the other hand…"
+msgstr "Japon atıştırmalığı ise…"
+
+#: 桜ルート七日目-07.ks:358
+msgctxt "page35.3"
+msgid "…Seems to be well-received, so I’ll sit here and keep her company."
+msgstr "…Beğenilmiş gibi görünüyor, o yüzden burada oturup ona eşlik ediyorum."
+
+#: 桜ルート七日目-07.ks:362
+msgctxt "page36.0"
+msgid "Once we finish the tea, Illya asks me if we can explore my house."
+msgstr "Çayı bitirdiğimizde Illya evimi gezip gezemeyeceğimizi soruyor."
+
+#. ses: sak0707_shi_0220  (Shirou)
+#: 桜ルート七日目-07.ks:366
+msgctxt "page37.0"
+msgid "“I’m fine with that, but there’s nothing interesting.”"
+msgstr "“Olur ama ilginç bir şey yok.”"
+
+#. ses: sak0707_iri_0130  (Illya)
+#: 桜ルート七日目-07.ks:369
+msgctxt "page37.1"
+msgid "“I just want to check it out. I knew this place had low magical value when I came in here, so all you have to do is show me around.”"
+msgstr "“Sadece bakmak istiyorum. Buraya girdiğimde bu yerin büyüsel değerinin düşük olduğunu anlamıştım, o yüzden yapman gereken tek şey bana etrafı göstermek.”"
+
+#: 桜ルート七日目-07.ks:372
+msgctxt "page38.0"
+msgid "That’s her reply."
+msgstr "Cevabı bu."
+
+#: 桜ルート七日目-07.ks:373
+msgctxt "page38.1"
+msgid "So I end up giving her a tour of my home, but…"
+msgstr "Böylece ona evimi gezdiriyorum ama…"
+
+#. ses: sak0707_iri_0140  (Illya)
+#: 桜ルート七日目-07.ks:383
+msgctxt "page39.0"
+msgid "“Hmm. This place is smaller than I thought. One side of the corridor is glass. It’ll be troublesome when you get attacked here.”"
+msgstr "“Hmm. Burası düşündüğümden daha küçük. Koridorun bir tarafı cam. Burada saldırıya uğrarsan başın belaya girer.”"
+
+#. ses: sak0707_iri_0150  (Illya)
+#: 桜ルート七日目-07.ks:393
+msgctxt "page40.0"
+msgid "“This is Shirou’s room!? No way, a person can’t live here!”"
+msgstr "“Burası Shirou’nun odası mı!? Olamaz, burada insan yaşayamaz!”"
+
+#. ses: sak0707_iri_0160  (Illya)
+#: 桜ルート七日目-07.ks:403
+msgctxt "page41.0"
+msgid "“This is your yard? Japanese magi must have it tough. You can’t grow anything in such a small garden.”"
+msgstr "“Bu senin bahçen mi? Japon büyücülerin işi zor olmalı. Bu kadar küçük bir bahçede hiçbir şey yetiştiremezsin.”"
+
+#. ses: sak0707_iri_0170  (Illya)
+#: 桜ルート七日目-07.ks:413
+msgctxt "page42.0"
+msgid "“I know this. This is called a dojo, right?"
+msgstr "“Bunu biliyorum. Buna dojo deniyor, değil mi?"
+
+#. ses: sak0707_iri_0180  (Illya)
+#: 桜ルート七日目-07.ks:415
+msgctxt "page42.1"
+msgid "My grandfather told me you people are savages that slash at each other bare-footed.”"
+msgstr "Büyükbabam sizin çıplak ayakla birbirinizi doğrayan vahşiler olduğunuzu söylemişti.”"
+
+#. ses: sak0707_iri_0190  (Illya)
+#: 桜ルート七日目-07.ks:425
+msgctxt "page43.0"
+msgid "“No! I don’t want to see inside your storage room! You have servants to take care of that!”"
+msgstr "“Hayır! Depona bakmak istemiyorum! Bununla ilgilenecek hizmetçilerin var!”"
+
+#: 桜ルート七日目-07.ks:430
+msgctxt "page44.0"
+msgid "…She complains a lot."
+msgstr "…Çok şikâyet ediyor."
+
+#: 桜ルート七日目-07.ks:431
+msgctxt "page44.1"
+msgid "But it seems she’s having fun."
+msgstr "Ama eğleniyor gibi görünüyor."
+
+#. ses: sak0707_iri_0200  (Illya)
+#: 桜ルート七日目-07.ks:436
+msgctxt "page45.0"
+msgid "“What’s next!? We haven’t gone over there! Let’s go, Shirou!”"
+msgstr "“Sırada ne var!? Şuraya hiç gitmedik! Hadi Shirou!”"
+
+#: 桜ルート七日目-07.ks:437
+msgctxt "page45.1"
+msgid "She urges me."
+msgstr "Beni acele ettiriyor."
+
+#. ses: sak0707_shi_0230  (Shirou)
+#: 桜ルート七日目-07.ks:441
+msgctxt "page46.0"
+msgid "“…Fine, fine. Then let’s go to the back. It’s dirty because we haven’t used it for a few years, but don’t worry about it.”"
+msgstr "“…Tamam, tamam. O zaman arkaya gidelim. Birkaç yıldır kullanmadığımız için kirli ama aldırma.”"
+
+#: 桜ルート七日目-07.ks:447
+msgctxt "page46.1"
+msgid "Illya runs across the hallway in joy."
+msgstr "Illya sevinçle koridor boyunca koşuyor."
+
+#. ses: sak0707_shi_0240  (Shirou)
+#: 桜ルート七日目-07.ks:451
+msgctxt "page47.0"
+msgid "“[line4]Phew.”"
+msgstr "“[line4]Off.”"
+
+#: 桜ルート七日目-07.ks:452
+msgctxt "page47.1"
+msgid "But…"
+msgstr "Ama…"
+
+#: 桜ルート七日目-07.ks:453
+msgctxt "page47.2"
+msgid "I don’t know what she’s so happy about, but I’m glad I’m showing her around if it’s this fun for her."
+msgstr "Neye bu kadar sevindiğini bilmiyorum ama bu kadar eğleniyorsa ona gezdirdiğime sevindim."
+
+#: 桜ルート七日目-07.ks:463
+msgctxt "page48.0"
+msgid "[line3]But."
+msgstr "[line3]Ama."
+
+#: 桜ルート七日目-07.ks:464
+msgctxt "page48.1"
+msgid "Illya must be getting tired, as she loses her spirit halfway through the tour."
+msgstr "Illya yorulmuş olmalı, çünkü gezinin yarısında neşesi kaçıyor."
+
+#: 桜ルート七日目-07.ks:465
+msgctxt "page48.2"
+msgid "Illya silently looks around the rooms."
+msgstr "Illya sessizce odalara bakıyor."
+
+#: 桜ルート七日目-07.ks:466
+msgctxt "page48.3"
+msgid "Once we’ve seen everything, we return to the living room."
+msgstr "Hepsini gördükten sonra oturma odasına dönüyoruz."
+
+#. ses: sak0707_shi_0250  (Shirou)
+#: 桜ルート七日目-07.ks:470
+msgctxt "page49.0"
+msgid "“That’s all. Well, there’s also the outbuilding, but you’ll have to excuse me for not showing it to you."
+msgstr "“Hepsi bu kadar. Bir de ek bina var ama oraya seni götürmediğim için kusura bakma."
+
+#. ses: sak0707_shi_0260  (Shirou)
+#: 桜ルート七日目-07.ks:472
+msgctxt "page49.1"
+msgid "Saber is sleeping there right now.”"
+msgstr "Saber şu an orada uyuyor.”"
+
+#: 桜ルート七日目-07.ks:473
+msgctxt "page49.2"
+msgid "Illya looks downcast."
+msgstr "Illya keyifsiz görünüyor."
+
+#. ses: sak0707_iri_0210  (Illya)
+#: 桜ルート七日目-07.ks:478
+msgctxt "page50.0"
+msgid "“I see. So this is all?”"
+msgstr "“Anlıyorum. Yani hepsi bu mu?”"
+
+#. ses: sak0707_shi_0270  (Shirou)
+#: 桜ルート七日目-07.ks:480
+msgctxt "page50.1"
+msgid "“…Illya? What’s wrong? Are you tired?”"
+msgstr "“…Illya? Ne oldu? Yoruldun mu?”"
+
+#. ses: sak0707_iri_0220  (Illya)
+#: 桜ルート七日目-07.ks:485
+msgctxt "page51.0"
+msgid "“Yeah, I’m a bit tired. There’s nobody here, after all.”"
+msgstr "“Evet, biraz yoruldum. Sonuçta burada kimse yok.”"
+
+#: 桜ルート七日目-07.ks:486
+msgctxt "page51.1"
+msgid "She looks like a normal girl of her age."
+msgstr "Yaşıtı normal bir kıza benziyor."
+
+#: 桜ルート七日目-07.ks:489
+msgctxt "page52.0"
+msgid "…Illya is acting like Illya, and not like a strong Master."
+msgstr "…Illya, güçlü bir Efendi gibi değil, Illya gibi davranıyor."
+
+#. ses: sak0707_iri_0230  (Illya)
+#: 桜ルート七日目-07.ks:493
+msgctxt "page52.1"
+msgid "“I came to take revenge. But it’s sad that the person to take revenge on isn’t here anymore.”"
+msgstr "“İntikam almaya geldim. Ama intikam alınacak kişinin artık burada olmaması üzücü.”"
+
+#: 桜ルート七日目-07.ks:495
+msgctxt "page52.2"
+msgid "She murmurs to herself, tears silently trickling down her face."
+msgstr "Kendi kendine mırıldanıyor, yüzünden sessizce gözyaşları süzülüyor."
+
+#. ses: sak0707_iri_0240  (Illya)
+#: 桜ルート七日目-07.ks:500
+msgctxt "page53.0"
+msgid "“Huh? That’s strange. I think I’m crying. There was nothing sad or scary.”"
+msgstr "“Hı? Tuhaf. Sanırım ağlıyorum. Üzücü ya da korkutucu bir şey yoktu.”"
+
+#: 桜ルート七日目-07.ks:501
+msgctxt "page53.1"
+msgid "Illya tilts her head in wonder, as if it’s a really odd thing."
+msgstr "Illya gerçekten garip bir şeymiş gibi şaşkınlıkla başını yana eğiyor."
+
+#: 桜ルート七日目-07.ks:504
+msgctxt "page54.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-07.ks:506
+msgctxt "page54.1"
+msgid "There’s probably a reason for it."
+msgstr "Muhtemelen bir sebebi var."
+
+#: 桜ルート七日目-07.ks:507
+msgctxt "page54.2"
+msgid "There’s no one in this house."
+msgstr "Bu evde kimse yok."
+
+#: 桜ルート七日目-07.ks:508
+msgctxt "page54.3"
+msgid "The target she has a grudge against."
+msgstr "Kin beslediği hedef."
+
+#: 桜ルート七日目-07.ks:509
+msgctxt "page54.4"
+msgid "She only wanted to kill him, but the chance has been forever lost."
+msgstr "Sadece onu öldürmek istedi ama fırsat sonsuza dek kaybedildi."
+
+#: 桜ルート七日目-07.ks:510
+msgctxt "page54.5"
+msgid "…Illyasviel von Einzbern."
+msgstr "…Illyasviel von Einzbern."
+
+#: 桜ルート七日目-07.ks:511
+msgctxt "page54.6"
+msgid "She has a reason to kill me and Kiritsugu."
+msgstr "Beni ve Kiritsugu’yu öldürmek için bir sebebi var."
+
+#: 桜ルート七日目-07.ks:512
+msgctxt "page54.7"
+msgid "It’s because[line4]"
+msgstr "Çünkü[line4]"
+
+#. ses: sak0707_iri_0250  (Illya)
+#: 桜ルート七日目-07.ks:517
+msgctxt "page55.0"
+msgid "“Let’s go, Shirou. The sun’s going to set soon."
+msgstr "“Hadi gidelim, Shirou. Güneş yakında batacak."
+
+#. ses: sak0707_iri_0260  (Illya)
+#: 桜ルート七日目-07.ks:519
+msgctxt "page55.1"
+msgid "We’ll have to fight unless I leave this place before nightfall.”"
+msgstr "Gece olmadan burayı terk etmezsem savaşmak zorunda kalırız.”"
+
+#: 桜ルート七日目-07.ks:520
+msgctxt "page55.2"
+msgid "…Illya is smiling."
+msgstr "…Illya gülümsüyor."
+
+#: 桜ルート七日目-07.ks:521
+msgctxt "page55.3"
+msgid "What can I say back to her?"
+msgstr "Ona ne cevap verebilirim?"
+
+#. ses: sak0707_shi_0280  (Shirou)
+#: 桜ルート七日目-07.ks:525
+msgctxt "page56.0"
+msgid "“[line3]Yeah, you’re right. Then I’ll see you off to the park.”"
+msgstr "“[line3]Evet, haklısın. O zaman seni parka kadar uğurlarım.”"
+
+#. ses: sak0707_iri_0270  (Illya)
+#: 桜ルート七日目-07.ks:528
+msgctxt "page56.1"
+msgid "“Okay. You sure know how to treat a lady.”"
+msgstr "“Tamam. Bir hanıma nasıl davranılacağını gerçekten biliyorsun.”"
+
+#: 桜ルート七日目-07.ks:529
+msgctxt "page56.2"
+msgid "She smiles innocently."
+msgstr "Masumca gülümsüyor."
+
+#: 桜ルート七日目-07.ks:530
+msgctxt "page56.3"
+msgid "Her silver hair fluttering behind her, Illya runs to the front door as if nothing has happened."
+msgstr "Gümüş saçları arkasında dalgalanırken Illya hiçbir şey olmamış gibi ön kapıya koşuyor."
+
+#: 桜ルート七日目-07.ks:540
+msgctxt "page57.0"
+msgid "…And I part with her for the third time."
+msgstr "…Ve onunla üçüncü kez ayrılıyorum."
+
+#: 桜ルート七日目-07.ks:542
+msgctxt "page57.1"
+msgid "My legs are heavy on the way home."
+msgstr "Eve dönerken bacaklarım ağır."
+
+#: 桜ルート七日目-07.ks:543
+msgctxt "page57.2"
+msgid "I slowly walk through the streets, as if for the first time."
+msgstr "Sokaklarda sanki ilk kez görüyormuşum gibi yavaşça yürüyorum."
+
+#: 桜ルート七日目-07.ks:546
+msgctxt "page58.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-07.ks:547
+msgctxt "page58.1"
+msgid "I have so much to think about."
+msgstr "Düşünecek çok şey var."
+
+#: 桜ルート七日目-07.ks:548
+msgctxt "page58.2"
+msgid "Foremost in my mind… I’m finally realizing how important Illya is."
+msgstr "Aklımdaki en önemli şey… Illya’nın ne kadar önemli olduğunu sonunda fark ediyorum."
+
+#. ses: sak0707_shi_0290  (Shirou)
+#: 桜ルート七日目-07.ks:552
+msgctxt "page59.0"
+msgid "“…Father. Illya is[line4]”"
+msgstr "“…Baba. Illya[line4]”"
+
+#: 桜ルート七日目-07.ks:554
+msgctxt "page59.1"
+msgid "Should I fight her as a Master?"
+msgstr "Onunla bir Efendi olarak mı savaşmalıyım?"
+
+#: 桜ルート七日目-07.ks:555
+msgctxt "page59.2"
+msgid "Or should I convince her to forfeit?"
+msgstr "Yoksa onu vazgeçmeye mi ikna etmeliyim?"
+
+#. ses: sak0707_kot_0000  (Kotomine)
+#: 桜ルート七日目-07.ks:565
+msgctxt "page60.0"
+msgid "‘Makiri and Einzbern have deep tenacities."
+msgstr "‘Makiri ve Einzbern’in derin bir azmi var."
+
+#. ses: sak0707_kot_0010  (Kotomine)
+#: 桜ルート七日目-07.ks:567
+msgctxt "page60.1"
+msgid "They have desired the Holy Grail for over 500 years and 1000 years.’"
+msgstr "Kutsal Kaseyi beş yüz yıldır ve bin yıldır istiyorlar.’"
+
+#: 桜ルート七日目-07.ks:570
+msgctxt "page61.0"
+msgid "That’s what Kotomine said."
+msgstr "Kotomine böyle demişti."
+
+#: 桜ルート七日目-07.ks:571
+msgctxt "page61.1"
+msgid "Is there a way to separate Illya from people who have sought the Holy Grail for so long?"
+msgstr "Illya’yı Kutsal Kaseyi bunca zamandır arayan insanlardan ayırmanın bir yolu var mı?"
+
+#: 桜ルート七日目-07.ks:572
+msgctxt "page61.2"
+msgid "…No, even before that."
+msgstr "…Hayır, ondan da önce."
+
+#: 桜ルート七日目-07.ks:573
+msgctxt "page61.3"
+msgid "I have no idea how to quench her desire for revenge."
+msgstr "İntikam arzusunu nasıl söndüreceğimi bilmiyorum."
+
+#: 桜ルート七日目-07.ks:581
+msgctxt "page62.0"
+msgid "I return to my house."
+msgstr "Evime dönüyorum."
+
+#: 桜ルート七日目-07.ks:582
+msgctxt "page62.1"
+msgid "The sun is about to set, coloring the town with its reddish glow."
+msgstr "Güneş batmak üzere, kasabayı kırmızımsı parıltısıyla boyuyor."
+
+#. ses: sak0707_shi_0300  (Shirou)
+#: 桜ルート七日目-07.ks:586
+msgctxt "page63.0"
+msgid "“[line4]All right. I have to pull myself together.”"
+msgstr "“[line4]Pekâlâ. Kendimi toparlamalıyım.”"
+
+#: 桜ルート七日目-07.ks:587
+msgctxt "page63.1"
+msgid "I slap my cheeks."
+msgstr "Yanaklarıma tokat atıyorum."
+
+#: 桜ルート七日目-07.ks:588
+msgctxt "page63.2"
+msgid "I’ll have to deal with Shinji and Illya sooner or later, but defeating Caster, the one still attacking the people in this town, takes priority now."
+msgstr "Er ya da geç Shinji ve Illya’yla ilgilenmem gerekecek ama bu kasabadaki insanlara hâlâ saldıran Caster’ı yenmek şimdi öncelik."
+
+#: 桜ルート七日目-07.ks:591
+msgctxt "page64.0"
+msgid "I won’t let an event like the one that took place ten years ago take place again."
+msgstr "On yıl önce yaşanan gibi bir olayın yeniden yaşanmasına izin vermeyeceğim."
+
+#: 桜ルート七日目-07.ks:592
+msgctxt "page64.1"
+msgid "That’s why I decided to become a Master and fight alongside Saber."
+msgstr "İşte bu yüzden Efendi olmaya ve Saber’la birlikte savaşmaya karar verdim."
+

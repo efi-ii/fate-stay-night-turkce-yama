@@ -1,0 +1,310 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-18.ks:16
+msgctxt "page0.0"
+msgid "Wind enters the damp room."
+msgstr "Rüzgâr nemli odaya giriyor."
+
+#: 桜ルート七日目-18.ks:17
+msgctxt "page0.1"
+msgid "From the opened door come two sets of footsteps."
+msgstr "Açılan kapıdan iki çift ayak sesi geliyor."
+
+#: 桜ルート七日目-18.ks:18
+msgctxt "page0.2"
+msgid "One kicks the ground in a hurry, and the other is being [if exp=sf.gmature]dragged in[else]led in as if pulled[endif]."
+msgstr "Biri aceleyle yeri tepiyor, diğeri ise [if exp=sf.gmature]sürüklenerek içeri alınıyor[else]çekilirmiş gibi içeri yönlendiriliyor[endif]."
+
+#. ses: sak0718_sin_0000  (sin)
+#: 桜ルート七日目-18.ks:23
+msgctxt "page1.0"
+msgid "“[line4]Come on, [if exp=sf.gmature]get started[else]it’s all ready[endif].”"
+msgstr "“[line4]Hadi, [if exp=sf.gmature]başla[else]her şey hazır[endif].”"
+
+#: 桜ルート七日目-18.ks:26
+msgctxt "page1.1"
+msgid "Thump."
+msgstr "Güm."
+
+#: 桜ルート七日目-18.ks:27
+msgctxt "page1.2"
+msgid "A heavy sound echoes through the room."
+msgstr "Odada ağır bir ses yankılanıyor."
+
+#: 桜ルート七日目-18.ks:28
+msgctxt "page1.3"
+msgid "It is the sound of Matou Shinji, the one who came to this room in a hurry, [if exp=sf.gmature]throwing[else]pushing[endif] in the person he brought with him."
+msgstr "Bu, odaya aceleyle gelen Matou Shinji’nin yanında getirdiği kişiyi [if exp=sf.gmature]fırlatıp atmasının[else]içeri itmesinin[endif] sesi."
+
+#: 桜ルート七日目-18.ks:34
+msgctxt "page2.0"
+msgid "The floor of the secret room is wriggling around."
+msgstr "Gizli odanın zemini kıpır kıpır."
+
+#: 桜ルート七日目-18.ks:35
+msgctxt "page2.1"
+msgid "The worms must be active right now, as leech-like insects are writhing all over the floor."
+msgstr "Kurtlar şu an aktif olmalı, çünkü zemin boyunca sülüğe benzer böcekler kıvranıyor."
+
+#: 桜ルート七日目-18.ks:37
+msgctxt "page2.2"
+msgid "There are marks made by something wriggling around on the floor of the secret room."
+msgstr "Gizli odanın zeminde kıvranan bir şeyin bıraktığı izler var."
+
+#: 桜ルート七日目-18.ks:39
+msgctxt "page2.3"
+msgid "Matou Shinji knows what these [if exp=sf.gmature]worms[else]tracks[endif] are."
+msgstr "Matou Shinji bu [if exp=sf.gmature]kurtların[else]izlerin[endif] ne olduğunu biliyor."
+
+#: 桜ルート七日目-18.ks:40
+msgctxt "page2.4"
+msgid "[if exp=sf.gmature]These are lust worms that his grandfather, Matou Zouken, raises that love human blood, semen, and marrow.[else]These are from the strange creatures that his grandfather, Matou Zouken, raises.[endif]"
+msgstr "[if exp=sf.gmature]Bunlar büyükbabası Matou Zouken’in beslediği, insan kanını, meniyi ve iliği seven şehvet kurtları.[else]Bunlar büyükbabası Matou Zouken’in beslediği tuhaf yaratıklara ait.[endif]"
+
+#: 桜ルート七日目-18.ks:48
+msgctxt "page3.0"
+msgid "Once swarmed by these lust worms, men will have their spine crushed, brain sucked, and will be made into a cripple."
+msgstr "Bu şehvet kurtları tarafından kuşatılan erkeklerin omurgası ezilir, beyni emilir ve sakat bırakılırlar."
+
+#: 桜ルート七日目-18.ks:49
+msgctxt "page3.1"
+msgid "The worms will transform when attacking a woman, so that they are only able to violate her nerves. They will spread their tentacles all over her body and devour her spirit."
+msgstr "Kurtlar bir kadına saldırırken dönüşür, böylece yalnızca sinirlerini ihlal edebilirler. Dokunaçlarını bedeninin her yerine yayıp ruhunu yerler."
+
+#: 桜ルート七日目-18.ks:55
+msgctxt "page4.0"
+msgid "The lust worms will wet the woman’s skin with their mucus, excite and destroy her central nerves of pleasure, and satisfy their hunger."
+msgstr "Şehvet kurtları kadının cildini mukuslarıyla ıslatır, merkezi haz sinirlerini uyarıp tahrip eder ve açlıklarını doyurur."
+
+#: 桜ルート七日目-18.ks:56
+msgctxt "page4.1"
+msgid "It must be their instincts, as the worms seem to love the woman’s womb. They do not eat female flesh, but seek the organs within them."
+msgstr "İçgüdüleri olmalı, çünkü kurtlar kadının rahmini çok seviyor gibi. Kadın etini yemezler ama içlerindeki organları ararlar."
+
+#: 桜ルート七日目-18.ks:62
+msgctxt "page5.0"
+msgid "They give the woman huge enough orgasms to fry her brain, and they go into her body to devour her placenta."
+msgstr "Kadına beynini kızartacak kadar büyük orgazmlar yaşatırlar ve plasentasını yemek için bedenine girerler."
+
+#: 桜ルート七日目-18.ks:63
+msgctxt "page5.1"
+msgid "Unwilling to eat human flesh, the worms have only one way to get what they desire."
+msgstr "İnsan etini yemek istemeyen kurtların istediklerini elde etmek için yalnızca tek bir yolu var."
+
+#: 桜ルート七日目-18.ks:64
+msgctxt "page5.2"
+msgid "As a result, the woman’s mind and body are completely violated and destroyed."
+msgstr "Sonuç olarak kadının zihni ve bedeni tamamen ihlal edilip yok edilir."
+
+#: 桜ルート七日目-18.ks:65
+msgctxt "page5.3"
+msgid "The name “lust worm” must come from such characteristics."
+msgstr "“Şehvet kurdu” adı muhtemelen bu özelliklerden geliyor."
+
+#: 桜ルート七日目-18.ks:75
+msgctxt "page6.0"
+msgid "[if exp=sf.gmature][line3]Matou Shinji throws the person he dragged here into the pool of such worms.[else][line3]Matou Shinji pushes the person he led here into the center of the room.[endif]"
+msgstr "[if exp=sf.gmature][line3]Matou Shinji, buraya sürüklediği kişiyi bu tür kurtların havuzuna atıyor.[else][line3]Matou Shinji, buraya getirdiği kişiyi odanın ortasına itiyor.[endif]"
+
+#. ses: sak0718_sin_0010  (sin)
+#: 桜ルート七日目-18.ks:84
+msgctxt "page7.0"
+msgid "[if exp=sf.gmature]“Get started.”[else]“Come on. Let’s get the unpleasant work over with.”[endif]"
+msgstr "[if exp=sf.gmature]“Başla.”[else]“Hadi. Şu nahoş işi bitirelim.”[endif]"
+
+#: 桜ルート七日目-18.ks:86
+msgctxt "page7.1"
+msgid "He talks from the top of the stairs."
+msgstr "Merdivenlerin tepesinden konuşuyor."
+
+#: 桜ルート七日目-18.ks:87
+msgctxt "page7.2"
+msgid "[if exp=sf.gmature]Nobody, man or woman, can survive after being thrown into a swarm of lust worms.[else]The secret room is filled with signs of the creatures. An ordinary person would likely be overcome by terror the moment they entered this room.[endif]"
+msgstr "[if exp=sf.gmature]Şehvet kurtları sürüsüne atılan hiç kimse, erkek ya da kadın, hayatta kalamaz.[else]Gizli oda yaratıkların izleriyle dolu. Sıradan bir insan bu odaya girdiği anda dehşete kapılırdı.[endif]"
+
+#: 桜ルート七日目-18.ks:91
+msgctxt "page8.0"
+msgid "But this person is an exception."
+msgstr "Ama bu kişi bir istisna."
+
+#: 桜ルート七日目-18.ks:92
+msgctxt "page8.1"
+msgid "[if exp=sf.gmature]The worms slither away from the person.[else]The things slither away from the person.[endif]"
+msgstr "[if exp=sf.gmature]Kurtlar kişiden uzaklaşıp sürünüyor.[else]Şeyler kişiden uzaklaşıp sürünüyor.[endif]"
+
+#: 桜ルート七日目-18.ks:93
+msgctxt "page8.2"
+msgid "[if exp=sf.gmature]Are they scared, or have they lost interest?[else]Are they scared, or have they lost interest?[endif]"
+msgstr "[if exp=sf.gmature]Korkuyorlar mı, yoksa ilgilerini mi kaybettiler?[else]Korkuyorlar mı, yoksa ilgilerini mi kaybettiler?[endif]"
+
+#: 桜ルート七日目-18.ks:94
+msgctxt "page8.3"
+msgid "[if exp=sf.gmature]The worms do not approach the figure.[else]The unseen creatures do not approach the figure.[endif]"
+msgstr "[if exp=sf.gmature]Kurtlar siluete yaklaşmıyor.[else]Görünmeyen yaratıklar siluete yaklaşmıyor.[endif]"
+
+#: 桜ルート七日目-18.ks:95
+msgctxt "page8.4"
+msgid "[if exp=sf.gmature]They merely reflect the light around the figure with their mucus.[else]Their presence merely quivers around the figure.[endif]"
+msgstr "[if exp=sf.gmature]Yalnızca mukuslarıyla siluetin çevresindeki ışığı yansıtıyorlar.[else]Varlıkları yalnızca siluetin çevresinde titriyor.[endif]"
+
+#. ses: sak0718_sin_0020  (sin)
+#: 桜ルート七日目-18.ks:100
+msgctxt "page9.0"
+msgid "“Make me a new ‘book’. You still have two more left, right?”"
+msgstr "“Bana yeni bir ‘kitap’ yap. Hâlâ iki tane kaldı, değil mi?”"
+
+#: 桜ルート七日目-18.ks:102
+msgctxt "page9.1"
+msgid "[if exp=sf.gmature]The only reply comes from the worms.[else]The presence in the room replies to his voice.[endif]"
+msgstr "[if exp=sf.gmature]Tek cevap kurtlardan geliyor.[else]Odadaki varlık sesine karşılık veriyor.[endif]"
+
+#: 桜ルート七日目-18.ks:103
+msgctxt "page9.2"
+msgid "The darkness undulates as if liking the order."
+msgstr "Karanlık, emri beğenmiş gibi dalgalanıyor."
+
+#. ses: sak0718_sin_0030  (sin)
+#: 桜ルート七日目-18.ks:108
+msgctxt "page10.0"
+msgid "“You can go back if you do as I say. That’s what you want to do, right?”"
+msgstr "“Dediğimi yaparsan geri dönebilirsin. İstediğin bu, değil mi?”"
+
+#: 桜ルート七日目-18.ks:110
+msgctxt "page10.1"
+msgid "There’s no reply."
+msgstr "Cevap yok."
+
+#: 桜ルート七日目-18.ks:111
+msgctxt "page10.2"
+msgid "The only sound in the room is the annoying cry of the worms."
+msgstr "Odadaki tek ses, kurtların sinir bozucu çığlığı."
+
+#. ses: sak0718_sin_0040  (sin)
+#: 桜ルート七日目-18.ks:116
+msgctxt "page11.0"
+msgid "[if exp=sf.gmature]“……! Look, fighting is the only way. If you oppose me any more[line4]”[else]“Understand? Someone has to fight him eventually. If you keep being selfish[line4]”[endif]"
+msgstr "[if exp=sf.gmature]“……! Bak, tek yol savaşmak. Bana daha fazla karşı gelirsen[line4]”[else]“Anladın mı? Er ya da geç birinin onunla savaşması gerek. Bencilliğe devam edersen[line4]”[endif]"
+
+#: 桜ルート七日目-18.ks:118
+msgctxt "page11.1"
+msgid "[if exp=sf.gmature]Matou Shinji threatens to reveal everything.[else]Matou Shinji declares that she will have to fight that person herself.[endif]"
+msgstr "[if exp=sf.gmature]Matou Shinji her şeyi ifşa etmekle tehdit ediyor.[else]Matou Shinji, o kişiyle kendisinin savaşması gerekeceğini ilan ediyor.[endif]"
+
+#: 桜ルート七日目-18.ks:119
+msgctxt "page11.2"
+msgid "[if exp=sf.gmature]The person on the floor trembles.[else]The person pushed into the room trembles.[endif]"
+msgstr "[if exp=sf.gmature]Yerdeki kişi titriyor.[else]Odaya itilen kişi titriyor.[endif]"
+
+#: 桜ルート七日目-18.ks:120
+msgctxt "page11.3"
+msgid "That is not allowed."
+msgstr "Buna izin verilmez."
+
+#: 桜ルート七日目-18.ks:121
+msgctxt "page11.4"
+msgid "The old man who Matou Shinji calls master will not allow it."
+msgstr "Matou Shinji’nin Efendi diye çağırdığı yaşlı adam buna izin vermez."
+
+#: 桜ルート七日目-18.ks:125
+msgctxt "page12.0"
+msgid "But this person knows Shinji is not the type to follow his master’s orders."
+msgstr "Ama bu kişi Shinji’nin Efendisinin emirlerine uyacak biri olmadığını biliyor."
+
+#: 桜ルート七日目-18.ks:126
+msgctxt "page12.1"
+msgid "[if exp=sf.gmature]He is frantic right now.[else]He is filled with hatred towards Emiya Shirou right now.[endif]"
+msgstr "[if exp=sf.gmature]Şu an çılgına dönmüş durumda.[else]Şu an Emiya Shirou’ya karşı nefretle dolu.[endif]"
+
+#: 桜ルート七日目-18.ks:127
+msgctxt "page12.2"
+msgid "[if exp=sf.gmature]Anyone that gets in his way is his enemy.[else]His mind no longer has the tolerance to accept ‘no’ for an answer.[endif]"
+msgstr "[if exp=sf.gmature]Yoluna çıkan herkes onun düşmanı.[else]Aklı artık ‘hayır’ cevabını kabul edecek hoşgörüye sahip değil.[endif]"
+
+#: 桜ルート七日目-18.ks:128
+msgctxt "page12.3"
+msgid "The old man forced him away from battle out of concern for his life, but the concern itself is an unforgivable insult to him."
+msgstr "Yaşlı adam onu hayatı için endişelenerek savaştan uzaklaştırdı ama bu endişenin kendisi onun için affedilmez bir hakaret."
+
+#: 桜ルート七日目-18.ks:142
+msgctxt "page13.0"
+msgid "“[line9]”"
+msgstr "“[line9]”"
+
+#: 桜ルート七日目-18.ks:144
+msgctxt "page13.1"
+msgid "A change occurs after a long silence."
+msgstr "Uzun bir sessizliğin ardından bir değişiklik oluyor."
+
+#: 桜ルート七日目-18.ks:145
+msgctxt "page13.2"
+msgid "A figure appears in a flash of light."
+msgstr "Bir ışık patlamasıyla bir siluet beliriyor."
+
+#: 桜ルート七日目-18.ks:146
+msgctxt "page13.3"
+msgid "[if exp=sf.gmature]The worms flee to the corners of the room like an ebbing tide.[else]The presence of the creatures flees to the corners of the room like an ebbing tide.[endif]"
+msgstr "[if exp=sf.gmature]Kurtlar çekilen bir gelgit gibi odanın köşelerine kaçıyor.[else]Yaratıkların varlığı çekilen bir gelgit gibi odanın köşelerine kaçıyor.[endif]"
+
+#: 桜ルート七日目-18.ks:147
+msgctxt "page13.4"
+msgid "[if exp=sf.gmature]Even the worms understand how powerful the materialized woman is.[else]Even the unintelligent beasts understand how powerful the materialized woman is.[endif]"
+msgstr "[if exp=sf.gmature]Kurtlar bile maddeleşen kadının ne kadar güçlü olduğunu anlıyor.[else]Akılsız canavarlar bile maddeleşen kadının ne kadar güçlü olduğunu anlıyor.[endif]"
+
+#. ses: sak0718_sin_0050  (sin)
+#: 桜ルート七日目-18.ks:152
+msgctxt "page14.0"
+msgid "[if exp=sf.gmature]“[line3]Heh. About time.”[else]“[line3]That’s right, just leave the rest to me.”[endif]"
+msgstr "[if exp=sf.gmature]“[line3]Heh. Sonunda.”[else]“[line3]Doğru, gerisini bana bırak.”[endif]"
+
+#: 桜ルート七日目-18.ks:154
+msgctxt "page14.1"
+msgid "Long hair and a slender, tall figure."
+msgstr "Uzun saçlı, ince ve uzun boylu bir silüet."
+
+#: 桜ルート七日目-18.ks:155
+msgctxt "page14.2"
+msgid "The one clothed all in black is the Servant called Rider."
+msgstr "Tamamen siyahlar giymiş olan, Rider denen Hizmetkar."
+
+#. ses: sak0718_rad_0000  (rad)
+#: 桜ルート七日目-18.ks:160
+msgctxt "page15.0"
+msgid "“[line4]Let me confirm again, Shinji."
+msgstr "“[line4]Bir kez daha teyit edeyim, Shinji."
+
+#. ses: sak0718_rad_0010  (rad)
+#: 桜ルート七日目-18.ks:162
+msgctxt "page15.1"
+msgid "You are using me solely for your protection. Correct?”"
+msgstr "Beni yalnızca korunman için kullanıyorsun. Doğru mu?”"
+
+#: 桜ルート七日目-18.ks:164
+msgctxt "page15.2"
+msgid "The black Servant asks."
+msgstr "Siyah Hizmetkar soruyor."
+
+#: 桜ルート七日目-18.ks:165
+msgctxt "page15.3"
+msgid "She is looking up from the bottom of hell, from the preserve of [if exp=sf.gmature]worms[else]the creatures[endif]."
+msgstr "Cehennemin dibinden, [if exp=sf.gmature]kurtların[else]yaratıkların[endif] korunağından yukarı bakıyor."
+
+#. ses: sak0718_sin_0060  (sin)
+#: 桜ルート七日目-18.ks:170
+msgctxt "page16.0"
+msgid "“[line3]Yeah. It’s dangerous out there, so I want a reliable guard.”"
+msgstr "“[line3]Evet. Dışarısı tehlikeli, o yüzden güvenilir bir koruma istiyorum.”"
+
+#: 桜ルート七日目-18.ks:172
+msgctxt "page16.1"
+msgid "Matou Shinji does not hide his joy of becoming a Master again and spits out words covered with lies."
+msgstr "Matou Shinji yeniden Efendi olmanın sevincini saklamıyor ve yalanlarla kaplı sözler tükürüyor."
+

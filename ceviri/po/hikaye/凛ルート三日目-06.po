@@ -1,0 +1,546 @@
+# Fate/stay night Realta Nua - 凛ルート三日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート三日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin0306_shi_0000  (Shirou)
+#: 凛ルート三日目-06.ks:12
+msgctxt "page0.0"
+msgid "“No! Come back, Saber[line4]!”"
+msgstr "“Hayır! Geri dön, Saber[line4]!”"
+
+#: 凛ルート三日目-06.ks:14
+msgctxt "page0.1"
+msgid "When I notice, I’m yelling at the top of my lungs."
+msgstr "Farkına vardığımda avazım çıktığı kadar bağırıyorum."
+
+#. ses: rin0306_sav_0000  (sav)
+#: 凛ルート三日目-06.ks:19
+msgctxt "page1.0"
+msgid "“Master[line4]!?”"
+msgstr "“Efendim[line4]!?”"
+
+#: 凛ルート三日目-06.ks:21
+msgctxt "page1.1"
+msgid "She looks dumbfounded."
+msgstr "Afallamış görünüyor."
+
+#: 凛ルート三日目-06.ks:23
+msgctxt "page1.2"
+msgid "Saber slows down as she hears my voice."
+msgstr "Saber sesimi duyunca yavaşlıyor."
+
+#: 凛ルート三日目-06.ks:24
+msgctxt "page1.3"
+msgid "But that’s not enough. She won’t make it if she only slows down…!"
+msgstr "Ama bu yetmez. Sadece yavaşlarsa kurtulamaz…!"
+
+#. ses: rin0306_sav_0010  (sav)
+#: 凛ルート三日目-06.ks:29
+msgctxt "page2.0"
+msgid "“It is dangerous, so please stay back…!”"
+msgstr "“Tehlikeli, lütfen geri dur…!”"
+
+#. ses: rin0306_shi_0010  (Shirou)
+#: 凛ルート三日目-06.ks:31
+msgctxt "page2.1"
+msgid "“No, you’re in danger! Just come here…!”"
+msgstr "“Hayır, tehlikede olan sensin! Hemen buraya gel…!”"
+
+#: 凛ルート三日目-06.ks:32
+msgctxt "page2.2"
+msgid "I reach out to her with my hand."
+msgstr "Elimi ona doğru uzatıyorum."
+
+#. ses: rin0306_sav_0020  (sav)
+#: 凛ルート三日目-06.ks:36
+msgctxt "page3.0"
+msgid "“I am…? [line4]!?”"
+msgstr "“Ben mi…? [line4]!?”"
+
+#: 凛ルート三日目-06.ks:38
+msgctxt "page3.1"
+msgid "She must have understood me, as she turns her back to Berserker and jumps away with all her might."
+msgstr "Beni anlamış olmalı ki Berserker’a sırtını dönüp tüm gücüyle geriye sıçrıyor."
+
+#: 凛ルート三日目-06.ks:44
+msgctxt "page4.0"
+msgid "Right after her retreat…"
+msgstr "Geri çekilmesinin hemen ardından…"
+
+#: 凛ルート三日目-06.ks:45
+msgctxt "page4.1"
+msgid "He shoots the “arrow”."
+msgstr "“Ok”u fırlatıyor."
+
+#: 凛ルート三日目-06.ks:59
+msgctxt "page5.0"
+msgid "Saber jumps back like a spark, and Berserker tries to pursue Saber."
+msgstr "Saber bir kıvılcım gibi geriye sıçrıyor, Berserker ise Saber’ın peşinden gitmeye çalışıyor."
+
+#: 凛ルート三日目-06.ks:60
+msgctxt "page5.1"
+msgid "Archer’s arrow is fired right between them."
+msgstr "Archer’ın oku tam ikisinin arasına fırlatılıyor."
+
+#: 凛ルート三日目-06.ks:61
+msgctxt "page5.2"
+msgid "Archer’s arrows have not had any effect so far."
+msgstr "Archer’ın oklarının şimdiye kadar hiçbir etkisi olmadı."
+
+#: 凛ルート三日目-06.ks:62
+msgctxt "page5.3"
+msgid "The black giant ignores it, as if saying it’s not worth blocking."
+msgstr "Kara dev, engellemeye bile değmez dercesine onu görmezden geliyor."
+
+#: 凛ルート三日目-06.ks:66
+msgctxt "page6.0"
+msgid "But at that moment…"
+msgstr "Ama o anda…"
+
+#: 凛ルート三日目-06.ks:86
+msgctxt "page7.0"
+msgid "“[wacky len=15]”"
+msgstr "“[wacky len=15]”"
+
+#: 凛ルート三日目-06.ks:89
+msgctxt "page7.1"
+msgid "The black giant turns his back to us and attacks the “arrow” coming at him with all his might[line4]"
+msgstr "Kara dev bize sırtını dönüyor ve üzerine gelen “ok”a tüm gücüyle saldırıyor[line4]"
+
+#: 凛ルート三日目-06.ks:108
+msgctxt "page8.0"
+msgid "[line4][indent]In that instant…"
+msgstr "[line4][indent]O anda…"
+
+#: 凛ルート三日目-06.ks:109
+msgctxt "page8.1"
+msgid "All sound is lost."
+msgstr "Tüm sesler kesiliyor."
+
+#: 凛ルート三日目-06.ks:124
+msgctxt "page9.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 凛ルート三日目-06.ks:126
+msgctxt "page9.1"
+msgid "I throw myself on top of Saber and brace myself."
+msgstr "Kendimi Saber’ın üzerine atıp darbeye hazırlanıyorum."
+
+#: 凛ルート三日目-06.ks:127
+msgctxt "page9.2"
+msgid "Maybe I’ve gone deaf, as I can’t hear anything."
+msgstr "Belki sağır olmuşumdur, hiçbir şey duyamıyorum."
+
+#: 凛ルート三日目-06.ks:128
+msgctxt "page9.3"
+msgid "All I can feel is the heat burning my skin and the shaking of the ground."
+msgstr "Tek hissedebildiğim derimi yakan sıcaklık ve yerin sarsıntısı."
+
+#: 凛ルート三日目-06.ks:129
+msgctxt "page9.4"
+msgid "Many things go flying through the air, and a piece of something pierces my back."
+msgstr "Bir sürü şey havada uçuşuyor ve bir şeyin parçası sırtıma saplanıyor."
+
+#. ses: rin0306_shi_0020  (Shirou)
+#: 凛ルート三日目-06.ks:135
+msgctxt "page10.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 凛ルート三日目-06.ks:136
+msgctxt "page10.1"
+msgid "I grit my teeth and endure it."
+msgstr "Dişlerimi sıkıp buna katlanıyorum."
+
+#: 凛ルート三日目-06.ks:137
+msgctxt "page10.2"
+msgid "The blinding light must have only lasted for an instant."
+msgstr "Kör edici ışık yalnızca bir anlığına sürmüş olmalı."
+
+#: 凛ルート三日目-06.ks:138
+msgctxt "page10.3"
+msgid "I manage to survive the destruction."
+msgstr "Yıkımdan sağ çıkmayı başarıyorum."
+
+#. ses: rin0306_sav_0030  (sav)
+#: 凛ルート三日目-06.ks:152
+msgctxt "page11.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 凛ルート三日目-06.ks:154
+msgctxt "page11.1"
+msgid "Saber is staring in astonishment."
+msgstr "Saber şaşkınlık içinde bakakalıyor."
+
+#: 凛ルート三日目-06.ks:155
+msgctxt "page11.2"
+msgid "…I’m doing the same as well."
+msgstr "…Ben de aynı durumdayım."
+
+#: 凛ルート三日目-06.ks:156
+msgctxt "page11.3"
+msgid "I don’t know what happened."
+msgstr "Ne olduğunu bilmiyorum."
+
+#: 凛ルート三日目-06.ks:157
+msgctxt "page11.4"
+msgid "Archer’s “arrow” razed this cemetery in an instant."
+msgstr "Archer’ın “ok”u bu mezarlığı bir anda yerle bir etmiş."
+
+#: 凛ルート三日目-06.ks:159
+msgctxt "page11.5"
+msgid "There’s a crater at the center of the explosion."
+msgstr "Patlamanın merkezinde bir krater var."
+
+#: 凛ルート三日目-06.ks:161
+msgctxt "page11.6"
+msgid "Archer has created this destruction."
+msgstr "Bu yıkımı Archer yarattı."
+
+#: 凛ルート三日目-06.ks:168
+msgctxt "page11.7"
+msgid "But the giant still exists in spite of such abolition."
+msgstr "Ama dev, böylesine bir yok oluşa rağmen hala ayakta."
+
+#. ses: rin0306_sav_0040  (sav)
+#: 凛ルート三日目-06.ks:174
+msgctxt "page12.0"
+msgid "“Berserker… He is unwounded even after taking a direct hit from a Rank-A Noble Phantasm[line4]”"
+msgstr "“Berserker… A rütbeli bir Asil İmgeden doğrudan darbe aldığı halde yara bile almamış[line4]”"
+
+#: 凛ルート三日目-06.ks:184
+msgctxt "page12.1"
+msgid "Saber’s voice is weak."
+msgstr "Saber’ın sesi zayıf çıkıyor."
+
+#: 凛ルート三日目-06.ks:185
+msgctxt "page12.2"
+msgid "Sparks are flying through the night air."
+msgstr "Gece havasında kıvılcımlar uçuşuyor."
+
+#: 凛ルート三日目-06.ks:186
+msgctxt "page12.3"
+msgid "The black giant is standing still in the fire, and everybody here watches this terrible spectacle without words."
+msgstr "Kara dev ateşlerin içinde kıpırtısız duruyor ve buradaki herkes bu korkunç manzarayı sessizce izliyor."
+
+#: 凛ルート三日目-06.ks:189
+msgctxt "page13.0"
+msgid "The crackling of the flames is the only sound present."
+msgstr "Duyulan tek ses alevlerin çıtırtısı."
+
+#: 凛ルート三日目-06.ks:190
+msgctxt "page13.1"
+msgid "Right when I start to think that this might turn into a big fire…"
+msgstr "Tam bunun büyük bir yangına dönüşebileceğini düşünmeye başladığım sırada…"
+
+#. ses: rin0306_shi_0030  (Shirou)
+#: 凛ルート三日目-06.ks:196
+msgctxt "page13.2"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: 凛ルート三日目-06.ks:197
+msgctxt "page13.3"
+msgid "Something rolls towards me with a noise."
+msgstr "Bir şey tıkırdayarak bana doğru yuvarlanıyor."
+
+#. ses: rin0306_shi_0040  (Shirou)
+#: 凛ルート三日目-06.ks:207
+msgctxt "page14.0"
+msgid "“…A sword?”"
+msgstr "“…Bir kılıç mı?”"
+
+#: 凛ルート三日目-06.ks:208
+msgctxt "page14.1"
+msgid "No, it is an “arrow”."
+msgstr "Hayır, o bir “ok”."
+
+#: 凛ルート三日目-06.ks:209
+msgctxt "page14.2"
+msgid "An arrow with a gorgeous hilt and a spiral blade."
+msgstr "Gösterişli bir kabzaya ve sarmal bir bıçağa sahip bir ok."
+
+#: 凛ルート三日目-06.ks:210
+msgctxt "page14.3"
+msgid "…Even if it’s a sword, it is an “arrow” if it’s used as a projectile."
+msgstr "…Bir kılıç olsa bile, mermi gibi fırlatıldığı için o bir “ok”."
+
+#: 凛ルート三日目-06.ks:217
+msgctxt "page15.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート三日目-06.ks:218
+msgctxt "page15.1"
+msgid "I don’t know why it catches my attention so much."
+msgstr "Neden dikkatimi bu kadar çektiğini bilmiyorum."
+
+#: 凛ルート三日目-06.ks:223
+msgctxt "page15.2"
+msgid "The arrow broken by Berserker disappears as if melting into the fire."
+msgstr "Berserker’ın kırdığı ok, ateşin içinde eriyormuş gibi kayboluyor."
+
+#: 凛ルート三日目-06.ks:224
+msgctxt "page15.3"
+msgid "It fades away like candy melting under heat."
+msgstr "Sıcakta eriyen bir şeker gibi solup gidiyor."
+
+#: 凛ルート三日目-06.ks:227
+msgctxt "page16.0"
+msgid "It[line4]"
+msgstr "Bu[line4]"
+
+#: 凛ルート三日目-06.ks:236
+msgctxt "page16.1"
+msgid "[line4]Makes me feel like vomiting for some reason."
+msgstr "[line4]Nedense içimde kusma isteği uyandırıyor."
+
+#. ses: rin0306_sav_0050  (sav)
+#: 凛ルート三日目-06.ks:245
+msgctxt "page17.0"
+msgid "“[line4]Shirou, that was…”"
+msgstr "“[line4]Shirou, o neydi…”"
+
+#. ses: rin0306_shi_0050  (Shirou)
+#: 凛ルート三日目-06.ks:247
+msgctxt "page17.1"
+msgid "“It was Archer’s arrow. I don’t know anything else about it.”"
+msgstr "“Archer’ın okuydu. Onun hakkında başka hiçbir şey bilmiyorum.”"
+
+#: 凛ルート三日目-06.ks:248
+msgctxt "page17.2"
+msgid "I raise my head to look at the distant Archer."
+msgstr "Uzaklardaki Archer’a bakmak için başımı kaldırıyorum."
+
+#. ses: rin0306_shi_0060  (Shirou)
+#: 凛ルート三日目-06.ks:256
+msgctxt "page18.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 凛ルート三日目-06.ks:257
+msgctxt "page18.1"
+msgid "I shouldn’t be able to see him."
+msgstr "Onu göremiyor olmam lazım."
+
+#: 凛ルート三日目-06.ks:258
+msgctxt "page18.2"
+msgid "I shouldn’t be able to see him, but I do."
+msgstr "Onu göremiyor olmam lazım ama görüyorum."
+
+#: 凛ルート三日目-06.ks:259
+msgctxt "page18.3"
+msgid "He’s smiling."
+msgstr "Gülümsüyor."
+
+#: 凛ルート三日目-06.ks:260
+msgctxt "page18.4"
+msgid "He’s smiling as if to tell me that he wasn’t aiming just at Berserker."
+msgstr "Sadece Berserker’ı hedef almadığını bana söylemek istercesine gülümsüyor."
+
+#. ses: rin0306_shi_0070  (Shirou)
+#: 凛ルート三日目-06.ks:273
+msgctxt "page19.0"
+msgid "“Damn him[line4]!”"
+msgstr "“Kahrolası[line4]!”"
+
+#: 凛ルート三日目-06.ks:275
+msgctxt "page19.1"
+msgid "I feel a headache."
+msgstr "Başım ağrımaya başlıyor."
+
+#: 凛ルート三日目-06.ks:276
+msgctxt "page19.2"
+msgid "The chill running down my back won’t go away."
+msgstr "Sırtımdan aşağı inen ürperti geçmiyor."
+
+#: 凛ルート三日目-06.ks:277
+msgctxt "page19.3"
+msgid "My spine is burning like it does when I fail to create a Magic Circuit[line4]"
+msgstr "Omurgam, tıpkı bir Büyü Devresi oluşturmakta başarısız olduğum zamanlardaki gibi yanıyor[line4]"
+
+#. ses: rin0306_iri_0000  (Illya)
+#: 凛ルート三日目-06.ks:287
+msgctxt "page20.0"
+msgid "“…Hm. I have a better opinion of you, Rin. Your Archer’s pretty good.”"
+msgstr "“…Hm. Senin hakkındaki fikrim değişti, Rin. Senin Archer’ın epey iyiymiş.”"
+
+#: 凛ルート三日目-06.ks:288
+msgctxt "page20.1"
+msgid "The girl’s cheerful voice echoes through the air."
+msgstr "Kızın neşeli sesi havada yankılanıyor."
+
+#. ses: rin0306_iri_0010  (Illya)
+#: 凛ルート三日目-06.ks:292
+msgctxt "page21.0"
+msgid "“All right, come back, Berserker. I wanted to get the boring stuff over with first, but I’ve changed my mind.”"
+msgstr "“Tamam, geri gel Berserker. Önce sıkıcı işleri aradan çıkarmak istemiştim ama fikrimi değiştirdim.”"
+
+#: 凛ルート三日目-06.ks:294
+msgctxt "page21.1"
+msgid "…The black shadow wavers."
+msgstr "…Kara gölge dalgalanıyor."
+
+#: 凛ルート三日目-06.ks:295
+msgctxt "page21.2"
+msgid "The giant starts to retreat through the fire."
+msgstr "Dev, ateşlerin arasından geri çekilmeye başlıyor."
+
+#. ses: rin0306_rin_0000  (Rin)
+#: 凛ルート三日目-06.ks:307
+msgctxt "page22.0"
+msgid "“[line3]What? You’re running away after all this?”"
+msgstr "“[line3]Ne? Bunca şeyden sonra kaçıyor musun?”"
+
+#. ses: rin0306_iri_0020  (Illya)
+#: 凛ルート三日目-06.ks:309
+msgctxt "page22.1"
+msgid "“Yup, I’ve changed my mind. I don’t want Saber, but I’m interested in Archer now. So I’ll let you live for a bit longer.”"
+msgstr "“Hı-hı, fikrimi değiştirdim. Saber’ı istemiyorum, artık Archer ilgimi çekiyor. O yüzden biraz daha yaşamanıza izin vereceğim.”"
+
+#: 凛ルート三日目-06.ks:314
+msgctxt "page23.0"
+msgid "The giant disappears."
+msgstr "Dev gözden kayboluyor."
+
+#: 凛ルート三日目-06.ks:315
+msgctxt "page23.1"
+msgid "The girl giggles."
+msgstr "Kız kıkırdıyor."
+
+#. ses: rin0306_iri_0030  (Illya)
+#: 凛ルート三日目-06.ks:318
+msgctxt "page23.2"
+msgid "“Goodbye. Let’s play again, Onii-chan.”"
+msgstr "“Hoşça kal. Yine oynayalım, Onii-chan.”"
+
+#: 凛ルート三日目-06.ks:320
+msgctxt "page23.3"
+msgid "Saying this, she goes away."
+msgstr "Bunu söyleyip uzaklaşıyor."
+
+#: 凛ルート三日目-06.ks:330
+msgctxt "page24.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート三日目-06.ks:331
+msgctxt "page24.1"
+msgid "The unexpected disaster leaves."
+msgstr "Beklenmedik felaket çekip gidiyor."
+
+#: 凛ルート三日目-06.ks:332
+msgctxt "page24.2"
+msgid "Tohsaka must not intend to follow that girl in spite of what she said."
+msgstr "Tohsaka söylediklerine rağmen o kızın peşinden gitmeye niyetli değilmiş gibi görünüyor."
+
+#: 凛ルート三日目-06.ks:333
+msgctxt "page24.3"
+msgid "Even I can tell that the girl let us go."
+msgstr "Kızın bizi serbest bıraktığını ben bile anlayabiliyorum."
+
+#: 凛ルート三日目-06.ks:334
+msgctxt "page24.4"
+msgid "So I don’t think Tohsaka will go and seek out such a reckless fight."
+msgstr "O yüzden Tohsaka’nın gidip böyle pervasız bir dövüşün peşine düşeceğini sanmıyorum."
+
+#. ses: rin0306_sav_0060  (sav)
+#: 凛ルート三日目-06.ks:339
+msgctxt "page25.0"
+msgid "“Thank you, Master. I would have been hit by Archer’s Noble Phantasm if you had not called out to me.”"
+msgstr "“Teşekkür ederim, Efendim. Bana seslenmeseydin Archer’ın Asil İmgesine yakalanacaktım.”"
+
+#. ses: rin0306_shi_0080  (Shirou)
+#: 凛ルート三日目-06.ks:341
+msgctxt "page25.1"
+msgid "“Ah[line4]yeah, that's…”"
+msgstr "“Ah[line4]evet, o…”"
+
+#: 凛ルート三日目-06.ks:342
+msgctxt "page25.2"
+msgid "‘Happy to be of help’, I mutter."
+msgstr "‘Yardım edebildiğime sevindim,’ diye mırıldanıyorum."
+
+#. ses: rin0306_sav_0070  (sav)
+#: 凛ルート三日目-06.ks:351
+msgctxt "page26.0"
+msgid "“Master…?”"
+msgstr "“Efendim…?”"
+
+#: 凛ルート三日目-06.ks:353
+msgctxt "page26.1"
+msgid "…What’s wrong with me?"
+msgstr "…Bana ne oluyor?"
+
+#: 凛ルート三日目-06.ks:354
+msgctxt "page26.2"
+msgid "Even though I’m not wounded, I feel sick, and my consciousness is…"
+msgstr "Yaralı olmadığım halde midem bulanıyor ve bilincim…"
+
+#. ses: rin0306_rin_0010  (Rin)
+#: 凛ルート三日目-06.ks:359
+msgctxt "page27.0"
+msgid "“Emiya-kun? You look really pale.”"
+msgstr "“Emiya-kun? Benzin fena halde atmış.”"
+
+#. ses: rin0306_sav_0080  (sav)
+#: 凛ルート三日目-06.ks:365
+msgctxt "page27.1"
+msgid "“Master…? Shirou…!”"
+msgstr "“Efendim…? Shirou…!”"
+
+#: 凛ルート三日目-06.ks:370
+msgctxt "page27.2"
+msgid "…My knees buckle."
+msgstr "…Dizlerim bükülüyor."
+
+#: 凛ルート三日目-06.ks:371
+msgctxt "page27.3"
+msgid "My vision goes white."
+msgstr "Görüşüm bembeyaz oluyor."
+
+#. ses: rin0306_sav_0090  (sav)
+#: 凛ルート三日目-06.ks:375
+msgctxt "page28.0"
+msgid "“Please pull yourself together! What is going on…!?”"
+msgstr "“Lütfen kendini toparla! Neler oluyor…!?”"
+
+#: 凛ルート三日目-06.ks:376
+msgctxt "page28.1"
+msgid "…I feel someone support me as I start to fall."
+msgstr "…Düşmeye başlarken birinin beni tuttuğunu hissediyorum."
+
+#: 凛ルート三日目-06.ks:377
+msgctxt "page28.2"
+msgid "But the feeling fades as all my senses go away."
+msgstr "Ama tüm duyularım silinirken bu his de kayboluyor."
+
+#: 凛ルート三日目-06.ks:383
+msgctxt "page29.0"
+msgid "[line4]What’s left is this throbbing within me."
+msgstr "[line4]Geriye kalan tek şey içimdeki bu zonklama."
+
+#: 凛ルート三日目-06.ks:385
+msgctxt "page29.1"
+msgid "What’s irritating me?"
+msgstr "Beni rahatsız eden ne?"
+
+#: 凛ルート三日目-06.ks:386
+msgctxt "page29.2"
+msgid "And what am I so concerned about?"
+msgstr "Ve neden bu kadar endişeleniyorum?"
+
+#: 凛ルート三日目-06.ks:387
+msgctxt "page29.3"
+msgid "…I’m about to fall unconscious, but my head continues to throb."
+msgstr "…Bilincimi kaybetmek üzereyim ama başım zonklamaya devam ediyor."
+

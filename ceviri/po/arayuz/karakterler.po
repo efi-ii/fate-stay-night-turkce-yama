@@ -1,0 +1,1621 @@
+# Fate/stay night Realta Nua - karakter adlari
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn karakter adlari\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. karakter adi (yalin hali)
+msgctxt "蒔寺|0"
+msgid "Makidera"
+msgstr "Makidera"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "蒔寺|1"
+msgid "Makidera's"
+msgstr "Makidera'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "道場蒔寺|0"
+msgid "Makidera"
+msgstr "Makidera"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場蒔寺|1"
+msgid "Makidera's"
+msgstr "Makidera'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "氷室と蒔寺|0"
+msgid "Himuro and Makidera"
+msgstr "Himuro ve Makidera"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "氷室と蒔寺|1"
+msgid "Himuro's and Makidera's"
+msgstr "Himuro ve Makidera'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "桜に喰われる若者|0"
+msgid "youth"
+msgstr "genç"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "桜に喰われる若者|1"
+msgid "youth's"
+msgstr "gencin"
+
+#. karakter adi (yalin hali)
+msgctxt "桜と藤ねえ|0"
+msgid "Sakura and Fujimura-sensei"
+msgstr "Sakura ve Fujimura-sensei"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "桜と藤ねえ|1"
+msgid "Sakura's and Fujimura-sensei's"
+msgstr "Sakura ve Fujimura-sensei'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "桜とライダー|0"
+msgid "Sakura and Rider"
+msgstr "Sakura ve Rider"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "桜とライダー|1"
+msgid "Sakura's and Rider's"
+msgstr "Sakura ve Rider'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "切嗣|0"
+msgid "Kiritsugu"
+msgstr "Kiritsugu"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "切嗣|1"
+msgid "Kiritsugu's"
+msgstr "Kiritsugu'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "ケーキ屋店員|0"
+msgid "cake shop clerk"
+msgstr "pastane görevlisi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ケーキ屋店員|1"
+msgid "cake shop clerk's"
+msgstr "pastane görevlisinin"
+
+#. karakter adi (yalin hali)
+msgctxt "ギルガメッシュ|0"
+msgid "Gilgamesh"
+msgstr "Gilgamesh"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ギルガメッシュ|1"
+msgid "Gilgamesh's"
+msgstr "Gilgamesh'in"
+
+#. karakter adi (yalin hali)
+msgctxt "言峰|0"
+msgid "Kotomine"
+msgstr "Kotomine"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "言峰|1"
+msgid "Kotomine's"
+msgstr "Kotomine'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "道場藤ねえ|0"
+msgid "Taiga"
+msgstr "Taiga"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場藤ねえ|1"
+msgid "Taiga's"
+msgstr "Taiga'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "葛木|0"
+msgid "Kuzuki"
+msgstr "Kuzuki"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "葛木|1"
+msgid "Kuzuki's"
+msgstr "Kuzuki'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "桜の教え子|0"
+msgid "Sakura's student"
+msgstr "Sakura'nın öğrencisi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "桜の教え子|1"
+msgid "Sakura's student's"
+msgstr "Sakura'nın öğrencisinin"
+
+#. karakter adi (yalin hali)
+msgctxt "小次郎|0"
+msgid "Assassin"
+msgstr "Assassin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "小次郎|1"
+msgid "Assassin's"
+msgstr "Assassin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "アサシン|0"
+msgid "Assassin"
+msgstr "Assassin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "アサシン|1"
+msgid "Assassin's"
+msgstr "Assassin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "凛と桜とイリヤ|0"
+msgid "Rin, Sakura and Illya"
+msgstr "Rin, Sakura ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "凛と桜とイリヤ|1"
+msgid "Rin's, Sakura's and Illya's"
+msgstr "Rin, Sakura ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "キャスター|0"
+msgid "Caster"
+msgstr "Caster"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "キャスター|1"
+msgid "Caster's"
+msgstr "Caster'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "アナウンサー|0"
+msgid "announcer"
+msgstr "spiker"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "アナウンサー|1"
+msgid "announcer's"
+msgstr "spikerin"
+
+#. karakter adi (yalin hali)
+msgctxt "後藤|0"
+msgid "Gotou"
+msgstr "Gotou"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "後藤|1"
+msgid "Gotou's"
+msgstr "Gotou'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とハサン|0"
+msgid "Shirou and True Assassin"
+msgstr "Shirou ve Gerçek Assassin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とハサン|1"
+msgid "Shirou's and True Assassin's"
+msgstr "Shirou ve Gerçek Assassin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "バーサーカー|0"
+msgid "Berserker"
+msgstr "Berserker"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "バーサーカー|1"
+msgid "Berserker's"
+msgstr "Berserker'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーと桜|0"
+msgid "Saber and Sakura"
+msgstr "Saber ve Sakura"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーと桜|1"
+msgid "Saber's and Sakura's"
+msgstr "Saber ve Sakura'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーと凛とイリヤ|0"
+msgid "Saber, Rin and Illya"
+msgstr "Saber, Rin ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーと凛とイリヤ|1"
+msgid "Saber's, Rin's and Illya's"
+msgstr "Saber, Rin ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "道場イリヤ|0"
+msgid "Illya"
+msgstr "Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場イリヤ|1"
+msgid "Illya's"
+msgstr "Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "二年Ａ組女生徒|0"
+msgid "girl from class 2A"
+msgstr "2A sınıfından kız"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "二年Ａ組女生徒|1"
+msgid "girl from class 2A's"
+msgstr "2A sınıfından kızın"
+
+#. karakter adi (yalin hali)
+msgctxt "臓硯|0"
+msgid "Zouken"
+msgstr "Zouken"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "臓硯|1"
+msgid "Zouken's"
+msgstr "Zouken'in"
+
+#. karakter adi (yalin hali)
+msgctxt "影|0"
+msgid "shadow"
+msgstr "gölge"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "影|1"
+msgid "shadow's"
+msgstr "gölgenin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と桜|0"
+msgid "Shirou and Sakura"
+msgstr "Shirou ve Sakura"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と桜|1"
+msgid "Shirou's and Sakura's"
+msgstr "Shirou ve Sakura'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と凛とイリヤ|0"
+msgid "Shirou, Rin and Illya"
+msgstr "Shirou, Rin ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と凛とイリヤ|1"
+msgid "Shirou's, Rin's and Illya's"
+msgstr "Shirou, Rin ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "凛とイリヤ|0"
+msgid "Rin and Illya"
+msgstr "Rin ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "凛とイリヤ|1"
+msgid "Rin's and Illya's"
+msgstr "Rin ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "凛|0"
+msgid "Rin"
+msgstr "Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "凛|1"
+msgid "Rin's"
+msgstr "Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "道場リズ|0"
+msgid "Liz"
+msgstr "Liz"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場リズ|1"
+msgid "Liz's"
+msgstr "Liz'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ランサー|0"
+msgid "Lancer"
+msgstr "Lancer"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ランサー|1"
+msgid "Lancer's"
+msgstr "Lancer'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "ユスティーツァ|0"
+msgid "Justeaze"
+msgstr "Justeaze"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ユスティーツァ|1"
+msgid "Justeaze's"
+msgstr "Justeaze'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ベディヴィエール|0"
+msgid "Sir Bedivere"
+msgstr "Sör Bedivere"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ベディヴィエール|1"
+msgid "Sir Bedivere's"
+msgstr "Sör Bedivere'in"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーと凛とキャスター|0"
+msgid "Saber, Rin and Caster"
+msgstr "Saber, Rin ve Caster"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーと凛とキャスター|1"
+msgid "Saber's, Rin's and Caster's"
+msgstr "Saber, Rin ve Caster'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーオルタ|0"
+msgid "Black Saber"
+msgstr "Kara Saber"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーオルタ|1"
+msgid "Black Saber's"
+msgstr "Kara Saber'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "アーチャー|0"
+msgid "Archer"
+msgstr "Archer"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "アーチャー|1"
+msgid "Archer's"
+msgstr "Archer'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "言峰妻|0"
+msgid "Kotomine's wife"
+msgstr "Kotomine'nin karısı"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "言峰妻|1"
+msgid "Kotomine's wife's"
+msgstr "Kotomine'nin karısının"
+
+#. karakter adi (yalin hali)
+msgctxt "時臣|0"
+msgid "Tokiomi"
+msgstr "Tokiomi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "時臣|1"
+msgid "Tokiomi's"
+msgstr "Tokiomi'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "慎二|0"
+msgid "Shinji"
+msgstr "Shinji"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "慎二|1"
+msgid "Shinji's"
+msgstr "Shinji'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と凛|0"
+msgid "Shirou and Rin"
+msgstr "Shirou ve Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と凛|1"
+msgid "Shirou's and Rin's"
+msgstr "Shirou ve Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ハサン|0"
+msgid "True Assassin"
+msgstr "Gerçek Assassin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ハサン|1"
+msgid "True Assassin's"
+msgstr "Gerçek Assassin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ネコ|0"
+msgid "Neko-san"
+msgstr "Neko-san"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ネコ|1"
+msgid "Neko-san's"
+msgstr "Neko-san'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "ゼルレッチ|0"
+msgid "Zelretch"
+msgstr "Zelretch"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ゼルレッチ|1"
+msgid "Zelretch's"
+msgstr "Zelretch'in"
+
+#. karakter adi (yalin hali)
+msgctxt "セラ|0"
+msgid "Sella"
+msgstr "Sella"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セラ|1"
+msgid "Sella's"
+msgstr "Sella'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーとイリヤ|0"
+msgid "Saber and Illya"
+msgstr "Saber ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーとイリヤ|1"
+msgid "Saber's and Illya's"
+msgstr "Saber ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "道場キャスター|0"
+msgid "Caster"
+msgstr "Caster"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場キャスター|1"
+msgid "Caster's"
+msgstr "Caster'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "蟲の被害者女性|0"
+msgid "woman"
+msgstr "kadın"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "蟲の被害者女性|1"
+msgid "woman's"
+msgstr "kadının"
+
+#. karakter adi (yalin hali)
+msgctxt "美綴|0"
+msgid "Mitsuzuri"
+msgstr "Mitsuzuri"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "美綴|1"
+msgid "Mitsuzuri's"
+msgstr "Mitsuzuri'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "泰山店長|0"
+msgid "Taizan manager"
+msgstr "Taizan'ın müdürü"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "泰山店長|1"
+msgid "Taizan manager's"
+msgstr "Taizan'ın müdürünün"
+
+#. karakter adi (yalin hali)
+msgctxt "弓道部員|0"
+msgid "archery club member"
+msgstr "okçuluk kulübü üyesi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "弓道部員|1"
+msgid "archery club member's"
+msgstr "okçuluk kulübü üyesinin"
+
+#. karakter adi (yalin hali)
+msgctxt "幼少士郎|0"
+msgid "child Shirou"
+msgstr "çocuk Shirou"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "幼少士郎|1"
+msgid "child Shirou's"
+msgstr "çocuk Shirou'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とセイバーと慎二|0"
+msgid "Shirou, Saber and Shinji"
+msgstr "Shirou, Saber ve Shinji"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とセイバーと慎二|1"
+msgid "Shirou's, Saber's and Shinji's"
+msgstr "Shirou, Saber ve Shinji'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とセイバーと凛|0"
+msgid "Shirou, Saber and Rin"
+msgstr "Shirou, Saber ve Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とセイバーと凛|1"
+msgid "Shirou's, Saber's and Rin's"
+msgstr "Shirou, Saber ve Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とイリヤ|0"
+msgid "Shirou and Illya"
+msgstr "Shirou ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とイリヤ|1"
+msgid "Shirou's and Illya's"
+msgstr "Shirou ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎|0"
+msgid "Shirou"
+msgstr "Shirou"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎|1"
+msgid "Shirou's"
+msgstr "Shirou'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "凛と桜|0"
+msgid "Rin and Sakura"
+msgstr "Rin ve Sakura"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "凛と桜|1"
+msgid "Rin's and Sakura's"
+msgstr "Rin ve Sakura'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "道場凛|0"
+msgid "Rin"
+msgstr "Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場凛|1"
+msgid "Rin's"
+msgstr "Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "一成|0"
+msgid "Issei"
+msgstr "Issei"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "一成|1"
+msgid "Issei's"
+msgstr "Issei'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "リズ|0"
+msgid "Liz"
+msgstr "Liz"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "リズ|1"
+msgid "Liz's"
+msgstr "Liz'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ライダー|0"
+msgid "Rider"
+msgstr "Rider"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ライダー|1"
+msgid "Rider's"
+msgstr "Rider'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "コペンハーゲンおやじ|0"
+msgid "Copenhagen boss"
+msgstr "Copenhagen'ın patronu"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "コペンハーゲンおやじ|1"
+msgid "Copenhagen boss's"
+msgstr "Copenhagen'ın patronunun"
+
+#. karakter adi (yalin hali)
+msgctxt "おやじ|0"
+msgid "boss"
+msgstr "patron"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "おやじ|1"
+msgid "boss's"
+msgstr "patronun"
+
+#. karakter adi (yalin hali)
+msgctxt "イリヤ|0"
+msgid "Illya"
+msgstr "Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "イリヤ|1"
+msgid "Illya's"
+msgstr "Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "道場イリヤと道場凛|0"
+msgid "Illya and Rin"
+msgstr "Illya ve Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場イリヤと道場凛|1"
+msgid "Illya's and Rin's"
+msgstr "Illya ve Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "氷室|0"
+msgid "Himuro"
+msgstr "Himuro"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "氷室|1"
+msgid "Himuro's"
+msgstr "Himuro'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "桜|0"
+msgid "Sakura"
+msgstr "Sakura"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "桜|1"
+msgid "Sakura's"
+msgstr "Sakura'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とセイバー|0"
+msgid "Shirou and Saber"
+msgstr "Shirou ve Saber"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とセイバー|1"
+msgid "Shirou's and Saber's"
+msgstr "Shirou ve Saber'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とアーチャー|0"
+msgid "Shirou and Archer"
+msgstr "Shirou ve Archer"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とアーチャー|1"
+msgid "Shirou's and Archer's"
+msgstr "Shirou ve Archer'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "三枝|0"
+msgid "Saegusa"
+msgstr "Saegusa"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "三枝|1"
+msgid "Saegusa's"
+msgstr "Saegusa'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "凛とセイバー|0"
+msgid "Rin and Saber"
+msgstr "Rin ve Saber"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "凛とセイバー|1"
+msgid "Rin's and Saber's"
+msgstr "Rin ve Saber'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバー|0"
+msgid "Saber"
+msgstr "Saber"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバー|1"
+msgid "Saber's"
+msgstr "Saber'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "クラスメート|0"
+msgid "classmate"
+msgstr "sınıf arkadaşı"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "クラスメート|1"
+msgid "classmate's"
+msgstr "sınıf arkadaşının"
+
+#. karakter adi (yalin hali)
+msgctxt "豆腐屋店長|0"
+msgid "tofu shop manager"
+msgstr "tofu dükkânı müdürü"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "豆腐屋店長|1"
+msgid "tofu shop manager's"
+msgstr "tofu dükkânı müdürünün"
+
+#. karakter adi (yalin hali)
+msgctxt "藤ねえ|0"
+msgid "Fujimura-sensei"
+msgstr "Fujimura-sensei"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "藤ねえ|1"
+msgid "Fujimura-sensei's"
+msgstr "Fujimura-sensei'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "氷室と蒔寺と由紀香|0"
+msgid "Himuro, Makidera and Yukika"
+msgstr "Himuro, Makidera ve Yukika"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "氷室と蒔寺と由紀香|1"
+msgid "Himuro's, Makidera's and Yukika's"
+msgstr "Himuro, Makidera ve Yukika'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "影に食われる男|0"
+msgid "man eaten by shadow"
+msgstr "gölge tarafından yutulan adam"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "影に食われる男|1"
+msgid "man eaten by shadow's"
+msgstr "gölge tarafından yutulan adamın"
+
+#. karakter adi (yalin hali)
+msgctxt "子供凛|0"
+msgid "child Rin"
+msgstr "çocuk Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供凛|1"
+msgid "child Rin's"
+msgstr "çocuk Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ルヴィアゼリッタ|0"
+msgid "Luviagelita"
+msgstr "Luviagelita"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ルヴィアゼリッタ|1"
+msgid "Luviagelita's"
+msgstr "Luviagelita'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "マーリン|0"
+msgid "Merlin"
+msgstr "Merlin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "マーリン|1"
+msgid "Merlin's"
+msgstr "Merlin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーと凛|0"
+msgid "Saber and Rin"
+msgstr "Saber ve Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーと凛|1"
+msgid "Saber's and Rin's"
+msgstr "Saber ve Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "セイバーとランサー|0"
+msgid "Saber and Lancer"
+msgstr "Saber ve Lancer"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "セイバーとランサー|1"
+msgid "Saber's and Lancer's"
+msgstr "Saber ve Lancer'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "クラスメートたち|0"
+msgid "classmates"
+msgstr "sınıf arkadaşları"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "クラスメートたち|1"
+msgid "classmates'"
+msgstr "sınıf arkadaşlarının"
+
+#. karakter adi (yalin hali)
+msgctxt "クラスメート女|0"
+msgid "female classmate"
+msgstr "kız sınıf arkadaşı"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "クラスメート女|1"
+msgid "female classmate's"
+msgstr "kız sınıf arkadaşının"
+
+#. karakter adi (yalin hali)
+msgctxt "棺の贄|0"
+msgid "coffin sacrifices"
+msgstr "tabut kurbanları"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "棺の贄|1"
+msgid "coffin sacrifices'"
+msgstr "tabut kurbanlarının"
+
+#. karakter adi (yalin hali)
+msgctxt "道場三枝|0"
+msgid "Saegusa"
+msgstr "Saegusa"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "道場三枝|1"
+msgid "Saegusa's"
+msgstr "Saegusa'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "特殊|0"
+msgid "special"
+msgstr "özel"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "特殊|1"
+msgid "special"
+msgstr "özel"
+
+#. karakter adi (yalin hali)
+msgctxt "カレン|0"
+msgid "Caren"
+msgstr "Caren"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "カレン|1"
+msgid "Caren's"
+msgstr "Caren'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "バゼット|0"
+msgid "Bazett"
+msgstr "Bazett"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "バゼット|1"
+msgid "Bazett's"
+msgstr "Bazett'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ルヴィア|0"
+msgid "Luvia"
+msgstr "Luvia"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ルヴィア|1"
+msgid "Luvia's"
+msgstr "Luvia'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "ステンノ|0"
+msgid "Stheno"
+msgstr "Stheno"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ステンノ|1"
+msgid "Stheno's"
+msgstr "Stheno'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "エウリュアレ|0"
+msgid "Euryale"
+msgstr "Euryale"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "エウリュアレ|1"
+msgid "Euryale's"
+msgstr "Euryale'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "アヴェンジャー|0"
+msgid "Avenger"
+msgstr "Avenger"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "アヴェンジャー|1"
+msgid "Avenger's"
+msgstr "Avenger'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "受付嬢|0"
+msgid "Receptionist"
+msgstr "Resepsiyonist"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "受付嬢|1"
+msgid "Receptionist's"
+msgstr "Resepsiyonistin"
+
+#. karakter adi (yalin hali)
+msgctxt "二人|0"
+msgid "The Two"
+msgstr "İkisi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "二人|1"
+msgid "The Two's"
+msgstr "İkisinin"
+
+#. karakter adi (yalin hali)
+msgctxt "三人|0"
+msgid "All Three"
+msgstr "Üçü"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "三人|1"
+msgid "All Three's"
+msgstr "Üçünün"
+
+#. karakter adi (yalin hali)
+msgctxt "others|0"
+msgid "others"
+msgstr "diğerleri"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "others|1"
+msgid "others'"
+msgstr "diğerlerinin"
+
+#. karakter adi (yalin hali)
+msgctxt "ヘンな氷室|0"
+msgid "Weird Himuro"
+msgstr "Tuhaf Himuro"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ヘンな氷室|1"
+msgid "Weird Himuro's"
+msgstr "Tuhaf Himuro'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "わるい三枝|0"
+msgid "Bad Saegusa"
+msgstr "Kötü Saegusa"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "わるい三枝|1"
+msgid "Bad Saegusa's"
+msgstr "Kötü Saegusa'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "きれいな蒔寺|0"
+msgid "Pretty Makidera"
+msgstr "Güzel Makidera"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "きれいな蒔寺|1"
+msgid "Pretty Makidera's"
+msgstr "Güzel Makidera'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "魔術協会|0"
+msgid "Mage's Association"
+msgstr "Büyücüler Birliği"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "魔術協会|1"
+msgid "Mage's Association's"
+msgstr "Büyücüler Birliğinin"
+
+#. karakter adi (yalin hali)
+msgctxt "マジカルルビー|0"
+msgid "Magical Ruby"
+msgstr "Magical Ruby"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "マジカルルビー|1"
+msgid "Magical Ruby's"
+msgstr "Magical Ruby'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "零観|0"
+msgid "Reikan"
+msgstr "Reikan"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "零観|1"
+msgid "Reikan's"
+msgstr "Reikan'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "少年Ａ|0"
+msgid "boy A"
+msgstr "çocuk A"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少年Ａ|1"
+msgid "boy A's"
+msgstr "çocuk A'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "少年Ｂ|0"
+msgid "boy B"
+msgstr "çocuk B"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少年Ｂ|1"
+msgid "boy B's"
+msgstr "çocuk B'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "少年Ｃ|0"
+msgid "boy C"
+msgstr "çocuk C"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少年Ｃ|1"
+msgid "boy C's"
+msgstr "çocuk C'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "少年Ｄ|0"
+msgid "boy D"
+msgstr "çocuk D"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少年Ｄ|1"
+msgid "boy D's"
+msgstr "çocuk D'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "少年Ｅ|0"
+msgid "boy E"
+msgstr "çocuk E"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少年Ｅ|1"
+msgid "boy E's"
+msgstr "çocuk E'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "少年Ｆ|0"
+msgid "boy F"
+msgstr "çocuk F"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少年Ｆ|1"
+msgid "boy F's"
+msgstr "çocuk F'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "茶髪少年|0"
+msgid "brown haired boy"
+msgstr "kahverengi saçlı çocuk"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "茶髪少年|1"
+msgid "brown haired boy's"
+msgstr "kahverengi saçlı çocuğun"
+
+#. karakter adi (yalin hali)
+msgctxt "絆創膏少年|0"
+msgid "plastered boy"
+msgstr "yara bantlı çocuk"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "絆創膏少年|1"
+msgid "plastered boy's"
+msgstr "yara bantlı çocuğun"
+
+#. karakter adi (yalin hali)
+msgctxt "眼鏡少年|0"
+msgid "bespectacled boy"
+msgstr "gözlüklü çocuk"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "眼鏡少年|1"
+msgid "bespectacled boy's"
+msgstr "gözlüklü çocuğun"
+
+#. karakter adi (yalin hali)
+msgctxt "実典|0"
+msgid "Minori"
+msgstr "Minori"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "実典|1"
+msgid "Minori's"
+msgstr "Minori'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "エーデルフェルト|0"
+msgid "Edelfelt"
+msgstr "Edelfelt"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "エーデルフェルト|1"
+msgid "Edelfelt's"
+msgstr "Edelfelt'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ライダーとセイバー|0"
+msgid "Rider and Saber"
+msgstr "Rider ve Saber"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ライダーとセイバー|1"
+msgid "Rider's and Saber's"
+msgstr "Rider ve Saber'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "一同|0"
+msgid "everyone"
+msgstr "herkes"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "一同|1"
+msgid "everyone's"
+msgstr "herkesin"
+
+#. karakter adi (yalin hali)
+msgctxt "男子陸上部員たち|0"
+msgid "track club boys"
+msgstr "atletizm kulübünden çocuklar"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "男子陸上部員たち|1"
+msgid "track club boys'"
+msgstr "atletizm kulübünden çocukların"
+
+#. karakter adi (yalin hali)
+msgctxt "男子陸上部員|0"
+msgid "track club boy"
+msgstr "atletizm kulübünden çocuk"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "男子陸上部員|1"
+msgid "track club boy's"
+msgstr "atletizm kulübünden çocuğun"
+
+#. karakter adi (yalin hali)
+msgctxt "異次元凛|0"
+msgid "another dimension Rin"
+msgstr "başka boyuttan Rin"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "異次元凛|1"
+msgid "another dimension Rin's"
+msgstr "başka boyuttan Rin'in"
+
+#. karakter adi (yalin hali)
+msgctxt "ショッピングモール店員|0"
+msgid "shopping mall clerk"
+msgstr "alışveriş merkezi görevlisi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ショッピングモール店員|1"
+msgid "shopping mall clerk's"
+msgstr "alışveriş merkezi görevlisinin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と一成とキャスター|0"
+msgid "Shirou, Issei and Caster"
+msgstr "Shirou, Issei ve Caster"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と一成とキャスター|1"
+msgid "Shirou's, Issei's and Caster's"
+msgstr "Shirou, Issei ve Caster'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と一成|0"
+msgid "Shirou and Issei"
+msgstr "Shirou ve Issei"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と一成|1"
+msgid "Shirou's and Issei's"
+msgstr "Shirou ve Issei'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とランサー|0"
+msgid "Shirou and Lancer"
+msgstr "Shirou ve Lancer"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とランサー|1"
+msgid "Shirou's and Lancer's"
+msgstr "Shirou ve Lancer'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "警官|0"
+msgid "policeman"
+msgstr "polis"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "警官|1"
+msgid "policeman's"
+msgstr "polisin"
+
+#. karakter adi (yalin hali)
+msgctxt "この世全ての悪|0"
+msgid "all evil of the world"
+msgstr "dünyanın tüm kötülükleri"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "この世全ての悪|1"
+msgid "all evil of the world's"
+msgstr "dünyanın tüm kötülüklerinin"
+
+#. karakter adi (yalin hali)
+msgctxt "男生徒|0"
+msgid "male student"
+msgstr "erkek öğrenci"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "男生徒|1"
+msgid "male student's"
+msgstr "erkek öğrencinin"
+
+#. karakter adi (yalin hali)
+msgctxt "女生徒|0"
+msgid "female student"
+msgstr "kız öğrenci"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "女生徒|1"
+msgid "female student's"
+msgstr "kız öğrencinin"
+
+#. karakter adi (yalin hali)
+msgctxt "Ａ氏|0"
+msgid "Mr. A"
+msgstr "Bay A"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "Ａ氏|1"
+msgid "Mr. A's"
+msgstr "Bay A'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "後藤|0"
+msgid "Gotou"
+msgstr "Gotou"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "後藤|1"
+msgid "Gotou's"
+msgstr "Gotou'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "佐藤|0"
+msgid "Satou"
+msgstr "Satou"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "佐藤|1"
+msgid "Satou's"
+msgstr "Satou'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "山崎|0"
+msgid "Yamazaki"
+msgstr "Yamazaki"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "山崎|1"
+msgid "Yamazaki's"
+msgstr "Yamazaki'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "大脇|0"
+msgid "Owaki"
+msgstr "Owaki"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "大脇|1"
+msgid "Owaki's"
+msgstr "Owaki'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "子供Ａ|0"
+msgid "child A"
+msgstr "çocuk A"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供Ａ|1"
+msgid "child A's"
+msgstr "çocuk A'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "子供Ｂ|0"
+msgid "child B"
+msgstr "çocuk B"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供Ｂ|1"
+msgid "child B's"
+msgstr "çocuk B'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "子供Ｃ|0"
+msgid "child C"
+msgstr "çocuk C"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供Ｃ|1"
+msgid "child C's"
+msgstr "çocuk C'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "少女|0"
+msgid "girl"
+msgstr "kız"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "少女|1"
+msgid "girl's"
+msgstr "kızın"
+
+#. karakter adi (yalin hali)
+msgctxt "子供Ｄ|0"
+msgid "child D"
+msgstr "çocuk D"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供Ｄ|1"
+msgid "child D's"
+msgstr "çocuk D'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "子供Ｅ|0"
+msgid "child E"
+msgstr "çocuk E"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供Ｅ|1"
+msgid "child E's"
+msgstr "çocuk E'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "爺さん|0"
+msgid "old man"
+msgstr "yaşlı adam"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "爺さん|1"
+msgid "old man's"
+msgstr "yaşlı adamın"
+
+#. karakter adi (yalin hali)
+msgctxt "**|0"
+msgid "**"
+msgstr "**"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "**|1"
+msgid "**'s"
+msgstr "**'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "藤村組の人|0"
+msgid "Fujimura Group member"
+msgstr "Fujimura Grubu üyesi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "藤村組の人|1"
+msgid "Fujimura Group member's"
+msgstr "Fujimura Grubu üyesinin"
+
+#. karakter adi (yalin hali)
+msgctxt "藤木|0"
+msgid "Fujiki"
+msgstr "Fujiki"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "藤木|1"
+msgid "Fujiki's"
+msgstr "Fujiki'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "子供たち|0"
+msgid "children"
+msgstr "çocuklar"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "子供たち|1"
+msgid "children's"
+msgstr "çocukların"
+
+#. karakter adi (yalin hali)
+msgctxt "ライダーとキャスター|0"
+msgid "Rider and Caster"
+msgstr "Rider ve Caster"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "ライダーとキャスター|1"
+msgid "Rider's and Caster's"
+msgstr "Rider ve Caster'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "クラスメート|0"
+msgid "classmate"
+msgstr "sınıf arkadaşı"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "クラスメート|1"
+msgid "classmate's"
+msgstr "sınıf arkadaşının"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と慎二|0"
+msgid "Shirou and Shinji"
+msgstr "Shirou ve Shinji"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と慎二|1"
+msgid "Shirou's and Shinji's"
+msgstr "Shirou ve Shinji'nin"
+
+#. karakter adi (yalin hali)
+msgctxt "エウリュアレとステンノ|0"
+msgid "Euryale and Stheno"
+msgstr "Euryale ve Stheno"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "エウリュアレとステンノ|1"
+msgid "Euryale's and Stheno's"
+msgstr "Euryale ve Stheno'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "藤ねえと凛とイリヤ|0"
+msgid "Fuji-nee, Rin and Illya"
+msgstr "Fuji-nee, Rin ve Illya"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "藤ねえと凛とイリヤ|1"
+msgid "Fuji-nee's, Rin's and Illya's"
+msgstr "Fuji-nee, Rin ve Illya'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "陸上部員たち|0"
+msgid "track club members"
+msgstr "atletizm kulübü üyeleri"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "陸上部員たち|1"
+msgid "track club members'"
+msgstr "atletizm kulübü üyelerinin"
+
+#. karakter adi (yalin hali)
+msgctxt "全員|0"
+msgid "everyone"
+msgstr "herkes"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "全員|1"
+msgid "everyone's"
+msgstr "herkesin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎と蒔寺|0"
+msgid "Shirou and Makidera"
+msgstr "Shirou ve Makidera"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎と蒔寺|1"
+msgid "Shirou's and Makidera's"
+msgstr "Shirou ve Makidera'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "キャスターと小次郎|0"
+msgid "Caster and Kojiro"
+msgstr "Caster ve Kojiro"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "キャスターと小次郎|1"
+msgid "Caster's and Kojiro's"
+msgstr "Caster ve Kojiro'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "弓道部員たち|0"
+msgid "archery club members"
+msgstr "okçuluk kulübü üyeleri"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "弓道部員たち|1"
+msgid "archery club members'"
+msgstr "okçuluk kulübü üyelerinin"
+
+#. karakter adi (yalin hali)
+msgctxt "士郎とセラ|0"
+msgid "Shirou and Sella"
+msgstr "Shirou ve Sella"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "士郎とセラ|1"
+msgid "Shirou's and Sella's"
+msgstr "Shirou ve Sella'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "桜とセイバー|0"
+msgid "Sakura and Saber"
+msgstr "Sakura ve Saber"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "桜とセイバー|1"
+msgid "Sakura's and Saber's"
+msgstr "Sakura ve Saber'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "三年生|0"
+msgid "third grader"
+msgstr "üçüncü sınıf öğrencisi"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "三年生|1"
+msgid "third grader's"
+msgstr "üçüncü sınıf öğrencisinin"
+
+#. karakter adi (yalin hali)
+msgctxt "アンリマユ|0"
+msgid "Angra Mainyu"
+msgstr "Angra Mainyu"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "アンリマユ|1"
+msgid "Angra Mainyu's"
+msgstr "Angra Mainyu'nun"
+
+#. karakter adi (yalin hali)
+msgctxt "黒桜|0"
+msgid "dark Sakura"
+msgstr "karanlık Sakura"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "黒桜|1"
+msgid "dark Sakura's"
+msgstr "karanlık Sakura'nın"
+
+#. karakter adi (yalin hali)
+msgctxt "バゼットとカレン|0"
+msgid "Bazett and Caren"
+msgstr "Bazett ve Caren"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "バゼットとカレン|1"
+msgid "Bazett's and Caren's"
+msgstr "Bazett ve Caren'ın"
+
+#. karakter adi (yalin hali)
+msgctxt "？？？|0"
+msgid "???"
+msgstr "???"
+
+#. karakter adi - ingilizce iyelik hali (…'s); Turkcede ornegin: Saber'in
+msgctxt "？？？|1"
+msgid "???"
+msgstr "???"
+

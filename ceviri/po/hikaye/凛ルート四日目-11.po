@@ -1,0 +1,493 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート四日目-11.ks:17
+msgctxt "page0.0"
+msgid "[line4]She goes through the darkness."
+msgstr "[line4]Karanlığın içinden ilerliyor."
+
+#: 凛ルート四日目-11.ks:19
+msgctxt "page0.1"
+msgid "A desolate night."
+msgstr "Issız bir gece."
+
+#: 凛ルート四日目-11.ks:20
+msgctxt "page0.2"
+msgid "She enters the room from the dark hallway."
+msgstr "Karanlık koridordan odaya giriyor."
+
+#: 凛ルート四日目-11.ks:32
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-11.ks:34
+msgctxt "page1.1"
+msgid "This is a room in a building somewhere."
+msgstr "Burası bir yerdeki bir binanın odası."
+
+#: 凛ルート四日目-11.ks:35
+msgctxt "page1.2"
+msgid "There are about fifty workers here."
+msgstr "Burada yaklaşık elli işçi var."
+
+#: 凛ルート四日目-11.ks:36
+msgctxt "page1.3"
+msgid "Most are male, and all of them are scattered about like puppets with their strings cut off."
+msgstr "Çoğu erkek ve hepsi ipleri kesilmiş kuklalar gibi etrafa saçılmış."
+
+#. ses: rin0411_rin_0000  (Rin)
+#: 凛ルート四日目-11.ks:41
+msgctxt "page1.4"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-11.ks:43
+msgctxt "page1.5"
+msgid "She grits her teeth."
+msgstr "Dişlerini sıkıyor."
+
+#: 凛ルート四日目-11.ks:44
+msgctxt "page1.6"
+msgid "The darkness is helping her as she cannot see well."
+msgstr "İyi göremediği için karanlık ona yardımcı oluyor."
+
+#: 凛ルート四日目-11.ks:45
+msgctxt "page1.7"
+msgid "The air in this room is filled with the rotten smell of a plant."
+msgstr "Bu odanın havası çürümüş bir bitki kokusuyla dolu."
+
+#. ses: rin0411_rin_0010  (Rin)
+#: 凛ルート四日目-11.ks:49
+msgctxt "page1.8"
+msgid "“[line3]What is this smell? Can you tell, Archer?”"
+msgstr "“[line3]Bu koku da ne? Anlayabiliyor musun, Archer?”"
+
+#: 凛ルート四日目-11.ks:51
+msgctxt "page1.9"
+msgid "Opening the door and the windows, she asks someone behind her."
+msgstr "Kapıyı ve pencereleri açarak arkasındaki birine soruyor."
+
+#: 凛ルート四日目-11.ks:52
+msgctxt "page1.10"
+msgid "There is no one there."
+msgstr "Orada kimse yok."
+
+#: 凛ルート四日目-11.ks:53
+msgctxt "page1.11"
+msgid "But there is a presence thicker than air behind her."
+msgstr "Ama arkasında havadan daha yoğun bir varlık bulunuyor."
+
+#. ses: rin0411_arc_0000  (Archer)
+#: 凛ルート四日目-11.ks:57
+msgctxt "page1.12"
+msgid "“It must be a witch’s potion. The one that destroys love.”"
+msgstr "“Bir cadı iksiri olmalı. Aşkı yok eden türden.”"
+
+#. ses: rin0411_rin_0020  (Rin)
+#: 凛ルート四日目-11.ks:59
+msgctxt "page1.13"
+msgid "[if exp=sf.gmature]“…Hemlock? What? The culprit not only took their magical energy, but made the men impotent as well?”[else]“You mean hemlock? By ‘destroys love’, you mean… oh, I see. The culprit must have some grudge against men.”[endif]"
+msgstr "[if exp=sf.gmature]“…Baldıran mı? Ne? Fail sadece büyü enerjilerini almakla kalmamış, erkekleri iktidarsız da mı bırakmış?”[else]“Baldıran mı diyorsun? ‘Aşkı yok eden’ derken… ah, anlıyorum. Failin erkeklere karşı bir kini olmalı.”[endif]"
+
+#. ses: rin0411_arc_0010  (Archer)
+#: 凛ルート四日目-11.ks:63
+msgctxt "page1.14"
+msgid "“Then it must be a woman. I don’t know what kind of a grudge she has, but it must be a big one to keep taking it out on people even after she became a Servant.”"
+msgstr "“O zaman bir kadın olmalı. Nasıl bir kini var bilmiyorum ama Hizmetkar olduktan sonra bile hıncını insanlardan çıkarmaya devam ettiğine göre büyük bir kin olmalı.”"
+
+#. ses: rin0411_rin_0030  (Rin)
+#: 凛ルート四日目-11.ks:65
+msgctxt "page1.15"
+msgid "“Stop talking and open the windows. …They are still breathing. I guess it makes no difference if they are found now or tomorrow."
+msgstr "“Konuşmayı bırak da pencereleri aç. …Hala nefes alıyorlar. Sanırım şimdi ya da yarın bulunmaları bir fark yaratmaz."
+
+#. ses: rin0411_rin_0040  (Rin)
+#: 凛ルート四日目-11.ks:67
+msgctxt "page1.16"
+msgid "Let’s get away from here after we’re done, Archer.”"
+msgstr "İşimiz bitince buradan uzaklaşalım, Archer.”"
+
+#: 凛ルート四日目-11.ks:70
+msgctxt "page1.17"
+msgid "She opens the windows and treats those who are in especially bad condition. After that, she leaves the room."
+msgstr "Pencereleri açıyor ve durumu özellikle kötü olanlarla ilgileniyor. Ardından odadan çıkıyor."
+
+#. ses: rin0411_rin_0050  (Rin)
+#: 凛ルート四日目-11.ks:73
+msgctxt "page1.18"
+msgid "“…Damn. I have to get my clothes to the dry cleaner’s.”"
+msgstr "“…Lanet olsun. Kıyafetlerimi kuru temizlemeye vermem gerekecek.”"
+
+#: 凛ルート四日目-11.ks:75
+msgctxt "page1.19"
+msgid "She sniffs her coat."
+msgstr "Paltosunu kokluyor."
+
+#: 凛ルート四日目-11.ks:76
+msgctxt "page1.20"
+msgid "She didn’t touch it in particular, but her coat smells like rusted iron."
+msgstr "Özellikle bir şeye dokunmamıştı ama paltosu paslı demir gibi kokuyor."
+
+#: 凛ルート四日目-11.ks:77
+msgctxt "page1.21"
+msgid "The room was sealed."
+msgstr "Oda mühürlenmişti."
+
+#: 凛ルート四日目-11.ks:78
+msgctxt "page1.22"
+msgid "And the floor of that room was covered in blood that the people threw up."
+msgstr "Ve o odanın zemini insanların kustuğu kanla kaplıydı."
+
+#: 凛ルート四日目-11.ks:88
+msgctxt "page1.23"
+msgid "The presence behind her takes form."
+msgstr "Arkasındaki varlık şekil alıyor."
+
+#: 凛ルート四日目-11.ks:90
+msgctxt "page1.24"
+msgid "What appears behind her[line4]Tohsaka Rin, is a knight in red."
+msgstr "Arkasında[line4] Tohsaka Rin'in arkasında beliren kişi, kızıl bir şövalye."
+
+#: 凛ルート四日目-11.ks:92
+msgctxt "page1.25"
+msgid "It is Archer, who was protecting her in spirit form."
+msgstr "Ruh formunda onu koruyan Archer."
+
+#. ses: rin0411_arc_0020  (Archer)
+#: 凛ルート四日目-11.ks:97
+msgctxt "page2.0"
+msgid "“So? Are they all flowing towards the Ryuudou Temple?”"
+msgstr "“Eee? Hepsi Ryuudou Tapınağı'na doğru mu akıyor?”"
+
+#. ses: rin0411_rin_0060  (Rin)
+#: 凛ルート四日目-11.ks:99
+msgctxt "page2.1"
+msgid "“…Yeah. All the life energy is flowing towards the mountain. The coma incidents in Shinto are all that Master’s doing. I don’t know what kind of a Master it is, but such a thing is beyond human powers. If there’s anyone capable of doing it, it’d be the Servant Caster.”"
+msgstr "“…Evet. Tüm yaşam enerjisi dağa doğru akıyor. Shinto'daki koma vakalarının hepsi o Efendinin işi. Nasıl bir Efendi bilmiyorum ama böyle bir şey insan gücünün ötesinde. Bunu yapabilecek biri varsa o da Caster Hizmetkarı olur.”"
+
+#. ses: rin0411_arc_0030  (Archer)
+#: 凛ルート四日目-11.ks:101
+msgctxt "page2.2"
+msgid "“A witch at the Ryuudou Temple, huh? Then I guess we made a mistake last night.”"
+msgstr "“Ryuudou Tapınağı'nda bir cadı, ha? O zaman dün gece hata yapmışız desene.”"
+
+#. ses: rin0411_rin_0070  (Rin)
+#: 凛ルート四日目-11.ks:106
+msgctxt "page3.0"
+msgid "“Mistake…? You’re talking about how we got away from Berserker? I think that was the best possible outcome.”"
+msgstr "“Hata mı…? Berserker'dan nasıl kaçtığımızdan mı bahsediyorsun? Bence olabilecek en iyi sonuçtu.”"
+
+#. ses: rin0411_arc_0040  (Archer)
+#: 凛ルート四日目-11.ks:108
+msgctxt "page3.1"
+msgid "“Really? If Caster has such a large network, I am sure she saw our fight last night."
+msgstr "“Gerçekten mi? Caster'ın bu kadar geniş bir ağı varsa, dün geceki dövüşümüzü gördüğüne eminim."
+
+#. ses: rin0411_arc_0050  (Archer)
+#: 凛ルート四日目-11.ks:110
+msgctxt "page3.2"
+msgid "But we could not defeat Berserker, we let Saber go, and we gave away the scope of our power. What part of this is good for us?”"
+msgstr "Ama Berserker'ı yenemedik, Saber'ı elimizden kaçırdık ve gücümüzün sınırlarını belli ettik. Bunun neresi bizim için iyi?”"
+
+#: 凛ルート四日目-11.ks:112
+msgctxt "page3.3"
+msgid "He speaks sarcastically."
+msgstr "Alaycı bir şekilde konuşuyor."
+
+#: 凛ルート四日目-11.ks:113
+msgctxt "page3.4"
+msgid "But Rin does not answer him."
+msgstr "Ama Rin ona cevap vermiyor."
+
+#: 凛ルート四日目-11.ks:117
+msgctxt "page4.0"
+msgid "It’s not a mistake that she made Berserker retreat and helped Saber."
+msgstr "Berserker'ı geri çekilmeye zorlaması ve Saber'a yardım etmesi bir hata değil."
+
+#: 凛ルート四日目-11.ks:118
+msgctxt "page4.1"
+msgid "And most of all[line4]Archer has not shown the full scope of his power yet."
+msgstr "Ve her şeyden önemlisi[line4] Archer henüz gücünün tüm sınırlarını göstermedi."
+
+#: 凛ルート四日目-11.ks:120
+msgctxt "page4.2"
+msgid "Last night."
+msgstr "Dün gece."
+
+#: 凛ルート四日目-11.ks:121
+msgctxt "page4.3"
+msgid "It’s true that the “arrow” Archer fired stopped Berserker."
+msgstr "Archer'ın fırlattığı “okun” Berserker'ı durdurduğu doğru."
+
+#: 凛ルート四日目-11.ks:122
+msgctxt "page4.4"
+msgid "But Rin has yet to figure out its true identity[line4]the identity of that powerful “Noble Phantasm”."
+msgstr "Ama Rin henüz onun gerçek kimliğini[line4] o güçlü “Asil İmge”nin kimliğini çözemedi."
+
+#. ses: rin0411_arc_0060  (Archer)
+#: 凛ルート四日目-11.ks:127
+msgctxt "page5.0"
+msgid "“[line4]Rin.”"
+msgstr "“[line4]Rin.”"
+
+#: 凛ルート四日目-11.ks:129
+msgctxt "page5.1"
+msgid "…No, she knows the principle behind it."
+msgstr "…Hayır, ardındaki prensibi biliyor."
+
+#: 凛ルート四日目-11.ks:130
+msgctxt "page5.2"
+msgid "That was just a bomb."
+msgstr "O sadece bir bombaydı."
+
+#: 凛ルート四日目-11.ks:131
+msgctxt "page5.3"
+msgid "He just exploded the bomb called the “Noble Phantasm” in front of his enemy."
+msgstr "“Asil İmge” denen bombayı düşmanının önünde patlattı."
+
+#: 凛ルート四日目-11.ks:132
+msgctxt "page5.4"
+msgid "It does not need to be said how extraordinary that was."
+msgstr "Bunun ne kadar olağanüstü olduğunu söylemeye bile gerek yok."
+
+#: 凛ルート四日目-11.ks:133
+msgctxt "page5.5"
+msgid "That was a one-time explosion of magical energy, using the strongest phantasm possible."
+msgstr "Mümkün olan en güçlü imgeyi kullanarak yapılan, tek seferlik bir büyü enerjisi patlamasıydı."
+
+#: 凛ルート四日目-11.ks:135
+msgctxt "page5.6"
+msgid "[line4]Broken Phantasm."
+msgstr "[line4]Kırık İmge."
+
+#: 凛ルート四日目-11.ks:136
+msgctxt "page5.7"
+msgid "That is the name of the Noble Phantasm this knight in red possesses."
+msgstr "Bu kızıl şövalyenin sahip olduğu Asil İmgenin adı bu."
+
+#. ses: rin0411_arc_0070  (Archer)
+#: 凛ルート四日目-11.ks:141
+msgctxt "page6.0"
+msgid "“[line4]Rin.”"
+msgstr "“[line4]Rin.”"
+
+#: 凛ルート四日目-11.ks:143
+msgctxt "page6.1"
+msgid "…But it is too strange."
+msgstr "…Ama bu çok tuhaf."
+
+#: 凛ルート四日目-11.ks:144
+msgctxt "page6.2"
+msgid "A Servant only wields one Noble Phantasm, and it is a part of them that they had for their whole life. What hero can possibly destroy such a thing freely?"
+msgstr "Bir Hizmetkar yalnızca tek bir Asil İmge kullanır ve bu, tüm hayatları boyunca sahip oldukları bir parçalarıdır. Hangi kahraman böyle bir şeyi keyfince yok edebilir ki?"
+
+#. ses: rin0411_arc_0080  (Archer)
+#: 凛ルート四日目-11.ks:149
+msgctxt "page7.0"
+msgid "“[line4]Rin.”"
+msgstr "“[line4]Rin.”"
+
+#: 凛ルート四日目-11.ks:151
+msgctxt "page7.1"
+msgid "It’s not easy to fix a destroyed Noble Phantasm."
+msgstr "Yok edilmiş bir Asil İmgeyi onarmak kolay değildir."
+
+#: 凛ルート四日目-11.ks:152
+msgctxt "page7.2"
+msgid "It’s like committing suicide for a Servant to destroy his Noble Phantasm."
+msgstr "Bir Hizmetkarın Asil İmgesini yok etmesi intihar etmek gibidir."
+
+#. ses: rin0411_arc_0090  (Archer)
+#: 凛ルート四日目-11.ks:157
+msgctxt "page8.0"
+msgid "“[line4]Rin.”"
+msgstr "“[line4]Rin.”"
+
+#: 凛ルート四日目-11.ks:159
+msgctxt "page8.1"
+msgid "In other words, Archer abandoned his strongest weapon when he still had six more enemies he needed to defeat."
+msgstr "Başka bir deyişle Archer, yenmesi gereken altı düşmanı daha varken en güçlü silahından vazgeçti."
+
+#: 凛ルート四日目-11.ks:160
+msgctxt "page8.2"
+msgid "No, first of all, he destroyed the proof of his heroism under his own will. It’s so crazy that other Servants would faint from shock if they would find out about this[line3]"
+msgstr "Hayır, her şeyden önce kahramanlığının kanıtını kendi iradesiyle yok etti. Bu o kadar delice ki diğer Hizmetkarlar bunu öğrense şoktan bayılırlardı[line3]"
+
+#. ses: rin0411_arc_0100  (Archer)
+#: 凛ルート四日目-11.ks:165
+msgctxt "page9.0"
+msgid "“Rin[line3]!”"
+msgstr "“Rin[line3]!”"
+
+#. ses: rin0411_rin_0080  (Rin)
+#: 凛ルート四日目-11.ks:167
+msgctxt "page9.1"
+msgid "“Oh, what? Sorry, I wasn’t listening.”"
+msgstr "“Ah, ne? Pardon, dinlemiyordum.”"
+
+#. ses: rin0411_arc_0110  (Archer)
+#: 凛ルート四日目-11.ks:169
+msgctxt "page9.2"
+msgid "“…… I asked you what we were going to do now. You must be tired from the previous battle, so we should go back and rest.”"
+msgstr "“…… Şimdi ne yapacağımızı sordum. Az önceki savaştan yorulmuş olmalısın, o yüzden geri dönüp dinlenmeliyiz.”"
+
+#: 凛ルート四日目-11.ks:170
+msgctxt "page9.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-11.ks:171
+msgctxt "page9.4"
+msgid "Rin clenches her fist at Archer’s words."
+msgstr "Rin, Archer'ın sözleri üzerine yumruğunu sıkıyor."
+
+#: 凛ルート四日目-11.ks:176
+msgctxt "page10.0"
+msgid "The previous battle…"
+msgstr "Az önceki savaş…"
+
+#: 凛ルート四日目-11.ks:177
+msgctxt "page10.1"
+msgid "Bone Golems that were swarming in the hallway."
+msgstr "Koridorda kaynayan Kemik Golemler."
+
+#: 凛ルート四日目-11.ks:178
+msgctxt "page10.2"
+msgid "She defeated them all by herself."
+msgstr "Hepsini tek başına yendi."
+
+#: 凛ルート四日目-11.ks:182
+msgctxt "page11.0"
+msgid "She did not need Archer’s help, nor did she want it."
+msgstr "Archer'ın yardımına ihtiyacı yoktu, istememişti de."
+
+#: 凛ルート四日目-11.ks:183
+msgctxt "page11.1"
+msgid "Most of all[line4]she felt anger towards the enemy who was breaking the magi’s rule of not involving innocent people."
+msgstr "Her şeyden çok[line4] masum insanları işe karıştırmama kuralını çiğneyen düşmana karşı öfke duyuyordu."
+
+#: 凛ルート四日目-11.ks:185
+msgctxt "page11.2"
+msgid "That’s why she destroyed them."
+msgstr "Bu yüzden onları yok etti."
+
+#: 凛ルート四日目-11.ks:186
+msgctxt "page11.3"
+msgid "She mercilessly eliminated every one of them."
+msgstr "Her birini acımasızca ortadan kaldırdı."
+
+#: 凛ルート四日目-11.ks:187
+msgctxt "page11.4"
+msgid "…She did not show any sympathy, even if those bones could have been a living person just hours ago."
+msgstr "…O kemikler sadece birkaç saat önce yaşayan bir insan olabilse bile hiç merhamet göstermedi."
+
+#: 凛ルート四日目-11.ks:191
+msgctxt "page12.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-11.ks:193
+msgctxt "page12.1"
+msgid "She did not suffer any wounds from the battle."
+msgstr "Savaştan hiçbir yara almadı."
+
+#: 凛ルート四日目-11.ks:194
+msgctxt "page12.2"
+msgid "Except one."
+msgstr "Biri hariç."
+
+#: 凛ルート四日目-11.ks:195
+msgctxt "page12.3"
+msgid "Since she fought while suppressing her nausea, she cut her lip from biting down on it."
+msgstr "Mide bulantısını bastırarak dövüştüğü için dudağını ısırmaktan kanattı."
+
+#. ses: rin0411_rin_0090  (Rin)
+#: 凛ルート四日目-11.ks:200
+msgctxt "page13.0"
+msgid "“[line3]We’re going after Caster. You can still feel her presence, right? We’ll finish this off before she can run to the Ryuudou Temple.”"
+msgstr "“[line3]Caster'ın peşine düşüyoruz. Hala varlığını hissedebiliyorsun, değil mi? Ryuudou Tapınağı'na kaçamadan bu işi bitireceğiz.”"
+
+#. ses: rin0411_arc_0120  (Archer)
+#: 凛ルート四日目-11.ks:202
+msgctxt "page13.1"
+msgid "“What? I’m surprised. I thought it was your principle not to do anything impossible.”"
+msgstr "“Ne? Şaşırdım. İmkansız hiçbir şeyi yapmamak senin prensibin sanıyordum.”"
+
+#. ses: rin0411_rin_0100  (Rin)
+#: 凛ルート四日目-11.ks:204
+msgctxt "page13.2"
+msgid "“…Yeah. I don’t do anything that I see as impossible."
+msgstr "“…Evet. İmkansız gördüğüm hiçbir şeyi yapmam."
+
+#. ses: rin0411_rin_0110  (Rin)
+#: 凛ルート四日目-11.ks:206
+msgctxt "page13.3"
+msgid "But this is different, right? I’m sure we’ll find some clue if we hurry, and most of all[line4]”"
+msgstr "Ama bu farklı, değil mi? Acele edersek kesin bir ipucu buluruz ve her şeyden önemlisi[line4]”"
+
+#. ses: rin0411_arc_0130  (Archer)
+#: 凛ルート四日目-11.ks:211
+msgctxt "page14.0"
+msgid "“[line4]You have to start the fight, huh?"
+msgstr "“[line4]Savaşı başlatman gerekiyor, ha?"
+
+#. ses: rin0411_arc_0140  (Archer)
+#: 凛ルート四日目-11.ks:213
+msgctxt "page14.1"
+msgid "Man. You’re letting the easy enemies run loose while going after the most difficult enemy?”"
+msgstr "Yahu. En zorlu düşmanın peşinden giderken kolay düşmanları serbest mi bırakıyorsun?”"
+
+#. ses: rin0411_rin_0120  (Rin)
+#: 凛ルート四日目-11.ks:215
+msgctxt "page14.2"
+msgid "“…Hey now. We can let Saber be. We can finish them off any time, so we don’t have to worry about them."
+msgstr "“…Hey, bir dakika. Saber'ı şimdilik bırakabiliriz. İşlerini her zaman bitirebiliriz, o yüzden onlar için endişelenmemize gerek yok."
+
+#. ses: rin0411_rin_0130  (Rin)
+#: 凛ルート四日目-11.ks:217
+msgctxt "page14.3"
+msgid "We don’t have to go out of our way if they’re not going to do anything. I’m going to let them go as long as they hide away in their house.”"
+msgstr "Hiçbir şey yapmayacaklarsa özellikle üstlerine gitmemize gerek yok. Evlerinde saklandıkları sürece onları rahat bırakacağım.”"
+
+#. ses: rin0411_arc_0150  (Archer)
+#: 凛ルート四日目-11.ks:222
+msgctxt "page15.0"
+msgid "“…Hm. So will it be a different story if that Master is in front of you? For example, if Emiya Shirou shows up in front of you without a care that he’s a Master…”"
+msgstr "“…Hm. Peki o Efendi tam karşında belirirse durum değişir mi? Mesela, Emiya Shirou bir Efendi olduğunu hiç umursamadan karşına çıkarsa…”"
+
+#: 凛ルート四日目-11.ks:224
+msgctxt "page15.1"
+msgid "His words are meant to test her."
+msgstr "Sözleri onu sınamak için."
+
+#: 凛ルート四日目-11.ks:225
+msgctxt "page15.2"
+msgid "Looking down at the night town…"
+msgstr "Gece vakti kasabaya bakarak…"
+
+#. ses: rin0411_rin_0140  (Rin)
+#: 凛ルート四日目-11.ks:228
+msgctxt "page15.3"
+msgid "“[line3]I’ll kill him."
+msgstr "“[line3]Onu öldürürüm."
+
+#. ses: rin0411_rin_0150  (Rin)
+#: 凛ルート四日目-11.ks:230
+msgctxt "page15.4"
+msgid "I have no kindness to give to someone who wouldn’t understand such a simple fact.”"
+msgstr "Bu kadar basit bir gerçeği anlayamayan birine gösterecek merhametim yok.”"
+
+#: 凛ルート四日目-11.ks:232
+msgctxt "page15.5"
+msgid "Tohsaka Rin answers as if convincing herself."
+msgstr "Tohsaka Rin, kendi kendini ikna edercesine cevap veriyor."
+

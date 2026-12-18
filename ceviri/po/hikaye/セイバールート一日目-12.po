@@ -1,0 +1,37 @@
+# Fate/stay night Realta Nua - セイバールート一日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート一日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート一日目-12.ks:12
+msgctxt "page0.0"
+msgid "[line3]Yeah."
+msgstr "[line3]Evet."
+
+#: セイバールート一日目-12.ks:13
+msgctxt "page0.1"
+msgid "I’ll take a brief break in preparation for the training tonight."
+msgstr "Bu geceki antrenman için kısa bir mola vereceğim."
+
+#. ses: sav0112_shi_0000  (Shirou)
+#: セイバールート一日目-12.ks:17
+msgctxt "page1.0"
+msgid "“The bath’s ready and I can ask Fuji-nee to take Sakura home.”"
+msgstr "“Banyo hazır ve Fuji-nee'den Sakura'yı eve bırakmasını isteyebilirim.”"
+
+#: セイバールート一日目-12.ks:18
+msgctxt "page1.1"
+msgid "Now that I’ve decided that, let’s do things efficiently."
+msgstr "Madem karar verdim, işleri verimli yapalım."
+
+#: セイバールート一日目-12.ks:19
+msgctxt "page1.2"
+msgid "First, I’ll wake up Fuji-nee who’s asleep in the living room. Then, I’ll thank Sakura for dinner, see them both off, and take a bath[line3]"
+msgstr "Önce oturma odasında uyuyan Fuji-nee'yi uyandıracağım. Sonra Sakura'ya yemek için teşekkür edip ikisini de yolcu edeceğim ve banyo yapacağım[line3]"
+

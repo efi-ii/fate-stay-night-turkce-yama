@@ -1,0 +1,256 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-12.ks:28
+msgctxt "page0.0"
+msgid "A high-pitched sound rings out."
+msgstr "Tiz bir ses yankılanıyor."
+
+#: 桜ルート五日目-12.ks:29
+msgctxt "page0.1"
+msgid "The brilliant moonlight glints off the drawn sword as it clatters to the stairs."
+msgstr "Çekilmiş kılıcın üzerinde parlayan ay ışığı, kılıç merdivene düşüp tangırdarken titreşiyor."
+
+#. ses: sak0512_koj_0000  (koj)
+#: 桜ルート五日目-12.ks:32
+msgctxt "page0.2"
+msgid "“[line8]Hah.”"
+msgstr "“[line8]Hah.”"
+
+#: 桜ルート五日目-12.ks:34
+msgctxt "page0.3"
+msgid "Blood is on his lips."
+msgstr "Dudaklarında kan var."
+
+#: 桜ルート五日目-12.ks:35
+msgctxt "page0.4"
+msgid "The man on his knees on the stone steps bids his longsword goodbye as it falls away."
+msgstr "Taş basamaklarda diz çökmüş adam, düşen uzun kılıcına veda ediyor."
+
+#: 桜ルート五日目-12.ks:52
+msgctxt "page1.0"
+msgid "[if exp=sf.gmature]His arms are the next to fall.[else]He would not pick up that sword again.[endif]"
+msgstr "[if exp=sf.gmature]Sıradaki düşecek olan kolları.[else]O kılıcı bir daha eline almayacak.[endif]"
+
+#: 桜ルート五日目-12.ks:53
+msgctxt "page1.1"
+msgid "Wet with blood, the elegantly-patterned fabric of his battlecoat looks like a giant red flower."
+msgstr "Kana bulanmış savaş giysisinin zarif desenli kumaşı kocaman kırmızı bir çiçeğe benziyor."
+
+#. ses: sak0512_koj_0010  (koj)
+#: 桜ルート五日目-12.ks:58
+msgctxt "page2.0"
+msgid "“[line4]My. I did not think you were of the serpent’s kind.”"
+msgstr "“[line4]Vay. Yılan soyundan olduğunu düşünmemiştim.”"
+
+#: 桜ルート五日目-12.ks:60
+msgctxt "page2.1"
+msgid "In steep contrast to his bloody body, his lips are white."
+msgstr "Kanlı bedenine tam zıt olarak dudakları bembeyaz."
+
+#: 桜ルート五日目-12.ks:61
+msgctxt "page2.2"
+msgid "[if exp=sf.gmature]Neither breath nor blood[else]No breath[endif] passes his throat now."
+msgstr "Boğazından artık [if exp=sf.gmature]ne nefes ne de kan[else]nefes[endif] geçmiyor."
+
+#: 桜ルート五日目-12.ks:62
+msgctxt "page2.3"
+msgid "Sasaki Kojirou’s internal organs no longer serve their original purpose."
+msgstr "Sasaki Kojirou'nun iç organları artık asıl işlevlerini yerine getirmiyor."
+
+#: 桜ルート五日目-12.ks:66
+msgctxt "page3.0"
+msgid "The mountain gate is quiet."
+msgstr "Dağ kapısı sessiz."
+
+#: 桜ルート五日目-12.ks:67
+msgctxt "page3.1"
+msgid "The Servant that guarded the place,"
+msgstr "Burayı koruyan Hizmetkar,"
+
+#: 桜ルート五日目-12.ks:68
+msgctxt "page3.2"
+msgid "the shadow that appeared…"
+msgstr "beliren gölge…"
+
+#: 桜ルート五日目-12.ks:69
+msgctxt "page3.3"
+msgid "Neither of them move."
+msgstr "İkisi de kıpırdamıyor."
+
+#: 桜ルート五日目-12.ks:71
+msgctxt "page3.4"
+msgid "[line3]The battle has already ended."
+msgstr "[line3]Savaş çoktan bitti."
+
+#: 桜ルート五日目-12.ks:73
+msgctxt "page3.5"
+msgid "Assassin was defeated by “someone” who came up the stone steps."
+msgstr "Assassin, taş basamakları çıkan “biri” tarafından yenildi."
+
+#: 桜ルート五日目-12.ks:74
+msgctxt "page3.6"
+msgid "He had no time to identify the intruder as an enemy, let alone cross swords."
+msgstr "Kılıç çatışmak şöyle dursun, davetsiz misafiri düşman olarak tanımlayacak vakti bile olmadı."
+
+#: 桜ルート五日目-12.ks:75
+msgctxt "page3.7"
+msgid "This “someone” was on a different level to begin with."
+msgstr "Bu “biri” en baştan farklı bir seviyedeydi."
+
+#: 桜ルート五日目-12.ks:80
+msgctxt "page4.0"
+msgid "Assassin’s body bursts open."
+msgstr "Assassin'in bedeni patlayarak açılıyor."
+
+#: 桜ルート五日目-12.ks:81
+msgctxt "page4.1"
+msgid "Torn[if exp=sf.gmature], mutilated,[endif] and weaponless, he cannot even take his own life."
+msgstr "Yırtılmış[if exp=sf.gmature], parçalanmış,[endif] ve silahsız, kendi canına bile kıyamıyor."
+
+#: 桜ルート五日目-12.ks:82
+msgctxt "page4.2"
+msgid "The shadow approaches."
+msgstr "Gölge yaklaşıyor."
+
+#: 桜ルート五日目-12.ks:83
+msgctxt "page4.3"
+msgid "It strokes Assassin’s cheek with a scornful cherishing gesture."
+msgstr "Küçümseyici bir sevgi hareketiyle Assassin'in yanağını okşuyor."
+
+#: 桜ルート五日目-12.ks:106
+msgctxt "page5.0"
+msgid "A [if exp=sf.gmature]deformed[else]grotesque[endif], spider-like hand comes out of his stomach."
+msgstr "Karnından [if exp=sf.gmature]biçimsiz[else]grotesk[endif], örümceğe benzer bir el çıkıyor."
+
+#: 桜ルート五日目-12.ks:107
+msgctxt "page5.1"
+msgid "His bones crack."
+msgstr "Kemikleri çatırdıyor."
+
+#: 桜ルート五日目-12.ks:108
+msgctxt "page5.2"
+msgid "His flesh rips apart."
+msgstr "Eti parçalanıyor."
+
+#: 桜ルート五日目-12.ks:110
+msgctxt "page5.3"
+msgid "It feels as if his organs are turning into someone else’s."
+msgstr "İç organları başkasının organlarına dönüşüyormuş gibi hissettiriyor."
+
+#. ses: sak0512_koj_0020  (koj)
+#: 桜ルート五日目-12.ks:115
+msgctxt "page6.0"
+msgid "“Guh[line3]!”"
+msgstr "“Guh—!”"
+
+#: 桜ルート五日目-12.ks:116
+msgctxt "page6.1"
+msgid "Assassin suppresses the regurgitating blood."
+msgstr "Assassin, geri gelen kanı bastırıyor."
+
+#: 桜ルート五日目-12.ks:117
+msgctxt "page6.2"
+msgid "The swordsman swallows it and smiles with his pale lips."
+msgstr "Kılıç ustası onu yutup soluk dudaklarıyla gülümsüyor."
+
+#. ses: sak0512_koj_0030  (koj)
+#: 桜ルート五日目-12.ks:122
+msgctxt "page7.0"
+msgid "“…Very well, do as you wish. After all, this is coming out of me. I’m sure it is nothing noble[line4]”"
+msgstr "“…Pekâlâ, istediğini yap. Sonuçta bu benden çıkıyor. Eminim soylu bir şey değil[line4]”"
+
+#: 桜ルート五日目-12.ks:124
+msgctxt "page7.1"
+msgid "He smiles, even though he is denied an honorable death."
+msgstr "Onurlu bir ölüm reddedilse de gülümsüyor."
+
+#: 桜ルート五日目-12.ks:125
+msgctxt "page7.2"
+msgid "If one talks about a grand spectacle…"
+msgstr "Büyük bir gösteriden söz edilecekse…"
+
+#: 桜ルート五日目-12.ks:126
+msgctxt "page7.3"
+msgid "His smile is grander than the spawning of this abomination."
+msgstr "Gülümsemesi bu iğrençliğin doğuşundan daha görkemli."
+
+#: 桜ルート五日目-12.ks:143
+msgctxt "page8.0"
+msgid "And thus, it is summoned."
+msgstr "Ve böylece çağrılıyor."
+
+#: 桜ルート五日目-12.ks:144
+msgctxt "page8.1"
+msgid "Taking the false Servant’s flesh as its own, the true Assassin enters our world."
+msgstr "Sahte Hizmetkarın etini kendine mal eden gerçek Assassin dünyamıza giriyor."
+
+#. ses: sak0512_has_0000  (Hassan)
+#: 桜ルート五日目-12.ks:147
+msgctxt "page8.2"
+msgid "“Ki[line4]Kiki, kikikikiki[line8]”"
+msgstr "“Ki[line4]Kiki, kikikikiki[line8]”"
+
+#: 桜ルート五日目-12.ks:149
+msgctxt "page8.3"
+msgid "His first cries sound like those of an insect."
+msgstr "İlk çığlıkları bir böceğinkine benziyor."
+
+#: 桜ルート五日目-12.ks:150
+msgctxt "page8.4"
+msgid "[if exp=sf.gmature]The black insect that crawled from the swordsman’s stomach devours the body that was his own nursery.[else]The worm that crawled from within the swordsman devours his own nursery.[endif]"
+msgstr "[if exp=sf.gmature]Kılıç ustasının karnından sürünerek çıkan kara böcek, kendi yuvası olan bedeni yiyip bitiriyor.[else]Kılıç ustasının içinden sürünerek çıkan kurt, kendi yuvasını yiyip bitiriyor.[endif]"
+
+#: 桜ルート五日目-12.ks:154
+msgctxt "page9.0"
+msgid "He giggles while tearing[if exp=sf.gmature] the flesh apart[endif]."
+msgstr "Parçalarken kıkırdıyor[if exp=sf.gmature], eti yırtarak[endif]."
+
+#: 桜ルート五日目-12.ks:156
+msgctxt "page9.1"
+msgid "He laughs while crunching[if exp=sf.gmature] on the bones[endif]."
+msgstr "Çiğnerken gülüyor[if exp=sf.gmature], kemikleri kıtırdatarak[endif]."
+
+#: 桜ルート五日目-12.ks:158
+msgctxt "page9.2"
+msgid "Every time he does so, the insect becomes more like a man, and the empty brain acquires human wisdom."
+msgstr "Her seferinde böcek biraz daha insana benziyor ve boş beyin insani bilgelik ediniyor."
+
+#: 桜ルート五日目-12.ks:160
+msgctxt "page9.3"
+msgid "And after a while…"
+msgstr "Ve bir süre sonra…"
+
+#: 桜ルート五日目-12.ks:161
+msgctxt "page9.4"
+msgid "He has finished sipping every last [if exp=sf.gmature]bit of the blood[else]drop[endif] and blesses the birth of his own self, the “assassin”."
+msgstr "[if exp=sf.gmature]Kanın son damlasına[else]Son damlaya[endif] kadar yudumlamayı bitirip kendi doğumunu, “suikastçı” olan kendisini kutsuyor."
+
+#: 桜ルート五日目-12.ks:165
+msgctxt "page10.0"
+msgid "The only ones to witness are the chorus of insects and the shining moonlight."
+msgstr "Tanık olanlar yalnızca böceklerin korosu ve parlayan ay ışığı."
+
+#: 桜ルート五日目-12.ks:166
+msgctxt "page10.1"
+msgid "The high-pitched birth cry melts into the darkness."
+msgstr "Tiz doğum çığlığı karanlığa karışıyor."
+
+#: 桜ルート五日目-12.ks:181
+msgctxt "page11.0"
+msgid "[line4][indent]An ominous moon."
+msgstr "[line4][indent]Uğursuz bir ay."
+
+#: 桜ルート五日目-12.ks:182
+msgctxt "page11.1"
+msgid "A white skull laughs under the black-burned sky."
+msgstr "Kara yanmış gökyüzünün altında beyaz bir kafatası gülüyor."
+

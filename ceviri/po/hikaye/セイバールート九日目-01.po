@@ -1,0 +1,216 @@
+# Fate/stay night Realta Nua - セイバールート九日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート九日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート九日目-01.ks:9
+msgctxt "page0.0"
+msgid "[line2]Let’s go and get Tohsaka."
+msgstr "[line2]Gidip Tohsaka’yı alalım."
+
+#: セイバールート九日目-01.ks:12
+msgctxt "page0.1"
+msgid "I shouldn’t break any more lamps."
+msgstr "Bir lamba daha kırmamalıyım."
+
+#: セイバールート九日目-01.ks:13
+msgctxt "page0.2"
+msgid "…Well, I don’t think that’s much of an excuse for someone that already broke forty lamps…"
+msgstr "…Neyse, kırk lamba kırmış biri için pek de bir bahane sayılmaz bu…"
+
+#. ses: sav0901_shi_0000  (Shirou)
+#: セイバールート九日目-01.ks:22
+msgctxt "page1.0"
+msgid "“Hey Tohsaka…”"
+msgstr "“Hey Tohsaka…”"
+
+#: セイバールート九日目-01.ks:24
+msgctxt "page1.1"
+msgid "There’s no reply even when I call out."
+msgstr "Seslensem de cevap yok."
+
+#: セイバールート九日目-01.ks:25
+msgctxt "page1.2"
+msgid "…That’s weird, maybe she’s not in the house."
+msgstr "…Tuhaf, belki evde değildir."
+
+#: セイバールート九日目-01.ks:26
+msgctxt "page1.3"
+msgid "The only other place Tohsaka could be is[line2]"
+msgstr "Tohsaka’nın bulunabileceği tek yer[line2]"
+
+#. ses: sav0901_shi_0010  (Shirou)
+#: セイバールート九日目-01.ks:34
+msgctxt "page2.0"
+msgid "“…There’s someone in the shed.”"
+msgstr "“…Depoda biri var.”"
+
+#: セイバールート九日目-01.ks:35
+msgctxt "page2.1"
+msgid "It seems Saber and Tohsaka are inside, talking."
+msgstr "Görünüşe göre Saber ve Tohsaka içeride konuşuyor."
+
+#. ses: sav0901_shi_0020  (Shirou)
+#: セイバールート九日目-01.ks:38
+msgctxt "page2.2"
+msgid "“Hey, Tohsa[line2]”"
+msgstr "“Hey, Tohsa[line2]”"
+
+#: セイバールート九日目-01.ks:40
+msgctxt "page2.3"
+msgid "As I raise my hand to call out to her…"
+msgstr "Ona seslenmek için elimi kaldırırken…"
+
+#: セイバールート九日目-01.ks:49
+msgctxt "page3.0"
+msgid "I feel a chill run through me."
+msgstr "Bir ürperti beni sarıyor."
+
+#: セイバールート九日目-01.ks:50
+msgctxt "page3.1"
+msgid "…I think it was a wave of Tohsaka’s magical energy filled with enmity, that came flowing out from the shed."
+msgstr "…Depodan akıp gelen şeyin, düşmanlıkla dolu bir Tohsaka büyü enerjisi dalgası olduğunu düşünüyorum."
+
+#. ses: sav0901_shi_0030  (Shirou)
+#: セイバールート九日目-01.ks:55
+msgctxt "page4.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート九日目-01.ks:56
+msgctxt "page4.1"
+msgid "The voice that was calling out to her stops."
+msgstr "Ona seslenen ses duruyor."
+
+#: セイバールート九日目-01.ks:57
+msgctxt "page4.2"
+msgid "…It seems Tohsaka is so irritated that I can feel it from way over here."
+msgstr "…Tohsaka o kadar sinirli ki ta buradan hissedebiliyorum."
+
+#. ses: sav0901_twk_0000  (twk)
+#: セイバールート九日目-01.ks:62
+msgctxt "page5.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート九日目-01.ks:64
+msgctxt "page5.1"
+msgid "Their conversation can be heard."
+msgstr "Konuşmaları duyuluyor."
+
+#: セイバールート九日目-01.ks:65
+msgctxt "page5.2"
+msgid "Without realizing it, I’m eavesdropping on them."
+msgstr "Farkında olmadan onları gizlice dinliyorum."
+
+#. ses: sav0901_rin_0000  (Rin)
+#: セイバールート九日目-01.ks:69
+msgctxt "page6.0"
+msgid "“[line2]Just who is he?”"
+msgstr "“[line2]Bu da kim böyle?”"
+
+#: セイバールート九日目-01.ks:71
+msgctxt "page6.1"
+msgid "Tohsaka murmurs in a tone that could be angry or horrified."
+msgstr "Tohsaka öfkeli ya da dehşete düşmüş olabilecek bir tonla mırıldanıyor."
+
+#: セイバールート九日目-01.ks:72
+msgctxt "page6.2"
+msgid "Saber is standing silently behind her."
+msgstr "Saber arkasında sessizce duruyor."
+
+#. ses: sav0901_rin_0010  (Rin)
+#: セイバールート九日目-01.ks:76
+msgctxt "page7.0"
+msgid "“I can’t believe it. Saber, you knew about this…?”"
+msgstr "“İnanamıyorum. Saber, sen bunu biliyor muydun…?”"
+
+#. ses: sav0901_sav_0000  (sav)
+#: セイバールート九日目-01.ks:78
+msgctxt "page7.1"
+msgid "“…No, I did not know. I am a knight, not a magus. There was only an odd feeling here, so I do not understand the situation as well as you do.”"
+msgstr "“…Hayır, bilmiyordum. Ben bir şövalyeyim, büyücü değil. Burada yalnızca garip bir his vardı, bu yüzden durumu senin kadar iyi anlamıyorum.”"
+
+#. ses: sav0901_rin_0020  (Rin)
+#: セイバールート九日目-01.ks:82
+msgctxt "page8.0"
+msgid "“[line2]I see. Then I’ll tell you. He’s not a magus at all.”"
+msgstr "“[line2]Anlıyorum. O zaman söyleyeyim. O hiç de büyücü değil.”"
+
+#: セイバールート九日目-01.ks:86
+msgctxt "page8.1"
+msgid "In a voice filled even with hatred,"
+msgstr "Nefretle bile dolu bir sesle,"
+
+#: セイバールート九日目-01.ks:87
+msgctxt "page8.2"
+msgid "Tohsaka spits those words out."
+msgstr "Tohsaka o sözleri tükürürcesine söylüyor."
+
+#. ses: sav0901_sav_0010  (sav)
+#: セイバールート九日目-01.ks:92
+msgctxt "page9.0"
+msgid "“…Rin. What does that mean?”"
+msgstr "“…Rin. Bu ne demek?”"
+
+#. ses: sav0901_rin_0030  (Rin)
+#: セイバールート九日目-01.ks:94
+msgctxt "page9.1"
+msgid "“Just like it sounds."
+msgstr "“Tam olarak kulağa geldiği gibi."
+
+#. ses: sav0901_rin_0040  (Rin)
+#: セイバールート九日目-01.ks:96
+msgctxt "page9.2"
+msgid "Magic is an equivalent exchange after all. No matter what kind of magic it is, it can only bring what’s elsewhere here to use it.”"
+msgstr "Büyü sonuçta eşdeğer bir takastır. Ne tür bir büyü olursa olsun, ancak başka bir yerde bulunanı buraya getirip kullanabilir.”"
+
+#. ses: sav0901_rin_0050  (Rin)
+#: セイバールート九日目-01.ks:100
+msgctxt "page10.0"
+msgid "“…But this is different. He’s bringing something that comes from nowhere. He’s forming something that should not exist here."
+msgstr "“…Ama bu farklı. O hiçbir yerden gelmeyen bir şeyi getiriyor. Burada olmaması gereken bir şeyi şekillendiriyor."
+
+#. ses: sav0901_rin_0060  (Rin)
+#: セイバールート九日目-01.ks:102
+msgctxt "page10.1"
+msgid "That can only be a concept that violates reality."
+msgstr "Bu ancak gerçekliği ihlal eden bir kavram olabilir."
+
+#. ses: sav0901_rin_0070  (Rin)
+#: セイバールート九日目-01.ks:104
+msgctxt "page10.2"
+msgid "His magic is probably a deteriorated version of that one magic.”"
+msgstr "Onun büyüsü büyük ihtimalle o büyünün yozlaşmış bir versiyonu.”"
+
+#: セイバールート九日目-01.ks:107
+msgctxt "page11.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート九日目-01.ks:109
+msgctxt "page11.1"
+msgid "I don’t understand what Tohsaka is talking about."
+msgstr "Tohsaka’nın neden bahsettiğini anlamıyorum."
+
+#: セイバールート九日目-01.ks:110
+msgctxt "page11.2"
+msgid "But this is something that I should not be listening to."
+msgstr "Ama bu dinlememem gereken bir şey."
+
+#: セイバールート九日目-01.ks:113
+msgctxt "page11.3"
+msgid "…I get away from the shed."
+msgstr "…Depodan uzaklaşıyorum."
+
+#: セイバールート九日目-01.ks:114
+msgctxt "page11.4"
+msgid "I’ll be lying to Tohsaka, but I should return to the room and pretend I was waiting for her return[line2]"
+msgstr "Tohsaka’ya yalan söylemiş olacağım ama odaya dönüp onun dönüşünü bekliyormuş gibi yapmalıyım[line2]"
+

@@ -1,0 +1,322 @@
+# Fate/stay night Realta Nua - セイバールート五日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート五日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート五日目-09.ks:9
+msgctxt "page0.0"
+msgid "That guy[line3]"
+msgstr "O herif[line3]"
+
+#: セイバールート五日目-09.ks:16
+msgctxt "page0.1"
+msgid "I’ll ask about the first Servant I encountered, Lancer."
+msgstr "Karşılaştığım ilk Hizmetkar olan Lancer’ı soracağım."
+
+#: セイバールート五日目-09.ks:17
+msgctxt "page0.2"
+msgid "Saber fought with him, and it seems like she realized who he was."
+msgstr "Saber onunla dövüştü ve kim olduğunu anlamış gibi görünüyor."
+
+#. ses: sav0509_shi_0000  (Shirou)
+#: セイバールート五日目-09.ks:26
+msgctxt "page1.0"
+msgid "“Hey Saber. About Lancer… do you know who he is?”"
+msgstr "“Hey Saber. Lancer hakkında… kim olduğunu biliyor musun?”"
+
+#. ses: sav0509_sav_0000  (sav)
+#: セイバールート五日目-09.ks:29
+msgctxt "page1.1"
+msgid "“Huh? Lancer?”"
+msgstr "“Ha? Lancer mı?”"
+
+#. ses: sav0509_shi_0010  (Shirou)
+#: セイバールート五日目-09.ks:33
+msgctxt "page2.0"
+msgid "“Yeah. You were saying something when you chased him out. About Ireland or something."
+msgstr "“Evet. Onu kovalarken bir şeyler söylüyordun. İrlanda falan."
+
+#. ses: sav0509_shi_0020  (Shirou)
+#: セイバールート五日目-09.ks:35
+msgctxt "page2.1"
+msgid "So I thought you might have discovered his identity.”"
+msgstr "O yüzden kimliğini keşfetmiş olabileceğini düşündüm.”"
+
+#. ses: sav0509_sav_0010  (sav)
+#: セイバールート五日目-09.ks:40
+msgctxt "page3.0"
+msgid "“Oh, I see your point now. …I’m surprised, I did not think you would be interested in knowing the other Servants’ true identities.”"
+msgstr "“Ah, şimdi anladım. …Şaşırdım, diğer Hizmetkarların gerçek kimliklerini bilmekle ilgileneceğini düşünmemiştim.”"
+
+#. ses: sav0509_shi_0030  (Shirou)
+#: セイバールート五日目-09.ks:42
+msgctxt "page3.1"
+msgid "“I heard you have to know about them. …But why do you look so happy about it, Saber?”"
+msgstr "“Bilmem gerektiğini duydum. …Ama bundan neden bu kadar memnun görünüyorsun, Saber?”"
+
+#. ses: sav0509_sav_0020  (sav)
+#: セイバールート五日目-09.ks:47
+msgctxt "page4.0"
+msgid "“Because you are showing the will to fight. We can come up with strategies against a Servant whose true identity we know. It is an appropriate battle tactic to first bring down the ones whose weaknesses are known.”"
+msgstr "“Çünkü savaşma iradesi gösteriyorsun. Gerçek kimliğini bildiğimiz bir Hizmetkara karşı stratejiler geliştirebiliriz. Önce zayıf noktaları bilinenleri alt etmek uygun bir savaş taktiğidir.”"
+
+#. ses: sav0509_shi_0040  (Shirou)
+#: セイバールート五日目-09.ks:52
+msgctxt "page5.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: セイバールート五日目-09.ks:53
+msgctxt "page5.1"
+msgid "I have no intention of going out to fight someone who isn’t attacking me, but it’d only end the conversation if I said that now."
+msgstr "Bana saldırmayan birini bulmak için dışarı çıkıp savaşma niyetim yok ama şimdi bunu söylersem konuşma sadece biter."
+
+#. ses: sav0509_shi_0050  (Shirou)
+#: セイバールート五日目-09.ks:57
+msgctxt "page6.0"
+msgid "“Anyways, Lancer’s true identity. So I guess you know, Saber?”"
+msgstr "“Neyse, Lancer’ın gerçek kimliği. Sanırım biliyorsun, Saber?”"
+
+#. ses: sav0509_sav_0030  (sav)
+#: セイバールート五日目-09.ks:65
+msgctxt "page7.0"
+msgid "“Yes. That red lance and those runic protections around his body, and on top of that, his abilities specialized in survival. There can be no mistake."
+msgstr "“Evet. O kırmızı mızrak ve vücudunu saran o rün korumaları, üstüne hayatta kalmaya uzmanlaşmış yetenekleri. Hata olamaz."
+
+#. ses: sav0509_sav_0040  (sav)
+#: セイバールート五日目-09.ks:67
+msgctxt "page7.1"
+msgid "His true name is Cu Chulainn. He is the great hero of Ireland, wielder of the devil lance Gae Bolg.”"
+msgstr "Gerçek İsmi Cu Chulainn. İrlanda’nın büyük kahramanı, iblis mızrağı Gae Bolg’un sahibi.”"
+
+#. ses: sav0509_shi_0060  (Shirou)
+#: セイバールート五日目-09.ks:71
+msgctxt "page8.0"
+msgid "“…Cu Chulainn…?”"
+msgstr "“…Cu Chulainn…?”"
+
+#: セイバールート五日目-09.ks:72
+msgctxt "page8.1"
+msgid "It’s a name I’ve never heard before."
+msgstr "Daha önce hiç duymadığım bir isim."
+
+#: セイバールート五日目-09.ks:73
+msgctxt "page8.2"
+msgid "…Well, I don’t know much about Irish mythology, so I guess that’s only natural."
+msgstr "…Neyse, İrlanda mitolojisi hakkında pek bir şey bilmiyorum, bu yüzden doğal."
+
+#. ses: sav0509_shi_0070  (Shirou)
+#: セイバールート五日目-09.ks:77
+msgctxt "page9.0"
+msgid "“…So. Is he strong, this Cu Chulainn guy?”"
+msgstr "“…Peki. Güçlü mü, bu Cu Chulainn denen herif?”"
+
+#. ses: sav0509_sav_0050  (sav)
+#: セイバールート五日目-09.ks:79
+msgctxt "page9.1"
+msgid "“He is not famous in this country, so his existence is diminished, but he still has more than enough power."
+msgstr "“Bu ülkede ünlü değil, bu yüzden varlığı zayıflamış ama yine de fazlasıyla gücü var."
+
+#. ses: sav0509_sav_0060  (sav)
+#: セイバールート五日目-09.ks:81
+msgctxt "page9.2"
+msgid "His agility is second to none, and I believe his Noble Phantasm is the most suitable for this war.”"
+msgstr "Çevikliği eşsiz ve bence Asil İmgesi bu savaşa en uygun olanı.”"
+
+#. ses: sav0509_shi_0080  (Shirou)
+#: セイバールート五日目-09.ks:85
+msgctxt "page10.0"
+msgid "“Noble Phantasm…? Oh, that lance. Come to think of it, his lance moved strangely at the end. Is that the Gae Bolg thing?”"
+msgstr "“Asil İmge…? Ah, o mızrak. Düşününce mızrağı sonda garip hareket etmişti. Gae Bolg denen şey o mu?”"
+
+#. ses: sav0509_sav_0070  (sav)
+#: セイバールート五日目-09.ks:89
+msgctxt "page11.0"
+msgid "“…Probably. There are many variations on Gae Bolg’s legend."
+msgstr "“…Muhtemelen. Gae Bolg efsanesinin birçok varyasyonu var."
+
+#. ses: sav0509_sav_0080  (sav)
+#: セイバールート五日目-09.ks:91
+msgctxt "page11.1"
+msgid "They say it is a cursed lance thrown using the legs, a devil lance that grows a thousand thorns once it stabs its enemy…”"
+msgstr "Bacaklarla fırlatılan lanetli bir mızrak, düşmanına saplandığında bin diken çıkaran iblis mızrağı olduğu söylenir…”"
+
+#. ses: sav0509_shi_0090  (Shirou)
+#: セイバールート五日目-09.ks:93
+msgctxt "page11.2"
+msgid "“…? Aren’t those just completely different legends? Can you really call it a legendary weapon?”"
+msgstr "“…? Bunlar tamamen farklı efsaneler değil mi? Buna gerçekten efsanevi bir silah denebilir mi?”"
+
+#. ses: sav0509_sav_0090  (sav)
+#: セイバールート五日目-09.ks:98
+msgctxt "page12.0"
+msgid "“There is more. Many abilities of Gae Bolg are handed down in the legends, but in every one is the fact that it will always pierce the heart."
+msgstr "“Daha var. Gae Bolg’un birçok yeteneği efsanelerde aktarılır ama her birinde kalbi her zaman delmesi gerçeği vardır."
+
+#. ses: sav0509_sav_0100  (sav)
+#: セイバールート五日目-09.ks:100
+msgctxt "page12.1"
+msgid "…I had thought it was the ability of the possessor rather than the power of the weapon, but it seems I was wrong."
+msgstr "…Bunun silahın gücünden çok sahibinin yeteneği olduğunu düşünmüştüm ama yanılmışım."
+
+#. ses: sav0509_sav_0110  (sav)
+#: セイバールート五日目-09.ks:102
+msgctxt "page12.2"
+msgid "The nature of the devil lance, Lancer’s Gae Bolg, is to always pierce the heart.”"
+msgstr "İblis mızrağının, Lancer’ın Gae Bolg’unun doğası, her zaman kalbi delmektir.”"
+
+#. ses: sav0509_shi_0100  (Shirou)
+#: セイバールート五日目-09.ks:106
+msgctxt "page13.0"
+msgid "“Oh[line3]”"
+msgstr "“Oh[line3]”"
+
+#: セイバールート五日目-09.ks:107
+msgctxt "page13.1"
+msgid "That said, I can recall vividly."
+msgstr "Bununla birlikte canlı bir şekilde hatırlayabiliyorum."
+
+#: セイバールート五日目-09.ks:108
+msgctxt "page13.2"
+msgid "That night…"
+msgstr "O gece…"
+
+#: セイバールート五日目-09.ks:109
+msgctxt "page13.3"
+msgid "The lance thrust at Saber’s feet moved in an impossible fashion and went toward her heart."
+msgstr "Saber’ın ayaklarına saplanan mızrak imkânsız bir biçimde hareket edip kalbine yöneldi."
+
+#. ses: sav0509_shi_0110  (Shirou)
+#: セイバールート五日目-09.ks:113
+msgctxt "page14.0"
+msgid "“So, his lance is[line3]”"
+msgstr "“Yani mızrağı[line3]”"
+
+#. ses: sav0509_sav_0120  (sav)
+#: セイバールート五日目-09.ks:116
+msgctxt "page14.1"
+msgid "“Yes. It is a devil lance, guaranteed to strike the opponent’s heart when used."
+msgstr "“Evet. Kullanıldığında rakibin kalbine isabet etmesi garanti olan bir iblis mızrağı."
+
+#. ses: sav0509_sav_0130  (sav)
+#: セイバールート五日目-09.ks:118
+msgctxt "page14.2"
+msgid "It must be bending space or changing the order of cause and effect."
+msgstr "Uzayı büküyor ya da neden-sonuç sırasını değiştiriyor olmalı."
+
+#. ses: sav0509_sav_0140  (sav)
+#: セイバールート五日目-09.ks:120
+msgctxt "page14.3"
+msgid "Either way, it must be Lancer’s skill and the curse of the lance itself. There is no weapon more efficient in hand-to-hand combat. It has no unnecessary aspects.”"
+msgstr "Hangisi olursa olsun, Lancer’ın becerisi ve mızrağın kendi laneti olmalı. Yakın dövüşte bundan daha verimli bir silah yok. Gereksiz hiçbir yönü yok.”"
+
+#. ses: sav0509_shi_0120  (Shirou)
+#: セイバールート五日目-09.ks:124
+msgctxt "page15.0"
+msgid "“No unnecessary aspects…? What do you mean by that?”"
+msgstr "“Gereksiz hiçbir yönü yok…? Bu ne demek?”"
+
+#. ses: sav0509_sav_0150  (sav)
+#: セイバールート五日目-09.ks:128
+msgctxt "page16.0"
+msgid "“Do you not understand? Lancer’s lance cannot destroy a castle, but it is enough to kill one person."
+msgstr "“Anlamadın mı? Lancer’ın mızrağı bir kaleyi yıkamaz ama bir kişiyi öldürmeye yeter."
+
+#. ses: sav0509_sav_0160  (sav)
+#: セイバールート五日目-09.ks:130
+msgctxt "page16.1"
+msgid "Noble Phantasms require different amounts of magical energy depending on their scale."
+msgstr "Asil İmgeler ölçeklerine göre farklı miktarlarda büyü enerjisi gerektirir."
+
+#. ses: sav0509_sav_0170  (sav)
+#: セイバールート五日目-09.ks:132
+msgctxt "page16.2"
+msgid "A servant with a rank A Noble Phantasm will need great amount of magical energy to use it. Once it is used, time is needed to replenish the magical energy that is lost.”"
+msgstr "A rütbesinde bir Asil İmgesi olan bir Hizmetkar onu kullanmak için büyük miktarda büyü enerjisine ihtiyaç duyar. Kullanıldıktan sonra kaybedilen büyü enerjisini yenilemek için zaman gerekir.”"
+
+#. ses: sav0509_sav_0180  (sav)
+#: セイバールート五日目-09.ks:136
+msgctxt "page17.0"
+msgid "“But to kill one person[line3]no, one Servant, you do not need great power. If you can kill your opponent with one blow, there is no better result.”"
+msgstr "“Ama bir kişiyi öldürmek[line3]hayır, bir Hizmetkarı öldürmek için büyük güce gerek yok. Rakibini tek darbeyle öldürebiliyorsan bundan daha iyi sonuç yok.”"
+
+#. ses: sav0509_shi_0130  (Shirou)
+#: セイバールート五日目-09.ks:138
+msgctxt "page17.1"
+msgid "“…? So you mean, there’s less cost for one arrow than for one cannonball?”"
+msgstr "“…? Yani tek bir ok için maliyetin tek bir top mermisinden az olduğunu mu söylüyorsun?”"
+
+#. ses: sav0509_sav_0190  (sav)
+#: セイバールート五日目-09.ks:142
+msgctxt "page18.0"
+msgid "“Yes. But arrows would not hit a Servant. As a result, battling Servants end up firing cannons at each other, but[line3]”"
+msgstr "“Evet. Ama oklar bir Hizmetkara isabet etmez. Sonuç olarak savaşan Hizmetkarlar birbirlerine top atar ama[line3]”"
+
+#. ses: sav0509_shi_0140  (Shirou)
+#: セイバールート五日目-09.ks:144
+msgctxt "page18.1"
+msgid "“…Lancer’s Gae Bolg is a lance that allows this arrow to hit, huh? Not only that, but it hits the heart where it will definitely take the opponent’s life.”"
+msgstr "“…Lancer’ın Gae Bolg’u bu okun isabet etmesini sağlayan bir mızrak, ha? Üstelik rakibin canını kesinlikle alacağı kalbe isabet ediyor.”"
+
+#. ses: sav0509_sav_0200  (sav)
+#: セイバールート五日目-09.ks:149
+msgctxt "page19.0"
+msgid "“That is correct. And on top of that, not much magical energy is needed to use it. With that amount of magical energy usage, there should be no need to replenish magical energy even if he uses it seven times."
+msgstr "“Doğru. Üstelik kullanımı çok büyü enerjisi gerektirmiyor. Bu miktarda büyü enerjisi kullanımıyla yedi kez kullansa bile enerjiyi yenilemeye gerek olmamalı."
+
+#. ses: sav0509_sav_0210  (sav)
+#: セイバールート五日目-09.ks:151
+msgctxt "page19.1"
+msgid "That is why his devil lance is well-suited for this war."
+msgstr "İşte bu yüzden iblis mızrağı bu savaşa çok uygun."
+
+#. ses: sav0509_sav_0220  (sav)
+#: セイバールート五日目-09.ks:153
+msgctxt "page19.2"
+msgid "A normal Servant must rest after fighting a few times, but Lancer is able to fight six battles in a row. …Well, that is on the condition that each must be one on one.”"
+msgstr "Normal bir Hizmetkar birkaç savaştan sonra dinlenmek zorundadır ama Lancer arka arkaya altı savaş yapabilir. …Elbette her birinin bire bir olması şartıyla.”"
+
+#. ses: sav0509_shi_0150  (Shirou)
+#: セイバールート五日目-09.ks:158
+msgctxt "page20.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: セイバールート五日目-09.ks:159
+msgctxt "page20.1"
+msgid "So he’s a Servant who’s not flashy, but can definitely win, huh?"
+msgstr "Yani gösterişli olmayan ama kesinlikle kazanan bir Hizmetkar, ha?"
+
+#. ses: sav0509_shi_0160  (Shirou)
+#: セイバールート五日目-09.ks:163
+msgctxt "page21.0"
+msgid "“He seemed to be doing a lot of useless stuff, though. He was playing around with me as well.”"
+msgstr "“Çok gereksiz şeyler yapıyor gibiydi ama. Benimle de oynuyordu.”"
+
+#. ses: sav0509_sav_0230  (sav)
+#: セイバールート五日目-09.ks:166
+msgctxt "page21.1"
+msgid "“Right. It seems Lancer is an inconsistent person. He was heartless, but he also had a side that was difficult to hate.”"
+msgstr "“Doğru. Lancer tutarsız biri gibi görünüyor. Kalpsizdi ama nefret etmesi zor bir yanı da vardı.”"
+
+#: セイバールート五日目-09.ks:173
+msgctxt "page22.0"
+msgid "I feel the same way, but we can’t let our guard down."
+msgstr "Ben de aynı şeyi hissediyorum ama gardımızı indiremeyiz."
+
+#: セイバールート五日目-09.ks:174
+msgctxt "page22.1"
+msgid "He stabbed me through heart as if he was cutting grass."
+msgstr "Beni çim biçer gibi kalbimden bıçakladı."
+
+#: セイバールート五日目-09.ks:175
+msgctxt "page22.2"
+msgid "Servants like Berserker and Lancer have no hesitation when it comes to using their weapons."
+msgstr "Berserker ve Lancer gibi Hizmetkarlar silahlarını kullanmakta hiç tereddüt etmiyor."
+

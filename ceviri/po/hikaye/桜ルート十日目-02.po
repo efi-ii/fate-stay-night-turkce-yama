@@ -1,0 +1,160 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-02.ks:10
+msgctxt "page0.0"
+msgid "…I hesitate to say it, but it’s true."
+msgstr "…Söylemeye çekiniyorum ama doğru."
+
+#: 桜ルート十日目-02.ks:11
+msgctxt "page0.1"
+msgid "We’re going to be together, so I should be forthright with them now to prevent misunderstandings."
+msgstr "Birlikte olacağız, o yüzden yanlış anlaşılmaları önlemek için şimdi açık sözlü olmalıyım."
+
+#. ses: sak1002_shi_0000  (Shirou)
+#: 桜ルート十日目-02.ks:15
+msgctxt "page1.0"
+msgid "“…I’m sorry, but to be honest, I find her hard to deal with. It’s not that I hate her, but I get nervous when she’s around.”"
+msgstr "“…Üzgünüm ama dürüst olmak gerekirse onunla başa çıkmakta zorlanıyorum. Ondan nefret ettiğimden değil ama yanımdayken geriliyorum.”"
+
+#: 桜ルート十日目-02.ks:17
+msgctxt "page1.1"
+msgid "The air becomes heavy."
+msgstr "Hava ağırlaşıyor."
+
+#: 桜ルート十日目-02.ks:18
+msgctxt "page1.2"
+msgid "…Sakura was being considerate, but this only worsens our discord[line4]"
+msgstr "…Sakura düşünceliydi ama bu sadece uyumsuzluğumuzu kötüleştiriyor[line4]"
+
+#. ses: sak1002_rad_0000  (rad)
+#: 桜ルート十日目-02.ks:23
+msgctxt "page2.0"
+msgid "“You need not be troubled, Sakura. His reaction is normal.”"
+msgstr "“Üzülmene gerek yok, Sakura. Onun tepkisi normal.”"
+
+#. ses: sak1002_sak_0000  (Sakura)
+#: 桜ルート十日目-02.ks:26
+msgctxt "page2.1"
+msgid "“Eh… no, you’re wrong, Rider. Senpai is just not used to you for now, so…”"
+msgstr "“Eh… hayır, yanılıyorsun, Rider. Senpai şimdilik sana alışık değil, o yüzden…”"
+
+#. ses: sak1002_rad_0010  (rad)
+#: 桜ルート十日目-02.ks:30
+msgctxt "page3.0"
+msgid "“I do not mind. His current reaction is preferable. He is stating the truth."
+msgstr "“Sorun değil. Şu anki tepkisi tercih edilir. Gerçeği söylüyor."
+
+#. ses: sak1002_rad_0020  (rad)
+#: 桜ルート十日目-02.ks:33
+msgctxt "page3.1"
+msgid "…Yes. It seems he cannot lie, just as you said.”"
+msgstr "…Evet. Söylediğin gibi yalan söyleyemiyor gibi görünüyor.”"
+
+#: 桜ルート十日目-02.ks:37
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-02.ks:38
+msgctxt "page4.1"
+msgid "I’m surprised."
+msgstr "Şaşırıyorum."
+
+#: 桜ルート十日目-02.ks:39
+msgctxt "page4.2"
+msgid "Rider can smile kindly like that?"
+msgstr "Rider böyle nazikçe gülümseyebiliyor mu?"
+
+#. ses: sak1002_rad_0030  (rad)
+#: 桜ルート十日目-02.ks:44
+msgctxt "page5.0"
+msgid "“Emiya Shirou. Let me ask you again. You hold no ill will towards me?”"
+msgstr "“Emiya Shirou. Sana bir kez daha soracağım. Bana karşı kötü bir niyetin yok, değil mi?”"
+
+#. ses: sak1002_shi_0010  (Shirou)
+#: 桜ルート十日目-02.ks:46
+msgctxt "page5.1"
+msgid "“No. You make me uncomfortable, but I certainly don’t hate you.”"
+msgstr "“Hayır. Beni rahatsız ediyorsun ama kesinlikle senden nefret etmiyorum.”"
+
+#. ses: sak1002_rad_0040  (rad)
+#: 桜ルート十日目-02.ks:50
+msgctxt "page6.0"
+msgid "“That is fine. Please maintain that stance."
+msgstr "“Güzel. Lütfen bu tavrı koru."
+
+#. ses: sak1002_rad_0050  (rad)
+#: 桜ルート十日目-02.ks:52
+msgctxt "page6.1"
+msgid "I am Sakura’s Servant. Sakura’s safety is always my priority, and circumstances may require me to attack you again. It is for both our benefit to be on guard against each other.”"
+msgstr "Ben Sakura’nın Hizmetkarıyım. Sakura’nın güvenliği her zaman önceliğim ve koşullar gereği sana yeniden saldırmam gerekebilir. Birbirimize karşı tetikte olmak ikimizin de yararına.”"
+
+#. ses: sak1002_sak_0010  (Sakura)
+#: 桜ルート十日目-02.ks:57
+msgctxt "page7.0"
+msgid "“R-Rider…! Please stop. Senpai is important to me, so don’t say it like that…!”"
+msgstr "“R-Rider…! Lütfen dur. Senpai benim için önemli, o yüzden öyle söyleme…!”"
+
+#. ses: sak1002_rad_0060  (rad)
+#: 桜ルート十日目-02.ks:60
+msgctxt "page7.1"
+msgid "“…You’re right. I shall withdraw my comment about attacking you."
+msgstr "“…Haklısın. Sana saldırmakla ilgili yorumumu geri alıyorum."
+
+#. ses: sak1002_rad_0070  (rad)
+#: 桜ルート十日目-02.ks:62
+msgctxt "page7.2"
+msgid "We shall cooperate for as long as you protect Sakura. Please give me your best regards.”"
+msgstr "Sakura’yı koruduğun sürece iş birliği yapacağız. Lütfen saygılarımı kabul et.”"
+
+#: 桜ルート十日目-02.ks:64
+msgctxt "page7.3"
+msgid "Rider bows politely."
+msgstr "Rider kibarca eğiliyor."
+
+#: 桜ルート十日目-02.ks:67
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-02.ks:68
+msgctxt "page8.1"
+msgid "I understand her point."
+msgstr "Söylemek istediğini anlıyorum."
+
+#: 桜ルート十日目-02.ks:69
+msgctxt "page8.2"
+msgid "I don’t know when she might become my enemy again, but I feel her determination to protect Sakura."
+msgstr "Ne zaman yeniden düşmanım olabileceğini bilmiyorum ama Sakura’yı koruma kararlılığını hissediyorum."
+
+#. ses: sak1002_shi_0020  (Shirou)
+#: 桜ルート十日目-02.ks:73
+msgctxt "page9.0"
+msgid "“All right. Let’s do our best.”"
+msgstr "“Pekâlâ. Elimizden geleni yapalım.”"
+
+#. ses: sak1002_rad_0080  (rad)
+#: 桜ルート十日目-02.ks:76
+msgctxt "page9.1"
+msgid "“Yes. That should please Sakura as well. I shall stay in the shadows, so you can protect Sakura in the light.”"
+msgstr "“Evet. Bu Sakura’yı da memnun eder. Ben gölgelerde kalacağım, sen de Sakura’yı ışıkta koruyabilirsin.”"
+
+#: 桜ルート十日目-02.ks:77
+msgctxt "page9.2"
+msgid "Rider speaks plainly."
+msgstr "Rider sade bir şekilde konuşuyor."
+
+#: 桜ルート十日目-02.ks:79
+msgctxt "page9.3"
+msgid "The conversation ends there, and we resume breakfast in the strange atmosphere."
+msgstr "Konuşma orada bitiyor ve kahvaltıya garip bir havada devam ediyoruz."
+

@@ -1,0 +1,453 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0814_rin_0000  (Rin)
+#: 桜ルート八日目-14.ks:14
+msgctxt "page0.0"
+msgid "“Yeah. I agree with you."
+msgstr "“Evet. Sana katılıyorum."
+
+#. ses: sak0814_rin_0010  (Rin)
+#: 桜ルート八日目-14.ks:16
+msgctxt "page0.1"
+msgid "I can’t ignore that shadow either. I don’t know the magus behind it, but I can’t let him run freely on my land.”"
+msgstr "O gölgeyi ben de görmezden gelemem. Arkasındaki büyücüyü bilmiyorum ama toprağımda başıboş dolaşmasına izin veremem.”"
+
+#. ses: sak0814_shi_0000  (Shirou)
+#: 桜ルート八日目-14.ks:20
+msgctxt "page1.0"
+msgid "“Then can we still keep our peace?”"
+msgstr "“O zaman barışımızı korumaya devam edebilir miyiz?”"
+
+#. ses: sak0814_rin_0020  (Rin)
+#: 桜ルート八日目-14.ks:23
+msgctxt "page1.1"
+msgid "“Of course. We don’t have much of an option until we eliminate the shadow.”"
+msgstr "“Elbette. Gölgeyi ortadan kaldırana kadar pek seçeneğimiz yok.”"
+
+#: 桜ルート八日目-14.ks:28
+msgctxt "page2.0"
+msgid "[line3]Our conversation ends really quickly."
+msgstr "—Konuşmamız çok çabuk bitiyor."
+
+#: 桜ルート八日目-14.ks:30
+msgctxt "page2.1"
+msgid "I went to Tohsaka’s classroom, class 2-A, during lunchtime to go get her."
+msgstr "Öğle arasında onu almak için Tohsaka'nın sınıfına, 2-A'ya gittim."
+
+#: 桜ルート八日目-14.ks:31
+msgctxt "page2.2"
+msgid "I told her I want to do something about that “black shadow”, and her answer was simple."
+msgstr "O “kara gölge” hakkında bir şey yapmak istediğimi söyledim ve cevabı basitti."
+
+#. ses: sak0814_shi_0010  (Shirou)
+#: 桜ルート八日目-14.ks:35
+msgctxt "page3.0"
+msgid "“What do you want to do? Should we patrol together starting tonight or do things separately?”"
+msgstr "“Ne yapmak istiyorsun? Bu geceden itibaren birlikte mi devriye gezelim yoksa ayrı ayrı mı?”"
+
+#. ses: sak0814_rin_0030  (Rin)
+#: 桜ルート八日目-14.ks:44
+msgctxt "page4.0"
+msgid "“Let’s see… I agree, we should divide the workload."
+msgstr "“Bakalım… Katılıyorum, iş bölümü yapmalıyız."
+
+#. ses: sak0814_rin_0040  (Rin)
+#: 桜ルート八日目-14.ks:46
+msgctxt "page4.1"
+msgid "You can keep doing your nightly patrols. Investigate any place that you or Saber think is strange."
+msgstr "Sen gece devriyelerine devam edebilirsin. Senin ya da Saber'ın tuhaf bulduğu her yeri araştırın."
+
+#. ses: sak0814_rin_0050  (Rin)
+#: 桜ルート八日目-14.ks:48
+msgctxt "page4.2"
+msgid "And I’ll go after Zouken while you move around in the open.”"
+msgstr "Sen ortalıkta dolaşırken ben de Zouken'in peşine düşerim.”"
+
+#. ses: sak0814_shi_0020  (Shirou)
+#: 桜ルート八日目-14.ks:52
+msgctxt "page5.0"
+msgid "“…Matou Zouken? Does he have something to do with the shadow?”"
+msgstr "“…Matou Zouken mı? Gölgeyle bir ilgisi mi var?”"
+
+#. ses: sak0814_rin_0061  (Rin)
+#: 桜ルート八日目-14.ks:57
+msgctxt "page6.0"
+msgid "“Who knows? It doesn’t seem likely, since Zouken was more terrified than any of us, but something’s bugging me."
+msgstr "“Kim bilir? Zouken hepimizden daha çok dehşete kapıldığı için pek olası görünmüyor ama bir şey içime dert oluyor."
+
+#. ses: sak0814_rin_0070  (Rin)
+#: 桜ルート八日目-14.ks:59
+msgctxt "page6.1"
+msgid "…Well, we can’t let him be, regardless. He’s acting suspicious, controlling Caster’s corpse and making a non-magus like Shinji into a Master.”"
+msgstr "…Neyse, ne olursa olsun onu kendi haline bırakamayız. Caster'ın cesedini kontrol edip Shinji gibi büyücü olmayan birini Efendi yaparak şüpheli davranıyor.”"
+
+#. ses: sak0814_shi_0030  (Shirou)
+#: 桜ルート八日目-14.ks:63
+msgctxt "page7.0"
+msgid "“[line3]I see. You’re right. Come to think of it, we joined hands against Caster. So we can’t ignore that old man.”"
+msgstr "“—Anlıyorum. Haklısın. Düşününce Caster'a karşı el ele vermiştik. Yani o yaşlı adamı görmezden gelemeyiz.”"
+
+#. ses: sak0814_rin_0080  (Rin)
+#: 桜ルート八日目-14.ks:68
+msgctxt "page8.0"
+msgid "“Right. Let’s fight that shadow after everything else is taken care of. Even if you find it,[if exp=sf.gtext=='classic'] don’t fight and[endif] just investigate it. We have to prepare before we go for the kill.”"
+msgstr "“Doğru. Her şey halledildikten sonra o gölgeyle savaşalım. Bulsan bile[if exp=sf.gtext=='classic'] dövüşme ve[endif] sadece araştır. Öldürmeye gitmeden önce hazırlanmamız gerek.”"
+
+#. ses: sak0814_shi_0040  (Shirou)
+#: 桜ルート八日目-14.ks:72
+msgctxt "page9.0"
+msgid "“Okay, but what are you going to do? You say you’re going to follow Zouken, but do you know where he is?”"
+msgstr "“Tamam ama sen ne yapacaksın? Zouken'i takip edeceğini söylüyorsun, nerede olduğunu biliyor musun?”"
+
+#. ses: sak0814_rin_0090  (Rin)
+#: 桜ルート八日目-14.ks:77
+msgctxt "page10.0"
+msgid "“Huh…? Oh, I don’t know where he is, but I’m going to go to the Matou household. My family is connected to them, so I’m more qualified.”"
+msgstr "“Ha…? Ah, nerede olduğunu bilmiyorum ama Matou evine gideceğim. Ailem onlarla bağlantılı, bu yüzden daha uygun biriyim.”"
+
+#: 桜ルート八日目-14.ks:78
+msgctxt "page10.1"
+msgid "Tohsaka states it simply."
+msgstr "Tohsaka bunu basitçe söylüyor."
+
+#: 桜ルート八日目-14.ks:79
+msgctxt "page10.2"
+msgid "But her plan isn’t that simple."
+msgstr "Ama planı o kadar basit değil."
+
+#. ses: sak0814_shi_0050  (Shirou)
+#: 桜ルート八日目-14.ks:83
+msgctxt "page11.0"
+msgid "“G-Go to the Matou household!? That means you’re going into the enemy base!”"
+msgstr "“M-Matou evine mi gideceksin!? Bu düşman üssüne girmek demek!”"
+
+#. ses: sak0814_rin_0100  (Rin)
+#: 桜ルート八日目-14.ks:86
+msgctxt "page11.1"
+msgid "“I know. What are you so surprised about? I’m not going there to fight. I’m just going to investigate.”"
+msgstr "“Biliyorum. Neye bu kadar şaşırdın? Orada savaşmaya gitmiyorum. Sadece araştıracağım.”"
+
+#. ses: sak0814_shi_0060  (Shirou)
+#: 桜ルート八日目-14.ks:90
+msgctxt "page12.0"
+msgid "“What[line3]are you stupid!? What if Zouken ambushes you!?"
+msgstr "“Ne—aptal mısın sen!? Ya Zouken pusu kurarsa!?"
+
+#. ses: sak0814_shi_0070  (Shirou)
+#: 桜ルート八日目-14.ks:92
+msgctxt "page12.1"
+msgid "I can’t let you go alone. I’ll go too, so don’t be so reckless!”"
+msgstr "Seni tek başına gönderemem. Ben de geleceğim, o yüzden bu kadar pervasız olma!”"
+
+#. ses: sak0814_rin_0110  (Rin)
+#: 桜ルート八日目-14.ks:101
+msgctxt "page13.0"
+msgid "“Hey, you’re the one being rash here."
+msgstr "“Hey, burada pervasız olan sensin."
+
+#. ses: sak0814_rin_0120  (Rin)
+#: 桜ルート八日目-14.ks:103
+msgctxt "page13.1"
+msgid "I told you, I know the Matou family. I know their magic, and I can tell how strong Zouken is from yesterday’s battle. He’s no match for me."
+msgstr "Sana söyledim, Matou ailesini tanıyorum. Büyücülüklerini biliyorum ve dünkü savaştan Zouken'in ne kadar güçlü olduğunu anlayabiliyorum. Bana denk değil."
+
+#. ses: sak0814_rin_0130  (Rin)
+#: 桜ルート八日目-14.ks:105
+msgctxt "page13.2"
+msgid "That old magus is using most of his magical energy to maintain his body, so he doesn’t have a direct way to attack me.”"
+msgstr "O yaşlı büyücü Büyü Enerjisinin çoğunu bedenini ayakta tutmak için kullanıyor, bu yüzden bana doğrudan saldıracak bir yolu yok.”"
+
+#. ses: sak0814_rin_0140  (Rin)
+#: 桜ルート八日目-14.ks:110
+msgctxt "page14.0"
+msgid "“It’d actually be convenient if he came at me head-on. And Shinji’s harmless because he’s not a Master anymore."
+msgstr "“Aslında bana doğrudan gelmesi işime gelirdi. Shinji de artık Efendi olmadığı için zararsız."
+
+#. ses: sak0814_rin_0150  (Rin)
+#: 桜ルート八日目-14.ks:112
+msgctxt "page14.1"
+msgid "You can leave the stale fight between magi to me. You go ahead and collect information.”"
+msgstr "Büyücüler arasındaki bayat kavgayı bana bırakabilirsin. Sen git bilgi topla.”"
+
+#. ses: sak0814_shi_0080  (Shirou)
+#: 桜ルート八日目-14.ks:117
+msgctxt "page15.0"
+msgid "“[line7]Mm.”"
+msgstr "“——————Mm.”"
+
+#: 桜ルート八日目-14.ks:118
+msgctxt "page15.1"
+msgid "I can’t talk back if she can declare it like that."
+msgstr "Böyle ilan edebiliyorsa karşılık veremem."
+
+#: 桜ルート八日目-14.ks:119
+msgctxt "page15.2"
+msgid "…Archer will be with her, so I shouldn’t worry that much."
+msgstr "…Archer onunla olacak, o yüzden çok endişelenmemeliyim."
+
+#. ses: sak0814_shi_0090  (Shirou)
+#: 桜ルート八日目-14.ks:123
+msgctxt "page16.0"
+msgid "“…All right. I’ll leave Matou Zouken to you. Saber and I will look for the shadow.”"
+msgstr "“…Pekâlâ. Matou Zouken'i sana bırakıyorum. Saber ve ben gölgeyi arayacağız.”"
+
+#. ses: sak0814_rin_0160  (Rin)
+#: 桜ルート八日目-14.ks:126
+msgctxt "page16.1"
+msgid "“Yes, please do. …And Emiya-kun. Sakura is at your house, right?”"
+msgstr "“Evet, öyle yap. …Bir de Emiya-kun. Sakura sizde, değil mi?”"
+
+#. ses: sak0814_shi_0100  (Shirou)
+#: 桜ルート八日目-14.ks:130
+msgctxt "page17.0"
+msgid "“…? Yeah, she’s staying over. What about it?”"
+msgstr "“…? Evet, kalıyor. Ne olmuş?”"
+
+#. ses: sak0814_rin_0170  (Rin)
+#: 桜ルート八日目-14.ks:133
+msgctxt "page17.1"
+msgid "“No, it’s nothing. I’m just relieved to hear that."
+msgstr "“Hayır, bir şey yok. Bunu duyduğuma sadece rahatladım."
+
+#. ses: sak0814_rin_0180  (Rin)
+#: 桜ルート八日目-14.ks:135
+msgctxt "page17.2"
+msgid "It wouldn’t be good if she happened to be at the mansion when I go, right?”"
+msgstr "Ben giderken malikânede olması iyi olmazdı, değil mi?”"
+
+#. ses: sak0814_shi_0110  (Shirou)
+#: 桜ルート八日目-14.ks:139
+msgctxt "page18.0"
+msgid "“Oh, you’re right. ……I’m surprised. You’re really thoughtful.”"
+msgstr "“Ah, haklısın. ……Şaşırdım. Gerçekten düşüncelisin.”"
+
+#. ses: sak0814_rin_0190  (Rin)
+#: 桜ルート八日目-14.ks:142
+msgctxt "page18.1"
+msgid "“H-Hey, why are you looking so surprised? What kind of a person did you think I was?”"
+msgstr "“H-Hey, neden bu kadar şaşırmış görünüyorsun? Beni nasıl biri sanıyordun?”"
+
+#. ses: sak0814_shi_0120  (Shirou)
+#: 桜ルート八日目-14.ks:146
+msgctxt "page19.0"
+msgid "“Well, um…”"
+msgstr "“Şey, ee…”"
+
+#: 桜ルート八日目-14.ks:147
+msgctxt "page19.1"
+msgid "I thought she was like a storm, coming and going in a flash."
+msgstr "Onu gelip bir anda giden fırtına gibi sanıyordum."
+
+#. ses: sak0814_rin_0200  (Rin)
+#: 桜ルート八日目-14.ks:152
+msgctxt "page20.0"
+msgid "“…Humph. I don’t care what you think of me."
+msgstr "“…Hmph. Hakkımda ne düşündüğün umurumda değil."
+
+#. ses: sak0814_rin_0210  (Rin)
+#: 桜ルート八日目-14.ks:154
+msgctxt "page20.1"
+msgid "Anyway, I’m going to take care of Matou, so you stay quiet in your house until nightfall.”"
+msgstr "Neyse, Matou'yla ben ilgileneceğim, sen de akşam olana kadar evinde sessiz dur.”"
+
+#. ses: sak0814_shi_0130  (Shirou)
+#: 桜ルート八日目-14.ks:158
+msgctxt "page21.0"
+msgid "“All right. I’ll leave it to you and go train with Saber. There’s still some time until the sun sets.”"
+msgstr "“Tamam. Sana bırakıyorum, Saber'la antrenmana gideceğim. Güneşin batmasına hâlâ biraz var.”"
+
+#: 桜ルート八日目-14.ks:160
+msgctxt "page21.1"
+msgid "I get up and head to the door."
+msgstr "Kalkıp kapıya yöneliyorum."
+
+#: 桜ルート八日目-14.ks:161
+msgctxt "page21.2"
+msgid "Lunch break is almost over, so I should go back soon."
+msgstr "Öğle arası bitmek üzere, yakında geri dönmeliyim."
+
+#. ses: sak0814_shi_0140  (Shirou)
+#: 桜ルート八日目-14.ks:165
+msgctxt "page22.0"
+msgid "“Bye, Tohsaka. Let’s meet here again tomorrow.”"
+msgstr "“Hoşça kal, Tohsaka. Yarın yine burada buluşalım.”"
+
+#. ses: sak0814_rin_0220  (Rin)
+#: 桜ルート八日目-14.ks:168
+msgctxt "page22.1"
+msgid "“Yes. Let’s exchange what we’ve learned."
+msgstr "“Evet. Öğrendiklerimizi değiş tokuş edelim."
+
+#. ses: sak0814_rin_0230  (Rin)
+#: 桜ルート八日目-14.ks:170
+msgctxt "page22.2"
+msgid "Oh, but Emiya-kun.”"
+msgstr "Ah, ama Emiya-kun.”"
+
+#: 桜ルート八日目-14.ks:172
+msgctxt "page22.3"
+msgid "Tohsaka grins."
+msgstr "Tohsaka sırıtıyor."
+
+#: 桜ルート八日目-14.ks:175
+msgctxt "page23.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート八日目-14.ks:176
+msgctxt "page23.1"
+msgid "…It’s bad when she smiles like that."
+msgstr "…Öyle gülümsemesi kötü."
+
+#: 桜ルート八日目-14.ks:179
+msgctxt "page24.0"
+msgid "I get this bad feeling and hurry to the door, but…"
+msgstr "İçime kötü bir his oturuyor ve kapıya doğru acele ediyorum ama…"
+
+#. ses: sak0814_rin_0240  (Rin)
+#: 桜ルート八日目-14.ks:182
+msgctxt "page24.1"
+msgid "“I don’t know about training."
+msgstr "“Antrenmanı bilemem."
+
+#. ses: sak0814_rin_0250  (Rin)
+#: 桜ルート八日目-14.ks:184
+msgctxt "page24.2"
+msgid "Isn’t there something else you could do with your free time?"
+msgstr "Boş vaktinde yapabileceğin başka bir şey yok mu?"
+
+#. ses: sak0814_rin_0260  (Rin)
+#: 桜ルート八日目-14.ks:186
+msgctxt "page24.3"
+msgid "Like caring for the girl living under your own roof?”"
+msgstr "Mesela kendi çatın altında yaşayan kıza göz kulak olmak gibi?”"
+
+#: 桜ルート八日目-14.ks:188
+msgctxt "page24.4"
+msgid "…I’m within her range."
+msgstr "…Menzilindeyim."
+
+#. ses: sak0814_shi_0150  (Shirou)
+#: 桜ルート八日目-14.ks:192
+msgctxt "page25.0"
+msgid "“W-What are you saying, you idiot…!!"
+msgstr "“N-Ne diyorsun, aptal…!!"
+
+#. ses: sak0814_shi_0160  (Shirou)
+#: 桜ルート八日目-14.ks:194
+msgctxt "page25.1"
+msgid "S-Sakura’s nothing like that, and I’m just having her stay over while Shinji’s in a bad mood[line4]”"
+msgstr "S-Sakura öyle biri değil, Shinji'nin keyfi kötüyken sadece evimde kalıyor—”"
+
+#. ses: sak0814_rin_0270  (Rin)
+#: 桜ルート八日目-14.ks:199
+msgctxt "page26.0"
+msgid "“Oh. I meant you should let Saber get some rest. That’s unexpected. Sakura’s the first one to come to your mind when I mention the word ‘girl’?”"
+msgstr "“Ah. Saber'ın dinlenmesine izin vermelisin demek istemiştim. Bu beklenmedik. ‘Kız’ deyince aklına gelen ilk kişi Sakura mı?”"
+
+#: 桜ルート八日目-14.ks:200
+msgctxt "page26.1"
+msgid "She grins."
+msgstr "Sırıtıyor."
+
+#. ses: sak0814_shi_0170  (Shirou)
+#: 桜ルート八日目-14.ks:204
+msgctxt "page27.0"
+msgid "“Ah[line4], um, ugh[line4]”"
+msgstr "“Ah—şey, ugh—”"
+
+#: 桜ルート八日目-14.ks:205
+msgctxt "page27.1"
+msgid "I can feel my face burning."
+msgstr "Yüzümün yandığını hissedebiliyorum."
+
+#: 桜ルート八日目-14.ks:208
+msgctxt "page27.2"
+msgid "I feel like my brain is boiling. I half-expect steam to come shooting out of my ears."
+msgstr "Beynimin kaynadığını hissediyorum. Kulaklarımdan buhar fışkırmasını yarı yarıya bekliyorum."
+
+#. ses: sak0814_rin_0280  (Rin)
+#: 桜ルート八日目-14.ks:214
+msgctxt "page28.0"
+msgid "“I’m just joking. I’m just getting back at you. Did you like that?”"
+msgstr "“Şaka yapıyorum. Sadece öcümü alıyorum. Hoşuna gitti mi?”"
+
+#. ses: sak0814_shi_0180  (Shirou)
+#: 桜ルート八日目-14.ks:216
+msgctxt "page28.1"
+msgid "“……Hey now. I would doubt your sanity if you liked such a thing.”"
+msgstr "“……Hey. Böyle bir şeyden hoşlanırsan aklını sorgulardım.”"
+
+#: 桜ルート八日目-14.ks:219
+msgctxt "page29.0"
+msgid "Strength escapes my body."
+msgstr "Vücudumdan güç kaçıyor."
+
+#: 桜ルート八日目-14.ks:220
+msgctxt "page29.1"
+msgid "I feel like a marionette whose strings have been cut."
+msgstr "İpleri kesilmiş bir kukla gibi hissediyorum."
+
+#. ses: sak0814_rin_0290  (Rin)
+#: 桜ルート八日目-14.ks:225
+msgctxt "page30.0"
+msgid "“Oh, right. That’s your weak spot. I guess it was an ill-natured joke.”"
+msgstr "“Ah, doğru. Zayıf noktan o. Kötü niyetli bir şakaymış sanırım.”"
+
+#. ses: sak0814_shi_0190  (Shirou)
+#: 桜ルート八日目-14.ks:227
+msgctxt "page30.1"
+msgid "“Heh, you’re the one that’s ill-natured. I’m going ahead!”"
+msgstr "“Heh, kötü niyetli olan sensin. Ben gidiyorum!”"
+
+#. ses: sak0814_rin_0300  (Rin)
+#: 桜ルート八日目-14.ks:232
+msgctxt "page31.0"
+msgid "“Yes, please go right ahead. I’ll stay and laugh for a bit longer.”"
+msgstr "“Evet, lütfen git. Ben biraz daha kalıp gülerim.”"
+
+#. ses: sak0814_shi_0200  (Shirou)
+#: 桜ルート八日目-14.ks:234
+msgctxt "page31.1"
+msgid "“……! Damn, see you tomorrow, Tohsaka!”[wsay canskip=1]"
+msgstr "“……! Kahretsin, yarın görüşürüz, Tohsaka!”[wsay canskip=1]"
+
+#: 桜ルート八日目-14.ks:239
+msgctxt "page32.0"
+msgid "I stalk back into the building, slamming the door behind me."
+msgstr "Kapıyı arkamdan çarparak binaya dönüyorum."
+
+#: 桜ルート八日目-14.ks:240
+msgctxt "page32.1"
+msgid "…Damn."
+msgstr "…Lanet olsun."
+
+#: 桜ルート八日目-14.ks:241
+msgctxt "page32.2"
+msgid "Tohsaka’s starting to have fun by mocking me."
+msgstr "Tohsaka benimle alay ederek eğlenmeye başlıyor."
+
+#: 桜ルート八日目-14.ks:244
+msgctxt "page33.0"
+msgid "What does she mean by me “liking it”?"
+msgstr "“Hoşuna gitti mi” derken ne demek istiyor?"
+
+#: 桜ルート八日目-14.ks:245
+msgctxt "page33.1"
+msgid "First of all…"
+msgstr "Her şeyden önce…"
+
+#: 桜ルート八日目-14.ks:246
+msgctxt "page33.2"
+msgid "What have I done to deserve this kind of treatment?"
+msgstr "Bu muameleyi hak etmek için ne yaptım?"
+

@@ -1,0 +1,155 @@
+# Fate/stay night Realta Nua - セイバールート三日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート三日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0311_dtg_0000  (dtg)
+#: セイバールート三日目-11.ks:17
+msgctxt "page0.0"
+msgid "Hello! Is everyone doing fine?"
+msgstr "Merhaba! Herkes iyi mi?"
+
+#. ses: sav0311_dtg_0010  (dtg)
+#: セイバールート三日目-11.ks:20
+msgctxt "page0.1"
+msgid "An hour of gaming a day, for all you who died so easily, this is the assistance corner that solves all your problems in a flash, the Tiger Dojo!"
+msgstr "Günde bir saat oyun oynayın, bu kadar kolay ölen sizler için bütün sorunlarınızı anında çözen yardım köşesi, Kaplan Dojo!"
+
+#. ses: sav0311_dtg_0020  (dtg)
+#: セイバールート三日目-11.ks:24
+msgctxt "page0.2"
+msgid "So. First of all, I would like to ask what the meaning of this corner is! It totally destroys the mood of the actual story!"
+msgstr "Peki. Önce şunu sormak istiyorum: Bu köşenin anlamı ne! Asıl hikâyenin havasını tamamen bozuyor!"
+
+#. ses: sav0311_dtg_0030  (dtg)
+#: セイバールート三日目-11.ks:26
+msgctxt "page0.3"
+msgid "Answer, senior student!"
+msgstr "Cevap ver, kıdemli öğrenci!"
+
+#. ses: sav0311_dir_0000  (dir)
+#: セイバールート三日目-11.ks:31
+msgctxt "page0.4"
+msgid "Osu! This dojo is the backstage that always saves the dull and stupid Shirou. It can be said that this is the central foundation that supports “Fate” itself."
+msgstr "Osu! Bu dojo, sönük ve aptal Shirou'yu hep kurtaran kulis alanıdır. “Fate”in kendisini ayakta tutan merkezî temel olduğu söylenebilir."
+
+#. ses: sav0311_dir_0010  (dir)
+#: セイバールート三日目-11.ks:34
+msgctxt "page0.5"
+msgid "It would not be an exaggeration to call this the main storyline of “Fate”!"
+msgstr "Burayı “Fate”in ana hikâyesi diye adlandırmak abartı olmaz!"
+
+#. ses: sav0311_dtg_0040  (dtg)
+#: セイバールート三日目-11.ks:43
+msgctxt "page0.6"
+msgid "Marvelous! Bravo! Oh bravo!"
+msgstr "Muhteşem! Bravo! Oh bravo!"
+
+#. ses: sav0311_dtg_0050  (dtg)
+#: セイバールート三日目-11.ks:47
+msgctxt "page0.7"
+msgid "Yes, well done. I think everyone’s starting to realize now, but this dojo is an important part of “Fate”."
+msgstr "Evet, aferin. Sanırım artık herkes fark etmeye başlıyor ama bu dojo “Fate”in önemli bir parçası."
+
+#. ses: sav0311_dtg_0060  (dtg)
+#: セイバールート三日目-11.ks:51
+msgctxt "page0.8"
+msgid "Everyone, please don’t be tricked by those fake heroines that have large parts in the story, and if you see a dangerous choice, please choose it."
+msgstr "Herkes, hikâyede büyük yer tutan o sahte kadın karakterlere kanmasın, tehlikeli bir seçenek görürseniz lütfen onu seçin."
+
+#. ses: sav0311_dtg_0070  (dtg)
+#: セイバールート三日目-11.ks:55
+msgctxt "page0.9"
+msgid "Well, as for this Shirou……"
+msgstr "Peki, bu Shirou'ya gelince……"
+
+#. ses: sav0311_dtg_0080  (dtg)
+#: セイバールート三日目-11.ks:59
+msgctxt "page0.10"
+msgid "Oh man, squashed [if exp=sf.gmature]lower body and only the head left[else]and got smaller[endif]?"
+msgstr "Vay canına, [if exp=sf.gmature]alt gövdesi ezilip sadece kafası mı kaldı[else]ezilip küçüldü mü[endif]?"
+
+#. ses: sav0311_dtg_0090  (dtg)
+#: セイバールート三日目-11.ks:61
+msgctxt "page0.11"
+msgid "Someone who would do such a thing must be brutal and cruel. What do you think about that, student?"
+msgstr "Böyle bir şey yapan biri acımasız ve zalim olmalı. Bu konuda ne düşünüyorsun, öğrenci?"
+
+#. ses: sav0311_dir_0020  (dir)
+#: セイバールート三日目-11.ks:66
+msgctxt "page0.12"
+msgid "No problem! This is a cute and pop genocide of love!"
+msgstr "Sorun değil! Bu, sevginin sevimli ve pop soykırımı!"
+
+#. ses: sav0311_dtg_0100  (dtg)
+#: セイバールート三日目-11.ks:78
+msgctxt "page0.13"
+msgid "Unsatisfactory!"
+msgstr "Yetersiz!"
+
+#. ses: sav0311_dir_0030  (dir)
+#: セイバールート三日目-11.ks:88
+msgctxt "page0.14"
+msgid "Owww… I-I made a mistake. This is the result of a weak Onii-chan making this particular heroine angry."
+msgstr "Ayy… Y-Yanlış yaptım. Zayıf bir Onii-chan'ın bu kız karakteri öfkelendirmesinin sonucu bu."
+
+#. ses: sav0311_dtg_0110  (dtg)
+#: セイバールート三日目-11.ks:93
+msgctxt "page0.15"
+msgid "That is exactly right. In other words, broken samurai code, seppuku if you turn your back."
+msgstr "Aynen öyle. Yani samuray yasasını çiğnemek, sırtını dönersen seppuku."
+
+#. ses: sav0311_dtg_0120  (dtg)
+#: セイバールート三日目-11.ks:97
+msgctxt "page0.16"
+msgid "From now on, please choose cowardly choices like this as you’ll die a lot."
+msgstr "Bundan sonra çok öleceğiniz için lütfen böyle korkakça seçenekleri seçin."
+
+#. ses: sav0311_dtg_0130  (dtg)
+#: セイバールート三日目-11.ks:101
+msgctxt "page0.17"
+msgid "But since this is supposed to be a Q&A corner, I shall help you with your problem."
+msgstr "Ama burası bir soru-cevap köşesi olması gerektiğinden sorununuza yardımcı olacağım."
+
+#. ses: sav0311_dtg_0140  (dtg)
+#: セイバールート三日目-11.ks:103
+msgctxt "page0.18"
+msgid "Senior student, what is the counter-measure this time?"
+msgstr "Kıdemli öğrenci, bu sefer çaresi ne?"
+
+#. ses: sav0311_dir_0040  (dir)
+#: セイバールート三日目-11.ks:108
+msgctxt "page0.19"
+msgid "Osu, go back to the choice and choose the other one."
+msgstr "Osu, seçeneğe geri dönüp diğerini seçmek."
+
+#. ses: sav0311_dtg_0150  (dtg)
+#: セイバールート三日目-11.ks:113
+msgctxt "page0.20"
+msgid "All right, well done."
+msgstr "Pekâlâ, aferin."
+
+#. ses: sav0311_dtg_0160  (dtg)
+#: セイバールート三日目-11.ks:115
+msgctxt "page0.21"
+msgid "Unexpected deaths like this are set up all over the place, so it’s standard to save at choices."
+msgstr "Böyle beklenmedik ölümler her yere yerleştirilmiş, bu yüzden seçeneklerde kayıt yapmak standarttır."
+
+#. ses: sav0311_dtg_0170  (dtg)
+#: セイバールート三日目-11.ks:119
+msgctxt "page0.22"
+msgid "Well then, that’s it for this time! I shall wait for you at the next practice!"
+msgstr "Peki o zaman, bu kadar! Bir sonraki antrenmanda sizi bekliyor olacağım!"
+
+#. ses: sav0311_dir_0050  (dir)
+#: セイバールート三日目-11.ks:124
+msgctxt "page0.23"
+msgid "See you!"
+msgstr "Görüşürüz!"
+

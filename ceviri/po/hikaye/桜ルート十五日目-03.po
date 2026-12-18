@@ -1,0 +1,693 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1503_shi_0000  (Shirou)
+#: 桜ルート十五日目-03.ks:10
+msgctxt "page0.0"
+msgid "“[line3]I refuse. You’re Sakura’s enemy. I can’t trust you with my back.”"
+msgstr "“[line3]Reddediyorum. Sen Sakura'nın düşmanısın. Sırtımı sana emanet edemem.”"
+
+#. ses: sak1503_kot_0000  (Kotomine)
+#: 桜ルート十五日目-03.ks:17
+msgctxt "page0.1"
+msgid "“I see. I thought I could be of some help, but this is unfortunate.”"
+msgstr "“Anlıyorum. Biraz olsun yardımım dokunur sanmıştım, ne yazık.”"
+
+#: 桜ルート十五日目-03.ks:19
+msgctxt "page0.2"
+msgid "The priest stops."
+msgstr "Rahip duruyor."
+
+#: 桜ルート十五日目-03.ks:20
+msgctxt "page0.3"
+msgid "…I have no time to waste."
+msgstr "…Kaybedecek vaktim yok."
+
+#: 桜ルート十五日目-03.ks:21
+msgctxt "page0.4"
+msgid "I have to follow after Sakura as quickly as possible."
+msgstr "Sakura'nın peşinden olabildiğince çabuk gitmeliyim."
+
+#: 桜ルート十五日目-03.ks:32
+msgctxt "page1.0"
+msgid "It’s daybreak when my taxi arrives at the forest."
+msgstr "Taksim ormana vardığında şafak söküyor."
+
+#: 桜ルート十五日目-03.ks:33
+msgctxt "page1.1"
+msgid "A student taking a taxi at three in the morning is suspicious enough, so wanting to be dropped off in the outskirts must’ve been too much."
+msgstr "Gece saat üçte taksiye binen bir öğrenci zaten yeterince şüpheli, bir de şehir dışına bırakılmak istemem iyice fazla gelmiş olmalı."
+
+#: 桜ルート十五日目-03.ks:34
+msgctxt "page1.2"
+msgid "After twelve tries, I finally found a taxi that’d drop me off at the forest, and it’s already morning by the time I finally get there."
+msgstr "On iki denemeden sonra nihayet beni ormana bırakmayı kabul eden bir taksi bulabildim ve sonunda buraya vardığımda çoktan sabah oldu."
+
+#: 桜ルート十五日目-03.ks:43
+msgctxt "page2.0"
+msgid "…This is my second time here."
+msgstr "…Buraya ikinci gelişim."
+
+#: 桜ルート十五日目-03.ks:44
+msgctxt "page2.1"
+msgid "Using my memory, I head to the castle."
+msgstr "Hafızama güvenerek kaleye doğru ilerliyorum."
+
+#: 桜ルート十五日目-03.ks:45
+msgctxt "page2.2"
+msgid "…I couldn’t reach it the last time I was here."
+msgstr "…Buraya son geldiğimde kaleye ulaşamamıştım."
+
+#: 桜ルート十五日目-03.ks:46
+msgctxt "page2.3"
+msgid "It’s because I met Illya, who was running from the shadow, on the way."
+msgstr "Çünkü yolda gölgeden kaçan Illya'yla karşılaşmıştım."
+
+#: 桜ルート十五日目-03.ks:49
+msgctxt "page3.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-03.ks:50
+msgctxt "page3.1"
+msgid "…I check my left arm."
+msgstr "…Sol kolumu kontrol ediyorum."
+
+#: 桜ルート十五日目-03.ks:51
+msgctxt "page3.2"
+msgid "[if exp=sf.gmature]I lost my arm[else]This arm is not the same one I had[endif] at that time."
+msgstr "[if exp=sf.gmature]O zaman kolumu kaybetmiştim[else]Bu kol, o zamanki kolum değil[endif]."
+
+#: 桜ルート十五日目-03.ks:52
+msgctxt "page3.3"
+msgid "The shadow nearly killed me, and there was nothing I could do about it."
+msgstr "Gölge beni neredeyse öldürüyordu ve bu konuda elimden hiçbir şey gelmemişti."
+
+#: 桜ルート十五日目-03.ks:53
+msgctxt "page3.4"
+msgid "It’s the same now."
+msgstr "Şimdi de aynı."
+
+#: 桜ルート十五日目-03.ks:54
+msgctxt "page3.5"
+msgid "I have no way to match the shadow even if I encounter it, and they also have Saber."
+msgstr "Karşılaşsak bile gölgeyle başa çıkmanın bir yolu yok, üstelik ellerinde Saber da var."
+
+#: 桜ルート十五日目-03.ks:57
+msgctxt "page4.0"
+msgid "…It’ll be the end once I encounter them."
+msgstr "…Onlarla karşılaştığım an her şey biter."
+
+#: 桜ルート十五日目-03.ks:58
+msgctxt "page4.1"
+msgid "If I’m to get Illya back, a surprise attack will be the only way."
+msgstr "Illya'yı geri alacaksam, tek yol sürpriz saldırı olacak."
+
+#: 桜ルート十五日目-03.ks:59
+msgctxt "page4.2"
+msgid "I’ll rescue Illya without Sakura noticing."
+msgstr "Sakura fark etmeden Illya'yı kurtaracağım."
+
+#: 桜ルート十五日目-03.ks:60
+msgctxt "page4.3"
+msgid "Then[line3]"
+msgstr "Sonra[line3]"
+
+#: 桜ルート十五日目-03.ks:72
+msgctxt "page5.0"
+msgid "What should I do after that?"
+msgstr "Ondan sonra ne yapmalıyım?"
+
+#: 桜ルート十五日目-03.ks:74
+msgctxt "page5.1"
+msgid "What can I do to Sakura?"
+msgstr "Sakura'ya ne yapabilirim?"
+
+#: 桜ルート十五日目-03.ks:75
+msgctxt "page5.2"
+msgid "How can I return Sakura to the way I knew her?"
+msgstr "Sakura'yı tanıdığım eski haline nasıl döndürebilirim?"
+
+#: 桜ルート十五日目-03.ks:78
+msgctxt "page6.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十五日目-03.ks:80
+msgctxt "page6.1"
+msgid "I have no answer."
+msgstr "Bir cevabım yok."
+
+#: 桜ルート十五日目-03.ks:81
+msgctxt "page6.2"
+msgid "All I can do is to try to catch up to them as quickly as possible."
+msgstr "Elimden gelen tek şey, onlara olabildiğince çabuk yetişmeye çalışmak."
+
+#: 桜ルート十五日目-03.ks:93
+msgctxt "page7.0"
+msgid "I emerge in a familiar place."
+msgstr "Tanıdık bir yere çıkıyorum."
+
+#: 桜ルート十五日目-03.ks:94
+msgctxt "page7.1"
+msgid "It’s been two hours since I entered the forest."
+msgstr "Ormana gireli iki saat oldu."
+
+#: 桜ルート十五日目-03.ks:95
+msgctxt "page7.2"
+msgid "The sun should already be up, but the trees are still shrouded in morning mist."
+msgstr "Güneş çoktan doğmuş olmalı, ama ağaçlar hâlâ sabah sisinin altında."
+
+#: 桜ルート十五日目-03.ks:98
+msgctxt "page8.0"
+msgid "…This is where I stopped last time."
+msgstr "…Geçen sefer durduğum yer burası."
+
+#: 桜ルート十五日目-03.ks:99
+msgctxt "page8.1"
+msgid "If the scene Illya showed me is right, the Einzbern castle should be near here."
+msgstr "Illya'nın bana gösterdiği manzara doğruysa, Einzbern kalesi buralarda bir yerde olmalı."
+
+#: 桜ルート十五日目-03.ks:101
+msgctxt "page8.2"
+msgid "A bit more."
+msgstr "Biraz daha."
+
+#: 桜ルート十五日目-03.ks:102
+msgctxt "page8.3"
+msgid "A bit more, and I’ll reach the enemy base."
+msgstr "Biraz daha gidersem düşman üssüne ulaşacağım."
+
+#: 桜ルート十五日目-03.ks:110
+msgctxt "page9.0"
+msgid "I come out into a clearing."
+msgstr "Bir açıklığa çıkıyorum."
+
+#: 桜ルート十五日目-03.ks:111
+msgctxt "page9.1"
+msgid "An empty, circular space within the vast forest."
+msgstr "Uçsuz bucaksız ormanın ortasında boş, dairesel bir alan."
+
+#: 桜ルート十五日目-03.ks:112
+msgctxt "page9.2"
+msgid "The castle I saw through Illya’s eyes is standing there, just like I remembered."
+msgstr "Illya'nın gözlerinden gördüğüm kale, tıpkı hatırladığım gibi orada yükseliyor."
+
+#: 桜ルート十五日目-03.ks:115
+msgctxt "page10.0"
+msgid "There’s no one around."
+msgstr "Etrafta kimse yok."
+
+#: 桜ルート十五日目-03.ks:116
+msgctxt "page10.1"
+msgid "It’s strange that there’s no watch anywhere, but I can’t back out even if this is a trap."
+msgstr "Hiçbir yerde nöbetçi olmaması tuhaf, ama tuzak olsa bile geri dönemem."
+
+#: 桜ルート十五日目-03.ks:119
+msgctxt "page11.0"
+msgid "Going in from the front entrance is out of the question."
+msgstr "Ön kapıdan girmek söz konusu bile değil."
+
+#: 桜ルート十五日目-03.ks:120
+msgctxt "page11.1"
+msgid "Sneaking in from a window on the second floor would be good."
+msgstr "İkinci kattaki bir pencereden gizlice sızmak iyi olur."
+
+#. ses: sak1503_shi_0010  (Shirou)
+#: 桜ルート十五日目-03.ks:123
+msgctxt "page11.2"
+msgid "“[line3]I’ll go to the back. I can get in through the back door if I have to.”"
+msgstr "“[line3]Arkaya dolanacağım. Gerekirse arka kapıdan girerim.”"
+
+#: 桜ルート十五日目-03.ks:126
+msgctxt "page11.3"
+msgid "There’s no watch, even in the back."
+msgstr "Arkada bile nöbetçi yok."
+
+#: 桜ルート十五日目-03.ks:127
+msgctxt "page11.4"
+msgid "I climb up a tree and force my way into the second floor."
+msgstr "Bir ağaca tırmanıp zorla ikinci kata giriyorum."
+
+#. ses: sak1503_shi_0020  (Shirou)
+#: 桜ルート十五日目-03.ks:138
+msgctxt "page12.0"
+msgid "“Whoa[line4]!”"
+msgstr "“Vay[line4]!”"
+
+#: 桜ルート十五日目-03.ks:139
+msgctxt "page12.1"
+msgid "I jump inside, breaking the window."
+msgstr "Pencereyi kırıp içeri atlıyorum."
+
+#: 桜ルート十五日目-03.ks:140
+msgctxt "page12.2"
+msgid "In spite of my forced entry, the castle is dead silent."
+msgstr "Zorla girmeme rağmen kalede ölüm sessizliği hakim."
+
+#. ses: sak1503_shi_0030  (Shirou)
+#: 桜ルート十五日目-03.ks:144
+msgctxt "page13.0"
+msgid "“…Are they not on guard? Are they taking me lightly because I’m alone, or…”"
+msgstr "“…Tetikte değiller mi? Tek başıma olduğum için beni hafife mi alıyorlar, yoksa…”"
+
+#: 桜ルート十五日目-03.ks:147
+msgctxt "page14.0"
+msgid "Have Zouken and Sakura left already?"
+msgstr "Zouken ve Sakura çoktan gitmiş olabilir mi?"
+
+#: 桜ルート十五日目-03.ks:148
+msgctxt "page14.1"
+msgid "…That would explain things."
+msgstr "…Bu her şeyi açıklardı."
+
+#: 桜ルート十五日目-03.ks:149
+msgctxt "page14.2"
+msgid "It’s been almost a day since Sakura took Illya."
+msgstr "Sakura, Illya'yı götüreli neredeyse bir gün oldu."
+
+#: 桜ルート十五日目-03.ks:150
+msgctxt "page14.3"
+msgid "I don’t know why they came here, but maybe they’ve already finished their business[line4]"
+msgstr "Buraya neden geldiklerini bilmiyorum ama belki de işlerini çoktan bitirmişlerdir[line4]"
+
+#. ses: sak1503_shi_0040  (Shirou)
+#: 桜ルート十五日目-03.ks:154
+msgctxt "page15.0"
+msgid "“[line3]No, there are human presences. And[line3]”"
+msgstr "“[line3]Hayır, insan varlığı hissediyorum. Ve[line3]”"
+
+#: 桜ルート十五日目-03.ks:157
+msgctxt "page15.1"
+msgid "A bizarre atmosphere shrouds the place."
+msgstr "Tuhaf bir atmosfer burayı sarmış durumda."
+
+#: 桜ルート十五日目-03.ks:158
+msgctxt "page15.2"
+msgid "An overwhelming flow of magical energy clings to my skin like heavy fog."
+msgstr "Ezici bir Büyü Enerjisi akışı, yoğun bir sis gibi tenime yapışıyor."
+
+#: 桜ルート十五日目-03.ks:159
+msgctxt "page15.3"
+msgid "…This has to be it."
+msgstr "…Bu o olmalı."
+
+#: 桜ルート十五日目-03.ks:160
+msgctxt "page15.4"
+msgid "This is what Sakura’s magical energy was like after the crest took control."
+msgstr "Mühür kontrolü ele geçirdikten sonra Sakura'nın Büyü Enerjisi işte böyleydi."
+
+#. ses: sak1503_shi_0050  (Shirou)
+#: 桜ルート十五日目-03.ks:164
+msgctxt "page16.0"
+msgid "“It’s thicker on lower grounds…”"
+msgstr "“Alt katlarda daha yoğun…”"
+
+#: 桜ルート十五日目-03.ks:166
+msgctxt "page16.1"
+msgid "Sakura’s on the first floor."
+msgstr "Sakura birinci katta."
+
+#: 桜ルート十五日目-03.ks:167
+msgctxt "page16.2"
+msgid "…I can look for the stairs and head down, but I should find Illya first."
+msgstr "…Merdivenleri arayıp aşağı inebilirim, ama önce Illya'yı bulmalıyım."
+
+#: 桜ルート十五日目-03.ks:168
+msgctxt "page16.3"
+msgid "I can’t do anything if she’s with Sakura, but I have to go save her if she’s trapped somewhere in this castle."
+msgstr "Sakura'nın yanındaysa elimden bir şey gelmez, ama bu kalede bir yere hapsedildiyse gidip onu kurtarmalıyım."
+
+#: 桜ルート十五日目-03.ks:176
+msgctxt "page17.0"
+msgid "All the doors are unlocked."
+msgstr "Bütün kapılar kilitsiz."
+
+#: 桜ルート十五日目-03.ks:177
+msgctxt "page17.1"
+msgid "From the second floor to the third. From the third to the fourth."
+msgstr "İkinci kattan üçüncüye. Üçüncüden dördüncüye."
+
+#: 桜ルート十五日目-03.ks:178
+msgctxt "page17.2"
+msgid "I check every room for Illya."
+msgstr "Illya için her odayı kontrol ediyorum."
+
+#: 桜ルート十五日目-03.ks:181
+msgctxt "page18.0"
+msgid "And in the very back of the fourth floor…"
+msgstr "Ve dördüncü katın en arkasında…"
+
+#: 桜ルート十五日目-03.ks:182
+msgctxt "page18.1"
+msgid "I come across a storeroom that’s unlike any of the others."
+msgstr "Diğer hiçbir odaya benzemeyen bir ardiye odasına rastlıyorum."
+
+#. ses: sak1503_shi_0060  (Shirou)
+#: 桜ルート十五日目-03.ks:190
+msgctxt "page19.0"
+msgid "“You here, Illya…?”"
+msgstr "“Burada mısın, Illya…?”"
+
+#: 桜ルート十五日目-03.ks:191
+msgctxt "page19.1"
+msgid "…I call out in a whisper."
+msgstr "…Fısıldayarak sesleniyorum."
+
+#: 桜ルート十五日目-03.ks:192
+msgctxt "page19.2"
+msgid "It must be storage because the room is littered with junk, obstructing my view."
+msgstr "Oda görüşümü engelleyen ıvır zıvırla dolu olduğuna göre burası depo olmalı."
+
+#: 桜ルート十五日目-03.ks:195
+msgctxt "page20.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十五日目-03.ks:196
+msgctxt "page20.1"
+msgid "If Illya isn’t here, she must be with Sakura on the first floor[line4]"
+msgstr "Illya burada değilse, birinci katta Sakura'nın yanında olmalı[line4]"
+
+#. ses: sak1503_shi_0070  (Shirou)
+#: 桜ルート十五日目-03.ks:201
+msgctxt "page21.0"
+msgid "“Who is it…!?”"
+msgstr "“Kim var orada…!?”"
+
+#: 桜ルート十五日目-03.ks:203
+msgctxt "page21.1"
+msgid "I turn around at the sound of footsteps."
+msgstr "Ayak sesleri üzerine arkamı dönüyorum."
+
+#: 桜ルート十五日目-03.ks:204
+msgctxt "page21.2"
+msgid "Standing at the door is…"
+msgstr "Kapıda duran kişi…"
+
+#: 桜ルート十五日目-03.ks:207
+msgctxt "page21.3"
+msgid "…A familiar woman in a white dress."
+msgstr "…Beyaz elbiseli tanıdık bir kadın."
+
+#. ses: sak1503_shi_0080  (Shirou)
+#: 桜ルート十五日目-03.ks:211
+msgctxt "page22.0"
+msgid "“You’re[line4]”"
+msgstr "“Sen[line4]”"
+
+#: 桜ルート十五日目-03.ks:212
+msgctxt "page22.1"
+msgid "She’s Illya’s servant, Sella."
+msgstr "O, Illya'nın hizmetçisi Sella."
+
+#. ses: sav1503_ser_0000  (ser)
+#: 桜ルート十五日目-03.ks:216
+msgctxt "page23.0"
+msgid "“Please go home, Emiya-sama. Milady does not wish to see you.”"
+msgstr "“Lütfen evinize dönün, Emiya-sama. Hanımefendi sizinle görüşmek istemiyor.”"
+
+#. ses: sak1503_shi_0090  (Shirou)
+#: 桜ルート十五日目-03.ks:218
+msgctxt "page23.1"
+msgid "“Eh… Hold on, you mean Illya…!?”"
+msgstr "“Ha… Bir dakika, yani Illya…!?”"
+
+#. ses: sav1503_ser_0010  (ser)
+#: 桜ルート十五日目-03.ks:221
+msgctxt "page23.2"
+msgid "“…Please call her Illyasviel-sama. You do not have the right to address her in that manner.”"
+msgstr "“…Lütfen ona Illyasviel-sama diye hitap edin. Ona o şekilde seslenme hakkınız yok.”"
+
+#: 桜ルート十五日目-03.ks:224
+msgctxt "page24.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-03.ks:225
+msgctxt "page24.1"
+msgid "I’m overawed by her ice-cold voice."
+msgstr "Buz gibi sesi karşısında irkiliyorum."
+
+#. ses: sav1503_ser_0020  (ser)
+#: 桜ルート十五日目-03.ks:228
+msgctxt "page24.2"
+msgid "“That is all of her message. Make haste if you value your life. You will die if you stay here, Emiya-sama.”"
+msgstr "“Mesajı bu kadar. Canınıza değer veriyorsanız acele edin. Burada kalırsanız öleceksiniz, Emiya-sama.”"
+
+#: 桜ルート十五日目-03.ks:230
+msgctxt "page24.3"
+msgid "Sella bows and leaves."
+msgstr "Sella eğilip selam veriyor ve uzaklaşıyor."
+
+#. ses: sak1503_shi_0100  (Shirou)
+#: 桜ルート十五日目-03.ks:234
+msgctxt "page25.0"
+msgid "“…Wait, wait, Sella…!”"
+msgstr "“…Bekle, bekle, Sella…!”"
+
+#: 桜ルート十五日目-03.ks:236
+msgctxt "page25.1"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十五日目-03.ks:237
+msgctxt "page25.2"
+msgid "Maybe it was unexpected that I called her name, as she stops and looks at me."
+msgstr "Adını söylememi beklemiyor olsa gerek, durup bana bakıyor."
+
+#. ses: sav1503_ser_0030  (ser)
+#: 桜ルート十五日目-03.ks:241
+msgctxt "page26.0"
+msgid "“Yes? I cannot tell you where Milady is, nor where your friend is. My only duty is to give you this message.”"
+msgstr "“Evet? Size ne Hanımefendi'nin nerede olduğunu ne de arkadaşınızın yerini söyleyebilirim. Tek görevim size bu mesajı iletmek.”"
+
+#: 桜ルート十五日目-03.ks:242
+msgctxt "page26.1"
+msgid "Sella talks without emotion."
+msgstr "Sella duygusuz bir sesle konuşuyor."
+
+#: 桜ルート十五日目-03.ks:243
+msgctxt "page26.2"
+msgid "…I freeze at the sight."
+msgstr "…Gördüğüm şey karşısında donakalıyorum."
+
+#. ses: sak1503_shi_0110  (Shirou)
+#: 桜ルート十五日目-03.ks:247
+msgctxt "page27.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-03.ks:248
+msgctxt "page27.1"
+msgid "It’s not her attitude that bothers me."
+msgstr "Beni rahatsız eden tavrı değil."
+
+#: 桜ルート十五日目-03.ks:249
+msgctxt "page27.2"
+msgid "…She’s like her."
+msgstr "…Ona benziyor."
+
+#: 桜ルート十五日目-03.ks:250
+msgctxt "page27.3"
+msgid "I don’t know why I’m thinking this, but Illya and Sella are alike."
+msgstr "Bunu neden düşündüğümü bilmiyorum ama Illya ile Sella birbirine benziyor."
+
+#: 桜ルート十五日目-03.ks:251
+msgctxt "page27.4"
+msgid "Their faces, demeanor, build, and age are different, but it feels like they’re sisters[line3]"
+msgstr "Yüzleri, tavırları, yapıları ve yaşları farklı, ama sanki kız kardeşmişler gibi geliyor[line3]"
+
+#. ses: sav1503_ser_0040  (ser)
+#: 桜ルート十五日目-03.ks:256
+msgctxt "page28.0"
+msgid "“…I will be leaving if you have no business. Please do not let Milady’s consideration go to waste.”"
+msgstr "“…Başka bir işiniz yoksa gideceğim. Lütfen Hanımefendi'nin düşünceliliğini boşa çıkarmayın.”"
+
+#. ses: sak1503_shi_0120  (Shirou)
+#: 桜ルート十五日目-03.ks:260
+msgctxt "page29.0"
+msgid "“Oh[line3]no, Sella. I came to save Illya, so I have no intention of bothering you."
+msgstr "“Ah[line3] hayır, Sella. Ben Illya'yı kurtarmaya geldim, sana bir zorluk çıkarmaya niyetim yok."
+
+#. ses: sak1503_shi_0130  (Shirou)
+#: 桜ルート十五日目-03.ks:262
+msgctxt "page29.1"
+msgid "You’re Illya’s servant, right? Then you should know that we have to get Illya out of this castle.”"
+msgstr "Sen Illya'nın hizmetçisisin, değil mi? O zaman Illya'yı bu kaleden çıkarmamız gerektiğini biliyor olmalısın.”"
+
+#. ses: sav1503_ser_0050  (ser)
+#: 桜ルート十五日目-03.ks:267
+msgctxt "page30.0"
+msgid "“How rude."
+msgstr "“Ne kabalık."
+
+#. ses: sav1503_ser_0060  (ser)
+#: 桜ルート十五日目-03.ks:269
+msgctxt "page30.1"
+msgid "But as you say, she needs to be freed as quickly as possible.”"
+msgstr "Ama dediğiniz gibi, bir an önce serbest bırakılması gerekiyor.”"
+
+#. ses: sak1503_shi_0140  (Shirou)
+#: 桜ルート十五日目-03.ks:271
+msgctxt "page30.2"
+msgid "“…! Right? Then tell me where she is.”"
+msgstr "“…! Öyle değil mi? O zaman bana nerede olduğunu söyle.”"
+
+#. ses: sav1503_ser_0070  (ser)
+#: 桜ルート十五日目-03.ks:276
+msgctxt "page31.0"
+msgid "“…I cannot do that. Furthermore, there is no longer any use in telling you.”"
+msgstr "“…Bunu yapamam. Üstelik artık size söylememin de bir faydası yok.”"
+
+#: 桜ルート十五日目-03.ks:279
+msgctxt "page31.1"
+msgid "Sella quietly backs away."
+msgstr "Sella sessizce geri çekiliyor."
+
+#. ses: sak1503_shi_0150  (Shirou)
+#: 桜ルート十五日目-03.ks:283
+msgctxt "page32.0"
+msgid "“Wait, I[line4]!”"
+msgstr "“Bekle, ben[line4]!”"
+
+#: 桜ルート十五日目-03.ks:299
+msgctxt "page32.1"
+msgid "At that instant."
+msgstr "O anda."
+
+#: 桜ルート十五日目-03.ks:300
+msgctxt "page32.2"
+msgid "A black dagger is fired at me from where Sella was."
+msgstr "Sella'nın az önce durduğu yerden bana doğru siyah bir hançer fırlatılıyor."
+
+#. ses: sak1503_shi_0160  (Shirou)
+#: 桜ルート十五日目-03.ks:305
+msgctxt "page33.0"
+msgid "“Ah…”"
+msgstr "“Ah…”"
+
+#: 桜ルート十五日目-03.ks:306
+msgctxt "page33.1"
+msgid "…My legs give way."
+msgstr "…Bacaklarım boşalıyor."
+
+#: 桜ルート十五日目-03.ks:307
+msgctxt "page33.2"
+msgid "Pain wracks my body, and I retreat to the window."
+msgstr "Acı bütün bedenimi sarıyor ve pencereye doğru geriliyorum."
+
+#: 桜ルート十五日目-03.ks:308
+msgctxt "page33.3"
+msgid "In front of me…"
+msgstr "Karşımda…"
+
+#: 桜ルート十五日目-03.ks:315
+msgctxt "page33.4"
+msgid "…Is a white skull glowing in the dark."
+msgstr "…Karanlığın içinde parlayan beyaz bir kurukafa var."
+
+#. ses: sak1503_shi_0170  (Shirou)
+#: 桜ルート十五日目-03.ks:319
+msgctxt "page34.0"
+msgid "“Haa[line4], [line2]…!”"
+msgstr "“Haa[line4], [line2]…!”"
+
+#: 桜ルート十五日目-03.ks:320
+msgctxt "page34.1"
+msgid "I grope blindly for the window."
+msgstr "Körlemesine el yordamıyla pencereyi arıyorum."
+
+#: 桜ルート十五日目-03.ks:321
+msgctxt "page34.2"
+msgid "…But what good will it do, even if I find it?"
+msgstr "…Ama bulsam bile ne işe yarayacak ki?"
+
+#: 桜ルート十五日目-03.ks:322
+msgctxt "page34.3"
+msgid "This is the fourth floor, and a dagger has pierced my chest."
+msgstr "Burası dördüncü kat ve göğsüme bir hançer saplanmış durumda."
+
+#: 桜ルート十五日目-03.ks:323
+msgctxt "page34.4"
+msgid "I’m losing blood, and [if exp=sf.gmature]I should lose a third of my blood[else]it should prove fatal[endif] within the next minute."
+msgstr "Kan kaybediyorum ve önümüzdeki bir dakika içinde [if exp=sf.gmature]kanımın üçte birini kaybedeceğim[else]bu ölümcül olacak[endif]."
+
+#. ses: sak1503_has_0000  (Hassan)
+#: 桜ルート十五日目-03.ks:327
+msgctxt "page35.0"
+msgid "“You were a fool to come here alone.”"
+msgstr "“Buraya tek başına gelmekle aptallık ettin.”"
+
+#. ses: sak1503_shi_0180  (Shirou)
+#: 桜ルート十五日目-03.ks:329
+msgctxt "page35.1"
+msgid "“Haa[line5]”"
+msgstr "“Haa[line5]”"
+
+#. ses: sak1503_has_0010  (Hassan)
+#: 桜ルート十五日目-03.ks:331
+msgctxt "page35.2"
+msgid "“I am not like the magus. I shall quickly free you from the pain.”"
+msgstr "“Ben o büyücü gibi değilim. Seni acıdan çabucak kurtaracağım.”"
+
+#. ses: sak1503_shi_0190  (Shirou)
+#: 桜ルート十五日目-03.ks:335
+msgctxt "page36.0"
+msgid "“[line5]Guh……!”"
+msgstr "“[line5]Guh……!”"
+
+#: 桜ルート十五日目-03.ks:336
+msgctxt "page36.1"
+msgid "I twist my body."
+msgstr "Bedenimi yana çeviriyorum."
+
+#: 桜ルート十五日目-03.ks:337
+msgctxt "page36.2"
+msgid "I don’t care if it is the fourth floor."
+msgstr "Dördüncü kat olması umurumda değil."
+
+#: 桜ルート十五日目-03.ks:338
+msgctxt "page36.3"
+msgid "I run to escape the death that stands before me…"
+msgstr "Karşımda dikilen ölümden kaçmak için atılıyorum…"
+
+#: 桜ルート十五日目-03.ks:354
+msgctxt "page36.4"
+msgid "But [if exp=sf.gmature]my carotid artery is cut[else]a blade slashes the back of my neck[endif] when my hands are on the windowsill."
+msgstr "Ama ellerim pencere pervazına değdiği anda [if exp=sf.gmature]şahdamarım kesiliyor[else]bir bıçak enseme iniyor[endif]."
+
+#: 桜ルート十五日目-03.ks:363
+msgctxt "page37.0"
+msgid "The skull grows hazy."
+msgstr "Kurukafa bulanıklaşıyor."
+
+#. ses: sak1503_has_0020  (Hassan)
+#: 桜ルート十五日目-03.ks:366
+msgctxt "page37.1"
+msgid "“Sleep. Salvation will not be given to you, but it should be better than being eaten by that monster.”"
+msgstr "“Uyu. Sana kurtuluş bahşedilmeyecek, ama o canavar tarafından yenmekten iyidir.”"
+
+#: 桜ルート十五日目-03.ks:368
+msgctxt "page37.2"
+msgid "My vision blurs."
+msgstr "Görüşüm bulanıyor."
+
+#: 桜ルート十五日目-03.ks:374
+msgctxt "page38.0"
+msgid "…On the verge of my death, I feel regret."
+msgstr "…Ölümün eşiğinde pişmanlık duyuyorum."
+
+#: 桜ルート十五日目-03.ks:375
+msgctxt "page38.1"
+msgid "Even though I couldn’t waste any time, coming here by myself was reckless[line3]"
+msgstr "Kaybedecek vaktim olmasa da buraya tek başıma gelmek pervasızlıktı[line3]"
+

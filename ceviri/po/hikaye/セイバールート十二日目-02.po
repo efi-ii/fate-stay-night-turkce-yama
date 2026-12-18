@@ -1,0 +1,284 @@
+# Fate/stay night Realta Nua - セイバールート十二日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十二日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十二日目-02.ks:10
+msgctxt "page0.0"
+msgid "…She should be sheltered at the church."
+msgstr "…Kilisede korunma altına alınmalı."
+
+#: セイバールート十二日目-02.ks:11
+msgctxt "page0.1"
+msgid "That’s the safest choice for Illya."
+msgstr "Illya için en güvenli seçenek bu."
+
+#. ses: sav1202_rin_0000  (Rin)
+#: セイバールート十二日目-02.ks:19
+msgctxt "page1.0"
+msgid "“Then it’s decided. Well, there was never really any question.”"
+msgstr "“O halde karar verildi. Gerçi zaten hiç şüphe yoktu ya.”"
+
+#. ses: sav1202_iri_0000  (Illya)
+#: セイバールート十二日目-02.ks:22
+msgctxt "page1.1"
+msgid "“Eh…?”"
+msgstr "“Ha…?”"
+
+#. ses: sav1202_sav_0000  (sav)
+#: セイバールート十二日目-02.ks:25
+msgctxt "page1.2"
+msgid "“Of course. It would be ridiculous to allow Illyasviel to stay here.”"
+msgstr "“Elbette. Illyasviel’in burada kalmasına izin vermek saçmalık olurdu.”"
+
+#. ses: sav1202_iri_0010  (Illya)
+#: セイバールート十二日目-02.ks:28
+msgctxt "page1.3"
+msgid "“Shirou…?”"
+msgstr "“Shirou…?”"
+
+#: セイバールート十二日目-02.ks:31
+msgctxt "page2.0"
+msgid "She looks up at me with uneasy eyes."
+msgstr "Bana tedirgin gözlerle bakıyor."
+
+#. ses: sav1202_iri_0020  (Illya)
+#: セイバールート十二日目-02.ks:34
+msgctxt "page2.1"
+msgid "“No[line2]you’re different, right, Shirou? You won’t abandon me, right…?”"
+msgstr "“Hayır[line2] sen farklısın, değil mi, Shirou? Beni terk etmeyeceksin, değil mi…?”"
+
+#: セイバールート十二日目-02.ks:35
+msgctxt "page2.2"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十二日目-02.ks:36
+msgctxt "page2.3"
+msgid "I place my hand over my grinding heart."
+msgstr "Elimi sızlayan kalbimin üzerine koyuyorum."
+
+#. ses: sav1202_shi_0000  (Shirou)
+#: セイバールート十二日目-02.ks:40
+msgctxt "page3.0"
+msgid "“…No. You should go to the church."
+msgstr "“…Hayır. Kiliseye gitmelisin."
+
+#. ses: sav1202_shi_0010  (Shirou)
+#: セイバールート十二日目-02.ks:42
+msgctxt "page3.1"
+msgid "That place is much safer than here.”"
+msgstr "Orası buradan çok daha güvenli.”"
+
+#: セイバールート十二日目-02.ks:44
+msgctxt "page3.2"
+msgid "At least, I look straight into her eyes and tell her."
+msgstr "En azından doğrudan gözlerinin içine bakarak söylüyorum bunu."
+
+#: セイバールート十二日目-02.ks:50
+msgctxt "page3.3"
+msgid "…Illya gasps in surprise."
+msgstr "…Illya şaşkınlıkla nefesini tutuyor."
+
+#. ses: sav1202_sav_0010  (sav)
+#: セイバールート十二日目-02.ks:55
+msgctxt "page4.0"
+msgid "“…Illyasviel. Since Shirou has saved you, I will not pursue you any farther. [if exp=sf.gtext=='realta']Value[else]If you appreciate Shirou’s actions, value[endif] your life[line2]”"
+msgstr "“…Illyasviel. Shirou seni kurtardığı için artık peşine düşmeyeceğim. [if exp=sf.gtext=='realta']Hayatına[else]Shirou’nun yaptıklarını takdir ediyorsan hayatına[endif] değer ver[line2]”"
+
+#. ses: sav1202_iri_0030  (Illya)
+#: セイバールート十二日目-02.ks:64
+msgctxt "page5.0"
+msgid "“NOOOOOOOOO!!!!!!! STUPID SHIROU, STUPID SHIROU, STUPID SHIROU!"
+msgstr "“HAYIIIIIR!!!!!!! APTAL SHIROU, APTAL SHIROU, APTAL SHIROU!"
+
+#. ses: sav1202_iri_0040  (Illya)
+#: セイバールート十二日目-02.ks:67
+msgctxt "page5.1"
+msgid "No, I don’t want to go to the church, I don’t want to go anywhere, and I really don’t want to be alone…! I want to be with you…!!!!”"
+msgstr "Hayır, kiliseye gitmek istemiyorum, hiçbir yere gitmek istemiyorum ve gerçekten yalnız kalmak istemiyorum…! Seninle olmak istiyorum…!!!!”"
+
+#: セイバールート十二日目-02.ks:71
+msgctxt "page6.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十二日目-02.ks:72
+msgctxt "page6.1"
+msgid "Illya cries like a small child."
+msgstr "Illya küçük bir çocuk gibi ağlıyor."
+
+#: セイバールート十二日目-02.ks:73
+msgctxt "page6.2"
+msgid "…No, that’s not right."
+msgstr "…Hayır, bu yanlış."
+
+#: セイバールート十二日目-02.ks:74
+msgctxt "page6.3"
+msgid "She is a small child."
+msgstr "O zaten küçük bir çocuk."
+
+#: セイバールート十二日目-02.ks:75
+msgctxt "page6.4"
+msgid "I should have known that, but I forgot it at the most crucial moment."
+msgstr "Bunu bilmeliydim ama en kritik anda unuttum."
+
+#: セイバールート十二日目-02.ks:80
+msgctxt "page7.0"
+msgid "[line2]That’s right."
+msgstr "[line2]Doğru ya."
+
+#: セイバールート十二日目-02.ks:81
+msgctxt "page7.1"
+msgid "If I really care about Illya, I can’t entrust her into someone else’s hands[line2]"
+msgstr "Eğer Illya’yı gerçekten önemsiyorsam onu başkasının ellerine bırakamam[line2]"
+
+#. ses: sav1202_rin_0010  (Rin)
+#: セイバールート十二日目-02.ks:89
+msgctxt "page8.0"
+msgid "“You have such a big castle, but you want to stay here…? This place is smaller than a cat’s forehead compared to the Einzbern castle.”"
+msgstr "“Koskoca bir şaton var ama burada mı kalmak istiyorsun…? Burası Einzbern şatosuyla kıyaslanınca kedi alnı kadar küçük.”"
+
+#. ses: sav1202_iri_0050  (Illya)
+#: セイバールート十二日目-02.ks:94
+msgctxt "page9.0"
+msgid "“Hey, that’s rude! This place is only as small as a rat’s claw…!"
+msgstr "“Hey, çok kabasın! Burası sadece fare pençesi kadar küçük…!"
+
+#. ses: sav1202_iri_0060  (Illya)
+#: セイバールート十二日目-02.ks:96
+msgctxt "page9.1"
+msgid "Your place is only uselessly large, Rin. But I can manage to live with Shirou…!”"
+msgstr "Senin evin boşu boşuna kocaman, Rin. Ama ben Shirou’yla yaşamayı idare edebilirim…!”"
+
+#: セイバールート十二日目-02.ks:97
+msgctxt "page9.2"
+msgid "…Uh."
+msgstr "…Şey."
+
+#: セイバールート十二日目-02.ks:98
+msgctxt "page9.3"
+msgid "Which of us is she being rude to?"
+msgstr "Hangimize kabalık ediyor şimdi bu?"
+
+#. ses: sav1202_iri_0070  (Illya)
+#: セイバールート十二日目-02.ks:103
+msgctxt "page10.0"
+msgid "“Isn’t that right, Shirou? I can stay here, right…?”"
+msgstr "“Öyle değil mi, Shirou? Burada kalabilirim, değil mi…?”"
+
+#: セイバールート十二日目-02.ks:106
+msgctxt "page11.0"
+msgid "She looks at me as if clinging on to me."
+msgstr "Sanki bana tutunuyormuş gibi bakıyor."
+
+#: セイバールート十二日目-02.ks:107
+msgctxt "page11.1"
+msgid "…That reminds of something from a long time ago."
+msgstr "…Bu bana çok uzun zaman öncesinden bir şeyi hatırlatıyor."
+
+#: セイバールート十二日目-02.ks:108
+msgctxt "page11.2"
+msgid "Oh yeah, Father used to say that girls have to be protected."
+msgstr "Ah evet, babam kızların korunması gerektiğini söylerdi hep."
+
+#. ses: sav1202_shi_0020  (Shirou)
+#: セイバールート十二日目-02.ks:113
+msgctxt "page12.0"
+msgid "“[line2]Yeah, I’ll take it back."
+msgstr "“[line2]Evet, sözümü geri alıyorum."
+
+#. ses: sav1202_shi_0030  (Shirou)
+#: セイバールート十二日目-02.ks:115
+msgctxt "page12.1"
+msgid "I’m sorry, Illya. I’m the one who brought you here. I’ll shelter you at this house until the Holy Grail War ends[line2]until the match with the other Masters ends.”"
+msgstr "Özür dilerim, Illya. Seni buraya getiren benim. Kutsal Kase Savaşı bitene kadar[line2] diğer Efendilerle olan karşılaşma bitene kadar seni bu evde koruyacağım.”"
+
+#. ses: sav1202_sav_0020  (sav)
+#: セイバールート十二日目-02.ks:118
+msgctxt "page12.2"
+msgid "“What, Shirou…!?”"
+msgstr "“Ne, Shirou…!?”"
+
+#. ses: sav1202_iri_0080  (Illya)
+#: セイバールート十二日目-02.ks:127
+msgctxt "page13.0"
+msgid "“Aha…! Shirou, you’re really a sweetie!”"
+msgstr "“Aha…! Shirou, sen gerçekten çok tatlısın!”"
+
+#. ses: sav1202_shi_0040  (Shirou)
+#: セイバールート十二日目-02.ks:135
+msgctxt "page13.1"
+msgid "“Guh…!? Illya, it hurts, it hurts…!”"
+msgstr "“Gıh…!? Illya, acıyor, acıyor…!”"
+
+#. ses: sav1202_sav_0030  (sav)
+#: セイバールート十二日目-02.ks:140
+msgctxt "page14.0"
+msgid "“Do not touch my Master, Illyasviel…!"
+msgstr "“Efendime dokunma, Illyasviel…!"
+
+#. ses: sav1202_sav_0040  (sav)
+#: セイバールート十二日目-02.ks:142
+msgctxt "page14.1"
+msgid "And what do you mean, sweetie!?”"
+msgstr "Hem tatlısın da ne demek!?”"
+
+#. ses: sav1202_rin_0020  (Rin)
+#: セイバールート十二日目-02.ks:145
+msgctxt "page14.2"
+msgid "“She must mean really sweet. Reaaaaally sweet.”"
+msgstr "“Gerçekten çok tatlı demek istiyordur. Çoooook tatlı.”"
+
+#. ses: sav1202_iri_0090  (Illya)
+#: セイバールート十二日目-02.ks:153
+msgctxt "page15.0"
+msgid "“Oh…! Geez, why do you keep getting in my way?"
+msgstr "“Ah…! Tüh be, niye hep yoluma çıkıyorsun?"
+
+#. ses: sav1202_iri_0100  (Illya)
+#: セイバールート十二日目-02.ks:155
+msgctxt "page15.1"
+msgid "Do you have some grudge against me?”"
+msgstr "Bana karşı bir garezin mi var?”"
+
+#. ses: sav1202_sav_0050  (sav)
+#: セイバールート十二日目-02.ks:160
+msgctxt "page16.0"
+msgid "“Of course! I will not forget what you did to Shirou…! You too, Shirou! Do you not realize that sheltering Illyasviel will only bring you harm!?”"
+msgstr "“Elbette! Shirou’ya yaptıklarını unutmayacağım…! Sen de, Shirou! Illyasviel’i burada barındırmanın sana yalnızca zarar getireceğini fark etmiyor musun!?”"
+
+#. ses: sav1202_shi_0050  (Shirou)
+#: セイバールート十二日目-02.ks:164
+msgctxt "page17.0"
+msgid "“That’s wrong, Saber. Illya doesn’t have her Servant anymore, so she can’t be dangerous. She’s not a Master anymore, so she has no more reason to fight us."
+msgstr "“Yanılıyorsun, Saber. Illya’nın artık Hizmetkarı yok, o yüzden tehlikeli olamaz. Artık bir Efendi değil, dolayısıyla bizimle savaşmak için hiçbir sebebi kalmadı."
+
+#. ses: sav1202_shi_0060  (Shirou)
+#: セイバールート十二日目-02.ks:167
+msgctxt "page17.1"
+msgid "More importantly, what will you do if she gets attacked[if exp=sf.gtext!='realta'] by another Master[endif] after you abandon her? Illya’s life would be in danger, and the other Master would gain power.”"
+msgstr "Daha da önemlisi, onu terk ettikten sonra[if exp=sf.gtext!='realta'] başka bir Efendi tarafından[endif] saldırıya uğrarsa ne yapacaksın? Illya’nın hayatı tehlikeye girer, diğer Efendi de güç kazanır.”"
+
+#. ses: sav1202_sav_0060  (sav)
+#: セイバールート十二日目-02.ks:172
+msgctxt "page18.0"
+msgid "“Uh… that is true, but[line2]”"
+msgstr "“Şey… bu doğru ama[line2]”"
+
+#: セイバールート十二日目-02.ks:177
+msgctxt "page18.1"
+msgid "Saber hesitates."
+msgstr "Saber tereddüt ediyor."
+
+#: セイバールート十二日目-02.ks:178
+msgctxt "page18.2"
+msgid "Whatever she may say, Saber does understand that Illya would be attacked by other Masters if she was left alone."
+msgstr "Ne söylerse söylesin Saber, yalnız bırakılması halinde Illya’nın diğer Efendilerin saldırısına uğrayacağını gayet iyi anlıyor."
+

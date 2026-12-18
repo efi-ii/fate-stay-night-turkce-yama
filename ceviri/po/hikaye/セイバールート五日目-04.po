@@ -1,0 +1,774 @@
+# Fate/stay night Realta Nua - セイバールート五日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート五日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート五日目-04.ks:12
+msgctxt "page0.0"
+msgid "So."
+msgstr "Ve böylece."
+
+#: セイバールート五日目-04.ks:13
+msgctxt "page0.1"
+msgid "The everyday breakfast begins as if nothing has happened."
+msgstr "Hiçbir şey olmamış gibi her günkü kahvaltı başlıyor."
+
+#. ses: sav0504_sak_0000  (Sakura)
+#: セイバールート五日目-04.ks:18
+msgctxt "page1.0"
+msgid "“Here you go, Senpai. How about you, Tohsaka-senpai?”"
+msgstr "“Buyur Senpai. Sen de ister misin, Tohsaka-senpai?”"
+
+#: セイバールート五日目-04.ks:19
+msgctxt "page1.1"
+msgid "Sakura is handing out the rice bowls, just like her usual self."
+msgstr "Sakura her zamanki hâliyle pirinç kâselerini dağıtıyor."
+
+#: セイバールート五日目-04.ks:20
+msgctxt "page1.2"
+msgid "I don’t know what happened while I was gone, but the tension between the two has disappeared."
+msgstr "Ben yokken ne olduğunu bilmiyorum ama ikisi arasındaki gerginlik kaybolmuş."
+
+#: セイバールート五日目-04.ks:21
+msgctxt "page1.3"
+msgid "Well, at least on the surface."
+msgstr "Neyse, en azından görünüşte."
+
+#. ses: sav0504_rin_0000  (Rin)
+#: セイバールート五日目-04.ks:26
+msgctxt "page2.0"
+msgid "“…Okay. I’ll have some.”"
+msgstr "“…Tamam. Biraz yerim.”"
+
+#: セイバールート五日目-04.ks:27
+msgctxt "page2.1"
+msgid "After pondering for a moment, she takes the bowl from Sakura."
+msgstr "Bir an düşündükten sonra kâseyi Sakura'dan alıyor."
+
+#: セイバールート五日目-04.ks:28
+msgctxt "page2.2"
+msgid "Sakura smiles and starts to set up the miso soup and other things like the fried eggs."
+msgstr "Sakura gülümseyip miso çorbasını ve kızarmış yumurta gibi diğer şeyleri hazırlamaya başlıyor."
+
+#: セイバールート五日目-04.ks:29
+msgctxt "page2.3"
+msgid "Tohsaka watches her with a complex expression."
+msgstr "Tohsaka onu karmaşık bir ifadeyle izliyor."
+
+#. ses: sav0504_shi_0000  (Shirou)
+#: セイバールート五日目-04.ks:33
+msgctxt "page3.0"
+msgid "“Tohsaka. I thought you weren’t one to eat breakfast?”"
+msgstr "“Tohsaka. Kahvaltı eden biri olmadığını sanıyordum?”"
+
+#. ses: sav0504_rin_0010  (Rin)
+#: セイバールート五日目-04.ks:36
+msgctxt "page3.1"
+msgid "“I’ll eat whatever’s prepared. That’s only polite, you know.”"
+msgstr "“Hazırlanan neyse yerim. Bu sadece nezaket, biliyorsun.”"
+
+#: セイバールート五日目-04.ks:39
+msgctxt "page3.2"
+msgid "I don’t know what’s bothering her, but she glares at me and picks up her chopsticks."
+msgstr "Onu neyin rahatsız ettiğini bilmiyorum ama bana dik dik bakıp çubuklarını alıyor."
+
+#. ses: sav0504_shi_0010  (Shirou)
+#: セイバールート五日目-04.ks:44
+msgctxt "page4.0"
+msgid "“…Well, I guess it’s good for you. Itadakimasu. And sorry to make you prepare breakfast, Sakura.”"
+msgstr "“…Neyse, sana iyi geliyordur sanırım. Itadakimasu. Ve kahvaltıyı hazırlattığım için üzgünüm, Sakura.”"
+
+#. ses: sav0504_sak_0010  (Sakura)
+#: セイバールート五日目-04.ks:47
+msgctxt "page4.1"
+msgid "“No, this is my job, so please don’t worry about it. Then I’ll have some too.”"
+msgstr "“Hayır, bu benim işim, o yüzden lütfen dert etme. O zaman ben de yiyeceğim.”"
+
+#. ses: sav0504_rin_0020  (Rin)
+#: セイバールート五日目-04.ks:52
+msgctxt "page5.0"
+msgid "“What a wonderful position you are in. What kind of king are you, making your junior prepare your breakfast? Well, I’ll ask about that later and just eat breakfast for now.”"
+msgstr "“Ne güzel bir konumdasın. Kouhai'ne kahvaltını hazırlatan ne biçim bir kralsın sen? Neyse, onu sonra sorarım, şimdilik sadece kahvaltı yapayım.”"
+
+#: セイバールート五日目-04.ks:64
+msgctxt "page6.0"
+msgid "[line8]Gah. No conversation."
+msgstr "[line8]Hıh. Hiç konuşma yok."
+
+#: セイバールート五日目-04.ks:67
+msgctxt "page7.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート五日目-04.ks:68
+msgctxt "page7.1"
+msgid "It’s not that terrible a mood, and anyway, it’s always like this during breakfast."
+msgstr "Havası o kadar da kötü değil ve zaten kahvaltıda hep böyle."
+
+#: セイバールート五日目-04.ks:69
+msgctxt "page7.2"
+msgid "Sakura and I aren’t talkative, so it’s natural for our meals to be quiet."
+msgstr "Sakura'yla ben konuşkan değiliz, o yüzden yemeklerimizin sessiz olması doğal."
+
+#: セイバールート五日目-04.ks:70
+msgctxt "page7.3"
+msgid "So, why is it that our breakfasts are always loud?"
+msgstr "Peki neden kahvaltılarımız hep gürültülü?"
+
+#. ses: sav0504_shi_0020  (Shirou)
+#: セイバールート五日目-04.ks:74
+msgctxt "page8.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート五日目-04.ks:75
+msgctxt "page8.1"
+msgid "Hold on."
+msgstr "Dur bir dakika."
+
+#: セイバールート五日目-04.ks:76
+msgctxt "page8.2"
+msgid "Something’s clicking in my head……"
+msgstr "Kafamda bir şeyler yerine oturuyor……"
+
+#. ses: sav0504_sak_0020  (Sakura)
+#: セイバールート五日目-04.ks:81
+msgctxt "page9.0"
+msgid "“Senpai? Um, was the fish seasoned too strongly…?”"
+msgstr "“Senpai? Şey, balık fazla mı baharatlı olmuş…?”"
+
+#. ses: sav0504_shi_0030  (Shirou)
+#: セイバールート五日目-04.ks:83
+msgctxt "page9.1"
+msgid "“No, it’s fine. But I feel like I’m forgetting something.”"
+msgstr "“Yok, iyi. Ama bir şeyi unutuyormuşum gibi hissediyorum.”"
+
+#: セイバールート五日目-04.ks:87
+msgctxt "page10.0"
+msgid "What is it?"
+msgstr "Ne olabilir?"
+
+#: セイバールート五日目-04.ks:88
+msgctxt "page10.1"
+msgid "I try to conclude that if I can’t remember it, it can’t be important. But I feel like that would be a terrible mistake."
+msgstr "Hatırlayamıyorsam önemli olamaz diye düşünmeye çalışıyorum. Ama bunun korkunç bir hata olacağını hissediyorum."
+
+#: セイバールート五日目-04.ks:89
+msgctxt "page10.2"
+msgid "I feel uneasy, as if I’m ignoring a disease that could kill me if left untreated."
+msgstr "Tedavi edilmezse öldürebilecek bir hastalığı görmezden geliyormuşum gibi huzursuz hissediyorum."
+
+#. ses: sav0504_shi_0040  (Shirou)
+#: セイバールート五日目-04.ks:93
+msgctxt "page11.0"
+msgid "“[line3]Oh well. It probably isn’t important.”"
+msgstr "“[line3]Neyse. Muhtemelen önemli değil.”"
+
+#: セイバールート五日目-04.ks:94
+msgctxt "page11.1"
+msgid "I forcefully make myself understand."
+msgstr "Zorla kendimi ikna ediyorum."
+
+#: セイバールート五日目-04.ks:97
+msgctxt "page11.2"
+msgid "[line3]And then…"
+msgstr "[line3]Ve sonra…"
+
+#. ses: sav0504_tig_0000  (Taiga)
+#: セイバールート五日目-04.ks:100
+msgctxt "page11.3"
+msgid "“Morning. Man, I slept in.”"
+msgstr "“Günaydın. Off, uyuyakalmışım.”"
+
+#: セイバールート五日目-04.ks:101
+msgctxt "page11.4"
+msgid "Fuji-nee enters with loud footsteps."
+msgstr "Fuji-nee gürültülü adımlarla giriyor."
+
+#: セイバールート五日目-04.ks:104
+msgctxt "page12.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート五日目-04.ks:105
+msgctxt "page12.1"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: セイバールート五日目-04.ks:106
+msgctxt "page12.2"
+msgid "It’s not that I couldn’t remember."
+msgstr "Hatırlayamadığımdan değil."
+
+#: セイバールート五日目-04.ks:107
+msgctxt "page12.3"
+msgid "I just wanted to postpone the problem by forgetting about it."
+msgstr "Sadece unutarak sorunu ertelemek istemiştim."
+
+#. ses: sav0504_tig_0010  (Taiga)
+#: セイバールート五日目-04.ks:115
+msgctxt "page13.0"
+msgid "“Shirou, food.”"
+msgstr "“Shirou, yemek.”"
+
+#: セイバールート五日目-04.ks:116
+msgctxt "page13.1"
+msgid "Fuji-nee sits Japanese-style in her usual seat."
+msgstr "Fuji-nee her zamanki yerine seiza oturuyor."
+
+#. ses: sav0504_two_0000  (two)
+#: セイバールート五日目-04.ks:124
+msgctxt "page13.2"
+msgid "The two’s greetings are in strange unison."
+msgstr "İkisinin selamları tuhaf bir uyum içinde."
+
+#. ses: sav0504_sak_0030  (Sakura)
+#: セイバールート五日目-04.ks:129
+msgctxt "page14.0"
+msgid "“Here you go, Sensei. It’s not much, but please have some.”"
+msgstr "“Buyurun, Sensei. Pek bir şey değil ama lütfen yiyin.”"
+
+#: セイバールート五日目-04.ks:130
+msgctxt "page14.1"
+msgid "Sakura gives her a bowl with her usual smile."
+msgstr "Sakura her zamanki gülümsemesiyle ona bir kâse veriyor."
+
+#. ses: sav0504_tig_0020  (Taiga)
+#: セイバールート五日目-04.ks:139
+msgctxt "page15.0"
+msgid "“Mm?”"
+msgstr "“Mm?”"
+
+#: セイバールート五日目-04.ks:140
+msgctxt "page15.1"
+msgid "She takes the bowl and tilts her head."
+msgstr "Kâseyi alıp başını yana eğiyor."
+
+#: セイバールート五日目-04.ks:141
+msgctxt "page15.2"
+msgid "She knows something is wrong, but she can’t tell what it is."
+msgstr "Bir şeylerin ters olduğunu biliyor ama ne olduğunu çıkaramıyor."
+
+#: セイバールート五日目-04.ks:142
+msgctxt "page15.3"
+msgid "Fuji-nee quietly starts to eat."
+msgstr "Fuji-nee sessizce yemeye başlıyor."
+
+#: セイバールート五日目-04.ks:143
+msgctxt "page15.4"
+msgid "And after finishing one bowl of rice, she quietly whispers in my ear."
+msgstr "Ve bir kâse pirinci bitirdikten sonra kulağıma sessizce fısıldıyor."
+
+#. ses: sav0504_tig_0030  (Taiga)
+#: セイバールート五日目-04.ks:148
+msgctxt "page16.0"
+msgid "“…Hey, Shirou. Why is Tohsaka-san here?”"
+msgstr "“…Hey, Shirou. Tohsaka-san neden burada?”"
+
+#. ses: sav0504_shi_0050  (Shirou)
+#: セイバールート五日目-04.ks:150
+msgctxt "page16.1"
+msgid "“That’s because she’s staying here now.”"
+msgstr "“Çünkü artık burada kalıyor.”"
+
+#: セイバールート五日目-04.ks:151
+msgctxt "page16.2"
+msgid "I explain things to her truthfully."
+msgstr "Ona durumu dürüstçe açıklıyorum."
+
+#. ses: sav0504_tig_0040  (Taiga)
+#: セイバールート五日目-04.ks:156
+msgctxt "page17.0"
+msgid "“Oh, I see. Tohsaka-san sure does some strange things.”"
+msgstr "“Ha, anladım. Tohsaka-san gerçekten tuhaf şeyler yapıyor.”"
+
+#. ses: sav0504_shi_0060  (Shirou)
+#: セイバールート五日目-04.ks:158
+msgctxt "page17.1"
+msgid "“Yeah, she’s a weirdo. She keeps a mask on at school.”"
+msgstr "“Evet, bir ucube o. Okulda hep maske takıyor.”"
+
+#. ses: sav0504_tig_0050  (Taiga)
+#: セイバールート五日目-04.ks:166
+msgctxt "page18.0"
+msgid "“I see, so she’s staying here, huh?”"
+msgstr "“Anladım, demek burada kalıyor, ha?”"
+
+#: セイバールート五日目-04.ks:167
+msgctxt "page18.1"
+msgid "She understands and takes a sip of her miso soup."
+msgstr "Anlayıp miso çorbasından bir yudum alıyor."
+
+#. ses: sav0504_tig_0060  (Taiga)
+#: セイバールート五日目-04.ks:202
+msgctxt "page19.0"
+msgid "“WHAT DO YOU MEAN ‘STAYING HERE’, SHIROU!!!!?”"
+msgstr "“‘BURADA KALIYOR’ DEDİĞİN NE DEMEK, SHIROU!!!!?”"
+
+#: セイバールート五日目-04.ks:207
+msgctxt "page20.0"
+msgid "The table is thrown up."
+msgstr "Masa havaya fırlıyor."
+
+#: セイバールート五日目-04.ks:208
+msgctxt "page20.1"
+msgid "Fortunately, Sakura is on the other side and Tohsaka has already moved out of the way, so it seems I’m the only victim."
+msgstr "Neyse ki Sakura öbür tarafta ve Tohsaka çoktan yoldan çekilmiş, bu yüzden tek kurban ben gibiyim."
+
+#. ses: sav0504_shi_0070  (Shirou)
+#: セイバールート五日目-04.ks:217
+msgctxt "page21.0"
+msgid "“Ahhhhh! W-W-W-W-What are you doing, Fuji-nee!? This is miso soup, cooked rice, and food cooked in pot! It’ll be hot if you spill that on me[line3]hey, why are we having food in a pot for breakfast anyway…!?”"
+msgstr "“Ahhhhh! N-N-N-N-Ne yapıyorsun, Fuji-nee!? Bu miso çorbası, pilav ve tencere yemeği! Üstüme dökülürse sıcak olur[line3]hey, zaten kahvaltıda neden tencere yemeği var…!?”"
+
+#. ses: sav0504_tig_0070  (Taiga)
+#: セイバールート五日目-04.ks:226
+msgctxt "page22.0"
+msgid "“Shut up! What are you thinking, Shirou!? What kind of love-comedy are you in, letting a girl stay over? No, it’s not even funny!”"
+msgstr "“Kapa çeneni! Ne düşünüyorsun, Shirou!? Bir kızı evde yatırarak ne biçim bir aşk komedisinin içindesin? Yok, komik bile değil!”"
+
+#. ses: sav0504_shi_0080  (Shirou)
+#: セイバールート五日目-04.ks:230
+msgctxt "page23.0"
+msgid "“I’m not trying to make anyone laugh…! No, more importantly, this is hot! I’ll get burned! Sakura, get me a towel!”"
+msgstr "“Kimseyi güldürmeye çalışmıyorum…! Yok, daha önemlisi, bu sıcak! Yanacağım! Sakura, bana bir havlu ver!”"
+
+#. ses: sav0504_sak_0040  (Sakura)
+#: セイバールート五日目-04.ks:236
+msgctxt "page23.1"
+msgid "“Here you go. I’ve prepared a cold towel, Senpai.”"
+msgstr "“Buyur. Soğuk bir havlu hazırladım, Senpai.”"
+
+#. ses: sav0504_shi_0090  (Shirou)
+#: セイバールート五日目-04.ks:238
+msgctxt "page23.2"
+msgid "“Thanks…! Whoa, a piece of chicken fell in my shirt, and a hot one too[line3]!?”"
+msgstr "“Sağ ol…! Vay, gömleğimin içine bir parça tavuk düştü, hem de sıcak[line3]!?”"
+
+#. ses: sav0504_tig_0080  (Taiga)
+#: セイバールート五日目-04.ks:247
+msgctxt "page24.0"
+msgid "“The towel comes later. Listen up, Shirou. Are you saying this seriously!?”"
+msgstr "“Havlu sonra. Dinle Shirou. Bunu ciddi mi söylüyorsun!?”"
+
+#. ses: sav0504_shi_0100  (Shirou)
+#: セイバールート五日目-04.ks:249
+msgctxt "page24.1"
+msgid "“Of course. You know I’m not one to joke like this."
+msgstr "“Tabii ki. Böyle şaka yapan biri olmadığımı biliyorsun."
+
+#. ses: sav0504_shi_0110  (Shirou)
+#: セイバールート五日目-04.ks:251
+msgctxt "page24.2"
+msgid "Anyways, I’m letting Tohsaka stay here. I’ll listen to complaints, but I won’t change my mind.”"
+msgstr "Neyse, Tohsaka'nın burada kalmasına izin veriyorum. Şikayetleri dinlerim ama fikrimi değiştirmeyeceğim.”"
+
+#. ses: sav0504_tig_0090  (Taiga)
+#: セイバールート五日目-04.ks:259
+msgctxt "page25.0"
+msgid "“I object! I don’t know what you’re up to, but I can’t allow it! Onee-chan won’t allow you to live with a girl your age!”"
+msgstr "“İtiraz ediyorum! Ne planladığını bilmiyorum ama buna izin veremem! Onee-chan senin yaşında bir kızla yaşamana izin vermez!”"
+
+#: セイバールート五日目-04.ks:261
+msgctxt "page25.1"
+msgid "Fuji-nee roars."
+msgstr "Fuji-nee kükrüyor."
+
+#: セイバールート五日目-04.ks:264
+msgctxt "page26.0"
+msgid "…Well, I guessed it."
+msgstr "…Şey, tahmin etmiştim."
+
+#: セイバールート五日目-04.ks:266
+msgctxt "page26.1"
+msgid "Fuji-nee is my guardian and a school teacher."
+msgstr "Fuji-nee benim vasim ve bir okul öğretmeni."
+
+#: セイバールート五日目-04.ks:267
+msgctxt "page26.2"
+msgid "I don’t think I can escape such a situation with merely a hundred beatings from the shinai, or even from a real sword."
+msgstr "Böyle bir durumdan sadece yüz shinai darbesiyle, hatta gerçek kılıçla bile kurtulabileceğimi sanmıyorum."
+
+#: セイバールート五日目-04.ks:268
+msgctxt "page26.3"
+msgid "But I guess you could say it’s ill fortune that I have to push through with this."
+msgstr "Ama buna rağmen devam etmek zorunda olmam talihsizlik denebilir."
+
+#. ses: sav0504_shi_0120  (Shirou)
+#: セイバールート五日目-04.ks:272
+msgctxt "page27.0"
+msgid "“You have to. I don’t have any bad intentions, and we’re not like that. I could just say we got into an accident, and I ended up letting her use a room here as a result.”"
+msgstr "“Zorundayım. Kötü bir niyetim yok ve öyle bir ilişkimiz de yok. Kaza geçirdiğimizi, sonuç olarak burada ona bir oda kullandırdığımı söyleyebilirim.”"
+
+#. ses: sav0504_tig_0100  (Taiga)
+#: セイバールート五日目-04.ks:280
+msgctxt "page28.0"
+msgid "“SHUT UP! I CAN’T ALLOW IT!!!!"
+msgstr "“SUS! İZİN VEREMEM!!!!"
+
+#. ses: sav0504_tig_0110  (Taiga)
+#: セイバールート五日目-04.ks:282
+msgctxt "page28.1"
+msgid "I won’t allow her to stay here! I don’t know Tohsaka-san’s circumstances, but make her go home at once!”"
+msgstr "Burada kalmasına izin vermeyeceğim! Tohsaka-san'ın durumunu bilmiyorum ama hemen eve gitmesini sağla!”"
+
+#: セイバールート五日目-04.ks:283
+msgctxt "page28.2"
+msgid "Damn, she won’t even listen."
+msgstr "Kahretsin, dinlemiyor bile."
+
+#: セイバールート五日目-04.ks:284
+msgctxt "page28.3"
+msgid "Crap, I guess she isn’t someone I can convince…!"
+msgstr "Hay aksi, ikna edebileceğim biri değil galiba…!"
+
+#. ses: sav0504_rin_0030  (Rin)
+#: セイバールート五日目-04.ks:292
+msgctxt "page29.0"
+msgid "“Sensei. You say you would not allow me to stay here, but I have already spent a night here.”"
+msgstr "“Sensei. Burada kalmama izin vermeyeceğinizi söylüyorsunuz ama ben burada zaten bir gece geçirdim.”"
+
+#: セイバールート五日目-04.ks:294
+msgctxt "page29.1"
+msgid "And then."
+msgstr "Ve sonra."
+
+#: セイバールート五日目-04.ks:295
+msgctxt "page29.2"
+msgid "Tohsaka says those words, like pouring cold water on Fuji-nee."
+msgstr "Tohsaka bu sözleri söyleyerek Fuji-nee'nin üzerine soğuk su döküyor."
+
+#. ses: sav0504_tig_0120  (Taiga)
+#: セイバールート五日目-04.ks:303
+msgctxt "page30.0"
+msgid "“[line3]Huh?”"
+msgstr "“[line3]Ha?”"
+
+#. ses: sav0504_rin_0040  (Rin)
+#: セイバールート五日目-04.ks:306
+msgctxt "page30.1"
+msgid "“I said, I was allowed to stay here yesterday."
+msgstr "“Dedim ki, dün burada kalmama izin verildi."
+
+#. ses: sav0504_rin_0050  (Rin)
+#: セイバールート五日目-04.ks:308
+msgctxt "page30.2"
+msgid "No, I stayed here from Saturday evening, so I have stayed here for two nights, to be accurate. I have borrowed the room in the outbuilding, and my luggage is already there."
+msgstr "Hayır, Cumartesi akşamından beri burada kalıyorum, yani doğrusu iki gecedir buradayım. Ek binadaki odayı ödünç aldım ve eşyalarım zaten orada."
+
+#. ses: sav0504_rin_0060  (Rin)
+#: セイバールート五日目-04.ks:310
+msgctxt "page30.3"
+msgid "How about it, Sensei? Looking at things objectively, it seems that I am already staying here.”"
+msgstr "Ne dersiniz, Sensei? Olaylara nesnel bakınca, zaten burada kalıyor gibiyim.”"
+
+#: セイバールート五日目-04.ks:314
+msgctxt "page31.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート五日目-04.ks:315
+msgctxt "page31.1"
+msgid "Fuji-nee’s face goes pale."
+msgstr "Fuji-nee'nin yüzü bembeyaz oluyor."
+
+#. ses: sav0504_tig_0130  (Taiga)
+#: セイバールート五日目-04.ks:325
+msgctxt "page32.0"
+msgid "“S-S-Shirou, what have you done…!? Do you know what would happen if Kiritsugu-san found out about this!?”"
+msgstr "“S-S-Shirou, ne yaptın…!? Kiritsugu-san bunu öğrenirse ne olacağını biliyor musun!?”"
+
+#. ses: sav0504_shi_0130  (Shirou)
+#: セイバールート五日目-04.ks:327
+msgctxt "page32.1"
+msgid "“I bet he’d be happy. He’d say something about a man’s resourcefulness or whatnot.”"
+msgstr "“Eminim sevinirdi. Bir erkeğin becerikliliği falan diye bir şey söylerdi.”"
+
+#. ses: sav0504_tig_0140  (Taiga)
+#: セイバールート五日目-04.ks:332
+msgctxt "page33.0"
+msgid "“Ugh… I feel the same way. Kiritsugu-san was really indulgent with girls… I see, so you inherited that, you idiot!”"
+msgstr "“Ugh… Ben de aynı şekilde hissediyorum. Kiritsugu-san kızlara karşı gerçekten hoşgörülüydü… Anladım, demek bunu ondan miras aldın, seni salak!”"
+
+#: セイバールート五日目-04.ks:338
+msgctxt "page33.1"
+msgid "Fuji-nee grabs my collar and shakes me around."
+msgstr "Fuji-nee yakamdan tutup beni sallıyor."
+
+#: セイバールート五日目-04.ks:339
+msgctxt "page33.2"
+msgid "…Well, the inheritance aside, it was Father’s belief that girls should be protected."
+msgstr "…Mirası bir kenara bırakırsak, kızların korunması gerektiği babamın inancıydı."
+
+#: セイバールート五日目-04.ks:340
+msgctxt "page33.3"
+msgid "I don’t go around telling people that like Father did, but I do believe he was right."
+msgstr "Bunu babam gibi herkese anlatıp gezmiyorum ama onun haklı olduğuna inanıyorum."
+
+#: セイバールート五日目-04.ks:343
+msgctxt "page34.0"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sav0504_rin_0070  (Rin)
+#: セイバールート五日目-04.ks:346
+msgctxt "page34.1"
+msgid "“What? Do you need help?”"
+msgstr "“Ne? Yardım lazım mı?”"
+
+#: セイバールート五日目-04.ks:347
+msgctxt "page34.2"
+msgid "I think a man would have to be tough to recognize that cold-hearted person as a girl."
+msgstr "O soğuk kalpli kişiyi bir kız olarak görebilmek için bir erkeğin çok sağlam olması gerektiğini düşünüyorum."
+
+#. ses: sav0504_shi_0140  (Shirou)
+#: セイバールート五日目-04.ks:351
+msgctxt "page35.0"
+msgid "“…Please. I can’t do anything about the situation. I have high expectations of your political skills.”"
+msgstr "“…Lütfen. Duruma hiçbir şey yapamıyorum. Siyasi becerilerine büyük umutlar bağlıyorum.”"
+
+#: セイバールート五日目-04.ks:353
+msgctxt "page35.1"
+msgid "I say, while being shaken."
+msgstr "Sallanırken söylüyorum."
+
+#. ses: sav0504_rin_0080  (Rin)
+#: セイバールート五日目-04.ks:356
+msgctxt "page35.2"
+msgid "“Okay. Then I’ll settle this immediately.”"
+msgstr "“Tamam. O zaman bunu hemen halledeceğim.”"
+
+#: セイバールート五日目-04.ks:365
+msgctxt "page35.3"
+msgid "Tohsaka, who was only watching from a distance, comes to stand directly beside Fuji-nee."
+msgstr "Uzaktan izlemekle yetinen Tohsaka, Fuji-nee'nin tam yanına geliyor."
+
+#. ses: sav0504_rin_0090  (Rin)
+#: セイバールート五日目-04.ks:371
+msgctxt "page36.0"
+msgid "“Fujimura-sensei. Only screams will come out of Emiya-kun even if you shake him, so please stop. Well, breakfast might come out too.”"
+msgstr "“Fujimura-sensei. Emiya-kun'u sallasanız bile ağzından sadece çığlık çıkar, lütfen bırakın. Gerçi kahvaltı da çıkabilir.”"
+
+#. ses: sav0504_tig_0150  (Taiga)
+#: セイバールート五日目-04.ks:374
+msgctxt "page36.1"
+msgid "“Hmph… what, that serious face doesn’t scare me, Tohsaka-san. As a teacher and as Shirou’s guardian, I can’t allow you to stay.”"
+msgstr "“Hmph… ne, o ciddi yüz beni korkutmuyor, Tohsaka-san. Öğretmen ve Shirou'nun vasisi olarak burada kalmana izin veremem.”"
+
+#: セイバールート五日目-04.ks:377
+msgctxt "page37.0"
+msgid "Fuji-nee lets go of me and confronts Tohsaka."
+msgstr "Fuji-nee beni bırakıp Tohsaka'yla yüzleşiyor."
+
+#: セイバールート五日目-04.ks:378
+msgctxt "page37.1"
+msgid "It must be her natural instincts."
+msgstr "Bu doğal içgüdüsü olmalı."
+
+#: セイバールート五日目-04.ks:379
+msgctxt "page37.2"
+msgid "She must have thought Tohsaka would get her if she kept concentrating on me."
+msgstr "Bana odaklanmaya devam ederse Tohsaka'nın onu alt edeceğini düşünmüş olmalı."
+
+#. ses: sav0504_rin_0100  (Rin)
+#: セイバールート五日目-04.ks:384
+msgctxt "page38.0"
+msgid "“Why is that? There are many students that are boarding at our school. Is it not our school policy to encourage the students’ independence?”"
+msgstr "“Neden? Okulumuzda pansiyonda kalan pek çok öğrenci var. Öğrencilerin bağımsızlığını teşvik etmek okul politikamız değil mi?”"
+
+#. ses: sav0504_tig_0160  (Taiga)
+#: セイバールート五日目-04.ks:389
+msgctxt "page39.0"
+msgid "“What, even if you use difficult words, you still can’t stay. You can’t get independence from staying in a place like this."
+msgstr "“Ne, zor kelimeler kullansan da yine de kalamazsın. Böyle bir yerde kalarak bağımsızlık kazanamazsın."
+
+#. ses: sav0504_tig_0170  (Taiga)
+#: セイバールート五日目-04.ks:391
+msgctxt "page39.1"
+msgid "This place is a dream house. It prepares meals for you, prepares baths for you, and is always clean without you doing anything. You’ll be corrupted if you stay in a place like this.”"
+msgstr "Burası bir hayal evi. Yemeklerini hazırlıyor, banyonu hazırlıyor ve sen hiçbir şey yapmadan hep temiz. Böyle bir yerde kalırsan yozlaşırsın.”"
+
+#. ses: sav0504_shi_0150  (Shirou)
+#: セイバールート五日目-04.ks:393
+msgctxt "page39.2"
+msgid "“…Fuji-nee.”"
+msgstr "“…Fuji-nee.”"
+
+#: セイバールート五日目-04.ks:394
+msgctxt "page39.3"
+msgid "That statement is problematic, coming from a teacher."
+msgstr "Bu söz, bir öğretmenden gelince sorunlu."
+
+#. ses: sav0504_tig_0180  (Taiga)
+#: セイバールート五日目-04.ks:399
+msgctxt "page40.0"
+msgid "“And as a rule, only students living far away can board at someone’s house. Tohsaka-san’s house is farther from school than here, but it’s not like you can’t go to school from there, right? Even Sakura-chan commutes from that area, so there’s no need to stay here.”"
+msgstr "“Ve kural olarak, yalnızca uzakta yaşayan öğrenciler birinin evinde kalabilir. Tohsaka-san'ın evi okula buradan daha uzak ama oradan okula gidilemeyecek gibi değil, değil mi? Sakura-chan bile o taraftan geliyor, o yüzden burada kalmana gerek yok.”"
+
+#. ses: sav0504_rin_0110  (Rin)
+#: セイバールート五日目-04.ks:404
+msgctxt "page41.0"
+msgid "“But my house is undergoing complete remodeling right now."
+msgstr "“Ama evim şu an tamamen elden geçiriliyor."
+
+#. ses: sav0504_rin_0120  (Rin)
+#: セイバールート五日目-04.ks:406
+msgctxt "page41.1"
+msgid "It is an old building, so it’s getting a bit unsteady. I was thinking of staying at a hotel until the remodeling is done, but when I explained the situation to Emiya-kun as he happened to pass by, he said I could use his house rather than waste money.”"
+msgstr "Eski bir bina, o yüzden biraz sağlamlığını yitiriyor. Yenileme bitene kadar otelde kalmayı düşünüyordum ama yoldan geçerken Emiya-kun'a durumu anlatınca, para harcamak yerine evini kullanabileceğimi söyledi.”"
+
+#. ses: sav0504_tig_0190  (Taiga)
+#: セイバールート五日目-04.ks:411
+msgctxt "page42.0"
+msgid "“Hm… that does sound like something Shirou would say.”"
+msgstr "“Hm… bu gerçekten Shirou'nun söyleyeceği bir şeye benziyor.”"
+
+#. ses: sav0504_rin_0130  (Rin)
+#: セイバールート五日目-04.ks:414
+msgctxt "page42.1"
+msgid "“Yes. I was surprised by the idea coming from Emiya-kun, with whom I am not too well acquainted. But staying at a hotel is indeed costly, and most of all, unstudent-like. So I thought it would be more beneficial for me to stay at Emiya-kun’s house instead.”"
+msgstr "“Evet. Pek iyi tanışmadığım Emiya-kun'dan böyle bir fikir gelmesine şaşırdım. Ama otelde kalmak gerçekten pahalı ve en önemlisi öğrenciye yakışmıyor. Bu yüzden onun yerine Emiya-kun'un evinde kalmanın benim için daha faydalı olacağını düşündüm.”"
+
+#. ses: sav0504_tig_0200  (Taiga)
+#: セイバールート五日目-04.ks:419
+msgctxt "page43.0"
+msgid "“Hm… Hmmmm.”"
+msgstr "“Hm… Hmmmm.”"
+
+#: セイバールート五日目-04.ks:420
+msgctxt "page43.1"
+msgid "Fuji-nee groans."
+msgstr "Fuji-nee inliyor."
+
+#: セイバールート五日目-04.ks:421
+msgctxt "page43.2"
+msgid "Since Tohsaka’s answer and attitude are so student-like, it seems that as a teacher supposedly, Fuji-nee cannot object."
+msgstr "Tohsaka'nın cevabı ve tavrı o kadar öğrenciye yakışır ki, öğretmen olarak Fuji-nee itiraz edemiyor gibi."
+
+#. ses: sav0504_tig_0210  (Taiga)
+#: セイバールート五日目-04.ks:426
+msgctxt "page44.0"
+msgid "“I understand your situation. But isn’t there a problem? You are a girl and Shirou is a boy, so I don’t know what could happen if the two of you stay under one roof.”"
+msgstr "“Durumunu anlıyorum. Ama sorun yok mu? Sen kızsın, Shirou da erkek, ikiniz aynı çatı altında kalırsanız ne olabileceğini bilemiyorum.”"
+
+#. ses: sav0504_rin_0140  (Rin)
+#: セイバールート五日目-04.ks:429
+msgctxt "page44.1"
+msgid "“What do you mean by that, Sensei?”"
+msgstr "“Bununla ne demek istiyorsunuz, Sensei?”"
+
+#. ses: sav0504_tig_0220  (Taiga)
+#: セイバールート五日目-04.ks:434
+msgctxt "page45.0"
+msgid "“Uh… um, well, Tohsaka-san is pretty, and Shirou is a guy, so I thought I wouldn’t like it if a mistake got made…”"
+msgstr "“Şey… yani, Tohsaka-san güzel, Shirou da bir erkek, bir hata yapılırsa hoşuma gitmez diye düşündüm…”"
+
+#. ses: sav0504_rin_0150  (Rin)
+#: セイバールート五日目-04.ks:437
+msgctxt "page45.1"
+msgid "“There won’t be any. My room is on the edge of the outbuilding, and Emiya-kun’s room is the room by the shed. It’s more than twenty meters away. I believe there won’t be any problems with this much distance between us.”"
+msgstr "“Olmayacak. Benim odam ek binanın kenarında, Emiya-kun'un odası ise kulübenin yanındaki oda. Yirmi metreden fazla mesafe var. Aramızda bu kadar mesafe varken sorun olmayacağına inanıyorum.”"
+
+#. ses: sav0504_tig_0230  (Taiga)
+#: セイバールート五日目-04.ks:442
+msgctxt "page46.0"
+msgid "“Y-Yeah, the outbuilding can be locked, so it’s like a separate house, but…”"
+msgstr "“E-Evet, ek bina kilitlenebiliyor, ayrı bir ev gibi, ama…”"
+
+#. ses: sav0504_rin_0160  (Rin)
+#: セイバールート五日目-04.ks:447
+msgctxt "page47.0"
+msgid "“Right? Or are you saying you don’t trust Emiya-kun? You said earlier that you are Shirou’s teacher. Then, I believe you know his personality better than I do. If he was the type to make that sort of mistake, I would not stay here.”"
+msgstr "“Değil mi? Yoksa Emiya-kun'a güvenmediğinizi mi söylüyorsunuz? Az önce Shirou'nun öğretmeni olduğunuzu söylediniz. O zaman onun karakterini benden daha iyi bildiğinize inanıyorum. Öyle bir hata yapacak biri olsaydı burada kalmazdım.”"
+
+#. ses: sav0504_tig_0240  (Taiga)
+#: セイバールート五日目-04.ks:452
+msgctxt "page48.0"
+msgid "“How dare you, Shirou is a gentleman! He wouldn’t make a girl cry!”"
+msgstr "“Sen nasıl cüret edersin, Shirou bir beyefendidir! Bir kızı ağlatmaz!”"
+
+#. ses: sav0504_rin_0170  (Rin)
+#: セイバールート五日目-04.ks:455
+msgctxt "page48.1"
+msgid "“Then it should be fine. I trust Emiya-kun too. I knew I could stay here safely.”"
+msgstr "“O zaman sorun olmaz. Ben de Emiya-kun'a güveniyorum. Burada güvenle kalabileceğimi biliyordum.”"
+
+#. ses: sav0504_tig_0250  (Taiga)
+#: セイバールート五日目-04.ks:458
+msgctxt "page48.2"
+msgid "“Hmmmmmm.”"
+msgstr "“Hmmmmmm.”"
+
+#: セイバールート五日目-04.ks:462
+msgctxt "page49.0"
+msgid "The intensity in Fuji-nee disappears."
+msgstr "Fuji-nee'deki yoğunluk kayboluyor."
+
+#: セイバールート五日目-04.ks:463
+msgctxt "page49.1"
+msgid "…I guess it’s decided now."
+msgstr "…Sanırım şimdi karar verildi."
+
+#: セイバールート五日目-04.ks:464
+msgctxt "page49.2"
+msgid "There are lots of things to follow up, but I bet Tohsaka can get through those."
+msgstr "Takip edilecek çok şey var ama Tohsaka'nın bunları halledebileceğine eminim."
+
+#: セイバールート五日目-04.ks:465
+msgctxt "page49.3"
+msgid "So I guess Tohsaka officially has citizenship in my house now…"
+msgstr "Yani Tohsaka artık resmen evimin vatandaşı sayılır sanırım…"
+
+#: セイバールート五日目-04.ks:476
+msgctxt "page50.0"
+msgid "[line3]And so breakfast ends."
+msgstr "[line3]Ve böylece kahvaltı bitiyor."
+
+#: セイバールート五日目-04.ks:478
+msgctxt "page50.1"
+msgid "As expected, Fuji-nee gave in after being talked down by Tohsaka."
+msgstr "Beklendiği gibi Fuji-nee, Tohsaka'nın lafı karşısında pes etti."
+
+#: セイバールート五日目-04.ks:479
+msgctxt "page50.2"
+msgid "In conclusion, we decided to try to keep it a secret at school, and to have Fuji-nee look after us at home."
+msgstr "Sonuç olarak, bunu okulda gizli tutmaya, evde ise Fuji-nee'nin bize göz kulak olmasına karar verdik."
+
+#: セイバールート五日目-04.ks:480
+msgctxt "page50.3"
+msgid "With that decided and with more people around the house, Fuji-nee happily goes to school."
+msgstr "Bu karara varılıp evde daha çok kişi olunca Fuji-nee mutlu mutlu okula gidiyor."
+
+#: セイバールート五日目-04.ks:485
+msgctxt "page51.0"
+msgid "We finish breakfast, and I go to talk to Saber before I leave."
+msgstr "Kahvaltıyı bitiriyoruz ve çıkmadan önce Saber'la konuşmaya gidiyorum."
+
+#: セイバールート五日目-04.ks:486
+msgctxt "page51.1"
+msgid "Saber, as expected, calmly says,"
+msgstr "Saber, beklendiği gibi, sakince şöyle diyor:"
+
+#. ses: sav0504_sav_0000  (sav)
+#: セイバールート五日目-04.ks:490
+msgctxt "page51.2"
+msgid "“Please obey Rin at school."
+msgstr "“Lütfen okulda Rin'e itaat et."
+
+#. ses: sav0504_sav_0010  (sav)
+#: セイバールート五日目-04.ks:492
+msgctxt "page51.3"
+msgid "Please consider me necessary when you are in danger. That will allow me to feel Master’s danger.”"
+msgstr "Tehlikedeyken beni gerekli gör lütfen. Bu, Efendinin tehlikesini hissetmemi sağlayacak.”"
+
+#: セイバールート五日目-04.ks:495
+msgctxt "page51.4"
+msgid "And she goes back to her room."
+msgstr "Ve odasına geri dönüyor."
+

@@ -1,0 +1,322 @@
+# Fate/stay night Realta Nua - セイバールート四日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート四日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート四日目-15.ks:12
+msgctxt "page0.0"
+msgid "…And night falls."
+msgstr "…Ve gece çöküyor."
+
+#: セイバールート四日目-15.ks:13
+msgctxt "page0.1"
+msgid "It’s not like I need to talk to Saber or Tohsaka, so bedtime comes as usual."
+msgstr "Saber'la ya da Tohsaka'yla konuşmama gerek olmadığı için yatma vakti her zamanki gibi geliyor."
+
+#: セイバールート四日目-15.ks:16
+msgctxt "page1.0"
+msgid "It’s eleven o’clock."
+msgstr "Saat on bir."
+
+#: セイバールート四日目-15.ks:17
+msgctxt "page1.1"
+msgid "The lights in the house are turned off, and the people in it sleep to prepare for tomorrow."
+msgstr "Evdeki ışıklar kapatılmış ve içindekiler yarına hazırlanmak için uyuyor."
+
+#: セイバールート四日目-15.ks:20
+msgctxt "page2.0"
+msgid "……"
+msgstr "……"
+
+#: セイバールート四日目-15.ks:21
+msgctxt "page2.1"
+msgid "…………"
+msgstr "…………"
+
+#: セイバールート四日目-15.ks:22
+msgctxt "page2.2"
+msgid "………………"
+msgstr "………………"
+
+#. ses: sav0415_shi_0000  (Shirou)
+#: セイバールート四日目-15.ks:25
+msgctxt "page2.3"
+msgid "“[line5]I can’t sleep.”"
+msgstr "“[line5]Uyuyamıyorum.”"
+
+#: セイバールート四日目-15.ks:29
+msgctxt "page3.0"
+msgid "I open my eyes, still on my side."
+msgstr "Hâlâ yan yatarken gözlerimi açıyorum."
+
+#: セイバールート四日目-15.ks:30
+msgctxt "page3.1"
+msgid "It’s the room I’ve grown accustomed to sleeping in, but it’s different today."
+msgstr "Uyumaya alıştığım oda ama bugün farklı."
+
+#. ses: sav0415_shi_0010  (Shirou)
+#: セイバールート四日目-15.ks:34
+msgctxt "page4.0"
+msgid "“…Geez. Why can I[line3]”"
+msgstr "“…Off. Neden duyabili[line3]”"
+
+#: セイバールート四日目-15.ks:35
+msgctxt "page4.1"
+msgid "It’s so quiet, so why can I hear Saber’s breathing in the next room?"
+msgstr "Bu kadar sessizken neden yan odadaki Saber'ın nefesini duyabiliyorum?"
+
+#: セイバールート四日目-15.ks:36
+msgctxt "page4.2"
+msgid "No, I know. If it’s so quiet, it’s only natural for me to be able to hear what’s going on in the next room, and being able to hear her sleeping makes me imagine her sleeping."
+msgstr "Yok, biliyorum. Bu kadar sessizse yan odada olanları duyabilmem çok doğal ve uyuduğunu duymak onun uyuyuşunu hayal etmeme neden oluyor."
+
+#. ses: sav0415_shi_0020  (Shirou)
+#: セイバールート四日目-15.ks:40
+msgctxt "page5.0"
+msgid "“…Ugh, dammit…! I can’t sleep like this…!”"
+msgstr "“…Ugh, kahretsin…! Böyle uyuyamam…!”"
+
+#: セイバールート四日目-15.ks:41
+msgctxt "page5.1"
+msgid "I’m tired of this hell."
+msgstr "Bu cehennemden bıktım."
+
+#: セイバールート四日目-15.ks:42
+msgctxt "page5.2"
+msgid "I climb out of the futon trying not to wake Saber, and I retreat[if exp=sf.gtext!='realta'] to my usual place[endif]."
+msgstr "Saber'ı uyandırmamaya çalışarak futondan çıkıyorum ve[if exp=sf.gtext!='realta'] her zamanki yerime[endif] sığınıyorum."
+
+#. ses: sav0415_shi_0030  (Shirou)
+#: セイバールート四日目-15.ks:51
+msgctxt "page6.0"
+msgid "“…Thank God. I thought Saber would notice, but she must be pretty dull.”"
+msgstr "“…Çok şükür. Saber'ın fark edeceğini sanmıştım ama epey uyuşuk olmalı.”"
+
+#: セイバールート四日目-15.ks:52
+msgctxt "page6.1"
+msgid "Or maybe she just sleeps deeply."
+msgstr "Ya da sadece derin uyuyordur."
+
+#: セイバールート四日目-15.ks:53
+msgctxt "page6.2"
+msgid "I wonder for a moment whether she can really protect her Master like that, but there’s no danger now."
+msgstr "Bir an Efendisini böyle gerçekten koruyabilir mi diye merak ediyorum ama şu an tehlike yok."
+
+#: セイバールート四日目-15.ks:54
+msgctxt "page6.3"
+msgid "If Servants are connected to their Masters, she should wake up when her Master is in danger."
+msgstr "Hizmetkarlar Efendilerine bağlıysa, Efendisi tehlikedeyken uyanması gerekir."
+
+#. ses: sav0415_shi_0040  (Shirou)
+#: セイバールート四日目-15.ks:58
+msgctxt "page7.0"
+msgid "“Tohsaka… seems to be asleep.”"
+msgstr "“Tohsaka… uyuyor gibi.”"
+
+#: セイバールート四日目-15.ks:59
+msgctxt "page7.1"
+msgid "The lights there are off."
+msgstr "Oradaki ışıklar kapalı."
+
+#: セイバールート四日目-15.ks:60
+msgctxt "page7.2"
+msgid "She must be defiant, or just adaptable."
+msgstr "Ya inatçı ya da uyumlu olmalı."
+
+#: セイバールート四日目-15.ks:61
+msgctxt "page7.3"
+msgid "Tohsaka must have gotten used to this place in just a day."
+msgstr "Tohsaka sadece bir günde buraya alışmış olmalı."
+
+#. ses: sav0415_shi_0050  (Shirou)
+#: セイバールート四日目-15.ks:65
+msgctxt "page8.0"
+msgid "“…Well, it really does help having her around and all.”"
+msgstr "“…Gerçi etrafta olması gerçekten yardımcı oluyor falan.”"
+
+#: セイバールート四日目-15.ks:66
+msgctxt "page8.1"
+msgid "Yeah, it helps, even if it’s troubling sometimes."
+msgstr "Evet, bazen sıkıntı verse de yardımcı oluyor."
+
+#: セイバールート四日目-15.ks:67
+msgctxt "page8.2"
+msgid "For example, the bandage wrapped around my hand."
+msgstr "Mesela elime sarılan bandaj."
+
+#. ses: sav0415_shi_0060  (Shirou)
+#: セイバールート四日目-15.ks:71
+msgctxt "page9.0"
+msgid "“Hide the Command Spell, huh? I didn’t realize until she told me.”"
+msgstr "“Komut Büyüsünü gizle, ha? O söylemeden fark etmemiştim.”"
+
+#: セイバールート四日目-15.ks:72
+msgctxt "page9.1"
+msgid "The Command Spell a Master bears appears somewhere on their arm."
+msgstr "Bir Efendinin taşıdığı Komut Büyüsü kolunun bir yerinde belirir."
+
+#: セイバールート四日目-15.ks:73
+msgctxt "page9.2"
+msgid "In my case, it is on the back of my left hand."
+msgstr "Benim durumumda sol elimin üstünde."
+
+#: セイバールート四日目-15.ks:74
+msgctxt "page9.3"
+msgid "I can’t hide it with my clothes, so I’m hiding it with a bandage, even though it looks unnatural."
+msgstr "Kıyafetimle gizleyemiyorum, o yüzden doğal durmasa da bandajla gizliyorum."
+
+#. ses: sav0415_shi_0070  (Shirou)
+#: セイバールート四日目-15.ks:78
+msgctxt "page10.0"
+msgid "“…It’s winter, so I’ll wear something long over it.”"
+msgstr "“…Kış, o yüzden üstüne uzun bir şey giyerim.”"
+
+#: セイバールート四日目-15.ks:79
+msgctxt "page10.1"
+msgid "Tohsaka has hers around the middle of her right hand, or somewhere like that."
+msgstr "Tohsaka'nınki sağ elinin ortasında ya da öyle bir yerde."
+
+#: セイバールート四日目-15.ks:80
+msgctxt "page10.2"
+msgid "They say the Command Spell is different for each Master, but I don’t think I’ll ever see Tohsaka’s Command Spell."
+msgstr "Komut Büyüsü her Efendide farklı diyorlar ama Tohsaka'nın Komut Büyüsünü hiç göreceğimi sanmıyorum."
+
+#: セイバールート四日目-15.ks:85
+msgctxt "page11.0"
+msgid "The shed is silent."
+msgstr "Kulübe sessiz."
+
+#: セイバールート四日目-15.ks:86
+msgctxt "page11.1"
+msgid "This is the place where Lancer cornered me yesterday."
+msgstr "Burası Lancer'ın dün beni köşeye sıkıştırdığı yer."
+
+#: セイバールート四日目-15.ks:87
+msgctxt "page11.2"
+msgid "And where Saber appeared."
+msgstr "Ve Saber'ın belirdiği yer."
+
+#: セイバールート四日目-15.ks:89
+msgctxt "page11.3"
+msgid "The door is still open and the inside is dark as if denying anyone’s entry."
+msgstr "Kapı hâlâ açık ve içerisi sanki kimsenin girişini reddedercesine karanlık."
+
+#: セイバールート四日目-15.ks:92
+msgctxt "page12.0"
+msgid "But this darkness is familiar to me."
+msgstr "Ama bu karanlık bana tanıdık."
+
+#: セイバールート四日目-15.ks:93
+msgctxt "page12.1"
+msgid "The old building that I used to play in, the place you could call my real room, stands silently in the cold winter night."
+msgstr "Oynadığım eski bina, gerçek odam sayılabilecek yer, soğuk kış gecesinde sessizce duruyor."
+
+#: セイバールート四日目-15.ks:100
+msgctxt "page13.0"
+msgid "…I enter."
+msgstr "…İçeri giriyorum."
+
+#: セイバールート四日目-15.ks:101
+msgctxt "page13.1"
+msgid "I close the door to shut out the outside air, and turn on the old stove."
+msgstr "Dış havayı kesmek için kapıyı kapatıp eski sobayı yakıyorum."
+
+#. ses: sav0415_shi_0080  (Shirou)
+#: セイバールート四日目-15.ks:105
+msgctxt "page14.0"
+msgid "“Yeah, I considered skipping it just for today, but I shouldn’t. Father would get mad at me if I skipped it two days in a row.”"
+msgstr "“Evet, sadece bugünlük atlamayı düşündüm ama atlamamalıyım. Üst üste iki gün atlarsam babam bana kızardı.”"
+
+#: セイバールート四日目-15.ks:106
+msgctxt "page14.1"
+msgid "I sit in the middle of the shed and take a deep breath."
+msgstr "Kulübenin ortasına oturup derin bir nefes alıyorum."
+
+#: セイバールート四日目-15.ks:107
+msgctxt "page14.2"
+msgid "…Training should be continued without rest."
+msgstr "…Antrenmana ara vermeden devam edilmeli."
+
+#: セイバールート四日目-15.ks:108
+msgctxt "page14.3"
+msgid "Magic is mental training for me, so I shouldn’t neglect it for minor reasons."
+msgstr "Büyücülük benim için zihinsel bir antrenman, o yüzden küçük sebeplerle ihmal etmemeliyim."
+
+#. ses: sav0415_shi_0090  (Shirou)
+#: セイバールート四日目-15.ks:118
+msgctxt "page15.0"
+msgid "“Phew[line3]huh.”"
+msgstr "“Fiyu[line3]hh.”"
+
+#: セイバールート四日目-15.ks:119
+msgctxt "page15.1"
+msgid "…I adjust my breathing and begin my training."
+msgstr "…Nefesimi ayarlayıp antrenmanıma başlıyorum."
+
+#: セイバールート四日目-15.ks:120
+msgctxt "page15.2"
+msgid "Inside my head is the usual image."
+msgstr "Kafamın içinde her zamanki görüntü var."
+
+#: セイバールート四日目-15.ks:121
+msgctxt "page15.3"
+msgid "The image of the sword that appears in my empty head."
+msgstr "Boş kafamda beliren kılıç görüntüsü."
+
+#: セイバールート四日目-15.ks:124
+msgctxt "page16.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-15.ks:125
+msgctxt "page16.1"
+msgid "I ignore it and clear my mind."
+msgstr "Onu görmezden gelip zihnimi boşaltıyorum."
+
+#: セイバールート四日目-15.ks:126
+msgctxt "page16.2"
+msgid "Once I let magical energy flow through me, it’s the usual practice of “strengthening”."
+msgstr "Büyü enerjisini içimden akıttığımda, her zamanki “güçlendirme” pratiği bu."
+
+#: セイバールート四日目-15.ks:133
+msgctxt "page17.0"
+msgid "The strengthening magic, which I succeeded at for the first time in a few years after being attacked by Lancer."
+msgstr "Lancer'ın saldırısından sonra birkaç yıl sonra ilk kez başardığım güçlendirme büyüsü."
+
+#: セイバールート四日目-15.ks:134
+msgctxt "page17.1"
+msgid "I have to repeat it before I forget it, and make sure I master it, or it’ll be a waste."
+msgstr "Unutmadan tekrarlamalı ve ustalaştığımdan emin olmalıyım, yoksa boşa gider."
+
+#. ses: sav0415_shi_0100  (Shirou)
+#: セイバールート四日目-15.ks:137
+msgctxt "page17.2"
+msgid "“[line3]Trace, on.”"
+msgstr "“[line3]İz sür.”"
+
+#: セイバールート四日目-15.ks:139
+msgctxt "page17.3"
+msgid "I half-close my eyes and release the contents of my lungs."
+msgstr "Gözlerimi yarı kapatıp ciğerlerimdeki havayı bırakıyorum."
+
+#: セイバールート四日目-15.ks:144
+msgctxt "page18.0"
+msgid "[line3]Right now, this is all."
+msgstr "[line3]Şu an için hepsi bu kadar."
+
+#: セイバールート四日目-15.ks:146
+msgctxt "page18.1"
+msgid "Everything goes away once I’m concentrating on this. The Holy Grail War, Saber, Tohsaka…"
+msgstr "Buna odaklandığımda her şey siliniyor. Kutsal Kase Savaşı, Saber, Tohsaka…"
+
+#: セイバールート四日目-15.ks:147
+msgctxt "page18.2"
+msgid "If I empty my mind and forget[if exp=sf.gtext!='realta'] all[endif] the doubts I have, I should be able to sleep tonight[line3]"
+msgstr "Zihnimi boşaltıp sahip olduğum şüphelerin[if exp=sf.gtext!='realta'] hepsini[endif] unutursam bu gece uyuyabilmeliyim[line3]"
+

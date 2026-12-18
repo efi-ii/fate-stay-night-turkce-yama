@@ -1,0 +1,522 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十三日目-02.ks:10
+msgctxt "page0.0"
+msgid "It’s obviously a trap."
+msgstr "Açıkça bir tuzak."
+
+#: 桜ルート十三日目-02.ks:11
+msgctxt "page0.1"
+msgid "I’m curious about what Zouken wants to discuss, but I can’t be away from Sakura right now."
+msgstr "Zouken'in ne konuşmak istediğini merak ediyorum ama şu an Sakura'dan ayrılamam."
+
+#. ses: sak1302_shi_0000  (Shirou)
+#: 桜ルート十三日目-02.ks:15
+msgctxt "page1.0"
+msgid "“[line3]I refuse. I can’t trust you. Tell him to come to me if he wants to talk.”"
+msgstr "“[line3]Reddediyorum. Sana güvenemem. Konuşmak istiyorsa bana gelsin.”"
+
+#. ses: sak1302_has_0000  (Hassan)
+#: 桜ルート十三日目-02.ks:17
+msgctxt "page1.1"
+msgid "“I see. Then I shall tell him so.”"
+msgstr "“Anlıyorum. O halde ona bunu söylerim.”"
+
+#: 桜ルート十三日目-02.ks:22
+msgctxt "page2.0"
+msgid "…I don’t hear Assassin’s voice after that."
+msgstr "…Ondan sonra Assassin'in sesini duymuyorum."
+
+#: 桜ルート十三日目-02.ks:23
+msgctxt "page2.1"
+msgid "He must already be out of my house, heading back to Zouken."
+msgstr "Çoktan evimden çıkıp Zouken'e dönüyor olmalı."
+
+#. ses: sak1302_shi_0010  (Shirou)
+#: 桜ルート十三日目-02.ks:27
+msgctxt "page3.0"
+msgid "“…This is fine. This should be all right.”"
+msgstr "“…Bu iyi. Bu sorun olmamalı.”"
+
+#: 桜ルート十三日目-02.ks:29
+msgctxt "page3.1"
+msgid "Even if I can face off against Zouken, I have no way to kill him."
+msgstr "Zouken'le yüz yüze gelebilsem bile onu öldürmenin bir yolu yok."
+
+#: 桜ルート十三日目-02.ks:30
+msgctxt "page3.2"
+msgid "First of all, he’s a monster one can’t talk with."
+msgstr "Her şeyden önce, konuşulamayacak bir canavar."
+
+#: 桜ルート十三日目-02.ks:31
+msgctxt "page3.3"
+msgid "I have to have all the weapons ready if I am to confront him."
+msgstr "Onunla yüzleşeceksem bütün silahlarım hazır olmalı."
+
+#. ses: sak1302_shi_0020  (Shirou)
+#: 桜ルート十三日目-02.ks:35
+msgctxt "page4.0"
+msgid "“[line3]Gem sword, huh?”"
+msgstr "“[line3]Mücevher kılıç, ha?”"
+
+#: 桜ルート十三日目-02.ks:37
+msgctxt "page4.1"
+msgid "The secret weapon Tohsaka and Illya are trying to make."
+msgstr "Tohsaka ve Illya'nın yapmaya çalıştığı gizli silah."
+
+#: 桜ルート十三日目-02.ks:38
+msgctxt "page4.2"
+msgid "Even Archer’s arm, which remembers close to a thousand swords, has no information on such a weapon."
+msgstr "Neredeyse bin kılıcı hatırlayan Archer'ın kolunda bile böyle bir silah hakkında bilgi yok."
+
+#. ses: sak1302_shi_0030  (Shirou)
+#: 桜ルート十三日目-02.ks:42
+msgctxt "page5.0"
+msgid "“…But we can win if we can reproduce it. I can believe in you, right, Tohsaka?”"
+msgstr "“…Ama yeniden üretebilirsek kazanırız. Sana güvenebilirim, değil mi, Tohsaka?”"
+
+#: 桜ルート十三日目-02.ks:44
+msgctxt "page5.1"
+msgid "I lie down on the tatami."
+msgstr "Tatamiye uzanıyorum."
+
+#: 桜ルート十三日目-02.ks:45
+msgctxt "page5.2"
+msgid "…I’m tired, so I’ll sleep."
+msgstr "…Yorgunum, uyuyacağım."
+
+#: 桜ルート十三日目-02.ks:46
+msgctxt "page5.3"
+msgid "After I wake up, I’ll go see Sakura, prepare dinner, and help Tohsaka[line4]"
+msgstr "Uyandıktan sonra Sakura'yı görmeye gideceğim, akşam yemeğini hazırlayıp Tohsaka'ya yardım edeceğim[line4]"
+
+#. ses: sak1302_shi_0040  (Shirou)
+#: 桜ルート十三日目-02.ks:61
+msgctxt "page6.0"
+msgid "“[line4]……Hm.”"
+msgstr "“[line4]……Hm.”"
+
+#: 桜ルート十三日目-02.ks:63
+msgctxt "page6.1"
+msgid "Dinner’s presence wakes me up."
+msgstr "Akşam yemeğinin varlığı beni uyandırıyor."
+
+#: 桜ルート十三日目-02.ks:64
+msgctxt "page6.2"
+msgid "Does dinner have a presence? Of course it does. Like the sound of a knife on the cutting board, the sound of the TV, and the good smell of the food."
+msgstr "Akşam yemeğinin varlığı olur mu? Elbette olur. Doğrama tahtasındaki bıçağın sesi, televizyonun sesi ve yemeğin güzel kokusu gibi."
+
+#. ses: sak1302_shi_0050  (Shirou)
+#: 桜ルート十三日目-02.ks:68
+msgctxt "page7.0"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 桜ルート十三日目-02.ks:69
+msgctxt "page7.1"
+msgid "In my room are Sakura’s pajamas, an empty bowl, and a wet towel."
+msgstr "Odamda Sakura'nın pijaması, boş bir kase ve ıslak bir havlu var."
+
+#: 桜ルート十三日目-02.ks:72
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-02.ks:73
+msgctxt "page8.1"
+msgid "I search through my memory."
+msgstr "Hafızamı tarıyorum."
+
+#: 桜ルート十三日目-02.ks:74
+msgctxt "page8.2"
+msgid "Looking at what’s here, it seems I went and treated Sakura."
+msgstr "Burada olanlara bakılırsa gidip Sakura'yı tedavi etmişim."
+
+#: 桜ルート十三日目-02.ks:76
+msgctxt "page8.3"
+msgid "I try to remember, but I stop myself."
+msgstr "Hatırlamaya çalışıyorum ama kendimi durduruyorum."
+
+#: 桜ルート十三日目-02.ks:77
+msgctxt "page8.4"
+msgid "These are trivial things."
+msgstr "Bunlar önemsiz şeyler."
+
+#: 桜ルート十三日目-02.ks:78
+msgctxt "page8.5"
+msgid "I must’ve forgotten about them somehow, so I don’t even need to think about it."
+msgstr "Bir şekilde unutmuş olmalıyım, düşünmeme bile gerek yok."
+
+#: 桜ルート十三日目-02.ks:88
+msgctxt "page9.0"
+msgid "Tohsaka is the one preparing dinner."
+msgstr "Akşam yemeğini hazırlayan Tohsaka."
+
+#: 桜ルート十三日目-02.ks:89
+msgctxt "page9.1"
+msgid "Sakura and Illya aren’t here."
+msgstr "Sakura ve Illya burada değil."
+
+#: 桜ルート十三日目-02.ks:90
+msgctxt "page9.2"
+msgid "They must be in the guest rooms."
+msgstr "Misafir odalarında olmalılar."
+
+#. ses: sak1302_rin_0000  (Rin)
+#: 桜ルート十三日目-02.ks:95
+msgctxt "page10.0"
+msgid "“Oh, you’re back? You just went out, saying you were tired and wanted to rest.”"
+msgstr "“Oh, döndün mü? Yorgunum, dinlenmek istiyorum diyerek az önce çıkmıştın.”"
+
+#: 桜ルート十三日目-02.ks:97
+msgctxt "page10.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-02.ks:98
+msgctxt "page10.2"
+msgid "My face stiffens for a second."
+msgstr "Yüzüm bir an geriliyor."
+
+#. ses: sak1302_shi_0060  (Shirou)
+#: 桜ルート十三日目-02.ks:100
+msgctxt "page10.3"
+msgid "“No, I’ll help. You must be tired as well, so I can’t let you do all the work.”"
+msgstr "“Hayır, yardım edeceğim. Sen de yorgunsundur, bütün işi sana yaptıramam.”"
+
+#: 桜ルート十三日目-02.ks:101
+msgctxt "page10.4"
+msgid "I try to respond naturally so I won’t sound suspicious."
+msgstr "Şüphe uyandırmamak için doğal karşılık vermeye çalışıyorum."
+
+#. ses: sak1302_rin_0010  (Rin)
+#: 桜ルート十三日目-02.ks:106
+msgctxt "page11.0"
+msgid "“Are you stupid? I appreciate the offer, but you can’t use the knife with that arm of yours. Just let me handle it tonight.”"
+msgstr "“Aptal mısın? Teklifin için sağ ol ama o koluyla bıçağı kullanamazsın. Bu gece bana bırak.”"
+
+#: 桜ルート十三日目-02.ks:112
+msgctxt "page11.1"
+msgid "She starts cutting."
+msgstr "Doğramaya başlıyor."
+
+#: 桜ルート十三日目-02.ks:113
+msgctxt "page11.2"
+msgid "She must be stir-frying vegetables, as she’s cutting lots of green peppers."
+msgstr "Bolca yeşil biber doğradığına göre sebze kızartıyor olmalı."
+
+#. ses: sak1302_shi_0070  (Shirou)
+#: 桜ルート十三日目-02.ks:117
+msgctxt "page12.0"
+msgid "“…I see. Then I’ll go prepare the bath. Oh, I guess I’ll do the laundry while I’m at it. Can I go get your laundry?”"
+msgstr "“…Anlıyorum. O zaman ben banyoyu hazırlayayım. Oh, madem öyle çamaşırları da yıkarım. Senin çamaşırlarını almaya gideyim mi?”"
+
+#. ses: sak1302_rin_0020  (Rin)
+#: 桜ルート十三日目-02.ks:120
+msgctxt "page12.1"
+msgid "“W-Why are you saying such a stupid thing!? I’m going to do that myself, of course…!”"
+msgstr "“N-Neden böyle aptalca şeyler söylüyorsun!? Tabii ki onu kendim yapacağım…!”"
+
+#: 桜ルート十三日目-02.ks:125
+msgctxt "page12.2"
+msgid "She slams the knife down on the cutting board."
+msgstr "Bıçağı doğrama tahtasına vuruyor."
+
+#: 桜ルート十三日目-02.ks:126
+msgctxt "page12.3"
+msgid "She’s dicing up some beef. I guess we’re having meat tonight."
+msgstr "Biraz dana eti doğruyor. Sanırım bu gece et yiyeceğiz."
+
+#. ses: sak1302_shi_0080  (Shirou)
+#: 桜ルート十三日目-02.ks:130
+msgctxt "page13.0"
+msgid "“What’s she making?”"
+msgstr "“Ne yapıyor acaba?”"
+
+#: 桜ルート十三日目-02.ks:131
+msgctxt "page13.1"
+msgid "I head to the bath."
+msgstr "Banyoya yöneliyorum."
+
+#: 桜ルート十三日目-02.ks:132
+msgctxt "page13.2"
+msgid "I don’t know what she’s going to make, but I’m looking forward to[line3]"
+msgstr "Ne yapacağını bilmiyorum ama sabırsızlıkla bekliyorum[line3]"
+
+#. ses: sak1302_shi_0090  (Shirou)
+#: 桜ルート十三日目-02.ks:145
+msgctxt "page14.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十三日目-02.ks:146
+msgctxt "page14.1"
+msgid "The lights go off."
+msgstr "Işıklar sönüyor."
+
+#. ses: sak1302_rin_0021  (Rin)
+#: 桜ルート十三日目-02.ks:149
+msgctxt "page14.2"
+msgid "“Is it a blackout…?”"
+msgstr "“Elektrik mi kesildi…?”"
+
+#. ses: sak1302_shi_0110  (Shirou)
+#: 桜ルート十三日目-02.ks:157
+msgctxt "page15.0"
+msgid "“…I guess so. The switches aren’t responding.”"
+msgstr "“…Öyle sanırım. Düğmeler tepki vermiyor.”"
+
+#. ses: sak1302_rin_0030  (Rin)
+#: 桜ルート十三日目-02.ks:160
+msgctxt "page15.1"
+msgid "“…Yeah. The boundary field hasn’t been activated, so it’s not an intruder.”"
+msgstr "“…Evet. Sınır Alanı etkinleşmedi, yani davetsiz misafir değil.”"
+
+#. ses: sak1302_shi_0120  (Shirou)
+#: 桜ルート十三日目-02.ks:162
+msgctxt "page15.2"
+msgid "“Yeah, even if Zouken attacks us, the boundary field will[line4]”"
+msgstr "“Evet, Zouken bize saldırsa bile Sınır Alanı[line4]”"
+
+#: 桜ルート十三日目-02.ks:166
+msgctxt "page16.0"
+msgid "Not necessarily be activated."
+msgstr "Etkinleşmeyebilir."
+
+#: 桜ルート十三日目-02.ks:172
+msgctxt "page16.1"
+msgid "Remember what happened this morning."
+msgstr "Bu sabah olanları hatırla."
+
+#: 桜ルート十三日目-02.ks:173
+msgctxt "page16.2"
+msgid "Assassin was able to pass through the boundary field without any difficulty[line4]!"
+msgstr "Assassin Sınır Alanından hiç zorlanmadan geçebilmişti[line4]!"
+
+#. ses: sak1302_shi_0130  (Shirou)
+#: 桜ルート十三日目-02.ks:177
+msgctxt "page17.0"
+msgid "“Stay here, Tohsaka. I’m going to go check, just in case.”"
+msgstr "“Burada kal, Tohsaka. Her ihtimale karşı gidip bakacağım.”"
+
+#. ses: sak1302_rin_0040  (Rin)
+#: 桜ルート十三日目-02.ks:180
+msgctxt "page17.1"
+msgid "“Hey, hold on. I’ll go too. It’s dangerous to go by yourself.”"
+msgstr "“Hey, dur. Ben de geliyorum. Tek başına gitmek tehlikeli.”"
+
+#. ses: sak1302_shi_0140  (Shirou)
+#: 桜ルート十三日目-02.ks:184
+msgctxt "page18.0"
+msgid "“Oh, yeah. …No, then please go check on Sakura. I’ll head there right after I go get Illya.”"
+msgstr "“Oh, evet. …Hayır, o zaman lütfen Sakura'ya bak. Illya'yı alır almaz oraya geleceğim.”"
+
+#. ses: sak1302_rin_0050  (Rin)
+#: 桜ルート十三日目-02.ks:187
+msgctxt "page18.1"
+msgid "“[line3]Okay. You can leave Sakura to me.”"
+msgstr "“[line3]Tamam. Sakura'yı bana bırakabilirsin.”"
+
+#: 桜ルート十三日目-02.ks:195
+msgctxt "page19.0"
+msgid "I hurry to Illya’s room."
+msgstr "Illya'nın odasına koşuyorum."
+
+#: 桜ルート十三日目-02.ks:196
+msgctxt "page19.1"
+msgid "It’s dead quiet, but the house feels normal."
+msgstr "Ölüm sessizliği var ama ev normal hissettiriyor."
+
+#. ses: sak1302_shi_0150  (Shirou)
+#: 桜ルート十三日目-02.ks:199
+msgctxt "page19.2"
+msgid "“Maybe I’m thinking too much. This is just an ordinary power outage.”"
+msgstr "“Belki fazla düşünüyorumdur. Bu sadece sıradan bir elektrik kesintisi.”"
+
+#: 桜ルート十三日目-02.ks:201
+msgctxt "page19.3"
+msgid "Well, I guess I’ll go wake up Illya while I’m at it."
+msgstr "Madem buradayım, Illya'yı da uyandırayım."
+
+#: 桜ルート十三日目-02.ks:202
+msgctxt "page19.4"
+msgid "Even though the power failure interrupted the preparations, it’s almost dinnertime."
+msgstr "Elektrik kesintisi hazırlıkları böldü ama akşam yemeği vakti neredeyse geldi."
+
+#. ses: sak1302_shi_0160  (Shirou)
+#: 桜ルート十三日目-02.ks:207
+msgctxt "page20.0"
+msgid "“Are you awake, Illya?”"
+msgstr "“Uyandın mı, Illya?”"
+
+#: 桜ルート十三日目-02.ks:208
+msgctxt "page20.1"
+msgid "I open the door."
+msgstr "Kapıyı açıyorum."
+
+#: 桜ルート十三日目-02.ks:216
+msgctxt "page20.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-02.ks:217
+msgctxt "page20.3"
+msgid "Only scattered red comes into my view."
+msgstr "Görüş alanıma sadece dağınık kırmızı giriyor."
+
+#. ses: sak1302_shi_0170  (Shirou)
+#: 桜ルート十三日目-02.ks:221
+msgctxt "page21.0"
+msgid "“[line5]Illya.”"
+msgstr "“[line5]Illya.”"
+
+#: 桜ルート十三日目-02.ks:223
+msgctxt "page21.1"
+msgid "Illya isn’t here."
+msgstr "Illya burada değil."
+
+#: 桜ルート十三日目-02.ks:224
+msgctxt "page21.2"
+msgid "All that’s left are traces of blood."
+msgstr "Geriye sadece kan izleri kalmış."
+
+#: 桜ルート十三日目-02.ks:225
+msgctxt "page21.3"
+msgid "In the [if exp=sf.gmature]corner of the room, amidst the splattered blood, are minced flesh and a bundle of silver hair, but that’s[else]reddened corner of the room is a bundle of silver hair. That’s[endif] not Illya."
+msgstr "Odanın [if exp=sf.gmature]köşesinde, etrafa saçılmış kanın arasında kıyılmış et ve bir deste gümüş saç var ama bu[else]kızıla boyanmış köşesinde bir deste gümüş saç var. Bu[endif] Illya değil."
+
+#: 桜ルート十三日目-02.ks:227
+msgctxt "page21.4"
+msgid "Illya is not human anymore."
+msgstr "Illya artık insan değil."
+
+#: 桜ルート十三日目-02.ks:237
+msgctxt "page22.0"
+msgid "I jump out of the room."
+msgstr "Odadan fırlıyorum."
+
+#: 桜ルート十三日目-02.ks:238
+msgctxt "page22.1"
+msgid "I cool down my head that’s about to [block len=8] and head to the guest room."
+msgstr "Az kalsın [block len=8] olacak kafamı soğutup misafir odasına gidiyorum."
+
+#: 桜ルート十三日目-02.ks:239
+msgctxt "page22.2"
+msgid "[line3]Sakura’s in danger."
+msgstr "[line3]Sakura tehlikede."
+
+#: 桜ルート十三日目-02.ks:240
+msgctxt "page22.3"
+msgid "I grasp the situation in a second, but I haven’t actually grasped the situation at all, and I jump out into the yard."
+msgstr "Durumu bir saniyede kavrıyorum ama aslında hiçbir şeyi kavramış değilim ve bahçeye atılıyorum."
+
+#: 桜ルート十三日目-02.ks:249
+msgctxt "page23.0"
+msgid "There…"
+msgstr "Orada…"
+
+#: 桜ルート十三日目-02.ks:252
+msgctxt "page23.1"
+msgid "…Stands something that should not exist."
+msgstr "…Var olmaması gereken bir şey duruyor."
+
+#. ses: sak1302_shi_0180  (Shirou)
+#: 桜ルート十三日目-02.ks:256
+msgctxt "page24.0"
+msgid "“Ah[line8]”"
+msgstr "“Ah[line8]”"
+
+#: 桜ルート十三日目-02.ks:258
+msgctxt "page24.1"
+msgid "It’s like a ghost under a willow."
+msgstr "Söğüdün altındaki bir hayalet gibi."
+
+#: 桜ルート十三日目-02.ks:259
+msgctxt "page24.2"
+msgid "Why the boundary field did not go off."
+msgstr "Sınır Alanı neden çalmadı."
+
+#: 桜ルート十三日目-02.ks:260
+msgctxt "page24.3"
+msgid "Why such a thing is here."
+msgstr "Böyle bir şey neden burada."
+
+#: 桜ルート十三日目-02.ks:261
+msgctxt "page24.4"
+msgid "Before I can answer these questions…"
+msgstr "Bu sorulara cevap veremeden…"
+
+#: 桜ルート十三日目-02.ks:270
+msgctxt "page24.5"
+msgid "There was no time to run, and there was nowhere to run."
+msgstr "Kaçacak vakit yoktu ve kaçacak yer de yoktu."
+
+#: 桜ルート十三日目-02.ks:271
+msgctxt "page24.6"
+msgid "The house is already engulfed by the shadow."
+msgstr "Ev çoktan gölgenin içinde."
+
+#: 桜ルート十三日目-02.ks:272
+msgctxt "page24.7"
+msgid "If that is the shadow itself, there is no way to escape the dark night."
+msgstr "Eğer bu gölgenin kendisiyse karanlık geceden kaçmanın yolu yok."
+
+#: 桜ルート十三日目-02.ks:280
+msgctxt "page25.0"
+msgid "I’ve known it since last night."
+msgstr "Dün geceden beri biliyorum."
+
+#: 桜ルート十三日目-02.ks:281
+msgctxt "page25.1"
+msgid "I will die the instant I meet it."
+msgstr "Onunla karşılaştığım anda öleceğim."
+
+#: 桜ルート十三日目-02.ks:289
+msgctxt "page26.0"
+msgid "The tentacle pierces my chest like a crowbar."
+msgstr "Dokunaç göğsümü bir levye gibi deliyor."
+
+#: 桜ルート十三日目-02.ks:292
+msgctxt "page26.1"
+msgid "It mercilessly rips me open."
+msgstr "Beni acımasızca yırtıp açıyor."
+
+#: 桜ルート十三日目-02.ks:294
+msgctxt "page26.2"
+msgid "[if exp=sf.gmature]Blood gushes while my ribs bloom out like a flower.[else]It’s as if the bud of a red flower was forced open.[endif]"
+msgstr "[if exp=sf.gmature]Kaburgalarım bir çiçek gibi açılırken kan fışkırıyor.[else]Sanki kırmızı bir çiçeğin tomurcuğu zorla açılmış gibi.[endif]"
+
+#: 桜ルート十三日目-02.ks:295
+msgctxt "page26.3"
+msgid "Illya must have suffered the same fate."
+msgstr "Illya da aynı kaderi yaşamış olmalı."
+
+#: 桜ルート十三日目-02.ks:305
+msgctxt "page27.0"
+msgid "The flower petals flutter about."
+msgstr "Çiçek yaprakları savruluyor."
+
+#: 桜ルート十三日目-02.ks:309
+msgctxt "page27.1"
+msgid "Kocher. [line4]Here."
+msgstr "Kocher. [line4]Buraya."
+
+#: 桜ルート十三日目-02.ks:310
+msgctxt "page27.2"
+msgid "Scalpel. [line4]Here."
+msgstr "Neşter. [line4]Buraya."
+
+#: 桜ルート十三日目-02.ks:314
+msgctxt "page27.3"
+msgid "Unable to fight back, Emiya Shirou[if exp=sf.gmature]’s body is prepared for cooking with no anesthetic[else] is violently cut apart in an instant[endif][line4]"
+msgstr "Karşı koyamayan Emiya Shirou[if exp=sf.gmature]'nun bedeni anestezisiz yemek için hazırlanıyor[else] bir anda vahşice parçalara ayrılıyor[endif][line4]"
+

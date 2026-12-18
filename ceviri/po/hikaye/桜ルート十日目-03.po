@@ -1,0 +1,128 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-03.ks:9
+msgctxt "page0.0"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 桜ルート十日目-03.ks:10
+msgctxt "page0.1"
+msgid "To be honest, I can’t quite figure out how to deal with her."
+msgstr "Dürüst olmak gerekirse onunla nasıl başa çıkacağımı pek çözemiyorum."
+
+#: 桜ルート十日目-03.ks:11
+msgctxt "page0.2"
+msgid "But I already know Rider is my ally."
+msgstr "Ama Rider'ın müttefikim olduğunu zaten biliyorum."
+
+#: 桜ルート十日目-03.ks:13
+msgctxt "page0.3"
+msgid "The reason I can’t calm down is not that Rider is here, it’s that[line4]"
+msgstr "Sakinleşemememin sebebi Rider'ın burada olması değil, şey[line4]"
+
+#. ses: sak1003_shi_0000  (Shirou)
+#: 桜ルート十日目-03.ks:17
+msgctxt "page1.0"
+msgid "“Aren’t you going to eat, Rider? Isn’t it hard for you to just sit there when we’re both eating?”"
+msgstr "“Yemeyecek misin, Rider? İkimiz yemek yerken öylece oturmak zor olmuyor mu?”"
+
+#: 桜ルート十日目-03.ks:19
+msgctxt "page1.1"
+msgid "Um, I feel bad because it feels like I’m forcing Rider to fast."
+msgstr "Şey, Rider'ı oruca zorluyormuşum gibi hissettiğim için kötü hissediyorum."
+
+#. ses: sak1003_rad_0000  (rad)
+#: 桜ルート十日目-03.ks:24
+msgctxt "page2.0"
+msgid "“I will not eat.”"
+msgstr "“Yemeyeceğim.”"
+
+#: 桜ルート十日目-03.ks:25
+msgctxt "page2.1"
+msgid "S-She’s mad for some reason."
+msgstr "N-Nedense kızgın."
+
+#. ses: sak1003_shi_0010  (Shirou)
+#: 桜ルート十日目-03.ks:27
+msgctxt "page2.2"
+msgid "“Why? Servants get hungry too, don’t they? Saber ate a lot, even though she didn’t say much.”"
+msgstr "“Neden? Hizmetkarlar da acıkır, değil mi? Saber fazla konuşmasa da çok yerdi.”"
+
+#. ses: sak1003_rad_0010  (rad)
+#: 桜ルート十日目-03.ks:32
+msgctxt "page3.0"
+msgid "“She is different from us. I am not interested in how humans consume nutrition. And[line3]your manners do not suit me.”"
+msgstr "“O bizden farklı. İnsanların besin tüketme biçimi beni ilgilendirmiyor. Ve[line3]sizin görgü kurallarınız bana uymuyor.”"
+
+#. ses: sak1003_shi_0020  (Shirou)
+#: 桜ルート十日目-03.ks:36
+msgctxt "page4.0"
+msgid "“Oh. You should’ve said so if you can’t use chopsticks.”"
+msgstr "“Ah. Çubukları kullanamıyorsan söyleseydin.”"
+
+#. ses: sak1003_sak_0000  (Sakura)
+#: 桜ルート十日目-03.ks:39
+msgctxt "page4.1"
+msgid "“Eh, Senpai?”"
+msgstr "“Eh, Senpai?”"
+
+#. ses: sak1003_shi_0030  (Shirou)
+#: 桜ルート十日目-03.ks:41
+msgctxt "page4.2"
+msgid "“Hold on. I’m going to go get dishes and a spoon for Rider.”"
+msgstr "“Dur bir dakika. Rider için tabak ve kaşık getireceğim.”"
+
+#. ses: sak1003_sak_0010  (Sakura)
+#: 桜ルート十日目-03.ks:46
+msgctxt "page5.0"
+msgid "“…! [line3]Yes, then I’ll make an omelet. That’ll be quick, right?”"
+msgstr "“…! [line3]Evet, o zaman ben omlet yapayım. Çabuk olur, değil mi?”"
+
+#. ses: sak1003_rad_0020  (rad)
+#: 桜ルート十日目-03.ks:49
+msgctxt "page5.1"
+msgid "“Sakura.”"
+msgstr "“Sakura.”"
+
+#. ses: sak1003_sak_0020  (Sakura)
+#: 桜ルート十日目-03.ks:54
+msgctxt "page6.0"
+msgid "“It’s all right. This is your first time eating, right? You’re going to be doing a lot of things for me, so please let me do at least this much.”"
+msgstr "“Sorun değil. İlk kez yemek yiyorsun, değil mi? Benim için pek çok şey yapacaksın, o yüzden en azından bu kadarını yapmama izin ver.”"
+
+#: 桜ルート十日目-03.ks:56
+msgctxt "page6.1"
+msgid "Sakura happily says this and comes into the kitchen."
+msgstr "Sakura bunu mutlulukla söyleyip mutfağa geliyor."
+
+#. ses: sak1003_shi_0040  (Shirou)
+#: 桜ルート十日目-03.ks:64
+msgctxt "page7.0"
+msgid "“Oh, how about we make some soup while we’re at it? We still have some consommé, right?”"
+msgstr "“Ah, madem öyle, bir de çorba yapalım mı? Hâlâ biraz konsomemiz var, değil mi?”"
+
+#. ses: sak1003_sak_0030  (Sakura)
+#: 桜ルート十日目-03.ks:67
+msgctxt "page7.1"
+msgid "“Oh, that sounds good. We have some tomatoes, so let’s make this in a flash!”"
+msgstr "“Ah, iyi fikir. Biraz domatesimiz var, hemen yapalım!”"
+
+#: 桜ルート十日目-03.ks:71
+msgctxt "page8.0"
+msgid "…Sakura starts to cook for Rider."
+msgstr "…Sakura, Rider için yemek yapmaya başlıyor."
+
+#: 桜ルート十日目-03.ks:78
+msgctxt "page8.1"
+msgid "Rider watches Sakura as she happily starts cooking."
+msgstr "Rider, Sakura'yı mutlulukla yemek yapmaya başlarken izliyor."
+

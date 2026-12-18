@@ -1,0 +1,413 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-15.ks:17
+msgctxt "page0.0"
+msgid "When I wake up, my body has fully recovered."
+msgstr "Uyandığımda vücudum tamamen iyileşmiş."
+
+#: 桜ルート七日目-15.ks:18
+msgctxt "page0.1"
+msgid "My temperature is normal, and my limbs don’t feel heavy at all."
+msgstr "Ateşim normal ve uzuvlarım hiç ağır gelmiyor."
+
+#. ses: sak0715_shi_0000  (Shirou)
+#: 桜ルート七日目-15.ks:22
+msgctxt "page1.0"
+msgid "“[line4]It’s before six o’clock. I wonder if Sakura’s awake?”"
+msgstr "“—Saat altıdan önce. Sakura uyanmış mıdır acaba?”"
+
+#: 桜ルート七日目-15.ks:24
+msgctxt "page1.1"
+msgid "If she is, she’ll probably be preparing breakfast."
+msgstr "Uyandıysa muhtemelen kahvaltıyı hazırlıyordur."
+
+#: 桜ルート七日目-15.ks:25
+msgctxt "page1.2"
+msgid "I’d better get ready quickly and head to the kitchen, or Sakura will finish it herself."
+msgstr "Çabucak hazırlanıp mutfağa gitsem iyi olur, yoksa Sakura hepsini kendisi bitirir."
+
+#. ses: sak0715_shi_0010  (Shirou)
+#: 桜ルート七日目-15.ks:29
+msgctxt "page2.0"
+msgid "“I’m going ahead, Saber. Come to the living room in a bit.”"
+msgstr "“Ben öne geçiyorum, Saber. Biraz sonra oturma odasına gel.”"
+
+#: 桜ルート七日目-15.ks:31
+msgctxt "page2.1"
+msgid "I don’t have the guts to look inside her room, so I retreat after calling out to her."
+msgstr "Odasının içine bakmaya cesaretim yok, bu yüzden seslenip geri çekiliyorum."
+
+#: 桜ルート七日目-15.ks:32
+msgctxt "page2.2"
+msgid "It’ll be troublesome if I see Saber sleeping."
+msgstr "Saber'ın uyuduğunu görürsem başım belaya girer."
+
+#. ses: sak0715_tig_0000  (Taiga)
+#: 桜ルート七日目-15.ks:45
+msgctxt "page3.0"
+msgid "“And my grandpa collapsed."
+msgstr "“Dedem de yığıldı."
+
+#. ses: sak0715_tig_0010  (Taiga)
+#: 桜ルート七日目-15.ks:47
+msgctxt "page3.1"
+msgid "He was like, ‘I’m sick in bed, so don’t you think you should settle down?’"
+msgstr "‘Ben hasta yatıyorum, sen artık yerleşsen iyi olmaz mı?’ gibi bir şey dedi."
+
+#. ses: sak0715_tig_0020  (Taiga)
+#: 桜ルート七日目-15.ks:49
+msgctxt "page3.2"
+msgid "Isn’t that rude? He makes it sound like I’m a wandering cloud.”"
+msgstr "Kabalık değil mi? Sanki ben gezgin bir buluttanmışım gibi söylüyor.”"
+
+#: 桜ルート七日目-15.ks:52
+msgctxt "page4.0"
+msgid "Fuji-nee complains while eating."
+msgstr "Fuji-nee yemek yerken şikâyet ediyor."
+
+#: 桜ルート七日目-15.ks:53
+msgctxt "page4.1"
+msgid "It seems Fuji-nee didn’t come over last night because her grandfather collapsed."
+msgstr "Görünüşe göre Fuji-nee dün gece dedesi yığıldığı için gelmemiş."
+
+#. ses: sak0715_sak_0000  (Sakura)
+#: 桜ルート七日目-15.ks:58
+msgctxt "page5.0"
+msgid "“…? Senpai, what is this wandering cloud?”"
+msgstr "“…? Senpai, bu gezgin bulut da ne?”"
+
+#. ses: sak0715_shi_0020  (Shirou)
+#: 桜ルート七日目-15.ks:60
+msgctxt "page5.1"
+msgid "“It’s describing Fuji-nee. It’s an airy person without a definite character.”"
+msgstr "“Fuji-nee'yi tarif ediyor. Belli bir karakteri olmayan, havai bir insan.”"
+
+#: 桜ルート七日目-15.ks:62
+msgctxt "page5.2"
+msgid "I answer without hesitation."
+msgstr "Tereddüt etmeden cevap veriyorum."
+
+#. ses: sak0715_tig_0030  (Taiga)
+#: 桜ルート七日目-15.ks:67
+msgctxt "page6.0"
+msgid "“You’re wrong! A wandering cloud is an idler!"
+msgstr "“Yanlış! Gezgin bulut aylak demek!"
+
+#. ses: sak0715_tig_0040  (Taiga)
+#: 桜ルート七日目-15.ks:69
+msgctxt "page6.1"
+msgid "It’s what you call a person who does nothing but go around town to mock people.”"
+msgstr "Kasabada dolaşıp insanlarla dalga geçmekten başka bir şey yapmayan kişiye böyle denir.”"
+
+#: 桜ルート七日目-15.ks:73
+msgctxt "page7.0"
+msgid "Sakura and Saber nod in comprehension."
+msgstr "Sakura ile Saber anlayışla başlarını sallıyor."
+
+#: 桜ルート七日目-15.ks:74
+msgctxt "page7.1"
+msgid "I do not even need to mention which part they agree on."
+msgstr "Hangi kısma katıldıklarını söylememe bile gerek yok."
+
+#. ses: sak0715_sak_0010  (Sakura)
+#: 桜ルート七日目-15.ks:79
+msgctxt "page8.0"
+msgid "“So, Sensei. Is your father sick?”"
+msgstr "“Peki, Sensei. Babanız hasta mı?”"
+
+#. ses: sak0715_tig_0050  (Taiga)
+#: 桜ルート七日目-15.ks:82
+msgctxt "page8.1"
+msgid "“Of course not. My family is famous for not getting sick. My grandpa sumo wrestled with one of the younger guys and hurt his hips.”"
+msgstr "“Tabii ki hayır. Ailemiz hasta olmamasıyla ünlüdür. Dedem genç adamlardan biriyle sumo güreşti ve kalçasını incitti.”"
+
+#. ses: sak0715_sav_0000  (sav)
+#: 桜ルート七日目-15.ks:85
+msgctxt "page8.2"
+msgid "“Sumo…? What is this ‘sumo’, Taiga?”"
+msgstr "“Sumo…? Bu ‘sumo’ da ne, Taiga?”"
+
+#. ses: sak0715_tig_0060  (Taiga)
+#: 桜ルート七日目-15.ks:90
+msgctxt "page9.0"
+msgid "“Huh? It’s kinda hard to explain in words. It’s a type of martial art where you push, push instead of pull, push and push. You can’t use weapons, and you can’t use a fist. You also can’t kick."
+msgstr "“Ha? Sözle anlatması biraz zor. İtmeye dayalı bir dövüş sanatı; çekmek yok, it, it, it, it. Silah kullanamazsın, yumruk atamazsın. Tekme de atamazsın."
+
+#. ses: sak0715_tig_0070  (Taiga)
+#: 桜ルート七日目-15.ks:92
+msgctxt "page9.1"
+msgid "You basically grapple with your opponent and win by knocking your opponent down to the ground.”"
+msgstr "Temelde rakibinle tutuşuyorsun ve onu yere devirerek kazanıyorsun.”"
+
+#. ses: sak0715_sav_0010  (sav)
+#: 桜ルート七日目-15.ks:97
+msgctxt "page10.0"
+msgid "“…Hm. So is it a pure contest of power?”"
+msgstr "“…Hm. Yani saf bir güç mücadelesi mi?”"
+
+#. ses: sak0715_tig_0080  (Taiga)
+#: 桜ルート七日目-15.ks:100
+msgctxt "page10.1"
+msgid "“Yup. And you don’t wear any clothes. You and your opponent grapple pretty much naked.”"
+msgstr "“Evet. Ve üstünde hiç kıyafet yok. Sen ve rakibin neredeyse çıplak tutuşuyorsunuz.”"
+
+#. ses: sak0715_sav_0020  (sav)
+#: 桜ルート七日目-15.ks:105
+msgctxt "page11.0"
+msgid "“N-Naked…!?”"
+msgstr "“Ç-Çıplak mı…!?”"
+
+#. ses: sak0715_tig_0090  (Taiga)
+#: 桜ルート七日目-15.ks:107
+msgctxt "page11.1"
+msgid "“Yup. Well, your weak point is covered by a mawashi. Oh, that’s a sumo wrestler’s loincloth, by the way. If you don’t understand, ask Shirou about it. He knows more than I do.”"
+msgstr "“Evet. Neyse, zayıf noktan mawashi ile örtülü. Ha, bu arada mawashi sumocunun bel bezi. Anlamazsan Shirou'ya sor. O benden daha çok biliyor.”"
+
+#: 桜ルート七日目-15.ks:108
+msgctxt "page11.2"
+msgid "Fuji-nee says something absurd as she sips on her miso soup."
+msgstr "Fuji-nee miso çorbasını yudumlarken saçma bir şey söylüyor."
+
+#. ses: sak0715_sav_0030  (sav)
+#: 桜ルート七日目-15.ks:113
+msgctxt "page12.0"
+msgid "“I see. So, Shirou. What is this loincloth?”"
+msgstr "“Anlıyorum. Peki, Shirou. Bu bel bezi ne?”"
+
+#: 桜ルート七日目-15.ks:114
+msgctxt "page12.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-15.ks:116
+msgctxt "page12.2"
+msgid "It’s easy to explain, but I’m a bit hesitant to talk about it."
+msgstr "Anlatması kolay ama bundan bahsetmek konusunda biraz tereddütlüyüm."
+
+#: 桜ルート七日目-15.ks:117
+msgctxt "page12.3"
+msgid "I’m talking to Saber, and we’re eating right now."
+msgstr "Saber'la konuşuyorum ve şu an yemek yiyoruz."
+
+#: 桜ルート七日目-15.ks:118
+msgctxt "page12.4"
+msgid "Why do I have to talk about loincloths during a meal?"
+msgstr "Yemek sırasında neden bel bezinden bahsetmek zorundayım?"
+
+#. ses: sak0715_shi_0030  (Shirou)
+#: 桜ルート七日目-15.ks:122
+msgctxt "page13.0"
+msgid "“…I don’t know. Sumo is out of my area of expertise, so ask someone else.”"
+msgstr "“…Bilmiyorum. Sumo uzmanlık alanım dışında, başkasına sor.”"
+
+#. ses: sak0715_tig_0100  (Taiga)
+#: 桜ルート七日目-15.ks:125
+msgctxt "page13.1"
+msgid "“You’re lying! You have a loincloth too!”"
+msgstr "“Yalan söylüyorsun! Senin de bel bezin var!”"
+
+#. ses: sak0715_shi_0040  (Shirou)
+#: 桜ルート七日目-15.ks:130
+msgctxt "page14.0"
+msgid "“I-I don’t! I had to do sumo because your grandfather made me, and I only borrowed one then!"
+msgstr "“B-Benim yok! Dedenin zorlaması yüzünden sumo yapmak zorunda kaldım ve o zaman sadece ödünç aldım!"
+
+#. ses: sak0715_shi_0050  (Shirou)
+#: 桜ルート七日目-15.ks:132
+msgctxt "page14.1"
+msgid "First of all, that happened years ago!”"
+msgstr "Her şeyden önce, bu yıllar önce oldu!”"
+
+#. ses: sak0715_tig_0110  (Taiga)
+#: 桜ルート七日目-15.ks:137
+msgctxt "page15.0"
+msgid "“Ahahaha, you’re right. You kept losing because you were small back then. My gramps told you to do a different sport because you wouldn’t give up until you won, so he made you start archery.”"
+msgstr "“Ahahaha, haklısın. O zamanlar küçük olduğun için kaybedip duruyordun. Dedem kazanana kadar pes etmeyeceğin için sana başka bir spor yapmanı söyledi, o yüzden seni okçuluğa başlattı.”"
+
+#: 桜ルート七日目-15.ks:141
+msgctxt "page16.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-15.ks:142
+msgctxt "page16.1"
+msgid "Fuji-nee is laughing cheerfully."
+msgstr "Fuji-nee neşeyle gülüyor."
+
+#: 桜ルート七日目-15.ks:144
+msgctxt "page16.2"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 桜ルート七日目-15.ks:145
+msgctxt "page16.3"
+msgid "Fuji-nee is in high spirits this morning, so she’s louder than usual."
+msgstr "Fuji-nee bu sabah keyfi yerinde, bu yüzden her zamankinden daha gürültülü."
+
+#. ses: sak0715_shi_0060  (Shirou)
+#: 桜ルート七日目-15.ks:149
+msgctxt "page17.0"
+msgid "“Hey, Fuji-nee. It’s almost time. You’ll be late unless you leave here before seven o’clock.”"
+msgstr "“Hey, Fuji-nee. Vakit geldi. Yediden önce çıkmazsan geç kalırsın.”"
+
+#. ses: sak0715_tig_0120  (Taiga)
+#: 桜ルート七日目-15.ks:155
+msgctxt "page17.1"
+msgid "“Huh? Oh, it’s fine today. Morning club activities are cancelled starting today. …Well, I still have to leave early because there’s a teachers’ meeting.”"
+msgstr "“Ha? Ah, bugün sorun yok. Sabah kulüp faaliyetleri bugünden itibaren iptal. …Yine de öğretmenler toplantısı olduğu için erken çıkmam lazım.”"
+
+#. ses: sak0715_sak_0020  (Sakura)
+#: 桜ルート七日目-15.ks:160
+msgctxt "page18.0"
+msgid "“Huh? The morning practice for the archery club is cancelled as well?”"
+msgstr "“Ha? Okçuluk kulübünün sabah antrenmanı da mı iptal?”"
+
+#. ses: sak0715_tig_0130  (Taiga)
+#: 桜ルート七日目-15.ks:162
+msgctxt "page18.1"
+msgid "“Yup. Oh, I see. You didn’t hear about it, huh? There was an incident yesterday, and some people in the track team got injured during practice. I guess it’s because of lack of sleep, so morning practices will be cancelled for a while.”"
+msgstr "“Evet. Ah, anlıyorum. Duymamışsın, ha? Dün bir olay oldu ve atletizm takımından bazı kişiler antrenmanda yaralandı. Uykusuzluktan olsa gerek, o yüzden sabah antrenmanları bir süreliğine iptal.”"
+
+#. ses: sak0715_shi_0070  (Shirou)
+#: 桜ルート七日目-15.ks:166
+msgctxt "page19.0"
+msgid "“…I see. But they cancelled all the practices because of one injured person?"
+msgstr "“…Anlıyorum. Ama tek bir yaralı yüzünden tüm antrenmanları mı iptal ettiler?"
+
+#. ses: sak0715_shi_0080  (Shirou)
+#: 桜ルート七日目-15.ks:168
+msgctxt "page19.1"
+msgid "Lack of sleep is that person’s[line3]”"
+msgstr "Uykusuzluk o kişinin—”"
+
+#: 桜ルート七日目-15.ks:169
+msgctxt "page19.2"
+msgid "It’s their own fault, unless…"
+msgstr "Kendi hatası, eğer…"
+
+#. ses: sak0715_shi_0090  (Shirou)
+#: 桜ルート七日目-15.ks:173
+msgctxt "page20.0"
+msgid "“Fuji-nee. How many people were injured?”"
+msgstr "“Fuji-nee. Kaç kişi yaralandı?”"
+
+#. ses: sak0715_tig_0140  (Taiga)
+#: 桜ルート七日目-15.ks:180
+msgctxt "page20.1"
+msgid "“…Hmm. It’s between ten and twenty students.”"
+msgstr "“…Hmm. On ile yirmi öğrenci arası.”"
+
+#. ses: sak0715_sak_0030  (Sakura)
+#: 桜ルート七日目-15.ks:187
+msgctxt "page20.2"
+msgid "“T-That many?"
+msgstr "“B-Bu kadar mı?"
+
+#. ses: sak0715_sak_0040  (Sakura)
+#: 桜ルート七日目-15.ks:189
+msgctxt "page20.3"
+msgid "What about the people in the archery club?”"
+msgstr "Okçuluk kulübündekiler ne olacak?”"
+
+#. ses: sak0715_tig_0150  (Taiga)
+#: 桜ルート七日目-15.ks:194
+msgctxt "page21.0"
+msgid "“Well, nobody in our club got hurt, but a few people looked tired yesterday."
+msgstr "“Eh, bizim kulüpte kimse yaralanmadı ama dün birkaç kişi yorgun görünüyordu."
+
+#. ses: sak0715_tig_0160  (Taiga)
+#: 桜ルート七日目-15.ks:196
+msgctxt "page21.1"
+msgid "…And it’s been dangerous recently, right? We can’t just ignore the mental strain it might be causing, so I guess the school’s trying to decrease the burden. I don’t know about the clubs being a mental burden, but it’s true that they physically tire you.”"
+msgstr "…Hem son zamanlarda tehlikeli, değil mi? Yaratabileceği zihinsel gerilimi görmezden gelemeyiz, o yüzden okul yükü azaltmaya çalışıyor galiba. Kulüplerin zihinsel yük olup olmadığını bilmem ama fiziksel olarak yorduğu doğru.”"
+
+#: 桜ルート七日目-15.ks:198
+msgctxt "page21.2"
+msgid "Fuji-nee shrugs and holds out her bowl."
+msgstr "Fuji-nee omuz silkip kasesini uzatıyor."
+
+#. ses: sak0715_tig_0170  (Taiga)
+#: 桜ルート七日目-15.ks:203
+msgctxt "page22.0"
+msgid "“Can I have another bowl, Sakura-chan? I just want it half-full.”"
+msgstr "“Bir kase daha alabilir miyim, Sakura-chan? Sadece yarım olsun.”"
+
+#. ses: sak0715_sak_0050  (Sakura)
+#: 桜ルート七日目-15.ks:206
+msgctxt "page22.1"
+msgid "“Of course. You’re not eating a lot this morning, Sensei.”"
+msgstr "“Tabii ki. Bu sabah pek yemiyorsunuz, Sensei.”"
+
+#. ses: sak0715_tig_0180  (Taiga)
+#: 桜ルート七日目-15.ks:209
+msgctxt "page22.2"
+msgid "“Yeah. My stomach is hurting because I know there’s a lot of work waiting for me at school, so I don’t have any appetite.”"
+msgstr "“Evet. Okulda beni çok iş beklediğini bildiğim için midem ağrıyor, iştahım yok.”"
+
+#: 桜ルート七日目-15.ks:212
+msgctxt "page23.0"
+msgid "Fuji-nee pretends to cry."
+msgstr "Fuji-nee ağlıyormuş gibi yapıyor."
+
+#: 桜ルート七日目-15.ks:213
+msgctxt "page23.1"
+msgid "Hmm."
+msgstr "Hmm."
+
+#: 桜ルート七日目-15.ks:214
+msgctxt "page23.2"
+msgid "It seems the tiger at my house wants us to believe that two and a half bowls of rice isn’t her normal serving."
+msgstr "Evimizdeki kaplan, iki buçuk kase pirincin normal porsiyonu olmadığına bizi inandırmak istiyor galiba."
+
+#. ses: sak0715_tig_0190  (Taiga)
+#: 桜ルート七日目-15.ks:222
+msgctxt "page24.0"
+msgid "“You’re full of energy in contrast, Sakura-chan. You’re on your second full bowl.”"
+msgstr "“Buna karşılık sen enerji doluyorsun, Sakura-chan. İkinci tam kasendesin.”"
+
+#. ses: sak0715_sak_0060  (Sakura)
+#: 桜ルート七日目-15.ks:225
+msgctxt "page24.1"
+msgid "“I’m still growing. I get hungry quickly, so I have to push myself and eat extra.”"
+msgstr "“Hâlâ büyüyorum. Çabuk acıkıyorum, o yüzden kendimi zorlayıp fazladan yemem gerekiyor.”"
+
+#: 桜ルート七日目-15.ks:229
+msgctxt "page25.0"
+msgid "Sakura puffs up with pride."
+msgstr "Sakura gururla göğsünü kabartıyor."
+
+#: 桜ルート七日目-15.ks:230
+msgctxt "page25.1"
+msgid "…Well."
+msgstr "…Neyse."
+
+#: 桜ルート七日目-15.ks:231
+msgctxt "page25.2"
+msgid "I don’t know about that being part of the growing thing… But maybe all the gluttons around her are influencing her."
+msgstr "Bunun büyümeyle ilgili olup olmadığını bilmem… Ama belki etrafındaki oburların etkisi vardır."
+
+#. ses: sak0715_sav_0040  (sav)
+#: 桜ルート七日目-15.ks:236
+msgctxt "page26.0"
+msgid "“I see. Sakura does not have sufficient strength as an archer. It is good to take in extra energy.”"
+msgstr "“Anlıyorum. Sakura'nın bir okçu olarak yeterli gücü yok. Fazladan enerji almak iyi.”"
+
+#: 桜ルート七日目-15.ks:237
+msgctxt "page26.1"
+msgid "Saber nods as she keeps eating."
+msgstr "Saber yemeye devam ederek başını sallıyor."
+
+#: 桜ルート七日目-15.ks:238
+msgctxt "page26.2"
+msgid "…Is it just me, or is she missing the original topic?"
+msgstr "…Sadece bana mı öyle geliyor yoksa asıl konuyu kaçırıyor mu?"
+

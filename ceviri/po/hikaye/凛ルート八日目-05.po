@@ -1,0 +1,349 @@
+# Fate/stay night Realta Nua - 凛ルート八日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート八日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin0805_shi_0000  (Shirou)
+#: 凛ルート八日目-05.ks:9
+msgctxt "page0.0"
+msgid "“Oh. I think they’re having a sale in the shopping district today.”"
+msgstr "“Oh. Sanırım bugün alışveriş bölgesinde indirim var.”"
+
+#: 凛ルート八日目-05.ks:10
+msgctxt "page0.1"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 凛ルート八日目-05.ks:11
+msgctxt "page0.2"
+msgid "Saber is looking forward to dinner, so it might be good to make an expensive meal today."
+msgstr "Saber akşam yemeğini iple çekiyor, bu yüzden bugün pahalı bir yemek yapmak iyi olabilir."
+
+#: 凛ルート八日目-05.ks:12
+msgctxt "page0.3"
+msgid "I can contact Tohsaka after I get home."
+msgstr "Eve gittikten sonra Tohsaka'yla iletişime geçebilirim."
+
+#. ses: rin0805_shi_0010  (Shirou)
+#: 凛ルート八日目-05.ks:25
+msgctxt "page1.0"
+msgid "“[line4]I just bought some beef fillet.”"
+msgstr "“[line4]Az önce biraz dana fileto aldım.”"
+
+#: 凛ルート八日目-05.ks:29
+msgctxt "page2.0"
+msgid "And veal too. It’s just rare, expensive, and doesn’t taste that different, but I fell for the butcher’s sale talk and bought it…!!!!"
+msgstr "Bir de dana eti. Sadece nadir, pahalı ve tadı da pek farklı değil ama kasabın satış lafına kandım ve aldım…!!!!"
+
+#. ses: rin0805_shi_0020  (Shirou)
+#: 凛ルート八日目-05.ks:33
+msgctxt "page3.0"
+msgid "“Oh well. It was pretty cheap.”"
+msgstr "“Neyse. Oldukça ucuzdu.”"
+
+#: 凛ルート八日目-05.ks:34
+msgctxt "page3.1"
+msgid "I can consider that I’ve blown a day’s worth of work on it."
+msgstr "Bir günlük işimi buna harcadığımı düşünebilirim."
+
+#: 凛ルート八日目-05.ks:35
+msgctxt "page3.2"
+msgid "Saber looks like she likes meat. We’ve been having home-cooking all these times, so I’m sure she’ll be happy if I make something like a Western-style full course."
+msgstr "Saber'ın eti sevdiği belli. Bunca zamandır hep ev yemeği yiyoruz, Batı usulü tam bir menü gibi bir şey yaparsam eminim çok sevinir."
+
+#. ses: rin0805_shi_0030  (Shirou)
+#: 凛ルート八日目-05.ks:40
+msgctxt "page4.0"
+msgid "“[line3]It’d be perfect if I could get [if exp=sf.gmature]an aperitif, but I can’t serve alcohol in front of Fuji-nee[else]hors d’oeuvres, dessert, and cheese too, but it’d be hard on my wallet[endif]."
+msgstr "“[line3]Mükemmel olurdu, eğer [if exp=sf.gmature]bir aperatif bulabilseydim ama Fuji-nee'nin önünde alkol servis edemem[else]ara sıcak, tatlı ve peynir de olsa ama cüzdanıma ağır gelir[endif]."
+
+#. ses: rin0805_shi_0040  (Shirou)
+#: 凛ルート八日目-05.ks:42
+msgctxt "page4.1"
+msgid "[if exp=sf.gmature]Even with the age issue aside, I can’t give Fuji-nee any alco… hol…?”[else]Saber is one thing, but if I gave Fuji-nee that kind of gourmet meal it’d… be…?”[endif]"
+msgstr "[if exp=sf.gmature]Yaş meselesini bir kenara bıraksak bile Fuji-nee'ye alko… hol veremem…?”[else]Saber neyse de, Fuji-nee'ye bu tür bir gurme yemek versem… ol…?”[endif]"
+
+#: 凛ルート八日目-05.ks:45
+msgctxt "page5.0"
+msgid "I see something strange out of the corner of my eye."
+msgstr "Gözümün ucuyla tuhaf bir şey görüyorum."
+
+#: 凛ルート八日目-05.ks:47
+msgctxt "page5.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート八日目-05.ks:48
+msgctxt "page5.2"
+msgid "I wonder what it is and turn to the cake shop, Fleur."
+msgstr "Ne olduğunu merak edip pasta dükkânı Fleur'a dönüyorum."
+
+#: 凛ルート八日目-05.ks:56
+msgctxt "page6.0"
+msgid "…Is that some kind of a uniform?"
+msgstr "…Bu bir tür üniforma mı?"
+
+#: 凛ルート八日目-05.ks:57
+msgctxt "page6.1"
+msgid "The girl wearing a uniform unfit for this downtown area is troubling the woman at the cake shop."
+msgstr "Bu şehir merkezine hiç uymayan bir üniforma giymiş kız, pasta dükkânındaki kadını zor durumda bırakıyor."
+
+#: 凛ルート八日目-05.ks:60
+msgctxt "page7.0"
+msgid "I get curious and stop."
+msgstr "Merak edip duruyorum."
+
+#: 凛ルート八日目-05.ks:61
+msgctxt "page7.1"
+msgid "From what I can hear, it seems the money the girl is trying to pay with is not in Japanese yen, and the woman at the cake shop is stumped as to what she can do."
+msgstr "Duyduğuma göre kızın ödemeye çalıştığı para Japon yeni değil ve pasta dükkânındaki kadın ne yapacağını bilemiyor."
+
+#: 凛ルート八日目-05.ks:62
+msgctxt "page7.2"
+msgid "And on top of that, it seems that the girl can’t speak much Japanese."
+msgstr "Üstelik kız pek Japonca da konuşamıyor gibi."
+
+#: 凛ルート八日目-05.ks:65
+msgctxt "page8.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート八日目-05.ks:66
+msgctxt "page8.1"
+msgid "……Well, I got a bargain."
+msgstr "……Neyse, ucuza kapattım."
+
+#: 凛ルート八日目-05.ks:67
+msgctxt "page8.2"
+msgid "I guess I’ll do something about it since I happened to walk by."
+msgstr "Madem yoldan geçiyordum, bir şeyler yapayım."
+
+#. ses: rin0805_otj_0000  (otj)
+#: 凛ルート八日目-05.ks:74
+msgctxt "page9.0"
+msgid "“Thank you!”"
+msgstr "“Teşekkürler!”"
+
+#: 凛ルート八日目-05.ks:75
+msgctxt "page9.1"
+msgid "I’m thanked two-fold and leave the cake shop."
+msgstr "İki kat teşekkür edilip pasta dükkânından çıkıyorum."
+
+#. ses: rin0805_riz_0000  (riz)
+#: 凛ルート八日目-05.ks:83
+msgctxt "page10.0"
+msgid "“…Thank you. You helped me for cake.”"
+msgstr "“…Teşekkür. Pasta için yardım ettin.”"
+
+#: 凛ルート八日目-05.ks:85
+msgctxt "page10.1"
+msgid "This girl thanks me as well in funny Japanese."
+msgstr "Bu kız da komik bir Japoncayla bana teşekkür ediyor."
+
+#: 凛ルート八日目-05.ks:86
+msgctxt "page10.2"
+msgid "But I haven’t done much."
+msgstr "Ama pek bir şey yapmadım."
+
+#: 凛ルート八日目-05.ks:87
+msgctxt "page10.3"
+msgid "All I did was money exchange, and I just traded the two thousand-yen bills I had with the paper money she had."
+msgstr "Tek yaptığım para bozmaktı, elimdeki iki bin yenlik banknotları onun kâğıt parasıyla değiştirdim."
+
+#. ses: rin0805_riz_0010  (riz)
+#: 凛ルート八日目-05.ks:92
+msgctxt "page11.0"
+msgid "“…Change. Left over. You can have it.”"
+msgstr "“…Bozuk. Artan. Sen al.”"
+
+#. ses: rin0805_shi_0050  (Shirou)
+#: 凛ルート八日目-05.ks:94
+msgctxt "page11.1"
+msgid "“Huh? No, I got enough money already. You gave me two ten-franc bills.”"
+msgstr "“Ha? Yok, zaten yeterince param var. Bana iki tane on franklık banknot verdin.”"
+
+#: 凛ルート八日目-05.ks:98
+msgctxt "page12.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート八日目-05.ks:99
+msgctxt "page12.1"
+msgid "The girl dressed like Nightingale looks around absent-mindedly."
+msgstr "Hemşire kılığındaki kız dalgın dalgın etrafına bakıyor."
+
+#. ses: rin0805_riz_0020  (riz)
+#: 凛ルート八日目-05.ks:104
+msgctxt "page13.0"
+msgid "“…Finished shopping. Goodbye.”"
+msgstr "“…Alışveriş bitti. Hoşça kal.”"
+
+#: 凛ルート八日目-05.ks:106
+msgctxt "page13.1"
+msgid "She bows and leaves."
+msgstr "Eğilip selam veriyor ve gidiyor."
+
+#: 凛ルート八日目-05.ks:107
+msgctxt "page13.2"
+msgid "I watch her go thinking to myself about the unusual event."
+msgstr "Bu alışılmadık olayı düşünerek arkasından bakıyorum."
+
+#: 凛ルート八日目-05.ks:110
+msgctxt "page14.0"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: rin0805_shi_0060  (Shirou)
+#: 凛ルート八日目-05.ks:112
+msgctxt "page14.1"
+msgid "“Oh yeah. Do you like cakes?”"
+msgstr "“Aa, doğru. Pasta sever misin?”"
+
+#: 凛ルート八日目-05.ks:113
+msgctxt "page14.2"
+msgid "I get curious and ask her."
+msgstr "Merak edip ona soruyorum."
+
+#: 凛ルート八日目-05.ks:116
+msgctxt "page15.0"
+msgid "The girl in white stops and stares around absent-mindedly."
+msgstr "Beyazlı kız duruyor ve dalgın dalgın etrafına bakıyor."
+
+#. ses: rin0805_riz_0030  (riz)
+#: 凛ルート八日目-05.ks:119
+msgctxt "page15.1"
+msgid "“…Yes. Sella likes common tastes.”"
+msgstr "“…Evet. Sella sıradan zevkleri sever.”"
+
+#: 凛ルート八日目-05.ks:121
+msgctxt "page15.2"
+msgid "She gives a vague answer."
+msgstr "Belirsiz bir cevap veriyor."
+
+#: 凛ルート八日目-05.ks:129
+msgctxt "page16.0"
+msgid "I check the student directory as soon as I get home and call Tohsaka."
+msgstr "Eve gelir gelmez öğrenci rehberine bakıp Tohsaka'yı arıyorum."
+
+#: 凛ルート八日目-05.ks:130
+msgctxt "page16.1"
+msgid "Ring, ring."
+msgstr "Tırrr, tırrr."
+
+#: 凛ルート八日目-05.ks:131
+msgctxt "page16.2"
+msgid "She picks up after dozens of rings and right when I was about to give up."
+msgstr "Tam pes edecekken, onlarca çalıştan sonra açıyor."
+
+#. ses: rin0805_rin_0000  (Rin)
+#: 凛ルート八日目-05.ks:142
+msgctxt "page17.0"
+msgid "“This is Tohsaka.”"
+msgstr "“Tohsaka’dan.”"
+
+#: 凛ルート八日目-05.ks:143
+msgctxt "page17.1"
+msgid "The voice is definitely Tohsaka’s."
+msgstr "Ses kesinlikle Tohsaka'nın."
+
+#. ses: rin0805_shi_0070  (Shirou)
+#: 凛ルート八日目-05.ks:147
+msgctxt "page18.0"
+msgid "“Hello, this is Emiya. Do you have time right now?”"
+msgstr "“Alo, ben Emiya. Şu an vaktin var mı?”"
+
+#. ses: rin0805_rin_0010  (Rin)
+#: 凛ルート八日目-05.ks:150
+msgctxt "page18.1"
+msgid "“Huh? What are you playing around for, Ar[line3]huh? No way, is it for real…!?”"
+msgstr "“Ha? Ne oynuyorsun, Ar[line3]ha? Yok artık, gerçekten mi…!?”"
+
+#. ses: rin0805_shi_0080  (Shirou)
+#: 凛ルート八日目-05.ks:152
+msgctxt "page18.2"
+msgid "“…Hey now. I don’t have enough free time to be playing pranks on you.”"
+msgstr "“…Hey, dur. Sana şaka yapacak kadar boş vaktim yok.”"
+
+#. ses: rin0805_rin_0020  (Rin)
+#: 凛ルート八日目-05.ks:157
+msgctxt "page19.0"
+msgid "“Oh[line3]no… Sorry, I was just surprised. So, what’s going on? It’s surprising for you to call me.”"
+msgstr "“Ah[line3]hayır… Pardon, sadece şaşırdım.Eee, ne oldu? Senin beni araman şaşırtıcı.”"
+
+#. ses: rin0805_shi_0090  (Shirou)
+#: 凛ルート八日目-05.ks:161
+msgctxt "page20.0"
+msgid "“It’s about Issei. We promised this morning to get this cleared up today, right? To tell you the result, Issei wasn’t a Master. I’m sure of it since he didn’t have a Command Spell.”"
+msgstr "“Issei hakkında. Bu sabah bunu bugün netleştirmek için söz vermiştik, değil mi? Sonucu söyleyeyim: Issei bir Efendi değildi. Komut Büyüsü olmadığı için eminim.”"
+
+#. ses: rin0805_rin_0030  (Rin)
+#: 凛ルート八日目-05.ks:166
+msgctxt "page21.0"
+msgid "“Really? …I’m surprised you really did check it out today. But Issei’s innocent, huh? …Well, we’re out of suspects, but I guess that’s good as well.”"
+msgstr "“Gerçekten mi? …Bugün gerçekten araştırmana şaşırdım. Ama Issei masum, ha? …Neyse, şüphelilerimiz tükendi ama sanırım bu da iyi.”"
+
+#: 凛ルート八日目-05.ks:167
+msgctxt "page21.1"
+msgid "I don’t know if she’s relieved or disappointed. I can’t grasp her reaction too well over the phone."
+msgstr "Rahatladı mı, hayal kırıklığına mı uğradı bilmiyorum. Tepkisini telefonda pek anlayamıyorum."
+
+#. ses: rin0805_rin_0040  (Rin)
+#: 凛ルート八日目-05.ks:172
+msgctxt "page22.0"
+msgid "“Well, thanks for your work. We’ll think about what to do about the search tomorrow. So is that all the business you have? Then I’ll be hanging up.”"
+msgstr "“Neyse, emeğin için sağ ol. Aramaya ne yapacağımızı yarın düşünürüz. Başka işin bu kadar mı? O zaman kapatıyorum.”"
+
+#: 凛ルート八日目-05.ks:173
+msgctxt "page22.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート八日目-05.ks:174
+msgctxt "page22.2"
+msgid "I don’t have any more business."
+msgstr "Başka bir işim yok."
+
+#: 凛ルート八日目-05.ks:175
+msgctxt "page22.3"
+msgid "But there’s something I’m curious about."
+msgstr "Ama merak ettiğim bir şey var."
+
+#. ses: rin0805_shi_0100  (Shirou)
+#: 凛ルート八日目-05.ks:179
+msgctxt "page23.0"
+msgid "“Tohsaka. You seemed to be surprised earlier, but did something happen over there?”"
+msgstr "“Tohsaka. Az önce şaşırmış gibiydin, orada bir şey mi oldu?”"
+
+#. ses: rin0805_rin_0050  (Rin)
+#: 凛ルート八日目-05.ks:182
+msgctxt "page23.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート八日目-05.ks:183
+msgctxt "page23.2"
+msgid "I can feel Tohsaka’s bewilderment over the phone."
+msgstr "Telefonda Tohsaka'nın şaşkınlığını hissedebiliyorum."
+
+#: 凛ルート八日目-05.ks:184
+msgctxt "page23.3"
+msgid "After a brief silence…"
+msgstr "Kısa bir sessizlikten sonra…"
+
+#. ses: rin0805_rin_0060  (Rin)
+#: 凛ルート八日目-05.ks:189
+msgctxt "page24.0"
+msgid "“…No. I was just surprised because your voice sounded different over the phone.”"
+msgstr "“…Hayır. Sadece telefonda sesin farklı geldiği için şaşırdım.”"
+
+#: 凛ルート八日目-05.ks:191
+msgctxt "page24.1"
+msgid "She answers in a cold voice and hangs up the phone."
+msgstr "Soğuk bir sesle cevap verip telefonu kapatıyor."
+

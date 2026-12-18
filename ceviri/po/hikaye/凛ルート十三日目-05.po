@@ -1,0 +1,838 @@
+# Fate/stay night Realta Nua - 凛ルート十三日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十三日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十三日目-05.ks:12
+msgctxt "page0.0"
+msgid "The sun is setting."
+msgstr "Güneş batıyor."
+
+#: 凛ルート十三日目-05.ks:13
+msgctxt "page0.1"
+msgid "We return to the hall when the sky turns red."
+msgstr "Gökyüzü kızarırken salona dönüyoruz."
+
+#: 凛ルート十三日目-05.ks:17
+msgctxt "page1.0"
+msgid "…The corpse of the girl is not on the mountain of rubble."
+msgstr "…Kızın cesedi enkaz yığınının üstünde değil."
+
+#: 凛ルート十三日目-05.ks:18
+msgctxt "page1.1"
+msgid "We just buried her in the courtyard."
+msgstr "Onu avluya gömmüştük."
+
+#: 凛ルート十三日目-05.ks:19
+msgctxt "page1.2"
+msgid "I don’t know if it’s normal for Servants, but the black giant turned into sand. But we put the sand in the same coffin as the girl."
+msgstr "Hizmetkarlar için normal mi bilmiyorum ama siyah dev kuma dönüştü. Yine de kumu kızla aynı tabuta koyduk."
+
+#. ses: rin1305_rin_0000  (Rin)
+#: 凛ルート十三日目-05.ks:24
+msgctxt "page2.0"
+msgid "“Well. Do you have any ideas on what to do now?”"
+msgstr "“Peki. Şimdi ne yapacağımıza dair bir fikrin var mı?”"
+
+#. ses: rin1305_shi_0000  (Shirou)
+#: 凛ルート十三日目-05.ks:26
+msgctxt "page2.1"
+msgid "“…I’m still thinking. The situation just got worse. I can’t think unless I get this sorted out.”"
+msgstr "“…Hâlâ düşünüyorum. Durum daha da kötüleşti. Bunu bir toparlamadan düşünemiyorum.”"
+
+#. ses: rin1305_rin_0010  (Rin)
+#: 凛ルート十三日目-05.ks:31
+msgctxt "page3.0"
+msgid "“Yeah. …The strongest enemy, Illyasviel and Berserker, are gone, but an unknown foe came out in their place."
+msgstr "“Evet. …En güçlü düşman olan Illyasviel ve Berserker gitti ama yerlerine bilinmeyen bir düşman çıktı."
+
+#. ses: rin1305_rin_0020  (Rin)
+#: 凛ルート十三日目-05.ks:33
+msgctxt "page3.1"
+msgid "There should only be seven Servants, but he makes eight, right? …He’s not a Servant that should exist. How did Shinji make a contract with such a guy?”"
+msgstr "Yalnızca yedi Hizmetkar olması gerekiyor ama bu adamla sekiz oluyor, değil mi? …Var olmaması gereken bir Hizmetkar. Shinji böyle biriyle nasıl sözleşme yapmış?”"
+
+#: 凛ルート十三日目-05.ks:36
+msgctxt "page4.0"
+msgid "…An eighth Servant, huh?"
+msgstr "…Sekizinci bir Hizmetkar, ha?"
+
+#: 凛ルート十三日目-05.ks:37
+msgctxt "page4.1"
+msgid "I don’t think we can treat that man as a Servant."
+msgstr "O adama Hizmetkar muamelesi yapabileceğimizi sanmıyorum."
+
+#: 凛ルート十三日目-05.ks:38
+msgctxt "page4.2"
+msgid "He is a heroic spirit that dominates all others."
+msgstr "Diğerlerinin hepsine hükmeden bir Kahraman Ruh o."
+
+#: 凛ルート十三日目-05.ks:39
+msgctxt "page4.3"
+msgid "He has a seemingly infinite supply of Noble Phantasms, and he is a devil without any human emotion."
+msgstr "Görünüşe göre sonsuz sayıda Asil İmgesi var ve hiçbir insani duygusu olmayan bir iblis."
+
+#. ses: rin1305_shi_0010  (Shirou)
+#: 凛ルート十三日目-05.ks:43
+msgctxt "page5.0"
+msgid "“[line3]Gilgamesh. That’s the hero appearing in a myth of ancient Mesopotamia, right?”"
+msgstr "“[line3]Gilgamesh. Eski Mezopotamya mitinde geçen kahraman, değil mi?”"
+
+#. ses: rin1305_rin_0030  (Rin)
+#: 凛ルート十三日目-05.ks:48
+msgctxt "page6.0"
+msgid "“Yeah. He’s half-human, half-god. He is the king of Uruk, and the seeker of immortality. He is said to be the tyrant that obtained everything in this world, but I didn’t think he was that crazy.”"
+msgstr "“Evet. Yarı insan, yarı tanrı. Uruk’un kralı ve ölümsüzlük arayıcısı. Bu dünyadaki her şeyi elde etmiş zorba olduğu söylenir ama bu kadar çılgın biri olduğunu düşünmemiştim.”"
+
+#. ses: rin1305_rin_0040  (Rin)
+#: 凛ルート十三日目-05.ks:53
+msgctxt "page7.0"
+msgid "“…He defeated Berserker so easily, so he might be stronger than Saber even if she has her true powers released.”"
+msgstr "“…Berserker’ı o kadar kolay yendi ki, gerçek güçleri serbest bırakılmış Saber’dan bile güçlü olabilir.”"
+
+#: 凛ルート十三日目-05.ks:54
+msgctxt "page7.1"
+msgid "Tohsaka doesn’t sound as sharp."
+msgstr "Tohsaka eskisi kadar keskin konuşmuyor."
+
+#: 凛ルート十三日目-05.ks:55
+msgctxt "page7.2"
+msgid "It doesn’t seem like it’s because there’s a new enemy."
+msgstr "Sebebi yeni bir düşman çıkması gibi görünmüyor."
+
+#. ses: rin1305_shi_0020  (Shirou)
+#: 凛ルート十三日目-05.ks:59
+msgctxt "page8.0"
+msgid "“…? What’s wrong? You sound like you want to say something.”"
+msgstr "“…? Ne oldu? Söylemek istediğin bir şey var gibi konuşuyorsun.”"
+
+#. ses: rin1305_rin_0050  (Rin)
+#: 凛ルート十三日目-05.ks:64
+msgctxt "page9.0"
+msgid "“Hm… well. He was certainly strong. He has so many Noble Phantasms, so he’s powerful, right?"
+msgstr "“Hm… peki. Gerçekten güçlüydü. O kadar çok Asil İmgesi var ki güçlü, değil mi?"
+
+#. ses: rin1305_rin_0060  (Rin)
+#: 凛ルート十三日目-05.ks:66
+msgctxt "page9.1"
+msgid "But I’m wondering how it really is. I felt that there wasn’t much difference between him and Berserker.”"
+msgstr "Ama gerçekte nasıl olduğunu merak ediyorum. Onunla Berserker arasında pek fark yokmuş gibi hissettim.”"
+
+#: 凛ルート十三日目-05.ks:70
+msgctxt "page10.0"
+msgid "She ponders."
+msgstr "Düşünüyor."
+
+#: 凛ルート十三日目-05.ks:71
+msgctxt "page10.1"
+msgid "…Huh?"
+msgstr "…Ha?"
+
+#: 凛ルート十三日目-05.ks:72
+msgctxt "page10.2"
+msgid "Could it be that Tohsaka doesn’t know about his powers?"
+msgstr "Yoksa Tohsaka onun güçlerini bilmiyor mu?"
+
+#. ses: rin1305_shi_0030  (Shirou)
+#: 凛ルート十三日目-05.ks:76
+msgctxt "page11.0"
+msgid "“No, he himself is about as strong as Saber or Berserker, if not weaker."
+msgstr "“Hayır, kendisi Saber ya da Berserker kadar güçlü, hatta daha zayıf bile olabilir."
+
+#. ses: rin1305_shi_0040  (Shirou)
+#: 凛ルート十三日目-05.ks:78
+msgctxt "page11.1"
+msgid "First of all, heroic spirits are as strong as their fame in the place they’re summoned, right? There aren’t many people here that know about Gilgamesh.”"
+msgstr "Her şeyden önce Kahraman Ruhlar çağrıldıkları yerdeki şöhretleri kadar güçlüdür, değil mi? Burada Gilgamesh’i bilen pek kimse yok.”"
+
+#. ses: rin1305_rin_0070  (Rin)
+#: 凛ルート十三日目-05.ks:83
+msgctxt "page12.0"
+msgid "“[line3]That’s true, but the change in power from popularity isn’t that big."
+msgstr "“[line3]Doğru ama popülerlikten gelen güç değişimi o kadar büyük değil."
+
+#. ses: rin1305_rin_0080  (Rin)
+#: 凛ルート十三日目-05.ks:85
+msgctxt "page12.1"
+msgid "It seemed to me like that goldie had an unfair advantage…”"
+msgstr "Bana o Altın Çocuk’un haksız bir avantajı varmış gibi geldi…”"
+
+#: 凛ルート十三日目-05.ks:88
+msgctxt "page13.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 凛ルート十三日目-05.ks:89
+msgctxt "page13.1"
+msgid "Tohsaka calls him by a strange name."
+msgstr "Tohsaka ona tuhaf bir ad takmış."
+
+#: 凛ルート十三日目-05.ks:90
+msgctxt "page13.2"
+msgid "Well, with that aside."
+msgstr "Neyse, bunu bir kenara bırakalım."
+
+#. ses: rin1305_shi_0050  (Shirou)
+#: 凛ルート十三日目-05.ks:94
+msgctxt "page14.0"
+msgid "“He did. All the Noble Phantasms he has are real. …No, they are all originals of the real ones."
+msgstr "“Vardı. Sahip olduğu bütün Asil İmgeler gerçek. …Hayır, hepsi gerçeklerinin orijinalleri."
+
+#. ses: rin1305_shi_0060  (Shirou)
+#: 凛ルート十三日目-05.ks:96
+msgctxt "page14.1"
+msgid "Gilgamesh is a hero in the oldest myth, and he was a king that indulged in every possible luxury. Then it shouldn’t be strange for him to own all the originals of the legendary weapons.”"
+msgstr "Gilgamesh en eski mitteki kahraman ve akla gelebilecek her türlü lüksün içinde yüzen bir kraldı. O hâlde efsanevi silahların bütün orijinallerine sahip olması garip olmamalı.”"
+
+#. ses: rin1305_rin_0090  (Rin)
+#: 凛ルート十三日目-05.ks:101
+msgctxt "page15.0"
+msgid "“Oh[line3]then what? The Noble Phantasms he used weren’t Noble Phantasms, but just weapons…?”"
+msgstr "“Ah[line3]peki o zaman? Kullandığı Asil İmgeler Asil İmge değil, sadece silahlar mıydı…?”"
+
+#. ses: rin1305_shi_0070  (Shirou)
+#: 凛ルート十三日目-05.ks:105
+msgctxt "page16.0"
+msgid "“I’d assume so. I bet his Noble Phantasm is his ‘treasury’."
+msgstr "“Sanırım öyle. Bence onun Asil İmgesi ‘hazine dairesi’."
+
+#. ses: rin1305_shi_0080  (Shirou)
+#: 凛ルート十三日目-05.ks:107
+msgctxt "page16.1"
+msgid "I think his Noble Phantasm is the ‘treasury’ where he kept all the weapons he collected during his life.”"
+msgstr "Bence Asil İmgesi, hayatı boyunca topladığı bütün silahları sakladığı ‘hazine dairesi’.”"
+
+#. ses: rin1305_rin_0100  (Rin)
+#: 凛ルート十三日目-05.ks:112
+msgctxt "page17.0"
+msgid "“…I see. Then it’s natural that Berserker couldn’t beat him. Every heroic spirit has a weak point. If he has the originals of every Noble Phantasm, he just needs to take out the one that is the most effective against his enemy.”"
+msgstr "“…Anlıyorum. O zaman Berserker’ın onu yenememesi doğal. Her Kahraman Ruhun bir zayıf noktası vardır. Her Asil İmgenin orijinaline sahipse, düşmanına karşı en etkili olanı çıkarması yeter.”"
+
+#: 凛ルート十三日目-05.ks:115
+msgctxt "page18.0"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 凛ルート十三日目-05.ks:116
+msgctxt "page18.1"
+msgid "If there is a chance of victory, it is that he is not a master of these weapons."
+msgstr "Bir zafer şansı varsa, o da bu silahların ustası olmaması."
+
+#: 凛ルート十三日目-05.ks:117
+msgctxt "page18.2"
+msgid "He is not a “wielder” that has mastered his weapon to the limit, so I think there is still a way to beat him."
+msgstr "Silahını son sınıra kadar ustalaşmış bir ‘kullanıcı’ değil, bu yüzden onu yenmenin hâlâ bir yolu olduğunu düşünüyorum."
+
+#: 凛ルート十三日目-05.ks:118
+msgctxt "page18.3"
+msgid "But with all that aside…"
+msgstr "Ama bütün bunları bir kenara bırakırsak…"
+
+#. ses: rin1305_shi_0090  (Shirou)
+#: 凛ルート十三日目-05.ks:123
+msgctxt "page19.0"
+msgid "“Hey, Tohsaka. This has nothing to do with this, but why did you call him goldie?”"
+msgstr "“Hey, Tohsaka. Bununla ilgisi yok ama ona neden Altın Çocuk dedin?”"
+
+#. ses: rin1305_rin_0110  (Rin)
+#: 凛ルート十三日目-05.ks:126
+msgctxt "page19.1"
+msgid "“Huh…!? Um, I guess… um, he had golden hair.”"
+msgstr "“Ha…!? Şey, galiba… şey, altın sarısı saçları vardı.”"
+
+#. ses: rin1305_shi_0100  (Shirou)
+#: 凛ルート十三日目-05.ks:130
+msgctxt "page20.0"
+msgid "“What are you saying? You should have called Saber that if that’s the case. It seemed like you said it with a lot of meaning behind it. I think you noticed something, right?”"
+msgstr "“Ne diyorsun? O zaman Saber’a öyle demen gerekirdi. Çok anlam yükleyerek söylemiş gibiydin. Bir şey fark ettin, değil mi?”"
+
+#. ses: rin1305_rin_0120  (Rin)
+#: 凛ルート十三日目-05.ks:133
+msgctxt "page20.1"
+msgid "“Huh[line4]?”"
+msgstr "“Ha[line4]?”"
+
+#. ses: rin1305_shi_0110  (Shirou)
+#: 凛ルート十三日目-05.ks:137
+msgctxt "page21.0"
+msgid "“Don’t hide it now. You noticed something, right?”"
+msgstr "“Şimdi saklama. Bir şey fark ettin, değil mi?”"
+
+#. ses: rin1305_rin_0130  (Rin)
+#: 凛ルート十三日目-05.ks:140
+msgctxt "page21.1"
+msgid "“Y-You’re wrong. It’s nothing serious like you’re thinking, so don’t worry too much about it.”"
+msgstr "“Y-Yanlış anlıyorsun. Düşündüğün gibi ciddi bir şey değil, o yüzden fazla kafaya takma.”"
+
+#. ses: rin1305_shi_0120  (Shirou)
+#: 凛ルート十三日目-05.ks:144
+msgctxt "page22.0"
+msgid "“Don’t lie. You wouldn’t call him goldie for nothing. Come on, Tohsaka. I want as much information as possible right now.”"
+msgstr "“Yalan söyleme. Boşuna ona Altın Çocuk demezsin. Hadi ama, Tohsaka. Şu anda mümkün olduğunca fazla bilgiye ihtiyacım var.”"
+
+#. ses: rin1305_rin_0140  (Rin)
+#: 凛ルート十三日目-05.ks:147
+msgctxt "page22.1"
+msgid "“Uh[line4]Uh.”"
+msgstr "“Ee[line4]Ee.”"
+
+#: 凛ルート十三日目-05.ks:148
+msgctxt "page22.2"
+msgid "I stare at Tohsaka."
+msgstr "Tohsaka’ya bakıyorum."
+
+#: 凛ルート十三日目-05.ks:149
+msgctxt "page22.3"
+msgid "After a few seconds…"
+msgstr "Birkaç saniye sonra…"
+
+#: 凛ルート十三日目-05.ks:151
+msgctxt "page22.4"
+msgid "She sighs as if she’s given up."
+msgstr "Pes etmiş gibi iç çekiyor."
+
+#. ses: rin1305_rin_0150  (Rin)
+#: 凛ルート十三日目-05.ks:156
+msgctxt "page23.0"
+msgid "“…Well… he had many valuable looking things, right? So I just thought he’s really rich."
+msgstr "“…Şey… değerli görünen bir sürü şeyi vardı, değil mi? Ben de çok zengin diye düşündüm."
+
+#. ses: rin1305_rin_0160  (Rin)
+#: 凛ルート十三日目-05.ks:158
+msgctxt "page23.1"
+msgid "…That’s why I called him goldie. He looks like he’s living a luxurious life, right?”"
+msgstr "…O yüzden ona Altın Çocuk dedim. Lüks bir hayat yaşıyor gibi görünüyor, değil mi?”"
+
+#: 凛ルート十三日目-05.ks:164
+msgctxt "page24.0"
+msgid "Tohsaka scratches her cheek while looking away."
+msgstr "Tohsaka başka yere bakarak yanağını kaşıyor."
+
+#: 凛ルート十三日目-05.ks:165
+msgctxt "page24.1"
+msgid "How scary."
+msgstr "Ne korkunç."
+
+#: 凛ルート十三日目-05.ks:166
+msgctxt "page24.2"
+msgid "It seems anyone who’s rich is called goldie by Tohsaka."
+msgstr "Görünüşe göre zengin olan herkese Tohsaka Altın Çocuk diyor."
+
+#: 凛ルート十三日目-05.ks:167
+msgctxt "page24.3"
+msgid "What’s more scary is that Tohsaka figured out the Servant’s true nature just because he “seemed rich”."
+msgstr "Daha da korkunç olan, Tohsaka’nın Hizmetkarın gerçek kimliğini sırf “zengin görünüyor” diye çözmüş olması."
+
+#. ses: rin1305_rin_0170  (Rin)
+#: 凛ルート十三日目-05.ks:175
+msgctxt "page25.0"
+msgid "“[line3]Anyways, that’s another troublesome guy. There’s not supposed to be an eighth Servant, so he would be the Joker."
+msgstr "“[line3]Her neyse, bu da başımıza dert olacak bir herif. Sekizinci bir Hizmetkar olmaması gerekiyor, yani o Joker."
+
+#. ses: rin1305_rin_0180  (Rin)
+#: 凛ルート十三日目-05.ks:177
+msgctxt "page25.1"
+msgid "…I want to question Kirei as the supervisor, but I don’t know his whereabouts."
+msgstr "…Denetçi olarak Kirei’ye sorgu sormak istiyorum ama nerede olduğunu bilmiyorum."
+
+#. ses: rin1305_rin_0190  (Rin)
+#: 凛ルート十三日目-05.ks:179
+msgctxt "page25.2"
+msgid "Well, we have to postpone that since Caster is more important right now.”"
+msgstr "Neyse, şu anda Caster daha önemli olduğu için bunu ertelemeliyiz.”"
+
+#: 凛ルート十三日目-05.ks:182
+msgctxt "page26.0"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 凛ルート十三日目-05.ks:183
+msgctxt "page26.1"
+msgid "Caster is obtaining more power as we speak."
+msgstr "Caster tam bu sırada daha fazla güç topluyor."
+
+#: 凛ルート十三日目-05.ks:184
+msgctxt "page26.2"
+msgid "Saber should not be able to oppose Caster’s control much longer."
+msgstr "Saber, Caster’ın kontrolüne daha fazla karşı koyamamalı."
+
+#: 凛ルート十三日目-05.ks:185
+msgctxt "page26.3"
+msgid "No."
+msgstr "Hayır."
+
+#: 凛ルート十三日目-05.ks:186
+msgctxt "page26.4"
+msgid "In the worst case, Saber could already be under her control."
+msgstr "En kötü ihtimalle Saber çoktan onun kontrolü altına girmiş olabilir."
+
+#. ses: rin1305_shi_0130  (Shirou)
+#: 凛ルート十三日目-05.ks:190
+msgctxt "page27.0"
+msgid "“[line3]Yeah."
+msgstr "“[line3]Evet."
+
+#. ses: rin1305_shi_0140  (Shirou)
+#: 凛ルート十三日目-05.ks:192
+msgctxt "page27.1"
+msgid "We couldn’t get Illyasviel’s help, but that doesn’t mean we can let them be. We’ll just have to think of a way to beat Caster with the two of us.”"
+msgstr "Illyasviel’in yardımını alamadık ama onları kendi hâllerine bırakabileceğimiz anlamına gelmiyor. Caster’ı ikimizle yenmenin bir yolunu düşünmek zorundayız.”"
+
+#. ses: rin1305_rin_0200  (Rin)
+#: 凛ルート十三日目-05.ks:195
+msgctxt "page27.2"
+msgid "“…Yeah. We don’t have any ideas, but we’ll have to.”"
+msgstr "“…Evet. Hiçbir fikrimiz yok ama düşünmek zorundayız.”"
+
+#: 凛ルート十三日目-05.ks:199
+msgctxt "page28.0"
+msgid "She sighs and sits on the rubble."
+msgstr "İç çekip enkazın üstüne oturuyor."
+
+#. ses: rin1305_shi_0150  (Shirou)
+#: 凛ルート十三日目-05.ks:201
+msgctxt "page28.1"
+msgid "“…Phew. I never thought we’d have a strategic meeting in a castle.”"
+msgstr "“…Pöh. Bir şatoda strateji toplantısı yapacağımızı hiç düşünmezdim.”"
+
+#: 凛ルート十三日目-05.ks:202
+msgctxt "page28.2"
+msgid "I follow Tohsaka’s lead and sit down."
+msgstr "Tohsaka’yı örnek alıp oturuyorum."
+
+#: 凛ルート十三日目-05.ks:205
+msgctxt "page29.0"
+msgid "…Well, we’ll have a bed to sleep in here."
+msgstr "…Neyse, burada en azından uyuyacak bir yatak var."
+
+#: 凛ルート十三日目-05.ks:206
+msgctxt "page29.1"
+msgid "If we’re lucky, we might even find some magical item of Illyasviel’s."
+msgstr "Şansımız yaverse Illyasviel’in büyülü eşyalarından bile bulabiliriz."
+
+#: 凛ルート十三日目-05.ks:210
+msgctxt "page30.0"
+msgid "And the moment we let our guard down…"
+msgstr "Ve tam gardımızı indirdiğimiz anda…"
+
+#. ses: rin1305_ran_0000  (ran)
+#: 凛ルート十三日目-05.ks:213
+msgctxt "page30.1"
+msgid "“Get real. You’re going to defeat them just by yourselves?"
+msgstr "“Ciddi olun. Onları tek başınıza mı yenmeyi düşünüyorsunuz?"
+
+#. ses: rin1305_ran_0010  (ran)
+#: 凛ルート十三日目-05.ks:215
+msgctxt "page30.2"
+msgid "That’s impossible, you idiots.”"
+msgstr "İmkânsız bu, aptallar.”"
+
+#: 凛ルート十三日目-05.ks:217
+msgctxt "page30.3"
+msgid "A stunned voice comes from the front entrance."
+msgstr "Ön girişten şaşkın bir ses geliyor."
+
+#. ses: rin1305_twm_0000  (twm)
+#: 凛ルート十三日目-05.ks:226
+msgctxt "page31.0"
+msgid "“!?”"
+msgstr "“!?”"
+
+#: 凛ルート十三日目-05.ks:228
+msgctxt "page31.1"
+msgid "We jump up and turn to face the speaker."
+msgstr "Sıçrayıp konuşana dönüyoruz."
+
+#. ses: rin1305_ran_0020  (ran)
+#: 凛ルート十三日目-05.ks:236
+msgctxt "page32.0"
+msgid "“Since that night, huh? It’s great you two are still hanging in there.”"
+msgstr "“O geceden beri demek? İkinizin hâlâ dayanıyor olması harika.”"
+
+#. ses: rin1305_shi_0160  (Shirou)
+#: 凛ルート十三日目-05.ks:238
+msgctxt "page32.1"
+msgid "“L[line3]Lancer…!?”"
+msgstr "“L[line3]Lancer…!?”"
+
+#: 凛ルート十三日目-05.ks:242
+msgctxt "page33.0"
+msgid "I quickly concentrate and connect my Magic Circuit."
+msgstr "Hemen odaklanıp Büyü Devremi bağlıyorum."
+
+#: 凛ルート十三日目-05.ks:243
+msgctxt "page33.1"
+msgid "He is certainly Lancer."
+msgstr "Bu kesinlikle Lancer."
+
+#: 凛ルート十三日目-05.ks:244
+msgctxt "page33.2"
+msgid "…He speared my heart on that night ten days ago."
+msgstr "…On gün önceki o gece kalbimi mızrakla deldi."
+
+#: 凛ルート十三日目-05.ks:245
+msgctxt "page33.3"
+msgid "I can’t let it happen again."
+msgstr "Bunun tekrar olmasına izin veremem."
+
+#: 凛ルート十三日目-05.ks:246
+msgctxt "page33.4"
+msgid "I have to let Tohsaka escape before he attacks[line3]!"
+msgstr "O saldırmadan Tohsaka’yı kaçırmalıyım[line3]!"
+
+#. ses: rin1305_rin_0210  (Rin)
+#: 凛ルート十三日目-05.ks:251
+msgctxt "page34.0"
+msgid "“Get away, Shirou…! I’ll keep him busy, so you run to the second floor…!”"
+msgstr "“Geri çekil, Shirou…! Onu ben oyalarım, sen ikinci kata koş…!”"
+
+#. ses: rin1305_shi_0170  (Shirou)
+#: 凛ルート十三日目-05.ks:253
+msgctxt "page34.1"
+msgid "“Run, Tohsaka…! I’ll hold him back, so you run outside[line4]!”"
+msgstr "“Kaç, Tohsaka…! Onu ben tutarım, sen dışarı koş[line4]!”"
+
+#. ses: rin1305_rin_0220  (Rin)
+#: 凛ルート十三日目-05.ks:262
+msgctxt "page35.0"
+msgid "“[line4]Hold on."
+msgstr "“[line4]Dur bir dakika."
+
+#. ses: rin1305_rin_0230  (Rin)
+#: 凛ルート十三日目-05.ks:264
+msgctxt "page35.1"
+msgid "It seems you weren’t listening to me at all when I told you to value your life.”"
+msgstr "Sana hayatına değer ver dediğimde beni hiç dinlememişsin anlaşılan.”"
+
+#: 凛ルート十三日目-05.ks:266
+msgctxt "page35.2"
+msgid "She lowers the hand she pointed at Lancer and points at me."
+msgstr "Lancer’a doğrulttuğu elini indirip bana doğrultuyor."
+
+#: 凛ルート十三日目-05.ks:267
+msgctxt "page35.3"
+msgid "But I have objections as well!"
+msgstr "Ama benim de itirazlarım var!"
+
+#. ses: rin1305_shi_0180  (Shirou)
+#: 凛ルート十三日目-05.ks:271
+msgctxt "page36.0"
+msgid "“Don’t be stupid. I told you I won’t heed your warning. It’s my role to fight hand-to-hand. This is the second time I’m fighting him, and I’m more suited for it.”"
+msgstr "“Saçmalama. Uyarını dinlemeyeceğimi söylemiştim. Göğüs göğüse dövüşmek benim görevim. Onunla ikinci kez dövüşüyorum, buna daha uygunum.”"
+
+#. ses: rin1305_rin_0240  (Rin)
+#: 凛ルート十三日目-05.ks:277
+msgctxt "page36.1"
+msgid "“That can’t be true! He’s a foot soldier. How can I, the ranged attacker, run away from an enemy with no ranged weapons!?”"
+msgstr "“Doğru değil! O bir piyade. Ben uzaktan saldıran biri olarak, menzilli silahı olmayan bir düşmandan nasıl kaçabilirim!?”"
+
+#. ses: rin1305_shi_0190  (Shirou)
+#: 凛ルート十三日目-05.ks:281
+msgctxt "page37.0"
+msgid "“That’s why! Can’t you tell you’ll die if he closes in on you!? You can just back me up from a distance!”"
+msgstr "“Tam da bu yüzden! Sana yaklaşırsa öleceğini anlamıyor musun!? Beni uzaktan destekleyebilirsin!”"
+
+#. ses: rin1305_rin_0250  (Rin)
+#: 凛ルート十三日目-05.ks:286
+msgctxt "page38.0"
+msgid "“You idiot! I can’t back you up! I don’t know any magic that’s that precise! I bet I’ll blow you away along with him!”"
+msgstr "“Aptal! Seni destekleyemem! O kadar hassas bir büyü bilmiyorum! Seni de onunla birlikte havaya uçuracağıma eminim!”"
+
+#. ses: rin1305_shi_0200  (Shirou)
+#: 凛ルート十三日目-05.ks:290
+msgctxt "page39.0"
+msgid "“[line4]! Don’t come out with your destructive personality!"
+msgstr "“[line4]! Yıkıcı kişiliğini sergileme!"
+
+#. ses: rin1305_shi_0210  (Shirou)
+#: 凛ルート十三日目-05.ks:292
+msgctxt "page39.1"
+msgid "First of all, why do you always try to be flashy!? Try doing something modest for a change! I can understand Caster not wanting you now.”"
+msgstr "Her şeyden önce neden hep gösterişli olmaya çalışıyorsun!? Bir kez de mütevazı bir şey dene! Caster’ın seni neden istemediğini anlayabiliyorum.”"
+
+#. ses: rin1305_rin_0260  (Rin)
+#: 凛ルート十三日目-05.ks:298
+msgctxt "page39.2"
+msgid "“What[line4]!?”"
+msgstr "“Ne[line4]!?”"
+
+#: 凛ルート十三日目-05.ks:306
+msgctxt "page40.0"
+msgid "…And we argue for a few minutes."
+msgstr "…Ve birkaç dakika boyunca tartışıyoruz."
+
+#: 凛ルート十三日目-05.ks:307
+msgctxt "page40.1"
+msgid "When we begin to tire and wonder how this got started…"
+msgstr "Yorulmaya başlayıp bunun nasıl başladığını merak ettiğimizde…"
+
+#: 凛ルート十三日目-05.ks:310
+msgctxt "page40.2"
+msgid "I notice that Lancer is watching us with a smile."
+msgstr "Lancer’ın bizi gülümseyerek izlediğini fark ediyorum."
+
+#. ses: rin1305_ran_0030  (ran)
+#: 凛ルート十三日目-05.ks:315
+msgctxt "page41.0"
+msgid "“[line3]Oh, you’re done? I’m in no hurry, so finish it off. It’s good to let out everything you have.”"
+msgstr "“[line3]Oh, bitti mi? Acelem yok, bitirin gitsin. İçinizdekini dışarı atmak iyidir.”"
+
+#: 凛ルート十三日目-05.ks:316
+msgctxt "page41.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-05.ks:317
+msgctxt "page41.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-05.ks:318
+msgctxt "page41.3"
+msgid "I cough and glare back at Lancer."
+msgstr "Öksürüp Lancer’a ters ters bakıyorum."
+
+#: 凛ルート十三日目-05.ks:319
+msgctxt "page41.4"
+msgid "I take half a step forward, and Tohsaka is right behind me."
+msgstr "Yarım adım öne çıkıyorum ve Tohsaka hemen arkamda."
+
+#: 凛ルート十三日目-05.ks:321
+msgctxt "page41.5"
+msgid "…Man, we should have done so from the start."
+msgstr "…Yahu, en baştan böyle yapmalıydık."
+
+#. ses: rin1305_ran_0040  (ran)
+#: 凛ルート十三日目-05.ks:326
+msgctxt "page42.0"
+msgid "“Oh, hold on. I’m sorry to say this after you’ve reached a compromise, but I don’t intend to fight. I was just unable to ignore you guys. I’m butting in so that I can help you guys a bit.”"
+msgstr "“Oh, bir dakika. Uzlaşmaya vardıktan sonra bunu söylediğim için üzgünüm ama dövüşmeye niyetim yok. Sizi görmezden gelemedim sadece. Size biraz yardım edebilmek için araya giriyorum.”"
+
+#. ses: rin1305_shi_0220  (Shirou)
+#: 凛ルート十三日目-05.ks:330
+msgctxt "page43.0"
+msgid "“Wh[line4]at?”"
+msgstr "“Ne[line4]?”"
+
+#: 凛ルート十三日目-05.ks:331
+msgctxt "page43.1"
+msgid "Hold on."
+msgstr "Dur bir dakika."
+
+#: 凛ルート十三日目-05.ks:332
+msgctxt "page43.2"
+msgid "What did he just say[line4]!?"
+msgstr "Az önce ne dedi[line4]!?"
+
+#. ses: rin1305_rin_0270  (Rin)
+#: 凛ルート十三日目-05.ks:340
+msgctxt "page44.0"
+msgid "“…Did I mishear you? I think I heard that you’re helping us.”"
+msgstr "“…Yanlış mı duydum? Bize yardım ettiğini söylediğini duydum sanki.”"
+
+#. ses: rin1305_ran_0050  (ran)
+#: 凛ルート十三日目-05.ks:344
+msgctxt "page45.0"
+msgid "“Oh, is it hard to understand my point? I guess I’ll rephrase it. You two are no match for Caster. So I will lend you guys a hand.”"
+msgstr "“Oh, söylediğimi anlamak zor mu? Başka türlü söyleyeyim. İkiniz Caster’ın dengi değilsiniz. Bu yüzden size bir el uzatacağım.”"
+
+#: 凛ルート十三日目-05.ks:345
+msgctxt "page45.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-05.ks:346
+msgctxt "page45.2"
+msgid "I’m stunned."
+msgstr "Şaşkına dönüyorum."
+
+#: 凛ルート十三日目-05.ks:347
+msgctxt "page45.3"
+msgid "But Tohsaka quickly grasps the situation."
+msgstr "Ama Tohsaka durumu çabucak kavrıyor."
+
+#. ses: rin1305_rin_0280  (Rin)
+#: 凛ルート十三日目-05.ks:352
+msgctxt "page46.0"
+msgid "“I see. You really are butting in. Is that really your idea?”"
+msgstr "“Anlıyorum. Gerçekten araya giriyorsun. Bu gerçekten senin fikrin mi?”"
+
+#. ses: rin1305_ran_0060  (ran)
+#: 凛ルート十三日目-05.ks:357
+msgctxt "page47.0"
+msgid "“No, it’s an order from my Master. He wants to cooperate against Caster since he’s alone. Well, we’re just making a quick alliance until we defeat Caster.”"
+msgstr "“Hayır, Efendimin emri. Caster’a karşı tek başına olduğu için iş birliği yapmak istiyor. Yani Caster’ı yenene kadar hızlı bir ittifak kuruyoruz sadece.”"
+
+#. ses: rin1305_rin_0290  (Rin)
+#: 凛ルート十三日目-05.ks:361
+msgctxt "page48.0"
+msgid "“That’s a sound reason. But I think there’s a more reliable guy to go talk to.”"
+msgstr "“Makul bir sebep. Ama bence konuşulabilecek daha güvenilir biri var.”"
+
+#: 凛ルート十三日目-05.ks:364
+msgctxt "page49.0"
+msgid "…Is she talking about Shinji and Gilgamesh?"
+msgstr "…Shinji ile Gilgamesh’ten mi söz ediyor?"
+
+#: 凛ルート十三日目-05.ks:365
+msgctxt "page49.1"
+msgid "It seems Tohsaka is trying to figure out if Lancer knows about them[line4]"
+msgstr "Tohsaka, Lancer’ın onları bilip bilmediğini anlamaya çalışıyor gibi[line4]"
+
+#. ses: rin1305_ran_0070  (ran)
+#: 凛ルート十三日目-05.ks:370
+msgctxt "page50.0"
+msgid "“No, they won’t do. I don’t want to ally with them."
+msgstr "“Hayır, onlar olmaz. Onlarla ittifak kurmak istemiyorum."
+
+#. ses: rin1305_ran_0080  (ran)
+#: 凛ルート十三日目-05.ks:372
+msgctxt "page50.1"
+msgid "I have no complaints about his power, but it’s too troublesome to worry about my back when I’m fighting.”"
+msgstr "Gücüne diyecek yok ama dövüşürken arkamı kollamakla uğraşmak çok zahmetli.”"
+
+#. ses: rin1305_rin_0300  (Rin)
+#: 凛ルート十三日目-05.ks:375
+msgctxt "page50.2"
+msgid "“…Oh. That’s the correct choice, Lancer. Is that an order from your Master as well?”"
+msgstr "“…Ah. Doğru seçim, Lancer. Bu da Efendinin emri mi?”"
+
+#. ses: rin1305_ran_0090  (ran)
+#: 凛ルート十三日目-05.ks:380
+msgctxt "page51.0"
+msgid "“That’s wrong as well. I chose you two out of personal interest. You guys are easier to talk to since we’re acquaintances, right?”"
+msgstr "“O da yanlış. Sizi kişisel ilgimle seçtim. Tanıdık olduğumuza göre sizinle konuşmak daha kolay, değil mi?”"
+
+#: 凛ルート十三日目-05.ks:381
+msgctxt "page51.1"
+msgid "He speaks plainly."
+msgstr "Açık açık konuşuyor."
+
+#: 凛ルート十三日目-05.ks:383
+msgctxt "page51.2"
+msgid "It seems that fighting Archer and driving his lance through my heart are the same as becoming acquaintances in his mind."
+msgstr "Anlaşılan onun aklında Archer’la dövüşmek ve mızrağını kalbime saplamak, tanışmakla aynı şey."
+
+#. ses: rin1305_shi_0230  (Shirou)
+#: 凛ルート十三日目-05.ks:387
+msgctxt "page52.0"
+msgid "“…Hold on, Lancer. I was almost killed twice by you. And you think I’m going to believe you?”"
+msgstr "“…Dur bir dakika, Lancer. Senin yüzünden iki kez ölüyordum. Ve sana inanacağımı mı sanıyorsun?”"
+
+#. ses: rin1305_ran_0100  (ran)
+#: 凛ルート十三日目-05.ks:392
+msgctxt "page53.0"
+msgid "“I do believe so. Your commander-in-chief is a good frank woman. Such a good woman is helping you out, so you must be good-natured as well, right?”"
+msgstr "“Sanıyorum. Başkomutanınız iyi, açık sözlü bir kadın. Böyle iyi bir kadın size yardım ediyorsa sizin de iyi huylu olmanız lazım, değil mi?”"
+
+#. ses: rin1305_shi_0240  (Shirou)
+#: 凛ルート十三日目-05.ks:397
+msgctxt "page54.0"
+msgid "“Hm[line7]”"
+msgstr "“Hm[line7]”"
+
+#: 凛ルート十三日目-05.ks:398
+msgctxt "page54.1"
+msgid "I frown."
+msgstr "Kaşlarımı çatıyorum."
+
+#: 凛ルート十三日目-05.ks:399
+msgctxt "page54.2"
+msgid "…I’m troubled that Tohsaka is nodding at our enemy’s words."
+msgstr "…Tohsaka’nın düşmanımızın sözlerine başını sallaması beni rahatsız ediyor."
+
+#. ses: rin1305_ran_0110  (ran)
+#: 凛ルート十三日目-05.ks:404
+msgctxt "page55.0"
+msgid "“So that’s it. That’s why I thought we might be able to cooperate."
+msgstr "“İşte böyle. Bu yüzden iş birliği yapabileceğimizi düşündüm."
+
+#. ses: rin1305_ran_0120  (ran)
+#: 凛ルート十三日目-05.ks:406
+msgctxt "page55.1"
+msgid "[line3]Oh, but let me tell you. It’s not ‘you guys’. ‘I’m’ the one who thought that you guys would make good allies.”"
+msgstr "[line3]Ah, ama şunu söyleyeyim. ‘Siz’ değil. Sizin iyi müttefik olacağınızı düşünen ‘ben’im.”"
+
+#: 凛ルート十三日目-05.ks:407
+msgctxt "page55.2"
+msgid "“……?”"
+msgstr "“……?”"
+
+#: 凛ルート十三日目-05.ks:408
+msgctxt "page55.3"
+msgid "I can’t understand the difference."
+msgstr "Aradaki farkı anlayamıyorum."
+
+#. ses: rin1305_rin_0310  (Rin)
+#: 凛ルート十三日目-05.ks:413
+msgctxt "page56.0"
+msgid "“…Aren’t you the cocky one? You brought on the proposal, but you’re the one that’s going to choose?”"
+msgstr "“…Ne kadar kendini beğenmişsin. Teklifi sen getirdin ama seçecek olan da sen misin?”"
+
+#. ses: rin1305_ran_0130  (ran)
+#: 凛ルート十三日目-05.ks:416
+msgctxt "page56.1"
+msgid "“Yeah. I’ve liked you since the first time I saw you."
+msgstr "“Evet. Seni ilk gördüğüm andan beri hoşlandım."
+
+#. ses: rin1305_ran_0140  (ran)
+#: 凛ルート十三日目-05.ks:418
+msgctxt "page56.2"
+msgid "You’re beautiful, stubborn, and courageous. If I’m to have a female Master, I want someone like you.”"
+msgstr "Güzelsin, inatçısın ve cesursun. Kadın bir Efendim olacaksa senin gibisini isterim.”"
+
+#: 凛ルート十三日目-05.ks:422
+msgctxt "page57.0"
+msgid "Lancer looks at Tohsaka with cool eyes."
+msgstr "Lancer, Tohsaka’ya serinkanlı bakışlarla bakıyor."
+
+#. ses: rin1305_shi_0250  (Shirou)
+#: 凛ルート十三日目-05.ks:425
+msgctxt "page57.1"
+msgid "“…Humph.”"
+msgstr "“…Hmph.”"
+
+#: 凛ルート十三日目-05.ks:427
+msgctxt "page57.2"
+msgid "…I don’t like him for some reason."
+msgstr "…Nedense ondan hoşlanmıyorum."
+
+#. ses: rin1305_rin_0320  (Rin)
+#: 凛ルート十三日目-05.ks:432
+msgctxt "page58.0"
+msgid "“[line3]Fine. I’m up for it. But it’s not decided yet."
+msgstr "“[line3]Peki. Varım. Ama henüz kesinleşmedi."
+
+#. ses: rin1305_rin_0330  (Rin)
+#: 凛ルート十三日目-05.ks:434
+msgctxt "page58.1"
+msgid "If Emiya-kun can’t trust you, we have to break off negotiations.”"
+msgstr "Emiya-kun sana güvenemezse müzakereleri kesmemiz gerekir.”"
+
+#. ses: rin1305_ran_0150  (ran)
+#: 凛ルート十三日目-05.ks:437
+msgctxt "page58.2"
+msgid "“So, that’s what she’s saying. What will you do, kid? Your character is being tested.”"
+msgstr "“Demek böyle diyor. Ne yapacaksın, evlat? Karakterin sınanıyor.”"
+
+#: 凛ルート十三日目-05.ks:438
+msgctxt "page58.3"
+msgid "Lancer looks at me, trying to suppress his laughter."
+msgstr "Lancer, gülmesini bastırmaya çalışarak bana bakıyor."
+
+#: 凛ルート十三日目-05.ks:441
+msgctxt "page59.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十三日目-05.ks:442
+msgctxt "page59.1"
+msgid "My answer is[line3]"
+msgstr "Cevabım[line3]"
+

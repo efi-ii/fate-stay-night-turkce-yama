@@ -1,0 +1,502 @@
+# Fate/stay night Realta Nua - セイバールート九日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート九日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0908_shi_0000  (Shirou)
+#: セイバールート九日目-08.ks:10
+msgctxt "page0.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート九日目-08.ks:12
+msgctxt "page0.1"
+msgid "I retreat instantly."
+msgstr "Anında geri çekiliyorum."
+
+#: セイバールート九日目-08.ks:13
+msgctxt "page0.2"
+msgid "Now is not a good time."
+msgstr "Şimdi hiç sırası değil."
+
+#: セイバールート九日目-08.ks:14
+msgctxt "page0.3"
+msgid "I have to regroup, and make [if exp=sf.gtext=='realta']the boundary field stop[else]Shinji stop the boundary field[endif] after that[line2]"
+msgstr "Toparlanmalı, ardından da [if exp=sf.gtext=='realta']Sınır Alanını durdurmalıyım[else]Shinji’ye Sınır Alanını durdurtmalıyım[endif][line2]"
+
+#. ses: sav0908_shi_0010  (Shirou)
+#: セイバールート九日目-08.ks:30
+msgctxt "page1.0"
+msgid "“Gah…!?”"
+msgstr "“Gah…!?”"
+
+#: セイバールート九日目-08.ks:31
+msgctxt "page1.1"
+msgid "I desperately retreat, not knowing what’s going on."
+msgstr "Ne olduğunu bile anlamadan çaresizce geri çekiliyorum."
+
+#. ses: sav0908_shi_0020  (Shirou)
+#: セイバールート九日目-08.ks:35
+msgctxt "page2.0"
+msgid "“Ha, ah, ah…!”"
+msgstr "“Ha, ah, ah…!”"
+
+#: セイバールート九日目-08.ks:36
+msgctxt "page2.1"
+msgid "My vision turns white from fear."
+msgstr "Korkudan görüşüm bembeyaz oluyor."
+
+#: セイバールート九日目-08.ks:37
+msgctxt "page2.2"
+msgid "I don’t even know what I’m scared of."
+msgstr "Neden korktuğumu bile bilmiyorum."
+
+#: セイバールート九日目-08.ks:38
+msgctxt "page2.3"
+msgid "But I raise my hand, still not knowing what’s going on, and block my neck."
+msgstr "Ama yine de ne olduğunu anlamadan elimi kaldırıp boynumu koruyorum."
+
+#. ses: sav0908_shi_0030  (Shirou)
+#: セイバールート九日目-08.ks:52
+msgctxt "page3.0"
+msgid "“Zu…!”"
+msgstr "“Zu…!”"
+
+#: セイバールート九日目-08.ks:54
+msgctxt "page3.1"
+msgid "A sharp object is thrust into my arm."
+msgstr "Koluma keskin bir nesne saplanıyor."
+
+#: セイバールート九日目-08.ks:55
+msgctxt "page3.2"
+msgid "The dull sound that scrapes my bone tells me I will be killed next."
+msgstr "Kemiğime sürtünen o boğuk ses, sıradaki darbenin beni öldüreceğini söylüyor."
+
+#. ses: sav0908_shi_0040  (Shirou)
+#: セイバールート九日目-08.ks:59
+msgctxt "page4.0"
+msgid "“Hah, kuh[line2]!”"
+msgstr "“Hah, kuh[line2]!”"
+
+#: セイバールート九日目-08.ks:61
+msgctxt "page4.1"
+msgid "I run."
+msgstr "Koşuyorum."
+
+#: セイバールート九日目-08.ks:62
+msgctxt "page4.2"
+msgid "I don’t even have time to turn my back."
+msgstr "Arkamı dönecek vaktim bile yok."
+
+#: セイバールート九日目-08.ks:63
+msgctxt "page4.3"
+msgid "I cover only my vitals with my hands and retreat desperately."
+msgstr "Ellerimle yalnızca hayati noktalarımı kapatarak çaresizce geri çekiliyorum."
+
+#. ses: sav0908_shi_0050  (Shirou)
+#: セイバールート九日目-08.ks:84
+msgctxt "page5.0"
+msgid "“Hih[line2]gih…!!!!!”"
+msgstr "“Hih[line2]gih…!!!!!”"
+
+#: セイバールート九日目-08.ks:85
+msgctxt "page5.1"
+msgid "The sound of cutting echoes through the hallway."
+msgstr "Koridorda kesilme sesi yankılanıyor."
+
+#: セイバールート九日目-08.ks:86
+msgctxt "page5.2"
+msgid "With an annoying sound, the sharp object cuts my body apart."
+msgstr "Sinir bozucu bir sesle, o keskin nesne bedenimi parçalıyor."
+
+#: セイバールート九日目-08.ks:87
+msgctxt "page5.3"
+msgid "My vision is blocked by the spray of blood coming out of my body."
+msgstr "Vücudumdan fışkıran kan görüşümü kapatıyor."
+
+#: セイバールート九日目-08.ks:88
+msgctxt "page5.4"
+msgid "Beyond it…"
+msgstr "Onun ardındaysa…"
+
+#: セイバールート九日目-08.ks:116
+msgctxt "page5.5"
+msgid "…Is Rider coming at me at a speed I can’t even see."
+msgstr "…Göremeyeceğim bir hızla üstüme gelen Rider var."
+
+#. ses: sav0908_shi_0060  (Shirou)
+#: セイバールート九日目-08.ks:132
+msgctxt "page6.0"
+msgid "“Gih…!”"
+msgstr "“Gih…!”"
+
+#: セイバールート九日目-08.ks:134
+msgctxt "page6.1"
+msgid "Every time I get cut, a voice that doesn’t seem like my own escapes my mouth."
+msgstr "Her kesildiğimde ağzımdan bana ait değilmiş gibi bir ses çıkıyor."
+
+#: セイバールート九日目-08.ks:135
+msgctxt "page6.2"
+msgid "But I still continue desperately to retreat, saving my life from numerous fatal blows."
+msgstr "Ama yine de çaresizce geri çekilmeyi sürdürüyor, sayısız ölümcül darbeden canımı kurtarıyorum."
+
+#. ses: sav0908_shi_0070  (Shirou)
+#: セイバールート九日目-08.ks:144
+msgctxt "page7.0"
+msgid "“Ha[line2]Hah, hah, ah[line3]!”"
+msgstr "“Ha[line2]Hah, hah, ah[line3]!”"
+
+#: セイバールート九日目-08.ks:146
+msgctxt "page7.1"
+msgid "I don’t know what I’m doing."
+msgstr "Ne yaptığımı bilmiyorum."
+
+#: セイバールート九日目-08.ks:147
+msgctxt "page7.2"
+msgid "My arm is blocking Rider’s dagger."
+msgstr "Kolum, Rider’ın hançerini engelliyor."
+
+#: セイバールート九日目-08.ks:148
+msgctxt "page7.3"
+msgid "My clothes are ripped apart, and my flesh is as well."
+msgstr "Kıyafetlerim paramparça, etim de öyle."
+
+#: セイバールート九日目-08.ks:149
+msgctxt "page7.4"
+msgid "But it must still be working as a shield as it desperately blocks the blows coming at my neck, forehead, and heart."
+msgstr "Ama boynuma, alnıma ve kalbime gelen darbeleri çaresizce engellediğine göre hâlâ bir kalkan gibi iş görüyor olmalı."
+
+#: セイバールート九日目-08.ks:152
+msgctxt "page8.0"
+msgid "Force of will is not there."
+msgstr "İrade gücü yok."
+
+#: セイバールート九日目-08.ks:153
+msgctxt "page8.1"
+msgid "My body reacts to Rider’s blow purely from not wanting to die."
+msgstr "Bedenim, Rider’ın darbelerine sırf ölmek istemediği için tepki veriyor."
+
+#. ses: sav0908_shi_0080  (Shirou)
+#: セイバールート九日目-08.ks:158
+msgctxt "page9.0"
+msgid "“Ah[line2]Ah, ha[line2]”"
+msgstr "“Ah[line2]Ah, ha[line2]”"
+
+#: セイバールート九日目-08.ks:160
+msgctxt "page9.1"
+msgid "I’m already out of breath."
+msgstr "Şimdiden nefes nefese kaldım."
+
+#: セイバールート九日目-08.ks:161
+msgctxt "page9.2"
+msgid "I’m only running because I’m being hurried by the presence of death in front of me."
+msgstr "Sadece karşımdaki ölüm varlığı beni acele ettirdiği için koşuyorum."
+
+#: セイバールート九日目-08.ks:162
+msgctxt "page9.3"
+msgid "I will just run out of strength, get caught, and die."
+msgstr "Böyle giderse gücüm tükenecek, yakalanacak ve öleceğim."
+
+#. ses: sav0908_shi_0090  (Shirou)
+#: セイバールート九日目-08.ks:167
+msgctxt "page10.0"
+msgid "“Guh[line2]ah[line2]!”"
+msgstr "“Guh[line2]ah[line2]!”"
+
+#: セイバールート九日目-08.ks:169
+msgctxt "page10.1"
+msgid "That’s why she told me."
+msgstr "Bana bu yüzden söylemişti."
+
+#: セイバールート九日目-08.ks:170
+msgctxt "page10.2"
+msgid "She told me not to fight against Servants, and that I would be no match for them."
+msgstr "Hizmetkarlarla savaşmamamı, onlara denk olamayacağımı söylemişti."
+
+#: セイバールート九日目-08.ks:171
+msgctxt "page10.3"
+msgid "Even though I listened to her, why[line2]what am I doing now? I have to catch Shinji quickly and have him remove the boundary field, so what am I doing[line2]!?"
+msgstr "Onu dinlediğim halde, neden[line2]şimdi ne yapıyorum ben? Shinji’yi hemen yakalayıp Sınır Alanını kaldırtmam gerekiyor, peki ben ne yapıyorum[line2]!?"
+
+#. ses: sav0908_sin_0000  (sin)
+#: セイバールート九日目-08.ks:175
+msgctxt "page11.0"
+msgid "“What are you doing, Rider?"
+msgstr "“Ne yapıyorsun, Rider?"
+
+#. ses: sav0908_sin_0010  (sin)
+#: セイバールート九日目-08.ks:177
+msgctxt "page11.1"
+msgid "That’s enough. Just kill him now. He won’t be able to do anything anyway.”"
+msgstr "Bu kadarı yeter. Öldür şunu artık. Zaten hiçbir şey yapamayacak.”"
+
+#: セイバールート九日目-08.ks:179
+msgctxt "page11.2"
+msgid "Shinji’s voice is filled with triumph."
+msgstr "Shinji’nin sesi zafer sarhoşluğuyla dolu."
+
+#: セイバールート九日目-08.ks:180
+msgctxt "page11.3"
+msgid "Nodding, Rider swings her dagger in a large arc."
+msgstr "Başını sallayan Rider, hançerini geniş bir yay çizerek savuruyor."
+
+#: セイバールート九日目-08.ks:191
+msgctxt "page12.0"
+msgid "[line2]A blow directed at my head."
+msgstr "[line2]Başıma yönelmiş bir darbe."
+
+#: セイバールート九日目-08.ks:193
+msgctxt "page12.1"
+msgid "I cannot dodge it."
+msgstr "Bundan kaçamam."
+
+#: セイバールート九日目-08.ks:194
+msgctxt "page12.2"
+msgid "All I can do is to stop it hitting a fatal point."
+msgstr "Tek yapabileceğim, ölümcül bir noktaya isabet etmesini engellemek."
+
+#. ses: sav0908_shi_0100  (Shirou)
+#: セイバールート九日目-08.ks:204
+msgctxt "page13.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート九日目-08.ks:206
+msgctxt "page13.1"
+msgid "The dagger stabs me in my shoulder, right below my collarbone."
+msgstr "Hançer omzuma, tam köprücük kemiğimin altına saplanıyor."
+
+#: セイバールート九日目-08.ks:207
+msgctxt "page13.2"
+msgid "A loud metallic sound, and the cluck of a tongue."
+msgstr "Yüksek bir metal sesi ve bir dil şaklatması."
+
+#. ses: sav0908_shi_0110  (Shirou)
+#: セイバールート九日目-08.ks:219
+msgctxt "page13.3"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: セイバールート九日目-08.ks:221
+msgctxt "page13.4"
+msgid "What is this…? The end of Rider’s dagger is breaking apart[line2]"
+msgstr "Bu da ne…? Rider’ın hançerinin ucu parçalanıyor[line2]"
+
+#. ses: sav0908_rad_0000  (rad)
+#: セイバールート九日目-08.ks:225
+msgctxt "page14.0"
+msgid "“This is surprising. I cannot kill him with my dagger.”"
+msgstr "“Bu şaşırtıcı. Onu hançerimle öldüremiyorum.”"
+
+#: セイバールート九日目-08.ks:226
+msgctxt "page14.1"
+msgid "Rider stops."
+msgstr "Rider duruyor."
+
+#: セイバールート九日目-08.ks:227
+msgctxt "page14.2"
+msgid "In the instant that I consider how to make use of that opening…"
+msgstr "Bu açıktan nasıl yararlanacağımı düşündüğüm anda…"
+
+#. ses: sav0908_rad_0010  (rad)
+#: セイバールート九日目-08.ks:242
+msgctxt "page14.3"
+msgid "“[line2]Then, die falling.”"
+msgstr "“[line2]Öyleyse, düşerek öl.”"
+
+#: セイバールート九日目-08.ks:244
+msgctxt "page14.4"
+msgid "I feel an impact like being hit with a sledgehammer, and I’m knocked out the window."
+msgstr "Balyozla vurulmuş gibi bir darbe hissediyorum ve pencereden dışarı savruluyorum."
+
+#. ses: sav0908_shi_0120  (Shirou)
+#: セイバールート九日目-08.ks:267
+msgctxt "page15.0"
+msgid "“Gah[line2]”"
+msgstr "“Gah[line2]”"
+
+#: セイバールート九日目-08.ks:268
+msgctxt "page15.1"
+msgid "I only took a roundhouse kick to the stomach."
+msgstr "Karnıma sadece bir döner tekme yedim."
+
+#: セイバールート九日目-08.ks:269
+msgctxt "page15.2"
+msgid "But that blows my body away and I’m thrown out of the window."
+msgstr "Ama o tekme bedenimi uçuruyor ve pencereden dışarı atılıyorum."
+
+#: セイバールート九日目-08.ks:270
+msgctxt "page15.3"
+msgid "It’s the third floor."
+msgstr "Burası üçüncü kat."
+
+#: セイバールート九日目-08.ks:271
+msgctxt "page15.4"
+msgid "I should die from loss of blood even without anything, so falling from this height should finish me off."
+msgstr "Hiçbir şey olmasa bile kan kaybından öleceğim, o yüzden bu yükseklikten düşmek işimi bitirecek."
+
+#: セイバールート九日目-08.ks:274
+msgctxt "page16.0"
+msgid "No, I should have died the moment I received the blow that flung me a few dozen meters."
+msgstr "Hayır, beni onlarca metre uzağa fırlatan o darbeyi aldığım anda ölmüş olmalıydım."
+
+#. ses: sav0908_shi_0130  (Shirou)
+#: セイバールート九日目-08.ks:277
+msgctxt "page16.1"
+msgid "“[line2]Ah.”"
+msgstr "“[line2]Ah.”"
+
+#: セイバールート九日目-08.ks:279
+msgctxt "page16.2"
+msgid "I reach out."
+msgstr "Elimi uzatıyorum."
+
+#: セイバールート九日目-08.ks:280
+msgctxt "page16.3"
+msgid "Maybe I’m not falling yet, or it’s just an illusion."
+msgstr "Belki henüz düşmüyorumdur, ya da bu sadece bir yanılsamadır."
+
+#: セイバールート九日目-08.ks:281
+msgctxt "page16.4"
+msgid "My body is still in the air."
+msgstr "Bedenim hâlâ havada."
+
+#. ses: sav0908_shi_0140  (Shirou)
+#: セイバールート九日目-08.ks:285
+msgctxt "page17.0"
+msgid "“Ahh[line2]Why.”"
+msgstr "“Ahh[line2]Neden.”"
+
+#: セイバールート九日目-08.ks:286
+msgctxt "page17.1"
+msgid "I reach out my arm, as if to cling onto something."
+msgstr "Bir şeye tutunmaya çalışır gibi kolumu uzatıyorum."
+
+#: セイバールート九日目-08.ks:288
+msgctxt "page17.2"
+msgid "The sky is red."
+msgstr "Gökyüzü kıpkırmızı."
+
+#: セイバールート九日目-08.ks:289
+msgctxt "page17.3"
+msgid "The school building is throbbing as if it’s the stomach of a living thing."
+msgstr "Okul binası, canlı bir varlığın midesiymiş gibi zonkluyor."
+
+#: セイバールート九日目-08.ks:291
+msgctxt "page17.4"
+msgid "[line2]Am I…"
+msgstr "[line2]Ben…"
+
+#: セイバールート九日目-08.ks:293
+msgctxt "page17.5"
+msgid "…Going to die overlooking something like this?"
+msgstr "…Böyle bir manzaraya bakarken mi öleceğim?"
+
+#: セイバールート九日目-08.ks:297
+msgctxt "page18.0"
+msgid "Like this?"
+msgstr "Böyle mi?"
+
+#: セイバールート九日目-08.ks:298
+msgctxt "page18.1"
+msgid "Like this?"
+msgstr "Böyle mi?"
+
+#: セイバールート九日目-08.ks:299
+msgctxt "page18.2"
+msgid "Like this?"
+msgstr "Böyle mi?"
+
+#: セイバールート九日目-08.ks:300
+msgctxt "page18.3"
+msgid "Like this[line2]am I going to die selfishly, unable to save anybody[line2]!?"
+msgstr "Böyle[line2]kimseyi kurtaramadan, bencilce mi öleceğim[line2]!?"
+
+#. ses: sav0908_shi_0150  (Shirou)
+#: セイバールート九日目-08.ks:304
+msgctxt "page19.0"
+msgid "“Why[line2]”"
+msgstr "“Neden[line2]”"
+
+#: セイバールート九日目-08.ks:306
+msgctxt "page19.1"
+msgid "I grit my teeth in vain."
+msgstr "Boşuna dişlerimi sıkıyorum."
+
+#: セイバールート九日目-08.ks:307
+msgctxt "page19.2"
+msgid "I cannot beat her. I cannot even be a match. I knew that, but I made a mistake."
+msgstr "Onu yenemem. Dengi bile olamam. Bunu biliyordum, ama hata yaptım."
+
+#: セイバールート九日目-08.ks:311
+msgctxt "page20.0"
+msgid "I don’t care about the pain in my body."
+msgstr "Bedenimdeki acı umurumda değil."
+
+#: セイバールート九日目-08.ks:312
+msgctxt "page20.1"
+msgid "I’m just [if exp=sf.gtext=='realta']falling apart[else]going insane[endif] from the anger."
+msgstr "Sadece öfkeden [if exp=sf.gtext=='realta']paramparça oluyorum[else]deliye dönüyorum[endif]."
+
+#: セイバールート九日目-08.ks:314
+msgctxt "page20.2"
+msgid "[line2]This is the result of…"
+msgstr "[line2]Bu, şunun sonucu…"
+
+#: セイバールート九日目-08.ks:316
+msgctxt "page20.3"
+msgid "…Saying I can handle things myself, and saying I won’t let Saber fight."
+msgstr "…Her şeyi tek başıma halledebileceğimi, Saber’ın savaşmasına izin vermeyeceğimi söylemenin sonucu."
+
+#. ses: sav0908_shi_0160  (Shirou)
+#: セイバールート九日目-08.ks:320
+msgctxt "page21.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート九日目-08.ks:322
+msgctxt "page21.1"
+msgid "I was the stupid one."
+msgstr "Aptal olan bendim."
+
+#: セイバールート九日目-08.ks:323
+msgctxt "page21.2"
+msgid "I can’t save anyone by myself."
+msgstr "Tek başıma kimseyi kurtaramam."
+
+#: セイバールート九日目-08.ks:324
+msgctxt "page21.3"
+msgid "If I really wanted to end this war, there was just one thing to do from the beginning."
+msgstr "Eğer bu savaşı gerçekten bitirmek istiyorduysam, en başından beri yapılacak tek bir şey vardı."
+
+#: セイバールート九日目-08.ks:328
+msgctxt "page22.0"
+msgid "He said it."
+msgstr "O söylemişti."
+
+#: セイバールート九日目-08.ks:329
+msgctxt "page22.1"
+msgid "If I am to not fight anybody, not kill anybody, or not let anyone kill…"
+msgstr "Eğer kimseyle savaşmayacaksam, kimseyi öldürmeyeceksem ya da kimsenin öldürmesine izin vermeyeceksem…"
+
+#: セイバールート九日目-08.ks:330
+msgctxt "page22.2"
+msgid "That if I realized I was wrong, I should decide what to correct and what to punish."
+msgstr "Yanıldığımı fark ettiğimde, neyi düzelteceğime ve neyi cezalandıracağıma karar vermem gerektiğini."
+
+#: セイバールート九日目-08.ks:334
+msgctxt "page23.0"
+msgid "And so."
+msgstr "Ve işte."
+
+#: セイバールート九日目-08.ks:336
+msgctxt "page23.1"
+msgid "On my arm, reaching out as if to grab the heavens, is the Command Spell waiting for my order[line2]"
+msgstr "Gökyüzünü yakalayacakmış gibi uzanan kolumda, emrimi bekleyen Komut Büyüsü duruyor[line2]"
+

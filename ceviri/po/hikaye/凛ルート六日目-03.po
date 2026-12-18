@@ -1,0 +1,183 @@
+# Fate/stay night Realta Nua - 凛ルート六日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート六日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin0603_shi_0000  (Shirou)
+#: 凛ルート六日目-03.ks:9
+msgctxt "page0.0"
+msgid "“I’m going to go talk to Saber. I don’t know what’s up, but I can leave you in charge of dinner, right?”"
+msgstr "“Ben gidip Saber'la konuşacağım. Neler oluyor bilmiyorum ama akşam yemeğini sana bırakabilirim, değil mi?”"
+
+#. ses: rin0603_tig_0000  (Taiga)
+#: 凛ルート六日目-03.ks:16
+msgctxt "page0.1"
+msgid "“Yup. Look forward to the delicious kani-tama I’ll be making.”"
+msgstr "“Evet. Yapacağım o nefis kani-tama'yı dört gözle bekle.”"
+
+#: 凛ルート六日目-03.ks:20
+msgctxt "page1.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート六日目-03.ks:21
+msgctxt "page1.1"
+msgid "I am a bit worried, but kani-tama is like an omelet, so Fuji-nee should be able to handle it."
+msgstr "Biraz endişeliyim ama kani-tama omlet gibi bir şey, Fuji-nee bunun altından kalkabilir herhalde."
+
+#. ses: rin0603_shi_0010  (Shirou)
+#: 凛ルート六日目-03.ks:29
+msgctxt "page2.0"
+msgid "“I just got home, Saber.”"
+msgstr "“Ben geldim, Saber.”"
+
+#: 凛ルート六日目-03.ks:30
+msgctxt "page2.1"
+msgid "I take my shoes off as I go into the dojo."
+msgstr "Dojoya girerken ayakkabılarımı çıkarıyorum."
+
+#. ses: rin0603_sav_0000  (sav)
+#: 凛ルート六日目-03.ks:35
+msgctxt "page3.0"
+msgid "“[line3]Welcome home, Shirou. It seems nothing much has happened today.”"
+msgstr "“[line3]Hoş geldin, Shirou. Görünüşe göre bugün pek bir şey olmamış.”"
+
+#: 凛ルート六日目-03.ks:37
+msgctxt "page3.1"
+msgid "Saber must like the atmosphere, since she’s always here."
+msgstr "Saber buranın atmosferini seviyor olmalı, hep burada."
+
+#: 凛ルート六日目-03.ks:41
+msgctxt "page4.0"
+msgid "I match Saber and sit Japanese-style to tell her what happened today[line4]about how we eliminated the boundary field at school, and how Tohsaka is expecting a counterattack tomorrow."
+msgstr "Saber'a uyup seiza oturuşuna geçiyorum ve ona bugün olanları anlatıyorum[line4]okuldaki Sınır Alanını nasıl ortadan kaldırdığımızı ve Tohsaka'nın yarın bir karşı saldırı beklediğini."
+
+#. ses: rin0603_sav_0010  (sav)
+#: 凛ルート六日目-03.ks:49
+msgctxt "page5.0"
+msgid "“…I see. So the battle with the Master is tomorrow? Then I shall sleep well tonight and save my energy.”"
+msgstr "“…Anlıyorum. Yani Efendiyle savaş yarın mı? Öyleyse bu gece iyi uyuyup enerjimi saklayacağım.”"
+
+#: 凛ルート六日目-03.ks:53
+msgctxt "page6.0"
+msgid "I nod back."
+msgstr "Başımı sallayarak onaylıyorum."
+
+#: 凛ルート六日目-03.ks:54
+msgctxt "page6.1"
+msgid "I know I’m being too optimistic, but I don’t tell her about Shinji."
+msgstr "Fazla iyimser olduğumu biliyorum ama ona Shinji'den bahsetmiyorum."
+
+#: 凛ルート六日目-03.ks:55
+msgctxt "page6.2"
+msgid "I don’t want her to consider him as an enemy until I figure out his true intentions."
+msgstr "Gerçek niyetini çözene kadar onu bir düşman olarak görmesini istemiyorum."
+
+#. ses: rin0603_sav_0020  (sav)
+#: 凛ルート六日目-03.ks:60
+msgctxt "page7.0"
+msgid "“But Shirou. Should you be here when it is almost time for dinner?”"
+msgstr "“Ama Shirou. Neredeyse akşam yemeği vakti gelmişken burada mı olmalısın?”"
+
+#. ses: rin0603_shi_0020  (Shirou)
+#: 凛ルート六日目-03.ks:62
+msgctxt "page7.1"
+msgid "“Well, I came to report to you because I don’t have anything to do and there’s time until dinner."
+msgstr "“Şey, yapacak bir şeyim olmadığı ve yemeğe daha vakit olduğu için sana rapor vermeye geldim."
+
+#. ses: rin0603_shi_0030  (Shirou)
+#: 凛ルート六日目-03.ks:64
+msgctxt "page7.2"
+msgid "It’s not bad to relax until dinner once in a while.”"
+msgstr "Arada bir yemeğe kadar dinlenmek fena olmuyor.”"
+
+#. ses: rin0603_sav_0030  (sav)
+#: 凛ルート六日目-03.ks:69
+msgctxt "page8.0"
+msgid "“What…? Then you are not making dinner tonight…!?”"
+msgstr "“Ne…? Yani bu akşam yemeği sen yapmıyor musun…!?”"
+
+#. ses: rin0603_shi_0040  (Shirou)
+#: 凛ルート六日目-03.ks:71
+msgctxt "page8.1"
+msgid "“Eh…? T-That’s true, but is there a problem with that? Fuji-nee’s working hard, so I don’t want to interrupt her.”"
+msgstr "“Ha…? D-Doğru, ama bunda bir sorun mu var? Fuji-nee çok uğraşıyor, onu bölmek istemiyorum.”"
+
+#. ses: rin0603_sav_0040  (sav)
+#: 凛ルート六日目-03.ks:76
+msgctxt "page9.0"
+msgid "“…Hmmm… Taiga’s will to cook should certainly be respected. But… um, so you will not be helping her…?”"
+msgstr "“…Hımm… Taiga'nın yemek yapma isteğine elbette saygı duyulmalı. Ama… şey, yani ona yardım etmeyecek misin…?”"
+
+#. ses: rin0603_shi_0050  (Shirou)
+#: 凛ルート六日目-03.ks:80
+msgctxt "page10.0"
+msgid "“Nope. It’s all right. Fuji-nee’s a grown woman, so she should be able to make some kani-tama."
+msgstr "“Hayır. Sorun yok. Fuji-nee koskoca kadın, biraz kani-tama yapabilir herhalde."
+
+#. ses: rin0603_shi_0060  (Shirou)
+#: 凛ルート六日目-03.ks:82
+msgctxt "page10.1"
+msgid "She might even be better than me. She has an A-rank in unexpectedness, after all.”"
+msgstr "Hatta benden bile iyi olabilir. Ne de olsa beklenmediklik konusunda A-seviyesinde.”"
+
+#: 凛ルート六日目-03.ks:85
+msgctxt "page11.0"
+msgid "I give her a weird explanation."
+msgstr "Ona tuhaf bir açıklama yapıyorum."
+
+#: 凛ルート六日目-03.ks:87
+msgctxt "page11.1"
+msgid "But Saber frowns."
+msgstr "Ama Saber kaşlarını çatıyor."
+
+#. ses: rin0603_sav_0050  (sav)
+#: 凛ルート六日目-03.ks:91
+msgctxt "page11.2"
+msgid "“…All right. I shall believe your words over Taiga’s."
+msgstr "“…Peki. Taiga'nınkinden çok senin sözlerine inanacağım."
+
+#. ses: rin0603_sav_0060  (sav)
+#: 凛ルート六日目-03.ks:93
+msgctxt "page11.3"
+msgid "…Let me make sure. I can trust you, right?”"
+msgstr "…Emin olayım. Sana güvenebilirim, değil mi?”"
+
+#: 凛ルート六日目-03.ks:95
+msgctxt "page11.4"
+msgid "She makes sure with a threatening tone."
+msgstr "Tehditkar bir tonda teyit ediyor."
+
+#. ses: rin0603_shi_0070  (Shirou)
+#: 凛ルート六日目-03.ks:99
+msgctxt "page12.0"
+msgid "“Y-Yeah. You can trust me.”"
+msgstr "“E-Evet. Bana güvenebilirsin.”"
+
+#. ses: rin0603_sav_0070  (sav)
+#: 凛ルート六日目-03.ks:102
+msgctxt "page12.1"
+msgid "“…I heard that. Please do not forget the oath you made.”"
+msgstr "“…Bunu duydum. Lütfen ettiğin yemini unutma.”"
+
+#: 凛ルート六日目-03.ks:104
+msgctxt "page12.2"
+msgid "Saber relaxes her shoulders."
+msgstr "Saber omuzlarını gevşetiyor."
+
+#: 凛ルート六日目-03.ks:112
+msgctxt "page13.0"
+msgid "…Man."
+msgstr "…Of be."
+
+#: 凛ルート六日目-03.ks:113
+msgctxt "page13.1"
+msgid "Who could have imagined that this was going to lead to such a disaster…?"
+msgstr "Bunun böylesi bir felakete yol açacağını kim hayal edebilirdi ki…?"
+

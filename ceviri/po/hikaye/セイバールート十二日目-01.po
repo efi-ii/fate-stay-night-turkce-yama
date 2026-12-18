@@ -1,0 +1,85 @@
+# Fate/stay night Realta Nua - セイバールート十二日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十二日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十二日目-01.ks:10
+msgctxt "page0.0"
+msgid "Kiritsugu used to say that girls should be protected and, most of all, I don’t want to let a child suffer."
+msgstr "Kiritsugu kızların korunması gerektiğini söylerdi ve her şeyden önemlisi, bir çocuğun acı çekmesine göz yummak istemiyorum."
+
+#. ses: sav1201_shi_0000  (Shirou)
+#: セイバールート十二日目-01.ks:14
+msgctxt "page1.0"
+msgid "“[line2]No. I think Illya should stay here."
+msgstr "“[line2]Hayır. Bence Illya burada kalmalı."
+
+#. ses: sav1201_shi_0010  (Shirou)
+#: セイバールート十二日目-01.ks:16
+msgctxt "page1.1"
+msgid "The Holy Grail War isn’t over yet. I want to shelter her here until the end.”"
+msgstr "Kutsal Kase Savaşı henüz bitmedi. Sonuna kadar ona burada sığınak sağlamak istiyorum.”"
+
+#. ses: sav1201_iri_0000  (Illya)
+#: セイバールート十二日目-01.ks:25
+msgctxt "page2.0"
+msgid "“Yeah! If you say that, I’ll stay here for you!”"
+msgstr "“Evet! Öyle diyorsan senin için burada kalacağım!”"
+
+#. ses: sav1201_shi_0020  (Shirou)
+#: セイバールート十二日目-01.ks:32
+msgctxt "page2.1"
+msgid "“…! Illya, it hurts, it hurts…!”"
+msgstr "“…! Illya, acıyor, acıyor…!”"
+
+#: セイバールート十二日目-01.ks:36
+msgctxt "page3.0"
+msgid "Illya hugs me, but I get her off of me[line2]well, there’s no need to do that myself as Saber does it for me."
+msgstr "Illya bana sarılıyor ama onu kendimden ayırıyorum[line2]gerçi bunu kendim yapmama gerek kalmıyor çünkü Saber benim yerime yapıyor."
+
+#. ses: sav1201_iri_0010  (Illya)
+#: セイバールート十二日目-01.ks:41
+msgctxt "page4.0"
+msgid "“Hey, why do you keep getting in my way? Do you have some grudge against me?”"
+msgstr "“Hey, neden sürekli yoluma çıkıyorsun? Bana karşı bir kinin mi var?”"
+
+#. ses: sav1201_sav_0000  (sav)
+#: セイバールート十二日目-01.ks:46
+msgctxt "page5.0"
+msgid "“Of course! I will not forget what you did to Shirou…! You too, Shirou! Do you not realize that sheltering Illyasviel will only bring you harm!?”"
+msgstr "“Elbette! Shirou’ya yaptıklarını unutmayacağım…! Sen de, Shirou! Illyasviel’e sığınak sağlamanın sana yalnızca zarar getireceğini fark etmiyor musun!?”"
+
+#. ses: sav1201_shi_0030  (Shirou)
+#: セイバールート十二日目-01.ks:51
+msgctxt "page6.0"
+msgid "“Hey, why is that? Illya doesn’t have her Servant now, so she can’t be dangerous. She’s not a Master anymore."
+msgstr "“Hey, neden öyle olsun? Illya’nın artık Hizmetkarı yok, o yüzden tehlikeli olamaz. Artık bir Efendi değil."
+
+#. ses: sav1201_shi_0040  (Shirou)
+#: セイバールート十二日目-01.ks:53
+msgctxt "page6.1"
+msgid "More importantly, what will you do if she gets attacked[if exp=sf.gtext!='realta'] by another Master[endif] after you abandon her? Illya’s life would be in danger, and the other Master would gain power.”"
+msgstr "Daha da önemlisi, onu kendi haline bıraktıktan sonra[if exp=sf.gtext!='realta'] başka bir Efendi tarafından[endif] saldırıya uğrarsa ne yapacaksın? Hem Illya’nın hayatı tehlikeye girer hem de diğer Efendi güç kazanır.”"
+
+#. ses: sav1201_sav_0010  (sav)
+#: セイバールート十二日目-01.ks:58
+msgctxt "page7.0"
+msgid "“Uh… that is true, but[line2]”"
+msgstr "“Şey… bu doğru ama[line2]”"
+
+#: セイバールート十二日目-01.ks:61
+msgctxt "page7.1"
+msgid "Saber hesitates."
+msgstr "Saber tereddüt ediyor."
+
+#: セイバールート十二日目-01.ks:62
+msgctxt "page7.2"
+msgid "Whatever she may say, Saber does understand that Illya would be attacked by other Masters if she was left alone."
+msgstr "Ne derse desin, Saber da Illya’nın yalnız bırakılırsa diğer Efendilerin saldırısına uğrayacağını anlıyor."
+

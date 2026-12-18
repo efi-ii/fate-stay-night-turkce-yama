@@ -1,0 +1,388 @@
+# Fate/stay night Realta Nua - 凛ルート五日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート五日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ortali metin (@align)
+#: 凛ルート五日目-00.ks:20
+msgctxt "page0.0"
+msgid "This is a story from a winter five years ago."
+msgstr "Bu, beş yıl önceki bir kıştan bir hikâye."
+
+#: 凛ルート五日目-00.ks:29
+msgctxt "page1.0"
+msgid "It was a night with a beautiful moon."
+msgstr "Ayın güzel olduğu bir geceydi."
+
+#: 凛ルート五日目-00.ks:30
+msgctxt "page1.1"
+msgid "I wasn’t doing anything, just watching the moon with Kiritsugu."
+msgstr "Bir şey yapmıyordum, sadece Kiritsugu'yla ayı seyrediyordum."
+
+#: 凛ルート五日目-00.ks:31
+msgctxt "page1.2"
+msgid "Even though it was winter, the air wasn’t cold."
+msgstr "Kış olmasına rağmen hava soğuk değildi."
+
+#: 凛ルート五日目-00.ks:32
+msgctxt "page1.3"
+msgid "The corridor was a little chilly, but it was a good night to enjoy the moon."
+msgstr "Koridor biraz serindi, ama ayın tadını çıkarmak için güzel bir geceydi."
+
+#: 凛ルート五日目-00.ks:36
+msgctxt "page2.0"
+msgid "Back then, Kiritsugu didn’t leave the house often."
+msgstr "O zamanlar Kiritsugu evden pek çıkmazdı."
+
+#: 凛ルート五日目-00.ks:37
+msgctxt "page2.1"
+msgid "Not going outside, he would just laze around the house carelessly."
+msgstr "Dışarı çıkmaz, evde öylece tasasızca tembellik ederdi."
+
+#: 凛ルート五日目-00.ks:39
+msgctxt "page2.2"
+msgid "…I regret it even now, thinking back to it."
+msgstr "…Geriye dönüp düşününce hâlâ pişmanım."
+
+#: 凛ルート五日目-00.ks:40
+msgctxt "page2.3"
+msgid "Why didn’t I notice that it was like the actions of an animal that knows its time of death?"
+msgstr "Bunun, ölüm vaktini bilen bir hayvanın davranışına benzediğini neden fark etmedim?"
+
+#. ses: rin0500_kir_0000  (Kiritsugu)
+#: 凛ルート五日目-00.ks:45
+msgctxt "page3.0"
+msgid "“I wanted to be a superhero when I was a child.”"
+msgstr "“Çocukken bir kahraman olmak isterdim.”"
+
+#: 凛ルート五日目-00.ks:46
+msgctxt "page3.1"
+msgid "Suddenly."
+msgstr "Birdenbire."
+
+#: 凛ルート五日目-00.ks:47
+msgctxt "page3.2"
+msgid "That man, himself a superhero in my child’s eyes, said that as if yearning for it."
+msgstr "Çocuk gözlerimle kendisi bir süper kahraman olan o adam bunu özlem duyarcasına söyledi."
+
+#. ses: sav0400_ksh_0001  (ksh)
+#: 凛ルート五日目-00.ks:52
+msgctxt "page4.0"
+msgid "“What? What do you mean by ‘wanted’? Did you give up?”"
+msgstr "“Ne? ‘İsterdim’ ne demek? Vazgeçtin mi?”"
+
+#: 凛ルート五日目-00.ks:53
+msgctxt "page4.1"
+msgid "I became angry and asked him."
+msgstr "Öfkelenip ona sordum."
+
+#: 凛ルート五日目-00.ks:54
+msgctxt "page4.2"
+msgid "Kiritsugu laughed apologetically and looked up at the sky."
+msgstr "Kiritsugu özür diler gibi gülüp gökyüzüne baktı."
+
+#. ses: rin0500_kir_0010  (Kiritsugu)
+#: 凛ルート五日目-00.ks:59
+msgctxt "page5.0"
+msgid "“Yes, unfortunately. Being a hero is a time-limited thing, and it becomes hard to call yourself that when you grow up. I wish I’d found that out earlier.”"
+msgstr "“Evet, maalesef. Kahraman olmak süreli bir şey, büyüyünce kendine öyle demek zorlaşıyor. Keşke bunu daha erken öğrenseydim.”"
+
+#: 凛ルート五日目-00.ks:60
+msgctxt "page5.1"
+msgid "I agreed with that."
+msgstr "Buna katıldım."
+
+#: 凛ルート五日目-00.ks:61
+msgctxt "page5.2"
+msgid "I didn’t know why, but I thought it couldn’t be wrong because Kiritsugu said so."
+msgstr "Nedenini bilmiyordum ama Kiritsugu öyle dediği için yanlış olamayacağını düşündüm."
+
+#. ses: sav0400_ksh_0002  (ksh)
+#: 凛ルート五日目-00.ks:66
+msgctxt "page6.0"
+msgid "“I see. Then I guess it couldn’t be helped.”"
+msgstr "“Anlıyorum. O zaman elden bir şey gelmez sanırım.”"
+
+#. ses: rin0500_kir_0020  (Kiritsugu)
+#: 凛ルート五日目-00.ks:68
+msgctxt "page6.1"
+msgid "“Yeah. It really couldn’t be helped.”"
+msgstr "“Evet. Gerçekten elden bir şey gelmezdi.”"
+
+#: 凛ルート五日目-00.ks:69
+msgctxt "page6.2"
+msgid "Kiritsugu answers."
+msgstr "Kiritsugu cevap veriyor."
+
+#: 凛ルート五日目-00.ks:70
+msgctxt "page6.3"
+msgid "So of course, my response was determined."
+msgstr "Tabii ki benim cevabım da belliydi."
+
+#. ses: sav0400_ksh_0003  (ksh)
+#: 凛ルート五日目-00.ks:72
+msgctxt "page6.4"
+msgid "“Yeah, it can’t be helped, so I’ll take your place."
+msgstr "“Evet, elden bir şey gelmediğine göre senin yerini ben alacağım."
+
+#. ses: sav0400_ksh_0004  (ksh)
+#: 凛ルート五日目-00.ks:74
+msgctxt "page6.5"
+msgid "It’s impossible since you’re an adult, but it should be all right for me. Let me take on your dream.”"
+msgstr "Artık yetişkin olduğun için senin için imkansız ama benim için sorun olmaz. Bırak da hayalini ben devralayım.”"
+
+#. ses: rin0500_ksh_0000  (ksh)
+#: 凛ルート五日目-00.ks:84
+msgctxt "page7.0"
+msgid "‘[line3]I’ll make it come true.’"
+msgstr "‘[line3]Onu gerçeğe dönüştüreceğim.’"
+
+#: 凛ルート五日目-00.ks:88
+msgctxt "page8.0"
+msgid "Before I could finish, my father laughed."
+msgstr "Ben bitirmeden babam güldü."
+
+#: 凛ルート五日目-00.ks:89
+msgctxt "page8.1"
+msgid "He made a face like he didn’t even need to hear the rest."
+msgstr "Sanki geri kalanını duymasına bile gerek yokmuş gibi bir ifade takındı."
+
+#: 凛ルート五日目-00.ks:90
+msgctxt "page8.2"
+msgid "After breathing in, Emiya Kiritsugu said…"
+msgstr "Nefes aldıktan sonra Emiya Kiritsugu şöyle dedi…"
+
+#. ses: rin0500_kir_0030  (Kiritsugu)
+#: 凛ルート五日目-00.ks:93
+msgctxt "page8.3"
+msgid "“Yeah[line3]I’m relieved.”"
+msgstr "“Evet[line3]İçim rahat etti.”"
+
+#: 凛ルート五日目-00.ks:95
+msgctxt "page8.4"
+msgid "He quietly closed his eyes and his life ended."
+msgstr "Sessizce gözlerini kapadı ve hayatı sona erdi."
+
+#: 凛ルート五日目-00.ks:101
+msgctxt "page9.0"
+msgid "That is the story from a winter five years ago."
+msgstr "Beş yıl önceki bir kıştan hikâye bu."
+
+#: 凛ルート五日目-00.ks:102
+msgctxt "page9.1"
+msgid "It was a parting that determined the course of Emiya Shirou’s life."
+msgstr "Emiya Shirou'nun hayatının yönünü belirleyen bir vedaydı bu."
+
+#: 凛ルート五日目-00.ks:103
+msgctxt "page9.2"
+msgid "It was the night that Emiya Shirou decided to become a superhero."
+msgstr "Emiya Shirou'nun bir kahraman olmaya karar verdiği geceydi."
+
+#: 凛ルート五日目-00.ks:107
+msgctxt "page10.0"
+msgid "[line4]There’s no way I can forget it."
+msgstr "[line4]Bunu unutmam imkansız."
+
+#: 凛ルート五日目-00.ks:108
+msgctxt "page10.1"
+msgid "I never said it, but I clearly remember it."
+msgstr "Hiç dile getirmedim ama net bir şekilde hatırlıyorum."
+
+#: 凛ルート五日目-00.ks:109
+msgctxt "page10.2"
+msgid "The figure of the man who saved the boy who was left to the fire."
+msgstr "Yangına terk edilmiş o çocuğu kurtaran adamın silüetini."
+
+#: 凛ルート五日目-00.ks:113
+msgctxt "page11.0"
+msgid "Emiya Kiritsugu held up the dying child and said “thank you”."
+msgstr "Emiya Kiritsugu ölmekte olan çocuğu kucağına aldı ve “teşekkür ederim” dedi."
+
+#: 凛ルート五日目-00.ks:115
+msgctxt "page11.1"
+msgid "He said “I’m thankful that I found you.”"
+msgstr "“Seni bulduğum için minnettarım.” dedi."
+
+#: 凛ルート五日目-00.ks:117
+msgctxt "page11.2"
+msgid "He made a big smile and thanked someone, as if he was saved by rescuing someone."
+msgstr "Kocaman gülümsedi ve birini kurtararak kendisi kurtulmuş gibi birine teşekkür etti."
+
+#: 凛ルート五日目-00.ks:121
+msgctxt "page12.0"
+msgid "…The emotion I felt back then is still engraved in my mind."
+msgstr "…O zaman hissettiğim duygu hala zihnime kazılı."
+
+#: 凛ルート五日目-00.ks:123
+msgctxt "page12.1"
+msgid "Nobody saved me."
+msgstr "Kimse beni kurtarmamıştı."
+
+#: 凛ルート五日目-00.ks:124
+msgctxt "page12.2"
+msgid "I couldn’t save anybody."
+msgstr "Ben de kimseyi kurtaramamıştım."
+
+#: 凛ルート五日目-00.ks:125
+msgctxt "page12.3"
+msgid "In it all, I was saved, and a person was there to save me."
+msgstr "Bütün bunların içinde ben kurtuldum ve beni kurtaracak bir kişi oradaydı."
+
+#: 凛ルート五日目-00.ks:127
+msgctxt "page12.4"
+msgid "That’s why I decided to become like him."
+msgstr "İşte bu yüzden onun gibi olmaya karar verdim."
+
+#: 凛ルート五日目-00.ks:134
+msgctxt "page13.0"
+msgid "Become a superhero, so that I could save people and let no one be killed… just like him."
+msgstr "Süper kahraman olmak, insanları kurtarmak ve kimsenin ölmesine izin vermemek için… tıpkı onun gibi."
+
+#: 凛ルート五日目-00.ks:135
+msgctxt "page13.1"
+msgid "Even if it may be a child-like fantasy, I yearned to become one."
+msgstr "Çocukça bir hayal olsa bile, öyle biri olmayı arzuladım."
+
+#: 凛ルート五日目-00.ks:141
+msgctxt "page14.0"
+msgid "…And thus."
+msgstr "…Ve böylece."
+
+#: 凛ルート五日目-00.ks:142
+msgctxt "page14.1"
+msgid "Kiritsugu, the embodiment of my dream, died peacefully, leaving me his dream of becoming a superhero himself."
+msgstr "Hayalimin vücut bulmuş hali olan Kiritsugu, bana kendi kahraman olma hayalini bırakarak huzur içinde öldü."
+
+#: 凛ルート五日目-00.ks:146
+msgctxt "page15.0"
+msgid "It’s only natural for a child to succeed his father."
+msgstr "Bir çocuğun babasının izinden gitmesi son derece doğal."
+
+#: 凛ルート五日目-00.ks:147
+msgctxt "page15.1"
+msgid "Emiya Shirou must become a superhero and save someone just like the old me."
+msgstr "Emiya Shirou bir süper kahraman olup eski benim gibi birini kurtarmalı."
+
+#: 凛ルート五日目-00.ks:151
+msgctxt "page16.0"
+msgid "I swore so as a child."
+msgstr "Çocukken buna yemin ettim."
+
+#: 凛ルート五日目-00.ks:152
+msgctxt "page16.1"
+msgid "To fulfill the dream of the man I admired most."
+msgstr "En çok hayran olduğum adamın hayalini gerçekleştirmek."
+
+#: 凛ルート五日目-00.ks:157
+msgctxt "page17.0"
+msgid "…But to be honest, I’m still wondering…"
+msgstr "…Ama dürüst olmak gerekirse, hala merak ediyorum…"
+
+#: 凛ルート五日目-00.ks:158
+msgctxt "page17.1"
+msgid "If my idea is the right one."
+msgstr "Benim fikrim doğru olan mı?"
+
+#: 凛ルート五日目-00.ks:159
+msgctxt "page17.2"
+msgid "Where my idea comes from."
+msgstr "Fikrim nereden geliyor?"
+
+#: 凛ルート五日目-00.ks:160
+msgctxt "page17.3"
+msgid "What I can do even despite me being just an amateur."
+msgstr "Sadece bir amatör olmama rağmen elimden ne gelir?"
+
+#: 凛ルート五日目-00.ks:161
+msgctxt "page17.4"
+msgid "How to make the dream of making everybody happy, which Kiritsugu always talked about, come true."
+msgstr "Kiritsugu'nun her zaman bahsettiği o herkesi mutlu etme hayali nasıl gerçeğe dönüştürülür?"
+
+#: 凛ルート五日目-00.ks:168
+msgctxt "page18.0"
+msgid "……Oh, and…"
+msgstr "……Ah, bir de…"
+
+#: 凛ルート五日目-00.ks:169
+msgctxt "page18.1"
+msgid "What I can do now that I’m a Master. There are just so many things that my head’s going to explode[line4]"
+msgstr "Artık bir Efendi olduğuma göre ne yapabilirim? O kadar çok şey var ki kafam patlayacak[line4]"
+
+#: 凛ルート五日目-00.ks:179
+msgctxt "page19.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-00.ks:180
+msgctxt "page19.1"
+msgid "I wake up from that familiar dream."
+msgstr "O tanıdık rüyadan uyanıyorum."
+
+#: 凛ルート五日目-00.ks:181
+msgctxt "page19.2"
+msgid "Bright morning sunlight is coming in from the window."
+msgstr "Pencereden parlak sabah güneşi süzülüyor."
+
+#: 凛ルート五日目-00.ks:182
+msgctxt "page19.3"
+msgid "I feel a bit chilly, but I guess it wasn’t bad enough for me to catch cold."
+msgstr "Biraz üşümüş hissediyorum ama sanırım üşütecek kadar kötü değildi."
+
+#. ses: rin0500_shi_0000  (Shirou)
+#: 凛ルート五日目-00.ks:186
+msgctxt "page20.0"
+msgid "“…Geez. I fell asleep here again.”"
+msgstr "“…Of. Yine burada uyuyakalmışım.”"
+
+#: 凛ルート五日目-00.ks:187
+msgctxt "page20.1"
+msgid "I shake my head and change into my uniform."
+msgstr "Başımı sallayıp üniformamı giyiyorum."
+
+#: 凛ルート五日目-00.ks:189
+msgctxt "page20.2"
+msgid "[line4]It’s a bit before six o’clock."
+msgstr "[line4]Saat altıya biraz var."
+
+#: 凛ルート五日目-00.ks:190
+msgctxt "page20.3"
+msgid "I bet Sakura’s already up and preparing breakfast."
+msgstr "Eminim Sakura çoktan uyanmış, kahvaltıyı hazırlıyordur."
+
+#: 凛ルート五日目-00.ks:198
+msgctxt "page21.0"
+msgid "I go outside and breathe in the fresh air."
+msgstr "Dışarı çıkıp temiz havayı içime çekiyorum."
+
+#: 凛ルート五日目-00.ks:199
+msgctxt "page21.1"
+msgid "It’s a nice morning."
+msgstr "Güzel bir sabah."
+
+#: 凛ルート五日目-00.ks:200
+msgctxt "page21.2"
+msgid "It’d be much more comfortable if there weren’t three girls in the house."
+msgstr "Evde üç kız olmasaydı çok daha rahat olurdu."
+
+#. ses: rin0500_shi_0010  (Shirou)
+#: 凛ルート五日目-00.ks:204
+msgctxt "page22.0"
+msgid "“…Oh, let me correct myself. There are only two girls in the house.”"
+msgstr "“…Ah, kendimi düzelteyim. Evde sadece iki kız var.”"
+
+#: 凛ルート五日目-00.ks:206
+msgctxt "page22.1"
+msgid "I don’t want to classify Fuji-nee as a girl."
+msgstr "Fuji-nee'yi kız kategorisine sokmak istemiyorum."
+
+#: 凛ルート五日目-00.ks:207
+msgctxt "page22.2"
+msgid "Anyway, now[line3]"
+msgstr "Neyse, şimdi[line3]"
+

@@ -1,0 +1,417 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak1501_shi_0000  (Shirou)
+#: 桜ルート十五日目-01.ks:22
+msgctxt "page0.0"
+msgid "“[line4]Of course…!"
+msgstr "“[line4]Elbette…!"
+
+#. ses: sak1501_shi_0010  (Shirou)
+#: 桜ルート十五日目-01.ks:24
+msgctxt "page0.1"
+msgid "What about the match is decided!? I can’t back out now…!!!!”"
+msgstr "Maçın sonucu belli oldu da ne demek!? Şimdi geri çekilemem…!!!!”"
+
+#. ses: sak1501_kot_0000  (Kotomine)
+#: 桜ルート十五日目-01.ks:34
+msgctxt "page1.0"
+msgid "“That’s the spirit. It seems there is no need for hospitalization.”"
+msgstr "“İşte bu ruh. Görünüşe göre hastaneye yatmana gerek kalmadı.”"
+
+#. ses: sak1501_shi_0020  (Shirou)
+#: 桜ルート十五日目-01.ks:37
+msgctxt "page1.1"
+msgid "“Eh[line6]Kotomine…?”"
+msgstr "“Hı[line6]Kotomine…?”"
+
+#. ses: sak1501_kot_0010  (Kotomine)
+#: 桜ルート十五日目-01.ks:42
+msgctxt "page2.0"
+msgid "“…That is my line."
+msgstr "“…Bu benim repliğim."
+
+#. ses: sak1501_kot_0020  (Kotomine)
+#: 桜ルート十五日目-01.ks:44
+msgctxt "page2.1"
+msgid "You and Rin were abandoned at the door."
+msgstr "Sen ve Rin kapının önüne bırakılmıştınız."
+
+#. ses: sak1501_kot_0030  (Kotomine)
+#: 桜ルート十五日目-01.ks:46
+msgctxt "page2.2"
+msgid "I wanted to leave you two, since you made a rather ugly pair as abandoned children go, but you were also dead on your feet. Had I done nothing, there would have been two dead bodies in front of my church. A church cannot afford that image, so I had no choice but to treat you.”"
+msgstr "Terk edilmiş çocuklar olarak pek de hoş bir ikili oluşturmadığınız için ikinizi orada bırakmak istedim, ama neredeyse ölmek üzereydiniz. Hiçbir şey yapmasaydım kilisemin önünde iki ceset olacaktı. Bir kilise böyle bir görüntüyü kaldıramaz, bu yüzden sizi tedavi etmekten başka çarem kalmadı.”"
+
+#: 桜ルート十五日目-01.ks:50
+msgctxt "page3.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-01.ks:51
+msgctxt "page3.1"
+msgid "…I figure out the situation I’m in."
+msgstr "…İçinde bulunduğum durumu kavrıyorum."
+
+#: 桜ルート十五日目-01.ks:52
+msgctxt "page3.2"
+msgid "This is the chapel."
+msgstr "Burası şapel."
+
+#: 桜ルート十五日目-01.ks:53
+msgctxt "page3.3"
+msgid "There’s nothing wrong with my body. The energy that was swallowed by Sakura’s shadow has recovered."
+msgstr "Vücudumda bir sorun yok. Sakura'nın gölgesi tarafından yutulan enerjim geri gelmiş."
+
+#: 桜ルート十五日目-01.ks:54
+msgctxt "page3.4"
+msgid "I lost consciousness back in my yard. It must be the same for Tohsaka."
+msgstr "Bahçemde bilincimi kaybetmiştim. Tohsaka için de aynı şey olmuş olmalı."
+
+#: 桜ルート十五日目-01.ks:55
+msgctxt "page3.5"
+msgid "Rider probably carried us here."
+msgstr "Bizi buraya muhtemelen Rider taşıdı."
+
+#: 桜ルート十五日目-01.ks:58
+msgctxt "page4.0"
+msgid "Rider has no means of healing wounded people."
+msgstr "Rider'ın yaralı insanları iyileştirecek bir yöntemi yok."
+
+#: 桜ルート十五日目-01.ks:59
+msgctxt "page4.1"
+msgid "Kotomine was probably the only one she knew that could heal us."
+msgstr "Bizi iyileştirebilecek, tanıdığı tek kişi muhtemelen Kotomine'ydi."
+
+#: 桜ルート十五日目-01.ks:60
+msgctxt "page4.2"
+msgid "How long has it been?"
+msgstr "Ne kadar zaman geçti?"
+
+#: 桜ルート十五日目-01.ks:62
+msgctxt "page4.3"
+msgid "The time is[line4]"
+msgstr "Saat[line4]"
+
+#. ses: sak1501_kot_0040  (Kotomine)
+#: 桜ルート十五日目-01.ks:67
+msgctxt "page5.0"
+msgid "“It is three in the morning. You have been sleeping for about twelve hours since you were carried here.”"
+msgstr "“Sabahın üçü. Buraya getirildiğinden beri yaklaşık on iki saattir uyuyorsun.”"
+
+#. ses: sak1501_shi_0030  (Shirou)
+#: 桜ルート十五日目-01.ks:69
+msgctxt "page5.1"
+msgid "“[line4]Twelve hours!? That’s half a day…!”"
+msgstr "“[line4]On iki saat mi!? Bu yarım gün eder…!”"
+
+#: 桜ルート十五日目-01.ks:71
+msgctxt "page5.2"
+msgid "I get up from the chair I was lying on."
+msgstr "Üzerinde uzandığım sıradan kalkıyorum."
+
+#: 桜ルート十五日目-01.ks:72
+msgctxt "page5.3"
+msgid "I can’t lie around like this…!"
+msgstr "Böyle yatıp duramam…!"
+
+#. ses: sak1501_shi_0040  (Shirou)
+#: 桜ルート十五日目-01.ks:76
+msgctxt "page6.0"
+msgid "“Kotomine, where’s Tohsaka!? She was there too, right!? Where is she!?”"
+msgstr "“Kotomine, Tohsaka nerede!? O da oradaydı, değil mi!? Nerede o!?”"
+
+#. ses: sak1501_kot_0050  (Kotomine)
+#: 桜ルート十五日目-01.ks:81
+msgctxt "page7.0"
+msgid "“I have Rin resting at her place."
+msgstr "“Rin'i kendi evinde dinlenmeye bıraktım."
+
+#. ses: sak1501_kot_0060  (Kotomine)
+#: 桜ルート十五日目-01.ks:83
+msgctxt "page7.1"
+msgid "You only had your energy taken away, but she had her magical energy taken away. It would normally take seven days to recover, but the land of Tohsaka is good for her."
+msgstr "Senin yalnızca enerjin alındı, ama onun Büyü Enerjisi alındı. Normalde iyileşmesi yedi gün sürerdi, ancak Tohsaka toprakları ona iyi gelir."
+
+#. ses: sak1501_kot_0070  (Kotomine)
+#: 桜ルート十五日目-01.ks:85
+msgctxt "page7.2"
+msgid "If all goes well, she should regain consciousness by tomorrow afternoon.”"
+msgstr "Her şey yolunda giderse yarın öğleden sonra bilinci yerine gelecektir.”"
+
+#. ses: sak1501_shi_0050  (Shirou)
+#: 桜ルート十五日目-01.ks:89
+msgctxt "page8.0"
+msgid "“[line3]I see. So her life’s not in danger?”"
+msgstr "“[line3]Anlıyorum. Yani hayati tehlikesi yok, öyle mi?”"
+
+#. ses: sak1501_kot_0080  (Kotomine)
+#: 桜ルート十五日目-01.ks:92
+msgctxt "page8.1"
+msgid "“No. The soil of that land is special. It is a ley line that is said to have been home to vampires. Rin is her family’s heir, so she will be back to her impudent self if I keep her buried for a day.”"
+msgstr "“Yok. O toprakların zemini özeldir. Bir zamanlar vampirlere ev sahipliği yaptığı söylenen bir ley hattı. Rin ailesinin varisi, bu yüzden onu bir günlüğüne gömülü bırakırsam o küstah haline geri dönecektir.”"
+
+#: 桜ルート十五日目-01.ks:95
+msgctxt "page9.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート十五日目-01.ks:96
+msgctxt "page9.1"
+msgid "I think I heard something I’m not used to hearing, but I decide not to ask about it."
+msgstr "Duymaya alışık olmadığım bir şey işitmiş gibiyim, ama bunu sormamaya karar veriyorum."
+
+#: 桜ルート十五日目-01.ks:97
+msgctxt "page9.2"
+msgid "Let’s hope he doesn’t literally mean “bury”."
+msgstr "Umalım da “gömmek” derken kelimenin gerçek anlamını kastetmiyordur."
+
+#. ses: sak1501_shi_0060  (Shirou)
+#: 桜ルート十五日目-01.ks:101
+msgctxt "page10.0"
+msgid "“[line4]I see. Thanks for the care.”"
+msgstr "“[line4]Anlıyorum. İlgilendiğin için teşekkürler.”"
+
+#: 桜ルート十五日目-01.ks:103
+msgctxt "page10.1"
+msgid "I leave the church."
+msgstr "Kiliseden çıkıyorum."
+
+#: 桜ルート十五日目-01.ks:106
+msgctxt "page11.0"
+msgid "I know what I have to do."
+msgstr "Ne yapmam gerektiğini biliyorum."
+
+#: 桜ルート十五日目-01.ks:107
+msgctxt "page11.1"
+msgid "Follow Sakura."
+msgstr "Sakura'nın peşinden git."
+
+#: 桜ルート十五日目-01.ks:108
+msgctxt "page11.2"
+msgid "Bring back Illya. Bring back Sakura."
+msgstr "Illya'yı geri getir. Sakura'yı geri getir."
+
+#: 桜ルート十五日目-01.ks:109
+msgctxt "page11.3"
+msgid "Protect the one I love."
+msgstr "Sevdiğim kişiyi koru."
+
+#: 桜ルート十五日目-01.ks:110
+msgctxt "page11.4"
+msgid "So what if the fight’s outcome is already determined?"
+msgstr "Savaşın sonucu zaten belli olmuşsa ne olmuş?"
+
+#: 桜ルート十五日目-01.ks:111
+msgctxt "page11.5"
+msgid "I still have the power to fight."
+msgstr "Hala savaşacak gücüm var."
+
+#: 桜ルート十五日目-01.ks:112
+msgctxt "page11.6"
+msgid "So this is no time to be hesitating."
+msgstr "O yüzden tereddüt etme zamanı değil."
+
+#: 桜ルート十五日目-01.ks:116
+msgctxt "page12.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-01.ks:117
+msgctxt "page12.1"
+msgid "There’s no time."
+msgstr "Zaman yok."
+
+#: 桜ルート十五日目-01.ks:118
+msgctxt "page12.2"
+msgid "I can’t waste time going back home to find a weapon."
+msgstr "Silah bulmak için eve dönüp vakit kaybedemem."
+
+#: 桜ルート十五日目-01.ks:119
+msgctxt "page12.3"
+msgid "…No, these people can’t be fought with weapons from my house."
+msgstr "…Hayır, bu insanlarla evimdeki silahlarla savaşılamaz."
+
+#: 桜ルート十五日目-01.ks:122
+msgctxt "page13.0"
+msgid "Sakura and Saber."
+msgstr "Sakura ve Saber."
+
+#: 桜ルート十五日目-01.ks:123
+msgctxt "page13.1"
+msgid "Zouken and Assassin."
+msgstr "Zouken ve Assassin."
+
+#: 桜ルート十五日目-01.ks:124
+msgctxt "page13.2"
+msgid "If Zouken is after Illya, I have to assume all my enemies are at my destination."
+msgstr "Eğer Zouken'in hedefi Illya ise, gideceğim yerde tüm düşmanlarımın olacağını varsaymalıyım."
+
+#. ses: sak1501_kot_0090  (Kotomine)
+#: 桜ルート十五日目-01.ks:128
+msgctxt "page14.0"
+msgid "“So, where are you going, Emiya Shirou? I do not know the situation.”"
+msgstr "“Peki, nereye gidiyorsun, Emiya Shirou? Durumdan haberim yok.”"
+
+#. ses: sak1501_shi_0070  (Shirou)
+#: 桜ルート十五日目-01.ks:130
+msgctxt "page14.1"
+msgid "“…? It’s obvious. Illya went with Sakura to protect us. She said to go to the castle if Sakura wants her formal dress. I don’t know what this formal dress is, but they’re likely heading to her castle.”"
+msgstr "“…? Belli değil mi? Illya bizi korumak için Sakura ile gitti. Eğer Sakura tören elbisesini istiyorsa şatoya gitmelerini söyledi. Bu tören elbisesi nedir bilmiyorum ama muhtemelen onun şatosuna doğru gidiyorlardır.”"
+
+#. ses: sak1501_kot_0100  (Kotomine)
+#: 桜ルート十五日目-01.ks:134
+msgctxt "page15.0"
+msgid "“Formal dress…? No, never mind that. Matou Sakura has become your enemy? Then the victor of this Holy Grail War is decided.”"
+msgstr "“Tören elbisesi mi…? Hayır, onu boş ver. Matou Sakura düşmanın mı oldu? O halde bu Kutsal Kase Savaşının galibi belli olmuş demektir.”"
+
+#: 桜ルート十五日目-01.ks:135
+msgctxt "page15.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十五日目-01.ks:136
+msgctxt "page15.2"
+msgid "It’s irritating, but Kotomine’s right."
+msgstr "Sinir bozucu, ama Kotomine haklı."
+
+#: 桜ルート十五日目-01.ks:139
+msgctxt "page16.0"
+msgid "Zouken and Sakura."
+msgstr "Zouken ve Sakura."
+
+#: 桜ルート十五日目-01.ks:140
+msgctxt "page16.1"
+msgid "Sakura is obviously the superior Master, but she can’t disobey Zouken."
+msgstr "Sakura açıkça daha üstün bir Efendi, ama Zouken'e karşı gelemez."
+
+#: 桜ルート十五日目-01.ks:141
+msgctxt "page16.2"
+msgid "…I don’t know what she’s trying to do with Illya, but it’ll end once she meets Zouken."
+msgstr "…Illya ile ne yapmaya çalıştığını bilmiyorum ama Zouken ile buluştuğu anda her şey bitecek."
+
+#: 桜ルート十五日目-01.ks:142
+msgctxt "page16.3"
+msgid "No matter how much Sakura refuses him, the crest worm in her body will control her."
+msgstr "Sakura ona ne kadar karşı çıkarsa çıksın, bedenindeki Mühür Kurdu onu kontrol edecek."
+
+#. ses: sak1501_shi_0080  (Shirou)
+#: 桜ルート十五日目-01.ks:146
+msgctxt "page17.0"
+msgid "“[line4]Hey, more importantly!"
+msgstr "“[line4]Hey, daha önemlisi!"
+
+#. ses: sak1501_shi_0090  (Shirou)
+#: 桜ルート十五日目-01.ks:148
+msgctxt "page17.1"
+msgid "Why are you following me!?”"
+msgstr "Neden beni takip ediyorsun!?”"
+
+#. ses: sak1501_kot_0110  (Kotomine)
+#: 桜ルート十五日目-01.ks:151
+msgctxt "page17.2"
+msgid "“It will be too much for you alone. If Illyasviel has been kidnapped, I cannot just watch quietly.”"
+msgstr "“Tek başına senin için fazla ağır olacak. Eğer Illyasviel kaçırıldıysa, sessizce izleyip duramam.”"
+
+#. ses: sak1501_shi_0100  (Shirou)
+#: 桜ルート十五日目-01.ks:155
+msgctxt "page18.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十五日目-01.ks:156
+msgctxt "page18.1"
+msgid "I stop at the unexpected reply."
+msgstr "Beklenmedik yanıt karşısında duraklıyorum."
+
+#: 桜ルート十五日目-01.ks:157
+msgctxt "page18.2"
+msgid "What did he just say[line4]?"
+msgstr "Az önce ne dedi o[line4]?"
+
+#. ses: sak1501_shi_0110  (Shirou)
+#: 桜ルート十五日目-01.ks:161
+msgctxt "page19.0"
+msgid "“Too much for me? So you’re going to help me…!?”"
+msgstr "“Benim için fazla ağır mı? Yani bana yardım mı edeceksin…!?”"
+
+#. ses: sak1501_kot_0120  (Kotomine)
+#: 桜ルート十五日目-01.ks:164
+msgctxt "page19.1"
+msgid "“Are you discontent? You will be fighting against the greatest force."
+msgstr "“Memnun değil misin? En büyük güce karşı savaşacaksın."
+
+#. ses: sak1501_kot_0130  (Kotomine)
+#: 桜ルート十五日目-01.ks:166
+msgctxt "page19.2"
+msgid "Now that Rin cannot help you, my powers should be of assistance.”"
+msgstr "Artık Rin sana yardım edemeyeceğine göre, benim güçlerim işine yarayacaktır.”"
+
+#: 桜ルート十五日目-01.ks:169
+msgctxt "page20.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-01.ks:170
+msgctxt "page20.1"
+msgid "There’s no way I’m discontented."
+msgstr "Memnun olmamam mümkün değil."
+
+#: 桜ルート十五日目-01.ks:171
+msgctxt "page20.2"
+msgid "I’m happy for any help, but[line4]"
+msgstr "Her türlü yardıma sevinirim, ama[line4]"
+
+#. ses: sak1501_shi_0120  (Shirou)
+#: 桜ルート十五日目-01.ks:175
+msgctxt "page21.0"
+msgid "“Why? There’s no reason for you to help me.”"
+msgstr "“Neden? Bana yardım etmen için hiçbir sebep yok.”"
+
+#. ses: sak1501_kot_0140  (Kotomine)
+#: 桜ルート十五日目-01.ks:178
+msgctxt "page21.1"
+msgid "“Of course not. It is just this one time. Do not consider me your ally after we rescue Illyasviel. We can never understand each other.”"
+msgstr "“Elbette yok. Bu yalnızca bu seferlik. Illyasviel'i kurtardıktan sonra beni müttefikin olarak görme. Birbirimizi asla anlayamayız.”"
+
+#. ses: sak1501_shi_0130  (Shirou)
+#: 桜ルート十五日目-01.ks:180
+msgctxt "page21.2"
+msgid "“Then…”"
+msgstr "“O zaman…”"
+
+#. ses: sak1501_kot_0150  (Kotomine)
+#: 桜ルート十五日目-01.ks:185
+msgctxt "page22.0"
+msgid "“It is simply for mutual benefit."
+msgstr "“Bu sadece karşılıklı çıkar meselesi."
+
+#. ses: sak1501_kot_0160  (Kotomine)
+#: 桜ルート十五日目-01.ks:187
+msgctxt "page22.1"
+msgid "Furthermore, they defeated all my Servants. Is that not a good enough reason?”"
+msgstr "Üstelik tüm Hizmetkarlarımı yendiler. Bu yeterince iyi bir sebep değil mi?”"
+
+#: 桜ルート十五日目-01.ks:191
+msgctxt "page23.0"
+msgid "…There’s no lie in his words."
+msgstr "…Sözlerinde yalan yok."
+
+#: 桜ルート十五日目-01.ks:192
+msgctxt "page23.1"
+msgid "A lot has happened between us, but he has never lied to me."
+msgstr "Aramızda çok şey geçti, ama bana hiç yalan söylemedi."
+
+#: 桜ルート十五日目-01.ks:193
+msgctxt "page23.2"
+msgid "I[line4]"
+msgstr "Ben[line4]"
+

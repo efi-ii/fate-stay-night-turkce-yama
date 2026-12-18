@@ -1,0 +1,384 @@
+# Fate/stay night Realta Nua - セイバールート十四日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十四日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十四日目-07.ks:17
+msgctxt "page0.0"
+msgid "We do the same thing in the afternoon."
+msgstr "Öğleden sonra da aynı şeyi yapıyoruz."
+
+#: セイバールート十四日目-07.ks:18
+msgctxt "page0.1"
+msgid "I go to every place I can think of, and Saber follows me silently."
+msgstr "Aklıma gelen her yere gidiyorum, Saber da sessizce beni takip ediyor."
+
+#: セイバールート十四日目-07.ks:19
+msgctxt "page0.2"
+msgid "But it’s not as painful as it was in the morning."
+msgstr "Ama sabahki kadar zorlayıcı değil artık."
+
+#: セイバールート十四日目-07.ks:22
+msgctxt "page1.0"
+msgid "I don’t know if it’s because I’m getting used to it or whether Saber is complying."
+msgstr "Alıştığım için mi yoksa Saber ayak uydurduğu için mi bilmiyorum."
+
+#: セイバールート十四日目-07.ks:23
+msgctxt "page1.1"
+msgid "Saber still isn’t talkative, but if I look closely, her expression isn’t like it is when she’s mad."
+msgstr "Saber hâlâ pek konuşkan değil ama yakından bakınca yüz ifadesi kızgın olduğu zamanki gibi değil."
+
+#: セイバールート十四日目-07.ks:24
+msgctxt "page1.2"
+msgid "There’s a feeling of accomplishment and happiness when I see Saber leave a shop with light steps."
+msgstr "Saber'ın bir dükkandan hafif adımlarla çıktığını görünce içimi bir başarı ve mutluluk hissi kaplıyor."
+
+#: セイバールート十四日目-07.ks:29
+msgctxt "page2.0"
+msgid "[line2]So."
+msgstr "[line2]Ve böylece."
+
+#: セイバールート十四日目-07.ks:31
+msgctxt "page2.1"
+msgid "Considering many factors that might make Saber happy from many angles…"
+msgstr "Saber'ı mutlu edebilecek pek çok etkeni çeşitli açılardan düşündükten sonra…"
+
+#: セイバールート十四日目-07.ks:38
+msgctxt "page3.0"
+msgid "I’m a bit dubious, but I’ve determined that this shop will be the best suited for Saber."
+msgstr "Biraz şüpheliyim ama Saber'a en uygun dükkanın burası olacağına karar verdim."
+
+#. ses: sav1407_sav_0000  (sav)
+#: セイバールート十四日目-07.ks:46
+msgctxt "page4.0"
+msgid "“Wha[line2]”"
+msgstr "“Ne[line2]”"
+
+#: セイバールート十四日目-07.ks:49
+msgctxt "page4.1"
+msgid "Saber stands there dumbfounded."
+msgstr "Saber şaşkın şaşkın orada dikiliyor."
+
+#: セイバールート十四日目-07.ks:50
+msgctxt "page4.2"
+msgid "I don’t know if her shoulders are shaking because she’s angry or because she’s deeply moved."
+msgstr "Omuzları öfkeden mi yoksa derinden etkilendiği için mi titriyor, bilmiyorum."
+
+#. ses: sav1407_sav_0010  (sav)
+#: セイバールート十四日目-07.ks:54
+msgctxt "page5.0"
+msgid "“S-Shirou, this is…?”"
+msgstr "“S-Shirou, burası…?”"
+
+#. ses: sav1407_shi_0000  (Shirou)
+#: セイバールート十四日目-07.ks:56
+msgctxt "page5.1"
+msgid "“The biggest stuffed animal shop in town. I’ve never been here before since men aren’t allowed in.”"
+msgstr "“Kasabadaki en büyük peluş oyuncak dükkanı. Erkeklerin girmesi yasak olduğu için buraya daha önce hiç gelmedim.”"
+
+#: セイバールート十四日目-07.ks:59
+msgctxt "page6.0"
+msgid "Of course, there’s actually not a rule like that."
+msgstr "Elbette aslında böyle bir kural yok."
+
+#: セイバールート十四日目-07.ks:60
+msgctxt "page6.1"
+msgid "But since there[if exp=sf.gtext=='realta']’re only women[else] are only women and no men[endif], it’s like an unwritten rule."
+msgstr "Ama içeride [if exp=sf.gtext=='realta']sadece kadınlar olduğu için[else]sadece kadınlar olup hiç erkek olmadığı için[endif] bu yazılı olmayan bir kural gibi."
+
+#: セイバールート十四日目-07.ks:62
+msgctxt "page6.2"
+msgid "To prove it, there are only girls in here."
+msgstr "Bunu kanıtlarcasına, içeride yalnızca kızlar var."
+
+#: セイバールート十四日目-07.ks:65
+msgctxt "page7.0"
+msgid "The golden-haired Saber is being stared at, but being a guy, I’m being glared at."
+msgstr "Altın saçlı Saber'a merakla bakılıyor ama erkek olduğum için bana ters ters bakıyorlar."
+
+#: セイバールート十四日目-07.ks:66
+msgctxt "page7.1"
+msgid "I’m sure they want to tell me not to come into their sanctuary."
+msgstr "Eminim bana kutsal alanlarına girmememi söylemek istiyorlardır."
+
+#: セイバールート十四日目-07.ks:68
+msgctxt "page7.2"
+msgid "…I feel the same way."
+msgstr "…Ben de aynı şeyi hissediyorum."
+
+#: セイバールート十四日目-07.ks:69
+msgctxt "page7.3"
+msgid "I would not approve of men entering this place."
+msgstr "Erkeklerin buraya girmesini ben de onaylamazdım."
+
+#. ses: sav1407_shi_0010  (Shirou)
+#: セイバールート十四日目-07.ks:73
+msgctxt "page8.0"
+msgid "“Well, let’s ignore everyone and look around since we’re here. Saber, is there an animal you like?”"
+msgstr "“Neyse, hazır gelmişken herkesi görmezden gelip etrafa bakalım. Saber, sevdiğin bir hayvan var mı?”"
+
+#. ses: sav1407_sav_0020  (sav)
+#: セイバールート十四日目-07.ks:78
+msgctxt "page9.0"
+msgid "“Eh… um, I feel that lions and panthers are lovely, but… is that strange?”"
+msgstr "“Ha… şey, aslanların ve panterlerin sevimli olduğunu düşünüyorum ama… bu tuhaf mı?”"
+
+#: セイバールート十四日目-07.ks:81
+msgctxt "page9.1"
+msgid "She asks me with upturned eyes."
+msgstr "Gözlerini yukarı kaldırarak bana soruyor."
+
+#. ses: sav1407_shi_0020  (Shirou)
+#: セイバールート十四日目-07.ks:86
+msgctxt "page10.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート十四日目-07.ks:88
+msgctxt "page10.1"
+msgid "I look away instantly and contain my laughter."
+msgstr "Anında başımı çevirip gülüşümü bastırıyorum."
+
+#: セイバールート十四日目-07.ks:89
+msgctxt "page10.2"
+msgid "The funny thing is, Saber is strange for thinking she’s strange for thinking lions are cute."
+msgstr "Komik olan şey, Saber'ın aslanları sevimli bulduğu için tuhaf olduğunu düşünmesinin tuhaf olması."
+
+#. ses: sav1407_sav_0030  (sav)
+#: セイバールート十四日目-07.ks:94
+msgctxt "page11.0"
+msgid "“…Shirou, that gesture was unnatural. I feel unreasonable anger, but perhaps it is just my imagination?”"
+msgstr "“…Shirou, o hareketin hiç doğal değildi. Sebepsiz bir öfke hissediyorum ama belki de bana öyle geliyordur?”"
+
+#. ses: sav1407_shi_0030  (Shirou)
+#: セイバールート十四日目-07.ks:98
+msgctxt "page12.0"
+msgid "“Oh, sorry. Liking lions is so like you, so I had to laugh.”"
+msgstr "“Ah, özür dilerim. Aslanları sevmen o kadar sana yakışıyor ki gülmek zorunda kaldım.”"
+
+#. ses: sav1407_sav_0040  (sav)
+#: セイバールート十四日目-07.ks:103
+msgctxt "page13.0"
+msgid "“…! How dare you laugh at other people’s preferences!? There is nothing wrong with lions!”"
+msgstr "“…! Başkalarının zevklerine nasıl gülmeye cüret edersin!? Aslanlarda yanlış olan hiçbir şey yok!”"
+
+#. ses: sav1407_shi_0040  (Shirou)
+#: セイバールート十四日目-07.ks:105
+msgctxt "page13.1"
+msgid "“I’m telling you I’m sorry. I’ll take you somewhere good as an apology, so don’t get mad.”"
+msgstr "“Özür dilerim diyorum ya. Özür olarak seni güzel bir yere götüreceğim, o yüzden kızma.”"
+
+#: セイバールート十四日目-07.ks:109
+msgctxt "page14.0"
+msgid "I go into the store while trying to hold my laughter."
+msgstr "Gülmemi tutmaya çalışarak dükkanın içine giriyorum."
+
+#: セイバールート十四日目-07.ks:110
+msgctxt "page14.1"
+msgid "Well, it looks like the stuffed animals are that way."
+msgstr "Pekala, peluş hayvanlar şu tarafta gibi görünüyor."
+
+#: セイバールート十四日目-07.ks:114
+msgctxt "page15.0"
+msgid "So."
+msgstr "İşte."
+
+#: セイバールート十四日目-07.ks:115
+msgctxt "page15.1"
+msgid "It’s taken about an hour to go around the store."
+msgstr "Dükkanı dolaşmak yaklaşık bir saat sürdü."
+
+#: セイバールート十四日目-07.ks:116
+msgctxt "page15.2"
+msgid "I looked at Saber staring at stuffed animals and felt really nervous with all the girls there. Anyways, it was the most tiring hour so far."
+msgstr "Peluş hayvanlara gözünü dikip bakan Saber'ı izledim ve oradaki bütün kızların arasında fena halde gerildim. Her neyse, şimdiye kadarki en yorucu saatti."
+
+#: セイバールート十四日目-07.ks:119
+msgctxt "page16.0"
+msgid "But the worst part is, we’ve only looked through half the store."
+msgstr "Ama en kötüsü, dükkanın henüz sadece yarısına baktık."
+
+#: セイバールート十四日目-07.ks:120
+msgctxt "page16.1"
+msgid "It took us this long to look at just half of it because Saber was frequently paralyzed… I mean, Saber kept staring down stuffed animals."
+msgstr "Yarısına bakmamız bile bu kadar uzun sürdü çünkü Saber sık sık felç olmuş gibi donakaldı… yani, peluş hayvanlara gözünü dikip bakıp durdu."
+
+#: セイバールート十四日目-07.ks:122
+msgctxt "page16.2"
+msgid "It looks like Saber is interested in the other half too, so I’ll have to accompany her…"
+msgstr "Görünüşe göre Saber diğer yarıyla da ilgileniyor, o yüzden ona eşlik etmem gerekecek…"
+
+#. ses: sav1407_sav_0050  (sav)
+#: セイバールート十四日目-07.ks:127
+msgctxt "page17.0"
+msgid "“Shirou…? Why are you sighing? Are you tired from walking…?”"
+msgstr "“Shirou…? Neden iç çekiyorsun? Yürümekten mi yoruldun…?”"
+
+#. ses: sav1407_shi_0050  (Shirou)
+#: セイバールート十四日目-07.ks:131
+msgctxt "page18.0"
+msgid "“Hm…? Yeah, I’m a bit tired. I’m usually not so weak, but this place is special. I guess I shouldn’t be doing things I’m not accustomed to.”"
+msgstr "“Hım…? Evet, biraz yoruldum. Normalde bu kadar çabuk yorulmam ama burası özel bir yer. Alışık olmadığım şeyleri yapmamalıyım sanırım.”"
+
+#: セイバールート十四日目-07.ks:134
+msgctxt "page19.0"
+msgid "I let out a big sigh."
+msgstr "Derin bir iç çekiyorum."
+
+#: セイバールート十四日目-07.ks:135
+msgctxt "page19.1"
+msgid "I don’t mind being looked at by other people while walking with Saber, but a girls-only place like this is really uncomfortable."
+msgstr "Saber'la yürürken başkalarının bana bakmasını umursamıyorum ama sadece kızların olduğu böyle bir yer gerçekten rahatsız edici."
+
+#: セイバールート十四日目-07.ks:136
+msgctxt "page19.2"
+msgid "Boredom sometimes tires one’s body."
+msgstr "Sıkıntı bazen insanın bedenini yoruyor."
+
+#. ses: sav1407_shi_0060  (Shirou)
+#: セイバールート十四日目-07.ks:140
+msgctxt "page20.0"
+msgid "“How about you? This must be your first time in a place like this. Tell me if you’re tired.”"
+msgstr "“Ya sen? Böyle bir yere ilk gelişin olmalı. Yorulduysan söyle.”"
+
+#. ses: sav1407_sav_0060  (sav)
+#: セイバールート十四日目-07.ks:145
+msgctxt "page21.0"
+msgid "“I certainly do not feel calm, but you look more uncomfortable. Not just here, but you seemed this way in the previous store and the store before that."
+msgstr "“Kesinlikle sakin hissetmiyorum ama sen daha rahatsız görünüyorsun. Sadece burada değil, önceki dükkanda ve ondan öncekinde de öyle görünüyordun."
+
+#. ses: sav1407_sav_0070  (sav)
+#: セイバールート十四日目-07.ks:147
+msgctxt "page21.1"
+msgid "…I do not want to think this, but are you choosing places you do not wish to go to?”"
+msgstr "…Bunu düşünmek istemiyorum ama gitmek istemediğin yerleri mi seçiyorsun?”"
+
+#: セイバールート十四日目-07.ks:150
+msgctxt "page22.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十四日目-07.ks:151
+msgctxt "page22.1"
+msgid "For me…"
+msgstr "Benim için…"
+
+#: セイバールート十四日目-07.ks:152
+msgctxt "page22.2"
+msgid "[if exp=sf.gtext=='realta']Her[else]Saber’s[endif] words are enough to cast away my worries."
+msgstr "[if exp=sf.gtext=='realta']Onun[else]Saber'ın[endif] sözleri endişelerimi dağıtmaya yetiyor."
+
+#. ses: sav1407_shi_0070  (Shirou)
+#: セイバールート十四日目-07.ks:156
+msgctxt "page23.0"
+msgid "“Yeah. To be honest, I’m choosing places I don’t like.”"
+msgstr "“Evet. Dürüst olmak gerekirse sevmediğim yerleri seçiyorum.”"
+
+#. ses: sav1407_sav_0080  (sav)
+#: セイバールート十四日目-07.ks:161
+msgctxt "page24.0"
+msgid "“…As I thought. Why do you continue to choose places you are unfamiliar with? You will…”"
+msgstr "“…Tahmin ettiğim gibi. Neden aşina olmadığın yerleri seçmeye devam ediyorsun? Öyle yaparsan…”"
+
+#. ses: sav1407_shi_0080  (Shirou)
+#: セイバールート十四日目-07.ks:166
+msgctxt "page25.0"
+msgid "“Well, because these kinds of places are suitable for girls."
+msgstr "“Eh, çünkü böyle yerler kızlara uygun."
+
+#. ses: sav1407_shi_0090  (Shirou)
+#: セイバールート十四日目-07.ks:168
+msgctxt "page25.1"
+msgid "I’m the one that started this whole thing and today’s your day as well.”"
+msgstr "Bütün bunları başlatan benim ve bugün de senin günün.”"
+
+#: セイバールート十四日目-07.ks:172
+msgctxt "page26.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#. ses: sav1407_shi_0100  (Shirou)
+#: セイバールート十四日目-07.ks:174
+msgctxt "page26.1"
+msgid "“And it’s not that uncomfortable either. It’s fine since you’re with me. I have such a cute girl with me, so people might get jealous, but I’ll never be out of place.”"
+msgstr "“Üstelik o kadar da rahatsız edici değil. Yanımda sen olduğun sürece sorun yok. Yanımda bu kadar tatlı bir kız var, insanlar kıskanabilir ama ben asla yersiz durmam.”"
+
+#. ses: sav1407_sav_0090  (sav)
+#: セイバールート十四日目-07.ks:179
+msgctxt "page27.0"
+msgid "“H-How ridiculous. I am a Servant even though I am not armed. You do not need to treat me as a woman just because we are not fighting. Please treat me as a Servant as usual.”"
+msgstr "“N-Ne kadar saçma. Zırhlı olmasam da ben bir Hizmetkarım. Savaşmıyoruz diye bana bir kadın gibi davranmana gerek yok. Lütfen bana her zamanki gibi bir Hizmetkar olarak davran.”"
+
+#. ses: sav1407_shi_0110  (Shirou)
+#: セイバールート十四日目-07.ks:184
+msgctxt "page28.0"
+msgid "“You’re the ridiculous one. You’re a girl to begin with. It’s not like I’m treating you differently today. Am I acting any differently?”"
+msgstr "“Saçma olan sensin. Sen zaten en başından beri bir kızsın. Bugün sana farklı davranıyor değilim. Farklı davrandığım bir şey mi var?”"
+
+#. ses: sav1407_sav_0100  (sav)
+#: セイバールート十四日目-07.ks:189
+msgctxt "page29.0"
+msgid "“Oh[line2]”"
+msgstr "“Oh[line2]”"
+
+#: セイバールート十四日目-07.ks:190
+msgctxt "page29.1"
+msgid "In astonishment,"
+msgstr "Şaşkınlık içinde,"
+
+#: セイバールート十四日目-07.ks:191
+msgctxt "page29.2"
+msgid "Saber opens her mouth as if she’s just realized that."
+msgstr "Saber bunu daha yeni fark etmiş gibi ağzını açıyor."
+
+#. ses: sav1407_sav_0110  (sav)
+#: セイバールート十四日目-07.ks:196
+msgctxt "page30.0"
+msgid "“No, you are the same."
+msgstr "“Hayır, aynısın."
+
+#. ses: sav1407_sav_0120  (sav)
+#: セイバールート十四日目-07.ks:198
+msgctxt "page30.1"
+msgid "You are acting the same as always, Shirou.”"
+msgstr "Her zamanki gibi davranıyorsun, Shirou.”"
+
+#. ses: sav1407_shi_0120  (Shirou)
+#: セイバールート十四日目-07.ks:200
+msgctxt "page30.2"
+msgid "“Yeah. So you don’t need to worry about me."
+msgstr "“Evet. O yüzden beni dert etmene gerek yok."
+
+#. ses: sav1407_shi_0130  (Shirou)
+#: セイバールート十四日目-07.ks:202
+msgctxt "page30.3"
+msgid "So let’s go. We’re going to buy the one you like the most, so we have to go look at the remaining half.”"
+msgstr "Hadi gidelim. En beğendiğini alacağız, o yüzden kalan yarıya da bakmamız lazım.”"
+
+#: セイバールート十四日目-07.ks:205
+msgctxt "page31.0"
+msgid "I take Saber’s hand."
+msgstr "Saber'ın elini tutuyorum."
+
+#: セイバールート十四日目-07.ks:206
+msgctxt "page31.1"
+msgid "Saber silently follows me."
+msgstr "Saber sessizce beni takip ediyor."
+
+#. ses: sav1407_sav_0130  (sav)
+#: セイバールート十四日目-07.ks:213
+msgctxt "page31.2"
+msgid "“…That is right. It has been like this from the start, but I did not realize it until this moment…”"
+msgstr "“…Doğru. En başından beri böyleydi ama bu ana kadar fark etmemiştim…”"
+
+#: セイバールート十四日目-07.ks:215
+msgctxt "page31.3"
+msgid "She murmurs to herself."
+msgstr "Kendi kendine mırıldanıyor."
+

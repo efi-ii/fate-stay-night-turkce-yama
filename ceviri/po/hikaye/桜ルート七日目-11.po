@@ -1,0 +1,991 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-11.ks:9
+msgctxt "page0.0"
+msgid "The moon darkens."
+msgstr "Ay kararıyor."
+
+#: 桜ルート七日目-11.ks:10
+msgctxt "page0.1"
+msgid "The clouds, blown by the strong wind, hide the white moon."
+msgstr "Sert rüzgârın savurduğu bulutlar beyaz ayı gizliyor."
+
+#: 桜ルート七日目-11.ks:17
+msgctxt "page1.0"
+msgid "We go outside, careful not to wake Sakura."
+msgstr "Sakura'yı uyandırmamaya dikkat ederek dışarı çıkıyoruz."
+
+#: 桜ルート七日目-11.ks:18
+msgctxt "page1.1"
+msgid "It’s eleven o’clock[line3]we decided to start patrolling earlier to make up for yesterday."
+msgstr "Saat on bir[line3]dünün telafisi için devriyeye daha erken başlamaya karar verdik."
+
+#: 桜ルート七日目-11.ks:21
+msgctxt "page2.0"
+msgid "The town has continued to suffer while my guard was down after Caster’s defeat."
+msgstr "Caster'ın yenilgisinden sonra gardımı düşürdüğüm sürece kasaba acı çekmeye devam etti."
+
+#: 桜ルート七日目-11.ks:22
+msgctxt "page2.1"
+msgid "If Caster is still alive and collecting energy from people, I have to defeat her for sure tonight."
+msgstr "Caster hâlâ hayattaysa ve insanlardan enerji topluyorsa bu gece onu kesinlikle yenmeliyim."
+
+#: 桜ルート七日目-11.ks:30
+msgctxt "page3.0"
+msgid "We descend the hill to the intersection."
+msgstr "Tepeden kavşağa iniyoruz."
+
+#: 桜ルート七日目-11.ks:31
+msgctxt "page3.1"
+msgid "The question is where to go from here[line4]"
+msgstr "Mesele buradan sonra nereye gideceğimiz[line4]"
+
+#. ses: sak0711_sav_0000  (sav)
+#: 桜ルート七日目-11.ks:36
+msgctxt "page4.0"
+msgid "“[line4]Shirou. I feel a Servant’s presence.”"
+msgstr "“[line4]Shirou. Bir Hizmetkarın varlığını hissediyorum.”"
+
+#. ses: sak0711_shi_0000  (Shirou)
+#: 桜ルート七日目-11.ks:38
+msgctxt "page4.1"
+msgid "“…! Is it close, Saber?”"
+msgstr "“…! Yakın mı, Saber?”"
+
+#. ses: sak0711_sav_0010  (sav)
+#: 桜ルート七日目-11.ks:41
+msgctxt "page4.2"
+msgid "“It should not be a problem distance-wise. Even with your speed, we should be able to catch up to the Servant in about five minutes."
+msgstr "“Mesafe açısından sorun olmaz. Senin hızınla bile Hizmetkara yaklaşık beş dakikada yetişebiliriz."
+
+#. ses: sak0711_sav_0020  (sav)
+#: 桜ルート七日目-11.ks:43
+msgctxt "page4.3"
+msgid "[line4]Please give me an order, Master.”"
+msgstr "[line4]Lütfen bana bir emir ver, Efendi.”"
+
+#: 桜ルート七日目-11.ks:46
+msgctxt "page5.0"
+msgid "Saber is asking me if we should follow them or stay here and keep watch."
+msgstr "Saber, peşlerinden mi gidelim yoksa burada kalıp gözetleyelim mi diye soruyor."
+
+#: 桜ルート七日目-11.ks:47
+msgctxt "page5.1"
+msgid "I don’t even need to think about it."
+msgstr "Bunu düşünmeme bile gerek yok."
+
+#. ses: sak0711_shi_0010  (Shirou)
+#: 桜ルート七日目-11.ks:51
+msgctxt "page6.0"
+msgid "“Let’s go. Lead the way, Saber.”"
+msgstr "“Gidelim. Yol göster, Saber.”"
+
+#: 桜ルート七日目-11.ks:54
+msgctxt "page6.1"
+msgid "Saber starts to run."
+msgstr "Saber koşmaya başlıyor."
+
+#: 桜ルート七日目-11.ks:56
+msgctxt "page6.2"
+msgid "She heads east[line3]it seems she is heading to the big bridge connecting Miyama City and Shinto."
+msgstr "Doğuya gidiyor[line3]Miyama Şehri'ni Shinto'ya bağlayan büyük köprüye yöneliyor gibi."
+
+#. ses: sak0711_shi_0020  (Shirou)
+#: 桜ルート七日目-11.ks:66
+msgctxt "page7.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート七日目-11.ks:67
+msgctxt "page7.1"
+msgid "The instant I step into the park, the abnormal presence makes me feel like vomiting."
+msgstr "Parka adım attığım anda anormal varlık içimi bulandırıyor."
+
+#: 桜ルート七日目-11.ks:68
+msgctxt "page7.2"
+msgid "The air is polluted here."
+msgstr "Buradaki hava kirli."
+
+#: 桜ルート七日目-11.ks:69
+msgctxt "page7.3"
+msgid "The stench of rot and decay seeps into my nose."
+msgstr "Çürüme ve bozulma kokusu burnuma doluyor."
+
+#. ses: sak0711_shi_0030  (Shirou)
+#: 桜ルート七日目-11.ks:73
+msgctxt "page8.0"
+msgid "“Uh… guh.”"
+msgstr "“Uh… guh.”"
+
+#: 桜ルート七日目-11.ks:74
+msgctxt "page8.1"
+msgid "My gastric juice is regurgitated just by standing here."
+msgstr "Burada durmakla bile mide suyum geri geliyor."
+
+#: 桜ルート七日目-11.ks:75
+msgctxt "page8.2"
+msgid "The discomfort and the dizziness almost break my mind."
+msgstr "Rahatsızlık ve baş dönmesi aklımı neredeyse parçalıyor."
+
+#. ses: sak0711_sav_0030  (sav)
+#: 桜ルート七日目-11.ks:80
+msgctxt "page9.0"
+msgid "“Look, Shirou[line4]!”"
+msgstr "“Bak, Shirou[line4]!”"
+
+#. ses: sak0711_shi_0040  (Shirou)
+#: 桜ルート七日目-11.ks:83
+msgctxt "page9.1"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート七日目-11.ks:84
+msgctxt "page9.2"
+msgid "I suppress my nausea and look."
+msgstr "Bulantımı bastırıp bakıyorum."
+
+#: 桜ルート七日目-11.ks:85
+msgctxt "page9.3"
+msgid "There[line4]"
+msgstr "Orada[line4]"
+
+#. ses: sak0711_rin_0000  (Rin)
+#: 桜ルート七日目-11.ks:90
+msgctxt "page10.0"
+msgid "“E-Emiya-kun…!?”"
+msgstr "“E-Emiya-kun…!?”"
+
+#. ses: mute  (?)
+#: 桜ルート七日目-11.ks:94
+msgctxt "page10.1"
+msgid "“…Saber.”"
+msgstr "“…Saber.”"
+
+#: 桜ルート七日目-11.ks:96
+msgctxt "page10.2"
+msgid "…Stand Tohsaka and Archer, with their backs to us…"
+msgstr "…Tohsaka ve Archer bize sırtları dönük duruyorlar…"
+
+#. ses: sak0711_zok_0000  (zok)
+#: 桜ルート七日目-11.ks:101
+msgctxt "page10.3"
+msgid "“Hm? New enemies?”"
+msgstr "“Hm? Yeni düşmanlar mı?”"
+
+#: 桜ルート七日目-11.ks:102
+msgctxt "page10.4"
+msgid "…And that old man[line3]Matou Zouken."
+msgstr "…Ve şu ihtiyar[line3]Matou Zouken."
+
+#: 桜ルート七日目-11.ks:105
+msgctxt "page11.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-11.ks:106
+msgctxt "page11.1"
+msgid "I understand the situation right away."
+msgstr "Durumu hemen anlıyorum."
+
+#: 桜ルート七日目-11.ks:107
+msgctxt "page11.2"
+msgid "Tohsaka is fighting Matou Zouken."
+msgstr "Tohsaka, Matou Zouken'le savaşıyor."
+
+#: 桜ルート七日目-11.ks:110
+msgctxt "page12.0"
+msgid "I see dozens of something so small that I can’t distinguish it around Tohsaka."
+msgstr "Tohsaka'nın etrafında seçemeyeceğim kadar küçük düzinelerce şey görüyorum."
+
+#: 桜ルート七日目-11.ks:111
+msgctxt "page12.1"
+msgid "Tohsaka’s Servant Archer has many more around him."
+msgstr "Tohsaka'nın Hizmetkarı Archer'ın çevresinde ise çok daha fazlası var."
+
+#: 桜ルート七日目-11.ks:112
+msgctxt "page12.2"
+msgid "It seems Matou Zouken used those things to attack them."
+msgstr "Görünüşe göre Matou Zouken onlara saldırmak için o şeyleri kullanmış."
+
+#. ses: sak0711_zok_0010  (zok)
+#: 桜ルート七日目-11.ks:117
+msgctxt "page13.0"
+msgid "“Hm. Well, if it isn’t Saber’s Master."
+msgstr "“Hm. Vay, Saber'ın Efendisi değil mi."
+
+#. ses: sak0711_zok_0020  (zok)
+#: 桜ルート七日目-11.ks:119
+msgctxt "page13.1"
+msgid "So you’ve prepared a backup? For Tohsaka’s daughter, you are surprisingly smart.”"
+msgstr "Demek yedek hazırlamışsın? Tohsaka'nın kızı için şaşırtıcı derecede akıllısın.”"
+
+#. ses: sak0711_rin_0010  (Rin)
+#: 桜ルート七日目-11.ks:124
+msgctxt "page14.0"
+msgid "“You’re wrong. Archer and I are more than enough to beat a confession out of you."
+msgstr "“Yanılıyorsun. Archer'la ben, senden itiraf koparmak için fazlasıyla yeteriz."
+
+#. ses: sak0711_rin_0020  (Rin)
+#: 桜ルート七日目-11.ks:126
+msgctxt "page14.1"
+msgid "They’re just spectators. They have nothing to do with me.”"
+msgstr "Onlar sadece seyirci. Benimle bir ilgileri yok.”"
+
+#: 桜ルート七日目-11.ks:127
+msgctxt "page14.2"
+msgid "Tohsaka keeps glaring at Matou Zouken."
+msgstr "Tohsaka Matou Zouken'e ters ters bakmaya devam ediyor."
+
+#: 桜ルート七日目-11.ks:130
+msgctxt "page15.0"
+msgid "…But her back is…"
+msgstr "…Ama sırtı…"
+
+#. ses: sak0711_rin_0030  (Rin)
+#: 桜ルート七日目-11.ks:134
+msgctxt "page15.1"
+msgid "“What were you thinking, coming at a time like this!? Do you want to die!?”"
+msgstr "“Böyle bir zamanda gelirken ne düşünüyordun!? Ölmek mi istiyorsun!?”"
+
+#: 桜ルート七日目-11.ks:135
+msgctxt "page15.2"
+msgid "…Harshly scolding me."
+msgstr "…Beni sertçe azarlıyor."
+
+#. ses: sak0711_sav_0040  (sav)
+#: 桜ルート七日目-11.ks:142
+msgctxt "page16.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#. ses: sak0711_shi_0050  (Shirou)
+#: 桜ルート七日目-11.ks:144
+msgctxt "page16.1"
+msgid "“…I know. This isn’t the time to be arguing with Tohsaka.”"
+msgstr "“…Biliyorum. Şu an Tohsaka'yla tartışmanın zamanı değil.”"
+
+#: 桜ルート七日目-11.ks:145
+msgctxt "page16.2"
+msgid "Just as how Tohsaka does not look away from that old man, I’m feeling danger from him."
+msgstr "Tohsaka o ihtiyardan gözünü ayırmadığı gibi, ben de ondan tehlike hissediyorum."
+
+#: 桜ルート七日目-11.ks:149
+msgctxt "page17.0"
+msgid "…A monster said to have survived by sucking people’s blood."
+msgstr "…İnsanların kanını emerek hayatta kaldığı söylenen bir canavar."
+
+#: 桜ルート七日目-11.ks:150
+msgctxt "page17.1"
+msgid "A descendant of Makiri who tried to obtain the Holy Grail and made Shinji into a Master."
+msgstr "Kutsal Kaseyi elde etmeye çalışan ve Shinji'yi Efendi yapan bir Makiri torunu."
+
+#: 桜ルート七日目-11.ks:151
+msgctxt "page17.2"
+msgid "There’s no way such a guy would just stand there and not do anything."
+msgstr "Böyle biri öylece durup hiçbir şey yapmaz."
+
+#. ses: sak0711_zok_0030  (zok)
+#: 桜ルート七日目-11.ks:156
+msgctxt "page18.0"
+msgid "“Hm. I wanted to keep this hidden, but I guess it cannot be helped. I cannot survive against two Servants.”"
+msgstr "“Hm. Bunu gizli tutmak istemiştim ama çaresi yok. İki Hizmetkara karşı hayatta kalamam.”"
+
+#: 桜ルート七日目-11.ks:160
+msgctxt "page19.0"
+msgid "He makes a sound with his cane."
+msgstr "Bastonuyla bir ses çıkarıyor."
+
+#: 桜ルート七日目-11.ks:161
+msgctxt "page19.1"
+msgid "The instant it strikes the bricks beneath the old man’s feet…"
+msgstr "İhtiyarın ayaklarının altındaki tuğlalara vurduğu anda…"
+
+#: 桜ルート七日目-11.ks:168
+msgctxt "page19.2"
+msgid "…Someone we already defeated appears to protect him."
+msgstr "…Daha önce yendiğimiz biri onu korumak için beliriyor."
+
+#. ses: sak0711_shi_0060  (Shirou)
+#: 桜ルート七日目-11.ks:172
+msgctxt "page20.0"
+msgid "“Caster…! Damn, so she really is still alive…!”"
+msgstr "“Caster…! Kahretsin, demek gerçekten hâlâ hayatta…!”"
+
+#. ses: sak0711_sav_0050  (sav)
+#: 桜ルート七日目-11.ks:176
+msgctxt "page20.1"
+msgid "“Please stay back, Shirou. That is Caster, but not Caster. …Her appearance and abilities are the same, but I do not feel her will or her soul."
+msgstr "“Lütfen geri çekil, Shirou. Bu Caster ama Caster değil. …Görünüşü ve yetenekleri aynı ama iradesini ya da ruhunu hissetmiyorum."
+
+#. ses: sak0711_sav_0060  (sav)
+#: 桜ルート七日目-11.ks:178
+msgctxt "page20.2"
+msgid "That thing is an imitation made from Caster’s corpse.”"
+msgstr "O şey, Caster'ın cesedinden yapılmış bir taklit.”"
+
+#: 桜ルート七日目-11.ks:182
+msgctxt "page21.0"
+msgid "Saber steps forward."
+msgstr "Saber öne çıkıyor."
+
+#: 桜ルート七日目-11.ks:183
+msgctxt "page21.1"
+msgid "In her hand is the invisible sword."
+msgstr "Elinde görünmez kılıç var."
+
+#. ses: sak0711_zok_0040  (zok)
+#: 桜ルート七日目-11.ks:188
+msgctxt "page22.0"
+msgid "“Oh. As expected from Saber. You saw through my trick right away. Oh my, no wonder Shinji’s Rider was no match for you."
+msgstr "“Oh. Saber'dan beklendiği gibi. Hilemi hemen anladın. Vay vay, Shinji'nin Rider'ının sana denk olmamasına şaşmamalı."
+
+#. ses: sak0711_zok_0050  (zok)
+#: 桜ルート七日目-11.ks:190
+msgctxt "page22.1"
+msgid "Archer should not be a match against you, just like Caster, who was defeated without being able to do anything.”"
+msgstr "Hiçbir şey yapamadan yenilen Caster gibi Archer da sana denk olmamalı.”"
+
+#. ses: sak0711_sav_0070  (sav)
+#: 桜ルート七日目-11.ks:199
+msgctxt "page23.0"
+msgid "“Is that all you have to say for yourself?"
+msgstr "“Söyleyeceklerin bu kadar mı?"
+
+#. ses: sak0711_sav_0080  (sav)
+#: 桜ルート七日目-11.ks:201
+msgctxt "page23.1"
+msgid "Deceiving us is the least of your crimes."
+msgstr "Bizi aldatman suçlarının en hafifi."
+
+#. ses: sak0711_sav_0090  (sav)
+#: 桜ルート七日目-11.ks:203
+msgctxt "page23.2"
+msgid "Even though Caster is our enemy, she is a heroic spirit chosen as a Servant. You better have an appropriate determination if you are trifling with her corpse.”"
+msgstr "Caster düşmanımız olsa da Hizmetkar olarak seçilmiş bir Kahraman Ruh. Onun cesediyle oynuyorsan uygun bir kararlılığın olsa iyi olur.”"
+
+#. ses: sak0711_zok_0060  (zok)
+#: 桜ルート七日目-11.ks:208
+msgctxt "page24.0"
+msgid "“Oh. I only picked up some trash that nobody needed any longer."
+msgstr "“Oh. Ben sadece artık kimsenin ihtiyaç duymadığı bir çöpü topladım."
+
+#. ses: sak0711_zok_0070  (zok)
+#: 桜ルート七日目-11.ks:210
+msgctxt "page24.1"
+msgid "I do not mind being called a heretic for that, but you would fall lower than a brute if that is the case."
+msgstr "Bunun için bana sapkın denmesinde sakınca görmem ama öyleyse sen bir hayvandan da aşağı düşersin."
+
+#. ses: sak0711_zok_0080  (zok)
+#: 桜ルート七日目-11.ks:212
+msgctxt "page24.2"
+msgid "You are the greatest Servant, after all."
+msgstr "Sonuçta sen en büyük Hizmetkarsın."
+
+#. ses: sak0711_zok_0090  (zok)
+#: 桜ルート七日目-11.ks:214
+msgctxt "page24.3"
+msgid "Then it is best to make you[if exp=sf.gmature], rather than this corpse, into my slave[else] submit to me, rather than this corpse[endif]. I shall let my worms eat you alive and have you follow this corpse’s fate.”"
+msgstr "O halde seni bu cesedin yerine [if exp=sf.gmature]kölem yapmak[else]bana boyun eğdirmek[endif] en iyisi. Solucanlarımın seni diri diri yemesine izin verip bu cesedin akıbetini paylaştıracağım.”"
+
+#. ses: sak0711_sav_0100  (sav)
+#: 桜ルート七日目-11.ks:219
+msgctxt "page25.0"
+msgid "“You.”"
+msgstr "“Sen.”"
+
+#. ses: sak0711_zok_0100  (zok)
+#: 桜ルート七日目-11.ks:222
+msgctxt "page25.1"
+msgid "“Kakaka, why are you enraged!? Servants are merely tools! It does not matter how they are used! It is the same whether you bind them with a Command Spell or if you use them as a corpse! Then is it not for your sake to turn you into a mindless puppet!?”"
+msgstr "“Kakaka, neden öfkelendin!? Hizmetkarlar yalnızca araçtır! Nasıl kullanıldıkları fark etmez! Onları Komut Büyüsüyle bağlamakla ceset olarak kullanmak arasında fark yok! O halde seni akılsız bir kuklaya çevirmek senin iyiliğin için değil mi!?”"
+
+#: 桜ルート七日目-11.ks:231
+msgctxt "page26.0"
+msgid "[line3]The two Servants charge."
+msgstr "[line3]İki Hizmetkar saldırıya geçiyor."
+
+#: 桜ルート七日目-11.ks:232
+msgctxt "page26.1"
+msgid "Saber and Archer charge at the laughing monster as if they planned the attack."
+msgstr "Saber ve Archer, saldırıyı önceden planlamışlar gibi gülen canavara hücum ediyor."
+
+#: 桜ルート七日目-11.ks:244
+msgctxt "page27.0"
+msgid "Two blades slice through Caster."
+msgstr "İki kılıç Caster'ı biçiyor."
+
+#: 桜ルート七日目-11.ks:245
+msgctxt "page27.1"
+msgid "The match was decided from the start."
+msgstr "Maçın sonucu en baştan belliydi."
+
+#: 桜ルート七日目-11.ks:248
+msgctxt "page28.0"
+msgid "Caster cannot defeat Saber."
+msgstr "Caster Saber'ı yenemez."
+
+#: 桜ルート七日目-11.ks:249
+msgctxt "page28.1"
+msgid "Even with Matou Zouken’s control, that fact has not changed."
+msgstr "Matou Zouken'in kontrolü altında bile bu gerçek değişmedi."
+
+#: 桜ルート七日目-11.ks:250
+msgctxt "page28.2"
+msgid "Caster’s magic does not reach Saber, and Saber finishes off the enemy she defeated before."
+msgstr "Caster'ın büyüsü Saber'a ulaşmıyor, Saber daha önce yendiği düşmanı bitiriyor."
+
+#: 桜ルート七日目-11.ks:266
+msgctxt "page29.0"
+msgid "Caster’s body begins to disintegrate."
+msgstr "Caster'ın bedeni dağılmaya başlıyor."
+
+#: 桜ルート七日目-11.ks:267
+msgctxt "page29.1"
+msgid "Saber stands by and watches it until the end."
+msgstr "Saber yanında durup sonuna kadar izliyor."
+
+#: 桜ルート七日目-11.ks:270
+msgctxt "page30.0"
+msgid "To ensure that it completely disappears."
+msgstr "Tamamen yok olduğundan emin olmak için."
+
+#: 桜ルート七日目-11.ks:271
+msgctxt "page30.1"
+msgid "To ensure that her body will not be violated again."
+msgstr "Bedeninin bir daha kirletilmeyeceğinden emin olmak için."
+
+#. ses: sak0711_rin_0040  (Rin)
+#: 桜ルート七日目-11.ks:276
+msgctxt "page31.0"
+msgid "“Archer…!”"
+msgstr "“Archer…!”"
+
+#: 桜ルート七日目-11.ks:277
+msgctxt "page31.1"
+msgid "It’s Tohsaka’s voice."
+msgstr "Tohsaka'nın sesi."
+
+#: 桜ルート七日目-11.ks:279
+msgctxt "page31.2"
+msgid "Matou Zouken has disappeared."
+msgstr "Matou Zouken ortadan kayboldu."
+
+#: 桜ルート七日目-11.ks:280
+msgctxt "page31.3"
+msgid "He sacrificed Caster in order to make his escape."
+msgstr "Kaçmak için Caster'ı feda etti."
+
+#: 桜ルート七日目-11.ks:281
+msgctxt "page31.4"
+msgid "But[line4]"
+msgstr "Ama[line4]"
+
+#. ses: sak0711_zok_0110  (zok)
+#: 桜ルート七日目-11.ks:289
+msgctxt "page32.0"
+msgid "“Hm[line4]!?”"
+msgstr "“Hm[line4]!?”"
+
+#: 桜ルート七日目-11.ks:290
+msgctxt "page32.1"
+msgid "That is why Saber took care of Caster."
+msgstr "Saber'ın Caster'la ilgilenmesinin sebebi bu."
+
+#: 桜ルート七日目-11.ks:293
+msgctxt "page33.0"
+msgid "Archer ignored her completely,"
+msgstr "Archer onu tamamen görmezden gelip,"
+
+#: 桜ルート七日目-11.ks:294
+msgctxt "page33.1"
+msgid "pursued the controller, and…"
+msgstr "kontrol eden kişinin peşine düştü ve…"
+
+#. ses: sak0711_arc_0010  (Archer)
+#: 桜ルート七日目-11.ks:297
+msgctxt "page33.2"
+msgid "“That’s it.”"
+msgstr "“İşte bu.”"
+
+#: 桜ルート七日目-11.ks:304
+msgctxt "page33.3"
+msgid "…Cut Matou Zouken’s body in half."
+msgstr "…Matou Zouken'in bedenini ikiye böldü."
+
+#. ses: sak0711_zok_0120  (zok)
+#: 桜ルート七日目-11.ks:309
+msgctxt "page34.0"
+msgid "“Guh[line4]”"
+msgstr "“Guh[line4]”"
+
+#: 桜ルート七日目-11.ks:310
+msgctxt "page34.1"
+msgid "Zouken’s upper body falls to the ground."
+msgstr "Zouken'in üst gövdesi yere düşüyor."
+
+#. ses: sak0711_zok_0130  (zok)
+#: 桜ルート七日目-11.ks:315
+msgctxt "page35.0"
+msgid "“Hm, ugh, my[line4]!”"
+msgstr "“Hm, ugh, benim[line4]!”"
+
+#: 桜ルート七日目-11.ks:317
+msgctxt "page35.1"
+msgid "A dragging sound."
+msgstr "Sürüklenme sesi."
+
+#: 桜ルート七日目-11.ks:319
+msgctxt "page35.2"
+msgid "Even though blood and entrails are spilling from his bisected body, the old man still lives."
+msgstr "İkiye bölünmüş bedeninden kan ve bağırsaklar dökülse de ihtiyar hâlâ yaşıyor."
+
+#: 桜ルート七日目-11.ks:320
+msgctxt "page35.3"
+msgid "He crawls across the ground with his arms, trying to get away from Archer."
+msgstr "Kollarıyla yerde sürünerek Archer'dan uzaklaşmaya çalışıyor."
+
+#: 桜ルート七日目-11.ks:322
+msgctxt "page35.4"
+msgid "There’s nothing visible of the old man below his waist, but he crawls on the ground spewing something obscene."
+msgstr "İhtiyarın belinden aşağısı görünmüyor ama müstehcen bir şey saçarak yerde sürünüyor."
+
+#. ses: sak0711_arc_0020  (Archer)
+#: 桜ルート七日目-11.ks:328
+msgctxt "page36.0"
+msgid "“This is the end, magus. My past experiences have taught me to quickly finish off monsters like you.”"
+msgstr "“Bu son, büyücü. Geçmiş deneyimlerim, senin gibi canavarları çabucak bitirmeyi öğretti bana.”"
+
+#: 桜ルート七日目-11.ks:332
+msgctxt "page37.0"
+msgid "Archer raises his shortsword above Zouken."
+msgstr "Archer kısa kılıcını Zouken'in üzerine kaldırıyor."
+
+#: 桜ルート七日目-11.ks:333
+msgctxt "page37.1"
+msgid "This is the end."
+msgstr "Bu son."
+
+#: 桜ルート七日目-11.ks:334
+msgctxt "page37.2"
+msgid "No matter how immortal Matou Zouken may be, he will die once his head is crushed[line3]and he is almost dead already."
+msgstr "Matou Zouken ne kadar ölümsüz olursa olsun, kafası ezilince ölür[line3]zaten neredeyse ölmüş durumda."
+
+#: 桜ルート七日目-11.ks:337
+msgctxt "page38.0"
+msgid "It is not like he has self-healing powers like the Servants, and his horrific wound is taking him closer to death by the second."
+msgstr "Hizmetkarlar gibi kendini iyileştirme gücü yok, korkunç yarası onu saniye saniye ölüme yaklaştırıyor."
+
+#: 桜ルート七日目-11.ks:338
+msgctxt "page38.1"
+msgid "But, unwilling to take any chances, Archer kills the magus with his shortsword."
+msgstr "Ama hiçbir şansı riske atmak istemeyen Archer büyücüyü kısa kılıcıyla öldürüyor."
+
+#. ses: sav1212_shi_0060  (Shirou)
+#: 桜ルート七日目-11.ks:346
+msgctxt "page39.0"
+msgid "“[line4]What[line4]?”"
+msgstr "“[line4]Ne[line4]?”"
+
+#: 桜ルート七日目-11.ks:348
+msgctxt "page39.1"
+msgid "No, he tries to kill Zouken and stops."
+msgstr "Hayır, Zouken'i öldürmeye çalışıp duruyor."
+
+#: 桜ルート七日目-11.ks:352
+msgctxt "page40.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-11.ks:354
+msgctxt "page40.1"
+msgid "It’s not only Archer who felt it."
+msgstr "Bunu hisseden sadece Archer değil."
+
+#: 桜ルート七日目-11.ks:355
+msgctxt "page40.2"
+msgid "Everybody here does."
+msgstr "Buradaki herkes hissediyor."
+
+#: 桜ルート七日目-11.ks:356
+msgctxt "page40.3"
+msgid "Tohsaka and Saber."
+msgstr "Tohsaka ve Saber."
+
+#: 桜ルート七日目-11.ks:357
+msgctxt "page40.4"
+msgid "Archer and I."
+msgstr "Archer ve ben."
+
+#: 桜ルート七日目-11.ks:358
+msgctxt "page40.5"
+msgid "Even Matou Zouken, hovering on the edge of death, trembles at its appearance."
+msgstr "Ölümün eşiğinde sallanan Matou Zouken bile onun belirişiyle titriyor."
+
+#: 桜ルート七日目-11.ks:369
+msgctxt "page41.0"
+msgid "[line4]Darkness covers the park."
+msgstr "[line4]Parkı karanlık kaplıyor."
+
+#: 桜ルート七日目-11.ks:373
+msgctxt "page42.0"
+msgid "The damp air freezes in an instant."
+msgstr "Nemli hava bir anda donuyor."
+
+#: 桜ルート七日目-11.ks:374
+msgctxt "page42.1"
+msgid "My heart is beating at a higher pitch, but the rate is slower."
+msgstr "Kalbim daha tiz bir sesle atıyor ama hızı yavaş."
+
+#: 桜ルート七日目-11.ks:375
+msgctxt "page42.2"
+msgid "Something bad is close by."
+msgstr "Yakınlarda kötü bir şey var."
+
+#: 桜ルート七日目-11.ks:376
+msgctxt "page42.3"
+msgid "So I have to run away."
+msgstr "Bu yüzden kaçmalıyım."
+
+#: 桜ルート七日目-11.ks:377
+msgctxt "page42.4"
+msgid "I can’t concern myself with that thing."
+msgstr "O şeyle ilgilenemem."
+
+#: 桜ルート七日目-11.ks:378
+msgctxt "page42.5"
+msgid "My body understands it instinctively, yet it refuses to move."
+msgstr "Bedenim bunu içgüdüsel olarak anlıyor ama hareket etmeyi reddediyor."
+
+#: 桜ルート七日目-11.ks:385
+msgctxt "page43.0"
+msgid "It’s meaningless to run away."
+msgstr "Kaçmak anlamsız."
+
+#: 桜ルート七日目-11.ks:386
+msgctxt "page43.1"
+msgid "My body knows that I can’t escape."
+msgstr "Bedenim kaçamayacağımı biliyor."
+
+#: 桜ルート七日目-11.ks:389
+msgctxt "page44.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート七日目-11.ks:390
+msgctxt "page44.1"
+msgid "I move my trembling body and turn my numb neck."
+msgstr "Titreyen bedenimi hareket ettirip uyuşmuş boynumu çeviriyorum."
+
+#: 桜ルート七日目-11.ks:391
+msgctxt "page44.2"
+msgid "I look towards the entrance of the park."
+msgstr "Parkın girişine bakıyorum."
+
+#: 桜ルート七日目-11.ks:393
+msgctxt "page44.3"
+msgid "[line4]There…"
+msgstr "[line4]Orada…"
+
+#: 桜ルート七日目-11.ks:403
+msgctxt "page44.4"
+msgid "…Stands the “shadow”."
+msgstr "…“Gölge” duruyor."
+
+#: 桜ルート七日目-11.ks:415
+msgctxt "page45.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-11.ks:423
+msgctxt "page45.1"
+msgid "Space is distorted."
+msgstr "Uzay bükülüyor."
+
+#: 桜ルート七日目-11.ks:424
+msgctxt "page45.2"
+msgid "I want to believe it’s just my imagination, a product of the disordered sense of balance caused by extreme tension."
+msgstr "Bunun sadece hayalim olduğuna, aşırı gerginliğin yol açtığı denge duyusu bozukluğunun ürünü olduğuna inanmak istiyorum."
+
+#: 桜ルート七日目-11.ks:443
+msgctxt "page46.0"
+msgid "I’ve never seen anything like it."
+msgstr "Hiç böyle bir şey görmedim."
+
+#: 桜ルート七日目-11.ks:444
+msgctxt "page46.1"
+msgid "It’s insubstantial, as if a shadow suddenly stood up."
+msgstr "Maddesiz, sanki bir gölge birden ayağa kalkmış gibi."
+
+#: 桜ルート七日目-11.ks:445
+msgctxt "page46.2"
+msgid "Its existence is so light that it could be blown away."
+msgstr "Varlığı o kadar hafif ki üflesen uçup gidecek."
+
+#: 桜ルート七日目-11.ks:447
+msgctxt "page46.3"
+msgid "And yet, its presence dominates this place."
+msgstr "Yine de varlığı bu yeri hâkimiyeti altına alıyor."
+
+#: 桜ルート七日目-11.ks:451
+msgctxt "page47.0"
+msgid "It lacks intelligence or reason, and it probably is not even alive."
+msgstr "Zekâdan ya da mantıktan yoksun, muhtemelen yaşıyor bile değil."
+
+#: 桜ルート七日目-11.ks:452
+msgctxt "page47.1"
+msgid "The black shadow stands there like a mirage."
+msgstr "Kara gölge bir seraptan farksız orada duruyor."
+
+#: 桜ルート七日目-11.ks:453
+msgctxt "page47.2"
+msgid "So…"
+msgstr "Yani…"
+
+#. ortali metin (@align)
+#: 桜ルート七日目-11.ks:493
+msgctxt "page48.0"
+msgid "Why do I find it so familiar?"
+msgstr "Neden bu kadar tanıdık geliyor?"
+
+#. ses: sak0711_zok_0140  (zok)
+#: 桜ルート七日目-11.ks:501
+msgctxt "page49.0"
+msgid "“Impossible[line3]”"
+msgstr "“İmkânsız[line3]”"
+
+#: 桜ルート七日目-11.ks:503
+msgctxt "page49.1"
+msgid "I hear a hoarse voice."
+msgstr "Çatlak bir ses duyuyorum."
+
+#: 桜ルート七日目-11.ks:504
+msgctxt "page49.2"
+msgid "The only one able to speak here happens to be the dying old man."
+msgstr "Burada konuşabilen tek kişi, ölmek üzere olan ihtiyar."
+
+#. ses: sak0711_zok_0150  (zok)
+#: 桜ルート七日目-11.ks:508
+msgctxt "page50.0"
+msgid "“Impossible, impossible, impossible[line4]!”"
+msgstr "“İmkânsız, imkânsız, imkânsız[line4]!”"
+
+#: 桜ルート七日目-11.ks:510
+msgctxt "page50.1"
+msgid "He crawls while screaming."
+msgstr "Çığlık atarak sürünüyor."
+
+#: 桜ルート七日目-11.ks:511
+msgctxt "page50.2"
+msgid "Matou Zouken pulls himself away from Archer and out of the park."
+msgstr "Matou Zouken kendini Archer'dan ve parktan uzaklaştırıyor."
+
+#: 桜ルート七日目-11.ks:514
+msgctxt "page51.0"
+msgid "…It’s not that Zouken had that much strength left."
+msgstr "…Zouken'in o kadar gücü kalmamıştı aslında."
+
+#: 桜ルート七日目-11.ks:515
+msgctxt "page51.1"
+msgid "It’s just that…"
+msgstr "Sadece…"
+
+#: 桜ルート七日目-11.ks:516
+msgctxt "page51.2"
+msgid "Fear of the shadow drove him."
+msgstr "Onu gölgeden duyduğu korku sürüklüyor."
+
+#: 桜ルート七日目-11.ks:521
+msgctxt "page52.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-11.ks:522
+msgctxt "page52.1"
+msgid "Nobody is able to move."
+msgstr "Kimse hareket edemiyor."
+
+#: 桜ルート七日目-11.ks:523
+msgctxt "page52.2"
+msgid "Tohsaka and I stand still, transfixed by fear."
+msgstr "Tohsaka ve ben korkudan taş kesilip duruyoruz."
+
+#: 桜ルート七日目-11.ks:524
+msgctxt "page52.3"
+msgid "Even Saber and Archer seem entranced."
+msgstr "Saber ve Archer bile büyülenmiş gibi."
+
+#: 桜ルート七日目-11.ks:526
+msgctxt "page52.4"
+msgid "[line4]It’s like a deep sea monster."
+msgstr "[line4]Derin deniz canavarı gibi."
+
+#: 桜ルート七日目-11.ks:528
+msgctxt "page52.5"
+msgid "The shadow sways in the silent world where everything is still."
+msgstr "Gölge, her şeyin durduğu sessiz dünyada sallanıyor."
+
+#: 桜ルート七日目-11.ks:532
+msgctxt "page53.0"
+msgid "And…"
+msgstr "Ve…"
+
+#: 桜ルート七日目-11.ks:539
+msgctxt "page53.1"
+msgid "It shows something like a will for the first time."
+msgstr "İlk kez irade benzeri bir şey gösteriyor."
+
+#. ses: sak0711_shi_0070  (Shirou)
+#: 桜ルート七日目-11.ks:550
+msgctxt "page54.0"
+msgid "“Ah[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 桜ルート七日目-11.ks:552
+msgctxt "page54.1"
+msgid "It lacks eyes, limbs, or a body."
+msgstr "Gözü, uzvu ya da bedeni yok."
+
+#: 桜ルート七日目-11.ks:554
+msgctxt "page54.2"
+msgid "Yet it still casts a shadow at its base."
+msgstr "Yine de dibinde bir gölge düşürüyor."
+
+#: 桜ルート七日目-11.ks:555
+msgctxt "page54.3"
+msgid "Outlined by the moonlight, the shadow begins to stretch and elongate."
+msgstr "Ay ışığıyla çevrelenen gölge uzamaya ve gerilmeye başlıyor."
+
+#: 桜ルート七日目-11.ks:556
+msgctxt "page54.4"
+msgid "Like a snake that has found its prey, it points at Tohsaka and[line4]"
+msgstr "Avını bulmuş bir yılan gibi Tohsaka'yı işaret ediyor ve[line4]"
+
+#: 桜ルート七日目-11.ks:559
+msgctxt "page55.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-11.ks:561
+msgctxt "page55.1"
+msgid "Oblivious to the change, Tohsaka does not move."
+msgstr "Değişimden habersiz Tohsaka kıpırdamıyor."
+
+#: 桜ルート七日目-11.ks:562
+msgctxt "page55.2"
+msgid "Saber is too far away. Archer has started running, but he is too far away to make it in time."
+msgstr "Saber çok uzakta. Archer koşmaya başladı ama yetişmek için fazla uzak."
+
+#. ses: sak0711_shi_0080  (Shirou)
+#: 桜ルート七日目-11.ks:578
+msgctxt "page56.0"
+msgid "“Toh[line4]”"
+msgstr "“Toh[line4]”"
+
+#: 桜ルート七日目-11.ks:580
+msgctxt "page56.1"
+msgid "The shadow lashes out."
+msgstr "Gölge saldırıyor."
+
+#: 桜ルート七日目-11.ks:581
+msgctxt "page56.2"
+msgid "Without showing any sign, the shadow abruptly covers tens of meters and…"
+msgstr "Hiçbir belirti göstermeden aniden onlarca metreyi kat ediyor ve…"
+
+#. ses: sak0711_shi_0090  (Shirou)
+#: 桜ルート七日目-11.ks:589
+msgctxt "page57.0"
+msgid "“[line4]saka, watch out…!!!!!”"
+msgstr "“[line4]saka, dikkat et…!!!!!”"
+
+#: 桜ルート七日目-11.ks:592
+msgctxt "page57.1"
+msgid "I frantically push Tohsaka aside."
+msgstr "Telaşla Tohsaka'yı kenara itiyorum."
+
+#. ses: sak0711_rin_0050  (Rin)
+#: 桜ルート七日目-11.ks:601
+msgctxt "page58.0"
+msgid "“     -kun…!?”"
+msgstr "“     -kun…!?”"
+
+#: 桜ルート七日目-11.ks:603
+msgctxt "page58.1"
+msgid "I can’t hear her voice."
+msgstr "Sesini duyamıyorum."
+
+#: 桜ルート七日目-11.ks:604
+msgctxt "page58.2"
+msgid "The instant I push Tohsaka away, something engulfs me."
+msgstr "Tohsaka'yı ittiğim anda bir şey beni yutuyor."
+
+#: 桜ルート七日目-11.ks:605
+msgctxt "page58.3"
+msgid "A splashing sound and a sensation of something trying to crush my body."
+msgstr "Bir çalkantı sesi ve bedenimi ezmeye çalışan bir şeyin hissi."
+
+#. ses: sak0711_shi_0100  (Shirou)
+#: 桜ルート七日目-11.ks:610
+msgctxt "page59.0"
+msgid "“[line4], [line4]Ah.”"
+msgstr "“[line4], [line4]Ah.”"
+
+#: 桜ルート七日目-11.ks:613
+msgctxt "page60.0"
+msgid "My presentiment wasn’t wrong."
+msgstr "Önsezim yanılmamıştı."
+
+#: 桜ルート七日目-11.ks:614
+msgctxt "page60.1"
+msgid "Water has come crashing in around me, and I am now sinking into the sea."
+msgstr "Etrafıma su çarpıp döküldü, şimdi denize batıyorum."
+
+#: 桜ルート七日目-11.ks:622
+msgctxt "page61.0"
+msgid "But it’s hot."
+msgstr "Ama sıcak."
+
+#: 桜ルート七日目-11.ks:623
+msgctxt "page61.1"
+msgid "This seawater is too hot."
+msgstr "Bu deniz suyu fazla sıcak."
+
+#: 桜ルート七日目-11.ks:624
+msgctxt "page61.2"
+msgid "Boiling coal tar."
+msgstr "Kaynayan kömür katranı."
+
+#: 桜ルート七日目-11.ks:625
+msgctxt "page61.3"
+msgid "It sticks to my skin and cuts off my life, and I don’t feel like I’m in the sea."
+msgstr "Tenime yapışıp yaşamımı kesiyor, denizde olduğumu hissetmiyorum."
+
+#. ses: sak0711_shi_0110  (Shirou)
+#: 桜ルート七日目-11.ks:656
+msgctxt "page62.0"
+msgid "“Ah[line4]guh.”"
+msgstr "“Ah[line4]guh.”"
+
+#: 桜ルート七日目-11.ks:659
+msgctxt "page62.1"
+msgid "I feel sick."
+msgstr "Midem bulanıyor."
+
+#: 桜ルート七日目-11.ks:660
+msgctxt "page62.2"
+msgid "I feel sick, it’s wrong, I feel sick, it’s wrong, I-I-I-I-I feel sick, it’s wrong, I feel sick, i-i-i-it’s wrong, I fEEl SiCK, iT’S wRoNg, I FEel sIcK iT’S WrOnG, I FeEL SIcK iT’s wROnG I feEl siCk…!!!"
+msgstr "Midem bulanıyor, yanlış, midem bulanıyor, yanlış, m-m-m-m-midem bulanıyor, yanlış, midem bulanıyor, y-y-y-yanlış, mIdEm BuLaNıYoR, yAnLıŞ, MİdEm bUlAnIyOr yAnLıŞ, MiDEM BUlANıyOR yAnlıŞ mİdEm bulANIyor…!!!"
+
+#: 桜ルート七日目-11.ks:673
+msgctxt "page62.3"
+msgid "Rabbit’s corpse. One eye missing. Rotten, soft, and fresh. Forced into my mouth. Rabbit’s corpse smears my esophagus. A clear sensation of eating a life. Life is life, even if it is rotten. It’s real. I can’t taste this with cooked food. It feels good. There’s no taste. But I’m forced to eat it as long as it is in front of me. A popular place. A big line. A place that will eat rabbits. There is only one clerk. The line consists of rabbits. Lines and lines. They rot as soon as they get in the line. Infested with maggots. Which is rotten? Which is infested with maggots? Which is alive? Which is doing the eating[line4]"
+msgstr "Tavşan cesedi. Bir gözü eksik. Çürümüş, yumuşak ve taze. Zorla ağzıma sokulmuş. Tavşan cesedi yemek borumu lekeliyor. Bir yaşamı yemenin net hissi. Çürümüş olsa da yaşam yaşamdır. Gerçek. Bunu pişmiş yemekle tadamazsın. Güzel hissettiriyor. Tadı yok. Ama önümde durdukça onu yemeye zorlanıyorum. Popüler bir yer. Uzun bir kuyruk. Tavşan yiyecek bir yer. Tek bir tezgâhtar var. Kuyruk tavşanlardan oluşuyor. Kuyruklar ve kuyruklar. Kuyruğa girer girmez çürüyorlar. Kurtlanmış. Hangisi çürümüş? Hangisi kurtlanmış? Hangisi canlı? Hangisi yiyen[line4]"
+

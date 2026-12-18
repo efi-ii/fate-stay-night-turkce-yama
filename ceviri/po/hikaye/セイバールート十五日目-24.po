@@ -1,0 +1,287 @@
+# Fate/stay night Realta Nua - セイバールート十五日目-24.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十五日目-24.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1524_dtg_0000  (dtg)
+#: セイバールート十五日目-24.ks:17
+msgctxt "page0.0"
+msgid "Osu! This is a place to demand reflection by the lost child on matters incomprehensible to outsiders, the Tiger Dojo!"
+msgstr "Osu! Burası, kaybolmuş çocuğun dışarıdakilerin akıl sır erdiremeyeceği konular üzerine özeleştiri yapmasını istediğimiz yer: Kaplan Dojosu!"
+
+#. ses: sav1524_dtg_0010  (dtg)
+#: セイバールート十五日目-24.ks:20
+msgctxt "page0.1"
+msgid "Well, this is the 13th dojo already."
+msgstr "Eh, şimdiden 13. dojo oldu bile."
+
+#. ses: sav1524_dtg_0020  (dtg)
+#: セイバールート十五日目-24.ks:22
+msgctxt "page0.2"
+msgid "You should start to notice that this corner is…"
+msgstr "Bu köşenin aslında…"
+
+#. ses: sav1524_dtg_0030  (dtg)
+#: セイバールート十五日目-24.ks:28
+msgctxt "page0.3"
+msgid "Meaningless."
+msgstr "Anlamsız olduğunu fark etmeye başlamış olmalısın."
+
+#. ses: sav1524_dtg_0040  (dtg)
+#: セイバールート十五日目-24.ks:33
+msgctxt "page0.4"
+msgid "I’m sure a lot of you know that!"
+msgstr "Eminim çoğunuz bunu zaten biliyordur!"
+
+#. ses: sav1524_dtg_0050  (dtg)
+#: セイバールート十五日目-24.ks:35
+msgctxt "page0.5"
+msgid "What do you think!?"
+msgstr "Sen ne düşünüyorsun!?"
+
+#. ses: sav1524_dir_0000  (dir)
+#: セイバールート十五日目-24.ks:40
+msgctxt "page0.6"
+msgid "Osu! Then I will frankly state my opinion!"
+msgstr "Osu! Öyleyse fikrimi açıkça belirteyim!"
+
+#. ses: sav1524_dir_0010  (dir)
+#: セイバールート十五日目-24.ks:42
+msgctxt "page0.7"
+msgid "It is meaningless! Everything is a sudden death, and you just need to go back to the previous choice[line2]"
+msgstr "Anlamsız! Her şey ani ölüm ve tek yapman gereken bir önceki seçime geri dönmek[line2]"
+
+#. ses: sav1524_dtg_0060  (dtg)
+#: セイバールート十五日目-24.ks:54
+msgctxt "page0.8"
+msgid "Honesty is too detestable!"
+msgstr "Dürüstlük fazla nefret edilesi!"
+
+#. ses: sav1524_dtg_0070  (dtg)
+#: セイバールート十五日目-24.ks:64
+msgctxt "page1.0"
+msgid "Such lies are misleading!"
+msgstr "Böyle yalanlar insanı yanıltır!"
+
+#. ses: sav1524_dtg_0080  (dtg)
+#: セイバールート十五日目-24.ks:67
+msgctxt "page1.1"
+msgid "Heh, this dojo isn’t as simple as that!"
+msgstr "Heh, bu dojo o kadar basit değil!"
+
+#. ses: sav1524_dtg_0090  (dtg)
+#: セイバールート十五日目-24.ks:70
+msgctxt "page1.2"
+msgid "Look! As proof, this time…"
+msgstr "Bak! Kanıt olarak, bu seferki…"
+
+#. ses: sav1524_dir_0020  (dir)
+#: セイバールート十五日目-24.ks:75
+msgctxt "page1.3"
+msgid "Guh. Could this be the big point of dating games, the bad path unrelated to choices that makes people start the game over because they need one more point…?"
+msgstr "Guh. Bu, flört oyunlarının o meşhur olayı olabilir mi; seçimlerle ilgisiz olup sırf bir puan eksik kaldığı için insanları oyuna baştan başlatan o kötü yol…?"
+
+#. ses: sav1524_dtg_0100  (dtg)
+#: セイバールート十五日目-24.ks:83
+msgctxt "page1.4"
+msgid "Right! The heart-pounding system everybody hates, bad end from affection score check!"
+msgstr "Doğru bildin! Herkesin nefret ettiği o kalp hoplatan sistem: sevgi puanı kontrolünden kaynaklanan kötü son!"
+
+#. ses: sav1524_dir_0030  (dir)
+#: セイバールート十五日目-24.ks:88
+msgctxt "page1.5"
+msgid "All right! We can finally give proper advice, Taiga!"
+msgstr "Harika! Sonunda düzgün bir tavsiye verebileceğiz, Taiga!"
+
+#. ses: sav1524_dtg_0110  (dtg)
+#: セイバールート十五日目-24.ks:93
+msgctxt "page1.6"
+msgid "Haha! Then let us start practicing!"
+msgstr "Haha! O zaman antrenmana başlayalım!"
+
+#. ses: sav1524_dtg_0120  (dtg)
+#: セイバールート十五日目-24.ks:95
+msgctxt "page1.7"
+msgid "What is the cause of this bad end!?"
+msgstr "Bu kötü sonun sebebi nedir!?"
+
+#. ses: sav1524_dir_0040  (dir)
+#: セイバールート十五日目-24.ks:100
+msgctxt "page1.8"
+msgid "Osu! Since Saber’s affection score did not reach a certain level, she abandoned Shirou!"
+msgstr "Osu! Saber’ın sevgi puanı belirli bir seviyeye ulaşmadığı için Shirou’yu terk etti!"
+
+#. ses: sav1524_dtg_0130  (dtg)
+#: セイバールート十五日目-24.ks:105
+msgctxt "page1.9"
+msgid "Yes! Our advice comes down to the following three points!"
+msgstr "Evet! Tavsiyemiz şu üç noktada özetleniyor!"
+
+#. ses: sav1524_dtg_0140  (dtg)
+#: セイバールート十五日目-24.ks:109
+msgctxt "page1.10"
+msgid "First, no choice after day 12 will add any affection points for Saber!"
+msgstr "Birincisi, 12. günden sonraki hiçbir seçim Saber’a sevgi puanı eklemez!"
+
+#. ses: sav1524_dtg_0150  (dtg)
+#: セイバールート十五日目-24.ks:111
+msgctxt "page1.11"
+msgid "If you are to redo things, do it from before then!"
+msgstr "Baştan oynayacaksan, o günden öncesinden başla!"
+
+#. ses: sav1524_dir_0050  (dir)
+#: セイバールート十五日目-24.ks:116
+msgctxt "page1.12"
+msgid "…Gosh… what’s with that? They should’ve made it a bad end on day 12. Is this a fundamental problem?"
+msgstr "…Aman… o da ne öyle? 12. günde kötü son yapsalarmış ya. Bu temel bir sorun değil mi?"
+
+#. ses: sav1524_dtg_0160  (dtg)
+#: セイバールート十五日目-24.ks:120
+msgctxt "page1.13"
+msgid "Second! I think it’s obvious, but always put Saber first in your choices! Balancing her with Tohsaka-san will lead you directly to this end!"
+msgstr "İkincisi! Bence çok bariz ama seçimlerinde her zaman Saber’ı ilk sıraya koy! Onu Tohsaka-san ile dengede tutmaya çalışmak seni doğrudan bu sona götürür!"
+
+#. ses: sav1524_dir_0060  (dir)
+#: セイバールート十五日目-24.ks:125
+msgctxt "page1.14"
+msgid "Oh, so Rin really was an obstructive character."
+msgstr "Oh, demek Rin gerçekten de engelleyici bir karaktermiş."
+
+#. ses: sav1524_dir_0070  (dir)
+#: セイバールート十五日目-24.ks:127
+msgctxt "page1.15"
+msgid "Well, I guess it just means you have to clear Saber route first if you want to get close with Rin."
+msgstr "Eh, sanırım bu sadece Rin’le yakınlaşmak istiyorsan önce Saber rotasını bitirmen gerektiği anlamına geliyor."
+
+#. ses: sav1524_dtg_0170  (dtg)
+#: セイバールート十五日目-24.ks:132
+msgctxt "page1.16"
+msgid "Third! The affection score should’ve been met if you’ve been playing normally!"
+msgstr "Üçüncüsü! Normal oynuyorsan sevgi puanı şartını çoktan karşılamış olman gerekirdi!"
+
+#. ses: sav1524_dtg_0180  (dtg)
+#: セイバールート十五日目-24.ks:135
+msgctxt "page1.17"
+msgid "If you are going to restart, it is best to restart from around day 7!"
+msgstr "Yeniden başlayacaksan, en iyisi 7. gün civarından başlamak!"
+
+#. ses: sav1524_dtg_0190  (dtg)
+#: セイバールート十五日目-24.ks:137
+msgctxt "page1.18"
+msgid "You will pass the requirements by day 8 at the earliest!"
+msgstr "En erken 8. günde şartları geçmiş olursun!"
+
+#. ses: sav1524_dir_0080  (dir)
+#: セイバールート十五日目-24.ks:142
+msgctxt "page1.19"
+msgid "Hmmm, but you get to meet me if you go outside on day 8. If you stay in the house, one Saber affection point will be added, but I guess you won’t need it if you’re playing properly."
+msgstr "Hmmm, ama 8. günde dışarı çıkarsan benimle tanışabilirsin. Evde kalırsan bir Saber sevgi puanı eklenir ama düzgün oynuyorsan ona ihtiyacın olmaz sanırım."
+
+#. ses: sav1524_dtg_0200  (dtg)
+#: セイバールート十五日目-24.ks:147
+msgctxt "page1.20"
+msgid "That is all!"
+msgstr "Hepsi bu kadar!"
+
+#. ses: sav1524_dtg_0210  (dtg)
+#: セイバールート十五日目-24.ks:150
+msgctxt "page1.21"
+msgid "[line2]Oh, this feels so good!"
+msgstr "[line2]Oh, bu çok iyi hissettirdi!"
+
+#. ses: sav1524_dtg_0220  (dtg)
+#: セイバールート十五日目-24.ks:152
+msgctxt "page1.22"
+msgid "I finally fulfilled my reason to exist!"
+msgstr "Sonunda varoluş sebebimi yerine getirdim!"
+
+#. ses: sav1524_dir_0090  (dir)
+#: セイバールート十五日目-24.ks:157
+msgctxt "page1.23"
+msgid "Yes, I can finally be proud of myself…!"
+msgstr "Evet, sonunda kendimle gurur duyabilirim…!"
+
+#. ses: sav1524_dir_0100  (dir)
+#: セイバールート十五日目-24.ks:161
+msgctxt "page1.24"
+msgid "…Oh."
+msgstr "…Ah."
+
+#. ses: sav1524_dir_0110  (dir)
+#: セイバールート十五日目-24.ks:163
+msgctxt "page1.25"
+msgid "But Taiga. Most people passed the Saber affection score check, right?"
+msgstr "Ama Taiga. Çoğu kişi Saber sevgi puanı kontrolünü geçmiştir, değil mi?"
+
+#. ses: sav1524_dtg_0230  (dtg)
+#: セイバールート十五日目-24.ks:168
+msgctxt "page1.26"
+msgid "Yeah. Shirou isn’t the type to ignore Saber-chan."
+msgstr "Evet. Shirou, Saber-chan’ı görmezden gelecek biri değil."
+
+#. ses: sav1524_dtg_0240  (dtg)
+#: セイバールート十五日目-24.ks:170
+msgctxt "page1.27"
+msgid "You normally wouldn’t end up like this."
+msgstr "Normalde bu duruma düşmezsin."
+
+#. ses: sav1524_dir_0120  (dir)
+#: セイバールート十五日目-24.ks:175
+msgctxt "page1.28"
+msgid "…Taiga. Um, it’s really hard to say this. But if it’s that rare, wouldn’t that mean not many people would come to this dojo…?"
+msgstr "…Taiga. Şey, bunu söylemesi gerçekten zor. Ama bu kadar nadirse, bu dojoya pek fazla kişi gelmeyecek demek olmuyor mu…?"
+
+#. ses: sav1524_dtg_0250  (dtg)
+#: セイバールート十五日目-24.ks:184
+msgctxt "page1.29"
+msgid "Oh."
+msgstr "Ah."
+
+#. ses: sav1524_dtg_0260  (dtg)
+#: セイバールート十五日目-24.ks:192
+msgctxt "page1.30"
+msgid "I-It’s probably all right."
+msgstr "S-Sorun yoktur herhalde."
+
+#. ses: sav1524_dtg_0270  (dtg)
+#: セイバールート十五日目-24.ks:194
+msgctxt "page1.31"
+msgid "The skip function and the Tiger Stamps are intended just for this."
+msgstr "Atlama özelliği ve Tiger Damgaları tam da bunun için var."
+
+#. ses: sav1524_dtg_0280  (dtg)
+#: セイバールート十五日目-24.ks:197
+msgctxt "page1.32"
+msgid "Everyone will probably desperately play in strange ways to get to this dojo."
+msgstr "Herkes bu dojoya ulaşabilmek için muhtemelen çaresizce tuhaf şekillerde oynayacaktır."
+
+#. ses: sav1524_dir_0130  (dir)
+#: セイバールート十五日目-24.ks:202
+msgctxt "page1.33"
+msgid "…Yeah. By that point, everyone will hate this bad end with its weird conditions."
+msgstr "…Evet. O noktada herkes tuhaf şartları yüzünden bu kötü sondan nefret edecek."
+
+#. ses: sav1524_dir_0140  (dir)
+#: セイバールート十五日目-24.ks:205
+msgctxt "page1.34"
+msgid "So in other words, your dojo that tries to make everyone happy is actually something that troubles players trying to fully complete the game."
+msgstr "Yani başka bir deyişle, herkesi mutlu etmeye çalışan dojon aslında oyunu yüzde yüz bitirmeye çalışan oyunculara dert açan bir şeye dönüşüyor."
+
+#. ses: sav1524_dtg_0290  (dtg)
+#: セイバールート十五日目-24.ks:218
+msgctxt "page1.35"
+msgid "I-Identity crisis!"
+msgstr "K-Kimlik krizi!"
+
+#. ses: sav1524_dir_0150  (dir)
+#: セイバールート十五日目-24.ks:234
+msgctxt "page1.36"
+msgid "…!? Man, explosion endings are the worst…!"
+msgstr "…!? Of ya, patlamalı sonlar en kötüsü…!"
+

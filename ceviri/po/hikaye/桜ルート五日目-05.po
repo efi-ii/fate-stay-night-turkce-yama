@@ -1,0 +1,907 @@
+# Fate/stay night Realta Nua - 桜ルート五日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート五日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート五日目-05.ks:13
+msgctxt "page0.0"
+msgid "School’s over, and the commotion is dying down."
+msgstr "Okul bitti ve kargaşa yatışıyor."
+
+#: 桜ルート五日目-05.ks:14
+msgctxt "page0.1"
+msgid "The students scatter to go to their clubs or head home."
+msgstr "Öğrenciler kulüplerine gitmek ya da eve dönmek için dağılıyor."
+
+#. ses: sak0505_shi_0000  (Shirou)
+#: 桜ルート五日目-05.ks:18
+msgctxt "page1.0"
+msgid "“…All right. I have to go home and get ready.”"
+msgstr "“…Tamam. Eve gidip hazırlanmalıyım.”"
+
+#: 桜ルート五日目-05.ks:20
+msgctxt "page1.1"
+msgid "Even if Sakura is going to stay over, I need to mentally prepare myself."
+msgstr "Sakura kalacak olsa bile kendimi zihinsel olarak hazırlamam gerek."
+
+#: 桜ルート五日目-05.ks:21
+msgctxt "page1.2"
+msgid "I should go buy groceries and wait for her to come after her club activities."
+msgstr "Market alışverişi yapıp kulüp faaliyetlerinden sonra gelmesini beklemeliyim."
+
+#. ses: sak0505_shi_0010  (Shirou)
+#: 桜ルート五日目-05.ks:32
+msgctxt "page2.0"
+msgid "“[line3]Well. What should we have for dinner tonight?”"
+msgstr "“[line3]Eee. Bu akşam yemekte ne yesek?”"
+
+#: 桜ルート五日目-05.ks:34
+msgctxt "page2.1"
+msgid "I stand in front of the supermarket and think."
+msgstr "Marketin önünde durup düşünüyorum."
+
+#: 桜ルート五日目-05.ks:35
+msgctxt "page2.2"
+msgid "Having Sakura stay over means convincing Fuji-nee."
+msgstr "Sakura'nın kalması, Fuji-nee'yi ikna etmek demek."
+
+#: 桜ルート五日目-05.ks:36
+msgctxt "page2.3"
+msgid "Then dinner should be something that they’ll both enjoy[line4]"
+msgstr "O halde akşam yemeği ikisinin de hoşuna gidecek bir şey olmalı[line4]"
+
+#. ses: sak0505_shi_0020  (Shirou)
+#: 桜ルート五日目-05.ks:40
+msgctxt "page3.0"
+msgid "“…I already made a huge dinner yesterday. I’m not going to be working for a while and there’s one more person to feed, so I shouldn’t be spending money…”"
+msgstr "“…Dün zaten kocaman bir akşam yemeği yaptım. Bir süre çalışmayacağım ve bir kişi daha doyurmam gerekiyor, para harcamamalıyım…”"
+
+#: 桜ルート五日目-05.ks:43
+msgctxt "page4.0"
+msgid "But this month is an exception."
+msgstr "Ama bu ay bir istisna."
+
+#: 桜ルート五日目-05.ks:44
+msgctxt "page4.1"
+msgid "I have my savings, and I can’t be distracted by money during the Holy Grail War."
+msgstr "Birikimim var ve Kutsal Kase Savaşı sırasında paraya takılıp dikkatim dağılmamalı."
+
+#: 桜ルート五日目-05.ks:45
+msgctxt "page4.2"
+msgid "And I should be repaying Sakura every chance I get."
+msgstr "Ayrıca Sakura'ya her fırsatta borcumu ödemeliyim."
+
+#. ses: sak0505_shi_0030  (Shirou)
+#: 桜ルート五日目-05.ks:52
+msgctxt "page5.0"
+msgid "“Phew…”"
+msgstr "“Phew…”"
+
+#: 桜ルート五日目-05.ks:53
+msgctxt "page5.1"
+msgid "I leave the supermarket with bags full of food."
+msgstr "Yiyecek dolu poşetlerle marketten çıkıyorum."
+
+#: 桜ルート五日目-05.ks:54
+msgctxt "page5.2"
+msgid "I think I bought too much, but it’s all good."
+msgstr "Sanırım fazla aldım ama sorun değil."
+
+#: 桜ルート五日目-05.ks:55
+msgctxt "page5.3"
+msgid "I got some fresh codfish, so maybe I should make stew tonight."
+msgstr "Taze morina aldım, belki bu akşam güveç yaparım."
+
+#. ses: sak0505_shi_0040  (Shirou)
+#: 桜ルート五日目-05.ks:59
+msgctxt "page6.0"
+msgid "“All right, anti-Fuji-nee measure taken care of[line4]”"
+msgstr "“Tamam, Fuji-nee karşıtı önlem halloldu[line4]”"
+
+#: 桜ルート五日目-05.ks:60
+msgctxt "page6.1"
+msgid "I stop walking."
+msgstr "Yürümeyi bırakıyorum."
+
+#: 桜ルート五日目-05.ks:62
+msgctxt "page6.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート五日目-05.ks:63
+msgctxt "page6.3"
+msgid "Someone’s pulling at my shirt from behind."
+msgstr "Biri arkadan gömleğimi çekiyor."
+
+#. ses: sak0505_shi_0050  (Shirou)
+#: 桜ルート五日目-05.ks:67
+msgctxt "page7.0"
+msgid "“What’s going on…?”"
+msgstr "“Ne oluyor…?”"
+
+#: 桜ルート五日目-05.ks:68
+msgctxt "page7.1"
+msgid "Still wondering, I turn around."
+msgstr "Hâlâ merak ederek arkamı dönüyorum."
+
+#: 桜ルート五日目-05.ks:73
+msgctxt "page7.2"
+msgid "There…"
+msgstr "Orada…"
+
+#: 桜ルート五日目-05.ks:74
+msgctxt "page7.3"
+msgid "…Stands a young girl with silver hair."
+msgstr "…Gümüş saçlı genç bir kız duruyor."
+
+#. ses: sak0505_shi_0060  (Shirou)
+#: 桜ルート五日目-05.ks:78
+msgctxt "page8.0"
+msgid "“W-What[line4]!?”"
+msgstr "“N-Ne[line4]!?”"
+
+#: 桜ルート五日目-05.ks:88
+msgctxt "page8.1"
+msgid "I quickly jump back."
+msgstr "Hemen geri sıçrıyorum."
+
+#: 桜ルート五日目-05.ks:89
+msgctxt "page8.2"
+msgid "I tense myself to act, but the girl just stands there and smiles."
+msgstr "Harekete geçmek için kendimi gerginleştiriyorum ama kız orada durup gülümsüyor."
+
+#: 桜ルート五日目-05.ks:92
+msgctxt "page9.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート五日目-05.ks:93
+msgctxt "page9.1"
+msgid "I don’t feel any murderous intent or hostility from her."
+msgstr "Ondan hiçbir öldürme niyeti ya da düşmanlık hissetmiyorum."
+
+#. ses: sak0505_iri_0000  (Illya)
+#: 桜ルート五日目-05.ks:97
+msgctxt "page9.2"
+msgid "“I’m glad you’re alive, Onii-chan.”"
+msgstr "“Hayatta olduğuna sevindim, Onii-chan.”"
+
+#: 桜ルート五日目-05.ks:99
+msgctxt "page9.3"
+msgid "She looks at me with a big smile."
+msgstr "Geniş bir gülümsemeyle bana bakıyor."
+
+#. ses: sak0505_shi_0070  (Shirou)
+#: 桜ルート五日目-05.ks:103
+msgctxt "page10.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート五日目-05.ks:105
+msgctxt "page10.1"
+msgid "…I’m sure of it. This girl is Berserker’s Master."
+msgstr "…Eminim. Bu kız Berserker'ın Efendisi."
+
+#: 桜ルート五日目-05.ks:106
+msgctxt "page10.2"
+msgid "She controls the monster who nearly killed me."
+msgstr "Beni neredeyse öldüren canavarı kontrol ediyor."
+
+#: 桜ルート五日目-05.ks:107
+msgctxt "page10.3"
+msgid "The girl of the family of magi who started this war, the family which my father betrayed."
+msgstr "Bu savaşı başlatan büyücü ailenin, babamın ihanet ettiği ailenin kızı."
+
+#: 桜ルート五日目-05.ks:108
+msgctxt "page10.4"
+msgid "Why is she here in the shopping district during daytime?"
+msgstr "Gündüz vakti neden buradaki alışveriş bölgesinde?"
+
+#: 桜ルート五日目-05.ks:112
+msgctxt "page11.0"
+msgid "She doesn’t feel like a stranger at all… it must be because the priest’s story was so vivid."
+msgstr "Hiç yabancı gibi hissettirmiyor… muhtemelen rahibin hikayesi çok canlı olduğu için."
+
+#: 桜ルート五日目-05.ks:113
+msgctxt "page11.1"
+msgid "That’s why…"
+msgstr "İşte bu yüzden…"
+
+#. ses: sak0505_shi_0080  (Shirou)
+#: 桜ルート五日目-05.ks:116
+msgctxt "page11.2"
+msgid "“[line4]Illya…?”"
+msgstr "“[line4]Illya…?”"
+
+#. ses: sak0505_iri_0010  (Illya)
+#: 桜ルート五日目-05.ks:122
+msgctxt "page11.3"
+msgid "“[line4]Huh?”"
+msgstr "“[line4]Ha?”"
+
+#: 桜ルート五日目-05.ks:124
+msgctxt "page11.4"
+msgid "…I blurt out her name without knowing what it means."
+msgstr "…Ne anlama geldiğini bilmeden adını ağzımdan kaçırıyorum."
+
+#. ses: sak0505_shi_0090  (Shirou)
+#: 桜ルート五日目-05.ks:129
+msgctxt "page12.0"
+msgid "“Oh[line3]sorry, that’s wrong…!"
+msgstr "“Ah[line3]özür dilerim, yanlış oldu…!"
+
+#. ses: sak0505_shi_0100  (Shirou)
+#: 桜ルート五日目-05.ks:131
+msgctxt "page12.1"
+msgid "Illya[line3]yeah, it’s Illyasviel…!"
+msgstr "Illya[line3]evet, Illyasviel…!"
+
+#. ses: sak0505_shi_0110  (Shirou)
+#: 桜ルート五日目-05.ks:133
+msgctxt "page12.2"
+msgid "I-I’m sorry for getting it wrong…!”"
+msgstr "Y-yanlış söylediğim için özür dilerim…!”"
+
+#: 桜ルート五日目-05.ks:137
+msgctxt "page13.0"
+msgid "I quickly apologize."
+msgstr "Hemen özür diliyorum."
+
+#: 桜ルート五日目-05.ks:138
+msgctxt "page13.1"
+msgid "It doesn’t matter if she’s Berserker’s Master or the daughter of the Einzbern family."
+msgstr "Berserker'ın Efendisi ya da Einzbern ailesinin kızı olması fark etmez."
+
+#: 桜ルート五日目-05.ks:139
+msgctxt "page13.2"
+msgid "It’s just that…"
+msgstr "Sadece…"
+
+#: 桜ルート五日目-05.ks:140
+msgctxt "page13.3"
+msgid "I can’t leave her alone when her face looks so sad."
+msgstr "Yüzü bu kadar üzgünken onu yalnız bırakamam."
+
+#. ses: sak0505_iri_0020  (Illya)
+#: 桜ルート五日目-05.ks:145
+msgctxt "page14.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート五日目-05.ks:147
+msgctxt "page14.1"
+msgid "She’s glaring at me, probably because I shortened her name."
+msgstr "Bana dik dik bakıyor, muhtemelen adını kısalttığım için."
+
+#. ses: sak0505_shi_0120  (Shirou)
+#: 桜ルート五日目-05.ks:150
+msgctxt "page14.2"
+msgid "“Oh[line3]I didn’t mean to make you mad. I just blurted it out.”"
+msgstr "“Ah[line3]seni kızdırmak istememiştim. Sadece ağzımdan kaçtı.”"
+
+#. ses: sak0505_iri_0030  (Illya)
+#: 桜ルート五日目-05.ks:156
+msgctxt "page15.0"
+msgid "“……Tell me your name.”"
+msgstr "“……Adını söyle bana.”"
+
+#. ses: sak0505_shi_0130  (Shirou)
+#: 桜ルート五日目-05.ks:158
+msgctxt "page15.1"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: sak0505_iri_0040  (Illya)
+#: 桜ルート五日目-05.ks:161
+msgctxt "page15.2"
+msgid "“Tell me your name, Onii-chan. It’s unfair that I don’t know your name.”"
+msgstr "“Adını söyle bana, Onii-chan. Senin adını bilmemem haksızlık.”"
+
+#: 桜ルート五日目-05.ks:162
+msgctxt "page15.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-05.ks:163
+msgctxt "page15.4"
+msgid "Oh, she’s right."
+msgstr "Ah, haklı."
+
+#: 桜ルート五日目-05.ks:164
+msgctxt "page15.5"
+msgid "Illyasviel told me her name, but I haven’t told her mine yet."
+msgstr "Illyasviel bana adını söyledi ama ben henüz ona benimkini söylemedim."
+
+#. ses: sak0505_shi_0140  (Shirou)
+#: 桜ルート五日目-05.ks:168
+msgctxt "page16.0"
+msgid "“I’m Shirou. Emiya Shirou.”"
+msgstr "“Ben Shirou. Emiya Shirou.”"
+
+#. ses: sak0505_iri_0050  (Illya)
+#: 桜ルート五日目-05.ks:171
+msgctxt "page16.1"
+msgid "“Emiyashiro? That’s a strange name, Onii-chan.”"
+msgstr "“Emiyashiro mu? Tuhaf bir ad, Onii-chan.”"
+
+#. ses: sak0505_shi_0150  (Shirou)
+#: 桜ルート五日目-05.ks:173
+msgctxt "page16.2"
+msgid "“No. Emiya is my last name, and Shirou is my first name. If it’s hard to say it, just call me Shirou.”"
+msgstr "“Hayır. Emiya soyadım, Shirou adım. Söylemesi zorsa bana Shirou de yeter.”"
+
+#: 桜ルート五日目-05.ks:174
+msgctxt "page16.3"
+msgid "I correct her pronunciation."
+msgstr "Telaffuzunu düzeltiyorum."
+
+#: 桜ルート五日目-05.ks:182
+msgctxt "page17.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-05.ks:183
+msgctxt "page17.1"
+msgid "I point right at her nose, and she stands there in surprise."
+msgstr "Parmağımı tam burnuna doğrultuyorum ve şaşkınlıkla öylece duruyor."
+
+#: 桜ルート五日目-05.ks:186
+msgctxt "page18.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート五日目-05.ks:187
+msgctxt "page18.1"
+msgid "Even though I regret it, it’s too late."
+msgstr "Pişman olsam da artık çok geç."
+
+#: 桜ルート五日目-05.ks:188
+msgctxt "page18.2"
+msgid "Looking like she’s about to cry…"
+msgstr "Ağlayacak gibi bakarak…"
+
+#. ses: sak0505_iri_0060  (Illya)
+#: 桜ルート五日目-05.ks:191
+msgctxt "page18.3"
+msgid "“…Shirou, Shirou, huh? Yeah, I like the name."
+msgstr "“…Shirou, Shirou, ha? Evet, adı sevdim."
+
+#. ses: sak0505_iri_0070  (Illya)
+#: 桜ルート五日目-05.ks:193
+msgctxt "page18.4"
+msgid "It’s simple, but it sounds pretty. It suits you, Shirou."
+msgstr "Basit ama güzel duyuluyor. Sana yakışıyor, Shirou."
+
+#. ses: sak0505_iri_0080  (Illya)
+#: 桜ルート五日目-05.ks:195
+msgctxt "page18.5"
+msgid "I’ll forgive you for what you just did!”"
+msgstr "Az önce yaptığın şey için seni affediyorum!”"
+
+#: 桜ルート五日目-05.ks:201
+msgctxt "page18.6"
+msgid "…She embraces my arm."
+msgstr "…Koluma sarılıyor."
+
+#. ses: sak0505_shi_0160  (Shirou)
+#: 桜ルート五日目-05.ks:205
+msgctxt "page19.0"
+msgid "“What[line4]!? H-H-Hold on, Illyasviel! What are you doing…!?”"
+msgstr "“Ne[line4]!? B-B-Bir dakika, Illyasviel! Ne yapıyorsun…!?”"
+
+#. ses: sak0505_iri_0090  (Illya)
+#: 桜ルート五日目-05.ks:208
+msgctxt "page19.1"
+msgid "“No, you can call me Illya, Shirou! I’m calling you Shirou, so this is fair!”"
+msgstr "“Hayır, bana Illya diyebilirsin, Shirou! Ben sana Shirou diyorum, bu yüzden adil olur!”"
+
+#. ses: sak0505_shi_0170  (Shirou)
+#: 桜ルート五日目-05.ks:212
+msgctxt "page20.0"
+msgid "“Wha[line3]well, that’s easier to say, but hold on!!!”"
+msgstr "“Ne[line3]şey, söylemesi daha kolay ama bir dakika dur!!!”"
+
+#: 桜ルート五日目-05.ks:217
+msgctxt "page20.1"
+msgid "I shake my arm, but Illya only screams happily and enjoys it."
+msgstr "Kolumu sallıyorum ama Illya sadece mutlu bir çığlık atıp eğleniyor."
+
+#. ses: sak0505_shi_0180  (Shirou)
+#: 桜ルート五日目-05.ks:221
+msgctxt "page21.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート五日目-05.ks:222
+msgctxt "page21.1"
+msgid "This is bad. The neighbors might spread bad rumors about me if I keep this up."
+msgstr "Bu kötü. Böyle devam edersem komşular hakkımda kötü dedikodu yayabilir."
+
+#. ses: sak0505_shi_0190  (Shirou)
+#: 桜ルート五日目-05.ks:226
+msgctxt "page22.0"
+msgid "“Damn, what do you want…!? Do you want to fight me right now…!?”"
+msgstr "“Kahretsin, ne istiyorsun…!? Hemen şimdi benimle dövüşmek mi istiyorsun…!?”"
+
+#: 桜ルート五日目-05.ks:232
+msgctxt "page22.1"
+msgid "I pull her off by force."
+msgstr "Onu zorla çekip kolumdan ayırıyorum."
+
+#: 桜ルート五日目-05.ks:234
+msgctxt "page22.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-05.ks:235
+msgctxt "page22.3"
+msgid "…Oh."
+msgstr "…Ah."
+
+#: 桜ルート五日目-05.ks:236
+msgctxt "page22.4"
+msgid "Illya looks unhappy."
+msgstr "Illya mutsuz görünüyor."
+
+#. ses: sak0505_shi_0200  (Shirou)
+#: 桜ルート五日目-05.ks:240
+msgctxt "page23.0"
+msgid "“W-What? Making a face like that won’t do you any good. I don’t know what your intentions are, but I’m a Master. You can’t defeat me that easily[line4]”"
+msgstr "“N-Ne? Öyle bir surat yapmak sana bir fayda sağlamaz. Niyetin ne bilmiyorum ama ben bir Efendiyim. Beni o kadar kolay yenemezsin[line4]”"
+
+#: 桜ルート五日目-05.ks:243
+msgctxt "page23.1"
+msgid "Groceries in hand, I glare at her."
+msgstr "Elimde poşetlerle ona dik dik bakıyorum."
+
+#: 桜ルート五日目-05.ks:245
+msgctxt "page23.2"
+msgid "…But she only looks back at me in wonder."
+msgstr "…Ama o sadece merakla bana bakıyor."
+
+#. ses: sak0505_shi_0210  (Shirou)
+#: 桜ルート五日目-05.ks:249
+msgctxt "page24.0"
+msgid "“……Um, Illya?”"
+msgstr "“……Şey, Illya?”"
+
+#. ses: sak0505_iri_0100  (Illya)
+#: 桜ルート五日目-05.ks:252
+msgctxt "page24.1"
+msgid "“Yeah!? What, Shirou!?”"
+msgstr "“Evet!? Ne var, Shirou!?”"
+
+#. ses: sak0505_shi_0220  (Shirou)
+#: 桜ルート五日目-05.ks:254
+msgctxt "page24.2"
+msgid "“[line8]Ugh.”"
+msgstr "“[line8]Ugh.”"
+
+#: 桜ルート五日目-05.ks:257
+msgctxt "page25.0"
+msgid "She isn’t like before."
+msgstr "Eskisi gibi değil."
+
+#: 桜ルート五日目-05.ks:258
+msgctxt "page25.1"
+msgid "…Well, she was laughing back then too, but her smile is different now. Could it really be[line4]?"
+msgstr "…Şey, o zaman da gülüyordu ama gülümsemesi şimdi farklı. Gerçekten mümkün olabilir mi[line4]?"
+
+#. ses: sak0505_shi_0230  (Shirou)
+#: 桜ルート五日目-05.ks:260
+msgctxt "page25.2"
+msgid "“…Illya. You didn’t come here to fight…?”"
+msgstr "“…Illya. Buraya dövüşmeye gelmedin mi…?”"
+
+#: 桜ルート五日目-05.ks:263
+msgctxt "page25.3"
+msgid "I ask timidly."
+msgstr "Çekingenle soruyorum."
+
+#. ses: sak0505_iri_0110  (Illya)
+#: 桜ルート五日目-05.ks:269
+msgctxt "page26.0"
+msgid "“What? Do you want to be killed?”"
+msgstr "“Ne? Öldürülmek mi istiyorsun?”"
+
+#. ses: sak0505_shi_0240  (Shirou)
+#: 桜ルート五日目-05.ks:271
+msgctxt "page26.1"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート五日目-05.ks:272
+msgctxt "page26.2"
+msgid "Her gaze sends a chill down my spine."
+msgstr "Bakışı omurgamdan aşağı bir ürperti yolluyor."
+
+#: 桜ルート五日目-05.ks:273
+msgctxt "page26.3"
+msgid "No matter how young this girl may be, she is the strongest Master."
+msgstr "Bu kız ne kadar genç olursa olsun en güçlü Efendi."
+
+#: 桜ルート五日目-05.ks:274
+msgctxt "page26.4"
+msgid "She laughs innocently, but she can also become a ruthless Master."
+msgstr "Masumca gülüyor ama acımasız bir Efendiye de dönüşebilir."
+
+#. ses: sak0505_iri_0120  (Illya)
+#: 桜ルート五日目-05.ks:279
+msgctxt "page27.0"
+msgid "“…Hmm. I don’t get it, but I don’t mind you saying so, nor do I mind going ahead with my plans. Do you want to die along with Saber?”"
+msgstr "“…Hmm. Anlamıyorum ama böyle söylemene aldırmıyorum, planlarımla devam etmeye de aldırmıyorum. Saber'la birlikte ölmek ister misin?”"
+
+#. ses: sak0505_shi_0250  (Shirou)
+#: 桜ルート五日目-05.ks:281
+msgctxt "page27.1"
+msgid "“…Don’t kid around. No way! I don’t want to die, and I don’t want to fight you here.”"
+msgstr "“…Şaka yapma. Asla! Ölmek istemiyorum ve seninle burada dövüşmek de istemiyorum.”"
+
+#. ses: sak0505_iri_0130  (Illya)
+#: 桜ルート五日目-05.ks:286
+msgctxt "page28.0"
+msgid "“Right? Masters can’t fight during daytime. You don’t have Saber with you, and I don’t have Berserker with me.”"
+msgstr "“Değil mi? Efendiler gündüz dövüşemez. Saber yanında değil, benim de Berserker'ım yanımda değil.”"
+
+#. ses: sak0505_shi_0260  (Shirou)
+#: 桜ルート五日目-05.ks:290
+msgctxt "page29.0"
+msgid "“…You’re right. Then why did you come here? Did we meet up by chance?”"
+msgstr "“…Haklısın. O halde neden geldin? Tesadüfen mi karşılaştık?”"
+
+#. ses: sak0505_iri_0140  (Illya)
+#: 桜ルート五日目-05.ks:293
+msgctxt "page29.1"
+msgid "“It’s not chance. I snuck out past Sella and specially came to see you. You better feel honored.”"
+msgstr "“Tesadüf değil. Sella'nın yanından sıvışıp özellikle seni görmeye geldim. Bununla onur duymalısın.”"
+
+#: 桜ルート五日目-05.ks:296
+msgctxt "page29.2"
+msgid "She puffs up with pride."
+msgstr "Gururla göğsünü şişiriyor."
+
+#: 桜ルート五日目-05.ks:305
+msgctxt "page30.0"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート五日目-05.ks:306
+msgctxt "page30.1"
+msgid "I feel dizzy."
+msgstr "Başım dönüyor."
+
+#: 桜ルート五日目-05.ks:307
+msgctxt "page30.2"
+msgid "Every time I think she turns into a cruel Master, she returns to being the innocent girl."
+msgstr "Acımasız bir Efendiye dönüştüğünü her düşündüğümde yine masum kıza dönüyor."
+
+#: 桜ルート五日目-05.ks:308
+msgctxt "page30.3"
+msgid "I can’t tell which is the real her."
+msgstr "Hangisinin gerçek o olduğunu söyleyemiyorum."
+
+#. ses: sak0505_shi_0270  (Shirou)
+#: 桜ルート五日目-05.ks:312
+msgctxt "page31.0"
+msgid "“…All right. So you came to see me."
+msgstr "“…Pekâlâ. Yani beni görmeye geldin."
+
+#. ses: sak0505_shi_0280  (Shirou)
+#: 桜ルート五日目-05.ks:314
+msgctxt "page31.1"
+msgid "But you have no intention of fighting me. Am I correct?”"
+msgstr "Ama benimle dövüşmeye niyetin yok. Doğru mu?”"
+
+#. ses: sak0505_iri_0150  (Illya)
+#: 桜ルート五日目-05.ks:317
+msgctxt "page31.2"
+msgid "“Yup. I came to talk to you. I’ve waited all this time, so I can, right?”"
+msgstr "“Evet. Seninle konuşmaya geldim. Bunca zamandır bekledim, o halde konuşabilirim, değil mi?”"
+
+#: 桜ルート五日目-05.ks:318
+msgctxt "page31.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-05.ks:319
+msgctxt "page31.4"
+msgid "I don’t know what she means by “all this time”, but it seems Illya just came to talk with me."
+msgstr "“Bunca zaman” ile ne demek istediğini bilmiyorum ama Illya sadece benimle konuşmaya gelmiş gibi."
+
+#. ses: sak0505_iri_0160  (Illya)
+#: 桜ルート五日目-05.ks:324
+msgctxt "page32.0"
+msgid "“Or do you not want to talk with me? …I’ll go home if you don’t want to. I really don’t want to go home, but you’ll hate me if I make you do something you don’t want.”"
+msgstr "“Yoksa benimle konuşmak istemiyor musun? …İstemiyorsan eve giderim. Eve gitmek hiç istemiyorum ama istemediğin bir şeyi yaptırırsam benden nefret edersin.”"
+
+#: 桜ルート五日目-05.ks:325
+msgctxt "page32.1"
+msgid "Illya looks me straight in the eye."
+msgstr "Illya doğrudan gözlerimin içine bakıyor."
+
+#. ses: sak0505_shi_0290  (Shirou)
+#: 桜ルート五日目-05.ks:329
+msgctxt "page33.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート五日目-05.ks:330
+msgctxt "page33.1"
+msgid "…As a Master, it’s dangerous to spend any time with Illya. If Saber were here, I bet she wouldn’t hesitate to make herself heard."
+msgstr "…Bir Efendi olarak Illya'yla zaman geçirmek tehlikeli. Saber burada olsaydı, eminim sesini duyurmaktan çekinmezdi."
+
+#: 桜ルート五日目-05.ks:334
+msgctxt "page34.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-05.ks:335
+msgctxt "page34.1"
+msgid "…But I can’t leave her alone when she looks like that."
+msgstr "…Ama öyle bakarken onu yalnız bırakamam."
+
+#: 桜ルート五日目-05.ks:336
+msgctxt "page34.2"
+msgid "I know it’s reckless, thoughtless, and rash, but…"
+msgstr "Pervasız, düşüncesiz ve acelecilik olduğunu biliyorum ama…"
+
+#. ses: sak0505_shi_0300  (Shirou)
+#: 桜ルート五日目-05.ks:340
+msgctxt "page35.0"
+msgid "“I don’t mind talking with you. To be honest, I wanted to talk with you.”"
+msgstr "“Seninle konuşmaya aldırmam. Dürüst olmak gerekirse seninle konuşmak istiyordum.”"
+
+#. ses: sak0505_iri_0170  (Illya)
+#: 桜ルート五日目-05.ks:345
+msgctxt "page36.0"
+msgid "“All right! Then let’s go over that way! I found a small park over there earlier[line4]!”"
+msgstr "“Tamam! O zaman şuraya gidelim! Az önce orada küçük bir park buldum[line4]!”"
+
+#: 桜ルート五日目-05.ks:347
+msgctxt "page36.1"
+msgid "Illya starts running."
+msgstr "Illya koşmaya başlıyor."
+
+#. ses: sak0505_iri_0180  (Illya)
+#: 桜ルート五日目-05.ks:356
+msgctxt "page37.0"
+msgid "“Come on, come on! I’ll leave you behind if you don’t hurry!”"
+msgstr "“Hadi, hadi! Acele etmezsen seni geride bırakırım!”"
+
+#: 桜ルート五日目-05.ks:359
+msgctxt "page37.1"
+msgid "She twirls about as she runs."
+msgstr "Koşarken etrafında dönüp duruyor."
+
+#. ses: sak0505_shi_0310  (Shirou)
+#: 桜ルート五日目-05.ks:378
+msgctxt "page38.0"
+msgid "“[line4]Well, I guess it can’t be helped.”"
+msgstr "“[line4]Neyse, elde değil.”"
+
+#: 桜ルート五日目-05.ks:380
+msgctxt "page38.1"
+msgid "I accept this turn of events and follow after Illya."
+msgstr "Bu gidişatı kabul edip Illya'nın peşinden gidiyorum."
+
+#: 桜ルート五日目-05.ks:381
+msgctxt "page38.2"
+msgid "She called me Shirou."
+msgstr "Bana Shirou dedi."
+
+#: 桜ルート五日目-05.ks:382
+msgctxt "page38.3"
+msgid "So I should treat her as a normal girl, and not a Master."
+msgstr "O yüzden ona Efendi olarak değil, sıradan bir kız olarak davranmalıyım."
+
+#: 桜ルート五日目-05.ks:390
+msgctxt "page39.0"
+msgid "There is no one in the park."
+msgstr "Parkta kimse yok."
+
+#: 桜ルート五日目-05.ks:391
+msgctxt "page39.1"
+msgid "Nobody is playing in the sand pit or on the swings."
+msgstr "Kum havuzunda ya da salıncaklarda kimse oynamıyor."
+
+#: 桜ルート五日目-05.ks:392
+msgctxt "page39.2"
+msgid "It feels desolate, but I sit down on a bench with Illya."
+msgstr "Issız hissettiriyor ama Illya'yla bir banka oturuyorum."
+
+#: 桜ルート五日目-05.ks:395
+msgctxt "page40.0"
+msgid "…This must look weird to other people."
+msgstr "…Bu diğer insanlara garip görünüyor olmalı."
+
+#: 桜ルート五日目-05.ks:396
+msgctxt "page40.1"
+msgid "Illya’s a foreigner, so we don’t look like siblings, and our ages are too far apart to be friends."
+msgstr "Illya yabancı olduğu için kardeş gibi görünmüyoruz, yaşlarımız da arkadaş olamayacak kadar farklı."
+
+#. ses: sak0505_shi_0320  (Shirou)
+#: 桜ルート五日目-05.ks:400
+msgctxt "page41.0"
+msgid "“…So. What do you want to talk about, Illya? You came to me, so do you have something you want to ask me?”"
+msgstr "“…Eee. Ne hakkında konuşmak istiyorsun, Illya? Bana geldin, bana sormak istediğin bir şey mi var?”"
+
+#. ses: sak0505_iri_0190  (Illya)
+#: 桜ルート五日目-05.ks:405
+msgctxt "page42.0"
+msgid "“Why? I have nothing I want to ask you.”"
+msgstr "“Neden? Sana sormak istediğim bir şey yok.”"
+
+#: 桜ルート五日目-05.ks:406
+msgctxt "page42.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート五日目-05.ks:407
+msgctxt "page42.2"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 桜ルート五日目-05.ks:408
+msgctxt "page42.3"
+msgid "How should I react to this incomprehensible girl?"
+msgstr "Bu anlaşılmaz kıza nasıl tepki vermeliyim?"
+
+#. ses: sak0505_shi_0330  (Shirou)
+#: 桜ルート五日目-05.ks:412
+msgctxt "page43.0"
+msgid "“…Illya. You’re the one who wanted to talk."
+msgstr "“…Illya. Konuşmak isteyen sendin."
+
+#. ses: sak0505_shi_0340  (Shirou)
+#: 桜ルート五日目-05.ks:414
+msgctxt "page43.1"
+msgid "So why do you say you have no business with me? You wouldn’t have come if you had no business with me, right?”"
+msgstr "Peki neden benimle işin olmadığını söylüyorsun? Benimle işin olmasaydı gelmezdin, değil mi?”"
+
+#. ses: sak0505_iri_0200  (Illya)
+#: 桜ルート五日目-05.ks:417
+msgctxt "page43.2"
+msgid "“O-Oh, really? We can’t talk if we don’t have business?”"
+msgstr "“A-Ah, öyle mi? İşimiz yoksa konuşamaz mıyız?”"
+
+#. ses: sak0505_shi_0350  (Shirou)
+#: 桜ルート五日目-05.ks:421
+msgctxt "page44.0"
+msgid "“Uhh… that’s not what I meant. Sorry, I put it in the wrong way. We can still talk. Actually, I guess it’s better to talk without purpose."
+msgstr "“Şey… Onu kastetmedim. Üzgünüm, yanlış ifade ettim. Yine de konuşabiliriz. Aslında amaçsız konuşmak daha iyi olabilir."
+
+#. ses: sak0505_shi_0360  (Shirou)
+#: 桜ルート五日目-05.ks:423
+msgctxt "page44.1"
+msgid "…But, man. I don’t know you really well, so I don’t know what I should talk about. I don’t know what you like, or anything. You don’t want me asking you about something you’d rather not talk about, right?”"
+msgstr "…Ama ya, seni gerçekten iyi tanımıyorum, ne hakkında konuşmam gerektiğini bilmiyorum. Neyi sevdiğini falan bilmiyorum. Konuşmak istemeyeceğin bir şeyi sormamı istemezsin, değil mi?”"
+
+#. ses: sak0505_iri_0210  (Illya)
+#: 桜ルート五日目-05.ks:428
+msgctxt "page45.0"
+msgid "“Y-You’re right… but what should I ask? Will you promise me you won’t get mad, whatever I ask you?”"
+msgstr "“H-Haklısın… ama ne sormalıyım? Ne sorarsam sorayım kızmayacağına söz veriyor musun?”"
+
+#. ses: sak0505_shi_0370  (Shirou)
+#: 桜ルート五日目-05.ks:431
+msgctxt "page45.1"
+msgid "“I’ll try. I’m your Onii-chan, so I’ll try to act mature.”"
+msgstr "“Deneyeceğim. Ben senin Onii-chan'ınım, olgun davranmaya çalışacağım.”"
+
+#. ses: sak0505_iri_0220  (Illya)
+#: 桜ルート五日目-05.ks:434
+msgctxt "page45.2"
+msgid "“I see. Then Shirou, do you like me?”"
+msgstr "“Anlıyorum. O zaman Shirou, beni seviyor musun?”"
+
+#. ses: sak0505_shi_0380  (Shirou)
+#: 桜ルート五日目-05.ks:439
+msgctxt "page46.0"
+msgid "“WHA[line4]!?”"
+msgstr "“NE[line4]!?”"
+
+#: 桜ルート五日目-05.ks:440
+msgctxt "page46.1"
+msgid "W-W-W-W-W-What the hell is she asking!?"
+msgstr "N-N-N-N-Ne sorduğunu sanıyor bu!?"
+
+#. ses: sak0505_iri_0230  (Illya)
+#: 桜ルート五日目-05.ks:445
+msgctxt "page47.0"
+msgid "“Oh, you’re a liar! You said you won’t get mad, but you’re mad!”"
+msgstr "“Ah, yalancı! Kızmayacağını söylemiştin ama kızdın!”"
+
+#. ses: sak0505_shi_0390  (Shirou)
+#: 桜ルート五日目-05.ks:447
+msgctxt "page47.1"
+msgid "“Hey, anyone would be shocked by that question! Y-You shouldn’t be asking that question when you’ve already attacked me!”"
+msgstr "“Hey, bu soruya herkes şok olur! B-Bana zaten saldırmışken bu soruyu sormamalısın!”"
+
+#. ses: sak0505_iri_0240  (Illya)
+#: 桜ルート五日目-05.ks:452
+msgctxt "page48.0"
+msgid "“Hey, that was different! It’s because you jumped out even though you’re weak! It’s not my fault!”"
+msgstr "“Hey, o farklıydı! Sen zayıf olduğun halde atıldığın içindi! Benim suçum değil!”"
+
+#. ses: sak0505_shi_0400  (Shirou)
+#: 桜ルート五日目-05.ks:456
+msgctxt "page49.0"
+msgid "“It is your fault! You were ready to kill from the beginning! So why are you talking about me liking you and everything!?”"
+msgstr "“Senin suçun! Baştan beri öldürmeye hazırdın! Peki neden seni sevip sevmediğimden falan bahsediyorsun!?”"
+
+#: 桜ルート五日目-05.ks:463
+msgctxt "page49.1"
+msgid "Illya quivers up and goes quiet."
+msgstr "Illya titreyip susuyor."
+
+#. ses: sak0505_shi_0410  (Shirou)
+#: 桜ルート五日目-05.ks:467
+msgctxt "page50.0"
+msgid "“…Oh.”"
+msgstr "“…Ah.”"
+
+#: 桜ルート五日目-05.ks:468
+msgctxt "page50.1"
+msgid "…Crap."
+msgstr "…Kahretsin."
+
+#: 桜ルート五日目-05.ks:469
+msgctxt "page50.2"
+msgid "I decided that I’d forget about us being Masters, but I guess I didn’t."
+msgstr "Efendi olduğumuzu unutmaya karar vermiştim ama sanırım unutmadım."
+
+#. ses: sak0505_shi_0420  (Shirou)
+#: 桜ルート五日目-05.ks:473
+msgctxt "page51.0"
+msgid "“…Um, Illya?”"
+msgstr "“…Şey, Illya?”"
+
+#. ses: sak0505_iri_0250  (Illya)
+#: 桜ルート五日目-05.ks:476
+msgctxt "page51.1"
+msgid "“……It’s important to me. You’re an idiot, Shirou! If I hadn’t stopped him you’d be dead right now, but you still want to talk big.”"
+msgstr "“……Benim için önemli. Aptalsın, Shirou! Onu durdurmasaydım şimdi ölmüş olurdun ama yine de büyük konuşmak istiyorsun.”"
+
+#: 桜ルート五日目-05.ks:477
+msgctxt "page51.2"
+msgid "Illya looks down, trembling."
+msgstr "Illya titreyerek yere bakıyor."
+
+#. ses: sak0505_shi_0430  (Shirou)
+#: 桜ルート五日目-05.ks:481
+msgctxt "page52.0"
+msgid "“……Man.”"
+msgstr "“……Ya.”"
+
+#: 桜ルート五日目-05.ks:482
+msgctxt "page52.1"
+msgid "I guess I have no choice."
+msgstr "Sanırım başka çare yok."
+
+#: 桜ルート五日目-05.ks:483
+msgctxt "page52.2"
+msgid "I’m the one who started this whole Master conversation, I’m the older one here, and Illya is a girl."
+msgstr "Bu Efendi konuşmasını başlatan benim, buradaki büyük olan benim ve Illya bir kız."
+
+#. ses: sak0505_shi_0440  (Shirou)
+#: 桜ルート五日目-05.ks:487
+msgctxt "page53.0"
+msgid "“[line4]Ahem. Um, Illya…”"
+msgstr "“[line4]Ehem. Şey, Illya…”"
+
+#: 桜ルート五日目-05.ks:489
+msgctxt "page53.1"
+msgid "I prepare myself for what I have to say."
+msgstr "Söylemem gerekene kendimi hazırlıyorum."
+
+#: 桜ルート五日目-05.ks:490
+msgctxt "page53.2"
+msgid "I[line4]"
+msgstr "Ben[line4]"
+

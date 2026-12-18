@@ -1,0 +1,961 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-02.ks:11
+msgctxt "page0.0"
+msgid "There’s only one Chinese restaurant in the shopping district."
+msgstr "Alışveriş mahallesinde tek bir Çin lokantası var."
+
+#: 桜ルート七日目-02.ks:12
+msgctxt "page0.1"
+msgid "Koushuuensaikan: Taizan."
+msgstr "Koushuuensaikan: Taizan."
+
+#: 桜ルート七日目-02.ks:13
+msgctxt "page0.2"
+msgid "It’s an ominous dungeon in the shopping district, with no windows to show you what’s inside. Most first-time customers run away after seeing the place."
+msgstr "Alışveriş mahallesinin içinde, içini gösteren hiçbir penceresi olmayan uğursuz bir zindan gibi. İlk kez gelen müşterilerin çoğu mekânı görünce kaçar."
+
+#: 桜ルート七日目-02.ks:14
+msgctxt "page0.3"
+msgid "The manager, a favorite of the neighborhood association, is a strange little Chinese man nicknamed “small manager.” Batsu-san has a tendency to fill every dish with red pepper."
+msgstr "Mahalle derneğinin gözdesi olan müdür, “küçük müdür” lakaplı tuhaf, ufak tefek bir Çinli. Batsu-san'ın her yemeği kırmızı biberle doldurma eğilimi var."
+
+#: 桜ルート七日目-02.ks:17
+msgctxt "page1.0"
+msgid "In other words, the food’s hot."
+msgstr "Yani yemekler acı."
+
+#: 桜ルート七日目-02.ks:18
+msgctxt "page1.1"
+msgid "Really hot."
+msgstr "Gerçekten acı."
+
+#: 桜ルート七日目-02.ks:19
+msgctxt "page1.2"
+msgid "Imagine being stabbed in the tongue and then having salt rubbed into it, and you’ll be on the right track."
+msgstr "Dilinize bıçak saplandığını ve üzerine tuz sürüldüğünü hayal edin, doğru yoldasınız demektir."
+
+#: 桜ルート七日目-02.ks:22
+msgctxt "page2.0"
+msgid "This restaurant’s infernal seasonings have given me a general distaste for Chinese food."
+msgstr "Bu lokantanın cehennem gibi baharatları bende genel olarak Çin yemeğine karşı bir tiksinti bıraktı."
+
+#: 桜ルート七日目-02.ks:23
+msgctxt "page2.1"
+msgid "It doesn’t help that the manager keeps adding “aru” at the end of every sentence."
+msgstr "Müdürün her cümlenin sonuna “aru” eklemesi de işe yaramıyor."
+
+#: 桜ルート七日目-02.ks:26
+msgctxt "page3.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-02.ks:27
+msgctxt "page3.1"
+msgid "And now I’m entering this terrible dungeon willingly."
+msgstr "Şimdi de bu korkunç zindana kendi isteğimle giriyorum."
+
+#: 桜ルート七日目-02.ks:28
+msgctxt "page3.2"
+msgid "The manager will bring a menu as soon as he sees me."
+msgstr "Müdür beni görür görmez menüyü getirecek."
+
+#: 桜ルート七日目-02.ks:29
+msgctxt "page3.3"
+msgid "That’ll be the end of it."
+msgstr "Bu işin sonu o."
+
+#: 桜ルート七日目-02.ks:30
+msgctxt "page3.4"
+msgid "At the very least, I’ll have to order something that uses sweet vinegar."
+msgstr "En azından tatlı sirke kullanan bir şey sipariş etmeliyim."
+
+#: 桜ルート七日目-02.ks:33
+msgctxt "page4.0"
+msgid "It’ll turn out horrible if I order something like twice cooked pork, and mapo tofu is out of the question. That stuff is dangerous. It’ll melt my tongue. I hear the judge of hell pulls out your tongue, so such awful food could easily come from there. The manager traveled abroad to train his cooking arts, so maybe he trained with the devils."
+msgstr "İki kez pişmiş domuz gibi bir şey sipariş edersem berbat çıkar, mapo tofu ise söz konusu bile olamaz. O şey tehlikeli. Dilimi eritir. Cehennemin hâkimi insanın dilini söker derler, böyle iğrenç bir yemek oradan gelmiş olabilir. Müdür yemek sanatını öğrenmek için yurt dışına gitmişti, belki de şeytanlardan eğitim aldı."
+
+#. ses: sak0702_shi_0000  (Shirou)
+#: 桜ルート七日目-02.ks:37
+msgctxt "page5.0"
+msgid "“[line4]Phew.”"
+msgstr "“[line4]Off.”"
+
+#: 桜ルート七日目-02.ks:38
+msgctxt "page5.1"
+msgid "It’s almost two-thirty."
+msgstr "Saat neredeyse iki buçuk."
+
+#: 桜ルート七日目-02.ks:39
+msgctxt "page5.2"
+msgid "I promised to be here right after school, so I can’t hesitate any longer."
+msgstr "Okuldan hemen sonra burada olacağıma söz verdim, daha fazla tereddüt edemem."
+
+#. ses: sak0702_shi_0010  (Shirou)
+#: 桜ルート七日目-02.ks:43
+msgctxt "page6.0"
+msgid "“[line4]All right, I’m going!”"
+msgstr "“[line4]Pekâlâ, giriyorum!”"
+
+#: 桜ルート七日目-02.ks:44
+msgctxt "page6.1"
+msgid "I don’t know why I have to get pumped up to go into a restaurant, but here it’s necessary."
+msgstr "Neden bir lokantaya girmek için kendimi hazırlamam gerektiğini bilmiyorum ama burada bu şart."
+
+#: 桜ルート七日目-02.ks:45
+msgctxt "page6.2"
+msgid "I’m not sure what Tohsaka was thinking when she said we should meet here, but I’m sure she’s regretting it now."
+msgstr "Tohsaka burada buluşalım derken ne düşünüyordu bilmiyorum ama eminim şimdi pişman."
+
+#: 桜ルート七日目-02.ks:52
+msgctxt "page7.0"
+msgid "[line4]Wait."
+msgstr "[line4]Dur."
+
+#. ses: sak0702_kot_0000  (Kotomine)
+#: 桜ルート七日目-02.ks:65
+msgctxt "page7.1"
+msgid "“Hm? You’re finally here, Emiya? I came early, so I have already started eating.”"
+msgstr "“Hm? Sonunda geldin mi, Emiya? Erken geldim, bu yüzden yemeye başladım bile.”"
+
+#: 桜ルート七日目-02.ks:67
+msgctxt "page7.2"
+msgid "The priest is eating mapo tofu."
+msgstr "Rahip mapo tofu yiyor."
+
+#: 桜ルート七日目-02.ks:71
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:73
+msgctxt "page8.1"
+msgid "I’m speechless."
+msgstr "Dilim tutulmuştu."
+
+#: 桜ルート七日目-02.ks:74
+msgctxt "page8.2"
+msgid "Why is Kotomine here?"
+msgstr "Kotomine neden burada?"
+
+#: 桜ルート七日目-02.ks:75
+msgctxt "page8.3"
+msgid "Why is he eating mapo tofu that looks like a boiling pot?"
+msgstr "Neden kaynayan bir kazan gibi görünen mapo tofu yiyor?"
+
+#: 桜ルート七日目-02.ks:76
+msgctxt "page8.4"
+msgid "And why is he eating it so fast?"
+msgstr "Hem neden bu kadar hızlı yiyor?"
+
+#: 桜ルート七日目-02.ks:77
+msgctxt "page8.5"
+msgid "He’s sweating, but he never stops for a drink, spiritedly moving his hands as if they will never move again if he stops."
+msgstr "Terliyor ama içmek için bile durmuyor, elleri durursa bir daha hareket etmeyecekmiş gibi azimle çalışıyor."
+
+#: 桜ルート七日目-02.ks:80
+msgctxt "page9.0"
+msgid "Actually… Is he just being stubborn? He’s eating it way too fast."
+msgstr "Aslında… İnat mı ediyor? Çok hızlı yiyor."
+
+#: 桜ルート七日目-02.ks:81
+msgctxt "page9.1"
+msgid "Or is it that good? It looks as if the spicy oil and red pepper were cooked together for a hundred years just to be used in that dish."
+msgstr "Yoksa gerçekten bu kadar güzel mi? Acı yağ ve kırmızı biber sırf bu yemekte kullanılmak üzere yüz yıl birlikte pişirilmiş gibi görünüyor."
+
+#: 桜ルート七日目-02.ks:84
+msgctxt "page10.0"
+msgid "Then this is bad. This restaurant and Kotomine are both bad."
+msgstr "O zaman bu kötü. Bu lokanta da Kotomine de kötü."
+
+#: 桜ルート七日目-02.ks:85
+msgctxt "page10.1"
+msgid "That food has dangerous amounts of spice. It can’t be explained any other way."
+msgstr "O yemekte tehlikeli miktarda baharat var. Başka türlü açıklanamaz."
+
+#. ses: sak0702_kot_0010  (Kotomine)
+#: 桜ルート七日目-02.ks:90
+msgctxt "page11.0"
+msgid "“What’s wrong? Don’t just keep standing and sit down.”"
+msgstr "“Ne oldu? Öylece dikilme, otur.”"
+
+#: 桜ルート七日目-02.ks:91
+msgctxt "page11.1"
+msgid "The priest talks as he keeps eating."
+msgstr "Rahip yemeye devam ederek konuşuyor."
+
+#: 桜ルート七日目-02.ks:94
+msgctxt "page12.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-02.ks:96
+msgctxt "page12.1"
+msgid "I take caution as I sit across from him… Well, I’m not too sure what I’m on guard against."
+msgstr "Temkinli şekilde karşısına oturuyorum… Şey, neye karşı tetikte olduğumdan pek emin değilim."
+
+#: 桜ルート七日目-02.ks:100
+msgctxt "page13.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:101
+msgctxt "page13.1"
+msgid "I watch his movements."
+msgstr "Hareketlerini izliyorum."
+
+#: 桜ルート七日目-02.ks:103
+msgctxt "page13.2"
+msgid "…Amazing. He only has about two more mouthfuls left."
+msgstr "…İnanılmaz. Yalnızca iki lokması kalmış gibi."
+
+#: 桜ルート七日目-02.ks:104
+msgctxt "page13.3"
+msgid "I watch in amazement when Kotomine suddenly stops eating."
+msgstr "Hayretle izlerken Kotomine birden yemeyi bırakıyor."
+
+#: 桜ルート七日目-02.ks:111
+msgctxt "page13.4"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:114
+msgctxt "page13.5"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:115
+msgctxt "page13.6"
+msgid "Our eyes meet."
+msgstr "Gözlerimiz buluşuyor."
+
+#: 桜ルート七日目-02.ks:116
+msgctxt "page13.7"
+msgid "Kotomine watches me with his usual oppressive eyes and…"
+msgstr "Kotomine her zamanki baskıcı bakışlarıyla beni süzüyor ve…"
+
+#. ses: sak0702_kot_0020  (Kotomine)
+#: 桜ルート七日目-02.ks:120
+msgctxt "page13.8"
+msgid "“Do you want some[line4]?”"
+msgstr "“İster misin[line4]?”"
+
+#. ses: sak0702_shi_0020  (Shirou)
+#: 桜ルート七日目-02.ks:125
+msgctxt "page13.9"
+msgid "“I don’t want any[line4]!”"
+msgstr "“İstemem[line4]!”"
+
+#: 桜ルート七日目-02.ks:127
+msgctxt "page13.10"
+msgid "I reply with all my might."
+msgstr "Var gücümle cevap veriyorum."
+
+#: 桜ルート七日目-02.ks:131
+msgctxt "page14.0"
+msgid "The priest frowns a bit before he finishes the mapo tofu."
+msgstr "Rahip mapo tofuyu bitirmeden önce hafifçe kaşlarını çatıyor."
+
+#: 桜ルート七日目-02.ks:132
+msgctxt "page14.1"
+msgid "…Huh?"
+msgstr "…Ha?"
+
+#: 桜ルート七日目-02.ks:133
+msgctxt "page14.2"
+msgid "Did my reply disappoint him?"
+msgstr "Cevabım onu hayal kırıklığına mı uğrattı?"
+
+#: 桜ルート七日目-02.ks:141
+msgctxt "page15.0"
+msgid "…The only one waiting for me is Kotomine."
+msgstr "…Beni bekleyen tek kişi Kotomine."
+
+#: 桜ルート七日目-02.ks:142
+msgctxt "page15.1"
+msgid "It seems he asked Tohsaka to invite me here."
+msgstr "Görünüşe göre Tohsaka'dan beni buraya davet etmesini istemiş."
+
+#. ses: sak0702_shi_0030  (Shirou)
+#: 桜ルート七日目-02.ks:146
+msgctxt "page16.0"
+msgid "“…So, what do you want? Isn’t it unusual for you to come talk to someone?”"
+msgstr "“…Eee, ne istiyorsun? Birine gelip konuşman alışılmadık bir şey değil mi?”"
+
+#. ses: sak0702_kot_0030  (Kotomine)
+#: 桜ルート七日目-02.ks:148
+msgctxt "page16.1"
+msgid "“Well, I heard that you have already defeated two Servants. I came to commend you on your achievements.”"
+msgstr "“İki Hizmetkarı çoktan yendiğini duydum. Başarılarını takdir etmeye geldim.”"
+
+#: 桜ルート七日目-02.ks:149
+msgctxt "page16.2"
+msgid "…He’s lying."
+msgstr "…Yalan söylüyor."
+
+#: 桜ルート七日目-02.ks:150
+msgctxt "page16.3"
+msgid "Even if it is true, he should have picked a better restaurant."
+msgstr "Doğru olsa bile daha iyi bir lokanta seçmeliydi."
+
+#. ses: sak0702_shi_0040  (Shirou)
+#: 桜ルート七日目-02.ks:154
+msgctxt "page17.0"
+msgid "“I see. I’m sorry, but I think your words are good enough."
+msgstr "“Anlıyorum. Üzgünüm ama sözlerin bana yeter."
+
+#. ses: sak0702_shi_0050  (Shirou)
+#: 桜ルート七日目-02.ks:156
+msgctxt "page17.1"
+msgid "I’m not fighting for your sake. There’s no reason for you to praise me.”"
+msgstr "Senin için savaşmıyorum. Beni övmen için bir sebep yok.”"
+
+#. ses: sak0702_kot_0040  (Kotomine)
+#: 桜ルート七日目-02.ks:162
+msgctxt "page17.2"
+msgid "“Hm. I guess there was no need for banal flattery."
+msgstr "“Hm. Bayağı bir dalkavukluğa gerek yokmuş sanırım."
+
+#. ses: sak0702_kot_0050  (Kotomine)
+#: 桜ルート七日目-02.ks:164
+msgctxt "page17.3"
+msgid "[line3]Then let me cut to the chase. You heard from Rin that Caster is still alive, correct?”"
+msgstr "[line3]O zaman doğrudan konuya gireyim. Rin'den Caster'ın hâlâ hayatta olduğunu duydun, doğru mu?”"
+
+#. ses: sak0702_shi_0060  (Shirou)
+#: 桜ルート七日目-02.ks:167
+msgctxt "page17.4"
+msgid "“…Yeah. Caster still exists, and she’s collecting magical energy from the people in town, right?”"
+msgstr "“…Evet. Caster hâlâ var ve kasabadaki insanlardan büyü enerjisi topluyor, değil mi?”"
+
+#. ses: sak0702_kot_0060  (Kotomine)
+#: 桜ルート七日目-02.ks:171
+msgctxt "page17.5"
+msgid "“Yes. I do not know if it is related, but there was another Servant at the Ryuudou Temple on the night you defeated Caster."
+msgstr "“Evet. İlgisi var mı bilmiyorum ama Caster'ı yendiğin gece Ryuudou Tapınağı'nda bir Hizmetkar daha vardı."
+
+#. ses: sak0702_kot_0070  (Kotomine)
+#: 桜ルート七日目-02.ks:173
+msgctxt "page17.6"
+msgid "I believe it to be Assassin, judging by the appearance and combat style, but I am not certain.”"
+msgstr "Görünüşüne ve dövüş tarzına bakılırsa Assassin olduğunu düşünüyorum ama emin değilim.”"
+
+#. ses: sak0702_shi_0070  (Shirou)
+#: 桜ルート七日目-02.ks:177
+msgctxt "page17.7"
+msgid "“Assassin… Then Assassin was also at the Ryuudou Temple? But Saber said…”"
+msgstr "“Assassin… O zaman Assassin de Ryuudou Tapınağı'ndaydı? Ama Saber...”"
+
+#. ses: sak0702_kot_0080  (Kotomine)
+#: 桜ルート七日目-02.ks:181
+msgctxt "page18.0"
+msgid "“She did not sense him, right? Assassin is not a strong heroic spirit, but their class has the special ability to conceal its presence. Covert action is their area of expertise. Even Saber should not be able to sense Assassin if he hides his presence.”"
+msgstr "“Onu hissetmedi, öyle mi? Assassin güçlü bir Kahraman Ruh değildir ama sınıfının varlığını gizleme gibi özel bir yeteneği vardır. Gizli hareket onların uzmanlık alanıdır. Assassin varlığını gizlerse Saber bile onu hissedemez.”"
+
+#: 桜ルート七日目-02.ks:184
+msgctxt "page19.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-02.ks:185
+msgctxt "page19.1"
+msgid "Then that means Assassin was at the Ryuudou Temple on the night we defeated Caster."
+msgstr "O halde Caster'ı yendiğimiz gece Assassin Ryuudou Tapınağı'ndaydı."
+
+#: 桜ルート七日目-02.ks:186
+msgctxt "page19.2"
+msgid "Was he hiding near us, trying to find an opening to attack[line4]?"
+msgstr "Yakınımızda saklanıp saldıracak bir açık mı kolluyordu[line4]?"
+
+#. ses: sak0702_shi_0080  (Shirou)
+#: 桜ルート七日目-02.ks:190
+msgctxt "page20.0"
+msgid "“…I understand. But why are you telling me all this? I thought the supervisor doesn’t help one particular Master.”"
+msgstr "“…Anlıyorum. Ama bunları bana neden anlatıyorsun? Gözetmenin belli bir Efendiye yardım etmediğini sanıyordum.”"
+
+#. ses: sak0702_kot_0090  (Kotomine)
+#: 桜ルート七日目-02.ks:194
+msgctxt "page21.0"
+msgid "“I am merely sharing information with you. I have told you all I know. In exchange, tell me what you have experienced over the last few days. …There is something strange about this Holy Grail War."
+msgstr "“Sadece seninle bilgi paylaşıyorum. Bildiğim her şeyi anlattım. Karşılığında son birkaç gündür yaşadıklarını anlat bana. …Bu Kutsal Kase Savaşı'nda tuhaf bir şey var."
+
+#. ses: sak0702_kot_0100  (Kotomine)
+#: 桜ルート七日目-02.ks:196
+msgctxt "page21.1"
+msgid "Something is different from the last war.”"
+msgstr "Geçen savaştan farklı bir şey.”"
+
+#: 桜ルート七日目-02.ks:199
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: sak0702_kot_0110  (Kotomine)
+#: 桜ルート七日目-02.ks:201
+msgctxt "page22.1"
+msgid "“If you do not wish to tell me, I will not force you. Just take my words as a warning.”"
+msgstr "“Anlatmak istemiyorsan seni zorlamam. Sözlerimi sadece bir uyarı say.”"
+
+#. ses: sak0702_shi_0090  (Shirou)
+#: 桜ルート七日目-02.ks:205
+msgctxt "page23.0"
+msgid "“…No, I’ll pay your price. After all, you came out and gave me information that I needed.”"
+msgstr "“…Hayır, bedelini öderim. Sonuçta öne çıkıp ihtiyacım olan bilgiyi verdin.”"
+
+#. ses: sak0702_kot_0120  (Kotomine)
+#: 桜ルート七日目-02.ks:209
+msgctxt "page24.0"
+msgid "“[line3]Hah. You have a strong sense of duty as always, Emiya Shirou.”"
+msgstr "“[line3]Hah. Her zamanki gibi görev duygun güçlü, Emiya Shirou.”"
+
+#: 桜ルート七日目-02.ks:211
+msgctxt "page24.1"
+msgid "The priest smiles in satisfaction."
+msgstr "Rahip memnuniyetle gülümsüyor."
+
+#: 桜ルート七日目-02.ks:212
+msgctxt "page24.2"
+msgid "…Heh. It seems he knows every move I’m going to make."
+msgstr "…Heh. Yapacağım her hamleyi biliyor gibi."
+
+#: 桜ルート七日目-02.ks:213
+msgctxt "page24.3"
+msgid "But I’m not going to fall for his tricks that easily."
+msgstr "Ama onun hilelerine o kadar kolay kanmayacağım."
+
+#. ses: sak0702_shi_0100  (Shirou)
+#: 桜ルート七日目-02.ks:217
+msgctxt "page25.0"
+msgid "“I’ll talk. But first, I have a question."
+msgstr "“Anlatırım. Ama önce bir sorum var."
+
+#. ses: sak0702_shi_0110  (Shirou)
+#: 桜ルート七日目-02.ks:219
+msgctxt "page25.1"
+msgid "How do you know such a thing?"
+msgstr "Böyle bir şeyi nereden biliyorsun?"
+
+#. ses: sak0702_shi_0120  (Shirou)
+#: 桜ルート七日目-02.ks:221
+msgctxt "page25.2"
+msgid "You wouldn’t know that Assassin was at the Ryuudou Temple unless you had a Servant.”"
+msgstr "Bir Hizmetkarın olmasa Assassin'in Ryuudou Tapınağı'nda olduğunu bilemezdin.”"
+
+#: 桜ルート七日目-02.ks:224
+msgctxt "page26.0"
+msgid "No, he shouldn’t know even if he does have a Servant."
+msgstr "Hayır, Hizmetkarı olsa bile bilmemesi gerekir."
+
+#: 桜ルート七日目-02.ks:225
+msgctxt "page26.1"
+msgid "Neither Saber nor Archer, Tohsaka’s Servant, could tell."
+msgstr "Ne Saber ne de Tohsaka'nın Hizmetkarı Archer anlayabildi."
+
+#. ses: sak0702_kot_0130  (Kotomine)
+#: 桜ルート七日目-02.ks:233
+msgctxt "page27.0"
+msgid "“It is simple. My Lancer was defeated by Assassin at the temple. As his Master, I needed only retrieve his last sight.”"
+msgstr "“Basit. Lancer'ım tapınakta Assassin tarafından yenildi. Efendisi olarak yalnızca onun son gördüğü şeyi geri almam yetti.”"
+
+#: 桜ルート七日目-02.ks:234
+msgctxt "page27.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 桜ルート七日目-02.ks:235
+msgctxt "page27.2"
+msgid "The priest simply states something absurd."
+msgstr "Rahip saçma bir şeyi öylece söylüyor."
+
+#. ses: sak0702_shi_0130  (Shirou)
+#: 桜ルート七日目-02.ks:239
+msgctxt "page27.3"
+msgid "“[line4]What?”"
+msgstr "“[line4]Ne?”"
+
+#. ses: sak0702_kot_0140  (Kotomine)
+#: 桜ルート七日目-02.ks:242
+msgctxt "page27.4"
+msgid "“I said that I am also a Master. You said it too. That I would not know unless I had a Servant."
+msgstr "“Ben de bir Efendiyim dedim. Sen de söyledin. Hizmetkarım olmasa bilemeyeceğimi."
+
+#. ses: sak0702_kot_0150  (Kotomine)
+#: 桜ルート七日目-02.ks:244
+msgctxt "page27.5"
+msgid "Well, you are certainly correct.”"
+msgstr "Şey, kesinlikle haklısın.”"
+
+#. ses: sak0702_shi_0140  (Shirou)
+#: 桜ルート七日目-02.ks:247
+msgctxt "page27.6"
+msgid "“Huh[line4]what[line4]!?”"
+msgstr "“Ha[line4]ne[line4]!?”"
+
+#. ses: sak0702_kot_0160  (Kotomine)
+#: 桜ルート七日目-02.ks:250
+msgctxt "page27.7"
+msgid "“But that ended last night. Lancer has been eliminated, which means that I am not a Master. I am no longer your enemy."
+msgstr "“Ama bu dün gece sona erdi. Lancer elendi, yani artık Efendi değilim. Artık düşmanın değilim."
+
+#. ses: sak0702_kot_0170  (Kotomine)
+#: 桜ルート七日目-02.ks:252
+msgctxt "page27.8"
+msgid "Well, is that all you want to ask me? Then it is your turn to talk. Tell me who you met and what you saw over the past couple of days.”"
+msgstr "Peki, sormak istediğin bu kadar mı? O halde sıra sende. Son birkaç günde kimlerle karşılaştığını ve neler gördüğünü anlat.”"
+
+#: 桜ルート七日目-02.ks:255
+msgctxt "page28.0"
+msgid "The atmosphere becomes heavy in an instant."
+msgstr "Hava bir anda ağırlaşıyor."
+
+#: 桜ルート七日目-02.ks:256
+msgctxt "page28.1"
+msgid "He doesn’t allow me any questions."
+msgstr "Soru sormama izin vermiyor."
+
+#: 桜ルート七日目-02.ks:257
+msgctxt "page28.2"
+msgid "He wants answers."
+msgstr "Cevap istiyor."
+
+#: 桜ルート七日目-02.ks:260
+msgctxt "page29.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 桜ルート七日目-02.ks:261
+msgctxt "page29.1"
+msgid "…I have a lot of things I want to ask him, but I have to answer him first."
+msgstr "…Ona sormak istediğim çok şey var ama önce ona cevap vermeliyim."
+
+#: 桜ルート七日目-02.ks:262
+msgctxt "page29.2"
+msgid "In as much detail as possible, I recount what happened to me after making my contract with Saber four days ago."
+msgstr "Dört gün önce Saber'la sözleşme yaptıktan sonra başıma gelenleri mümkün olduğunca ayrıntılı anlatıyorum."
+
+#: 桜ルート七日目-02.ks:267
+msgctxt "page30.0"
+msgid "…The story lasts for about thirty minutes."
+msgstr "…Hikâye yaklaşık otuz dakika sürüyor."
+
+#: 桜ルート七日目-02.ks:268
+msgctxt "page30.1"
+msgid "I haven’t done much as a Master."
+msgstr "Efendi olarak pek bir şey yapmadım."
+
+#: 桜ルート七日目-02.ks:269
+msgctxt "page30.2"
+msgid "The information I provided is mostly useless."
+msgstr "Verdiğim bilgilerin çoğu işe yaramaz."
+
+#: 桜ルート七日目-02.ks:270
+msgctxt "page30.3"
+msgid "But the priest takes great interest in Matou Zouken."
+msgstr "Ama rahip Matou Zouken'e büyük ilgi gösteriyor."
+
+#. ses: sak0702_kot_0180  (Kotomine)
+#: 桜ルート七日目-02.ks:274
+msgctxt "page31.0"
+msgid "“Matou Zouken[line3]I thought he had withered away, but he is still active? I guess it is true that he is a blood-sucking monster.”"
+msgstr "“Matou Zouken[line3]Solup gittiğini sanıyordum ama hâlâ aktif mi? Kan emen bir canavar olduğu doğruymuş demek.”"
+
+#. ses: sak0702_shi_0150  (Shirou)
+#: 桜ルート七日目-02.ks:278
+msgctxt "page32.0"
+msgid "“Huh…? That old man is a blood-sucking monster…?”"
+msgstr "“Ha…? O ihtiyar kan emen bir canavar mı…?”"
+
+#. ses: sak0702_kot_0190  (Kotomine)
+#: 桜ルート七日目-02.ks:280
+msgctxt "page32.1"
+msgid "“Yes. The magic of the Matou family is absorption. I hear that Matou Zouken, a magus from six generations back, was a prominent bug user.”"
+msgstr "“Evet. Matou ailesinin büyüsü emilimdir. Altı nesil öncesinin büyücüsü Matou Zouken'in önde gelen bir böcek kullanıcısı olduğunu duydum.”"
+
+#: 桜ルート七日目-02.ks:283
+msgctxt "page33.0"
+msgid "…?"
+msgstr "…?"
+
+#: 桜ルート七日目-02.ks:284
+msgctxt "page33.1"
+msgid "Using bugs… That doesn’t mean his familiar is a bug, right?"
+msgstr "Böcek kullanmak… Bu, yoldaşının bir böcek olduğu anlamına gelmez, değil mi?"
+
+#: 桜ルート七日目-02.ks:285
+msgctxt "page33.2"
+msgid "Or… another way to use bugs is…"
+msgstr "Yoksa… böcek kullanmanın başka bir yolu…"
+
+#. ses: sak0702_shi_0160  (Shirou)
+#: 桜ルート七日目-02.ks:289
+msgctxt "page34.0"
+msgid "“Hold on. By bug user… do you mean like guys who use bugs as a medium for poison? Like, putting in hundreds of poisonous bugs in a pot, and using the last surviving one as a curse…?”"
+msgstr "“Dur. Böcek kullanıcısı derken… böcekleri zehir aracı olarak kullananları mı kastediyorsun? Mesela bir küpe yüzlerce zehirli böcek koyup hayatta kalan sonuncuyu lanet olarak kullanmak gibi…?”"
+
+#. ses: sak0702_kot_0200  (Kotomine)
+#: 桜ルート七日目-02.ks:293
+msgctxt "page35.0"
+msgid "“No, that is wrong. From the start, cursing is outside of the Makiri’s area of expertise."
+msgstr "“Hayır, yanlış. Lanetlemek baştan beri Makiri'nin uzmanlık alanı dışındadır."
+
+#. ses: sak0702_kot_0210  (Kotomine)
+#: 桜ルート七日目-02.ks:295
+msgctxt "page35.1"
+msgid "The results of their magic always return to their bodies."
+msgstr "Büyülerinin sonuçları her zaman bedenlerine döner."
+
+#. ses: sak0702_kot_0220  (Kotomine)
+#: 桜ルート七日目-02.ks:297
+msgctxt "page35.2"
+msgid "Cursing others would only result in mutual destruction.”"
+msgstr "Başkalarını lanetlemek yalnızca karşılıklı yıkımla sonuçlanır.”"
+
+#. ses: sak0702_shi_0170  (Shirou)
+#: 桜ルート七日目-02.ks:301
+msgctxt "page36.0"
+msgid "“…Then he’s using bugs as familiars?”"
+msgstr "“…O zaman böcekleri yoldaş olarak mı kullanıyor?”"
+
+#. ses: sak0702_kot_0230  (Kotomine)
+#: 桜ルート七日目-02.ks:305
+msgctxt "page37.0"
+msgid "“Yes. Matou Zouken is merely a monster who feeds on the blood of others."
+msgstr "“Evet. Matou Zouken başkalarının kanıyla beslenen bir canavardan başka bir şey değildir."
+
+#. ses: sak0702_kot_0240  (Kotomine)
+#: 桜ルート七日目-02.ks:307
+msgctxt "page37.1"
+msgid "I hear that he kept his youth by transfiguring his body and sucking blood, and that he has lived for a few hundred years[line3]but…"
+msgstr "Bedenini dönüştürüp kan emerek gençliğini koruduğunu ve birkaç yüz yıl yaşadığını duydum[line3]ama…"
+
+#. ses: sak0702_kot_0250  (Kotomine)
+#: 桜ルート七日目-02.ks:309
+msgctxt "page37.2"
+msgid "Based on what I heard from Rin’s father, he is now on the verge of death, and can no longer walk in broad daylight.”"
+msgstr "Rin'in babasından duyduğuma göre artık ölümün eşiğinde ve gün ışığında yürüyemiyor.”"
+
+#. ses: sak0702_shi_0180  (Shirou)
+#: 桜ルート七日目-02.ks:313
+msgctxt "page38.0"
+msgid "“…He can’t walk in broad daylight? …Well, I did meet him both times at night[line4]”"
+msgstr "“…Gün ışığında yürüyemiyor mu? …Şey, onunla iki seferde de geceleyin karşılaştım[line4]”"
+
+#: 桜ルート七日目-02.ks:314
+msgctxt "page38.1"
+msgid "He sucks on people’s blood to prolong his life."
+msgstr "Ömrünü uzatmak için insanların kanını emiyor."
+
+#: 桜ルート七日目-02.ks:315
+msgctxt "page38.2"
+msgid "And he can’t walk under the light of the sun. That’s just like[line4]"
+msgstr "Ve güneş ışığında yürüyemiyor. Bu tıpkı[line4]"
+
+#. ses: sak0702_shi_0190  (Shirou)
+#: 桜ルート七日目-02.ks:319
+msgctxt "page39.0"
+msgid "“…Kotomine. Is Matou Zouken a vampire?”"
+msgstr "“…Kotomine. Matou Zouken bir vampir mi?”"
+
+#. ses: sak0702_kot_0260  (Kotomine)
+#: 桜ルート七日目-02.ks:321
+msgctxt "page39.1"
+msgid "“Heh. He is more like a parasitic insect. His nature and personality are like those of an insidious slug.”"
+msgstr "“Heh. Daha çok asalak bir böceğe benziyor. Mizacı ve kişiliği sinsi bir sümüklüböceğinki gibi.”"
+
+#: 桜ルート七日目-02.ks:322
+msgctxt "page39.2"
+msgid "He insults Zouken."
+msgstr "Zouken'e hakaret ediyor."
+
+#: 桜ルート七日目-02.ks:323
+msgctxt "page39.3"
+msgid "It seems Kotomine really hates that old man."
+msgstr "Görünüşe göre Kotomine o ihtiyardan gerçekten nefret ediyor."
+
+#. ses: sak0702_shi_0200  (Shirou)
+#: 桜ルート七日目-02.ks:327
+msgctxt "page40.0"
+msgid "“…You said he’s been alive for a few hundred years. Then was he ever a Master?”"
+msgstr "“…Birkaç yüz yıldır yaşadığını söyledin. O zaman hiç Efendi oldu mu?”"
+
+#. ses: sak0702_kot_0270  (Kotomine)
+#: 桜ルート七日目-02.ks:331
+msgctxt "page41.0"
+msgid "“No, Matou Zouken was never a Master. He is like a counselor for the Matou family[line3]but he is a monster that lived for hundreds of years. He might have devised a plan to become a Master in a way we do not know of.”"
+msgstr "“Hayır, Matou Zouken hiçbir zaman Efendi olmadı. Matou ailesi için bir danışman gibidir[line3]ama yüzlerce yıl yaşamış bir canavardır. Bizim bilmediğimiz bir yolla Efendi olmak için bir plan tasarlamış olabilir.”"
+
+#. ses: sak0702_shi_0210  (Shirou)
+#: 桜ルート七日目-02.ks:335
+msgctxt "page42.0"
+msgid "“…Then the one who made a contract with Caster after her Master was killed is…”"
+msgstr "“…O zaman Efendisi öldürüldükten sonra Caster'la sözleşme yapan kişi…”"
+
+#. ses: sak0702_kot_0280  (Kotomine)
+#: 桜ルート七日目-02.ks:339
+msgctxt "page43.0"
+msgid "“Who knows? But he is not someone you can let your guard down against."
+msgstr "“Kim bilir? Ama gardını indirebileceğin biri değil."
+
+#. ses: sak0702_kot_0290  (Kotomine)
+#: 桜ルート七日目-02.ks:341
+msgctxt "page43.1"
+msgid "If he has taken the stage, he must believe his victory is certain. That means that the Matou family’s Master has the support of the worst devil in Makiri history.”"
+msgstr "Sahneye çıktıysa zaferinden emin olmalı. Bu, Matou ailesinin Efendisinin Makiri tarihinin en kötü şeytanının desteğine sahip olduğu anlamına gelir.”"
+
+#: 桜ルート七日目-02.ks:344
+msgctxt "page44.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:345
+msgctxt "page44.1"
+msgid "Shinji said he hasn’t given up."
+msgstr "Shinji pes etmediğini söylemişti."
+
+#: 桜ルート七日目-02.ks:346
+msgctxt "page44.2"
+msgid "And he has the backing of Matou Zouken."
+msgstr "Ve Matou Zouken'in desteği var."
+
+#: 桜ルート七日目-02.ks:347
+msgctxt "page44.3"
+msgid "He lost his Command Spell, but that old man might be able to give him a new Servant."
+msgstr "Komut Büyüsünü kaybetti ama o ihtiyar ona yeni bir Hizmetkar verebilir."
+
+#. ses: sak0702_kot_0300  (Kotomine)
+#: 桜ルート七日目-02.ks:352
+msgctxt "page45.0"
+msgid "“You have been a great help. All these abnormalities make sense if the Makiri elder is in action. As the war’s supervisor, I shall try to suppress the damage.”"
+msgstr "“Büyük yardımın dokundu. Makiri'nin yaşlısı devreye girmişse bütün bu anormallikler anlam kazanıyor. Savaşın gözetmeni olarak zararı bastırmaya çalışacağım.”"
+
+#: 桜ルート七日目-02.ks:353
+msgctxt "page45.1"
+msgid "Kotomine nods to himself and relaxes."
+msgstr "Kotomine kendi kendine başını sallayıp rahatlıyor."
+
+#. ses: sak0702_shi_0220  (Shirou)
+#: 桜ルート七日目-02.ks:356
+msgctxt "page45.2"
+msgid "“Supervisor, huh? You’re not one to talk when you were secretly a Master until yesterday.”"
+msgstr "“Gözetmen, ha? Dünkü güne kadar gizlice Efendi olan birinin konuşmaya hakkı yok.”"
+
+#. ses: sak0702_kot_0310  (Kotomine)
+#: 桜ルート七日目-02.ks:359
+msgctxt "page45.3"
+msgid "“Do not put it like that. I have no wish. I obtained Lancer because I wanted to give the Holy Grail to a more appropriate desirer."
+msgstr "“Öyle söyleme. Bir dileğim yok. Lancer'ı Kutsal Kaseyi daha uygun bir dilek sahibine vermek için edindim."
+
+#. ses: sak0702_kot_0320  (Kotomine)
+#: 桜ルート七日目-02.ks:361
+msgctxt "page45.4"
+msgid "But that is over now. It is for the remaining Masters to decide."
+msgstr "Ama bu artık bitti. Karar kalan Efendilere ait."
+
+#. ses: sak0702_kot_0330  (Kotomine)
+#: 桜ルート七日目-02.ks:363
+msgctxt "page45.5"
+msgid "Well, personally, I would like either you or Rin to obtain the Holy Grail.”"
+msgstr "Şahsen, Kutsal Kaseyi ya senin ya da Rin'in elde etmesini isterim.”"
+
+#: 桜ルート七日目-02.ks:366
+msgctxt "page45.6"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:367
+msgctxt "page45.7"
+msgid "…I frown."
+msgstr "…Kaşlarımı çatıyorum."
+
+#: 桜ルート七日目-02.ks:368
+msgctxt "page45.8"
+msgid "The priest is serious."
+msgstr "Rahip ciddi."
+
+#: 桜ルート七日目-02.ks:369
+msgctxt "page45.9"
+msgid "He just said that he doesn’t need the Holy Grail."
+msgstr "Az önce Kutsal Kaseye ihtiyacı olmadığını söyledi."
+
+#: 桜ルート七日目-02.ks:370
+msgctxt "page45.10"
+msgid "In fact, he clearly told me that he wants either Rin or I to obtain it."
+msgstr "Hatta bana açıkça, ya Rin'in ya da benim onu elde etmemizi istediğini söyledi."
+
+#. ses: sak0702_shi_0230  (Shirou)
+#: 桜ルート七日目-02.ks:374
+msgctxt "page46.0"
+msgid "“…Why? You became a Master because you want the Holy Grail, right? Don’t you have a wish you want granted?”"
+msgstr "“…Neden? Kutsal Kaseyi istediğin için Efendi oldun, değil mi? Gerçekleşmesini istediğin bir dileğin yok mu?”"
+
+#. ses: sak0702_kot_0340  (Kotomine)
+#: 桜ルート七日目-02.ks:378
+msgctxt "page47.0"
+msgid "“Let’s see. I do not have a wish, but I do have a goal. My goal is not a serious matter, and it is meaningless even if I achieve it myself.”"
+msgstr "“Bakalım. Dileğim yok ama bir amacım var. Amacım ciddi bir mesele değil, kendim başarsam da anlamsız.”"
+
+#: 桜ルート七日目-02.ks:379
+msgctxt "page47.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート七日目-02.ks:380
+msgctxt "page47.2"
+msgid "A goal that is meaningless if he achieves it himself…?"
+msgstr "Kendisi başarırsa anlamsız olan bir amaç mı…?"
+
+#. ses: sak0702_shi_0240  (Shirou)
+#: 桜ルート七日目-02.ks:384
+msgctxt "page48.0"
+msgid "“What are you talking about? If you want to tell riddles, find somebody else.”"
+msgstr "“Neden bahsediyorsun? Bilmece sormak istiyorsan başka birini bul.”"
+
+#. ses: sak0702_kot_0350  (Kotomine)
+#: 桜ルート七日目-02.ks:386
+msgctxt "page48.1"
+msgid "“Consider it a friendly warning. We are the same, you and I. As we do not have clear wishes, we cannot seek salvation."
+msgstr "“Dostça bir uyarı say. Biz aynıyız, sen ve ben. Net dileklerimiz olmadığı için kurtuluş arayamayız."
+
+#. ses: sak0702_kot_0360  (Kotomine)
+#: 桜ルート七日目-02.ks:388
+msgctxt "page48.2"
+msgid "I simply thought it would be easier for you if you quickly realized it.”"
+msgstr "Bunu çabuk fark edersen senin için daha kolay olur diye düşündüm sadece.”"
+
+#. ses: sak0702_shi_0250  (Shirou)
+#: 桜ルート七日目-02.ks:393
+msgctxt "page49.0"
+msgid "“What[line4]?”"
+msgstr "“Ne[line4]?”"
+
+#: 桜ルート七日目-02.ks:394
+msgctxt "page49.1"
+msgid "I feel like he has grabbed my heart in his hand."
+msgstr "Sanki kalbimi eline almış gibi hissediyorum."
+
+#: 桜ルート七日目-02.ks:395
+msgctxt "page49.2"
+msgid "The priest’s words seep into my mind like a curse."
+msgstr "Rahibin sözleri bir lanet gibi zihnime sızıyor."
+
+#. ses: sak0702_shi_0260  (Shirou)
+#: 桜ルート七日目-02.ks:399
+msgctxt "page50.0"
+msgid "“Kotomine, you[line4]”"
+msgstr "“Kotomine, sen[line4]”"
+
+#: 桜ルート七日目-02.ks:400
+msgctxt "page50.1"
+msgid "I constrict my wavering eyes and glare at him."
+msgstr "Titreyen gözlerimi kısıp ona ters ters bakıyorum."
+
+#: 桜ルート七日目-02.ks:401
+msgctxt "page50.2"
+msgid "And then[line4]"
+msgstr "Ve sonra[line4]"
+
+#. ses: sak0702_ota_0000  (ota)
+#. ortali metin (@align)
+#: 桜ルート七日目-02.ks:412
+msgctxt "page51.0"
+msgid "“Here’s your mapo tofu-aru!”"
+msgstr "“İşte mapo tofunuz-aru!”"
+
+#: 桜ルート七日目-02.ks:416
+msgctxt "page52.0"
+msgid "[line3]The second and third plates of mapo tofu are placed on the table."
+msgstr "[line3]İkinci ve üçüncü mapo tofu tabakları masaya konuyor."
+
+#. ses: sak0702_kot_0370  (Kotomine)
+#: 桜ルート七日目-02.ks:428
+msgctxt "page53.0"
+msgid "“[line8]Hm.”"
+msgstr "“[line8]Hm.”"
+
+#: 桜ルート七日目-02.ks:429
+msgctxt "page53.1"
+msgid "Kotomine picks up his spoon."
+msgstr "Kotomine kaşığını alıyor."
+
+#: 桜ルート七日目-02.ks:430
+msgctxt "page53.2"
+msgid "I’m sure of it."
+msgstr "Eminim."
+
+#: 桜ルート七日目-02.ks:431
+msgctxt "page53.3"
+msgid "He ordered more servings beforehand."
+msgstr "Önceden fazladan porsiyon sipariş etmiş."
+
+#: 桜ルート七日目-02.ks:434
+msgctxt "page54.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:437
+msgctxt "page54.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-02.ks:438
+msgctxt "page54.2"
+msgid "…Our eyes meet."
+msgstr "…Gözlerimiz buluşuyor."
+
+#: 桜ルート七日目-02.ks:440
+msgctxt "page54.3"
+msgid "Kotomine stares at me with oppressive eyes and…"
+msgstr "Kotomine baskıcı gözlerle bana bakıyor ve…"
+
+#. ses: sak0702_kot_0380  (Kotomine)
+#: 桜ルート七日目-02.ks:444
+msgctxt "page54.4"
+msgid "“[line4]Do you want some?”"
+msgstr "“[line4]İster misin?”"
+
+#. ses: sak0702_shi_0270  (Shirou)
+#: 桜ルート七日目-02.ks:449
+msgctxt "page54.5"
+msgid "“[line4]No.”"
+msgstr "“[line4]Hayır.”"
+
+#: 桜ルート七日目-02.ks:451
+msgctxt "page54.6"
+msgid "I answer him with a straight face."
+msgstr "Ona ciddi bir yüzle cevap veriyorum."
+
+#: 桜ルート七日目-02.ks:462
+msgctxt "page55.0"
+msgid "I leave Ensaikan: Taizan."
+msgstr "Ensaikan: Taizan'dan çıkıyorum."
+
+#: 桜ルート七日目-02.ks:464
+msgctxt "page55.1"
+msgid "…It’s because Kotomine had no intention of talking anymore and started eating the mapo tofu."
+msgstr "…Çünkü Kotomine'nin artık konuşmaya niyeti kalmamıştı ve mapo tofuyu yemeye başladı."
+
+#: 桜ルート七日目-02.ks:467
+msgctxt "page56.0"
+msgid "As I leave the restaurant with a heartburn…"
+msgstr "Mide ekşimesiyle lokantadan çıkarken…"
+
+#. ses: sak0702_kot_0390  (Kotomine)
+#: 桜ルート七日目-02.ks:470
+msgctxt "page56.1"
+msgid "“[line3]Emiya. I have withdrawn from the war, but you and Rin are still Masters. Zouken is insidious, so be careful.”"
+msgstr "“[line3]Emiya. Ben savaştan çekildim ama sen ve Rin hâlâ Efendisiniz. Zouken sinsidir, dikkatli ol.”"
+
+#: 桜ルート七日目-02.ks:472
+msgctxt "page56.2"
+msgid "…The priest warns me as if it is someone else’s problem."
+msgstr "…Rahip sanki başkasının derdiymiş gibi beni uyarıyor."
+

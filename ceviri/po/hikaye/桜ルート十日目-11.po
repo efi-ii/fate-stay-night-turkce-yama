@@ -1,0 +1,542 @@
+# Fate/stay night Realta Nua - 桜ルート十日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十日目-11.ks:13
+msgctxt "page0.0"
+msgid "Sounds of wind."
+msgstr "Rüzgâr sesleri."
+
+#: 桜ルート十日目-11.ks:14
+msgctxt "page0.1"
+msgid "The wind running through the forest and shaking the trees is something I’ve heard before."
+msgstr "Ormanın içinden geçip ağaçları sarsan rüzgârı daha önce de duymuştum."
+
+#: 桜ルート十日目-11.ks:24
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-11.ks:26
+msgctxt "page1.1"
+msgid "The tremors are growing more intense."
+msgstr "Titremeler giderek şiddetleniyor."
+
+#: 桜ルート十日目-11.ks:27
+msgctxt "page1.2"
+msgid "…We’re closing in on the source."
+msgstr "…Kaynağa yaklaşıyoruz."
+
+#: 桜ルート十日目-11.ks:28
+msgctxt "page1.3"
+msgid "It’s probably on the other side of that next thicket."
+msgstr "Muhtemelen şu sonraki çalılığın öbür tarafında."
+
+#: 桜ルート十日目-11.ks:29
+msgctxt "page1.4"
+msgid "The battle to decide the strongest is raging just behind those dense trees[line4]"
+msgstr "En güçlüyü belirleyecek savaş, o sık ağaçların hemen ardında kızışıyor[line4]"
+
+#. ses: sak1011_shi_0000  (Shirou)
+#: 桜ルート十日目-11.ks:42
+msgctxt "page2.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート十日目-11.ks:43
+msgctxt "page2.1"
+msgid "My feet stop."
+msgstr "Ayaklarım duruyor."
+
+#: 桜ルート十日目-11.ks:44
+msgctxt "page2.2"
+msgid "A second before I burst into the open, I skid to a halt and hide myself."
+msgstr "Açıklığa atılmadan bir saniye önce ayaklarımı sürtüp durarak saklanıyorum."
+
+#. ses: sak1011_rin_0000  (Rin)
+#: 桜ルート十日目-11.ks:49
+msgctxt "page3.0"
+msgid "“Berserker…!?”"
+msgstr "“Berserker…!?”"
+
+#: 桜ルート十日目-11.ks:51
+msgctxt "page3.1"
+msgid "Tohsaka also hides behind a tree and stares at the disastrous scene in the clearing."
+msgstr "Tohsaka da bir ağacın ardına saklanıp açıklıktaki felaket manzarasına bakıyor."
+
+#: 桜ルート十日目-11.ks:54
+msgctxt "page4.0"
+msgid "[line3]The place is literally a battlefield."
+msgstr "[line3]Burası kelimenin tam anlamıyla bir savaş alanı."
+
+#: 桜ルート十日目-11.ks:55
+msgctxt "page4.1"
+msgid "There are three Servants fighting."
+msgstr "Üç Hizmetkar savaşıyor."
+
+#: 桜ルート十日目-11.ks:63
+msgctxt "page4.2"
+msgid "One is the black giant, Berserker."
+msgstr "Biri siyah dev, Berserker."
+
+#: 桜ルート十日目-11.ks:71
+msgctxt "page4.3"
+msgid "Another is the white, skull-masked killer, Assassin."
+msgstr "Bir diğeri beyaz, kuru kafa maskeli katil, Assassin."
+
+#: 桜ルート十日目-11.ks:73
+msgctxt "page4.4"
+msgid "And the last one[line4]the last one is…"
+msgstr "Ve sonuncusu[line4]sonuncusu…"
+
+#. ses: sak1011_rin_0010  (Rin)
+#: 桜ルート十日目-11.ks:89
+msgctxt "page5.0"
+msgid "“…Hey. Could that be…?”"
+msgstr "“…Hey. Bu olabilir mi…?”"
+
+#: 桜ルート十日目-11.ks:90
+msgctxt "page5.1"
+msgid "Tohsaka’s voice is shaking."
+msgstr "Tohsaka’nın sesi titriyor."
+
+#: 桜ルート十日目-11.ks:91
+msgctxt "page5.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-11.ks:92
+msgctxt "page5.3"
+msgid "I can’t really hear her."
+msgstr "Onu pek duyamıyorum."
+
+#: 桜ルート十日目-11.ks:93
+msgctxt "page5.4"
+msgid "Even though she’s right next to me, her whisper doesn’t register for some reason."
+msgstr "Yanımda olmasına rağmen fısıltısı nedense kulağıma ulaşmıyor."
+
+#: 桜ルート十日目-11.ks:96
+msgctxt "page6.0"
+msgid "The third Servant."
+msgstr "Üçüncü Hizmetkar."
+
+#: 桜ルート十日目-11.ks:97
+msgctxt "page6.1"
+msgid "I’m seeing the one clad in black armor for the first time."
+msgstr "Siyah zırhlı olanı ilk kez görüyorum."
+
+#: 桜ルート十日目-11.ks:98
+msgctxt "page6.2"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak1011_shi_0010  (Shirou)
+#: 桜ルート十日目-11.ks:101
+msgctxt "page6.3"
+msgid "“[line4]No way…”"
+msgstr "“[line4]İmkânsız…”"
+
+#: 桜ルート十日目-11.ks:103
+msgctxt "page6.4"
+msgid "She reminds me of someone I know really well."
+msgstr "Bana çok iyi tanıdığım birini hatırlatıyor."
+
+#: 桜ルート十日目-11.ks:115
+msgctxt "page7.0"
+msgid "“[wacky len=9][line4]!”"
+msgstr "“[wacky len=9][line4]!”"
+
+#: 桜ルート十日目-11.ks:118
+msgctxt "page7.1"
+msgid "The black giant howls."
+msgstr "Siyah dev uluyor."
+
+#: 桜ルート十日目-11.ks:133
+msgctxt "page7.2"
+msgid "An attack powerful enough to destroy a mountain swings through empty space, smashing down into the ground."
+msgstr "Bir dağı yıkacak kadar güçlü bir saldırı boşlukta savruluyor ve yere çarpıp parçalıyor."
+
+#: 桜ルート十日目-11.ks:147
+msgctxt "page8.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十日目-11.ks:148
+msgctxt "page8.1"
+msgid "Even the flying rubble does not cause her to falter."
+msgstr "Uçuşan molozlar bile onu sendeletmiyor."
+
+#: 桜ルート十日目-11.ks:149
+msgctxt "page8.2"
+msgid "The source of the raging wind must be that black swordsman, and the black figure makes her way through Berserker’s sword and the flying clods and attacks at his defenseless body."
+msgstr "Çılgın rüzgârın kaynağı o siyah kılıç ustası olmalı ve siyah figür, Berserker'ın kılıcının ve uçuşan toprak parçalarının arasından yolunu açıp savunmasız bedenine saldırıyor."
+
+#: 桜ルート十日目-11.ks:169
+msgctxt "page9.0"
+msgid "“[wacky len=12]”"
+msgstr "“[wacky len=12]”"
+
+#: 桜ルート十日目-11.ks:171
+msgctxt "page9.1"
+msgid "The anguish is the giant’s."
+msgstr "Ağıt devin."
+
+#: 桜ルート十日目-11.ks:172
+msgctxt "page9.2"
+msgid "His body of steel can nullify almost any attack."
+msgstr "Çelik bedeni neredeyse her saldırıyı geçersiz kılabilir."
+
+#: 桜ルート十日目-11.ks:173
+msgctxt "page9.3"
+msgid "But the black swordsman cuts it like nothing."
+msgstr "Ama siyah kılıç ustası onu hiç yokmuş gibi kesiyor."
+
+#: 桜ルート十日目-11.ks:174
+msgctxt "page9.4"
+msgid "The sword stains the giant’s side black, just like darkness consuming light."
+msgstr "Kılıç, devin yanını siyaha boyuyor, tıpkı ışığı yutan karanlık gibi."
+
+#. ses: sak1011_iri_0000  (Illya)
+#: 桜ルート十日目-11.ks:182
+msgctxt "page10.0"
+msgid "“No, run away, Berserker…! You won’t be able to come back if it defeats you…! You don’t have to fight anymore, so hurry…!”"
+msgstr "“Hayır, kaç, Berserker…! Seni yenerse geri dönemezsin…! Artık savaşmana gerek yok, çabuk ol…!”"
+
+#: 桜ルート十日目-11.ks:184
+msgctxt "page10.1"
+msgid "Illya sounds like she’s crying."
+msgstr "Illya ağlıyormuş gibi bir sesle konuşuyor."
+
+#. ses: sak1011_zok_0000  (zok)
+#: 桜ルート十日目-11.ks:188
+msgctxt "page11.0"
+msgid "“It’s useless. You cannot run away after being surrounded by them."
+msgstr "“Boşuna. Onlar tarafından kuşatıldıktan sonra kaçamazsın."
+
+#. ses: sak1011_zok_0010  (zok)
+#: 桜ルート十日目-11.ks:190
+msgctxt "page11.1"
+msgid "Maybe if it was two against one, but even the great hero will lose here with three against one.”"
+msgstr "İkiye bir olsa belki ama üçe bir olursa büyük kahraman bile burada kaybeder.”"
+
+#: 桜ルート十日目-11.ks:192
+msgctxt "page11.2"
+msgid "Matou Zouken laughs."
+msgstr "Matou Zouken gülüyor."
+
+#: 桜ルート十日目-11.ks:200
+msgctxt "page12.0"
+msgid "The two Masters, Illya and Zouken, confront each other while their Servants stand in front of them as shields."
+msgstr "İki Efendi, Illya ve Zouken, Hizmetkarları önlerinde kalkan olarak dururken karşı karşıya geliyor."
+
+#: 桜ルート十日目-11.ks:203
+msgctxt "page13.0"
+msgid "In front of Zouken is Assassin, who must have been defeated by Berserker."
+msgstr "Zouken'in önünde, Berserker tarafından yenilmiş olması gereken Assassin var."
+
+#: 桜ルート十日目-11.ks:204
+msgctxt "page13.1"
+msgid "In front of Illya is Berserker, his entire body covered in black."
+msgstr "Illya'nın önünde bütün bedeni siyaha bürünmüş Berserker var."
+
+#: 桜ルート十日目-11.ks:207
+msgctxt "page14.0"
+msgid "…The ground beneath his feet has turned into a black pond."
+msgstr "…Ayaklarının altındaki zemin siyah bir gölete dönüşmüş."
+
+#: 桜ルート十日目-11.ks:208
+msgctxt "page14.1"
+msgid "It is not soil, but a bottomless swamp, sealing his movements."
+msgstr "Toprak değil, dipsiz bir bataklık, hareketlerini mühürlüyor."
+
+#: 桜ルート十日目-11.ks:209
+msgctxt "page14.2"
+msgid "Not only that, but black veins are coming out of the swamp, restraining the giant’s limbs."
+msgstr "Üstelik bataklıktan siyah damarlar çıkıp devin uzuvlarını kısıtlıyor."
+
+#: 桜ルート十日目-11.ks:223
+msgctxt "page15.0"
+msgid "…I know what that is."
+msgstr "…O şeyin ne olduğunu biliyorum."
+
+#: 桜ルート十日目-11.ks:224
+msgctxt "page15.1"
+msgid "That has to be the “black shadow”."
+msgstr "O “siyah gölge” olmalı."
+
+#: 桜ルート十日目-11.ks:225
+msgctxt "page15.2"
+msgid "But for an instant…"
+msgstr "Ama bir an için…"
+
+#: 桜ルート十日目-11.ks:235
+msgctxt "page15.3"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十日目-11.ks:236
+msgctxt "page15.4"
+msgid "It looks like something I know."
+msgstr "Tanıdığım bir şeye benziyor."
+
+#. ses: sak1011_shi_0020  (Shirou)
+#: 桜ルート十日目-11.ks:270
+msgctxt "page16.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十日目-11.ks:271
+msgctxt "page16.1"
+msgid "The deafening crash shocks me back to reality."
+msgstr "Kulak sağırtıcı çarpışma beni gerçekliğe geri sarsıyor."
+
+#: 桜ルート十日目-11.ks:272
+msgctxt "page16.2"
+msgid "…The situation is hopeless."
+msgstr "…Durum umutsuz."
+
+#: 桜ルート十日目-11.ks:273
+msgctxt "page16.3"
+msgid "Berserker is strong."
+msgstr "Berserker güçlü."
+
+#: 桜ルート十日目-11.ks:274
+msgctxt "page16.4"
+msgid "Even though the shadow has nearly engulfed him, he still stands against the swordsman."
+msgstr "Gölge onu neredeyse yutmuşken bile kılıç ustasına karşı ayakta duruyor."
+
+#: 桜ルート十日目-11.ks:277
+msgctxt "page17.0"
+msgid "But he’s at his limit."
+msgstr "Ama sınırında."
+
+#: 桜ルート十日目-11.ks:278
+msgctxt "page17.1"
+msgid "The black swordsman charges and slashes at Berserker."
+msgstr "Siyah kılıç ustası hücum edip Berserker'a kılıç savuruyor."
+
+#: 桜ルート十日目-11.ks:279
+msgctxt "page17.2"
+msgid "Even if they are equally strong, Berserker’s movement is further restricted with each passing second."
+msgstr "Eşit derecede güçlü olsalar bile Berserker'ın hareketi her geçen saniye daha da kısıtlanıyor."
+
+#: 桜ルート十日目-11.ks:280
+msgctxt "page17.3"
+msgid "…Then…"
+msgstr "…O zaman…"
+
+#: 桜ルート十日目-11.ks:281
+msgctxt "page17.4"
+msgid "The balance will only tip further towards the swordsman the longer they fight."
+msgstr "Ne kadar uzun savaşırlarsa denge o kadar kılıç ustası lehine kayacak."
+
+#. ses: sak1011_zok_0020  (zok)
+#: 桜ルート十日目-11.ks:286
+msgctxt "page18.0"
+msgid "“[line4]Hm, the match is decided."
+msgstr "“[line4]Hm, maç belli oldu."
+
+#. ses: sak1011_zok_0030  (zok)
+#: 桜ルート十日目-11.ks:288
+msgctxt "page18.1"
+msgid "I shall leave the rest to you, Assassin. It will be dangerous for me to remain here. Capture the Einzbern girl as soon as Berserker is consumed and return to me.”"
+msgstr "Gerisini sana bırakıyorum, Assassin. Burada kalmam tehlikeli olur. Berserker yutulur yutulmaz Einzbern kızını yakalayıp bana dön.”"
+
+#: 桜ルート十日目-11.ks:289
+msgctxt "page18.2"
+msgid "His figure grows hazy."
+msgstr "Silueti bulanıklaşıyor."
+
+#: 桜ルート十日目-11.ks:290
+msgctxt "page18.3"
+msgid "He vanishes from the forest, leaving Assassin behind."
+msgstr "Assassin'i geride bırakıp ormandan yok oluyor."
+
+#. ses: sak1011_zok_0040  (zok)
+#: 桜ルート十日目-11.ks:294
+msgctxt "page19.0"
+msgid "“…Look. That thing swallows anything it sees."
+msgstr "“…Bak. O şey gördüğü her şeyi yutar."
+
+#. ses: sak1011_zok_0050  (zok)
+#: 桜ルート十日目-11.ks:296
+msgctxt "page19.1"
+msgid "All the more if it is a clump of magical energy. Make sure the girl of Einzbern does not get swallowed.”"
+msgstr "Büyü Enerjisi öbeği ise daha da çok. Einzbern kızının yutulmadığından emin ol.”"
+
+#: 桜ルート十日目-11.ks:299
+msgctxt "page20.0"
+msgid "…His presence, along with his figure, fades away."
+msgstr "…Varlığı, siluetiyle birlikte siliniyor."
+
+#: 桜ルート十日目-11.ks:300
+msgctxt "page20.1"
+msgid "Zouken has disappeared."
+msgstr "Zouken ortadan kayboldu."
+
+#: 桜ルート十日目-11.ks:301
+msgctxt "page20.2"
+msgid "The only ones remaining are Assassin and Berserker."
+msgstr "Geriye yalnızca Assassin ve Berserker kalıyor."
+
+#: 桜ルート十日目-11.ks:302
+msgctxt "page20.3"
+msgid "And the black swordsman, raising her sword."
+msgstr "Bir de kılıcını kaldıran siyah kılıç ustası."
+
+#. ses: sak1011_iri_0010  (Illya)
+#: 桜ルート十日目-11.ks:306
+msgctxt "page21.0"
+msgid "“[line4]No. Even you will die, Berserker. So run away, Berserker.”"
+msgstr "“[line4]Hayır. Sen bile ölürsün, Berserker. O yüzden kaç, Berserker.”"
+
+#: 桜ルート十日目-11.ks:308
+msgctxt "page21.1"
+msgid "Illya murmurs in an emotionless voice."
+msgstr "Illya duygusuz bir sesle mırıldanıyor."
+
+#: 桜ルート十日目-11.ks:318
+msgctxt "page21.2"
+msgid "“[wacky len=12]”"
+msgstr "“[wacky len=12]”"
+
+#: 桜ルート十日目-11.ks:320
+msgctxt "page21.3"
+msgid "What did he make of that?"
+msgstr "Bundan ne anladı?"
+
+#: 桜ルート十日目-11.ks:321
+msgctxt "page21.4"
+msgid "The giant advances with a roar."
+msgstr "Dev bir kükremeyle ilerliyor."
+
+#. ses: sak1011_shi_0030  (Shirou)
+#: 桜ルート十日目-11.ks:327
+msgctxt "page22.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 桜ルート十日目-11.ks:328
+msgctxt "page22.1"
+msgid "His advance is like a storm."
+msgstr "İlerleyişi bir fırtına gibi."
+
+#: 桜ルート十日目-11.ks:335
+msgctxt "page22.2"
+msgid "“[wacky len=12]”"
+msgstr "“[wacky len=12]”"
+
+#: 桜ルート十日目-11.ks:359
+msgctxt "page22.3"
+msgid "Berserker charges, kicking away the black shadow that has swallowed him up to his knees."
+msgstr "Berserker, dizlerine kadar yutan siyah gölgeyi tekmeleyip savurarak hücum ediyor."
+
+#: 桜ルート十日目-11.ks:366
+msgctxt "page23.0"
+msgid "It is an impossible action."
+msgstr "Bu imkânsız bir hareket."
+
+#: 桜ルート十日目-11.ks:367
+msgctxt "page23.1"
+msgid "The mud below him isn’t the only thing binding him, as the black shadow is coiled all about his body."
+msgstr "Onu bağlayan yalnızca altındaki çamur değil, siyah gölge bedeninin her yerine dolanmış."
+
+#: 桜ルート十日目-11.ks:368
+msgctxt "page23.2"
+msgid "He cannot move forward."
+msgstr "İleri gidemiyor."
+
+#: 桜ルート十日目-11.ks:369
+msgctxt "page23.3"
+msgid "Berserker cannot even take a step forward with his body bound by the black shadow."
+msgstr "Berserker, bedeni siyah gölgeyle bağlıyken bir adım bile atamıyor."
+
+#: 桜ルート十日目-11.ks:372
+msgctxt "page24.0"
+msgid "For that reason, he tore his body apart."
+msgstr "Bu yüzden bedenini yırttı."
+
+#: 桜ルート十日目-11.ks:381
+msgctxt "page24.1"
+msgid "He grabbed his chest, and tore off the black shadow with a sound."
+msgstr "Göğsünü kavrayıp siyah gölgeyi bir sesle söküp attı."
+
+#: 桜ルート十日目-11.ks:383
+msgctxt "page24.2"
+msgid "[line3]He tore off his flesh along with the shadow, going deep enough to expose his [if exp=sf.gmature]bones[else]innards[endif]."
+msgstr "[line3]Gölgeyle birlikte etini de yırttı, [if exp=sf.gmature]kemiklerini[else]iç organlarını[endif] ortaya çıkaracak kadar derinden."
+
+#: 桜ルート十日目-11.ks:392
+msgctxt "page25.0"
+msgid "The giant bursts into motion."
+msgstr "Dev harekete geçiyor."
+
+#: 桜ルート十日目-11.ks:393
+msgctxt "page25.1"
+msgid "With the force of a whirlwind behind it, the next swing will surely destroy the black swordsman."
+msgstr "Bir kasırganın gücüyle gelecek bir sonraki savuruş siyah kılıç ustasını kesinlikle yok edecek."
+
+#: 桜ルート十日目-11.ks:394
+msgctxt "page25.2"
+msgid "It will be his last attack."
+msgstr "Bu onun son saldırısı olacak."
+
+#: 桜ルート十日目-11.ks:395
+msgctxt "page25.3"
+msgid "He has ripped his body apart and is executing this attack on the verge of his death. There is no way his attack isn’t fatal."
+msgstr "Bedenini parçalayıp ölümün eşiğinde yapıyor bu saldırıyı. Saldırısının ölümcül olmaması imkânsız."
+
+#: 桜ルート十日目-11.ks:404
+msgctxt "page26.0"
+msgid "[align anchor=center indent=true text=\"And in response…\" textforlength=\"The swordsman meets it with her strong attack.\"]"
+msgstr "[align anchor=center indent=true text=\"Ve karşılık olarak…\" textforlength=\"Kılıç ustası onu güçlü saldırısıyla karşılıyor.\"]"
+
+#: 桜ルート十日目-11.ks:405
+msgctxt "page26.1"
+msgid "The swordsman meets it with her strong attack."
+msgstr "Kılıç ustası onu güçlü saldırısıyla karşılıyor."
+
+#. ses: sak1011_iri_0020  (Illya)
+#: 桜ルート十日目-11.ks:410
+msgctxt "page27.0"
+msgid "“No[line4]stop, Berserker…!”"
+msgstr "“Hayır[line4]dur, Berserker…!”"
+
+#: 桜ルート十日目-11.ks:412
+msgctxt "page27.1"
+msgid "Illya starts to run."
+msgstr "Illya koşmaya başlıyor."
+
+#: 桜ルート十日目-11.ks:413
+msgctxt "page27.2"
+msgid "She dashes frantically to Berserker, as if she doesn’t see the shadow expanding at his feet."
+msgstr "Ayaklarının dibinde genişleyen gölgeyi görmüyormuş gibi çılgınca Berserker'a doğru koşuyor."
+
+#. ses: sak1011_shi_0040  (Shirou)
+#: 桜ルート十日目-11.ks:416
+msgctxt "page27.3"
+msgid "“Illya……!”"
+msgstr "“Illya……!”"
+
+#: 桜ルート十日目-11.ks:421
+msgctxt "page27.4"
+msgid "I can’t do anything even if I go out now."
+msgstr "Şimdi çıksam bile hiçbir şey yapamam."
+
+#: 桜ルート十日目-11.ks:422
+msgctxt "page27.5"
+msgid "I have no hope of winning against either the shadow or the swordsman."
+msgstr "Ne gölgeye ne de kılıç ustasına karşı kazanma umudum var."
+
+#: 桜ルート十日目-11.ks:423
+msgctxt "page27.6"
+msgid "But still[line4]"
+msgstr "Ama yine de[line4]"
+

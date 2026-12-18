@@ -1,0 +1,77 @@
+# Fate/stay night Realta Nua - 桜ルート六日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート六日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート六日目-03.ks:9
+msgctxt "page0.0"
+msgid "…I guess it can’t be helped."
+msgstr "…Yapacak bir şey yok sanırım."
+
+#: 桜ルート六日目-03.ks:10
+msgctxt "page0.1"
+msgid "I’ll tell her the facts without giving away too much."
+msgstr "Çok fazla şey ele vermeden ona gerçekleri söyleyeceğim."
+
+#. ses: sak0603_sak_0000  (Sakura)
+#: 桜ルート六日目-03.ks:15
+msgctxt "page1.0"
+msgid "“Who was in your dream, Senpai?”"
+msgstr "“Rüyanda kim vardı Senpai?”"
+
+#. ses: sak0603_shi_0000  (Shirou)
+#: 桜ルート六日目-03.ks:17
+msgctxt "page1.1"
+msgid "“…Well, um. It was only Tohsaka.”"
+msgstr "“…Şey, yani. Sadece Tohsaka vardı.”"
+
+#: 桜ルート六日目-03.ks:18
+msgctxt "page1.2"
+msgid "I confess."
+msgstr "İtiraf ediyorum."
+
+#. ses: sak0603_sak_0010  (Sakura)
+#: 桜ルート六日目-03.ks:27
+msgctxt "page2.0"
+msgid "“[line3]I see. Tohsaka-senpai came here the other day too, right?”"
+msgstr "“[line3]Anlıyorum. Tohsaka-senpai geçen gün de buraya gelmişti, değil mi?”"
+
+#. ses: sak0603_shi_0010  (Shirou)
+#: 桜ルート六日目-03.ks:29
+msgctxt "page2.1"
+msgid "“Oh… yeah. She treated my wound, but went home right away.”"
+msgstr "“Ah… evet. Yaramı tedavi etti ama hemen eve gitti.”"
+
+#. ses: sak0603_sak_0020  (Sakura)
+#: 桜ルート六日目-03.ks:34
+msgctxt "page3.0"
+msgid "“…Okay. Then I’ll be leaving the thermometer here.”"
+msgstr "“…Tamam. O zaman termometreyi buraya bırakıyorum.”"
+
+#: 桜ルート六日目-03.ks:36
+msgctxt "page3.1"
+msgid "Sakura sets the thermometer down and walks to the door with heavy steps."
+msgstr "Sakura termometreyi bırakıp ağır adımlarla kapıya yürüyor."
+
+#. ses: sak0603_sak_0030  (Sakura)
+#: 桜ルート六日目-03.ks:41
+msgctxt "page4.0"
+msgid "“Excuse me, but I need to go cook lunch. I’ll come get you when it’s ready, so rest until then.”"
+msgstr "“Affedersin ama öğle yemeğini pişirmem gerek. Hazır olunca seni almaya gelirim, o zamana kadar dinlen.”"
+
+#: 桜ルート六日目-03.ks:46
+msgctxt "page4.1"
+msgid "She slides the shouji closed behind her."
+msgstr "Shoji’yi arkasından kapatıyor."
+
+#: 桜ルート六日目-03.ks:47
+msgctxt "page4.2"
+msgid "Her retreating footsteps sound colder than usual."
+msgstr "Uzaklaşan ayak sesleri her zamankinden daha soğuk geliyor."
+

@@ -1,0 +1,414 @@
+# Fate/stay night Realta Nua - 凛ルート六日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート六日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート六日目-04.ks:14
+msgctxt "page0.0"
+msgid "It’s time for dinner."
+msgstr "Akşam yemeği vakti geldi."
+
+#: 凛ルート六日目-04.ks:15
+msgctxt "page0.1"
+msgid "Fuji-nee’s special kani-tama bowl is ready on the table."
+msgstr "Fuji-nee'nin özel kani-tama kasesi masada hazır."
+
+#: 凛ルート六日目-04.ks:16
+msgctxt "page0.2"
+msgid "It’s a simple dish where there’s rice in the bowl and kani-tama put on top of it."
+msgstr "Kasede pilav, üstünde de kani-tama bulunan basit bir yemek."
+
+#: 凛ルート六日目-04.ks:17
+msgctxt "page0.3"
+msgid "It looks like there’s a yellow lid on the bowl, and it honestly doesn’t look good."
+msgstr "Kasenin üstünde sarı bir kapak varmış gibi duruyor ve dürüst olmak gerekirse pek iyi görünmüyor."
+
+#: 凛ルート六日目-04.ks:20
+msgctxt "page1.0"
+msgid "But it should make the rice taste better since it’s in a bowl."
+msgstr "Ama kasede olduğu için pilavı daha lezzetli hale getirmeli."
+
+#: 凛ルート六日目-04.ks:21
+msgctxt "page1.1"
+msgid "It’s like katsu-bowl and teriyaki-bowl."
+msgstr "Tıpkı katsu kasesi ve teriyaki kasesi gibi."
+
+#: 凛ルート六日目-04.ks:22
+msgctxt "page1.2"
+msgid "There’s no way it can taste bad because the good taste of the ingredients seep into the rice."
+msgstr "Malzemelerin güzel tadı pilava sindiği için kötü olma ihtimali yok."
+
+#: 凛ルート六日目-04.ks:23
+msgctxt "page1.3"
+msgid "The only drawback is that the taste is simple, but that’s a small price to pay."
+msgstr "Tek kusuru tadının basit olması ama bu ödenebilecek küçük bir bedel."
+
+#. ses: rin0604_shi_0000  (Shirou)
+#: 凛ルート六日目-04.ks:27
+msgctxt "page2.0"
+msgid "“Itadakimasu.”"
+msgstr "“Itadakimasu.”"
+
+#. ses: rin0604_tig_0000  (Taiga)
+#: 凛ルート六日目-04.ks:30
+msgctxt "page2.1"
+msgid "“All right, itadakimasu.”"
+msgstr "“Pekala, itadakimasu.”"
+
+#. ses: rin0604_sav_0000  (sav)
+#: 凛ルート六日目-04.ks:33
+msgctxt "page2.2"
+msgid "“Itadakimasu.”"
+msgstr "“Itadakimasu.”"
+
+#: 凛ルート六日目-04.ks:35
+msgctxt "page2.3"
+msgid "We bow and dig into our food."
+msgstr "Başımızı eğip yemeğe koyuluyoruz."
+
+#: 凛ルート六日目-04.ks:40
+msgctxt "page3.0"
+msgid "[line4]Then."
+msgstr "[line4]Sonra."
+
+#: 凛ルート六日目-04.ks:42
+msgctxt "page3.1"
+msgid "The food isn’t soft like kani-tama. No, it feels strange like I’m eating a main dish."
+msgstr "Yemek kani-tama gibi yumuşak değil. Hayır, sanki bir ana yemek yiyormuşum gibi tuhaf hissettiriyor."
+
+#. ses: rin0604_tig_0010  (Taiga)
+#: 凛ルート六日目-04.ks:59
+msgctxt "page4.0"
+msgid "“N-NO WAY!?"
+msgstr "“O-OLAMAZ!?"
+
+#. ses: rin0604_tig_0020  (Taiga)
+#: 凛ルート六日目-04.ks:61
+msgctxt "page4.1"
+msgid "We have an emergency!! The kani-tama turned into something else[if exp=sf.gtext!='realta'] in under a minute[endif]…!!!”"
+msgstr "Acil bir durum var!! Kani-tama[if exp=sf.gtext!='realta'] bir dakikadan kısa sürede[endif] bambaşka bir şeye dönüştü…!!!”"
+
+#: 凛ルート六日目-04.ks:70
+msgctxt "page5.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 凛ルート六日目-04.ks:71
+msgctxt "page5.1"
+msgid "…This isn’t an emergency or anything."
+msgstr "…Bu acil bir durum falan değil."
+
+#: 凛ルート六日目-04.ks:72
+msgctxt "page5.2"
+msgid "This is more like an okonomiyaki bowl."
+msgstr "Bu daha çok bir okonomiyaki kasesi gibi olmuş."
+
+#. ses: rin0604_tig_0030  (Taiga)
+#: 凛ルート六日目-04.ks:85
+msgctxt "page6.0"
+msgid "“Hey, how did this happen!? I made it just like I was told!!”"
+msgstr "“Hey, bu nasıl oldu!? Tam bana söylendiği gibi yaptım!!”"
+
+#. ses: rin0604_shi_0010  (Shirou)
+#: 凛ルート六日目-04.ks:87
+msgctxt "page6.1"
+msgid "“…Wow. Did the people at the Fujimura family teach you how to make this?”"
+msgstr "“…Vay canına. Bunu nasıl yapacağını sana Fujimura ailesindekiler mi öğretti?”"
+
+#. ses: rin0604_tig_0040  (Taiga)
+#: 凛ルート六日目-04.ks:92
+msgctxt "page7.0"
+msgid "“Yeah. I told them I’ll be making a big omelet, so they gave me flour and other stuff.”"
+msgstr "“Evet. Onlara büyük bir omlet yapacağımı söyledim, onlar da bana un ve başka şeyler verdiler.”"
+
+#. ses: rin0604_shi_0020  (Shirou)
+#: 凛ルート六日目-04.ks:94
+msgctxt "page7.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート六日目-04.ks:98
+msgctxt "page8.0"
+msgid "I wanted her to realize the mistake right then."
+msgstr "Hatayı tam o anda fark etmesini isterdim."
+
+#: 凛ルート六日目-04.ks:99
+msgctxt "page8.1"
+msgid "I thought that being able to make an omelet was a function every human being was born with."
+msgstr "Omlet yapabilmenin her insanın doğuştan sahip olduğu bir özellik olduğunu sanıyordum."
+
+#: 凛ルート六日目-04.ks:100
+msgctxt "page8.2"
+msgid "Kani-tama is just a variant of an omelet."
+msgstr "Kani-tama sadece omletin bir çeşidi."
+
+#: 凛ルート六日目-04.ks:101
+msgctxt "page8.3"
+msgid "It was my mistake to assume that Fuji-nee couldn’t mess up something like that."
+msgstr "Fuji-nee'nin böyle bir şeyi berbat edemeyeceğini varsaymak benim hatamdı."
+
+#: 凛ルート六日目-04.ks:104
+msgctxt "page8.4"
+msgid "That’s right, Fuji-nee can’t even cook an omelet…!"
+msgstr "Doğru ya, Fuji-nee bir omlet bile pişiremez…!"
+
+#. ses: rin0604_sav_0010  (sav)
+#: 凛ルート六日目-04.ks:108
+msgctxt "page9.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#: 凛ルート六日目-04.ks:109
+msgctxt "page9.1"
+msgid "…Then."
+msgstr "…Sonra."
+
+#: 凛ルート六日目-04.ks:110
+msgctxt "page9.2"
+msgid "I hear a voice filled with disappointment."
+msgstr "Hayal kırıklığıyla dolu bir ses duyuyorum."
+
+#. ses: rin0604_shi_0030  (Shirou)
+#: 凛ルート六日目-04.ks:112
+msgctxt "page9.3"
+msgid "“Saber…?”"
+msgstr "“Saber…?”"
+
+#: 凛ルート六日目-04.ks:113
+msgctxt "page9.4"
+msgid "I slowly turn to her."
+msgstr "Yavaşça ona dönüyorum."
+
+#. ses: rin0604_sav_0020  (sav)
+#: 凛ルート六日目-04.ks:125
+msgctxt "page10.0"
+msgid "“[line4]Shirou. This is hard to eat even for me.”"
+msgstr "“[line4]Shirou. Bunu yemek benim için bile zor.”"
+
+#: 凛ルート六日目-04.ks:127
+msgctxt "page10.1"
+msgid "…Crap… It’s hard to tell, but it seems Saber’s mad…"
+msgstr "…Kahretsin… Anlaşılması zor ama görünüşe göre Saber sinirlenmiş…"
+
+#: 凛ルート六日目-04.ks:137
+msgctxt "page11.0"
+msgid "…The hellish dinner ends and it’s time for a strategy meeting."
+msgstr "…Cehennem gibi geçen akşam yemeği bitiyor ve strateji toplantısı vakti geliyor."
+
+#: 凛ルート六日目-04.ks:138
+msgctxt "page11.1"
+msgid "But I’ve already reported to Saber about what happened today."
+msgstr "Ama bugün olanları Saber'a çoktan bildirdim."
+
+#: 凛ルート六日目-04.ks:139
+msgctxt "page11.2"
+msgid "Since it’s likely that there’ll be a fight tomorrow, we should be preparing."
+msgstr "Yarın bir savaş çıkması muhtemel olduğundan hazırlık yapmalıyız."
+
+#. ses: rin0604_sav_0030  (sav)
+#: 凛ルート六日目-04.ks:144
+msgctxt "page12.0"
+msgid "“Then we will not be going out tonight?”"
+msgstr "“O halde bu gece dışarı çıkmayacak mıyız?”"
+
+#. ses: rin0604_shi_0040  (Shirou)
+#: 凛ルート六日目-04.ks:146
+msgctxt "page12.1"
+msgid "“No. It might be vexing for you, but sit tight for tonight. I don’t intend to fight needless battles, and also, we’re not in a condition to be fighting freely.”"
+msgstr "“Hayır. Senin için can sıkıcı olabilir ama bu gece yerimizde duralım. Gereksiz savaşlara girmek niyetinde değilim, ayrıca serbestçe savaşabilecek durumda da değiliz.”"
+
+#: 凛ルート六日目-04.ks:149
+msgctxt "page13.0"
+msgid "I’m inexperienced as a Master, and Saber has a limit to how many times she can fight since I’m not giving her any magical energy."
+msgstr "Bir Efendi olarak tecrübesizim ve ben ona büyü enerjisi vermediğim için Saber'ın kaç kez savaşabileceğinin bir sınırı var."
+
+#: 凛ルート六日目-04.ks:150
+msgctxt "page13.1"
+msgid "We can’t be leisurely looking for Masters in our situation."
+msgstr "Bu halimizle rahat rahat Efendi arayışına çıkamayız."
+
+#. ses: rin0604_sav_0040  (sav)
+#: 凛ルート六日目-04.ks:155
+msgctxt "page14.0"
+msgid "“…I understand. You certainly do have a point. It is not proactive, but we do need the utmost care for victory.”"
+msgstr "“…Anlıyorum. Kesinlikle haklısın. Atılgan bir yaklaşım değil ama zafer için azami özen göstermemiz gerekiyor.”"
+
+#. ses: rin0604_sav_0050  (sav)
+#: 凛ルート六日目-04.ks:160
+msgctxt "page15.0"
+msgid "“[line3]But. If you have a will to fight, we cannot spend time leisurely. If we are to stay here tonight, we should use this time to train.”"
+msgstr "“[line3]Ama. Eğer savaşma iraden varsa, zamanı boş geçiremeyiz. Bu gece burada kalacaksak bu zamanı antrenman yapmak için kullanmalıyız.”"
+
+#: 凛ルート六日目-04.ks:163
+msgctxt "page16.0"
+msgid "Saber stares at me."
+msgstr "Saber bana dik dik bakıyor."
+
+#: 凛ルート六日目-04.ks:164
+msgctxt "page16.1"
+msgid "She doesn’t even need to tell me."
+msgstr "Bunu bana söylemesine bile gerek yok."
+
+#: 凛ルート六日目-04.ks:165
+msgctxt "page16.2"
+msgid "I brought Saber to this dojo with that in mind."
+msgstr "Saber'ı bu dojoya zaten o düşünceyle getirdim."
+
+#. ses: rin0604_shi_0050  (Shirou)
+#: 凛ルート六日目-04.ks:169
+msgctxt "page17.0"
+msgid "“I know. Do you remember what happened last night?"
+msgstr "“Biliyorum. Dün gece ne olduğunu hatırlıyor musun?"
+
+#. ses: rin0604_shi_0060  (Shirou)
+#: 凛ルート六日目-04.ks:171
+msgctxt "page17.1"
+msgid "We trained a bit since you told me I was slacking off for coming home late last night."
+msgstr "Dün gece eve geç geldiğim için kaytardığımı söylediğinde biraz antrenman yapmıştık."
+
+#. ses: rin0604_shi_0070  (Shirou)
+#: 凛ルート六日目-04.ks:173
+msgctxt "page17.2"
+msgid "…That was a good lesson for me. No matter what I do, I can’t beat someone I can’t beat. I couldn’t realize such a simple thing until I fought you.”"
+msgstr "…Benim için iyi bir ders oldu. Ne yaparsam yapayım, yenemeyeceğim birini yenemem. Seninle dövüşene kadar bu kadar basit bir şeyi bile fark edememiştim.”"
+
+#. ses: rin0604_shi_0080  (Shirou)
+#: 凛ルート六日目-04.ks:177
+msgctxt "page18.0"
+msgid "“With that in mind, I think it’s important to train with you."
+msgstr "“Bunu aklımda tutarak, seninle antrenman yapmanın önemli olduğunu düşünüyorum."
+
+#. ses: rin0604_shi_0090  (Shirou)
+#: 凛ルート六日目-04.ks:179
+msgctxt "page18.1"
+msgid "I don’t know how effective it’ll be, but I should be able to survive longer in battles if you train me hard.”"
+msgstr "Ne kadar etkili olur bilmiyorum ama beni sıkı çalıştırırsan savaşlarda daha uzun süre hayatta kalabilirim.”"
+
+#. ses: rin0604_sav_0060  (sav)
+#: 凛ルート六日目-04.ks:184
+msgctxt "page19.0"
+msgid "“Then Shirou…”"
+msgstr "“O halde Shirou…”"
+
+#. ses: rin0604_shi_0100  (Shirou)
+#: 凛ルート六日目-04.ks:186
+msgctxt "page19.1"
+msgid "“Yeah. Can you train me whenever we have the time?"
+msgstr "“Evet. Ne zaman vaktimiz olursa beni çalıştırabilir misin?"
+
+#. ses: rin0604_shi_0110  (Shirou)
+#: 凛ルート六日目-04.ks:188
+msgctxt "page19.2"
+msgid "For today, that’ll be until we go to bed.”"
+msgstr "Bugün için yatana kadar devam edelim.”"
+
+#: 凛ルート六日目-04.ks:196
+msgctxt "page20.0"
+msgid "I take the shinai on the wall."
+msgstr "Duvardaki shinai'yi alıyorum."
+
+#: 凛ルート六日目-04.ks:197
+msgctxt "page20.1"
+msgid "…It’s still eight o’clock."
+msgstr "…Saat henüz sekiz."
+
+#: 凛ルート六日目-04.ks:204
+msgctxt "page20.2"
+msgid "There’s still four hours until bedtime, so I’ll train my heart… out[line4]!?"
+msgstr "Yatma vaktine daha dört saat var, o yüzden canım çıkana… kadar[line4]!?"
+
+#. ses: rin0604_shi_0120  (Shirou)
+#: 凛ルート六日目-04.ks:209
+msgctxt "page21.0"
+msgid "“H-Hold on, Saber!!”"
+msgstr "“B-Bir dakika, Saber!!”"
+
+#: 凛ルート六日目-04.ks:210
+msgctxt "page21.1"
+msgid "I stop Saber since I feel my life’s in danger."
+msgstr "Hayatımın tehlikede olduğunu hissettiğim için Saber'ı durduruyorum."
+
+#: 凛ルート六日目-04.ks:211
+msgctxt "page21.2"
+msgid "Because as Saber turns to me…"
+msgstr "Çünkü Saber bana döndüğünde…"
+
+#. ses: rin0604_sav_0070  (sav)
+#: 凛ルート六日目-04.ks:220
+msgctxt "page21.3"
+msgid "“What is it? It seems you would like to train your readiness for battle, so I am only answering your enthusiasm.”"
+msgstr "“Ne oldu? Görünüşe göre savaşa hazırlık konusunda kendini geliştirmek istiyorsun, ben de sadece hevesine karşılık veriyorum.”"
+
+#: 凛ルート六日目-04.ks:222
+msgctxt "page21.4"
+msgid "She is obviously ready to kill me."
+msgstr "Beni öldürmeye düpedüz hazır."
+
+#. ses: rin0604_sav_0080  (sav)
+#: 凛ルート六日目-04.ks:227
+msgctxt "page22.0"
+msgid "“Let us start our training, Shirou."
+msgstr "“Antrenmanımıza başlayalım, Shirou."
+
+#. ses: rin0604_sav_0090  (sav)
+#: 凛ルート六日目-04.ks:229
+msgctxt "page22.1"
+msgid "I shall take that dullness out of you first. You should be alert so that something like tonight will never happen again.”"
+msgstr "Önce o hantallığını üzerinden atacağım. Bu geceki gibi bir şeyin bir daha yaşanmaması için tetikte olmalısın.”"
+
+#: 凛ルート六日目-04.ks:231
+msgctxt "page22.2"
+msgid "So she is mad about dinner…!"
+msgstr "Demek akşam yemeği yüzünden sinirli…!"
+
+#. ses: rin0604_shi_0130  (Shirou)
+#: 凛ルート六日目-04.ks:235
+msgctxt "page23.0"
+msgid "“W-What is that!? That was all Fuji-nee’s fault!"
+msgstr "“O-O da ne demek!? Hepsi Fuji-nee'nin suçuydu!"
+
+#. ses: rin0604_shi_0140  (Shirou)
+#: 凛ルート六日目-04.ks:237
+msgctxt "page23.1"
+msgid "A-And even though you complained, you ate all of it[line4]”"
+msgstr "H-Hem şikayet ettiğin halde hepsini yedin[line4]”"
+
+#. ses: rin0604_sav_0100  (sav)
+#: 凛ルート六日目-04.ks:245
+msgctxt "page24.0"
+msgid "“[line4]Please do not make excuses."
+msgstr "“[line4]Lütfen bahane üretme."
+
+#. ses: rin0604_sav_0110  (sav)
+#: 凛ルート六日目-04.ks:247
+msgctxt "page24.1"
+msgid "By the way, Shirou. I will tell you before you faint. That was out of necessity. Please do not forget that.”"
+msgstr "Bu arada, Shirou. Bayılmadan önce sana söyleyeyim. O bir zorunluluktu. Lütfen bunu unutma.”"
+
+#. ses: rin0604_shi_0150  (Shirou)
+#: 凛ルート六日目-04.ks:251
+msgctxt "page25.0"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 凛ルート六日目-04.ks:256
+msgctxt "page25.1"
+msgid "…Saber disappears."
+msgstr "…Saber gözden kayboluyor."
+
+#: 凛ルート六日目-04.ks:273
+msgctxt "page26.0"
+msgid "Oh man."
+msgstr "Aman Tanrım."
+
+#: 凛ルート六日目-04.ks:274
+msgctxt "page26.1"
+msgid "So I’ll go through four hours of torture now, huh? ………………Grudges over food sure are scary."
+msgstr "Şimdi dört saat boyunca işkence çekeceğim, ha? ………………Yemek yüzünden tutulan kin gerçekten korkunç."
+

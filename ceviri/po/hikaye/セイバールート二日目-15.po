@@ -1,0 +1,411 @@
+# Fate/stay night Realta Nua - セイバールート二日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート二日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0215_sak_0000  (Sakura)
+#: セイバールート二日目-15.ks:15
+msgctxt "page0.0"
+msgid "“Good morning, Senpai. Have you finished preparing breakfast already?”"
+msgstr "“Günaydın, Senpai. Kahvaltıyı hazırlamayı bitirdin mi bile?”"
+
+#. ses: sav0215_shi_0000  (Shirou)
+#: セイバールート二日目-15.ks:17
+msgctxt "page0.1"
+msgid "“Yeah, breakfast is done. All that’s left is setting up the table and cooking the fish.”"
+msgstr "“Evet, kahvaltı hazır. Geriye yalnızca sofrayı kurmak ve balığı pişirmek kaldı.”"
+
+#. ses: sav0215_sak_0010  (Sakura)
+#: セイバールート二日目-15.ks:20
+msgctxt "page0.2"
+msgid "“Oh, I’ll help then. I’ll prepare the dishes.”"
+msgstr "“Ah, o zaman ben yardım ederim. Tabakları hazırlarım.”"
+
+#: セイバールート二日目-15.ks:23
+msgctxt "page1.0"
+msgid "Sakura is cheerful."
+msgstr "Sakura neşeli."
+
+#: セイバールート二日目-15.ks:24
+msgctxt "page1.1"
+msgid "And behind that admirable junior…"
+msgstr "Ve o hayran olunası alt sınıf öğrencisinin arkasında…"
+
+#. ses: sav0215_tig_0000  (Taiga)
+#: セイバールート二日目-15.ks:27
+msgctxt "page1.2"
+msgid "“Oh, this is the smell of Shirou’s omelet. I see, you’re making breakfast this morning.”"
+msgstr "“Ah, bu Shirou'nun omlet kokusu. Anlıyorum, bu sabah kahvaltıyı sen yapıyorsun.”"
+
+#: セイバールート二日目-15.ks:28
+msgctxt "page1.3"
+msgid "Fuji-nee moves slowly to the table."
+msgstr "Fuji-nee yavaşça masaya doğru ilerliyor."
+
+#. ses: sav0215_shi_0010  (Shirou)
+#: セイバールート二日目-15.ks:36
+msgctxt "page2.0"
+msgid "“…Well, that aside…”"
+msgstr "“…Neyse, bunu bir kenara bırakırsak…”"
+
+#: セイバールート二日目-15.ks:37
+msgctxt "page2.1"
+msgid "[if exp=sf.gtext!='realta']First, [endif]I have to cook the fish I’ve prepared."
+msgstr "[if exp=sf.gtext!='realta']Önce [endif]hazırladığım balığı pişirmem gerek."
+
+#. ses: sav0215_shi_0020  (Shirou)
+#: セイバールート二日目-15.ks:39
+msgctxt "page2.2"
+msgid "“Sakura, can you use the dishes in the middle? That will make it look better.”"
+msgstr "“Sakura, ortadaki tabakları kullanabilir misin? Böylece daha güzel görünür.”"
+
+#. ses: sav0215_sak_0020  (Sakura)
+#: セイバールート二日目-15.ks:42
+msgctxt "page2.3"
+msgid "“Huh……? Um, this one with bumps?”"
+msgstr "“Hı……? Şey, şu çıkıntılı olan mı?”"
+
+#. ses: sav0215_shi_0030  (Shirou)
+#: セイバールート二日目-15.ks:46
+msgctxt "page3.0"
+msgid "“Yeah, that. You have to think about the plates too or it’s an oversight. Oh, and the radish is already grated.”"
+msgstr "“Evet, o. Tabaklara da dikkat etmelisin yoksa gözden kaçar. Ah, turp da zaten rendelendi.”"
+
+#: セイバールート二日目-15.ks:48
+msgctxt "page3.1"
+msgid "Sakura takes out a dish from the back."
+msgstr "Sakura arkadan bir tabak çıkarıyor."
+
+#: セイバールート二日目-15.ks:49
+msgctxt "page3.2"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート二日目-15.ks:50
+msgctxt "page3.3"
+msgid "I think I saw a faint bruise on her wrist when she leaned forward."
+msgstr "Öne eğildiğinde bileğinde hafif bir çürük gördüğümü sandım."
+
+#. ses: sav0215_shi_0040  (Shirou)
+#: セイバールート二日目-15.ks:55
+msgctxt "page4.0"
+msgid "“Hold on, Sakura.”"
+msgstr "“Dur bir dakika, Sakura.”"
+
+#. ses: sav0215_sak_0030  (Sakura)
+#: セイバールート二日目-15.ks:58
+msgctxt "page4.1"
+msgid "“Yes, what is it Senpai?”"
+msgstr "“Evet, ne oldu Senpai?”"
+
+#. ses: sav0215_shi_0050  (Shirou)
+#: セイバールート二日目-15.ks:60
+msgctxt "page4.2"
+msgid "“What’s that mark on your wrist?”"
+msgstr "“Bileğindeki o iz ne?”"
+
+#. ses: sav0215_sak_0040  (Sakura)
+#: セイバールート二日目-15.ks:63
+msgctxt "page4.3"
+msgid "“Oh…”"
+msgstr "“Ah…”"
+
+#: セイバールート二日目-15.ks:64
+msgctxt "page4.4"
+msgid "She looks away awkwardly."
+msgstr "Tuhaf bir şekilde bakışlarını kaçırıyor."
+
+#: セイバールート二日目-15.ks:65
+msgctxt "page4.5"
+msgid "And that tells me who caused that bruise."
+msgstr "Ve bu bana o çürüğe kimin neden olduğunu söylüyor."
+
+#. ses: sav0215_shi_0060  (Shirou)
+#: セイバールート二日目-15.ks:73
+msgctxt "page5.0"
+msgid "“Shinji again, huh? What does he think he’s doing, beating on his sister…!?”"
+msgstr "“Yine Shinji, ha? Ne yaptığını sanıyor, kız kardeşini dövüyor…!?”"
+
+#. ses: sav0215_sak_0050  (Sakura)
+#: セイバールート二日目-15.ks:76
+msgctxt "page5.1"
+msgid "“T-That’s not it, Senpai…! Um, well… I fell and hurt myself. I’m a bit slow, you know?"
+msgstr "“B-Böyle değil, Senpai…! Şey, ben düştüm ve canım yandı. Biraz yavaşımdır, biliyorsun."
+
+#. ses: sav0215_sak_0060  (Sakura)
+#: セイバールート二日目-15.ks:78
+msgctxt "page5.2"
+msgid "So I fall and get hurt a lot.”"
+msgstr "Bu yüzden sık sık düşüp yaralanıyorum.”"
+
+#. ses: sav0215_shi_0070  (Shirou)
+#: セイバールート二日目-15.ks:80
+msgctxt "page5.3"
+msgid "“Don’t be stupid. How can you get a bruise like that from falling over? It seems Shinji isn’t tired of getting beat up yet…!”"
+msgstr "“Aptallık etme. Düşmekle nasıl böyle bir çürük olabilir? Görünüşe göre Shinji hâlâ dayak yemekten yorulmamış…!”"
+
+#. ses: sav0215_sak_0070  (Sakura)
+#: セイバールート二日目-15.ks:85
+msgctxt "page6.0"
+msgid "“N-No, Senpai…! This doesn’t have anything to do with Nii-san. I really did this myself, so you can’t get mad.”"
+msgstr "“H-Hayır, Senpai…! Bunun Nii-san'la bir ilgisi yok. Bunu gerçekten kendim yaptım, o yüzden kızamazsın.”"
+
+#: セイバールート二日目-15.ks:87
+msgctxt "page6.1"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: セイバールート二日目-15.ks:88
+msgctxt "page6.2"
+msgid "Sakura falls silent."
+msgstr "Sakura susuyor."
+
+#: セイバールート二日目-15.ks:89
+msgctxt "page6.3"
+msgid "…Sakura looks calm, but she is pretty obstinate. It’s useless to say anything to her now."
+msgstr "…Sakura sakin görünüyor ama oldukça inatçı. Şimdi ona bir şey söylemek işe yaramaz."
+
+#. ses: sav0215_shi_0080  (Shirou)
+#: セイバールート二日目-15.ks:93
+msgctxt "page7.0"
+msgid "“…All right. If you say so, I’ll leave it at that.”"
+msgstr "“…Tamam. Öyle diyorsan bu kadarıyla bırakacağım.”"
+
+#. ses: sav0215_sak_0080  (Sakura)
+#: セイバールート二日目-15.ks:96
+msgctxt "page7.1"
+msgid "“…Yes. I’m sorry, Senpai.”"
+msgstr "“…Evet. Kusura bakma, Senpai.”"
+
+#. ses: sav0215_shi_0090  (Shirou)
+#: セイバールート二日目-15.ks:98
+msgctxt "page7.2"
+msgid "“Why are you apologizing? It’s Shinji’s fault.”"
+msgstr "“Neden özür diliyorsun? Shinji'nin suçu.”"
+
+#: セイバールート二日目-15.ks:100
+msgctxt "page7.3"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート二日目-15.ks:101
+msgctxt "page7.4"
+msgid "At the mention of Shinji’s name, Sakura looks away awkwardly."
+msgstr "Shinji'nin adı anılınca Sakura tuhaf bir şekilde bakışlarını kaçırıyor."
+
+#: セイバールート二日目-15.ks:105
+msgctxt "page8.0"
+msgid "In other words, he is the cause of that bruise."
+msgstr "Yani çürüğün nedeni o."
+
+#: セイバールート二日目-15.ks:106
+msgctxt "page8.1"
+msgid "Matou Shinji has a bad habit of being hard on his sister, Sakura."
+msgstr "Matou Shinji'nin kız kardeşi Sakura'ya sert davranma gibi kötü bir huyu var."
+
+#: セイバールート二日目-15.ks:107
+msgctxt "page8.2"
+msgid "I first noticed it about a year ago."
+msgstr "Bunu ilk kez yaklaşık bir yıl önce fark ettim."
+
+#: セイバールート二日目-15.ks:108
+msgctxt "page8.3"
+msgid "Sakura was injured sometimes, and she just evaded my question when I asked about it."
+msgstr "Sakura bazen yaralanıyordu ve sorduğumda sorumdan kaçıyordu."
+
+#: セイバールート二日目-15.ks:109
+msgctxt "page8.4"
+msgid "When I asked Shinji about it, of all things, he said he was the one who hit Sakura."
+msgstr "Shinji'ye sorduğumda, ne gariptir ki Sakura'ya vuranın kendisi olduğunu söyledi."
+
+#: セイバールート二日目-15.ks:112
+msgctxt "page9.0"
+msgid "When I asked him why he hit her, he said that he just hit her because he felt like it."
+msgstr "Ona neden vurduğunu sorduğumda sadece canı istediği için vurduğunu söyledi."
+
+#: セイバールート二日目-15.ks:113
+msgctxt "page9.1"
+msgid "After that, I got pissed and did to Shinji what he did to Sakura."
+msgstr "Sonra sinirlenip Shinji'ye onun Sakura'ya yaptığını yaptım."
+
+#: セイバールート二日目-15.ks:114
+msgctxt "page9.2"
+msgid "Since then, we’ve been estranged."
+msgstr "O zamandan beri aramız açık."
+
+#: セイバールート二日目-15.ks:117
+msgctxt "page9.3"
+msgid "I still don’t regret punching him."
+msgstr "Ona yumruk attığım için hâlâ pişman değilim."
+
+#: セイバールート二日目-15.ks:118
+msgctxt "page9.4"
+msgid "But I think it’s my fault that Sakura is being treated worse."
+msgstr "Ama Sakura'ya daha kötü davranılmasının benim suçum olduğunu düşünüyorum."
+
+#. ses: sav0215_sak_0090  (Sakura)
+#: セイバールート二日目-15.ks:124
+msgctxt "page10.0"
+msgid "“…Senpai, did you… um, work things out with Nii-san?”"
+msgstr "“…Senpai, sen… şey, Nii-san'la aranı düzelttin mi?”"
+
+#. ses: sav0215_shi_0100  (Shirou)
+#: セイバールート二日目-15.ks:126
+msgctxt "page10.1"
+msgid "“Huh? Yeah, I did. We didn’t have a fight or anything, so it’s not like there was anything to work out.”"
+msgstr "“Hı? Evet, düzelttim. Kavga falan etmedik, yani düzeltecek bir şey yoktu.”"
+
+#. ses: sav0215_sak_0100  (Sakura)
+#: セイバールート二日目-15.ks:129
+msgctxt "page10.2"
+msgid "“…Uh, it might be like that for you, but Nii-san thinks you guys got in a fight. So… well, please be careful.”"
+msgstr "“…Şey, senin için öyle olabilir ama Nii-san sizin kavga ettiğinizi düşünüyor. Yani… dikkatli ol lütfen.”"
+
+#. ses: sav0215_shi_0110  (Shirou)
+#: セイバールート二日目-15.ks:133
+msgctxt "page11.0"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: セイバールート二日目-15.ks:134
+msgctxt "page11.1"
+msgid "Sakura says strange things sometimes."
+msgstr "Sakura bazen tuhaf şeyler söylüyor."
+
+#. ses: sav0215_shi_0120  (Shirou)
+#: セイバールート二日目-15.ks:136
+msgctxt "page11.2"
+msgid "“Be careful… you mean, of Shinji?”"
+msgstr "“Dikkatli ol… yani Shinji'ye karşı mı?”"
+
+#. ses: sav0215_sak_0110  (Sakura)
+#: セイバールート二日目-15.ks:139
+msgctxt "page11.3"
+msgid "“…Yes. I think Nii-san thinks of you as an enemy… um, and he thinks that you quit the club because of him…”"
+msgstr "“…Evet. Bence Nii-san seni düşmanı olarak görüyor… şey, ve onun yüzünden kulüpten ayrıldığını düşünüyor…”"
+
+#. ses: sav0215_shi_0130  (Shirou)
+#: セイバールート二日目-15.ks:144
+msgctxt "page12.0"
+msgid "“That’s not true. Me quitting the club had nothing to do with Shinji. Well, maybe a bit, but it’s still not something you should worry about. Like Shinji says, this is certainly indecent.”"
+msgstr "“Doğru değil. Kulüpten ayrılmamın Shinji'yle ilgisi yoktu. Belki biraz ama yine de endişelenmen gereken bir şey değil. Shinji'nin dediği gibi, bu kesinlikle uygunsuz.”"
+
+#: セイバールート二日目-15.ks:146
+msgctxt "page12.1"
+msgid "I point at my [if exp=sf.gtext=='realta']left[else]right[endif] shoulder."
+msgstr "[if exp=sf.gtext=='realta']Sol[else]Sağ[endif] omzumu gösteriyorum."
+
+#: セイバールート二日目-15.ks:147
+msgctxt "page12.2"
+msgid "There’s a scar there."
+msgstr "Orada bir yara izi var."
+
+#: セイバールート二日目-15.ks:151
+msgctxt "page13.0"
+msgid "It happened a year and a half ago."
+msgstr "Bir buçuk yıl önce oldu."
+
+#: セイバールート二日目-15.ks:152
+msgctxt "page13.1"
+msgid "A shipment collapsed on me during work and I hurt my [if exp=sf.gtext=='realta']left[else]right[endif] shoulder. I got out with just a broken bone, but the shipment was a hazardous one and I got a burn on my skin."
+msgstr "Çalışırken bir sevkiyat üzerime yıkıldı ve [if exp=sf.gtext=='realta']sol[else]sağ[endif] omzumu yaraladım. Sadece kemiğim kırılarak kurtuldum ama sevkiyat tehlikeli bir maddeydi ve cildim yandı."
+
+#: セイバールート二日目-15.ks:155
+msgctxt "page14.0"
+msgid "After that accident, I quit the archery club."
+msgstr "O kazadan sonra okçuluk kulübünden ayrıldım."
+
+#: セイバールート二日目-15.ks:156
+msgctxt "page14.1"
+msgid "My school archery club emphasizes formalities as they let us shoot formally even as students."
+msgstr "Okulumuzun okçuluk kulübü biçimselliğe önem veriyor; öğrenci olsak bile bizi usulüne uygun atış yaptırıyorlar."
+
+#: セイバールート二日目-15.ks:157
+msgctxt "page14.2"
+msgid "The men expose their [if exp=sf.gtext=='realta']left[else]right[endif] shoulder when they shoot."
+msgstr "Erkekler atış yaparken [if exp=sf.gtext=='realta']sol[else]sağ[endif] omuzlarını açar."
+
+#: セイバールート二日目-15.ks:158
+msgctxt "page14.3"
+msgid "Shinji commented that it might be indecent for someone shooting formally to have a scar on their shoulder. Since I was getting busy with work, I quit the archery club right then."
+msgstr "Shinji, usulüne uygun atış yapan birinin omzunda yara izi olmasının uygunsuz olabileceğini söyledi. İşlerim yoğunlaşmaya başladığı için okçuluk kulübünden tam o sırada ayrıldım."
+
+#. ses: sav0215_sak_0120  (Sakura)
+#: セイバールート二日目-15.ks:166
+msgctxt "page15.0"
+msgid "“Um, Senpai? I might be persistent, but are you really not shooting anymore? Fujimura-sensei said your injury shouldn’t be a problem.”"
+msgstr "“Şey, Senpai? Israrcı olabilirim ama gerçekten artık atış yapmıyor musun? Fujimura-sensei yaranın sorun olmaması gerektiğini söyledi.”"
+
+#. ses: sav0215_shi_0140  (Shirou)
+#: セイバールート二日目-15.ks:168
+msgctxt "page15.1"
+msgid "“What are you saying!? Fuji-nee wouldn’t think it’s a problem even if I broke every bone in my body.”"
+msgstr "“Ne diyorsun!? Fuji-nee bütün kemiklerimi kırsam bile sorun olduğunu düşünmez.”"
+
+#. ses: sav0215_sak_0130  (Sakura)
+#: セイバールート二日目-15.ks:176
+msgctxt "page16.0"
+msgid "“Senpai, I’m being serious.”"
+msgstr "“Senpai, ciddiyim.”"
+
+#: セイバールート二日目-15.ks:178
+msgctxt "page16.1"
+msgid "Sakura glances up at me, like she wants to say something."
+msgstr "Sakura bir şey söylemek istermiş gibi bana göz ucuyla bakıyor."
+
+#. ses: sav0215_shi_0150  (Shirou)
+#: セイバールート二日目-15.ks:181
+msgctxt "page16.2"
+msgid "“…Hmm.”"
+msgstr "“…Hmm.”"
+
+#: セイバールート二日目-15.ks:182
+msgctxt "page16.3"
+msgid "I should answer seriously too, but I can’t give her the answer she wants."
+msgstr "Ben de ciddi cevap vermeliyim ama istediği cevabı veremem."
+
+#. ses: sav0215_shi_0160  (Shirou)
+#: セイバールート二日目-15.ks:186
+msgctxt "page17.0"
+msgid "“I don’t have time to do club activities for now. I like archery, but it’s not something I prioritize, so I’m taking some time off from it.”"
+msgstr "“Şimdilik kulüp etkinlikleri için vaktim yok. Okçuluğu seviyorum ama öncelik vermediğim bir şey, o yüzden ondan biraz ara veriyorum.”"
+
+#. ses: sav0215_sak_0140  (Sakura)
+#: セイバールート二日目-15.ks:189
+msgctxt "page17.1"
+msgid "“…How long is ‘some time’?”"
+msgstr "“…‘Biraz’ ne kadar?”"
+
+#. ses: sav0215_shi_0170  (Shirou)
+#: セイバールート二日目-15.ks:191
+msgctxt "page17.2"
+msgid "“I guess until I feel like it. Well, I’ll try to make it back before you graduate. Welcome me then, Sakura.”"
+msgstr "“Canım isteyene kadar sanırım. Neyse, sen mezun olmadan geri dönmeye çalışırım. O zaman beni karşıla, Sakura.”"
+
+#: セイバールート二日目-15.ks:192
+msgctxt "page17.3"
+msgid "I pat Sakura’s shoulder."
+msgstr "Sakura'nın omzuna hafifçe vuruyorum."
+
+#: セイバールート二日目-15.ks:196
+msgctxt "page18.0"
+msgid "Sakura stares blankly for a while, and then…"
+msgstr "Sakura bir süre boş boş bakıyor ve sonra…"
+
+#. ses: sav0215_sak_0150  (Sakura)
+#: セイバールート二日目-15.ks:205
+msgctxt "page18.1"
+msgid "“Oh, yes…! I’ll be waiting!”"
+msgstr "“Ah, evet…! Bekliyor olacağım!”"
+
+#: セイバールート二日目-15.ks:206
+msgctxt "page18.2"
+msgid "And she nods so powerfully that it seems she might drop the plates she’s holding."
+msgstr "Ve elindeki tabakları düşürecekmiş gibi güçlü bir şekilde başını sallıyor."
+

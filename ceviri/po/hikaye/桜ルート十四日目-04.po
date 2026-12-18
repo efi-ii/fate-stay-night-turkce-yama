@@ -1,0 +1,90 @@
+# Fate/stay night Realta Nua - 桜ルート十四日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十四日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十四日目-04.ks:9
+msgctxt "page0.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十四日目-04.ks:10
+msgctxt "page0.1"
+msgid "Hold on."
+msgstr "Dur bir dakika."
+
+#: 桜ルート十四日目-04.ks:11
+msgctxt "page0.2"
+msgid "Steal Einzbern’s Holy Grail…?"
+msgstr "Einzbern’in Kutsal Kasesini çalmak mı…?"
+
+#: 桜ルート十四日目-04.ks:12
+msgctxt "page0.3"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十四日目-04.ks:19
+msgctxt "page1.0"
+msgid "I run."
+msgstr "Koşuyorum."
+
+#: 桜ルート十四日目-04.ks:20
+msgctxt "page1.1"
+msgid "I don’t care about the laughter."
+msgstr "Kahkahalar umurumda değil."
+
+#: 桜ルート十四日目-04.ks:21
+msgctxt "page1.2"
+msgid "I’m sure he’s watching me from a safe place."
+msgstr "Eminim beni güvenli bir yerden izliyor."
+
+#: 桜ルート十四日目-04.ks:22
+msgctxt "page1.3"
+msgid "There’s no time to let an old man’s drivel get to me[line4]"
+msgstr "Yaşlı bir adamın saçmalamasının bana işlemesine zaman yok[line4]"
+
+#. ses: sak1404_zok_0000  (zok)
+#: 桜ルート十四日目-04.ks:26
+msgctxt "page2.0"
+msgid "“That’s right. Hurry, Emiya Shirou!"
+msgstr "“Doğru. Acele et, Emiya Shirou!"
+
+#. ses: sak1404_zok_0010  (zok)
+#: 桜ルート十四日目-04.ks:28
+msgctxt "page2.1"
+msgid "Sakura has turned dark. Once she captures Illyasviel, she will swallow her without mercy…!”[r][wsay canskip=1]"
+msgstr "Sakura kararmış durumda. Illyasviel’i ele geçirdiğinde onu hiç acımadan yutacak…!”[r][wsay canskip=1]"
+
+#. ses: sak1404_shi_0000  (Shirou)
+#: 桜ルート十四日目-04.ks:30
+msgctxt "page2.2"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート十四日目-04.ks:41
+msgctxt "page3.0"
+msgid "I kick the ground hard enough to tear my legs off."
+msgstr "Bacaklarımı koparacak kadar sert yeri tekmeliyorum."
+
+#. ses: sak1404_shi_0010  (Shirou)
+#: 桜ルート十四日目-04.ks:44
+msgctxt "page3.1"
+msgid "“Please be all right, Illya[line4]!”"
+msgstr "“Lütfen iyi ol, Illya[line4]!”"
+
+#: 桜ルート十四日目-04.ks:46
+msgctxt "page3.2"
+msgid "It’ll take twenty minutes to get to my house, even if I run full-speed."
+msgstr "Tüm hızımla koşsam bile evime varmam yirmi dakika sürecek."
+
+#: 桜ルート十四日目-04.ks:47
+msgctxt "page3.3"
+msgid "I glare at the gray sky and run frantically back to Illya."
+msgstr "Gri gökyüzüne dik dik bakıp çılgınca Illya’ya doğru geri koşuyorum."
+

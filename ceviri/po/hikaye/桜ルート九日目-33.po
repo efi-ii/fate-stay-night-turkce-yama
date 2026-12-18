@@ -1,0 +1,1368 @@
+# Fate/stay night Realta Nua - 桜ルート九日目-33.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート九日目-33.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sak0933_rin_0000  (Rin)
+#: 桜ルート九日目-33.ks:12
+msgctxt "page0.0"
+msgid "“Hold on…! Didn’t you join forces with me because you couldn’t save people by yourself…!?”"
+msgstr "“Dur bakalım…! Tek başına insanları kurtaramadığın için benimle güçlerini birleştirmedin mi…!?”"
+
+#: 桜ルート九日目-33.ks:16
+msgctxt "page1.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-33.ks:21
+msgctxt "page1.1"
+msgid "I stop."
+msgstr "Duruyorum."
+
+#: 桜ルート九日目-33.ks:22
+msgctxt "page1.2"
+msgid "Her words splash cold water onto my heated brain."
+msgstr "Sözleri kızgın beynimin üstüne soğuk su serpiyor."
+
+#. ses: sak0933_shi_0000  (Shirou)
+#: 桜ルート九日目-33.ks:27
+msgctxt "page2.0"
+msgid "“[line4]I’m sorry. But Sakura’s in danger. I know it’s suicidal to go alone, but this is all I can do.”"
+msgstr "“[line4]Üzgünüm. Ama Sakura tehlikede. Tek başına gitmenin intihar olduğunu biliyorum ama yapabileceğim tek şey bu.”"
+
+#. ses: sak0933_rin_0010  (Rin)
+#: 桜ルート九日目-33.ks:32
+msgctxt "page3.0"
+msgid "“…I thought so. But I can’t readily help you as long as Shinji [if exp=sf.gmature]is holding Sakura hostage[else]has taken Sakura[endif]."
+msgstr "“…Öyle düşünmüştüm. Ama Shinji, Sakura’yı [if exp=sf.gmature]rehin tuttuğu[else]aldığı[endif] sürece sana kolayca yardım edemem."
+
+#. ses: sak0933_rin_0020  (Rin)
+#: 桜ルート九日目-33.ks:34
+msgctxt "page3.1"
+msgid "But Emiya-kun. If you can manage to get Sakura back from Shinji, I can do the rest.”"
+msgstr "Ama Emiya-kun. Sakura’yı Shinji’den geri almayı başarırsan gerisini ben hallederim.”"
+
+#. ses: sak0933_shi_0010  (Shirou)
+#: 桜ルート九日目-33.ks:38
+msgctxt "page4.0"
+msgid "“[line4]You’ll take care of Shinji?”"
+msgstr "“[line4]Shinji’yle sen mi ilgileneceksin?”"
+
+#. ses: sak0933_rin_0030  (Rin)
+#: 桜ルート九日目-33.ks:41
+msgctxt "page4.1"
+msgid "“No, I’m talking about Rider. Servants are ones who fight other Servants, right?"
+msgstr "“Hayır, Rider’dan söz ediyorum. Hizmetkarlarla savaşanlar Hizmetkarlar, değil mi?"
+
+#. ses: sak0933_rin_0040  (Rin)
+#: 桜ルート九日目-33.ks:43
+msgctxt "page4.2"
+msgid "I’ll be hiding, so do anything you can to save Sakura. If you can manage that, I’ll save you no matter what, even if you are about to die in the next second.”"
+msgstr "Ben saklanacağım, sen Sakura’yı kurtarmak için elinden gelen her şeyi yap. Bunu başarırsan, bir sonraki saniye ölmek üzere olsan bile seni her ne pahasına olursa olsun kurtaracağım.”"
+
+#: 桜ルート九日目-33.ks:47
+msgctxt "page5.0"
+msgid "Tohsaka sounds like she’s trying to convince herself."
+msgstr "Tohsaka kendini ikna etmeye çalışıyormuş gibi konuşuyor."
+
+#: 桜ルート九日目-33.ks:48
+msgctxt "page5.1"
+msgid "…This is just going to increase the burden on her."
+msgstr "…Bu sadece üzerindeki yükü artıracak."
+
+#: 桜ルート九日目-33.ks:49
+msgctxt "page5.2"
+msgid "I’m fully aware of that. I got Tohsaka to help me, and now Tohsaka’s trying to fulfill our promise."
+msgstr "Bunun tamamen farkındayım. Tohsaka’yı bana yardım etmeye ikna ettim ve şimdi Tohsaka sözümüzü yerine getirmeye çalışıyor."
+
+#: 桜ルート九日目-33.ks:52
+msgctxt "page6.0"
+msgid "That convinces me."
+msgstr "Bu beni ikna ediyor."
+
+#: 桜ルート九日目-33.ks:53
+msgctxt "page6.1"
+msgid "I’ll rely on Tohsaka."
+msgstr "Tohsaka’ya güveneceğim."
+
+#: 桜ルート九日目-33.ks:54
+msgctxt "page6.2"
+msgid "In return, I’m going to get Sakura back."
+msgstr "Karşılığında Sakura’yı geri alacağım."
+
+#. ses: sak0933_shi_0020  (Shirou)
+#: 桜ルート九日目-33.ks:58
+msgctxt "page7.0"
+msgid "“All right. I’ll leave the follow-up to you.”"
+msgstr "“Pekâlâ. Gerisini sana bırakıyorum.”"
+
+#. ses: sak0933_rin_0050  (Rin)
+#: 桜ルート九日目-33.ks:61
+msgctxt "page7.1"
+msgid "“Yeah. But that’s under the condition that you’re still alive to protect Sakura."
+msgstr "“Evet. Ama bu, Sakura’yı korumak için hâlâ hayatta olman şartıyla."
+
+#. ses: sak0933_rin_0060  (Rin)
+#: 桜ルート九日目-33.ks:63
+msgctxt "page7.2"
+msgid "Even Archer can’t protect Sakura while fighting Rider. It’s meaningless to save Sakura at the cost of your life.”"
+msgstr "Archer bile Rider’la savaşırken Sakura’yı koruyamaz. Sakura’yı hayatın pahasına kurtarmak anlamsız.”"
+
+#: 桜ルート九日目-33.ks:67
+msgctxt "page8.0"
+msgid "The school building is deserted."
+msgstr "Okul binası ıssız."
+
+#: 桜ルート九日目-33.ks:68
+msgctxt "page8.1"
+msgid "Thanks to the series of comas, the school closed early."
+msgstr "Art arda görülen komalar yüzünden okul erken kapandı."
+
+#: 桜ルート九日目-33.ks:69
+msgctxt "page8.2"
+msgid "It’s not even six o’clock, but there are no students or teachers to be seen."
+msgstr "Saat daha altı bile olmadı ama ne öğrenci ne de öğretmen görünüyor."
+
+#. ses: sak0933_shi_0030  (Shirou)
+#: 桜ルート九日目-33.ks:73
+msgctxt "page9.0"
+msgid "“[line4]Can you tell where Shinji is, Tohsaka?”"
+msgstr "“[line4]Shinji’nin nerede olduğunu söyleyebilir misin, Tohsaka?”"
+
+#. ses: sak0933_rin_0070  (Rin)
+#: 桜ルート九日目-33.ks:76
+msgctxt "page9.1"
+msgid "“…Knowing him, he’s probably inside. I’m sure he’s waiting in familiar territory on an upper floor.”"
+msgstr "“…Onu bildiğime göre muhtemelen içeride. Eminim üst katlarda tanıdık bir yerde bekliyordur.”"
+
+#: 桜ルート九日目-33.ks:78
+msgctxt "page9.2"
+msgid "That could only be one place."
+msgstr "Bu sadece bir yer olabilir."
+
+#: 桜ルート九日目-33.ks:79
+msgctxt "page9.3"
+msgid "Shinji is in the classroom on the third floor."
+msgstr "Shinji üçüncü kattaki sınıfta."
+
+#. ses: sak0933_shi_0040  (Shirou)
+#: 桜ルート九日目-33.ks:83
+msgctxt "page10.0"
+msgid "“I’ll go ahead. You come later, Tohsaka.”"
+msgstr "“Ben önden gidiyorum. Sen sonra gel, Tohsaka.”"
+
+#. ses: sak0933_rin_0080  (Rin)
+#: 桜ルート九日目-33.ks:86
+msgctxt "page10.1"
+msgid "“…Okay. I’ll go through the gate after ten minutes."
+msgstr "“…Tamam. On dakika sonra kapıdan gireceğim."
+
+#. ses: sak0933_rin_0090  (Rin)
+#: 桜ルート九日目-33.ks:88
+msgctxt "page10.2"
+msgid "I didn’t tell you, but a boundary field’s set up here. I’ll be found even if I hide my presence, so keep their attention so they don’t notice me.”"
+msgstr "Sana söylemedim ama burada bir Sınır Alanı kurulu. Varlığımı saklasam bile bulunurum, o yüzden beni fark etmemeleri için dikkatlerini üstünde tut.”"
+
+#: 桜ルート九日目-33.ks:92
+msgctxt "page11.0"
+msgid "I nod and start running."
+msgstr "Başımı sallayıp koşmaya başlıyorum."
+
+#: 桜ルート九日目-33.ks:98
+msgctxt "page11.1"
+msgid "[line4]There’s hot steel in my back."
+msgstr "[line4]Sırtımda kızgın çelik var."
+
+#: 桜ルート九日目-33.ks:100
+msgctxt "page11.2"
+msgid "The Magic Circuit is already made."
+msgstr "Büyü Devresi çoktan oluştu."
+
+#: 桜ルート九日目-33.ks:101
+msgctxt "page11.3"
+msgid "I tell myself that my only weapon is meant to protect Sakura, not to harm my enemy."
+msgstr "Tek silahımın düşmanıma zarar vermek için değil, Sakura’yı korumak için olduğunu kendime söylüyorum."
+
+#. ses: sak0933_shi_0050  (Shirou)
+#: 桜ルート九日目-33.ks:118
+msgctxt "page12.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート九日目-33.ks:119
+msgctxt "page12.1"
+msgid "I stop."
+msgstr "Duruyorum."
+
+#: 桜ルート九日目-33.ks:120
+msgctxt "page12.2"
+msgid "On the third floor hallway are a black Servant and Shinji, [if exp=sf.gmature]holding a knife[else]with Sakura next to him. The knife in his hand is pointed[endif] at Sakura."
+msgstr "Üçüncü kat koridorunda kara bir Hizmetkar ve Shinji var, [if exp=sf.gmature]elinde bıçak Sakura’ya doğru tutuyor[else]yanında Sakura. Elindeki bıçak Sakura’ya doğrultulmuş[endif]."
+
+#. ses: sak0933_shi_0060  (Shirou)
+#: 桜ルート九日目-33.ks:125
+msgctxt "page13.0"
+msgid "“You[line4]!”"
+msgstr "“Seni[line4]!”"
+
+#: 桜ルート九日目-33.ks:127
+msgctxt "page13.1"
+msgid "My mind explodes."
+msgstr "Aklım patlıyor."
+
+#: 桜ルート九日目-33.ks:130
+msgctxt "page13.2"
+msgid "My feet start to move again."
+msgstr "Ayaklarım yeniden hareket etmeye başlıyor."
+
+#: 桜ルート九日目-33.ks:136
+msgctxt "page13.3"
+msgid "Then[line3]the black Servant blocks my way."
+msgstr "Sonra[line3]kara Hizmetkar yolumu kesiyor."
+
+#. ses: sak0933_rad_0000  (rad)
+#: 桜ルート九日目-33.ks:140
+msgctxt "page14.0"
+msgid "“Stop. [if exp=sf.gmature]My Master will harm her[else]I cannot guarantee her safety[endif] if you take another step.”"
+msgstr "“Dur. Bir adım daha atarsan [if exp=sf.gmature]Efendim ona zarar verecek[else]güvenliğini garanti edemem[endif].”"
+
+#. ses: sak0933_shi_0070  (Shirou)
+#: 桜ルート九日目-33.ks:142
+msgctxt "page14.1"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート九日目-33.ks:143
+msgctxt "page14.2"
+msgid "I slide to an abrupt halt."
+msgstr "Birden kayarak duruyorum."
+
+#: 桜ルート九日目-33.ks:145
+msgctxt "page14.3"
+msgid "My mouth hurts."
+msgstr "Ağzım acıyor."
+
+#: 桜ルート九日目-33.ks:146
+msgctxt "page14.4"
+msgid "I’m gritting my teeth so hard that they’re screaming."
+msgstr "Dişlerimi o kadar sıkıyorum ki çığlık atıyorlar."
+
+#. ses: sak0933_shi_0080  (Shirou)
+#: 桜ルート九日目-33.ks:150
+msgctxt "page15.0"
+msgid "“Shinji[line4]!”"
+msgstr "“Shinji[line4]!”"
+
+#. ses: sak0933_sin_0000  (sin)
+#: 桜ルート九日目-33.ks:153
+msgctxt "page15.1"
+msgid "“Yo. Just like I thought, you came flying over here. I knew you would come alone if I told you to.”"
+msgstr "“Yo. Tahmin ettiğim gibi uçarak geldin. Sana söylersem yalnız geleceğini biliyordum.”"
+
+#. ses: sak0933_shi_0090  (Shirou)
+#: 桜ルート九日目-33.ks:158
+msgctxt "page16.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート九日目-33.ks:159
+msgctxt "page16.1"
+msgid "My cool brain boils up once again."
+msgstr "Soğukkanlı aklım bir kez daha kaynıyor."
+
+#: 桜ルート九日目-33.ks:160
+msgctxt "page16.2"
+msgid "My head shakes so much that I almost forget about the Servant in front of me."
+msgstr "Başım o kadar titriyor ki önümdeki Hizmetkarı neredeyse unutuyorum."
+
+#. ses: sak0933_shi_0100  (Shirou)
+#: 桜ルート九日目-33.ks:164
+msgctxt "page17.0"
+msgid "“…What is that?”"
+msgstr "“…Bu da ne?”"
+
+#: 桜ルート九日目-33.ks:165
+msgctxt "page17.1"
+msgid "Why is he doing such a thing?"
+msgstr "Neden böyle bir şey yapıyor?"
+
+#: 桜ルート九日目-33.ks:166
+msgctxt "page17.2"
+msgid "I’m the one Shinji hates, right?"
+msgstr "Shinji’nin nefret ettiği kişi benim, değil mi?"
+
+#: 桜ルート九日目-33.ks:167
+msgctxt "page17.3"
+msgid "I would have come even if he hadn’t resorted to this. But[line4]"
+msgstr "Buna başvurmasa bile gelirdim. Ama[line4]"
+
+#: 桜ルート九日目-33.ks:170
+msgctxt "page18.0"
+msgid "Sakura is Shinji’s sister."
+msgstr "Sakura, Shinji’nin kız kardeşi."
+
+#: 桜ルート九日目-33.ks:171
+msgctxt "page18.1"
+msgid "An older brother should protect his younger sister."
+msgstr "Bir ağabey küçük kız kardeşini korumalı."
+
+#: 桜ルート九日目-33.ks:172
+msgctxt "page18.2"
+msgid "Family members should help each other and laugh together."
+msgstr "Aile üyeleri birbirine yardım edip birlikte gülmeli."
+
+#: 桜ルート九日目-33.ks:173
+msgctxt "page18.3"
+msgid "So why doesn’t he understand?"
+msgstr "O zaman neden anlamıyor?"
+
+#: 桜ルート九日目-33.ks:182
+msgctxt "page18.4"
+msgid "[align anchor=right text=\"Something I couldn’t protect.\"]"
+msgstr "[align anchor=right text=\"Koruyamadığım bir şey.\"]"
+
+#: 桜ルート九日目-33.ks:190
+msgctxt "page18.5"
+msgid "Why can’t he understand how Sakura must feel to have her own brother [if exp=sf.gmature]holding a knife to her[else]doing this[endif]!?"
+msgstr "Kendi ağabeyinin [if exp=sf.gmature]ona bıçak tuttuğunu[else]bunu yaptığını[endif] görmenin Sakura için nasıl bir şey olduğunu neden anlayamıyor!?"
+
+#. ses: sak0933_shi_0110  (Shirou)
+#: 桜ルート九日目-33.ks:202
+msgctxt "page19.0"
+msgid "“Are you serious, Shinji[line4]?”"
+msgstr "“Ciddi misin, Shinji[line4]?”"
+
+#. ses: sak0933_sin_0010  (sin)
+#: 桜ルート九日目-33.ks:205
+msgctxt "page19.1"
+msgid "“Of course. I’m [if exp=sf.gmature]using the last trump card[else]here[endif] because I’m serious. Why are you stupid even at a time like this?”"
+msgstr "“Tabii. Ciddi olduğum için [if exp=sf.gmature]son kozumu kullanıyorum[else]buradayım[endif]. Böyle bir anda bile neden aptalsın?”"
+
+#. ses: sak0933_shi_0120  (Shirou)
+#: 桜ルート九日目-33.ks:209
+msgctxt "page20.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: 桜ルート九日目-33.ks:210
+msgctxt "page20.1"
+msgid "Before I know it, I’m running."
+msgstr "Farkına varmadan koşuyorum."
+
+#: 桜ルート九日目-33.ks:211
+msgctxt "page20.2"
+msgid "I can’t stop until I get Sakura away from Shinji."
+msgstr "Sakura’yı Shinji’den uzaklaştırmadan duramam."
+
+#: 桜ルート九日目-33.ks:218
+msgctxt "page21.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-33.ks:219
+msgctxt "page21.1"
+msgid "But she’s in my way."
+msgstr "Ama o yolumda."
+
+#: 桜ルート九日目-33.ks:220
+msgctxt "page21.2"
+msgid "Rider is blocking my way, protecting Shinji."
+msgstr "Rider yolumu kesiyor, Shinji’yi koruyor."
+
+#. ses: sak0933_rad_0010  (rad)
+#: 桜ルート九日目-33.ks:225
+msgctxt "page22.0"
+msgid "“…I do not understand. Why did you come here?"
+msgstr "“…Anlamıyorum. Neden buraya geldin?"
+
+#. ses: sak0933_rad_0020  (rad)
+#: 桜ルート九日目-33.ks:227
+msgctxt "page22.1"
+msgid "In coming here, you showed you were willing to obey my Master. If you planned to fight, you should not have come alone.”"
+msgstr "Buraya gelerek Efendime itaat etmeye razı olduğunu gösterdin. Savaşmayı planlıyorsan yalnız gelmemeliydin.”"
+
+#. ses: sak0933_shi_0130  (Shirou)
+#: 桜ルート九日目-33.ks:231
+msgctxt "page23.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート九日目-33.ks:232
+msgctxt "page23.1"
+msgid "…Rider’s right."
+msgstr "…Rider haklı."
+
+#: 桜ルート九日目-33.ks:233
+msgctxt "page23.2"
+msgid "…I have to calm down."
+msgstr "…Sakinleşmeliyim."
+
+#: 桜ルート九日目-33.ks:234
+msgctxt "page23.3"
+msgid "Since I obeyed Shinji, I have to think only about saving Sakura and not defeating Shinji."
+msgstr "Shinji’ye itaat ettiğime göre, Shinji’yi yenmeyi değil sadece Sakura’yı kurtarmayı düşünmeliyim."
+
+#. ses: sak0933_shi_0140  (Shirou)
+#: 桜ルート九日目-33.ks:239
+msgctxt "page24.0"
+msgid "“[line7]Phew.”"
+msgstr "“[line7]Fiuh.”"
+
+#: 桜ルート九日目-33.ks:240
+msgctxt "page24.1"
+msgid "I take a deep breath and pull myself together."
+msgstr "Derin bir nefes alıp kendimi topluyorum."
+
+#: 桜ルート九日目-33.ks:244
+msgctxt "page25.0"
+msgid "Shinji is enjoying my dismay with Sakura in his arms."
+msgstr "Shinji, Sakura’yı kollarında tutarak benim çaresizliğimin tadını çıkarıyor."
+
+#: 桜ルート九日目-33.ks:245
+msgctxt "page25.1"
+msgid "…Sakura hasn’t raised her head since I arrived."
+msgstr "…Sakura geldiğimden beri başını kaldırmadı."
+
+#: 桜ルート九日目-33.ks:246
+msgctxt "page25.2"
+msgid "She’s not unconscious."
+msgstr "Bayılmış değil."
+
+#: 桜ルート九日目-33.ks:247
+msgctxt "page25.3"
+msgid "She’s standing unassisted."
+msgstr "Desteksiz ayakta duruyor."
+
+#: 桜ルート九日目-33.ks:248
+msgctxt "page25.4"
+msgid "Her head is down because she doesn’t want to raise it."
+msgstr "Başı eğik çünkü kaldırmak istemiyor."
+
+#. ses: sak0933_shi_0150  (Shirou)
+#: 桜ルート九日目-33.ks:252
+msgctxt "page26.0"
+msgid "“[line3]Shinji. Did you tell her about us?”"
+msgstr "“[line3]Shinji. Ona bizden bahsettin mi?”"
+
+#: 桜ルート九日目-33.ks:253
+msgctxt "page26.1"
+msgid "I glare at him, unable to hide my anger."
+msgstr "Öfkemi gizleyemeyerek ona dik dik bakıyorum."
+
+#. ses: sak0933_sin_0020  (sin)
+#: 桜ルート九日目-33.ks:256
+msgctxt "page26.2"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#. ses: sak0933_sin_0030  (sin)
+#: 桜ルート九日目-33.ks:261
+msgctxt "page27.0"
+msgid "“[line4]Oh. Oh, I see!"
+msgstr "“[line4]Ha. Ha, anladım!"
+
+#. ses: sak0933_sin_0040  (sin)
+#: 桜ルート九日目-33.ks:263
+msgctxt "page27.1"
+msgid "Yeah, don’t worry, Emiya. Since you wouldn’t tell her, I told her everything! I told her we’re both Masters and tried to kill each other!”"
+msgstr "Evet, merak etme, Emiya. Sen söylemediğin için her şeyi ben anlattım! İkimizin de Efendi olduğunu ve birbirimizi öldürmeye çalıştığımızı söyledim!”"
+
+#. ses: sak0933_shi_0160  (Shirou)
+#: 桜ルート九日目-33.ks:267
+msgctxt "page28.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#. ses: sak0933_sin_0050  (sin)
+#: 桜ルート九日目-33.ks:270
+msgctxt "page28.1"
+msgid "“Did you want to hide that from her? Are you stupid? Of course she’ll find out! She knew you were hiding something, but she couldn’t ask you because she’s just your underclassman!”"
+msgstr "“Bunu ondan saklamak mı istedin? Aptal mısın? Tabii ki öğrenecek! Bir şeyler sakladığını biliyordu ama sadece senin alt sınıfından olduğu için sana soramıyordu!”"
+
+#. ses: sak0933_shi_0170  (Shirou)
+#: 桜ルート九日目-33.ks:272
+msgctxt "page28.2"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 桜ルート九日目-33.ks:277
+msgctxt "page29.0"
+msgid "He presses the blade against Sakura’s cheek."
+msgstr "Bıçağı Sakura’nın yanağına bastırıyor."
+
+#: 桜ルート九日目-33.ks:279
+msgctxt "page29.1"
+msgid "Sakura looks away, but grits her teeth so that she won’t raise her face."
+msgstr "Sakura başını çeviriyor ama yüzünü kaldırmamak için dişlerini sıkıyor."
+
+#. ses: sak0933_sin_0060  (sin)
+#: 桜ルート九日目-33.ks:284
+msgctxt "page30.0"
+msgid "“Come on, don’t be reserved and ask. Emiya won’t hide anything now. See, it’s your wish come true!”"
+msgstr "“Hadi, çekinme de sor. Emiya artık hiçbir şey saklamaz. Bak, dileğin gerçek oldu!”"
+
+#: 桜ルート九日目-33.ks:285
+msgctxt "page30.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-33.ks:286
+msgctxt "page30.2"
+msgid "She doesn’t reply."
+msgstr "Cevap vermiyor."
+
+#: 桜ルート九日目-33.ks:288
+msgctxt "page30.3"
+msgid "With her head down…"
+msgstr "Başı eğik halde…"
+
+#. ses: sak0933_sin_0070  (sin)
+#: 桜ルート九日目-33.ks:296
+msgctxt "page31.0"
+msgid "“Hm? Why aren’t you saying anything?"
+msgstr "“Hm? Neden bir şey söylemiyorsun?"
+
+#. ses: sak0933_sin_0080  (sin)
+#: 桜ルート九日目-33.ks:298
+msgctxt "page31.1"
+msgid "[if exp=sf.gmature]I told you to ask him. I’m telling you to ask him[else]Just ask him. Why don’t you ask him[endif] what he thinks of you and if he hates you after finding out that you’re a dirty woman of Matou!”"
+msgstr "[if exp=sf.gmature]Ona sor dedim. Sana ona sormanı söylüyorum[else]Sadece sor. Neden sormuyorsun[endif], senin Matou’nun kirli bir kadını olduğunu öğrendikten sonra sana ne düşündüğünü ve senden nefret edip etmediğini!”"
+
+#. ses: sak0933_shi_0180  (Shirou)
+#: 桜ルート九日目-33.ks:302
+msgctxt "page32.0"
+msgid "“Shinji[line4]!”"
+msgstr "“Shinji[line4]!”"
+
+#: 桜ルート九日目-33.ks:304
+msgctxt "page32.1"
+msgid "…Her figure looks like she’s apologizing to me, and I can’t contain myself anymore."
+msgstr "…Duruşu bana özür diliyormuş gibi görünüyor ve artık kendimi tutamıyorum."
+
+#. ses: sak0933_shi_0190  (Shirou)
+#: 桜ルート九日目-33.ks:308
+msgctxt "page33.0"
+msgid "“It’s fine now, right? I came here, just like I promised. Let Sakura go.”"
+msgstr "“Şimdi tamam, değil mi? Sözüm üzerine buraya geldim. Sakura’yı bırak.”"
+
+#. ses: sak0933_sin_0090  (sin)
+#: 桜ルート九日目-33.ks:311
+msgctxt "page33.1"
+msgid "“What? I didn’t promise you anything. I gave you a command."
+msgstr "“Ne? Sana bir söz vermedim. Sana bir emir verdim."
+
+#. ses: sak0933_sin_0100  (sin)
+#: 桜ルート九日目-33.ks:313
+msgctxt "page33.2"
+msgid "I[if exp=sf.gmature] just[endif] said I wouldn’t do anything to Sakura if you came alone.”"
+msgstr "Yalnız gelirsen Sakura’ya bir şey yapmayacağımı[if exp=sf.gmature] sadece[endif] söyledim.”"
+
+#: 桜ルート九日目-33.ks:314
+msgctxt "page33.3"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: sak0933_sin_0110  (sin)
+#: 桜ルート九日目-33.ks:319
+msgctxt "page34.0"
+msgid "“Don’t glare so much, Emiya. I’m not a devil. I’m glad that you want to [if exp=sf.gmature]save[else]take back[endif] my sister. I’ll meet your sincerity if you act accordingly. I can send Sakura home once we’re done.”"
+msgstr "“Bu kadar kötü bakma, Emiya. Ben şeytan değilim. Kız kardeşimi [if exp=sf.gmature]kurtarmak[else]geri almak[endif] istemene sevindim. Ona göre davranırsan samimiyetini karşılarım. İşimiz bitince Sakura’yı eve gönderebilirim.”"
+
+#. ses: sak0933_shi_0200  (Shirou)
+#: 桜ルート九日目-33.ks:323
+msgctxt "page35.0"
+msgid "“I see[line3]is that a promise, Shinji?”"
+msgstr "“Anlıyorum[line3]bu bir söz mü, Shinji?”"
+
+#. ses: sak0933_sin_0120  (sin)
+#: 桜ルート九日目-33.ks:326
+msgctxt "page35.1"
+msgid "“Yeah. I’ll let Sakura go if you do as I say."
+msgstr "“Evet. Dediğimi yaparsan Sakura’yı bırakırım."
+
+#. ses: sak0933_sin_0130  (sin)
+#: 桜ルート九日目-33.ks:328
+msgctxt "page35.2"
+msgid "This is a promise. I swear.”"
+msgstr "Bu bir söz. Yemin ederim.”"
+
+#. ses: sak0933_shi_0210  (Shirou)
+#: 桜ルート九日目-33.ks:332
+msgctxt "page36.0"
+msgid "“All right. So, what do you want me to do? Do you want me to get on my knees and beg?”"
+msgstr "“Pekâlâ. Peki, ne yapmamı istiyorsun? Diz çöküp yalvarmamı mı?”"
+
+#. ses: sak0933_sin_0140  (sin)
+#: 桜ルート九日目-33.ks:335
+msgctxt "page36.1"
+msgid "“Nope. What’s the fun in making a guy beg? I brought you here to fight. I told you we’re settling our match.”"
+msgstr "“Hayır. Birine yalvarttırmanın ne eğlencesi var? Seni dövüşmek için getirdim. Maçımızı bitireceğimizi söylemiştim.”"
+
+#: 桜ルート九日目-33.ks:339
+msgctxt "page37.0"
+msgid "…Rider takes a step forward."
+msgstr "…Rider bir adım ileri atıyor."
+
+#: 桜ルート九日目-33.ks:340
+msgctxt "page37.1"
+msgid "There’s no enmity or intent to kill."
+msgstr "Düşmanlık ya da öldürme niyeti yok."
+
+#: 桜ルート九日目-33.ks:341
+msgctxt "page37.2"
+msgid "Rider steps forward to obey her Master."
+msgstr "Rider Efendisine itaat etmek için ilerliyor."
+
+#. ses: sak0933_sin_0150  (sin)
+#: 桜ルート九日目-33.ks:346
+msgctxt "page38.0"
+msgid "“But it’s boring to just fight, right? It’s not fair since I’m not a magus, and it’s obvious that I’ll win in a fight."
+msgstr "“Ama sadece dövüşmek sıkıcı, değil mi? Ben büyücü olmadığım için adil değil, dövüşte kazanacağım belli."
+
+#. ses: sak0933_sin_0160  (sin)
+#: 桜ルート九日目-33.ks:348
+msgctxt "page38.1"
+msgid "So to be fair, I’ll have her fight you.”"
+msgstr "O yüzden adil olması için seninle onu dövüştüreceğim.”"
+
+#. ses: sak0933_shi_0220  (Shirou)
+#: 桜ルート九日目-33.ks:352
+msgctxt "page39.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート九日目-33.ks:354
+msgctxt "page39.1"
+msgid "…Heh."
+msgstr "…Heh."
+
+#: 桜ルート九日目-33.ks:355
+msgctxt "page39.2"
+msgid "Fight Rider empty-handed, huh?"
+msgstr "Rider’la eli boş dövüşmek, ha?"
+
+#: 桜ルート九日目-33.ks:356
+msgctxt "page39.3"
+msgid "That’s like telling me to die."
+msgstr "Bu bana ölmemi söylemek gibi."
+
+#. ses: sak0933_sin_0170  (sin)
+#: 桜ルート九日目-33.ks:361
+msgctxt "page40.0"
+msgid "“I won’t take your life. I’ve told Rider to go easy on you."
+msgstr "“Canını almayacağım. Rider’a sana yumuşak davranmasını söyledim."
+
+#. ses: sak0933_sin_0180  (sin)
+#: 桜ルート九日目-33.ks:363
+msgctxt "page40.1"
+msgid "Well, I’m sure you’ll be a nuisance if you keep running around after today, so I’ll have her break your limbs.”"
+msgstr "Neyse, bugünden sonra koşuşturup durursan başımıza dert olacağın kesin, o yüzden uzuvlarını kırdıracağım.”"
+
+#: 桜ルート九日目-33.ks:366
+msgctxt "page41.0"
+msgid "…Rider is not holding her dagger."
+msgstr "…Rider hançerini tutmuyor."
+
+#: 桜ルート九日目-33.ks:367
+msgctxt "page41.1"
+msgid "It seems she really is going to go easy on me."
+msgstr "Görünüşe göre gerçekten yumuşak davranacak."
+
+#. ses: sak0933_sin_0190  (sin)
+#: 桜ルート九日目-33.ks:372
+msgctxt "page42.0"
+msgid "“Isn’t your job easy? You just have to stand there and get hit like a dumbass."
+msgstr "“İşin kolay değil mi? Sadece orada durup bir aptal gibi dayak yiyeceksin."
+
+#. ses: sak0933_sin_0200  (sin)
+#: 桜ルート九日目-33.ks:374
+msgctxt "page42.1"
+msgid "Oh, but don’t go down too soon, okay? If you faint before I’m satisfied, [if exp=sf.gmature]I’ll have Sakura take the rest[else]I’m leaving with Sakura[endif].”"
+msgstr "Ha, ama çok erken yıkılma, tamam mı? Ben tatmin olmadan bayılırsan, [if exp=sf.gmature]gerisini Sakura’ya yaptırırım[else]Sakura’yla giderim[endif].”"
+
+#: 桜ルート九日目-33.ks:378
+msgctxt "page43.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-33.ks:379
+msgctxt "page43.1"
+msgid "…Rider comes closer."
+msgstr "…Rider yaklaşıyor."
+
+#: 桜ルート九日目-33.ks:380
+msgctxt "page43.2"
+msgid "Three more steps."
+msgstr "Üç adım daha."
+
+#: 桜ルート九日目-33.ks:381
+msgctxt "page43.3"
+msgid "Then I’ll be within her reach."
+msgstr "O zaman menzilinde olacağım."
+
+#. ses: sak0933_shi_0230  (Shirou)
+#: 桜ルート九日目-33.ks:385
+msgctxt "page44.0"
+msgid "“…Heh. Don’t resist, but don’t go down easily?"
+msgstr "“…Heh. Direnme ama kolay yıkılma mı?"
+
+#. ses: sak0933_shi_0240  (Shirou)
+#: 桜ルート九日目-33.ks:387
+msgctxt "page44.1"
+msgid "You’re contradicting yourself. What do you want, Shinji?”"
+msgstr "Kendinle çelişiyorsun. Ne istiyorsun, Shinji?”"
+
+#. ses: sak0933_sin_0210  (sin)
+#: 桜ルート九日目-33.ks:392
+msgctxt "page45.0"
+msgid "“Hah, that’s obvious, isn’t it…!?"
+msgstr "“Hah, belli değil mi…!?"
+
+#. ses: sak0933_sin_0220  (sin)
+#: 桜ルート九日目-33.ks:398
+msgctxt "page45.1"
+msgid "I just want to beat the crap out of you…!!”"
+msgstr "Seni pataklamak istiyorum…!!”"
+
+#: 桜ルート九日目-33.ks:409
+msgctxt "page46.0"
+msgid "Rider springs forward."
+msgstr "Rider ileri fırlıyor."
+
+#: 桜ルート九日目-33.ks:410
+msgctxt "page46.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート九日目-33.ks:411
+msgctxt "page46.2"
+msgid "I raise both my arms in preparation for her attack."
+msgstr "Saldırısına hazırlanmak için iki kolumu da kaldırıyorum."
+
+#: 桜ルート九日目-33.ks:412
+msgctxt "page46.3"
+msgid "At that instant[line4]"
+msgstr "O anda[line4]"
+
+#: 桜ルート九日目-33.ks:422
+msgctxt "page46.4"
+msgid "An impact that almost blows the bones away with it pierces my right arm."
+msgstr "Kemikleri neredeyse savuracak bir darbe sağ kolumu deliyor."
+
+#. ses: sak0933_shi_0250  (Shirou)
+#: 桜ルート九日目-33.ks:427
+msgctxt "page47.0"
+msgid "“Guh[line4]!”"
+msgstr "“Guh[line4]!”"
+
+#: 桜ルート九日目-33.ks:428
+msgctxt "page47.1"
+msgid "She aimed at my arm that was guarding my face."
+msgstr "Yüzümü koruyan koluma nişan almış."
+
+#: 桜ルート九日目-33.ks:429
+msgctxt "page47.2"
+msgid "My arm is still attached."
+msgstr "Kolum hâlâ yerinde."
+
+#: 桜ルート九日目-33.ks:430
+msgctxt "page47.3"
+msgid "But it’s numb and I don’t feel anything."
+msgstr "Ama uyuşmuş ve hiçbir şey hissetmiyorum."
+
+#. ses: sak0933_shi_0260  (Shirou)
+#: 桜ルート九日目-33.ks:436
+msgctxt "page48.0"
+msgid "“Haa……!”"
+msgstr "“Haa……!”"
+
+#: 桜ルート九日目-33.ks:437
+msgctxt "page48.1"
+msgid "I lace my senses as fast as possible."
+msgstr "Duyularımı olabildiğince hızlı toparlıyorum."
+
+#: 桜ルート九日目-33.ks:438
+msgctxt "page48.2"
+msgid "I can’t do anything bare-handed."
+msgstr "Çıplak elle hiçbir şey yapamam."
+
+#: 桜ルート九日目-33.ks:439
+msgctxt "page48.3"
+msgid "Unless I strengthen everything that can be strengthened, my limbs will be torn clean off."
+msgstr "Güçlendirilebilecek her şeyi güçlendirmezsem uzuvlarım koparılacak."
+
+#: 桜ルート九日目-33.ks:440
+msgctxt "page48.4"
+msgid "I have to turn my uniform into steel and turn my body into something even stronger, or the next attack will kill me[line4]!"
+msgstr "Üniformamı çeliğe, bedenimi ondan da sağlam bir şeye dönüştürmeliyim yoksa bir sonraki saldırı beni öldürür[line4]!"
+
+#. ses: sak0933_shi_0270  (Shirou)
+#: 桜ルート九日目-33.ks:450
+msgctxt "page49.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 桜ルート九日目-33.ks:452
+msgctxt "page49.1"
+msgid "A tremor runs through my left arm."
+msgstr "Sol kolumdan bir titreme geçiyor."
+
+#: 桜ルート九日目-33.ks:453
+msgctxt "page49.2"
+msgid "The blow like a bushhammer penetrates through my strengthened uniform and tries to break my left arm."
+msgstr "Çekiç gibi darbe güçlendirilmiş üniformamı delip sol kolumu kırmaya çalışıyor."
+
+#. ses: sak0933_shi_0280  (Shirou)
+#: 桜ルート九日目-33.ks:460
+msgctxt "page49.3"
+msgid "“Haa[line4]you[line4]!”"
+msgstr "“Haa[line4]sen[line4]!”"
+
+#: 桜ルート九日目-33.ks:462
+msgctxt "page49.4"
+msgid "Both my arms have been rendered useless in a mere second."
+msgstr "İki kolum da sadece bir saniyede işe yaramaz hale geldi."
+
+#: 桜ルート九日目-33.ks:463
+msgctxt "page49.5"
+msgid "[line3]No, they do move, but I don’t feel them."
+msgstr "[line3]Hayır, hareket ediyorlar ama onları hissetmiyorum."
+
+#: 桜ルート九日目-33.ks:464
+msgctxt "page49.6"
+msgid "I can’t use my deadened arms to block her attacks."
+msgstr "Uyuşmuş kollarımla saldırılarını engelleyemiyorum."
+
+#: 桜ルート九日目-33.ks:465
+msgctxt "page49.7"
+msgid "If she takes another shot at my head now, I’ll be knocked out for sure…!"
+msgstr "Şimdi kafama bir kez daha vurursa kesinlikle bayılırım…!"
+
+#: 桜ルート九日目-33.ks:488
+msgctxt "page50.0"
+msgid "Rider is merciless."
+msgstr "Rider acımasız."
+
+#: 桜ルート九日目-33.ks:489
+msgctxt "page50.1"
+msgid "She beats me relentlessly, just as Shinji ordered."
+msgstr "Shinji’nin emrettiği gibi beni durmaksızın dövüyor."
+
+#: 桜ルート九日目-33.ks:490
+msgctxt "page50.2"
+msgid "Her movements remind me of a machine."
+msgstr "Hareketleri bana bir makineyi anımsatıyor."
+
+#. ses: sak0933_shi_0290  (Shirou)
+#: 桜ルート九日目-33.ks:503
+msgctxt "page51.0"
+msgid "“Ah, guh……!”"
+msgstr "“Ah, guh……!”"
+
+#: 桜ルート九日目-33.ks:505
+msgctxt "page51.1"
+msgid "I protect my face with arms that barely move."
+msgstr "Güçlükle kıpırdayan kollarımla yüzümü koruyorum."
+
+#: 桜ルート九日目-33.ks:506
+msgctxt "page51.2"
+msgid "From the start, I can’t perceive Rider’s attacks to block them accordingly."
+msgstr "Baştan beri Rider’ın saldırılarını algılayıp ona göre engelleyemiyorum."
+
+#: 桜ルート九日目-33.ks:507
+msgctxt "page51.3"
+msgid "I have to concentrate on guarding my head so that I won’t get knocked unconscious."
+msgstr "Bayılmamak için başımı korumaya odaklanmak zorundayım."
+
+#. ses: sak0933_shi_0300  (Shirou)
+#: 桜ルート九日目-33.ks:518
+msgctxt "page52.0"
+msgid "“Kuh, guh[line4]!”"
+msgstr "“Kuh, guh[line4]!”"
+
+#: 桜ルート九日目-33.ks:520
+msgctxt "page52.1"
+msgid "What is Rider thinking?"
+msgstr "Rider ne düşünüyor?"
+
+#: 桜ルート九日目-33.ks:521
+msgctxt "page52.2"
+msgid "Even though my arms are an easy target, she ignores them."
+msgstr "Kollarım kolay hedef olduğu halde onları görmezden geliyor."
+
+#: 桜ルート九日目-33.ks:522
+msgctxt "page52.3"
+msgid "She only hits my exposed chest and stomach."
+msgstr "Sadece açıktaki göğsüme ve karnıma vuruyor."
+
+#: 桜ルート九日目-33.ks:523
+msgctxt "page52.4"
+msgid "…They are agonizing blows, but aren’t as strong as the attacks that numbed my arms."
+msgstr "…Acı verici darbeler ama kollarımı uyuşturan saldırılar kadar güçlü değil."
+
+#. ses: sak0933_shi_0310  (Shirou)
+#: 桜ルート九日目-33.ks:527
+msgctxt "page53.0"
+msgid "“[line7], [line4]”"
+msgstr "“[line7], [line4]”"
+
+#: 桜ルート九日目-33.ks:529
+msgctxt "page53.1"
+msgid "…It’s strange."
+msgstr "…Tuhaf."
+
+#: 桜ルート九日目-33.ks:530
+msgctxt "page53.2"
+msgid "With the strength Rider showed at the Ryuudou Temple, a single blow should be enough to tear me in half."
+msgstr "Rider’ın Ryuudou Tapınağı’nda gösterdiği güçle tek bir darbe beni ikiye bölmeye yeterdi."
+
+#: 桜ルート九日目-33.ks:531
+msgctxt "page53.3"
+msgid "…Is she going easy like Shinji said?"
+msgstr "…Shinji’nin dediği gibi yumuşak mı davranıyor?"
+
+#: 桜ルート九日目-33.ks:532
+msgctxt "page53.4"
+msgid "Well, she is going easy on me by not aiming at my face, but even with that in mind, something’s not right."
+msgstr "Şey, yüzüme nişan almayarak yumuşak davranıyor ama bunu hesaba katsam bile bir şey yolunda değil."
+
+#. ses: sak0933_shi_0320  (Shirou)
+#: 桜ルート九日目-33.ks:544
+msgctxt "page54.0"
+msgid "“[line6]!”"
+msgstr "“[line6]!”"
+
+#: 桜ルート九日目-33.ks:546
+msgctxt "page54.1"
+msgid "In short, her power is way too different."
+msgstr "Kısacası gücü çok farklı."
+
+#: 桜ルート九日目-33.ks:547
+msgctxt "page54.2"
+msgid "A Servant’s power is in direct proportion to the magical energy you can feel from them."
+msgstr "Bir Hizmetkarın gücü, ondan hissedebildiğin büyü enerjisiyle doğru orantılı."
+
+#: 桜ルート九日目-33.ks:550
+msgctxt "page55.0"
+msgid "Rider was a strong Servant back at the Ryuudou Temple."
+msgstr "Rider, Ryuudou Tapınağı’nda güçlü bir Hizmetkardı."
+
+#: 桜ルート九日目-33.ks:551
+msgctxt "page55.1"
+msgid "But the Rider before me now is the Rider that was defeated at the park."
+msgstr "Ama şu an önümdeki Rider, parkta yenilen Rider."
+
+#: 桜ルート九日目-33.ks:553
+msgctxt "page55.2"
+msgid "I don’t know what happened, but if that’s the case, I still have a chance to outwit Shinji[line3]!"
+msgstr "Ne olduğunu bilmiyorum ama öyleyse Shinji’yi atlatma şansım hâlâ var[line3]!"
+
+#. ses: sak0933_shi_0330  (Shirou)
+#: 桜ルート九日目-33.ks:563
+msgctxt "page56.0"
+msgid "“Gu, fu…!”"
+msgstr "“Gu, fu…!”"
+
+#: 桜ルート九日目-33.ks:565
+msgctxt "page56.1"
+msgid "I fall forward."
+msgstr "Öne düşüyorum."
+
+#: 桜ルート九日目-33.ks:566
+msgctxt "page56.2"
+msgid "Seemingly tired of using me like a punching bag, she steps forward and drives her fist into my stomach."
+msgstr "Beni yumruk torbası gibi kullanmaktan yorulmuş gibi ileri adım atıp yumruğunu karnıma gömüyor."
+
+#: 桜ルート九日目-33.ks:579
+msgctxt "page56.3"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート九日目-33.ks:581
+msgctxt "page56.4"
+msgid "It’s like a stake gouging into my abdomen."
+msgstr "Karnıma kazık saplanıyormuş gibi."
+
+#: 桜ルート九日目-33.ks:582
+msgctxt "page56.5"
+msgid "…The attack is really effective."
+msgstr "…Saldırı gerçekten etkili."
+
+#: 桜ルート九日目-33.ks:583
+msgctxt "page56.6"
+msgid "The bruises from last night are screaming with pain."
+msgstr "Dün geceden kalan morluklar acıyla çığlık atıyor."
+
+#: 桜ルート九日目-33.ks:584
+msgctxt "page56.7"
+msgid "Gastric juice fills my mouth and I almost fall down to my knees."
+msgstr "Ağzım mide suyuyla doluyor ve neredeyse dizlerimin üstüne çökeceğim."
+
+#. ses: sak0933_sin_0230  (sin)
+#: 桜ルート九日目-33.ks:589
+msgctxt "page57.0"
+msgid "“What, is that it, Emiya? That’s pitiful. You’re in front of Sakura, so take it like a man!”"
+msgstr "“Ne, hepsi bu mu, Emiya? Acınası. Sakura’nın önündesin, erkek gibi dayan!”"
+
+#: 桜ルート九日目-33.ks:590
+msgctxt "page57.1"
+msgid "…I fall forward."
+msgstr "…Öne doğru düşüyorum."
+
+#: 桜ルート九日目-33.ks:594
+msgctxt "page58.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-33.ks:595
+msgctxt "page58.1"
+msgid "Rider steps back and watches."
+msgstr "Rider geri çekilip izliyor."
+
+#: 桜ルート九日目-33.ks:598
+msgctxt "page59.0"
+msgid "Then…"
+msgstr "Ardından…"
+
+#. ses: sak0933_shi_0340  (Shirou)
+#: 桜ルート九日目-33.ks:601
+msgctxt "page59.1"
+msgid "“[line4]Ahh……!”"
+msgstr "“[line4]Ahh……!”"
+
+#: 桜ルート九日目-33.ks:608
+msgctxt "page59.2"
+msgid "I grab Rider’s arm and force myself up."
+msgstr "Rider’ın kolunu kavrayıp kendimi zorla ayağa kaldırıyorum."
+
+#. ses: sak0933_sin_0240  (sin)
+#: 桜ルート九日目-33.ks:613
+msgctxt "page60.0"
+msgid "“[line4]! That’s good, Emiya! You’re as persistent as a roach!"
+msgstr "“[line4]! Güzel, Emiya! Hamamböceği kadar inatçısın!"
+
+#. ses: sak0933_sin_0250  (sin)
+#: 桜ルート九日目-33.ks:615
+msgctxt "page60.1"
+msgid "Ahaha, you’re hilarious!”"
+msgstr "Ahaha, çok komiksin!”"
+
+#: 桜ルート九日目-33.ks:622
+msgctxt "page60.2"
+msgid "Ah… guh."
+msgstr "Ah… guh."
+
+#: 桜ルート九日目-33.ks:623
+msgctxt "page60.3"
+msgid "Damn, that hurts. My head is spinning, even though she didn’t hit me there[line3]"
+msgstr "Kahretsin, çok acıyor. Oraya vurmamasına rağmen başım dönüyor[line3]"
+
+#. ses: sak0933_sin_0260  (sin)
+#: 桜ルート九日目-33.ks:628
+msgctxt "page61.0"
+msgid "“But, well… This is a third-rate show. Even if we continue, it’ll just be more of the same. I’m getting bored, so let’s finish it off with an exciting knockout scene.”"
+msgstr "“Ama neyse… Bu üçüncü sınıf bir gösteri. Devam etsek de aynı şey olacak. Sıkılıyorum, o yüzden heyecanlı bir nakavt sahnesiyle bitirelim.”"
+
+#: 桜ルート九日目-33.ks:633
+msgctxt "page62.0"
+msgid "[line4]The same?"
+msgstr "[line4]Aynı şey mi?"
+
+#: 桜ルート九日目-33.ks:635
+msgctxt "page62.1"
+msgid "Are you stupid? What’s the same about this?"
+msgstr "Aptal mısın? Bunda aynı olan ne?"
+
+#: 桜ルート九日目-33.ks:636
+msgctxt "page62.2"
+msgid "We’re standing in a different position now."
+msgstr "Şimdi farklı bir konumda duruyoruz."
+
+#: 桜ルート九日目-33.ks:637
+msgctxt "page62.3"
+msgid "Hasn’t he noticed that I switched positions with Rider when I pulled myself up using her arm?"
+msgstr "Kolunu kullanarak kendimi çekerken Rider’la yer değiştirdiğimi fark etmedi mi?"
+
+#. ses: sak0933_rad_0030  (rad)
+#: 桜ルート九日目-33.ks:643
+msgctxt "page63.0"
+msgid "“[line4]There are about five more meters. Your patience has won out.”"
+msgstr "“[line4]Yaklaşık beş metre daha var. Sabrın kazandı.”"
+
+#. ses: sak0933_shi_0350  (Shirou)
+#: 桜ルート九日目-33.ks:646
+msgctxt "page63.1"
+msgid "“What…?”"
+msgstr "“Ne…?”"
+
+#: 桜ルート九日目-33.ks:647
+msgctxt "page63.2"
+msgid "I raise my head."
+msgstr "Başımı kaldırdım."
+
+#: 桜ルート九日目-33.ks:648
+msgctxt "page63.3"
+msgid "What did Rider just say?"
+msgstr "Rider az önce ne dedi?"
+
+#. ses: sak0933_sin_0270  (sin)
+#: 桜ルート九日目-33.ks:653
+msgctxt "page64.0"
+msgid "“Enough resting. Start the second round, Emiya.”"
+msgstr "“Dinlenmek yeter. İkinci raunda başla, Emiya.”"
+
+#: 桜ルート九日目-33.ks:660
+msgctxt "page64.1"
+msgid "Rider shakes off my hand."
+msgstr "Rider elimi silkeleyip atıyor."
+
+#: 桜ルート九日目-33.ks:661
+msgctxt "page64.2"
+msgid "The black Servant resumes her attacks with the artificiality of a machine."
+msgstr "Kara Hizmetkar saldırılarına bir makinenin yapaylığıyla yeniden başlıyor."
+
+#: 桜ルート九日目-33.ks:679
+msgctxt "page65.0"
+msgid "[line3]I’m being pushed back."
+msgstr "[line3]Geri itiliyorum."
+
+#: 桜ルート九日目-33.ks:680
+msgctxt "page65.1"
+msgid "To avoid finishing me off, Rider’s attacks stay clear of my vital areas."
+msgstr "Beni bitirmemek için Rider’ın saldırıları hayati noktalarımdan uzak duruyor."
+
+#: 桜ルート九日目-33.ks:683
+msgctxt "page66.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート九日目-33.ks:685
+msgctxt "page66.1"
+msgid "My body is numb."
+msgstr "Bedenim uyuşmuş."
+
+#: 桜ルート九日目-33.ks:686
+msgctxt "page66.2"
+msgid "I’m bruised everywhere I got hit, and I don’t feel pain anymore."
+msgstr "Vurulduğum her yer morarmış ve artık acı hissetmiyorum."
+
+#: 桜ルート九日目-33.ks:687
+msgctxt "page66.3"
+msgid "It’s because the pain from within is worse than her attacks."
+msgstr "İçerideki acı saldırılarından daha kötü olduğu için."
+
+#: 桜ルート九日目-33.ks:688
+msgctxt "page66.4"
+msgid "Rider has attacked me to destroy my body."
+msgstr "Rider bedenimi yok etmek için saldırdı."
+
+#. ses: sak0933_rad_0040  (rad)
+#: 桜ルート九日目-33.ks:706
+msgctxt "page67.0"
+msgid "“[line6]Prepare yourself.”"
+msgstr "“[line6]Hazırlan.”"
+
+#: 桜ルート九日目-33.ks:708
+msgctxt "page67.1"
+msgid "The black Servant closes the distance with an emotionless voice."
+msgstr "Kara Hizmetkar duygusuz bir sesle aramızdaki mesafeyi kapatıyor."
+
+#: 桜ルート九日目-33.ks:711
+msgctxt "page68.0"
+msgid "And in that moment, I am certain."
+msgstr "Ve o anda emin oluyorum."
+
+#: 桜ルート九日目-33.ks:712
+msgctxt "page68.1"
+msgid "This isn’t part of Shinji’s plan."
+msgstr "Bu Shinji’nin planının parçası değil."
+
+#: 桜ルート九日目-33.ks:713
+msgctxt "page68.2"
+msgid "Rider’s decision not to go for my head,"
+msgstr "Rider’ın kafama nişan almamayı seçmesi,"
+
+#: 桜ルート九日目-33.ks:714
+msgctxt "page68.3"
+msgid "and that I can still move my body…"
+msgstr "ve hâlâ bedenimi oynatabilmem…"
+
+#: 桜ルート九日目-33.ks:715
+msgctxt "page68.4"
+msgid "It’s not because Shinji ordered her to go easy on me, but[line4]"
+msgstr "Shinji ona yumuşak davranmasını emrettiği için değil, ama[line4]"
+
+#. ses: sak0933_sin_0280  (sin)
+#: 桜ルート九日目-33.ks:724
+msgctxt "page69.0"
+msgid "“All right, you don’t have to hold back anymore! Kill him, Rider!”"
+msgstr "“Pekâlâ, artık kendini tutmana gerek yok! Öldür onu, Rider!”"
+
+#. ses: sak0933_sak_0000  (Sakura)
+#: 桜ルート九日目-33.ks:726
+msgctxt "page69.1"
+msgid "“…!? Nii-san, stop…!”"
+msgstr "“…!? Nii-san, dur…!”"
+
+#: 桜ルート九日目-33.ks:735
+msgctxt "page70.0"
+msgid "Rider’s hair flutters as she steps in…"
+msgstr "Rider’ın saçları savrulurken adım atıyor…"
+
+#: 桜ルート九日目-33.ks:743
+msgctxt "page70.1"
+msgid "…and hits me in the chest with her most powerful strike yet."
+msgstr "…ve göğsüme şimdiye dek en güçlü darbesini indiriyor."
+
+#. ses: sak0933_shi_0360  (Shirou)
+#: 桜ルート九日目-33.ks:752
+msgctxt "page71.0"
+msgid "“Guh[line8]”"
+msgstr "“Guh[line8]”"
+
+#: 桜ルート九日目-33.ks:754
+msgctxt "page71.1"
+msgid "I can’t breathe."
+msgstr "Nefes alamıyorum."
+
+#: 桜ルート九日目-33.ks:755
+msgctxt "page71.2"
+msgid "I don’t feel the ground anymore."
+msgstr "Artık zemini hissetmiyorum."
+
+#: 桜ルート九日目-33.ks:756
+msgctxt "page71.3"
+msgid "Her attack almost blows me unconscious even though I knew it was coming."
+msgstr "Geleceğini bilmeme rağmen saldırısı beni neredeyse bayıltıyor."
+
+#. ses: sak0933_sak_0010  (Sakura)
+#: 桜ルート九日目-33.ks:760
+msgctxt "page72.0"
+msgid "“Senpai…!”"
+msgstr "“Senpai…!”"
+
+#: 桜ルート九日目-33.ks:763
+msgctxt "page73.0"
+msgid "I hear a scream and a delighted laugh as I fly through the air."
+msgstr "Havada uçarken bir çığlık ve sevinçli bir kahkaha duyuyorum."
+
+#: 桜ルート九日目-33.ks:764
+msgctxt "page73.1"
+msgid "…Sakura’s voice is close."
+msgstr "…Sakura’nın sesi yakın."
+
+#: 桜ルート九日目-33.ks:767
+msgctxt "page74.0"
+msgid "[line3]I fall."
+msgstr "[line3]Düşüyorum."
+
+#: 桜ルート九日目-33.ks:769
+msgctxt "page74.1"
+msgid "Under normal circumstances, I would’ve hit the floor and died."
+msgstr "Normal şartlarda yere çarpıp ölürdüm."
+
+#: 桜ルート九日目-33.ks:770
+msgctxt "page74.2"
+msgid "The impact of the fall doesn’t matter."
+msgstr "Düşmenin darbesi önemli değil."
+
+#: 桜ルート九日目-33.ks:771
+msgctxt "page74.3"
+msgid "It’s an attack strong enough to blow a human away."
+msgstr "Bir insanı savurabilecek güçte bir saldırı."
+
+#: 桜ルート九日目-33.ks:772
+msgctxt "page74.4"
+msgid "It wouldn’t be surprising if the strike blew a hole in my chest."
+msgstr "Darbenin göğsümde bir delik açması şaşırtıcı olmazdı."
+
+#. ses: sak0933_shi_0370  (Shirou)
+#: 桜ルート九日目-33.ks:776
+msgctxt "page75.0"
+msgid "“……Hah.”"
+msgstr "“……Hah.”"
+
+#: 桜ルート九日目-33.ks:778
+msgctxt "page75.1"
+msgid "But I’m alive."
+msgstr "Ama hayattayım."
+
+#: 桜ルート九日目-33.ks:779
+msgctxt "page75.2"
+msgid "Anyone can jump back if the timing is set so perfectly."
+msgstr "Zamanlama bu kadar mükemmel ayarlanmışsa herkes geri sıçrayabilir."
+
+#: 桜ルート九日目-33.ks:780
+msgctxt "page75.3"
+msgid "That attack wasn’t meant to kill me."
+msgstr "O saldırı beni öldürmek için değildi."
+
+#: 桜ルート九日目-33.ks:781
+msgctxt "page75.4"
+msgid "She’s kept me conscious and mobile, not because of Shinji’s order, but[line4]of her own free will."
+msgstr "Beni bilinçli ve hareketli tuttu, Shinji’nin emri yüzünden değil, kendi isteğiyle[line4]"
+
+#. ses: sak0933_shi_0380  (Shirou)
+#: 桜ルート九日目-33.ks:786
+msgctxt "page76.0"
+msgid "“[line4]Now.”"
+msgstr "“[line4]Şimdi.”"
+
+#: 桜ルート九日目-33.ks:788
+msgctxt "page76.1"
+msgid "The range is perfect."
+msgstr "Menzil mükemmel."
+
+#: 桜ルート九日目-33.ks:789
+msgctxt "page76.2"
+msgid "I turn my body right before I hit the ground, straighten myself instantly,"
+msgstr "Yere çarpmadan hemen önce bedenimi döndürüp bir anda doğruluyorum,"
+
+#. ses: sak0933_sin_0290  (sin)
+#: 桜ルート九日目-33.ks:807
+msgctxt "page77.0"
+msgid "“Huh?”"
+msgstr "“Hı?”"
+
+#: 桜ルート九日目-33.ks:809
+msgctxt "page77.1"
+msgid "and grab the knife in front of me with my left hand."
+msgstr "ve önümdeki bıçağı sol elimle kavrıyorum."
+
+#: 桜ルート九日目-33.ks:817
+msgctxt "page78.0"
+msgid "I catch it by the blade."
+msgstr "Bıçağı keskin kısmından yakalıyorum."
+
+#: 桜ルート九日目-33.ks:818
+msgctxt "page78.1"
+msgid "I don’t care about it digging into my hand because it’s numb."
+msgstr "Uyuşmuş olduğu için elime saplanmasına aldırmıyorum."
+
+#. ses: sak0933_sin_0300  (sin)
+#: 桜ルート九日目-33.ks:822
+msgctxt "page79.0"
+msgid "“W-What[line4]!?”"
+msgstr "“N-Ne[line4]!?”"
+
+#: 桜ルート九日目-33.ks:824
+msgctxt "page79.1"
+msgid "I raise my other arm."
+msgstr "Diğer kolumu kaldırıyorum."
+
+#: 桜ルート九日目-33.ks:825
+msgctxt "page79.2"
+msgid "Without a thought for the pain…"
+msgstr "Acıyı hiç düşünmeden…"
+
+#: 桜ルート九日目-33.ks:832
+msgctxt "page79.3"
+msgid "I punch him square in the face with my clenched fist."
+msgstr "Sıkılı yumruğumu doğrudan yüzüne indiriyorum."
+

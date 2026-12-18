@@ -1,0 +1,646 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十三日目-06.ks:9
+msgctxt "page0.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-06.ks:11
+msgctxt "page0.1"
+msgid "My heart hurts."
+msgstr "Kalbim acıyor."
+
+#: 桜ルート十三日目-06.ks:12
+msgctxt "page0.2"
+msgid "Blood drips down my fingers where they grasp the knife."
+msgstr "Bıçağı kavrayan parmaklarımdan kan damlıyor."
+
+#. ses: sak1306_shi_0000  (Shirou)
+#: 桜ルート十三日目-06.ks:30
+msgctxt "page1.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート十三日目-06.ks:32
+msgctxt "page1.1"
+msgid "I grit my teeth."
+msgstr "Dişlerimi sıktım."
+
+#: 桜ルート十三日目-06.ks:33
+msgctxt "page1.2"
+msgid "I frantically swallow against the sob rising in my throat."
+msgstr "Boğazımda yükselen hıçkırığı çaresizce yutuyorum."
+
+#. ses: sak1306_shi_0010  (Shirou)
+#: 桜ルート十三日目-06.ks:46
+msgctxt "page2.0"
+msgid "“[line5], [line3]!”"
+msgstr "“[line5], [line3]!”"
+
+#: 桜ルート十三日目-06.ks:48
+msgctxt "page2.1"
+msgid "My eyes are hot."
+msgstr "Gözlerim yanıyor."
+
+#: 桜ルート十三日目-06.ks:49
+msgctxt "page2.2"
+msgid "I can’t manage it looking down, so I tilt my face up and restrain my anger."
+msgstr "Aşağı bakarak başaramıyorum, bu yüzden yüzümü yukarı kaldırıp öfkemi bastırıyorum."
+
+#: 桜ルート十三日目-06.ks:59
+msgctxt "page3.0"
+msgid "…Pushing the knife down."
+msgstr "…Bıçağı aşağı bastırıyorum."
+
+#: 桜ルート十三日目-06.ks:60
+msgctxt "page3.1"
+msgid "I can’t do something so simple."
+msgstr "Bu kadar basit bir şeyi yapamıyorum."
+
+#: 桜ルート十三日目-06.ks:61
+msgctxt "page3.2"
+msgid "I’m pissed."
+msgstr "Çok sinirliyim."
+
+#: 桜ルート十三日目-06.ks:63
+msgctxt "page3.3"
+msgid "There’s something really wrong with me."
+msgstr "Bende gerçekten bir terslik var."
+
+#: 桜ルート十三日目-06.ks:64
+msgctxt "page3.4"
+msgid "I had to come this far before I realized my own feelings."
+msgstr "Kendi duygularımı fark etmek için bu kadar ileri gitmem gerekti."
+
+#. ses: sak1306_shi_0020  (Shirou)
+#: 桜ルート十三日目-06.ks:71
+msgctxt "page4.0"
+msgid "“[line4]Am I stupid?”"
+msgstr "“[line4]Aptal mıyım ben?”"
+
+#: 桜ルート十三日目-06.ks:73
+msgctxt "page4.1"
+msgid "…Right."
+msgstr "…Haklıyım."
+
+#: 桜ルート十三日目-06.ks:74
+msgctxt "page4.2"
+msgid "I had the answer already."
+msgstr "Cevap zaten elimdeydi."
+
+#: 桜ルート十三日目-06.ks:75
+msgctxt "page4.3"
+msgid "My path was set the moment I embraced Sakura under the rain."
+msgstr "Yolum, Sakura’ya yağmurun altında sarıldığım an belirlenmişti."
+
+#. ses: sak1306_shi_0030  (Shirou)
+#. ortali metin (@align)
+#: 桜ルート十三日目-06.ks:85
+msgctxt "page5.0"
+msgid "‘Are you going to betray?’"
+msgstr "‘İhanet edecek misin?’"
+
+#: 桜ルート十三日目-06.ks:89
+msgctxt "page6.0"
+msgid "Someone tells me to remember."
+msgstr "Biri bana hatırlamamı söylüyor."
+
+#: 桜ルート十三日目-06.ks:90
+msgctxt "page6.1"
+msgid "Wasn’t I going to become a superhero?"
+msgstr "Süper kahraman olmayacak mıydım?"
+
+#: 桜ルート十三日目-06.ks:91
+msgctxt "page6.2"
+msgid "My body is wracked by contradictory thoughts."
+msgstr "Bedenim çelişen düşüncelerle sarsılıyor."
+
+#: 桜ルート十三日目-06.ks:95
+msgctxt "page7.0"
+msgid "[line3]A superhero that will let many people die tonight for Sakura’s sake."
+msgstr "[line3]Sakura uğruna bu gece birçok insanın ölmesine göz yumacak bir süper kahraman."
+
+#: 桜ルート十三日目-06.ks:97
+msgctxt "page7.1"
+msgid "A selfish superhero."
+msgstr "Bencil bir süper kahraman."
+
+#: 桜ルート十三日目-06.ks:101
+msgctxt "page8.0"
+msgid "[line3]Kiritsugu threw away his own wishes to pursue what he believed in."
+msgstr "[line3]Kiritsugu inandığının peşinden gitmek için kendi dileklerini bir kenara attı."
+
+#: 桜ルート十三日目-06.ks:103
+msgctxt "page8.1"
+msgid "A powerless human that helps others just because of self-interest."
+msgstr "Sırf çıkar için başkalarına yardım eden güçsüz bir insan."
+
+#: 桜ルート十三日目-06.ks:107
+msgctxt "page9.0"
+msgid "The fire ten years ago."
+msgstr "On yıl önceki yangın."
+
+#: 桜ルート十三日目-06.ks:108
+msgctxt "page9.1"
+msgid "Because I was the only one who survived, I lived on, swearing never to let such a disaster occur again."
+msgstr "Hayatta kalan tek kişi ben olduğum için, böyle bir felaketin bir daha yaşanmasına asla izin vermeyeceğime yemin ederek yaşamaya devam ettim."
+
+#: 桜ルート十三日目-06.ks:117
+msgctxt "page10.0"
+msgid "All the time until now."
+msgstr "Şimdiye kadar hep."
+
+#: 桜ルート十三日目-06.ks:118
+msgctxt "page10.1"
+msgid "The idea I believed in for ten years is piercing my heart."
+msgstr "On yıl boyunca inandığım fikir kalbimi deliyor."
+
+#: 桜ルート十三日目-06.ks:120
+msgctxt "page10.2"
+msgid "Asking if I am betraying it."
+msgstr "Ona ihanet edip etmediğimi soruyor."
+
+#: 桜ルート十三日目-06.ks:122
+msgctxt "page10.3"
+msgid "Will I betray myself, who cried and tried to live on, ignoring the voices of the people who died helplessly?"
+msgstr "Çaresizce ölen insanların seslerini görmezden gelip ağlayarak yaşamaya çalışan kendime ihanet edecek miyim?"
+
+#: 桜ルート十三日目-06.ks:126
+msgctxt "page11.0"
+msgid "[line3]The atonement."
+msgstr "[line3]Kefaret."
+
+#: 桜ルート十三日目-06.ks:127
+msgctxt "page11.1"
+msgid "Am I going to betray my previous self, who had to cling to that atonement to continue living?"
+msgstr "Yaşamaya devam edebilmek için o kefarete tutunmak zorunda kalan eski benliğime ihanet edecek miyim?"
+
+#. ses: sak1306_shi_0040  (Shirou)
+#: 桜ルート十三日目-06.ks:140
+msgctxt "page12.0"
+msgid "“Yes[line6]”"
+msgstr "“Evet[line6]”"
+
+#: 桜ルート十三日目-06.ks:144
+msgctxt "page13.0"
+msgid "No apologies will ever bring me forgiveness."
+msgstr "Hiçbir özür bana af getirmeyecek."
+
+#: 桜ルート十三日目-06.ks:145
+msgctxt "page13.1"
+msgid "I can’t make amends for this crime."
+msgstr "Bu suçu telafi edemem."
+
+#: 桜ルート十三日目-06.ks:146
+msgctxt "page13.2"
+msgid "I’m throwing myself away."
+msgstr "Kendimi harcıyorum."
+
+#: 桜ルート十三日目-06.ks:148
+msgctxt "page13.3"
+msgid "Even if my life turns out to be a fake after losing what I’ve believed in until now…"
+msgstr "Şimdiye kadar inandığım şeyleri kaybettikten sonra hayatım sahte çıksa bile…"
+
+#. ses: sak1306_shi_0050  (Shirou)
+#: 桜ルート十三日目-06.ks:159
+msgctxt "page14.0"
+msgid "“[line6]I will betray them.”"
+msgstr "“[line6]Onlara ihanet edeceğim.”"
+
+#: 桜ルート十三日目-06.ks:165
+msgctxt "page15.0"
+msgid "I’ll choose what I want to protect."
+msgstr "Korumak istediğimi seçeceğim."
+
+#: 桜ルート十三日目-06.ks:166
+msgctxt "page15.1"
+msgid "In the future."
+msgstr "Gelecekte."
+
+#: 桜ルート十三日目-06.ks:167
+msgctxt "page15.2"
+msgid "If Sakura’s smile is there, I won’t even care if I have to live by deceiving myself."
+msgstr "Sakura’nın gülümsemesi oradaysa, kendimi kandırarak yaşamam gerekse bile umurumda olmaz."
+
+#: 桜ルート十三日目-06.ks:171
+msgctxt "page16.0"
+msgid "…There’s nothing wrong with it."
+msgstr "…Bunda bir sakınca yok."
+
+#: 桜ルート十三日目-06.ks:173
+msgctxt "page16.1"
+msgid "I need Sakura."
+msgstr "Sakura’ya ihtiyacım var."
+
+#: 桜ルート十三日目-06.ks:174
+msgctxt "page16.2"
+msgid "Sakura needs me."
+msgstr "Sakura’nın bana ihtiyacı var."
+
+#: 桜ルート十三日目-06.ks:176
+msgctxt "page16.3"
+msgid "[line4]For the first time…"
+msgstr "[line4]İlk kez…"
+
+#: 桜ルート十三日目-06.ks:177
+msgctxt "page16.4"
+msgid "I wish to protect one life instead of many."
+msgstr "Birçok hayat yerine tek bir hayatı korumak istiyorum."
+
+#: 桜ルート十三日目-06.ks:181
+msgctxt "page17.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十三日目-06.ks:183
+msgctxt "page17.1"
+msgid "I take a deep breath and loosen my fingers on the knife."
+msgstr "Derin bir nefes alıp bıçaktaki parmaklarımı gevşetiyorum."
+
+#: 桜ルート十三日目-06.ks:184
+msgctxt "page17.2"
+msgid "I won’t lose my way anymore."
+msgstr "Artık yolumu şaşırmayacağım."
+
+#: 桜ルート十三日目-06.ks:185
+msgctxt "page17.3"
+msgid "I’ll pull the knife back and leave before Sakura wakes up."
+msgstr "Bıçağı geri çekip Sakura uyanmadan çıkacağım."
+
+#: 桜ルート十三日目-06.ks:189
+msgctxt "page18.0"
+msgid "[line3]And right when I’m about to…"
+msgstr "[line3]Tam bunu yapmak üzereyken…"
+
+#. ses: sak1306_sak_0000  (Sakura)
+#: 桜ルート十三日目-06.ks:192
+msgctxt "page18.1"
+msgid "“Senpai. Why won’t you kill me?”"
+msgstr "“Senpai. Neden beni öldürmüyorsun?”"
+
+#: 桜ルート十三日目-06.ks:194
+msgctxt "page18.2"
+msgid "Sakura talks in the dark."
+msgstr "Sakura karanlıkta konuşuyor."
+
+#. ses: sak1306_shi_0060  (Shirou)
+#: 桜ルート十三日目-06.ks:202
+msgctxt "page19.0"
+msgid "“[line4]Sakura.”"
+msgstr "“[line4]Sakura.”"
+
+#: 桜ルート十三日目-06.ks:204
+msgctxt "page19.1"
+msgid "She’s awake."
+msgstr "Uyanık."
+
+#: 桜ルート十三日目-06.ks:205
+msgctxt "page19.2"
+msgid "Sakura is lying there trembling, watching the upraised knife."
+msgstr "Sakura titreyerek yatıyor, kaldırılmış bıçağa bakıyor."
+
+#: 桜ルート十三日目-06.ks:212
+msgctxt "page20.0"
+msgid "…Her eyes are clouded painfully."
+msgstr "…Gözleri acıyla bulanık."
+
+#: 桜ルート十三日目-06.ks:213
+msgctxt "page20.1"
+msgid "It’s not sadness about having me kill her."
+msgstr "Beni onu öldürmeye mecbur bırakmanın üzüntüsü değil bu."
+
+#: 桜ルート十三日目-06.ks:214
+msgctxt "page20.2"
+msgid "She’s apologizing for making me resort to this."
+msgstr "Beni bu noktaya getirdiği için özür diliyor."
+
+#. ses: sak1306_sak_0010  (Sakura)
+#: 桜ルート十三日目-06.ks:218
+msgctxt "page21.0"
+msgid "“It’s fine, please do as you wish. I’m too scared to do it myself, but I don’t mind if you do it.”"
+msgstr "“Sorun değil, lütfen istediğini yap. Kendim yapamayacak kadar korkuyorum, ama sen yaparsan sorun etmem.”"
+
+#: 桜ルート十三日目-06.ks:223
+msgctxt "page22.0"
+msgid "I hear fear in Sakura’s voice."
+msgstr "Sakura’nın sesinde korku duyuyorum."
+
+#: 桜ルート十三日目-06.ks:224
+msgctxt "page22.1"
+msgid "Her body is trembling, her eyes fixed on the knife above her as if watching inevitable death."
+msgstr "Bedeni titriyor, gözleri kaçınılmaz ölümü izler gibi üstündeki bıçağa kilitli."
+
+#: 桜ルート十三日目-06.ks:225
+msgctxt "page22.2"
+msgid "…It’s…"
+msgstr "…Bu…"
+
+#: 桜ルート十三日目-06.ks:226
+msgctxt "page22.3"
+msgid "…It’s a determination that’s doing all it can to keep her from running away."
+msgstr "…Bu, kaçmasını engellemek için elinden gelen her şeyi yapan bir kararlılık."
+
+#. ses: sak1306_shi_0070  (Shirou)
+#: 桜ルート十三日目-06.ks:230
+msgctxt "page23.0"
+msgid "“[line8]Sakura.”"
+msgstr "“[line8]Sakura.”"
+
+#: 桜ルート十三日目-06.ks:234
+msgctxt "page24.0"
+msgid "…How can it be?"
+msgstr "…Nasıl olabilir?"
+
+#: 桜ルート十三日目-06.ks:235
+msgctxt "page24.1"
+msgid "I was so preoccupied that I didn’t even notice it?"
+msgstr "O kadar dalgındım ki bunu fark bile etmedim mi?"
+
+#: 桜ルート十三日目-06.ks:236
+msgctxt "page24.2"
+msgid "Sakura’s trembling."
+msgstr "Sakura titriyor."
+
+#: 桜ルート十三日目-06.ks:237
+msgctxt "page24.3"
+msgid "Why didn’t I realize Sakura’s determination[line4]!?"
+msgstr "Sakura’nın kararlılığını neden fark etmedim[line4]!?"
+
+#. ses: sak1306_shi_0080  (Shirou)
+#: 桜ルート十三日目-06.ks:244
+msgctxt "page25.0"
+msgid "“Sakura, I…”"
+msgstr "“Sakura, ben…”"
+
+#. ses: sak1306_sak_0020  (Sakura)
+#: 桜ルート十三日目-06.ks:246
+msgctxt "page25.1"
+msgid "“I know. What you decided is probably right."
+msgstr "“Biliyorum. Karar verdiğin şey muhtemelen doğru."
+
+#. ses: sak1306_sak_0030  (Sakura)
+#: 桜ルート十三日目-06.ks:248
+msgctxt "page25.2"
+msgid "Because I’m at fault here."
+msgstr "Çünkü suçlu olan benim."
+
+#. ses: sak1306_sak_0040  (Sakura)
+#: 桜ルート十三日目-06.ks:255
+msgctxt "page25.3"
+msgid "…I’ll say it now, since this is the end. I don’t know how long I can remain myself."
+msgstr "…Madem son bu, şimdi söyleyeceğim. Ne kadar süre kendim kalabileceğimi bilmiyorum."
+
+#. ses: sak1306_sak_0050  (Sakura)
+#: 桜ルート十三日目-06.ks:257
+msgctxt "page25.4"
+msgid "I don’t know how long the day is, what I talked to you about at noon, when that noon was, what happened yesterday, and what tomorrow is.”"
+msgstr "Günün ne kadar sürdüğünü, öğlen seninle ne konuştuğumu, o öğlenin ne zaman olduğunu, dün ne olduğunu ve yarının ne olduğunu bilmiyorum.”"
+
+#. ses: sak1306_sak_0060  (Sakura)
+#: 桜ルート十三日目-06.ks:261
+msgctxt "page26.0"
+msgid "“That’s not all. I see strange dreams. It’s a scary dream. I’m always covered in blood, but a part of me finds it pleasant, and everything about it is scary.”"
+msgstr "“Hepsi bu değil. Garip rüyalar görüyorum. Korkunç bir rüya. Hep kana bulanmış oluyorum, ama bir parçam bunu hoş buluyor ve her şeyi korkunç.”"
+
+#. ses: sak1306_sak_0070  (Sakura)
+#: 桜ルート十三日目-06.ks:271
+msgctxt "page27.0"
+msgid "“I’m the bad guy in that dream. I’m laughing as I’m stealing a lot of things from everybody."
+msgstr "“O rüyada kötü olan benim. Herkesten bir sürü şey çalarken gülüyorum."
+
+#. ses: sak1306_sak_0080  (Sakura)
+#: 桜ルート十三日目-06.ks:273
+msgctxt "page27.1"
+msgid "…I was scared, asked for help, but nobody helped me.”"
+msgstr "…Korktum, yardım istedim, ama kimse bana yardım etmedi.”"
+
+#. ses: sak1306_sak_0090  (Sakura)
+#: 桜ルート十三日目-06.ks:277
+msgctxt "page28.0"
+msgid "“So I told myself it can’t be helped that everyone’s getting killed."
+msgstr "“Bu yüzden herkesin öldürülmesinin elde olmadığını söyledim kendime."
+
+#. ses: sak1306_sak_0100  (Sakura)
+#: 桜ルート十三日目-06.ks:279
+msgctxt "page28.1"
+msgid "They won’t help others, so it’s natural that others won’t help them, and I ignored everything, thinking it’s just a dream.”"
+msgstr "Onlar başkalarına yardım etmiyor, o yüzden başkalarının da onlara yardım etmemesi doğal, ve hepsinin sadece bir rüya olduğunu düşünerek her şeyi görmezden geldim.”"
+
+#. ses: sak1306_sak_0110  (Sakura)
+#: 桜ルート十三日目-06.ks:283
+msgctxt "page29.0"
+msgid "“…But I was wrong. I wanted that dream."
+msgstr "“…Ama yanılmışım. O rüyayı istemişim."
+
+#. ses: sak1306_sak_0120  (Sakura)
+#: 桜ルート十三日目-06.ks:285
+msgctxt "page29.1"
+msgid "I’m actually cowardly, filthy, cunning…"
+msgstr "Aslında korkağım, pisim, kurnazım…"
+
+#. ses: sak1306_sak_0130  (Sakura)
+#: 桜ルート十三日目-06.ks:287
+msgctxt "page29.2"
+msgid "I hated everyone, and all I could do was curse them. It’s my fault for thinking that dream was pleasant, even for a second."
+msgstr "Herkesten nefret ettim ve tek yapabildiğim onlara lanet etmekti. O rüyayı bir an bile hoş bulmam benim suçum."
+
+#. ses: sak1306_sak_0140  (Sakura)
+#: 桜ルート十三日目-06.ks:289
+msgctxt "page29.3"
+msgid "It’s not the dream that’s bad. It’s me, the one who watches it, that should never have existed.”"
+msgstr "Kötü olan rüya değil. Onu izleyen ben, hiç var olmamam gereken ben.”"
+
+#. ses: sak1306_sak_0150  (Sakura)
+#: 桜ルート十三日目-06.ks:293
+msgctxt "page30.0"
+msgid "“Senpai. I’m slowly breaking down."
+msgstr "“Senpai. Yavaş yavaş çöküyorum."
+
+#. ses: sak1306_sak_0160  (Sakura)
+#: 桜ルート十三日目-06.ks:295
+msgctxt "page30.1"
+msgid "At this rate, I’ll see nothing but those dreams and forget about you. I’ll be a villain for real, going around and killing people.”"
+msgstr "Bu gidişle o rüyalardan başka bir şey görmeyeceğim ve seni unutacağım. Gerçekten bir kötüye dönüşüp insanları öldürerek dolaşacağım.”"
+
+#. ses: sak1306_sak_0170  (Sakura)
+#: 桜ルート十三日目-06.ks:301
+msgctxt "page31.0"
+msgid "“So[line3]please."
+msgstr "“Bu yüzden[line3]lütfen."
+
+#. ses: sak1306_sak_0180  (Sakura)
+#: 桜ルート十三日目-06.ks:303
+msgctxt "page31.1"
+msgid "…If you can finish it here before I become the bad guy, then[line4]”"
+msgstr "…Ben kötü olmadan önce bunu burada bitirebilirsen, o zaman[line4]”"
+
+#: 桜ルート十三日目-06.ks:305
+msgctxt "page31.2"
+msgid "Sakura tries to say she’ll be saved."
+msgstr "Sakura kurtulacağını söylemeye çalışıyor."
+
+#: 桜ルート十三日目-06.ks:308
+msgctxt "page32.0"
+msgid "But."
+msgstr "Ama."
+
+#. ses: sak1306_sak_0190  (Sakura)
+#: 桜ルート十三日目-06.ks:311
+msgctxt "page32.1"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 桜ルート十三日目-06.ks:313
+msgctxt "page32.2"
+msgid "I silence her with an embrace."
+msgstr "Onu bir sarılmayla susturuyorum."
+
+#: 桜ルート十三日目-06.ks:320
+msgctxt "page33.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-06.ks:322
+msgctxt "page33.1"
+msgid "I hold her to me tightly."
+msgstr "Onu sıkıca kendime bastırıyorum."
+
+#: 桜ルート十三日目-06.ks:323
+msgctxt "page33.2"
+msgid "…The embrace I could not accomplish before."
+msgstr "…Daha önce başaramadığım sarılma."
+
+#: 桜ルート十三日目-06.ks:324
+msgctxt "page33.3"
+msgid "I pull her to me with the arms that only touched her back then."
+msgstr "O zaman sadece sırtına dokunan kollarımla onu kendime çekiyorum."
+
+#: 桜ルート十三日目-06.ks:325
+msgctxt "page33.4"
+msgid "I hold Sakura’s body with all my strength."
+msgstr "Sakura’nın bedenini bütün gücümle sarıyorum."
+
+#. ses: sak1306_sak_0200  (Sakura)
+#: 桜ルート十三日目-06.ks:329
+msgctxt "page34.0"
+msgid "“……Senpai.”"
+msgstr "“……Senpai.”"
+
+#: 桜ルート十三日目-06.ks:331
+msgctxt "page34.1"
+msgid "…Sakura doesn’t resist."
+msgstr "…Sakura direnmiyor."
+
+#: 桜ルート十三日目-06.ks:332
+msgctxt "page34.2"
+msgid "She’s scared of dying, yet she asked to be killed. But, at last, she relaxes and…"
+msgstr "Ölmekten korkuyor, yine de öldürülmeyi istedi. Ama sonunda gevşiyor ve…"
+
+#. ses: sak1306_sak_0210  (Sakura)
+#: 桜ルート十三日目-06.ks:335
+msgctxt "page34.3"
+msgid "“……No, you’ll regret it…”"
+msgstr "“……Hayır, pişman olacaksın…”"
+
+#: 桜ルート十三日目-06.ks:337
+msgctxt "page34.4"
+msgid "She says the same exact words as that night, as if thanking me."
+msgstr "O geceki aynı sözleri söylüyor, sanki bana teşekkür eder gibi."
+
+#. ses: sak1306_shi_0090  (Shirou)
+#: 桜ルート十三日目-06.ks:341
+msgctxt "page35.0"
+msgid "“…It’s too late."
+msgstr "“…Çok geç."
+
+#. ses: sak1306_shi_0100  (Shirou)
+#: 桜ルート十三日目-06.ks:343
+msgctxt "page35.1"
+msgid "It’s not about the future. I regret not being able to protect you all this time.”"
+msgstr "Mesele gelecek değil. Şimdiye kadar seni koruyamadığım için pişmanım.”"
+
+#: 桜ルート十三日目-06.ks:345
+msgctxt "page35.2"
+msgid "…A quiet sobbing."
+msgstr "…Sessiz bir hıçkırık."
+
+#: 桜ルート十三日目-06.ks:346
+msgctxt "page35.3"
+msgid "Sakura puts her arm on my shoulder."
+msgstr "Sakura kolunu omzuma koyuyor."
+
+#: 桜ルート十三日目-06.ks:347
+msgctxt "page35.4"
+msgid "Her cold fingers run across my cheek."
+msgstr "Soğuk parmakları yanağımda geziniyor."
+
+#. ses: sak1306_shi_0110  (Shirou)
+#: 桜ルート十三日目-06.ks:353
+msgctxt "page36.0"
+msgid "“[line4]I’ll protect you. I’ll protect you, Sakura.”"
+msgstr "“[line4]Seni koruyacağım. Seni koruyacağım, Sakura.”"
+
+#: 桜ルート十三日目-06.ks:355
+msgctxt "page36.1"
+msgid "I promise Sakura as she cries."
+msgstr "Ağlarken Sakura’ya söz veriyorum."
+
+#: 桜ルート十三日目-06.ks:356
+msgctxt "page36.2"
+msgid "…That’s all I can do."
+msgstr "…Yapabileceğim tek şey bu."
+
+#: 桜ルート十三日目-06.ks:357
+msgctxt "page36.3"
+msgid "That’s the only thing I can repeat to forgive each other."
+msgstr "Birbirimizi affetmek için tekrar edebileceğim tek şey bu."
+
+#: 桜ルート十三日目-06.ks:361
+msgctxt "page37.0"
+msgid "I swore to be Sakura’s superhero on that night."
+msgstr "O gece Sakura’nın süper kahramanı olmaya yemin ettim."
+
+#: 桜ルート十三日目-06.ks:362
+msgctxt "page37.1"
+msgid "I have no regrets."
+msgstr "Pişmanlığım yok."
+
+#: 桜ルート十三日目-06.ks:364
+msgctxt "page37.2"
+msgid "I won’t complain about this choice."
+msgstr "Bu seçimden şikâyet etmeyeceğim."
+
+#: 桜ルート十三日目-06.ks:366
+msgctxt "page37.3"
+msgid "If anyone deserves an apology, it’s only one person."
+msgstr "Özür borçlu olduğum biri varsa, o yalnızca bir kişi."
+
+#: 桜ルート十三日目-06.ks:371
+msgctxt "page38.0"
+msgid "[line4]Will you forgive me, Sakura?"
+msgstr "[line4]Beni affeder misin, Sakura?"
+
+#: 桜ルート十三日目-06.ks:373
+msgctxt "page38.1"
+msgid "I don’t say it out loud."
+msgstr "Yüksek sesle söylemiyorum."
+
+#: 桜ルート十三日目-06.ks:375
+msgctxt "page38.2"
+msgid "[line4]For betraying myself?"
+msgstr "[line4]Kendime ihanet ettiğim için?"
+
+#: 桜ルート十三日目-06.ks:377
+msgctxt "page38.3"
+msgid "And I confess my crime."
+msgstr "Ve suçumu itiraf ediyorum."
+

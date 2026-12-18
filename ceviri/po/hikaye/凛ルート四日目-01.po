@@ -1,0 +1,341 @@
+# Fate/stay night Realta Nua - 凛ルート四日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート四日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート四日目-01.ks:9
+msgctxt "page0.0"
+msgid "I look through the house."
+msgstr "Evin her yerine bakıyorum."
+
+#: 凛ルート四日目-01.ks:10
+msgctxt "page0.1"
+msgid "I look everywhere someone could possibly be, including all the guest rooms, but I can’t find Saber."
+msgstr "Tüm misafir odaları dahil birinin olabileceği her yere bakıyorum ama Saber'ı bulamıyorum."
+
+#. ses: rin0401_shi_0000  (Shirou)
+#: 凛ルート四日目-01.ks:14
+msgctxt "page1.0"
+msgid "“Huh…? She’s in that outfit, so you’d think it’d be easy to find her.”"
+msgstr "“Ha…? O kıyafetin içindeyken onu bulmanın kolay olacağını düşünürdüm.”"
+
+#: 凛ルート四日目-01.ks:15
+msgctxt "page1.1"
+msgid "Even so, I can’t find Saber anywhere."
+msgstr "Yine de Saber'ı hiçbir yerde bulamıyorum."
+
+#: 凛ルート四日目-01.ks:16
+msgctxt "page1.2"
+msgid "I guess Servants can become spirits, but I can’t turn her into one anyway."
+msgstr "Hizmetkarlar ruh formuna geçebiliyormuş herhalde, ama zaten onu ruh formuna sokamam."
+
+#: 凛ルート四日目-01.ks:18
+msgctxt "page1.3"
+msgid "No, first of all[line3]"
+msgstr "Hayır, her şeyden önce[line3]"
+
+#. ses: rin0401_shi_0010  (Shirou)
+#: 凛ルート四日目-01.ks:22
+msgctxt "page2.0"
+msgid "“Even though they call me a Master, I don’t know anything about her.”"
+msgstr "“Bana Efendi dedikleri halde onun hakkında hiçbir şey bilmiyorum.”"
+
+#: 凛ルート四日目-01.ks:23
+msgctxt "page2.1"
+msgid "I don’t understand who she is or how she exists."
+msgstr "Kim olduğunu ya da nasıl var olduğunu anlamıyorum."
+
+#: 凛ルート四日目-01.ks:26
+msgctxt "page3.0"
+msgid "The only thing I understand is…"
+msgstr "Anladığım tek şey şu…"
+
+#: 凛ルート四日目-01.ks:33
+msgctxt "page3.1"
+msgid "That I’m confident I’ll be able to win this strange war if I’m with her."
+msgstr "Onunla birlikteysem bu tuhaf savaşı kazanabileceğime güvendiğimi."
+
+#. ses: rin0401_shi_0020  (Shirou)
+#: 凛ルート四日目-01.ks:40
+msgctxt "page4.0"
+msgid "“She’s not here either[line4]”"
+msgstr "“Burada da yok[line4]”"
+
+#: 凛ルート四日目-01.ks:42
+msgctxt "page4.1"
+msgid "I’ve searched throughout the house."
+msgstr "Evin her köşesini aradım."
+
+#: 凛ルート四日目-01.ks:43
+msgctxt "page4.2"
+msgid "It’s a big house, but I didn’t play hide-and-seek here with Fuji-nee as a kid for nothing. I know the most efficient way to search this place."
+msgstr "Büyük bir ev, ama çocukken Fuji-nee'yle burada boşuna saklambaç oynamadım. Burayı aramanın en verimli yolunu biliyorum."
+
+#: 凛ルート四日目-01.ks:44
+msgctxt "page4.3"
+msgid "If she’s nowhere to be found after searching this much, then she should be in the dojo or in the shed."
+msgstr "Bu kadar aramaya rağmen hiçbir yerde yoksa, ya dojoda ya da depodadır."
+
+#. ses: rin0401_shi_0030  (Shirou)
+#: 凛ルート四日目-01.ks:55
+msgctxt "page5.0"
+msgid "“[line3]Huh?”"
+msgstr "“[line3]Hı?”"
+
+#: 凛ルート四日目-01.ks:56
+msgctxt "page5.1"
+msgid "Saber is in the silent dojo."
+msgstr "Saber sessiz dojoda."
+
+#: 凛ルート四日目-01.ks:57
+msgctxt "page5.2"
+msgid "But her appearance is different from yesterday’s."
+msgstr "Ama görünüşü dünkünden farklı."
+
+#: 凛ルート四日目-01.ks:58
+msgctxt "page5.3"
+msgid "Sitting in a Japanese fashion on the wooden floor, she is not wearing her armor."
+msgstr "Ahşap zeminde seiza oturuşunda oturuyor ve üzerinde zırhı yok."
+
+#: 凛ルート四日目-01.ks:59
+msgctxt "page5.4"
+msgid "She has changed into refined clothes that suit her well, and is sitting silently."
+msgstr "Kendisine çok yakışan zarif kıyafetlere geçmiş ve sessizce oturuyor."
+
+#: 凛ルート四日目-01.ks:66
+msgctxt "page6.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-01.ks:67
+msgctxt "page6.1"
+msgid "…I lose my voice at the sight."
+msgstr "…Bu manzara karşısında sesim soluğum kesiliyor."
+
+#: 凛ルート四日目-01.ks:68
+msgctxt "page6.2"
+msgid "Sitting Japanese-style with her back straight and eyes closed, Saber looks beautiful."
+msgstr "Sırtı dimdik ve gözleri kapalı halde seiza oturuşundaki Saber çok güzel görünüyor."
+
+#: 凛ルート四日目-01.ks:69
+msgctxt "page6.3"
+msgid "Her state, melting into the silence, reminds me of pure water."
+msgstr "Sessizliğe karışan hâli bana saf suyu hatırlatıyor."
+
+#: 凛ルート四日目-01.ks:72
+msgctxt "page7.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート四日目-01.ks:73
+msgctxt "page7.1"
+msgid "And that removes the final doubts within me."
+msgstr "Ve bu, içimdeki son şüpheleri de silip atıyor."
+
+#: 凛ルート四日目-01.ks:74
+msgctxt "page7.2"
+msgid "Even if she is a Servant, I think she is holy."
+msgstr "Bir Hizmetkar olsa bile onun kutsal olduğunu düşünüyorum."
+
+#: 凛ルート四日目-01.ks:75
+msgctxt "page7.3"
+msgid "So[line3]I won’t be led astray if I’m with her."
+msgstr "O yüzden[line3]onunla birlikteysem yolumu şaşırmam."
+
+#. ses: rin0401_shi_0040  (Shirou)
+#: 凛ルート四日目-01.ks:85
+msgctxt "page8.0"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#: 凛ルート四日目-01.ks:86
+msgctxt "page8.1"
+msgid "I call out."
+msgstr "Sesleniyorum."
+
+#: 凛ルート四日目-01.ks:87
+msgctxt "page8.2"
+msgid "Saber slowly opens her eyes and returns my gaze."
+msgstr "Saber yavaşça gözlerini açıp bakışıma karşılık veriyor."
+
+#. ses: rin0401_sav_0000  (sav)
+#: 凛ルート四日目-01.ks:92
+msgctxt "page9.0"
+msgid "“You are awake, Shirou.”"
+msgstr "“Uyanmışsın, Shirou.”"
+
+#: 凛ルート四日目-01.ks:93
+msgctxt "page9.1"
+msgid "A calm voice."
+msgstr "Sakin bir ses."
+
+#: 凛ルート四日目-01.ks:94
+msgctxt "page9.2"
+msgid "Her voice, echoing through the dojo as if permeating it, is surprisingly suited to this place."
+msgstr "Dojoya sızarcasına yankılanan sesi bu yere şaşırtıcı derecede yakışıyor."
+
+#. ses: rin0401_shi_0050  (Shirou)
+#: 凛ルート四日目-01.ks:98
+msgctxt "page10.0"
+msgid "“[line3]Yeah. I just got up. What were you doing here?”"
+msgstr "“[line3]Evet. Daha yeni kalktım. Burada ne yapıyordun?”"
+
+#. ses: rin0401_sav_0010  (sav)
+#: 凛ルート四日目-01.ks:100
+msgctxt "page10.1"
+msgid "“I was resting. I cannot treat you, so I thought I’d make sure I was in perfect condition for now.”"
+msgstr "“Dinleniyordum. Seni tedavi edemediğim için şimdilik kendimi kusursuz bir kondisyonda tutayım diye düşündüm.”"
+
+#. ses: rin0401_shi_0060  (Shirou)
+#: 凛ルート四日目-01.ks:104
+msgctxt "page11.0"
+msgid "“[line3]!”"
+msgstr "“[line3]!”"
+
+#: 凛ルート四日目-01.ks:105
+msgctxt "page11.1"
+msgid "Saber looks at me as she speaks."
+msgstr "Saber konuşurken bana bakıyor."
+
+#: 凛ルート四日目-01.ks:106
+msgctxt "page11.2"
+msgid "…Well, um…"
+msgstr "…Şey, ee…"
+
+#: 凛ルート四日目-01.ks:107
+msgctxt "page11.3"
+msgid "I feel tension, different from the kind I felt with Tohsaka."
+msgstr "Tohsaka'yla hissettiğimden farklı bir gerginlik hissediyorum."
+
+#. ses: rin0401_sav_0020  (sav)
+#: 凛ルート四日目-01.ks:112
+msgctxt "page12.0"
+msgid "“Shirou? What is it? Could it be that your body is still…?”"
+msgstr "“Shirou? Ne oldu? Yoksa bedenin hâlâ…?”"
+
+#. ses: rin0401_shi_0070  (Shirou)
+#: 凛ルート四日目-01.ks:115
+msgctxt "page12.1"
+msgid "“…! [line3]N-No, there’s no problem…! I’m just perplexed for my own reasons, so don’t worry…!”"
+msgstr "“…! [line3]Hı-Hayır, sorun yok…! Sadece kendi sebeplerimden dolayı şaşkınım, merak etme…!”"
+
+#: 凛ルート四日目-01.ks:120
+msgctxt "page12.2"
+msgid "I take a step back and shake my head."
+msgstr "Bir adım geri çekilip başımı iki yana sallıyorum."
+
+#: 凛ルート四日目-01.ks:124
+msgctxt "page13.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 凛ルート四日目-01.ks:126
+msgctxt "page13.1"
+msgid "Looking away from Saber, who is tilting her head questioningly, I calm my pounding heart."
+msgstr "Merakla başını yana eğen Saber'dan bakışlarımı kaçırarak küt küt atan kalbimi sakinleştiriyorum."
+
+#. ses: rin0401_shi_0080  (Shirou)
+#: 凛ルート四日目-01.ks:130
+msgctxt "page14.0"
+msgid "“…Calm down. What am I so tense about[line3]!?”"
+msgstr "“…Sakin ol. Neden bu kadar gerginim[line3]!?”"
+
+#: 凛ルート四日目-01.ks:132
+msgctxt "page14.1"
+msgid "I take a deep breath."
+msgstr "Derin bir nefes aldım."
+
+#: 凛ルート四日目-01.ks:133
+msgctxt "page14.2"
+msgid "…But it doesn’t seem to die down quickly. In fact, I don’t think it ever will."
+msgstr "…Ama çabuk dinecek gibi değil. Hatta hiç dinmeyecek sanırım."
+
+#. ses: rin0401_shi_0090  (Shirou)
+#: 凛ルート四日目-01.ks:137
+msgctxt "page15.0"
+msgid "“…Geez, why did she get changed…?”"
+msgstr "“…Hay Allah, neden üstünü değiştirdi ki…?”"
+
+#: 凛ルート四日目-01.ks:138
+msgctxt "page15.1"
+msgid "I complain without meaning to."
+msgstr "Farkında olmadan şikayet ediyorum."
+
+#: 凛ルート四日目-01.ks:139
+msgctxt "page15.2"
+msgid "Saber’s clothes are so real that they make me conscious of her womanhood, whether I like it or not."
+msgstr "Saber'ın kıyafetleri o kadar gerçekçi ki, istesem de istemesem de kadınlığının farkına varıyorum."
+
+#: 凛ルート四日目-01.ks:142
+msgctxt "page16.0"
+msgid "…She is terribly beautiful."
+msgstr "…Çok güzel."
+
+#: 凛ルート四日目-01.ks:143
+msgctxt "page16.1"
+msgid "I thought I figured that out yesterday, but she really hits me with it now."
+msgstr "Bunu dün anladığımı sanıyordum ama şimdi gerçekten çarpıyor beni."
+
+#: 凛ルート四日目-01.ks:146
+msgctxt "page16.2"
+msgid "Perhaps her armor looked so surreal that I didn’t notice yesterday."
+msgstr "Belki de zırhı o kadar gerçeküstü göründüğü için dün fark etmemiştim."
+
+#: 凛ルート四日目-01.ks:147
+msgctxt "page16.3"
+msgid "But when she dresses like a girl, I’m flustered, as any healthy guy would be."
+msgstr "Ama bir kız gibi giyindiğinde, sağlıklı her erkek gibi benim de elim ayağım birbirine dolanıyor."
+
+#. ses: rin0401_sav_0030  (sav)
+#: 凛ルート四日目-01.ks:153
+msgctxt "page17.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#: 凛ルート四日目-01.ks:154
+msgctxt "page17.1"
+msgid "I tense up the moment our eyes meet."
+msgstr "Gözlerimiz buluştuğu anda geriliyorum."
+
+#: 凛ルート四日目-01.ks:155
+msgctxt "page17.2"
+msgid "But I didn’t look for her just to say nothing."
+msgstr "Ama onu hiçbir şey söylememek için aramadım."
+
+#: 凛ルート四日目-01.ks:156
+msgctxt "page17.3"
+msgid "I’m troubled, but I can’t stay quiet forever."
+msgstr "Zor durumdayım ama sonsuza kadar susamam."
+
+#. ses: rin0401_shi_0100  (Shirou)
+#: 凛ルート四日目-01.ks:162
+msgctxt "page18.0"
+msgid "“[line3]”"
+msgstr "“[line3]”"
+
+#: 凛ルート四日目-01.ks:163
+msgctxt "page18.1"
+msgid "I make up my mind and talk to her."
+msgstr "Kararımı verip ona sesleniyorum."
+
+#: 凛ルート四日目-01.ks:165
+msgctxt "page18.2"
+msgid "It’s something I should have asked her the moment we got back last night."
+msgstr "Dün gece döndüğümüz anda ona sormam gereken bir şey bu."
+
+#: 凛ルート四日目-01.ks:167
+msgctxt "page18.3"
+msgid "That if she really is my Servant…"
+msgstr "Eğer gerçekten benim Hizmetkarımsa…"
+
+#: 凛ルート四日目-01.ks:168
+msgctxt "page18.4"
+msgid "And if she really is going to be joining this battle…"
+msgstr "Ve eğer gerçekten bu savaşa katılacaksa…"
+

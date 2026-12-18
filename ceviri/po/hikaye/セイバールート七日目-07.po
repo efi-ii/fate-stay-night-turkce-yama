@@ -1,0 +1,1283 @@
+# Fate/stay night Realta Nua - セイバールート七日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート七日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート七日目-07.ks:9
+msgctxt "page0.0"
+msgid "…Well."
+msgstr "…Neyse."
+
+#: セイバールート七日目-07.ks:10
+msgctxt "page0.1"
+msgid "Talking has cooled me down, so let’s continue with the training."
+msgstr "Konuşmak beni soğuttu, antrenmana devam edelim."
+
+#: セイバールート七日目-07.ks:13
+msgctxt "page0.2"
+msgid "I’m skipping school, so I should acquaint my body with fighting as much as time allows."
+msgstr "Okulu astığım için zamanın elverdiği kadar bedenimi savaşa alıştırmalıyım."
+
+#. ses: sav0707_shi_0000  (Shirou)
+#: セイバールート七日目-07.ks:19
+msgctxt "page1.0"
+msgid "“Saber, let’s start. I’ve rested enough.”"
+msgstr "“Saber, başlayalım. Yeterince dinlendim.”"
+
+#. ses: sav0707_sav_0000  (sav)
+#: セイバールート七日目-07.ks:22
+msgctxt "page1.1"
+msgid "“…Is that so? It looks as if you have cooled down, but your pain has not yet gone away, right?”"
+msgstr "“…Öyle mi? Soğumuş gibi görünüyorsun ama acın henüz geçmedi, değil mi?”"
+
+#. ses: sav0707_shi_0010  (Shirou)
+#: セイバールート七日目-07.ks:26
+msgctxt "page2.0"
+msgid "“I don’t care. They’re just bruises, so I’ll bear a little pain. I can heal automatically now.”"
+msgstr "“Umurumda değil. Sadece morluk, biraz acıya katlanırım. Artık kendi kendime iyileşebiliyorum.”"
+
+#. ses: sav0707_sav_0010  (sav)
+#: セイバールート七日目-07.ks:29
+msgctxt "page2.1"
+msgid "“But there is no point in training if it worsens. I believe we should wait a bit longer and see.”"
+msgstr "“Ama kötüleşirse antrenmanın anlamı kalmaz. Bence biraz daha bekleyip görmeliyiz.”"
+
+#. ses: sav0707_shi_0020  (Shirou)
+#: セイバールート七日目-07.ks:33
+msgctxt "page3.0"
+msgid "“Don’t worry. I want to finish this before Tohsaka gets home. We can’t have her see me like this, right?”"
+msgstr "“Merak etme. Bunu Tohsaka eve gelmeden bitirmek istiyorum. Beni böyle görmesini istemeyiz, değil mi?”"
+
+#. ses: sav0707_sav_0020  (sav)
+#: セイバールート七日目-07.ks:37
+msgctxt "page4.0"
+msgid "“…Sigh. I understand. It is certainly not good to have Rin, our eventual enemy, find out your powers."
+msgstr "“…Ah. Anlıyorum. Eninde sonunda düşmanımız olacak Rin'in senin güçlerini öğrenmesi gerçekten iyi değil."
+
+#. ses: sav0707_sav_0030  (sav)
+#: セイバールート七日目-07.ks:40
+msgctxt "page4.1"
+msgid "I believe it is a bit excessive, but if that is the case, let us bring the pace up a little.”"
+msgstr "Biraz aşırı olduğuna inanıyorum ama öyleyse tempoyu biraz yükseltelim.”"
+
+#: セイバールート七日目-07.ks:44
+msgctxt "page5.0"
+msgid "Saber picks up the shinai."
+msgstr "Saber shinaiyi alıyor."
+
+#: セイバールート七日目-07.ks:45
+msgctxt "page5.1"
+msgid "And then."
+msgstr "Ve sonra."
+
+#: セイバールート七日目-07.ks:48
+msgctxt "page5.2"
+msgid "A strange sound echoes through the dojo."
+msgstr "Dojoda tuhaf bir ses yankılanıyor."
+
+#. ses: sav0707_shi_0030  (Shirou)
+#: セイバールート七日目-07.ks:52
+msgctxt "page6.0"
+msgid "“Saber…?”"
+msgstr "“Saber…?”"
+
+#: セイバールート七日目-07.ks:53
+msgctxt "page6.1"
+msgid "Um, I think that was Saber’s stomach."
+msgstr "Şey, bu Saber'ın midesiydi sanırım."
+
+#. ses: sav0707_sav_0040  (sav)
+#: セイバールート七日目-07.ks:56
+msgctxt "page6.2"
+msgid "“I believe I am hungry. I did not notice since I was so engrossed in training.”"
+msgstr "“Sanırım acıktım. Antrenmana o kadar dalmıştım ki fark etmedim.”"
+
+#. ses: sav0707_shi_0040  (Shirou)
+#: セイバールート七日目-07.ks:61
+msgctxt "page7.0"
+msgid "“Oh[line2]yeah. Now that you mention it, it’s lunchtime already.”"
+msgstr "“Ah[line2]evet. Söyleyince, öğle yemeği vakti gelmiş.”"
+
+#: セイバールート七日目-07.ks:62
+msgctxt "page7.1"
+msgid "No wonder her stomach has started growling."
+msgstr "Midesinin guruldamaya başlamasına şaşmamalı."
+
+#: セイバールート七日目-07.ks:63
+msgctxt "page7.2"
+msgid "I’m not that hungry yet, but if Saber’s hungry, let’s have lunch."
+msgstr "Ben henüz o kadar aç değilim ama Saber açsa öğle yemeği yiyelim."
+
+#: セイバールート七日目-07.ks:64
+msgctxt "page7.3"
+msgid "It’ll be good if my body heals in that time as well."
+msgstr "O sürede bedenim de iyileşirse güzel olur."
+
+#. ses: sav0707_shi_0050  (Shirou)
+#: セイバールート七日目-07.ks:68
+msgctxt "page8.0"
+msgid "“All right. It’s a good time, so let’s have lunch. I’ll go buy some groceries, so you can rest in the living room.”"
+msgstr "“Tamam. Zamanı geldi, öğle yemeği yiyelim. Gidip biraz market alışverişi yapayım, sen oturma odasında dinlenebilirsin.”"
+
+#. ses: sav0707_sav_0050  (sav)
+#: セイバールート七日目-07.ks:70
+msgctxt "page8.1"
+msgid "“Shirou, I shall escort you if you are going outside.”"
+msgstr "“Shirou, dışarı çıkıyorsan sana eşlik edeyim.”"
+
+#. ses: sav0707_shi_0060  (Shirou)
+#: セイバールート七日目-07.ks:74
+msgctxt "page9.0"
+msgid "“It’s fine, I’m only going to the shopping district nearby. There’s no one who would attack me in the daytime, and we’d rather stand out if you were with me.”"
+msgstr "“Gerek yok, sadece yakındaki çarşıya gidiyorum. Gündüz bana saldıracak kimse yok, hem sen benimle olursan daha çok dikkat çekeriz.”"
+
+#. ses: sav0707_sav_0060  (sav)
+#: セイバールート七日目-07.ks:77
+msgctxt "page9.1"
+msgid "“…There is really no danger?”"
+msgstr "“…Gerçekten tehlike yok mu?”"
+
+#. ses: sav0707_shi_0070  (Shirou)
+#: セイバールート七日目-07.ks:79
+msgctxt "page9.2"
+msgid "“No. I’ll come back right away, so please wait here.”"
+msgstr "“Yok. Hemen dönerim, lütfen burada bekle.”"
+
+#: セイバールート七日目-07.ks:88
+msgctxt "page10.0"
+msgid "I take my wallet and go outside."
+msgstr "Cüzdanımı alıp dışarı çıkıyorum."
+
+#: セイバールート七日目-07.ks:89
+msgctxt "page10.1"
+msgid "It won’t take even ten minutes on a bicycle to get to the shopping district from here."
+msgstr "Buradan çarşıya bisikletle on dakika bile sürmez."
+
+#: セイバールート七日目-07.ks:90
+msgctxt "page10.2"
+msgid "By the way, the bicycle I just took from the garage is bicycle number two. Number one is still out in front of the Ryuudou Temple."
+msgstr "Bu arada, garajdan yeni aldığım bisiklet iki numaralı bisiklet. Bir numara hâlâ Ryuudou Tapınağı'nın önünde duruyor."
+
+#: セイバールート七日目-07.ks:95
+msgctxt "page11.0"
+msgid "I descend the hill."
+msgstr "Yokuştan aşağı iniyorum."
+
+#: セイバールート七日目-07.ks:96
+msgctxt "page11.1"
+msgid "I don’t think I’ve been to the shopping district in the daytime on a weekday since I was running errands as a child."
+msgstr "Çocukken ayak işleri yaptığımdan beri hafta içi gündüz çarşıya gittiğimi sanmıyorum."
+
+#: セイバールート七日目-07.ks:103
+msgctxt "page12.0"
+msgid "Because it’s daytime, there are lots of housewives at the intersection, on their way home from shopping."
+msgstr "Gündüz olduğu için kavşakta alışverişten dönen bir sürü ev hanımı var."
+
+#: セイバールート七日目-07.ks:104
+msgctxt "page12.1"
+msgid "They’re coming from the shopping district that Sakura and I go to regularly."
+msgstr "Sakura'yla düzenli gittiğimiz çarşıdan geliyorlar."
+
+#: セイバールート七日目-07.ks:111
+msgctxt "page13.0"
+msgid "I finish buying all the groceries."
+msgstr "Bütün alışverişi bitiriyorum."
+
+#: セイバールート七日目-07.ks:112
+msgctxt "page13.1"
+msgid "Ingredients for lunch for two, and a light Japanese snack."
+msgstr "İki kişilik öğle yemeği malzemeleri ve hafif bir Japon atıştırmalığı."
+
+#: セイバールート七日目-07.ks:113
+msgctxt "page13.2"
+msgid "Dinner tonight is fine since Tohsaka’s in charge of that, but I buy enough bread for four people for tomorrow’s breakfast."
+msgstr "Bu akşamın yemeği Tohsaka'nın sorumluluğunda olduğu için sorun yok ama yarınki kahvaltı için dört kişilik ekmek alıyorum."
+
+#: セイバールート七日目-07.ks:114
+msgctxt "page13.3"
+msgid "I don’t know how to make strawberry jam, so I buy the cheapest… no that’ll probably get me some criticism, so I buy a rather expensive one."
+msgstr "Çilek reçeli nasıl yapılır bilmiyorum, o yüzden en ucuzunu alıyorum… yok, bu muhtemelen eleştiri çeker, o yüzden epey pahalı bir tane alıyorum."
+
+#. ses: sav0707_shi_0080  (Shirou)
+#: セイバールート七日目-07.ks:118
+msgctxt "page14.0"
+msgid "“…Damn, it’s really expensive. Why do I have to pay a thousand yen for something so sweet?”"
+msgstr "“…Lanet olsun, gerçekten pahalı. Bu kadar tatlı bir şey için neden bin yen ödemek zorundayım?”"
+
+#: セイバールート七日目-07.ks:119
+msgctxt "page14.1"
+msgid "I complain as I put the groceries into the bicycle cart."
+msgstr "Alışverişleri bisiklet sepetine koyarken söyleniyorum."
+
+#: セイバールート七日目-07.ks:121
+msgctxt "page14.2"
+msgid "[line2]And then."
+msgstr "[line2]Ve sonra."
+
+#: セイバールート七日目-07.ks:122
+msgctxt "page14.3"
+msgid "I feel something tugging at my clothes from behind."
+msgstr "Arkamdan giysilerimin çekildiğini hissediyorum."
+
+#: セイバールート七日目-07.ks:125
+msgctxt "page15.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート七日目-07.ks:126
+msgctxt "page15.1"
+msgid "I turn around, wondering what it could be."
+msgstr "Ne olabilir diye dönüyorum."
+
+#: セイバールート七日目-07.ks:136
+msgctxt "page15.2"
+msgid "There."
+msgstr "Orada."
+
+#: セイバールート七日目-07.ks:137
+msgctxt "page15.3"
+msgid "Is a young girl with silver hair."
+msgstr "Gümüş saçlı genç bir kız var."
+
+#. ses: sav0707_shi_0090  (Shirou)
+#: セイバールート七日目-07.ks:141
+msgctxt "page16.0"
+msgid "“What, you’re[line2]!?”"
+msgstr "“Ne, sen[line2]!?”"
+
+#: セイバールート七日目-07.ks:150
+msgctxt "page16.1"
+msgid "I back off, knocking the bicycle over."
+msgstr "Bisikleti devirerek geri çekiliyorum."
+
+#: セイバールート七日目-07.ks:153
+msgctxt "page17.0"
+msgid "I stand ready at once while the girl just smiles at me."
+msgstr "Hemen savunma pozisyonu alıyorum, kız ise bana sadece gülümsüyor."
+
+#: セイバールート七日目-07.ks:156
+msgctxt "page18.0"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート七日目-07.ks:157
+msgctxt "page18.1"
+msgid "I don’t feel any murderous intent nor even enmity from that girl."
+msgstr "O kızdan ne öldürme niyeti ne de düşmanlık hissediyorum."
+
+#: セイバールート七日目-07.ks:158
+msgctxt "page18.2"
+msgid "In addition, the girl says,"
+msgstr "Ayrıca kız şöyle diyor,"
+
+#. ses: sav0707_iri_0000  (Illya)
+#: セイバールート七日目-07.ks:162
+msgctxt "page18.3"
+msgid "“I’m glad. You’re alive, Onii-chan.”"
+msgstr "“Sevindim. Hayattasın, Onii-chan.”"
+
+#: セイバールート七日目-07.ks:164
+msgctxt "page18.4"
+msgid "And she smiles happily."
+msgstr "Ve mutlu bir şekilde gülümsüyor."
+
+#. ses: sav0707_shi_0100  (Shirou)
+#: セイバールート七日目-07.ks:169
+msgctxt "page19.0"
+msgid "“[line3]!”"
+msgstr "“[line3]!”"
+
+#: セイバールート七日目-07.ks:170
+msgctxt "page19.1"
+msgid "…This girl is definitely Berserker’s Master."
+msgstr "…Bu kız kesinlikle Berserker'ın Efendisi."
+
+#: セイバールート七日目-07.ks:171
+msgctxt "page19.2"
+msgid "The master of the monster that slashed me in one blow that night."
+msgstr "O gece beni tek hamlede kesen canavarın Efendisi."
+
+#: セイバールート七日目-07.ks:172
+msgctxt "page19.3"
+msgid "Who would expect to meet someone like this in a shopping district near their house, especially in daytime?"
+msgstr "Evinin yakınındaki bir çarşıda, hem de gündüz, böyle biriyle karşılaşmayı kim beklerdi?"
+
+#. ses: sav0707_shi_0110  (Shirou)
+#: セイバールート七日目-07.ks:176
+msgctxt "page20.0"
+msgid "“Don’t tell me… you intend to fight me here?”"
+msgstr "“Sakın… burada benimle dövüşmeyi planlamıyorsun?”"
+
+#. ses: sav0707_iri_0010  (Illya)
+#: セイバールート七日目-07.ks:179
+msgctxt "page20.1"
+msgid "“…? You’re saying strange things. We can’t fight while the sun’s up.”"
+msgstr "“…? Tuhaf şeyler söylüyorsun. Güneş açıkken dövüşemeyiz.”"
+
+#: セイバールート七日目-07.ks:180
+msgctxt "page20.2"
+msgid "She frowns in displeasure."
+msgstr "Hoşnutsuzlukla kaşlarını çatıyor."
+
+#: セイバールート七日目-07.ks:181
+msgctxt "page20.3"
+msgid "That is definitely the behavior of a young girl, suitable for her age."
+msgstr "Bu kesinlikle yaşına uygun, genç bir kızın davranışı."
+
+#: セイバールート七日目-07.ks:185
+msgctxt "page21.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート七日目-07.ks:186
+msgctxt "page21.1"
+msgid "I don’t know her intentions."
+msgstr "Niyetini bilmiyorum."
+
+#: セイバールート七日目-07.ks:187
+msgctxt "page21.2"
+msgid "I don’t know her intentions, but even I can tell that the girl in front of me is harmless."
+msgstr "Niyetini bilmesem de, karşımdaki kızın zararsız olduğunu ben bile anlayabiliyorum."
+
+#. ses: sav0707_shi_0120  (Shirou)
+#: セイバールート七日目-07.ks:192
+msgctxt "page22.0"
+msgid "“Y-You’re[line2]if I remember correctly, uh…”"
+msgstr "“S-Sen[line2]yanlış hatırlamıyorsam, şey…”"
+
+#. ses: sav0707_iri_0020  (Illya)
+#: セイバールート七日目-07.ks:195
+msgctxt "page22.1"
+msgid "“Illyasviel von Einzbern. It’s long, so you can call me Illya. So what’s Onii-chan’s name?”"
+msgstr "“Illyasviel von Einzbern. Uzun, o yüzden bana Illya diyebilirsin. Peki Onii-chan'ın adı ne?”"
+
+#. ses: sav0707_shi_0130  (Shirou)
+#: セイバールート七日目-07.ks:199
+msgctxt "page23.0"
+msgid "“Me…? I’m Emiya Shirou.”"
+msgstr "“Benim mi…? Ben Emiya Shirou.”"
+
+#. ses: sav0707_iri_0030  (Illya)
+#: セイバールート七日目-07.ks:202
+msgctxt "page23.1"
+msgid "“Emiyashiro? That’s hard to say.”"
+msgstr "“Emiyashiro mu? Söylemesi zor.”"
+
+#. ses: sav0707_shi_0140  (Shirou)
+#: セイバールート七日目-07.ks:206
+msgctxt "page24.0"
+msgid "“…It’s the first time I’ve heard it pronounced like that too. No, if you have trouble remembering it, you can call me Shirou. That’s my name.”"
+msgstr "“…Ben de ilk kez böyle telaffuz edildiğini duyuyorum. Yok, hatırlamakta zorlanırsan bana Shirou diyebilirsin. Adım bu.”"
+
+#. ses: sav0707_iri_0040  (Illya)
+#: セイバールート七日目-07.ks:211
+msgctxt "page25.0"
+msgid "“Shirou? Oh, so it’s an easier name than I thought. I see, Shirou. …Yeah, that sounds good. It’s simple, but it sounds aloof.”"
+msgstr "“Shirou mu? Ooh, düşündüğümden daha kolay bir isimmiş. Anladım, Shirou. …Evet, kulağa hoş geliyor. Basit ama mesafeli duruyor.”"
+
+#: セイバールート七日目-07.ks:213
+msgctxt "page25.1"
+msgid "Illyasviel looks at me with suggestive eyes."
+msgstr "Illyasviel bana imalı gözlerle bakıyor."
+
+#. ses: sav0707_shi_0150  (Shirou)
+#: セイバールート七日目-07.ks:217
+msgctxt "page26.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート七日目-07.ks:218
+msgctxt "page26.1"
+msgid "My body unintentionally moves and lowers its waist down so it can move more freely."
+msgstr "Bedenim istemsizce hareket edip daha serbest hareket edebilmek için beli alçaltıyor."
+
+#: セイバールート七日目-07.ks:219
+msgctxt "page26.2"
+msgid "…Because she is Berserker’s Master."
+msgstr "…Çünkü o Berserker'ın Efendisi."
+
+#: セイバールート七日目-07.ks:220
+msgctxt "page26.3"
+msgid "If she felt like it, she probably could blow me away along with the flower shop next to me."
+msgstr "İsterse beni yanımdaki çiçekçiyle birlikte uçurabilir."
+
+#. ses: sav0707_iri_0050  (Illya)
+#: セイバールート七日目-07.ks:225
+msgctxt "page27.0"
+msgid "“Oh, you don’t have to be so careful. I left Berserker at home today. Onii-chan left Saber behind too, so we’re equal.”"
+msgstr "“Ah, bu kadar dikkatli olmana gerek yok. Berserker'ı bugün evde bıraktım. Onii-chan da Saber'ı bırakmış, o yüzden eşitiz.”"
+
+#: セイバールート七日目-07.ks:226
+msgctxt "page27.1"
+msgid "Illyasviel looks up at my face happily."
+msgstr "Illyasviel mutlu bir şekilde yüzüme bakıyor."
+
+#. ses: sav0707_shi_0160  (Shirou)
+#: セイバールート七日目-07.ks:230
+msgctxt "page28.0"
+msgid "“…Well, what do you mean equal?”"
+msgstr "“…Şey, eşit ne demek?”"
+
+#. ses: sav0707_iri_0060  (Illya)
+#: セイバールート七日目-07.ks:232
+msgctxt "page28.1"
+msgid "“Hey, let’s talk. I have lots of things I want to talk to you about.”"
+msgstr "“Hey, konuşalım. Seninle konuşmak istediğim bir sürü şey var.”"
+
+#. ses: sav0707_shi_0170  (Shirou)
+#: セイバールート七日目-07.ks:236
+msgctxt "page29.0"
+msgid "“Wha[line3]!?”"
+msgstr "“Ne[line3]!?”"
+
+#: セイバールート七日目-07.ks:242
+msgctxt "page29.1"
+msgid "The girl clings to my arm as naturally as if she were holding her father’s."
+msgstr "Kız, babasının kolunu tutuyormuş gibi doğal bir şekilde koluma sarılıyor."
+
+#. ses: sav0707_shi_0180  (Shirou)
+#: セイバールート七日目-07.ks:247
+msgctxt "page30.0"
+msgid "“H-Hold on, hold on, hold on, hold on…! What are you doing all of a sudden!? Is this some new scheme!?”"
+msgstr "“D-Dur, dur, dur, dur…! Birdenbire ne yapıyorsun!? Bu yeni bir plan mı!?”"
+
+#. ses: sav0707_iri_0070  (Illya)
+#: セイバールート七日目-07.ks:250
+msgctxt "page30.1"
+msgid "“We’re just gonna talk. Normal children talk friendly, right?”"
+msgstr "“Sadece konuşacağız. Normal çocuklar samimi konuşur, değil mi?”"
+
+#. ses: sav0707_shi_0190  (Shirou)
+#: セイバールート七日目-07.ks:254
+msgctxt "page31.0"
+msgid "“Well, that’s true, but we’re different! We’re both Masters and we’ve already fought! We’re more like enemies!”"
+msgstr "“Doğru ama biz farklıyız! İkimiz de Efendiyiz ve zaten dövüştük! Daha çok düşman gibiyiz!”"
+
+#. ses: sav0707_iri_0080  (Illya)
+#: セイバールート七日目-07.ks:259
+msgctxt "page32.0"
+msgid "“That’s not right. I don’t have any enemies. Other Masters are just harmful bugs, but I can let you go if you behave yourself.”"
+msgstr "“Yanlış. Benim hiç düşmanım yok. Diğer Efendiler sadece zararlı böcekler ama uslu durursan seni bırakabilirim.”"
+
+#: セイバールート七日目-07.ks:263
+msgctxt "page33.0"
+msgid "She’s saying terrible things so casually too!"
+msgstr "Bu kadar korkunç şeyleri de öyle rahat söylüyor!"
+
+#. ses: sav0707_shi_0200  (Shirou)
+#: セイバールート七日目-07.ks:265
+msgctxt "page33.1"
+msgid "“Geez, just get off of me! You’re being absurd!”"
+msgstr "“Of, üstümden in! Saçmalıyorsun!”"
+
+#: セイバールート七日目-07.ks:270
+msgctxt "page33.2"
+msgid "I swing my hand and throw Illyasviel off."
+msgstr "Elimi savurup Illyasviel'i üzerimden atıyorum."
+
+#. ses: sav0707_iri_0090  (Illya)
+#: セイバールート七日目-07.ks:275
+msgctxt "page34.0"
+msgid "“Kya…!”"
+msgstr "“Kya…!”"
+
+#: セイバールート七日目-07.ks:276
+msgctxt "page34.1"
+msgid "She topples."
+msgstr "Devriliyor."
+
+#: セイバールート七日目-07.ks:277
+msgctxt "page34.2"
+msgid "As I tried to make her let go, the girl almost falls to the ground."
+msgstr "Onu bıraktırmaya çalışırken kız neredeyse yere düşüyor."
+
+#. ses: sav0707_shi_0210  (Shirou)
+#: セイバールート七日目-07.ks:281
+msgctxt "page35.0"
+msgid "“Oh no, Illya[line2]!”"
+msgstr "“Eyvah, Illya[line2]!”"
+
+#: セイバールート七日目-07.ks:283
+msgctxt "page35.1"
+msgid "…Why the hell did I do something like that right then?"
+msgstr "…O sırada neden böyle bir şey yaptım ben?"
+
+#: セイバールート七日目-07.ks:285
+msgctxt "page35.2"
+msgid "When I notice, I instantly reached out for Illyasviel[line2]geez, this is too long[line2]Illya’s waist, and caught her as she fell."
+msgstr "Fark ettiğimde anında Illyasviel'e uzanmıştım[line2]ya, bu çok uzun[line2]Illya'nın beline uzanıp düşerken yakaladım."
+
+#: セイバールート七日目-07.ks:289
+msgctxt "page36.0"
+msgid "I silently lower Illya to the ground."
+msgstr "Illya'yı sessizce yere indiriyorum."
+
+#: セイバールート七日目-07.ks:296
+msgctxt "page36.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート七日目-07.ks:297
+msgctxt "page36.2"
+msgid "Illya is silent."
+msgstr "Illya sessiz."
+
+#: セイバールート七日目-07.ks:298
+msgctxt "page36.3"
+msgid "I don’t know what to say either, so I stand still looking down at Illya."
+msgstr "Ben de ne diyeceğimi bilemiyorum, bu yüzden Illya'ya bakarak kıpırdamadan duruyorum."
+
+#: セイバールート七日目-07.ks:301
+msgctxt "page37.0"
+msgid "…This is awkward."
+msgstr "…Bu garip."
+
+#: セイバールート七日目-07.ks:302
+msgctxt "page37.1"
+msgid "This is awkward, so the instant I try to leave to go home…"
+msgstr "Bu garip olduğu için eve gitmek üzere ayrılmaya çalıştığım an…"
+
+#. ses: sav0707_iri_0100  (Illya)
+#: セイバールート七日目-07.ks:312
+msgctxt "page38.0"
+msgid "“[line2]What? Do you not like me, Onii-chan?”"
+msgstr "“[line2]Ne? Benden hoşlanmıyor musun, Onii-chan?”"
+
+#: セイバールート七日目-07.ks:315
+msgctxt "page38.1"
+msgid "That night."
+msgstr "O gece."
+
+#: セイバールート七日目-07.ks:316
+msgctxt "page38.2"
+msgid "She says this with the same glowing red eyes she had when Berserker was with her."
+msgstr "Bunu Berserker yanındayken sahip olduğu aynı parlayan kırmızı gözlerle söylüyor."
+
+#. ses: sav0707_shi_0220  (Shirou)
+#: セイバールート七日目-07.ks:321
+msgctxt "page39.0"
+msgid "“[line2]!”"
+msgstr "“[line2]!”"
+
+#: セイバールート七日目-07.ks:322
+msgctxt "page39.1"
+msgid "A chill runs down my spine."
+msgstr "Sırtımdan aşağı bir ürperti iniyor."
+
+#: セイバールート七日目-07.ks:323
+msgctxt "page39.2"
+msgid "[if exp=sf.gtext=='realta']My[else]Her gestures up to now were so child-like that my[endif] sense of danger had faded, but she’s definitely Berserker’s Master."
+msgstr "[if exp=sf.gtext=='realta']Tehlike[else]Şimdiye kadarki hareketleri o kadar çocuksuydu ki tehlike[endif] duygum silinmişti ama o kesinlikle Berserker'ın Efendisi."
+
+#: セイバールート七日目-07.ks:326
+msgctxt "page40.0"
+msgid "I’ll die if I disobey her."
+msgstr "Ona karşı gelirsem ölürüm."
+
+#: セイバールート七日目-07.ks:327
+msgctxt "page40.1"
+msgid "I can’t show my face to Saber if I die in vain here, and most of all, I’ll involve all the people here in the shopping district."
+msgstr "Burada boşuna ölürsem Saber'ın yüzüne bakamam ve en önemlisi çarşıdaki herkesi bu işe karıştırırım."
+
+#: セイバールート七日目-07.ks:328
+msgctxt "page40.2"
+msgid "…Yes, I can bet on it."
+msgstr "…Evet, bahse girebilirim."
+
+#: セイバールート七日目-07.ks:329
+msgctxt "page40.3"
+msgid "This girl would mercilessly use her power as a Master no matter where she is."
+msgstr "Bu kız nerede olursa olsun Efendi gücünü acımasızca kullanır."
+
+#. ses: sav0707_shi_0230  (Shirou)
+#: セイバールート七日目-07.ks:337
+msgctxt "page41.0"
+msgid "“…All right. We’ll talk. I’ll keep calm, so is that okay, Illya?”"
+msgstr "“…Tamam. Konuşacağız. Sakin kalacağım, böyle olur mu, Illya?”"
+
+#. ses: sav0707_iri_0110  (Illya)
+#: セイバールート七日目-07.ks:345
+msgctxt "page42.0"
+msgid "“Yup! Then let’s go to the park over there. I just went to look at it, but there wasn’t anyone there.”"
+msgstr "“Evet! O zaman şuradaki parka gidelim. Az önce bakmaya gittim, kimse yoktu.”"
+
+#: セイバールート七日目-07.ks:347
+msgctxt "page42.1"
+msgid "Illya starts to run with dancing steps."
+msgstr "Illya dans eder gibi adımlarla koşmaya başlıyor."
+
+#. ses: sav0707_iri_0120  (Illya)
+#: セイバールート七日目-07.ks:356
+msgctxt "page43.0"
+msgid "“Hurry, hurry! I’ll leave you behind if you don’t hurry, Shirou[line2]!”"
+msgstr "“Çabuk, çabuk! Acele etmezsen seni geride bırakırım, Shirou[line2]!”"
+
+#: セイバールート七日目-07.ks:371
+msgctxt "page43.1"
+msgid "Illya runs through the shopping district, spinning in circles."
+msgstr "Illya dönerek çarşının içinden koşuyor."
+
+#. ses: sav0707_shi_0240  (Shirou)
+#: セイバールート七日目-07.ks:375
+msgctxt "page44.0"
+msgid "“…She really went on ahead.”"
+msgstr "“…Gerçekten önden gitti.”"
+
+#: セイバールート七日目-07.ks:377
+msgctxt "page44.1"
+msgid "Beyond amazement, I’m a bit moved."
+msgstr "Şaşkınlığın ötesinde biraz duygulanıyorum."
+
+#: セイバールート七日目-07.ks:378
+msgctxt "page44.2"
+msgid "For this girl Illya, any promise is an absolute truth."
+msgstr "Bu kız Illya için her söz mutlak bir gerçek."
+
+#: セイバールート七日目-07.ks:381
+msgctxt "page45.0"
+msgid "That’s why she ran off so happily."
+msgstr "Bu yüzden bu kadar mutlu koşup gitti."
+
+#: セイバールート七日目-07.ks:382
+msgctxt "page45.1"
+msgid "She doesn’t think I’ll run away thinking it’s a chance to do so when I’m alone."
+msgstr "Tek başıma olduğumda bunun bir kaçış fırsatı olduğunu düşünüp kaçacağımı düşünmüyor."
+
+#: セイバールート七日目-07.ks:383
+msgctxt "page45.2"
+msgid "I told her I’ll talk to her, so she ran off trusting me to do so."
+msgstr "Onunla konuşacağımı söyledim, o da bana güvenerek koşup gitti."
+
+#. ses: sav0707_shi_0250  (Shirou)
+#: セイバールート七日目-07.ks:387
+msgctxt "page46.0"
+msgid "“…What’s with her?”"
+msgstr "“…Bu da nesi?”"
+
+#: セイバールート七日目-07.ks:388
+msgctxt "page46.1"
+msgid "She’s really unbalanced."
+msgstr "Gerçekten dengesiz."
+
+#: セイバールート七日目-07.ks:390
+msgctxt "page46.2"
+msgid "…But, well…"
+msgstr "…Ama neyse…"
+
+#: セイバールート七日目-07.ks:391
+msgctxt "page46.3"
+msgid "I’m not yet grown-up enough to betray such a pure trust."
+msgstr "Böyle saf bir güveni boşa çıkaracak kadar büyümedim henüz."
+
+#: セイバールート七日目-07.ks:399
+msgctxt "page47.0"
+msgid "Illya and I are alone in the small park a little way from the shopping district."
+msgstr "Illya'yla çarşıdan biraz uzaktaki küçük parkta yalnızız."
+
+#: セイバールート七日目-07.ks:400
+msgctxt "page47.1"
+msgid "Maybe all the children are at school or maybe such a small park isn’t popular anymore."
+msgstr "Belki bütün çocuklar okuldadır ya da böyle küçük bir park artık rağbet görmüyordur."
+
+#: セイバールート七日目-07.ks:401
+msgctxt "page47.2"
+msgid "We start to talk in the empty winter park, bathed in a strangely tense atmosphere."
+msgstr "Tuhaf biçimde gergin bir atmosfere bürünmüş, bomboş kış parkında konuşmaya başlıyoruz."
+
+#. ses: sav0707_shi_0260  (Shirou)
+#: セイバールート七日目-07.ks:405
+msgctxt "page48.0"
+msgid "“…Wait, so what are we going to talk about?"
+msgstr "“…Dur, peki ne hakkında konuşacağız?"
+
+#. ses: sav0707_shi_0270  (Shirou)
+#: セイバールート七日目-07.ks:407
+msgctxt "page48.1"
+msgid "Do you want to know about Saber?”"
+msgstr "Saber'ı mı merak ediyorsun?”"
+
+#. ses: sav0707_iri_0130  (Illya)
+#: セイバールート七日目-07.ks:410
+msgctxt "page48.2"
+msgid "“Huh? Why would we talk about Saber?”"
+msgstr "“Ha? Neden Saber hakkında konuşalım?”"
+
+#. ses: sav0707_shi_0280  (Shirou)
+#: セイバールート七日目-07.ks:414
+msgctxt "page49.0"
+msgid "“Because we’re Masters. We’d want to gain information on enemy Servants, right?”"
+msgstr "“Çünkü Efendiyiz. Düşman Hizmetkarlar hakkında bilgi edinmek isteriz, değil mi?”"
+
+#. ses: sav0707_iri_0140  (Illya)
+#: セイバールート七日目-07.ks:417
+msgctxt "page49.1"
+msgid "“I don’t wanna talk about that. It’s boring if we don’t talk about something more fun.”"
+msgstr "“Bunu konuşmak istemiyorum. Daha eğlenceli bir şey konuşmazsak sıkıcı.”"
+
+#. ses: sav0707_shi_0290  (Shirou)
+#: セイバールート七日目-07.ks:421
+msgctxt "page50.0"
+msgid "“Well, you say boring, but… Then what’s fun for you, Illya?”"
+msgstr "“Eh, sıkıcı diyorsun ama… O zaman senin için eğlenceli olan ne, Illya?”"
+
+#. ses: sav0707_iri_0150  (Illya)
+#: セイバールート七日目-07.ks:424
+msgctxt "page50.1"
+msgid "“I don’t know."
+msgstr "“Bilmiyorum."
+
+#. ses: sav0707_iri_0160  (Illya)
+#: セイバールート七日目-07.ks:426
+msgctxt "page50.2"
+msgid "I haven’t talked to other people much, so I don’t know what I should talk about.”"
+msgstr "Başka insanlarla pek konuşmadım, o yüzden ne konuşmam gerektiğini bilmiyorum.”"
+
+#. ses: sav0707_shi_0300  (Shirou)
+#: セイバールート七日目-07.ks:430
+msgctxt "page51.0"
+msgid "“…Hey, you brought me here to talk in spite of that? Didn’t you get taught not to act on something until you think it through? I bet you didn’t. So be a thoughtful adult from now on.”"
+msgstr "“…Hey, buna rağmen beni konuşmak için buraya getirdin? Sana bir şeyi iyice düşünmeden harekete geçmemen öğretilmedi mi? Eminim öğretilmedi. O yüzden bundan sonra düşünceli bir yetişkin ol.”"
+
+#. ses: sav0707_iri_0170  (Illya)
+#: セイバールート七日目-07.ks:435
+msgctxt "page52.0"
+msgid "“…Hm. It’s fine. I’ll let you do that sort of thing."
+msgstr "“…Hm. Sorun değil. Bu tür şeyleri sana bırakırım."
+
+#. ses: sav0707_iri_0180  (Illya)
+#: セイバールート七日目-07.ks:437
+msgctxt "page52.1"
+msgid "It’s the man’s responsibility to escort the lady, right?"
+msgstr "Bir hanımefendiye eşlik etmek erkeğin sorumluluğu, değil mi?"
+
+#. ses: sav0707_iri_0190  (Illya)
+#: セイバールート七日目-07.ks:439
+msgctxt "page52.2"
+msgid "So all I have to do is follow you.”"
+msgstr "Yani tek yapmam gereken seni takip etmek.”"
+
+#: セイバールート七日目-07.ks:446
+msgctxt "page53.0"
+msgid "She smiles and leans on my shoulder."
+msgstr "Gülümseyip omzuma yaslanıyor."
+
+#: セイバールート七日目-07.ks:447
+msgctxt "page53.1"
+msgid "She’s not just being over-familiar, but it’s as natural as a small animal snuggling because it’s cold."
+msgstr "Sadece laubali davranmıyor, soğuk olduğu için sokulan küçük bir hayvan kadar doğal."
+
+#: セイバールート七日目-07.ks:448
+msgctxt "page53.2"
+msgid "…Wait."
+msgstr "…Dur."
+
+#: セイバールート七日目-07.ks:449
+msgctxt "page53.3"
+msgid "Looking closely at her, she does actually look cold."
+msgstr "Yakından bakınca gerçekten üşüyor gibi görünüyor."
+
+#. ses: sav0707_shi_0310  (Shirou)
+#: セイバールート七日目-07.ks:453
+msgctxt "page54.0"
+msgid "“Illya. Are you cold?”"
+msgstr "“Illya. Üşüyor musun?”"
+
+#. ses: sav0707_iri_0200  (Illya)
+#: セイバールート七日目-07.ks:456
+msgctxt "page54.1"
+msgid "“Huh? Yeah, I’m cold. I don’t like the cold.”"
+msgstr "“Ha? Evet, üşüyorum. Soğuğu sevmiyorum.”"
+
+#: セイバールート七日目-07.ks:459
+msgctxt "page55.0"
+msgid "She breathes out a white puff."
+msgstr "Beyaz bir nefes veriyor."
+
+#: セイバールート七日目-07.ks:460
+msgctxt "page55.1"
+msgid "Even though she said she doesn’t like it, she looks at her breath happily."
+msgstr "Sevmediğini söylemesine rağmen nefesine mutlu mutlu bakıyor."
+
+#. ses: sav0707_shi_0320  (Shirou)
+#: セイバールート七日目-07.ks:464
+msgctxt "page56.0"
+msgid "“I see. It’s not always like this, but it’s strangely cold today. It would be pretty bad if you don’t like the cold… um, where are you from, Illya? Your name sounds kind of noble.”"
+msgstr "“Anlıyorum. Her zaman böyle değil ama bugün tuhaf biçimde soğuk. Soğuğu sevmiyorsan epey kötü… şey, nerelisin, Illya? Adın biraz asil duruyor.”"
+
+#. ses: sav0707_iri_0210  (Illya)
+#: セイバールート七日目-07.ks:469
+msgctxt "page57.0"
+msgid "“It’s not ‘kind of noble’, I am a noble."
+msgstr "“‘Biraz asil’ değil, ben asilim."
+
+#. ses: sav0707_iri_0220  (Illya)
+#: セイバールート七日目-07.ks:471
+msgctxt "page57.1"
+msgid "I was born in the old Einzbern castle."
+msgstr "Eski Einzbern şatosunda doğdum."
+
+#. ses: sav0707_iri_0230  (Illya)
+#: セイバールート七日目-07.ks:473
+msgctxt "page57.2"
+msgid "It was always cold and snowing. So I’m fine with this cold.”"
+msgstr "Hep soğuk ve karlıydı. O yüzden bu soğuk bana yeter.”"
+
+#. ses: sav0707_shi_0330  (Shirou)
+#: セイバールート七日目-07.ks:477
+msgctxt "page58.0"
+msgid "“…? You were born in a cold country, right? Then shouldn’t you be used to the cold?”"
+msgstr "“…? Soğuk bir ülkede doğdun, değil mi? O zaman soğuğa alışkın olmalısın.”"
+
+#. ses: sav0707_iri_0240  (Illya)
+#: セイバールート七日目-07.ks:482
+msgctxt "page59.0"
+msgid "“I’m used to it, but I don’t like it. I like warm more than cold. Don’t you like warm too?”"
+msgstr "“Alışkınım ama sevmiyorum. Sıcağı soğuktan daha çok severim. Sen de sıcağı sevmiyor musun?”"
+
+#. ses: sav0707_shi_0340  (Shirou)
+#: セイバールート七日目-07.ks:484
+msgctxt "page59.1"
+msgid "“Yeah, of course. I like it warm rather than cold.”"
+msgstr "“Evet, tabii. Soğuktansa sıcağı severim.”"
+
+#. ses: sav0707_iri_0250  (Illya)
+#: セイバールート七日目-07.ks:489
+msgctxt "page60.0"
+msgid "“Yeah! So I stay warm in my room when it’s cold. But I like the snow. It’s so white and my dad said it’s just like my hair.”"
+msgstr "“Evet! O yüzden soğuk olunca odamda sıcak kalırım. Ama karı seviyorum. Çok beyaz ve babam tıpkı saçlarım gibi olduğunu söyledi.”"
+
+#: セイバールート七日目-07.ks:492
+msgctxt "page61.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート七日目-07.ks:493
+msgctxt "page61.1"
+msgid "I clap my hands together."
+msgstr "Ellerimi çırpıyorum."
+
+#: セイバールート七日目-07.ks:494
+msgctxt "page61.2"
+msgid "She’s right now that she’s mentioned it."
+msgstr "Söyleyince haklı."
+
+#: セイバールート七日目-07.ks:495
+msgctxt "page61.3"
+msgid "I was trying to work out what I associated with Illya. If there was such a thing as a snow fairy, wouldn’t it look like her?"
+msgstr "Illya'yı neye benzettiğimi çözmeye çalışıyordum. Kar perisi diye bir şey olsaydı, ona benzemez miydi?"
+
+#. ses: sav0707_shi_0350  (Shirou)
+#: セイバールート七日目-07.ks:499
+msgctxt "page62.0"
+msgid "“Your father says clever things. Your hair is certainly like snow. It’s white and it looks soft.”"
+msgstr "“Baban akıllıca şeyler söylüyor. Saçların gerçekten kar gibi. Beyaz ve yumuşak görünüyor.”"
+
+#. ses: sav0707_iri_0260  (Illya)
+#: セイバールート七日目-07.ks:504
+msgctxt "page63.0"
+msgid "“Ehehe, right? This hair is something I can brag about. It comes from my mom, and it’s the only girlish thing about me.”"
+msgstr "“Ehehe, değil mi? Bu saçlar övünebileceğim bir şey. Annemden geliyor ve bende kızlara has tek şey.”"
+
+#: セイバールート七日目-07.ks:507
+msgctxt "page64.0"
+msgid "Illya laughs happily."
+msgstr "Illya mutlu mutlu gülüyor."
+
+#: セイバールート七日目-07.ks:508
+msgctxt "page64.1"
+msgid "Seeing such gestures really numbs me."
+msgstr "Böyle hareketler görmek beni gerçekten uyuşturuyor."
+
+#: セイバールート七日目-07.ks:509
+msgctxt "page64.2"
+msgid "I couldn’t have believed she was really Berserker’s Master if I hadn’t seen it."
+msgstr "Görmeseydim gerçekten Berserker'ın Efendisi olduğuna inanamazdım."
+
+#. ses: sav0707_iri_0270  (Illya)
+#: セイバールート七日目-07.ks:514
+msgctxt "page65.0"
+msgid "“How about you, Shirou? Do you have something you got from your dad? Oh, don’t say the Magic Crest."
+msgstr "“Peki ya sen, Shirou? Babandan aldığın bir şey var mı? Ah, Büyü Mührü deme."
+
+#. ses: sav0707_iri_0280  (Illya)
+#: セイバールート七日目-07.ks:516
+msgctxt "page65.1"
+msgid "I’m talking about what you got from him as your dad, not as a Master.”"
+msgstr "Efendi olarak değil, baban olarak ondan aldığın şeyi kastediyorum.”"
+
+#. ses: sav0707_shi_0360  (Shirou)
+#: セイバールート七日目-07.ks:520
+msgctxt "page66.0"
+msgid "“Huh, me? …Hmmm… I guess my house in the end."
+msgstr "“Ha, ben mi? …Hmmm… Sanırım sonuçta evim."
+
+#. ses: sav0707_shi_0370  (Shirou)
+#: セイバールート七日目-07.ks:522
+msgctxt "page66.1"
+msgid "Before that, I got my last name. And the thing I got first was…”"
+msgstr "Ondan önce soyadımı aldım. Ve ilk aldığım şey de…”"
+
+#: セイバールート七日目-07.ks:524
+msgctxt "page66.2"
+msgid "My life when I was about to die."
+msgstr "Ölmek üzereyken hayatım."
+
+#: セイバールート七日目-07.ks:525
+msgctxt "page66.3"
+msgid "Because I was the only one saved by Kiritsugu in that fire ten years ago."
+msgstr "Çünkü on yıl önceki o yangında Kiritsugu tarafından kurtarılan tek kişi bendim."
+
+#. ses: sav0707_shi_0380  (Shirou)
+#: セイバールート七日目-07.ks:529
+msgctxt "page67.0"
+msgid "“…Let’s see, I don’t have any physical features like you that I got from my parents. But I think I got a lot of things as good as that.”"
+msgstr "“…Bakalım, senin gibi ana babamdan aldığım fiziksel özelliklerim yok. Ama onlar kadar iyi birçok şey aldığımı düşünüyorum.”"
+
+#: セイバールート七日目-07.ks:533
+msgctxt "page68.0"
+msgid "Illya is delighted as if it concerned her."
+msgstr "Illya sanki kendisini ilgilendiriyormuş gibi sevinçli."
+
+#: セイバールート七日目-07.ks:534
+msgctxt "page68.1"
+msgid "I bet no one could stay unhappy if they were smiled at like this."
+msgstr "Bence böyle gülümsenen biri mutsuz kalamaz."
+
+#. ses: sav0707_iri_0290  (Illya)
+#: セイバールート七日目-07.ks:539
+msgctxt "page69.0"
+msgid "“But from what you said, you didn’t get the Magic Crest, right? That’s strange. Then you’re not a Master?”"
+msgstr "“Ama söylediğine göre Büyü Mührünü almadın, değil mi? Tuhaf. O zaman Efendi değil misin?”"
+
+#. ses: sav0707_shi_0390  (Shirou)
+#: セイバールート七日目-07.ks:543
+msgctxt "page70.0"
+msgid "“…? No, I’m an amateur magus with no Magic Crest, but I’m still a Master."
+msgstr "“…? Hayır, Büyü Mühürsüz amatör bir büyücüyüm ama yine de Efendiyim."
+
+#. ses: sav0707_shi_0400  (Shirou)
+#: セイバールート七日目-07.ks:545
+msgctxt "page70.1"
+msgid "How about you, Illya? Um[line2]you’re a Master, so you’re a magus, right?”"
+msgstr "Peki ya sen, Illya? Şey[line2]Efendi olduğuna göre büyücüsün, değil mi?”"
+
+#. ses: sav0707_iri_0300  (Illya)
+#: セイバールート七日目-07.ks:550
+msgctxt "page71.0"
+msgid "“Huh? I’m not a magus, but just a Master."
+msgstr "“Ha? Ben büyücü değilim, sadece Efendiyim."
+
+#. ses: sav0707_iri_0310  (Illya)
+#: セイバールート七日目-07.ks:552
+msgctxt "page71.1"
+msgid "I was never taught any normal magic.”"
+msgstr "Bana hiç normal büyü öğretilmedi.”"
+
+#. ses: sav0707_shi_0410  (Shirou)
+#: セイバールート七日目-07.ks:556
+msgctxt "page72.0"
+msgid "“Huh…!? Then you didn’t get a Magic Crest from your parents? …Um, your family is a noble family that even has a castle, right?”"
+msgstr "“Ne…!? O zaman ailenden Büyü Mührü almadın mı? …Şey, ailen şatosu bile olan asil bir aile, değil mi?”"
+
+#. ses: sav0707_iri_0320  (Illya)
+#: セイバールート七日目-07.ks:559
+msgctxt "page72.1"
+msgid "“That’s right… but isn’t a Magic Crest what you need to become a Master? That’s why I’m a Master.”"
+msgstr "“Doğru… ama Efendi olmak için gereken şey Büyü Mührü değil mi? O yüzden ben Efendiyim.”"
+
+#: セイバールート七日目-07.ks:563
+msgctxt "page73.0"
+msgid "Illya tilts her head in confusion."
+msgstr "Illya kafası karışmış halde başını yana eğiyor."
+
+#: セイバールート七日目-07.ks:564
+msgctxt "page73.1"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: セイバールート七日目-07.ks:565
+msgctxt "page73.2"
+msgid "I too tilt my head in confusion."
+msgstr "Ben de kafam karışmış halde başımı yana eğiyorum."
+
+#: セイバールート七日目-07.ks:566
+msgctxt "page73.3"
+msgid "It seems like Illya’s words are slightly off, and we’re not having a real conversation."
+msgstr "Illya'nın sözleri biraz yan yana düşüyor gibi ve gerçek bir sohbet yapmıyoruz."
+
+#. ses: sav0707_shi_0420  (Shirou)
+#: セイバールート七日目-07.ks:570
+msgctxt "page74.0"
+msgid "“…Hey Illya. I’ll ask you something, but where are you living right now? It seems you came here just for the Holy Grail War, so are you living in a hotel or something?”"
+msgstr "“…Hey Illya. Sana bir şey soracağım, şu an nerede yaşıyorsun? Sırf Kutsal Kase Savaşı için gelmiş gibisin, otel falan mı kalıyorsun?”"
+
+#: セイバールート七日目-07.ks:573
+msgctxt "page75.0"
+msgid "No, first of all, it’ll be terrible if she doesn’t have a guardian."
+msgstr "Hayır, her şeyden önce bir vasisi yoksa çok kötü olur."
+
+#: セイバールート七日目-07.ks:574
+msgctxt "page75.1"
+msgid "It’s unheard of to let a child like this come to Japan by herself."
+msgstr "Böyle bir çocuğun Japonya'ya tek başına gelmesine izin verilmesi duyulmuş şey değil."
+
+#. ses: sav0707_iri_0330  (Illya)
+#: セイバールート七日目-07.ks:579
+msgctxt "page76.0"
+msgid "“Hotel…? Do you mean the villa?”"
+msgstr "“Otel…? Villa mı demek istiyorsun?”"
+
+#. ses: sav0707_shi_0430  (Shirou)
+#: セイバールート七日目-07.ks:581
+msgctxt "page76.1"
+msgid "“Yeah, something like that. It’s a place you can stay, but it’s not your house.”"
+msgstr "“Evet, öyle bir şey. Kalabileceğin bir yer ama evin değil.”"
+
+#. ses: sav0707_iri_0340  (Illya)
+#: セイバールート七日目-07.ks:586
+msgctxt "page77.0"
+msgid "“Then I have one! See, there’s a forest over there, right? Deep in it is a Western-style mansion my grandfather’s grandfather built. They say the Master of Einzbern lives there during the Holy Grail War.”"
+msgstr "“O zaman benim var! Bak, şurada bir orman var, değil mi? Derinlerinde büyük büyük dedemin yaptırdığı Batı tarzı bir köşk var. Kutsal Kase Savaşı sırasında Einzbern'in Efendisi orada yaşarmış.”"
+
+#: セイバールート七日目-07.ks:589
+msgctxt "page78.0"
+msgid "Illya is pointing to the west."
+msgstr "Illya batıyı gösteriyor."
+
+#: セイバールート七日目-07.ks:590
+msgctxt "page78.1"
+msgid "…Certainly, there’s a deep undeveloped mountain forest in that direction…"
+msgstr "…Gerçekten de o yönde derin, işlenmemiş bir dağ ormanı var…"
+
+#. ses: sav0707_shi_0440  (Shirou)
+#: セイバールート七日目-07.ks:594
+msgctxt "page79.0"
+msgid "“It takes about an hour to get there even with a car, right? Are you coming here from there alone?”"
+msgstr "“Arabayla bile oraya bir saat sürer, değil mi? Oradan tek başına mı geliyorsun?”"
+
+#. ses: sav0707_iri_0350  (Illya)
+#: セイバールート七日目-07.ks:599
+msgctxt "page80.0"
+msgid "“Yeah, I snuck out today. Sella and Leysritt are my maids, but they’re annoying."
+msgstr "“Evet, bugün gizlice çıktım. Sella ve Leysritt benim hizmetçilerim ama sinir bozucular."
+
+#. ses: sav0707_iri_0360  (Illya)
+#: セイバールート七日目-07.ks:601
+msgctxt "page80.1"
+msgid "I came to Japan, so I think I can go outside just while I’m here. I always got what I wanted, but I was always shut away in my room, so this is a reward.”"
+msgstr "Japonya'ya geldim, bence sadece buradayken dışarı çıkabilirim. Hep istediğimi alırdım ama hep odama kapatılırdım, bu bir ödül.”"
+
+#. ses: sav0707_shi_0450  (Shirou)
+#: セイバールート七日目-07.ks:605
+msgctxt "page81.0"
+msgid "“…? You mean you were locked up in your room?”"
+msgstr "“…? Odana kilitlendin mi demek istiyorsun?”"
+
+#. ses: sav0707_iri_0370  (Illya)
+#: セイバールート七日目-07.ks:608
+msgctxt "page81.1"
+msgid "“Yeah. When it snowed, they didn’t let me outside because it was bad for my body. So I was playing inside most of the time."
+msgstr "“Evet. Kar yağınca vücuduma kötü olduğu için dışarı çıkmama izin vermezlerdi. O yüzden çoğunlukla içeride oynardım."
+
+#. ses: sav0707_iri_0380  (Illya)
+#: セイバールート七日目-07.ks:610
+msgctxt "page81.2"
+msgid "Oh, but I’m fine. It’s not as cold here as the castle, so I’m fine by myself.”"
+msgstr "Ah ama sorun yok. Burası şato kadar soğuk değil, o yüzden tek başıma iyiyim.”"
+
+#: セイバールート七日目-07.ks:614
+msgctxt "page82.0"
+msgid "Illya says so with a full smile."
+msgstr "Illya bunu tam bir gülümsemeyle söylüyor."
+
+#: セイバールート七日目-07.ks:615
+msgctxt "page82.1"
+msgid "She swings her legs and it seems she’s having fun just doing so."
+msgstr "Bacaklarını sallıyor ve sadece bunu yaparak bile eğleniyor gibi."
+
+#: セイバールート七日目-07.ks:618
+msgctxt "page83.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート七日目-07.ks:620
+msgctxt "page83.1"
+msgid "Without knowing why, I put my hand into the grocery bag."
+msgstr "Nedenini bilmeden elimi market poşetine sokuyorum."
+
+#: セイバールート七日目-07.ks:621
+msgctxt "page83.2"
+msgid "I take out the dora-yaki I was supposed to eat with Saber and again, without knowing why, hand it to Illya."
+msgstr "Saber'la yiyecektim dora-yakiyi çıkarıyorum ve yine nedenini bilmeden Illya'ya uzatıyorum."
+
+#. ses: sav0707_shi_0460  (Shirou)
+#: セイバールート七日目-07.ks:625
+msgctxt "page84.0"
+msgid "“Do you want this? It’s cheap, though.”"
+msgstr "“İster misin? Ucuz bir şey ama.”"
+
+#. ses: sav0707_iri_0390  (Illya)
+#: セイバールート七日目-07.ks:628
+msgctxt "page84.1"
+msgid "“Huh? What is that? Food?”"
+msgstr "“Ha? Bu ne? Yemek mi?”"
+
+#. ses: sav0707_shi_0470  (Shirou)
+#: セイバールート七日目-07.ks:630
+msgctxt "page84.2"
+msgid "“That’s right. I don’t like sweets, but this is an exception. This is the snack my father and I always have with tea.”"
+msgstr "“Doğru. Tatlıdan hoşlanmam ama bu bir istisna. Babamla çayın yanında hep yediğimiz atıştırmalık bu.”"
+
+#. ses: sav0707_iri_0400  (Illya)
+#: セイバールート七日目-07.ks:635
+msgctxt "page85.0"
+msgid "“…Um. …So, I can have it?”"
+msgstr "“…Şey. …Yani yiyebilir miyim?”"
+
+#: セイバールート七日目-07.ks:638
+msgctxt "page85.1"
+msgid "Illya looks up at me timidly."
+msgstr "Illya çekingenlikle bana bakıyor."
+
+#. ses: sav0707_shi_0480  (Shirou)
+#: セイバールート七日目-07.ks:643
+msgctxt "page86.0"
+msgid "“Yeah. It’s no good if I eat by myself, so let’s eat together.”"
+msgstr "“Evet. Tek başıma yersem olmaz, birlikte yiyelim.”"
+
+#: セイバールート七日目-07.ks:644
+msgctxt "page86.1"
+msgid "I hand her the dora-yaki."
+msgstr "Dora-yakiyi ona uzatıyorum."
+
+#: セイバールート七日目-07.ks:645
+msgctxt "page86.2"
+msgid "Illya hesitates, and then takes the Japanese snack that I’m sure she’s never seen before."
+msgstr "Illya tereddüt ediyor ve sonra eminim daha önce hiç görmediği Japon atıştırmalığını alıyor."
+
+#. ses: sav0707_iri_0410  (Illya)
+#: セイバールート七日目-07.ks:650
+msgctxt "page87.0"
+msgid "“Ehe. Yeah, thanks!”"
+msgstr "“Ehe. Evet, teşekkürler!”"
+
+#: セイバールート七日目-07.ks:651
+msgctxt "page87.1"
+msgid "She eats it happily."
+msgstr "Mutlu mutlu yiyor."
+
+#: セイバールート七日目-07.ks:652
+msgctxt "page87.2"
+msgid "Her gestures are so enthusiastic that the expression ‘stuffing her cheeks’ fits perfectly."
+msgstr "Hareketleri o kadar hevesli ki ‘yanaklarını doldurmak’ ifadesi tam oturuyor."
+
+#: セイバールート七日目-07.ks:656
+msgctxt "page88.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート七日目-07.ks:657
+msgctxt "page88.1"
+msgid "I eat my dora-yaki as well and endure the shock that attacked the back of my head."
+msgstr "Ben de dora-yakimi yiyorum ve ensemi vuran şoka katlanıyorum."
+
+#: セイバールート七日目-07.ks:658
+msgctxt "page88.2"
+msgid "…Geez."
+msgstr "…Ya."
+
+#: セイバールート七日目-07.ks:659
+msgctxt "page88.3"
+msgid "Why was I thinking it might be nice to have a smaller sister like this?"
+msgstr "Neden böyle küçük bir kız kardeşim olsa güzel olur diye düşündüm?"
+
+#. ses: sav0707_shi_0490  (Shirou)
+#: セイバールート七日目-07.ks:663
+msgctxt "page89.0"
+msgid "“…But, really…”"
+msgstr "“…Ama gerçekten…”"
+
+#: セイバールート七日目-07.ks:665
+msgctxt "page89.1"
+msgid "I think Illya is too innocent."
+msgstr "Illya'nın fazla masum olduğunu düşünüyorum."
+
+#: セイバールート七日目-07.ks:666
+msgctxt "page89.2"
+msgid "This girl might really be a child who doesn’t yet know the difference between good and evil."
+msgstr "Bu kız gerçekten iyi ile kötü arasındaki farkı henüz bilmeyen bir çocuk olabilir."
+
+#: セイバールート七日目-07.ks:667
+msgctxt "page89.3"
+msgid "I can barely imagine how a child born in a family of magi is raised."
+msgstr "Büyücü bir ailede doğan çocuğun nasıl yetiştirildiğini zar zor hayal edebiliyorum."
+
+#: セイバールート七日目-07.ks:668
+msgctxt "page89.4"
+msgid "But still[line2]I can tell that the environment Illya was raised in wasn’t normal."
+msgstr "Ama yine de[line2]Illya'nın yetiştiği ortamın normal olmadığını anlayabiliyorum."
+
+#: セイバールート七日目-07.ks:671
+msgctxt "page90.0"
+msgid "Tohsaka is like that, but she’s a magus by nature from the core. She has accepted the Holy Grail War and the killings between Masters as “murder”."
+msgstr "Tohsaka da öyle ama o özünden doğuştan büyücü. Kutsal Kase Savaşı'nı ve Efendiler arasındaki öldürmeleri “cinayet” olarak kabullenmiş."
+
+#: セイバールート七日目-07.ks:674
+msgctxt "page91.0"
+msgid "But maybe this girl became a Master without knowing what it means to kill someone."
+msgstr "Ama belki bu kız birini öldürmenin ne demek olduğunu bilmeden Efendi oldu."
+
+#: セイバールート七日目-07.ks:675
+msgctxt "page91.1"
+msgid "I’ve only talked a bit with her, but I don’t think Illya is a girl that would want to kill others."
+msgstr "Onunla sadece biraz konuştum ama Illya'nın başkalarını öldürmek isteyecek bir kız olduğunu sanmıyorum."
+
+#: セイバールート七日目-07.ks:677
+msgctxt "page91.2"
+msgid "So[line2]"
+msgstr "Yani[line2]"
+
+#. ses: sav0707_shi_0500  (Shirou)
+#: セイバールート七日目-07.ks:681
+msgctxt "page92.0"
+msgid "“Illya. This is a serious subject, but…”"
+msgstr "“Illya. Bu ciddi bir konu ama…”"
+
+#: セイバールート七日目-07.ks:686
+msgctxt "page92.1"
+msgid "Then."
+msgstr "O sırada."
+
+#: セイバールート七日目-07.ks:687
+msgctxt "page92.2"
+msgid "Illya suddenly raises her head as if called by someone."
+msgstr "Illya sanki biri çağırmış gibi birdenbire başını kaldırıyor."
+
+#. ses: sav0707_shi_0510  (Shirou)
+#: セイバールート七日目-07.ks:691
+msgctxt "page93.0"
+msgid "“…Illya? What’s wrong?”"
+msgstr "“…Illya? Ne oldu?”"
+
+#. ses: sav0707_iri_0420  (Illya)
+#: セイバールート七日目-07.ks:693
+msgctxt "page93.1"
+msgid "“Yeah. I have to go home. Berserker woke up.”"
+msgstr "“Evet. Eve gitmem gerek. Berserker uyandı.”"
+
+#: セイバールート七日目-07.ks:697
+msgctxt "page94.0"
+msgid "She jumps off the bench."
+msgstr "Banktan atlıyor."
+
+#: セイバールート七日目-07.ks:698
+msgctxt "page94.1"
+msgid "Illya runs out of the park without saying goodbye and disappears in a blink of an eye."
+msgstr "Illya veda etmeden parktan koşup göz açıp kapayıncaya kadar kayboluyor."
+

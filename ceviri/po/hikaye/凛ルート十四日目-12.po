@@ -1,0 +1,696 @@
+# Fate/stay night Realta Nua - 凛ルート十四日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十四日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: rin1412_shi_0000  (Shirou)
+#: 凛ルート十四日目-12.ks:28
+msgctxt "page0.0"
+msgid "“Hah[line4]!”"
+msgstr "“Hah[line4]!”"
+
+#: 凛ルート十四日目-12.ks:30
+msgctxt "page0.1"
+msgid "I oppose the longsword with a longsword."
+msgstr "Uzun kılıca uzun kılıçla karşılık veriyorum."
+
+#: 凛ルート十四日目-12.ks:31
+msgctxt "page0.2"
+msgid "The swords break each other and the shards are sent flying."
+msgstr "Kılıçlar birbirini kırıyor ve parçalar etrafa savruluyor."
+
+#. ses: rin1412_gil_0000  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:36
+msgctxt "page1.0"
+msgid "“Damn, do not[line4]”"
+msgstr "“Lanet, sakın[line4]”"
+
+#: 凛ルート十四日目-12.ks:38
+msgctxt "page1.1"
+msgid "A curved sword appears behind him."
+msgstr "Arkasında kavisli bir kılıç beliriyor."
+
+#. ses: rin1412_gil_0010  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:41
+msgctxt "page1.2"
+msgid "“…Overestimate yourself, kid[line4]!”"
+msgstr "“…Kendini fazla görme, çocuk[line4]!”"
+
+#: 凛ルート十四日目-12.ks:43
+msgctxt "page1.3"
+msgid "But I pull out the curved sword by my feet faster than him."
+msgstr "Ama ayaklarımın dibindeki kavisli kılıcı ondan önce çekip çıkarıyorum."
+
+#: 凛ルート十四日目-12.ks:44
+msgctxt "page1.4"
+msgid "And I swing it straight at him[line3]!"
+msgstr "Ve doğrudan ona doğru savuruyorum[line3]!"
+
+#. ses: rin1412_shi_0010  (Shirou)
+#: 凛ルート十四日目-12.ks:101
+msgctxt "page2.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十四日目-12.ks:144
+msgctxt "page2.1"
+msgid "Gilgamesh retreats."
+msgstr "Gilgamesh geri çekiliyor."
+
+#: 凛ルート十四日目-12.ks:145
+msgctxt "page2.2"
+msgid "I close the distance at once, pull out a sword, and slash at him."
+msgstr "Mesafeyi bir anda kapatıyor, bir kılıç çekip ona saldırıyorum."
+
+#. ses: rin1412_gil_0020  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:157
+msgctxt "page3.0"
+msgid "“Guh, why…!"
+msgstr "“Guh, neden…!"
+
+#. ses: rin1412_gil_0030  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:159
+msgctxt "page3.1"
+msgid "Why am I losing to a mongrel’s sword…!?”"
+msgstr "Neden bir melezin kılıcına yeniliyorum…!?”"
+
+#: 凛ルート十四日目-12.ks:161
+msgctxt "page3.2"
+msgid "I crash my swords against the appearing Noble Phantasms."
+msgstr "Beliren Asil İmgelere kılıçlarımı çarpıyorum."
+
+#. ses: rin1412_shi_0020  (Shirou)
+#: 凛ルート十四日目-12.ks:175
+msgctxt "page4.0"
+msgid "“Haa[line4]Haa, haa, haa, ha[line4]!”"
+msgstr "“Haa[line4]Haa, haa, haa, ha[line4]!”"
+
+#: 凛ルート十四日目-12.ks:177
+msgctxt "page4.1"
+msgid "I’m not thinking."
+msgstr "Düşünmüyorum."
+
+#: 凛ルート十四日目-12.ks:178
+msgctxt "page4.2"
+msgid "My body and mind will fail if I stop."
+msgstr "Durursam bedenim ve zihnim pes edecek."
+
+#: 凛ルート十四日目-12.ks:179
+msgctxt "page4.3"
+msgid "[if exp=sf.gtext=='realta']I will keep moving forward now.[else]That’s why I will keep moving forward.[endif]"
+msgstr "[if exp=sf.gtext=='realta']Şimdi ilerlemeye devam edeceğim.[else]Bu yüzden ilerlemeye devam edeceğim.[endif]"
+
+#: 凛ルート十四日目-12.ks:180
+msgctxt "page4.4"
+msgid "The instant I see his Noble Phantasm, I reel in the exact same one and swing it with all my might[line4]!"
+msgstr "Asil İmgesini gördüğüm an, aynısını çekip çıkarıyorum ve var gücümle savuruyorum[line4]!"
+
+#. ses: rin1412_gil_0040  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:193
+msgctxt "page5.0"
+msgid "“Impossible[line3]am I being cornered by such a sham…!?”"
+msgstr "“İmkânsız[line3]böyle bir sahtekâr tarafından köşeye mi sıkıştırılıyorum…!?”"
+
+#. ses: rin1412_shi_0030  (Shirou)
+#: 凛ルート十四日目-12.ks:204
+msgctxt "page6.0"
+msgid "“Fuh, hah[line4]!”"
+msgstr "“Fuh, hah[line4]!”"
+
+#: 凛ルート十四日目-12.ks:206
+msgctxt "page6.1"
+msgid "The sounds of swords crashing echo through the area."
+msgstr "Kılıçların çarpışma sesleri çevrede yankılanıyor."
+
+#: 凛ルート十四日目-12.ks:207
+msgctxt "page6.2"
+msgid "He cannot handle my attacks and has to destroy my weapon with his."
+msgstr "Saldırılarımla başa çıkamıyor ve silahımı kendi silahıyla yok etmek zorunda kalıyor."
+
+#: 凛ルート十四日目-12.ks:212
+msgctxt "page7.0"
+msgid "[line3]That will be the cause of his defeat."
+msgstr "[line3]Yenilgisinin sebebi bu olacak."
+
+#: 凛ルート十四日目-12.ks:214
+msgctxt "page7.1"
+msgid "He is the greatest heroic spirit, as he has over a thousand Noble Phantasms at his leisure."
+msgstr "Binden fazla Asil İmgeyi dilediği gibi kullanabildiği için en büyük Kahraman Ruh."
+
+#: 凛ルート十四日目-12.ks:218
+msgctxt "page8.0"
+msgid "But he is only an “owner”."
+msgstr "Ama o yalnızca bir “sahip”."
+
+#: 凛ルート十四日目-12.ks:219
+msgctxt "page8.1"
+msgid "He does not have one weapon, so he is not a “wielder” who can use his weapon to its maximum potential."
+msgstr "Tek bir silahı yok, bu yüzden silahını azami potansiyeliyle kullanabilecek bir “kullanıcı” değil."
+
+#: 凛ルート十四日目-12.ks:223
+msgctxt "page9.0"
+msgid "Even in this world, I am no match against any other Servants."
+msgstr "Bu dünyada bile diğer Hizmetkarların hiçbirine denk değilim."
+
+#: 凛ルート十四日目-12.ks:224
+msgctxt "page9.1"
+msgid "I cannot match the ultimate one even with infinite swords."
+msgstr "Sonsuz kılıçla bile en üst düzeye denk olamam."
+
+#: 凛ルート十四日目-12.ks:225
+msgctxt "page9.2"
+msgid "Gilgamesh must have the ability, but I do not."
+msgstr "Gilgamesh'te bu yetenek olmalı ama bende yok."
+
+#: 凛ルート十四日目-12.ks:239
+msgctxt "page10.0"
+msgid "Therefore[line3]this is the only Servant I can match."
+msgstr "Bu yüzden[line3]denk olabileceğim tek Hizmetkar bu."
+
+#: 凛ルート十四日目-12.ks:241
+msgctxt "page10.1"
+msgid "As we have the same ability, as we are both “owners”, I am always one step ahead of him since my swords are there, ready to be used…!"
+msgstr "Aynı yeteneğe sahip olduğumuz için, ikimiz de “sahip” olduğumuz için, kılıçlarım hazır beklediğinden ondan her zaman bir adım öndeyim…!"
+
+#. ses: rin1412_gil_0050  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:255
+msgctxt "page11.0"
+msgid "“Damn[line4]Damn, damndamndamndamn…!!! I did not think I would have to use my sword against a mongrel like you…!”"
+msgstr "“Lanet[line4]Lanet, lanetlanetlanetlanet…!!! Senin gibi bir melezin karşısında kılıcımı kullanmak zorunda kalacağımı düşünmemiştim…!”"
+
+#: 凛ルート十四日目-12.ks:264
+msgctxt "page11.1"
+msgid "Gilgamesh raises his hand."
+msgstr "Gilgamesh elini kaldırıyor."
+
+#: 凛ルート十四日目-12.ks:265
+msgctxt "page11.2"
+msgid "The sword appearing behind him is the demonic sword, the only sword that does not exist in this world[line4]!"
+msgstr "Arkasında beliren kılıç, bu dünyada var olmayan tek kılıç olan şeytani kılıç[line4]!"
+
+#. ses: rin1412_shi_0040  (Shirou)
+#: 凛ルート十四日目-12.ks:277
+msgctxt "page12.0"
+msgid "“I won’t let you[line4]!”"
+msgstr "“İzin vermeyeceğim[line4]!”"
+
+#. ses: rin1412_gil_0060  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:294
+msgctxt "page12.1"
+msgid "“Gah[line4]!?”"
+msgstr "“Gah[line4]!?”"
+
+#: 凛ルート十四日目-12.ks:296
+msgctxt "page12.2"
+msgid "I swing my twin swords."
+msgstr "İkiz kılıçlarımı savuruyorum."
+
+#: 凛ルート十四日目-12.ks:297
+msgctxt "page12.3"
+msgid "The Kanshou and Bakuya I reel in[if exp=sf.gmature]slice off Gilgamesh’s arm that tries to reach for his sword[else]strike down Gilgamesh’s sword as he tries to reach for it[endif][line4]!"
+msgstr "Çekip çıkardığım Kanshou ve Bakuya, [if exp=sf.gmature]kılıcına uzanmaya çalışan Gilgamesh'in kolunu keser[else]kılıcına uzanmaya çalışan Gilgamesh'in kılıcını yere indirir[endif][line4]!"
+
+#. ses: rin1412_gil_0070  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:301
+msgctxt "page13.0"
+msgid "“Wha[line4]”"
+msgstr "“Ne[line4]”"
+
+#: 凛ルート十四日目-12.ks:303
+msgctxt "page13.1"
+msgid "The weapons stop."
+msgstr "Silahlar duruyor."
+
+#: 凛ルート十四日目-12.ks:304
+msgctxt "page13.2"
+msgid "His [if exp=sf.gmature]arm and sword fall[else]sword falls[endif] to the ground, leaving him defenseless."
+msgstr "[if exp=sf.gmature]Kolu ve kılıcı[else]Kılıcı[endif] yere düşüyor ve onu savunmasız bırakıyor."
+
+#. ses: rin1412_shi_0050  (Shirou)
+#: 凛ルート十四日目-12.ks:308
+msgctxt "page14.0"
+msgid "“Haa[line4]!”"
+msgstr "“Haa[line4]!”"
+
+#: 凛ルート十四日目-12.ks:310
+msgctxt "page14.1"
+msgid "My body acts before I can think."
+msgstr "Bedenim ben düşünmeden harekete geçiyor."
+
+#: 凛ルート十四日目-12.ks:311
+msgctxt "page14.2"
+msgid "Confident in my victory, my limbs move to slash the king of heroes[line4]"
+msgstr "Zaferimden emin olarak uzuvlarım kahramanlar kralını kesmek için hareket ediyor[line4]"
+
+#. ses: rin1412_gil_0080  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:327
+msgctxt "page15.0"
+msgid "“[line7]!”"
+msgstr "“[line7]!”"
+
+#: 凛ルート十四日目-12.ks:334
+msgctxt "page15.1"
+msgid "He jumps back."
+msgstr "Geri sıçrıyor."
+
+#: 凛ルート十四日目-12.ks:335
+msgctxt "page15.2"
+msgid "Barely avoiding the twin swords, Gilgamesh retreats still further."
+msgstr "İkiz kılıçlardan zar zor kaçınan Gilgamesh daha da geri çekiliyor."
+
+#. ses: rin1412_gil_0090  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:340
+msgctxt "page16.0"
+msgid "“Kuh[line3]you are stronger than me here…!”"
+msgstr "“Kuh[line3]burada benden daha güçlüsün…!”"
+
+#: 凛ルート十四日目-12.ks:348
+msgctxt "page16.1"
+msgid "Gilgamesh admits his defeat and tries to retreat."
+msgstr "Gilgamesh yenilgiyi kabul edip geri çekilmeye çalışıyor."
+
+#. ses: rin1412_shi_0060  (Shirou)
+#: 凛ルート十四日目-12.ks:352
+msgctxt "page17.0"
+msgid "“I won’t let you escape.”"
+msgstr "“Kaçmana izin vermeyeceğim.”"
+
+#: 凛ルート十四日目-12.ks:355
+msgctxt "page17.1"
+msgid "I won’t let him escape."
+msgstr "Kaçmasına izin vermeyeceğim."
+
+#: 凛ルート十四日目-12.ks:357
+msgctxt "page17.2"
+msgid "I’ll lose if he regains his composure. I have to settle the match right here[line4]!"
+msgstr "Soğukkanlılığını geri kazanırsa kaybederim. Bu işi burada bitirmeliyim[line4]!"
+
+#. ses: rin1412_shi_0070  (Shirou)
+#: 凛ルート十四日目-12.ks:360
+msgctxt "page17.3"
+msgid "“Dammit[line4]!”"
+msgstr "“Kahretsin[line4]!”"
+
+#. ses: rin1412_gil_0100  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:372
+msgctxt "page18.0"
+msgid "“Damn[line5]!”"
+msgstr "“Lanet[line5]!”"
+
+#: 凛ルート十四日目-12.ks:374
+msgctxt "page18.1"
+msgid "He must have realized he will not be able to escape, as he pulls out a Noble Phantasm from behind him."
+msgstr "Kaçamayacağını anlamış olmalı, çünkü arkasından bir Asil İmge çekip çıkarıyor."
+
+#: 凛ルート十四日目-12.ks:375
+msgctxt "page18.2"
+msgid "But I’m faster."
+msgstr "Ama ben daha hızlıyım."
+
+#: 凛ルート十四日目-12.ks:377
+msgctxt "page18.3"
+msgid "I’ll surely[line4]"
+msgstr "Kesinlikle[line4]"
+
+#. ses: rin1412_shi_0080  (Shirou)
+#: 凛ルート十四日目-12.ks:387
+msgctxt "page19.0"
+msgid "“[line8]Huh?”"
+msgstr "“[line8]Hı?”"
+
+#. ses: rin1412_gil_0110  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:389
+msgctxt "page19.1"
+msgid "“What[line7]?”"
+msgstr "“Ne[line7]?”"
+
+#: 凛ルート十四日目-12.ks:391
+msgctxt "page19.2"
+msgid "Our voices overlap."
+msgstr "Seslerimiz üst üste biniyor."
+
+#: 凛ルート十四日目-12.ks:392
+msgctxt "page19.3"
+msgid "The change happens in an instant."
+msgstr "Değişim bir anda gerçekleşiyor."
+
+#: 凛ルート十四日目-12.ks:397
+msgctxt "page20.0"
+msgid "The light coming from the lake eliminates the hill of swords."
+msgstr "Gölden gelen ışık kılıç tepesini yok ediyor."
+
+#: 凛ルート十四日目-12.ks:398
+msgctxt "page20.1"
+msgid "A great magical energy has smashed away the already-disappearing Reality Marble."
+msgstr "Büyük bir büyü enerjisi, zaten kaybolmakta olan Gerçeklik Küresini savuruyor."
+
+#: 凛ルート十四日目-12.ks:402
+msgctxt "page21.0"
+msgid "[line4]That’s fine."
+msgstr "[line4]Sorun değil."
+
+#: 凛ルート十四日目-12.ks:404
+msgctxt "page21.1"
+msgid "The match is settled."
+msgstr "Dövüş sona erdi."
+
+#: 凛ルート十四日目-12.ks:405
+msgctxt "page21.2"
+msgid "I can beat this Servant by slashing him with my twin swords."
+msgstr "Bu Hizmetkarı ikiz kılıçlarımla keserek yenebilirim."
+
+#: 凛ルート十四日目-12.ks:406
+msgctxt "page21.3"
+msgid "But after the Reality Marble is blown away…"
+msgstr "Ama Gerçeklik Küresi savrulduktan sonra…"
+
+#: 凛ルート十四日目-12.ks:411
+msgctxt "page22.0"
+msgid "A black void."
+msgstr "Siyah bir boşluk."
+
+#: 凛ルート十四日目-12.ks:413
+msgctxt "page22.1"
+msgid "A void big enough to swallow a human being."
+msgstr "Bir insanı yutacak kadar büyük bir boşluk."
+
+#: 凛ルート十四日目-12.ks:415
+msgctxt "page22.2"
+msgid "It appears before me[line4]right on Gilgamesh."
+msgstr "Önümde beliriyor[line4]tam Gilgamesh'in üzerinde."
+
+#. ses: rin1412_gil_0120  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:432
+msgctxt "page23.0"
+msgid "“Wh[line4]at?”"
+msgstr "“Ne[line4]?”"
+
+#: 凛ルート十四日目-12.ks:434
+msgctxt "page23.1"
+msgid "Gilgamesh looks down at his body in astonishment."
+msgstr "Gilgamesh şaşkınlıkla kendi bedenine bakıyor."
+
+#: 凛ルート十四日目-12.ks:435
+msgctxt "page23.2"
+msgid "…His body is being swallowed."
+msgstr "…Bedeni yutuluyor."
+
+#: 凛ルート十四日目-12.ks:436
+msgctxt "page23.3"
+msgid "The golden Servant is swallowed by the void appearing on his body."
+msgstr "Altın Hizmetkar, bedeninde beliren boşluk tarafından yutuluyor."
+
+#. ses: rin1412_gil_0130  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:444
+msgctxt "page24.0"
+msgid "“Wa[line4]”"
+msgstr "“Bek[line4]”"
+
+#: 凛ルート十四日目-12.ks:460
+msgctxt "page24.1"
+msgid "Did he want to say “wait”?"
+msgstr "“Bekle” mi demek istedi?"
+
+#: 凛ルート十四日目-12.ks:461
+msgctxt "page24.2"
+msgid "The void mercilessly swallows the Servant."
+msgstr "Boşluk Hizmetkarı acımasızca yutuyor."
+
+#: 凛ルート十四日目-12.ks:462
+msgctxt "page24.3"
+msgid "…There was no way for him to escape."
+msgstr "…Kaçmasının hiçbir yolu yoktu."
+
+#: 凛ルート十四日目-12.ks:463
+msgctxt "page24.4"
+msgid "The void was open on his body."
+msgstr "Boşluk bedeninde açılmıştı."
+
+#: 凛ルート十四日目-12.ks:464
+msgctxt "page24.5"
+msgid "There is no way one can escape something that is on their body."
+msgstr "Bedeninde olan bir şeyden kaçmanın yolu yok."
+
+#. ses: rin1412_shi_0090  (Shirou)
+#: 凛ルート十四日目-12.ks:475
+msgctxt "page25.0"
+msgid "“[line4]What was that…?”"
+msgstr "“[line4]Bu da neydi…?”"
+
+#: 凛ルート十四日目-12.ks:477
+msgctxt "page25.1"
+msgid "I stand there, dumbfounded."
+msgstr "Orada şaşkın şaşkın duruyorum."
+
+#: 凛ルート十四日目-12.ks:478
+msgctxt "page25.2"
+msgid "The void in front of me is shrinking."
+msgstr "Önümdeki boşluk küçülüyor."
+
+#: 凛ルート十四日目-12.ks:481
+msgctxt "page26.0"
+msgid "…I don’t know what this is."
+msgstr "…Bunun ne olduğunu bilmiyorum."
+
+#: 凛ルート十四日目-12.ks:482
+msgctxt "page26.1"
+msgid "But it seems Tohsaka and Saber were able to destroy the Holy Grail."
+msgstr "Ama görünüşe göre Tohsaka ve Saber Kutsal Kaseyi yok etmeyi başarmış."
+
+#: 凛ルート十四日目-12.ks:483
+msgctxt "page26.2"
+msgid "My only guess is that the after-effect created the black void to eliminate Gilgamesh."
+msgstr "Tek tahminim, artçı etkisinin Gilgamesh'i yok etmek için siyah boşluğu yarattığı."
+
+#. ses: rin1412_shi_0100  (Shirou)
+#: 凛ルート十四日目-12.ks:487
+msgctxt "page27.0"
+msgid "“……Phew. Anyway, now…”"
+msgstr "“……Ofh. Neyse, şimdi…”"
+
+#: 凛ルート十四日目-12.ks:489
+msgctxt "page27.1"
+msgid "Everything is over."
+msgstr "Her şey bitti."
+
+#: 凛ルート十四日目-12.ks:491
+msgctxt "page27.2"
+msgid "My twin swords disappear."
+msgstr "İkiz kılıçlarım kayboluyor."
+
+#: 凛ルート十四日目-12.ks:492
+msgctxt "page27.3"
+msgid "The magical energy in me fades away."
+msgstr "İçimdeki büyü enerjisi sönüyor."
+
+#. ses: rin1412_shi_0110  (Shirou)
+#: 凛ルート十四日目-12.ks:500
+msgctxt "page27.4"
+msgid "“Oh[line4]crap.”"
+msgstr "“Ah[line4]eyvah.”"
+
+#: 凛ルート十四日目-12.ks:502
+msgctxt "page27.5"
+msgid "And at the same time, fatigue assails me."
+msgstr "Ve aynı anda yorgunluk üzerime çöküyor."
+
+#. ses: rin1412_shi_0120  (Shirou)
+#: 凛ルート十四日目-12.ks:505
+msgctxt "page27.6"
+msgid "“…Damn. This is bad, I can’t walk.”"
+msgstr "“…Lanet olsun. Bu kötü, yürüyemiyorum.”"
+
+#: 凛ルート十四日目-12.ks:507
+msgctxt "page27.7"
+msgid "I want to go see how Tohsaka’s doing, but my body will not move."
+msgstr "Tohsaka'nın durumuna bakmaya gitmek istiyorum ama bedenim kıpırdamıyor."
+
+#: 凛ルート十四日目-12.ks:508
+msgctxt "page27.8"
+msgid "…Well, I’m sure she’ll be all right since Saber went to go save her."
+msgstr "…Eh, Saber onu kurtarmaya gittiği için eminim iyidir."
+
+#. ses: rin1412_shi_0130  (Shirou)
+#: 凛ルート十四日目-12.ks:511
+msgctxt "page27.9"
+msgid "“[line4]Right. I guess…”"
+msgstr "“[line4]Doğru. Sanırım…”"
+
+#: 凛ルート十四日目-12.ks:513
+msgctxt "page27.10"
+msgid "I can rest a bit."
+msgstr "Biraz dinlenebilirim."
+
+#: 凛ルート十四日目-12.ks:514
+msgctxt "page27.11"
+msgid "And after I take a deep breath…"
+msgstr "Ve derin bir nefes aldıktan sonra…"
+
+#. ses: rin1412_shi_0140  (Shirou)
+#: 凛ルート十四日目-12.ks:531
+msgctxt "page27.12"
+msgid "“What[line4]!?”"
+msgstr "“Ne[line4]!?”"
+
+#: 凛ルート十四日目-12.ks:533
+msgctxt "page27.13"
+msgid "A chain wraps around my arm."
+msgstr "Kolumun etrafına bir zincir dolanıyor."
+
+#. ses: rin1412_shi_0150  (Shirou)
+#: 凛ルート十四日目-12.ks:546
+msgctxt "page28.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 凛ルート十四日目-12.ks:547
+msgctxt "page28.1"
+msgid "I gasp."
+msgstr "Nefesim kesiliyor."
+
+#: 凛ルート十四日目-12.ks:548
+msgctxt "page28.2"
+msgid "The chain drags my body towards the void."
+msgstr "Zincir bedenimi boşluğa doğru sürüklüyor."
+
+#. ses: rin1412_shi_0160  (Shirou)
+#: 凛ルート十四日目-12.ks:552
+msgctxt "page29.0"
+msgid "“Ah, kuh…!”"
+msgstr "“Ah, kuh…!”"
+
+#: 凛ルート十四日目-12.ks:553
+msgctxt "page29.1"
+msgid "I put power into my body, but I can’t resist."
+msgstr "Bedenime güç veriyorum ama direnemiyorum."
+
+#: 凛ルート十四日目-12.ks:554
+msgctxt "page29.2"
+msgid "My feet slide across the ground towards the void…!"
+msgstr "Ayaklarım yerde sürünerek boşluğa doğru kayıyor…!"
+
+#. ses: rin1412_gil_0140  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:559
+msgctxt "page30.0"
+msgid "“Ku[line4]fool. Does it not know Servants cannot become the core……!?”"
+msgstr "“Ku[line4]ahmak. Hizmetkarların çekirdek olamayacağını bilmiyor mu……!?”"
+
+#. ses: rin1412_shi_0170  (Shirou)
+#: 凛ルート十四日目-12.ks:562
+msgctxt "page30.1"
+msgid "“You…!”"
+msgstr "“Seni…!”"
+
+#: 凛ルート十四日目-12.ks:565
+msgctxt "page31.0"
+msgid "He’s appearing from the void."
+msgstr "Boşluktan çıkıyor."
+
+#: 凛ルート十四日目-12.ks:566
+msgctxt "page31.1"
+msgid "But[line3]his body has melted here and there."
+msgstr "Ama[line3]bedeni orada burada erimiş."
+
+#: 凛ルート十四日目-12.ks:568
+msgctxt "page31.2"
+msgid "So that void must melt everything it swallows……!"
+msgstr "Demek ki o boşluk yuttuğu her şeyi eritiyor……!"
+
+#. ses: rin1412_shi_0180  (Shirou)
+#: 凛ルート十四日目-12.ks:574
+msgctxt "page32.0"
+msgid "“Guh, damn…!”"
+msgstr "“Guh, lanet olsun…!”"
+
+#: 凛ルート十四日目-12.ks:576
+msgctxt "page32.1"
+msgid "I try to get the chain off of me, but it doesn’t even budge."
+msgstr "Zinciri üzerimden atmaya çalışıyorum ama kıpırdamıyor bile."
+
+#: 凛ルート十四日目-12.ks:577
+msgctxt "page32.2"
+msgid "This chain even restrained Berserker. It’s not something I can pry off…!"
+msgstr "Bu zincir Berserker'ı bile tutmuştu. Söküp atabileceğim bir şey değil…!"
+
+#. ses: rin1412_shi_0190  (Shirou)
+#: 凛ルート十四日目-12.ks:581
+msgctxt "page33.0"
+msgid "“Ah, guh[line4]”"
+msgstr "“Ah, guh[line4]”"
+
+#: 凛ルート十四日目-12.ks:583
+msgctxt "page33.1"
+msgid "I’m being pulled towards it…!"
+msgstr "Ona doğru çekiliyorum…!"
+
+#: 凛ルート十四日目-12.ks:584
+msgctxt "page33.2"
+msgid "I’ll be swallowed like him if I go near that void…!"
+msgstr "O boşluğa yaklaşırsam onun gibi yutulurum…!"
+
+#. ses: rin1412_shi_0200  (Shirou)
+#: 凛ルート十四日目-12.ks:588
+msgctxt "page34.0"
+msgid "“Damn, are you trying to take me with you…!”"
+msgstr "“Lanet olsun, beni de yanında mı götürmeye çalışıyorsun…!”"
+
+#. ses: rin1412_gil_0150  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:590
+msgctxt "page34.1"
+msgid "“Hah, I have no intention of dying…!!"
+msgstr "“Hah, ölmeye niyetim yok…!!"
+
+#. ses: rin1412_gil_0160  (Gilgamesh)
+#: 凛ルート十四日目-12.ks:592
+msgctxt "page34.2"
+msgid "Stay right there until I pull myself out, you lowlife!”"
+msgstr "Ben kendimi çıkarana kadar orada kal, seni aşağılık!”"
+
+#. ses: rin1412_shi_0210  (Shirou)
+#: 凛ルート十四日目-12.ks:594
+msgctxt "page34.3"
+msgid "“You…”"
+msgstr "“Sen…”"
+
+#: 凛ルート十四日目-12.ks:596
+msgctxt "page34.4"
+msgid "He’s arrogant even in this situation…!"
+msgstr "Bu durumda bile kibirli…!"
+
+#. ses: rin1412_shi_0220  (Shirou)
+#: 凛ルート十四日目-12.ks:601
+msgctxt "page35.0"
+msgid "“Oh[line4]damn[line4]”"
+msgstr "“Ah[line4]lanet[line4]”"
+
+#: 凛ルート十四日目-12.ks:603
+msgctxt "page35.1"
+msgid "But what can I do?"
+msgstr "Ama ne yapabilirim?"
+
+#: 凛ルート十四日目-12.ks:604
+msgctxt "page35.2"
+msgid "I can’t get this chain off of me."
+msgstr "Bu zinciri üzerimden çıkaramıyorum."
+
+#: 凛ルート十四日目-12.ks:605
+msgctxt "page35.3"
+msgid "I’ll be swallowed into that void along with him."
+msgstr "Onunla birlikte o boşluğa yutulacağım."
+
+#: 凛ルート十四日目-12.ks:606
+msgctxt "page35.4"
+msgid "Even if I hold my ground, he’ll pull himself out."
+msgstr "Dik dursam bile kendini dışarı çekecek."
+
+#: 凛ルート十四日目-12.ks:610
+msgctxt "page36.0"
+msgid "It means I’m going to die either way[line4]"
+msgstr "Yani her hâlükârda öleceğim[line4]"
+

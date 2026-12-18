@@ -1,0 +1,320 @@
+# Fate/stay night Realta Nua - セイバールート一日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート一日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート一日目-05.ks:12
+msgctxt "page0.0"
+msgid "I feel sorry for Issei, but I should prioritize work."
+msgstr "Issei’ye üzülüyorum ama işi öncelemeliyim."
+
+#: セイバールート一日目-05.ks:14
+msgctxt "page0.1"
+msgid "I didn’t promise to be there, but I said I’d do my best to be there, so I should do so."
+msgstr "Orada olacağıma söz vermedim ama elimden geleni yapıp orada olmaya çalışacağımı söyledim, o yüzden öyle yapmalıyım."
+
+#. ses: sav0105_shi_0000  (Shirou)
+#: セイバールート一日目-05.ks:18
+msgctxt "page1.0"
+msgid "“No, sorry, Issei. I’ve got plans, so can we finish it some other time?”"
+msgstr "“Hayır, kusura bakma Issei. Planlarım var, bunu başka bir zaman bitirebilir miyiz?”"
+
+#. ses: sav0105_ise_0000  (ise)
+#: セイバールート一日目-05.ks:21
+msgctxt "page1.1"
+msgid "“Plans…? Oh, you must mean your work. Sorry to trouble you. This isn’t an urgent matter. Don’t worry about me and go to work.”"
+msgstr "“Plan mı…? Ha, işini kastediyorsun herhalde. Zahmet verdim, kusura bakma. Acil bir mesele değil. Beni dert etme, işine git.”"
+
+#. ses: sav0105_shi_0010  (Shirou)
+#: セイバールート一日目-05.ks:25
+msgctxt "page2.0"
+msgid "“Sorry. I’ll continue first thing tomorrow morning, so can we call it even?”"
+msgstr "“Kusura bakma. Yarın sabah ilk iş devam edeceğim, berabere kalabilir miyiz?”"
+
+#. ses: sav0105_ise_0010  (ise)
+#: セイバールート一日目-05.ks:28
+msgctxt "page2.1"
+msgid "“Hm? I told you, it’s not that important. The urgent stuff was finished this morning. You can finish the rest when you’re free, Emiya.”"
+msgstr "“Hm? Dedim ya, o kadar önemli değil. Acil olanlar sabah bitmişti. Kalanı müsait olduğunda bitirebilirsin, Emiya.”"
+
+#. ses: sav0105_shi_0020  (Shirou)
+#: セイバールート一日目-05.ks:30
+msgctxt "page2.2"
+msgid "“I see. Then can I finish it when I don’t have work?”"
+msgstr "“Anlıyorum. O zaman işim olmadığı bir zaman bitirebilir miyim?”"
+
+#. ses: sav0105_ise_0020  (ise)
+#: セイバールート一日目-05.ks:35
+msgctxt "page3.0"
+msgid "“Sure. I’ll rely on you again then, Emiya.”"
+msgstr "“Tabii. O zaman yine sana güveneceğim, Emiya.”"
+
+#: セイバールート一日目-05.ks:41
+msgctxt "page3.1"
+msgid "Issei says farewell and leaves the classroom."
+msgstr "Issei veda edip sınıftan çıkıyor."
+
+#. ses: sav0105_shi_0030  (Shirou)
+#: セイバールート一日目-05.ks:45
+msgctxt "page4.0"
+msgid "“[line3]Well.”"
+msgstr "“[line3]Eh.”"
+
+#: セイバールート一日目-05.ks:46
+msgctxt "page4.1"
+msgid "I should hurry off too."
+msgstr "Ben de acele etmeliyim."
+
+#: セイバールート一日目-05.ks:47
+msgctxt "page4.2"
+msgid "Even though there’s no set time to be there, I should head for the neighboring town if I’m going to go to work."
+msgstr "Orada olmam gereken belirli bir saat olmasa da işe gideceksem komşu kasabaya doğru yola çıkmalıyım."
+
+#. ses: sav0105_shi_0040  (Shirou)
+#: セイバールート一日目-05.ks:59
+msgctxt "page5.0"
+msgid "“…Geez, I thought I was only helping out, but they gave me 30,000 yen.”"
+msgstr "“…Hay aksi, sadece yardım ediyorum sanmıştım ama bana 30.000 yen verdiler.”"
+
+#: セイバールート一日目-05.ks:60
+msgctxt "page5.1"
+msgid "Call it receiving a windfall, I guess."
+msgstr "Başıma bir talih kuşu kondu diyelim."
+
+#: セイバールート一日目-05.ks:70
+msgctxt "page6.0"
+msgid "Copenhagen, the place where I worked today, is like a liquor store and a bar, and a lot of people are needed to restock inventory."
+msgstr "Bugün çalıştığım yer olan Copenhagen, bir içki dükkânı ve bar gibi bir yer ve stok yenilemek için çok fazla insan gerekiyor."
+
+#: セイバールート一日目-05.ks:71
+msgctxt "page6.1"
+msgid "It’s a big job that takes at least five people, and it doesn’t hurt to have more help."
+msgstr "En az beş kişinin gerektiği büyük bir iş ve daha fazla yardım da zarar vermez."
+
+#: セイバールート一日目-05.ks:74
+msgctxt "page7.0"
+msgid "But the boss just said to everyone in his usual tone,"
+msgstr "Ama patron herkese her zamanki tonuyla şunu söylemişti:"
+
+#. ses: sav0105_twy_0000  (twy)
+#: セイバールート一日目-05.ks:77
+msgctxt "page7.1"
+msgid "“If you can come and help, please do.”[r][wsay canskip=1]"
+msgstr "“Gelip yardım edebilirseniz lütfen edin.”[r][wsay canskip=1]"
+
+#: セイバールート一日目-05.ks:79
+msgctxt "page7.2"
+msgid "…Completely relaxed about it."
+msgstr "…Tamamen rahat bir şekilde."
+
+#: セイバールート一日目-05.ks:82
+msgctxt "page8.0"
+msgid "But as it turned out, I was the only one who came, along with the boss and his daughter, Neko-san."
+msgstr "Ama sonuçta yalnızca ben gelmiştim, patron ve kızı Neko-san’la birlikte."
+
+#. ses: sav0105_cat_0000  (cat)
+#: セイバールート一日目-05.ks:86
+msgctxt "page9.0"
+msgid "“You idiot! There’s no way people will come if you ask like that!”"
+msgstr "“Seni aptal! Öyle sorarsan kimse gelmez!”"
+
+#: セイバールート一日目-05.ks:88
+msgctxt "page9.1"
+msgid "Neko-san was scolding the boss, but I showed up to be a victim, defying their expectations."
+msgstr "Neko-san patronu azarlıyordu ama ben beklentilerinin aksine kurban olmak için ortaya çıkmıştım."
+
+#: セイバールート一日目-05.ks:89
+msgctxt "page9.2"
+msgid "They welcomed me with a cheer, and we decided to clean up the storage area as best we could."
+msgstr "Beni tezahüratla karşıladılar ve depo alanını elimizden geldiğince temizlemeye karar verdik."
+
+#: セイバールート一日目-05.ks:95
+msgctxt "page10.0"
+msgid "[line4]And so, before we realized, two hours had passed and we’d finished restocking the inventory."
+msgstr "[line4]Ve böylece, farkına varmadan iki saat geçti ve stok yenilemeyi bitirdik."
+
+#. ses: sav0105_ots_0000  (ots)
+#: セイバールート一日目-05.ks:99
+msgctxt "page11.0"
+msgid "“I’m surprised. Shirou, are you some kind of Brownie or something?”"
+msgstr "“Şaşırdım. Shirou, sen bir tür Brownie falan mısın?”"
+
+#: セイバールート一日目-05.ks:100
+msgctxt "page11.1"
+msgid "After work, the boss eats a brown cake while being impressed."
+msgstr "İşten sonra patron etkilenmiş hâlde bir kahverengi kek yiyor."
+
+#. ses: sav0105_shi_0050  (Shirou)
+#: セイバールート一日目-05.ks:104
+msgctxt "page12.0"
+msgid "“Not at all. I’m just used to heavy jobs and I’ve worked here long enough to know where things are. I haven’t been working here since I was small for nothing, you know!”"
+msgstr "“Hiç de değil. Sadece ağır işlere alışkınım ve yerlerin nerede olduğunu bilecek kadar uzun süredir burada çalışıyorum. Küçüklüğümden beri boşuna çalışmıyorum burada, biliyor musun!”"
+
+#. ses: sav0105_ots_0010  (ots)
+#: セイバールート一日目-05.ks:108
+msgctxt "page13.0"
+msgid "“Oh yeah. Has it been five years already?”"
+msgstr "“Ha, doğru. Beş yıl oldu mu şimdiden?”"
+
+#. ses: sav0105_shi_0060  (Shirou)
+#: セイバールート一日目-05.ks:110
+msgctxt "page13.1"
+msgid "“About that long. You were the only ones that would hire me right after my father died.”"
+msgstr "“Aşağı yukarı o kadar. Babam ölür ölmez beni işe alan tek yer siz oldunuz.”"
+
+#. ses: sav0105_ots_0020  (ots)
+#: セイバールート一日目-05.ks:112
+msgctxt "page13.2"
+msgid "“Whoa. No wonder I’m feeling old.”"
+msgstr "“Vay canına. Kendimi yaşlı hissetmem normal.”"
+
+#: セイバールート一日目-05.ks:115
+msgctxt "page14.0"
+msgid "He eats his rum cake."
+msgstr "Rom keki yiyor."
+
+#: セイバールート一日目-05.ks:116
+msgctxt "page14.1"
+msgid "Neko-san is drinking hot sake next to him."
+msgstr "Neko-san yanında sıcak sake içiyor."
+
+#: セイバールート一日目-05.ks:117
+msgctxt "page14.2"
+msgid "The family is well balanced, as the boss likes sweet things while his daughter likes spicy things."
+msgstr "Patron tatlıyı, kızı acıyı sevdiği için aile iyi dengelenmiş."
+
+#: セイバールート一日目-05.ks:120
+msgctxt "page15.0"
+msgid "So."
+msgstr "Neyse."
+
+#. ses: sav0105_ots_0030  (ots)
+#: セイバールート一日目-05.ks:123
+msgctxt "page15.1"
+msgid "“But you really helped us out. I can’t just give you a cake for all this work, so here’s a token of my appreciation.”"
+msgstr "“Ama gerçekten bize çok yardım ettin. Bu kadar iş için sadece kek veremem, işte minnettarlığımın bir göstergesi.”"
+
+#: セイバールート一日目-05.ks:125
+msgctxt "page15.2"
+msgid "He hands me three 10,000 yen bills."
+msgstr "Bana 10.000 yenlik üç banknot uzatıyor."
+
+#: セイバールート一日目-05.ks:126
+msgctxt "page15.3"
+msgid "A reward unmatched for the three hours of work I did, much more than I would get for even a week’s work."
+msgstr "Çalıştığım üç saat için eşi benzeri olmayan bir ödül, bir haftalık çalışmada alacağımdan bile çok."
+
+#. ses: sav0105_shi_0070  (Shirou)
+#: セイバールート一日目-05.ks:130
+msgctxt "page16.0"
+msgid "“Oh, thank you.”"
+msgstr "“Ah, teşekkür ederim.”"
+
+#: セイバールート一日目-05.ks:131
+msgctxt "page16.1"
+msgid "I hesitate, but decide to accept what I’m given."
+msgstr "Tereddüt ediyorum ama verileni kabul etmeye karar veriyorum."
+
+#: セイバールート一日目-05.ks:134
+msgctxt "page17.0"
+msgid "And as I’m leaving Copenhagen…"
+msgstr "Ve Copenhagen’den ayrılırken…"
+
+#. ses: sav0105_cat_0010  (cat)
+#: セイバールート一日目-05.ks:137
+msgctxt "page17.1"
+msgid "“…Mmm. Hold on, Emiya-n. Who’d you hear about today from?”"
+msgstr "“…Mmm. Dur, Emiya-n. Bugünü kimden duydun?”"
+
+#: セイバールート一日目-05.ks:139
+msgctxt "page17.2"
+msgid "Neko-san stops me while curled up in front of the heater."
+msgstr "Neko-san, ısıtıcının önünde kıvrılmış hâlde beni durduruyor."
+
+#. ses: sav0105_shi_0080  (Shirou)
+#: セイバールート一日目-05.ks:143
+msgctxt "page18.0"
+msgid "“Um, I think it was Furumi-san.”"
+msgstr "“Şey, sanırım Furumi-san’dı.”"
+
+#. ses: sav0105_cat_0020  (cat)
+#: セイバールート一日目-05.ks:145
+msgctxt "page18.1"
+msgid "“…Man, that idiot. Don’t push your work onto a student. Well, so you came here today even though you didn’t have to?”"
+msgstr "“…Ay, o salak. İşini bir öğrenciye yıkma. Peki, gelmek zorunda olmadığın hâlde bugün geldin yani?”"
+
+#. ses: sav0105_shi_0090  (Shirou)
+#: セイバールート一日目-05.ks:147
+msgctxt "page18.2"
+msgid "“Uh… well, it was like, ‘come and help if I wasn’t busy’.”"
+msgstr "“Şey… yani, ‘meşgul değilsen gelip yardım et’ gibiydi.”"
+
+#. ses: sav0105_cat_0030  (cat)
+#: セイバールート一日目-05.ks:151
+msgctxt "page19.0"
+msgid "“[line3]Furumi’s an idiot, but so are you."
+msgstr "“[line3]Furumi salak ama sen de öylesin."
+
+#. ses: sav0105_cat_0040  (cat)
+#: セイバールート一日目-05.ks:153
+msgctxt "page19.1"
+msgid "Oh well. You never turn down anyone asking for help, do you? You took care of the store when dad and I got sick too.”"
+msgstr "Neyse. Yardım isteyen kimseyi geri çevirmiyorsun, değil mi? Babam ve ben hastalandığımızda da dükkânla sen ilgilenmiştin.”"
+
+#. ses: sav0105_shi_0100  (Shirou)
+#: セイバールート一日目-05.ks:157
+msgctxt "page20.0"
+msgid "“Hm? I don’t think that’s true. I don’t take impossible jobs. I only accept things I can do.”"
+msgstr "“Hm? Bence öyle değil. İmkânsız işleri almam. Sadece yapabileceğim şeyleri kabul ederim.”"
+
+#. ses: sav0105_cat_0050  (cat)
+#: セイバールート一日目-05.ks:161
+msgctxt "page21.0"
+msgid "“…Hm. But you were sick too back then."
+msgstr "“…Hm. Ama o zaman sen de hastaydın."
+
+#. ses: sav0105_cat_0060  (cat)
+#: セイバールート一日目-05.ks:163
+msgctxt "page21.1"
+msgid "I don’t really care. But what I’m saying is, you’re a good person and a bit stupid, so I’m a bit worried. Tell Fujimura to come and see me from time to time.”"
+msgstr "Aslında umurumda değil. Ama demek istediğim, iyi birisin ve biraz da aptalsın, o yüzden biraz endişeleniyorum. Fujimura’ya ara sıra beni görmeye gelmesini söyle.”"
+
+#: セイバールート一日目-05.ks:166
+msgctxt "page22.0"
+msgid "Neko-san circles her finger while drinking some hot sake."
+msgstr "Neko-san sıcak sake içerken parmağını çeviriyor."
+
+#: セイバールート一日目-05.ks:167
+msgctxt "page22.1"
+msgid "She seems to think I’m a firefly or something."
+msgstr "Beni ateşböceği falan sanıyor gibi."
+
+#. ses: sav0105_shi_0110  (Shirou)
+#: セイバールート一日目-05.ks:171
+msgctxt "page23.0"
+msgid "“Okay. …So, just tell Fuji-nee that?”"
+msgstr "“Tamam. …Yani Fuji-nee’ye sadece bunu söyleyeyim?”"
+
+#. ses: sav0105_cat_0070  (cat)
+#: セイバールート一日目-05.ks:173
+msgctxt "page23.1"
+msgid "“Right. See ya, don’t push yourself too hard, boy.”"
+msgstr "“Doğru. Görüşürüz, kendini fazla zorlama, evlat.”"
+
+#. ses: sav0105_shi_0120  (Shirou)
+#: セイバールート一日目-05.ks:182
+msgctxt "page24.0"
+msgid "“…Wow, I’m already past the bridge.”"
+msgstr "“…Vay, köprüyü çoktan geçmişim.”"
+
+#: セイバールート一日目-05.ks:184
+msgctxt "page24.1"
+msgid "I made it from the neighboring town of Shinto back into Miyama City while I was daydreaming."
+msgstr "Hayal kurarken komşu kasaba Shinto’dan Miyama Şehri’ne dönmüşüm."
+

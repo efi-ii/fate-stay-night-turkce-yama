@@ -1,0 +1,119 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート八日目-00.ks:13
+msgctxt "page0.0"
+msgid "School ends, and I quickly head home."
+msgstr "Okul bitiyor ve hızla eve yöneliyorum."
+
+#: 桜ルート八日目-00.ks:14
+msgctxt "page0.1"
+msgid "Since all the after-school clubs have been cancelled, the front gate is crowded with students."
+msgstr "Okul sonrası kulüplerin hepsi iptal edildiği için ön kapı öğrencilerle dolu."
+
+#: 桜ルート八日目-00.ks:15
+msgctxt "page0.2"
+msgid "I look around, but I don’t see Tohsaka."
+msgstr "Etrafa bakıyorum ama Tohsaka’yı göremiyorum."
+
+#: 桜ルート八日目-00.ks:16
+msgctxt "page0.3"
+msgid "I bet she’s already heading to the Matou household."
+msgstr "Bahse girerim şimdiden Matou evine gidiyordur."
+
+#. ses: sak0800_sak_0000  (Sakura)
+#: 桜ルート八日目-00.ks:21
+msgctxt "page1.0"
+msgid "“Senpai? Are you looking for someone?”"
+msgstr "“Senpai? Birini mi arıyorsun?”"
+
+#. ses: sak0800_shi_0000  (Shirou)
+#: 桜ルート八日目-00.ks:23
+msgctxt "page1.1"
+msgid "“Hm? No, I was just looking at the school. It’s rare for everyone to go home like this, right?”"
+msgstr "“Hm? Hayır, sadece okula bakıyordum. Herkesin böyle eve gitmesi nadir, değil mi?”"
+
+#. ses: sak0800_sak_0010  (Sakura)
+#: 桜ルート八日目-00.ks:28
+msgctxt "page2.0"
+msgid "“You’re right. But we can go home together because of that. Should we stop by the shopping district?”"
+msgstr "“Haklısın. Ama bu sayede birlikte eve gidebiliriz. Alışveriş merkezine uğrayalım mı?”"
+
+#. ses: sak0800_shi_0010  (Shirou)
+#: 桜ルート八日目-00.ks:30
+msgctxt "page2.1"
+msgid "“Yeah, let’s buy stuff for dinner. Fuji-nee can’t come over for a while, so it’ll be for me, you, and Saber.”"
+msgstr "“Evet, akşam yemeği için bir şeyler alalım. Fuji-nee bir süre gelemez, o yüzden ben, sen ve Saber için olacak.”"
+
+#: 桜ルート八日目-00.ks:40
+msgctxt "page3.0"
+msgid "We stop by the park after shopping."
+msgstr "Alışverişten sonra parka uğruyoruz."
+
+#: 桜ルート八日目-00.ks:41
+msgctxt "page3.1"
+msgid "There’s no one here."
+msgstr "Burada kimse yok."
+
+#: 桜ルート八日目-00.ks:42
+msgctxt "page3.2"
+msgid "No children playing around. No silver-haired girl in a coat."
+msgstr "Etrafta oynayan çocuk yok. Paltolu gümüş saçlı kız yok."
+
+#. ses: sak0800_sak_0020  (Sakura)
+#: 桜ルート八日目-00.ks:47
+msgctxt "page4.0"
+msgid "“…There’s no one here. Is this place not used that often?”"
+msgstr "“…Kimse yok. Burası pek kullanılmıyor mu?”"
+
+#. ses: sak0800_shi_0020  (Shirou)
+#: 桜ルート八日目-00.ks:51
+msgctxt "page5.0"
+msgid "“I guess that’s how it is. There were people here until the sun set when I was a child, but I guess it’s like this now except for the holidays.”"
+msgstr "“Sanırım öyle. Ben çocukken güneş batana kadar insanlar olurdu ama şimdi tatiller dışında böyle sanırım.”"
+
+#. ses: sak0800_sak_0030  (Sakura)
+#: 桜ルート八日目-00.ks:54
+msgctxt "page5.1"
+msgid "“I see. It’s kind of lonely.”"
+msgstr "“Anlıyorum. Biraz yalnız hissettiriyor.”"
+
+#: 桜ルート八日目-00.ks:59
+msgctxt "page6.0"
+msgid "I agree and look up at the sky."
+msgstr "Katılıp gökyüzüne bakıyorum."
+
+#: 桜ルート八日目-00.ks:60
+msgctxt "page6.1"
+msgid "The evening sky."
+msgstr "Akşam gökyüzü."
+
+#: 桜ルート八日目-00.ks:61
+msgctxt "page6.2"
+msgid "The madder red sky without any birds looks lonely, just like the park."
+msgstr "Tek bir kuşun olmadığı kızıl gökyüzü, tıpkı park gibi yalnız görünüyor."
+
+#. ses: sak0800_shi_0030  (Shirou)
+#: 桜ルート八日目-00.ks:65
+msgctxt "page7.0"
+msgid "“Let’s go. You don’t get this time off very often, so we should relax.”"
+msgstr "“Gidelim. Bu kadar boş zaman sık sık olmuyor, o yüzden rahatlamalıyız.”"
+
+#: 桜ルート八日目-00.ks:66
+msgctxt "page7.1"
+msgid "We leave the park."
+msgstr "Parktan ayrılıyoruz."
+
+#: 桜ルート八日目-00.ks:67
+msgctxt "page7.2"
+msgid "With an energetic reply, Sakura follows after me."
+msgstr "Enerjik bir cevapla Sakura arkamdan geliyor."
+

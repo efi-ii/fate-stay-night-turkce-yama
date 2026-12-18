@@ -1,0 +1,520 @@
+# Fate/stay night Realta Nua - セイバールート五日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート五日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0512_shi_0000  (Shirou)
+#: セイバールート五日目-12.ks:13
+msgctxt "page0.0"
+msgid "“Then, about one of the others…”"
+msgstr "“O halde, diğerlerinden biri hakkında…”"
+
+#. ses: sav0512_sav_0000  (sav)
+#: セイバールート五日目-12.ks:15
+msgctxt "page0.1"
+msgid "“Hold on, Shirou. Someone has entered the gate of this place.”"
+msgstr "“Dur, Shirou. Biri buranın kapısından içeri girdi.”"
+
+#. ses: sav0512_shi_0010  (Shirou)
+#: セイバールート五日目-12.ks:19
+msgctxt "page1.0"
+msgid "“Eh, you can sense such a thing…?"
+msgstr "“Ne, böyle bir şeyi hissedebiliyor musun…?"
+
+#. ses: sav0512_shi_0020  (Shirou)
+#: セイバールート五日目-12.ks:21
+msgctxt "page1.1"
+msgid "What, it’s this time already!? Crap, Sakura’s probably back!”"
+msgstr "Ne, bu saat olmuş bile!? Eyvah, Sakura geri gelmiş olmalı!”"
+
+#: セイバールート五日目-12.ks:24
+msgctxt "page1.2"
+msgid "I quickly stand up."
+msgstr "Hızla ayağa kalktım."
+
+#: セイバールート五日目-12.ks:29
+msgctxt "page2.0"
+msgid "I hear the sound of the doorbell from the entrance,"
+msgstr "Girişten kapı zilinin sesini duydum,"
+
+#. ses: sav0512_sak_0000  (Sakura)
+#: セイバールート五日目-12.ks:33
+msgctxt "page2.1"
+msgid "“Excuse me.”"
+msgstr "“Müsaade eder misiniz.”"
+
+#: セイバールート五日目-12.ks:35
+msgctxt "page2.2"
+msgid "I can hear Sakura’s voice."
+msgstr "Sakura’nın sesini duyabiliyorum."
+
+#. ses: sav0512_shi_0030  (Shirou)
+#: セイバールート五日目-12.ks:39
+msgctxt "page3.0"
+msgid "“Saber, I’m sorry, but…”"
+msgstr "“Saber, üzgünüm ama…”"
+
+#. ses: sav0512_sav_0010  (sav)
+#: セイバールート五日目-12.ks:41
+msgctxt "page3.1"
+msgid "“I know. I will return to the room, so please do not be concerned about me.”"
+msgstr "“Biliyorum. Odaya döneceğim, benim için endişelenme.”"
+
+#: セイバールート五日目-12.ks:43
+msgctxt "page3.2"
+msgid "Saber leaves for her room."
+msgstr "Saber odasına gitti."
+
+#: セイバールート五日目-12.ks:46
+msgctxt "page4.0"
+msgid "And in her place…"
+msgstr "Ve onun yerine…"
+
+#. ses: sav0512_rin_0000  (Rin)
+#: セイバールート五日目-12.ks:51
+msgctxt "page4.1"
+msgid "“I’m home. Well done, you came home early like I asked you to.”"
+msgstr "“Ben geldim. Aferin, istediğim gibi eve erken geldin.”"
+
+#: セイバールート五日目-12.ks:52
+msgctxt "page4.2"
+msgid "Tohsaka is holding a grocery bag and…"
+msgstr "Tohsaka elinde bir market poşetiyle…"
+
+#. ses: sav0512_sak_0010  (Sakura)
+#: セイバールート五日目-12.ks:55
+msgctxt "page4.3"
+msgid "“Excuse me, Senpai. It’s rare for you to be home this early.”"
+msgstr "“Müsaade eder misiniz Senpai. Bu kadar erken evde olmanız nadir.”"
+
+#: セイバールート五日目-12.ks:56
+msgctxt "page4.4"
+msgid "Sakura comes in, smiling happily."
+msgstr "Sakura mutlu bir gülümsemeyle içeri girdi."
+
+#. ses: sav0512_rin_0010  (Rin)
+#: セイバールート五日目-12.ks:67
+msgctxt "page5.0"
+msgid "“All right, preparations are perfect. Then let’s begin.”"
+msgstr "“Pekâlâ, hazırlıklar mükemmel. O zaman başlayalım.”"
+
+#: セイバールート五日目-12.ks:68
+msgctxt "page5.1"
+msgid "Tohsaka shouts and goes into the kitchen."
+msgstr "Tohsaka bağırıp mutfağa girdi."
+
+#: セイバールート五日目-12.ks:74
+msgctxt "page5.2"
+msgid "Sakura looks at her worriedly."
+msgstr "Sakura endişeyle ona baktı."
+
+#. ses: sav0512_sak_0020  (Sakura)
+#: セイバールート五日目-12.ks:77
+msgctxt "page5.3"
+msgid "“Senpai…? Um, about dinner preparation…”"
+msgstr "“Senpai…? Şey, akşam yemeği hazırlığı hakkında…”"
+
+#. ses: sav0512_shi_0040  (Shirou)
+#: セイバールート五日目-12.ks:81
+msgctxt "page6.0"
+msgid "“Oh, it’s Tohsaka’s turn today, so you don’t have to worry about it. You made breakfast today, so leave the dinner to us. We’ll make dinner as long as Tohsaka is here.”"
+msgstr "“Ah, bugün Tohsaka’nın sırası, o yüzden endişelenme. Bugün kahvaltıyı sen yaptın, akşam yemeğini bize bırak. Tohsaka burada olduğu sürece akşam yemeğini biz yapacağız.”"
+
+#. ses: sav0512_sak_0030  (Sakura)
+#: セイバールート五日目-12.ks:84
+msgctxt "page6.1"
+msgid "“Oh… y-yes. If you say so, I will do that.”"
+msgstr "“Ah… e-evet. Öyle diyorsanız öyle yaparım.”"
+
+#: セイバールート五日目-12.ks:86
+msgctxt "page6.2"
+msgid "Sakura sits on a cushion obediently."
+msgstr "Sakura uslu uslu bir minderin üzerine oturdu."
+
+#: セイバールート五日目-12.ks:88
+msgctxt "page6.3"
+msgid "There is a flashy, fiery sound coming from the kitchen, but there’s nothing dangerous-looking about Tohsaka’s appearance from behind."
+msgstr "Mutfaktan gösterişli, ateşli bir ses geliyor ama Tohsaka’nın arkadan görünüşünde tehlikeli bir şey yok."
+
+#. ses: sav0512_shi_0050  (Shirou)
+#: セイバールート五日目-12.ks:92
+msgctxt "page7.0"
+msgid "“…I guess it’s okay to trust her…”"
+msgstr "“…Sanırım ona güvenmek sorun değil…”"
+
+#: セイバールート五日目-12.ks:94
+msgctxt "page7.1"
+msgid "So there’s no point in staying here."
+msgstr "O halde burada durmanın bir anlamı yok."
+
+#: セイバールート五日目-12.ks:96
+msgctxt "page7.2"
+msgid "There’s Saber to think about, so I should go back to my room until dinner is prepared."
+msgstr "Saber’ı da düşünmem gerek, akşam yemeği hazırlanana kadar odama dönmeliyim."
+
+#. ses: sav0512_shi_0060  (Shirou)
+#: セイバールート五日目-12.ks:100
+msgctxt "page8.0"
+msgid "“I’m going to go rest in my room. If Fuji-nee comes, tell her to prepare the bath herself once in a while.”"
+msgstr "“Odamda dinlenmeye gidiyorum. Fuji-nee gelirse ona arada bir banyoyu kendisinin hazırlamasını söyle.”"
+
+#. ses: sav0512_sak_0040  (Sakura)
+#: セイバールート五日目-12.ks:103
+msgctxt "page8.1"
+msgid "“Ah, yes. Please take your time, Senpai. I will come and get you when dinner’s ready.”"
+msgstr "“Ah, evet. Acele etmeyin Senpai. Akşam yemeği hazır olunca sizi almaya gelirim.”"
+
+#. ses: sav0512_shi_0070  (Shirou)
+#: セイバールート五日目-12.ks:107
+msgctxt "page9.0"
+msgid "“Yeah. …Oh, don’t forget to knock when you come to my room.”"
+msgstr "“Evet. …Ha, odama gelirken kapıyı çalmayı unutma.”"
+
+#: セイバールート五日目-12.ks:109
+msgctxt "page9.1"
+msgid "It’s a little before six o’clock. From the way things are going, it looks like dinner will be at around seven o’clock."
+msgstr "Saat altıya biraz var. Gidişata bakılırsa akşam yemeği yedi civarı olacak gibi."
+
+#: セイバールート五日目-12.ks:118
+msgctxt "page10.0"
+msgid "When I get back to the room, Saber is asleep in the room next to mine."
+msgstr "Odaya döndüğümde Saber benim odamın yanındaki odada uyuyordu."
+
+#. ses: sav0512_shi_0080  (Shirou)
+#: セイバールート五日目-12.ks:122
+msgctxt "page11.0"
+msgid "“Man, I thought I could talk to her.”"
+msgstr "“Off, onunla konuşabileceğimi sanmıştım.”"
+
+#: セイバールート五日目-12.ks:123
+msgctxt "page11.1"
+msgid "I click my tongue and sit on a cushion."
+msgstr "Dilimi şaklatıp bir minderin üzerine oturdum."
+
+#. ses: sav0512_shi_0090  (Shirou)
+#: セイバールート五日目-12.ks:125
+msgctxt "page11.2"
+msgid "“…Hey, what am I saying? I don’t even know what I’d talk to her about other than this Holy Grail War stuff.”"
+msgstr "“…Hey, ne diyorum ben? Bu Kutsal Kase Savaşı işleri dışında onunla ne konuşacağımı bile bilmiyorum.”"
+
+#: セイバールート五日目-12.ks:126
+msgctxt "page11.3"
+msgid "Anyways, didn’t I have trouble talking to Saber?"
+msgstr "Neyse, Saber’la konuşmakta zorlanmıyor muydum?"
+
+#. ses: sav0512_shi_0100  (Shirou)
+#: セイバールート五日目-12.ks:130
+msgctxt "page12.0"
+msgid "“Oh well. If she’s asleep, it’s fine.”"
+msgstr "“Neyse. Uyuyorsa sorun değil.”"
+
+#: セイバールート五日目-12.ks:131
+msgctxt "page12.1"
+msgid "I say that and just stare at the clock."
+msgstr "Bunu söyleyip sadece saate baktım."
+
+#: セイバールート五日目-12.ks:132
+msgctxt "page12.2"
+msgid "Yesterday’s dinner was just me, Saber, and Tohsaka."
+msgstr "Dünkü akşam yemeğinde sadece ben, Saber ve Tohsaka vardık."
+
+#: セイバールート五日目-12.ks:133
+msgctxt "page12.3"
+msgid "But today, it’ll be five people, including Sakura and Fuji-nee."
+msgstr "Ama bugün Sakura ve Fuji-nee dahil beş kişi olacağız."
+
+#. ses: sav0512_shi_0110  (Shirou)
+#: セイバールート五日目-12.ks:137
+msgctxt "page13.0"
+msgid "“…Oh, no… Saber can’t come.”"
+msgstr "“…Ah, olamaz… Saber gelemez.”"
+
+#: セイバールート五日目-12.ks:138
+msgctxt "page13.1"
+msgid "As long as Sakura and Fuji-nee are there, I can’t let Saber out of this room."
+msgstr "Sakura ve Fuji-nee orada olduğu sürece Saber’ı bu odadan çıkaramam."
+
+#. ses: sav0512_shi_0120  (Shirou)
+#: セイバールート五日目-12.ks:140
+msgctxt "page13.2"
+msgid "“[line3]I wonder if Saber ate breakfast.”"
+msgstr "“[line3]Saber kahvaltı yaptı mı acaba.”"
+
+#: セイバールート五日目-12.ks:141
+msgctxt "page13.3"
+msgid "Saber was nodding while eating dinner last night."
+msgstr "Saber dün gece akşam yemeğini yerken başını sallıyordu."
+
+#: セイバールート五日目-12.ks:142
+msgctxt "page13.4"
+msgid "Judging from that, I guess it’s not like she doesn’t need food."
+msgstr "Buna bakılırsa yemeğe ihtiyacı yok değil sanırım."
+
+#. ses: sav0512_shi_0130  (Shirou)
+#: セイバールート五日目-12.ks:146
+msgctxt "page14.0"
+msgid "“…I didn’t prepare lunch for her. Of course she’ll be hungry.”"
+msgstr "“…Ona öğle yemeği hazırlamadım. Elbette acıkacaktır.”"
+
+#: セイバールート五日目-12.ks:147
+msgctxt "page14.1"
+msgid "Once Sakura and Fuji-nee go home, I have to warm up dinner and serve it to her."
+msgstr "Sakura ve Fuji-nee eve gidince akşam yemeğini ısıtıp ona götürmem gerekecek."
+
+#: セイバールート五日目-12.ks:148
+msgctxt "page14.2"
+msgid "She’ll need to eat alone, but that can’t be helped[line3]"
+msgstr "Tek başına yemek zorunda kalacak ama elden bir şey gelmez[line3]"
+
+#: セイバールート五日目-12.ks:151
+msgctxt "page15.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート五日目-12.ks:152
+msgctxt "page15.1"
+msgid "Hrm."
+msgstr "Hrm."
+
+#: セイバールート五日目-12.ks:153
+msgctxt "page15.2"
+msgid "Imagining Saber eating by herself is really annoying me."
+msgstr "Saber’ın tek başına yemek yediğini hayal etmek beni gerçekten sinirlendiriyor."
+
+#. ses: sav0512_rin_0020  (Rin)
+#: セイバールート五日目-12.ks:165
+msgctxt "page16.0"
+msgid "“Shirou, are you awake?”"
+msgstr "“Shirou, uyanık mısın?”"
+
+#: セイバールート五日目-12.ks:166
+msgctxt "page16.1"
+msgid "Tohsaka knocks on the door and looks inside."
+msgstr "Tohsaka kapıyı çalıp içeri baktı."
+
+#. ses: sav0512_shi_0140  (Shirou)
+#: セイバールート五日目-12.ks:170
+msgctxt "page17.0"
+msgid "“Tohsaka? What’s up?”"
+msgstr "“Tohsaka? Ne oldu?”"
+
+#. ses: sav0512_rin_0030  (Rin)
+#: セイバールート五日目-12.ks:173
+msgctxt "page17.1"
+msgid "“Dinnertime. It’s ready, so come along.”"
+msgstr "“Yemek vakti. Hazır, gel.”"
+
+#: セイバールート五日目-12.ks:175
+msgctxt "page17.2"
+msgid "[line3]That time already, huh?"
+msgstr "[line3]O saat olmuş bile, ha?"
+
+#: セイバールート五日目-12.ks:176
+msgctxt "page17.3"
+msgid "I get up and leave, glancing at the room where Saber is sleeping."
+msgstr "Kalkıp Saber’ın uyuduğu odaya göz atarak çıktım."
+
+#. ses: sav0512_tig_0000  (Taiga)
+#: セイバールート五日目-12.ks:186
+msgctxt "page18.0"
+msgid "“Oh, there you are. Hey, look at this stuff! Finally, with Tohsaka-san here, we have someone who can cook Chinese food!”"
+msgstr "“Ah, buradasın. Hey, şuna bak! Sonunda Tohsaka-san sayesinde Çin yemeği yapabilen biri var!”"
+
+#: セイバールート五日目-12.ks:188
+msgctxt "page18.1"
+msgid "Fuji-nee is looking excitedly at all the food prepared on the table."
+msgstr "Fuji-nee heyecanla masaya hazırlanan tüm yemeklere bakıyordu."
+
+#: セイバールート五日目-12.ks:189
+msgctxt "page18.2"
+msgid "Now that she mentions it, the food certainly is Chinese."
+msgstr "Söyleyince hatırladım, yemekler gerçekten Çin yemeği."
+
+#: セイバールート五日目-12.ks:193
+msgctxt "page19.0"
+msgid "On the four big plates are crab with eggs, shredded beef with pepper, some stir-fry of an elegant looking meat I’ve never seen before with vegetables, and a plate full of steamed meat dumplings."
+msgstr "Dört büyük tabakta yumurtalı yengeç, biberli ince dilimlenmiş sığır eti, daha önce hiç görmediğim zarif görünümlü bir etin sebzeli sote hali ve buharda pişmiş etli mantılarla dolu bir tabak vardı."
+
+#: セイバールート五日目-12.ks:196
+msgctxt "page20.0"
+msgid "There are salads on the side plates, and various follow-ups are ready."
+msgstr "Yan tabaklarda salatalar var ve çeşitli ek yemekler hazır."
+
+#: セイバールート五日目-12.ks:197
+msgctxt "page20.1"
+msgid "Put simply, it’s the kind of gorgeous dinner Fuji-nee loves."
+msgstr "Kısacası, Fuji-nee’nin bayıldığı türden muhteşem bir akşam yemeği."
+
+#. ses: sav0512_shi_0150  (Shirou)
+#: セイバールート五日目-12.ks:201
+msgctxt "page21.0"
+msgid "“…I’m surprised. I was expecting you to make Western-style dishes.”"
+msgstr "“…Şaşırdım. Batı usulü yemekler yapmanı bekliyordum.”"
+
+#. ses: sav0512_sak_0050  (Sakura)
+#: セイバールート五日目-12.ks:204
+msgctxt "page21.1"
+msgid "“Oh, she was actually thinking of a Western-style dish, but when I told that her no one at our house cooks Chinese, she said she would.”"
+msgstr "“Ah, aslında Batı usulü bir yemek düşünüyordu ama evimizde kimsenin Çin yemeği yapmadığını söyleyince o yapacağını söyledi.”"
+
+#. ses: sav0512_shi_0160  (Shirou)
+#: セイバールート五日目-12.ks:208
+msgctxt "page22.0"
+msgid "“[line3]Why does she have to live her life poking at holes? …? Hey Sakura, you came home with Tohsaka, so did you actually go shopping with her?”"
+msgstr "“[line3]Neden hayatını açık aramakla geçirmek zorunda? …? Hey Sakura, Tohsaka’yla eve geldin, onunla gerçekten alışverişe mi gittin?”"
+
+#. ses: sav0512_sak_0060  (Sakura)
+#: セイバールート五日目-12.ks:211
+msgctxt "page22.1"
+msgid "“Yes. Tohsaka-senpai was waiting for me when the archery club finished, so we went grocery shopping on our way back.”"
+msgstr "“Evet. Okçuluk kulübü bitince Tohsaka-senpai beni bekliyordu, dönüş yolunda market alışverişine gittik.”"
+
+#. ses: sav0512_shi_0170  (Shirou)
+#: セイバールート五日目-12.ks:215
+msgctxt "page23.0"
+msgid "“…I see. Wow, you two are closer than I thought.”"
+msgstr "“…Anlıyorum. Vay, düşündüğümden daha yakınsınız.”"
+
+#. ses: sav0512_sak_0070  (Sakura)
+#: セイバールート五日目-12.ks:218
+msgctxt "page23.1"
+msgid "“Yes, we’ve talked often at school. I don’t know why she likes me, but she has been nice to me ever since I entered the school.”"
+msgstr "“Evet, okulda sık konuştuk. Neden benden hoşlandığını bilmiyorum ama okula girdiğimden beri bana hep iyi davrandı.”"
+
+#: セイバールート五日目-12.ks:219
+msgctxt "page23.2"
+msgid "Wow."
+msgstr "Vay."
+
+#: セイバールート五日目-12.ks:220
+msgctxt "page23.3"
+msgid "She really is a nice Senpai at school."
+msgstr "Okulda gerçekten iyi bir Senpai."
+
+#. ses: sav0512_tig_0010  (Taiga)
+#: セイバールート五日目-12.ks:225
+msgctxt "page24.0"
+msgid "“Let’s quit talking and eat. I’m hungry already.”"
+msgstr "“Konuşmayı bırakıp yiyelim. Zaten acıktım.”"
+
+#: セイバールート五日目-12.ks:226
+msgctxt "page24.1"
+msgid "Fuji-nee sits down happily."
+msgstr "Fuji-nee mutlu mutlu oturdu."
+
+#. ses: sav0512_rin_0040  (Rin)
+#: セイバールート五日目-12.ks:232
+msgctxt "page24.2"
+msgid "“Like she says. Why don’t you two sit down too? Chinese food gets really bad when it gets cold.”"
+msgstr "“Dediği gibi. İkiniz de oturun. Çin yemeği soğuyunca gerçekten kötü olur.”"
+
+#: セイバールート五日目-12.ks:234
+msgctxt "page24.3"
+msgid "Saying this coldly, Tohsaka sits down as well."
+msgstr "Bunu soğuk bir sesle söyleyen Tohsaka da oturdu."
+
+#: セイバールート五日目-12.ks:237
+msgctxt "page25.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート五日目-12.ks:238
+msgctxt "page25.1"
+msgid "I sit down silently."
+msgstr "Sessizce oturdum."
+
+#: セイバールート五日目-12.ks:239
+msgctxt "page25.2"
+msgid "Everyone bows and eats the food."
+msgstr "Herkes eğilip yemeği yedi."
+
+#. ses: sav0512_shi_0180  (Shirou)
+#: セイバールート五日目-12.ks:244
+msgctxt "page26.0"
+msgid "“[line3]!”"
+msgstr "“[line3]!”"
+
+#: セイバールート五日目-12.ks:245
+msgctxt "page26.1"
+msgid "Annoyingly, it’s good."
+msgstr "Sinir bozucu şekilde güzel."
+
+#: セイバールート五日目-12.ks:246
+msgctxt "page26.2"
+msgid "I’ve never cooked Chinese because I thought “it all tastes the same”, but this is so good it makes me realize it was just prejudice."
+msgstr "“Hepsi aynı tat” diye düşündüğüm için hiç Çin yemeği yapmamıştım ama bu o kadar güzel ki bunun sadece bir önyargı olduğunu fark ettiriyor."
+
+#. ses: sav0512_tig_0020  (Taiga)
+#: セイバールート五日目-12.ks:255
+msgctxt "page27.0"
+msgid "“Wow, this is great! It’s been a while since I’ve had food that makes rice taste this good. Yeah, I’ll give you top score on this one!”"
+msgstr "“Vay, harika! Pirinci bu kadar lezzetli yaptıran bir yemek yemeyeli uzun zaman oldu. Evet, buna en yüksek notu veriyorum!”"
+
+#. ses: sav0512_rin_0050  (Rin)
+#: セイバールート五日目-12.ks:261
+msgctxt "page27.1"
+msgid "“Thank you. I am pleased to receive an honest response like that.”"
+msgstr "“Teşekkürler. Böyle dürüst bir tepki almaktan memnun oldum.”"
+
+#. ses: sav0512_sak_0080  (Sakura)
+#: セイバールート五日目-12.ks:266
+msgctxt "page28.0"
+msgid "“Yes. I have a better opinion of Chinese food now. I’m not good with hot food, but this is really good!”"
+msgstr "“Evet. Çin yemeği hakkındaki fikrim düzeldi. Acı yemekle aram iyi değil ama bu gerçekten çok güzel!”"
+
+#: セイバールート五日目-12.ks:267
+msgctxt "page28.1"
+msgid "Sakura is happily enjoying the food too."
+msgstr "Sakura da yemeğin tadını mutlu mutlu çıkarıyordu."
+
+#: セイバールート五日目-12.ks:270
+msgctxt "page29.0"
+msgid "After watching this with a smile,"
+msgstr "Bunu gülümseyerek izledikten sonra,"
+
+#. ses: sav0512_rin_0060  (Rin)
+#: セイバールート五日目-12.ks:277
+msgctxt "page29.1"
+msgid "“[line3]Fufu.”"
+msgstr "“[line3]Fufu.”"
+
+#: セイバールート五日目-12.ks:278
+msgctxt "page29.2"
+msgid "Tohsaka Rin looks at me with an expression of triumph."
+msgstr "Tohsaka Rin bana zafer dolu bir ifadeyle baktı."
+
+#. ses: sav0512_shi_0190  (Shirou)
+#: セイバールート五日目-12.ks:282
+msgctxt "page30.0"
+msgid "“What? You look like you want to say something.”"
+msgstr "“Ne? Bir şey söylemek istiyor gibisin.”"
+
+#. ses: sav0512_rin_0070  (Rin)
+#: セイバールート五日目-12.ks:285
+msgctxt "page30.1"
+msgid "“Noooothing. I’m just glad everyone’s enjoying the food. Well, one isn’t being honest, but that’s fun in its own way, so I’ll call it good. I understand what it feels like to lose at something you’re good at.”"
+msgstr "“Hiiiiçbir şey. Sadece herkesin yemeğin tadını çıkarmasına sevindim. Neyse, biri dürüst değil ama bu da kendince eğlenceli, o yüzden iyi diyeceğim. İyi olduğun bir şeyde yenilmenin nasıl bir his olduğunu anlıyorum.”"
+
+#. ses: sav0512_shi_0200  (Shirou)
+#: セイバールート五日目-12.ks:289
+msgctxt "page31.0"
+msgid "“Guh[line3]I see, then you made me cook last night to gauge my potential!”"
+msgstr "“Guh[line3]anlıyorum, demek dün gece yemeği potansiyelimi ölçmek için bana yaptırdın!”"
+
+#. ses: sav0512_rin_0080  (Rin)
+#: セイバールート五日目-12.ks:292
+msgctxt "page31.1"
+msgid "“Fufufufufu. Yes. Today’s lesson is, always hide your potential.”"
+msgstr "“Fufufufufu. Evet. Bugünkü ders: potansiyelini her zaman gizle.”"
+
+#: セイバールート五日目-12.ks:294
+msgctxt "page31.2"
+msgid "She says this happily and starts eating her own food."
+msgstr "Bunu mutlu bir sesle söyleyip kendi yemeğini yemeye başladı."
+

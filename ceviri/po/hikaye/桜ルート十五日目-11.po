@@ -1,0 +1,1385 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十五日目-11.ks:17
+msgctxt "page0.0"
+msgid "[line3]Purification by the holy word."
+msgstr "[line3]Kutsal sözle arındırma."
+
+#: 桜ルート十五日目-11.ks:18
+msgctxt "page0.1"
+msgid "The priest’s exorcism disperses Matou Zouken’s spiritual body."
+msgstr "Rahibin şeytan çıkarma ayini, Matou Zouken'in ruhani bedenini dağıtıyor."
+
+#: 桜ルート十五日目-11.ks:19
+msgctxt "page0.2"
+msgid "Only two figures remain."
+msgstr "Geriye yalnızca iki figür kalıyor."
+
+#: 桜ルート十五日目-11.ks:21
+msgctxt "page0.3"
+msgid "One is Kotomine Kirei, leaning against a wall with wounds all over his body, his cloak red with blood."
+msgstr "Biri, vücudunun her yanı yaralar içinde, pelerini kana bulanmış halde bir duvara yaslanan Kotomine Kirei."
+
+#: 桜ルート十五日目-11.ks:23
+msgctxt "page0.4"
+msgid "The other is the masked assassin, bound to a tree by the Black Keys."
+msgstr "Diğeri ise Kara Anahtarlarla bir ağaca mıhlanmış maskeli suikastçı."
+
+#. ses: sak1511_has_0000  (Hassan)
+#: 桜ルート十五日目-11.ks:28
+msgctxt "page1.0"
+msgid "“[line3]You completely eradicated the magus, Executor. Did you know he was just a collection of worms?”"
+msgstr "“[line3]Büyücüyü tamamen yok ettin, İnfazcı. Onun sadece bir kurt yığını olduğunu biliyor muydun?”"
+
+#: 桜ルート十五日目-11.ks:29
+msgctxt "page1.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: 桜ルート十五日目-11.ks:30
+msgctxt "page1.2"
+msgid "He turns to the voice."
+msgstr "Sese doğru dönüyor."
+
+#: 桜ルート十五日目-11.ks:31
+msgctxt "page1.3"
+msgid "Assassin is no longer there."
+msgstr "Assassin artık orada değil."
+
+#: 桜ルート十五日目-11.ks:32
+msgctxt "page1.4"
+msgid "The only things on the tree are the Black Keys and a small trace of blood."
+msgstr "Ağaçta kalan tek şey Kara Anahtarlar ve küçük bir kan izi."
+
+#. ses: sak1511_kot_0001  (Kotomine)
+#: 桜ルート十五日目-11.ks:37
+msgctxt "page2.0"
+msgid "“…I’ve known him for a long time. I knew he was a spirit that used worms to tamper with this world. It would do no good to rip his body to pieces. If one were to kill him, one would have to completely eliminate his body, or…”"
+msgstr "“…Onu uzun zamandır tanıyorum. Bu dünyaya müdahale etmek için kurtları kullanan bir ruh olduğunu biliyordum. Bedenini paramparça etmenin hiçbir faydası olmazdı. Onu öldürmek için ya bedenini tamamen ortadan kaldırmak gerekirdi ya da…”"
+
+#. ses: sak1511_has_0020  (Hassan)
+#: 桜ルート十五日目-11.ks:42
+msgctxt "page3.0"
+msgid "“Attack the spirit itself, as you did, eh?"
+msgstr "“Senin yaptığın gibi doğrudan ruhun kendisine saldırmak, ha?"
+
+#. ses: sak1511_has_0030  (Hassan)
+#: 桜ルート十五日目-11.ks:44
+msgctxt "page3.1"
+msgid "I see. The magus had a strong binding to the world, but he’s vulnerable to the holy words of the Bible."
+msgstr "Anlıyorum. Büyücünün bu dünyaya bağı güçlüydü, ama İncil'in kutsal sözlerine karşı savunmasız."
+
+#. ses: sak1511_has_0040  (Hassan)
+#: 桜ルート十五日目-11.ks:46
+msgctxt "page3.2"
+msgid "Exorcist, eh? One might say you were Matou Zouken’s natural enemy.”"
+msgstr "Şeytan çıkarıcı, ha? Matou Zouken'in doğal düşmanıydın denebilir.”"
+
+#: 桜ルート十五日目-11.ks:50
+msgctxt "page4.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-11.ks:52
+msgctxt "page4.1"
+msgid "The priest doesn’t answer, but checks on his wounded body."
+msgstr "Rahip cevap vermiyor, bunun yerine yaralı bedenini kontrol ediyor."
+
+#: 桜ルート十五日目-11.ks:53
+msgctxt "page4.2"
+msgid "The bleeding has stopped."
+msgstr "Kanama durmuş."
+
+#: 桜ルート十五日目-11.ks:54
+msgctxt "page4.3"
+msgid "He’s out of weapons, but he suffered no fatal wounds, and his strength should return once he rests for a few minutes."
+msgstr "Silahları tükenmiş ama ölümcül bir yara almamış; birkaç dakika dinlenince gücü yerine gelecektir."
+
+#. ses: sak1511_kot_0000  (Kotomine)
+#: 桜ルート十五日目-11.ks:59
+msgctxt "page5.0"
+msgid "“So, what are you going to do, Assassin? Your Master is gone. My holy words should have an effect on you now that your source of magical energy is gone.”"
+msgstr "“Peki şimdi ne yapacaksın, Assassin? Efendin gitti. Büyü Enerjisi kaynağın ortadan kalktığına göre, kutsal sözlerim artık senin üzerinde de etkili olacaktır.”"
+
+#. ses: sak1511_has_0050  (Hassan)
+#: 桜ルート十五日目-11.ks:61
+msgctxt "page5.1"
+msgid "“…I would assume so. My body will soon disappear. Without a Master, I am no different from the wandering spirits in this forest. My body will degrade to that of a lowly spirit within a day, and I shall disappear from this world.”"
+msgstr "“…Öyle olduğunu varsayıyorum. Bedenim yakında yok olacak. Bir Efendi olmadan bu ormanda başıboş dolaşan ruhlardan hiçbir farkım yok. Bir gün içinde bedenim sıradan, aşağılık bir ruh seviyesine düşecek ve bu dünyadan silinip gideceğim.”"
+
+#. ses: sak1511_kot_0010  (Kotomine)
+#: 桜ルート十五日目-11.ks:66
+msgctxt "page6.0"
+msgid "“Correct. I can harm Servants without Masters."
+msgstr "“Doğru. Efendisiz Hizmetkarlara zarar verebilirim."
+
+#. ses: sak1511_kot_0020  (Kotomine)
+#: 桜ルート十五日目-11.ks:68
+msgctxt "page6.1"
+msgid "So, what will you do? Will you avenge your master?”"
+msgstr "Peki ne yapacaksın? Efendinin intikamını mı alacaksın?”"
+
+#. ses: sak1511_has_0060  (Hassan)
+#: 桜ルート十五日目-11.ks:70
+msgctxt "page6.2"
+msgid "“I am not so foolish as that. He suffered defeat because of his own arrogance. It is not my fault."
+msgstr "“O kadar aptal değilim. Kendi kibrinden dolayı yenilgiye uğradı. Bu benim suçum değil."
+
+#. ses: sak1511_has_0070  (Hassan)
+#: 桜ルート十五日目-11.ks:72
+msgctxt "page6.3"
+msgid "But still, something does not make sense, and that I must ask of you.”"
+msgstr "Ama yine de aklıma yatmayan bir şey var ve bunu sana sormak zorundayım.”"
+
+#. ses: sak1511_kot_0030  (Kotomine)
+#: 桜ルート十五日目-11.ks:77
+msgctxt "page7.0"
+msgid "“You must mean how your Zabaniya failed."
+msgstr "“Zabaniya'nın neden başarısız olduğunu kastediyor olmalısın."
+
+#. ses: sak1511_kot_0040  (Kotomine)
+#: 桜ルート十五日目-11.ks:79
+msgctxt "page7.1"
+msgid "I believe you obtained your arm from Shaytaan, but it will have no effect on me as long as it bears the name of the fallen angel."
+msgstr "Kolunu Şeytan'dan aldığını sanıyorum, ama düşmüş meleğin adını taşıdığı sürece benim üzerimde hiçbir etkisi olmayacaktır."
+
+#. ses: sak1511_kot_0050  (Kotomine)
+#: 桜ルート十五日目-11.ks:81
+msgctxt "page7.2"
+msgid "That arm punishes humans, so it cannot curse one of its own kind. As my heart is not human, it is strong against such a curse.”"
+msgstr "O kol insanları cezalandırır, dolayısıyla kendi türünden birini lanetleyemez. Benim kalbim insana ait olmadığı için böyle bir lanete karşı dayanıklıdır.”"
+
+#. ses: sak1511_has_0080  (Hassan)
+#: 桜ルート十五日目-11.ks:86
+msgctxt "page8.0"
+msgid "“[line4]I thought so. Your heart was the same as that girl’s."
+msgstr "“[line4]Tahmin etmiştim. Senin kalbin de o kızınkiyle aynıydı."
+
+#. ses: sak1511_has_0090  (Hassan)
+#: 桜ルート十五日目-11.ks:88
+msgctxt "page8.1"
+msgid "You must already be tainted.”"
+msgstr "Çoktan lekelenmiş olmalısın.”"
+
+#: 桜ルート十五日目-11.ks:90
+msgctxt "page8.2"
+msgid "The priest doesn’t answer."
+msgstr "Rahip cevap vermiyor."
+
+#: 桜ルート十五日目-11.ks:91
+msgctxt "page8.3"
+msgid "He merely smiles ironically."
+msgstr "Yalnızca alaycı bir şekilde gülümsüyor."
+
+#. ses: sak1511_has_0100  (Hassan)
+#: 桜ルート十五日目-11.ks:96
+msgctxt "page9.0"
+msgid "“…But how did you know? You could not act as you did unless you knew my arm would have no effect on you."
+msgstr "“…Peki bunu nereden biliyordun? Kolumun sana etki etmeyeceğini bilmeseydin öyle davranamazdın."
+
+#. ses: sak1511_has_0110  (Hassan)
+#: 桜ルート十五日目-11.ks:98
+msgctxt "page9.1"
+msgid "Your intention was to have me use my Noble Phantasm, correct?”"
+msgstr "Niyetin bana Asil İmgemi kullandırtmaktı, değil mi?”"
+
+#. ses: sak1511_kot_0060  (Kotomine)
+#: 桜ルート十五日目-11.ks:100
+msgctxt "page9.2"
+msgid "“Yes. I already knew about your arm, Assassin."
+msgstr "“Evet. Kolunu zaten biliyordum, Assassin."
+
+#. ses: sak1511_kot_0070  (Kotomine)
+#: 桜ルート十五日目-11.ks:102
+msgctxt "page9.3"
+msgid "A cursed arm that creates an image of the target’s heart and swaps it with the real heart."
+msgstr "Hedefin kalbinin bir kopyasını oluşturup gerçek kalple yer değiştiren lanetli bir kol."
+
+#. ses: sak1511_kot_0080  (Kotomine)
+#: 桜ルート十五日目-11.ks:104
+msgctxt "page9.4"
+msgid "That’s how you killed my Servant.”"
+msgstr "Hizmetkarımı böyle öldürdün.”"
+
+#. ses: sak1511_has_0120  (Hassan)
+#: 桜ルート十五日目-11.ks:109
+msgctxt "page10.0"
+msgid "“[line4]! Then you…”"
+msgstr "“[line4]! O halde sen…”"
+
+#. ses: sak1511_kot_0090  (Kotomine)
+#: 桜ルート十五日目-11.ks:111
+msgctxt "page10.1"
+msgid "“Yes, I watched it until he died."
+msgstr "“Evet, ölene kadar izledim."
+
+#. ses: sak1511_kot_0100  (Kotomine)
+#: 桜ルート十五日目-11.ks:113
+msgctxt "page10.2"
+msgid "It’s natural that I knew about your arm. Your blunder was made the instant you killed Lancer.”"
+msgstr "Kolunu bilmem doğal. Hatanı Lancer'ı öldürdüğün an yaptın.”"
+
+#. ses: sak1511_has_0130  (Hassan)
+#: 桜ルート十五日目-11.ks:115
+msgctxt "page10.3"
+msgid "“[line4]Damn, that was indeed a blunder.”"
+msgstr "“[line4]Lanet olsun, bu gerçekten de büyük bir hataymış.”"
+
+#: 桜ルート十五日目-11.ks:117
+msgctxt "page10.4"
+msgid "Assassin tut-tuts in self-deprecation."
+msgstr "Assassin kendi kendine hayıflanarak dilini şaklatıyor."
+
+#: 桜ルート十五日目-11.ks:118
+msgctxt "page10.5"
+msgid "His hostility disappears at the same time."
+msgstr "Aynı anda düşmanlığı da kayboluyor."
+
+#: 桜ルート十五日目-11.ks:119
+msgctxt "page10.6"
+msgid "He must be satisfied with the answer, as he quickly retreats."
+msgstr "Aldığı cevaptan tatmin olmuş olmalı ki hızla geri çekiliyor."
+
+#. ses: sak1511_kot_0110  (Kotomine)
+#: 桜ルート十五日目-11.ks:127
+msgctxt "page11.0"
+msgid "“…So he went to look for another Master."
+msgstr "“…Demek başka bir Efendi aramaya gitti."
+
+#. ses: sak1511_kot_0120  (Kotomine)
+#: 桜ルート十五日目-11.ks:129
+msgctxt "page11.1"
+msgid "I’d assume his next Master would be Matou Sakura[line3]”"
+msgstr "Bir sonraki Efendisinin Matou Sakura olacağını varsayıyorum[line3]”"
+
+#: 桜ルート十五日目-11.ks:131
+msgctxt "page11.2"
+msgid "That’s not a problem for the priest."
+msgstr "Bu rahip için bir sorun değil."
+
+#: 桜ルート十五日目-11.ks:132
+msgctxt "page11.3"
+msgid "It’s fine as long as Matou Zouken doesn’t kill Matou Sakura."
+msgstr "Matou Zouken, Matou Sakura'yı öldürmediği sürece her şey yolunda."
+
+#: 桜ルート十五日目-11.ks:136
+msgctxt "page12.0"
+msgid "Zouken’s wish is immortality."
+msgstr "Zouken'in dileği ölümsüzlük."
+
+#: 桜ルート十五日目-11.ks:137
+msgctxt "page12.1"
+msgid "He can achieve his wish by having Sakura’s body turn into the Holy Grail."
+msgstr "Sakura'nın bedenini Kutsal Kaseye dönüştürerek dileğine ulaşabilir."
+
+#: 桜ルート十五日目-11.ks:138
+msgctxt "page12.2"
+msgid "The curse in the Holy Grail will not hatch if the old man is alive."
+msgstr "Yaşlı adam hayatta olduğu sürece Kutsal Kasedeki lanet doğmayacaktır."
+
+#: 桜ルート十五日目-11.ks:139
+msgctxt "page12.3"
+msgid "It’s meaningless if Sakura becomes his tool."
+msgstr "Sakura onun kuklası olursa bunun hiçbir anlamı kalmaz."
+
+#: 桜ルート十五日目-11.ks:140
+msgctxt "page12.4"
+msgid "She needs to remain a Master."
+msgstr "Bir Efendi olarak kalması gerekiyor."
+
+#: 桜ルート十五日目-11.ks:141
+msgctxt "page12.5"
+msgid "Because…"
+msgstr "Çünkü…"
+
+#. ses: sak1511_zok_0000  (zok)
+#: 桜ルート十五日目-11.ks:156
+msgctxt "page13.0"
+msgid "[align anchor=center indent=true indentOffset=1 text=\"‘[line4]You will never find it.\"]"
+msgstr "[align anchor=center indent=true indentOffset=1 text=\"‘[line4]Onu asla bulamayacaksın.\"]"
+
+#. ses: sak1511_zok_0010  (zok)
+#: 桜ルート十五日目-11.ks:158
+msgctxt "page13.1"
+msgid "You were defective from birth[line3]’"
+msgstr "Doğuştan kusurluydun[line3]’"
+
+#: 桜ルート十五日目-11.ks:163
+msgctxt "page14.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-11.ks:164
+msgctxt "page14.1"
+msgid "He gets dizzy."
+msgstr "Başı dönüyor."
+
+#: 桜ルート十五日目-11.ks:165
+msgctxt "page14.2"
+msgid "It must be because of the fatigue and loss of blood."
+msgstr "Yorgunluktan ve kan kaybından olmalı."
+
+#: 桜ルート十五日目-11.ks:166
+msgctxt "page14.3"
+msgid "The priest leans against the wall and closes his eyes."
+msgstr "Rahip duvara yaslanıp gözlerini kapatıyor."
+
+#. ortali metin (@align)
+#: 桜ルート十五日目-11.ks:185
+msgctxt "page15.0"
+msgid "It all happened ten years ago."
+msgstr "Hepsi on yıl önce oldu."
+
+#: 桜ルート十五日目-11.ks:189
+msgctxt "page16.0"
+msgid "‘Defective from birth[line4]’"
+msgstr "‘Doğuştan kusurlu[line4]’"
+
+#: 桜ルート十五日目-11.ks:191
+msgctxt "page16.1"
+msgid "The man did everything he could after accepting the fact."
+msgstr "Adam bu gerçeği kabullendikten sonra elinden gelen her şeyi yaptı."
+
+#: 桜ルート十五日目-11.ks:192
+msgctxt "page16.2"
+msgid "He couldn’t understand morals, but had common sense. So his teenage years were spent trying to overcome his defect."
+msgstr "Ahlakı anlayamıyordu ama sağduyusu vardı. Bu yüzden ergenlik yıllarını kusurunun üstesinden gelmeye çalışarak geçirdi."
+
+#: 桜ルート十五日目-11.ks:194
+msgctxt "page16.3"
+msgid "But it never happened."
+msgstr "Ama bu hiç olmadı."
+
+#: 桜ルート十五日目-11.ks:195
+msgctxt "page16.4"
+msgid "The man’s purgatories and sufferings were entirely useless."
+msgstr "Adamın arınma çabaları ve çektiği acılar tamamen boşunaydı."
+
+#: 桜ルート十五日目-11.ks:197
+msgctxt "page16.5"
+msgid "And his final attempt was a woman."
+msgstr "Ve son denemesi bir kadındı."
+
+#: 桜ルート十五日目-11.ks:201
+msgctxt "page17.0"
+msgid "It’s a simple story."
+msgstr "Basit bir hikaye bu."
+
+#: 桜ルート十五日目-11.ks:202
+msgctxt "page17.1"
+msgid "Every human wishes to love one of the opposite sex, have a family, and die peacefully."
+msgstr "Her insan karşı cinsten birini sevmeyi, bir aile kurmayı ve huzur içinde ölmeyi diler."
+
+#: 桜ルート十五日目-11.ks:203
+msgctxt "page17.2"
+msgid "Even if one may detest the peace, one can only dream about it."
+msgstr "İnsan bu huzurdan nefret etse bile, ancak onun hayalini kurabilir."
+
+#: 桜ルート十五日目-11.ks:205
+msgctxt "page17.3"
+msgid "This man is no exception."
+msgstr "Bu adam da bir istisna değil."
+
+#: 桜ルート十五日目-11.ks:206
+msgctxt "page17.4"
+msgid "He wished for such a thing, even though he felt no fascination in it."
+msgstr "Bunda hiçbir cazibe görmemesine rağmen böyle bir şeyi diledi."
+
+#: 桜ルート十五日目-11.ks:207
+msgctxt "page17.5"
+msgid "He loved a woman, trying to earn ordinary happiness."
+msgstr "Sıradan bir mutluluğu kazanmaya çalışarak bir kadını sevdi."
+
+#: 桜ルート十五日目-11.ks:211
+msgctxt "page18.0"
+msgid "The man chose a woman with no future."
+msgstr "Adam geleceği olmayan bir kadın seçti."
+
+#: 桜ルート十五日目-11.ks:212
+msgctxt "page18.1"
+msgid "She was terminally ill, only expected to live for a few years."
+msgstr "Kadın ölümcül bir hastalığa yakalanmıştı, yalnızca birkaç yıl ömrü kalmıştı."
+
+#: 桜ルート十五日目-11.ks:213
+msgctxt "page18.2"
+msgid "Did he choose her because of that, or was that his only choice?"
+msgstr "Onu bu yüzden mi seçti, yoksa tek seçeneği o muydu?"
+
+#: 桜ルート十五日目-11.ks:214
+msgctxt "page18.3"
+msgid "He still doesn’t know."
+msgstr "Hala bilmiyor."
+
+#: 桜ルート十五日目-11.ks:218
+msgctxt "page19.0"
+msgid "Their life together lasted for about two years."
+msgstr "Birlikte geçirdikleri hayat yaklaşık iki yıl sürdü."
+
+#: 桜ルート十五日目-11.ks:219
+msgctxt "page19.1"
+msgid "The man tried to love the woman."
+msgstr "Adam kadını sevmeye çalıştı."
+
+#: 桜ルート十五日目-11.ks:220
+msgctxt "page19.2"
+msgid "The woman tried to love the man, did love him, and even had his child."
+msgstr "Kadın adamı sevmeye çalıştı, onu gerçekten sevdi ve hatta ondan bir çocuk dünyaya getirdi."
+
+#: 桜ルート十五日目-11.ks:221
+msgctxt "page19.3"
+msgid "But the result didn’t change."
+msgstr "Ama sonuç değişmedi."
+
+#: 桜ルート十五日目-11.ks:222
+msgctxt "page19.4"
+msgid "It was because the man derived his happiness from the woman’s suffering and his child’s despair."
+msgstr "Çünkü adam mutluluğunu kadının çektiği acıdan ve çocuğunun umutsuzluğundan alıyordu."
+
+#: 桜ルート十五日目-11.ks:223
+msgctxt "page19.5"
+msgid "The more he tried to love, the more their suffering saved him."
+msgstr "Ne kadar sevmeye çalışırsa çalışsın, onların acısı onu o kadar kurtarıyordu."
+
+#: 桜ルート十五日目-11.ks:227
+msgctxt "page20.0"
+msgid "The contradiction didn’t make the man suffer. He doesn’t even know if he suffered."
+msgstr "Bu çelişki adama acı vermedi. Acı çekip çekmediğini bile bilmiyor."
+
+#: 桜ルート十五日目-11.ks:228
+msgctxt "page20.1"
+msgid "But the more the woman tried to cure him, the more he wanted to see her grieve."
+msgstr "Ama kadın onu iyileştirmeye ne kadar çalıştıysa, adam onun kederlenmesini o kadar görmek istedi."
+
+#: 桜ルート十五日目-11.ks:232
+msgctxt "page21.0"
+msgid "The woman was a saint. She was sickly, but she was still a saint for him."
+msgstr "Kadın bir azizeydi. Hastalıklıydı, ama onun için yine de bir azizeydi."
+
+#: 桜ルート十五日目-11.ks:233
+msgctxt "page21.1"
+msgid "It need not be said how faithful she was or how deeply she understood his anger."
+msgstr "Ne kadar sadık olduğunu ya da onun öfkesini ne kadar derinden anladığını söylemeye gerek yok."
+
+#: 桜ルート十五日目-11.ks:234
+msgctxt "page21.2"
+msgid "That’s why the man was in despair."
+msgstr "Adam bu yüzden umutsuzluğa düştü."
+
+#: 桜ルート十五日目-11.ks:235
+msgctxt "page21.3"
+msgid "No human will ever understand him and try to heal him to her degree. And this woman still could not fill the void within him."
+msgstr "Hiçbir insan onu onun kadar anlayamayacak ve iyileştirmeye çalışamayacaktı. Buna rağmen bu kadın bile içindeki boşluğu dolduramamıştı."
+
+#: 桜ルート十五日目-11.ks:239
+msgctxt "page22.0"
+msgid "Then[line4]there was no need to live and question right and wrong."
+msgstr "O halde[line4]yaşayıp doğruyu ve yanlışı sorgulamanın hiçbir anlamı yoktu."
+
+#: 桜ルート十五日目-11.ks:241
+msgctxt "page22.1"
+msgid "He was born defective."
+msgstr "Doğuştan kusurluydu."
+
+#: 桜ルート十五日目-11.ks:242
+msgctxt "page22.2"
+msgid "His birth was some kind of mistake."
+msgstr "Doğumu bir tür hataydı."
+
+#: 桜ルート十五日目-11.ks:243
+msgctxt "page22.3"
+msgid "He concluded that if his existence was a mistake, it was best to disappear. And he went to bid goodbye to the woman before he died."
+msgstr "Varlığı bir hataysa yok olmasının en iyisi olacağına karar verdi. Ve ölmeden önce kadına veda etmeye gitti."
+
+#: 桜ルート十五日目-11.ks:244
+msgctxt "page22.4"
+msgid "He made her his wife as an experiment, so it’s his natural duty to go tell her of his end."
+msgstr "Onu bir deney olarak karısı yapmıştı, dolayısıyla sonunu gidip ona söylemek doğal göreviydi."
+
+#: 桜ルート十五日目-11.ks:252
+msgctxt "page23.0"
+msgid "The woman loved Kotomine."
+msgstr "Kadın Kotomine'yi sevdi."
+
+#: 桜ルート十五日目-11.ks:253
+msgctxt "page23.1"
+msgid "Kotomine tried to love the woman."
+msgstr "Kotomine kadını sevmeye çalıştı."
+
+#: 桜ルート十五日目-11.ks:254
+msgctxt "page23.2"
+msgid "That’s all there is to this story."
+msgstr "Bu hikayenin tümü bundan ibaret."
+
+#: 桜ルート十五日目-11.ks:263
+msgctxt "page24.0"
+msgid "The end came relatively quickly."
+msgstr "Son nispeten çabuk geldi."
+
+#. ses: sak1511_kot_0130  (Kotomine)
+#: 桜ルート十五日目-11.ks:266
+msgctxt "page24.1"
+msgid "“I could not love you.”"
+msgstr "“Seni sevemedim.”"
+
+#: 桜ルート十五日目-11.ks:268
+msgctxt "page24.2"
+msgid "That’s all the man said in the room made of stone."
+msgstr "Adamın taştan yapılmış o odada söylediği tek şey buydu."
+
+#: 桜ルート十五日目-11.ks:269
+msgctxt "page24.3"
+msgid "The dying woman smiled. She was unable to stand up, because her body was now composed of just skin and bone."
+msgstr "Ölmekte olan kadın gülümsedi. Bedeni artık bir deri bir kemikten ibaret olduğu için ayağa kalkamıyordu."
+
+#. ses: sak1511_otg_0000  (otg)
+#: 桜ルート十五日目-11.ks:272
+msgctxt "page24.4"
+msgid "“[line3]No. You do love me.”"
+msgstr "“[line3]Hayır. Beni seviyorsun.”"
+
+#: 桜ルート十五日目-11.ks:274
+msgctxt "page24.5"
+msgid "With a smile, she took her own life."
+msgstr "Gülümseyerek kendi canına kıydı."
+
+#: 桜ルート十五日目-11.ks:278
+msgctxt "page25.0"
+msgid "There was no way to stop her, and stopping her was meaningless."
+msgstr "Onu durdurmanın hiçbir yolu yoktu ve durdurmak anlamsızdı."
+
+#: 桜ルート十五日目-11.ks:279
+msgctxt "page25.1"
+msgid "The woman had a fatal disease. She would eventually die. He knew that when he chose her."
+msgstr "Kadının ölümcül bir hastalığı vardı. Eninde sonunda ölecekti. Onu seçtiğinde bunu biliyordu."
+
+#: 桜ルート十五日目-11.ks:283
+msgctxt "page26.0"
+msgid "The woman, covered in blood, looked up at the man and smiled."
+msgstr "Kanlar içindeki kadın başını kaldırıp adama baktı ve gülümsedi."
+
+#. ses: sak1511_otg_0010  (otg)
+#: 桜ルート十五日目-11.ks:286
+msgctxt "page26.1"
+msgid "“See. You’re crying.”"
+msgstr "“Bak. Ağlıyorsun.”"
+
+#: 桜ルート十五日目-11.ks:288
+msgctxt "page26.2"
+msgid "He wasn’t crying, of course."
+msgstr "Elbette ağlamıyordu."
+
+#: 桜ルート十五日目-11.ks:289
+msgctxt "page26.3"
+msgid "It’s just that the woman saw it that way."
+msgstr "Sadece kadın öyle gördü."
+
+#: 桜ルート十五日目-11.ks:290
+msgctxt "page26.4"
+msgid "The woman used her death to prove to him that he could love, and that he deserved to live."
+msgstr "Kadın, adama sevebildiğini ve yaşamayı hak ettiğini kanıtlamak için kendi ölümünü kullandı."
+
+#: 桜ルート十五日目-11.ks:291
+msgctxt "page26.5"
+msgid "The man silently left the room and broke away from the teachings of God."
+msgstr "Adam sessizce odadan çıktı ve Tanrı'nın öğretilerinden koptu."
+
+#: 桜ルート十五日目-11.ks:300
+msgctxt "page27.0"
+msgid "[line3]Yes."
+msgstr "[line3]Evet."
+
+#: 桜ルート十五日目-11.ks:301
+msgctxt "page27.1"
+msgid "He certainly felt sad."
+msgstr "Kesinlikle üzülmüştü."
+
+#: 桜ルート十五日目-11.ks:302
+msgctxt "page27.2"
+msgid "But not because she died."
+msgstr "Ama kadın öldüğü için değil."
+
+#: 桜ルート十五日目-11.ks:303
+msgctxt "page27.3"
+msgid "The man, at that time, thought…"
+msgstr "Adam o an şöyle düşünüyordu…"
+
+#. ses: sak1511_kot_0140  (Kotomine)
+#: 桜ルート十五日目-11.ks:307
+msgctxt "page27.4"
+msgid "‘How terrible. If she was going to die, I wanted to kill her myself.’[r][wsay canskip=1]"
+msgstr "‘Ne korkunç. Madem ölecekti, onu kendi ellerimle öldürmek isterdim.’[r][wsay canskip=1]"
+
+#: 桜ルート十五日目-11.ks:309
+msgctxt "page27.5"
+msgid "He grieved over losing the chance to enjoy her death."
+msgstr "Onun ölümünden zevk alma şansını kaybettiği için kederlenmişti."
+
+#: 桜ルート十五日目-11.ks:313
+msgctxt "page28.0"
+msgid "[line4]It happened long ago."
+msgstr "[line4]Bu çok uzun zaman önce oldu."
+
+#: 桜ルート十五日目-11.ks:314
+msgctxt "page28.1"
+msgid "He can’t remember her voice or her face."
+msgstr "Onun sesini ya da yüzünü hatırlayamıyor."
+
+#: 桜ルート十五日目-11.ks:316
+msgctxt "page28.2"
+msgid "But sometimes he thinks,"
+msgstr "Ama bazen düşünüyor,"
+
+#. ses: sak1511_kot_0150  (Kotomine)
+#: 桜ルート十五日目-11.ks:320
+msgctxt "page28.3"
+msgid "‘I wanted to kill her.’"
+msgstr "‘Onu öldürmek istedim.’"
+
+#: 桜ルート十五日目-11.ks:322
+msgctxt "page28.4"
+msgid "Is that for his pleasure, or[line3]"
+msgstr "Bu kendi zevki için miydi, yoksa[line3]"
+
+#: 桜ルート十五日目-11.ks:323
+msgctxt "page28.5"
+msgid "Is it grief over wanting to kill the one he loved with his own hands?"
+msgstr "Sevdiği kadını kendi elleriyle öldürmek istemesinin kederi miydi?"
+
+#: 桜ルート十五日目-11.ks:327
+msgctxt "page29.0"
+msgid "He cuts off his thought process whenever the answer flickers in his head."
+msgstr "Cevap zihninde ne zaman belirse düşüncelerini kesip atıyor."
+
+#: 桜ルート十五日目-11.ks:328
+msgctxt "page29.1"
+msgid "It’s something that should be hidden forever."
+msgstr "Bu sonsuza dek saklı kalması gereken bir şey."
+
+#: 桜ルート十五日目-11.ks:329
+msgctxt "page29.2"
+msgid "The woman’s death was meaningless."
+msgstr "Kadının ölümü anlamsızdı."
+
+#: 桜ルート十五日目-11.ks:330
+msgctxt "page29.3"
+msgid "Her devotion couldn’t change him."
+msgstr "Bağlılığı adamı değiştiremedi."
+
+#: 桜ルート十五日目-11.ks:332
+msgctxt "page29.4"
+msgid "But the man didn’t want to consider her death to be worthless."
+msgstr "Ama adam onun ölümünün değersiz olduğunu düşünmek istemedi."
+
+#: 桜ルート十五日目-11.ks:333
+msgctxt "page29.5"
+msgid "[line3]So he stopped searching for answers."
+msgstr "[line3]Bu yüzden cevap aramayı bıraktı."
+
+#: 桜ルート十五日目-11.ks:341
+msgctxt "page30.0"
+msgid "…It all happened long ago."
+msgstr "…Hepsi çok uzun zaman önce oldu."
+
+#: 桜ルート十五日目-11.ks:342
+msgctxt "page30.1"
+msgid "The memory of the man who feeds on others’ misfortunes."
+msgstr "Başkalarının talihsizliklerinden beslenen adamın anısı."
+
+#: 桜ルート十五日目-11.ks:344
+msgctxt "page30.2"
+msgid "The man later meets his nemesis."
+msgstr "Adam daha sonra ezeli düşmanıyla karşılaşır."
+
+#: 桜ルート十五日目-11.ks:346
+msgctxt "page30.3"
+msgid "Emiya Kiritsugu."
+msgstr "Emiya Kiritsugu."
+
+#: 桜ルート十五日目-11.ks:347
+msgctxt "page30.4"
+msgid "A magus that cast away what the man might have wanted[line4]"
+msgstr "Adamın belki de istemiş olabileceği her şeyi elinin tersiyle iten bir büyücü[line4]"
+
+#: 桜ルート十五日目-11.ks:356
+msgctxt "page31.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-11.ks:357
+msgctxt "page31.1"
+msgid "He opens his eyes."
+msgstr "Gözlerini açıyor."
+
+#: 桜ルート十五日目-11.ks:358
+msgctxt "page31.2"
+msgid "It seems he fell asleep."
+msgstr "Görünüşe göre uyuyakalmış."
+
+#: 桜ルート十五日目-11.ks:359
+msgctxt "page31.3"
+msgid "He checks his condition, starts to walk to catch up to Emiya Shirou, and…"
+msgstr "Durumunu kontrol ediyor, Emiya Shirou'ya yetişmek için yürümeye başlıyor ve…"
+
+#. ses: sak1511_sak_0000  (Sakura)
+#: 桜ルート十五日目-11.ks:369
+msgctxt "page32.0"
+msgid "“[line4][indent]No, you can’t go anywhere."
+msgstr "“[line4][indent]Hayır, hiçbir yere gidemezsin."
+
+#. ses: sak1511_sak_0010  (Sakura)
+#: 桜ルート十五日目-11.ks:371
+msgctxt "page32.1"
+msgid "Because you die here.”"
+msgstr "Çünkü burada öleceksin.”"
+
+#: 桜ルート十五日目-11.ks:375
+msgctxt "page33.0"
+msgid "…Is interrupted by a girl."
+msgstr "…Bir kız tarafından yolu kesiliyor."
+
+#: 桜ルート十五日目-11.ks:385
+msgctxt "page34.0"
+msgid "She has completely changed."
+msgstr "Kız tamamen değişmiş."
+
+#: 桜ルート十五日目-11.ks:386
+msgctxt "page34.1"
+msgid "Her black outfit is her shadow."
+msgstr "Siyah kıyafeti kendi gölgesi."
+
+#: 桜ルート十五日目-11.ks:387
+msgctxt "page34.2"
+msgid "She’s covering her body with her own dark magical energy."
+msgstr "Bedenini kendi karanlık Büyü Enerjisiyle kaplıyor."
+
+#: 桜ルート十五日目-11.ks:389
+msgctxt "page34.3"
+msgid "[line3]The amount and the presence of her magical energy is beyond human capabilities."
+msgstr "[line3]Büyü Enerjisinin miktarı ve varlığı insan sınırlarının ötesinde."
+
+#: 桜ルート十五日目-11.ks:391
+msgctxt "page34.4"
+msgid "She’s at the same level as pure heroic spirits, the Counter Guardians."
+msgstr "Saf Kahraman Ruhlarla, yani Karşı Muhafızlarla aynı seviyede."
+
+#. ses: sak1511_kot_0160  (Kotomine)
+#: 桜ルート十五日目-11.ks:396
+msgctxt "page35.0"
+msgid "“…You are completely tainted, Matou Sakura."
+msgstr "“…Tamamen lekelenmişsin, Matou Sakura."
+
+#. ses: sak1511_kot_0170  (Kotomine)
+#: 桜ルート十五日目-11.ks:398
+msgctxt "page35.1"
+msgid "You cannot change to that degree unless your mind is attuned to the curse."
+msgstr "Zihnin lanetle uyumlu hale gelmedikçe bu derece değişemezsin."
+
+#. ses: sak1511_kot_0180  (Kotomine)
+#: 桜ルート十五日目-11.ks:400
+msgctxt "page35.2"
+msgid "[line3]So you’ve accepted the fact that you’re a[if exp=sf.gmature] human-eating[endif] monster.”"
+msgstr "[line3]Demek [if exp=sf.gmature]insan yiyen [endif]bir canavar olduğun gerçeğini kabullendin.”"
+
+#: 桜ルート十五日目-11.ks:402
+msgctxt "page35.3"
+msgid "Even though the priest wished for it, he still criticizes the girl."
+msgstr "Rahip bunu dilemiş olmasına rağmen yine de kızı eleştiriyor."
+
+#: 桜ルート十五日目-11.ks:403
+msgctxt "page35.4"
+msgid "As if to blame her for being intoxicated with her power."
+msgstr "Sanki gücüyle sarhoş olduğu için onu suçluyormuş gibi."
+
+#. ses: sak1511_sak_0020  (Sakura)
+#: 桜ルート十五日目-11.ks:409
+msgctxt "page36.0"
+msgid "“…Hah. But is it wrong to be drunk with your power?"
+msgstr "“…Hah. Peki insanın kendi gücüyle sarhoş olması yanlış mı?"
+
+#. ses: sak1511_sak_0030  (Sakura)
+#: 桜ルート十五日目-11.ks:411
+msgctxt "page36.1"
+msgid "It can’t be helped."
+msgstr "Elimden bir şey gelmez."
+
+#. ses: sak1511_sak_0040  (Sakura)
+#: 桜ルート十五日目-11.ks:413
+msgctxt "page36.2"
+msgid "I think I would’ve endured it longer if everyone was nicer to me.”"
+msgstr "Herkes bana daha iyi davransaydı buna daha uzun süre katlanabilirdim sanırım.”"
+
+#. ses: sak1511_kot_0190  (Kotomine)
+#: 桜ルート十五日目-11.ks:415
+msgctxt "page36.3"
+msgid "“[line4]Oh. Endure what?”"
+msgstr "“[line4]Öyle mi? Neye katlanabilirdin?”"
+
+#. ses: sak1511_sak_0050  (Sakura)
+#: 桜ルート十五日目-11.ks:421
+msgctxt "page37.0"
+msgid "“Myself, priest-san."
+msgstr "“Kendime, rahip-san."
+
+#. ses: sak1511_sak_0060  (Sakura)
+#: 桜ルート十五日目-11.ks:423
+msgctxt "page37.1"
+msgid "I finally understand now. I hate this world."
+msgstr "Sonunda anladım. Bu dünyadan nefret ediyorum."
+
+#. ses: sak1511_sak_0070  (Sakura)
+#: 桜ルート十五日目-11.ks:425
+msgctxt "page37.2"
+msgid "The Tohsaka family that threw me away. Nee-san, who lived without any troubles. My scary grandfather and my pitiful brother. The people living peacefully without knowing about my pain.”"
+msgstr "Beni fırlatıp atan Tohsaka ailesinden. Hiçbir derdi olmadan yaşayan Nee-san'dan. Korkunç dedemden ve acınası ağabeyimden. Benim acımdan habersiz, huzur içinde yaşayan insanlardan.”"
+
+#. ses: sak1511_sak_0080  (Sakura)
+#: 桜ルート十五日目-11.ks:431
+msgctxt "page38.0"
+msgid "“I can’t allow such things now."
+msgstr "“Artık böyle şeylere izin veremem."
+
+#. ses: sak1511_sak_0090  (Sakura)
+#: 桜ルート十五日目-11.ks:433
+msgctxt "page38.1"
+msgid "…I know I’m just taking my anger out on others. I know it’s wrong, but I still think this way."
+msgstr "…Öfkemi başkalarından çıkardığımı biliyorum. Yanlış olduğunu biliyorum, ama yine de böyle düşünüyorum."
+
+#. ses: sak1511_sak_0100  (Sakura)
+#: 桜ルート十五日目-11.ks:435
+msgctxt "page38.2"
+msgid "[line3]Yes."
+msgstr "[line3]Evet."
+
+#. ses: sak1511_sak_0110  (Sakura)
+#: 桜ルート十五日目-11.ks:437
+msgctxt "page38.3"
+msgid "I wonder what kind of face the people who haven’t helped me will make when they realize I exist.”"
+msgstr "Bana yardım etmeyen insanların, benim var olduğumu fark ettiklerinde nasıl bir yüz ifadesi takınacaklarını merak ediyorum.”"
+
+#: 桜ルート十五日目-11.ks:441
+msgctxt "page39.0"
+msgid "The girl smiles, as if it’s a sacred pleasure."
+msgstr "Kız, sanki kutsal bir zevkmiş gibi gülümsüyor."
+
+#: 桜ルート十五日目-11.ks:442
+msgctxt "page39.1"
+msgid "The priest doesn’t change his expression."
+msgstr "Rahibin yüz ifadesi değişmiyor."
+
+#: 桜ルート十五日目-11.ks:443
+msgctxt "page39.2"
+msgid "He keeps staring at the girl as if regarding something foul."
+msgstr "Sanki iğrenç bir şeye bakıyormuş gibi kıza bakmayı sürdürüyor."
+
+#. ses: sak1511_kot_0200  (Kotomine)
+#: 桜ルート十五日目-11.ks:448
+msgctxt "page40.0"
+msgid "“You have changed, Matou Sakura. I see, your darkness was one of the qualities to adapt.”"
+msgstr "“Değişmişsin, Matou Sakura. Anlıyorum, karanlığın uyum sağlamaya elverişli niteliklerden biriymiş.”"
+
+#. ses: sak1511_sak_0120  (Sakura)
+#: 桜ルート十五日目-11.ks:451
+msgctxt "page40.1"
+msgid "“Yes, I’ve changed. I’m not the old Matou Sakura. That weak girl doesn’t exist anymore."
+msgstr "“Evet, değiştim. Ben artık eski Matou Sakura değilim. O zayıf kız artık yok."
+
+#. ses: sak1511_sak_0130  (Sakura)
+#: 桜ルート十五日目-11.ks:454
+msgctxt "page40.2"
+msgid "…Yes. Everyone tormented me until now. So I’m just getting back at them. The me who sat there and endured is gone.”"
+msgstr "…Evet. Şimdiye kadar herkes bana işkence etti. Ben de sadece onlardan öcümü alıyorum. Orada oturup katlanan ben artık yok.”"
+
+#: 桜ルート十五日目-11.ks:458
+msgctxt "page41.0"
+msgid "She laughs."
+msgstr "Gülüyor."
+
+#: 桜ルート十五日目-11.ks:459
+msgctxt "page41.1"
+msgid "Double personality."
+msgstr "Çift kişilik."
+
+#: 桜ルート十五日目-11.ks:460
+msgctxt "page41.2"
+msgid "The original Matou Sakura disappeared, and the other personality surfaced."
+msgstr "Asıl Matou Sakura yok olmuş, yerine diğer kişilik yüzeye çıkmış."
+
+#: 桜ルート十五日目-11.ks:461
+msgctxt "page41.3"
+msgid "That’s the only logical reason for her change."
+msgstr "Değişiminin tek mantıklı sebebi bu."
+
+#: 桜ルート十五日目-11.ks:462
+msgctxt "page41.4"
+msgid "But…"
+msgstr "Ama…"
+
+#. ses: sak1511_kot_0210  (Kotomine)
+#: 桜ルート十五日目-11.ks:465
+msgctxt "page41.5"
+msgid "“[line3]What are you talking about? You don’t need to hide it, Matou Sakura.”"
+msgstr "“[line3]Ne saçmalıyorsun? Bunu saklamana gerek yok, Matou Sakura.”"
+
+#: 桜ルート十五日目-11.ks:468
+msgctxt "page41.6"
+msgid "The priest quickly denies it."
+msgstr "Rahip bunu hemen reddediyor."
+
+#. ses: sak1511_sak_0140  (Sakura)
+#: 桜ルート十五日目-11.ks:473
+msgctxt "page42.0"
+msgid "“Eh[line4]What do you mean?”"
+msgstr "“Hı[line4]Ne demek istiyorsun?”"
+
+#. ses: sak1511_kot_0220  (Kotomine)
+#: 桜ルート十五日目-11.ks:475
+msgctxt "page42.1"
+msgid "“I said there’s no need to hide it."
+msgstr "“Saklamana gerek yok dedim."
+
+#. ses: sak1511_kot_0230  (Kotomine)
+#: 桜ルート十五日目-11.ks:477
+msgctxt "page42.2"
+msgid "You are not another personality. You were swallowed by the mud and have become addicted to violence, but you are still Matou Sakura. You don’t need to prepare another personality to excuse yourself.”"
+msgstr "Sen başka bir kişilik değilsin. Çamur tarafından yutuldun ve şiddete bağımlı hale geldin, ama hala Matou Sakura'sın. Kendini aklamak için başka bir kişilik uydurmana gerek yok.”"
+
+#: 桜ルート十五日目-11.ks:480
+msgctxt "page42.3"
+msgid "Her face stiffens."
+msgstr "Yüzü geriliyor."
+
+#: 桜ルート十五日目-11.ks:481
+msgctxt "page42.4"
+msgid "He’s absolutely right."
+msgstr "Kesinlikle haklı."
+
+#: 桜ルート十五日目-11.ks:482
+msgctxt "page42.5"
+msgid "The girl grits her teeth and glares back at the priest."
+msgstr "Kız dişlerini sıkıp rahibe öfkeyle bakıyor."
+
+#. ses: sak1511_sak_0150  (Sakura)
+#: 桜ルート十五日目-11.ks:487
+msgctxt "page43.0"
+msgid "“What are you saying!? You’re the one who made me like this…!”"
+msgstr "“Ne diyorsun sen!? Beni bu hale getiren sensin…!”"
+
+#: 桜ルート十五日目-11.ks:489
+msgctxt "page43.1"
+msgid "The girl’s shadow reacts to her hateful voice."
+msgstr "Kızın gölgesi nefret dolu sesine tepki veriyor."
+
+#: 桜ルート十五日目-11.ks:494
+msgctxt "page43.2"
+msgid "[line3]A blazing infringement."
+msgstr "[line3]Alev alev yayılan bir istila."
+
+#: 桜ルート十五日目-11.ks:495
+msgctxt "page43.3"
+msgid "The shadow covers the ground in an instant."
+msgstr "Gölge bir anda zemini kaplıyor."
+
+#. ses: sak1511_kot_0240  (Kotomine)
+#: 桜ルート十五日目-11.ks:500
+msgctxt "page44.0"
+msgid "“I won’t deny it. I kept you alive so that you would remain its Master. You measured up to my expectations, and you are about to give birth to Avenger."
+msgstr "“İnkar etmeyeceğim. Onun Efendisi olarak kalman için seni hayatta tuttum. Beklentilerimi karşıladın ve Avenger'ı doğurmak üzeresin."
+
+#. ses: sak1511_kot_0250  (Kotomine)
+#: 桜ルート十五日目-11.ks:502
+msgctxt "page44.1"
+msgid "You have easily accomplished what I could not.”"
+msgstr "Benim başaramadığım şeyi kolayca başardın.”"
+
+#. ses: sak1511_sak_0160  (Sakura)
+#: 桜ルート十五日目-11.ks:508
+msgctxt "page45.0"
+msgid "“It wasn’t easy at all…! You don’t know how painful it was, how much pain I’m going through right now…!”"
+msgstr "“Hiç de kolay değildi…! Ne kadar acı verici olduğunu, şu an ne kadar acı çektiğimi bilmiyorsun…!”"
+
+#. ses: sak1511_kot_0260  (Kotomine)
+#: 桜ルート十五日目-11.ks:510
+msgctxt "page45.1"
+msgid "“I don’t know, and there’s no need to know. I’m not so mad as to listen to a girl’s complaint.”"
+msgstr "“Bilmiyorum ve bilmeme de gerek yok. Bir kızın sızlanmalarını dinleyecek kadar aklımı kaçırmadım.”"
+
+#. ses: sak1511_sak_0170  (Sakura)
+#: 桜ルート十五日目-11.ks:516
+msgctxt "page46.0"
+msgid "“[line4]! …………I see."
+msgstr "“[line4]! …………Anlıyorum."
+
+#. ses: sak1511_sak_0180  (Sakura)
+#: 桜ルート十五日目-11.ks:519
+msgctxt "page46.1"
+msgid "You’re right. I don’t want you to know."
+msgstr "Haklısın. Bilmeni istemiyorum."
+
+#. ses: sak1511_sak_0190  (Sakura)
+#: 桜ルート十五日目-11.ks:521
+msgctxt "page46.2"
+msgid "I won’t let you feel compassion. I’m in a position where I can make anyone realize whatever I want.”"
+msgstr "Bana merhamet duymana izin vermeyeceğim. İstediğim herkese istediğim şeyi fark ettirebilecek konumdayım.”"
+
+#: 桜ルート十五日目-11.ks:527
+msgctxt "page46.3"
+msgid "She smiles cruelly."
+msgstr "Acımasızca gülümsüyor."
+
+#: 桜ルート十五日目-11.ks:531
+msgctxt "page47.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十五日目-11.ks:532
+msgctxt "page47.1"
+msgid "The priest retreats without any hesitation."
+msgstr "Rahip hiç tereddüt etmeden geri çekiliyor."
+
+#: 桜ルート十五日目-11.ks:533
+msgctxt "page47.2"
+msgid "He quickly backs away, like when he captured Matou Zouken."
+msgstr "Tıpkı Matou Zouken'i yakaladığı zamanki gibi hızla uzaklaşıyor."
+
+#: 桜ルート十五日目-11.ks:541
+msgctxt "page48.0"
+msgid "[line3]The priest retreats with one jump."
+msgstr "[line3]Rahip tek bir sıçrayışla geri çekiliyor."
+
+#: 桜ルート十五日目-11.ks:543
+msgctxt "page48.1"
+msgid "She may have vast magical energy, but she’s still inexperienced."
+msgstr "Devasa bir Büyü Enerjisine sahip olabilir ama hala deneyimsiz."
+
+#: 桜ルート十五日目-11.ks:544
+msgctxt "page48.2"
+msgid "She has no experience with battle, and she’s unskilled as a magus. It’s easy for him to retreat."
+msgstr "Savaş tecrübesi yok ve büyücü olarak acemi. Onun için geri çekilmek kolay."
+
+#. ses: sak1511_sak_0200  (Sakura)
+#: 桜ルート十五日目-11.ks:556
+msgctxt "page49.0"
+msgid "“[line3]How foolish. Do you think you can get away from me?”"
+msgstr "“[line3]Ne aptalca. Benden kaçabileceğini mi sanıyorsun?”"
+
+#: 桜ルート十五日目-11.ks:561
+msgctxt "page50.0"
+msgid "She smiles."
+msgstr "Gülümsüyor."
+
+#: 桜ルート十五日目-11.ks:562
+msgctxt "page50.1"
+msgid "The priest falls to the ground at that instant."
+msgstr "Rahip o anda yere yığılıyor."
+
+#. ses: sak1511_kot_0270  (Kotomine)
+#: 桜ルート十五日目-11.ks:573
+msgctxt "page51.0"
+msgid "“Guh[line4]gah……!”"
+msgstr "“Guh[line4]gah……!”"
+
+#: 桜ルート十五日目-11.ks:575
+msgctxt "page51.1"
+msgid "He rolls down."
+msgstr "Yuvarlanıyor."
+
+#: 桜ルート十五日目-11.ks:576
+msgctxt "page51.2"
+msgid "He falls to the ground, coughing up blood."
+msgstr "Kan öksürerek yere düşüyor."
+
+#. ses: sak1511_kot_0280  (Kotomine)
+#: 桜ルート十五日目-11.ks:579
+msgctxt "page51.3"
+msgid "“Haa[line4]hm, guh……!”"
+msgstr "“Haa[line4]hm, guh……!”"
+
+#: 桜ルート十五日目-11.ks:581
+msgctxt "page51.4"
+msgid "It doesn’t stop."
+msgstr "Durmuyor."
+
+#: 桜ルート十五日目-11.ks:582
+msgctxt "page51.5"
+msgid "He can’t stop coughing up blood. Every time he tries to breathe, it wells up in his throat."
+msgstr "Kan öksürmeyi durduramıyor. Her nefes almaya çalıştığında boğazına doluyor."
+
+#. ses: sak1511_sak_0210  (Sakura)
+#: 桜ルート十五日目-11.ks:591
+msgctxt "page52.0"
+msgid "“How does it feel to have someone grab hold of your heart? Your life’s under my control, no matter where you are.”"
+msgstr "“Birinin kalbini avucunun içine alması nasıl bir his? Nerede olursan ol, hayatın benim kontrolüm altında.”"
+
+#. ses: sak1511_kot_0290  (Kotomine)
+#: 桜ルート十五日目-11.ks:593
+msgctxt "page52.1"
+msgid "“Mm[line4]guh[line4]!”"
+msgstr "“Mm[line4]guh[line4]!”"
+
+#. ses: sak1511_sak_0220  (Sakura)
+#: 桜ルート十五日目-11.ks:595
+msgctxt "page52.2"
+msgid "“You died ten years ago. Emiya Kiritsugu shot your heart and you died. But you stayed alive because of one reason.”"
+msgstr "“On yıl önce öldün. Emiya Kiritsugu kalbine ateş etti ve öldün. Ama tek bir sebepten ötürü hayatta kaldın.”"
+
+#. ses: sak1511_sak_0230  (Sakura)
+#: 桜ルート十五日目-11.ks:601
+msgctxt "page53.0"
+msgid "“You’re that… hmm, who was it? It’s the Servant I ate before, but I guess his name doesn’t matter."
+msgstr "“Sen şu… hmm, kimdi o? Daha önce yediğim Hizmetkardı, ama sanırım adı önemli değil."
+
+#. ses: sak1511_sak_0240  (Sakura)
+#: 桜ルート十五日目-11.ks:604
+msgctxt "page53.1"
+msgid "That gold person was showered with the contents of the Holy Grail, which connected him to it. But it couldn’t taint that man, so it flowed into you, his Master. Right?"
+msgstr "O altın adam Kutsal Kasenin içindekilerle yıkandı ve bu onu Kaseye bağladı. Ama onu lekeleyemediği için, Efendisi olan sana aktı. Öyle değil mi?"
+
+#. ses: sak1511_sak_0250  (Sakura)
+#: 桜ルート十五日目-11.ks:606
+msgctxt "page53.2"
+msgid "And you were resurrected."
+msgstr "Ve sen de dirildin."
+
+#. ses: sak1511_sak_0260  (Sakura)
+#: 桜ルート十五日目-11.ks:608
+msgctxt "page53.3"
+msgid "Avenger. Your life was saved because Angra Mainyu supplied you with magical energy.”"
+msgstr "Avenger. Angra Mainyu sana Büyü Enerjisi sağladığı için hayatın kurtuldu.”"
+
+#. ses: sak1511_kot_0300  (Kotomine)
+#: 桜ルート十五日目-11.ks:613
+msgctxt "page54.0"
+msgid "“Ha[line4]I see. Then this is…”"
+msgstr "“Ha[line4]Anlıyorum. O halde bu…”"
+
+#. ses: sak1511_sak_0270  (Sakura)
+#: 桜ルート十五日目-11.ks:615
+msgctxt "page54.1"
+msgid "“Yes. You’re connected to Angra Mainyu. But I’m Angra Mainyu."
+msgstr "“Evet. Angra Mainyu'ya bağlısın. Ama Angra Mainyu benim."
+
+#. ses: sak1511_sak_0280  (Sakura)
+#: 桜ルート十五日目-11.ks:618
+msgctxt "page54.2"
+msgid "[line4]So I squashed it. I destroyed the fake heart that kept you alive."
+msgstr "[line4]Ben de onu ezdim. Seni hayatta tutan o sahte kalbi yok ettim."
+
+#. ses: sak1511_sak_0290  (Sakura)
+#: 桜ルート十五日目-11.ks:621
+msgctxt "page54.3"
+msgid "[if exp=sf.gmature]I can squash your organs too if you want.[else]I can squash all of your insides too if you want.[endif]"
+msgstr "[if exp=sf.gmature]İstersen organlarını da ezebilirim.[else]İstersen tüm içini de ezebilirim.[endif]"
+
+#. ses: sak1511_sak_0300  (Sakura)
+#: 桜ルート十五日目-11.ks:623
+msgctxt "page54.4"
+msgid "[if exp=sf.gmature]I can pull out your insides, no matter where you are.”[else]I can pull them out, no matter where you are.”[endif]"
+msgstr "[if exp=sf.gmature]Nerede olursan ol iç organlarını söküp çıkarabilirim.”[else]Nerede olursan ol onları söküp çıkarabilirim.”[endif]"
+
+#: 桜ルート十五日目-11.ks:627
+msgctxt "page55.0"
+msgid "She raises her hand."
+msgstr "Elini kaldırıyor."
+
+#: 桜ルート十五日目-11.ks:628
+msgctxt "page55.1"
+msgid "How can she say ‘if you want’?"
+msgstr "Nasıl ‘istersen’ diyebilir ki?"
+
+#: 桜ルート十五日目-11.ks:629
+msgctxt "page55.2"
+msgid "The girl has no intention of keeping him alive."
+msgstr "Kızın onu hayatta tutmaya hiç niyeti yok."
+
+#: 桜ルート十五日目-11.ks:630
+msgctxt "page55.3"
+msgid "No matter how much he may beg for his life, she’ll laugh as she kills him."
+msgstr "Hayatı için ne kadar yalvarırsa yalvarsın, onu öldürürken gülecek."
+
+#: 桜ルート十五日目-11.ks:631
+msgctxt "page55.4"
+msgid "He’ll give her back his fake life."
+msgstr "Sahte hayatını ona geri verecek."
+
+#: 桜ルート十五日目-11.ks:633
+msgctxt "page55.5"
+msgid "Because it’s hers."
+msgstr "Çünkü o hayat kıza ait."
+
+#: 桜ルート十五日目-11.ks:634
+msgctxt "page55.6"
+msgid "Even if it’s just a speck next to her total magical energy, there’s no reason for her to let the priest keep it."
+msgstr "Toplam Büyü Enerjisinin yanında sadece bir zerre olsa bile, rahibin onu elinde tutmasına izin vermesi için hiçbir sebep yok."
+
+#. ses: sak1511_sak_0310  (Sakura)
+#: 桜ルート十五日目-11.ks:640
+msgctxt "page56.0"
+msgid "“Goodbye. I appreciate the fact that you saved me.”"
+msgstr "“Elveda. Beni kurtarmış olmanı takdir ediyorum.”"
+
+#: 桜ルート十五日目-11.ks:642
+msgctxt "page56.1"
+msgid "She grasps her slender fingers together as if to twist apart an invisible doll."
+msgstr "Görünmez bir bebeği büküp koparıyormuş gibi ince parmaklarını sıkıyor."
+
+#: 桜ルート十五日目-11.ks:656
+msgctxt "page56.2"
+msgid "A crushing sound."
+msgstr "Bir ezilme sesi."
+
+#: 桜ルート十五日目-11.ks:658
+msgctxt "page56.3"
+msgid "The priest’s body is squeezed like a rag."
+msgstr "Rahibin bedeni bir bez parçası gibi sıkılıyor."
+
+#: 桜ルート十五日目-11.ks:659
+msgctxt "page56.4"
+msgid "One more twist."
+msgstr "Bir büküş daha."
+
+#: 桜ルート十五日目-11.ks:660
+msgctxt "page56.5"
+msgid "The priest will die in the next second."
+msgstr "Rahip bir sonraki saniyede ölecek."
+
+#: 桜ルート十五日目-11.ks:661
+msgctxt "page56.6"
+msgid "But right before that…"
+msgstr "Ama tam ondan önce…"
+
+#. ses: sak1511_sak_0320  (Sakura)
+#: 桜ルート十五日目-11.ks:672
+msgctxt "page57.0"
+msgid "“[line4]! Ah, uh, ah[line4]!?”"
+msgstr "“[line4]! Ah, uh, ah[line4]!?”"
+
+#: 桜ルート十五日目-11.ks:674
+msgctxt "page57.1"
+msgid "The girl doubles over in pain."
+msgstr "Kız acı içinde iki büklüm oluyor."
+
+#: 桜ルート十五日目-11.ks:679
+msgctxt "page57.2"
+msgid "[if exp=sf.gmature]…She coughs up blood.[else]…She is overcome by violent nausea and discomfort.[endif]"
+msgstr "[if exp=sf.gmature]…Kan kusuyor.[else]…Şiddetli bir mide bulantısı ve rahatsızlıkla sarsılıyor.[endif]"
+
+#: 桜ルート十五日目-11.ks:680
+msgctxt "page57.3"
+msgid "She scratches the ground, as if begging for help."
+msgstr "Sanki yardım dileniyormuş gibi toprağı tırmalıyor."
+
+#. ses: sak1511_sak_0330  (Sakura)
+#: 桜ルート十五日目-11.ks:685
+msgctxt "page58.0"
+msgid "“Ku[line4]it hurts, no… don’t… come in[line4]!”"
+msgstr "“Ku[line4]acıyor, hayır… içeri… girme[line4]!”"
+
+#: 桜ルート十五日目-11.ks:687
+msgctxt "page58.1"
+msgid "The shadow expands."
+msgstr "Gölge genişliyor."
+
+#: 桜ルート十五日目-11.ks:688
+msgctxt "page58.2"
+msgid "…What happened? The shadow on her body expands, then slowly shrinks back to the original size."
+msgstr "…Ne oldu? Bedenindeki gölge genişliyor, ardından yavaşça eski boyutuna küçülüyor."
+
+#. ses: sak1511_sak_0340  (Sakura)
+#: 桜ルート十五日目-11.ks:693
+msgctxt "page59.0"
+msgid "“……No way…… Berserker lost…?”"
+msgstr "“……Olamaz…… Berserker kaybetti mi…?”"
+
+#: 桜ルート十五日目-11.ks:695
+msgctxt "page59.1"
+msgid "There’s no other explanation."
+msgstr "Başka bir açıklaması yok."
+
+#: 桜ルート十五日目-11.ks:696
+msgctxt "page59.2"
+msgid "Berserker was defeated."
+msgstr "Berserker yenildi."
+
+#: 桜ルート十五日目-11.ks:697
+msgctxt "page59.3"
+msgid "He died, dissolved into pure magical energy, and was consumed by her, the Holy Grail."
+msgstr "Öldü, saf Büyü Enerjisine dönüşerek çözüldü ve Kutsal Kase olan kız tarafından yutuldu."
+
+#. ses: sak1511_sak_0350  (Sakura)
+#: 桜ルート十五日目-11.ks:703
+msgctxt "page60.0"
+msgid "“[line4]Ah[line4]Ah[line4]”"
+msgstr "“[line4]Ah[line4]Ah[line4]”"
+
+#: 桜ルート十五日目-11.ks:705
+msgctxt "page60.1"
+msgid "Her mind distorts."
+msgstr "Zihni çarpılıyor."
+
+#: 桜ルート十五日目-11.ks:706
+msgctxt "page60.2"
+msgid "The personality called Matou Sakura is pushed even further into a corner now."
+msgstr "Matou Sakura denen kişilik şimdi daha da köşeye sıkışıyor."
+
+#: 桜ルート十五日目-11.ks:707
+msgctxt "page60.3"
+msgid "…She can’t move any farther, but the great soul pushes her against the wall."
+msgstr "…Daha fazla kıpırdayamıyor, ama o muazzam ruh onu duvara doğru itiyor."
+
+#. ses: sak1511_sak_0360  (Sakura)
+#: 桜ルート十五日目-11.ks:713
+msgctxt "page61.0"
+msgid "“[line12]Ah.”"
+msgstr "“[line12]Ah.”"
+
+#: 桜ルート十五日目-11.ks:715
+msgctxt "page61.1"
+msgid "…She’ll disappear."
+msgstr "…Yok olacak."
+
+#: 桜ルート十五日目-11.ks:716
+msgctxt "page61.2"
+msgid "She’ll disappear."
+msgstr "Yok olacak."
+
+#: 桜ルート十五日目-11.ks:717
+msgctxt "page61.3"
+msgid "Matou Sakura will disappear."
+msgstr "Matou Sakura yok olacak."
+
+#. ses: sak1511_sak_0370  (Sakura)
+#: 桜ルート十五日目-11.ks:721
+msgctxt "page61.4"
+msgid "“[line8]Before that…”"
+msgstr "“[line8]Ondan önce…”"
+
+#: 桜ルート十五日目-11.ks:723
+msgctxt "page61.5"
+msgid "She thinks of killing the priest, looks up, and is annoyed by her failure to follow through."
+msgstr "Rahibi öldürmeyi düşünüp başını kaldırıyor ve işini bitirememiş olmasının verdiği sinirle irkiliyor."
+
+#. ses: sak1511_sak_0380  (Sakura)
+#: 桜ルート十五日目-11.ks:728
+msgctxt "page62.0"
+msgid "“[line4]Fine. He’s… going… to die… anyway.”"
+msgstr "“[line4]Peki. Nasıl… olsa… ölecek… zaten.”"
+
+#: 桜ルート十五日目-11.ks:730
+msgctxt "page62.1"
+msgid "There’s no one at the ruin."
+msgstr "Harabede kimse yok."
+
+#: 桜ルート十五日目-11.ks:731
+msgctxt "page62.2"
+msgid "On the ground where Kotomine Kirei lay is his blood-soaked outfit."
+msgstr "Kotomine Kirei'nin yattığı yerde yalnızca kanla ıslanmış kıyafeti duruyor."
+

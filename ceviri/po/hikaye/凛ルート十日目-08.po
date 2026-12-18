@@ -1,0 +1,1065 @@
+# Fate/stay night Realta Nua - 凛ルート十日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十日目-08.ks:11
+msgctxt "page0.0"
+msgid "The lights go out."
+msgstr "Işıklar sönüyor."
+
+#: 凛ルート十日目-08.ks:12
+msgctxt "page0.1"
+msgid "It’s midnight, right when the date changes. I concentrate on my training while looking up at the frozen moon."
+msgstr "Gece yarısı, tarihin değiştiği an. Donmuş aya bakarak eğitimime odaklanıyorum."
+
+#. ses: rin1008_shi_0000  (Shirou)
+#: 凛ルート十日目-08.ks:21
+msgctxt "page1.0"
+msgid "“[line6]Trace, on.”"
+msgstr "“[line6]İz sür.”"
+
+#: 凛ルート十日目-08.ks:23
+msgctxt "page1.1"
+msgid "I insert a new nerve into my spine."
+msgstr "Omurgama yeni bir sinir yerleştiriyorum."
+
+#: 凛ルート十日目-08.ks:24
+msgctxt "page1.2"
+msgid "I make a Magic Circuit within me, make magical energy, and understand the structure of the wooden sword in my hand."
+msgstr "İçimde bir Büyü Devresi oluşturuyorum, büyü enerjisi üretiyorum ve elimdeki tahta kılıcın yapısını anlıyorum."
+
+#. ses: rin1008_shi_0010  (Shirou)
+#: 凛ルート十日目-08.ks:30
+msgctxt "page2.0"
+msgid "“[line6]Basic structure, analyzed.”"
+msgstr "“[line6]Temel yapı, çözümlendi.”"
+
+#: 凛ルート十日目-08.ks:32
+msgctxt "page2.1"
+msgid "I put magical energy into it and “strengthen” the wooden sword."
+msgstr "İçine büyü enerjisi koyup tahta kılıcı “güçlendiriyorum”."
+
+#: 凛ルート十日目-08.ks:33
+msgctxt "page2.2"
+msgid "I analyze the structure, alter it, and reinforce the matter."
+msgstr "Yapıyı çözümlüyorum, değiştiriyorum ve maddeyi pekiştiriyorum."
+
+#. ses: rin1008_shi_0020  (Shirou)
+#: 凛ルート十日目-08.ks:39
+msgctxt "page3.0"
+msgid "“[line6]Composition, reinforce.”"
+msgstr "“[line6]Kompozisyon, güçlendir.”"
+
+#: 凛ルート十日目-08.ks:41
+msgctxt "page3.1"
+msgid "The usual process goes too smoothly."
+msgstr "Her zamanki süreç fazla sorunsuz ilerliyor."
+
+#: 凛ルート十日目-08.ks:42
+msgctxt "page3.2"
+msgid "…I don’t know if it’s because I became a Master, but I can now easily strengthen things which used to have a success rate in the .01 digits, and I can make a Magic Circuit in a flash."
+msgstr "…Efendi olduğum için mi bilmiyorum, ama eskiden başarı oranı binde birlerde olan şeyleri artık kolayca güçlendirebiliyorum ve göz açıp kapayıncaya kadar Büyü Devresi oluşturabiliyorum."
+
+#: 凛ルート十日目-08.ks:45
+msgctxt "page4.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート十日目-08.ks:46
+msgctxt "page4.1"
+msgid "…No, it’s not because I became a Master."
+msgstr "…Hayır, Efendi olduğum için değil."
+
+#: 凛ルート十日目-08.ks:47
+msgctxt "page4.2"
+msgid "I’m only copying it."
+msgstr "Ben sadece kopyalıyorum."
+
+#: 凛ルート十日目-08.ks:50
+msgctxt "page5.0"
+msgid "His swords."
+msgstr "Onun kılıçlarını."
+
+#: 凛ルート十日目-08.ks:51
+msgctxt "page5.1"
+msgid "I’m only imitating that knight in red that I saw at the Ryuudou Temple."
+msgstr "Ryuudou Tapınağı'nda gördüğüm o kırmızılı şövalyeyi taklit ediyorum sadece."
+
+#: 凛ルート十日目-08.ks:52
+msgctxt "page5.2"
+msgid "I’m imitating his twin swords, his sword technique, and now even his breathing."
+msgstr "İkiz kılıçlarını, kılıç tekniğini ve şimdi nefesini bile taklit ediyorum."
+
+#. ses: rin1008_shi_0030  (Shirou)
+#: 凛ルート十日目-08.ks:56
+msgctxt "page6.0"
+msgid "“…This is a fake. This isn’t what’s mine.”"
+msgstr "“…Bu sahte. Bu benim olan şey değil.”"
+
+#: 凛ルート十日目-08.ks:58
+msgctxt "page6.1"
+msgid "I can’t help but feel self-hatred."
+msgstr "Kendimden nefret etmeden duramıyorum."
+
+#: 凛ルート十日目-08.ks:59
+msgctxt "page6.2"
+msgid "Emiya Shirou’s skills improve just by imitating him."
+msgstr "Emiya Shirou'nun becerileri sadece onu taklit ederek gelişiyor."
+
+#: 凛ルート十日目-08.ks:60
+msgctxt "page6.3"
+msgid "I know it’s not my own power, but I have to rely on it."
+msgstr "Bunun kendi gücüm olmadığını biliyorum ama ona güvenmek zorundayım."
+
+#: 凛ルート十日目-08.ks:63
+msgctxt "page7.0"
+msgid "It was because of his techniques that I was able to fight off those bone creatures at school,"
+msgstr "Okuldaki o kemik yaratıklarla savaşabildiysem onun teknikleri sayesindeydi,"
+
+#: 凛ルート十日目-08.ks:64
+msgctxt "page7.1"
+msgid "and it was because of his projected swords that I was able to fend off Kuzuki’s attacks."
+msgstr "ve Kuzuki'nin saldırılarını savuşturabildiysem onun yansıttığı kılıçlar sayesindeydi."
+
+#: 凛ルート十日目-08.ks:66
+msgctxt "page7.2"
+msgid "…Even now."
+msgstr "…Şimdi bile."
+
+#: 凛ルート十日目-08.ks:67
+msgctxt "page7.3"
+msgid "I know that I can reproduce those swords if I seriously follow the manufacturing process."
+msgstr "O kılıçları üretim sürecini ciddiyetle takip edersem yeniden üretebileceğimi biliyorum."
+
+#. ses: rin1008_shi_0040  (Shirou)
+#: 凛ルート十日目-08.ks:71
+msgctxt "page8.0"
+msgid "“…It’s falsely similar to strengthening. I just have to put the start and the finish, separate it into exactly eight sections…”"
+msgstr "“…Güçlendirmeye yalancı bir benzerlik taşıyor. Sadece başı ve sonu koymam, onu tam sekiz bölüme ayırmam gerek…”"
+
+#: 凛ルート十日目-08.ks:73
+msgctxt "page8.1"
+msgid "Not trace on (sympathy start), but trace on (projection start)."
+msgstr "İz sür (sempati başlangıcı) değil, iz sür (yansıtma başlangıcı)."
+
+#: 凛ルート十日目-08.ks:74
+msgctxt "page8.2"
+msgid "…The words are still the same."
+msgstr "…Sözler hâlâ aynı."
+
+#: 凛ルート十日目-08.ks:75
+msgctxt "page8.3"
+msgid "There’s no need to change the spell if it still works on me."
+msgstr "Bende hâlâ işe yarıyorsa büyüyü değiştirmeye gerek yok."
+
+#: 凛ルート十日目-08.ks:76
+msgctxt "page8.4"
+msgid "First of all, I only know and can use one spell to change myself."
+msgstr "Her şeyden önce kendimi değiştirmek için bildiğim ve kullanabildiğim tek bir büyü var."
+
+#: 凛ルート十日目-08.ks:79
+msgctxt "page9.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:81
+msgctxt "page9.1"
+msgid "I put down the “strengthened” wooden sword."
+msgstr "“Güçlendirilmiş” tahta kılıcı bırakıyorum."
+
+#: 凛ルート十日目-08.ks:82
+msgctxt "page9.2"
+msgid "…The left side of my body is still numb."
+msgstr "…Bedenimin sol tarafı hâlâ uyuşuk."
+
+#: 凛ルート十日目-08.ks:83
+msgctxt "page9.3"
+msgid "I was optimistic that it would heal if I rested today, but it wasn’t that convenient."
+msgstr "Bugün dinlenirsem iyileşeceğini umuyordum ama o kadar kolay olmadı."
+
+#: 凛ルート十日目-08.ks:84
+msgctxt "page9.4"
+msgid "If this is the compensation for magic above my level, duplicating Archer’s twin swords, I might destroy myself if I “project” one more time."
+msgstr "Seviyemin üstündeki büyünün, Archer'ın ikiz kılıçlarını kopyalamanın bedeli buysa, bir kez daha “yansıtırsam” kendimi mahvedebilirim."
+
+#. ses: rin1008_shi_0050  (Shirou)
+#: 凛ルート十日目-08.ks:93
+msgctxt "page10.0"
+msgid "“[line8]Phew.”"
+msgstr "“[line8]Oh.”"
+
+#: 凛ルート十日目-08.ks:95
+msgctxt "page10.1"
+msgid "I remove the nerve inside my spine."
+msgstr "Omurgamdaki siniri çıkarıyorum."
+
+#: 凛ルート十日目-08.ks:96
+msgctxt "page10.2"
+msgid "My body is free of the poison called the Magic Circuit, and tension escapes my body."
+msgstr "Bedenim Büyü Devresi denen zehirden kurtuluyor ve gerginlik bedenimden çekiliyor."
+
+#: 凛ルート十日目-08.ks:97
+msgctxt "page10.3"
+msgid "Then…"
+msgstr "Ardından…"
+
+#. ses: rin1008_sav_0000  (sav)
+#: 凛ルート十日目-08.ks:104
+msgctxt "page10.4"
+msgid "“Shirou? Are you not able to sleep?”"
+msgstr "“Shirou? Uyuyamıyor musun?”"
+
+#: 凛ルート十日目-08.ks:106
+msgctxt "page10.5"
+msgid "Saber quietly comes inside."
+msgstr "Saber sessizce içeri giriyor."
+
+#. ses: rin1008_shi_0060  (Shirou)
+#: 凛ルート十日目-08.ks:110
+msgctxt "page11.0"
+msgid "“No, that’s not it. This is my daily routine, so don’t worry about it.”"
+msgstr "“Hayır, öyle değil. Bu günlük rutinim, kafana takma.”"
+
+#: 凛ルート十日目-08.ks:111
+msgctxt "page11.1"
+msgid "I must be relaxed, done with my daily routine."
+msgstr "Günlük rutinimi bitirdiğim için rahatlamış olmalıyım."
+
+#: 凛ルート十日目-08.ks:112
+msgctxt "page11.2"
+msgid "My voice is surprisingly gentle."
+msgstr "Sesim şaşırtıcı derecede yumuşak."
+
+#. ses: rin1008_sav_0010  (sav)
+#: 凛ルート十日目-08.ks:117
+msgctxt "page12.0"
+msgid "“It was lively today.”"
+msgstr "“Bugün hareketliydi.”"
+
+#. ses: rin1008_shi_0070  (Shirou)
+#: 凛ルート十日目-08.ks:119
+msgctxt "page12.1"
+msgid "“Yeah. Even though they’re different, it was like having two Fuji-nees here.”"
+msgstr "“Evet. Farklı olsalar da burada iki Fuji-nee varmış gibiydi.”"
+
+#: 凛ルート十日目-08.ks:120
+msgctxt "page12.2"
+msgid "I answer her smile with a smile."
+msgstr "Gülümsemesine gülümsemeyle karşılık veriyorum."
+
+#: 凛ルート十日目-08.ks:122
+msgctxt "page12.3"
+msgid "Saber agrees and sits next to me."
+msgstr "Saber de aynı fikirde ve yanıma oturuyor."
+
+#. ses: rin1008_sav_0020  (sav)
+#: 凛ルート十日目-08.ks:127
+msgctxt "page13.0"
+msgid "“But you are training magic tonight as well? You do not change your routine no matter what happens.”"
+msgstr "“Ama bu gece de büyü eğitimi mi yapıyorsun? Ne olursa olsun rutinini değiştirmiyorsun.”"
+
+#. ses: rin1008_shi_0080  (Shirou)
+#: 凛ルート十日目-08.ks:129
+msgctxt "page13.1"
+msgid "“Huh…? Yeah, it was my father’s teaching to do it without a day’s rest. Well, that’s all he taught me, though.”"
+msgstr "“Ha…? Evet, bir gün bile ara vermeden yapmak babamın öğretisiydi. Zaten bana öğrettiği tek şey de buydu.”"
+
+#. ses: rin1008_sav_0030  (sav)
+#: 凛ルート十日目-08.ks:134
+msgctxt "page14.0"
+msgid "“That is it…? Then he has not taught you the magus’s way, or his knowledge?”"
+msgstr "“Bu kadar mı…? Yani sana büyücünün yolunu ya da bilgisini öğretmedi mi?”"
+
+#. ses: rin1008_shi_0090  (Shirou)
+#: 凛ルート十日目-08.ks:138
+msgctxt "page15.0"
+msgid "“Nope. First of all, the one doing the teaching wasn’t like a magus."
+msgstr "“Hayır. Her şeyden önce öğreten kişi büyücüye benzemiyordu."
+
+#. ses: rin1008_shi_0100  (Shirou)
+#: 凛ルート十日目-08.ks:140
+msgctxt "page15.1"
+msgid "He was a troublesome adult. He was usually spaced out and clumsy. He said he’s going to enjoy what he likes, and he would play around like a child."
+msgstr "Başa bela bir yetişkindi. Genelde dalgın ve beceriksizdi. Sevdiği şeyin tadını çıkaracağını söylerdi ve çocuk gibi oynardı."
+
+#. ses: rin1008_shi_0110  (Shirou)
+#: 凛ルート十日目-08.ks:142
+msgctxt "page15.2"
+msgid "You usually couldn’t believe him when he called himself a sorcerer.”"
+msgstr "Kendine Gerçek Büyücü dediğinde genelde ona inanamazdın.”"
+
+#: 凛ルート十日目-08.ks:146
+msgctxt "page16.0"
+msgid "I can tell that I’m smiling as I tell the story."
+msgstr "Hikâyeyi anlatırken gülümsediğimi fark ediyorum."
+
+#: 凛ルート十日目-08.ks:147
+msgctxt "page16.1"
+msgid "About my past."
+msgstr "Geçmişimi."
+
+#: 凛ルート十日目-08.ks:148
+msgctxt "page16.2"
+msgid "The five years between the time of the fire and Kiritsugu’s death."
+msgstr "Yangın ile Kiritsugu'nun ölümü arasındaki beş yılı."
+
+#: 凛ルート十日目-08.ks:149
+msgctxt "page16.3"
+msgid "Come to think of it, that might have been the best time of my life."
+msgstr "Aklıma gelmişken, hayatımın en güzel zamanı o olabilirdi."
+
+#. ses: rin1008_sav_0040  (sav)
+#: 凛ルート十日目-08.ks:154
+msgctxt "page17.0"
+msgid "“I see. So you liked him for who he was.”"
+msgstr "“Anlıyorum. Yani onu olduğu gibi sevdin.”"
+
+#. ses: rin1008_shi_0120  (Shirou)
+#: 凛ルート十日目-08.ks:158
+msgctxt "page18.0"
+msgid "“…Yeah. Tohsaka might get angry if she hears it, but I admired him. He was free and not like a magus at all, but he was a true sorcerer to me."
+msgstr "“…Evet. Tohsaka duyarsa kızabilir ama ona hayrandım. Özgürdü ve hiç büyücü gibi değildi ama benim için gerçek bir Gerçek Büyücüydü."
+
+#. ses: rin1008_shi_0130  (Shirou)
+#: 凛ルート十日目-08.ks:160
+msgctxt "page18.1"
+msgid "And, well. I couldn’t leave him be because he was more immature than I was.”"
+msgstr "Ve şey. Benden bile daha olgunlaşmamış olduğu için onu kendi haline bırakamazdım.”"
+
+#. ses: rin1008_sav_0050  (sav)
+#: 凛ルート十日目-08.ks:165
+msgctxt "page19.0"
+msgid "“Yes, I understand how you feel. I had a magus of my own, but that one was immature as well.”"
+msgstr "“Evet, nasıl hissettiğini anlıyorum. Benim de kendi büyücüm vardı ama o da olgunlaşmamıştı.”"
+
+#. ses: rin1008_shi_0140  (Shirou)
+#: 凛ルート十日目-08.ks:167
+msgctxt "page19.1"
+msgid "“That one…? Wow, it’s rare for you to address somebody like that.”"
+msgstr "“O mu…? Vay, birine böyle hitap etmen nadir.”"
+
+#. ses: rin1008_sav_0060  (sav)
+#: 凛ルート十日目-08.ks:172
+msgctxt "page20.0"
+msgid "“He is an exception. He was an ancient man. I respected him and loved him. But at the same time, he was the cause of every trouble. It would have been a better age if he were not as mischievous.”"
+msgstr "“O bir istisna. Kadim bir adamdı. Ona saygı duydum ve onu sevdim. Ama aynı zamanda her belanın sebebiydi. Bu kadar yaramaz olmasaydı daha iyi bir çağ olurdu.”"
+
+#. ses: rin1008_shi_0150  (Shirou)
+#: 凛ルート十日目-08.ks:176
+msgctxt "page21.0"
+msgid "“…Wow. That’s some way to put it. He sounds like a real bad guy.”"
+msgstr "“…Vay. Bu bir anlatış tarzı. Gerçek bir kötü adam gibi geliyor.”"
+
+#. ses: rin1008_sav_0070  (sav)
+#: 凛ルート十日目-08.ks:181
+msgctxt "page22.0"
+msgid "“He was. Worse still, he was weak against love affairs, or should I say full of love? Well, that led to the downfall that caused him to be confined. But knowing that old man, I am sure he is still casually talking about love.”"
+msgstr "“Öyleydi. Daha da kötüsü, aşk ilişkilerine karşı zayıftı, ya da aşkla dolu mu demeliyim? Şey, bu onun hapsedilmesine yol açan çöküşe neden oldu. Ama o yaşlı adamı bildiğim kadarıyla, eminim hâlâ rahat rahat aşktan bahsediyordur.”"
+
+#: 凛ルート十日目-08.ks:182
+msgctxt "page22.1"
+msgid "Is she stunned or smiling?"
+msgstr "Şaşkın mı yoksa gülümsüyor mu?"
+
+#: 凛ルート十日目-08.ks:184
+msgctxt "page22.2"
+msgid "Saber talks about her past and swallows her words a bit."
+msgstr "Saber geçmişinden söz ediyor ve sözlerini biraz yutuyor."
+
+#: 凛ルート十日目-08.ks:187
+msgctxt "page23.0"
+msgid "And after a brief silence."
+msgstr "Ve kısa bir sessizlikten sonra."
+
+#. ses: rin1008_sav_0080  (sav)
+#: 凛ルート十日目-08.ks:191
+msgctxt "page23.1"
+msgid "“Shirou. What is going on with the left side of your body?”"
+msgstr "“Shirou. Bedeninin sol tarafına ne oluyor?”"
+
+#: 凛ルート十日目-08.ks:193
+msgctxt "page23.2"
+msgid "She questions me with straight eyes about what I didn’t want her to know."
+msgstr "Bilmesini istemediğim şeyi dik dik gözlerle soruyor."
+
+#. ses: rin1008_shi_0160  (Shirou)
+#: 凛ルート十日目-08.ks:197
+msgctxt "page24.0"
+msgid "“…What? You knew, Saber?”"
+msgstr "“…Ne? Biliyordun mu, Saber?”"
+
+#. ses: rin1008_sav_0090  (sav)
+#: 凛ルート十日目-08.ks:200
+msgctxt "page24.1"
+msgid "“Anyone will notice if you break that many plates."
+msgstr "“O kadar çok tabak kırarsan herkes fark eder."
+
+#. ses: rin1008_sav_0100  (sav)
+#: 凛ルート十日目-08.ks:202
+msgctxt "page24.2"
+msgid "So, how is it? From what I see, it seems the trouble is only in half your body.”"
+msgstr "Peki, nasıl? Gördüğüm kadarıyla sorun sadece bedeninin yarısında gibi.”"
+
+#. ses: rin1008_shi_0170  (Shirou)
+#: 凛ルート十日目-08.ks:206
+msgctxt "page25.0"
+msgid "“Well, it’s not as bad as a trouble. It’s just numb.”"
+msgstr "“Şey, sorun denecek kadar kötü değil. Sadece uyuşuk.”"
+
+#: 凛ルート十日目-08.ks:208
+msgctxt "page25.1"
+msgid "I explain to her how it felt weird from this morning, how it’s not affecting my movements, and how it’s probably the feedback from last night’s projection magic."
+msgstr "Ona bu sabahtan beri tuhaf hissettiğimi, hareketlerimi etkilemediğini ve muhtemelen dünkü yansıtma büyüsünün geri tepmesi olduğunu açıklıyorum."
+
+#: 凛ルート十日目-08.ks:212
+msgctxt "page26.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート十日目-08.ks:213
+msgctxt "page26.1"
+msgid "Saber looks at me with uneasy eyes."
+msgstr "Saber bana tedirgin gözlerle bakıyor."
+
+#: 凛ルート十日目-08.ks:214
+msgctxt "page26.2"
+msgid "When I try to smile back to her, telling her it’s all right…"
+msgstr "Ona gülümseyerek her şeyin yolunda olduğunu söylemeye çalışırken…"
+
+#. ses: rin1008_arc_0000  (Archer)
+#: 凛ルート十日目-08.ks:220
+msgctxt "page27.0"
+msgid "“[line3]Most of your body is numb, huh? Well, it is natural.”"
+msgstr "“[line3]Bedeninin büyük kısmı uyuşmuş, ha? Şey, doğal.”"
+
+#: 凛ルート十日目-08.ks:223
+msgctxt "page27.1"
+msgid "The knight in red is standing at the door."
+msgstr "Kırmızılı şövalye kapıda duruyor."
+
+#. ses: rin1008_sav_0110  (sav)
+#: 凛ルート十日目-08.ks:228
+msgctxt "page28.0"
+msgid "“Archer…!”"
+msgstr "“Archer…!”"
+
+#: 凛ルート十日目-08.ks:230
+msgctxt "page28.1"
+msgid "Saber jumps up as if to protect me."
+msgstr "Saber beni korumak istercesine ayağa fırlıyor."
+
+#: 凛ルート十日目-08.ks:231
+msgctxt "page28.2"
+msgid "…To her, he’s an enemy that assaulted me."
+msgstr "…Onun için o, bana saldırmış bir düşman."
+
+#: 凛ルート十日目-08.ks:234
+msgctxt "page29.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:235
+msgctxt "page29.1"
+msgid "…And he’s an enemy to me as well."
+msgstr "…Ve benim için de bir düşman."
+
+#. ses: rin1008_arc_0010  (Archer)
+#: 凛ルート十日目-08.ks:239
+msgctxt "page29.2"
+msgid "‘Drown in your ideals and die.’[r][wsay canskip=1]"
+msgstr "‘İdeallerinde boğul ve öl.’[r][wsay canskip=1]"
+
+#: 凛ルート十日目-08.ks:241
+msgctxt "page29.3"
+msgid "Those words he said before he slashed me would not get out of my head[line4]"
+msgstr "Bana kılıç saplamadan önce söylediği o sözler aklımdan çıkmıyor[line4]"
+
+#. ses: rin1008_sav_0120  (sav)
+#: 凛ルート十日目-08.ks:246
+msgctxt "page30.0"
+msgid "“What do you want, Archer? We should have a pact not to attack one another. Leave right away if you are to follow your Master’s order.”"
+msgstr "“Ne istiyorsun, Archer? Birbirimize saldırmamak üzere bir sözleşmemiz olmalı. Efendinin emrini izleyeceksen hemen git.”"
+
+#: 凛ルート十日目-08.ks:247
+msgctxt "page30.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:249
+msgctxt "page30.2"
+msgid "Archer does not answer, but takes another step."
+msgstr "Archer cevap vermiyor ama bir adım daha atıyor."
+
+#. ses: rin1008_sav_0130  (sav)
+#: 凛ルート十日目-08.ks:254
+msgctxt "page31.0"
+msgid "“[line4]Stop! You had better be prepared if you are to take another step.”"
+msgstr "“[line4]Dur! Bir adım daha atacaksan hazırlıklı ol.”"
+
+#: 凛ルート十日目-08.ks:255
+msgctxt "page31.1"
+msgid "Saber’s enmity turns into an intent to kill."
+msgstr "Saber'ın düşmanlığı öldürme niyetine dönüşüyor."
+
+#. ses: rin1008_shi_0180  (Shirou)
+#: 凛ルート十日目-08.ks:259
+msgctxt "page32.0"
+msgid "“…No, hold on, Saber. He’s not willing to fight."
+msgstr "“…Hayır, dur, Saber. Savaşmak istemiyor."
+
+#. ses: rin1008_shi_0190  (Shirou)
+#: 凛ルート十日目-08.ks:261
+msgctxt "page32.1"
+msgid "And we can’t fight here.”"
+msgstr "Ayrıca burada savaşamayız.”"
+
+#. ses: rin1008_sav_0140  (sav)
+#: 凛ルート十日目-08.ks:264
+msgctxt "page32.2"
+msgid "“Hm… That is true, but…”"
+msgstr "“Hm… Bu doğru ama…”"
+
+#. ses: rin1008_shi_0200  (Shirou)
+#: 凛ルート十日目-08.ks:268
+msgctxt "page33.0"
+msgid "“It’s fine. [line3]So, what do you want, Archer?"
+msgstr "“Sorun yok. [line3]Peki, ne istiyorsun, Archer?"
+
+#. ses: rin1008_shi_0210  (Shirou)
+#: 凛ルート十日目-08.ks:270
+msgctxt "page33.1"
+msgid "Knowing you, you didn’t come here just to say hello, right?”"
+msgstr "Seni bildiğim kadarıyla sırf selam vermek için gelmedin, değil mi?”"
+
+#: 凛ルート十日目-08.ks:272
+msgctxt "page33.2"
+msgid "I push Saber aside and confront Archer."
+msgstr "Saber'ı kenara itip Archer'ın karşısına çıkıyorum."
+
+#: 凛ルート十日目-08.ks:276
+msgctxt "page34.0"
+msgid "…!"
+msgstr "…!"
+
+#: 凛ルート十日目-08.ks:277
+msgctxt "page34.1"
+msgid "I still don’t like him."
+msgstr "Hâlâ ondan hoşlanmıyorum."
+
+#: 凛ルート十日目-08.ks:278
+msgctxt "page34.2"
+msgid "Our mentalities are different, but more than that, I just can’t deal with him. I feel a chill running up my spine the instant I see him."
+msgstr "Zihniyetlerimiz farklı, ama bundan öte onunla başa çıkamıyorum. Onu gördüğüm anda omurgamdan aşağı bir ürperti iniyor."
+
+#: 凛ルート十日目-08.ks:279
+msgctxt "page34.3"
+msgid "I bet he falls under the category of natural enemy."
+msgstr "Bahse girerim doğal düşman kategorisine giriyor."
+
+#. ses: rin1008_shi_0220  (Shirou)
+#: 凛ルート十日目-08.ks:283
+msgctxt "page35.0"
+msgid "“Hey. Get out if you have no business.”"
+msgstr "“Hey. İşin yoksa çık.”"
+
+#. ses: rin1008_arc_0020  (Archer)
+#: 凛ルート十日目-08.ks:286
+msgctxt "page35.1"
+msgid "“……Heh. I heard you did projection, but it really is true, huh? Half your body is numb and your actions are misplaced about seven centimeters inside of you, right?”"
+msgstr "“……Heh. Yansıtma yaptığını duydum, gerçekten doğruymuş. Bedeninin yarısı uyuşmuş ve hareketlerin yaklaşık yedi santim içinde yanlış yerde, değil mi?”"
+
+#: 凛ルート十日目-08.ks:289
+msgctxt "page36.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:290
+msgctxt "page36.1"
+msgid "I gasp."
+msgstr "Nefesim kesiliyor."
+
+#: 凛ルート十日目-08.ks:291
+msgctxt "page36.2"
+msgid "Archer’s comment is so accurate that it’s scary."
+msgstr "Archer'ın yorumu o kadar isabetli ki ürkütücü."
+
+#. ses: rin1008_arc_0030  (Archer)
+#: 凛ルート十日目-08.ks:296
+msgctxt "page37.0"
+msgid "“Let me see your body. I might be of some help.”"
+msgstr "“Bedenini göreyim. Belki yardımım dokunur.”"
+
+#: 凛ルート十日目-08.ks:298
+msgctxt "page37.1"
+msgid "Archer reaches out."
+msgstr "Archer elini uzatıyor."
+
+#. ses: rin1008_sav_0150  (sav)
+#: 凛ルート十日目-08.ks:303
+msgctxt "page38.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#. ses: rin1008_shi_0230  (Shirou)
+#: 凛ルート十日目-08.ks:305
+msgctxt "page38.1"
+msgid "“No, stop, Saber. …I have to show you my body, right?”"
+msgstr "“Hayır, dur, Saber. …Sana bedenimi göstermem gerek, değil mi?”"
+
+#: 凛ルート十日目-08.ks:307
+msgctxt "page38.2"
+msgid "I take my top off and show him my back."
+msgstr "Üstümü çıkarıp ona sırtımı gösteriyorum."
+
+#: 凛ルート十日目-08.ks:311
+msgctxt "page39.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:312
+msgctxt "page39.1"
+msgid "Archer silently places his hand on my back."
+msgstr "Archer sessizce elini sırtıma koyuyor."
+
+#. ses: rin1008_shi_0240  (Shirou)
+#: 凛ルート十日目-08.ks:315
+msgctxt "page39.2"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十日目-08.ks:316
+msgctxt "page39.3"
+msgid "I feel a small pain."
+msgstr "Hafif bir acı hissediyorum."
+
+#: 凛ルート十日目-08.ks:317
+msgctxt "page39.4"
+msgid "Sensation[line3]I feel heat on the numb left side of my body as if needles are picking at it."
+msgstr "His[line3]bedenimin uyuşuk sol tarafında iğneler dürtüyormuş gibi bir sıcaklık hissediyorum."
+
+#. ses: rin1008_arc_0040  (Archer)
+#: 凛ルート十日目-08.ks:322
+msgctxt "page40.0"
+msgid "“…How fortunate for you. I thought it was necrosis, but you only opened up what was closed. This should heal within a few days.”"
+msgstr "“…Ne şanslısın. Nekroz sandım ama sadece kapalı olanı açmışsın. Bu birkaç gün içinde iyileşmeli.”"
+
+#. ses: rin1008_shi_0250  (Shirou)
+#: 凛ルート十日目-08.ks:324
+msgctxt "page40.1"
+msgid "“…Something closed opened up?”"
+msgstr "“…Kapalı bir şey mi açıldı?”"
+
+#. ses: rin1008_arc_0050  (Archer)
+#: 凛ルート十日目-08.ks:329
+msgctxt "page41.0"
+msgid "“Yes. It seems you have misunderstood, but a Magic Circuit is not something you make each time, but something you reveal. Once you make it, it is something you reveal on the surface or not."
+msgstr "“Evet. Yanlış anlamışsın gibi görünüyor ama Büyü Devresi her seferinde yaptığın bir şey değil, ortaya çıkardığın bir şey. Bir kez yaptıktan sonra, yüzeyde ortaya çıkarırsın ya da çıkarmazsın."
+
+#. ses: rin1008_arc_0060  (Archer)
+#: 凛ルート十日目-08.ks:331
+msgctxt "page41.1"
+msgid "…You did not know this, so a circuit that should have been used was neglected and sleeping inside of you."
+msgstr "…Bunu bilmediğin için kullanılması gereken bir devre ihmal edilip içinde uyudu."
+
+#. ses: rin1008_arc_0070  (Archer)
+#: 凛ルート十日目-08.ks:333
+msgctxt "page41.2"
+msgid "It is something your master or Rin would not think of. A legitimate magus would never imagine a heretic whose nerves are his Magic Circuit.”"
+msgstr "Bu, ustanın ya da Rin'in aklına gelmeyecek bir şey. Meşru bir büyücü, sinirleri Büyü Devresi olan bir sapkını asla hayal etmez.”"
+
+#. ses: rin1008_arc_0080  (Archer)
+#: 凛ルート十日目-08.ks:338
+msgctxt "page42.0"
+msgid "“Your numbness is temporary. It is the result of full magical energy flowing into a circuit you have not used before, and it is only ‘surprised’ right now."
+msgstr "“Uyuşukluğun geçici. Daha önce kullanmadığın bir devreye tam büyü enerjisinin akmasının sonucu ve şu an sadece ‘şaşırmış’ durumda."
+
+#. ses: rin1008_arc_0090  (Archer)
+#: 凛ルート十日目-08.ks:340
+msgctxt "page42.1"
+msgid "But now, a wind has gone through the neglected section. The nerve will eventually recall its normal function, and the dormant circuit is now activated.”"
+msgstr "Ama şimdi ihmal edilen bölümden bir rüzgâr geçti. Sinir sonunda normal işlevini hatırlayacak ve uykudaki devre artık etkinleşti.”"
+
+#. ses: rin1008_shi_0260  (Shirou)
+#: 凛ルート十日目-08.ks:345
+msgctxt "page43.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十日目-08.ks:346
+msgctxt "page43.1"
+msgid "The needles poke my back again."
+msgstr "İğneler sırtıma yeniden batıyor."
+
+#: 凛ルート十日目-08.ks:347
+msgctxt "page43.2"
+msgid "I feel a definite thumping from my numb body."
+msgstr "Uyuşuk bedenimden belirgin bir atış hissediyorum."
+
+#. ses: rin1008_arc_0100  (Archer)
+#: 凛ルート十日目-08.ks:352
+msgctxt "page44.0"
+msgid "“…That should do. You should be a better magus when your body heals. At any rate, you’re too greedy if you try to make my swords the first time.”"
+msgstr "“…Bu yeterli. Bedenin iyileştiğinde daha iyi bir büyücü olmalısın. Her halükârda, kılıçlarımı ilk seferde yapmaya çalışman fazla açgözlülük.”"
+
+#: 凛ルート十日目-08.ks:353
+msgctxt "page44.1"
+msgid "Archer lets go."
+msgstr "Archer bırakıyor."
+
+#. ses: rin1008_sav_0160  (sav)
+#: 凛ルート十日目-08.ks:358
+msgctxt "page45.0"
+msgid "“…Then there is nothing abnormal with Shirou’s body?”"
+msgstr "“…O halde Shirou'nun bedeninde anormal bir şey yok mu?”"
+
+#. ses: rin1008_arc_0110  (Archer)
+#: 凛ルート十日目-08.ks:360
+msgctxt "page45.1"
+msgid "“It was abnormal up to now. …No, it is normal for humans to keep such abnormalities asleep inside them. In that regard, Emiya Shirou is already abnormal[line4]but oh well."
+msgstr "“Şimdiye kadar anormaldi. …Hayır, insanların içlerinde böyle anormallikleri uyuttuğu normaldir. Bu açıdan Emiya Shirou zaten anormal[line4]ama neyse."
+
+#. ses: rin1008_arc_0120  (Archer)
+#: 凛ルート十日目-08.ks:362
+msgctxt "page45.2"
+msgid "Anyway, don’t even think about using magic tomorrow. Numbness will be the least of your worries if you burn out the healing nerves.”"
+msgstr "Her neyse, yarın büyü kullanmayı aklından bile geçirme. İyileştirici sinirleri yakarsan uyuşukluk en az endişen olur.”"
+
+#. ses: rin1008_sav_0170  (sav)
+#: 凛ルート十日目-08.ks:367
+msgctxt "page46.0"
+msgid "“You are knowledgeable, Archer.”"
+msgstr "“Bilgilisin, Archer.”"
+
+#. ses: rin1008_arc_0130  (Archer)
+#: 凛ルート十日目-08.ks:370
+msgctxt "page46.1"
+msgid "“I had a similar experience. I had one of my arms taken away when I did it for the first time. That is what it means to learn a new magic.”"
+msgstr "“Benzer bir deneyimim oldu. İlk kez yaptığımda bir kolumu kaybetmiştim. Yeni bir büyü öğrenmek bu demek.”"
+
+#: 凛ルート十日目-08.ks:374
+msgctxt "page47.0"
+msgid "He turns and tries to leave."
+msgstr "Dönüp gitmeye çalışıyor."
+
+#. ses: rin1008_shi_0270  (Shirou)
+#: 凛ルート十日目-08.ks:376
+msgctxt "page47.1"
+msgid "“Hold on.”"
+msgstr "“Dur.”"
+
+#: 凛ルート十日目-08.ks:377
+msgctxt "page47.2"
+msgid "I stop him."
+msgstr "Onu durduruyorum."
+
+#: 凛ルート十日目-08.ks:378
+msgctxt "page47.3"
+msgid "I want to know why he helped me now, after trying to kill me before."
+msgstr "Daha önce beni öldürmeye çalıştıktan sonra şimdi bana neden yardım ettiğini bilmek istiyorum."
+
+#. ses: rin1008_arc_0140  (Archer)
+#: 凛ルート十日目-08.ks:383
+msgctxt "page48.0"
+msgid "“What? Are you going to ask Saber to fight me?”"
+msgstr "“Ne? Saber'dan benimle savaşmasını mı isteyeceksin?”"
+
+#. ses: rin1008_shi_0280  (Shirou)
+#: 凛ルート十日目-08.ks:385
+msgctxt "page48.1"
+msgid "“I won’t do such a thing. I just want to ask you about what you said before.”"
+msgstr "“Böyle bir şey yapmam. Sadece daha önce söylediğin şey hakkında sormak istiyorum.”"
+
+#: 凛ルート十日目-08.ks:389
+msgctxt "page49.0"
+msgid "[line3]Drown in your ideals and die."
+msgstr "[line3]İdeallerinde boğul ve öl."
+
+#: 凛ルート十日目-08.ks:391
+msgctxt "page49.1"
+msgid "The meaning of it."
+msgstr "Bunun anlamı."
+
+#: 凛ルート十日目-08.ks:392
+msgctxt "page49.2"
+msgid "The uneasiness in my brain won’t go away unless I hear it out from him."
+msgstr "Beynimdeki huzursuzluk, onu ondan dinlemedikçe geçmeyecek."
+
+#. ses: rin1008_arc_0150  (Archer)
+#: 凛ルート十日目-08.ks:396
+msgctxt "page50.0"
+msgid "“It is just as it sounds. There is nothing to explain.”"
+msgstr "“Tam da söylendiği gibi. Açıklanacak bir şey yok.”"
+
+#: 凛ルート十日目-08.ks:397
+msgctxt "page50.1"
+msgid "There’s no hesitation."
+msgstr "Hiç tereddüt yok."
+
+#: 凛ルート十日目-08.ks:398
+msgctxt "page50.2"
+msgid "Archer declares seriously."
+msgstr "Archer ciddi bir şekilde ilan ediyor."
+
+#: 凛ルート十日目-08.ks:399
+msgctxt "page50.3"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート十日目-08.ks:400
+msgctxt "page50.4"
+msgid "That…"
+msgstr "Bu…"
+
+#: 凛ルート十日目-08.ks:401
+msgctxt "page50.5"
+msgid "…Pisses me off so much that my whole vision turns white."
+msgstr "…O kadar sinirimi bozuyor ki görüşüm bembeyaz oluyor."
+
+#. ses: rin1008_shi_0290  (Shirou)
+#: 凛ルート十日目-08.ks:405
+msgctxt "page51.0"
+msgid "“Then what…!?"
+msgstr "“O zaman ne…!?"
+
+#. ses: rin1008_shi_0300  (Shirou)
+#: 凛ルート十日目-08.ks:407
+msgctxt "page51.1"
+msgid "You claim not to have any ideals, so what are you fighting for?"
+msgstr "İdealin olmadığını iddia ediyorsun, o zaman ne için savaşıyorsun?"
+
+#. ses: rin1008_shi_0310  (Shirou)
+#: 凛ルート十日目-08.ks:409
+msgctxt "page51.2"
+msgid "Servants have an objective, right? Then what’s the reason you fight? If you don’t have an ideal, what are you fighting for?”"
+msgstr "Hizmetkarların bir amacı var, değil mi? O zaman savaşma sebebin ne? İdealin yoksa ne için savaşıyorsun?”"
+
+#. ses: rin1008_arc_0160  (Archer)
+#: 凛ルート十日目-08.ks:413
+msgctxt "page52.0"
+msgid "“[line3]It is simple. I fight for myself."
+msgstr "“[line3]Basit. Kendim için savaşıyorum."
+
+#. ses: rin1008_arc_0170  (Archer)
+#: 凛ルート十日目-08.ks:415
+msgctxt "page52.1"
+msgid "Boring ways of the world, justice, ideal…"
+msgstr "Dünyanın sıkıcı yolları, adalet, ideal…"
+
+#. ses: rin1008_arc_0180  (Archer)
+#: 凛ルート十日目-08.ks:417
+msgctxt "page52.2"
+msgid "Such vague reasons are meaningless. I fight to fulfill my own desires. There is no other reason.”"
+msgstr "Böyle belirsiz sebepler anlamsız. Kendi arzularımı yerine getirmek için savaşıyorum. Başka sebep yok.”"
+
+#. ses: rin1008_shi_0320  (Shirou)
+#: 凛ルート十日目-08.ks:421
+msgctxt "page53.0"
+msgid "“Yourself[line4]just for your own self?”"
+msgstr "“Kendin[line4]sırf kendin için mi?”"
+
+#. ses: rin1008_arc_0190  (Archer)
+#: 凛ルート十日目-08.ks:423
+msgctxt "page53.1"
+msgid "“Yes. Do as you wish if your desire is an ideal ‘not to hurt anybody’. If you want to save others so much, go ahead."
+msgstr "“Evet. Arzun ‘kimseyi incitmemek’ gibi bir idealse, istediğini yap. Başkalarını bu kadar çok kurtarmak istiyorsan buyur."
+
+#. ses: rin1008_arc_0200  (Archer)
+#: 凛ルート十日目-08.ks:425
+msgctxt "page53.2"
+msgid "But[line3]only if it is truly your own desire.”"
+msgstr "Ama[line3]yalnızca gerçekten kendi arzunsa.”"
+
+#. ses: rin1008_shi_0330  (Shirou)
+#: 凛ルート十日目-08.ks:430
+msgctxt "page54.0"
+msgid "“[line5]What?”"
+msgstr "“[line5]Ne?”"
+
+#: 凛ルート十日目-08.ks:432
+msgctxt "page54.1"
+msgid "My mind freezes."
+msgstr "Aklım donuyor."
+
+#: 凛ルート十日目-08.ks:433
+msgctxt "page54.2"
+msgid "What… did… he just say?"
+msgstr "Ne… dedi… az önce?"
+
+#. ses: rin1008_arc_0210  (Archer)
+#: 凛ルート十日目-08.ks:437
+msgctxt "page55.0"
+msgid "“If you are fighting out of your own will, the resulting crime and punishment are all yours. The ideal requires that you be burdened with them."
+msgstr "“Kendi iradenle savaşıyorsan, ortaya çıkan suç ve ceza tamamen senindir. İdeal, bunların yükünü taşımanı gerektirir."
+
+#. ses: rin1008_arc_0220  (Archer)
+#: 凛ルート十日目-08.ks:439
+msgctxt "page55.1"
+msgid "But if it is a borrowed intention, the ideal you speak of is only a fantasy.”"
+msgstr "Ama ödünç alınmış bir niyetse, bahsettiğin ideal yalnızca bir hayalden ibaret.”"
+
+#. ortali metin (@align)
+#: 凛ルート十日目-08.ks:449
+msgctxt "page56.0"
+msgid "In a word, it is a fake."
+msgstr "Tek kelimeyle sahte."
+
+#. ses: rin1008_arc_0230  (Archer)
+#: 凛ルート十日目-08.ks:458
+msgctxt "page57.0"
+msgid "“You need a reason to fight. But it cannot be an ideal. If you fight for ideals, the only thing you can save are ideals."
+msgstr "“Savaşmak için bir sebebe ihtiyacın var. Ama bu ideal olamaz. İdeal uğruna savaşırsan kurtarabileceğin tek şey ideallerdir."
+
+#. ses: rin1008_arc_0240  (Archer)
+#: 凛ルート十日目-08.ks:460
+msgctxt "page57.1"
+msgid "There is no way you can save people.”"
+msgstr "İnsanları kurtarmanın hiçbir yolu yok.”"
+
+#: 凛ルート十日目-08.ks:465
+msgctxt "page58.0"
+msgid "I can’t talk."
+msgstr "Konuşamıyorum."
+
+#: 凛ルート十日目-08.ks:466
+msgctxt "page58.1"
+msgid "I can’t think of any objections."
+msgstr "Hiçbir itiraz düşünemiyorum."
+
+#: 凛ルート十日目-08.ks:467
+msgctxt "page58.2"
+msgid "Archer’s words pierce my heart like arrows."
+msgstr "Archer'ın sözleri ok gibi kalbimi deliyor."
+
+#: 凛ルート十日目-08.ks:469
+msgctxt "page58.3"
+msgid "But it goes the same for Saber as well."
+msgstr "Ama aynısı Saber için de geçerli."
+
+#. ses: rin1008_arc_0250  (Archer)
+#: 凛ルート十日目-08.ks:473
+msgctxt "page59.0"
+msgid "“The reason why one fights is a desire to try to save something."
+msgstr "“İnsanın savaşma sebebi, bir şeyi kurtarmaya çalışma arzusudur."
+
+#. ses: rin1008_arc_0260  (Archer)
+#: 凛ルート十日目-08.ks:475
+msgctxt "page59.1"
+msgid "At the very least, that is the case for you, Emiya Shirou. Isn’t that right?”"
+msgstr "En azından senin için durum bu, Emiya Shirou. Öyle değil mi?”"
+
+#: 凛ルート十日目-08.ks:476
+msgctxt "page59.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#. ses: rin1008_arc_0270  (Archer)
+#: 凛ルート十日目-08.ks:480
+msgctxt "page60.0"
+msgid "“But salvation brought on by others is not a salvation. The only thing that saves a person is their own will and actions."
+msgstr "“Ama başkaları tarafından getirilen kurtuluş kurtuluş değildir. İnsanı kurtaran tek şey kendi iradesi ve eylemleridir."
+
+#. ses: rin1008_arc_0280  (Archer)
+#: 凛ルート十日目-08.ks:482
+msgctxt "page60.1"
+msgid "A salvation brought on by others is like money."
+msgstr "Başkaları tarafından getirilen kurtuluş para gibidir."
+
+#. ses: rin1008_arc_0290  (Archer)
+#: 凛ルート十日目-08.ks:484
+msgctxt "page60.2"
+msgid "Once it is used, it will only go on to someone else.”"
+msgstr "Bir kez harcandı mı, başkasına geçmekten başka yolu yoktur.”"
+
+#: 凛ルート十日目-08.ks:487
+msgctxt "page61.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:489
+msgctxt "page61.1"
+msgid "…I can’t speak."
+msgstr "…Konuşamıyorum."
+
+#: 凛ルート十日目-08.ks:490
+msgctxt "page61.2"
+msgid "Something…"
+msgstr "Bir şey…"
+
+#: 凛ルート十日目-08.ks:491
+msgctxt "page61.3"
+msgid "I have to say he’s wrong, so why…?"
+msgstr "Onun yanlış olduğunu söylemem gerek, peki neden…?"
+
+#. ses: rin1008_arc_0300  (Archer)
+#: 凛ルート十日目-08.ks:495
+msgctxt "page62.0"
+msgid "“That is why your ideal is meaningless."
+msgstr "“İşte bu yüzden idealin anlamsız."
+
+#. ses: rin1008_arc_0310  (Archer)
+#: 凛ルート十日目-08.ks:497
+msgctxt "page62.1"
+msgid "You can certainly fulfill your wish to ‘save someone’. But a wish for you to save yourself does not exist."
+msgstr "‘Birini kurtarma’ dileğini kesinlikle gerçekleştirebilirsin. Ama kendini kurtarman için bir dilek yok."
+
+#. ses: rin1008_arc_0320  (Archer)
+#: 凛ルート十日目-08.ks:499
+msgctxt "page62.2"
+msgid "You will embrace [if exp=sf.gtext=='realta']an[else]a borrowed[endif] ideal that is not yours, and you will probably pursue it until you die.”"
+msgstr "Senin olmayan [if exp=sf.gtext=='realta']bir[else]ödünç bir[endif] ideali benimseyeceksin ve muhtemelen ölene kadar peşinden gideceksin.”"
+
+#. ortali metin (@align)
+#: 凛ルート十日目-08.ks:508
+msgctxt "page63.0"
+msgid "No, that’s…"
+msgstr "Hayır, bu…"
+
+#. ses: rin1008_arc_0330  (Archer)
+#: 凛ルート十日目-08.ks:518
+msgctxt "page64.0"
+msgid "“[line3]That’s all I wanted to say."
+msgstr "“[line3]Söylemek istediğim bu kadar."
+
+#. ses: rin1008_arc_0340  (Archer)
+#: 凛ルート十日目-08.ks:520
+msgctxt "page64.1"
+msgid "There is nothing at the end of helping people. It is a false life that can save neither yourself nor others.”"
+msgstr "İnsanlara yardım etmenin sonunda hiçbir şey yok. Ne kendini ne başkalarını kurtarabilen sahte bir hayat.”"
+
+#: 凛ルート十日目-08.ks:524
+msgctxt "page65.0"
+msgid "He turns his red back to us and leaves."
+msgstr "Kırmızı sırtını bize dönüp gidiyor."
+
+#: 凛ルート十日目-08.ks:525
+msgctxt "page65.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:526
+msgctxt "page65.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-08.ks:527
+msgctxt "page65.3"
+msgid "…I can’t think of anything to say."
+msgstr "…Söyleyecek bir şey düşünemiyorum."
+
+#: 凛ルート十日目-08.ks:532
+msgctxt "page66.0"
+msgid "The darkness falls."
+msgstr "Karanlık çöküyor."
+
+#: 凛ルート十日目-08.ks:533
+msgctxt "page66.1"
+msgid "We cannot look at one another and just stare at the back of the guy who’s no longer there[line3]"
+msgstr "Birbirimize bakamıyoruz ve artık orada olmayan herifin sırtına bakıyoruz[line3]"
+

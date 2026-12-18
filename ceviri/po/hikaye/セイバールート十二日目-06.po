@@ -1,0 +1,726 @@
+# Fate/stay night Realta Nua - セイバールート十二日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十二日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav1206_shi_0000  (Shirou)
+#: セイバールート十二日目-06.ks:9
+msgctxt "page0.0"
+msgid "“No can do. We’re fasting today.”"
+msgstr "“Olmaz. Bugün oruç tutuyoruz.”"
+
+#: セイバールート十二日目-06.ks:16
+msgctxt "page0.1"
+msgid "Provisions exhausted, ready for my last stand."
+msgstr "Erzak tükendi, son savunmama hazırım."
+
+#: セイバールート十二日目-06.ks:17
+msgctxt "page0.2"
+msgid "Seek time zero[if exp=sf.gtext!='realta'] seconds[endif], I reply on reflex."
+msgstr "Arama süresi sıfır[if exp=sf.gtext!='realta'] saniye[endif], refleksle cevap veriyorum."
+
+#. ses: sav1206_sav_0000  (sav)
+#: セイバールート十二日目-06.ks:28
+msgctxt "page1.0"
+msgid "“Shirou…? What does that mean…?”"
+msgstr "“Shirou…? Bu ne demek oluyor…?”"
+
+#. ses: sav1206_shi_0010  (Shirou)
+#: セイバールート十二日目-06.ks:32
+msgctxt "page2.0"
+msgid "“Is it hard for you to understand?"
+msgstr "“Anlaması bu kadar mı zor?"
+
+#. ses: sav1206_shi_0020  (Shirou)
+#: セイバールート十二日目-06.ks:34
+msgctxt "page2.1"
+msgid "I’m telling you that we’re not eating lunch today. We had hamburgers for breakfast, so I thought we could skip lunch.”"
+msgstr "Bugün öğle yemeği yemeyeceğimizi söylüyorum. Kahvaltıda hamburger yedik, o yüzden öğle yemeğini atlayabiliriz diye düşündüm.”"
+
+#: セイバールート十二日目-06.ks:42
+msgctxt "page3.0"
+msgid "I don’t know why I felt that way, but well, I’m not that hungry right now anyway."
+msgstr "Neden böyle hissettim bilmiyorum ama neyse, zaten şu an pek aç değilim."
+
+#: セイバールート十二日目-06.ks:43
+msgctxt "page3.1"
+msgid "We’re in the middle of the training, so I want to continue."
+msgstr "Antrenmanın ortasındayız, o yüzden devam etmek istiyorum."
+
+#. ses: sav1206_shi_0030  (Shirou)
+#: セイバールート十二日目-06.ks:47
+msgctxt "page4.0"
+msgid "“So let’s continue with the training. Come on, put your shinai up.”"
+msgstr "“Hadi antrenmana devam edelim. Gel, shinai’ni kaldır.”"
+
+#: セイバールート十二日目-06.ks:48
+msgctxt "page4.1"
+msgid "I point my shinai at Saber."
+msgstr "Shinai’mi Saber’a doğrultuyorum."
+
+#. ses: sav1206_sav_0010  (sav)
+#: セイバールート十二日目-06.ks:58
+msgctxt "page5.0"
+msgid "“H-Hold on Shirou. Our conversation has not finished!"
+msgstr "“B-Bir dakika Shirou. Konuşmamız henüz bitmedi!"
+
+#. ses: sav1206_sav_0020  (sav)
+#: セイバールート十二日目-06.ks:60
+msgctxt "page5.1"
+msgid "Is it not thoughtless to suppose that we do not need lunch because we had enough breakfast!?”"
+msgstr "Kahvaltıda yeterince yedik diye öğle yemeğine ihtiyacımız olmadığını varsaymak düşüncesizlik değil mi!?”"
+
+#. ses: sav1206_shi_0040  (Shirou)
+#: セイバールート十二日目-06.ks:68
+msgctxt "page6.0"
+msgid "“Whoa…! W-What are you doing, Saber!? Give me back my shinai!”"
+msgstr "“Vay…! N-Ne yapıyorsun, Saber!? Shinai’mi geri ver!”"
+
+#. ses: sav1206_sav_0030  (sav)
+#: セイバールート十二日目-06.ks:75
+msgctxt "page6.1"
+msgid "“No. We do not have time. As a Servant, I demand my Master prepare some food quickly…!”"
+msgstr "“Hayır. Vaktimiz yok. Bir Hizmetkar olarak, Efendimin çabucak yemek hazırlamasını talep ediyorum…!”"
+
+#: セイバールート十二日目-06.ks:78
+msgctxt "page7.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十二日目-06.ks:79
+msgctxt "page7.1"
+msgid "…Hold on."
+msgstr "…Dur bir."
+
+#: セイバールート十二日目-06.ks:80
+msgctxt "page7.2"
+msgid "Saber is acting too strangely."
+msgstr "Saber aşırı tuhaf davranıyor."
+
+#. ses: sav1206_shi_0050  (Shirou)
+#: セイバールート十二日目-06.ks:84
+msgctxt "page8.0"
+msgid "“Saber. Are you in a hurry? Do you have something to do?”"
+msgstr "“Saber. Acelen mi var? Yapman gereken bir şey mi var?”"
+
+#. ses: sav1206_sav_0040  (sav)
+#: セイバールート十二日目-06.ks:87
+msgctxt "page8.1"
+msgid "“No. I am telling you that we should have lunch.”"
+msgstr "“Hayır. Öğle yemeği yememiz gerektiğini söylüyorum.”"
+
+#. ses: sav1206_shi_0060  (Shirou)
+#: セイバールート十二日目-06.ks:89
+msgctxt "page8.2"
+msgid "“No. I say we’re skipping lunch.”"
+msgstr "“Hayır. Öğle yemeğini atlıyoruz dedim.”"
+
+#. ses: sav1206_sav_0050  (sav)
+#: セイバールート十二日目-06.ks:97
+msgctxt "page9.0"
+msgid "“Ridiculous, you do not understand even now…!?"
+msgstr "“Saçmalık, hâlâ anlamıyor musun…!?"
+
+#. ses: sav1206_sav_0060  (sav)
+#: セイバールート十二日目-06.ks:103
+msgctxt "page9.1"
+msgid "This is your final warning, Shirou. Please make lunch right now!”"
+msgstr "Bu sana son uyarım, Shirou. Lütfen hemen şimdi öğle yemeğini hazırla!”"
+
+#. ses: sav1206_shi_0070  (Shirou)
+#: セイバールート十二日目-06.ks:107
+msgctxt "page10.0"
+msgid "“Uh[line2]?”"
+msgstr "“Iı[line2]?”"
+
+#: セイバールート十二日目-06.ks:108
+msgctxt "page10.1"
+msgid "Saber protests with enough force that I think she might come at me."
+msgstr "Saber üstüme atlayacakmış gibi bir hışımla itiraz ediyor."
+
+#: セイバールート十二日目-06.ks:109
+msgctxt "page10.2"
+msgid "And right when I’m about to nod because of her strange actions…"
+msgstr "Ve onun bu tuhaf tavırları yüzünden tam başımı sallamak üzereyken…"
+
+#. ses: sav1206_shi_0080  (Shirou)
+#: セイバールート十二日目-06.ks:119
+msgctxt "page11.0"
+msgid "“Oh, your stomach.”"
+msgstr "“Ah, karnın.”"
+
+#: セイバールート十二日目-06.ks:122
+msgctxt "page11.1"
+msgid "Saber’s stomach complains of hunger."
+msgstr "Saber’ın karnı açlıktan şikâyet ediyor."
+
+#. ses: sav1206_iri_0001  (Illya)
+#: セイバールート十二日目-06.ks:130
+msgctxt "page12.0"
+msgid "“Was that you, Saber? Are you that hungry?”"
+msgstr "“O sen miydin, Saber? O kadar mı acıktın?”"
+
+#. ses: sav1206_sav_0070  (sav)
+#: セイバールート十二日目-06.ks:132
+msgctxt "page12.1"
+msgid "“N-No, I am not that hungry, but it seems my body wants energy.”"
+msgstr "“H-Hayır, o kadar aç değilim ama görünüşe göre bedenim enerji istiyor.”"
+
+#. ses: sav1206_iri_0000  (Illya)
+#: セイバールート十二日目-06.ks:137
+msgctxt "page13.0"
+msgid "“Oh… I guess it can’t be helped since you were moving around all this time, but it’s a bit vulgar, Saber. If you forget modesty just because you’re a Servant, Shirou won’t like you.”"
+msgstr "“Oh… Bütün bu süre boyunca hareket ettiğin için elde değil sanırım ama bu biraz kaba oldu, Saber. Sırf Hizmetkarsın diye edebi unutursan Shirou senden hoşlanmaz.”"
+
+#. ses: sav1206_sav_0080  (sav)
+#: セイバールート十二日目-06.ks:142
+msgctxt "page14.0"
+msgid "“T-That is not true! I am a Servant, so the only thing that would dismay Shirou would be my defeat!”"
+msgstr "“B-Bu doğru değil! Ben bir Hizmetkarım, dolayısıyla Shirou’yu hayal kırıklığına uğratacak tek şey benim yenilgim olur!”"
+
+#. ses: sav1206_shi_0100  (Shirou)
+#: セイバールート十二日目-06.ks:146
+msgctxt "page15.0"
+msgid "“Um… I won’t be dismayed if you lose, and that doesn’t mean I won’t be surprised by anything other than your defeat.”"
+msgstr "“Şey… yenilsen de hayal kırıklığına uğramam ve bu, yenilgin dışında hiçbir şeye şaşırmayacağım anlamına da gelmiyor.”"
+
+#. ses: sav1206_sav_0090  (sav)
+#: セイバールート十二日目-06.ks:151
+msgctxt "page16.0"
+msgid "“That-is-the-only-reason!! First of all, it is an appropriate function for a stomach to growl when hungry! If that annoys you, it is Shirou’s fault for not letting me eat!”"
+msgstr "“Tek-sebep-budur!! Her şeyden önce, acıkınca karnın guruldaması son derece doğal bir işlevdir! Bu seni rahatsız ediyorsa, yemek yememe izin vermeyen Shirou’nun suçudur!”"
+
+#: セイバールート十二日目-06.ks:152
+msgctxt "page16.1"
+msgid "She glares at Illya and then at me, who, according to her, is the cause of this."
+msgstr "Önce Illya’ya, sonra da ona göre bunun sorumlusu olan bana ters ters bakıyor."
+
+#: セイバールート十二日目-06.ks:158
+msgctxt "page17.0"
+msgid "By the way, the growling of the stomach is caused by movements of stomach called hunger contraction."
+msgstr "Bu arada, karın guruldaması, açlık kasılması denen mide hareketlerinden kaynaklanır."
+
+#: セイバールート十二日目-06.ks:159
+msgctxt "page17.1"
+msgid "The stomach is always expanding and contracting, but this movement is stronger during hunger. And with the contraction of the stomach, the air inside the stomach is compressed and a growling sound is made."
+msgstr "Mide her zaman genişleyip kasılır ama bu hareket açlık sırasında daha güçlüdür. Midenin kasılmasıyla içindeki hava sıkışır ve guruldama sesi çıkar."
+
+#: セイバールート十二日目-06.ks:160
+msgctxt "page17.2"
+msgid "…And it’s kind of paradoxical, but the growling is affected by the autonomic nervous system as well."
+msgstr "…Ve biraz paradoksal ama guruldama otonom sinir sisteminden de etkilenir."
+
+#: セイバールート十二日目-06.ks:164
+msgctxt "page18.0"
+msgid "After all, the stomach is always active and it’s not true that it growls only when one’s hungry."
+msgstr "Sonuçta mide her zaman aktiftir ve sadece insan açken guruldadığı doğru değildir."
+
+#: セイバールート十二日目-06.ks:165
+msgctxt "page18.1"
+msgid "The motion of the stomach… the reason for the loud sound is…"
+msgstr "Midenin hareketi… o yüksek sesin sebebi şudur…"
+
+#: セイバールート十二日目-06.ks:166
+msgctxt "page18.2"
+msgid "‘I’m hungry. If it growls people would know I’m hungry, so I have to hold it’"
+msgstr "‘Acıktım. Guruldarsa insanlar acıktığımı anlar, o yüzden tutmalıyım’"
+
+#: セイバールート十二日目-06.ks:167
+msgctxt "page18.3"
+msgid "…Tensing yourself up and making your stomach all the more active, or something like that."
+msgstr "…Kendini kasıp mideni daha da aktif hâle getirmek ya da öyle bir şey işte."
+
+#: セイバールート十二日目-06.ks:173
+msgctxt "page19.0"
+msgid "[line2]Hmm."
+msgstr "[line2]Hmm."
+
+#: セイバールート十二日目-06.ks:174
+msgctxt "page19.1"
+msgid "So, in other words."
+msgstr "Yani, başka bir deyişle."
+
+#. ses: sav1206_shi_0110  (Shirou)
+#: セイバールート十二日目-06.ks:178
+msgctxt "page20.0"
+msgid "“Ohhh. Could it be that you’re angry because you’re hungry? So that’s why you’re irritated? Geez, your energy consumption is pretty high considering how much you ate this morning.”"
+msgstr "“Ohhh. Acıktığın için sinirlenmiş olabilir misin? Bu yüzden mi huysuzsun? Vay be, bu sabah ne kadar yediğini düşününce enerji tüketimin bayağı yüksekmiş.”"
+
+#. ses: sav1206_sav_0100  (sav)
+#: セイバールート十二日目-06.ks:181
+msgctxt "page20.1"
+msgid "“Wha-”"
+msgstr "“Ne-”"
+
+#. ses: sav1206_iri_0010  (Illya)
+#: セイバールート十二日目-06.ks:186
+msgctxt "page21.0"
+msgid "“Oh. Come to think of it, it wasn’t that obvious because she was quiet, but she was eating twice as much as Rin. Saber is such a glutton.”"
+msgstr "“Aa. Düşününce, sessiz olduğu için pek belli olmuyordu ama Rin’in iki katı kadar yiyordu. Saber tam bir oburmuş.”"
+
+#. ses: sav1206_sav_0110  (sav)
+#: セイバールート十二日目-06.ks:191
+msgctxt "page22.0"
+msgid "“That is wrong. I am not a huge eater, but it is rather that Rin is a small eater! Shirou should understand that t[line2]”"
+msgstr "“Bu yanlış. Ben çok yiyen biri değilim, aksine Rin az yiyen biri! Shirou da bunu anlamalı[line2]”"
+
+#. ses: sav1206_shi_0120  (Shirou)
+#: セイバールート十二日目-06.ks:195
+msgctxt "page23.0"
+msgid "“Hmm, it seems that way. Saber always finishes her meal. If we let her, maybe she’d eat as much as Fuji-nee.”"
+msgstr "“Hmm, öyle görünüyor. Saber tabağını hep bitiriyor. İzin versek belki Fuji-nee kadar bile yer.”"
+
+#. ses: sav1206_sav_0120  (sav)
+#: セイバールート十二日目-06.ks:202
+msgctxt "page23.1"
+msgid "“That is not true! What were you watching, Shirou!?”"
+msgstr "“Bu doğru değil! Sen nereye bakıyordun, Shirou!?”"
+
+#. ses: sav1206_shi_0130  (Shirou)
+#: セイバールート十二日目-06.ks:207
+msgctxt "page24.0"
+msgid "“Huh…? Well, it’s just an honest opinion."
+msgstr "“Ha…? Şey, sadece dürüst bir görüş."
+
+#. ses: sav1206_shi_0140  (Shirou)
+#: セイバールート十二日目-06.ks:209
+msgctxt "page24.1"
+msgid "And your stomach always growls at this time of the day. Leaving the matter of gluttony aside, I think you get hungry pretty fast.”"
+msgstr "Hem karnın günün bu saatinde hep gurulduyor. Oburluk meselesi bir yana, bence epey çabuk acıkıyorsun.”"
+
+#. ses: sav1206_sav_0130  (sav)
+#: セイバールート十二日目-06.ks:212
+msgctxt "page24.2"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#. ses: sav1206_iri_0020  (Illya)
+#: セイバールート十二日目-06.ks:215
+msgctxt "page24.3"
+msgid "“See. Saber is so unladylike!”"
+msgstr "“Gördün mü? Saber hiç hanımefendi değil!”"
+
+#: セイバールート十二日目-06.ks:223
+msgctxt "page25.0"
+msgid "She must be happy that she was able to disparage Saber as she jumps for joy."
+msgstr "Saber’ı küçük düşürebildiği için mutlu olmalı ki sevinçten zıplıyor."
+
+#: セイバールート十二日目-06.ks:226
+msgctxt "page26.0"
+msgid "On the other hand, Saber, who was in a rare panic earlier, is[line2]"
+msgstr "Öte yandan, az önce nadir görülen bir paniğe kapılan Saber[line2]"
+
+#: セイバールート十二日目-06.ks:232
+msgctxt "page26.1"
+msgid "[line2]back to her usual self as if nothing has happened."
+msgstr "[line2]hiçbir şey olmamış gibi her zamanki hâline dönmüş durumda."
+
+#. ses: sav1206_shi_0150  (Shirou)
+#: セイバールート十二日目-06.ks:236
+msgctxt "page27.0"
+msgid "“…Saber? Um, you’re not mad, are you?”"
+msgstr "“…Saber? Şey, kızmadın, değil mi?”"
+
+#. ses: sav1206_sav_0140  (sav)
+#: セイバールート十二日目-06.ks:239
+msgctxt "page27.1"
+msgid "“I am not mad. As Illyasviel says, I am taking in a lot of food."
+msgstr "“Kızmadım. Illyasviel’in dediği gibi, çok fazla yemek tüketiyorum."
+
+#. ses: sav1206_sav_0150  (sav)
+#: セイバールート十二日目-06.ks:242
+msgctxt "page27.2"
+msgid "I might have been pushing myself to reduce Shirou’s burden by taking in as much energy[line2]no, as much magical energy as possible.”"
+msgstr "Shirou’nun yükünü azaltmak için olabildiğince fazla enerji[line2]hayır, olabildiğince fazla Büyü Enerjisi almak adına kendimi zorlamış olabilirim.”"
+
+#. ses: sav1206_shi_0160  (Shirou)
+#: セイバールート十二日目-06.ks:247
+msgctxt "page28.0"
+msgid "“Oh[line2]”"
+msgstr "“Oh[line2]”"
+
+#: セイバールート十二日目-06.ks:248
+msgctxt "page28.1"
+msgid "…Oh yeah."
+msgstr "…Ha, evet."
+
+#: セイバールート十二日目-06.ks:249
+msgctxt "page28.2"
+msgid "Saber can only replenish magical energy by herself."
+msgstr "Saber Büyü Enerjisini yalnızca kendi başına yenileyebiliyor."
+
+#: セイバールート十二日目-06.ks:250
+msgctxt "page28.3"
+msgid "She must have wanted to save her magical energy by sleeping,"
+msgstr "Uyuyarak Büyü Enerjisinden tasarruf etmek istemiş olmalı,"
+
+#: セイバールート十二日目-06.ks:251
+msgctxt "page28.4"
+msgid "and she must have wanted to retain her energy by eating."
+msgstr "ve yemek yiyerek enerjisini korumak istemiş olmalı."
+
+#. ses: sav1206_shi_0170  (Shirou)
+#: セイバールート十二日目-06.ks:255
+msgctxt "page29.0"
+msgid "“…Sorry. I wasn’t thinking about that."
+msgstr "“…Özür dilerim. Bunu hiç düşünmemiştim."
+
+#. ses: sav1206_shi_0180  (Shirou)
+#: セイバールート十二日目-06.ks:258
+msgctxt "page29.1"
+msgid "Just because there’s a line between us doesn’t mean you have magical energy to spare.”"
+msgstr "Aramızda bir bağlantı var diye bolca Büyü Enerjin olduğu anlamına gelmiyor.”"
+
+#: セイバールート十二日目-06.ks:260
+msgctxt "page29.2"
+msgid "You’re right. If the Master can’t replenish your magical energy, you have to take in magical energy yourself.”"
+msgstr "Haklısın. Efendi senin Büyü Enerjini yenileyemiyorsa, Büyü Enerjisini kendi başına alman gerekiyor.”"
+
+#: セイバールート十二日目-06.ks:265
+msgctxt "page30.0"
+msgid "Many times more than the magical energy I have, too."
+msgstr "Üstelik benim sahip olduğum Büyü Enerjisinin kat kat fazlasını."
+
+#: セイバールート十二日目-06.ks:266
+msgctxt "page30.1"
+msgid "Servants use up huge amounts of magical energy just by existing."
+msgstr "Hizmetkarlar sırf var olmak için bile muazzam miktarda Büyü Enerjisi harcarlar."
+
+#: セイバールート十二日目-06.ks:267
+msgctxt "page30.2"
+msgid "But Saber can only create enough magical energy to keep herself alive."
+msgstr "Ama Saber yalnızca kendini hayatta tutacak kadar Büyü Enerjisi üretebiliyor."
+
+#. ses: sav1206_sav_0160  (sav)
+#: セイバールート十二日目-06.ks:272
+msgctxt "page31.0"
+msgid "“No, it is fine if you understand. But more importantly, Shirou…”"
+msgstr "“Hayır, anladıysan sorun değil. Ama daha da önemlisi, Shirou…”"
+
+#. ses: sav1206_shi_0190  (Shirou)
+#: セイバールート十二日目-06.ks:274
+msgctxt "page31.1"
+msgid "“Yeah, I know. Lunch is actually already prepared. We’re having boxed lunches today, so we can eat right away[line2]”"
+msgstr "“Evet, biliyorum. Öğle yemeği aslında çoktan hazır. Bugün bento yiyeceğiz, o yüzden hemen yiyebiliriz[line2]”"
+
+#. ses: sav1206_sav_0170  (sav)
+#: セイバールート十二日目-06.ks:277
+msgctxt "page31.2"
+msgid "“No. Let us keep training a bit longer.”"
+msgstr "“Hayır. Biraz daha antrenman yapalım.”"
+
+#: セイバールート十二日目-06.ks:284
+msgctxt "page32.0"
+msgid "[line2]And then."
+msgstr "[line2]Ve sonra."
+
+#: セイバールート十二日目-06.ks:285
+msgctxt "page32.1"
+msgid "Saber gives me back my shinai and steps far enough away to start a match."
+msgstr "Saber shinai’mi geri veriyor ve bir maç başlatacak kadar uzağa adım atıyor."
+
+#. ses: sav1206_shi_0200  (Shirou)
+#: セイバールート十二日目-06.ks:289
+msgctxt "page33.0"
+msgid "“Saber…? I’m saying we’ll be eating…”"
+msgstr "“Saber…? Yemek yiyeceğiz diyorum…”"
+
+#. ses: sav1206_sav_0180  (sav)
+#: セイバールート十二日目-06.ks:292
+msgctxt "page33.1"
+msgid "“There is no need. It seems you like this better.”"
+msgstr "“Gerek yok. Görünüşe göre sen bundan daha çok hoşlanıyorsun.”"
+
+#. ses: sav1206_shi_0210  (Shirou)
+#: セイバールート十二日目-06.ks:303
+msgctxt "page34.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート十二日目-06.ks:304
+msgctxt "page34.1"
+msgid "H-Hold on, I just felt a real chill!"
+msgstr "B-Bir dakika, az önce cidden bir ürperti hissettim!"
+
+#. ses: sav1206_shi_0220  (Shirou)
+#: セイバールート十二日目-06.ks:309
+msgctxt "page35.0"
+msgid "“Hold on, hold on, let’s calm down."
+msgstr "“Dur, dur, sakinleşelim."
+
+#. ses: sav1206_shi_0230  (Shirou)
+#: セイバールート十二日目-06.ks:311
+msgctxt "page35.1"
+msgid "…Saber, you’re actually really mad, right?”"
+msgstr "…Saber, sen aslında bayağı kızdın, değil mi?”"
+
+#: セイバールート十二日目-06.ks:312
+msgctxt "page35.2"
+msgid "I ask her timidly."
+msgstr "Ona çekinerek soruyorum."
+
+#. ses: sav1206_sav_0190  (sav)
+#: セイバールート十二日目-06.ks:317
+msgctxt "page36.0"
+msgid "“Of course not. Do I look any different?”"
+msgstr "“Elbette hayır. Farklı mı görünüyorum?”"
+
+#. ses: sav1206_shi_0241  (Shirou)
+#: セイバールート十二日目-06.ks:322
+msgctxt "page36.1"
+msgid "“[if exp=sf.gtext=='realta']You’re completely[else]Y-You are[endif] different!!!”"
+msgstr "“[if exp=sf.gtext=='realta']Bambaşka[else]F-Farklı[endif] görünüyorsun!!!”"
+
+#: セイバールート十二日目-06.ks:327
+msgctxt "page37.0"
+msgid "Armor!?"
+msgstr "Zırh mı!?"
+
+#: セイバールート十二日目-06.ks:328
+msgctxt "page37.1"
+msgid "Armor with a shinai!?"
+msgstr "Shinai’yle birlikte zırh mı!?"
+
+#: セイバールート十二日目-06.ks:329
+msgctxt "page37.2"
+msgid "Fully armed!?"
+msgstr "Tam teçhizat mı!?"
+
+#. ses: sav1206_sav_0200  (sav)
+#: セイバールート十二日目-06.ks:338
+msgctxt "page38.0"
+msgid "“Well then. We will cruise through lightly as always.”"
+msgstr "“Öyleyse. Her zamanki gibi hafifçe başlayalım.”"
+
+#. ses: sav1206_shi_0250  (Shirou)
+#: セイバールート十二日目-06.ks:341
+msgctxt "page38.1"
+msgid "“A-Are you serious!? This is so immature of you!!”"
+msgstr "“C-Ciddi misin!? Bu yaptığın çok çocukça!!”"
+
+#: セイバールート十二日目-06.ks:348
+msgctxt "page39.0"
+msgid "She won’t listen to me."
+msgstr "Beni dinlemiyor."
+
+#: セイバールート十二日目-06.ks:367
+msgctxt "page39.1"
+msgid "An impact like lightning."
+msgstr "Şimşek gibi bir darbe."
+
+#: セイバールート十二日目-06.ks:368
+msgctxt "page39.2"
+msgid "With her shackles as my teacher released, Saber attacks me violently."
+msgstr "Öğretmenlik zincirlerinden kurtulan Saber bana şiddetle saldırıyor."
+
+#. ses: sav1206_dtg_0000  (dtg)
+#: セイバールート十二日目-06.ks:387
+msgctxt "page40.0"
+msgid "Hello!"
+msgstr "Merhaba!"
+
+#. ses: sav1206_dtg_0010  (dtg)
+#: セイバールート十二日目-06.ks:389
+msgctxt "page40.1"
+msgid "This is the spiritual world that takes you to heaven, congratulating you for dying from a small mistake, the Tiger Dojo!"
+msgstr "Burası ufacık bir hata yüzünden öldüğün için seni tebrik edip cennete uğurlayan ruhlar âlemi, Kaplan Dojo!"
+
+#. ses: sav1206_dir_0000  (dir)
+#: セイバールート十二日目-06.ks:394
+msgctxt "page40.2"
+msgid "I’m her assistant, afterlife angel #1."
+msgstr "Ben de asistanı, ahiret meleği #1."
+
+#. ses: sav1206_dtg_0020  (dtg)
+#: セイバールート十二日目-06.ks:399
+msgctxt "page40.3"
+msgid "But in life, you should take simple precautions or the wounds will last forever."
+msgstr "Ama hayatta basit önlemler almalısın, yoksa yaralar sonsuza dek kalır."
+
+#. ses: sav1206_dtg_0030  (dtg)
+#: セイバールート十二日目-06.ks:401
+msgctxt "page40.4"
+msgid "If you’re about to make fun of someone who doesn’t get jokes, I guess you have to be prepared to die."
+msgstr "Şakadan anlamayan biriyle dalga geçeceksen ölmeye de hazır olmalısın sanırım."
+
+#. ses: sav1206_dir_0010  (dir)
+#: セイバールート十二日目-06.ks:406
+msgctxt "page40.5"
+msgid "I guess so. But Shirou is really cute, spitting his soul out after just one thrust from Saber."
+msgstr "Sanırım öyle. Ama Shirou, Saber’ın tek bir dürtüşüyle ruhunu teslim edince cidden çok tatlı oluyor."
+
+#. ses: sav1206_dtg_0040  (dtg)
+#: セイバールート十二日目-06.ks:411
+msgctxt "page40.6"
+msgid "…This kid has a messed up sense of aesthetics…"
+msgstr "…Bu çocuğun estetik anlayışı tamamen bozuk…"
+
+#. ses: sav1206_dtg_0050  (dtg)
+#: セイバールート十二日目-06.ks:413
+msgctxt "page40.7"
+msgid "Though, this corpse is rather beautiful. Isn’t it rare for him to keep his form?"
+msgstr "Gerçi bu ceset epey güzel duruyor. Şeklini koruması nadir görülen bir şey değil mi?"
+
+#. ses: sav1206_dir_0020  (dir)
+#: セイバールート十二日目-06.ks:418
+msgctxt "page40.8"
+msgid "Yeah, it really isn’t enough."
+msgstr "Evet, bu kadarı hiç yeterli değil."
+
+#. ses: sav1206_dtg_0060  (dtg)
+#: セイバールート十二日目-06.ks:426
+msgctxt "page40.9"
+msgid "…Should we mess with it?"
+msgstr "…Biraz kurcalasak mı?"
+
+#. ses: sav1206_dir_0030  (dir)
+#: セイバールート十二日目-06.ks:431
+msgctxt "page40.10"
+msgid "…Shall we mess with it?"
+msgstr "…Biraz kurcalayalım mı?"
+
+#. ses: sav1206_dtg_0070  (dtg)
+#: セイバールート十二日目-06.ks:439
+msgctxt "page40.11"
+msgid "All right, we’ll start the modding operation! First, we’ll modify his hands into Gatling guns so he won’t revive from some mistake!"
+msgstr "Tamam, dönüştürme operasyonuna başlıyoruz! İlk olarak, yanlışlıkla falan dirilmesin diye ellerini Gatling silahlarına dönüştüreceğiz!"
+
+#. ses: sav1206_dir_0040  (dir)
+#: セイバールート十二日目-06.ks:447
+msgctxt "page40.12"
+msgid "Sir, yes sir!"
+msgstr "Emredersiniz, efendim!"
+
+#. ses: sav1206_dtg_0080  (dtg)
+#: セイバールート十二日目-06.ks:490
+msgctxt "page40.13"
+msgid "All right, operation finished instantaneously!"
+msgstr "Tamam, operasyon anında tamamlandı!"
+
+#. ses: sav1206_dtg_0090  (dtg)
+#: セイバールート十二日目-06.ks:493
+msgctxt "page40.14"
+msgid "What do you think!? How does it feel to have your whole body transformed!?"
+msgstr "Ne dersin!? Tüm bedeninin dönüştürülmesi nasıl bir his!?"
+
+#. ses: sav1206_dtg_0100  (dtg)
+#: セイバールート十二日目-06.ks:495
+msgctxt "page40.15"
+msgid "But we have respected your will and we have not performed the last transformation, the brain surgery!"
+msgstr "Ama iradene saygı duyduk ve son dönüşümü, yani beyin ameliyatını gerçekleştirmedik!"
+
+#. ses: sav1206_dir_0050  (dir)
+#: セイバールート十二日目-06.ks:500
+msgctxt "page40.16"
+msgid "We didn’t!"
+msgstr "Gerçekleştirmedik!"
+
+#. ses: sav1206_dtg_0110  (dtg)
+#: セイバールート十二日目-06.ks:505
+msgctxt "page40.17"
+msgid "Now, choose whether you will become one of us, the Tigers, by your own will, or if you will choose brainwashing and become a machine! Choose with your own will!"
+msgstr "Şimdi seç: Kendi iradenle bizden, yani Kaplanlar’dan biri mi olacaksın, yoksa beyin yıkamayı seçip bir makineye mi dönüşeceksin? Kendi iradenle seç!"
+
+#. ses: sav1206_dir_0060  (dir)
+#: セイバールート十二日目-06.ks:528
+msgctxt "page40.18"
+msgid "T-This is bad, master! The experiment used its transformed powers to rip off the restraints!"
+msgstr "B-Bu kötü, usta! Denek dönüştürülmüş güçlerini kullanarak kelepçelerini parçaladı!"
+
+#. ses: sav1206_dir_0070  (dir)
+#: セイバールート十二日目-06.ks:538
+msgctxt "page40.19"
+msgid "Kyaa! He’s going on a rampage! Our base will be destroyed!"
+msgstr "Kyaa! Çıldırmış gibi etrafı dağıtıyor! Üssümüz yıkılacak!"
+
+#. ses: sav1206_dir_0080  (dir)
+#: セイバールート十二日目-06.ks:540
+msgctxt "page40.20"
+msgid "W-We might have created our own nemesis!"
+msgstr "K-Kendi baş düşmanımızı yaratmış olabiliriz!"
+
+#. ses: sav1206_dtg_0120  (dtg)
+#: セイバールート十二日目-06.ks:553
+msgctxt "page41.0"
+msgid "Noooooo!"
+msgstr "Hayıııııır!"
+
+#. ses: sav1206_dtg_0130  (dtg)
+#: セイバールート十二日目-06.ks:555
+msgctxt "page41.1"
+msgid "We should have done the brain surgery first!"
+msgstr "Önce beyin ameliyatını yapmalıydık!"
+
+#. ses: sav1206_dir_0090  (dir)
+#: セイバールート十二日目-06.ks:570
+msgctxt "page41.2"
+msgid "Kyaaa! Normally, I think you start with that part!"
+msgstr "Kyaaa! Normalde o kısımdan başlanır zaten!"
+
+#. ses: sav1206_shi_0260  (Shirou)
+#: セイバールート十二日目-06.ks:590
+msgctxt "page42.0"
+msgid "“Huh…!?”"
+msgstr "“Ha…!?”"
+
+#: セイバールート十二日目-06.ks:591
+msgctxt "page42.1"
+msgid "I think I just had a really bad dream… or could that really be the afterlife…!?"
+msgstr "Az önce gerçekten çok kötü bir rüya gördüm sanırım… yoksa gerçekten ahiret miydi orası…!?"
+
+#. ses: sav1206_sav_0210  (sav)
+#: セイバールート十二日目-06.ks:600
+msgctxt "page43.0"
+msgid "“Have you awoken, Shirou? I am ashamed that you could not even dodge the first blow."
+msgstr "“Uyandın mı, Shirou? İlk darbeden bile kaçınamadığın için utanıyorum."
+
+#. ses: sav1206_sav_0220  (sav)
+#: セイバールート十二日目-06.ks:609
+msgctxt "page43.1"
+msgid "[line2]So please dodge it next time. I am using kendo techniques, so you should be able to survive it for a little while if you become desperate.”"
+msgstr "[line2]O yüzden lütfen bir dahaki sefere kaçın. Kendo teknikleri kullanıyorum, dolayısıyla can havliyle çabalarsan kısa bir süre dayanabilmelisin.”"
+
+#. ses: sav1206_shi_0270  (Shirou)
+#: セイバールート十二日目-06.ks:623
+msgctxt "page44.0"
+msgid "“…! W-W-What… are we still going to continue!?”"
+msgstr "“…! N-N-Ne… hâlâ devam mı edeceğiz!?”"
+
+#. ses: sav1206_sav_0230  (sav)
+#: セイバールート十二日目-06.ks:625
+msgctxt "page44.1"
+msgid "“Of course. There are ten more minutes until we[if exp=sf.gtext!='realta'] usually[endif] have lunch. Let us train our hearts out as usual.”"
+msgstr "“Elbette. [if exp=sf.gtext!='realta']Normalde [endif]öğle yemeği yememize on dakika daha var. Her zamanki gibi canla başla antrenman yapalım.”"
+
+#: セイバールート十二日目-06.ks:647
+msgctxt "page44.2"
+msgid "Saber’s shinai of anger strikes again."
+msgstr "Saber’ın öfke dolu shinai’si bir kez daha iniyor."
+
+#. ses: sav1206_shi_0280  (Shirou)
+#: セイバールート十二日目-06.ks:655
+msgctxt "page45.0"
+msgid "“Ah[line2]uh”"
+msgstr "“Ah[line2]ıh”"
+
+#: セイバールート十二日目-06.ks:656
+msgctxt "page45.1"
+msgid "My consciousness starts to fade again."
+msgstr "Bilincim yeniden kararmaya başlıyor."
+
+#: セイバールート十二日目-06.ks:657
+msgctxt "page45.2"
+msgid "…I should be careful."
+msgstr "…Dikkatli olmalıyım."
+
+#: セイバールート十二日目-06.ks:658
+msgctxt "page45.3"
+msgid "Saber is someone who will retort thoroughly when angered…"
+msgstr "Saber kızdırıldığında karşılığını en ince ayrıntısına kadar veren biri…"
+

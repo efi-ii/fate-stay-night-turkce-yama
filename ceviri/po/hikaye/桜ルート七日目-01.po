@@ -1,0 +1,335 @@
+# Fate/stay night Realta Nua - 桜ルート七日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート七日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート七日目-01.ks:11
+msgctxt "page0.0"
+msgid "We walk up the hill."
+msgstr "Tepeyi tırmanıyoruz."
+
+#: 桜ルート七日目-01.ks:12
+msgctxt "page0.1"
+msgid "There are more students around us than usual. It must be because there’s no morning practice today."
+msgstr "Etrafımızda her zamankinden fazla öğrenci var. Bugün sabah antrenmanı olmadığı için olmalı."
+
+#. ses: sak0701_sak_0000  (Sakura)
+#: 桜ルート七日目-01.ks:17
+msgctxt "page1.0"
+msgid "“We still have time. It’s been a while since we had a morning where we could take it easy.”"
+msgstr "“Hâlâ vaktimiz var. Böyle rahat bir sabah geçirmeyeli epey oldu.”"
+
+#: 桜ルート七日目-01.ks:18
+msgctxt "page1.1"
+msgid "Sakura is walking happily besides me."
+msgstr "Sakura yanımda mutlu mutlu yürüyor."
+
+#: 桜ルート七日目-01.ks:19
+msgctxt "page1.2"
+msgid "I don’t know why, but she’s in a good mood."
+msgstr "Nedense keyfi yerinde."
+
+#. ses: sak0701_shi_0000  (Shirou)
+#: 桜ルート七日目-01.ks:23
+msgctxt "page2.0"
+msgid "“This is normal for me, but… I guess it has been a while since I went to school with you.”"
+msgstr "“Benim için bu normal ama… Seninle okula gitmeyeli epey olmuş sanırım.”"
+
+#. ses: sak0701_sak_0010  (Sakura)
+#: 桜ルート七日目-01.ks:25
+msgctxt "page2.1"
+msgid "“Yes. The archery club practices every morning.”"
+msgstr "“Evet. Okçuluk kulübü her sabah antrenman yapıyor.”"
+
+#. ses: sak0701_shi_0010  (Shirou)
+#: 桜ルート七日目-01.ks:29
+msgctxt "page3.0"
+msgid "“But participation isn’t required, right? Most people only go once every two days, so you should skip once in a while.”"
+msgstr "“Ama katılım zorunlu değil, değil mi? Çoğu kişi iki günde bir gelir, ara sıra sen de pas geçmelisin.”"
+
+#. ses: sak0701_sak_0020  (Sakura)
+#: 桜ルート七日目-01.ks:32
+msgctxt "page3.1"
+msgid "“What? U-Um, would you walk to school with me if I skipped practice?”"
+msgstr "“Ne? Ş-Şey, antrenmanı pas geçersem benimle okula yürür müsün?”"
+
+#. ses: sak0701_shi_0020  (Shirou)
+#: 桜ルート七日目-01.ks:36
+msgctxt "page4.0"
+msgid "“…? Of course. We’re going to the same place, so we’ll be walking together either way.”"
+msgstr "“…? Elbette. İkimiz de aynı yere gidiyoruz, nasılsa birlikte yürürüz.”"
+
+#. ses: sak0701_sak_0030  (Sakura)
+#: 桜ルート七日目-01.ks:43
+msgctxt "page4.1"
+msgid "“Oh, then[line3]"
+msgstr "“Ah, o zaman[line3]"
+
+#. ses: sak0701_sak_0040  (Sakura)
+#: 桜ルート七日目-01.ks:48
+msgctxt "page4.2"
+msgid "No, I can’t do that. I’m not that good, so I can’t afford to skip a day of practice.”"
+msgstr "Hayır, yapamam. O kadar iyi değilim, bir gün bile antrenmanı pas geçemem.”"
+
+#: 桜ルート七日目-01.ks:50
+msgctxt "page4.3"
+msgid "Sakura sticks her tongue out at herself."
+msgstr "Sakura kendine dilini çıkarıyor."
+
+#. ses: sak0701_shi_0030  (Shirou)
+#: 桜ルート七日目-01.ks:54
+msgctxt "page5.0"
+msgid "“…? Are you sure about that? Not to speak ill of anyone, but you’re the best in your grade. You have great form, so I don’t think there’ll be any trouble, even if you skip a day or two.”"
+msgstr "“…? Emin misin? Kimseyi kötülemek istemem ama sınıfının en iyisisin. Formun harika, bir iki gün pas geçsen bile sorun olacağını sanmıyorum.”"
+
+#. ses: sak0701_sak_0050  (Sakura)
+#: 桜ルート七日目-01.ks:59
+msgctxt "page6.0"
+msgid "“No, I’m still inexperienced. My thoughts trail off if I let my guard down, and I often don’t see the target."
+msgstr "“Hayır, hâlâ acemiyim. Dikkatimi bir dağıtsam aklım dalıp gidiyor ve çoğu zaman hedefi görmüyorum."
+
+#. ses: sak0701_sak_0060  (Sakura)
+#: 桜ルート七日目-01.ks:61
+msgctxt "page6.1"
+msgid "I’m lazy at heart, so I tend to slack off unless I push myself to train a little every day.”"
+msgstr "Özünde tembelim, her gün biraz kendimi zorlayıp antrenman yapmazsam gevşeme eğilimindeyim.”"
+
+#: 桜ルート七日目-01.ks:62
+msgctxt "page6.2"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: 桜ルート七日目-01.ks:63
+msgctxt "page6.3"
+msgid "If that’s how she feels, who am I to disagree?"
+msgstr "Böyle hissediyorsa ben kim oluyorum da karşı çıkayım?"
+
+#: 桜ルート七日目-01.ks:73
+msgctxt "page7.0"
+msgid "I part with Sakura."
+msgstr "Sakura’dan ayrılıyorum."
+
+#: 桜ルート七日目-01.ks:74
+msgctxt "page7.1"
+msgid "My class is on the third floor, and hers is on the fourth."
+msgstr "Benim sınıfım üçüncü katta, onunki dördüncüde."
+
+#. ses: sak0701_sak_0070  (Sakura)
+#: 桜ルート七日目-01.ks:79
+msgctxt "page8.0"
+msgid "“I’ll see you later, Senpai.”"
+msgstr "“Sonra görüşürüz Senpai.”"
+
+#. ses: sak0701_shi_0040  (Shirou)
+#: 桜ルート七日目-01.ks:81
+msgctxt "page8.1"
+msgid "“Yeah. Don’t fall asleep during class. People tend to get sleepy when they’re full.”"
+msgstr "“Evet. Derste uyuma. İnsan doyunca uykulu olur.”"
+
+#. ses: sak0701_sak_0080  (Sakura)
+#: 桜ルート七日目-01.ks:86
+msgctxt "page9.0"
+msgid "“Ahaha, you don’t need to worry. I’m not full anymore.”"
+msgstr "“Ahaha, endişelenmene gerek yok. Artık tok değilim.”"
+
+#: 桜ルート七日目-01.ks:88
+msgctxt "page9.1"
+msgid "Sakura goes up the stairs."
+msgstr "Sakura merdivenleri çıkıyor."
+
+#: 桜ルート七日目-01.ks:89
+msgctxt "page9.2"
+msgid "I wave goodbye to her and head to my classroom."
+msgstr "Ona el sallayıp sınıfıma yöneliyorum."
+
+#: 桜ルート七日目-01.ks:99
+msgctxt "page10.0"
+msgid "It’s lunchtime."
+msgstr "Öğle yemeği zamanı."
+
+#: 桜ルート七日目-01.ks:100
+msgctxt "page10.1"
+msgid "[line3]Shinji is absent, and so is Issei."
+msgstr "[line3]Shinji yok, Issei de."
+
+#: 桜ルート七日目-01.ks:101
+msgctxt "page10.2"
+msgid "…It seems Issei is being treated at the hospital after the incident at the Ryuudou Temple."
+msgstr "…Görünüşe göre Issei, Ryuudou Tapınağı’ndaki olaydan sonra hastanede tedavi görüyor."
+
+#: 桜ルート七日目-01.ks:102
+msgctxt "page10.3"
+msgid "Now that I look around, I see that there are more people absent."
+msgstr "Şimdi etrafa bakınca daha fazla kişinin devamsız olduğunu görüyorum."
+
+#: 桜ルート七日目-01.ks:105
+msgctxt "page11.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-01.ks:106
+msgctxt "page11.1"
+msgid "But the number of absentees shouldn’t get any higher, at least."
+msgstr "Ama devamsız sayısı en azından daha fazla artmamalı."
+
+#: 桜ルート七日目-01.ks:107
+msgctxt "page11.2"
+msgid "The Servant that was sucking the life force out of people in this town has been eliminated."
+msgstr "Bu kasabadaki insanların yaşam gücünü emen Hizmetkar yok edildi."
+
+#: 桜ルート七日目-01.ks:108
+msgctxt "page11.3"
+msgid "There should be no more unexplained comas."
+msgstr "Artık açıklanamayan komalar olmamalı."
+
+#. ses: sak0701_shi_0050  (Shirou)
+#: 桜ルート七日目-01.ks:112
+msgctxt "page12.0"
+msgid "“[line3]Yeah. The people Caster harmed will get well and come back soon.”"
+msgstr "“[line3]Evet. Caster’ın zarar verdiği insanlar iyileşip yakında geri dönecek.”"
+
+#: 桜ルート七日目-01.ks:115
+msgctxt "page13.0"
+msgid "I pull myself together."
+msgstr "Kendimi toparlıyorum."
+
+#: 桜ルート七日目-01.ks:116
+msgctxt "page13.1"
+msgid "There are four Masters remaining."
+msgstr "Dört Efendi kaldı."
+
+#: 桜ルート七日目-01.ks:117
+msgctxt "page13.2"
+msgid "Two, if you don’t count Tohsaka and Illya. I can’t let my guard down until I know what kind of people they are."
+msgstr "Tohsaka ve Illya’yı saymazsak iki. Onların nasıl insanlar olduğunu öğrenene kadar tetikte olmalıyım."
+
+#. ses: sak0701_twm_0000  (twm)
+#: 桜ルート七日目-01.ks:129
+msgctxt "page14.0"
+msgid "““Oh.””"
+msgstr "““Ah.””"
+
+#: 桜ルート七日目-01.ks:131
+msgctxt "page14.1"
+msgid "We speak out in unison."
+msgstr "Aynı anda konuşuyoruz."
+
+#: 桜ルート七日目-01.ks:132
+msgctxt "page14.2"
+msgid "I bump into Tohsaka the instant I go out into the hallway."
+msgstr "Koridora çıktığım anda Tohsaka’yla çarpışıyorum."
+
+#. ses: sak0701_rin_0000  (Rin)
+#: 桜ルート七日目-01.ks:137
+msgctxt "page15.0"
+msgid "“Hey, what do you mean, ‘oh’? Isn’t that a rude thing to say? Or do you have a guilty conscience?”"
+msgstr "“Hey, ‘ah’ da ne demek? Bu kaba bir söz değil mi? Yoksa vicdanın mı rahatsız?”"
+
+#. ses: sak0701_shi_0060  (Shirou)
+#: 桜ルート七日目-01.ks:141
+msgctxt "page16.0"
+msgid "“Hey, the same goes for you, you were surprised too."
+msgstr "“Hey, aynısı senin için de geçerli, sen de şaşırdın."
+
+#. ses: sak0701_shi_0070  (Shirou)
+#: 桜ルート七日目-01.ks:143
+msgctxt "page16.1"
+msgid "…And what was up with the phone call last night? You were being selfish, telling me not to come and to come.”"
+msgstr "…Bu arada dün geceki telefon ne demekti? Bencilce davranıp önce gelme dedin, sonra gel dedin.”"
+
+#. ses: sak0701_rin_0010  (Rin)
+#: 桜ルート七日目-01.ks:148
+msgctxt "page17.0"
+msgid "“Well… Yesterday was an exception. You skipped school the day after the Master at Ryuudou Temple disappeared. Of course I thought something happened to you."
+msgstr "“Şey… Dün bir istisnaydı. Ryuudou Tapınağı’ndaki Efendinin ortadan kaybolmasının ertesi günü okula gelmedin. Elbette sana bir şey olduğunu sandım."
+
+#. ses: sak0701_rin_0020  (Rin)
+#: 桜ルート七日目-01.ks:150
+msgctxt "page17.1"
+msgid "…Um, I told you about the Ryuudou Temple, so it’d trouble me if something happened to you.”"
+msgstr "…Şey, sana Ryuudou Tapınağı’ndan bahsetmiştim, sana bir şey olsa başım derde girerdi.”"
+
+#: 桜ルート七日目-01.ks:157
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート七日目-01.ks:158
+msgctxt "page18.1"
+msgid "…I’m surprised."
+msgstr "…Şaşırıyorum."
+
+#: 桜ルート七日目-01.ks:159
+msgctxt "page18.2"
+msgid "Did Tohsaka feel responsible because she told me about it?"
+msgstr "Tohsaka bana söylediği için kendini sorumlu mu hissetti?"
+
+#. ses: sak0701_shi_0080  (Shirou)
+#: 桜ルート七日目-01.ks:163
+msgctxt "page19.0"
+msgid "“I see. Thanks, Tohsaka. You were worried about me, right?”"
+msgstr "“Anlıyorum. Teşekkürler Tohsaka. Benim için endişelendin, değil mi?”"
+
+#. ses: sak0701_rin_0030  (Rin)
+#: 桜ルート七日目-01.ks:166
+msgctxt "page19.1"
+msgid "“T-That’s not true! I just want to know the details of what happened, since I gave you the information!”"
+msgstr "“B-Bu doğru değil! Bilgiyi ben verdiğim için sadece olanların ayrıntılarını öğrenmek istiyorum!”"
+
+#. ses: sak0701_shi_0090  (Shirou)
+#: 桜ルート七日目-01.ks:170
+msgctxt "page20.0"
+msgid "“Huh? But I told you over the phone yesterday, right? Both Caster and her Master are defeated. There’s nothing at the Ryuudou Temple anymore.”"
+msgstr "“Hı? Ama dün telefonda sana anlattım, değil mi? Hem Caster hem de Efendisi yenildi. Ryuudou Tapınağı’nda artık hiçbir şey yok.”"
+
+#: 桜ルート七日目-01.ks:172
+msgctxt "page20.1"
+msgid "Huh?"
+msgstr "Hı?"
+
+#: 桜ルート七日目-01.ks:173
+msgctxt "page20.2"
+msgid "Tohsaka looks serious all of a sudden."
+msgstr "Tohsaka birden ciddileşiyor."
+
+#. ses: sak0701_shi_0100  (Shirou)
+#: 桜ルート七日目-01.ks:177
+msgctxt "page21.0"
+msgid "“What’s wrong, Tohsaka? Did I say something weird?”"
+msgstr "“Ne oldu Tohsaka? Tuhaf bir şey mi söyledim?”"
+
+#. ses: sak0701_rin_0040  (Rin)
+#: 桜ルート七日目-01.ks:179
+msgctxt "page21.1"
+msgid "“[line3]Yes, you did. It’s not that I don’t trust you, but let me confirm. You’re absolutely certain that you defeated Caster?”"
+msgstr "“[line3]Evet, söyledin. Sana güvenmediğimden değil ama doğrulamama izin ver. Caster’ı yendiğinden kesinlikle eminsin, değil mi?”"
+
+#. ses: sak0701_shi_0110  (Shirou)
+#: 桜ルート七日目-01.ks:183
+msgctxt "page22.0"
+msgid "“…Humph. Even I could tell that."
+msgstr "“…Hmph. Bunu ben bile anlayabildim."
+
+#. ses: sak0701_shi_0120  (Shirou)
+#: 桜ルート七日目-01.ks:185
+msgctxt "page22.1"
+msgid "Saber completely eliminated Caster. …Caster’s Master is[line4]”"
+msgstr "Saber, Caster’ı tamamen yok etti. …Caster’ın Efendisi ise[line4]”"
+
+#: 桜ルート七日目-01.ks:187
+msgctxt "page22.2"
+msgid "…He was already dead when we got there."
+msgstr "…Biz vardığımızda zaten ölmüştü."
+
+#. ses: sak0701_rin_0050  (Rin)
+#: 桜ルート七日目-01.ks:192
+msgctxt "page23.0"
+msgid "“…All right. There’s something I want to talk about regarding that. Can you come to the rooftop?”"
+msgstr "“…Tamam. Bununla ilgili konuşmak istediğim bir şey var. Çatıya gelebilir misin?”"
+

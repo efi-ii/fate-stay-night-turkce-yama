@@ -1,0 +1,109 @@
+# Fate/stay night Realta Nua - 凛ルート三日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート三日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート三日目-01.ks:9
+msgctxt "page0.0"
+msgid "…I can’t move from here."
+msgstr "…Buradan kıpırdayamıyorum."
+
+#. ses: rin0301_rin_0000  (Rin)
+#: 凛ルート三日目-01.ks:11
+msgctxt "page0.1"
+msgid "‘If you can, try to run away.’"
+msgstr "‘Eğer yapabilirsen, kaçmaya çalış.’"
+
+#: 凛ルート三日目-01.ks:12
+msgctxt "page0.2"
+msgid "I’m not obedient enough to follow her words."
+msgstr "Onun sözlerini dinleyecek kadar uysal değilim."
+
+#: 凛ルート三日目-01.ks:13
+msgctxt "page0.3"
+msgid "But I can’t go after Berserker either."
+msgstr "Ama Berserker'ın peşinden de gidemiyorum."
+
+#: 凛ルート三日目-01.ks:16
+msgctxt "page1.0"
+msgid "I’m scared of going up against that monster."
+msgstr "O canavarın karşısına çıkmaktan korkuyorum."
+
+#: 凛ルート三日目-01.ks:17
+msgctxt "page1.1"
+msgid "But more than that[line3]what can I do even if I go?"
+msgstr "Ama bundan da öte[line3]gitsem bile ne yapabilirim ki?"
+
+#. ses: rin0301_shi_0000  (Shirou)
+#: 凛ルート三日目-01.ks:21
+msgctxt "page2.0"
+msgid "“Damn[line4]it.”"
+msgstr "“Kahret[line4]sin.”"
+
+#: 凛ルート三日目-01.ks:23
+msgctxt "page2.1"
+msgid "I stand by myself in the dark."
+msgstr "Karanlıkta tek başıma dikiliyorum."
+
+#: 凛ルート三日目-01.ks:24
+msgctxt "page2.2"
+msgid "…It’s vexing, but I have no way to fight."
+msgstr "…Can sıkıcı ama savaşacak hiçbir yolum yok."
+
+#: 凛ルート三日目-01.ks:25
+msgctxt "page2.3"
+msgid "I can neither help Saber nor fight Berserker."
+msgstr "Ne Saber'a yardım edebilirim ne de Berserker ile savaşabilirim."
+
+#: 凛ルート三日目-01.ks:26
+msgctxt "page2.4"
+msgid "If there’s anything I can do, it’s run to a safe place right now."
+msgstr "Yapabileceğim tek bir şey varsa, o da hemen güvenli bir yere kaçmak."
+
+#: 凛ルート三日目-01.ks:35
+msgctxt "page3.0"
+msgid "“!?”"
+msgstr "“!?”"
+
+#: 凛ルート三日目-01.ks:37
+msgctxt "page3.1"
+msgid "I hear unfamiliar noises from the top of the hill[line3]from the open area that Saber was flung into."
+msgstr "Tepenin başından[line3]Saber'ın fırlatıldığı o açık alandan alışılmadık sesler duyuyorum."
+
+#: 凛ルート三日目-01.ks:41
+msgctxt "page4.0"
+msgid "If I remember correctly, that’s the foreigners’ cemetery."
+msgstr "Doğru hatırlıyorsam orası yabancılar mezarlığı."
+
+#: 凛ルート三日目-01.ks:42
+msgctxt "page4.1"
+msgid "Saber and Berserker."
+msgstr "Saber ve Berserker."
+
+#: 凛ルート三日目-01.ks:43
+msgctxt "page4.2"
+msgid "Their fight must still be going on."
+msgstr "Dövüşleri hâlâ devam ediyor olmalı."
+
+#. ses: rin0301_shi_0010  (Shirou)
+#: 凛ルート三日目-01.ks:47
+msgctxt "page5.0"
+msgid "“……!”"
+msgstr "“……!”"
+
+#: 凛ルート三日目-01.ks:48
+msgctxt "page5.1"
+msgid "This is my final decision."
+msgstr "Bu benim son kararım."
+
+#: 凛ルート三日目-01.ks:49
+msgctxt "page5.2"
+msgid "I[line3]"
+msgstr "Ben[line3]"
+

@@ -1,0 +1,219 @@
+# Fate/stay night Realta Nua - 桜ルート十五日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十五日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十五日目-19.ks:9
+msgctxt "page0.0"
+msgid "…That’s right."
+msgstr "…Doğru."
+
+#: 桜ルート十五日目-19.ks:10
+msgctxt "page0.1"
+msgid "She asked me under the starry sky."
+msgstr "Yıldızlı gökyüzünün altında bana sormuştu."
+
+#: 桜ルート十五日目-19.ks:11
+msgctxt "page0.2"
+msgid "If I’ll be on Sakura’s side until the very end."
+msgstr "Sonuna kadar Sakura’nın yanında olup olmayacağımı."
+
+#: 桜ルート十五日目-19.ks:15
+msgctxt "page1.0"
+msgid "The words I couldn’t say to her back then."
+msgstr "O zaman ona söyleyemediğim sözler."
+
+#: 桜ルート十五日目-19.ks:16
+msgctxt "page1.1"
+msgid "I can tell her now with confidence."
+msgstr "Şimdi ona güvenle söyleyebilirim."
+
+#. ses: sak1519_shi_0000  (Shirou)
+#: 桜ルート十五日目-19.ks:20
+msgctxt "page2.0"
+msgid "“Rider. I understand how much you care for Sakura."
+msgstr "“Rider. Sakura’ya ne kadar değer verdiğini anlıyorum."
+
+#. ses: sak1519_shi_0010  (Shirou)
+#: 桜ルート十五日目-19.ks:22
+msgctxt "page2.1"
+msgid "You’re stopping me now because Sakura will suffer if you let me go, right?”"
+msgstr "Beni şimdi durduruyorsun çünkü gitmeme izin verirsen Sakura acı çekecek, değil mi?”"
+
+#. ses: sak1519_rad_0000  (rad)
+#: 桜ルート十五日目-19.ks:27
+msgctxt "page3.0"
+msgid "“………Yes. Are you still going to kill Sakura in spite of that?”"
+msgstr "“………Evet. Buna rağmen yine de Sakura’yı öldürecek misiniz?”"
+
+#. ses: sak1519_shi_0020  (Shirou)
+#: 桜ルート十五日目-19.ks:29
+msgctxt "page3.1"
+msgid "“I’m not going to kill her. I’m going to save her."
+msgstr "“Onu öldürmeyeceğim. Onu kurtaracağım."
+
+#. ses: sak1519_shi_0030  (Shirou)
+#: 桜ルート十五日目-19.ks:31
+msgctxt "page3.2"
+msgid "Rider. I’m going to protect Sakura until the very end. I’m going to choose Sakura no matter what.”"
+msgstr "Rider. Sakura’yı sonuna kadar koruyacağım. Ne olursa olsun Sakura’yı seçeceğim.”"
+
+#. ses: sak1519_shi_0040  (Shirou)
+#: 桜ルート十五日目-19.ks:35
+msgctxt "page4.0"
+msgid "“So[line3]please lend me your power. Tohsaka and I can’t do this alone. If you care for Sakura, please help us.”"
+msgstr "“Bu yüzden[line3]lütfen bana gücünü ödünç ver. Tohsaka ve ben bunu tek başımıza yapamayız. Sakura’ya değer veriyorsan lütfen bize yardım et.”"
+
+#. ses: sak1519_rad_0010  (rad)
+#: 桜ルート十五日目-19.ks:39
+msgctxt "page5.0"
+msgid "“[line6]Is that…"
+msgstr "“[line6]Bu…"
+
+#. ses: sak1519_rad_0020  (rad)
+#: 桜ルート十五日目-19.ks:41
+msgctxt "page5.1"
+msgid "Your answer to my question from the other day?”"
+msgstr "Geçen günkü soruma cevabınız mı?”"
+
+#: 桜ルート十五日目-19.ks:42
+msgctxt "page5.2"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#. ses: sak1519_rad_0021  (rad)
+#: 桜ルート十五日目-19.ks:47
+msgctxt "page6.0"
+msgid "“…………Very well."
+msgstr "“…………Pekâlâ."
+
+#. ses: sak1519_rad_0022  (rad)
+#: 桜ルート十五日目-19.ks:49
+msgctxt "page6.1"
+msgid "But I will not fight unless there is a chance to win. What do you expect of me, Shirou?”"
+msgstr "Ama kazanma şansı olmadığı sürece savaşmam. Benden ne bekliyorsunuz, Shirou?”"
+
+#: 桜ルート十五日目-19.ks:52
+msgctxt "page7.0"
+msgid "What I expect from Rider?"
+msgstr "Rider’dan ne mi bekliyorum?"
+
+#: 桜ルート十五日目-19.ks:53
+msgctxt "page7.1"
+msgid "There’s only one thing."
+msgstr "Sadece tek bir şey."
+
+#: 桜ルート十五日目-19.ks:54
+msgctxt "page7.2"
+msgid "Rider’s the only one out of all the Servants that can oppose Saber’s Noble Phantasm, Sakura’s strongest card."
+msgstr "Tüm Hizmetkarlar arasında Sakura’nın en güçlü kozu olan Saber’ın Asil İmgesine karşı koyabilecek tek kişi Rider."
+
+#. ses: sak1519_shi_0070  (Shirou)
+#: 桜ルート十五日目-19.ks:58
+msgctxt "page8.0"
+msgid "“[line3]I have some questions before that. Can you still use your Noble Phantasm?”"
+msgstr "“[line3]Ondan önce birkaç sorum var. Asil İmgeni hâlâ kullanabiliyor musun?”"
+
+#. ses: sak1519_rad_0030  (rad)
+#: 桜ルート十五日目-19.ks:60
+msgctxt "page8.1"
+msgid "“Yes. Sakura still supplies me with magical energy.”"
+msgstr "“Evet. Sakura bana hâlâ Büyü Enerjisi sağlıyor.”"
+
+#. ses: sak1519_shi_0080  (Shirou)
+#: 桜ルート十五日目-19.ks:64
+msgctxt "page9.0"
+msgid "“Right, next question. Are Servants still spirits even if they take physical form? So you can’t hurt them with normal weapons?”"
+msgstr "“Güzel, sıradaki soru. Hizmetkarlar fiziksel form alsalar bile hâlâ ruh sayılırlar mı? Yani onlara normal silahlarla zarar veremez misin?”"
+
+#. ses: sak1519_rad_0040  (rad)
+#: 桜ルート十五日目-19.ks:69
+msgctxt "page10.0"
+msgid "“…Let’s see. A normal Servant will be able to nullify them, but those consumed by Sakura are another matter."
+msgstr "“…Bakalım. Normal bir Hizmetkar bunları etkisiz kılabilir ama Sakura tarafından yutulanlar başka bir mesele."
+
+#. ses: sak1519_rad_0050  (rad)
+#: 桜ルート十五日目-19.ks:71
+msgctxt "page10.1"
+msgid "Having received bodies from Sakura, they cannot return to spiritual form."
+msgstr "Sakura’dan beden aldıkları için ruhani forma dönemiyorlar."
+
+#. ses: sak1519_rad_0060  (rad)
+#: 桜ルート十五日目-19.ks:73
+msgctxt "page10.2"
+msgid "Strong magical weapons should be able to penetrate through their shadows.”"
+msgstr "Güçlü büyülü silahlar gölgelerini delip geçebilmeli.”"
+
+#. ses: sak1519_shi_0090  (Shirou)
+#: 桜ルート十五日目-19.ks:77
+msgctxt "page11.0"
+msgid "“[line4]I see, then it’s decided. There’s a chance of victory, and the roles are clear."
+msgstr "“[line4]Anlıyorum, o hâlde karar verildi. Zafer şansı var ve roller belli."
+
+#. ses: sak1519_shi_0100  (Shirou)
+#: 桜ルート十五日目-19.ks:79
+msgctxt "page11.1"
+msgid "Rider. I want you to beat Saber one-on-one. To be specific[line4]”"
+msgstr "Rider. Saber’ı bire birde yenmeni istiyorum. Daha açık söylemek gerekirse[line4]”"
+
+#: 桜ルート十五日目-19.ks:83
+msgctxt "page12.0"
+msgid "I whisper in her ear."
+msgstr "Kulağına fısıldıyorum."
+
+#: 桜ルート十五日目-19.ks:84
+msgctxt "page12.1"
+msgid "…I know nobody’s listening, but I’m just making sure."
+msgstr "…Kimsenin dinlemediğini biliyorum ama sadece emin olmak istiyorum."
+
+#. ses: sak1519_rad_0070  (rad)
+#: 桜ルート十五日目-19.ks:89
+msgctxt "page13.0"
+msgid "“[line4]I see. I can definitely penetrate her guard with that."
+msgstr "“[line4]Anlıyorum. Bununla savunmasını kesinlikle delebilirim."
+
+#. ses: sak1519_rad_0080  (rad)
+#: 桜ルート十五日目-19.ks:91
+msgctxt "page13.1"
+msgid "It is a pure contest of power. Nothing is left to chance.”"
+msgstr "Bu saf bir güç mücadelesi. Hiçbir şey şansa bırakılmamış.”"
+
+#. ses: sak1519_shi_0110  (Shirou)
+#: 桜ルート十五日目-19.ks:93
+msgctxt "page13.2"
+msgid "“Right? …Well, if there is a problem…”"
+msgstr "“Değil mi? …Eh, bir sorun varsa o da…”"
+
+#. ses: sak1519_rad_0090  (rad)
+#: 桜ルート十五日目-19.ks:98
+msgctxt "page14.0"
+msgid "“It is your skill and my trust in you.”"
+msgstr "“Sizin yeteneğiniz ve size olan güvenim.”"
+
+#: 桜ルート十五日目-19.ks:101
+msgctxt "page15.0"
+msgid "I nod."
+msgstr "Başımı sallıyorum."
+
+#: 桜ルート十五日目-19.ks:102
+msgctxt "page15.1"
+msgid "Rider puts a finger to her mouth, thinking…"
+msgstr "Rider düşünerek bir parmağını dudağına götürüyor…"
+
+#. ses: sak1519_rad_0091  (rad)
+#: 桜ルート十五日目-19.ks:106
+msgctxt "page15.2"
+msgid "“Fair enough. I shall trust you and accept you as my temporary master.”"
+msgstr "“Pekâlâ. Size güvenecek ve sizi geçici Efendim olarak kabul edeceğim.”"
+
+#: 桜ルート十五日目-19.ks:108
+msgctxt "page15.3"
+msgid "…And agrees with a smile that takes me by surprise."
+msgstr "…Ve beni şaşırtan bir gülümsemeyle kabul ediyor."
+

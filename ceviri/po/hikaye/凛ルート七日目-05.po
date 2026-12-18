@@ -1,0 +1,285 @@
+# Fate/stay night Realta Nua - 凛ルート七日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート七日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート七日目-05.ks:10
+msgctxt "page0.0"
+msgid "[line3]There’s no time to stop and ponder."
+msgstr "[line3]Durup düşünecek vakit yok."
+
+#: 凛ルート七日目-05.ks:12
+msgctxt "page0.1"
+msgid "If this is a boundary field made by Shinji’s Servant, we just have to go get the cause right away…!"
+msgstr "Eğer bu Shinji'nin Hizmetkarının yaptığı bir Sınır Alanıysa, sebebi hemen gidip bulmamız gerek…!"
+
+#. ses: rin0705_shi_0000  (Shirou)
+#: 凛ルート七日目-05.ks:16
+msgctxt "page1.0"
+msgid "“Tohsaka, let’s search through the building. We can’t have any more victims…!”"
+msgstr "“Tohsaka, binayı arayalım. Daha fazla kurban veremeyiz…!”"
+
+#: 凛ルート七日目-05.ks:17
+msgctxt "page1.1"
+msgid "I grab Tohsaka, who’s still standing still, and run."
+msgstr "Hâlâ kıpırdamadan duran Tohsaka'yı yakalayıp koşuyorum."
+
+#. ses: rin0705_rin_0000  (Rin)
+#: 凛ルート七日目-05.ks:26
+msgctxt "page2.0"
+msgid "“H-Hold on, Emiya-kun. We probably won’t make it…! If our enemy’s a Servant, we have to have a Servant too, or we’ll just get killed even if we find Shinji.”"
+msgstr "“B-Bekle, Emiya-kun. Muhtemelen yetişemeyiz…! Düşmanımız bir Hizmetkarsa bizim de bir Hizmetkarımız olmalı, yoksa Shinji'yi bulsak bile öldürülürüz.”"
+
+#. ses: rin0705_shi_0010  (Shirou)
+#: 凛ルート七日目-05.ks:30
+msgctxt "page3.0"
+msgid "“[line4]I-I see. But…”"
+msgstr "“[line4]A-Anlıyorum. Ama…”"
+
+#: 凛ルート七日目-05.ks:31
+msgctxt "page3.1"
+msgid "She says we should call for Saber, but we won’t make it if we wait for her to come here…!"
+msgstr "Saber'ı çağıralım diyor ama buraya gelmesini beklersek yetişemeyiz…!"
+
+#. ses: rin0705_rin_0010  (Rin)
+#: 凛ルート七日目-05.ks:35
+msgctxt "page4.0"
+msgid "“Use your Command Spell. I’ll call Archer as well. Saber should be able to come here in an instant if you summon her using your Command Spell.”"
+msgstr "“Komut Büyüsünü kullan. Ben de Archer'ı çağıracağım. Onu Komut Büyüsüyle çağırırsan Saber buraya bir anda gelebilir.”"
+
+#: 凛ルート七日目-05.ks:36
+msgctxt "page4.1"
+msgid "She says so while biting her lip."
+msgstr "Bunu dudağını ısırarak söylüyor."
+
+#: 凛ルート七日目-05.ks:37
+msgctxt "page4.2"
+msgid "It seems she’s got herself together, but her usual cool isn’t there yet."
+msgstr "Kendini toparlamış gibi görünüyor ama her zamanki soğukkanlılığı henüz yerinde değil."
+
+#. ses: rin0705_shi_0020  (Shirou)
+#: 凛ルート七日目-05.ks:41
+msgctxt "page5.0"
+msgid "“[line3]Hold on. I’ll be the only one to use the Command Spell. If there’s only one enemy, Saber is enough.”"
+msgstr "“[line3]Dur. Komut Büyüsünü yalnızca ben kullanacağım. Tek düşman varsa Saber yeter.”"
+
+#: 凛ルート七日目-05.ks:43
+msgctxt "page5.1"
+msgid "…And…"
+msgstr "…Ve…"
+
+#: 凛ルート七日目-05.ks:44
+msgctxt "page5.2"
+msgid "If this is the doing of Shinji’s Servant, our enemy is that black Servant."
+msgstr "Bu Shinji'nin Hizmetkarının işiyse, düşmanımız o siyah Hizmetkar."
+
+#: 凛ルート七日目-05.ks:45
+msgctxt "page5.3"
+msgid "I fought her the day before yesterday. Saber should be able to beat that Servant by herself[line4]"
+msgstr "Onunla evvelsi gün savaştım. Saber o Hizmetkarı tek başına yenebilmeli[line4]"
+
+#. ses: rin0705_rin_0020  (Rin)
+#: 凛ルート七日目-05.ks:49
+msgctxt "page6.0"
+msgid "“Is that fine, Emiya-kun…?”"
+msgstr "“Bu sorun olmaz mı, Emiya-kun…?”"
+
+#. ses: rin0705_shi_0030  (Shirou)
+#: 凛ルート七日目-05.ks:51
+msgctxt "page6.1"
+msgid "“Yeah. You used your Command Spell yesterday. So it’s my turn today. We can call for Archer if Saber can’t handle the situation by herself."
+msgstr "“Evet. Sen dün Komut Büyüsünü kullandın. Yani bugün sıra bende. Saber durumu tek başına çözemezse Archer'ı çağırırız."
+
+#. ses: rin0705_shi_0040  (Shirou)
+#: 凛ルート七日目-05.ks:53
+msgctxt "page6.2"
+msgid "[line3]So, how do I use the Command Spell!?”"
+msgstr "[line3]Peki, Komut Büyüsünü nasıl kullanıyorum!?”"
+
+#. ses: rin0705_rin_0030  (Rin)
+#: 凛ルート七日目-05.ks:58
+msgctxt "page7.0"
+msgid "“…Concentrate on your left hand. It’s better if you close your eyes. Imagine the shape of your Command Spell and release it. Give an order while you release it, of course.”"
+msgstr "“…Sol elinde yoğunlaş. Gözlerini kapatsan daha iyi. Komut Büyüsünün şeklini hayal et ve serbest bırak. Tabii serbest bırakırken bir emir ver.”"
+
+#: 凛ルート七日目-05.ks:62
+msgctxt "page8.0"
+msgid "I close my eyes."
+msgstr "Gözlerimi kapatıyorum."
+
+#: 凛ルート七日目-05.ks:63
+msgctxt "page8.1"
+msgid "I can’t take my time."
+msgstr "Vakit kaybedemem."
+
+#: 凛ルート七日目-05.ks:64
+msgctxt "page8.2"
+msgid "I eliminate any thoughts in my head as quickly as I can,"
+msgstr "Kafamdaki tüm düşünceleri olabildiğince çabuk silip,"
+
+#: 凛ルート七日目-05.ks:67
+msgctxt "page8.3"
+msgid "concentrate on my second Command Spell,"
+msgstr "ikinci Komut Büyüme odaklanıyorum,"
+
+#. ses: rin0705_shi_0050  (Shirou)
+#: 凛ルート七日目-05.ks:70
+msgctxt "page8.4"
+msgid "“[line4]Please. Come, Saber[line4]!!!!”"
+msgstr "“[line4]Lütfen. Gel, Saber[line4]!!!!”"
+
+#: 凛ルート七日目-05.ks:76
+msgctxt "page8.5"
+msgid "…And I release the Command Spell without any hesitation."
+msgstr "…Ve tereddüt etmeden Komut Büyüsünü serbest bırakıyorum."
+
+#. ses: rin0705_shi_0060  (Shirou)
+#: 凛ルート七日目-05.ks:86
+msgctxt "page9.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート七日目-05.ks:87
+msgctxt "page9.1"
+msgid "My hand burns."
+msgstr "Elim yanıyor."
+
+#: 凛ルート七日目-05.ks:88
+msgctxt "page9.2"
+msgid "At the same time, I feel an unnatural heaviness right beside me[line3]and a knight in silver emerges from the heavy “void”."
+msgstr "Aynı anda hemen yanımda doğal olmayan bir ağırlık hissediyorum[line3]ve o ağır “boşluktan” gümüş zırhlı bir şövalye beliriyor."
+
+#. ses: rin0705_shi_0070  (Shirou)
+#: 凛ルート七日目-05.ks:92
+msgctxt "page10.0"
+msgid "“Saber…!”"
+msgstr "“Saber…!”"
+
+#. ses: rin0705_sav_0000  (sav)
+#: 凛ルート七日目-05.ks:100
+msgctxt "page10.1"
+msgid "“I have come in response to your summons. What is the situation, Master…? It is grave enough for you to use your Command Spell, correct?”"
+msgstr "“Çağrına uyup geldim. Durum nedir, Efendim…? Komut Büyüsünü kullanacak kadar ciddi, öyle mi?”"
+
+#. ses: rin0705_shi_0080  (Shirou)
+#: 凛ルート七日目-05.ks:104
+msgctxt "page11.0"
+msgid "“[line3]It’s just as it looks. A Servant activated this boundary field."
+msgstr "“[line3]Gördüğün gibi. Bir Hizmetkar bu Sınır Alanını etkinleştirdi."
+
+#. ses: rin0705_shi_0090  (Shirou)
+#: 凛ルート七日目-05.ks:106
+msgctxt "page11.1"
+msgid "I want to remove this boundary field as fast as possible.”"
+msgstr "Bu Sınır Alanını olabildiğince çabuk kaldırmak istiyorum.”"
+
+#. ses: rin0705_sav_0010  (sav)
+#: 凛ルート七日目-05.ks:109
+msgctxt "page11.2"
+msgid "“I understand. I certainly feel the presence of a Servant on this floor.”"
+msgstr "“Anlıyorum. Bu katta gerçekten bir Hizmetkarın varlığını hissediyorum.”"
+
+#. ses: rin0705_rin_0040  (Rin)
+#: 凛ルート七日目-05.ks:114
+msgctxt "page12.0"
+msgid "“This floor…!? The Servant’s on the fourth floor!?”"
+msgstr "“Bu kat…!? Hizmetkar dördüncü katta mı!?”"
+
+#. ses: rin0705_sav_0020  (sav)
+#: 凛ルート七日目-05.ks:117
+msgctxt "page12.1"
+msgid "“I am sure of it. …What about it, Rin?”"
+msgstr "“Eminim. …Ne olmuş, Rin?”"
+
+#. ses: rin0705_rin_0050  (Rin)
+#: 凛ルート七日目-05.ks:121
+msgctxt "page13.0"
+msgid "“Huh[line3]no, I’m sure that’s the case if you say so, but that’s too strange. I can feel that the origin of the boundary field is on the first floor. I’m sure your skill to detect a Servant is superior to mine, but my skill to detect magic is pretty good too.”"
+msgstr "“Ha[line3]yok, sen öyle diyorsan öyledir herhalde, ama bu çok tuhaf. Sınır Alanının kaynağının birinci katta olduğunu hissedebiliyorum. Hizmetkar sezme yeteneğinin benimkinden üstün olduğuna eminim, ama büyü sezme yeteneğim de fena sayılmaz.”"
+
+#. ses: rin0705_shi_0100  (Shirou)
+#: 凛ルート七日目-05.ks:125
+msgctxt "page14.0"
+msgid "“…? So you’re saying that the Servant is on this floor even though the boundary field was set up on the first floor?”"
+msgstr "“…? Yani Sınır Alanı birinci katta kurulmuş olmasına rağmen Hizmetkarın bu katta olduğunu mu söylüyorsun?”"
+
+#. ses: rin0705_rin_0060  (Rin)
+#: 凛ルート七日目-05.ks:128
+msgctxt "page14.1"
+msgid "“Uh… I can’t say for sure, but that’s what I feel."
+msgstr "“Şey… Kesin söyleyemem, ama ben böyle hissediyorum."
+
+#. ses: rin0705_rin_0070  (Rin)
+#: 凛ルート七日目-05.ks:130
+msgctxt "page14.2"
+msgid "The source of the boundary field has to be on the first floor.”"
+msgstr "Sınır Alanının kaynağı birinci katta olmalı.”"
+
+#: 凛ルート七日目-05.ks:133
+msgctxt "page15.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート七日目-05.ks:134
+msgctxt "page15.1"
+msgid "So there are two alternatives, huh?"
+msgstr "Yani iki seçenek var, ha?"
+
+#: 凛ルート七日目-05.ks:135
+msgctxt "page15.2"
+msgid "If Shinji arranged for his Servant to come to this floor, one has to be a trap."
+msgstr "Shinji Hizmetkarının bu kata gelmesini ayarladıysa, biri tuzak olmalı."
+
+#: 凛ルート七日目-05.ks:136
+msgctxt "page15.3"
+msgid "Everyone in this school will pay the price if we make the wrong choice[line4]"
+msgstr "Yanlış seçim yaparsak bu okuldaki herkes bedelini öder[line4]"
+
+#. ses: rin0705_sav_0030  (sav)
+#: 凛ルート七日目-05.ks:141
+msgctxt "page16.0"
+msgid "“Rin. Where is Archer? We can make a better analysis if he is here.”"
+msgstr "“Rin. Archer nerede? O burada olsa daha iyi analiz yapabiliriz.”"
+
+#. ses: rin0705_rin_0080  (Rin)
+#: 凛ルート七日目-05.ks:144
+msgctxt "page16.1"
+msgid "“He’s not answering me! This boundary field has us totally cut off from the outside world. I have to use the Command Spell or we’ll have to wait for him to detect this and come here.”"
+msgstr "“Bana cevap vermiyor! Bu Sınır Alanı bizi dış dünyadan tamamen kesti. Ya Komut Büyüsünü kullanmam gerekecek ya da bunu sezip buraya gelmesini beklememiz.”"
+
+#: 凛ルート七日目-05.ks:148
+msgctxt "page17.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート七日目-05.ks:149
+msgctxt "page17.1"
+msgid "Tohsaka and Saber glare at each other."
+msgstr "Tohsaka ve Saber birbirine bakıp kaşlarını çatıyor."
+
+#: 凛ルート七日目-05.ks:150
+msgctxt "page17.2"
+msgid "But now’s not a time to be doing so."
+msgstr "Ama şimdi bunun zamanı değil."
+
+#: 凛ルート七日目-05.ks:152
+msgctxt "page17.3"
+msgid "…Think."
+msgstr "…Düşün."
+
+#: 凛ルート七日目-05.ks:153
+msgctxt "page17.4"
+msgid "Tohsaka doesn’t have her composure."
+msgstr "Tohsaka'nın soğukkanlılığı yerinde değil."
+
+#: 凛ルート七日目-05.ks:154
+msgctxt "page17.5"
+msgid "The best thing we can do right now is[line4]"
+msgstr "Şu an yapabileceğimiz en iyi şey[line4]"
+

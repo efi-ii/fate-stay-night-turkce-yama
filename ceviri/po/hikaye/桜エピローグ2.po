@@ -1,0 +1,1019 @@
+# Fate/stay night Realta Nua - 桜エピローグ2.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜エピローグ2.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜エピローグ2.ks:28
+msgctxt "page0.0"
+msgid "And I wake up."
+msgstr "Ve uyanıyorum."
+
+#: 桜エピローグ2.ks:29
+msgctxt "page0.1"
+msgid "I don’t feel tired, and my body and mind are refreshed."
+msgstr "Kendimi yorgun hissetmiyorum; bedenim de zihnim de dinlenmiş."
+
+#. ses: sakep2_sak_0000  (Sakura)
+#: 桜エピローグ2.ks:33
+msgctxt "page1.0"
+msgid "“[line4]Huh, Senpai?”"
+msgstr "“[line4]Ha, Senpai?”"
+
+#: 桜エピローグ2.ks:35
+msgctxt "page1.1"
+msgid "We should’ve been sleeping together, but he’s not in the futon."
+msgstr "Birlikte uyuyor olmamız gerekirdi ama futonda değil."
+
+#: 桜エピローグ2.ks:36
+msgctxt "page1.2"
+msgid "I look at the clock, and it’s already ten o’clock."
+msgstr "Saate bakıyorum, saat çoktan on olmuş."
+
+#. ses: sakep2_sak_0010  (Sakura)
+#: 桜エピローグ2.ks:39
+msgctxt "page1.3"
+msgid "“Oh, he went to make breakfast.”"
+msgstr "“Aa, kahvaltı hazırlamaya gitmiş.”"
+
+#: 桜エピローグ2.ks:41
+msgctxt "page1.4"
+msgid "Pretending to understand, I get up."
+msgstr "Anlamış gibi yaparak kalkıyorum."
+
+#: 桜エピローグ2.ks:49
+msgctxt "page2.0"
+msgid "I’m surprised by how light I feel."
+msgstr "Kendimi ne kadar hafif hissettiğime şaşırıyorum."
+
+#: 桜エピローグ2.ks:50
+msgctxt "page2.1"
+msgid "What’s wrong?"
+msgstr "Ne oldu?"
+
+#: 桜エピローグ2.ks:51
+msgctxt "page2.2"
+msgid "[if exp=sf.ghentai]All he did was make love to me, but it[else]It[endif] feels like the chains have been removed from my limbs."
+msgstr "[if exp=sf.ghentai]Yaptığı tek şey benimle sevişmekti ama[else]Sanki[endif] uzuvlarımdaki zincirler sökülmüş gibi hissediyorum."
+
+#. ses: sakep2_sak_0020  (Sakura)
+#: 桜エピローグ2.ks:55
+msgctxt "page3.0"
+msgid "“Oh[line4]right.”"
+msgstr "“Ah[line4]doğru.”"
+
+#: 桜エピローグ2.ks:57
+msgctxt "page3.1"
+msgid "My body burns with heat as I recall what happened."
+msgstr "Olanları hatırlayınca bedenim sıcaklıkla yanıyor."
+
+#: 桜エピローグ2.ks:58
+msgctxt "page3.2"
+msgid "[if exp=sf.ghentai]I slept with Senpai last night.[else]Last night, Senpai shared his blood with me and we went to sleep together.[endif]"
+msgstr "[if exp=sf.ghentai]Dün gece Senpai’yle birlikte oldum.[else]Dün gece Senpai kanını benimle paylaştı ve birlikte uyuduk.[endif]"
+
+#: 桜エピローグ2.ks:59
+msgctxt "page3.3"
+msgid "…Senpai lost one of his arms after coming home from the forest, but everything’s going to go well now."
+msgstr "…Senpai ormandan eve döndükten sonra bir kolunu kaybetti ama artık her şey yoluna girecek."
+
+#: 桜エピローグ2.ks:60
+msgctxt "page3.4"
+msgid "I feel great, so I can have Rider do more."
+msgstr "Harika hissediyorum, bu yüzden Rider’a daha fazlasını yaptırabilirim."
+
+#: 桜エピローグ2.ks:64
+msgctxt "page4.0"
+msgid "Nothing bad will happen now."
+msgstr "Artık kötü hiçbir şey olmayacak."
+
+#: 桜エピローグ2.ks:65
+msgctxt "page4.1"
+msgid "Senpai and Nee-san are here. Everything’s going to turn out fine…"
+msgstr "Senpai ve Nee-san burada. Her şey iyi olacak…"
+
+#. ses: sakep2_sak_0030  (Sakura)
+#: 桜エピローグ2.ks:77
+msgctxt "page5.0"
+msgid "“Ah[line4]!”"
+msgstr "“Ah[line4]!”"
+
+#: 桜エピローグ2.ks:79
+msgctxt "page5.1"
+msgid "…A bad dream."
+msgstr "…Kötü bir rüya."
+
+#: 桜エピローグ2.ks:80
+msgctxt "page5.2"
+msgid "Why did I dream about the worst possible outcome?"
+msgstr "Neden olabilecek en kötü sonucu rüyamda gördüm ki?"
+
+#. ses: sakep2_sak_0040  (Sakura)
+#: 桜エピローグ2.ks:88
+msgctxt "page6.0"
+msgid "“Senpai?”"
+msgstr "“Senpai?”"
+
+#: 桜エピローグ2.ks:90
+msgctxt "page6.1"
+msgid "The wind feels good."
+msgstr "Rüzgâr güzel hissettiriyor."
+
+#: 桜エピローグ2.ks:91
+msgctxt "page6.2"
+msgid "The porch is filled with light, and walking here lightens my heart."
+msgstr "Veranda ışıkla dolmuş ve burada yürümek kalbimi hafifletiyor."
+
+#: 桜エピローグ2.ks:92
+msgctxt "page6.3"
+msgid "My body feels light as a feather."
+msgstr "Bedenim tüy gibi hafif."
+
+#: 桜エピローグ2.ks:93
+msgctxt "page6.4"
+msgid "Maybe I lost some weight while I slept."
+msgstr "Belki uyurken biraz kilo vermişimdir."
+
+#: 桜エピローグ2.ks:96
+msgctxt "page7.0"
+msgid "…To be honest, I’m on the heavier side, and I’m fighting against the scale every night."
+msgstr "…Dürüst olmak gerekirse biraz kilolu taraftayım ve her gece tartıyla savaşıyorum."
+
+#: 桜エピローグ2.ks:97
+msgctxt "page7.1"
+msgid "But it’s never done any good, and if Senpai says something like,"
+msgstr "Ama bunun hiç faydası olmadı ve Senpai eğer şöyle bir şey derse,"
+
+#. ses: sakep2_shi_0000  (Shirou)
+#: 桜エピローグ2.ks:101
+msgctxt "page7.2"
+msgid "“So you’re the type that looks skinnier with clothes on.”[r][wsay canskip=1]"
+msgstr "“Demek kıyafetlerin içinde daha zayıf görünen tiplerdensin.”[r][wsay canskip=1]"
+
+#: 桜エピローグ2.ks:104
+msgctxt "page7.3"
+msgid "I’ll faint, so it’ll be great if I’m to lose some weight."
+msgstr "Bayılırım, o yüzden biraz kilo vermişsem harika olur."
+
+#. ses: sakep2_sak_0050  (Sakura)
+#: 桜エピローグ2.ks:112
+msgctxt "page8.0"
+msgid "“Senpai[line4]?”"
+msgstr "“Senpai[line4]?”"
+
+#: 桜エピローグ2.ks:114
+msgctxt "page8.1"
+msgid "I feel amazingly refreshed, and the world looks different just by walking around."
+msgstr "İnanılmaz derecede dinlenmiş hissediyorum ve sırf etrafta yürümekle bile dünya bambaşka görünüyor."
+
+#: 桜エピローグ2.ks:121
+msgctxt "page9.0"
+msgid "[line4][indent]My body’s so light."
+msgstr "[line4][indent]Bedenim o kadar hafif ki."
+
+#: 桜エピローグ2.ks:122
+msgctxt "page9.1"
+msgid "The air tastes good."
+msgstr "Havanın tadı güzel."
+
+#: 桜エピローグ2.ks:123
+msgctxt "page9.2"
+msgid "My heartbeat feels so warm."
+msgstr "Kalp atışım sıcacık hissettiriyor."
+
+#: 桜エピローグ2.ks:126
+msgctxt "page10.0"
+msgid "It’s a feeling of freedom, as if the poisons in me were taken out."
+msgstr "Sanki içimdeki zehirler çıkarılmış gibi bir özgürlük hissi bu."
+
+#: 桜エピローグ2.ks:128
+msgctxt "page10.1"
+msgid "The worm Grandfather implanted within me,"
+msgstr "Büyükbaba’nın içime yerleştirdiği kurt,"
+
+#: 桜エピローグ2.ks:129
+msgctxt "page10.2"
+msgid "the black mud entangling my heart,"
+msgstr "kalbime dolanan kara çamur,"
+
+#: 桜エピローグ2.ks:130
+msgctxt "page10.3"
+msgid "the dream stuck in my mind, everything disappeared, and[line4]"
+msgstr "zihnime saplanan rüya, her şey yok olmuş ve[line4]"
+
+#. ses: sakep2_sak_0060  (Sakura)
+#: 桜エピローグ2.ks:135
+msgctxt "page11.0"
+msgid "“Senpai?”"
+msgstr "“Senpai?”"
+
+#: 桜エピローグ2.ks:137
+msgctxt "page11.1"
+msgid "There’s no one here."
+msgstr "Burada kimse yok."
+
+#: 桜エピローグ2.ks:138
+msgctxt "page11.2"
+msgid "The hallway’s quiet."
+msgstr "Koridor sessiz."
+
+#. ses: sakep2_sak_0070  (Sakura)
+#: 桜エピローグ2.ks:143
+msgctxt "page12.0"
+msgid "“Senpai… Senpai…?”"
+msgstr "“Senpai… Senpai…?”"
+
+#: 桜エピローグ2.ks:145
+msgctxt "page12.1"
+msgid "There’s no one here."
+msgstr "Burada kimse yok."
+
+#: 桜エピローグ2.ks:146
+msgctxt "page12.2"
+msgid "Warm sunlight."
+msgstr "Ilık güneş ışığı."
+
+#. ses: sakep2_sak_0080  (Sakura)
+#: 桜エピローグ2.ks:151
+msgctxt "page13.0"
+msgid "“Senpai[line3]Senpai…? Oh, are we playing hide and seek?”"
+msgstr "“Senpai[line3]Senpai…? Aa, saklambaç mı oynuyoruz?”"
+
+#: 桜エピローグ2.ks:153
+msgctxt "page13.1"
+msgid "There’s no one here."
+msgstr "Burada kimse yok."
+
+#: 桜エピローグ2.ks:154
+msgctxt "page13.2"
+msgid "A cool breeze."
+msgstr "Serin bir esinti."
+
+#. ses: sakep2_sak_0090  (Sakura)
+#: 桜エピローグ2.ks:159
+msgctxt "page14.0"
+msgid "“Ha[line4]that’s strange. Senpai’s only hiding.”"
+msgstr "“Ha[line4]ne tuhaf. Senpai sadece saklanıyor.”"
+
+#: 桜エピローグ2.ks:161
+msgctxt "page14.1"
+msgid "No way."
+msgstr "Olamaz."
+
+#: 桜エピローグ2.ks:162
+msgctxt "page14.2"
+msgid "It’s impossible for nobody to be here."
+msgstr "Burada kimsenin olmaması imkânsız."
+
+#: 桜エピローグ2.ks:163
+msgctxt "page14.3"
+msgid "Because that was just a bad dream-"
+msgstr "Çünkü o sadece kötü bir rüyaydı—"
+
+#: 桜エピローグ2.ks:178
+msgctxt "page15.0"
+msgid "But the last time I saw him…"
+msgstr "Ama onu son gördüğümde…"
+
+#: 桜エピローグ2.ks:180
+msgctxt "page15.1"
+msgid "…His body was breaking apart."
+msgstr "…Bedeni parçalanıyordu."
+
+#. ses: sakep2_sak_0100  (Sakura)
+#: 桜エピローグ2.ks:191
+msgctxt "page16.0"
+msgid "“No[line3]it’s just a lie, right, Senpai?”"
+msgstr "“Hayır[line3]sadece bir yalan, değil mi Senpai?”"
+
+#: 桜エピローグ2.ks:193
+msgctxt "page16.1"
+msgid "Yes, it has to be a lie."
+msgstr "Evet, yalan olmalı."
+
+#: 桜エピローグ2.ks:194
+msgctxt "page16.2"
+msgid "A body that wasn’t human."
+msgstr "İnsan olmayan bir beden."
+
+#: 桜エピローグ2.ks:195
+msgctxt "page16.3"
+msgid "There’s no way he can move with that body, so he should be waiting for me somewhere around here[line4]"
+msgstr "O bedenle hareket etmesinin imkânı yok, o yüzden buralarda bir yerde beni bekliyor olmalı[line4]"
+
+#. ses: sakep2_sak_0110  (Sakura)
+#: 桜エピローグ2.ks:203
+msgctxt "page17.0"
+msgid "“Senpai[line4]Senpai[line4]”"
+msgstr "“Senpai[line4]Senpai[line4]”"
+
+#: 桜エピローグ2.ks:205
+msgctxt "page17.1"
+msgid "But."
+msgstr "Ama."
+
+#: 桜エピローグ2.ks:206
+msgctxt "page17.2"
+msgid "The date I saw in the living room was[line3]ten days since that event, the end of February."
+msgstr "Oturma odasında gördüğüm tarih[line3]o olaydan on gün sonrası, Şubat sonu."
+
+#. ses: sakep2_sak_0120  (Sakura)
+#: 桜エピローグ2.ks:214
+msgctxt "page18.0"
+msgid "“Ah[line4]no……”"
+msgstr "“Ah[line4]hayır……”"
+
+#: 桜エピローグ2.ks:216
+msgctxt "page18.1"
+msgid "I fall to my knees."
+msgstr "Dizlerimin üzerine çöküyorum."
+
+#: 桜エピローグ2.ks:217
+msgctxt "page18.2"
+msgid "I understand everything now."
+msgstr "Artık her şeyi anlıyorum."
+
+#: 桜エピローグ2.ks:218
+msgctxt "page18.3"
+msgid "No, I knew it the moment I woke up, but I pretended not to notice."
+msgstr "Hayır, uyandığım an biliyordum ama fark etmemiş gibi davrandım."
+
+#. ses: sakep2_sak_0130  (Sakura)
+#: 桜エピローグ2.ks:223
+msgctxt "page19.0"
+msgid "“No[line3]please, please come out, Senpai…!"
+msgstr "“Hayır[line3]lütfen, lütfen ortaya çık, Senpai…!"
+
+#. ses: sakep2_sak_0140  (Sakura)
+#: 桜エピローグ2.ks:225
+msgctxt "page19.1"
+msgid "I-I can’t be alone! I need to be with you, Senpai! Senpai, Senpai, Senpai…!!!”"
+msgstr "B-Ben yalnız olamam! Seninle olmam gerek, Senpai! Senpai, Senpai, Senpai…!!!”"
+
+#: 桜エピローグ2.ks:230
+msgctxt "page20.0"
+msgid "My mind whites out."
+msgstr "Zihnim bembeyaz oluyor."
+
+#: 桜エピローグ2.ks:232
+msgctxt "page20.1"
+msgid "It’s painful not to be able to go crazy. All I can do is cry."
+msgstr "Delirememek acı verici. Tek yapabildiğim ağlamak."
+
+#: 桜エピローグ2.ks:234
+msgctxt "page20.2"
+msgid "I feel like I’m about to break, but I can’t. All I can do is cry."
+msgstr "Kırılmak üzereymişim gibi hissediyorum ama kırılamıyorum. Tek yapabildiğim ağlamak."
+
+#: 桜エピローグ2.ks:237
+msgctxt "page20.3"
+msgid "That’s all."
+msgstr "Hepsi bu."
+
+#: 桜エピローグ2.ks:238
+msgctxt "page20.4"
+msgid "I’m a coward and a crybaby, and I don’t know how else to make up for it, so I can’t even appreciate the fact that I’m alive."
+msgstr "Korkak ve sulugöz biriyim, bunu başka nasıl telafi edeceğimi bilmiyorum, bu yüzden hayatta olduğuma bile şükredemiyorum."
+
+#: 桜エピローグ2.ks:251
+msgctxt "page21.0"
+msgid "That’s the end of the long winter."
+msgstr "Uzun kışın sonu bu."
+
+#: 桜エピローグ2.ks:252
+msgctxt "page21.1"
+msgid "I’m freed from the chains that bound me for eleven years, but I lost my only guide."
+msgstr "On bir yıl boyunca beni bağlayan zincirlerden kurtuldum ama tek yol göstericimi kaybettim."
+
+#. ses: sakep2_shi_0010  (Shirou)
+#: 桜エピローグ2.ks:264
+msgctxt "page22.0"
+msgid "“…Man, you’re really obstinate. To be honest, I was taking you lightly.”"
+msgstr "“…Vay be, gerçekten çok inatçısın. Dürüst olmak gerekirse seni hafife alıyordum.”"
+
+#: 桜エピローグ2.ks:266
+msgctxt "page22.1"
+msgid "The boy bluntly said this."
+msgstr "Çocuk bunu dobra dobra söylemişti."
+
+#: 桜エピローグ2.ks:267
+msgctxt "page22.2"
+msgid "An amazed expression and a deep sigh."
+msgstr "Şaşkın bir ifade ve derin bir iç çekiş."
+
+#: 桜エピローグ2.ks:268
+msgctxt "page22.3"
+msgid "…She was prepared for that."
+msgstr "…Buna hazırlıklıydı."
+
+#: 桜エピローグ2.ks:269
+msgctxt "page22.4"
+msgid "The girl associated herself with the boy knowing that she was going to be hated."
+msgstr "Kız, nefret edileceğini bile bile çocukla yakınlaşmıştı."
+
+#: 桜エピローグ2.ks:273
+msgctxt "page23.0"
+msgid "But somewhere in her mind…"
+msgstr "Ama zihninin bir köşesinde…"
+
+#: 桜エピローグ2.ks:274
+msgctxt "page23.1"
+msgid "…Was a thought that she didn’t want to be hated by the boy, and at the same time…"
+msgstr "…Çocuğun kendisinden nefret etmemesini isteyen bir düşünce vardı ve aynı zamanda…"
+
+#. ses: sakep2_shi_0020  (Shirou)
+#: 桜エピローグ2.ks:278
+msgctxt "page23.2"
+msgid "“Oh, but we have to redo this before that. I’m the one going to be causing you trouble, so I should be the one asking you."
+msgstr "“Aa, ama ondan önce bunu baştan yapmalıyız. Sana zahmet verecek olan benim, o yüzden rica etmesi gereken de benim."
+
+#. ses: sakep2_shi_0030  (Shirou)
+#: 桜エピローグ2.ks:280
+msgctxt "page23.3"
+msgid "[line3]Please give me your best regards, Sakura. I’ll have you take care of me until my wound heals.”"
+msgstr "[line3]Lütfen kusuruma bakma, Sakura. Yaram iyileşene kadar bana bakmanı isteyeceğim.”"
+
+#: 桜エピローグ2.ks:282
+msgctxt "page23.4"
+msgid "…As she watched him cough to hide his embarrassment, she wanted to value that thought."
+msgstr "…Utancını gizlemek için öksürüşünü izlerken, o düşünceye kıymet vermek istemişti."
+
+#: 桜エピローグ2.ks:295
+msgctxt "page24.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#. ses: sakep2_rin_0000  (Rin)
+#: 桜エピローグ2.ks:300
+msgctxt "page25.0"
+msgid "“…Phew. We can finally settle down for the time being, Sakura."
+msgstr "“…Oh be. Sonunda şimdilik biraz soluklanabiliriz, Sakura."
+
+#. ses: sakep2_rin_0010  (Rin)
+#: 桜エピローグ2.ks:302
+msgctxt "page25.1"
+msgid "The Association’s inquiry is finished, Kirei’s successor is a good person, and nobody blames us for any of it."
+msgstr "Birliğin soruşturması bitti, Kirei’nin halefi iyi bir insan ve kimse bizi hiçbir şeyle suçlamıyor."
+
+#. ses: sakep2_rin_0020  (Rin)
+#: 桜エピローグ2.ks:304
+msgctxt "page25.2"
+msgid "I guess this is a happy end.”"
+msgstr "Sanırım bu bir mutlu son.”"
+
+#: 桜エピローグ2.ks:307
+msgctxt "page26.0"
+msgid "Nee-san’s strong."
+msgstr "Nee-san güçlü."
+
+#: 桜エピローグ2.ks:308
+msgctxt "page26.1"
+msgid "She was more sad than I was, but she got her energy back as spring arrived."
+msgstr "Benden daha üzgündü ama bahar gelince enerjisini geri kazandı."
+
+#. ses: sakep2_rin_0030  (Rin)
+#: 桜エピローグ2.ks:313
+msgctxt "page27.0"
+msgid "“By the way. Do you want to come to my house, Sakura? If you’re going to give up the Matou mansion, it’s going to be better if you come to my house, right?”"
+msgstr "“Bu arada. Benim evime gelmek ister misin, Sakura? Matou konağından vazgeçeceksen benim evime gelmen daha iyi olur, değil mi?”"
+
+#: 桜エピローグ2.ks:316
+msgctxt "page28.0"
+msgid "I appreciate her concern."
+msgstr "Endişelendiği için minnettarım."
+
+#: 桜エピローグ2.ks:317
+msgctxt "page28.1"
+msgid "I’ve always dreamed of being able to live with Nee-san in her house."
+msgstr "Nee-san’la onun evinde yaşayabilmeyi hep hayal etmiştim."
+
+#: 桜エピローグ2.ks:318
+msgctxt "page28.2"
+msgid "I can’t bear spending the night by myself, and I don’t know what’ll happen to me after Nee-san goes home today."
+msgstr "Geceyi tek başıma geçirmeye dayanamıyorum ve bugün Nee-san eve döndükten sonra bana ne olacak bilmiyorum."
+
+#: 桜エピローグ2.ks:320
+msgctxt "page28.3"
+msgid "[line3]But."
+msgstr "[line3]Ama."
+
+#: 桜エピローグ2.ks:321
+msgctxt "page28.4"
+msgid "That’s why it’s even more important to grow up."
+msgstr "İşte bu yüzden büyümem daha da önemli."
+
+#. ses: sakep2_rin_0040  (Rin)
+#: 桜エピローグ2.ks:326
+msgctxt "page29.0"
+msgid "“…I see. So you’re going to manage things by yourself? I won’t force you, then. I’ll be at my place until I graduate, so at least come over when there’s no school.”"
+msgstr "“…Anlıyorum. Yani her şeyi tek başına mı idare edeceksin? O hâlde seni zorlamayacağım. Mezun olana kadar kendi evimde olacağım, en azından okulun olmadığı günler uğra.”"
+
+#: 桜エピローグ2.ks:329
+msgctxt "page30.0"
+msgid "Before heading home, Nee-san tells me she’ll be waiting for my visit."
+msgstr "Eve dönmeden önce Nee-san ziyaretimi bekleyeceğini söylüyor."
+
+#: 桜エピローグ2.ks:330
+msgctxt "page30.1"
+msgid "…It must’ve been caught in her hair when she came here."
+msgstr "…Buraya gelirken saçına takılmış olmalı."
+
+#: 桜エピローグ2.ks:331
+msgctxt "page30.2"
+msgid "A pink flower petal flutters through the air."
+msgstr "Pembe bir çiçek yaprağı havada süzülüyor."
+
+#. ses: sakep2_shi_0040  (Shirou)
+#: 桜エピローグ2.ks:345
+msgctxt "page31.0"
+msgid "“Hm? Oh, is this your first time cooking, Sakura?”"
+msgstr "“Hım? Aa, ilk defa mı yemek yapıyorsun, Sakura?”"
+
+#: 桜エピローグ2.ks:347
+msgctxt "page31.1"
+msgid "It wasn’t true, but I wasn’t skilled enough to say I was good at it."
+msgstr "Doğru değildi ama iyi olduğumu söyleyebilecek kadar becerikli de değildim."
+
+#: 桜エピローグ2.ks:348
+msgctxt "page31.2"
+msgid "I read a lot of books before I came here, and I’d had my share of cooking classes."
+msgstr "Buraya gelmeden önce bir sürü kitap okumuştum ve epey yemek dersi almıştım."
+
+#: 桜エピローグ2.ks:349
+msgctxt "page31.3"
+msgid "But I was really, really scared of having someone eat something I’d made."
+msgstr "Ama yaptığım bir şeyi birinin yemesinden gerçekten, çok korkuyordum."
+
+#. ses: sakep2_sak_0150  (Sakura)
+#: 桜エピローグ2.ks:354
+msgctxt "page32.0"
+msgid "“That’s not true. I can make easy dishes.”"
+msgstr "“Öyle değil. Kolay yemekler yapabilirim.”"
+
+#. ses: sakep2_shi_0050  (Shirou)
+#: 桜エピローグ2.ks:356
+msgctxt "page32.1"
+msgid "“Well, that’s not what I mean… Hmm, I guess you’ll get used to it."
+msgstr "“Şey, onu kastetmedim… Hım, sanırım alışırsın."
+
+#. ses: sakep2_shi_0060  (Shirou)
+#: 桜エピローグ2.ks:358
+msgctxt "page32.2"
+msgid "All right, let’s start with the basics. It’s hot, so watch out.”"
+msgstr "Pekâlâ, temelden başlayalım. Sıcak, dikkat et.”"
+
+#: 桜エピローグ2.ks:362
+msgctxt "page33.0"
+msgid "“The basics” turned out to be riceballs."
+msgstr "“Temel” dediği şey onigiri çıktı."
+
+#: 桜エピローグ2.ks:363
+msgctxt "page33.1"
+msgid "We made them together."
+msgstr "Birlikte yaptık."
+
+#: 桜エピローグ2.ks:364
+msgctxt "page33.2"
+msgid "I thought he was making fun of me."
+msgstr "Benimle dalga geçtiğini sandım."
+
+#: 桜エピローグ2.ks:365
+msgctxt "page33.3"
+msgid "I sulked a bit."
+msgstr "Biraz surat astım."
+
+#: 桜エピローグ2.ks:366
+msgctxt "page33.4"
+msgid "But when I looked up, I saw he was serious, and I couldn’t get mad at him."
+msgstr "Ama başımı kaldırıp baktığımda ciddi olduğunu gördüm ve ona kızamadım."
+
+#: 桜エピローグ2.ks:367
+msgctxt "page33.5"
+msgid "And[line4]"
+msgstr "Ve[line4]"
+
+#. ses: sakep2_shi_0070  (Shirou)
+#: 桜エピローグ2.ks:372
+msgctxt "page34.0"
+msgid "“Then we’ll trade. I’ll give you mine, so I’ll have the ones you made.”"
+msgstr "“O zaman değiş tokuş yapalım. Benimkileri sana vereyim, ben de senin yaptıklarını yiyeyim.”"
+
+#: 桜エピローグ2.ks:374
+msgctxt "page34.1"
+msgid "He ate the riceballs I’d just made."
+msgstr "Az önce yaptığım onigirileri yedi."
+
+#: 桜エピローグ2.ks:375
+msgctxt "page34.2"
+msgid "He ate something I made and thanked me for the meal."
+msgstr "Benim yaptığım bir şeyi yedi ve yemek için teşekkür etti."
+
+#: 桜エピローグ2.ks:379
+msgctxt "page35.0"
+msgid "I don’t know what he wanted to teach me."
+msgstr "Bana ne öğretmek istediğini bilmiyorum."
+
+#: 桜エピローグ2.ks:380
+msgctxt "page35.1"
+msgid "But I felt less awkward starting the next day, and I wanted him to eat my meals again."
+msgstr "Ama ertesi günden itibaren kendimi daha az garip hissettim ve yemeklerimi tekrar yemesini istedim."
+
+#: 桜エピローグ2.ks:393
+msgctxt "page36.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#. ses: sakep2_tig_0000  (Taiga)
+#: 桜エピローグ2.ks:398
+msgctxt "page37.0"
+msgid "“…Really, Sakura-chan? It’ll help me out if you’re the manager, but…”"
+msgstr "“…Gerçekten mi, Sakura-chan? Yönetici olursan bana çok yardımcı olur ama…”"
+
+#: 桜エピローグ2.ks:401
+msgctxt "page38.0"
+msgid "I got much more money than I expected when I sold the mansion."
+msgstr "Konağı sattığımda beklediğimden çok daha fazla para elde ettim."
+
+#: 桜エピローグ2.ks:402
+msgctxt "page38.1"
+msgid "It’s more than enough to maintain this house."
+msgstr "Bu evin masraflarını karşılamaya fazlasıyla yetiyor."
+
+#: 桜エピローグ2.ks:403
+msgctxt "page38.2"
+msgid "I went and asked Fujimura-sensei’s father to give me the right to the land, making sure I can keep this house."
+msgstr "Gidip Fujimura-sensei’nin babasından arsanın hakkını bana devretmesini istedim, bu evi koruyabileceğimden emin oldum."
+
+#. ses: sakep2_tig_0010  (Taiga)
+#: 桜エピローグ2.ks:408
+msgctxt "page39.0"
+msgid "“…I’m glad to know how much you like him, but…"
+msgstr "“…Onu ne kadar sevdiğini bilmek beni mutlu ediyor ama…"
+
+#. ses: sakep2_tig_0020  (Taiga)
+#: 桜エピローグ2.ks:410
+msgctxt "page39.1"
+msgid "Sakura-chan. Shirou’s not going to come ba[line4]”"
+msgstr "Sakura-chan. Shirou bir daha geri dönmeye[line4]”"
+
+#: 桜エピローグ2.ks:413
+msgctxt "page40.0"
+msgid "I just shake my head."
+msgstr "Sadece başımı iki yana sallıyorum."
+
+#: 桜エピローグ2.ks:414
+msgctxt "page40.1"
+msgid "Fujimura-sensei shrugs,"
+msgstr "Fujimura-sensei omuz silkiyor,"
+
+#. ses: sakep2_tig_0021  (Taiga)
+#: 桜エピローグ2.ks:417
+msgctxt "page40.2"
+msgid "“All right. I’ll leave this house to you.”"
+msgstr "“Pekâlâ. Bu evi sana bırakıyorum.”"
+
+#: 桜エピローグ2.ks:419
+msgctxt "page40.3"
+msgid "…and leaves the house with a motherly smile."
+msgstr "…ve anaç bir gülümsemeyle evden ayrılıyor."
+
+#: 桜エピローグ2.ks:432
+msgctxt "page41.0"
+msgid "I recall a painful memory."
+msgstr "Acı veren bir anıyı hatırlıyorum."
+
+#. ses: sakep2_shi_0080  (Shirou)
+#: 桜エピローグ2.ks:442
+msgctxt "page42.0"
+msgid "“…Sakura. Let’s go somewhere far away once this is all over."
+msgstr "“…Sakura. Bütün bunlar bittiğinde çok uzak bir yere gidelim."
+
+#. ses: sakep2_shi_0090  (Shirou)
+#: 桜エピローグ2.ks:444
+msgctxt "page42.1"
+msgid "We’ve never gone anywhere for fun, right? It’s good to go off and enjoy ourselves once in a while.”"
+msgstr "Hiç eğlenmek için bir yere gitmedik, değil mi? Arada bir gidip eğlenmek iyi olur.”"
+
+#: 桜エピローグ2.ks:448
+msgctxt "page43.0"
+msgid "In dead seriousness, he said there’s nowhere we can’t go if we put our minds to it."
+msgstr "Tam bir ciddiyetle, aklımıza koyarsak gidemeyeceğimiz hiçbir yer olmadığını söylemişti."
+
+#: 桜エピローグ2.ks:449
+msgctxt "page43.1"
+msgid "I smiled, since he was so pure."
+msgstr "O kadar saf olduğu için gülümsemiştim."
+
+#. ses: sakep2_shi_0100  (Shirou)
+#: 桜エピローグ2.ks:459
+msgctxt "page44.0"
+msgid "“[line3]All right. Then it’s a promise. Let’s go there together once you get well and once this whole mess is over.”"
+msgstr "“[line3]Pekâlâ. O zaman söz. Sen iyileşince ve bu karmaşa bitince oraya birlikte gidelim.”"
+
+#: 桜エピローグ2.ks:463
+msgctxt "page45.0"
+msgid "Yes[line3]the promise is…"
+msgstr "Evet[line3]o söz…"
+
+#: 桜エピローグ2.ks:477
+msgctxt "page46.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:478
+msgctxt "page46.1"
+msgid "I think I haven’t seen someone for a while now."
+msgstr "Bir süredir kimseyi görmedim galiba."
+
+#: 桜エピローグ2.ks:482
+msgctxt "page47.0"
+msgid "It’s painful to be alone."
+msgstr "Yalnız olmak acı veriyor."
+
+#: 桜エピローグ2.ks:483
+msgctxt "page47.1"
+msgid "My memories keep looping in my head, and I want to turn the power off."
+msgstr "Anılarım kafamın içinde sürekli dönüp duruyor ve elektriği kesmek istiyorum."
+
+#: 桜エピローグ2.ks:484
+msgctxt "page47.2"
+msgid "It’s fortunate that I don’t miss people, but then, why…"
+msgstr "İnsanları özlememem büyük şans ama o zaman neden…"
+
+#. ses: sakep2_shi_0110  (Shirou)
+#: 桜エピローグ2.ks:495
+msgctxt "page48.0"
+msgid "[line3]Of course. You took lives, so take responsibility, Sakura[line3][line3]"
+msgstr "[line3]Elbette. Canlar aldın, o yüzden sorumluluğunu al, Sakura[line3][line3]"
+
+#: 桜エピローグ2.ks:500
+msgctxt "page49.0"
+msgid "…Yes, I have to do something."
+msgstr "…Evet, bir şeyler yapmalıyım."
+
+#: 桜エピローグ2.ks:501
+msgctxt "page49.1"
+msgid "It’s painful to be by myself or to be with others, but I have to do something I can."
+msgstr "Tek başıma olmak da başkalarıyla olmak da acı veriyor ama elimden gelen bir şeyi yapmalıyım."
+
+#: 桜エピローグ2.ks:509
+msgctxt "page50.0"
+msgid "But I don’t know how I can atone."
+msgstr "Ama günahımı nasıl ödeyebileceğimi bilmiyorum."
+
+#: 桜エピローグ2.ks:510
+msgctxt "page50.1"
+msgid "I can’t think of anything I can do for others."
+msgstr "Başkaları için yapabileceğim hiçbir şey gelmiyor aklıma."
+
+#: 桜エピローグ2.ks:512
+msgctxt "page50.2"
+msgid "So this will be for myself."
+msgstr "Bu yüzden bu kendim için olacak."
+
+#: 桜エピローグ2.ks:514
+msgctxt "page50.3"
+msgid "I’ll grow one flower every year for the promised day."
+msgstr "Söz verilen gün için her yıl bir çiçek yetiştireceğim."
+
+#: 桜エピローグ2.ks:524
+msgctxt "page51.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:528
+msgctxt "page52.0"
+msgid "I’m getting used to being alone, and it’s getting fun to be with others."
+msgstr "Yalnız olmaya alışıyorum ve başkalarıyla olmak eğlenceli hâle geliyor."
+
+#: 桜エピローグ2.ks:529
+msgctxt "page52.1"
+msgid "But it’s still scary."
+msgstr "Ama hâlâ korkutucu."
+
+#: 桜エピローグ2.ks:530
+msgctxt "page52.2"
+msgid "Talking to someone makes it feel like the whole world is condemning me as punishment."
+msgstr "Biriyle konuşmak, sanki tüm dünya beni ceza olarak kınıyormuş gibi hissettiriyor."
+
+#. ses: sakep2_shi_0120  (Shirou)
+#: 桜エピローグ2.ks:540
+msgctxt "page53.0"
+msgid "[line3]But I’ll protect you. I’ll protect you from everything. It may be hypocrisy, but my ideal has always been to protect the one I love[line3]"
+msgstr "[line3]Ama seni koruyacağım. Seni her şeyden koruyacağım. İkiyüzlülük olabilir ama benim idealim her zaman sevdiğim kişiyi korumak oldu[line3]"
+
+#: 桜エピローグ2.ks:545
+msgctxt "page54.0"
+msgid "He’s really selfish."
+msgstr "Gerçekten çok bencil."
+
+#: 桜エピローグ2.ks:546
+msgctxt "page54.1"
+msgid "I think it’s the worst when he says whatever he wants and doesn’t actually protect me."
+msgstr "İstediğini söyleyip de beni gerçekten korumaması bence en kötüsü."
+
+#: 桜エピローグ2.ks:547
+msgctxt "page54.2"
+msgid "So I’m not going to forgive him."
+msgstr "Bu yüzden onu affetmeyeceğim."
+
+#: 桜エピローグ2.ks:548
+msgctxt "page54.3"
+msgid "I’m going tell him a lot of selfish things to bother him."
+msgstr "Onu rahatsız etmek için bir sürü bencil şey söyleyeceğim."
+
+#: 桜エピローグ2.ks:552
+msgctxt "page55.0"
+msgid "Hm[line3]but I’ll forgive him."
+msgstr "Hım[line3]ama yine de affedeceğim."
+
+#: 桜エピローグ2.ks:553
+msgctxt "page55.1"
+msgid "He says it’s hypocrisy, but his words alone calm me down so much."
+msgstr "Buna ikiyüzlülük diyor ama tek başına sözleri bile beni öyle çok sakinleştiriyor ki."
+
+#: 桜エピローグ2.ks:555
+msgctxt "page55.2"
+msgid "He’s irresponsible, but I love him, and he loves me."
+msgstr "Sorumsuzun teki ama onu seviyorum ve o da beni seviyor."
+
+#: 桜エピローグ2.ks:564
+msgctxt "page56.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:570
+msgctxt "page57.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:578
+msgctxt "page58.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:587
+msgctxt "page59.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:596
+msgctxt "page60.0"
+msgid "No one comes here."
+msgstr "Buraya kimse gelmiyor."
+
+#: 桜エピローグ2.ks:600
+msgctxt "page61.0"
+msgid "I’m not sad."
+msgstr "Üzgün değilim."
+
+#: 桜エピローグ2.ks:601
+msgctxt "page61.1"
+msgid "But I’m waiting so calmly for the spring that I sometimes doubt my sanity."
+msgstr "Ama baharı o kadar sakin bekliyorum ki bazen akıl sağlığımdan şüphe ediyorum."
+
+#: 桜エピローグ2.ks:605
+msgctxt "page62.0"
+msgid "I’m not sad because I have certainty."
+msgstr "Üzgün değilim çünkü içimde bir kesinlik var."
+
+#: 桜エピローグ2.ks:606
+msgctxt "page62.1"
+msgid "I believe I’ll be compensated for all my pains."
+msgstr "Tüm acılarımın karşılığını alacağıma inanıyorum."
+
+#: 桜エピローグ2.ks:607
+msgctxt "page62.2"
+msgid "But there’s one worry."
+msgstr "Ama tek bir endişem var."
+
+#. ses: sakep2_sak_0170  (Sakura)
+#: 桜エピローグ2.ks:616
+msgctxt "page63.0"
+msgid "“…You’re late, Senpai. I’m going to get old at this rate.”"
+msgstr "“…Geç kaldın, Senpai. Bu gidişle yaşlanacağım.”"
+
+#: 桜エピローグ2.ks:620
+msgctxt "page64.0"
+msgid "I hope I can be healthy until that day."
+msgstr "Umarım o güne kadar sağlıklı kalabilirim."
+
+#: 桜エピローグ2.ks:632
+msgctxt "page65.0"
+msgid "It’s spring."
+msgstr "Bahar geldi."
+
+#: 桜エピローグ2.ks:634
+msgctxt "page65.1"
+msgid "I haven’t been able to move my body to my satisfaction recently."
+msgstr "Son zamanlarda bedenimi istediğim gibi hareket ettiremiyorum."
+
+#: 桜エピローグ2.ks:635
+msgctxt "page65.2"
+msgid "I go out into the yard and sprinkle water like always."
+msgstr "Bahçeye çıkıp her zamanki gibi su serpiyorum."
+
+#. ses: sakep2_otd_0000  (otd)
+#: 桜エピローグ2.ks:642
+msgctxt "page66.0"
+msgid "“Sensei[line3]! I’m here to help!”"
+msgstr "“Sensei[line3]! Yardıma geldim!”"
+
+#: 桜エピローグ2.ks:644
+msgctxt "page66.1"
+msgid "My student comes."
+msgstr "Öğrencim geliyor."
+
+#: 桜エピローグ2.ks:645
+msgctxt "page66.2"
+msgid "A student came and asked for instructions, even though I taught myself and don’t have much skill."
+msgstr "Kendi kendime öğrenmiş ve pek yetenekli olmamama rağmen bir öğrenci gelip ders istedi."
+
+#: 桜エピローグ2.ks:646
+msgctxt "page66.3"
+msgid "The Tohsaka’s new heir is a good girl, just like Nee-san."
+msgstr "Tohsaka’nın yeni varisi, tıpkı Nee-san gibi iyi bir kız."
+
+#: 桜エピローグ2.ks:650
+msgctxt "page67.0"
+msgid "The lights are scattered."
+msgstr "Işıklar etrafa saçılıyor."
+
+#: 桜エピローグ2.ks:651
+msgctxt "page67.1"
+msgid "I sit in my usual rocking chair and stare at the yard."
+msgstr "Her zamanki sallanan sandalyeme oturup bahçeyi izliyorum."
+
+#. ses: sakep2_otd_0010  (otd)
+#: 桜エピローグ2.ks:656
+msgctxt "page68.0"
+msgid "“Oh. Please don’t sleep, Sensei. I want to hear about the old days after I’m done.”"
+msgstr "“Aa. Lütfen uyumayın, Sensei. İşim bitince eski günleri dinlemek istiyorum.”"
+
+#: 桜エピローグ2.ks:660
+msgctxt "page69.0"
+msgid "That’s something that’s fun for me too."
+msgstr "Bu benim için de eğlenceli bir şey."
+
+#: 桜エピローグ2.ks:661
+msgctxt "page69.1"
+msgid "I can only recall words now, but words become stories, repeating the good old days."
+msgstr "Artık sadece kelimeleri hatırlayabiliyorum ama kelimeler hikâyelere dönüşüyor, o güzel eski günleri tekrarlıyor."
+
+#. ses: sakep2_otd_0020  (otd)
+#: 桜エピローグ2.ks:666
+msgctxt "page70.0"
+msgid "“Oh, you smiled. I like your smile. You’re really beautiful, not like my greedy grandma.”"
+msgstr "“Aa, gülümsediniz. Gülümsemenizi seviyorum. Açgözlü büyükannemin aksine gerçekten çok güzelsiniz.”"
+
+#: 桜エピローグ2.ks:670
+msgctxt "page71.0"
+msgid "The sun’s warm, and time passes by gently and sometimes like torture."
+msgstr "Güneş ılık ve zaman bazen nazikçe, bazen de işkence gibi geçiyor."
+
+#: 桜エピローグ2.ks:672
+msgctxt "page71.1"
+msgid "I keep planting seeds for the promised day."
+msgstr "Söz verilen gün için tohum ekmeye devam ediyorum."
+
+#: 桜エピローグ2.ks:674
+msgctxt "page71.2"
+msgid "Flowers of redemption."
+msgstr "Kefaret çiçekleri."
+
+#: 桜エピローグ2.ks:675
+msgctxt "page71.3"
+msgid "I’ll wait for spring here until I’m absolved."
+msgstr "Bağışlanana kadar burada baharı bekleyeceğim."
+
+#. ortali metin (@align)
+#: 桜エピローグ2.ks:689
+msgctxt "page72.0"
+msgid "And it’s spring again."
+msgstr "Ve yine bahar geldi."
+
+#: 桜エピローグ2.ks:699
+msgctxt "page73.0"
+msgid "The years are as long as a blink of an eye."
+msgstr "Yıllar göz açıp kapayıncaya kadar uzun."
+
+#: 桜エピローグ2.ks:700
+msgctxt "page73.1"
+msgid "I close my eyes and open them."
+msgstr "Gözlerimi kapatıp açıyorum."
+
+#: 桜エピローグ2.ks:701
+msgctxt "page73.2"
+msgid "The hill is covered with cherry blossoms."
+msgstr "Tepe kiraz çiçekleriyle kaplı."
+
+#: 桜エピローグ2.ks:703
+msgctxt "page73.3"
+msgid "The boy, appearing just like he was before, is waving his hand on the familiar hill road[line3]"
+msgstr "Tıpkı eskisi gibi görünen o çocuk, o tanıdık tepe yolunda el sallıyor[line3]"
+

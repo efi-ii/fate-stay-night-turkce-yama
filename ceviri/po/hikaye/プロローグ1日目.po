@@ -1,0 +1,5400 @@
+# Fate/stay night Realta Nua - プロローグ1日目.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn プロローグ1日目.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: プロローグ1日目.ks:24
+msgctxt "page0.0"
+msgid "It was a thrust like lightning."
+msgstr "Bir şimşek gibi hamleydi."
+
+#: プロローグ1日目.ks:25
+msgctxt "page0.1"
+msgid "A spearhead thrust to pierce my heart."
+msgstr "Kalbimi delmek için saplanan bir mızrak ucu."
+
+#: プロローグ1日目.ks:26
+msgctxt "page0.2"
+msgid "Trying to dodge it would be useless."
+msgstr "Kaçmaya çalışmak boşunaydı."
+
+#: プロローグ1日目.ks:27
+msgctxt "page0.3"
+msgid "Being lightning, it’s invisible to the human eye."
+msgstr "Şimşek olduğu için insan gözüyle görülemezdi."
+
+#: プロローグ1日目.ks:41
+msgctxt "page0.4"
+msgid "But…"
+msgstr "Ama…"
+
+#: プロローグ1日目.ks:42
+msgctxt "page0.5"
+msgid "The lightning that tries to pierce me…"
+msgstr "Beni delmeye çalışan o şimşek…"
+
+#: プロローグ1日目.ks:43
+msgctxt "page0.6"
+msgid "…Is repelled by the moonlight that tries to save me."
+msgstr "…Beni kurtarmaya çalışan ay ışığı tarafından savuşturuldu."
+
+#: プロローグ1日目.ks:50
+msgctxt "page1.0"
+msgid "Clang, a beautiful sound."
+msgstr "Çang, güzel bir ses."
+
+#: プロローグ1日目.ks:52
+msgctxt "page1.1"
+msgid "No, the sound before me is heavier than steel."
+msgstr "Hayır, önümdeki ses çelikten daha ağırdı."
+
+#: プロローグ1日目.ks:53
+msgctxt "page1.2"
+msgid "The armor she is wearing is not beautiful at all and as unrefined as the cold night."
+msgstr "Üzerindeki zırh hiç de güzel değildi, soğuk gece kadar kabaydı."
+
+#: プロローグ1日目.ks:55
+msgctxt "page1.3"
+msgid "The sound wasn’t beautiful at all."
+msgstr "Ses hiç de güzel değildi."
+
+#: プロローグ1日目.ks:56
+msgctxt "page1.4"
+msgid "It was actually the sound of steel."
+msgstr "Gerçekte bir çelik sesiydi."
+
+#: プロローグ1日目.ks:57
+msgctxt "page1.5"
+msgid "It’s just that the knight is beautiful enough to turn it into a charming sound like a bell."
+msgstr "Sadece şövalye, onu bir çan gibi büyüleyici bir sese çevirecek kadar güzeldi."
+
+#. ses: prg01_sav_0000  (sav)
+#: プロローグ1日目.ks:80
+msgctxt "page2.0"
+msgid "“[line3]I ask of you. Are you my Master?”"
+msgstr "“[line3]Sana soruyorum. Sen benim Efendim misin?”"
+
+#: プロローグ1日目.ks:82
+msgctxt "page2.1"
+msgid "She asks in a voice that lights up the darkness."
+msgstr "Karanlığı aydınlatan bir sesle sordu."
+
+#. ses: prg01_sav_0010  (sav)
+#: プロローグ1日目.ks:101
+msgctxt "page3.0"
+msgid "“I have come forth in response to your summons."
+msgstr "“Çağrına karşılık vererek geldim."
+
+#. ses: prg01_sav_0020  (sav)
+#: プロローグ1日目.ks:103
+msgctxt "page3.1"
+msgid "From this time forward, my sword shall be with you and your fate shall be with me. Now, our contract is complete.”"
+msgstr "Bundan sonra kılıcım seninle olacak, kaderin de benimle. Şimdi sözleşmemiz tamamlandı.”"
+
+#: プロローグ1日目.ks:111
+msgctxt "page4.0"
+msgid "Yes, the contract has been completed."
+msgstr "Evet, sözleşme tamamlanmıştı."
+
+#: プロローグ1日目.ks:112
+msgctxt "page4.1"
+msgid "When she chose me as her Master…"
+msgstr "O beni Efendisi olarak seçtiğinde…"
+
+#: プロローグ1日目.ks:113
+msgctxt "page4.2"
+msgid "I’m sure I swore to help her too."
+msgstr "Eminim ben de ona yardım edeceğime yemin etmiştim."
+
+#: プロローグ1日目.ks:125
+msgctxt "page5.0"
+msgid "The moonlight still lights up the darkness."
+msgstr "Ay ışığı hâlâ karanlığı aydınlatıyordu."
+
+#: プロローグ1日目.ks:126
+msgctxt "page5.1"
+msgid "As if following the knight’s example, the shed again falls silent."
+msgstr "Şövalyeyi örnek alırcasına, depo yeniden sessizliğe gömüldü."
+
+#: プロローグ1日目.ks:130
+msgctxt "page6.0"
+msgid "Time has stopped."
+msgstr "Zaman durmuştu."
+
+#: プロローグ1日目.ks:131
+msgctxt "page6.1"
+msgid "The scene lasts less than a second."
+msgstr "Sahne bir saniyeden kısa sürdü."
+
+#: プロローグ1日目.ks:133
+msgctxt "page6.2"
+msgid "But…"
+msgstr "Ama…"
+
+#: プロローグ1日目.ks:134
+msgctxt "page6.3"
+msgid "[if exp=sf.gtext=='classic']I’m sure [endif]I’ll remember this scene vividly even when I’ve gone to hell."
+msgstr "[if exp=sf.gtext=='classic']Eminim [endif]cehenneme gittiğimde bile bu sahneyi canlı canlı hatırlayacağım."
+
+#: プロローグ1日目.ks:142
+msgctxt "page7.0"
+msgid "The face slightly turned."
+msgstr "Hafifçe dönen yüz."
+
+#: プロローグ1日目.ks:143
+msgctxt "page7.1"
+msgid "The quiet green eyes."
+msgstr "Sakin yeşil gözler."
+
+#: プロローグ1日目.ks:144
+msgctxt "page7.2"
+msgid "The instant becomes an eternity."
+msgstr "O an sonsuzluğa dönüştü."
+
+#: プロローグ1日目.ks:145
+msgctxt "page7.3"
+msgid "The blue outfit symbolizing her sways in the wind."
+msgstr "Onu simgeleyen mavi kıyafet rüzgârda sallanıyordu."
+
+#: プロローグ1日目.ks:160
+msgctxt "page8.0"
+msgid "[line4][indent]A faint blue light filters in."
+msgstr "[line4][indent]Soluk mavi bir ışık süzülüyordu içeri."
+
+#: プロローグ1日目.ks:161
+msgctxt "page8.1"
+msgid "The golden hair shines in the moonlight."
+msgstr "Altın sarısı saçlar ay ışığında parlıyordu."
+
+#. ortali metin (@align)
+#: プロローグ1日目.ks:183
+msgctxt "page9.0"
+msgid "This is a story from ten years ago."
+msgstr "Bu, on yıl öncesine ait bir hikâye."
+
+#: プロローグ1日目.ks:188
+msgctxt "page10.0"
+msgid "…I’m watching someone I know very well."
+msgstr "…Çok iyi tanıdığım birine bakıyorum."
+
+#: プロローグ1日目.ks:189
+msgctxt "page10.1"
+msgid "A tall man with a deep-featured face, who to my knowledge has never told a joke, is patting my head."
+msgstr "Bildiğim kadarıyla hiç şaka yapmamış, derin hatlı yüzü olan uzun boylu bir adam başımı okşuyor."
+
+#: プロローグ1日目.ks:190
+msgctxt "page10.2"
+msgid "No, that’s not quite right."
+msgstr "Hayır, tam olarak öyle değil."
+
+#: プロローグ1日目.ks:191
+msgctxt "page10.3"
+msgid "I guess he doesn’t know how much strength to use. So to be more accurate, he’s grabbing my head and mashing it around."
+msgstr "Sanırım ne kadar güç kullanacağını bilmiyor. Daha doğrusu başımı yakalayıp ovuşturuyor."
+
+#: プロローグ1日目.ks:194
+msgctxt "page11.0"
+msgid "I guess that’s only to be expected."
+msgstr "Sanırım bu da beklenen bir şey."
+
+#: プロローグ1日目.ks:195
+msgctxt "page11.1"
+msgid "After all, that’s the first time he’s ever patted my head."
+msgstr "Ne de olsa başımı ilk kez okşuyor."
+
+#. ses: prg01_tok_0000  (tok)
+#: プロローグ1日目.ks:206
+msgctxt "page12.0"
+msgid "“I’ll have to get going now. You know what to do now, right?”"
+msgstr "“Artık gitmem gerek. Ne yapacağını biliyorsun, değil mi?”"
+
+#: プロローグ1日目.ks:208
+msgctxt "page12.1"
+msgid "I answer the deep voice with a polite “yes”."
+msgstr "Bu derin sese kibarca bir “evet” diye karşılık veriyorum."
+
+#: プロローグ1日目.ks:209
+msgctxt "page12.2"
+msgid "The man patting my head nods once, lets go, and stands up."
+msgstr "Başımı okşayan adam bir kez başını sallıyor, elini çekiyor ve ayağa kalkıyor."
+
+#: プロローグ1日目.ks:211
+msgctxt "page12.3"
+msgid "…So, that was it."
+msgstr "…İşte, hepsi buydu."
+
+#: プロローグ1日目.ks:212
+msgctxt "page12.4"
+msgid "If I’d known then that it was our final moment together, I would have made him laugh with my best jokes."
+msgstr "O anın birlikte geçireceğimiz son an olduğunu bilseydim, en iyi şakalarımla onu güldürürdüm."
+
+#: プロローグ1日目.ks:213
+msgctxt "page12.5"
+msgid "I had practiced telling jokes a lot, in hope that I could bring a smile to his grave face."
+msgstr "O ciddi yüzünde bir gülümseme yaratabilmek umuduyla çok şaka denemesi yapmıştım."
+
+#: プロローグ1日目.ks:214
+msgctxt "page12.6"
+msgid "I guess you could say I was sad that I couldn’t tell him any of them."
+msgstr "Hiçbirini ona anlatamamış olmak beni üzdü, diyebilirim."
+
+#. ses: prg01_tok_0010  (tok)
+#: プロローグ1日目.ks:222
+msgctxt "page12.7"
+msgid "“Put the Association in your debt by the time you mature. I’ll let you decide what to do after that. You should be able to take care of yourself.”"
+msgstr "“Yetişkin olana kadar Birlik’i kendine borçlu kıl. Sonrasında ne yapacağına sen karar verirsin. Kendine bakabilecek durumda olmalısın.”"
+
+#: プロローグ1日目.ks:225
+msgctxt "page13.0"
+msgid "Even though he said such things, I guess he was still worried."
+msgstr "Böyle şeyler söylese de sanırım yine de endişeliydi."
+
+#: プロローグ1日目.ks:226
+msgctxt "page13.1"
+msgid "He told me about the heirloom jewels, the jewels inherited from the master, and how to manage the basement."
+msgstr "Bana miras mücevherlerinden, ustadan devralınan mücevherlerden ve mahzenin nasıl idare edileceğinden bahsetti."
+
+#: プロローグ1日目.ks:227
+msgctxt "page13.2"
+msgid "As he was telling me all the things I didn’t yet know, I realized even as a child."
+msgstr "Henüz bilmediğim her şeyi anlatırken, daha çocukken bile fark ettim."
+
+#: プロローグ1日目.ks:229
+msgctxt "page13.3"
+msgid "[line3]That most likely…"
+msgstr "[line3]Büyük ihtimalle…"
+
+#: プロローグ1日目.ks:230
+msgctxt "page13.4"
+msgid "He wouldn’t be coming back."
+msgstr "Geri dönmeyecekti."
+
+#: プロローグ1日目.ks:234
+msgctxt "page14.0"
+msgid "…A war had started."
+msgstr "…Bir savaş başlamıştı."
+
+#: プロローグ1日目.ks:235
+msgctxt "page14.1"
+msgid "Not a war between countries, but a war between people."
+msgstr "Ülkeler arasında değil, insanlar arasında bir savaş."
+
+#: プロローグ1日目.ks:236
+msgctxt "page14.2"
+msgid "But the only ones at war were seven people."
+msgstr "Ama savaşan yalnızca yedi kişiydi."
+
+#: プロローグ1日目.ks:237
+msgctxt "page14.3"
+msgid "In a situation like this, the word “war” should be unsuitable, but here it’s a different story as the ones in conflict are magi."
+msgstr "Böyle bir durumda “savaş” sözcüğü uygunsuz olmalı, ama çatışanlar büyücüler olunca durum farklı."
+
+#: プロローグ1日目.ks:238
+msgctxt "page14.4"
+msgid "The seven magi, each from a different faction, had started to compete for unknown reasons and killed each other in unknown ways."
+msgstr "Her biri farklı bir hizipten gelen yedi büyücü, bilinmeyen sebeplerle yarışmaya başlamış ve bilinmeyen yollarla birbirini öldürmüştü."
+
+#: プロローグ1日目.ks:241
+msgctxt "page15.0"
+msgid "The man standing before me was one of them."
+msgstr "Karşımda duran adam onlardan biriydi."
+
+#: プロローグ1日目.ks:242
+msgctxt "page15.1"
+msgid "He too was in a position to kill or be killed."
+msgstr "O da öldüren ya da ölen olma konumundaydı."
+
+#: プロローグ1日目.ks:243
+msgctxt "page15.2"
+msgid "He must have known more keenly than I did that his time was near."
+msgstr "Vaktinin yaklaştığını benden çok daha iyi biliyor olmalıydı."
+
+#. ses: prg01_tok_0020  (tok)
+#: プロローグ1日目.ks:252
+msgctxt "page16.0"
+msgid "“Rin, the Holy Grail will appear eventually. It is our duty as the Tohsaka family to win it. More importantly, if you want to be a magus, you can’t avoid it.”"
+msgstr "“Rin, Kutsal Kase eninde sonunda ortaya çıkacak. Onu kazanmak Tohsaka ailesi olarak bizim görevimiz. Üstelik büyücü olmak istiyorsan bundan kaçınamazsın.”"
+
+#: プロローグ1日目.ks:255
+msgctxt "page17.0"
+msgid "Once more,"
+msgstr "Bir kez daha,"
+
+#: プロローグ1日目.ks:256
+msgctxt "page17.1"
+msgid "he patted my head, and left."
+msgstr "başımı okşadı ve gitti."
+
+#: プロローグ1日目.ks:258
+msgctxt "page17.2"
+msgid "That was the end."
+msgstr "Hepsi bu kadardı."
+
+#: プロローグ1日目.ks:259
+msgctxt "page17.3"
+msgid "That was the last time I saw the man, who entered the Holy Grail war as a master and died. The man who was my teacher as well as my father."
+msgstr "Kutsal Kase Savaşı’na Efendi olarak girip ölen adamı son görüşümdü bu. Hem öğretmenim hem de babam olan adamı."
+
+#. ses: prg01_krn_0000  (krn)
+#. ortali metin (@align)
+#: プロローグ1日目.ks:269
+msgctxt "page18.0"
+msgid "“Take care, Father.”"
+msgstr "“Kendine iyi bak, Baba.”"
+
+#: プロローグ1日目.ks:272
+msgctxt "page19.0"
+msgid "I see him off politely."
+msgstr "Onu nezaketle yolcu ettim."
+
+#: プロローグ1日目.ks:273
+msgctxt "page19.1"
+msgid "I knew I was on the verge of crying, but I shed no tears."
+msgstr "Ağlamak üzere olduğumu biliyordum ama tek damla yaş dökmedim."
+
+#: プロローグ1日目.ks:276
+msgctxt "page20.0"
+msgid "I loved him."
+msgstr "Onu seviyordum."
+
+#: プロローグ1日目.ks:277
+msgctxt "page20.1"
+msgid "He was a great father and a great magus."
+msgstr "Harika bir babaydı, harika bir büyücüydü."
+
+#: プロローグ1日目.ks:278
+msgctxt "page20.2"
+msgid "Among magi, there are only obstinate people."
+msgstr "Büyücüler arasında yalnızca inatçı insanlar vardır."
+
+#: プロローグ1日目.ks:279
+msgctxt "page20.3"
+msgid "In the whole world, I don’t think anyone had a better character than his."
+msgstr "Bütün dünyada onunkinden daha iyi bir karakter olduğunu sanmıyorum."
+
+#: プロローグ1日目.ks:280
+msgctxt "page20.4"
+msgid "He taught me as a teacher and loved me as a father."
+msgstr "Bana öğretmen olarak öğretti, baba olarak sevdi."
+
+#: プロローグ1日目.ks:283
+msgctxt "page21.0"
+msgid "That’s why I decided…"
+msgstr "İşte bu yüzden karar verdim…"
+
+#: プロローグ1日目.ks:284
+msgctxt "page21.1"
+msgid "To choose my path according to what he left me in the end."
+msgstr "Yolumu, geride bana bıraktığı son şeye göre seçmeye."
+
+#. ses: prg01_tok_0030  (tok)
+#: プロローグ1日目.ks:293
+msgctxt "page22.0"
+msgid "‘[line4]Rin, the Holy Grail will appear eventually."
+msgstr "‘[line4]Rin, Kutsal Kase eninde sonunda ortaya çıkacak."
+
+#. ses: prg01_tok_0040  (tok)
+#: プロローグ1日目.ks:295
+msgctxt "page22.1"
+msgid "It is our duty as the Tohsaka family to win it. More importantly, if you want to be a magus, you can’t avoid it.’"
+msgstr "Onu kazanmak Tohsaka ailesi olarak bizim görevimiz. Üstelik büyücü olmak istiyorsan bundan kaçınamazsın.’"
+
+#: プロローグ1日目.ks:297
+msgctxt "page22.2"
+msgid "In the end, he left me those words as a magus and not as a father."
+msgstr "Sonunda bana bu sözleri baba olarak değil, büyücü olarak bırakmıştı."
+
+#: プロローグ1日目.ks:298
+msgctxt "page22.3"
+msgid "That is why at that moment, my path was determined."
+msgstr "Bu yüzden o anda yolum belli olmuştu."
+
+#. ses: prg01_rin_0000  (Rin)
+#: プロローグ1日目.ks:301
+msgctxt "page22.4"
+msgid "“[line4]All right. I’ll do my best to be a proper magus[line3]”"
+msgstr "“[line4]Pekâlâ. Düzgün bir büyücü olmak için elimden geleni yapacağım[line3]”"
+
+#: プロローグ1日目.ks:303
+msgctxt "page22.5"
+msgid "It’s only natural for a student to follow the words of their teacher."
+msgstr "Bir öğrencinin öğretmeninin sözünü dinlemesi çok doğal."
+
+#: プロローグ1日目.ks:304
+msgctxt "page22.6"
+msgid "Since then, through many twists and turns… I, Tohsaka Rin, have matured."
+msgstr "O günden beri bir sürü iniş çıkıştan sonra… Ben, Tohsaka Rin, büyüdüm."
+
+#: プロローグ1日目.ks:307
+msgctxt "page22.7"
+msgid "It has been ten years since the winter day on which my father went to war."
+msgstr "Babamın savaşa gittiği o kış gününün üzerinden on yıl geçti."
+
+#: プロローグ1日目.ks:308
+msgctxt "page22.8"
+msgid "I haven’t exactly been waiting for this moment, but I am excited."
+msgstr "Bu anı beklediğimi söyleyemem ama heyecanlıyım."
+
+#: プロローグ1日目.ks:309
+msgctxt "page22.9"
+msgid "That’s only natural."
+msgstr "Bu çok doğal."
+
+#: プロローグ1日目.ks:310
+msgctxt "page22.10"
+msgid "The event I have never forgotten about is about to start[line4]"
+msgstr "Hiç unutmadığım olay başlamak üzere[line4]"
+
+#. ses: prg01_rin_0010  (Rin)
+#: プロローグ1日目.ks:324
+msgctxt "page22.11"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: プロローグ1日目.ks:325
+msgctxt "page22.12"
+msgid "Something is ringing."
+msgstr "Bir şey çalıyor."
+
+#: プロローグ1日目.ks:330
+msgctxt "page22.13"
+msgid "Brrring. Brrring."
+msgstr "Cırrr. Cırrr."
+
+#. ses: prg01_rin_0020  (Rin)
+#: プロローグ1日目.ks:332
+msgctxt "page22.14"
+msgid "“…Shut up. Stop it.”"
+msgstr "“…Kapa çeneni. Sus artık.”"
+
+#: プロローグ1日目.ks:333
+msgctxt "page22.15"
+msgid "The sound doesn’t stop."
+msgstr "Ses kesilmiyor."
+
+#: プロローグ1日目.ks:334
+msgctxt "page22.16"
+msgid "It rings loudly as if I’m an enemy."
+msgstr "Sanki düşmanıymışım gibi gürültüyle çalıyor."
+
+#. ses: prg01_rin_0030  (Rin)
+#: プロローグ1日目.ks:339
+msgctxt "page23.0"
+msgid "“…What? Come on, I was up late last night, so…”"
+msgstr "“…Ne? Hadi ama, dün gece geç yattım, o yüzden…”"
+
+#: プロローグ1日目.ks:340
+msgctxt "page23.1"
+msgid "It should let me sleep in a bit longer."
+msgstr "Biraz daha uyumama izin vermeli."
+
+#: プロローグ1日目.ks:341
+msgctxt "page23.2"
+msgid "No, it has to let me sleep in."
+msgstr "Hayır, izin vermek zorunda."
+
+#: プロローグ1日目.ks:342
+msgctxt "page23.3"
+msgid "I was deciphering my father’s will until early this morning, and I’ve used up too much magical energy."
+msgstr "Sabaha kadar babamın vasiyetini çözmeye uğraştım ve fazla büyü enerjisi harcadım."
+
+#: プロローグ1日目.ks:343
+msgctxt "page23.4"
+msgid "In other words, my mind and body are dead tired."
+msgstr "Yani zihnim de bedenim de ölü gibi yorgun."
+
+#. ses: prg01_rin_0040  (Rin)
+#: プロローグ1日目.ks:349
+msgctxt "page24.0"
+msgid "“Ah, geez[line4]you’re really stubborn.”"
+msgstr "“Ah, of[line4]gerçekten inatçısın.”"
+
+#: プロローグ1日目.ks:350
+msgctxt "page24.1"
+msgid "Brring. Brring. Brring. Brring."
+msgstr "Cırr. Cırr. Cırr. Cırr."
+
+#: プロローグ1日目.ks:351
+msgctxt "page24.2"
+msgid "The alarm clock doesn’t speak my language."
+msgstr "Çalar saat benim dilimden anlamıyor."
+
+#: プロローグ1日目.ks:352
+msgctxt "page24.3"
+msgid "So why does the ringing sound like it’s telling me “You’re going to be late”?"
+msgstr "Peki neden çalışı bana “Geç kalacaksın” diyormuş gibi geliyor?"
+
+#. ses: prg01_rin_0050  (Rin)
+#: プロローグ1日目.ks:357
+msgctxt "page25.0"
+msgid "“…Late… Being late is bad…”"
+msgstr "“…Geç… Geç kalmak kötü…”"
+
+#: プロローグ1日目.ks:358
+msgctxt "page25.1"
+msgid "Though that depends on the situation."
+msgstr "Ama bu duruma göre değişir."
+
+#: プロローグ1日目.ks:359
+msgctxt "page25.2"
+msgid "I’m a good student, but maybe I can get to school at the last moment just for today."
+msgstr "Ben iyi bir öğrenciyim, belki sadece bugünlük okula son dakikada yetişebilirim."
+
+#. ses: prg01_rin_0060  (Rin)
+#: プロローグ1日目.ks:363
+msgctxt "page26.0"
+msgid "“…That’s right… I set the alarm thirty minutes early, so I should be able to sleep for thirty minutes more…”"
+msgstr "“…Doğru… Alarmı otuz dakika erkene kurmuştum, yani otuz dakika daha uyuyabilmeliyim…”"
+
+#: プロローグ1日目.ks:364
+msgctxt "page26.1"
+msgid "[line4]Huh?"
+msgstr "[line4]Ha?"
+
+#: プロローグ1日目.ks:365
+msgctxt "page26.2"
+msgid "Isn’t that strange?"
+msgstr "Bu garip değil mi?"
+
+#. ses: prg01_rin_0070  (Rin)
+#: プロローグ1日目.ks:369
+msgctxt "page27.0"
+msgid "“…Set it thirty minutes early…?”"
+msgstr "“…Otuz dakika erkene mi kurdum…?”"
+
+#: プロローグ1日目.ks:371
+msgctxt "page27.1"
+msgid "I look at the alarm clock drowsily."
+msgstr "Uykulu gözlerle çalar saate bakıyorum."
+
+#: プロローグ1日目.ks:372
+msgctxt "page27.2"
+msgid "The clock is pointing exactly at seven."
+msgstr "Saat tam yediyi gösteriyor."
+
+#: プロローグ1日目.ks:373
+msgctxt "page27.3"
+msgid "I usually get up at six thirty, so the spare thirty minutes have already been used up."
+msgstr "Genelde altı buçukta kalkarım, yani fazladan otuz dakika çoktan tükenmiş."
+
+#: プロローグ1日目.ks:374
+msgctxt "page27.4"
+msgid "…Oh, why can’t I think when I wake up."
+msgstr "…Ah, neden uyandığımda düşünemiyorum ki."
+
+#. ses: prg01_rin_0080  (Rin)
+#: プロローグ1日目.ks:378
+msgctxt "page28.0"
+msgid "“…Hm.”"
+msgstr "“…Hm.”"
+
+#: プロローグ1日目.ks:379
+msgctxt "page28.1"
+msgid "I stare at the alarm clock for several seconds."
+msgstr "Birkaç saniye çalar saate bakıyorum."
+
+#: プロローグ1日目.ks:382
+msgctxt "page28.2"
+msgid "Shutting it off, I decide to get out of bed."
+msgstr "Onu susturup yataktan çıkmaya karar veriyorum."
+
+#: プロローグ1日目.ks:397
+msgctxt "page29.0"
+msgid "Passing through the cold hallway, I enter the cold living room."
+msgstr "Soğuk koridordan geçip soğuk oturma odasına giriyorum."
+
+#: プロローグ1日目.ks:398
+msgctxt "page29.1"
+msgid "It’s seven o’clock on the last day of January."
+msgstr "Ocak ayının son günü, sabah yedi."
+
+#: プロローグ1日目.ks:399
+msgctxt "page29.2"
+msgid "Fuyuki City is usually pretty warm in the winter, but this morning it’s as cold as any other city."
+msgstr "Fuyuki Şehri kışın genelde oldukça ılıktır ama bu sabah diğer şehirler kadar soğuk."
+
+#: プロローグ1日目.ks:400
+msgctxt "page29.3"
+msgid "I can even see my breath indoors, and on top of that, there’s no one else in the house to warm it up."
+msgstr "Evin içinde bile nefesim görünüyor, üstelik ortalığı ısıtacak başka kimse de yok evde."
+
+#. ses: prg01_rin_0090  (Rin)
+#: プロローグ1日目.ks:404
+msgctxt "page30.0"
+msgid "“Heater, heater…”"
+msgstr "“Soba, soba…”"
+
+#: プロローグ1日目.ks:405
+msgctxt "page30.1"
+msgid "Turning on the heater, I head to the bathroom."
+msgstr "Sobayı açıp banyoya gidiyorum."
+
+#: プロローグ1日目.ks:406
+msgctxt "page30.2"
+msgid "At times like this, living on your own is inconvenient."
+msgstr "Böyle zamanlarda tek başına yaşamak elverişsiz."
+
+#: プロローグ1日目.ks:407
+msgctxt "page30.3"
+msgid "If there were someone to wake up before me, the living room would be warm by now."
+msgstr "Benden önce kalkan biri olsaydı oturma odası şimdiye kadar ısınmış olurdu."
+
+#: プロローグ1日目.ks:415
+msgctxt "page31.0"
+msgid "I wash my face at the sink."
+msgstr "Lavaboda yüzümü yıkıyorum."
+
+#: プロローグ1日目.ks:416
+msgctxt "page31.1"
+msgid "I brush my long hair and get ready."
+msgstr "Uzun saçlarımı tarayıp hazırlanıyorum."
+
+#: プロローグ1日目.ks:417
+msgctxt "page31.2"
+msgid "A cold morning, a cold sink."
+msgstr "Soğuk bir sabah, soğuk bir lavabo."
+
+#: プロローグ1日目.ks:418
+msgctxt "page31.3"
+msgid "The only advantage is that the cold water clears your sleepiness completely."
+msgstr "Tek yararı, soğuk suyun uykuyu tamamen açması."
+
+#: プロローグ1日目.ks:425
+msgctxt "page32.0"
+msgid "I tie my ribbon and I’m all ready."
+msgstr "Kurdelemi bağlıyorum ve hazırım."
+
+#: プロローグ1日目.ks:426
+msgctxt "page32.1"
+msgid "All I have to do is eat breakfast and head out."
+msgstr "Tek yapmam gereken kahvaltı edip çıkmak."
+
+#: プロローグ1日目.ks:427
+msgctxt "page32.2"
+msgid "Looking at the clock, it’s only a bit past seven, and I’m a bit disappointed."
+msgstr "Saate bakıyorum, yediyi biraz geçiyor; hafiften hayal kırıklığına uğruyorum."
+
+#. ses: prg01_rin_0100  (Rin)
+#: プロローグ1日目.ks:431
+msgctxt "page33.0"
+msgid "“Man, I guess I don’t have to run after all.”"
+msgstr "“Eh, demek ki koşmama gerek yokmuş.”"
+
+#: プロローグ1日目.ks:432
+msgctxt "page33.1"
+msgid "Then again, I would never do anything as clumsy as running to school anyway."
+msgstr "Zaten okula koşmak gibi beceriksizce bir şey yapacak değildim."
+
+#: プロローグ1日目.ks:433
+msgctxt "page33.2"
+msgid "It is the custom of the Tohsaka family to act with composure and elegance at all times."
+msgstr "Tohsaka ailesinin geleneği, her zaman sakin ve zarif davranmaktır."
+
+#: プロローグ1日目.ks:445
+msgctxt "page34.0"
+msgid "Taking a custom like that seriously must mean that my family originated from a very high-class background indeed."
+msgstr "Böyle bir geleneği ciddiye almak, ailemin çok yüksek sınıf bir kökenden geldiğini gösteriyor olmalı."
+
+#: プロローグ1日目.ks:446
+msgctxt "page34.1"
+msgid "Owning this old western-styled mansion is proof of that and on top of it, the Tohsaka family is a bloodline of sorcerers able to use the power of “Magic”."
+msgstr "Bu eski Batı tarzı konağa sahip olmam bunun kanıtı, üstelik Tohsaka ailesi “Büyü”nün gücünü kullanabilen büyücülerin soyundan geliyor."
+
+#: プロローグ1日目.ks:447
+msgctxt "page34.2"
+msgid "If you’re talking about age, our family has an ancient history."
+msgstr "Yaşa gelince, ailemizin kadim bir geçmişi var."
+
+#. ses: prg01_rin_0110  (Rin)
+#: プロローグ1日目.ks:458
+msgctxt "page35.0"
+msgid "“…Well, it’s not something I can brag about.”"
+msgstr "“…Neyse, övünebileceğim bir şey değil.”"
+
+#: プロローグ1日目.ks:459
+msgctxt "page35.1"
+msgid "Actually, I can’t speak openly about it at all."
+msgstr "Aslında bunun hakkında açıkça konuşamam bile."
+
+#: プロローグ1日目.ks:461
+msgctxt "page35.2"
+msgid "[line3]Oh, by the way. I, Tohsaka Rin, am a magus[line3]"
+msgstr "[line3]Ha, bu arada. Ben, Tohsaka Rin, bir büyücüyüm[line3]"
+
+#: プロローグ1日目.ks:463
+msgctxt "page35.3"
+msgid "Who on earth can I brag to like that?"
+msgstr "Böyle kime övünebilirim ki?"
+
+#: プロローグ1日目.ks:466
+msgctxt "page36.0"
+msgid "Magic is just what it sounds like… magic."
+msgstr "Büyü, adı üstünde… büyü."
+
+#: プロローグ1日目.ks:467
+msgctxt "page36.1"
+msgid "I don’t care if you get ideas like abracadabra or whatever."
+msgstr "Abrakadabra falan gibi şeyler aklına gelmesi umurumda değil."
+
+#: プロローグ1日目.ks:468
+msgctxt "page36.2"
+msgid "You can just think of us as people who do strange things by casting spells."
+msgstr "Bizi büyü yaparak tuhaf şeyler yapan insanlar olarak düşünebilirsin."
+
+#: プロローグ1日目.ks:471
+msgctxt "page37.0"
+msgid "Though it’s not like we fly around on brooms or make stars appear with a wave of a wand."
+msgstr "Gerçi süpürgelerle uçmuyoruz ya da bir değnek sallayarak yıldız çıkarmıyoruz."
+
+#: プロローグ1日目.ks:473
+msgctxt "page37.1"
+msgid "…Well, we could do that, but we don’t bother as it’s kind of meaningless."
+msgstr "…Yani yapabiliriz ama bir anlamı olmadığı için uğraşmıyoruz."
+
+#: プロローグ1日目.ks:474
+msgctxt "page37.2"
+msgid "We’re basically heretics who hide ourselves from the world."
+msgstr "Temelde kendimizi dünyadan saklayan sapkınlarız."
+
+#: プロローグ1日目.ks:475
+msgctxt "page37.3"
+msgid "We’re prohibited from standing out and even if we weren’t, we would rather be at home studying magic."
+msgstr "Göze batmamız yasak, yasak olmasa bile evde büyücülük çalışmayı tercih ederiz."
+
+#: プロローグ1日目.ks:478
+msgctxt "page38.0"
+msgid "On top of that, the word sorcerer is completely inaccurate."
+msgstr "Üstüne üstlük, sihirbaz sözcüğü tamamen yanlış."
+
+#: プロローグ1日目.ks:479
+msgctxt "page38.1"
+msgid "To be precise, there are only five sorcerers in the world."
+msgstr "Doğrusu, dünyada yalnızca beş Gerçek Büyücü var."
+
+#: プロローグ1日目.ks:480
+msgctxt "page38.2"
+msgid "Things no one can do, things beyond the ability of modern science… The ones who can make such “miracles” are the ones we call sorcerers."
+msgstr "Kimsenin yapamayacağı, modern bilimin kabiliyetini aşan şeyler… Böyle “mucizeler” yaratabilenlere Gerçek Büyücü deriz."
+
+#: プロローグ1日目.ks:483
+msgctxt "page39.0"
+msgid "Miracles that can never be achieved, regardless of time or effort… those we call sorcery."
+msgstr "Ne kadar zaman ve çaba harcanırsa harcansın asla başarılamayacak mucizeler… onlara Gerçek Büyü deriz."
+
+#: プロローグ1日目.ks:484
+msgctxt "page39.1"
+msgid "Those things that are mysterious, but achievable with time and effort… those we call magic."
+msgstr "Gizemli ama zaman ve çabayla ulaşılabilen şeyler… onlara büyücülük deriz."
+
+#: プロローグ1日目.ks:486
+msgctxt "page39.2"
+msgid "That’s why what I do is called magic rather than sorcery."
+msgstr "Bu yüzden benim yaptığıma Gerçek Büyü değil, büyücülük denir."
+
+#: プロローグ1日目.ks:487
+msgctxt "page39.3"
+msgid "It’s complicated, but that’s how it is, so just accept it."
+msgstr "Karmaşık ama böyle işte, kabul et gitsin."
+
+#: プロローグ1日目.ks:490
+msgctxt "page40.0"
+msgid "To be honest, the modern world doesn’t recognize the existence of magi."
+msgstr "Dürüst olmak gerekirse modern dünya büyücülerin varlığını tanımıyor."
+
+#: プロローグ1日目.ks:491
+msgctxt "page40.1"
+msgid "As we believe, control, and learn things that are immeasurable, our existence is incompatible with the modern world."
+msgstr "Ölçülemeyen şeylere inanıp, onları kontrol edip öğrendiğimiz için varlığımız modern dünyayla bağdaşmıyor."
+
+#: プロローグ1日目.ks:492
+msgctxt "page40.2"
+msgid "Because it’s kind of meaningless."
+msgstr "Çünkü bir anlamı yok."
+
+#: プロローグ1日目.ks:493
+msgctxt "page40.3"
+msgid "Going to a normal school and becoming a normal adult will bring you far more happiness than studying magic."
+msgstr "Normal bir okula gidip normal bir yetişkin olmak sana büyücülük çalışmaktan çok daha fazla mutluluk getirir."
+
+#: プロローグ1日目.ks:496
+msgctxt "page41.0"
+msgid "Human technology is great."
+msgstr "İnsan teknolojisi harika."
+
+#: プロローグ1日目.ks:497
+msgctxt "page41.1"
+msgid "In the past few hundred years, it has been leading the way ahead of magic."
+msgstr "Son birkaç yüz yılda büyünün önüne geçerek yolu açtı."
+
+#: プロローグ1日目.ks:499
+msgctxt "page41.2"
+msgid "Nothing is impossible for humans."
+msgstr "İnsanlar için imkânsız yok."
+
+#: プロローグ1日目.ks:500
+msgctxt "page41.3"
+msgid "The miracles once only possible through magic are now “tools” and not miraculous at all."
+msgstr "Bir zamanlar yalnızca büyüyle mümkün olan mucizeler artık birer “alet”, hiç de mucizevi değiller."
+
+#: プロローグ1日目.ks:503
+msgctxt "page42.0"
+msgid "[line3]Still, magic has its good points."
+msgstr "[line3]Yine de büyünün iyi yanları var."
+
+#: プロローグ1日目.ks:504
+msgctxt "page42.1"
+msgid "Just as there are things possible only through science,"
+msgstr "Nasıl yalnızca bilimle mümkün olan şeyler varsa,"
+
+#: プロローグ1日目.ks:505
+msgctxt "page42.2"
+msgid "there are also things possible only through magic."
+msgstr "yalnızca büyüyle mümkün olan şeyler de var."
+
+#: プロローグ1日目.ks:506
+msgctxt "page42.3"
+msgid "It was the master of the Tohsaka family who said that if science is moving toward the future, magic is moving toward the past."
+msgstr "Bilim geleceğe doğru ilerliyorsa büyünün geçmişe doğru ilerlediğini söyleyen, Tohsaka ailesinin reisiydi."
+
+#: プロローグ1日目.ks:511
+msgctxt "page42.4"
+msgid "Something about the past and the future ending up at the same place, everything always running toward the zero point."
+msgstr "Geçmişle geleceğin aynı yerde bittiğine, her şeyin hep sıfır noktasına doğru koştuğuna dair bir şeyler."
+
+#: プロローグ1日目.ks:512
+msgctxt "page42.5"
+msgid "Let’s put off all these difficult discussions. They should wait until we’re old."
+msgstr "Bu zor tartışmaları erteleyelim. İhtiyarlayana kadar beklesinler."
+
+#: プロローグ1日目.ks:523
+msgctxt "page43.0"
+msgid "Finishing breakfast, I grab my bag."
+msgstr "Kahvaltıyı bitirip çantamı alıyorum."
+
+#. ses: prg01_rin_0120  (Rin)
+#: プロローグ1日目.ks:525
+msgctxt "page43.1"
+msgid "“[line3]Oh yeah. I should bring the pendant.”"
+msgstr "“[line3]Ha, doğru. Kolyeyi de götürmeliyim.”"
+
+#: プロローグ1日目.ks:526
+msgctxt "page43.2"
+msgid "I don’t really want to take the thing to school, but it’d be a waste just to leave it here."
+msgstr "Bu şeyi okula götürmek pek istemiyorum ama burada bırakmak da israf olur."
+
+#. ses: prg01_rin_0130  (Rin)
+#: プロローグ1日目.ks:530
+msgctxt "page44.0"
+msgid "“This thing is a hundred years old after all. It’s by far the greatest jewel in the house.”"
+msgstr "“Bu şey sonuçta yüz yıllık. Evdeki açık farkla en büyük mücevher.”"
+
+#: プロローグ1日目.ks:536
+msgctxt "page44.1"
+msgid "No, that’s an understatement. It’s much stronger than that."
+msgstr "Hayır, bu hafif kalır. Çok daha güçlü."
+
+#: プロローグ1日目.ks:537
+msgctxt "page44.2"
+msgid "I found this after decoding Father’s will last night. It contains the equivalent of ten years of my magical energy."
+msgstr "Bunu dün gece babamın vasiyetini çözdükten sonra buldum. On yıllık büyü enerjime denk bir enerji barındırıyor."
+
+#: プロローグ1日目.ks:538
+msgctxt "page44.3"
+msgid "There was said to be an heirloom, and this might well be it."
+msgstr "Bir yadigâr olduğu söyleniyordu, bu olabilir."
+
+#: プロローグ1日目.ks:541
+msgctxt "page45.0"
+msgid "We, the magi of Tohsaka, are skilled at the transformation of power. We put our magical energy into jewels whenever we have free time."
+msgstr "Biz Tohsaka büyücüleri, gücü dönüştürmede ustayız. Boş vakitlerimizde büyü enerjimizi mücevherlere aktarırız."
+
+#: プロローグ1日目.ks:542
+msgctxt "page45.1"
+msgid "To put it simply, the jewels are bullets and we are the gun."
+msgstr "Basitçe söylemek gerekirse mücevherler mermi, biz de silahız."
+
+#: プロローグ1日目.ks:544
+msgctxt "page45.2"
+msgid "The only other thing I can say I received from my father is the Magic Crest of the Tohsaka family engraved on my left arm."
+msgstr "Babamdan aldığımı söyleyebileceğim tek şey de sol koluma kazınmış Tohsaka ailesinin Büyü Mührüdür."
+
+#: プロローグ1日目.ks:545
+msgctxt "page45.3"
+msgid "In essence, this is the proof of the successor, and it’s like a tattoo that condenses all the inherited magic of the Tohsaka family."
+msgstr "Özünde bu, varisin kanıtı ve Tohsaka ailesinin devraldığı tüm büyüyü yoğunlaştıran bir dövme gibi."
+
+#. ses: prg01_rin_0140  (Rin)
+#: プロローグ1日目.ks:549
+msgctxt "page46.0"
+msgid "“…It hasn’t started yet, but I guess it doesn’t hurt to be careful.”"
+msgstr "“…Henüz başlamadı ama sanırım dikkatli olmanın zararı yok.”"
+
+#: プロローグ1日目.ks:550
+msgctxt "page46.1"
+msgid "I put the pendant, which can now be said to be my father’s memento, into my pocket."
+msgstr "Artık babamın hatırası sayılabilecek kolyeyi cebime koyuyorum."
+
+#. ses: prg01_rin_0150  (Rin)
+#: プロローグ1日目.ks:554
+msgctxt "page47.0"
+msgid "“This is the last resort. Pretty much anything is possible with the magical energy contained in this.”"
+msgstr "“Bu son çare. İçindeki büyü enerjisiyle hemen hemen her şey mümkün.”"
+
+#: プロローグ1日目.ks:555
+msgctxt "page47.1"
+msgid "It’s seven thirty."
+msgstr "Saat yedi buçuk."
+
+#: プロローグ1日目.ks:556
+msgctxt "page47.2"
+msgid "I should get going or I’ll be late for school."
+msgstr "Gitmeliyim yoksa okula geç kalacağım."
+
+#. ses: prg01_rin_0160  (Rin)
+#: プロローグ1日目.ks:576
+msgctxt "page48.0"
+msgid "“Schlie[ruby text=\"Lock down\"]ßung. Verfahr[ruby text=\"Code three\"]en Drei.”"
+msgstr "“Schlie[ruby text=\"Kilitle\"]ßung. Verfahr[ruby text=\"Kod üç\"]en Drei.”"
+
+#: プロローグ1日目.ks:577
+msgctxt "page48.1"
+msgid "I weave my words with magical energy quickly."
+msgstr "Sözcüklerimi büyü enerjisiyle hızla dokuyorum."
+
+#: プロローグ1日目.ks:578
+msgctxt "page48.2"
+msgid "Being a magus, I can’t let my guard down when leaving my house."
+msgstr "Bir büyücü olarak evden çıkarken gardımı indiremem."
+
+#: プロローグ1日目.ks:579
+msgctxt "page48.3"
+msgid "Even though there’s never been a single robber, wandering child, nor a stray cat."
+msgstr "Gerçi bugüne dek tek bir hırsız, tek bir başıboş çocuk, hatta tek bir sokak kedisi bile uğramadı."
+
+#: プロローグ1日目.ks:580
+msgctxt "page48.4"
+msgid "…And I don’t think my neighbor has ever come to say hello, either."
+msgstr "…Komşumun da selam vermeye geldiğini sanmıyorum hiç."
+
+#. ses: prg01_rin_0170  (Rin)
+#: プロローグ1日目.ks:584
+msgctxt "page49.0"
+msgid "“…Well, I don’t really care. But not even a stray cat? What’s up with that?”"
+msgstr "“…Neyse, umurumda değil. Ama sokak kedisi bile yok mu? Bu da ne böyle?”"
+
+#: プロローグ1日目.ks:585
+msgctxt "page49.1"
+msgid "I look up at the mansion I’ve grown so accustomed to over the years."
+msgstr "Yıllar içinde alıştığım konağa bakıyorum."
+
+#: プロローグ1日目.ks:586
+msgctxt "page49.2"
+msgid "Fuyuki is certainly a strange city with many Western-styled houses on this side of town and an area full of Japanese-styled houses just beyond the intersection."
+msgstr "Fuyuki gerçekten garip bir şehir; şehrin bu tarafında bir sürü Batı tarzı ev var, kavşağın hemen ötesinde ise Japon tarzı evlerle dolu bir bölge."
+
+#: プロローグ1日目.ks:589
+msgctxt "page50.0"
+msgid "I guess it’s because many foreign families came to live here a long time ago, but even so, I don’t see many foreigners around here now."
+msgstr "Sanırım çok eskiden buraya birçok yabancı aile yerleştiği için böyle, ama yine de şimdi buralarda pek yabancı görmüyorum."
+
+#: プロローグ1日目.ks:590
+msgctxt "page50.1"
+msgid "There’s a foreigners’ cemetery in the new city across the river, but it only has the graves of the first generation of families."
+msgstr "Nehrin karşısındaki yeni şehirde bir yabancı mezarlığı var ama orada yalnızca ilk kuşak ailelerin mezarları bulunuyor."
+
+#. ses: prg01_rin_0180  (Rin)
+#: プロローグ1日目.ks:594
+msgctxt "page51.0"
+msgid "“Maybe the soil of Japan didn’t suit them.”"
+msgstr "“Belki Japonya’nın toprağı onlara uymadı.”"
+
+#: プロローグ1日目.ks:595
+msgctxt "page51.1"
+msgid "I’ll go to the church and ask the priest sometime."
+msgstr "Bir ara kiliseye gidip rahibe soracağım."
+
+#: プロローグ1日目.ks:596
+msgctxt "page51.2"
+msgid "He knows about lots of boring things."
+msgstr "O, bir sürü sıkıcı şey bilir."
+
+#. ses: prg01_rin_0190  (Rin)
+#: プロローグ1日目.ks:610
+msgctxt "page52.0"
+msgid "“[line3]Huh?”"
+msgstr "“[line3]Hı?”"
+
+#: プロローグ1日目.ks:611
+msgctxt "page52.1"
+msgid "Stepping outside, I feel a certain incongruity."
+msgstr "Dışarı adım atınca bir tuhaflık sezdim."
+
+#. ses: prg01_rin_0200  (Rin)
+#: プロローグ1日目.ks:615
+msgctxt "page53.0"
+msgid "“What’s up? It’s quieter than usual…”"
+msgstr "“Ne oluyor? Her zamankinden daha sessiz…”"
+
+#: プロローグ1日目.ks:616
+msgctxt "page53.1"
+msgid "It’s especially quiet with no sense of the morning’s noisiness."
+msgstr "Sabahın gürültüsünden eser yok, özellikle sessiz."
+
+#: プロローグ1日目.ks:617
+msgctxt "page53.2"
+msgid "At seven thirty, the street should be filled with students going to school and people going to work."
+msgstr "Yedi buçukta sokak okula giden öğrencilerle ve işe giden insanlarla dolu olmalı."
+
+#. ses: prg01_rin_0210  (Rin)
+#: プロローグ1日目.ks:624
+msgctxt "page54.0"
+msgid "“…Well, I guess there are days like this.”"
+msgstr "“…Neyse, böyle günler de olur herhalde.”"
+
+#: プロローグ1日目.ks:625
+msgctxt "page54.1"
+msgid "Perhaps everyone slept in today."
+msgstr "Belki bugün herkes uyuyakaldı."
+
+#: プロローグ1日目.ks:626
+msgctxt "page54.2"
+msgid "It’s unusually cold, so I bet everyone’s still wrapped up in their warm beds."
+msgstr "Hava alışılmadık derecede soğuk, eminim herkes hâlâ sıcak yataklarına sarınmış yatıyordur."
+
+#. ses: prg01_rin_0220  (Rin)
+#: プロローグ1日目.ks:634
+msgctxt "page55.0"
+msgid "“Hm… But even so…”"
+msgstr "“Hm… Ama yine de…”"
+
+#: プロローグ1日目.ks:635
+msgctxt "page55.1"
+msgid "It’s strange that I haven’t seen even one student so far."
+msgstr "Şimdiye kadar tek bir öğrenci görmemiş olmam garip."
+
+#: プロローグ1日目.ks:636
+msgctxt "page55.2"
+msgid "At seven thirty, you can usually see people in uniform here and there."
+msgstr "Yedi buçukta normalde buralarda şurada burada üniformalı insanlar görürsün."
+
+#: プロローグ1日目.ks:637
+msgctxt "page55.3"
+msgid "But I’m the only person at the school gates, and it looks like the clubs are just starting their morning practice."
+msgstr "Ama okul kapısında yalnızca ben varım ve kulüpler sabah antrenmanına yeni başlıyor gibi."
+
+#: プロローグ1日目.ks:638
+msgctxt "page55.4"
+msgid "In other words, the only explanation is…"
+msgstr "Yani tek açıklama şu…"
+
+#. ses: prg01_mit_0000  (mit)
+#: プロローグ1日目.ks:650
+msgctxt "page56.0"
+msgid "“Oh, Tohsaka? You’re up early today.”"
+msgstr "“Aa, Tohsaka? Bugün erkencisin.”"
+
+#. ses: prg01_rin_0230  (Rin)
+#: プロローグ1日目.ks:652
+msgctxt "page56.1"
+msgid "“…As I suspected.”"
+msgstr "“…Tahmin ettiğim gibi.”"
+
+#: プロローグ1日目.ks:653
+msgctxt "page56.2"
+msgid "With a small sigh, I turn to the girl who addressed me."
+msgstr "Hafif bir iç çekişle bana seslenen kıza dönüyorum."
+
+#. ses: prg01_mit_0010  (mit)
+#: プロローグ1日目.ks:656
+msgctxt "page56.3"
+msgid "“Morning. It really is cold today, huh?”"
+msgstr "“Günaydın. Hava gerçekten soğuk, değil mi?”"
+
+#: プロローグ1日目.ks:657
+msgctxt "page56.4"
+msgid "This girl, speaking so frankly, is Mitsuzuri Ayako."
+msgstr "Bu kadar açık sözlü konuşan kız, Mitsuzuri Ayako."
+
+#: プロローグ1日目.ks:658
+msgctxt "page56.5"
+msgid "She’s my classmate in class 2-A, and there are a lot of stories about her."
+msgstr "2-A sınıfından sınıf arkadaşım ve hakkında bir sürü hikâye var."
+
+#. ses: prg01_rin_0240  (Rin)
+#: プロローグ1日目.ks:662
+msgctxt "page57.0"
+msgid "“Good morning, Mitsuzuri-san. Please excuse the abrupt question, but do you know what time it is?”"
+msgstr "“Günaydın, Mitsuzuri-san. Ani bir soru olacak ama saatin kaç olduğunu biliyor musun?”"
+
+#. ses: prg01_mit_0020  (mit)
+#: プロローグ1日目.ks:665
+msgctxt "page57.1"
+msgid "“Huh? It’s almost seven. Are you still asleep?”"
+msgstr "“Hı? Yediye geliyor. Hâlâ uykuda mısın?”"
+
+#: プロローグ1日目.ks:669
+msgctxt "page58.0"
+msgid "She waves her hand in front of me, wondering if I’m alright."
+msgstr "İyi miyim diye merak ederek elini yüzümün önünde sallıyor."
+
+#: プロローグ1日目.ks:670
+msgctxt "page58.1"
+msgid "She is one of the few friends who knows I am not a morning person."
+msgstr "Sabah insanı olmadığımı bilen birkaç arkadaşımdan biri."
+
+#: プロローグ1日目.ks:671
+msgctxt "page58.2"
+msgid "…In other words, she thinks I’m not fully awake yet."
+msgstr "…Yani daha tam uyanmadığımı düşünüyor."
+
+#. ses: prg01_rin_0250  (Rin)
+#: プロローグ1日目.ks:675
+msgctxt "page59.0"
+msgid "“I guess the clocks at my house were an hour fast. All of them."
+msgstr "“Sanırım evimdeki saatlerin hepsi bir saat ileri. Hepsi."
+
+#. ses: prg01_rin_0260  (Rin)
+#: プロローグ1日目.ks:677
+msgctxt "page59.1"
+msgid "Not just my alarm clock, but the wall clocks as well.”"
+msgstr "Sadece çalar saatim değil, duvar saatleri de.”"
+
+#: プロローグ1日目.ks:678
+msgctxt "page59.2"
+msgid "Really, just what’s going on here?"
+msgstr "Gerçekten, burada neler oluyor?"
+
+#: プロローグ1日目.ks:679
+msgctxt "page59.3"
+msgid "Did Father arrange for all the clocks to go mad when the pendant was removed from the basement?"
+msgstr "Kolye mahzenden çıkarılınca babam bütün saatlerin çıldırmasını mı ayarlamıştı?"
+
+#. ses: prg01_mit_0030  (mit)
+#: プロローグ1日目.ks:684
+msgctxt "page60.0"
+msgid "“Tohsaka?”"
+msgstr "“Tohsaka?”"
+
+#. ses: prg01_rin_0270  (Rin)
+#: プロローグ1日目.ks:686
+msgctxt "page60.1"
+msgid "“Don’t worry, it’s nothing. Anyways, are you off to morning practice as usual?”"
+msgstr "“Dert etme, bir şey yok. Neyse, her zamanki gibi sabah antrenmanına mı gidiyorsun?”"
+
+#. ses: prg01_mit_0040  (mit)
+#: プロローグ1日目.ks:689
+msgctxt "page60.2"
+msgid "“Yeah. The archery club has lots of problem students and one good member quit. So I have to get them to look good to attract the new freshmen in April.”"
+msgstr "“Evet. Okçuluk kulübünde bir sürü sorunlu öğrenci var, iyi bir üye de bıraktı. Nisan’da yeni birinci sınıfları çekmek için onları düzgün göstermem lazım.”"
+
+#. ses: prg01_rin_0280  (Rin)
+#: プロローグ1日目.ks:693
+msgctxt "page61.0"
+msgid "“I see. There’s always something to worry about, isn’t there?”"
+msgstr "“Anlıyorum. Hep dert edecek bir şey çıkıyor, değil mi?”"
+
+#. ses: prg01_mit_0050  (mit)
+#: プロローグ1日目.ks:696
+msgctxt "page61.1"
+msgid "“You can say that since it’s none of your concern. Oh, do you wanna come? The guys will love it if you come and watch.”"
+msgstr "“Seni ilgilendirmediği için öyle diyebiliyorsun. Hah, gelmek ister misin? Gelip izlersen çocuklar çok sevinir.”"
+
+#. ses: prg01_rin_0290  (Rin)
+#: プロローグ1日目.ks:699
+msgctxt "page61.2"
+msgid "“[line4]Archery club, huh?”"
+msgstr "“[line4]Okçuluk kulübü, ha?”"
+
+#: プロローグ1日目.ks:703
+msgctxt "page62.0"
+msgid "I have three acquaintances in the archery club."
+msgstr "Okçuluk kulübünde üç tanıdığım var."
+
+#: プロローグ1日目.ks:704
+msgctxt "page62.1"
+msgid "One is Ayako, the person before me right now, and the other two are people I barely talk to."
+msgstr "Biri şu an karşımdaki Ayako, diğer ikisiyle ise neredeyse hiç konuşmuyorum."
+
+#: プロローグ1日目.ks:705
+msgctxt "page62.2"
+msgid "And for one of those two, the word acquaintance doesn’t really suffice."
+msgstr "Ve o ikisinden biri için tanıdık sözcüğü yetersiz kalıyor."
+
+#: プロローグ1日目.ks:706
+msgctxt "page62.3"
+msgid "I became friends with Ayako because I had been watching the archery club from afar."
+msgstr "Ayako’yla arkadaş olmamın sebebi, okçuluk kulübünü uzaktan izlemiş olmamdı."
+
+#. ses: prg01_rin_0300  (Rin)
+#: プロローグ1日目.ks:710
+msgctxt "page63.0"
+msgid "“All right. I’ll go if all I have to do is watch. I have nothing else to do this early anyways.”"
+msgstr "“Tamam. Sadece izleyeceksem gelirim. Zaten bu kadar erken saatte başka yapacak işim yok.”"
+
+#. ses: prg01_mit_0060  (mit)
+#: プロローグ1日目.ks:713
+msgctxt "page63.1"
+msgid "“Great, let’s go right now then.”"
+msgstr "“Harika, o zaman hemen gidelim.”"
+
+#: プロローグ1日目.ks:722
+msgctxt "page64.0"
+msgid "The impressive archery range is one of our school’s outstanding aspects."
+msgstr "Muhteşem okçuluk sahası okulumuzun göze çarpan özelliklerinden biri."
+
+#: プロローグ1日目.ks:723
+msgctxt "page64.1"
+msgid "Perhaps the director is just interested in archery, but the range is much too fancy for a mere school club."
+msgstr "Belki müdür okçuluğa meraklıdır ama saha sıradan bir okul kulübü için fazla gösterişli."
+
+#. ses: prg01_mit_0070  (mit)
+#: プロローグ1日目.ks:728
+msgctxt "page65.0"
+msgid "“Come on, there’s still time before practice, so let’s go in and have some tea.”"
+msgstr "“Hadi, antrenmana daha var, içeri girip çay içelim.”"
+
+#: プロローグ1日目.ks:729
+msgctxt "page65.1"
+msgid "Happy about something, Ayako drags me in by the hand."
+msgstr "Bir şeye sevinen Ayako beni elimden tutup içeri sürüklüyor."
+
+#: プロローグ1日目.ks:730
+msgctxt "page65.2"
+msgid "It’s a bad habit of hers. She talks like a guy when she’s expressing her true feelings."
+msgstr "Kötü bir huyu bu. Gerçek duygularını dile getirirken bir erkek gibi konuşuyor."
+
+#: プロローグ1日目.ks:738
+msgctxt "page66.0"
+msgid "As Ayako said, there’s no one in here."
+msgstr "Ayako’nun dediği gibi içeride kimse yok."
+
+#: プロローグ1日目.ks:739
+msgctxt "page66.1"
+msgid "While sipping hot tea, we prepare for today’s class."
+msgstr "Sıcak çaylarımızı yudumlayıp bugünün derslerine hazırlanıyoruz."
+
+#: プロローグ1日目.ks:740
+msgctxt "page66.2"
+msgid "The tea tastes really good in this open winter environment."
+msgstr "Çay, bu açık kış ortamında gerçekten çok lezzetli."
+
+#. ses: prg01_mit_0080  (mit)
+#: プロローグ1日目.ks:745
+msgctxt "page67.0"
+msgid "“Well, I’ll come straight to the point. How’s it going, Tohsaka? Have you found a reliable partner yet?”"
+msgstr "“Doğrudan konuya gireyim. Nasıl gidiyor Tohsaka? Güvenilir bir partner buldun mu henüz?”"
+
+#: プロローグ1日目.ks:746
+msgctxt "page67.1"
+msgid "So."
+msgstr "İşte."
+
+#: プロローグ1日目.ks:747
+msgctxt "page67.2"
+msgid "As there’s no one else around, Ayako comes straight out and asks me a ridiculous question."
+msgstr "Etrafta kimse olmadığından Ayako doğrudan saçma bir soru soruyor."
+
+#. ses: prg01_rin_0310  (Rin)
+#: プロローグ1日目.ks:751
+msgctxt "page68.0"
+msgid "“…Huh, that’s a really direct way of asking."
+msgstr "“…Vay, gerçekten çok direkt bir soru."
+
+#. ses: prg01_rin_0320  (Rin)
+#: プロローグ1日目.ks:753
+msgctxt "page68.1"
+msgid "Judging from your tone of voice, you’ve already found yours?”"
+msgstr "Ses tonuna bakılırsa sen kendininkini çoktan buldun herhalde?”"
+
+#. ses: prg01_mit_0090  (mit)
+#: プロローグ1日目.ks:756
+msgctxt "page68.2"
+msgid "“No comment. I’m going to keep it a secret until you tell me. So what’s going on? Looking at your tired face, I feel like I’m right.”"
+msgstr "“Yorum yok. Sen söyleyene kadar sır olarak kalacak. Peki ne var ne yok? Yorgun yüzüne bakınca haklı olduğumu düşünüyorum.”"
+
+#. ses: prg01_rin_0330  (Rin)
+#: プロローグ1日目.ks:760
+msgctxt "page69.0"
+msgid "“Another no comment… but, you’d probably see through my lies. Unfortunately, not yet on my part."
+msgstr "“Yine yorum yok… ama yalanlarımı büyük ihtimalle yakalarsın. Maalesef bende henüz yok."
+
+#. ses: prg01_rin_0340  (Rin)
+#: プロローグ1日目.ks:762
+msgctxt "page69.1"
+msgid "How about you? I assume you don’t have time to take it easy either.”"
+msgstr "Ya sen? Senin de rahat takılacak vaktin yok sanırım.”"
+
+#. ses: prg01_mit_0091  (mit)
+#: プロローグ1日目.ks:767
+msgctxt "page70.0"
+msgid "“True, but things aren’t looking good for me. I could get one right away, but it’s not that kind of matter, you know? Our future depends on this, so I can’t just compromise.”"
+msgstr "“Doğru, ama benim durumum pek iyi görünmüyor. Hemen birini bulabilirim ama mesele öyle değil, anlıyor musun? Geleceğimiz buna bağlı, o yüzden taviz veremem.”"
+
+#. ses: prg01_rin_0350  (Rin)
+#: プロローグ1日目.ks:769
+msgctxt "page70.1"
+msgid "“I see. So you don’t want to choose hastily and lose to me?”"
+msgstr "“Anlıyorum. Yani aceleyle seçip bana kaybetmek istemiyorsun?”"
+
+#. ses: prg01_mit_0100  (mit)
+#: プロローグ1日目.ks:774
+msgctxt "page71.0"
+msgid "“Of course not. The important part is making you lose. What I get comes second.”"
+msgstr "“Tabii ki hayır. Önemli olan seni yenmek. Elde ettiğim şey ikinci planda.”"
+
+#: プロローグ1日目.ks:775
+msgctxt "page71.1"
+msgid "She laughs boldly."
+msgstr "Gür bir kahkaha atıyor."
+
+#. ses: prg01_rin_0360  (Rin)
+#: プロローグ1日目.ks:779
+msgctxt "page72.0"
+msgid "“[line4]Geez. We really are alike.”"
+msgstr "“[line4]Of ya. Gerçekten birbirimize benziyoruz.”"
+
+#. ses: prg01_mit_0110  (mit)
+#: プロローグ1日目.ks:782
+msgctxt "page72.1"
+msgid "“Yeah. When we first met, I warned you we’d have this kind of relationship.”"
+msgstr "“Evet. İlk tanıştığımızda böyle bir ilişkimiz olacağı konusunda seni uyarmıştım.”"
+
+#: プロローグ1日目.ks:784
+msgctxt "page72.2"
+msgid "Yes, she did indeed."
+msgstr "Evet, gerçekten de uyarmıştı."
+
+#: プロローグ1日目.ks:785
+msgctxt "page72.3"
+msgid "I was certainly surprised when at our first meeting, she said “We’ll probably end up with a ‘kill or be killed’ relationship”."
+msgstr "İlk karşılaşmamızda “Muhtemelen ‘ya öldür ya öl’ bir ilişkimiz olacak” demesi beni gerçekten şaşırtmıştı."
+
+#: プロローグ1日目.ks:788
+msgctxt "page73.0"
+msgid "Or in other words, “Unless we go all-out against each other, we’ll never really be friends”."
+msgstr "Başka bir deyişle, “Birbirimize karşı sonuna kadar gitmedikçe asla gerçek arkadaş olamayız.”"
+
+#: プロローグ1日目.ks:789
+msgctxt "page73.1"
+msgid "I agreed with her on that, and that’s why we’ve had a friend-or-foe relationship for two years."
+msgstr "Bu konuda ona katılmıştım ve işte bu yüzden iki yıldır dost-düşman bir ilişkimiz var."
+
+#. ses: prg01_rin_0370  (Rin)
+#: プロローグ1日目.ks:793
+msgctxt "page74.0"
+msgid "“By the way, why are we talking about this?”"
+msgstr "“Bu arada, neden bu konuyu konuşuyoruz ki?”"
+
+#. ses: prg01_mit_0120  (mit)
+#: プロローグ1日目.ks:796
+msgctxt "page74.1"
+msgid "“Why? You’re the one who started it, Tohsaka."
+msgstr "“Neden mi? Başlatan sendin Tohsaka."
+
+#. ses: prg01_mit_0130  (mit)
+#: プロローグ1日目.ks:798
+msgctxt "page74.2"
+msgid "You said there’s something wrong with a woman never having a boyfriend, so we decided to see which of us could get a boyfriend before the third year.”"
+msgstr "Hiç erkek arkadaşı olmayan bir kadında bir terslik olduğunu söylemiştin, biz de üçüncü sınıftan önce hangimizin erkek arkadaş bulacağına bakmaya karar verdik.”"
+
+#. ses: prg01_rin_0380  (Rin)
+#: プロローグ1日目.ks:800
+msgctxt "page74.3"
+msgid "“…Oh yeah. Just tit for tat, I suppose. And did we say the loser would obey the winner for a day?”"
+msgstr "“…Ha, doğru. Kısas kısasa, sanırım. Kaybedenin kazananı bir gün boyunca dinleyeceğini de söylemiş miydik?”"
+
+#. ses: prg01_mit_0140  (mit)
+#: プロローグ1日目.ks:805
+msgctxt "page75.0"
+msgid "“Right. Even kids don’t make promises like that nowadays, but it’s not like we’re sore losers."
+msgstr "“Aynen. Bugünlerde çocuklar bile böyle sözler vermiyor ama sonuçta kötü kaybeden değiliz."
+
+#. ses: prg01_mit_0150  (mit)
+#: プロローグ1日目.ks:807
+msgctxt "page75.1"
+msgid "Whatever the result, the loser will obediently follow the winner’s orders. Just thinking about it gets me excited.”"
+msgstr "Sonuç ne olursa olsun, kaybeden kazananın emirlerine itaatkârca uyacak. Düşünmesi bile beni heyecanlandırıyor.”"
+
+#: プロローグ1日目.ks:810
+msgctxt "page76.0"
+msgid "Ayako laughs."
+msgstr "Ayako gülüyor."
+
+#: プロローグ1日目.ks:811
+msgctxt "page76.1"
+msgid "Honestly."
+msgstr "Gerçekten."
+
+#: プロローグ1日目.ks:812
+msgctxt "page76.2"
+msgid "She’s so serious about this. Mitsuzuri Ayako is such a difficult person to deal with."
+msgstr "Bu işe çok ciddi yaklaşıyor. Mitsuzuri Ayako başa çıkması zor biri."
+
+#: プロローグ1日目.ks:816
+msgctxt "page77.0"
+msgid "…Though, I can’t wait to beat Ayako either, so neither of us are people you want to deal with."
+msgstr "…Gerçi Ayako’yu yenmek için sabırsızlanan ben de başa çıkılacak biri değilim, yani ikimiz de öyleyiz."
+
+#. ses: prg01_rin_0390  (Rin)
+#: プロローグ1日目.ks:820
+msgctxt "page78.0"
+msgid "“I see. But, Mitsuzuri-san? It’s fine to enjoy yourself, but you should take care not to get your objectives wrong. You know that’s not the only point of the contest, don’t you?”"
+msgstr "“Anlıyorum. Ama Mitsuzuri-san? Eğlenmen güzel ama hedeflerini şaşırmamaya dikkat et. Yarışmanın tek amacının bu olmadığını biliyorsun, değil mi?”"
+
+#. ses: prg01_mit_0160  (mit)
+#: プロローグ1日目.ks:825
+msgctxt "page79.0"
+msgid "“I know. I can’t call it a complete victory unless I beat you with a relationship you would really be jealous of."
+msgstr "“Biliyorum. Seni, gerçekten kıskanacağın bir ilişkiyle yenmezsem tam zafer sayılmaz."
+
+#. ses: prg01_mit_0170  (mit)
+#: プロローグ1日目.ks:827
+msgctxt "page79.1"
+msgid "Well, that’s the biggest problem for us. No matter how good a guy it is, there’s no point if we can’t bring ourselves to love him.”"
+msgstr "Neyse, bizim en büyük sorunumuz bu. Erkek ne kadar iyi olursa olsun, onu sevemiyorsak bir anlamı yok.”"
+
+#: プロローグ1日目.ks:830
+msgctxt "page80.0"
+msgid "Ayako sighs heavily."
+msgstr "Ayako derin bir iç çekiyor."
+
+#: プロローグ1日目.ks:831
+msgctxt "page80.1"
+msgid "To my knowledge, Mitsuzuri Ayako is said to hate men."
+msgstr "Bildiğim kadarıyla Mitsuzuri Ayako’nun erkeklerden nefret ettiği söylenir."
+
+#: プロローグ1日目.ks:832
+msgctxt "page80.2"
+msgid "Rumors are never to be trusted, however. As she suggested this match, rather than hating men, I think she just didn’t have a chance."
+msgstr "Ama söylentilere asla güvenilmez. Bu yarışmayı o önerdiğine göre, erkeklerden nefret etmekten çok, sadece fırsatı olmadı diye düşünüyorum."
+
+#: プロローグ1日目.ks:834
+msgctxt "page80.3"
+msgid "[line3]But, that aside."
+msgstr "[line3]Ama bunu bir kenara bırakalım."
+
+#. ses: prg01_rin_0400  (Rin)
+#: プロローグ1日目.ks:838
+msgctxt "page81.0"
+msgid "“Hold it. What do you mean, ‘us’?"
+msgstr "“Dur bakalım. ‘Biz’ de ne demek?"
+
+#. ses: prg01_rin_0410  (Rin)
+#: プロローグ1日目.ks:840
+msgctxt "page81.1"
+msgid "I’ll say it right now, but I’m not cold-hearted like you. I’d have no problem loving a guy.”"
+msgstr "Hemen söyleyeyim, ben senin gibi soğuk kalpli değilim. Bir erkeği sevmekte hiç sorun yaşamam.”"
+
+#. ses: prg01_mit_0180  (mit)
+#: プロローグ1日目.ks:845
+msgctxt "page82.0"
+msgid "“Oh, that’s a lie. Or you’re fooling yourself. There’s no way you’d ever be concerned about a guy."
+msgstr "“Ha, yalan. Ya da kendini kandırıyorsun. Bir erkeği umursamanın imkânı yok."
+
+#. ses: prg01_mit_0190  (mit)
+#: プロローグ1日目.ks:847
+msgctxt "page82.1"
+msgid "You’ve never given one good response to any of the confessions made to you. If you had even the slightest interest, you’d think of going out with them. But you keep declining, so it must mean you’re not interested in men.”"
+msgstr "Sana yapılan itiraflara hiçbirine düzgün cevap vermedin. Azıcık ilgin olsaydı çıkmayı düşünürdün. Ama hep reddediyorsun, demek ki erkeklerle ilgilenmiyorsun.”"
+
+#. ses: prg01_rin_0420  (Rin)
+#: プロローグ1日目.ks:851
+msgctxt "page83.0"
+msgid "“You’re not thinking enough. Couldn’t we say I’m declining because I already have someone I like?”"
+msgstr "“Yeterince düşünmüyorsun. Sevdiğim biri olduğu için reddediyorum diyemez miyiz?”"
+
+#. ses: prg01_mit_0200  (mit)
+#: プロローグ1日目.ks:854
+msgctxt "page83.1"
+msgid "“Wow, that’s a good answer. I like that, it’s romantic.”"
+msgstr "“Vay, güzel cevap. Hoşuma gitti, romantik.”"
+
+#: プロローグ1日目.ks:857
+msgctxt "page84.0"
+msgid "Ayako nods seriously, not making fun of me."
+msgstr "Ayako dalga geçmeden ciddiyetle başını sallıyor."
+
+#: プロローグ1日目.ks:858
+msgctxt "page84.1"
+msgid "Her sigh says, “wouldn’t it be nice if that was the case.”"
+msgstr "İç çekişi “keşke öyle olsaydı” diyor."
+
+#: プロローグ1日目.ks:859
+msgctxt "page84.2"
+msgid "…Geez."
+msgstr "…Of ya."
+
+#: プロローグ1日目.ks:860
+msgctxt "page84.3"
+msgid "I really can’t keep anything from her."
+msgstr "Ondan gerçekten hiçbir şey saklayamıyorum."
+
+#. ses: prg01_rin_0430  (Rin)
+#: プロローグ1日目.ks:864
+msgctxt "page85.0"
+msgid "“You’re right, I think so too.”"
+msgstr "“Haklısın, ben de öyle düşünüyorum.”"
+
+#: プロローグ1日目.ks:866
+msgctxt "page85.1"
+msgid "Well, it’s exactly as she says."
+msgstr "Yani, tam olarak dediği gibi."
+
+#: プロローグ1日目.ks:867
+msgctxt "page85.2"
+msgid "I know myself how cold I am."
+msgstr "Ne kadar soğuk olduğumu kendim de biliyorum."
+
+#. ses: prg01_rin_0440  (Rin)
+#: プロローグ1日目.ks:871
+msgctxt "page86.0"
+msgid "“I admit it. I know nothing when it comes to love and relationships.”"
+msgstr "“Kabul ediyorum. Aşk ve ilişkiler konusunda hiçbir şey bilmiyorum.”"
+
+#. ses: prg01_mit_0210  (mit)
+#: プロローグ1日目.ks:874
+msgctxt "page86.1"
+msgid "“Exactly. You’re the one who said we’re alike."
+msgstr "“Aynen. Benzediğimizi söyleyen sendin."
+
+#. ses: prg01_mit_0220  (mit)
+#: プロローグ1日目.ks:877
+msgctxt "page86.2"
+msgid "…Oh, it’s almost seven. Let’s leave the secret talk there. You never know when someone might walk in on us, and we should act like proper students.”"
+msgstr "…Ah, yedi olmak üzere. Gizli sohbeti burada bırakalım. Kimin ne zaman içeri girebileceği belli olmaz, düzgün öğrenciler gibi davranmalıyız.”"
+
+#. ses: prg01_rin_0450  (Rin)
+#: プロローグ1日目.ks:879
+msgctxt "page86.3"
+msgid "“Well, I never knew you had social manners like that. It was worth getting up early just to hear that.”"
+msgstr "“Vay, senin böyle sosyal görgün olduğunu bilmiyordum. Sırf bunu duymak için erken kalkmaya değdi.”"
+
+#. ses: prg01_mit_0230  (mit)
+#: プロローグ1日目.ks:884
+msgctxt "page87.0"
+msgid "“Heh, not so much as you. My social manners are nothing compared to yours. You hide yourself so much it almost seems like you’re a different person.”"
+msgstr "“Heh, senin kadar değil. Seninkinin yanında benim sosyal görgüm hiçbir şey. Kendini o kadar gizliyorsun ki başka biriymişsin gibi görünüyor.”"
+
+#: プロローグ1日目.ks:886
+msgctxt "page87.1"
+msgid "Ayako gives an exaggerated sigh."
+msgstr "Ayako abartılı bir iç çekiş çekiyor."
+
+#: プロローグ1日目.ks:887
+msgctxt "page87.2"
+msgid "Both of the teas she made are now empty, and it’s my turn to make it."
+msgstr "Yaptığı iki çay da bitti, sıra bende."
+
+#. ses: prg01_mit_0240  (mit)
+#: プロローグ1日目.ks:909
+msgctxt "page88.0"
+msgid "“So, why don’t you join a club, Tohsaka? I won’t listen to any lies about not having the athletic ability. I’m still bitter that I lost to you in all aspects in last year’s physical testing.”"
+msgstr "“Hadi ama Tohsaka, neden bir kulübe girmiyorsun? Atletik yeteneğin yok yalanlarını dinlemem. Geçen yılki fiziksel testte her alanda sana yenildiğime hâlâ bozuluyorum.”"
+
+#. ses: prg01_rin_0460  (Rin)
+#: プロローグ1日目.ks:913
+msgctxt "page89.0"
+msgid "“Oh? But you beat me in lung capacity. And also in weight.”"
+msgstr "“Öyle mi? Ama akciğer kapasitesinde beni yendin. Bir de kiloda.”"
+
+#. ses: prg01_mit_0250  (mit)
+#: プロローグ1日目.ks:916
+msgctxt "page89.1"
+msgid "“Ahahaha! All right, I’m three kilograms heavier than you!"
+msgstr "“Ahahaha! Tamam, senden üç kilo ağırım!"
+
+#. ses: prg01_mit_0260  (mit)
+#: プロローグ1日目.ks:923
+msgctxt "page89.2"
+msgid "…Hey, being heavier isn’t something to be happy about, you fox!”"
+msgstr "…Hey, ağır olmak sevinilecek bir şey değil, seni tilki!”"
+
+#: プロローグ1日目.ks:924
+msgctxt "page89.3"
+msgid "Ayako slams on the table."
+msgstr "Ayako masaya vuruyor."
+
+#. ses: prg01_rin_0470  (Rin)
+#: プロローグ1日目.ks:929
+msgctxt "page90.0"
+msgid "“Be careful, you might spill the tea, Mitsuzuri-san. You’re the captain, so you should treat this place with care.”"
+msgstr "“Dikkat et, çayı dökebilirsin Mitsuzuri-san. Kaptansın, burayı özenle kullanmalısın.”"
+
+#. ses: prg01_mit_0270  (mit)
+#: プロローグ1日目.ks:931
+msgctxt "page90.1"
+msgid "“Shut up. I’m your rival first and captain of this place second."
+msgstr "“Kapa çeneni. Ben önce senin rakibinim, sonra buranın kaptanı."
+
+#. ses: prg01_mit_0280  (mit)
+#: プロローグ1日目.ks:933
+msgctxt "page90.2"
+msgid "Naturally, if there are no members around, I’ll go after you.”"
+msgstr "Doğal olarak, etrafta üye yoksa peşine düşerim.”"
+
+#: プロローグ1日目.ks:937
+msgctxt "page91.0"
+msgid "Ayako looks at me with narrowed eyes."
+msgstr "Ayako gözlerini kısarak bana bakıyor."
+
+#: プロローグ1日目.ks:938
+msgctxt "page91.1"
+msgid "This girl has her own sense of beauty and she always says,"
+msgstr "Bu kızın kendine özgü bir güzellik anlayışı var ve hep şöyle der:"
+
+#: プロローグ1日目.ks:939
+msgctxt "page91.2"
+msgid "“Beautiful people have to do some kind of martial arts.”"
+msgstr "“Güzel insanların bir çeşit dövüş sanatı yapması gerekir.”"
+
+#: プロローグ1日目.ks:942
+msgctxt "page92.0"
+msgid "She’s a bold person experienced in most martial arts."
+msgstr "Dövüş sanatlarının çoğunda deneyimli, cesur biri."
+
+#: プロローグ1日目.ks:943
+msgctxt "page92.1"
+msgid "She joined the archery club with no experience and is now the captain as if it were only natural."
+msgstr "Okçuluk kulübüne hiç tecrübesiz girdi ve şimdi sanki çok doğalmış gibi kaptan."
+
+#: プロローグ1日目.ks:944
+msgctxt "page92.2"
+msgid "She’s probably one of the top three people in the school you should never disobey, regardless of gender."
+msgstr "Cinsiyete bakmaksızın okulda asla karşı gelmemen gereken ilk üç kişiden biri olmalı."
+
+#. ses: prg01_rin_0480  (Rin)
+#: プロローグ1日目.ks:948
+msgctxt "page93.0"
+msgid "“Oh, isn’t it a problem to claim you’re not the captain if there are no members around?”"
+msgstr "“Hah, etrafta üye yokken kaptan olmadığını iddia etmek sorun değil mi?”"
+
+#. ses: prg01_mit_0290  (mit)
+#: プロローグ1日目.ks:951
+msgctxt "page93.1"
+msgid "“Of course not. I’m the captain in name only, so all I can do is keep an eye on the problem members."
+msgstr "“Tabii ki değil. Ben sadece adı kaptanım, tek yapabildiğim sorunlu üyelere göz kulak olmak."
+
+#. ses: prg01_mit_0300  (mit)
+#: プロローグ1日目.ks:953
+msgctxt "page93.2"
+msgid "There are people better than me, so it’s not a very dignified captaincy.”"
+msgstr "Benden iyi olanlar var, o yüzden pek de itibarlı bir kaptanlık değil.”"
+
+#. ses: prg01_rin_0490  (Rin)
+#: プロローグ1日目.ks:957
+msgctxt "page94.0"
+msgid "“Really? But Fujimura-sensei says that your skills are outstanding.”"
+msgstr "“Gerçekten mi? Ama Fujimura-sensei senin becerilerinin olağanüstü olduğunu söylüyor.”"
+
+#. ses: prg01_mit_0310  (mit)
+#: プロローグ1日目.ks:960
+msgctxt "page94.1"
+msgid "“Ugh… Well, if she says so, that gives me some confidence. Yeah, I guess it’s no good to think about people who don’t come here anymore. Yeah, if Fujimura-sensei said that, I guess I should take being captain more seriously.”"
+msgstr "“Of… Madem öyle diyor, bu bana biraz güven veriyor. Evet, artık buraya gelmeyenleri düşünmenin faydası yok. Evet, Fujimura-sensei öyle dediyse kaptanlığı daha ciddiye almalıyım sanırım.”"
+
+#. ses: prg01_rin_0500  (Rin)
+#: プロローグ1日目.ks:964
+msgctxt "page95.0"
+msgid "“That’s right. Speaking of which, it’s almost time for the club members to arrive, right? I’ll get going but you stay and be a good captain.”"
+msgstr "“Aynen. Hem üyelerin gelme vakti yaklaşmadı mı? Ben gideyim, sen kal da iyi bir kaptan ol.”"
+
+#. ses: prg01_mit_0320  (mit)
+#: プロローグ1日目.ks:967
+msgctxt "page95.1"
+msgid "“What, you’re not going to stay and watch?”"
+msgstr "“Ne, kalıp izlemeyecek misin?”"
+
+#. ses: prg01_rin_0510  (Rin)
+#: プロローグ1日目.ks:969
+msgctxt "page95.2"
+msgid "“I wouldn’t understand. Watching from a distance is fine, but outsiders shouldn’t be in the range, should they?”"
+msgstr "“Anlamam ki. Uzaktan izlemek sorun değil ama yabancılar sahada bulunmamalı, değil mi?”"
+
+#: プロローグ1日目.ks:973
+msgctxt "page96.0"
+msgid "Just as I rise, someone enters the range."
+msgstr "Tam kalktığım sırada biri sahaya giriyor."
+
+#. ses: prg01_sak_0000  (Sakura)
+#: プロローグ1日目.ks:978
+msgctxt "page97.0"
+msgid "“Good morning, captain.”"
+msgstr "“Günaydın, kaptan.”"
+
+#. ses: prg01_mit_0330  (mit)
+#: プロローグ1日目.ks:981
+msgctxt "page97.1"
+msgid "“Ah, morning, Matou. You’re alone this morning?”"
+msgstr "“Ah, günaydın Matou. Bu sabah yalnız mısın?”"
+
+#. ses: prg01_sak_0010  (Sakura)
+#: プロローグ1日目.ks:984
+msgctxt "page97.2"
+msgid "“…Yes. I’m sorry I couldn’t be of help.”"
+msgstr "“…Evet. Yardımcı olamadığım için özür dilerim.”"
+
+#. ses: prg01_mit_0340  (mit)
+#: プロローグ1日目.ks:987
+msgctxt "page97.3"
+msgid "“Nah, it’s okay. If he doesn’t want to come, there’s no point forcing him to.”"
+msgstr "“Yok, sorun değil. Gelmek istemiyorsa zorlamanın anlamı yok.”"
+
+#: プロローグ1日目.ks:988
+msgctxt "page97.4"
+msgid "Ayako addresses the club member who just entered."
+msgstr "Ayako, az önce giren kulüp üyesine sesleniyor."
+
+#. ses: prg01_rin_0520  (Rin)
+#: プロローグ1日目.ks:992
+msgctxt "page98.0"
+msgid "“Well, I’ll be going. See you later, Mitsuzuri-san.”"
+msgstr "“Ben gidiyorum o zaman. Sonra görüşürüz, Mitsuzuri-san.”"
+
+#. ses: prg01_mit_0350  (mit)
+#: プロローグ1日目.ks:995
+msgctxt "page98.1"
+msgid "“Yeah, see you later, Tohsaka.”"
+msgstr "“Evet, görüşürüz Tohsaka.”"
+
+#. ses: prg01_sak_0020  (Sakura)
+#: プロローグ1日目.ks:997
+msgctxt "page98.2"
+msgid "“…Thank you for coming, Tohsaka-senpai.”"
+msgstr "“…Geldiğiniz için teşekkürler, Tohsaka-senpai.”"
+
+#. ses: prg01_rin_0530  (Rin)
+#: プロローグ1日目.ks:999
+msgctxt "page98.3"
+msgid "“Thanks. You take care too, Sakura.”"
+msgstr "“Sağ ol. Sen de kendine iyi bak, Sakura.”"
+
+#: プロローグ1日目.ks:1011
+msgctxt "page99.0"
+msgid "I leave the range trying not to interrupt them."
+msgstr "Onları rahatsız etmemeye çalışarak sahadan ayrılıyorum."
+
+#. ses: prg01_sin_0000  (sin)
+#: プロローグ1日目.ks:1015
+msgctxt "page99.1"
+msgid "“Ah, Tohsaka, good morning. I’m lucky to see you so early.”"
+msgstr "“Ah, Tohsaka, günaydın. Seni bu kadar erken görmek ne şans.”"
+
+#: プロローグ1日目.ks:1017
+msgctxt "page99.2"
+msgid "Bad luck. I’ve run into someone I don’t want to see."
+msgstr "Şanssızlık. Görmek istemediğim biriyle karşılaştım."
+
+#. ses: prg01_rin_0540  (Rin)
+#: プロローグ1日目.ks:1028
+msgctxt "page100.0"
+msgid "“Good morning, Matou-kun. You’re early today.”"
+msgstr "“Günaydın, Matou-kun. Bugün erkencisin.”"
+
+#. ses: prg01_sin_0010  (sin)
+#: プロローグ1日目.ks:1030
+msgctxt "page100.1"
+msgid "“Of course. As the captain, I have to come early as an example to others.”"
+msgstr "“Tabii. Kaptan olarak başkalarına örnek olmak için erken gelmem gerek.”"
+
+#: プロローグ1日目.ks:1032
+msgctxt "page100.2"
+msgid "This smiling guy is Matou Shinji, of class 2-C."
+msgstr "Bu sırıtan herif, 2-C sınıfından Matou Shinji."
+
+#: プロローグ1日目.ks:1033
+msgctxt "page100.3"
+msgid "He’s the vice-captain of the archery club and owner of the hearts of half the girls in this school."
+msgstr "Okçuluk kulübünün kaptan yardımcısı ve okuldaki kızların yarısının kalbinin sahibi."
+
+#: プロローグ1日目.ks:1036
+msgctxt "page101.0"
+msgid "Kind of an idol, good looking, good grades, sociable, and kind to girls."
+msgstr "Bir tür idol, yakışıklı, iyi notlar, sosyal ve kızlara karşı nazik."
+
+#: プロローグ1日目.ks:1037
+msgctxt "page101.1"
+msgid "I’m not too well-informed in such areas, so I’ve only heard all this from my classmates."
+msgstr "Bu konularda pek bilgili değilim, bunların hepsini sınıf arkadaşlarımdan duydum."
+
+#. ses: prg01_rin_0550  (Rin)
+#: プロローグ1日目.ks:1042
+msgctxt "page102.0"
+msgid "“Really? I’m sorry to interrupt your good mood, but you’re missing a word, Matou-kun. It’s an important word, so I don’t think you should forget it.”"
+msgstr "“Öyle mi? Keyfini bozduğum için kusura bakma ama bir sözcük eksik, Matou-kun. Önemli bir sözcük, o yüzden unutmaman gerektiğini düşünüyorum.”"
+
+#. ses: prg01_sin_0020  (sin)
+#: プロローグ1日目.ks:1045
+msgctxt "page102.1"
+msgid "“Hm? What do you mean missing a word?”"
+msgstr "“Hm? Ne demek eksik sözcük?”"
+
+#. ses: prg01_rin_0560  (Rin)
+#: プロローグ1日目.ks:1047
+msgctxt "page102.2"
+msgid "“You’re missing the ‘vice-’ part, vice-captain. You should watch out. It makes no difference whether you’re the captain or the vice-captain, but if you put a lot of weight on it, people might think you’re concerned about it, right?”"
+msgstr "“‘Yardımcısı’ kısmını atlıyorsun, kaptan yardımcısı. Dikkat etmelisin. Kaptan olsan da yardımcısı olsan da fark etmez ama buna çok ağırlık verirsen insanlar bunu dert ettiğini düşünebilir, değil mi?”"
+
+#. ses: prg01_sin_0030  (sin)
+#: プロローグ1日目.ks:1052
+msgctxt "page103.0"
+msgid "“…"
+msgstr "“…"
+
+#. ses: prg01_sin_0040  (sin)
+#: プロローグ1日目.ks:1054
+msgctxt "page103.1"
+msgid "You’re right. I’ll be careful from now on. Thank you, Tohsaka.”"
+msgstr "Haklısın. Bundan sonra dikkat edeceğim. Teşekkürler, Tohsaka.”"
+
+#. ses: prg01_rin_0570  (Rin)
+#: プロローグ1日目.ks:1056
+msgctxt "page103.2"
+msgid "“I’ve done nothing to earn your thanks, but I guess it doesn’t matter if you think otherwise.”"
+msgstr "“Teşekküre layık bir şey yapmadım ama sen farklı düşünüyorsan önemi yok sanırım.”"
+
+#: プロローグ1日目.ks:1058
+msgctxt "page103.3"
+msgid "Bidding him goodbye, I leave the range."
+msgstr "Ona veda edip sahadan ayrılıyorum."
+
+#. ses: prg01_sin_0050  (sin)
+#: プロローグ1日目.ks:1063
+msgctxt "page104.0"
+msgid "“Hold on. You came to watch, right? Then you should stay and watch. You’re very welcome here.”"
+msgstr "“Dur bir dakika. İzlemeye gelmiştin, değil mi? O zaman kalıp izlemelisin. Burada çok hoş karşılanırsın.”"
+
+#. ses: prg01_rin_0580  (Rin)
+#: プロローグ1日目.ks:1065
+msgctxt "page104.1"
+msgid "“I’d rather not. I don’t want to interrupt the practice.”"
+msgstr "“Tercih etmem. Antrenmanı bölmek istemiyorum.”"
+
+#. ses: prg01_sin_0060  (sin)
+#: プロローグ1日目.ks:1068
+msgctxt "page104.2"
+msgid "“Don’t worry about that. If anyone’s bothering you, I’ll just kick them out, so come in for a while.”"
+msgstr "“Bunu dert etme. Biri seni rahatsız ediyorsa onu kovarım, o yüzden bir süre içeri gir.”"
+
+#. ses: prg01_rin_0590  (Rin)
+#: プロローグ1日目.ks:1070
+msgctxt "page104.3"
+msgid "“…I’m saying I don’t want to be a bother."
+msgstr "“…Rahatsızlık vermek istemediğimi söylüyorum."
+
+#. ses: prg01_rin_0600  (Rin)
+#: プロローグ1日目.ks:1072
+msgctxt "page104.4"
+msgid "Besides, it’s not like I’m interested in archery."
+msgstr "Ayrıca okçuluğa ilgim yok."
+
+#. ses: prg01_rin_0610  (Rin)
+#: プロローグ1日目.ks:1074
+msgctxt "page104.5"
+msgid "I don’t like watching people I don’t know practicing.”"
+msgstr "Tanımadığım insanların antrenman yapışını izlemeyi sevmem.”"
+
+#. ses: prg01_sin_0070  (sin)
+#: プロローグ1日目.ks:1079
+msgctxt "page105.0"
+msgid "“What? You didn’t have any interest in archery?"
+msgstr "“Ne? Okçuluğa hiç ilgin yok muydu?"
+
+#. ses: prg01_sin_0080  (sin)
+#: プロローグ1日目.ks:1081
+msgctxt "page105.1"
+msgid "…Oh, so that’s why you were watching us after school.”"
+msgstr "…Ha, demek bu yüzden okuldan sonra bizi izliyordun.”"
+
+#: プロローグ1日目.ks:1082
+msgctxt "page105.2"
+msgid "……"
+msgstr "……"
+
+#: プロローグ1日目.ks:1083
+msgctxt "page105.3"
+msgid "I don’t know what he thinks the reason was, but he’s undoubtedly making a big misunderstanding."
+msgstr "Sebebini ne sandığını bilmiyorum ama kesinlikle büyük bir yanlış anlama içinde."
+
+#. ses: prg01_rin_0620  (Rin)
+#: プロローグ1日目.ks:1087
+msgctxt "page106.0"
+msgid "“[line3]Oh, so you knew, Matou-kun?”"
+msgstr "“[line3]Ha, demek biliyordun Matou-kun?”"
+
+#. ses: prg01_sin_0090  (sin)
+#: プロローグ1日目.ks:1089
+msgctxt "page106.1"
+msgid "“Yeah, our eyes met many times, yours and mine. After I shot, you would always be looking at me, right?"
+msgstr "“Evet, gözlerimiz birçok kez buluştu, seninkiler ve benimkiler. Ben atış yaptıktan sonra hep bana bakıyordun, değil mi?"
+
+#. ses: prg01_sin_0100  (sin)
+#: プロローグ1日目.ks:1091
+msgctxt "page106.2"
+msgid "I wanted to call out to you, but it’s the rules, you know? We can’t raise our voice on the range.”"
+msgstr "Sana seslenmek istedim ama kurallar böyle, biliyorsun? Sahada ses yükseltemeyiz.”"
+
+#: プロローグ1日目.ks:1099
+msgctxt "page107.0"
+msgid "As if happy about something, Shinji moves in closer to me."
+msgstr "Sanki bir şeye sevinmiş gibi Shinji bana daha çok yaklaşıyor."
+
+#: プロローグ1日目.ks:1100
+msgctxt "page107.1"
+msgid "His smile carries a sense of superiority."
+msgstr "Gülümsemesinde bir üstünlük havası var."
+
+#. ses: prg01_sin_0110  (sin)
+#: プロローグ1日目.ks:1104
+msgctxt "page108.0"
+msgid "“I guess I misunderstood. I thought you liked archery, but you actually have no interest in it, right? So why were you watching the range?”"
+msgstr "“Sanırım yanlış anlamışım. Okçuluğu sevdiğini sanmıştım ama aslında hiç ilgin yokmuş, değil mi? Peki sahayı neden izliyordun?”"
+
+#: プロローグ1日目.ks:1108
+msgctxt "page109.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:1109
+msgctxt "page109.1"
+msgid "Oh, I see now."
+msgstr "Ha, şimdi anladım."
+
+#: プロローグ1日目.ks:1110
+msgctxt "page109.2"
+msgid "Yes, the conversation could certainly have been taken that way."
+msgstr "Evet, konuşma kesinlikle öyle anlaşılabilirdi."
+
+#. ses: prg01_rin_0630  (Rin)
+#: プロローグ1日目.ks:1114
+msgctxt "page110.0"
+msgid "“Can you move away, Matou-kun? I really don’t like people coming so close to me.”"
+msgstr "“Biraz uzaklaşır mısın, Matou-kun? Birilerinin bana bu kadar yaklaşmasından gerçekten hoşlanmıyorum.”"
+
+#. ses: prg01_sin_0120  (sin)
+#: プロローグ1日目.ks:1117
+msgctxt "page110.1"
+msgid "“Uh? Tohsaka, what?”"
+msgstr "“Ha? Tohsaka, ne?”"
+
+#. ses: prg01_rin_0640  (Rin)
+#: プロローグ1日目.ks:1121
+msgctxt "page111.0"
+msgid "“Honestly, it seems you still don’t understand."
+msgstr "“Gerçekten, hâlâ anlamıyorsun galiba."
+
+#. ses: prg01_rin_0650  (Rin)
+#: プロローグ1日目.ks:1123
+msgctxt "page111.1"
+msgid "…It’s not my style, but I’ll put it in terms even you can understand."
+msgstr "…Benim tarzım değil ama senin bile anlayacağın şekilde söyleyeyim."
+
+#. ses: prg01_rin_0660  (Rin)
+#: プロローグ1日目.ks:1125
+msgctxt "page111.2"
+msgid "Matou-kun, I’m saying that I have even less interest in you than in archery. Frankly, I never even knew you were in the range, and I’m not about to start looking out for you now either.”"
+msgstr "Matou-kun, sana okçuluktan bile daha az ilgi duyduğumu söylüyorum. Açıkçası sahada olduğunu bile bilmiyordum ve şimdi de seni kollamaya başlamayacağım.”"
+
+#. ses: prg01_sin_0130  (sin)
+#: プロローグ1日目.ks:1130
+msgctxt "page112.0"
+msgid "“[line3]W-What…!”"
+msgstr "“[line3]N-Ne…!”"
+
+#: プロローグ1日目.ks:1131
+msgctxt "page112.1"
+msgid "As if I’ve angered him, he reaches out for me violently."
+msgstr "Sanki sinirlenmiş gibi sertçe bana uzanıyor."
+
+#: プロローグ1日目.ks:1136
+msgctxt "page112.2"
+msgid "I easily avoid it and turn my back on him."
+msgstr "Kolayca kaçınıp ona sırtımı dönüyorum."
+
+#. ses: prg01_rin_0670  (Rin)
+#: プロローグ1日目.ks:1149
+msgctxt "page113.0"
+msgid "“Goodbye, Matou-kun. It’s good to have some ego, but you shouldn’t let it grow too large.”"
+msgstr "“Hoşça kal, Matou-kun. Biraz gurur iyidir ama fazla büyümesine izin vermemelisin.”"
+
+#. ses: prg01_sin_0140  (sin)
+#: プロローグ1日目.ks:1151
+msgctxt "page113.1"
+msgid "“Tohsaka, you…!”"
+msgstr "“Tohsaka, sen…!”"
+
+#: プロローグ1日目.ks:1152
+msgctxt "page113.2"
+msgid "He sounds like he wants to say more, but it doesn’t seem like he’s going to scream or come after me."
+msgstr "Daha çok şey söylemek istiyor gibi ama bağıracak ya da peşimden gelecek gibi görünmüyor."
+
+#: プロローグ1日目.ks:1155
+msgctxt "page114.0"
+msgid "…Geez, he really is all show."
+msgstr "…Of, gerçekten sadece gösteriş."
+
+#: プロローグ1日目.ks:1156
+msgctxt "page114.1"
+msgid "If he was just a little bit more mature, he wouldn’t be so much trouble for the people around him."
+msgstr "Biraz daha olgun olsaydı çevresindekilere bu kadar dert olmazdı."
+
+#: プロローグ1日目.ks:1167
+msgctxt "page115.0"
+msgid "From the back of the school where the archery range is based, I enter the school building."
+msgstr "Okçuluk sahasının bulunduğu okulun arkasından okul binasına giriyorum."
+
+#: プロローグ1日目.ks:1168
+msgctxt "page115.1"
+msgid "It’s past seven, but I can’t see anyone in the hallway."
+msgstr "Yediyi geçti ama koridorda kimse görünmüyor."
+
+#. ses: prg01_tig_0000  (Taiga)
+#: プロローグ1日目.ks:1185
+msgctxt "page116.0"
+msgid "“Oh, Tohsaka-san.”"
+msgstr "“Ah, Tohsaka-san.”"
+
+#. ses: prg01_rin_0680  (Rin)
+#: プロローグ1日目.ks:1187
+msgctxt "page116.1"
+msgid "“…Good morning, Fujimura-sensei.”"
+msgstr "“…Günaydın, Fujimura-sensei.”"
+
+#. ses: prg01_tig_0010  (Taiga)
+#: プロローグ1日目.ks:1190
+msgctxt "page116.2"
+msgid "“Yes, good morning, Tohsaka-san. I’m so happy you greeted me properly.”"
+msgstr "“Evet, günaydın Tohsaka-san. Doğru dürüst selam verdiğin için çok mutluyum.”"
+
+#: プロローグ1日目.ks:1194
+msgctxt "page117.0"
+msgid "The strange woman seems to be crying of happiness."
+msgstr "Tuhaf kadın sevinçten ağlıyor gibi."
+
+#: プロローグ1日目.ks:1195
+msgctxt "page117.1"
+msgid "…It’s hard to believe, but this person of surpassing friendliness and cheerfulness is a teacher at this school."
+msgstr "…İnanması zor ama bu aşırı dost canlısı ve neşeli kişi bu okulun öğretmeni."
+
+#. ses: prg01_rin_0690  (Rin)
+#: プロローグ1日目.ks:1199
+msgctxt "page118.0"
+msgid "“Uh, Sensei… is there a way to greet you improperly?”"
+msgstr "“Şey, Sensei… Size yanlış selam vermenin bir yolu var mı?”"
+
+#. ses: prg01_tig_0020  (Taiga)
+#: プロローグ1日目.ks:1202
+msgctxt "page118.1"
+msgid "“Of course there is. First years always greet me properly, but the older ones never greet me by my last name. You shouldn’t copy their rudeness, okay?”"
+msgstr "“Tabii ki var. Birinci sınıflar bana hep düzgün selam verir ama büyükler soyadımla hiç selam vermez. Onların kabalığını taklit etmemelisin, tamam mı?”"
+
+#. ses: prg01_rin_0700  (Rin)
+#: プロローグ1日目.ks:1206
+msgctxt "page119.0"
+msgid "“…I don’t really understand, but I won’t be rude to you, Sensei.”"
+msgstr "“…Tam anlamıyorum ama size kaba davranmayacağım, Sensei.”"
+
+#. ses: prg01_tig_0030  (Taiga)
+#: プロローグ1日目.ks:1209
+msgctxt "page119.1"
+msgid "“Good girl. Oh, I wish everyone was as good as you, Tohsaka-san.”"
+msgstr "“Aferin kıza. Of, keşke herkes senin kadar iyi olsaydı Tohsaka-san.”"
+
+#: プロローグ1日目.ks:1213
+msgctxt "page120.0"
+msgid "Fujimura-sensei waves goodbye and leaves."
+msgstr "Fujimura-sensei el sallayıp gidiyor."
+
+#: プロローグ1日目.ks:1214
+msgctxt "page120.1"
+msgid "Fortunately, she isn’t my homeroom teacher."
+msgstr "Neyse ki sınıf öğretmenim değil."
+
+#: プロローグ1日目.ks:1215
+msgctxt "page120.2"
+msgid "Fujimura-sensei teaches English."
+msgstr "Fujimura-sensei İngilizce öğretiyor."
+
+#: プロローグ1日目.ks:1216
+msgctxt "page120.3"
+msgid "She has such a kind face, but she also has a black belt in kendo, and I hear she was respected as the “Tiger of Fuyuki” in her student days."
+msgstr "Çok nazik bir yüzü var ama aynı zamanda kendo siyah kuşağı ve öğrencilik günlerinde “Fuyuki’nin Kaplanı” olarak saygı gördüğünü duydum."
+
+#: プロローグ1日目.ks:1219
+msgctxt "page121.0"
+msgid "…Though, that’s a bit strange."
+msgstr "…Ama bu biraz garip."
+
+#: プロローグ1日目.ks:1220
+msgctxt "page121.1"
+msgid "Wouldn’t a tiger normally be feared, not respected?"
+msgstr "Normalde bir kaplandan saygı değil, korku duyulmaz mı?"
+
+#: プロローグ1日目.ks:1221
+msgctxt "page121.2"
+msgid "Apparently in a good mood, Fujimura-sensei heads for the archery range."
+msgstr "Görünüşe göre keyfi yerinde, Fujimura-sensei okçuluk sahasına doğru gidiyor."
+
+#: プロローグ1日目.ks:1222
+msgctxt "page121.3"
+msgid "For some reason, she’s in charge of the archery club and not the kendo club."
+msgstr "Nedense kendo kulübünden değil, okçuluk kulübünden sorumlu."
+
+#: プロローグ1日目.ks:1227
+msgctxt "page122.0"
+msgid "It’s almost seven-thirty."
+msgstr "Yedi buçuk olmak üzere."
+
+#: プロローグ1日目.ks:1228
+msgctxt "page122.1"
+msgid "I can see a few students doing club activities outside, but there’s no sign of anyone in the school building."
+msgstr "Dışarıda kulüp çalışması yapan birkaç öğrenci görebiliyorum ama okul binasında kimsenin izi yok."
+
+#: プロローグ1日目.ks:1229
+msgctxt "page122.2"
+msgid "But still…"
+msgstr "Yine de…"
+
+#. ses: prg01_ise_0010  (ise)
+#: プロローグ1日目.ks:1236
+msgctxt "page122.3"
+msgid "“[line4]Gah, Tohsaka.”"
+msgstr "“[line4]Ugh, Tohsaka.”"
+
+#: プロローグ1日目.ks:1238
+msgctxt "page122.4"
+msgid "I bump into someone who greets me rudely."
+msgstr "Beni kabaca selamlayan biriyle karşılaşıyorum."
+
+#. ses: prg01_rin_0710  (Rin)
+#: プロローグ1日目.ks:1245
+msgctxt "page123.0"
+msgid "“Oh, Student President. Are you patrolling the school building this early in the morning? Or perhaps taking care of the club rooms? Not that I care, but you’re certainly diligent.”"
+msgstr "“Ah, Öğrenci Başkanı. Bu kadar sabah erken okul binasında devriye mi geziyorsun? Yoksa kulüp odalarıyla mı ilgileniyorsun? Umurumda değil ama çalışkansın doğrusu.”"
+
+#. ses: prg01_ise_0020  (ise)
+#: プロローグ1日目.ks:1248
+msgctxt "page123.1"
+msgid "“Huh! What are you planning? What are you doing here? You’re not in any clubs.”"
+msgstr "“Ha! Ne planlıyorsun? Burada ne yapıyorsun? Hiçbir kulüpte değilsin.”"
+
+#. ses: prg01_rin_0720  (Rin)
+#: プロローグ1日目.ks:1250
+msgctxt "page123.2"
+msgid "“I just felt like it. I don’t get up early like your family does, Ryuudou-kun.”"
+msgstr "“Canım öyle istedi. Senin ailen gibi erken kalkmıyorum, Ryuudou-kun.”"
+
+#: プロローグ1日目.ks:1254
+msgctxt "page124.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: プロローグ1日目.ks:1255
+msgctxt "page124.1"
+msgid "The Student President makes an unhappy face."
+msgstr "Öğrenci Başkanı hoşnutsuz bir yüz yapıyor."
+
+#: プロローグ1日目.ks:1256
+msgctxt "page124.2"
+msgid "For some reason, I seem to be his enemy."
+msgstr "Nedense onun düşmanıymışım gibi görünüyor."
+
+#: プロローグ1日目.ks:1257
+msgctxt "page124.3"
+msgid "I really don’t know why."
+msgstr "Sebebini gerçekten bilmiyorum."
+
+#: プロローグ1日目.ks:1258
+msgctxt "page124.4"
+msgid "…Perhaps it’s just because I said “skip the temples, they’re boring” in a meeting to plan for the field trip."
+msgstr "…Belki de gezi planlama toplantısında “Tapınakları geç, sıkıcılar” dediğim içindir."
+
+#. ses: prg01_ise_0030  (ise)
+#: プロローグ1日目.ks:1263
+msgctxt "page125.0"
+msgid "“…Let me ask you a question, Tohsaka. Have you been staying at school until late at night recently?”"
+msgstr "“…Sana bir şey sorayım Tohsaka. Son zamanlarda okulda gece geç saatlere kadar kalıyor muydun?”"
+
+#. ses: prg01_rin_0730  (Rin)
+#: プロローグ1日目.ks:1265
+msgctxt "page125.1"
+msgid "“Nope. You should know I always go straight home, Ryuudou-kun.”"
+msgstr "“Hayır. Hep doğruca eve gittiğimi bilmen gerekir, Ryuudou-kun.”"
+
+#. ses: prg01_ise_0040  (ise)
+#: プロローグ1日目.ks:1268
+msgctxt "page125.2"
+msgid "“Of course. This is my job, so naturally I know about everyone.”"
+msgstr "“Tabii. Bu benim işim, doğal olarak herkesi bilirim.”"
+
+#. ses: prg01_rin_0740  (Rin)
+#: プロローグ1日目.ks:1272
+msgctxt "page126.0"
+msgid "“I see. So you don’t even have to ask, right? I don’t know why you’re asking, but isn’t it bad to force student council jobs onto outsiders?"
+msgstr "“Anlıyorum. O zaman sormana bile gerek yok, değil mi? Neden sorduğunu bilmiyorum ama öğrenci konseyi işlerini dışarıdakilere yüklemek kötü değil mi?"
+
+#. ses: prg01_rin_0750  (Rin)
+#: プロローグ1日目.ks:1274
+msgctxt "page126.1"
+msgid "You should collect information on your own. Don’t rely on outsiders like me.”"
+msgstr "Bilgiyi kendin toplamalısın. Benim gibi dışarıdakilere güvenme.”"
+
+#. ses: prg01_ise_0050  (ise)
+#: プロローグ1日目.ks:1277
+msgctxt "page126.2"
+msgid "“Idiot, how are you an outsider!?"
+msgstr "“Aptal, sen nasıl dışarıdansın!?"
+
+#. ses: prg01_ise_0060  (ise)
+#: プロローグ1日目.ks:1279
+msgctxt "page126.3"
+msgid "Don’t think I don’t know how you worked your evil deeds on our Treasurer, you fox!”"
+msgstr "Saymanımıza nasıl kötülük yaptığını bilmediğimi sanma, seni tilki!”"
+
+#. ses: prg01_rin_0760  (Rin)
+#: プロローグ1日目.ks:1283
+msgctxt "page127.0"
+msgid "“Oh, you misunderstand. I was merely working out how much each club should receive because Mitsuzuri-san asked me to."
+msgstr "“Ah, yanlış anlıyorsun. Mitsuzuri-san benden istediği için her kulübe ne kadar bütçe düşeceğini hesaplıyordum sadece."
+
+#. ses: prg01_rin_0770  (Rin)
+#: プロローグ1日目.ks:1285
+msgctxt "page127.1"
+msgid "I think it’s only right for students to take an interest in where their money is going.”"
+msgstr "Öğrencilerin paralarının nereye gittiğiyle ilgilenmesinin gayet doğal olduğunu düşünüyorum.”"
+
+#. ses: prg01_ise_0070  (ise)
+#: プロローグ1日目.ks:1288
+msgctxt "page127.2"
+msgid "“…H-How can damaging our Treasurer’s psyche enough to keep him off school for a week be ‘only right’ for any student? As always, I’m amazed by your way of thinking.”"
+msgstr "“…S-Saymanımızın ruhunu bir hafta okuldan uzak kalacak kadar yıpratmak, hangi öğrenci için ‘gayet doğal’ olabilir ki? Düşünce tarzına her zamanki gibi hayran kaldım.”"
+
+#. ses: prg01_rin_0780  (Rin)
+#: プロローグ1日目.ks:1292
+msgctxt "page128.0"
+msgid "“The same to you. You should keep a watch on those under you."
+msgstr "“Sana da aynısı. Senin altındakilere göz kulak olmalısın."
+
+#. ses: prg01_rin_0790  (Rin)
+#: プロローグ1日目.ks:1294
+msgctxt "page128.1"
+msgid "It’s not fair to favor the non-sporting clubs.”"
+msgstr "Spor dışı kulüpleri kayırmak adil değil.”"
+
+#. ses: prg01_ise_0080  (ise)
+#: プロローグ1日目.ks:1297
+msgctxt "page128.2"
+msgid "“I know that. That’s why I had intended to deal with the matter myself[line4]”"
+msgstr "“Biliyorum. Bu yüzden meseleyi kendim halletmeyi düşünüyordum[line4]”"
+
+#. ses: prg01_shi_0000  (Shirou)
+#: プロローグ1日目.ks:1309
+msgctxt "page129.0"
+msgid "“Issei, the repairs are done.”"
+msgstr "“Issei, tamirler bitti.”"
+
+#: プロローグ1日目.ks:1311
+msgctxt "page129.1"
+msgid "[line4]And then."
+msgstr "[line4]Ve sonra."
+
+#: プロローグ1日目.ks:1312
+msgctxt "page129.2"
+msgid "A guy appears who I didn’t expect to find here."
+msgstr "Burada bulmayı beklemediğim bir çocuk beliriyor."
+
+#. ses: prg01_ise_0090  (ise)
+#: プロローグ1日目.ks:1319
+msgctxt "page130.0"
+msgid "“Ah, sorry Emiya. I’m the one who asked for help, but it seems like you’re doing all the work. Forgive me.”"
+msgstr "“Ah, kusura bakma Emiya. Yardım isteyen bendim ama bütün işi sen yapıyormuşsun gibi. Beni affet.”"
+
+#. ses: prg01_shi_0010  (Shirou)
+#: プロローグ1日目.ks:1321
+msgctxt "page130.1"
+msgid "“Don’t worry about it. So, where next? There’s not much time left.”"
+msgstr "“Önemli değil. Sırada ne var? Çok vakit kalmadı.”"
+
+#. ses: prg01_ise_0100  (ise)
+#: プロローグ1日目.ks:1324
+msgctxt "page130.2"
+msgid "“Yeah, the AV room is next. It seems it’s been working badly for a while, but it finally died.”"
+msgstr "“Evet, sıra görsel-işitsel odada. Bir süredir kötü çalışıyormuş, sonunda tamamen bozulmuş.”"
+
+#. ses: prg01_shi_0020  (Shirou)
+#: プロローグ1日目.ks:1326
+msgctxt "page130.3"
+msgid "“It can’t be fixed if it’s dead. It would be quicker to just buy a new one.”"
+msgstr "“Bozulduysa tamir edilemez. Yenisini almak daha hızlı olur.”"
+
+#. ses: prg01_ise_0110  (ise)
+#: プロローグ1日目.ks:1330
+msgctxt "page131.0"
+msgid "“…True, but it’d help if you could take a look at it. It might be dead to my eyes, but only faking it to yours.”"
+msgstr "“…Doğru ama bir bakabilirsen işe yarar. Benim gözümde ölmüş olabilir ama senin gözünde sadece ölü numarası yapıyor olabilir.”"
+
+#. ses: prg01_shi_0030  (Shirou)
+#: プロローグ1日目.ks:1332
+msgctxt "page131.1"
+msgid "“I see. Well, let’s take a look.”"
+msgstr "“Anlıyorum. Peki, bir bakalım.”"
+
+#: プロローグ1日目.ks:1336
+msgctxt "page132.0"
+msgid "The Student President leaves with the male student."
+msgstr "Öğrenci Başkanı, o erkek öğrenciyle birlikte gidiyor."
+
+#: プロローグ1日目.ks:1337
+msgctxt "page132.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:1338
+msgctxt "page132.2"
+msgid "My thoughts have stopped at this sudden event."
+msgstr "Bu ani olay karşısında düşüncelerim durdu."
+
+#: プロローグ1日目.ks:1341
+msgctxt "page133.0"
+msgid "The guy with wrenches and spanners in hand turns back as if remembering something."
+msgstr "Elinde İngiliz anahtarları ve somun anahtarlarıyla çocuk, bir şey hatırlamış gibi geri dönüyor."
+
+#. ses: prg01_shi_0040  (Shirou)
+#: プロローグ1日目.ks:1344
+msgctxt "page133.1"
+msgid "“You’re up early, Tohsaka.”"
+msgstr "“Erken kalkmışsın, Tohsaka.”"
+
+#: プロローグ1日目.ks:1346
+msgctxt "page133.2"
+msgid "And with that, he leaves."
+msgstr "Ve bununla gidiyor."
+
+#: プロローグ1日目.ks:1350
+msgctxt "page134.0"
+msgid "…Was that supposed to be a greeting?"
+msgstr "…Bu bir selam mıydı?"
+
+#: プロローグ1日目.ks:1351
+msgctxt "page134.1"
+msgid "The student whom the president called “Emiya” leaves quickly."
+msgstr "Başkanın “Emiya” dediği öğrenci hızla uzaklaşıyor."
+
+#: プロローグ1日目.ks:1352
+msgctxt "page134.2"
+msgid "Emiya… that would be Emiya Shirou, from class 2-C."
+msgstr "Emiya… 2-C sınıfından Emiya Shirou olmalı."
+
+#. ses: prg01_rin_0800  (Rin)
+#: プロローグ1日目.ks:1359
+msgctxt "page135.0"
+msgid "“…That’s fine, but…”"
+msgstr "“…O iyi ama…”"
+
+#: プロローグ1日目.ks:1360
+msgctxt "page135.1"
+msgid "How can I put it?"
+msgstr "Nasıl desem?"
+
+#: プロローグ1日目.ks:1361
+msgctxt "page135.2"
+msgid "I just think it’s hard to tell whether a guy who looks at home holding a wrench is useful or scary."
+msgstr "Elinde anahtarla rahat görünen bir çocuğun işe yarar mı yoksa korkutucu mu olduğunu ayırt etmek zor sadece."
+
+#: プロローグ1日目.ks:1372
+msgctxt "page136.0"
+msgid "It’s seven thirty in the morning, and there’s no one in class 2-A."
+msgstr "Sabahın yedi buçuğu ve 2-A sınıfında kimse yok."
+
+#. ses: prg01_rin_0810  (Rin)
+#: プロローグ1日目.ks:1376
+msgctxt "page136.1"
+msgid "“Well, I guess I’ll study ahead.”"
+msgstr "“Neyse, önceden çalışayım bari.”"
+
+#: プロローグ1日目.ks:1378
+msgctxt "page136.2"
+msgid "I sit at my desk and work on a few math problems."
+msgstr "Sıramda oturup birkaç matematik problemi çözüyorum."
+
+#: プロローグ1日目.ks:1379
+msgctxt "page136.3"
+msgid "There’s thirty minutes until homeroom… I guess I’ll just be bored until my classmates arrive."
+msgstr "Sınıf saatine otuz dakika var… Sınıf arkadaşlarım gelene kadar sıkılacağım herhalde."
+
+#: プロローグ1日目.ks:1393
+msgctxt "page137.0"
+msgid "Fourth period ends and the noisy lunch break begins."
+msgstr "Dördüncü ders bitiyor ve gürültülü öğle arası başlıyor."
+
+#: プロローグ1日目.ks:1394
+msgctxt "page137.1"
+msgid "Our school has a cafeteria, but half the students stay in the classroom."
+msgstr "Okulumuzun kafeteryası var ama öğrencilerin yarısı sınıfta kalıyor."
+
+#: プロローグ1日目.ks:1401
+msgctxt "page138.0"
+msgid "Actually, most of the ones who stay are girls."
+msgstr "Aslında kalanların çoğu kız."
+
+#: プロローグ1日目.ks:1402
+msgctxt "page138.1"
+msgid "The cafeteria food is rather roughly made, so girls tend to dislike it and as a result…"
+msgstr "Kafeteryanın yemekleri biraz özensiz yapılıyor, kızlar sevmiyor ve sonuç olarak…"
+
+#. ses: prg01_sae_0000  (Saegusa)
+#: プロローグ1日目.ks:1415
+msgctxt "page138.2"
+msgid "“Ah, um, Tohsaka-san…! W-Would you like to have lunch with us…!?”"
+msgstr "“Ah, şey, Tohsaka-san…! B-Bizimle öğle yemeği yer misin…!?”"
+
+#: プロローグ1日目.ks:1417
+msgctxt "page138.3"
+msgid "…Girls end up eating lunch together like this."
+msgstr "…Kızlar böyle birlikte öğle yemeği yemeye başlıyor."
+
+#. ses: prg01_rin_0820  (Rin)
+#: プロローグ1日目.ks:1421
+msgctxt "page139.0"
+msgid "“Thank you, Saegusa-san, but I’m afraid I’m eating at the cafeteria today. I slept in this morning and didn’t have time to make lunch.”"
+msgstr "“Teşekkürler Saegusa-san ama maalesef bugün kafeteryada yiyeceğim. Bu sabah uyuyakaldım, öğle yemeği hazırlamaya vaktim olmadı.”"
+
+#. ses: prg01_sae_0010  (Saegusa)
+#: プロローグ1日目.ks:1424
+msgctxt "page139.1"
+msgid "“Oh, I see… I’m sorry to invite you without realizing that. I guess I’m being a bother.”"
+msgstr "“Ah, anlıyorum… Bunu bilmeden davet ettiğim için özür dilerim. Sanırım rahatsız ediyorum.”"
+
+#: プロローグ1日目.ks:1427
+msgctxt "page140.0"
+msgid "Saegusa-san looks downcast as if apologizing."
+msgstr "Saegusa-san özür diler gibi bozulmuş görünüyor."
+
+#: プロローグ1日目.ks:1428
+msgctxt "page140.1"
+msgid "She’s one of the calmest in a class full of calm students, and a kind person who cares about me for some reason."
+msgstr "Sakin öğrencilerle dolu bir sınıfın en sakinlerinden biri ve nedense bana değer veren nazik biri."
+
+#. ses: prg01_rin_0830  (Rin)
+#: プロローグ1日目.ks:1432
+msgctxt "page141.0"
+msgid "“I don’t think so. It just happened that way today, so don’t worry about it. Please ask me again tomorrow.”"
+msgstr "“Öyle düşünmüyorum. Bugün sadece böyle oldu, dert etme. Yarın yine sorarsan sevinirim.”"
+
+#: プロローグ1日目.ks:1433
+msgctxt "page141.1"
+msgid "I smile at her from the bottom of my heart."
+msgstr "Ona içtenlikle gülümsüyorum."
+
+#. ses: prg01_sae_0020  (Saegusa)
+#: プロローグ1日目.ks:1438
+msgctxt "page142.0"
+msgid "“Oh, yes. I guess even you sleep in from time to time.”"
+msgstr "“Ah, evet. Sanırım sen bile ara sıra uyuyakalırsın.”"
+
+#: プロローグ1日目.ks:1439
+msgctxt "page142.1"
+msgid "My smile must have relaxed her as she returns it with her own."
+msgstr "Gülümsemem onu rahatlatmış olmalı, kendi gülümsemesiyle karşılık veriyor."
+
+#: プロローグ1日目.ks:1442
+msgctxt "page143.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:1443
+msgctxt "page143.1"
+msgid "Her smile is cute."
+msgstr "Gülümsemesi sevimli."
+
+#: プロローグ1日目.ks:1444
+msgctxt "page143.2"
+msgid "Saegusa Yukika-san isn’t the most beautiful person, but her smile warms the hearts of everyone around her."
+msgstr "Saegusa Yukika-san en güzel kişi değil ama gülümsemesi çevresindeki herkesin kalbini ısıtıyor."
+
+#. ses: prg01_rin_0840  (Rin)
+#: プロローグ1日目.ks:1448
+msgctxt "page144.0"
+msgid "“Yes, that’s right. I try not to let it show, but I actually sleep in quite often. I’m not in any clubs because I can’t get up in the mornings.”"
+msgstr "“Evet, doğru. Belli etmemeye çalışıyorum ama aslında oldukça sık uyuyakalıyorum. Sabahları kalkamadığım için hiçbir kulüpte değilim.”"
+
+#: プロローグ1日目.ks:1450
+msgctxt "page144.1"
+msgid "Saegusa-san’s expression reveals her surprise."
+msgstr "Saegusa-san’ın yüz ifadesi şaşkınlığını ele veriyor."
+
+#: プロローグ1日目.ks:1451
+msgctxt "page144.2"
+msgid "Her presence really relaxes me, but I can’t just have fun talking."
+msgstr "Varlığı beni gerçekten rahatlatıyor ama sırf eğlenmek için konuşamam."
+
+#: プロローグ1日目.ks:1452
+msgctxt "page144.3"
+msgid "If I keep talking to people like this, I’m bound to reveal my true self."
+msgstr "İnsanlarla böyle konuşmaya devam edersem gerçek benliğimi açığa vurmam kaçınılmaz."
+
+#. ses: prg01_rin_0850  (Rin)
+#: プロローグ1日目.ks:1456
+msgctxt "page145.0"
+msgid "“Well, I’m off to the cafeteria. Enjoy your lunch, Saegusa-san.”"
+msgstr "“Neyse, ben kafeteryaya gidiyorum. Afiyet olsun Saegusa-san.”"
+
+#. ses: prg01_sae_0030  (Saegusa)
+#: プロローグ1日目.ks:1459
+msgctxt "page145.1"
+msgid "“Yes. You too, Tohsaka-san.”"
+msgstr "“Evet. Sana da Tohsaka-san.”"
+
+#: プロローグ1日目.ks:1461
+msgctxt "page145.2"
+msgid "We exchange a warm goodbye and she returns to her group of girls."
+msgstr "Sıcak bir veda edip kız grubuna dönüyor."
+
+#: プロローグ1日目.ks:1465
+msgctxt "page146.0"
+msgid "It seems she’s eating with Makidera-san and Himuro-san."
+msgstr "Görünüşe göre Makidera-san ve Himuro-san’la yemek yiyor."
+
+#: プロローグ1日目.ks:1472
+msgctxt "page146.1"
+msgid "Oh yeah, Saegusa-san is the manager of the track team."
+msgstr "Ha doğru, Saegusa-san atletizm takımının menajeri."
+
+#: プロローグ1日目.ks:1473
+msgctxt "page146.2"
+msgid "Makidera and Himuro-san are the track team’s hopefuls."
+msgstr "Makidera ve Himuro-san ise takımın umutları."
+
+#: プロローグ1日目.ks:1474
+msgctxt "page146.3"
+msgid "Makidera is a friend I sometimes go window-shopping with, but I don’t know Himuro-san that well."
+msgstr "Makidera, ara sıra vitrin gezmeye çıktığım bir arkadaş ama Himuro-san’ı pek tanımıyorum."
+
+#. ses: prg01_mak_0000  (Makidera)
+#: プロローグ1日目.ks:1479
+msgctxt "page147.0"
+msgid "“Oh, you were rejected, Yukicchi? Didn’t I tell you Tohsaka wouldn’t bring lunch? If you want to eat with her, you’ll have to make her lunch too.”"
+msgstr "“Ah, reddedildin mi Yukicchi? Sana Tohsaka’nın yemek getirmeyeceğini söylememiş miydim? Onunla yemek yemek istiyorsan onun öğle yemeğini de sen hazırlamalısın.”"
+
+#. ses: prg01_him_0000  (Himuro)
+#: プロローグ1日目.ks:1487
+msgctxt "page147.1"
+msgid "“…Maki, can’t we just go to the cafeteria too, then?”"
+msgstr "“…Maki, o zaman biz de kafeteryaya gitsek olmaz mı?”"
+
+#. ses: prg01_mak_0010  (Makidera)
+#: プロローグ1日目.ks:1497
+msgctxt "page148.0"
+msgid "“No way. There isn’t enough room in that place for people who bring their own lunches. And even if we did sit with Tohsaka, the men’s glares would be annoying as hell."
+msgstr "“Olmaz. O yerde kendi yemeğini getirenlere yetecek kadar yer yok. Hem Tohsaka’yla otursak bile erkeklerin bakışları çok can sıkıcı olur."
+
+#. ses: prg01_mak_0020  (Makidera)
+#: プロローグ1日目.ks:1499
+msgctxt "page148.1"
+msgid "Like last vacation! We went to hang out together, but she’s the only one who got any attention. Don’t you just hate people who have to show off their beauty like that?”"
+msgstr "Geçen tatildeki gibi! Birlikte gezmeye gitmiştik ama ilgiyi sadece o gördü. Güzelliğini böyle sergilemek zorunda olan insanlardan nefret etmiyor musun?”"
+
+#: プロローグ1日目.ks:1508
+msgctxt "page149.0"
+msgid "Makidera speaks without thinking as the girls surround Saegusa-san’s desk."
+msgstr "Kızlar Saegusa-san’ın sırasının etrafında toplanırken Makidera düşünmeden konuşuyor."
+
+#: プロローグ1日目.ks:1509
+msgctxt "page149.1"
+msgid "In contrast to her nasty mouth, she’s a Japanese beauty who looks wonderful in a kimono."
+msgstr "Ağzının bozukluğunun aksine kimonoda harika görünen bir Japon güzeli."
+
+#. ses: prg01_him_0010  (Himuro)
+#: プロローグ1日目.ks:1513
+msgctxt "page150.0"
+msgid "“…Makinoji, I think that Tohsaka-sama can hear you.”"
+msgstr "“…Makinoji, bence Tohsaka-sama seni duyabiliyor.”"
+
+#: プロローグ1日目.ks:1514
+msgctxt "page150.1"
+msgid "In contrast to Makidera’s loudness, Himuro is the cool, steady type."
+msgstr "Makidera’nın gürültüsünün aksine Himuro serinkanlı ve oturaklı tipte."
+
+#. ses: prg01_mak_0030  (Makidera)
+#: プロローグ1日目.ks:1519
+msgctxt "page151.0"
+msgid "“Ack, crap, Tohsaka heard that? Ugh, she’s really glaring at me…!”"
+msgstr "“Aaa, eyvah, Tohsaka duydu mu? Of, gerçekten bana ters ters bakıyor…!”"
+
+#. ses: prg01_sae_0040  (Saegusa)
+#: プロローグ1日目.ks:1526
+msgctxt "page151.1"
+msgid "“Uh, I-I don’t think she’s glaring at you, really…”"
+msgstr "“Şey, b-bence sana ters ters bakmıyor, gerçekten…”"
+
+#. ses: prg01_mak_0040  (Makidera)
+#: プロローグ1日目.ks:1530
+msgctxt "page152.0"
+msgid "“She is. She’s scariest when she’s smiling. Come on, take it easy Tohsaka. It’s us we’re talking about, right? I bought you taiyaki, remember?”"
+msgstr "“Bakıyor. Gülümserken en korkunç hali. Hadi ama Tohsaka, sakin ol. Bizden bahsediyoruz, değil mi? Sana taiyaki almıştım, hatırlıyor musun?”"
+
+#: プロローグ1日目.ks:1531
+msgctxt "page152.1"
+msgid "She waves her chopsticks, puffing out her cheeks."
+msgstr "Yanaklarını şişirip yemek çubuklarını sallıyor."
+
+#: プロローグ1日目.ks:1532
+msgctxt "page152.2"
+msgid "The knowledge that this girl’s hobby is collecting wind chimes just shows that the world is far too complex."
+msgstr "Bu kızın hobisinin rüzgâr çanı toplamak olduğunu bilmek, dünyanın fazlasıyla karmaşık olduğunu gösteriyor."
+
+#: プロローグ1日目.ks:1536
+msgctxt "page153.0"
+msgid "…Anyways, it’s not good for Saegusa-san to keep watching this."
+msgstr "…Neyse, Saegusa-san’ın buna bakmaya devam etmesi iyi değil."
+
+#: プロローグ1日目.ks:1537
+msgctxt "page153.1"
+msgid "She’s panicking, seeing Makidera continually talking bad about me."
+msgstr "Makidera’nın arka arkaya benim hakkımda kötü konuştuğunu görünce paniğe kapılıyor."
+
+#. ses: prg01_rin_0860  (Rin)
+#: プロローグ1日目.ks:1541
+msgctxt "page154.0"
+msgid "“Don’t worry, Saegusa-san."
+msgstr "“Merak etme, Saegusa-san."
+
+#. ses: prg01_rin_0870  (Rin)
+#: プロローグ1日目.ks:1543
+msgctxt "page154.1"
+msgid "And Makidera-san? I’m the one who paid, and it was crepes, not taiyaki. You should fix that habit of yours of changing the facts you remember, or I might have to reconsider things next time, okay?”"
+msgstr "Makidera-san, ödeyen bendim ve aldığım şey taiyaki değil, krepti. Hatırladığın gerçekleri değiştirme huyunu düzeltmelisin, yoksa bir dahaki sefere her şeyi yeniden düşünmem gerekebilir, tamam mı?”"
+
+#. ses: prg01_mak_0050  (Makidera)
+#: プロローグ1日目.ks:1546
+msgctxt "page154.2"
+msgid "“Ugh. That smile is really scary.”"
+msgstr "“Ugh. O gülümseme gerçekten korkutucu.”"
+
+#: プロローグ1日目.ks:1548
+msgctxt "page154.3"
+msgid "Makidera hides behind the lid of her lunch box."
+msgstr "Makidera yemek kutusunun kapağının ardına saklanıyor."
+
+#: プロローグ1日目.ks:1549
+msgctxt "page154.4"
+msgid "Saying goodbye to the three of them, I leave the classroom."
+msgstr "Üçüne de veda edip sınıftan çıkıyorum."
+
+#: プロローグ1日目.ks:1556
+msgctxt "page155.0"
+msgid "I shut the door behind me."
+msgstr "Kapıyı arkamdan kapatıyorum."
+
+#: プロローグ1日目.ks:1557
+msgctxt "page155.1"
+msgid "…And then,"
+msgstr "…Ve sonra,"
+
+#. ses: prg01_mak_0060  (Makidera)
+#: プロローグ1日目.ks:1563
+msgctxt "page155.2"
+msgid "“Man, come on! There’s no big difference between crepes and taiyaki, they’re both just sweets wrapped up!”"
+msgstr "“Ya bırak, hadi ama! Krep ile taiyaki arasında büyük fark yok, ikisi de sadece sarılmış tatlı!”"
+
+#: プロローグ1日目.ks:1568
+msgctxt "page155.3"
+msgid "Makidera’s words are ones no girl should ever speak."
+msgstr "Makidera’nın sözleri hiçbir kızın söylememesi gereken türden."
+
+#. ses: prg01_rin_0880  (Rin)
+#: プロローグ1日目.ks:1581
+msgctxt "page156.0"
+msgid "“…Taiyaki and crepes, the same…!?”"
+msgstr "“…Taiyaki ile krep aynı mı…!?”"
+
+#: プロローグ1日目.ks:1582
+msgctxt "page156.1"
+msgid "Is she really a girl? Are all sweets the same to her?"
+msgstr "O gerçekten kız mı? Onun için bütün tatlılar aynı mı?"
+
+#: プロローグ1日目.ks:1583
+msgctxt "page156.2"
+msgid "Perhaps she just has very convenient taste buds that can’t tell a 500 yen crepe from an 80 yen taiyaki, but…"
+msgstr "Belki de 500 yenlik krep ile 80 yenlik taiyakiyi ayıramayan çok elverişli bir damak tadı var ama…"
+
+#: プロローグ1日目.ks:1584
+msgctxt "page156.3"
+msgid "Why you… I could have saved 420 yen if I’d just bought you taiyaki to begin with…!"
+msgstr "Seni… Baştan sana taiyaki alsaydım 420 yen tasarruf ederdim…!"
+
+#. ses: prg01_rin_0890  (Rin)
+#: プロローグ1日目.ks:1597
+msgctxt "page157.0"
+msgid "“…Why am I getting mad about this?”"
+msgstr "“…Neden buna kızıyorum ki?”"
+
+#: プロローグ1日目.ks:1598
+msgctxt "page157.1"
+msgid "I guess I’m still tired from last night."
+msgstr "Sanırım hâlâ dün geceden yorgunum."
+
+#: プロローグ1日目.ks:1599
+msgctxt "page157.2"
+msgid "The cafeteria would be too much effort, so I’ll just get a drink and some bread and eat on the roof."
+msgstr "Kafeterya çok zahmetli olur, sadece bir içecek ve ekmek alıp çatıda yiyeceğim."
+
+#: プロローグ1日目.ks:1611
+msgctxt "page158.0"
+msgid "I buy lunch and head for the empty rooftop."
+msgstr "Öğle yemeğimi alıp boş çatıya çıkıyorum."
+
+#: プロローグ1日目.ks:1612
+msgctxt "page158.1"
+msgid "It’s a convenient location as no student would come near it in the wintertime."
+msgstr "Kışın hiçbir öğrenci yaklaşmadığı için elverişli bir yer."
+
+#: プロローグ1日目.ks:1613
+msgctxt "page158.2"
+msgid "It’s too cold to eat, but that’s a small price to pay for being able to eat without worrying about other people."
+msgstr "Yemek yemek için fazla soğuk ama başkalarını düşünmeden yiyebilmek için bu küçük bir bedel."
+
+#. ses: prg01_rin_0900  (Rin)
+#: プロローグ1日目.ks:1617
+msgctxt "page159.0"
+msgid "“Well, lunch comes first.”"
+msgstr "“Neyse, önce öğle yemeği.”"
+
+#: プロローグ1日目.ks:1618
+msgctxt "page159.1"
+msgid "I start on my tomato sandwich and hot lemon drink."
+msgstr "Domatesli sandviçime ve sıcak limonlu içeceğime başlıyorum."
+
+#: プロローグ1日目.ks:1619
+msgctxt "page159.2"
+msgid "It’s a simple lunch, but the taste is much improved in this peace and quiet."
+msgstr "Basit bir öğle yemeği ama bu sessizlik ve huzurda tadı çok daha iyi."
+
+#. ses: prg01_rin_0910  (Rin)
+#: プロローグ1日目.ks:1623
+msgctxt "page160.0"
+msgid "“[line5]Phew.”"
+msgstr "“[line5]Huh.”"
+
+#: プロローグ1日目.ks:1624
+msgctxt "page160.1"
+msgid "I finish my sandwich and my hot lemon drink."
+msgstr "Sandviçimi ve sıcak limonlu içeceğimi bitiriyorum."
+
+#: プロローグ1日目.ks:1625
+msgctxt "page160.2"
+msgid "…I’m a bit tired."
+msgstr "…Biraz yorgunum."
+
+#: プロローグ1日目.ks:1626
+msgctxt "page160.3"
+msgid "It’s a difficult balance, being a good student while trying not to be too social."
+msgstr "Çok sosyal olmamaya çalışırken iyi bir öğrenci olmak zor bir denge."
+
+#: プロローグ1日目.ks:1633
+msgctxt "page161.0"
+msgid "It’s my vanity… no, my conviction, that I must be number-one both academically and physically."
+msgstr "Hem akademik hem fiziksel olarak bir numara olmam gerektiği benim kibrim… hayır, kanaatim."
+
+#: プロローグ1日目.ks:1634
+msgctxt "page161.1"
+msgid "If I am to be a student, I want to be the best, and it’s unthinkable for me to dishonor the Tohsaka name."
+msgstr "Öğrenciysem en iyisi olmak istiyorum ve Tohsaka adını lekelemem düşünülemez."
+
+#: プロローグ1日目.ks:1635
+msgctxt "page161.2"
+msgid "So that’s why I’m a perfect student, flawless in all aspects."
+msgstr "İşte bu yüzden her yönden kusursuz, mükemmel bir öğrenciyim."
+
+#: プロローグ1日目.ks:1638
+msgctxt "page162.0"
+msgid "But at the same time, I also have a dangerous job as a magus, so I shouldn’t associate with normal people."
+msgstr "Ama aynı zamanda bir büyücü olarak tehlikeli bir işim de var, o yüzden normal insanlarla ilişki kurmamalıyım."
+
+#: プロローグ1日目.ks:1639
+msgctxt "page162.1"
+msgid "Normally, any magus whose identity is discovered has no choice but to eliminate the witness."
+msgstr "Normalde kimliği keşfedilen bir büyücünün tanığı ortadan kaldırmaktan başka çaresi yoktur."
+
+#: プロローグ1日目.ks:1640
+msgctxt "page162.2"
+msgid "…I don’t want to do that."
+msgstr "…Bunu yapmak istemiyorum."
+
+#: プロローグ1日目.ks:1641
+msgctxt "page162.3"
+msgid "So inevitably, my social life has become a shallow one."
+msgstr "Böylece kaçınılmaz olarak sosyal hayatım sığ bir hal aldı."
+
+#: プロローグ1日目.ks:1644
+msgctxt "page163.0"
+msgid "I only hang out with Makidera on weekends, and I try to refuse invitations from friendly people like Saegusa-san."
+msgstr "Sadece hafta sonları Makidera’yla gezerim ve Saegusa-san gibi cana yakın insanların davetlerini reddetmeye çalışırım."
+
+#: プロローグ1日目.ks:1645
+msgctxt "page163.1"
+msgid "Even though I’m the best honor student in the school, I live trying not to become too important to anyone."
+msgstr "Okulun en iyi başarılı öğrencisi olmama rağmen kimse için fazla önemli olmamaya çalışarak yaşıyorum."
+
+#: プロローグ1日目.ks:1646
+msgctxt "page163.2"
+msgid "Though, sometimes when I’m tired like this, it makes me think that this life is rather boring."
+msgstr "Gerçi bazen böyle yorgun olduğumda bu hayatın oldukça sıkıcı olduğunu düşündürüyor."
+
+#. ses: prg01_rin_0920  (Rin)
+#: プロローグ1日目.ks:1651
+msgctxt "page164.0"
+msgid "“Oh, it’s time already?”"
+msgstr "“Ah, vakit geldi mi artık?”"
+
+#: プロローグ1日目.ks:1652
+msgctxt "page164.1"
+msgid "I finish my hot lemon drink and stand up."
+msgstr "Sıcak limonlu içeceğimi bitirip ayağa kalkıyorum."
+
+#: プロローグ1日目.ks:1653
+msgctxt "page164.2"
+msgid "I should stop drowning in sentimentality and go back to being the usual Tohsaka Rin once I go down the stairs[line4]"
+msgstr "Duygusallığa boğulmayı bırakıp merdivenlerden inince yine her zamanki Tohsaka Rin’e dönmeliyim[line4]"
+
+#. ses: prg01_kuz_0000  (Kuzuki)
+#: プロローグ1日目.ks:1670
+msgctxt "page165.0"
+msgid "“Homeroom is at an end. Those of you on day duty, finish the daily report and check the locks."
+msgstr "“Sınıf saati sona erdi. Nöbetçi olanlar günlük raporu bitirip kilitleri kontrol etsin."
+
+#. ses: prg01_kuz_0010  (Kuzuki)
+#: プロローグ1日目.ks:1672
+msgctxt "page165.1"
+msgid "Those of you without club activities are to go home quickly.”"
+msgstr "Kulüp faaliyeti olmayanlar çabucak eve gitsin.”"
+
+#: プロローグ1日目.ks:1676
+msgctxt "page166.0"
+msgid "2-A’s homeroom teacher exits after repeating his usual line."
+msgstr "2-A’nın sınıf öğretmeni her zamanki lafını tekrarlayıp çıkıyor."
+
+#: プロローグ1日目.ks:1677
+msgctxt "page166.1"
+msgid "As far as I know, this line hasn’t changed all year."
+msgstr "Bildiğim kadarıyla bu laf bütün yıl boyunca hiç değişmedi."
+
+#. ses: prg01_mit_0360  (mit)
+#: プロローグ1日目.ks:1682
+msgctxt "page167.0"
+msgid "“Tohsaka, you’re going home already?”"
+msgstr "“Tohsaka, çoktan eve mi gidiyorsun?”"
+
+#. ses: prg01_rin_0930  (Rin)
+#: プロローグ1日目.ks:1684
+msgctxt "page167.1"
+msgid "“Yes. There was an event with Matou-kun this morning, so I’m heading home before it becomes a bother.”"
+msgstr "“Evet. Bu sabah Matou-kun’la bir olay yaşandı, bela olmadan eve gidiyorum.”"
+
+#. ses: prg01_mit_0370  (mit)
+#: プロローグ1日目.ks:1687
+msgctxt "page167.2"
+msgid "“Haha, I thought so. Matou was in a bad mood this morning, so I thought you must’ve given him a hard time.”"
+msgstr "“Haha, tahmin etmiştim. Matou bu sabah ters bir ruh halindeydi, o yüzden ona zor anlar yaşattığını düşünmüştüm.”"
+
+#. ses: prg01_rin_0940  (Rin)
+#: プロローグ1日目.ks:1689
+msgctxt "page167.3"
+msgid "“I see. Did I cause you any trouble, Mitsuzuri-san?”"
+msgstr "“Anlıyorum. Sana bir sıkıntı çıkardım mı, Mitsuzuri-san?”"
+
+#. ses: prg01_mit_0380  (mit)
+#: プロローグ1日目.ks:1692
+msgctxt "page167.4"
+msgid "“Not at all. It’s normal for Matou to torment the younger students, and I think that kind of thing will be good mental training for him.”"
+msgstr "“Hiç de değil. Matou’nun küçük öğrencilere eziyet etmesi normal, bence bu tür şeyler ona iyi bir zihinsel antrenman olur.”"
+
+#. ses: prg01_rin_0950  (Rin)
+#: プロローグ1日目.ks:1696
+msgctxt "page168.0"
+msgid "“I see, that’s good. Well, I’ll make up for it some other time.”"
+msgstr "“Anlıyorum, iyi. Neyse, bir ara bunun karşılığını öderim.”"
+
+#. ses: prg01_mit_0390  (mit)
+#: プロローグ1日目.ks:1699
+msgctxt "page168.1"
+msgid "“All right. Don’t be put off and come by again!”"
+msgstr "“Tamam. Yılma, yine uğra!”"
+
+#: プロローグ1日目.ks:1707
+msgctxt "page169.0"
+msgid "I head straight home."
+msgstr "Doğruca eve gidiyorum."
+
+#: プロローグ1日目.ks:1709
+msgctxt "page169.1"
+msgid "It’s not like I don’t have any business with the archery club or the student council, but I haven’t had enough free time for them these past few days."
+msgstr "Okçuluk kulübüyle ya da öğrenci konseyiyle işim olmayacak değil ama son birkaç gündür onlara ayıracak yeterli boş vaktim olmadı."
+
+#: プロローグ1日目.ks:1711
+msgctxt "page169.2"
+msgid "Once I leave school, Tohsaka Rin is no longer a student."
+msgstr "Okuldan çıktığım anda Tohsaka Rin artık bir öğrenci değil."
+
+#: プロローグ1日目.ks:1716
+msgctxt "page169.3"
+msgid "The rest of the day is not for myself as a student."
+msgstr "Günün geri kalanı öğrenci olarak kendim için değil."
+
+#: プロローグ1日目.ks:1717
+msgctxt "page169.4"
+msgid "Instead, I must become a magus of the Tohsaka family[line3]"
+msgstr "Bunun yerine Tohsaka ailesinin bir büyücüsü olmalıyım[line3]"
+
+#: プロローグ1日目.ks:1731
+msgctxt "page170.0"
+msgid "Back at my house, I’m greeted by the blinking light on my answering machine."
+msgstr "Evime döndüğümde telesekreterin yanıp sönen ışığı beni karşılıyor."
+
+#. ses: prg01_rin_0960  (Rin)
+#: プロローグ1日目.ks:1734
+msgctxt "page170.1"
+msgid "“[line3]It’s unusual for me to get any messages. It was… just as I thought, it’s you, Kirei.”"
+msgstr "“[line3]Mesaj almam alışılmadık bir şey. Tam da tahmin ettiğim gibi… sensin, Kirei.”"
+
+#: プロローグ1日目.ks:1736
+msgctxt "page170.2"
+msgid "I already know what he’s going to say, but he’ll be scary later if I don’t listen."
+msgstr "Ne diyeceğini zaten biliyorum ama dinlemezsem sonra korkutucu olur."
+
+#: プロローグ1日目.ks:1738
+msgctxt "page170.3"
+msgid "When I press the play button, I hear a familiar voice."
+msgstr "Oynat düğmesine basınca tanıdık bir ses duyuyorum."
+
+#. ses: prg01_kot_0000  (Kotomine)
+#: プロローグ1日目.ks:1744
+msgctxt "page171.0"
+msgid "“It’s me. I’m sure you know, but tomorrow is the deadline, Rin."
+msgstr "“Benim. Biliyorsundur ama yarın son gün, Rin."
+
+#. ses: prg01_kot_0010  (Kotomine)
+#: プロローグ1日目.ks:1746
+msgctxt "page171.1"
+msgid "It’s a problem for me if you take it easy. There are only two remaining seats."
+msgstr "Ağırdan alman benim için sorun. Yalnızca iki koltuk kaldı."
+
+#. ses: prg01_kot_0020  (Kotomine)
+#: プロローグ1日目.ks:1748
+msgctxt "page171.2"
+msgid "I must ensure all the Masters are arranged quickly.”"
+msgstr "Bütün Efendilerin hızla düzenlenmesini sağlamalıyım.”"
+
+#: プロローグ1日目.ks:1750
+msgctxt "page171.3"
+msgid "This priest shows no mercy as he gets right to the point."
+msgstr "Bu rahip, doğrudan konuya girerek hiç acımıyor."
+
+#. ses: prg01_kot_0030  (Kotomine)
+#: プロローグ1日目.ks:1755
+msgctxt "page172.0"
+msgid "“If you wish to abandon your right to become a Master, contact me today. It takes some time to dispatch a substitute magus.”"
+msgstr "“Efendi olma hakkından vazgeçmek istiyorsan bugün benimle iletişime geç. Yedek bir büyücü göndermek biraz zaman alır.”"
+
+#: プロローグ1日目.ks:1757
+msgctxt "page172.1"
+msgid "Liar. Someone like you would be able to arrange a substitute in no time."
+msgstr "Yalancı. Senin gibisi anında bir yedek ayarlayabilir."
+
+#. ses: prg01_kot_0040  (Kotomine)
+#: プロローグ1日目.ks:1762
+msgctxt "page173.0"
+msgid "“You already show signs of the Command Spell. Quickly, summon your Servant and open the Command Spell."
+msgstr "“Zaten Komut Büyüsü belirtileri gösteriyorsun. Çabuk Hizmetkarını çağır ve Komut Büyüsünü aç."
+
+#. ses: prg01_kot_0050  (Kotomine)
+#: プロローグ1日目.ks:1764
+msgctxt "page173.1"
+msgid "Unless, of course, you’re not planning to be a part of this Holy Grail War. If you value your life, you should run to the church quickly.”"
+msgstr "Tabii bu Kutsal Kase Savaşı’nın bir parçası olmayı planlamıyorsan başka. Canına değer veriyorsan çabucak kiliseye koş.”"
+
+#: プロローグ1日目.ks:1768
+msgctxt "page174.0"
+msgid "The message ends there."
+msgstr "Mesaj burada bitiyor."
+
+#: プロローグ1日目.ks:1769
+msgctxt "page174.1"
+msgid "…His words are concise."
+msgstr "…Sözleri kısa ve öz."
+
+#: プロローグ1日目.ks:1770
+msgctxt "page174.2"
+msgid "He’s telling me that if I am to fight, I should get ready by today and if I’m not going to fight, I’m an eyesore and should just retire quickly."
+msgstr "Savaşacaksam bugüne kadar hazırlanmam gerektiğini, savaşmayacaksam göze battığımı ve çabucak çekilmem gerektiğini söylüyor."
+
+#. ses: prg01_rin_0970  (Rin)
+#: プロローグ1日目.ks:1774
+msgctxt "page175.0"
+msgid "“…Heh, you don’t have to tell me that.”"
+msgstr "“…Heh, bunu bana söylemene gerek yok.”"
+
+#: プロローグ1日目.ks:1775
+msgctxt "page175.1"
+msgid "Well, it can’t be helped."
+msgstr "Neyse, elden bir şey gelmez."
+
+#: プロローグ1日目.ks:1776
+msgctxt "page175.2"
+msgid "Today is as late as the deadline can be extended."
+msgstr "Bugün sürenin uzatılabileceği en geç gün."
+
+#: プロローグ1日目.ks:1777
+msgctxt "page175.3"
+msgid "Fortunately, I was able to decode Father’s will last night."
+msgstr "Neyse ki dün gece babamın vasiyetini çözebildim."
+
+#: プロローグ1日目.ks:1778
+msgctxt "page175.4"
+msgid "My preparations are ready."
+msgstr "Hazırlıklarım tamam."
+
+#: プロローグ1日目.ks:1780
+msgctxt "page175.5"
+msgid "All that remains is[line3]yes, obtaining the qualification to enter this fight…"
+msgstr "Geriye kalan tek şey[line3]evet, bu savaşa girme yeterliliğini elde etmek…"
+
+#. ses: prg01_rin_0980  (Rin)
+#: プロローグ1日目.ks:1793
+msgctxt "page176.0"
+msgid "“The Holy Grail War… a fight to the death for the one and only Holy Grail. A ritual of the Holy Grail passed down for hundreds of years, huh?”"
+msgstr "“Kutsal Kase Savaşı… tek bir Kutsal Kase için ölümüne bir savaş. Yüzlerce yıldır aktarılan bir Kutsal Kase ritüeli, ha?”"
+
+#: プロローグ1日目.ks:1795
+msgctxt "page176.1"
+msgid "The magi who participate in the Holy Grail War are called Masters."
+msgstr "Kutsal Kase Savaşı’na katılan büyücülere Efendi denir."
+
+#: プロローグ1日目.ks:1796
+msgctxt "page176.2"
+msgid "This is not so much a rank, rather it indicates “one who is in control”."
+msgstr "Bu bir rütbe değil, daha çok “kontrolü elinde tutan kişi” anlamına gelir."
+
+#: プロローグ1日目.ks:1799
+msgctxt "page177.0"
+msgid "The requirement to enter the Holy Grail War."
+msgstr "Kutsal Kase Savaşı’na girmenin şartı."
+
+#: プロローグ1日目.ks:1800
+msgctxt "page177.1"
+msgid "That is to summon a familiar called a Servant, and to form a contract with it."
+msgstr "Hizmetkar denen bir yoldaşı çağırmak ve onunla sözleşme yapmaktır."
+
+#: プロローグ1日目.ks:1801
+msgctxt "page177.2"
+msgid "No matter how great a magus a person is, one is not considered a Master until he has a Servant under him."
+msgstr "Bir kişi ne kadar büyük bir büyücü olursa olsun, altında bir Hizmetkar olana dek Efendi sayılmaz."
+
+#: プロローグ1日目.ks:1804
+msgctxt "page178.0"
+msgid "Servants are beings very different from normal familiars."
+msgstr "Hizmetkarlar normal yoldaşlardan çok farklı varlıklardır."
+
+#: プロローグ1日目.ks:1805
+msgctxt "page178.1"
+msgid "The methods of summoning and controlling them are different as well."
+msgstr "Çağırma ve kontrol yöntemleri de farklıdır."
+
+#: プロローグ1日目.ks:1806
+msgctxt "page178.2"
+msgid "A magus planning to enter the Holy Grail War usually prepares a catalyst to summon one, but…"
+msgstr "Kutsal Kase Savaşı’na girmeyi planlayan bir büyücü genelde onu çağırmak için bir katalizör hazırlar ama…"
+
+#. ses: prg01_rin_0990  (Rin)
+#: プロローグ1日目.ks:1810
+msgctxt "page179.0"
+msgid "“…Really, I wish Father could have left me something with a connection to Saber.”"
+msgstr "“…Gerçekten, keşke babam bana Saber’la bağlantılı bir şey bırakmış olsaydı.”"
+
+#: プロローグ1日目.ks:1812
+msgctxt "page179.1"
+msgid "I don’t have anything with any “connection”."
+msgstr "Hiçbir “bağlantısı” olan bir şeyim yok."
+
+#: プロローグ1日目.ks:1813
+msgctxt "page179.2"
+msgid "I can summon a Servant."
+msgstr "Bir Hizmetkar çağırabilirim."
+
+#: プロローグ1日目.ks:1814
+msgctxt "page179.3"
+msgid "If I wanted to, I could summon one right now and form a contract with it."
+msgstr "İstesem şu an bir tane çağırıp onunla sözleşme yapabilirim."
+
+#: プロローグ1日目.ks:1815
+msgctxt "page179.4"
+msgid "The town’s sacred ground is under our jurisdiction."
+msgstr "Şehrin kutsal toprağı bizim yetki alanımızda."
+
+#: プロローグ1日目.ks:1816
+msgctxt "page179.5"
+msgid "As the daughter of the Tohsaka family which has protected this town through the generations, I will not lose to magi from elsewhere."
+msgstr "Nesiller boyunca bu şehri koruyan Tohsaka ailesinin kızı olarak başka yerlerden gelen büyücülere yenilmeyeceğim."
+
+#: プロローグ1日目.ks:1819
+msgctxt "page180.0"
+msgid "But that said… I guess you can’t go out to sea without a compass. Or perhaps I should say things are completely unplanned?"
+msgstr "Ama öyle olsa da… Pusulasız denize açılınmaz sanırım. Ya da her şey tamamen plansız mı demeliyim?"
+
+#. ses: prg01_rin_1000  (Rin)
+#: プロローグ1日目.ks:1823
+msgctxt "page181.0"
+msgid "“…Servants are attracted to symbols."
+msgstr "“…Hizmetkarlar sembollere çekilir."
+
+#. ses: prg01_rin_1010  (Rin)
+#: プロローグ1日目.ks:1825
+msgctxt "page181.1"
+msgid "If you want to summon a strong Servant, you need something that has a connection to that Servant.”"
+msgstr "Güçlü bir Hizmetkar çağırmak istiyorsan o Hizmetkarla bağlantısı olan bir şeye ihtiyacın var.”"
+
+#: プロローグ1日目.ks:1826
+msgctxt "page181.2"
+msgid "In other words, a sword, armor, talisman, bone of that Servant, or something like that… something valuable beyond belief."
+msgstr "Yani o Hizmetkarın bir kılıcı, zırhı, tılsımı, kemiği ya da buna benzer bir şey… inanılmaz değerli bir şey."
+
+#. ses: prg01_rin_1020  (Rin)
+#: プロローグ1日目.ks:1830
+msgctxt "page182.0"
+msgid "“…I was hoping there’d be something like that in Father’s will, but… No, this is a great trump card too. But still…”"
+msgstr "“…Babamın vasiyetinde böyle bir şey olur diye umuyordum ama… Hayır, bu da harika bir koz. Yine de…”"
+
+#: プロローグ1日目.ks:1831
+msgctxt "page182.1"
+msgid "The pendant I found last night in the basement is one of the best Artifacts in its class."
+msgstr "Dün gece mahzende bulduğum kolye, türünün en iyi artefaktlarından biri."
+
+#: プロローグ1日目.ks:1832
+msgctxt "page182.2"
+msgid "It’s great in its own way."
+msgstr "Kendi çapında harika."
+
+#: プロローグ1日目.ks:1833
+msgctxt "page182.3"
+msgid "It’s great, but it won’t help me to summon my servant."
+msgstr "Harika ama Hizmetkarımı çağırmama yardımı olmayacak."
+
+#. ses: prg01_rin_1030  (Rin)
+#: プロローグ1日目.ks:1837
+msgctxt "page183.0"
+msgid "“…Huh! It’s fine. I can do it without help from that sort of thing. After all, there can’t exist any Masters capable of handling Saber other than myself.”"
+msgstr "“…Ha! Sorun değil. O tür şeylerin yardımı olmadan da yapabilirim. Sonuçta benden başka Saber’ı idare edebilecek bir Efendi olamaz.”"
+
+#: プロローグ1日目.ks:1846
+msgctxt "page184.0"
+msgid "[line3]All right, I’ve decided."
+msgstr "[line3]Tamam, karar verdim."
+
+#: プロローグ1日目.ks:1847
+msgctxt "page184.1"
+msgid "I don’t want to make Kirei complain any more by postponing it any longer, and it’s not like me to wait until the last second."
+msgstr "Kirei’nin daha fazla şikâyet etmesini istemiyorum, ertelemeyi de bırakmak lazım, son ana kadar beklemek bana yakışmaz."
+
+#: プロローグ1日目.ks:1849
+msgctxt "page184.2"
+msgid "It’ll come down to just trying it."
+msgstr "Sonuçta denemekten ibaret."
+
+#: プロローグ1日目.ks:1850
+msgctxt "page184.3"
+msgid "I’ll face the summoning tonight with full power and obtain Saber by force…!"
+msgstr "Bu gece çağırma işlemine tüm gücümle girip Saber’ı zorla elde edeceğim…!"
+
+#: プロローグ1日目.ks:1873
+msgctxt "page185.0"
+msgid "Late at night."
+msgstr "Gece geç saat."
+
+#: プロローグ1日目.ks:1874
+msgctxt "page185.1"
+msgid "The clock is about to strike two."
+msgstr "Saat ikiyi vurmak üzere."
+
+#: プロローグ1日目.ks:1875
+msgctxt "page185.2"
+msgid "This is the best timeframe for my magical energy."
+msgstr "Büyü enerjim için en iyi zaman dilimi bu."
+
+#: プロローグ1日目.ks:1876
+msgctxt "page185.3"
+msgid "The peak of my magical energy is at exactly two in the morning."
+msgstr "Büyü enerjimin zirvesi tam olarak sabahın ikisinde."
+
+#: プロローグ1日目.ks:1877
+msgctxt "page185.4"
+msgid "Since this will be my first and last chance, I can’t afford any mistakes."
+msgstr "Bu ilk ve son şansım olacağından hata yapmayı göze alamam."
+
+#. ses: prg01_rin_1040  (Rin)
+#: プロローグ1日目.ks:1881
+msgctxt "page186.0"
+msgid "“[line3]Withdrawal within elimination, engrave four areas and surround with the summoning circle… right.”"
+msgstr "“[line3]Eleme içinde çekilme, dört bölgeyi kazı ve çağırma çemberiyle çevrele… doğru.”"
+
+#: プロローグ1日目.ks:1912
+msgctxt "page187.0"
+msgid "I engrave the circle onto the floor of the basement."
+msgstr "Çemberi mahzenin zeminine kazıyorum."
+
+#: プロローグ1日目.ks:1913
+msgctxt "page187.1"
+msgid "You don’t need a large-scale summoning to summon the Servant."
+msgstr "Hizmetkarı çağırmak için büyük çaplı bir çağırma yapmana gerek yok."
+
+#: プロローグ1日目.ks:1914
+msgctxt "page187.2"
+msgid "Servants are called forth by the Holy Grail."
+msgstr "Hizmetkarlar Kutsal Kase tarafından çağrılır."
+
+#: プロローグ1日目.ks:1915
+msgctxt "page187.3"
+msgid "As the Master’s priority is to keep the Servant in this world and to supply them with enough magical energy to substantiate, the Holy Grail takes care of the summoning."
+msgstr "Efendinin önceliği Hizmetkarı bu dünyada tutmak ve onu cisimleştirmeye yetecek büyü enerjisini sağlamak olduğundan, çağırma işini Kutsal Kase halleder."
+
+#. ses: prg01_rin_1050  (Rin)
+#: プロローグ1日目.ks:1968
+msgctxt "page188.0"
+msgid "“Bare and silver and iron. Stone for foundation and the Grand Duke of contracts. My great master Schweinorg for the ancestor."
+msgstr "“Gümüş ve demir ve çıplak olan. Temel için taş ve sözleşmelerin Büyük Dükü. Ata olarak büyük ustam Schweinorg."
+
+#. ses: prg01_rin_1060  (Rin)
+#: プロローグ1日目.ks:1970
+msgctxt "page188.1"
+msgid "A wall for the descending winds. The four gates shall close and come out the crown. Let the three-forked road to the kingdom cycle.”"
+msgstr "İnen rüzgârlar için bir duvar. Dört kapı kapanacak ve taç çıkacak. Krallığa giden üç çatallı yol dönsün.”"
+
+#: プロローグ1日目.ks:1979
+msgctxt "page189.0"
+msgid "Still, I continue with the greatest concentration."
+msgstr "Yine de en büyük konsantrasyonla devam ediyorum."
+
+#: プロローグ1日目.ks:1980
+msgctxt "page189.1"
+msgid "I draw the magic circle, normally written in blood, with my melted jewels."
+msgstr "Normalde kanla yazılan büyü çemberini eritilmiş mücevherlerimle çiziyorum."
+
+#: プロローグ1日目.ks:1981
+msgctxt "page189.2"
+msgid "…I’m using half the jewels I’ve saved up, so I can’t fail for financial reasons too."
+msgstr "…Biriktirdiğim mücevherlerin yarısını kullanıyorum, yani maddi sebeplerle de başarısız olamam."
+
+#. ses: prg01_rin_1070  (Rin)
+#: プロローグ1日目.ks:1995
+msgctxt "page190.0"
+msgid "“Enclose. Enclose. Enclose. Enclose. Enclose."
+msgstr "“Çevrele. Çevrele. Çevrele. Çevrele. Çevrele."
+
+#. ses: prg01_rin_1080  (Rin)
+#: プロローグ1日目.ks:1997
+msgctxt "page190.1"
+msgid "Five times for each repetition."
+msgstr "Her tekrar için beş kez."
+
+#. ses: prg01_rin_1090  (Rin)
+#: プロローグ1日目.ks:1999
+msgctxt "page190.2"
+msgid "Just destroy the enclosed time.”"
+msgstr "Sadece çevrelenmiş zamanı yok et.”"
+
+#: プロローグ1日目.ks:2018
+msgctxt "page191.0"
+msgid "…It’s almost two in the morning."
+msgstr "…Sabahın ikisi olmak üzere."
+
+#: プロローグ1日目.ks:2019
+msgctxt "page191.1"
+msgid "Completing the magic circle passed down through the Tohsaka family, I face it with all my power."
+msgstr "Tohsaka ailesinden aktarılan büyü çemberini tamamlayıp bütün gücümle karşısına çıkıyorum."
+
+#. ses: prg01_rin_1100  (Rin)
+#: プロローグ1日目.ks:2026
+msgctxt "page192.0"
+msgid "“Anfang.”"
+msgstr "“Anfang.”"
+
+#: プロローグ1日目.ks:2038
+msgctxt "page192.1"
+msgid "I flip the formless switch inside me."
+msgstr "İçimdeki biçimsiz düğmeyi çeviriyorum."
+
+#: プロローグ1日目.ks:2039
+msgctxt "page192.2"
+msgid "I feel a sensation as if the contents of my body are being exchanged."
+msgstr "Vücudumun içindekiler değiştiriliyormuş gibi bir his duyuyorum."
+
+#: プロローグ1日目.ks:2040
+msgctxt "page192.3"
+msgid "The usual nerves invert into circuits transmitting magical energy."
+msgstr "Alışıldık sinirler, büyü enerjisini ileten devrelere dönüşüyor."
+
+#: プロローグ1日目.ks:2042
+msgctxt "page192.4"
+msgid "From this point, Tohsaka Rin is not human."
+msgstr "Bu andan itibaren Tohsaka Rin insan değil."
+
+#: プロローグ1日目.ks:2043
+msgctxt "page192.5"
+msgid "I shall become a tool to attain mystic power."
+msgstr "Mistik güce ulaşmanın bir aracı olacağım."
+
+#: プロローグ1日目.ks:2064
+msgctxt "page193.0"
+msgid "…I am melting from my fingertips."
+msgstr "…Parmak uçlarımdan eriyorum."
+
+#: プロローグ1日目.ks:2065
+msgctxt "page193.1"
+msgid "No, I am being filled from my fingertips."
+msgstr "Hayır, parmak uçlarımdan doluyorum."
+
+#: プロローグ1日目.ks:2066
+msgctxt "page193.2"
+msgid "The mana I am taking in is so concentrated that the original senses of my body are being repainted."
+msgstr "İçime çektiğim mana o kadar yoğun ki vücudumun asıl duyuları yeniden boyanıyor."
+
+#: プロローグ1日目.ks:2068
+msgctxt "page193.3"
+msgid "So, being filled is the same as being destroyed."
+msgstr "Yani dolmak, yok olmakla aynı şey."
+
+#: プロローグ1日目.ks:2078
+msgctxt "page194.0"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: プロローグ1日目.ks:2079
+msgctxt "page194.1"
+msgid "The power that fills me is pure magical energy from the air."
+msgstr "Beni dolduran güç, havadaki saf büyü enerjisi."
+
+#: プロローグ1日目.ks:2080
+msgctxt "page194.2"
+msgid "It is absorbed by my body, which has become a circuit, and transformed into a different form of magical energy."
+msgstr "Devreye dönüşen vücudum tarafından emilip farklı bir büyü enerjisi biçimine dönüştürülüyor."
+
+#: プロローグ1日目.ks:2081
+msgctxt "page194.3"
+msgid "The body of a magus is nothing more than a circuit."
+msgstr "Bir büyücünün bedeni bir devreden başka bir şey değildir."
+
+#: プロローグ1日目.ks:2085
+msgctxt "page194.4"
+msgid "A circuit to connect the spiritual and the real."
+msgstr "Ruhsal olanla gerçek olanı birbirine bağlayan bir devre."
+
+#: プロローグ1日目.ks:2086
+msgctxt "page194.5"
+msgid "We call the result of this, the many mystic occurrences it has made real, magic."
+msgstr "Bunun sonucuna, gerçekleştirdiği birçok mistik olaya büyücülük deriz."
+
+#: プロローグ1日目.ks:2089
+msgctxt "page195.0"
+msgid "…My body is burning hot."
+msgstr "…Vücudum yanıp tutuşuyor."
+
+#: プロローグ1日目.ks:2092
+msgctxt "page195.1"
+msgid "An illusion of myself growing horns."
+msgstr "Boynuz çıkıyormuş gibi bir yanılsama."
+
+#: プロローグ1日目.ks:2093
+msgctxt "page195.2"
+msgid "An illusion of wings growing out of my back."
+msgstr "Sırtımdan kanatlar çıkıyormuş gibi bir yanılsama."
+
+#: プロローグ1日目.ks:2094
+msgctxt "page195.3"
+msgid "An illusion of scales forming on my hands."
+msgstr "Ellerimde pullar oluşuyormuş gibi bir yanılsama."
+
+#: プロローグ1日目.ks:2095
+msgctxt "page195.4"
+msgid "A sensation of being in water."
+msgstr "Suyun içindeymişim gibi bir his."
+
+#: プロローグ1日目.ks:2097
+msgctxt "page195.5"
+msgid "…I start to sweat."
+msgstr "…Terlemeye başlıyorum."
+
+#: プロローグ1日目.ks:2098
+msgctxt "page195.6"
+msgid "Stab, stab. Swords are driven into my body."
+msgstr "Saplanıyor, saplanıyor. Kılıçlar bedenime saplanıyor."
+
+#: プロローグ1日目.ks:2101
+msgctxt "page196.0"
+msgid "This is the pain caused by my human body rejecting itself as the Magic Circuit."
+msgstr "Bu, insan bedenimin kendini Büyü Devresi olarak reddetmesinin neden olduğu acı."
+
+#: プロローグ1日目.ks:2102
+msgctxt "page196.1"
+msgid "No matter how great a magus you are, a human is human."
+msgstr "Ne kadar büyük bir büyücü olursan ol, insan insandır."
+
+#: プロローグ1日目.ks:2103
+msgctxt "page196.2"
+msgid "This pain will result as long as people use magic in a human body."
+msgstr "İnsanlar insan bedeninde büyü kullandığı sürece bu acı olacak."
+
+#: プロローグ1日目.ks:2118
+msgctxt "page197.0"
+msgid "But I do not loosen my circulation."
+msgstr "Ama dolaşımımı gevşetmiyorum."
+
+#: プロローグ1日目.ks:2119
+msgctxt "page197.1"
+msgid "At the end of this pain, on the verge of elimination, lies the place of “connection”."
+msgstr "Bu acının sonunda, yok oluşun eşiğinde “bağlantı”nın yeri yatıyor."
+
+#: プロローグ1日目.ks:2121
+msgctxt "page197.2"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: プロローグ1日目.ks:2125
+msgctxt "page197.3"
+msgid "…A pain running through my left arm."
+msgstr "…Sol kolumdan geçen bir acı."
+
+#: プロローグ1日目.ks:2126
+msgctxt "page197.4"
+msgid "The Magic Crest starts up on its own to help me, and as a result, violates my nerves even more."
+msgstr "Büyü Mührü bana yardım etmek için kendiliğinden çalışıyor ve sonuç olarak sinirlerime daha da fazla zarar veriyor."
+
+#: プロローグ1日目.ks:2136
+msgctxt "page198.0"
+msgid "The harvested mana in my blood."
+msgstr "Kanımdaki toplanmış mana."
+
+#: プロローグ1日目.ks:2137
+msgctxt "page198.1"
+msgid "If that is burning iron,"
+msgstr "O yanan demirse,"
+
+#: プロローグ1日目.ks:2138
+msgctxt "page198.2"
+msgid "then the Magic Crest itself is like a nerve made of thorns."
+msgstr "Büyü Mührünün kendisi dikenden yapılmış bir sinir gibi."
+
+#: プロローグ1日目.ks:2140
+msgctxt "page198.3"
+msgid "It runs through my body like a centipede with fangs[line3]"
+msgstr "Bedenimden dişli bir kırkayak gibi geçiyor[line3]"
+
+#. ses: prg01_rin_1110  (Rin)
+#: プロローグ1日目.ks:2144
+msgctxt "page199.0"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: プロローグ1日目.ks:2147
+msgctxt "page199.1"
+msgid "I lose myself within that pain."
+msgstr "O acının içinde kendimi kaybediyorum."
+
+#: プロローグ1日目.ks:2157
+msgctxt "page199.2"
+msgid "And at the same time, I feel that I have reached my goal."
+msgstr "Ve aynı zamanda amacıma ulaştığımı hissediyorum."
+
+#: プロローグ1日目.ks:2171
+msgctxt "page199.3"
+msgid "My overly sensitive hearing keeps recognizing the sound of the clock in the living room."
+msgstr "Aşırı hassas kulaklarım oturma odasındaki saatin sesini algılamaya devam ediyor."
+
+#: プロローグ1日目.ks:2172
+msgctxt "page199.4"
+msgid "Ten more seconds until two in the morning."
+msgstr "Sabahın ikisine on saniye kaldı."
+
+#: プロローグ1日目.ks:2173
+msgctxt "page199.5"
+msgid "The power within me is perfect and flawless."
+msgstr "İçimdeki güç mükemmel ve kusursuz."
+
+#. ses: prg01_rin_1120  (Rin)
+#: プロローグ1日目.ks:2190
+msgctxt "page200.0"
+msgid "“[line8]I announce.”"
+msgstr "“[line8]Ben duyuruyorum.”"
+
+#: プロローグ1日目.ks:2192
+msgctxt "page200.1"
+msgid "Let’s start."
+msgstr "Başlayalım."
+
+#: プロローグ1日目.ks:2193
+msgctxt "page200.2"
+msgid "I take the mana I’ve absorbed and turn it into “fixed” magical energy."
+msgstr "Emdiğim manayı “sabitlenmiş” büyü enerjisine dönüştürüyorum."
+
+#: プロローグ1日目.ks:2194
+msgctxt "page200.3"
+msgid "And now…"
+msgstr "Ve şimdi…"
+
+#: プロローグ1日目.ks:2195
+msgctxt "page200.4"
+msgid "I have only to empty out the mana within me to move the engine called the summoning circle…"
+msgstr "Çağırma çemberi denen motoru çalıştırmak için içimdeki manayı boşaltmam yeter…"
+
+#. ses: prg01_rin_1130  (Rin)
+#: プロローグ1日目.ks:2213
+msgctxt "page201.0"
+msgid "“[line4]I announce."
+msgstr "“[line4]Ben duyuruyorum."
+
+#. ses: prg01_rin_1140  (Rin)
+#: プロローグ1日目.ks:2216
+msgctxt "page201.1"
+msgid "Thy body shall be under my command, my fate shall be determined by thy sword."
+msgstr "Bedenin benim emrim altında, kaderim senin kılıcınla belirlenecek."
+
+#. ses: prg01_rin_1150  (Rin)
+#: プロローグ1日目.ks:2218
+msgctxt "page201.2"
+msgid "Follow the call of the Holy Grail. If thou wouldst obey this mind and this reason, then answer my call.”"
+msgstr "Kutsal Kasenin çağrısını izle. Bu akla ve bu mantığa boyun eğeceksen, çağrıma cevap ver.”"
+
+#: プロローグ1日目.ks:2294
+msgctxt "page202.0"
+msgid "My vision closes."
+msgstr "Görüşüm kapanıyor."
+
+#: プロローグ1日目.ks:2296
+msgctxt "page202.1"
+msgid "The fifth element, said to be unperceivable by human eyes, is before me."
+msgstr "İnsan gözüyle algılanamadığı söylenen beşinci element önümde."
+
+#: プロローグ1日目.ks:2299
+msgctxt "page202.2"
+msgid "So, in fear of being broken by it, vision shuts itself down."
+msgstr "Bu yüzden onun tarafından parçalanma korkusuyla görüş kendini kapatıyor."
+
+#. ses: prg01_rin_1160  (Rin)
+#: プロローグ1日目.ks:2322
+msgctxt "page203.0"
+msgid "“Make an oath here."
+msgstr "“Burada yemin et."
+
+#. ses: prg01_rin_1170  (Rin)
+#: プロローグ1日目.ks:2327
+msgctxt "page203.1"
+msgid "I am the one who shall become the virtue of all afterworld."
+msgstr "Ben, bütün ahiret âleminin erdemi olacak olanım."
+
+#. ses: prg01_rin_1180  (Rin)
+#: プロローグ1日目.ks:2329
+msgctxt "page203.2"
+msgid "I am the one who shall lay out the evil of all afterworld."
+msgstr "Ben, bütün ahiret âleminin kötülüğünü serecek olanım."
+
+#. ses: prg01_rin_1190  (Rin)
+#: プロローグ1日目.ks:2336
+msgctxt "page203.3"
+msgid "Thou art Seven Heavens clad in the Three Great Words."
+msgstr "Sen, Üç Büyük Sözcüğe bürünmüş Yedi Göksün."
+
+#. ses: prg01_rin_1200  (Rin)
+#: プロローグ1日目.ks:2352
+msgctxt "page203.4"
+msgid "Emerge from the ring of control, guardian of balance…!”"
+msgstr "Kontrol halkasından çık, dengenin bekçisi…!”"
+
+#: プロローグ1日目.ks:2371
+msgctxt "page204.0"
+msgid "Perfect…!"
+msgstr "Mükemmel…!"
+
+#: プロローグ1日目.ks:2372
+msgctxt "page204.1"
+msgid "It’s so perfect, I feel like I’m tugging on a whale with a fishing rod!"
+msgstr "O kadar mükemmel ki oltayla balina çekiyormuşum gibi hissediyorum!"
+
+#. ses: prg01_rin_1210  (Rin)
+#: プロローグ1日目.ks:2379
+msgctxt "page205.0"
+msgid "[if exp=sf.gtext!='realta']“[endif][line3]Perfect…! I’ve drawn the strongest card for sure…![if exp=sf.gtext!='realta']”[endif]"
+msgstr "[if exp=sf.gtext!='realta']“[endif][line3]Mükemmel…! Kesinlikle en güçlü kartı çektim…![if exp=sf.gtext!='realta']”[endif]"
+
+#: プロローグ1日目.ks:2383
+msgctxt "page205.1"
+msgid "Geez, I can’t wait for my vision to return."
+msgstr "Of, görüşümün geri gelmesini bekleyemiyorum."
+
+#: プロローグ1日目.ks:2384
+msgctxt "page205.2"
+msgid "My vision should recover in a matter of seconds and there will be the summoned Servant right in front of me…"
+msgstr "Görüşüm birkaç saniye içinde geri gelmeli ve çağrılan Hizmetkar tam önümde olacak…"
+
+#: プロローグ1日目.ks:2393
+msgctxt "page206.0"
+msgid "[line3]Nothing."
+msgstr "[line3]Hiçbir şey."
+
+#. ses: prg01_rin_1220  (Rin)
+#: プロローグ1日目.ks:2398
+msgctxt "page207.0"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: プロローグ1日目.ks:2399
+msgctxt "page207.1"
+msgid "Nothing is nothing."
+msgstr "Hiçbir şey, hiçbir şey demek."
+
+#: プロローグ1日目.ks:2400
+msgctxt "page207.2"
+msgid "There is no change."
+msgstr "Hiçbir değişiklik yok."
+
+#: プロローグ1日目.ks:2401
+msgctxt "page207.3"
+msgid "I’ve raged out that much ether and nothing has formed."
+msgstr "O kadar çok eter harcadım ve hiçbir şey oluşmadı."
+
+#: プロローグ1日目.ks:2402
+msgctxt "page207.4"
+msgid "And on top of that…"
+msgstr "Üstelik…"
+
+#: プロローグ1日目.ks:2405
+msgctxt "page207.5"
+msgid "I hear an explosion from the living room."
+msgstr "Oturma odasından bir patlama sesi duyuyorum."
+
+#. ses: prg01_rin_1230  (Rin)
+#: プロローグ1日目.ks:2409
+msgctxt "page208.0"
+msgid "“WHY!!!!?”"
+msgstr "“NEDEN!!!!?”"
+
+#: プロローグ1日目.ks:2417
+msgctxt "page208.1"
+msgid "I run."
+msgstr "Koşuyorum."
+
+#: プロローグ1日目.ks:2418
+msgctxt "page208.2"
+msgid "I keep running without thinking."
+msgstr "Düşünmeden koşmaya devam ediyorum."
+
+#: プロローグ1日目.ks:2419
+msgctxt "page208.3"
+msgid "I run up the basement stairs and into the living room."
+msgstr "Mahzen merdivenlerinden çıkıp oturma odasına koşuyorum."
+
+#. ses: prg01_rin_1240  (Rin)
+#: プロローグ1日目.ks:2425
+msgctxt "page209.0"
+msgid "“…The door’s broken!?”"
+msgstr "“…Kapı bozulmuş!?”"
+
+#: プロローグ1日目.ks:2428
+msgctxt "page209.1"
+msgid "The living room door is crooked."
+msgstr "Oturma odasının kapısı çarpık."
+
+#: プロローグ1日目.ks:2430
+msgctxt "page209.2"
+msgid "There’s no point in turning the handle."
+msgstr "Kolu çevirmenin bir anlamı yok."
+
+#: プロローグ1日目.ks:2431
+msgctxt "page209.3"
+msgid "The door doesn’t open, even as I push and pull it."
+msgstr "İtip çeksem de kapı açılmıyor."
+
+#. ses: prg01_rin_1250  (Rin)
+#: プロローグ1日目.ks:2434
+msgctxt "page209.4"
+msgid "“…Geez, you’re in my way…!”"
+msgstr "“…Of, yoluma çıkıyorsun…!”"
+
+#: プロローグ1日目.ks:2440
+msgctxt "page209.5"
+msgid "With a crash, I kick through the door into the living room."
+msgstr "Çat diye kapıyı tekmeleyip oturma odasına giriyorum."
+
+#. ses: prg01_rin_1260  (Rin)
+#: プロローグ1日目.ks:2449
+msgctxt "page210.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: プロローグ1日目.ks:2450
+msgctxt "page210.1"
+msgid "And."
+msgstr "Ve."
+
+#: プロローグ1日目.ks:2451
+msgctxt "page210.2"
+msgid "The instant I walk into the living room, I understand everything."
+msgstr "Oturma odasına girdiğim anda her şeyi anlıyorum."
+
+#: プロローグ1日目.ks:2485
+msgctxt "page211.0"
+msgid "The living room is in a big mess."
+msgstr "Oturma odası büyük bir karmaşa içinde."
+
+#: プロローグ1日目.ks:2486
+msgctxt "page211.1"
+msgid "It’s full of rubble that must have fallen from the ceiling, and there’s one man sitting on it cockily."
+msgstr "Tavandan düşmüş olması gereken molozlarla dolu ve üstünde şımarıkça oturan bir adam var."
+
+#: プロローグ1日目.ks:2487
+msgctxt "page211.2"
+msgid "“……”"
+msgstr "“……”"
+
+#: プロローグ1日目.ks:2488
+msgctxt "page211.3"
+msgid "Without a doubt, that is the cause of this mess."
+msgstr "Şüphesiz bu karmaşanın sebebi o."
+
+#: プロローグ1日目.ks:2491
+msgctxt "page212.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: プロローグ1日目.ks:2492
+msgctxt "page212.1"
+msgid "But there’s one thing more important than that."
+msgstr "Ama bundan daha önemli bir şey var."
+
+#: プロローグ1日目.ks:2493
+msgctxt "page212.2"
+msgid "The wall clock is still ticking away time, having escaped destruction."
+msgstr "Duvar saati yıkımdan kurtulup zamanı saymaya devam ediyor."
+
+#: プロローグ1日目.ks:2494
+msgctxt "page212.3"
+msgid "…That reminds me."
+msgstr "…Aklıma geldi."
+
+#: プロローグ1日目.ks:2495
+msgctxt "page212.4"
+msgid "Yes, that’s right. Come to think of it, every clock in my house was an hour early today for some reason."
+msgstr "Evet, doğru. Düşününce bugün nedense evimdeki bütün saatler bir saat ileriymiş."
+
+#: プロローグ1日目.ks:2496
+msgctxt "page212.5"
+msgid "In other words, it’s one in the morning right now."
+msgstr "Yani şu an gecenin biri."
+
+#: プロローグ1日目.ks:2497
+msgctxt "page212.6"
+msgid "There’s actually one more hour until my magical energy is at its peak."
+msgstr "Aslında büyü enerjimin zirveye ulaşmasına bir saat daha var."
+
+#. ses: prg01_rin_1270  (Rin)
+#: プロローグ1日目.ks:2501
+msgctxt "page213.0"
+msgid "“…I did it again.”"
+msgstr "“…Yine yaptım.”"
+
+#: プロローグ1日目.ks:2503
+msgctxt "page213.1"
+msgid "I can do most things just like everyone else, but I have one hereditary curse."
+msgstr "Çoğu şeyi herkes gibi yapabiliyorum ama kalıtsal bir lanetim var."
+
+#: プロローグ1日目.ks:2504
+msgctxt "page213.2"
+msgid "That is, to make the biggest mistakes at the most important times…"
+msgstr "O da en önemli zamanlarda en büyük hataları yapmak…"
+
+#. ses: prg01_rin_1280  (Rin)
+#: プロローグ1日目.ks:2508
+msgctxt "page214.0"
+msgid "“…Well, what’s done is done. I should reflect on my actions.”"
+msgstr "“…Neyse, olan oldu. Hareketlerim üzerine düşünmeliyim.”"
+
+#: プロローグ1日目.ks:2509
+msgctxt "page214.1"
+msgid "I am mad at my own stupidity."
+msgstr "Kendi aptallığıma kızıyorum."
+
+#: プロローグ1日目.ks:2510
+msgctxt "page214.2"
+msgid "Still irritated, I glare at the man sitting there like he’s important."
+msgstr "Hâlâ sinirli bir halde, orada önemliymiş gibi oturan adama bakıyorum."
+
+#. ses: prg01_rin_1290  (Rin)
+#: プロローグ1日目.ks:2516
+msgctxt "page215.0"
+msgid "“So. What are you?”"
+msgstr "“Peki. Sen neysin?”"
+
+#. ses: prg01_arc_0000  (Archer)
+#: プロローグ1日目.ks:2518
+msgctxt "page215.1"
+msgid "“Those are your first words? I guess I’ve been called to a terrible Master.”"
+msgstr "“İlk sözlerin bunlar mı? Sanırım korkunç bir Efendiye çağrılmışım.”"
+
+#: プロローグ1日目.ks:2519
+msgctxt "page215.2"
+msgid "The man in red gives an exaggerated shrug."
+msgstr "Kırmızılı adam abartılı bir şekilde omuz silkiyor."
+
+#: プロローグ1日目.ks:2520
+msgctxt "page215.3"
+msgid "“Maybe I’m the most unlucky of all,” he adds."
+msgstr "“Belki de hepsinin en şanssızıyım,” diye ekliyor."
+
+#: プロローグ1日目.ks:2521
+msgctxt "page215.4"
+msgid "…I do declare."
+msgstr "…Yemin ederim."
+
+#: プロローグ1日目.ks:2522
+msgctxt "page215.5"
+msgid "This guy has a twisted personality."
+msgstr "Bu herifin kişiliği çarpık."
+
+#. ses: prg01_rin_1300  (Rin)
+#: プロローグ1日目.ks:2526
+msgctxt "page216.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: プロローグ1日目.ks:2527
+msgctxt "page216.1"
+msgid "But this would be the Servant?"
+msgstr "Ama Hizmetkar bu olmalı?"
+
+#: プロローグ1日目.ks:2528
+msgctxt "page216.2"
+msgid "Since they call it a familiar, I thought it was something shapeless, but this is human-like."
+msgstr "Yoldaş dendiği için biçimsiz bir şey sanmıştım ama bu insana benziyor."
+
+#: プロローグ1日目.ks:2531
+msgctxt "page217.0"
+msgid "…No, that’s wrong."
+msgstr "…Hayır, yanlış."
+
+#: プロローグ1日目.ks:2532
+msgctxt "page217.1"
+msgid "Just standing here, I can tell this thing has outrageous amounts of magical energy."
+msgstr "Sadece burada durması bile bu şeyin akıl almaz miktarda büyü enerjisine sahip olduğunu anlatıyor."
+
+#: プロローグ1日目.ks:2533
+msgctxt "page217.2"
+msgid "Don’t be fooled by its appearance."
+msgstr "Görünüşüne aldanma."
+
+#: プロローグ1日目.ks:2534
+msgctxt "page217.3"
+msgid "This is certainly an existence far beyond human, a “ghost” that has reached the level of spirits as a human."
+msgstr "Bu kesinlikle insanın çok ötesinde bir varlık, insan olarak ruh seviyesine ulaşmış bir “hayalet”."
+
+#: プロローグ1日目.ks:2537
+msgctxt "page218.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: プロローグ1日目.ks:2538
+msgctxt "page218.1"
+msgid "I can’t be overwhelmed forever."
+msgstr "Sonsuza dek ezilemem."
+
+#: プロローグ1日目.ks:2539
+msgctxt "page218.2"
+msgid "That thing is mine."
+msgstr "O şey benim."
+
+#: プロローグ1日目.ks:2540
+msgctxt "page218.3"
+msgid "So, I’ll have to change my thinking from now on."
+msgstr "Yani bundan sonra düşünce tarzımı değiştirmem gerekecek."
+
+#. ses: prg01_rin_1310  (Rin)
+#: プロローグ1日目.ks:2544
+msgctxt "page219.0"
+msgid "“[line3]Just to check, but you are my Servant, right?”"
+msgstr "“[line3]Sadece kontrol için soruyorum ama sen benim Hizmetkarımsın, değil mi?”"
+
+#. ses: prg01_arc_0010  (Archer)
+#: プロローグ1日目.ks:2546
+msgctxt "page219.1"
+msgid "“That’s what I’d like to ask. Are you my Master? This is the first time I’ve been summoned so roughly, so to be honest, I still can’t grasp the situation.”"
+msgstr "“Ben de bunu sormak istiyordum. Sen benim Efendim misin? Bu kadar kaba bir şekilde çağrıldığım ilk sefer, dürüst olmak gerekirse durumu hâlâ kavrayamadım.”"
+
+#. ses: prg01_rin_1320  (Rin)
+#: プロローグ1日目.ks:2550
+msgctxt "page220.0"
+msgid "“This is the first time for me as well. I’ll have to refuse that kind of a question.”"
+msgstr "“Benim için de ilk. O tür bir soruyu reddetmem gerekecek.”"
+
+#. ses: prg01_arc_0020  (Archer)
+#: プロローグ1日目.ks:2552
+msgctxt "page220.1"
+msgid "“I see. But when I was summoned, you were not in front of me. Explain to me what’s going on.”"
+msgstr "“Anlıyorum. Ama çağrıldığımda önümde değildin. Neler olduğunu açıkla.”"
+
+#. ses: prg01_rin_1330  (Rin)
+#: プロローグ1日目.ks:2554
+msgctxt "page220.2"
+msgid "“Really? Don’t joke around and tell me you’re like a newborn chick who can only determine your Master when you open your eyes.”"
+msgstr "“Gerçekten mi? Gözlerini açınca Efendisini belirleyebilen yeni doğmuş civciv gibi olduğunu söyleyip şaka yapma sakın.”"
+
+#: プロローグ1日目.ks:2557
+msgctxt "page221.0"
+msgid "The unknown Servant frowns."
+msgstr "Bilinmeyen Hizmetkar kaşlarını çatıyor."
+
+#: プロローグ1日目.ks:2558
+msgctxt "page221.1"
+msgid "It’s a rather vague response, and I cannot tell if he’s angry at my complaint or impressed at how correct I am."
+msgstr "Oldukça belirsiz bir tepki, şikâyetime mi kızdı yoksa ne kadar haklı olduğuma mı hayran kaldı anlayamıyorum."
+
+#. ses: prg01_rin_1340  (Rin)
+#: プロローグ1日目.ks:2562
+msgctxt "page222.0"
+msgid "“Well, anyway, what I’m asking is. You’re my servant and not anyone else’s, right?"
+msgstr "“Neyse, ne sorduğuma gelirsek. Sen benim Hizmetkarımsın, kimsenin değil, değil mi?"
+
+#. ses: prg01_rin_1350  (Rin)
+#: プロローグ1日目.ks:2564
+msgctxt "page222.1"
+msgid "Until we clarify this, I have no obligations to answer any other questions.”"
+msgstr "Bunu netleştirene kadar başka sorulara cevap verme yükümlülüğüm yok.”"
+
+#. ses: prg01_arc_0030  (Archer)
+#: プロローグ1日目.ks:2566
+msgctxt "page222.2"
+msgid "“…That’s what you say after failing your summoning? In this case, I think there are other things you should say.”"
+msgstr "“…Çağırmayı beceremedikten sonra söylediğin bu mu? Bu durumda söylemen gereken başka şeyler olduğunu düşünüyorum.”"
+
+#. ses: prg01_rin_1360  (Rin)
+#: プロローグ1日目.ks:2570
+msgctxt "page223.0"
+msgid "“There’s nothing else. We have to clearly determine who’s the master first.”"
+msgstr "“Başka bir şey yok. Önce kimin efendi olduğunu açıkça belirlemeliyiz.”"
+
+#. ses: prg01_arc_0040  (Archer)
+#: プロローグ1日目.ks:2572
+msgctxt "page223.1"
+msgid "“[line3]Hm.”"
+msgstr "“[line3]Hm.”"
+
+#: プロローグ1日目.ks:2573
+msgctxt "page223.2"
+msgid "The Servant raises his brow."
+msgstr "Hizmetkar kaşını kaldırıyor."
+
+#: プロローグ1日目.ks:2574
+msgctxt "page223.3"
+msgid "Perhaps because it was an imperfect summoning, this guy isn’t even trying to hide his dissatisfaction with me."
+msgstr "Belki kusurlu bir çağırma olduğu için bu herif benden memnuniyetsizliğini saklamaya bile çalışmıyor."
+
+#. ses: prg01_arc_0050  (Archer)
+#: プロローグ1日目.ks:2578
+msgctxt "page224.0"
+msgid "“Hmm. So we have to define who’s master, huh? Your actions are full of mistakes, but it seems your mouth is rather better."
+msgstr "“Hmm. Yani kimin efendi olduğunu belirlemeliyiz, ha? Hareketlerin hatalarla dolu ama ağzın biraz daha iyi görünüyor."
+
+#. ses: prg01_arc_0060  (Archer)
+#: プロローグ1日目.ks:2580
+msgctxt "page224.1"
+msgid "[line3]Yes, I certainly agree with that opinion. Unless we make it clear who is the stronger and who the weaker, it’ll be hard to handle each other.”"
+msgstr "[line3]Evet, bu görüşe kesinlikle katılıyorum. Kimin güçlü, kimin zayıf olduğunu açıkça belirlemezsek birbirimizle başa çıkmak zor olacak.”"
+
+#: プロローグ1日目.ks:2581
+msgctxt "page224.2"
+msgid "The Servant looks at me meaningfully as he lays on the rubble."
+msgstr "Hizmetkar molozların üstünde uzanmış, bana anlamlı anlamlı bakıyor."
+
+#. ses: prg01_rin_1370  (Rin)
+#: プロローグ1日目.ks:2585
+msgctxt "page225.0"
+msgid "“Who’s the weaker…?”"
+msgstr "“Kim zayıf…?”"
+
+#. ses: prg01_arc_0070  (Archer)
+#: プロローグ1日目.ks:2587
+msgctxt "page225.1"
+msgid "“Yeah. I am a Servant, so I’ll accept this Master-Servant relationship. But that’s only according to the contract, right?"
+msgstr "“Evet. Ben bir Hizmetkarım, bu yüzden Efendi-Hizmetkar ilişkisini kabul ederim. Ama bu sadece sözleşmeye göre, değil mi?"
+
+#. ses: prg01_arc_0080  (Archer)
+#: プロローグ1日目.ks:2589
+msgctxt "page225.2"
+msgid "Who’s superior and if the other is worthy to fight alongside with. That’s a different story."
+msgstr "Kimin üstün olduğu ve diğerinin yan yana savaşmaya layık olup olmadığı. O başka bir mesele."
+
+#. ses: prg01_arc_0090  (Archer)
+#: プロローグ1日目.ks:2591
+msgctxt "page225.3"
+msgid "[line3]Well? Are you a magus worthy to be my Master, young lady?”"
+msgstr "[line3]Peki? Efendim olmaya layık bir büyücü müsün, küçük hanım?”"
+
+#: プロローグ1日目.ks:2594
+msgctxt "page226.0"
+msgid "The Servant grins."
+msgstr "Hizmetkar sırıtıyor."
+
+#: プロローグ1日目.ks:2595
+msgctxt "page226.1"
+msgid "He smashes my house and that attitude like he’s king makes me angry enough, but now he asks me if I’m worthy to be a Master…!?"
+msgstr "Evimi paramparça etti ve bir kral gibi tavrı beni yeterince kızdırıyor, şimdi de Efendi olmaya layık olup olmadığımı soruyor…!?"
+
+#. ses: prg01_rin_1380  (Rin)
+#: プロローグ1日目.ks:2599
+msgctxt "page227.0"
+msgid "“[line3]I’m not asking for your opinions."
+msgstr "“[line3]Senin fikirlerini sormuyorum."
+
+#. ses: prg01_rin_1390  (Rin)
+#: プロローグ1日目.ks:2601
+msgctxt "page227.1"
+msgid "All I’m asking is if you are my Servant or not.”"
+msgstr "Tek sorduğum, benim Hizmetkarım olup olmadığın.”"
+
+#: プロローグ1日目.ks:2602
+msgctxt "page227.2"
+msgid "I [if exp=sf.gtext=='realta']stare straight[else]glare[endif] at him."
+msgstr "[if exp=sf.gtext=='realta']Dik dik bakıyorum[else]Ters ters bakıyorum[endif] ona."
+
+#: プロローグ1日目.ks:2603
+msgctxt "page227.3"
+msgid "I will not lose to someone who looks down on me this frankly."
+msgstr "Bu kadar açıkça beni küçümseyen birine yenilmeyeceğim."
+
+#. ses: prg01_arc_0100  (Archer)
+#: プロローグ1日目.ks:2607
+msgctxt "page228.0"
+msgid "“Hm, I see, I see. So you’re saying such an obvious question isn’t even worth answering? How courageous. Your spirit is that of a splendid Master, but…”"
+msgstr "“Hm, anlıyorum, anlıyorum. Yani böyle bariz bir soruya cevap vermeye bile değmez diyorsun? Ne cesur. Ruhun harika bir Efendininki gibi ama…”"
+
+#. ses: prg01_rin_1400  (Rin)
+#: プロローグ1日目.ks:2610
+msgctxt "page228.1"
+msgid "“I s-a-i-d, don’t get the order wrong…!"
+msgstr "“D-i-y-o-r-u-m, sırayı karıştırma…!"
+
+#. ses: prg01_rin_1410  (Rin)
+#: プロローグ1日目.ks:2612
+msgctxt "page228.2"
+msgid "It’s the duty of the summoner to confirm first. Now answer me. You are my Servant, right…!?”"
+msgstr "Önce teyit etmek çağıranın görevi. Şimdi cevap ver. Sen benim Hizmetkarımsın, değil mi…!?”"
+
+#: プロローグ1日目.ks:2613
+msgctxt "page228.3"
+msgid "I step forward, ready to attack depending on his answer."
+msgstr "Cevabına göre saldırmaya hazır, bir adım öne çıkıyorum."
+
+#. ses: prg01_arc_0110  (Archer)
+#: プロローグ1日目.ks:2617
+msgctxt "page229.0"
+msgid "“[line3]Geez. You are a stubborn young lady. We’re not getting anywhere this way."
+msgstr "“[line3]Of. Sen inatçı bir küçük hanımsın. Bu şekilde hiçbir yere varamayız."
+
+#. ses: prg01_arc_0120  (Archer)
+#: プロローグ1日目.ks:2619
+msgctxt "page229.1"
+msgid "…I guess it can’t be helped. Let’s say I am your Servant. In that case, would you be my Master? Just hypothetically.”"
+msgstr "…Elden bir şey gelmez sanırım. Diyelim ki senin Hizmetkarınım. Bu durumda sen benim Efendim olur muydun? Sadece varsayım olarak.”"
+
+#. ses: prg01_rin_1420  (Rin)
+#: プロローグ1日目.ks:2623
+msgctxt "page230.0"
+msgid "“O-Of course…! If you’re my Servant summoned by me, who else but me would be your Master…!?”"
+msgstr "“Ö-Elbette…! Benim çağırdığım Hizmetkarımsan, benden başka kim senin Efendin olabilir…!?”"
+
+#: プロローグ1日目.ks:2624
+msgctxt "page230.1"
+msgid "I somehow cool my boiling head and glare at this rude guy."
+msgstr "Kaynayan kafamı bir şekilde soğutup bu kaba herife ters ters bakıyorum."
+
+#. ses: prg01_arc_0130  (Archer)
+#: プロローグ1日目.ks:2628
+msgctxt "page231.0"
+msgid "“Oh, I see. Well, let’s suppose that’s true."
+msgstr "“Ha, anlıyorum. Peki, diyelim ki bu doğru."
+
+#. ses: prg01_arc_0140  (Archer)
+#: プロローグ1日目.ks:2630
+msgctxt "page231.1"
+msgid "Then, where’s the proof that you are my Master?”"
+msgstr "O zaman Efendim olduğunun kanıtı nerede?”"
+
+#: プロローグ1日目.ks:2631
+msgctxt "page231.2"
+msgid "The Servant talks nonsense, grinning."
+msgstr "Hizmetkar sırıtarak saçma sapan konuşuyor."
+
+#: プロローグ1日目.ks:2632
+msgctxt "page231.3"
+msgid "He must think I’ll panic about this proof of Master thing."
+msgstr "Efendi kanıtı konusunda panikleyeceğimi sanıyor olmalı."
+
+#. ses: prg01_rin_1430  (Rin)
+#: プロローグ1日目.ks:2636
+msgctxt "page232.0"
+msgid "“Here. This is proof that I’m your Master, right?”"
+msgstr "“İşte. Bu Efendin olduğumun kanıtı, değil mi?”"
+
+#. ses: prg01_arc_0150  (Archer)
+#: プロローグ1日目.ks:2638
+msgctxt "page232.1"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: プロローグ1日目.ks:2647
+msgctxt "page232.2"
+msgid "I show him the Command Spell on the back of my right hand."
+msgstr "Sağ elimin üstündeki Komut Büyüsünü gösteriyorum."
+
+#: プロローグ1日目.ks:2648
+msgctxt "page232.3"
+msgid "Heh, don’t think I don’t know anything."
+msgstr "Heh, hiçbir şey bilmediğimi sanma."
+
+#: プロローグ1日目.ks:2649
+msgctxt "page232.4"
+msgid "My father talked a lot about Masters, so I know about the Command Spell."
+msgstr "Babam Efendilerden çok bahsederdi, bu yüzden Komut Büyüsünü biliyorum."
+
+#. ses: prg01_rin_1440  (Rin)
+#: プロローグ1日目.ks:2653
+msgctxt "page233.0"
+msgid "“Are you satisfied? Are you still going to complain?”"
+msgstr "“Tatmin oldun mu? Hâlâ şikâyet edecek misin?”"
+
+#: プロローグ1日目.ks:2654
+msgctxt "page233.1"
+msgid "I thrust before him the proof that I’m a Master."
+msgstr "Efendi olduğumun kanıtını önüne uzatıyorum."
+
+#: プロローグ1日目.ks:2655
+msgctxt "page233.2"
+msgid "The Servant in the rubble looks confused, then…"
+msgstr "Molozların içindeki Hizmetkar şaşkın görünüyor, sonra…"
+
+#. ses: prg01_arc_0160  (Archer)
+#: プロローグ1日目.ks:2657
+msgctxt "page233.3"
+msgid "“…Man. Are you serious, young lady?”"
+msgstr "“…Hay aksi. Ciddi misin, küçük hanım?”"
+
+#: プロローグ1日目.ks:2658
+msgctxt "page233.4"
+msgid "His face clouds with discontent."
+msgstr "Yüzü hoşnutsuzlukla bulutlanıyor."
+
+#. ses: prg01_rin_1450  (Rin)
+#: プロローグ1日目.ks:2662
+msgctxt "page234.0"
+msgid "“Wha… what do you mean, am I serious?”"
+msgstr "“Ne… ne demek ciddi misin?”"
+
+#. ses: prg01_arc_0170  (Archer)
+#: プロローグ1日目.ks:2664
+msgctxt "page234.1"
+msgid "“I mean, that way of thinking. So you’re a Master if you have a Command Spell? A Command Spell is only a tool that governs the Servant."
+msgstr "“Şu düşünce tarzını kastediyorum. Komut Büyün varsa Efendi mi oluyorsun? Komut Büyüsü sadece Hizmetkarı yöneten bir araç."
+
+#. ses: prg01_arc_0180  (Archer)
+#: プロローグ1日目.ks:2666
+msgctxt "page234.2"
+msgid "Geez, you act like a Master just because of that?"
+msgstr "Of, sırf bunun yüzünden Efendiymişsin gibi davranıyorsun?"
+
+#. ses: prg01_arc_0190  (Archer)
+#: プロローグ1日目.ks:2668
+msgctxt "page234.3"
+msgid "What I wanted to see was, are you worthy for me to pledge my loyalty to?”"
+msgstr "Görmek istediğim şey, sadakat yemini etmeye layık olup olmadığındı.”"
+
+#. ses: prg01_rin_1460  (Rin)
+#: プロローグ1日目.ks:2672
+msgctxt "page235.0"
+msgid "“Ah… uh.”"
+msgstr "“Ah… şey.”"
+
+#: プロローグ1日目.ks:2673
+msgctxt "page235.1"
+msgid "T-That’s true, but… you’d normally think of the Command Spell when talking about the proof that one’s a Master."
+msgstr "D-Doğru ama… bir kişinin Efendi olduğunun kanıtından söz edilince normalde akla Komut Büyüsü gelir."
+
+#. ses: prg01_rin_1470  (Rin)
+#: プロローグ1日目.ks:2677
+msgctxt "page236.0"
+msgid "“…So, what? I’m not fit to be a Master then?”"
+msgstr "“…Yani ne? O zaman Efendi olmaya uygun değil miyim?”"
+
+#. ses: prg01_arc_0200  (Archer)
+#: プロローグ1日目.ks:2679
+msgctxt "page236.1"
+msgid "“I’d like that, but no go. Since you have the Command Spell, it seems you are my summoner. It’s unbelievable, but it seems you really are my Master.”"
+msgstr "“İsterdim ama olmaz. Komut Büyün olduğuna göre beni çağıran sensin gibi görünüyor. İnanılmaz ama gerçekten Efendimsin galiba.”"
+
+#: プロローグ1日目.ks:2680
+msgctxt "page236.2"
+msgid "He gives an exaggerated shrug of his shoulders."
+msgstr "Abartılı bir şekilde omuz silkiyor."
+
+#: プロローグ1日目.ks:2683
+msgctxt "page237.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: プロローグ1日目.ks:2691
+msgctxt "page237.1"
+msgid "[line3]This is bad."
+msgstr "[line3]Bu kötü."
+
+#: プロローグ1日目.ks:2692
+msgctxt "page237.2"
+msgid "My boiling point is so low, it seems I won’t be able to cool down in time."
+msgstr "Kaynama noktam o kadar düşük ki zamanında soğuyamayacağım gibi görünüyor."
+
+#. ses: prg01_arc_0210  (Archer)
+#: プロローグ1日目.ks:2696
+msgctxt "page238.0"
+msgid "“I’m not happy, but I’ll accept it."
+msgstr "“Mutlu değilim ama kabul edeceğim."
+
+#. ses: prg01_arc_0220  (Archer)
+#: プロローグ1日目.ks:2698
+msgctxt "page238.1"
+msgid "You’re my Master for now. But I have conditions as well. From now on, I will ignore your opinions. I will decide how to fight, and you will follow my plans."
+msgstr "Şimdilik Efendimsin. Ama benim de şartlarım var. Bundan sonra fikirlerini yok sayacağım. Nasıl savaşacağıma ben karar vereceğim, sen de planlarıma uyacaksın."
+
+#. ses: prg01_arc_0230  (Archer)
+#: プロローグ1日目.ks:2700
+msgctxt "page238.2"
+msgid "This is the best I’ll compromise on. You don’t mind that, right, young lady?”"
+msgstr "Verebileceğim en büyük taviz bu. Buna itirazın yok, değil mi küçük hanım?”"
+
+#: プロローグ1日目.ks:2703
+msgctxt "page239.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:2713
+msgctxt "page239.1"
+msgid "Uh, I think this is it, Father."
+msgstr "Şey, sanırım işte bu, Baba."
+
+#: プロローグ1日目.ks:2714
+msgctxt "page239.2"
+msgid "I’m almost at my limit."
+msgstr "Sınırıma dayandım."
+
+#. ses: prg01_rin_1480  (Rin)
+#: プロローグ1日目.ks:2718
+msgctxt "page240.0"
+msgid "“…I see. You accept unhappily, but what do you mean about ignoring my opinions? You’re my Servant, right?”"
+msgstr "“…Anlıyorum. İsteksizce kabul ediyorsun ama fikirlerimi yok saymak ne demek? Sen benim Hizmetkarımsın, değil mi?”"
+
+#: プロローグ1日目.ks:2719
+msgctxt "page240.1"
+msgid "I ask him in a trembling voice, just in case."
+msgstr "Her ihtimale karşı titrek bir sesle soruyorum."
+
+#: プロローグ1日目.ks:2720
+msgctxt "page240.2"
+msgid "There’s the issue of the Command Spell too, so this is my last warning, the biggest compromise I can make."
+msgstr "Komut Büyüsü meselesi de var, o yüzden bu son uyarım, verebileceğim en büyük taviz."
+
+#: プロローグ1日目.ks:2723
+msgctxt "page241.0"
+msgid "And to that…"
+msgstr "Ve buna karşılık…"
+
+#. ses: prg01_arc_0240  (Archer)
+#: プロローグ1日目.ks:2725
+msgctxt "page241.1"
+msgid "“Yeah, in name only. So, formally I’ll obey you. But I’m the one doing the fighting. You can hide in the basement here and stay there until the Holy Grail War ends."
+msgstr "“Evet, sadece isim olarak. Yani resmen sana itaat edeceğim. Ama savaşan ben olacağım. Burada, mahzende saklanıp Kutsal Kase Savaşı bitene kadar orada kalabilirsin."
+
+#. ses: prg01_arc_0250  (Archer)
+#: プロローグ1日目.ks:2727
+msgctxt "page241.2"
+msgid "That way, even an inexperienced person like you should make it out alive.”"
+msgstr "Böylece senin gibi tecrübesiz biri bile sağ çıkabilir.”"
+
+#: プロローグ1日目.ks:2729
+msgctxt "page241.3"
+msgid "He tells me he has no hope for me with eyes full of disdain."
+msgstr "Küçümseme dolu gözlerle bana umudu olmadığını söylüyor."
+
+#. ses: prg01_rin_1490  (Rin)
+#: プロローグ1日目.ks:2733
+msgctxt "page242.0"
+msgid "“…!!”"
+msgstr "“…!!”"
+
+#. ses: prg01_arc_0260  (Archer)
+#: プロローグ1日目.ks:2735
+msgctxt "page242.1"
+msgid "“Hm, are you angry? No, I will respect your position, of course. I am called to help my Master win after all."
+msgstr "“Hm, kızdın mı? Hayır, tabii ki konumuna saygı duyacağım. Sonuçta Efendimin kazanmasına yardım etmek için çağrıldım."
+
+#. ses: prg01_arc_0270  (Archer)
+#: プロローグ1日目.ks:2737
+msgctxt "page242.2"
+msgid "My victory is yours, and I shall give you everything that I earn in this fight. You shouldn’t have any complaints about that, right?”"
+msgstr "Zaferim senin zaferin ve bu savaşta kazandığım her şeyi sana vereceğim. Buna itirazın olmamalı, değil mi?”"
+
+#. ses: prg01_rin_1500  (Rin)
+#: プロローグ1日目.ks:2739
+msgctxt "page242.3"
+msgid "“[line8]I…”"
+msgstr "“[line8]Ben…”"
+
+#. ses: prg01_arc_0280  (Archer)
+#: プロローグ1日目.ks:2744
+msgctxt "page243.0"
+msgid "“You wouldn’t be able to use the Command Spell anyway."
+msgstr "“Zaten Komut Büyüsünü kullanamazsın."
+
+#. ses: prg01_arc_0290  (Archer)
+#: プロローグ1日目.ks:2746
+msgctxt "page243.1"
+msgid "Well, you can leave the rest to me. You just worry about your own safe…ty…!?”"
+msgstr "Neyse, gerisini bana bırakabilirsin. Sen kendi güvenli…ğini düşün…!?”"
+
+#. ses: prg01_rin_1510  (Rin)
+#: プロローグ1日目.ks:2750
+msgctxt "page243.2"
+msgid "“I’m pissed[line3]!"
+msgstr "“Sinirlendim[line3]!"
+
+#. ses: prg01_rin_1520  (Rin)
+#: プロローグ1日目.ks:2752
+msgctxt "page243.3"
+msgid "Fine, if you say that, I’ll use it!”"
+msgstr "Peki, öyle diyorsan kullanırım!”"
+
+#. ses: prg01_rin_1530  (Rin)
+#: プロローグ1日目.ks:2765
+msgctxt "page244.0"
+msgid "“Anfang…!”"
+msgstr "“Anfang…!”"
+
+#: プロローグ1日目.ks:2766
+msgctxt "page244.1"
+msgid "There’s no holding back now. I’ve no sympathy for a twisted guy like him…!"
+msgstr "Artık geri dönüş yok. Onun gibi çarpık bir herife acımam yok…!"
+
+#. ses: prg01_arc_0300  (Archer)
+#: プロローグ1日目.ks:2771
+msgctxt "page245.0"
+msgid "“Wha… you’re not…!?”"
+msgstr "“Ne… sen yapmayacaksın…!?”"
+
+#. ses: prg01_rin_1540  (Rin)
+#: プロローグ1日目.ks:2773
+msgctxt "page245.1"
+msgid "“Exactly what you’re thinking, you rude scum!"
+msgstr "“Tam da aklından geçeni, seni kaba pislik!"
+
+#. ses: prg01_rin_1550  (Rin)
+#: プロローグ1日目.ks:2775
+msgctxt "page245.2"
+msgid "Ver[ruby text=\"I announce to the\"]trag… !  Ein [ruby text=\"Command Spell!  By the order\"]neuer Nagel  Ein ne[ruby text=\"of the Holy Grail, give the law of obedience to\"]ues Gesetz  Ein n[ruby text=\" this one, my Servant!\"]eues Verbrechen[line3]!”"
+msgstr "Ver[ruby text=\"İlan ediyorum,\"]trag… !  Ein [ruby text=\"Komut Büyüsü! Kutsal Kasenin\"]neuer Nagel  Ein ne[ruby text=\"emriyle, itaat yasasını bahşet\"]ues Gesetz  Ein n[ruby text=\" ona, benim Hizmetkarıma!\"]eues Verbrechen[line3]!”"
+
+#. ses: prg01_arc_0310  (Archer)
+#: プロローグ1日目.ks:2784
+msgctxt "page246.0"
+msgid "“You idi…! Wait, are you insane, Master!? Who would use the Command Spell for something like this…!”"
+msgstr "“Seni aptal…! Dur, deli misin Efendi!? Böyle bir şey için Komut Büyüsünü kim kullanır…!”"
+
+#. ses: prg01_rin_1560  (Rin)
+#: プロローグ1日目.ks:2786
+msgctxt "page246.1"
+msgid "“Shut up!"
+msgstr "“Kapa çeneni!"
+
+#. ses: prg01_rin_1570  (Rin)
+#: プロローグ1日目.ks:2788
+msgctxt "page246.2"
+msgid "Look, you’re my Servant! You have to obey every single one of my orders, okay!?”"
+msgstr "Bak, sen benim Hizmetkarımsın! Her emrime itaat etmek zorundasın, tamam mı!?”"
+
+#. ses: prg01_arc_0320  (Archer)
+#: プロローグ1日目.ks:2792
+msgctxt "page246.3"
+msgid "“W-What…!?”"
+msgstr "“N-Ne…!?”"
+
+#: プロローグ1日目.ks:2806
+msgctxt "page247.0"
+msgid "[line3]The symbol on my right hand throbs."
+msgstr "[line3]Sağ elimdeki sembol zonkluyor."
+
+#: プロローグ1日目.ks:2808
+msgctxt "page247.1"
+msgid "The three Command Spells."
+msgstr "Üç Komut Büyüsü."
+
+#: プロローグ1日目.ks:2809
+msgctxt "page247.2"
+msgid "The essence of the Holy Grail War, the three claims to the Servant’s unconditional obedience, is now used."
+msgstr "Kutsal Kase Savaşı’nın özü, Hizmetkarın koşulsuz itaati için üç hak, şimdi kullanıldı."
+
+#. ses: prg01_arc_0330  (Archer)
+#: プロローグ1日目.ks:2813
+msgctxt "page248.0"
+msgid "“A-Are you not even thinking…! Using the Command Spell for such a general thing…!”"
+msgstr "“S-Sen hiç düşünmüyor musun…! Komut Büyüsünü böyle genel bir şey için kullanmak…!”"
+
+#: プロローグ1日目.ks:2815
+msgctxt "page248.1"
+msgid "Huh, it’s too late now."
+msgstr "Hah, artık çok geç."
+
+#: プロローグ1日目.ks:2816
+msgctxt "page248.2"
+msgid "…First of all, I wasn’t expecting this either."
+msgstr "…Hem, bunu ben de beklemiyordum."
+
+#: プロローグ1日目.ks:2817
+msgctxt "page248.3"
+msgid "I hate myself so much, I want to die."
+msgstr "Kendimden o kadar nefret ediyorum ki ölmek istiyorum."
+
+#: プロローグ1日目.ks:2818
+msgctxt "page248.4"
+msgid "To go ahead and use the important Command Spell for something like this…!"
+msgstr "Önemli Komut Büyüsünü böyle bir şey için harcamak…!"
+
+#: プロローグ1日目.ks:2830
+msgctxt "page249.0"
+msgid "[line3]So."
+msgstr "[line3]Neyse."
+
+#: プロローグ1日目.ks:2831
+msgctxt "page249.1"
+msgid "Leaving the ruined living room behind, we move to my room."
+msgstr "Yıkılmış oturma odasını geride bırakıp odama geçiyoruz."
+
+#: プロローグ1日目.ks:2832
+msgctxt "page249.2"
+msgid "In front of me is the Servant who should be “absolutely obedient” from my Command Spell."
+msgstr "Önümde Komut Büyüm sayesinde “mutlak itaatkâr” olması gereken Hizmetkar duruyor."
+
+#: プロローグ1日目.ks:2833
+msgctxt "page249.3"
+msgid "He’s there, but…"
+msgstr "Orada ama…"
+
+#. ses: prg01_arc_0340  (Archer)
+#: プロローグ1日目.ks:2838
+msgctxt "page250.0"
+msgid "“…I see. I understand your personality now, Master.”"
+msgstr "“…Anlıyorum. Kişiliğini artık anladım, Efendi.”"
+
+#: プロローグ1日目.ks:2839
+msgctxt "page250.1"
+msgid "How exactly is this “absolutely obedient”?"
+msgstr "Bu tam olarak nasıl “mutlak itaatkâr”?"
+
+#. ses: prg01_arc_0350  (Archer)
+#: プロローグ1日目.ks:2844
+msgctxt "page251.0"
+msgid "“Just to make sure… do you understand how important the Command Spell is, Master?”"
+msgstr "“Emin olmak için… Komut Büyüsünün ne kadar önemli olduğunu anlıyor musun, Efendi?”"
+
+#. ses: prg01_rin_1580  (Rin)
+#: プロローグ1日目.ks:2846
+msgctxt "page251.1"
+msgid "“I-I know. It’s the right to give your Servant three orders, right? What about it?”"
+msgstr "“B-Biliyorum. Hizmetkarına üç emir verme hakkı, değil mi? Ne olmuş?”"
+
+#. ses: prg01_arc_0360  (Archer)
+#: プロローグ1日目.ks:2851
+msgctxt "page252.0"
+msgid "“…Geez. Look, the Command Spell forces the Servant to act according to an order."
+msgstr "“…Of. Bak, Komut Büyüsü Hizmetkarı bir emre göre davranmaya zorlar."
+
+#. ses: prg01_arc_0370  (Archer)
+#: プロローグ1日目.ks:2853
+msgctxt "page252.1"
+msgid "It doesn’t merely stop their actions, it strengthens their actions as well.”"
+msgstr "Sadece eylemlerini durdurmaz, eylemlerini güçlendirir de.”"
+
+#. ses: prg01_arc_0380  (Archer)
+#: プロローグ1日目.ks:2858
+msgctxt "page253.0"
+msgid "“For example, I can’t instantly teleport to somewhere far away. But if you command me to ‘go’ using your Command Spell, then assuming we have enough magical energy, such things become possible."
+msgstr "“Örneğin, uzaktaki bir yere anında ışınlanamam. Ama Komut Büyüsünü kullanarak bana ‘git’ diye emredersen, yeterli büyü enerjimiz olduğu varsayılırsa böyle şeyler mümkün olur."
+
+#. ses: prg01_arc_0390  (Archer)
+#: プロローグ1日目.ks:2860
+msgctxt "page253.1"
+msgid "This is what is meant by unconditional obedience. It is the three crystallizations of a great magic that allows a Servant to surpass limits on their ability even they can’t control. Well, only two now.”"
+msgstr "Koşulsuz itaatten kastedilen bu. Hizmetkarın kendi bile kontrol edemediği yeteneklerinin sınırlarını aşmasını sağlayan büyük bir büyünün üç kristalleşmesi. Neyse, artık sadece iki tane.”"
+
+#. ses: prg01_rin_1590  (Rin)
+#: プロローグ1日目.ks:2864
+msgctxt "page254.0"
+msgid "“I-I know that. It’s fine, we still have two and that order I gave you isn’t useless, either.”"
+msgstr "“B-Bunu biliyorum. Sorun yok, hâlâ iki tane var ve sana verdiğim emir de işe yaramaz değil.”"
+
+#. ses: prg01_arc_0400  (Archer)
+#: プロローグ1日目.ks:2868
+msgctxt "page255.0"
+msgid "“…Man. This was certainly a miscalculation on my part."
+msgstr "“…Hay aksi. Bu kesinlikle benim yanlış hesabımdı."
+
+#. ses: prg01_arc_0410  (Archer)
+#: プロローグ1日目.ks:2870
+msgctxt "page255.1"
+msgid "The Command Spell works poorly on broad orders."
+msgstr "Komut Büyüsü geniş kapsamlı emirlerde kötü çalışır."
+
+#. ses: prg01_arc_0420  (Archer)
+#: プロローグ1日目.ks:2872
+msgctxt "page255.2"
+msgid "For broad and long-lasting orders like ‘protect me through this’ or ‘win this battle’, the power of the Command Spell weakens. The force will last a long time, but since the associated pain is weak, some Servants will be able to disobey.”"
+msgstr "‘Bu işte beni koru’ ya da ‘bu savaşı kazan’ gibi geniş ve uzun süreli emirlerde Komut Büyüsünün gücü zayıflar. Güç uzun süre devam eder ama eşlik eden acı zayıf olduğundan bazı Hizmetkarlar karşı gelebilir.”"
+
+#. ses: prg01_arc_0430  (Archer)
+#: プロローグ1日目.ks:2877
+msgctxt "page256.0"
+msgid "“In contrast, a single, simple order like ‘deliver the next blow with all your power’, or ‘don’t break that glass’ is absolute, and even the most powerful Servants will find it hard to disobey."
+msgstr "“Buna karşılık ‘bir sonraki darbeyi bütün gücünle indir’ ya da ‘şu bardağı kırma’ gibi tek ve basit bir emir mutlaktır ve en güçlü Hizmetkarlar bile karşı gelmekte zorlanır."
+
+#. ses: prg01_arc_0440  (Archer)
+#: プロローグ1日目.ks:2879
+msgctxt "page256.1"
+msgid "…So, I think you can guess what I’d like to say next, Master.”"
+msgstr "…Yani bundan sonra ne söylemek istediğimi tahmin edebilirsin, Efendi.”"
+
+#. ses: prg01_rin_1600  (Rin)
+#: プロローグ1日目.ks:2883
+msgctxt "page257.0"
+msgid "“…I get the idea. So you’re saying a broad, long-lasting order is meaningless, right?"
+msgstr "“…Anladım. Yani geniş ve uzun süreli bir emrin anlamsız olduğunu söylüyorsun, değil mi?"
+
+#. ses: prg01_rin_1610  (Rin)
+#: プロローグ1日目.ks:2885
+msgctxt "page257.1"
+msgid "If the effect is weak, Servants can act against it. It’s better to make a single absolute order than to give weak ones, right?”"
+msgstr "Etki zayıfsa Hizmetkarlar buna karşı davranabilir. Zayıf emirler vermektense tek bir mutlak emir vermek daha iyi, değil mi?”"
+
+#. ses: prg01_arc_0450  (Archer)
+#: プロローグ1日目.ks:2890
+msgctxt "page258.0"
+msgid "“Right. Basically, the Command Spell is a way to bring about miracles beyond our abilities. Stupidly using it for orders that can be achieved by other means is unforgivable."
+msgstr "“Doğru. Temelde Komut Büyüsü, yeteneklerimizin ötesindeki mucizeleri gerçekleştirmenin bir yolu. Başka yollarla başarılabilecek emirler için aptalca kullanmak affedilemez."
+
+#. ses: prg01_arc_0460  (Archer)
+#: プロローグ1日目.ks:2892
+msgctxt "page258.1"
+msgid "The Command Spell you just used is exactly that. Whether or not I’ll obey you is something that we could have solved by discussion. Even with the command, something like ‘obey my every order completely’ is beyond even a hundred Command Spells.”"
+msgstr "Az önce kullandığın Komut Büyüsü tam olarak bu. Sana itaat edip etmeyeceğim tartışarak çözebileceğimiz bir şeydi. Emirle bile olsa ‘her emrime tamamen itaat et’ gibi bir şey yüz Komut Büyüsüyle bile mümkün değil.”"
+
+#. ses: prg01_rin_1620  (Rin)
+#: プロローグ1日目.ks:2896
+msgctxt "page259.0"
+msgid "“Ugh… so the Command Spell I just used was meaningless…?”"
+msgstr "“Ugh… yani az önce kullandığım Komut Büyüsü anlamsız mıydı…?”"
+
+#. ses: prg01_arc_0470  (Archer)
+#: プロローグ1日目.ks:2899
+msgctxt "page259.1"
+msgid "“…Normally, the answer would be yes. But it seems that your abilities as a magus are on a completely different level.”"
+msgstr "“…Normalde cevap evet olurdu. Ama senin büyücü olarak yeteneklerin tamamen farklı bir seviyede gibi görünüyor.”"
+
+#. ses: prg01_rin_1630  (Rin)
+#: プロローグ1日目.ks:2901
+msgctxt "page259.2"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: プロローグ1日目.ks:2902
+msgctxt "page259.3"
+msgid "Is he happy or unhappy?"
+msgstr "Mutlu mu, mutsuz mu?"
+
+#: プロローグ1日目.ks:2903
+msgctxt "page259.4"
+msgid "The Servant has a smile on his face as he sighs."
+msgstr "Hizmetkar iç çekerken yüzünde bir gülümseme var."
+
+#. ses: prg01_rin_1640  (Rin)
+#: プロローグ1日目.ks:2907
+msgctxt "page260.0"
+msgid "“On a completely different level… you mean…"
+msgstr "“Tamamen farklı bir seviyede… yani…"
+
+#. ses: prg01_rin_1650  (Rin)
+#: プロローグ1日目.ks:2909
+msgctxt "page260.1"
+msgid "Hey, you. Tell me honestly your condition right now.”"
+msgstr "Hey, sen. Şu anki durumunu dürüstçe söyle.”"
+
+#: プロローグ1日目.ks:2910
+msgctxt "page260.2"
+msgid "I have a gut feeling, so I ask him boldly."
+msgstr "İçimde bir his var, o yüzden cesurca soruyorum."
+
+#. ses: prg01_arc_0480  (Archer)
+#: プロローグ1日目.ks:2915
+msgctxt "page261.0"
+msgid "“Yeah, that’s what I mean by miscalculation."
+msgstr "“Evet, yanlış hesap dediğim bu."
+
+#. ses: prg01_arc_0490  (Archer)
+#: プロローグ1日目.ks:2917
+msgctxt "page261.1"
+msgid "That Command Spell should have only changed my attitude to ‘well, I’ll respect Master’s opinions slightly’."
+msgstr "O Komut Büyüsü benim tavrımı yalnızca ‘neyse, Efendinin fikirlerine biraz saygı göstereyim’ düzeyine çevirmeliydi."
+
+#. ses: prg01_arc_0500  (Archer)
+#: プロローグ1日目.ks:2919
+msgctxt "page261.2"
+msgid "But right now, I feel a strong bind from your words. If I disagree with you, let’s see… it seems like I drop a rank."
+msgstr "Ama şu an sözlerinden güçlü bir bağ hissediyorum. Seninle aynı fikirde değilsem, bir bakalım… bir kademe düşüyorum gibi görünüyor."
+
+#. ses: prg01_arc_0510  (Archer)
+#: プロローグ1日目.ks:2921
+msgctxt "page261.3"
+msgid "In other words, it’s like my body feels heavy when I go against your will.”"
+msgstr "Yani iradene karşı çıktığımda bedenim ağırlaşıyor gibi.”"
+
+#: プロローグ1日目.ks:2922
+msgctxt "page261.4"
+msgid "The Servant shrugs his shoulders as if to say it’s a pain."
+msgstr "Hizmetkar baş belası demek istercesine omuz silkiyor."
+
+#. ses: prg01_rin_1660  (Rin)
+#: プロローグ1日目.ks:2926
+msgctxt "page262.0"
+msgid "“[line3]So…”"
+msgstr "“[line3]Yani…”"
+
+#: プロローグ1日目.ks:2927
+msgctxt "page262.1"
+msgid "…That means the Command Spell wasn’t meaningless, and it worked in my favor?"
+msgstr "…Bu, Komut Büyüsünün anlamsız olmadığı ve benim lehime çalıştığı anlamına mı geliyor?"
+
+#: プロローグ1日目.ks:2928
+msgctxt "page262.2"
+msgid "But this guy speaks as sarcastically as always, and it doesn’t seem like he’s any weaker at all."
+msgstr "Ama bu herif her zamanki gibi iğneleyici konuşuyor ve hiç de zayıflamış görünmüyor."
+
+#: プロローグ1日目.ks:2929
+msgctxt "page262.3"
+msgid "Though, even if he is weakened when going against me, I doubt even ten of me could take him on…"
+msgstr "Gerçi bana karşı geldiğinde zayıflasa bile on tane benim bile ona karşı koyacağını sanmıyorum…"
+
+#. ses: prg01_arc_0520  (Archer)
+#: プロローグ1日目.ks:2934
+msgctxt "page263.0"
+msgid "“Let me take back what I said before, Master."
+msgstr "“Önceden söylediklerimi geri alayım, Efendi."
+
+#. ses: prg01_arc_0530  (Archer)
+#: プロローグ1日目.ks:2936
+msgctxt "page263.1"
+msgid "You are young, but you are an outstanding magus."
+msgstr "Genç olsan da olağanüstü bir büyücüsün."
+
+#. ses: prg01_arc_0540  (Archer)
+#: プロローグ1日目.ks:2938
+msgctxt "page263.2"
+msgid "It was my mistake to patronize you and try to keep you out of the battle. I apologize for my rudeness.”"
+msgstr "Sana tepeden bakıp seni savaştan uzak tutmaya çalışmak benim hatamdı. Kabalığım için özür dilerim.”"
+
+#: プロローグ1日目.ks:2939
+msgctxt "page263.3"
+msgid "He adjusts his stance and bows his head politely."
+msgstr "Duruşunu düzeltip nezaketle başını eğiyor."
+
+#. ses: prg01_rin_1670  (Rin)
+#: プロローグ1日目.ks:2943
+msgctxt "page264.0"
+msgid "“Uh[line3]hey, stop it. We argued a lot, but they say both sides are usually at fault in this sort of thing…”"
+msgstr "“Ş-Şey[line3]hey, bırak. Çok tartıştık ama böyle şeylerde genelde iki taraf da kusurlu olur derler…”"
+
+#. ses: prg01_arc_0550  (Archer)
+#: プロローグ1日目.ks:2946
+msgctxt "page264.1"
+msgid "“I see. I’m glad you understand.”"
+msgstr "“Anlıyorum. Anlaman sevindirici.”"
+
+#. ses: prg01_rin_1680  (Rin)
+#: プロローグ1日目.ks:2948
+msgctxt "page264.2"
+msgid "“…You changed your tune quickly.”"
+msgstr "“…Çabuk ağız değiştirdin.”"
+
+#. ses: prg01_arc_0560  (Archer)
+#: プロローグ1日目.ks:2951
+msgctxt "page264.3"
+msgid "“Well, it was a miscalculation, but not an unwelcome one. If you’re this talented, I have no objections to your involvement in the battle.”"
+msgstr "“Yanlış hesaptı ama hoş olmayan bir hesap değildi. Bu kadar yetenekliysen savaşa katılmana itirazım yok.”"
+
+#. ses: prg01_rin_1690  (Rin)
+#: プロローグ1日目.ks:2955
+msgctxt "page265.0"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#: プロローグ1日目.ks:2956
+msgctxt "page265.1"
+msgid "Uh… he seems to be saying he’s found a powerful Master, so…"
+msgstr "Şey… güçlü bir Efendi bulduğunu söylüyor galiba, yani…"
+
+#. ses: prg01_rin_1700  (Rin)
+#: プロローグ1日目.ks:2958
+msgctxt "page265.2"
+msgid "“So you accept me as Master even without the Command Spell?”"
+msgstr "“Yani Komut Büyüsü olmadan da beni Efendi olarak kabul ediyorsun?”"
+
+#. ses: prg01_arc_0570  (Archer)
+#: プロローグ1日目.ks:2963
+msgctxt "page266.0"
+msgid "“Of course. I wasn’t clear back then as I was just summoned, but we are completely connected now. If you’re really a magus, you should be able to feel the connection from the contract.”"
+msgstr "“Tabii. O zaman yeni çağrıldığım için net değildi ama artık tamamen bağlandık. Gerçekten büyücüysen sözleşmeden gelen bağı hissedebilmelisin.”"
+
+#. ses: prg01_rin_1710  (Rin)
+#: プロローグ1日目.ks:2967
+msgctxt "page267.0"
+msgid "“Contract…?”"
+msgstr "“Sözleşme…?”"
+
+#: プロローグ1日目.ks:2968
+msgctxt "page267.1"
+msgid "Hm, now that he mentions it, my body does feel strange."
+msgstr "Hm, söyleyince vücudum gerçekten garip hissediyor."
+
+#: プロローグ1日目.ks:2970
+msgctxt "page267.2"
+msgid "It feels like the nerves, once closed within me, are now pointing outwards."
+msgstr "İçimde bir zamanlar kapalı olan sinirler şimdi dışarıyı gösteriyor gibi."
+
+#: プロローグ1日目.ks:2971
+msgctxt "page267.3"
+msgid "…And on top of that, part of my magical energy is flowing into the man in front of me."
+msgstr "…Üstelik büyü enerjimin bir kısmı önümdeki adama akıyor."
+
+#. ses: prg01_rin_1720  (Rin)
+#: プロローグ1日目.ks:2975
+msgctxt "page268.0"
+msgid "“I see. Servants are called by the Holy Grail, but what keeps them in this world is…”"
+msgstr "“Anlıyorum. Hizmetkarlar Kutsal Kase tarafından çağrılır ama onları bu dünyada tutan şey…”"
+
+#. ses: prg01_arc_0580  (Archer)
+#: プロローグ1日目.ks:2977
+msgctxt "page268.1"
+msgid "“Right, the power of the Master. Servants stay in this world by receiving magical energy from their Masters.”"
+msgstr "“Doğru, Efendinin gücü. Hizmetkarlar Efendilerinden büyü enerjisi alarak bu dünyada kalır.”"
+
+#. ses: prg01_arc_0590  (Archer)
+#: プロローグ1日目.ks:2981
+msgctxt "page269.0"
+msgid "“The magical energy you supply is sufficient. There might be problems with your experience, but your ability is outstanding."
+msgstr "“Sağladığın büyü enerjisi yeterli. Tecrübende sorunlar olabilir ama yeteneğin olağanüstü."
+
+#. ses: prg01_arc_0600  (Archer)
+#: プロローグ1日目.ks:2983
+msgctxt "page269.1"
+msgid "A normal magus would pass out after summoning a Servant, but you’re still full of energy."
+msgstr "Normal bir büyücü Hizmetkar çağırdıktan sonra bayılırdı ama sen hâlâ enerji dolusun."
+
+#. ses: prg01_arc_0610  (Archer)
+#: プロローグ1日目.ks:2985
+msgctxt "page269.2"
+msgid "The Command Spell earlier, and this amount of magical energy… you’re definitely a first class Master.”"
+msgstr "Az önceki Komut Büyüsü ve bu kadar büyü enerjisi… kesinlikle birinci sınıf bir Efendisin.”"
+
+#. ses: prg01_rin_1730  (Rin)
+#: プロローグ1日目.ks:2987
+msgctxt "page269.3"
+msgid "“…! H-Heh! Praising me now won’t do you any good.”"
+msgstr "“…! H-Heh! Şimdi övmen sana bir fayda sağlamaz.”"
+
+#: プロローグ1日目.ks:2989
+msgctxt "page269.4"
+msgid "A bit embarrassed, I avert my gaze."
+msgstr "Biraz utanıp bakışlarımı kaçırıyorum."
+
+#: プロローグ1日目.ks:2992
+msgctxt "page270.0"
+msgid "…I wasn’t really expecting this."
+msgstr "…Bunu pek beklemiyordum."
+
+#: プロローグ1日目.ks:2993
+msgctxt "page270.1"
+msgid "I’m forcing him to obey with the Command Spell, but for a Servant, a being superior to humans, to honestly accept that I am his Master…"
+msgstr "Onu Komut Büyüsüyle itaat etmeye zorluyorum ama insanlardan üstün bir varlık olan Hizmetkarın dürüstçe benim Efendisi olduğumu kabul etmesi…"
+
+#. ses: prg01_rin_1740  (Rin)
+#: プロローグ1日目.ks:2997
+msgctxt "page271.0"
+msgid "“…So? Which Servant are you?”"
+msgstr "“…Peki? Hangi Hizmetkarsın?”"
+
+#: プロローグ1日目.ks:2998
+msgctxt "page271.1"
+msgid "I collect myself and finally get to the point."
+msgstr "Kendimi toparlayıp sonunda asıl konuya geliyorum."
+
+#. ses: prg01_arc_0620  (Archer)
+#: プロローグ1日目.ks:3001
+msgctxt "page271.2"
+msgid "“You can’t tell from my appearance, huh? Ah, excellent.”"
+msgstr "“Görünüşümden anlayamıyorsun, ha? Ah, mükemmel.”"
+
+#: プロローグ1日目.ks:3002
+msgctxt "page271.3"
+msgid "……"
+msgstr "……"
+
+#: プロローグ1日目.ks:3003
+msgctxt "page271.4"
+msgid "No, I was just mistaken before."
+msgstr "Hayır, az önce yanılmışım."
+
+#: プロローグ1日目.ks:3004
+msgctxt "page271.5"
+msgid "This guy is certainly making fun of me."
+msgstr "Bu herif kesinlikle benimle dalga geçiyor."
+
+#. ses: prg01_rin_1750  (Rin)
+#: プロローグ1日目.ks:3008
+msgctxt "page272.0"
+msgid "“…All right, this is a question from your Master."
+msgstr "“…Tamam, bu Efendinden bir soru."
+
+#. ses: prg01_rin_1760  (Rin)
+#: プロローグ1日目.ks:3010
+msgctxt "page272.1"
+msgid "You’re not Saber, are you?”"
+msgstr "Sen Saber değilsin, değil mi?”"
+
+#. ses: prg01_arc_0630  (Archer)
+#: プロローグ1日目.ks:3013
+msgctxt "page272.2"
+msgid "“I’m sorry, but I don’t have a sword.”"
+msgstr "“Üzgünüm ama kılıcım yok.”"
+
+#. ses: prg01_rin_1770  (Rin)
+#: プロローグ1日目.ks:3017
+msgctxt "page273.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:3018
+msgctxt "page273.1"
+msgid "…As I suspected."
+msgstr "…Tahmin ettiğim gibi."
+
+#: プロローグ1日目.ks:3019
+msgctxt "page273.2"
+msgid "This is natural, though. I mistook the time, the summoning circle didn’t work, and I even summoned the Servant to the wrong place."
+msgstr "Bu doğal gerçi. Zamanı yanlış hesapladım, çağırma çemberi çalışmadı, hatta Hizmetkarı yanlış yere çağırdım."
+
+#: プロローグ1日目.ks:3020
+msgctxt "page273.3"
+msgid "It was all too clumsy to call Saber, the strongest Servant."
+msgstr "En güçlü Hizmetkar Saber’ı çağırmak için fazlasıyla beceriksizdi her şey."
+
+#. ses: prg01_rin_1780  (Rin)
+#: プロローグ1日目.ks:3024
+msgctxt "page274.0"
+msgid "“…What a blunder. Using that many jewels and not calling Saber… it’s too appalling to face.”"
+msgstr "“…Ne büyük hata. O kadar mücevher harcayıp Saber’ı çağıramamak… yüzleşilemeyecek kadar rezalet.”"
+
+#. ses: prg01_arc_0640  (Archer)
+#: プロローグ1日目.ks:3027
+msgctxt "page274.1"
+msgid "“…Hmph. Well, I’m sorry I’m not Saber.”"
+msgstr "“…Hmph. Peki, Saber olmadığım için üzgünüm.”"
+
+#. ses: prg01_rin_1790  (Rin)
+#: プロローグ1日目.ks:3029
+msgctxt "page274.2"
+msgid "“Huh? Uh, well, it was a big mistake and I regret it, but it’s my fault, so…”"
+msgstr "“Hı? Şey, büyük bir hataydı ve pişmanım ama benim suçum, o yüzden…”"
+
+#. ses: prg01_arc_0650  (Archer)
+#: プロローグ1日目.ks:3032
+msgctxt "page274.3"
+msgid "“Yeah, Archer isn’t too flashy, I know."
+msgstr "“Evet, Archer pek gösterişli değil, biliyorum."
+
+#. ses: prg01_arc_0660  (Archer)
+#: プロローグ1日目.ks:3034
+msgctxt "page274.4"
+msgid "All right, I’ll make you regret your abuse later on. And I won’t accept any apologies when that time comes.”"
+msgstr "Peki, ileride bana yaptığın hakaretlerden pişman olmanı sağlayacağım. O zaman geldiğinde hiçbir özrü kabul etmem.”"
+
+#. ses: prg01_rin_1800  (Rin)
+#: プロローグ1日目.ks:3038
+msgctxt "page275.0"
+msgid "“…Huh?”"
+msgstr "“…Ha?”"
+
+#: プロローグ1日目.ks:3039
+msgctxt "page275.1"
+msgid "…This is unexpected."
+msgstr "…Bu beklenmedik."
+
+#: プロローグ1日目.ks:3040
+msgctxt "page275.2"
+msgid "The unknown Servant seems disappointed by my fixation on Saber."
+msgstr "Bilinmeyen Hizmetkar, Saber’a takıntım yüzünden hayal kırıklığına uğramış gibi."
+
+#. ses: prg01_rin_1810  (Rin)
+#: プロローグ1日目.ks:3044
+msgctxt "page276.0"
+msgid "“What? Did I get on your nerves, Archer?”"
+msgstr "“Ne? Sinirlerine mi dokundum, Archer?”"
+
+#. ses: prg01_arc_0670  (Archer)
+#: プロローグ1日目.ks:3047
+msgctxt "page276.1"
+msgid "“Yes, you did. Keep your eyes open as I will definitely show you how lucky you are.”"
+msgstr "“Evet, dokundun. Gözlerini aç, ne kadar şanslı olduğunu sana kesinlikle göstereceğim.”"
+
+#: プロローグ1日目.ks:3050
+msgctxt "page277.0"
+msgid "Archer protests with narrow eyes."
+msgstr "Archer gözlerini kısarak itiraz ediyor."
+
+#: プロローグ1日目.ks:3051
+msgctxt "page277.1"
+msgid "The air he carries is offensive, but his behavior seems childlike and pure."
+msgstr "Taşıdığı hava kaba ama davranışı çocuksu ve saf görünüyor."
+
+#: プロローグ1日目.ks:3052
+msgctxt "page277.2"
+msgid "…You know…"
+msgstr "…Biliyor musun…"
+
+#: プロローグ1日目.ks:3053
+msgctxt "page277.3"
+msgid "He might be a pretty good guy."
+msgstr "Belki de oldukça iyi bir herif."
+
+#. ses: prg01_rin_1820  (Rin)
+#: プロローグ1日目.ks:3057
+msgctxt "page278.0"
+msgid "“All right. Then be sure you make me regret it later on, Archer."
+msgstr "“Tamam. O zaman ileride beni pişman ettiğinden emin ol, Archer."
+
+#. ses: prg01_rin_1830  (Rin)
+#: プロローグ1日目.ks:3059
+msgctxt "page278.1"
+msgid "If you do, I’ll honestly apologize.”"
+msgstr "Edersen dürüstçe özür dilerim.”"
+
+#. ses: prg01_arc_0680  (Archer)
+#: プロローグ1日目.ks:3062
+msgctxt "page278.2"
+msgid "“Yeah, and don’t you forget it, Master. Know how great the one you summoned is and be grateful."
+msgstr "“Evet, sakın unutma Efendi. Çağırdığının ne kadar büyük biri olduğunu bil ve minnettar ol."
+
+#. ses: prg01_arc_0690  (Archer)
+#: プロローグ1日目.ks:3064
+msgctxt "page278.3"
+msgid "Though, even if you do apologize then, I probably won’t be satisfied.”"
+msgstr "Gerçi o zaman özür dilesen bile muhtemelen tatmin olmam.”"
+
+#: プロローグ1日目.ks:3066
+msgctxt "page278.4"
+msgid "Archer grins again."
+msgstr "Archer yine sırıtıyor."
+
+#: プロローグ1日目.ks:3067
+msgctxt "page278.5"
+msgid "Huh, maybe he does have a twisted personality after all."
+msgstr "Hah, belki de gerçekten çarpık bir kişiliği var."
+
+#. ses: prg01_rin_1840  (Rin)
+#: プロローグ1日目.ks:3071
+msgctxt "page279.0"
+msgid "“Well, fine. Leaving that aside, which heroic spirit are you?”"
+msgstr "“Peki, tamam. Bunu bir kenara bırakalım, sen hangi Kahraman Ruhsun?”"
+
+#: プロローグ1日目.ks:3073
+msgctxt "page279.1"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: プロローグ1日目.ks:3074
+msgctxt "page279.2"
+msgid "Archer doesn’t answer."
+msgstr "Archer cevap vermiyor."
+
+#: プロローグ1日目.ks:3075
+msgctxt "page279.3"
+msgid "His sarcastic tone disappears, and he frowns seriously."
+msgstr "İğneleyici tonu kayboluyor ve ciddiyetle kaşlarını çatıyor."
+
+#. ses: prg01_rin_1850  (Rin)
+#: プロローグ1日目.ks:3079
+msgctxt "page280.0"
+msgid "“Archer? Your Master is asking you a question.”"
+msgstr "“Archer? Efendin sana soru soruyor.”"
+
+#. ses: prg01_arc_0700  (Archer)
+#: プロローグ1日目.ks:3081
+msgctxt "page280.1"
+msgid "“That’s… a secret.”"
+msgstr "“Bu… bir sır.”"
+
+#. ses: prg01_rin_1860  (Rin)
+#: プロローグ1日目.ks:3083
+msgctxt "page280.2"
+msgid "“Huh…?”"
+msgstr "“Hı…?”"
+
+#. ses: prg01_arc_0710  (Archer)
+#: プロローグ1日目.ks:3085
+msgctxt "page280.3"
+msgid "“I can’t answer the question of who I am, because[line3]”"
+msgstr "“Kim olduğum sorusuna cevap veremem çünkü[line3]”"
+
+#. ses: prg01_rin_1870  (Rin)
+#: プロローグ1日目.ks:3087
+msgctxt "page280.4"
+msgid "“Hold on. If it’s for a stupid reason, I’ll be pissed.”"
+msgstr "“Dur bakalım. Aptalca bir sebepse sinirlenirim.”"
+
+#. ses: prg01_arc_0720  (Archer)
+#: プロローグ1日目.ks:3092
+msgctxt "page281.0"
+msgid "“[line7]It’s…”"
+msgstr "“[line7]Şu ki…”"
+
+#: プロローグ1日目.ks:3093
+msgctxt "page281.1"
+msgid "Oh, that face again."
+msgstr "Ah, yine o yüz."
+
+#: プロローグ1日目.ks:3094
+msgctxt "page281.2"
+msgid "Archer must be really troubled as he opens his mouth like he’d rather not say anything."
+msgstr "Archer gerçekten sıkıntıda olmalı, hiçbir şey söylemek istemiyormuş gibi ağzını açıyor."
+
+#. ses: prg01_arc_0730  (Archer)
+#: プロローグ1日目.ks:3097
+msgctxt "page281.3"
+msgid "“[line3]It’s because I don’t know myself.”"
+msgstr "“[line3]Çünkü ben kendim bilmiyorum.”"
+
+#: プロローグ1日目.ks:3098
+msgctxt "page281.4"
+msgid "…Wait, what was that..?"
+msgstr "…Dur, o da neydi..?"
+
+#. ses: prg01_rin_1880  (Rin)
+#: プロローグ1日目.ks:3103
+msgctxt "page282.0"
+msgid "“Whaaaaaaat!? Are you making fun of me!?”"
+msgstr "“Neeeeeee!? Benimle dalga mı geçiyorsun!?”"
+
+#. ses: prg01_arc_0740  (Archer)
+#: プロローグ1日目.ks:3105
+msgctxt "page282.1"
+msgid "“…I didn’t mean to insult you, Master."
+msgstr "“…Seni aşağılamak istemedim, Efendi."
+
+#. ses: prg01_arc_0750  (Archer)
+#: プロローグ1日目.ks:3107
+msgctxt "page282.2"
+msgid "But this is what you get for your failed summoning. It seems my memory is confused. I know who I am, but things like my name and origin are a bit vague… Well, they’re trivial things to be missing, so we shouldn’t worry about it.”"
+msgstr "Ama başarısız çağırmanın karşılığı bu. Hafızam karışmış görünüyor. Kim olduğumu biliyorum ama adım ve kökenim gibi şeyler biraz bulanık… Neyse, eksik olması önemsiz şeyler, o yüzden endişelenmemeliyiz.”"
+
+#. ses: prg01_rin_1890  (Rin)
+#: プロローグ1日目.ks:3111
+msgctxt "page283.0"
+msgid "“Don’t worry about it? Of course I’m worried about it!"
+msgstr "“Endişelenmeyelim mi? Tabii ki endişeleniyorum!"
+
+#. ses: prg01_rin_1900  (Rin)
+#: プロローグ1日目.ks:3113
+msgctxt "page283.1"
+msgid "If I don’t know which heroic spirit you are, I can’t tell how strong you are!”"
+msgstr "Hangi Kahraman Ruh olduğunu bilmezsem ne kadar güçlü olduğunu anlayamam!”"
+
+#. ses: prg01_arc_0760  (Archer)
+#: プロローグ1日目.ks:3116
+msgctxt "page283.2"
+msgid "“Oh, that’s no problem. It’s a trivial matter.”"
+msgstr "“Ha, sorun değil. Önemsiz bir mesele.”"
+
+#. ses: prg01_rin_1910  (Rin)
+#: プロローグ1日目.ks:3118
+msgctxt "page283.3"
+msgid "“Trivial, you say? How can I make a plan when I don’t know how strong my partner is!? There’s no way we can fight like this!”"
+msgstr "“Önemsiz mi diyorsun? Partnerimin ne kadar güçlü olduğunu bilmeden nasıl plan yapabilirim!? Böyle savaşmamız mümkün değil!”"
+
+#. ses: prg01_arc_0770  (Archer)
+#: プロローグ1日目.ks:3123
+msgctxt "page284.0"
+msgid "“What are you saying? I am the servant you summoned. Naturally, I am the strongest.”"
+msgstr "“Ne diyorsun? Ben senin çağırdığın Hizmetkarım. Doğal olarak en güçlüsüyüm.”"
+
+#: プロローグ1日目.ks:3125
+msgctxt "page284.1"
+msgid "Straightforwardly."
+msgstr "Dobra dobra."
+
+#: プロローグ1日目.ks:3126
+msgctxt "page284.2"
+msgid "The knight in red looks at me with absolute confidence and trust."
+msgstr "Kırmızılı şövalye bana mutlak bir güven ve inançla bakıyor."
+
+#. ses: prg01_rin_1920  (Rin)
+#: プロローグ1日目.ks:3130
+msgctxt "page285.0"
+msgid "“Wha…”"
+msgstr "“Ne…”"
+
+#: プロローグ1日目.ks:3131
+msgctxt "page285.1"
+msgid "My thoughts freeze."
+msgstr "Düşüncelerim donuyor."
+
+#: プロローグ1日目.ks:3132
+msgctxt "page285.2"
+msgid "There’s no dishonesty in Archer’s words."
+msgstr "Archer’ın sözlerinde bir sahtelik yok."
+
+#: プロローグ1日目.ks:3133
+msgctxt "page285.3"
+msgid "He thinks more highly of my power than I do, even though we’ve only just met."
+msgstr "Daha yeni tanışmış olsak da güçüme benim kendi değer verdiğimden daha fazla değer veriyor."
+
+#. ses: prg01_rin_1930  (Rin)
+#: プロローグ1日目.ks:3137
+msgctxt "page286.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:3138
+msgctxt "page286.1"
+msgid "…My face is burning."
+msgstr "…Yüzüm yanıyor."
+
+#: プロローグ1日目.ks:3139
+msgctxt "page286.2"
+msgid "Geez, I’m definitely blushing."
+msgstr "Of, kesinlikle kızarıyorum."
+
+#: プロローグ1日目.ks:3140
+msgctxt "page286.3"
+msgid "Why am I so weak against unexpected things?"
+msgstr "Neden beklenmedik şeylere karşı bu kadar zayıfım?"
+
+#. ses: prg01_rin_1940  (Rin)
+#: プロローグ1日目.ks:3149
+msgctxt "page287.0"
+msgid "“…Well, fine. It’ll make no difference that no one will know your true identity. They do say that to fool your enemies, you must first fool your allies…”"
+msgstr "“…Neyse, tamam. Gerçek kimliğini kimsenin bilmemesi bir fark yaratmaz. Düşmanı kandırmak için önce müttefiki kandırmak gerekir derler…”"
+
+#: プロローグ1日目.ks:3150
+msgctxt "page287.1"
+msgid "I say this to hide my embarrassment, looking away from Archer."
+msgstr "Utancımı gizlemek için bunu söyleyip Archer’dan bakışlarımı kaçırıyorum."
+
+#: プロローグ1日目.ks:3151
+msgctxt "page287.2"
+msgid "Well, I can find out later how good a Servant he is."
+msgstr "Nasıl bir Hizmetkar olduğunu sonradan öğrenebilirim."
+
+#: プロローグ1日目.ks:3152
+msgctxt "page287.3"
+msgid "For now, I have a higher priority."
+msgstr "Şimdilik daha öncelikli bir şey var."
+
+#. ses: prg01_rin_1950  (Rin)
+#: プロローグ1日目.ks:3156
+msgctxt "page288.0"
+msgid "“All right. I shall not question you about your true identity for now."
+msgstr "“Tamam. Şimdilik gerçek kimliğini sorgulamayacağım."
+
+#. ses: prg01_rin_1960  (Rin)
+#: プロローグ1日目.ks:3158
+msgctxt "page288.1"
+msgid "So Archer, here’s your first task.”"
+msgstr "Öyleyse Archer, ilk görevin burada.”"
+
+#. ses: prg01_arc_0780  (Archer)
+#: プロローグ1日目.ks:3161
+msgctxt "page288.2"
+msgid "“Already? You are aggressive."
+msgstr "“Şimdiden mi? Saldırgansın."
+
+#. ses: prg01_arc_0790  (Archer)
+#: プロローグ1日目.ks:3163
+msgctxt "page288.3"
+msgid "So, who’s our enemy[line3]”"
+msgstr "Peki, düşmanımız kim[line3]”"
+
+#: プロローグ1日目.ks:3164
+msgctxt "page288.4"
+msgid "As he’s asking, I throw a dustpan and broom in front of him."
+msgstr "Sorarken önüne bir faraş ve süpürge fırlatıyorum."
+
+#. ses: prg01_arc_0800  (Archer)
+#: プロローグ1日目.ks:3169
+msgctxt "page289.0"
+msgid "“[line3]Huh?”"
+msgstr "“[line3]Hı?”"
+
+#. ses: prg01_rin_1970  (Rin)
+#: プロローグ1日目.ks:3171
+msgctxt "page289.1"
+msgid "“Clean the room downstairs, please. You made that mess, so be responsible and clean the place up.”"
+msgstr "“Aşağıdaki odayı temizle lütfen. O dağınıklığı sen yaptın, sorumluluk al ve burayı topla.”"
+
+#: プロローグ1日目.ks:3182
+msgctxt "page289.2"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: プロローグ1日目.ks:3183
+msgctxt "page289.3"
+msgid "He stands there blankly for ten seconds."
+msgstr "On saniye boyunca boş boş duruyor."
+
+#: プロローグ1日目.ks:3184
+msgctxt "page289.4"
+msgid "After recovering his thoughts, he grabs the broom ready to make an objection."
+msgstr "Düşüncelerini toparladıktan sonra itiraz etmeye hazır, süpürgeyi kavrıyor."
+
+#. ses: prg01_arc_0810  (Archer)
+#: プロローグ1日目.ks:3193
+msgctxt "page290.0"
+msgid "“Hold on. Just what do you think a Servant is?”"
+msgstr "“Dur bakalım. Hizmetkarın ne olduğunu sanıyorsun sen?”"
+
+#. ses: prg01_rin_1980  (Rin)
+#: プロローグ1日目.ks:3195
+msgctxt "page290.1"
+msgid "“A familiar, right? He’s a bit insolent, so he’s difficult to control.”"
+msgstr "“Yoldaş, değil mi? Biraz küstah, o yüzden kontrol etmesi zor.”"
+
+#: プロローグ1日目.ks:3197
+msgctxt "page290.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: プロローグ1日目.ks:3198
+msgctxt "page290.3"
+msgid "Archer swallows his words."
+msgstr "Archer sözlerini yutuyor."
+
+#: プロローグ1日目.ks:3199
+msgctxt "page290.4"
+msgid "I don’t intend to take back my words, and I do have a trump card."
+msgstr "Sözlerimi geri almaya niyetim yok ve elimde bir koz var."
+
+#. ses: prg01_arc_0820  (Archer)
+#: プロローグ1日目.ks:3204
+msgctxt "page291.0"
+msgid "“Objection. I refuse such an ord[line3]”"
+msgstr "“İtiraz ediyorum. Böyle bir em[line3]”"
+
+#. ses: prg01_rin_1990  (Rin)
+#: プロローグ1日目.ks:3206
+msgctxt "page291.1"
+msgid "“Really? This is an order as a Master. Doesn’t your body feel heavy when you go against your Master’s wishes?”"
+msgstr "“Öyle mi? Bu, Efendiden gelen bir emir. Efendinin isteğine karşı çıktığında bedenin ağırlaşmıyor mu?”"
+
+#. ses: prg01_arc_0830  (Archer)
+#: プロローグ1日目.ks:3209
+msgctxt "page291.2"
+msgid "“Ugh.”"
+msgstr "“Ugh.”"
+
+#. ses: prg01_rin_2000  (Rin)
+#: プロローグ1日目.ks:3213
+msgctxt "page292.0"
+msgid "“Well, I’m sure it’s nothing to you, but the penalty would continue until you clean up the living room. Won’t it be dangerous to fight in such a condition from tomorrow?”"
+msgstr "“Tabii, senin için bir şey olmadığına eminim ama ceza, oturma odasını temizleyene kadar devam eder. Yarından itibaren böyle bir durumda savaşmak tehlikeli olmaz mı?”"
+
+#. ses: prg01_arc_0840  (Archer)
+#: プロローグ1日目.ks:3215
+msgctxt "page292.1"
+msgid "“Ugh.”"
+msgstr "“Ugh.”"
+
+#: プロローグ1日目.ks:3216
+msgctxt "page292.2"
+msgid "He groans for a few seconds, clenching the broom."
+msgstr "Süpürgeyi sıkarak birkaç saniye homurdanıyor."
+
+#: プロローグ1日目.ks:3219
+msgctxt "page293.0"
+msgid "The Servant in the red coat, Archer, closes his eyes in dismay."
+msgstr "Kırmızı paltolu Hizmetkar Archer, çaresizlikle gözlerini kapatıyor."
+
+#. ses: prg01_arc_0850  (Archer)
+#: プロローグ1日目.ks:3223
+msgctxt "page293.1"
+msgid "“Understood. Damn you, Master.”"
+msgstr "“Anlaşıldı. Kahretsin seni, Efendi.”"
+
+#: プロローグ1日目.ks:3226
+msgctxt "page293.2"
+msgid "He acknowledges my request gracefully."
+msgstr "İsteğimi zarafetle kabul ediyor."
+
+#: プロローグ1日目.ks:3229
+msgctxt "page294.0"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: プロローグ1日目.ks:3230
+msgctxt "page294.1"
+msgid "It’s getting late, so I should rest for tonight."
+msgstr "Geç oluyor, bu gece dinlenmeliyim."
+
+#: プロローグ1日目.ks:3231
+msgctxt "page294.2"
+msgid "I can decide about how to treat him after I wake up."
+msgstr "Ona nasıl davranacağıma uyandıktan sonra karar verebilirim."
+
+#: プロローグ1日目.ks:3248
+msgctxt "page295.0"
+msgid "[line3]The day of fate comes to a close."
+msgstr "[line3]Kaderin günü sona eriyor."
+
+#: プロローグ1日目.ks:3249
+msgctxt "page295.1"
+msgid "No, this night is the start of fate."
+msgstr "Hayır, bu gece kaderin başlangıcı."
+
+#: プロローグ1日目.ks:3256
+msgctxt "page296.0"
+msgid "There are six including myself now."
+msgstr "Şu an kendim dahil altı kişiyiz."
+
+#: プロローグ1日目.ks:3257
+msgctxt "page296.1"
+msgid "Once the last one summons a Servant, the seventh one who is not yet a Master, this Holy Grail War will commence."
+msgstr "Henüz Efendi olmayan yedincisi de son Hizmetkarı çağırdığında bu Kutsal Kase Savaşı başlayacak."
+
+#: プロローグ1日目.ks:3264
+msgctxt "page297.0"
+msgid "It’s not far ahead."
+msgstr "Çok da uzak değil."
+
+#: プロローグ1日目.ks:3265
+msgctxt "page297.1"
+msgid "The battle I’ve waited ten years for is about to commence…"
+msgstr "On yıldır beklediğim savaş başlamak üzere…"
+

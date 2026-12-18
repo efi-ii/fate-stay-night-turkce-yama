@@ -1,0 +1,509 @@
+# Fate/stay night Realta Nua - 桜ルート十三日目-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十三日目-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十三日目-12.ks:13
+msgctxt "page0.0"
+msgid "I go to the living room."
+msgstr "Oturma odasına gidiyorum."
+
+#. ses: sak1312_iri_0000  (Illya)
+#: 桜ルート十三日目-12.ks:16
+msgctxt "page0.1"
+msgid "“Huh? Did you come in from the entrance-side hallway?”"
+msgstr "“Hı? Giriş tarafındaki koridordan mı geldin?”"
+
+#: 桜ルート十三日目-12.ks:17
+msgctxt "page0.2"
+msgid "Illya is sitting alone in the living room."
+msgstr "Illya oturma odasında tek başına oturuyor."
+
+#. ses: sak1312_shi_0000  (Shirou)
+#: 桜ルート十三日目-12.ks:21
+msgctxt "page1.0"
+msgid "“Yeah. I was outside for a bit. Did anything happen while I was gone?”"
+msgstr "“Evet. Biraz dışarıdaydım. Ben yokken bir şey oldu mu?”"
+
+#. ses: sak1312_iri_0010  (Illya)
+#: 桜ルート十三日目-12.ks:24
+msgctxt "page1.1"
+msgid "“Nothing happened. But you have to stay in your room and rest, Shirou."
+msgstr "“Hiçbir şey olmadı. Ama odanda dinlenmen gerek, Shirou."
+
+#. ses: sak1312_iri_0020  (Illya)
+#: 桜ルート十三日目-12.ks:26
+msgctxt "page1.2"
+msgid "Your body is as bad as Sakura’s.”"
+msgstr "Bedenin Sakura'nınki kadar kötü durumda.”"
+
+#. ses: sak1312_shi_0010  (Shirou)
+#: 桜ルート十三日目-12.ks:30
+msgctxt "page2.0"
+msgid "“Thanks. But I’m fine as long as the cloth is on.”"
+msgstr "“Sağ ol. Ama Kefen üzerimdeyken sorun yok.”"
+
+#. ses: sak1312_iri_0030  (Illya)
+#: 桜ルート十三日目-12.ks:32
+msgctxt "page2.1"
+msgid "“Geez, you’ll easily faint if you’re talking like[line3]"
+msgstr "“Off, böyle konuşursan kolayca bayılırsın[line3]"
+
+#. ses: sak1312_iri_0040  (Illya)
+#: 桜ルート十三日目-12.ks:35
+msgctxt "page2.2"
+msgid "[line3]Shirou. Did something happen outside?”"
+msgstr "[line3]Shirou. Dışarıda bir şey mi oldu?”"
+
+#. ses: sak1312_shi_0020  (Shirou)
+#: 桜ルート十三日目-12.ks:40
+msgctxt "page3.0"
+msgid "“[line5]No, not really.”"
+msgstr "“[line5]Hayır, pek sayılmaz.”"
+
+#. ses: sak1312_iri_0050  (Illya)
+#: 桜ルート十三日目-12.ks:46
+msgctxt "page3.1"
+msgid "“No way! I don’t know what you went to do, but don’t talk to me with such empty eyes!”"
+msgstr "“Olamaz! Ne yapmaya gittiğini bilmiyorum ama benimle böyle boş gözlerle konuşma!”"
+
+#. ses: sak1312_shi_0030  (Shirou)
+#: 桜ルート十三日目-12.ks:50
+msgctxt "page4.0"
+msgid "“Oh[line4]”"
+msgstr "“Ah[line4]”"
+
+#: 桜ルート十三日目-12.ks:52
+msgctxt "page4.1"
+msgid "She scolded me."
+msgstr "Beni azarladı."
+
+#: 桜ルート十三日目-12.ks:53
+msgctxt "page4.2"
+msgid "…I see. I must’ve looked ridiculous."
+msgstr "…Anlıyorum. Gülünç görünmüş olmalıyım."
+
+#: 桜ルート十三日目-12.ks:54
+msgctxt "page4.3"
+msgid "It can’t be helped if that’s the case."
+msgstr "Öyleyse çaresi yok."
+
+#. ses: sak1312_shi_0040  (Shirou)
+#: 桜ルート十三日目-12.ks:58
+msgctxt "page5.0"
+msgid "“[line3]I’m sorry. I know it does no good to worry, but I had to think.”"
+msgstr "“[line3]Özür dilerim. Endişelenmenin faydası olmadığını biliyorum ama düşünmem gerekiyordu.”"
+
+#: 桜ルート十三日目-12.ks:60
+msgctxt "page5.1"
+msgid "I shake my head."
+msgstr "Başımı iki yana sallıyorum."
+
+#: 桜ルート十三日目-12.ks:61
+msgctxt "page5.2"
+msgid "Like Illya says, I can’t empty my head."
+msgstr "Illya'nın dediği gibi, kafamı boşaltamam."
+
+#: 桜ルート十三日目-12.ks:62
+msgctxt "page5.3"
+msgid "I can’t go see Sakura with a miserable face, so I have to show some spirit[line4]!"
+msgstr "Sakura'nın yanına perişan bir suratla gidemem, o yüzden biraz moral göstermeliyim[line4]!"
+
+#. ses: sak1312_iri_0060  (Illya)
+#: 桜ルート十三日目-12.ks:67
+msgctxt "page6.0"
+msgid "“Yeah, good. It seems you’ve cheered up."
+msgstr "“Evet, iyi. Neşelenmiş gibisin."
+
+#. ses: sak1312_iri_0070  (Illya)
+#: 桜ルート十三日目-12.ks:70
+msgctxt "page6.1"
+msgid "So, what do you want to ask about? I’ll help you, if that’s all right with you.”"
+msgstr "Peki, ne sormak istiyorsun? Senin için uygunsa sana yardım ederim.”"
+
+#: 桜ルート十三日目-12.ks:71
+msgctxt "page6.2"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-12.ks:75
+msgctxt "page7.0"
+msgid "…Crap."
+msgstr "…Kahretsin."
+
+#: 桜ルート十三日目-12.ks:76
+msgctxt "page7.1"
+msgid "Illya sometimes gets really kind."
+msgstr "Illya bazen gerçekten çok nazik oluyor."
+
+#: 桜ルート十三日目-12.ks:77
+msgctxt "page7.2"
+msgid "This is the second time she’s helped me when I’m feeling down."
+msgstr "Moralim bozukken bana yardım edişi bu ikinci kez."
+
+#: 桜ルート十三日目-12.ks:78
+msgctxt "page7.3"
+msgid "I can’t tell which of us is the older one."
+msgstr "Hangimizin büyük olduğunu söyleyemiyorum."
+
+#. ses: sak1312_shi_0050  (Shirou)
+#: 桜ルート十三日目-12.ks:82
+msgctxt "page8.0"
+msgid "“Okay. Can I ask you something, Illya?”"
+msgstr "“Tamam. Sana bir şey sorabilir miyim, Illya?”"
+
+#. ses: sak1312_iri_0080  (Illya)
+#: 桜ルート十三日目-12.ks:85
+msgctxt "page8.1"
+msgid "“All right, I’ll tell you anything. What do you want to know?”"
+msgstr "“Tamam, sana her şeyi söylerim. Ne öğrenmek istiyorsun?”"
+
+#. ses: sak1312_shi_0060  (Shirou)
+#: 桜ルート十三日目-12.ks:89
+msgctxt "page9.0"
+msgid "“…The Holy Grail. Tell me about the Einzbern’s Holy Grail.”"
+msgstr "“…Kutsal Kase. Bana Einzbern'lerin Kutsal Kasesinden bahset.”"
+
+#. ses: sak1312_iri_0090  (Illya)
+#: 桜ルート十三日目-12.ks:98
+msgctxt "page9.1"
+msgid "“…I see, so you found out, huh? There were two things I didn’t want you to find out, and that was one of them.”"
+msgstr "“…Anlıyorum, demek öğrendin. Öğrenmeni istemediğim iki şey vardı ve bu onlardan biriydi.”"
+
+#. ses: sak1312_shi_0070  (Shirou)
+#: 桜ルート十三日目-12.ks:102
+msgctxt "page10.0"
+msgid "“[line4]Illya. Then…”"
+msgstr "“[line4]Illya. O zaman…”"
+
+#. ses: sak1312_iri_0100  (Illya)
+#: 桜ルート十三日目-12.ks:104
+msgctxt "page10.1"
+msgid "“Yeah, I’m the Holy Grail. I’m not human. I’m a homunculus made that way.”"
+msgstr "“Evet, Kutsal Kase benim. İnsan değilim. Öyle yapılmış bir homunkulusum.”"
+
+#: 桜ルート十三日目-12.ks:109
+msgctxt "page11.0"
+msgid "Homunculus[line4]"
+msgstr "Homunkulus[line4]"
+
+#: 桜ルート十三日目-12.ks:110
+msgctxt "page11.1"
+msgid "[if exp=sf.gmature]An alchemical formula to create life without a mother, using sperm and other elements.[else]An alchemical formula to create life without a mother, using various magical elements.[endif]"
+msgstr "[if exp=sf.gmature]Sperm ve başka unsurlar kullanarak annesiz yaşam yaratan simya formülü.[else]Çeşitli büyülü unsurlar kullanarak annesiz yaşam yaratan simya formülü.[endif]"
+
+#: 桜ルート十三日目-12.ks:111
+msgctxt "page11.2"
+msgid "[if exp=sf.gmature]They are not born from a proper reproductive system, and therefore have physical defects.[else]They are not born from proper means, and therefore have physical defects.[endif]"
+msgstr "[if exp=sf.gmature]Düzgün bir üreme sisteminden doğmazlar ve bu yüzden bedensel kusurları vardır.[else]Düzgün yollardan doğmazlar ve bu yüzden bedensel kusurları vardır.[endif]"
+
+#: 桜ルート十三日目-12.ks:113
+msgctxt "page11.3"
+msgid "Small bodies. Short lives. Lack of intelligence. Lack of reproductive functions."
+msgstr "Küçük bedenler. Kısa ömürler. Zekâ eksikliği. Üreme işlevi eksikliği."
+
+#: 桜ルート十三日目-12.ks:115
+msgctxt "page11.4"
+msgid "[if exp=sf.gtext=='realta']They have human shapes and human lives, but they are different from humans, and therefore are created with a powerful Magic Circuit.[else]They have human shapes and human lives, but they are not human, and therefore are completed with a powerful Magic Circuit.[endif]"
+msgstr "[if exp=sf.gtext=='realta']İnsan şekli ve insan ömürleri vardır ama insanlardan farklıdırlar, bu yüzden güçlü bir Büyü Devresiyle yaratılırlar.[else]İnsan şekli ve insan ömürleri vardır ama insan değildirler, bu yüzden güçlü bir Büyü Devresiyle tamamlanırlar.[endif]"
+
+#: 桜ルート十三日目-12.ks:122
+msgctxt "page12.0"
+msgid "They are weak as a life form."
+msgstr "Bir canlı olarak zayıflar."
+
+#: 桜ルート十三日目-12.ks:123
+msgctxt "page12.1"
+msgid "But they far exceed human powers when they are made as magi[line3]no, as Magic Circuits[line3]"
+msgstr "Ama büyücü olarak yapıldıklarında insan güçlerini çok aşarlar[line3]hayır, Büyü Devreleri olarak[line3]"
+
+#. ses: sak1312_iri_0110  (Illya)
+#: 桜ルート十三日目-12.ks:131
+msgctxt "page13.0"
+msgid "“[line4]Well, so that’s it."
+msgstr "“[line4]Neyse, işte bu."
+
+#. ses: sak1312_iri_0120  (Illya)
+#: 桜ルート十三日目-12.ks:133
+msgctxt "page13.1"
+msgid "The Einzbern family raised me to function as both a Holy Grail and a Master."
+msgstr "Einzbern ailesi beni hem Kutsal Kase hem Efendi olarak işlev görmek üzere yetiştirdi."
+
+#. ses: sak1312_iri_0130  (Illya)
+#: 桜ルート十三日目-12.ks:135
+msgctxt "page13.2"
+msgid "The function of the Holy Grail is to collect the souls of defeated heroic spirits. Humans,[if exp=sf.gmature] coffins,[endif] or even a stew pot, it doesn’t matter what it’s made of as long as it has that special function. It just has to be a sufficiently large container of souls.”"
+msgstr "Kutsal Kasenin işlevi yenilen Kahraman Ruhların ruhlarını toplamaktır. İnsanlar,[if exp=sf.gmature] tabutlar,[endif] hatta bir güveç tenceresi bile, o özel işleve sahip olduğu sürece neyden yapıldığı önemli değil. Sadece yeterince büyük bir ruh kabı olması gerek.”"
+
+#: 桜ルート十三日目-12.ks:138
+msgctxt "page14.0"
+msgid "Illya sounds like she’s not interested."
+msgstr "Illya ilgisiz konuşuyor gibi."
+
+#: 桜ルート十三日目-12.ks:139
+msgctxt "page14.1"
+msgid "But[line3]this is the first time I’ve heard that the Holy Grail collects Servants."
+msgstr "Ama[line3]Kutsal Kasenin Hizmetkarları topladığını ilk kez duyuyorum."
+
+#. ses: sak1312_iri_0140  (Illya)
+#: 桜ルート十三日目-12.ks:144
+msgctxt "page15.0"
+msgid "“Well, it’s more like retrieving them than collecting them."
+msgstr "“Şey, toplamaktan çok geri almak gibi."
+
+#. ses: sak1312_iri_0150  (Illya)
+#: 桜ルート十三日目-12.ks:146
+msgctxt "page15.1"
+msgid "Servants are summoned by the Holy Grail. Then it’s natural that they return through the Holy Grail after they’re defeated. I’m the only Holy Grail of Einzbern, so I should have collected all of them.”"
+msgstr "Hizmetkarlar Kutsal Kase tarafından çağrılır. O zaman yenildikten sonra Kutsal Kase aracılığıyla geri dönmeleri doğal. Einzbern'in tek Kutsal Kasesi benim, yani hepsini ben toplamış olmalıydım.”"
+
+#. ses: sak1312_iri_0160  (Illya)
+#: 桜ルート十三日目-12.ks:151
+msgctxt "page16.0"
+msgid "“…But it seems there’s someone else that’s functioning as a Holy Grail."
+msgstr "“…Ama Kutsal Kase olarak işlev gören başka biri var gibi."
+
+#. ses: sak1312_iri_0170  (Illya)
+#: 桜ルート十三日目-12.ks:153
+msgctxt "page16.1"
+msgid "It took Caster and Lancer when I noticed, and its drawing power was greater."
+msgstr "Fark ettiğimde Caster ve Lancer'ı almıştı ve çekim gücü daha büyüktü."
+
+#. ses: sak1312_iri_0180  (Illya)
+#: 桜ルート十三日目-12.ks:155
+msgctxt "page16.2"
+msgid "So it took most of the Servants."
+msgstr "Yani Hizmetkarların çoğunu o aldı."
+
+#. ses: sak1312_iri_0190  (Illya)
+#: 桜ルート十三日目-12.ks:157
+msgctxt "page16.3"
+msgid "……I was able to collect Archer because he disappeared right in front of me.”"
+msgstr "……Archer'ı toplayabildim çünkü tam önümde kayboldu.”"
+
+#: 桜ルート十三日目-12.ks:161
+msgctxt "page17.0"
+msgid "…It doesn’t even need to be said."
+msgstr "…Söylemeye bile gerek yok."
+
+#: 桜ルート十三日目-12.ks:162
+msgctxt "page17.1"
+msgid "The other Holy Grail is Sakura."
+msgstr "Diğer Kutsal Kase Sakura."
+
+#: 桜ルート十三日目-12.ks:163
+msgctxt "page17.2"
+msgid "According to Illya, Sakura has already taken in Caster and Lancer… as well as Saber and Berserker."
+msgstr "Illya'ya göre Sakura Caster ve Lancer'ı zaten içine almış… Saber ve Berserker'ı da."
+
+#. ses: sak1312_shi_0080  (Shirou)
+#: 桜ルート十三日目-12.ks:167
+msgctxt "page18.0"
+msgid "“Four Servants’ worth of souls. But can you hold such a thing? Isn’t it a general rule that the human body can only contain one soul?”"
+msgstr "“Dört Hizmetkarın ruhu. Ama böyle bir şeyi taşıyabilir misin? İnsan bedeninin yalnızca bir ruh barındırabileceği genel kural değil mi?”"
+
+#. ses: sak1312_iri_0200  (Illya)
+#: 桜ルート十三日目-12.ks:172
+msgctxt "page19.0"
+msgid "“Yes, all the more so if it’s the soul of a heroic spirit."
+msgstr "“Evet, Kahraman Ruhunun ruhuysa daha da öyle."
+
+#. ses: sak1312_iri_0210  (Illya)
+#: 桜ルート十三日目-12.ks:174
+msgctxt "page19.1"
+msgid "The magical energy of a Servant that lost its ‘shell’ called class is enormous. Having one in your body is like creating a typhoon in your body."
+msgstr "Sınıf denen ‘kabuğunu’ kaybetmiş bir Hizmetkarın büyü enerjisi muazzamdır. Birini bedeninde taşımak, bedeninde bir tayfun yaratmak gibidir."
+
+#. ses: sak1312_iri_0220  (Illya)
+#: 桜ルート十三日目-12.ks:176
+msgctxt "page19.2"
+msgid "But it’s the function of the Holy Grail to collect seven in the end."
+msgstr "Ama sonunda yedi tanesini toplamak Kutsal Kasenin işlevi."
+
+#. ses: sak1312_iri_0230  (Illya)
+#: 桜ルート十三日目-12.ks:178
+msgctxt "page19.3"
+msgid "There’s no space for the soul of the container itself.”"
+msgstr "Kabın kendi ruhuna yer kalmıyor.”"
+
+#. ses: sak1312_iri_0240  (Illya)
+#: 桜ルート十三日目-12.ks:182
+msgctxt "page20.0"
+msgid "“That’s why all the Holy Grails until now were inorganic substances without souls. The function of the Holy Grail is to collect the souls of all seven Servants, then to unify and manage them."
+msgstr "“Bu yüzden şimdiye kadarki bütün Kutsal Kaseler ruhsuz cansız maddelerdi. Kutsal Kasenin işlevi yedi Hizmetkarın hepsinin ruhunu toplamak, sonra birleştirip yönetmektir."
+
+#. ses: sak1312_iri_0250  (Illya)
+#: 桜ルート十三日目-12.ks:185
+msgctxt "page20.1"
+msgid "[line3]You don’t need extra programs in there. The personality of the Holy Grail will only be erased by the function of the Holy Grail.”"
+msgstr "[line3]İçinde fazladan programlara gerek yok. Kutsal Kasenin kişiliği yalnızca Kutsal Kasenin işlevi tarafından silinir.”"
+
+#. ses: sak1312_iri_0260  (Illya)
+#: 桜ルート十三日目-12.ks:190
+msgctxt "page21.0"
+msgid "“In short, Shirou. The Holy Grail loses its human functions the more complete it gets."
+msgstr "“Kısacası Shirou. Kutsal Kase ne kadar tamamlanırsa insani işlevlerini o kadar kaybeder."
+
+#. ses: sak1312_iri_0270  (Illya)
+#: 桜ルート十三日目-12.ks:192
+msgctxt "page21.1"
+msgid "The same goes for me. Once I collect many Servants, I have to cut off my functions as a human being to control the souls.”"
+msgstr "Benim için de aynı. Çok sayıda Hizmetkar topladığımda ruhları kontrol etmek için insan olarak işlevlerimi kesmem gerekecek.”"
+
+#. ses: sak1312_iri_0280  (Illya)
+#: 桜ルート十三日目-12.ks:196
+msgctxt "page22.0"
+msgid "“I can manage them if I cut off the energy that moves my limbs."
+msgstr "“Uzuvlarımı hareket ettiren enerjiyi kesersem onları yönetebilirim."
+
+#. ses: sak1312_iri_0290  (Illya)
+#: 桜ルート十三日目-12.ks:198
+msgctxt "page22.1"
+msgid "I won’t let the souls out if I stop breathing."
+msgstr "Nefes almayı bırakırsam ruhları dışarı salmam."
+
+#. ses: sak1312_iri_0300  (Illya)
+#: 桜ルート十三日目-12.ks:200
+msgctxt "page22.2"
+msgid "I can stabilize the integration of the souls if I use all the power I’ve used to construct my human form.”"
+msgstr "İnsan formumu kurmak için kullandığım bütün gücü kullanırsam ruhların birleşmesini sabitleyebilirim.”"
+
+#. ses: sak1312_iri_0310  (Illya)
+#: 桜ルート十三日目-12.ks:205
+msgctxt "page23.0"
+msgid "“That’s the same for Sakura. You can’t function as a human once you become a Holy Grail. You don’t have the power to spare.”"
+msgstr "“Sakura için de aynı. Kutsal Kase olunca insan olarak işlev göremezsin. Harcayacak fazladan gücün yok.”"
+
+#. ses: sak1312_iri_0320  (Illya)
+#: 桜ルート十三日目-12.ks:210
+msgctxt "page24.0"
+msgid "“……But, yes."
+msgstr "“……Ama evet."
+
+#. ses: sak1312_iri_0330  (Illya)
+#: 桜ルート十三日目-12.ks:212
+msgctxt "page24.1"
+msgid "If there is a difference between us, it’s that I can switch at will, but Sakura is forced to. Sakura is an incomplete black Holy Grail, so she has no right to refuse.”"
+msgstr "Aramızda bir fark varsa, ben istediğim zaman geçiş yapabiliyorum ama Sakura buna zorlanıyor. Sakura eksik bir kara Kutsal Kase, reddetme hakkı yok.”"
+
+#: 桜ルート十三日目-12.ks:215
+msgctxt "page25.0"
+msgid "Illya shows no emotion as she continues."
+msgstr "Illya hiçbir duygu göstermeden devam ediyor."
+
+#: 桜ルート十三日目-12.ks:216
+msgctxt "page25.1"
+msgid "…She knew it."
+msgstr "…Biliyordu."
+
+#: 桜ルート十三日目-12.ks:217
+msgctxt "page25.2"
+msgid "She probably knew it since the time she was born, no, even before she was born."
+msgstr "Muhtemelen doğduğundan beri, hayır, doğmadan önce bile biliyordu."
+
+#: 桜ルート十三日目-12.ks:218
+msgctxt "page25.3"
+msgid "She knew that her life was made for such a stupid reason."
+msgstr "Hayatının böylesine aptalca bir sebeple yapıldığını biliyordu."
+
+#: 桜ルート十三日目-12.ks:221
+msgctxt "page26.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-12.ks:222
+msgctxt "page26.1"
+msgid "But there’s something I can be glad about."
+msgstr "Ama sevinebileceğim bir şey var."
+
+#: 桜ルート十三日目-12.ks:223
+msgctxt "page26.2"
+msgid "I place my hand on my tense chest and look up at the heavens, as if in thanks."
+msgstr "Gergin göğsüme elimi koyup şükran dolu gibi göğe bakıyorum."
+
+#. ses: sak1312_iri_0340  (Illya)
+#: 桜ルート十三日目-12.ks:228
+msgctxt "page27.0"
+msgid "“What’s wrong, Shirou? I said Sakura can’t be saved.”"
+msgstr "“Ne oldu, Shirou? Sakura kurtarılamaz dedim.”"
+
+#: 桜ルート十三日目-12.ks:230
+msgctxt "page27.1"
+msgid "I know."
+msgstr "Biliyorum."
+
+#: 桜ルート十三日目-12.ks:231
+msgctxt "page27.2"
+msgid "I know that, but…"
+msgstr "Bunu biliyorum ama…"
+
+#. ses: sak1312_shi_0090  (Shirou)
+#: 桜ルート十三日目-12.ks:235
+msgctxt "page28.0"
+msgid "“You two are sharing them between you two, right? Then you’re still…”"
+msgstr "“İkiniz onları aranızda paylaşıyorsunuz, değil mi? O zaman sen hâlâ…”"
+
+#. ses: sak1312_iri_0350  (Illya)
+#: 桜ルート十三日目-12.ks:238
+msgctxt "page28.1"
+msgid "“Hm, yeah. Sakura took most of it, so there’s no problem in me staying as myself. Rider and Assassin. Even if I collect their souls, I don’t need to cut off my functions as a human being.”"
+msgstr "“Hm, evet. Çoğunu Sakura aldı, o yüzden benim kendim olarak kalmamda sorun yok. Rider ve Assassin. Ruhlarını toplasam bile insan olarak işlevlerimi kesmem gerekmez.”"
+
+#: 桜ルート十三日目-12.ks:242
+msgctxt "page29.0"
+msgid "…Yes, that’s fortunate."
+msgstr "…Evet, bu şanslı."
+
+#: 桜ルート十三日目-12.ks:243
+msgctxt "page29.1"
+msgid "If I lose Illya as well, it will mean I can’t protect anybody[line4]"
+msgstr "Illya'yı da kaybedersem bu kimseyi koruyamayacağım demek olur[line4]"
+
+#. ses: sak1312_iri_0360  (Illya)
+#: 桜ルート十三日目-12.ks:248
+msgctxt "page30.0"
+msgid "“Eh, eh, Shirou…!?”"
+msgstr "“Ha, ha, Shirou…!?”"
+
+#: 桜ルート十三日目-12.ks:250
+msgctxt "page30.1"
+msgid "Before I know it, I’m embracing Illya."
+msgstr "Farkına varmadan Illya'ya sarılıyorum."
+
+#: 桜ルート十三日目-12.ks:251
+msgctxt "page30.2"
+msgid "I can’t promise her anything, and it’s not like I want something."
+msgstr "Ona hiçbir şey vaat edemem ve bir şey istediğim de yok."
+
+#. ses: sak1312_iri_0370  (Illya)
+#: 桜ルート十三日目-12.ks:256
+msgctxt "page31.0"
+msgid "“Shirou…”"
+msgstr "“Shirou…”"
+
+#: 桜ルート十三日目-12.ks:257
+msgctxt "page31.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十三日目-12.ks:258
+msgctxt "page31.2"
+msgid "Her body is small, so I can’t hold her too tightly."
+msgstr "Bedeni küçük, o yüzden çok sıkı tutamıyorum."
+
+#: 桜ルート十三日目-12.ks:259
+msgctxt "page31.3"
+msgid "I just touch her, holding her in my arms."
+msgstr "Sadece ona dokunuyorum, kollarımın arasında tutuyorum."
+
+#: 桜ルート十三日目-12.ks:260
+msgctxt "page31.4"
+msgid "I let my fingers feel the weight of what I must protect."
+msgstr "Parmaklarımla korumam gereken şeyin ağırlığını hissediyorum."
+

@@ -1,0 +1,212 @@
+# Fate/stay night Realta Nua - 凛ルート六日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート六日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート六日目-01.ks:9
+msgctxt "page0.0"
+msgid "[line3]I have to find out what Fuji-nee’s up to."
+msgstr "[line3]Fuji-nee’nin ne işler çevirdiğini öğrenmem gerek."
+
+#: 凛ルート六日目-01.ks:11
+msgctxt "page0.1"
+msgid "For the peace of our dinner, and for Saber, who’s secretly looking forward to it!"
+msgstr "Akşam yemeğimizin huzuru için ve yemeği gizliden gizliye dört gözle bekleyen Saber için!"
+
+#. ses: rin0601_shi_0000  (Shirou)
+#: 凛ルート六日目-01.ks:20
+msgctxt "page1.0"
+msgid "“Excuse me… Oh, okonomiyaki? Are you hungry?”"
+msgstr "“Affedersin… Oh, okonomiyaki mi? Acıktın mı?”"
+
+#. ses: rin0601_tig_0000  (Taiga)
+#: 凛ルート六日目-01.ks:23
+msgctxt "page1.1"
+msgid "“You’re wrong. Sakura-chan left me in charge, so I’ll be cooking tonight. I’ll cook for all three of us, so can you go wake Saber-chan up?”"
+msgstr "“Yanıldın. Sakura-chan işi bana bıraktı, o yüzden bu akşam yemeği ben yapacağım. Üçümüz için de pişireceğim, sen gidip Saber-chan’ı uyandırır mısın?”"
+
+#: 凛ルート六日目-01.ks:27
+msgctxt "page2.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-01.ks:28
+msgctxt "page2.1"
+msgid "Wow, I’m surprised."
+msgstr "Vay be, şaşırdım."
+
+#: 凛ルート六日目-01.ks:29
+msgctxt "page2.2"
+msgid "I don’t know about her choice of food, but Fuji-nee’s acting like a woman, huh?"
+msgstr "Yemek seçimini bilmem ama Fuji-nee kadın gibi davranıyor, ha?"
+
+#. ses: rin0601_shi_0010  (Shirou)
+#: 凛ルート六日目-01.ks:34
+msgctxt "page3.0"
+msgid "“Yeah. You should be able to cook if you’re that old. Huh…? Why are you cooking rice, Fuji-nee? You don’t need rice with okonomiyaki.”"
+msgstr "“Evet. O yaşa gelmişken yemek yapabilmen gerekir zaten. Ha…? Neden pilav pişiriyorsun, Fuji-nee? Okonomiyaki’nin yanında pilava gerek yok ki.”"
+
+#. ses: rin0601_tig_0010  (Taiga)
+#: 凛ルート六日目-01.ks:39
+msgctxt "page4.0"
+msgid "“We do. I’m making kani-tama, so it’ll just be an omelet if we don’t have rice.”"
+msgstr "“Var. Kani-tama yapıyorum, pilav olmazsa sadece omlet olur.”"
+
+#: 凛ルート六日目-01.ks:41
+msgctxt "page4.1"
+msgid "Fuji-nee cracks open an egg as she says so."
+msgstr "Fuji-nee bunu söylerken bir yumurta kırıyor."
+
+#: 凛ルート六日目-01.ks:42
+msgctxt "page4.2"
+msgid "The egg drops into the flour she’s been mixing."
+msgstr "Yumurta, karıştırdığı unun içine düşüyor."
+
+#: 凛ルート六日目-01.ks:46
+msgctxt "page5.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-01.ks:47
+msgctxt "page5.1"
+msgid "…I’m surprised."
+msgstr "…Şaşırıyorum."
+
+#: 凛ルート六日目-01.ks:48
+msgctxt "page5.2"
+msgid "It seems kani-tama and okonomiyaki are the same in Fuji-nee’s head."
+msgstr "Görünüşe göre Fuji-nee’nin kafasında kani-tama ile okonomiyaki aynı şey."
+
+#. ses: rin0601_shi_0020  (Shirou)
+#: 凛ルート六日目-01.ks:52
+msgctxt "page6.0"
+msgid "“[line3]Fuji-nee. I know you’ll realize your mistake in a few minutes, but I’ll come out and tell you.”"
+msgstr "“[line3]Fuji-nee. Birkaç dakika içinde hatanı fark edeceğini biliyorum ama açıkça söyleyeyim.”"
+
+#. ses: rin0601_tig_0020  (Taiga)
+#: 凛ルート六日目-01.ks:55
+msgctxt "page6.1"
+msgid "“Uh… W-What? All right, tell me.”"
+msgstr "“Şey… N-Ne oldu? Tamam, söyle.”"
+
+#: 凛ルート六日目-01.ks:56
+msgctxt "page6.2"
+msgid "She must think something’s wrong as well."
+msgstr "Kendisi de bir şeylerin ters gittiğini düşünüyor olmalı."
+
+#: 凛ルート六日目-01.ks:57
+msgctxt "page6.3"
+msgid "She looks at me with respect."
+msgstr "Bana saygıyla bakıyor."
+
+#. ses: rin0601_shi_0030  (Shirou)
+#: 凛ルート六日目-01.ks:61
+msgctxt "page7.0"
+msgid "“Well. That’s not kani-tama. It’ll be a horrifying dish where you’ll be putting okonomiyaki on top of rice. So let’s remake this.”"
+msgstr "“Şey. Bu kani-tama değil. Pilavın üstüne okonomiyaki koyacağın dehşet verici bir yemek olacak. O yüzden bunu baştan yapalım.”"
+
+#: 凛ルート六日目-01.ks:62
+msgctxt "page7.1"
+msgid "I clearly tell her."
+msgstr "Bunu ona açıkça söylüyorum."
+
+#. ses: rin0601_tig_0030  (Taiga)
+#: 凛ルート六日目-01.ks:67
+msgctxt "page8.0"
+msgid "“Hmm… Isn’t it the same putting omelet or okonomiyaki on rice, kitchen chief?”"
+msgstr "“Hmm… Pilavın üstüne omlet koymakla okonomiyaki koymak aynı şey değil mi, mutfak şefi?”"
+
+#. ses: rin0601_shi_0040  (Shirou)
+#: 凛ルート六日目-01.ks:69
+msgctxt "page8.1"
+msgid "“No. First of all, I’m not a kitchen chief. We’ll give Saber a wrong impression of Japanese food, so let’s remake this.”"
+msgstr "“Hayır. Her şeyden önce, ben mutfak şefi değilim. Saber’a Japon yemekleri hakkında yanlış bir izlenim vereceğiz, o yüzden bunu baştan yapalım.”"
+
+#: 凛ルート六日目-01.ks:71
+msgctxt "page8.2"
+msgid "I take the bowl away from Fuji-nee."
+msgstr "Kaseyi Fuji-nee’nin elinden alıyorum."
+
+#. ses: rin0601_tig_0040  (Taiga)
+#: 凛ルート六日目-01.ks:79
+msgctxt "page9.0"
+msgid "“Eh[line3]n-no! I mixed it, so we can’t waste it!”"
+msgstr "“Ee[line3]o-olmaz! Karıştırdım bile, ziyan edemeyiz!”"
+
+#. ses: rin0601_shi_0050  (Shirou)
+#: 凛ルート六日目-01.ks:83
+msgctxt "page10.0"
+msgid "“No, I’ll make some snacks with this later, so this is going into the fridge."
+msgstr "“Hayır, bununla daha sonra atıştırmalık yaparım, o yüzden buzdolabına koyuyorum."
+
+#. ses: rin0601_shi_0060  (Shirou)
+#: 凛ルート六日目-01.ks:85
+msgctxt "page10.1"
+msgid "You go crack about five eggs and mix them thoroughly. Oh, the crab and the bamboo shoots are ready? Then I’ll make the sauce. I’ll let you cook it."
+msgstr "Sen gidip beş tane kadar yumurta kır ve iyice çırp. Oh, yengeçle bambu filizleri hazır mı? O zaman sosu ben yapayım. Pişirmeyi sana bırakacağım."
+
+#. ses: rin0601_shi_0070  (Shirou)
+#: 凛ルート六日目-01.ks:87
+msgctxt "page10.2"
+msgid "It’s all right. If I preheat the pan, even you can do it.”"
+msgstr "Merak etme. Tavayı önceden ısıtırsam sen bile yapabilirsin.”"
+
+#: 凛ルート六日目-01.ks:91
+msgctxt "page11.0"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 凛ルート六日目-01.ks:92
+msgctxt "page11.1"
+msgid "Now that it’s decided, I’ll need potato starch, ginger, vinegar, soy sauce, sugar[line4]"
+msgstr "Madem karar verildi, patates nişastası, zencefil, sirke, soya sosu, şeker gerekecek[line4]"
+
+#. ses: rin0601_shi_0080  (Shirou)
+#: 凛ルート六日目-01.ks:97
+msgctxt "page12.0"
+msgid "“…? What? I told you to do the eggs. Don’t mix them too fast, okay? Use a chopstick and use the whole bowl to mix them.”"
+msgstr "“…? Ne var? Sana yumurtaları hallet dedim. Çok hızlı çırpma, tamam mı? Yemek çubuğu kullan ve tüm kaseyi kullanarak karıştır.”"
+
+#: 凛ルート六日目-01.ks:98
+msgctxt "page12.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート六日目-01.ks:99
+msgctxt "page12.2"
+msgid "I don’t know if she’s listening or not, as she’s just looking at me like she wants to say something."
+msgstr "Beni dinliyor mu dinlemiyor mu bilmiyorum, sadece bir şey söylemek ister gibi bana bakıyor."
+
+#: 凛ルート六日目-01.ks:100
+msgctxt "page12.3"
+msgid "Then."
+msgstr "Sonra."
+
+#. ses: rin0601_tig_0050  (Taiga)
+#: 凛ルート六日目-01.ks:105
+msgctxt "page13.0"
+msgid "“Ehehe. You have dignity in the kitchen.”"
+msgstr "“Ehehe. Mutfakta bambaşka bir ağırlığın var.”"
+
+#: 凛ルート六日目-01.ks:110
+msgctxt "page13.1"
+msgid "Saying so, she opens the refrigerator."
+msgstr "Bunu söyleyip buzdolabını açıyor."
+
+#. ses: rin0601_shi_0090  (Shirou)
+#: 凛ルート六日目-01.ks:112
+msgctxt "page13.2"
+msgid "“Hm…”"
+msgstr "“Hm…”"
+
+#: 凛ルート六日目-01.ks:113
+msgctxt "page13.3"
+msgid "Well, I’m glad to hear that, but is it a good thing that it’s only in the kitchen?"
+msgstr "Eh, bunu duyduğuma sevindim ama sadece mutfakta olması iyi bir şey mi acaba?"
+

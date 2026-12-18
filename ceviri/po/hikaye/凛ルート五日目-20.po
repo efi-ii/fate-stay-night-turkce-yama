@@ -1,0 +1,514 @@
+# Fate/stay night Realta Nua - 凛ルート五日目-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート五日目-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート五日目-20.ks:15
+msgctxt "page0.0"
+msgid "Everyone says “itadakimasu”."
+msgstr "Herkes “itadakimasu” diyor."
+
+#: 凛ルート五日目-20.ks:16
+msgctxt "page0.1"
+msgid "This is the first time I’ve had breakfast in a group of four, and it feels rather relaxing."
+msgstr "İlk kez dört kişilik bir grupla kahvaltı yapıyorum ve bu oldukça rahatlatıcı hissettiriyor."
+
+#. ses: rin0520_shi_0000  (Shirou)
+#: 凛ルート五日目-20.ks:20
+msgctxt "page1.0"
+msgid "“Hm? This is a bit thin. Did you change something, Sakura?”"
+msgstr "“Hm? Bu biraz sulu olmuş. Bir şeyi mi değiştirdin, Sakura?”"
+
+#. ses: rin0520_sak_0000  (Sakura)
+#: 凛ルート五日目-20.ks:23
+msgctxt "page1.1"
+msgid "“Yes. I thought Saber-san wouldn’t be used to miso soup."
+msgstr "“Evet. Saber-san miso çorbasına alışık değildir diye düşündüm."
+
+#. ses: rin0520_sak_0010  (Sakura)
+#: 凛ルート五日目-20.ks:25
+msgctxt "page1.2"
+msgid "So I didn’t put too much miso in it.”"
+msgstr "O yüzden içine çok fazla miso koymadım.”"
+
+#. ses: rin0520_sav_0000  (sav)
+#: 凛ルート五日目-20.ks:30
+msgctxt "page2.0"
+msgid "“Yes. I like this miso soup better than last night’s. But please cook at your leisure since I am used to Japanese food. It will be for our mutual benefit.”"
+msgstr "“Evet. Bu miso çorbasını dün gecekinden daha çok sevdim. Ama lütfen dilediğin gibi pişir, çünkü Japon yemeklerine alışığım. Her ikimizin de yararına olur.”"
+
+#. ses: rin0520_sak_0020  (Sakura)
+#: 凛ルート五日目-20.ks:35
+msgctxt "page3.0"
+msgid "“R-Really!? Wow, you’re using chopsticks. ……I’m surprised. You sure are multi-talented.”"
+msgstr "“G-Gerçekten mi!? Vay canına, yemek çubuklarını kullanabiliyorsun. ……Şaşırdım. Gerçekten çok yeteneklisin.”"
+
+#. ses: rin0520_sav_0010  (sav)
+#: 凛ルート五日目-20.ks:40
+msgctxt "page4.0"
+msgid "“I am used to it."
+msgstr "“Alışkınım."
+
+#. ses: rin0520_sav_0020  (sav)
+#: 凛ルート五日目-20.ks:42
+msgctxt "page4.1"
+msgid "…But to be honest, chopsticks are tiring. I do believe it is better than fork and spoon, though.”"
+msgstr "…Ama dürüst olmak gerekirse yemek çubukları yorucu. Yine de çatal ve kaşıktan daha iyi olduğuna inanıyorum.”"
+
+#. ses: rin0520_tig_0000  (Taiga)
+#: 凛ルート五日目-20.ks:48
+msgctxt "page4.2"
+msgid "“Yeah. Fork and spoon over chopsticks. Oh, that’s not what you put on it. You have to put soy sauce on that.”"
+msgstr "“Evet. Çatal ve kaşık, yemek çubuklarından iyidir. Ah, üstüne koyacağın şey o değil. Ona soya sosu dökmelisin.”"
+
+#. ses: rin0520_sav_0030  (sav)
+#: 凛ルート五日目-20.ks:53
+msgctxt "page5.0"
+msgid "“…I see. Thank you for your advice.”"
+msgstr "“…Anlıyorum. Tavsiyen için teşekkür ederim.”"
+
+#. ses: rin0520_tig_0010  (Taiga)
+#: 凛ルート五日目-20.ks:56
+msgctxt "page5.1"
+msgid "“No problem. I’ll take a dried seaweed as a reward."
+msgstr "“Rica ederim. Ödül olarak bir tane kurutulmuş deniz yosunu alıyorum."
+
+#. ses: rin0520_tig_0020  (Taiga)
+#: 凛ルート五日目-20.ks:58
+msgctxt "page5.2"
+msgid "Give me seconds, Shirou.”"
+msgstr "İkinci tabağı ver, Shirou.”"
+
+#. ses: rin0520_shi_0010  (Shirou)
+#: 凛ルート五日目-20.ks:60
+msgctxt "page5.3"
+msgid "“Here. Don’t eat too much and fall asleep again.”"
+msgstr "“Al bakalım. Fazla yiyip yine uyuyakalma sakın.”"
+
+#. ses: rin0520_sak_0030  (Sakura)
+#: 凛ルート五日目-20.ks:68
+msgctxt "page6.0"
+msgid "“Sensei? I think you should hold back if you’re going to be participating in the morning practice…”"
+msgstr "“Sensei? Sabah antrenmanına katılacaksanız biraz kendinizi tutsanız iyi olur bence…”"
+
+#. ses: rin0520_tig_0030  (Taiga)
+#: 凛ルート五日目-20.ks:71
+msgctxt "page6.1"
+msgid "“This is fine. I have to eat a lot to make it until lunch. And you’re not one to talk, eating riceballs after the morning practice.”"
+msgstr "“Sorun yok. Öğle yemeğine kadar dayanmak için çok yemem lazım. Hem konuşacak son kişi sensin, sabah antrenmanından sonra onigiri yiyen sensin.”"
+
+#. ses: rin0520_sak_0040  (Sakura)
+#: 凛ルート五日目-20.ks:76
+msgctxt "page7.0"
+msgid "“[line4]! You knew about that, Sensei!?”"
+msgstr "“[line4]! Bunu biliyor muydunuz, Sensei!?”"
+
+#. ses: rin0520_tig_0040  (Taiga)
+#: 凛ルート五日目-20.ks:79
+msgctxt "page7.1"
+msgid "“Heh. I was watching you because you were in the corner acting suspiciously. You shouldn’t, you know? A girl your age shouldn’t eat two meals in the morning."
+msgstr "“Heh. Köşede şüpheli şüpheli davrandığın için seni izliyordum. Yapmamalısın, biliyorsun değil mi? Senin yaşındaki bir kız sabah iki öğün yememeli."
+
+#. ses: rin0520_tig_0050  (Taiga)
+#: 凛ルート五日目-20.ks:81
+msgctxt "page7.2"
+msgid "The devil comes down on your scale like a terrorist. According to my estimate, your weight right now is[line4]”"
+msgstr "Şeytan bir terörist gibi tartına iner. Tahminime göre şu anki kilon[line4]”"
+
+#. ses: rin0520_sak_0050  (Sakura)
+#: 凛ルート五日目-20.ks:91
+msgctxt "page8.0"
+msgid "“No! Please don’t, Sensei! I won’t come cook anymore if you say it!”"
+msgstr "“Hayır! Lütfen söylemeyin, Sensei! Söylerseniz bir daha yemek yapmaya gelmem!”"
+
+#. ses: rin0520_tig_0060  (Taiga)
+#: 凛ルート五日目-20.ks:94
+msgctxt "page8.1"
+msgid "“Man.”"
+msgstr "“Hadi be.”"
+
+#. ses: rin0520_sak_0060  (Sakura)
+#: 凛ルート五日目-20.ks:97
+msgctxt "page8.2"
+msgid "“A-And I only eat like that once in a while. It’s not like I do it every day!”"
+msgstr "“H-Hem ben sadece arada bir öyle yiyorum. Her gün yapıyorum diye bir şey yok!”"
+
+#. ses: rin0520_shi_0020  (Shirou)
+#: 凛ルート五日目-20.ks:101
+msgctxt "page9.0"
+msgid "“Really? I thought you made riceballs every day since you always cook extra rice.”"
+msgstr "“Gerçekten mi? Her zaman fazladan pilav pişirdiğin için her gün onigiri yapıyorsun sanıyordum.”"
+
+#. ses: rin0520_sak_0070  (Sakura)
+#: 凛ルート五日目-20.ks:104
+msgctxt "page9.1"
+msgid "“Y-Y-Y-Y-Y-Y-Y-You knew, Senpai!?”"
+msgstr "“B-B-B-B-B-B-B-Biliyor muydun, Senpai!?”"
+
+#. ses: rin0520_tig_0070  (Taiga)
+#: 凛ルート五日目-20.ks:109
+msgctxt "page10.0"
+msgid "“Haha, that won’t do, Sakura-chan. Shirou’s pretty sharp on details. I bet he knew from the first time you made it.”"
+msgstr "“Haha, bu olmadı Sakura-chan. Shirou ayrıntılar konusunda epey keskindir. Bahse girerim ilk yaptığın günden beri biliyordur.”"
+
+#. ses: rin0520_shi_0030  (Shirou)
+#: 凛ルート五日目-20.ks:111
+msgctxt "page10.1"
+msgid "“First time? You mean during summer last year?”"
+msgstr "“İlk yaptığın gün mü? Geçen yazdan mı bahsediyorsun?”"
+
+#. ses: rin0520_sak_0080  (Sakura)
+#: 凛ルート五日目-20.ks:116
+msgctxt "page11.0"
+msgid "“[line8]!!!!”"
+msgstr "“[line8]!!!!”"
+
+#. ses: rin0520_sav_0040  (sav)
+#: 凛ルート五日目-20.ks:122
+msgctxt "page11.1"
+msgid "“…? Is there dust in the air, Sakura? Why are you waving your hands in the air?”"
+msgstr "“…? Havada toz mu var, Sakura? Neden ellerini havada sallıyorsun?”"
+
+#: 凛ルート五日目-20.ks:127
+msgctxt "page12.0"
+msgid "[line4]Breakfast proceeds like that."
+msgstr "[line4]Kahvaltı böyle devam ediyor."
+
+#: 凛ルート五日目-20.ks:128
+msgctxt "page12.1"
+msgid "The breakfast table is twice as loud as usual."
+msgstr "Kahvaltı masası her zamankinden iki kat daha gürültülü."
+
+#: 凛ルート五日目-20.ks:129
+msgctxt "page12.2"
+msgid "Then suddenly…"
+msgstr "Sonra aniden…"
+
+#. ses: rin0520_otr_0000  (otr)
+#: 凛ルート五日目-20.ks:134
+msgctxt "page12.3"
+msgid "“[line3]Over fifty victims were found earlier this morning, and they are undergoing treatment at a nearby hospital[line4]”"
+msgstr "“[line3]Bu sabahın erken saatlerinde elliden fazla kurban bulundu ve yakınlardaki bir hastanede tedavi altına alındılar[line4]”"
+
+#: 凛ルート五日目-20.ks:136
+msgctxt "page12.4"
+msgid "I see some disturbing news on the TV."
+msgstr "Televizyonda rahatsız edici bir haber görüyorum."
+
+#. ses: rin0520_tig_0080  (Taiga)
+#: 凛ルート五日目-20.ks:141
+msgctxt "page13.0"
+msgid "“…Huh? A gas leak in Shinto again? Wow, it’s fifty people this time.”"
+msgstr "“…Ha? Shinto'da yine mi gaz sızıntısı? Vay canına, bu sefer elli kişiymiş.”"
+
+#. ses: rin0520_tig_0090  (Taiga)
+#: 凛ルート五日目-20.ks:146
+msgctxt "page14.0"
+msgid "“Let’s see… Nobody could contact the victims since last night, so some of their families called the company. But the guard found nobody in there… Why is that?"
+msgstr "“Bakalım… Dün geceden beri kurbanlara kimse ulaşamayınca ailelerinden bazıları şirketi aramış. Ama güvenlik görevlisi içeride kimseyi bulamamış… Neden ki?"
+
+#. ses: rin0520_tig_0100  (Taiga)
+#: 凛ルート五日目-20.ks:148
+msgctxt "page14.1"
+msgid "Why didn’t the guard notice when they were in there, unconscious since last night? That’s much more than neglecting your job.”"
+msgstr "Dün geceden beri içeride baygın yatıyorlarken güvenlik görevlisi nasıl fark etmemiş? Bu, işini ihmal etmekten çok daha fazlası.”"
+
+#: 凛ルート五日目-20.ks:152
+msgctxt "page15.0"
+msgid "Fuji-nee must have lost her appetite as she stops eating her third bowl of rice."
+msgstr "Fuji-nee'nin iştahı kaçmış olmalı ki üçüncü kase pilavını yemeyi bırakıyor."
+
+#: 凛ルート五日目-20.ks:155
+msgctxt "page16.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート五日目-20.ks:156
+msgctxt "page16.1"
+msgid "Saber’s watching the news with an intense expression."
+msgstr "Saber haberi gergin bir ifadeyle izliyor."
+
+#: 凛ルート五日目-20.ks:157
+msgctxt "page16.2"
+msgid "…In that case, I’m not mistaken."
+msgstr "…Bu durumda yanılmıyorum."
+
+#: 凛ルート五日目-20.ks:158
+msgctxt "page16.3"
+msgid "I don’t know the motive, but this is something that’s done by a Master."
+msgstr "Amacını bilmiyorum ama bu bir Efendinin işi."
+
+#: 凛ルート五日目-20.ks:159
+msgctxt "page16.4"
+msgid "I can say it’s fortunate that nobody died just like all the other gas leak incidents[line4]"
+msgstr "Diğer tüm gaz sızıntısı vakalarında olduğu gibi kimsenin ölmemiş olması büyük şans[line4]"
+
+#. ses: rin0520_tig_0110  (Taiga)
+#: 凛ルート五日目-20.ks:164
+msgctxt "page17.0"
+msgid "“Man, it’s getting really dangerous."
+msgstr "“Of, ortalık iyice tehlikeli olmaya başladı."
+
+#. ses: rin0520_tig_0120  (Taiga)
+#: 凛ルート五日目-20.ks:166
+msgctxt "page17.1"
+msgid "You can’t work in Shinto for a while. You have some money in reserve, so take a break during times like these, okay?”"
+msgstr "Bir süre Shinto'da çalışamazsın. Kenarda biraz paran var, böyle zamanlarda biraz ara ver, tamam mı?”"
+
+#: 凛ルート五日目-20.ks:170
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート五日目-20.ks:171
+msgctxt "page18.1"
+msgid "I’m happy that she’s worried about me, but I can’t reply to her."
+msgstr "Benim için endişelenmesine seviniyorum ama ona cevap veremiyorum."
+
+#: 凛ルート五日目-20.ks:172
+msgctxt "page18.2"
+msgid "I know this is no time to be working, but I’m sure I won’t be able to come home as often, now that I’m in a war."
+msgstr "Çalışacak zaman olmadığını biliyorum ama artık bir savaşta olduğuma göre eve eskisi kadar sık gelemeyeceğime eminim."
+
+#: 凛ルート五日目-20.ks:173
+msgctxt "page18.3"
+msgid "Then[line3]if I’m ever late, I’ll have to lie to them that I’m working[line3]"
+msgstr "O halde[line3] geç kalırsam onlara çalıştığım yalanını söylemek zorunda kalacağım[line3]"
+
+#: 凛ルート五日目-20.ks:181
+msgctxt "page19.0"
+msgid "After finishing the clean-up, I go to the front door."
+msgstr "Temizliği bitirdikten sonra ön kapıya gidiyorum."
+
+#: 凛ルート五日目-20.ks:182
+msgctxt "page19.1"
+msgid "Fuji-nee and Sakura already left for their morning practice."
+msgstr "Fuji-nee ve Sakura sabah antrenmanı için çoktan çıktılar."
+
+#: 凛ルート五日目-20.ks:186
+msgctxt "page20.0"
+msgid "Saber is following me like she did yesterday."
+msgstr "Saber dün yaptığı gibi peşimden geliyor."
+
+#: 凛ルート五日目-20.ks:187
+msgctxt "page20.1"
+msgid "But I can’t let her do so today."
+msgstr "Ama bugün bunu yapmasına izin veremem."
+
+#: 凛ルート五日目-20.ks:188
+msgctxt "page20.2"
+msgid "The weekends are fine, but there’s no way I can take her to school on a weekday."
+msgstr "Hafta sonları sorun değil ama hafta içi onu okula götürmemin imkanı yok."
+
+#. ses: rin0520_shi_0040  (Shirou)
+#: 凛ルート五日目-20.ks:192
+msgctxt "page21.0"
+msgid "“Saber, this is as far as you’re coming."
+msgstr "“Saber, senin için buraya kadar."
+
+#. ses: rin0520_shi_0050  (Shirou)
+#: 凛ルート五日目-20.ks:194
+msgctxt "page21.1"
+msgid "Stay here while I go to school. You’ll attract a lot of attention if you come to school. Masters shouldn’t stand out, right?”"
+msgstr "Ben okuldayken burada kal. Okula gelirsen çok dikkat çekersin. Efendiler göze batmamalı, değil mi?”"
+
+#: 凛ルート五日目-20.ks:198
+msgctxt "page22.0"
+msgid "“[line6]”"
+msgstr "“[line6]”"
+
+#: 凛ルート五日目-20.ks:199
+msgctxt "page22.1"
+msgid "She must not agree, as she protests silently."
+msgstr "Katılmıyor olmalı ki sessizce protesto ediyor."
+
+#. ses: rin0520_shi_0060  (Shirou)
+#: 凛ルート五日目-20.ks:203
+msgctxt "page23.0"
+msgid "“I’m saying it’s all right. I won’t be attacked where there are people, so the school’s a safe place. In any case, I can manage protecting myself.”"
+msgstr "“Sorun olmayacak diyorum. İnsanların olduğu yerde bana saldırmazlar, yani okul güvenli bir yer. Her halükarda kendimi korumayı başarabilirim.”"
+
+#. ses: rin0520_sav_0050  (sav)
+#: 凛ルート五日目-20.ks:208
+msgctxt "page24.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: 凛ルート五日目-20.ks:209
+msgctxt "page24.1"
+msgid "Saber’s brow twitches."
+msgstr "Saber'ın kaşı seğiriyor."
+
+#: 凛ルート五日目-20.ks:210
+msgctxt "page24.2"
+msgid "She must have some argument about me being able to protect myself."
+msgstr "Kendimi koruyabileceğim konusunda itirazı olmalı."
+
+#. ses: rin0520_sav_0060  (sav)
+#: 凛ルート五日目-20.ks:215
+msgctxt "page25.0"
+msgid "“Let me ask you. Does that mean you can beat the enemy by yourself?”"
+msgstr "“Sana bir şey sorayım. Bu, düşmanı tek başına yenebileceğin anlamına mı geliyor?”"
+
+#. ses: rin0520_shi_0070  (Shirou)
+#: 凛ルート五日目-20.ks:219
+msgctxt "page26.0"
+msgid "“Of course not. I’m saying I can avoid danger by myself during daytime."
+msgstr "“Elbette hayır. Gündüz vakti tehlikeden tek başıma uzak durabilirim diyorum."
+
+#. ses: rin0520_shi_0080  (Shirou)
+#: 凛ルート五日目-20.ks:221
+msgctxt "page26.1"
+msgid "I won’t go to places with no people, and I’ll come home before dark."
+msgstr "Kimsenin olmadığı yerlere gitmeyeceğim ve hava kararmadan eve döneceğim."
+
+#. ses: rin0520_shi_0090  (Shirou)
+#: 凛ルート五日目-20.ks:223
+msgctxt "page26.2"
+msgid "You can let me do so, right? You have to rest to preserve your magical energy, so you don’t have to follow me.”"
+msgstr "Buna izin verebilirsin, değil mi? Büyü enerjini korumak için dinlenmen gerekiyor, o yüzden peşimden gelmene gerek yok.”"
+
+#. ses: rin0520_sav_0070  (sav)
+#: 凛ルート五日目-20.ks:228
+msgctxt "page27.0"
+msgid "“…I see. I have to believe in you if you say so.”"
+msgstr "“…Anlıyorum. Öyle diyorsan sana inanmak zorundayım.”"
+
+#: 凛ルート五日目-20.ks:230
+msgctxt "page27.1"
+msgid "Saber lets out a sigh as her shoulders slump."
+msgstr "Saber omuzları düşerek bir iç çekiyor."
+
+#: 凛ルート五日目-20.ks:232
+msgctxt "page27.2"
+msgid "…She’s seriously worried about me."
+msgstr "…Benim için ciddi ciddi endişeleniyor."
+
+#: 凛ルート五日目-20.ks:233
+msgctxt "page27.3"
+msgid "I feel bad about turning her down."
+msgstr "Onu reddettiğim için kendimi kötü hissediyorum."
+
+#. ses: rin0520_shi_0100  (Shirou)
+#: 凛ルート五日目-20.ks:237
+msgctxt "page28.0"
+msgid "“…I’m sorry, Saber."
+msgstr "“…Üzgünüm, Saber."
+
+#. ses: rin0520_shi_0110  (Shirou)
+#: 凛ルート五日目-20.ks:239
+msgctxt "page28.1"
+msgid "But it’s all right. And you’ll know if I’m in danger, right? You can come to me if that ever happens.”"
+msgstr "Ama sorun olmayacak. Hem tehlikede olursam bunu anlarsın, değil mi? Öyle bir şey olursa yanıma gelebilirsin.”"
+
+#. ses: rin0520_sav_0080  (sav)
+#: 凛ルート五日目-20.ks:244
+msgctxt "page29.0"
+msgid "“No. Our connection is weak. The only time I will sense your danger is when your life is in danger. It would be too late if I head out at such a time.”"
+msgstr "“Hayır. Bağımız zayıf. Tehlikede olduğunu yalnızca hayatın tehlikeye girdiğinde hissedebilirim. O zaman yola çıkarsam çok geç olur.”"
+
+#. ses: rin0520_shi_0120  (Shirou)
+#: 凛ルート五日目-20.ks:246
+msgctxt "page29.1"
+msgid "“Hm. Then I should call for you myself?”"
+msgstr "“Hm. O zaman seni kendim mi çağırmalıyım?”"
+
+#. ses: rin0520_sav_0090  (sav)
+#: 凛ルート五日目-20.ks:251
+msgctxt "page30.0"
+msgid "“Yes. If you call for me in your mind, it will be transmitted to me, your Servant. …Please use the Command Spell if you believe that will not be in time either. I shall be able to jump through space to aid you if I have its backup.”"
+msgstr "“Evet. Zihninden bana seslenirsen, bu Hizmetkarın olarak bana iletilir. …Eğer onun da yetişemeyeceğini düşünürsen lütfen Komut Büyüsünü kullan. Onun desteğiyle sana yardım etmek için mekanı aşarak gelebilirim.”"
+
+#: 凛ルート五日目-20.ks:254
+msgctxt "page31.0"
+msgid "Jump through space…?"
+msgstr "Mekanı aşmak mı…?"
+
+#: 凛ルート五日目-20.ks:255
+msgctxt "page31.1"
+msgid "That’s pretty much like sorcery."
+msgstr "Bu neredeyse Gerçek Büyü gibi bir şey."
+
+#: 凛ルート五日目-20.ks:256
+msgctxt "page31.2"
+msgid "The right to absolute obedience[line4]the Command Spell is that powerful?"
+msgstr "Mutlak itaat hakkı[line4] Komut Büyüsü o kadar güçlü mü?"
+
+#. ses: rin0520_shi_0130  (Shirou)
+#: 凛ルート五日目-20.ks:261
+msgctxt "page32.0"
+msgid "“…All right. I’ll try my hardest not to end up in such a situation. I’ll come home before dark, so please stay here.”"
+msgstr "“…Pekala. Böyle bir duruma düşmemek için elimden geleni yapacağım. Hava kararmadan eve döneceğim, o yüzden lütfen burada kal.”"
+
+#: 凛ルート五日目-20.ks:262
+msgctxt "page32.1"
+msgid "I wave her goodbye and open the door."
+msgstr "Ona el sallayıp kapıyı açıyorum."
+
+#: 凛ルート五日目-20.ks:265
+msgctxt "page32.2"
+msgid "Then…"
+msgstr "Ardından…"
+
+#. ses: rin0520_sav_0100  (sav)
+#: 凛ルート五日目-20.ks:271
+msgctxt "page33.0"
+msgid "“…Yes. Please be careful, Shirou."
+msgstr "“…Evet. Lütfen dikkatli ol, Shirou."
+
+#. ses: rin0520_sav_0110  (sav)
+#: 凛ルート五日目-20.ks:273
+msgctxt "page33.1"
+msgid "Your school is abnormal. Please be on guard all the time. And please do not go near Rin.”"
+msgstr "Okulun anormal. Lütfen her zaman tetikte ol. Ve lütfen Rin'in yanına yaklaşma.”"
+
+#: 凛ルート五日目-20.ks:277
+msgctxt "page33.2"
+msgid "Saber says a strange thing with a serious expression."
+msgstr "Saber ciddi bir ifadeyle tuhaf bir şey söylüyor."
+
+#. ses: rin0520_shi_0140  (Shirou)
+#: 凛ルート五日目-20.ks:282
+msgctxt "page34.0"
+msgid "“…? Are you saying Tohsaka will attack me at school? That’s impossible.”"
+msgstr "“…? Tohsaka'nın bana okulda saldıracağını mı söylüyorsun? Bu imkansız.”"
+
+#: 凛ルート五日目-20.ks:285
+msgctxt "page35.0"
+msgid "She’s a true magus."
+msgstr "O gerçek bir büyücü."
+
+#: 凛ルート五日目-20.ks:286
+msgctxt "page35.1"
+msgid "She is bound by the Association’s rule to avoid involving innocent people. And most of all, she wears the mask of an honor student."
+msgstr "Masum insanları işe karıştırmama yönündeki Birlik kuralına bağlı. Ve her şeyden önemlisi, bir onur öğrencisi maskesi takıyor."
+
+#: 凛ルート五日目-20.ks:287
+msgctxt "page35.2"
+msgid "I think she’ll greet me normally if I do see her."
+msgstr "Onu görürsem beni normal bir şekilde selamlayacağını düşünüyorum."
+
+#. ses: rin0520_sav_0120  (sav)
+#: 凛ルート五日目-20.ks:292
+msgctxt "page36.0"
+msgid "“…I would like to believe so. Rin is not the type to change her decision out of worry of how she appears to other people."
+msgstr "“…Öyle olduğuna inanmak isterdim. Rin, başkalarına nasıl göründüğünden endişe edip kararını değiştirecek türden biri değildir."
+
+#. ses: rin0520_sav_0130  (sav)
+#: 凛ルート五日目-20.ks:294
+msgctxt "page36.1"
+msgid "It seems she feels hostility against you, so it will do no harm to be on guard.”"
+msgstr "Görünüşe göre sana karşı düşmanlık besliyor, bu yüzden tetikte olmandan zarar gelmez.”"
+
+#. ses: rin0520_shi_0150  (Shirou)
+#: 凛ルート五日目-20.ks:296
+msgctxt "page36.2"
+msgid "“Fine, fine. I know it’s needless worry, but I’ll be careful.”"
+msgstr "“Tamam, tamam. Gereksiz bir endişe olduğunu biliyorum ama dikkatli olacağım.”"
+

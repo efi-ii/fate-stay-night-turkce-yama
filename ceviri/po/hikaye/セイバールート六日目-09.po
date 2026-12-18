@@ -1,0 +1,184 @@
+# Fate/stay night Realta Nua - セイバールート六日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート六日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: sav0609_shi_0000  (Shirou)
+#: セイバールート六日目-09.ks:14
+msgctxt "page0.0"
+msgid "“…!”"
+msgstr "“…!”"
+
+#: セイバールート六日目-09.ks:15
+msgctxt "page0.1"
+msgid "I wake up with a burning pain in my chest."
+msgstr "Göğsümdeki yakıcı bir acıyla uyanıyorum."
+
+#: セイバールート六日目-09.ks:16
+msgctxt "page0.2"
+msgid "…I feel like I’ve had an ominous dream."
+msgstr "…Uğursuz bir rüya görmüş gibi hissediyorum."
+
+#: セイバールート六日目-09.ks:19
+msgctxt "page0.3"
+msgid "My body is sweating even though it’s winter and I’m breathing hard."
+msgstr "Kış olmasına rağmen vücudum terliyor ve ağır ağır nefes alıyorum."
+
+#. ses: sav0609_shi_0010  (Shirou)
+#: セイバールート六日目-09.ks:24
+msgctxt "page1.0"
+msgid "“…What… my chest, hurts[line3]”"
+msgstr "“…Ne… göğsüm acıyor[line3]”"
+
+#: セイバールート六日目-09.ks:25
+msgctxt "page1.1"
+msgid "It feels like my heart is hot."
+msgstr "Kalbim sıcak gibi hissediyor."
+
+#: セイバールート六日目-09.ks:26
+msgctxt "page1.2"
+msgid "No, it’s more like forcibly having heat driven into my heart from outside."
+msgstr "Hayır, daha çok dışarıdan zorla kalbime ısı çakılıyormuş gibi."
+
+#. ses: sav0609_shi_0020  (Shirou)
+#: セイバールート六日目-09.ks:30
+msgctxt "page2.0"
+msgid "“[line3]From outside…?”"
+msgstr "“[line3]Dışarıdan mı…?”"
+
+#: セイバールート六日目-09.ks:31
+msgctxt "page2.1"
+msgid "A small doubt."
+msgstr "Küçük bir şüphe."
+
+#: セイバールート六日目-09.ks:32
+msgctxt "page2.2"
+msgid "Before I think what it could be, my body starts to run."
+msgstr "Bunun ne olabileceğini düşünmeden bedenim koşmaya başlıyor."
+
+#. ses: sav0609_shi_0030  (Shirou)
+#: セイバールート六日目-09.ks:41
+msgctxt "page3.0"
+msgid "“Saber, you here…!?”"
+msgstr "“Saber, burada mısın…!?”"
+
+#: セイバールート六日目-09.ks:43
+msgctxt "page3.1"
+msgid "I run into the room."
+msgstr "Odaya koşuyorum."
+
+#: セイバールート六日目-09.ks:49
+msgctxt "page3.2"
+msgid "I open the [if exp=sf.gtext=='realta']fusuma[else]shouji[endif] and rush into the room Saber should be sleeping in."
+msgstr "[if exp=sf.gtext=='realta']Fusuma[else]Shoji[endif]'yı açıp Saber'ın uyuyor olması gereken odaya dalıyorum."
+
+#. ses: sav0609_shi_0040  (Shirou)
+#: セイバールート六日目-09.ks:53
+msgctxt "page4.0"
+msgid "“[line2]She’s not here. Don’t tell me she…”"
+msgstr "“[line2]Burada değil. Sakın yoksa…”"
+
+#: セイバールート六日目-09.ks:54
+msgctxt "page4.1"
+msgid "No, it has to be."
+msgstr "Hayır, öyle olmalı."
+
+#: セイバールート六日目-09.ks:55
+msgctxt "page4.2"
+msgid "If she’s not here, she[line2]must have gone to Ryuudou Temple by herself…!"
+msgstr "Burada değilse, o[line2]kesinlikle tek başına Ryuudou Tapınağı'na gitmiştir…!"
+
+#. ses: sav0609_shi_0050  (Shirou)
+#: セイバールート六日目-09.ks:59
+msgctxt "page5.0"
+msgid "“Idiot, why…!? You’re not fully healed, so why[line2]!?”"
+msgstr "“Salak, neden…!? Tam iyileşmedin, neden[line2]!?”"
+
+#: セイバールート六日目-09.ks:62
+msgctxt "page6.0"
+msgid "I’m so angry it gives me a headache."
+msgstr "O kadar öfkeliyim ki başım ağrıyor."
+
+#: セイバールート六日目-09.ks:64
+msgctxt "page6.1"
+msgid "Why doesn’t she obey me?"
+msgstr "Neden bana itaat etmiyor?"
+
+#: セイバールート六日目-09.ks:66
+msgctxt "page6.2"
+msgid "I didn’t say I don’t want to fight."
+msgstr "Savaşmak istemiyorum demedim."
+
+#: セイバールート六日目-09.ks:67
+msgctxt "page6.3"
+msgid "I just…"
+msgstr "Ben sadece…"
+
+#: セイバールート六日目-09.ks:76
+msgctxt "page6.4"
+msgid "Didn’t want her to be hurt like that…!"
+msgstr "Öyle yaralanmasını istemedim…!"
+
+#. ses: sav0609_shi_0060  (Shirou)
+#: セイバールート六日目-09.ks:81
+msgctxt "page7.0"
+msgid "“Kuh[line2]!”"
+msgstr "“Kuh[line2]!”"
+
+#: セイバールート六日目-09.ks:82
+msgctxt "page7.1"
+msgid "Nothing will happen sitting here."
+msgstr "Burada oturarak hiçbir şey olmaz."
+
+#: セイバールート六日目-09.ks:83
+msgctxt "page7.2"
+msgid "I have to hurry to Ryuudou Temple."
+msgstr "Acilen Ryuudou Tapınağı'na gitmeliyim."
+
+#: セイバールート六日目-09.ks:84
+msgctxt "page7.3"
+msgid "I can’t let Saber fight alone."
+msgstr "Saber'ın tek başına savaşmasına izin veremem."
+
+#: セイバールート六日目-09.ks:85
+msgctxt "page7.4"
+msgid "No, I don’t know what good I’ll be even if I go there, but there should be something I’m able to do…!"
+msgstr "Hayır, oraya gitsem bile işe yarar mıyım bilmiyorum ama yapabileceğim bir şey olmalı…!"
+
+#. ses: sav0609_shi_0070  (Shirou)
+#: セイバールート六日目-09.ks:90
+msgctxt "page8.0"
+msgid "“Geez, you’re a girl, so be more docile…!”"
+msgstr "“Off, sen bir kızsın, biraz uysal ol…!”"
+
+#: セイバールート六日目-09.ks:91
+msgctxt "page8.1"
+msgid "I run."
+msgstr "Koşuyorum."
+
+#: セイバールート六日目-09.ks:92
+msgctxt "page8.2"
+msgid "I run outside without changing, take out the bike near the entrance, and start to pedal with all my might."
+msgstr "Üstümü değiştirmeden dışarı koşuyorum, girişin yanındaki bisikleti çıkarıp var gücümle pedallamaya başlıyorum."
+
+#: セイバールート六日目-09.ks:96
+msgctxt "page9.0"
+msgid "I go down the hill with no brakes."
+msgstr "Frensiz yokuştan iniyorum."
+
+#: セイバールート六日目-09.ks:98
+msgctxt "page9.1"
+msgid "[line2]About forty minutes to Ryuudou Temple even if I hurry."
+msgstr "[line2]Acele etsem bile Ryuudou Tapınağı'na kırk dakika kadar."
+
+#: セイバールート六日目-09.ks:99
+msgctxt "page9.2"
+msgid "I don’t know when Saber left, but I have to catch up to her! And every minute counts[line2]!"
+msgstr "Saber'ın ne zaman çıktığını bilmiyorum ama ona yetişmeliyim! Ve her dakika önemli[line2]!"
+

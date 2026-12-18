@@ -1,0 +1,145 @@
+# Fate/stay night Realta Nua - セイバールート十二日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十二日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十二日目-09.ks:9
+msgctxt "page0.0"
+msgid "There’s something I don’t understand."
+msgstr "Anlamadığım bir şey var."
+
+#: セイバールート十二日目-09.ks:10
+msgctxt "page0.1"
+msgid "Tohsaka wasn’t easily crushed in the battle against Berserker."
+msgstr "Berserker’a karşı savaşta Tohsaka öyle kolayca ezilmedi."
+
+#: セイバールート十二日目-09.ks:11
+msgctxt "page0.2"
+msgid "I wonder what kind of trick that was."
+msgstr "Acaba nasıl bir numara yaptı?"
+
+#. ses: sav1209_shi_0000  (Shirou)
+#: セイバールート十二日目-09.ks:16
+msgctxt "page1.0"
+msgid "“Hey, Tohsaka. Can I ask you something about yesterday?”"
+msgstr "“Hey, Tohsaka. Sana dünle ilgili bir şey sorabilir miyim?”"
+
+#. ses: sav1209_rin_0000  (Rin)
+#: セイバールート十二日目-09.ks:19
+msgctxt "page1.1"
+msgid "“What? I’m busy, so make it short.”"
+msgstr "“Ne var? Meşgulüm, kısa kes.”"
+
+#. ses: sav1209_shi_0010  (Shirou)
+#: セイバールート十二日目-09.ks:23
+msgctxt "page2.0"
+msgid "“Yeah. You got grabbed by Berserker, right? I was wondering how you survived. …It doesn’t look like it, but do you really train your abs?”"
+msgstr "“Tamam. Berserker seni yakaladı, değil mi? Nasıl hayatta kaldığını merak ediyordum. …Hiç öyle görünmüyor ama gerçekten karın kası mı çalışıyorsun?”"
+
+#. ses: sav1208_rin_0011  (Rin)
+#: セイバールート十二日目-09.ks:29
+msgctxt "page2.1"
+msgid "“Ahaha. Able to withstand Berserker’s strength just from training… are you saying my stomach is stronger than steel?”"
+msgstr "“Ahaha. Sırf antrenmanla Berserker’ın gücüne dayanabilmek mi… karnımın çelikten daha sağlam olduğunu mu söylüyorsun?”"
+
+#. ses: sav1209_shi_0020  (Shirou)
+#: セイバールート十二日目-09.ks:33
+msgctxt "page3.0"
+msgid "“[line2]Sorry, I shouldn’t have asked like that."
+msgstr "“[line2]Kusura bakma, öyle sormamalıydım."
+
+#. ses: sav1209_shi_0030  (Shirou)
+#: セイバールート十二日目-09.ks:35
+msgctxt "page3.1"
+msgid "I’m sorry, so could you lose the menacing smile?”"
+msgstr "Özür dilerim, şu tehditkâr gülümsemeyi yüzünden silebilir misin?”"
+
+#. ses: sav1208_rin_0021  (Rin)
+#: セイバールート十二日目-09.ks:38
+msgctxt "page3.2"
+msgid "“You should stop provoking me then.”"
+msgstr "“O zaman beni kışkırtmayı kes.”"
+
+#. ses: sav1209_rin_0030  (Rin)
+#: セイバールート十二日目-09.ks:43
+msgctxt "page4.0"
+msgid "“…So, how I endured it. I placed a jewel on my stomach beforehand. I put it inside my shirt and made a protective cover. Are you happy now?”"
+msgstr "“…Eee, nasıl dayandığıma gelirsek. Önceden karnımın üzerine bir mücevher yerleştirmiştim. Gömleğimin içine koyup koruyucu bir kalkan oluşturdum. Şimdi mutlu musun?”"
+
+#. ses: sav1209_shi_0040  (Shirou)
+#: セイバールート十二日目-09.ks:47
+msgctxt "page5.0"
+msgid "“I see. You intended to have Berserker grab you from the start. Of course you’d protect your body."
+msgstr "“Anlıyorum. En başından Berserker’ın seni yakalamasını planlamışsın. Tabii ki bedenini koruyacaktın."
+
+#. ses: sav1209_shi_0050  (Shirou)
+#: セイバールート十二日目-09.ks:49
+msgctxt "page5.1"
+msgid "…But, Tohsaka… then your jewels are…”"
+msgstr "…Ama Tohsaka… o zaman mücevherlerin…”"
+
+#. ses: sav1209_rin_0040  (Rin)
+#: セイバールート十二日目-09.ks:54
+msgctxt "page6.0"
+msgid "“They’re all gone. I used one on Saber, three to draw Berserker’s attention, five to blow his face off. And I used one to protect myself."
+msgstr "“Hepsi bitti. Birini Saber’da kullandım, üçünü Berserker’ın dikkatini çekmek için, beşini de yüzünü patlatmak için. Birini de kendimi korumak için harcadım."
+
+#. ses: sav1209_rin_0050  (Rin)
+#: セイバールート十二日目-09.ks:57
+msgctxt "page6.1"
+msgid "I saved up for more than ten years, but I used them up just like that. …And even using most of them, I couldn’t defeat Berserker.”"
+msgstr "On yıldan fazla biriktirmiştim ama hepsini bir çırpıda tükettim. …Üstelik çoğunu harcamama rağmen Berserker’ı yenemedim.”"
+
+#: セイバールート十二日目-09.ks:60
+msgctxt "page7.0"
+msgid "She sighs wondering why, but she doesn’t regret using them."
+msgstr "Nedenini merak edermiş gibi iç çekiyor ama onları kullandığına pişman değil."
+
+#: セイバールート十二日目-09.ks:61
+msgctxt "page7.1"
+msgid "What’s done is done."
+msgstr "Olan olmuştur."
+
+#: セイバールート十二日目-09.ks:62
+msgctxt "page7.2"
+msgid "She knows that the important thing is not what she lost, but what she will gain from now on."
+msgstr "Önemli olanın kaybettiği şey değil, bundan sonra kazanacağı şey olduğunu biliyor."
+
+#. ses: sav1209_shi_0060  (Shirou)
+#: セイバールート十二日目-09.ks:66
+msgctxt "page8.0"
+msgid "“I see. That was too bad, Tohsaka.”"
+msgstr "“Anlıyorum. Kötü olmuş, Tohsaka.”"
+
+#. ses: sav1209_rin_0060  (Rin)
+#: セイバールート十二日目-09.ks:69
+msgctxt "page8.1"
+msgid "“Thanks. Well, I’ll learn from it and make a jewel that’ll let me win by myself next time.”"
+msgstr "“Sağ ol. Neyse, bundan ders çıkarıp bir dahaki sefere tek başıma kazanmamı sağlayacak bir mücevher yaparım.”"
+
+#: セイバールート十二日目-09.ks:72
+msgctxt "page9.0"
+msgid "She says so simply."
+msgstr "Bunu son derece sade bir şekilde söylüyor."
+
+#: セイバールート十二日目-09.ks:73
+msgctxt "page9.1"
+msgid "As she says, I bet her words will come true."
+msgstr "Dediği gibi, bahse girerim sözleri gerçeğe dönüşecektir."
+
+#: セイバールート十二日目-09.ks:74
+msgctxt "page9.2"
+msgid "…Because of that, I realize."
+msgstr "…Bu yüzden fark ediyorum."
+
+#: セイバールート十二日目-09.ks:75
+msgctxt "page9.3"
+msgid "Our battle with Berserker ended in victory because Tohsaka was there."
+msgstr "Berserker’la savaşımız Tohsaka orada olduğu için zaferle sonuçlandı."
+

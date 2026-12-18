@@ -1,0 +1,482 @@
+# Fate/stay night Realta Nua - 桜ルート十六日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十六日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十六日目-13.ks:16
+msgctxt "page0.0"
+msgid "[line4]No."
+msgstr "[line4]Hayır."
+
+#: 桜ルート十六日目-13.ks:18
+msgctxt "page0.1"
+msgid "I can’t go back if I use it."
+msgstr "Onu kullanırsam geri dönemem."
+
+#: 桜ルート十六日目-13.ks:19
+msgctxt "page0.2"
+msgid "I know I’m going to disappear anyway."
+msgstr "Zaten yok olacağımı biliyorum."
+
+#: 桜ルート十六日目-13.ks:20
+msgctxt "page0.3"
+msgid "But I have to try to find some other way as long as I’m alive."
+msgstr "Ama hayatta olduğum sürece başka bir yol bulmaya çalışmalıyım."
+
+#: 桜ルート十六日目-13.ks:24
+msgctxt "page1.0"
+msgid "I promised that I’ll protect Sakura from everything."
+msgstr "Sakura’yı her şeyden koruyacağıma söz verdim."
+
+#: 桜ルート十六日目-13.ks:25
+msgctxt "page1.1"
+msgid "I can’t selfishly die."
+msgstr "Bencilce ölemem."
+
+#: 桜ルート十六日目-13.ks:27
+msgctxt "page1.2"
+msgid "I want to live with Sakura."
+msgstr "Sakura’yla yaşamak istiyorum."
+
+#: 桜ルート十六日目-13.ks:29
+msgctxt "page1.3"
+msgid "So[line4]"
+msgstr "O yüzden[line4]"
+
+#. ses: sak1613_shi_0000  (Shirou)
+#: 桜ルート十六日目-13.ks:48
+msgctxt "page2.0"
+msgid "“[line4]Projection[line4]”"
+msgstr "“[line4]Yansıtma[line4]”"
+
+#: 桜ルート十六日目-13.ks:52
+msgctxt "page3.0"
+msgid "…But there’s no other way."
+msgstr "…Ama başka yolu yok."
+
+#: 桜ルート十六日目-13.ks:53
+msgctxt "page3.1"
+msgid "Sakura’s crime. The absolute requirement for Sakura’s happiness is the destruction of this curse."
+msgstr "Sakura’nın suçu. Sakura’nın mutluluğu için mutlak şart, bu lanetin yok edilmesi."
+
+#: 桜ルート十六日目-13.ks:57
+msgctxt "page4.0"
+msgid "…Only a single grain of my consciousness is left."
+msgstr "…Bilincimden geriye sadece tek bir zerre kaldı."
+
+#: 桜ルート十六日目-13.ks:70
+msgctxt "page4.1"
+msgid "Sakura, I[line4]"
+msgstr "Sakura, ben[line4]"
+
+#. ses: sak1613_shi_0010  (Shirou)
+#: 桜ルート十六日目-13.ks:83
+msgctxt "page4.2"
+msgid "“[line4]Projection, start.”"
+msgstr "“[line4]Yansıtma, başla.”"
+
+#: 桜ルート十六日目-13.ks:96
+msgctxt "page4.3"
+msgid "The promise I made with you[line4]"
+msgstr "Sana verdiğim söz[line4]"
+
+#. ses: sak1613_shi_0020  (Shirou)
+#: 桜ルート十六日目-13.ks:113
+msgctxt "page5.0"
+msgid "“            ”"
+msgstr "“            ”"
+
+#: 桜ルート十六日目-13.ks:115
+msgctxt "page5.1"
+msgid "A sword is in my hand."
+msgstr "Elimde bir kılıç var."
+
+#: 桜ルート十六日目-13.ks:116
+msgctxt "page5.2"
+msgid "is      body      last"
+msgstr "bu      beden      son"
+
+#. ses: sak1613_iri_0000  (Illya)
+#: 桜ルート十六日目-13.ks:142
+msgctxt "page6.0"
+msgid "[line4][indent]No, you won’t die, Shirou."
+msgstr "[line4][indent]Hayır, ölmeyeceksin, Shirou."
+
+#. ses: sak1613_iri_0010  (Illya)
+#: 桜ルート十六日目-13.ks:144
+msgctxt "page6.1"
+msgid "Because I’m the one that’s going to shut the gate."
+msgstr "Çünkü kapıyı kapatacak olan benim."
+
+#: 桜ルート十六日目-13.ks:151
+msgctxt "page7.0"
+msgid "“[line12]”"
+msgstr "“[line12]”"
+
+#: 桜ルート十六日目-13.ks:153
+msgctxt "page7.1"
+msgid "It’s…"
+msgstr "Bu…"
+
+#: 桜ルート十六日目-13.ks:154
+msgctxt "page7.2"
+msgid "The voice of someone I can’t remember."
+msgstr "Hatırlayamadığım birinin sesi."
+
+#. ses: sak1613_shi_0030  (Shirou)
+#: 桜ルート十六日目-13.ks:158
+msgctxt "page8.0"
+msgid "“[line8]    ?”"
+msgstr "“[line8]    ?”"
+
+#: 桜ルート十六日目-13.ks:160
+msgctxt "page8.1"
+msgid "I can’t remember, but I call her name."
+msgstr "Hatırlayamıyorum ama adını sesleniyorum."
+
+#: 桜ルート十六日目-13.ks:161
+msgctxt "page8.2"
+msgid "I know I have to do it."
+msgstr "Bunu yapmam gerektiğini biliyorum."
+
+#: 桜ルート十六日目-13.ks:163
+msgctxt "page8.3"
+msgid "[line3]Because     will never return if I don’t."
+msgstr "[line3]Çünkü çağırmazsam     bir daha asla geri dönmeyecek."
+
+#. ses: sak1613_iri_0020  (Illya)
+#: 桜ルート十六日目-13.ks:176
+msgctxt "page9.0"
+msgid "[line4]Hey."
+msgstr "[line4]Hey."
+
+#. ses: sak1613_iri_0030  (Illya)
+#: 桜ルート十六日目-13.ks:178
+msgctxt "page9.1"
+msgid "Do you want to live, Shirou? Do you want to live on, no matter what kind of life you become?"
+msgstr "Yaşamak istiyor musun, Shirou? Nasıl bir yaşam olursan ol, yaşamaya devam etmek istiyor musun?"
+
+#. ses: sak1613_shi_0040  (Shirou)
+#: 桜ルート十六日目-13.ks:189
+msgctxt "page10.0"
+msgid "“[line8]       ”"
+msgstr "“[line8]       ”"
+
+#: 桜ルート十六日目-13.ks:191
+msgctxt "page10.1"
+msgid "I want to live. Name. I have to call her name and stop her."
+msgstr "Yaşamak istiyorum. Adı. Adını seslenip onu durdurmalıyım."
+
+#: 桜ルート十六日目-13.ks:192
+msgctxt "page10.2"
+msgid "But I want to live. I know      will disappear if I nod, but I want to live from the bottom of my heart."
+msgstr "Ama yaşamak istiyorum. Başımı sallarsam      yok olacak, biliyorum ama tüm kalbimle yaşamak istiyorum."
+
+#. ses: sak1613_iri_0040  (Illya)
+#: 桜ルート十六日目-13.ks:206
+msgctxt "page11.0"
+msgid "[line4]Yeah."
+msgstr "[line4]Evet."
+
+#. ses: sak1613_iri_0050  (Illya)
+#: 桜ルート十六日目-13.ks:208
+msgctxt "page11.1"
+msgid "I’m glad to hear that. I wanted you to live instead of me."
+msgstr "Bunu duyduğuma sevindim. Benim yerime senin yaşamanı istedim."
+
+#. ses: sak1613_shi_0050  (Shirou)
+#: 桜ルート十六日目-13.ks:218
+msgctxt "page12.0"
+msgid "“[line8]    ”"
+msgstr "“[line8]    ”"
+
+#: 桜ルート十六日目-13.ks:220
+msgctxt "page12.1"
+msgid "What are you saying, idiot?"
+msgstr "Ne diyorsun sen, aptal?"
+
+#: 桜ルート十六日目-13.ks:221
+msgctxt "page12.2"
+msgid "Just come back. You won’t be able to return if you go any further."
+msgstr "Geri gel işte. Daha ileri gidersen geri dönemeyeceksin."
+
+#: 桜ルート十六日目-13.ks:222
+msgctxt "page12.3"
+msgid "I’ll take him, so, damn, I have to remember her name, but my head’s turned stupid, and the important name is…"
+msgstr "Onu ben halledeceğim, o yüzden, lanet olsun, adını hatırlamalıyım ama kafam aptallaştı ve o önemli isim…"
+
+#. ses: sak1613_iri_0060  (Illya)
+#: 桜ルート十六日目-13.ks:236
+msgctxt "page13.0"
+msgid "[line4]Then I’ll show you a miracle."
+msgstr "[line4]O zaman sana bir mucize göstereceğim."
+
+#. ses: sak1613_iri_0070  (Illya)
+#: 桜ルート十六日目-13.ks:238
+msgctxt "page13.1"
+msgid "It’s an application of the magic I showed you earlier, but this one’s amazing."
+msgstr "Daha önce sana gösterdiğim büyünün bir uygulaması ama bu inanılmaz."
+
+#. ses: sak1613_iri_0080  (Illya)
+#: 桜ルート十六日目-13.ks:240
+msgctxt "page13.2"
+msgid "This is the sorcery everyone wanted to see, after all."
+msgstr "Ne de olsa herkesin görmek istediği Gerçek Büyü bu."
+
+#. ses: sak1613_shi_0060  (Shirou)
+#: 桜ルート十六日目-13.ks:250
+msgctxt "page14.0"
+msgid "“[line8]   a.”"
+msgstr "“[line8]   a.”"
+
+#: 桜ルート十六日目-13.ks:252
+msgctxt "page14.1"
+msgid "No, I don’t need to see it. Just come back."
+msgstr "Hayır, görmeme gerek yok. Geri gel işte."
+
+#: 桜ルート十六日目-13.ks:253
+msgctxt "page14.2"
+msgid "I…"
+msgstr "Ben…"
+
+#. ses: sak1613_iri_0090  (Illya)
+#: 桜ルート十六日目-13.ks:267
+msgctxt "page15.0"
+msgid "[line4]But the container’s a bit cheap."
+msgstr "[line4]Ama kap biraz ucuz."
+
+#. ses: sak1613_iri_0100  (Illya)
+#: 桜ルート十六日目-13.ks:269
+msgctxt "page15.1"
+msgid "I can’t completely reproduce it using only my own body, but it’s all right. You’ll be back in no time if you and Rin keep trying."
+msgstr "Sadece kendi bedenimi kullanarak onu tamamen yeniden üretemem ama sorun değil. Sen ve Rin uğraşmaya devam ederseniz çabucak geri dönersin."
+
+#. ses: sak1613_shi_0070  (Shirou)
+#: 桜ルート十六日目-13.ks:279
+msgctxt "page16.0"
+msgid "“[line8]   a……!”"
+msgstr "“[line8]   a……!”"
+
+#: 桜ルート十六日目-13.ks:281
+msgctxt "page16.1"
+msgid "She goes to the center."
+msgstr "Merkeze doğru gidiyor."
+
+#: 桜ルート十六日目-13.ks:282
+msgctxt "page16.2"
+msgid "The person in white becomes the sacrifice, just like in the first ritual to close the Great Holy Grail."
+msgstr "Beyazlar içindeki kişi, tıpkı Büyük Kutsal Kaseyi kapatmak için yapılan ilk ritüeldeki gibi kurban oluyor."
+
+#. ses: sak1613_iri_0110  (Illya)
+#: 桜ルート十六日目-13.ks:301
+msgctxt "page17.0"
+msgid "[line3][indent]Goodbye."
+msgstr "[line3][indent]Elveda."
+
+#. ses: sak1613_iri_0120  (Illya)
+#: 桜ルート十六日目-13.ks:303
+msgctxt "page17.1"
+msgid "We aren’t related by blood."
+msgstr "Aramızda kan bağı yok."
+
+#. ses: sak1613_iri_0130  (Illya)
+#: 桜ルート十六日目-13.ks:305
+msgctxt "page17.2"
+msgid "But I’m glad we were siblings."
+msgstr "Ama kardeş olduğumuz için mutluyum."
+
+#: 桜ルート十六日目-13.ks:310
+msgctxt "page18.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十六日目-13.ks:312
+msgctxt "page18.1"
+msgid "ya."
+msgstr "ya."
+
+#: 桜ルート十六日目-13.ks:313
+msgctxt "page18.2"
+msgid "If that’s how you feel, then don’t go."
+msgstr "Eğer böyle hissediyorsan gitme o zaman."
+
+#: 桜ルート十六日目-13.ks:314
+msgctxt "page18.3"
+msgid "I can’t sacrifice you. I said we’d live together to make up for all the time you’ve lived alone."
+msgstr "Seni feda edemem. Yalnız yaşadığın bütün zamanı telafi etmek için birlikte yaşayacağımızı söylemiştim."
+
+#: 桜ルート十六日目-13.ks:316
+msgctxt "page18.4"
+msgid "But[line4]if one of us has to be sacrificed, then[line4]"
+msgstr "Ama[line4]ikimizden biri feda edilmek zorundaysa, o zaman[line4]"
+
+#. ses: sak1613_iri_0140  (Illya)
+#: 桜ルート十六日目-13.ks:328
+msgctxt "page19.0"
+msgid "[line3]No."
+msgstr "[line3]Hayır."
+
+#. ses: sak1613_iri_0150  (Illya)
+#: 桜ルート十六日目-13.ks:330
+msgctxt "page19.1"
+msgid "You said an older brother protects his younger sister, right?"
+msgstr "Bir ağabey küçük kız kardeşini korur demiştin, değil mi?"
+
+#. ses: sak1613_iri_0160  (Illya)
+#: 桜ルート十六日目-13.ks:332
+msgctxt "page19.2"
+msgid "…Yeah. I’m the older sister. So I have to protect my younger brother."
+msgstr "…Evet. Abla olan benim. Bu yüzden küçük kardeşimi korumalıyım."
+
+#. ses: sak1613_shi_0080  (Shirou)
+#: 桜ルート十六日目-13.ks:338
+msgctxt "page20.0"
+msgid "“I[line6]llya.”"
+msgstr "“I[line6]llya.”"
+
+#: 桜ルート十六日目-13.ks:340
+msgctxt "page20.1"
+msgid "I remember."
+msgstr "Hatırlıyorum."
+
+#: 桜ルート十六日目-13.ks:341
+msgctxt "page20.2"
+msgid "Her name."
+msgstr "Onun adını."
+
+#: 桜ルート十六日目-13.ks:342
+msgctxt "page20.3"
+msgid "Kiritsugu’s real blood relative. The girl who was left alone because I came and stole him."
+msgstr "Kiritsugu’nun gerçek kan bağı olan akrabası. Ben gelip onu çaldığım için yalnız bırakılan kız."
+
+#: 桜ルート十六日目-13.ks:344
+msgctxt "page20.4"
+msgid "A girl with silver hair and red eyes that’s a bit older than me[line3]"
+msgstr "Gümüş saçlı, kırmızı gözlü, benden biraz büyük bir kız[line3]"
+
+#. ses: sak1613_shi_0090  (Shirou)
+#: 桜ルート十六日目-13.ks:350
+msgctxt "page21.0"
+msgid "“Illya[line3]Illya, Illya, Illya, Illya,[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.士郎[1]\"] Illya, Illya, Illya,[endif] Illya[line5]!!!”"
+msgstr "“Illya[line3]Illya, Illya, Illya, Illya,[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.士郎[1]\"] Illya, Illya, Illya,[endif] Illya[line5]!!!”"
+
+#: 桜ルート十六日目-13.ks:352
+msgctxt "page21.1"
+msgid "I can’t reach her."
+msgstr "Ona ulaşamıyorum."
+
+#: 桜ルート十六日目-13.ks:353
+msgctxt "page21.2"
+msgid "I don’t hear voices anymore."
+msgstr "Artık sesleri duymuyorum."
+
+#: 桜ルート十六日目-13.ks:354
+msgctxt "page21.3"
+msgid "I can’t see anything in this light."
+msgstr "Bu ışıkta hiçbir şey göremiyorum."
+
+#: 桜ルート十六日目-13.ks:356
+msgctxt "page21.4"
+msgid "And at the last moment."
+msgstr "Ve son anda."
+
+#: 桜ルート十六日目-13.ks:378
+msgctxt "page22.0"
+msgid "She smiles goodbye and shuts the gate of the Great Holy Grail."
+msgstr "Veda edercesine gülümsüyor ve Büyük Kutsal Kasenin kapısını kapatıyor."
+
+#. ortali metin (@align)
+#: 桜ルート十六日目-13.ks:437
+msgctxt "page23.0"
+msgid "I can see the sky."
+msgstr "Gökyüzünü görebiliyorum."
+
+#: 桜ルート十六日目-13.ks:445
+msgctxt "page24.0"
+msgid "I can go into the sky if I reach out just a bit."
+msgstr "Birazcık uzansam gökyüzüne çıkabilirim."
+
+#: 桜ルート十六日目-13.ks:453
+msgctxt "page25.0"
+msgid "But there’s nothing left."
+msgstr "Ama geriye hiçbir şey kalmadı."
+
+#: 桜ルート十六日目-13.ks:454
+msgctxt "page25.1"
+msgid "There’s absolutely no energy left in my body."
+msgstr "Bedenimde zerrece enerji kalmadı."
+
+#: 桜ルート十六日目-13.ks:462
+msgctxt "page26.0"
+msgid "I’m sinking."
+msgstr "Batıyorum."
+
+#: 桜ルート十六日目-13.ks:463
+msgctxt "page26.1"
+msgid "The life she saved is sinking."
+msgstr "Onun kurtardığı hayat batıyor."
+
+#: 桜ルート十六日目-13.ks:470
+msgctxt "page27.0"
+msgid "I clench my fist out of vexation."
+msgstr "Öfkeyle yumruğumu sıkıyorum."
+
+#: 桜ルート十六日目-13.ks:471
+msgctxt "page27.1"
+msgid "I feel something cold in my hand."
+msgstr "Elimde soğuk bir şey hissediyorum."
+
+#: 桜ルート十六日目-13.ks:472
+msgctxt "page27.2"
+msgid "The sensation rouses my mind[line4]"
+msgstr "Bu his zihnimi uyandırıyor[line4]"
+
+#. ses: sak1613_iri_0170  (Illya)
+#. ortali metin (@align)
+#: 桜ルート十六日目-13.ks:484
+msgctxt "page28.0"
+msgid "‘It’s all right. Rin will save you.’"
+msgstr "‘Sorun yok. Rin seni kurtaracak.’"
+
+#: 桜ルート十六日目-13.ks:491
+msgctxt "page29.0"
+msgid "[line4]Yeah."
+msgstr "[line4]Evet."
+
+#: 桜ルート十六日目-13.ks:492
+msgctxt "page29.1"
+msgid "There’s a miracle in my hand."
+msgstr "Elimde bir mucize var."
+
+#: 桜ルート十六日目-13.ks:493
+msgctxt "page29.2"
+msgid "A little magical energy."
+msgstr "Azıcık bir Büyü Enerjisi."
+
+#: 桜ルート十六日目-13.ks:494
+msgctxt "page29.3"
+msgid "A small, useless pendant, but it can at least help me reach out with my hands."
+msgstr "Küçük, işe yaramaz bir kolye ama en azından ellerimi uzatmama yardımcı olabilir."
+
+#: 桜ルート十六日目-13.ks:505
+msgctxt "page30.0"
+msgid "I reach out."
+msgstr "Elimi uzatıyorum."
+
+#: 桜ルート十六日目-13.ks:506
+msgctxt "page30.1"
+msgid "The gentle atmosphere and the warm sun hits my skin."
+msgstr "Yumuşak hava ve ılık güneş tenime vuruyor."
+
+#. ortali metin (@align)
+#: 桜ルート十六日目-13.ks:514
+msgctxt "page31.0"
+msgid "In my hand is the endless blue sky[line4]"
+msgstr "Elimde uçsuz bucaksız mavi gökyüzü var[line4]"
+

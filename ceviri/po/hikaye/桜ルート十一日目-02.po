@@ -1,0 +1,832 @@
+# Fate/stay night Realta Nua - 桜ルート十一日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート十一日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート十一日目-02.ks:8
+msgctxt "page0.0"
+msgid "Come to think of it, I haven’t seen Rider all day."
+msgstr "Aklıma geldi, bütün gün Rider'ı görmedim."
+
+#: 桜ルート十一日目-02.ks:9
+msgctxt "page0.1"
+msgid "Considering her, I’m sure she’s keeping watch on Sakura from a distance, but I have to greet her if she’s around."
+msgstr "Onu tanıdığım kadarıyla uzaktan Sakura'yı gözetliyordur ama etrafta ise onu selamlamam lazım."
+
+#: 桜ルート十一日目-02.ks:14
+msgctxt "page1.0"
+msgid "Rider is nowhere in the house."
+msgstr "Rider evin hiçbir yerinde yok."
+
+#: 桜ルート十一日目-02.ks:15
+msgctxt "page1.1"
+msgid "There’s her room, but it didn’t even look like it had been used."
+msgstr "Odası var ama kullanılmış gibi bile görünmüyordu."
+
+#: 桜ルート十一日目-02.ks:16
+msgctxt "page1.2"
+msgid "Then a place where she may like and where Sakura’s room is in view…"
+msgstr "O zaman hoşuna gidebilecek ve Sakura'nın odasını görebileceği bir yer…"
+
+#: 桜ルート十一日目-02.ks:20
+msgctxt "page2.0"
+msgid "This is the only place I can think of."
+msgstr "Aklıma gelen tek yer burası."
+
+#: 桜ルート十一日目-02.ks:21
+msgctxt "page2.1"
+msgid "The shed is the only spot that has a good view of Sakura’s room, is concealed, and is unoccupied."
+msgstr "Depo, Sakura'nın odasını iyi gören, gizli ve boş olan tek yer."
+
+#. ses: sak1102_shi_0000  (Shirou)
+#: 桜ルート十一日目-02.ks:25
+msgctxt "page3.0"
+msgid "“Are you here, Rider?”"
+msgstr "“Burada mısın, Rider?”"
+
+#: 桜ルート十一日目-02.ks:26
+msgctxt "page3.1"
+msgid "I call out to the empty shed."
+msgstr "Boş depoya sesleniyorum."
+
+#. ses: sak1102_rad_0000  (rad)
+#: 桜ルート十一日目-02.ks:32
+msgctxt "page3.2"
+msgid "“I am standing by. Do you need something, Shirou?”"
+msgstr "“Hazırda bekliyorum. Bir şey mi lazım, Shirou?”"
+
+#: 桜ルート十一日目-02.ks:33
+msgctxt "page3.3"
+msgid "Rider must’ve been in spirit form, as she suddenly appears."
+msgstr "Rider ruh formunda olmalıydı, çünkü birdenbire beliriyor."
+
+#: 桜ルート十一日目-02.ks:37
+msgctxt "page4.0"
+msgid "“………”"
+msgstr "“………”"
+
+#: 桜ルート十一日目-02.ks:38
+msgctxt "page4.1"
+msgid "Well."
+msgstr "Pekâlâ."
+
+#: 桜ルート十一日目-02.ks:39
+msgctxt "page4.2"
+msgid "I came to greet her, but I get tense when I actually stand face to face with her."
+msgstr "Onu selamlamaya geldim ama onunla yüz yüze gelince geriliyorum."
+
+#: 桜ルート十一日目-02.ks:40
+msgctxt "page4.3"
+msgid "I don’t care about Rider’s personality to keep everyone distant from her, but as a guy, her overexposing outfit is troublesome."
+msgstr "Rider'ın herkesi kendinden uzak tutan kişiliği umurumda değil ama bir erkek olarak aşırı açık kıyafeti sıkıntı yaratıyor."
+
+#. ses: sak1102_rad_0010  (rad)
+#: 桜ルート十一日目-02.ks:44
+msgctxt "page5.0"
+msgid "“…I asked you if you had any business.”"
+msgstr "“…Bir işiniz var mı diye sordum.”"
+
+#. ses: sak1102_shi_0010  (Shirou)
+#: 桜ルート十一日目-02.ks:46
+msgctxt "page5.1"
+msgid "“Oh, no. I really don’t have any. I haven’t greeted you today, so I just wanted to say good morning.”"
+msgstr "“Ah, hayır. Gerçekten yok. Bugün seni selamlamadım, sadece günaydın demek istedim.”"
+
+#. ses: sak1102_rad_0020  (rad)
+#: 桜ルート十一日目-02.ks:50
+msgctxt "page6.0"
+msgid "“[line3]I see. You must have a lot of free time.”"
+msgstr "“[line3]Anlıyorum. Çok boş vaktiniz olmalı.”"
+
+#: 桜ルート十一日目-02.ks:51
+msgctxt "page6.1"
+msgid "Her response is direct."
+msgstr "Cevabı dolaysız."
+
+#: 桜ルート十一日目-02.ks:52
+msgctxt "page6.2"
+msgid "But this is within my expectations. This is actually easier for me to handle because this is what I expect from Rider."
+msgstr "Ama bu beklentilerim dahilinde. Aslında bununla baş etmek benim için daha kolay çünkü Rider'dan beklediğim bu."
+
+#. ses: sak1102_shi_0020  (Shirou)
+#: 桜ルート十一日目-02.ks:56
+msgctxt "page7.0"
+msgid "“Yeah, I’m bored. I have some free time, so I’m just walking around. Are you guarding Sakura from here?”"
+msgstr "“Evet, sıkıldım. Biraz boş vaktim var, o yüzden sadece dolaşıyorum. Sakura'yı buradan mı koruyorsun?”"
+
+#. ses: sak1102_rad_0030  (rad)
+#: 桜ルート十一日目-02.ks:58
+msgctxt "page7.1"
+msgid "“Yes. I am Sakura’s Servant."
+msgstr "“Evet. Ben Sakura'nın Hizmetkarıyım."
+
+#. ses: sak1102_rad_0040  (rad)
+#: 桜ルート十一日目-02.ks:60
+msgctxt "page7.2"
+msgid "I will not protect you or Tohsaka Rin unless she gives me an order to do so.”"
+msgstr "Sakura bana emretmedikçe sizi ya da Tohsaka Rin'i korumayacağım.”"
+
+#. ses: sak1102_shi_0030  (Shirou)
+#: 桜ルート十一日目-02.ks:64
+msgctxt "page8.0"
+msgid "“Really? I’m glad to hear you say that.”"
+msgstr "“Gerçekten mi? Bunu söylediğini duyduğuma sevindim.”"
+
+#: 桜ルート十一日目-02.ks:65
+msgctxt "page8.1"
+msgid "I sigh with relief."
+msgstr "Rahatlayarak iç çekiyorum."
+
+#: 桜ルート十一日目-02.ks:66
+msgctxt "page8.2"
+msgid "I was worried, but it seems Sakura isn’t pushing herself."
+msgstr "Endişelenmiştim ama Sakura kendini zorlamıyor gibi."
+
+#. ses: sak1102_shi_0040  (Shirou)
+#: 桜ルート十一日目-02.ks:70
+msgctxt "page9.0"
+msgid "“Thank you, Rider. Please give Sakura your best regards in the future as well.”"
+msgstr "“Teşekkürler, Rider. Lütfen Sakura'ya bundan sonra da en iyi dileklerimi ilet.”"
+
+#: 桜ルート十一日目-02.ks:72
+msgctxt "page9.1"
+msgid "I wave and head for the yard."
+msgstr "El sallayıp avluya yöneliyorum."
+
+#. ses: sak1102_rad_0050  (rad)
+#: 桜ルート十一日目-02.ks:74
+msgctxt "page9.2"
+msgid "“[line3]Please wait. I have a question.”"
+msgstr "“[line3]Lütfen bekleyin. Bir sorum var.”"
+
+#. ses: sak1102_shi_0050  (Shirou)
+#: 桜ルート十一日目-02.ks:77
+msgctxt "page9.3"
+msgid "“…?”"
+msgstr "“…?”"
+
+#: 桜ルート十一日目-02.ks:78
+msgctxt "page9.4"
+msgid "I stop in front of the door."
+msgstr "Kapının önünde duruyorum."
+
+#. ses: sak1102_shi_0060  (Shirou)
+#: 桜ルート十一日目-02.ks:87
+msgctxt "page10.0"
+msgid "“What? There aren’t many things I can answer.”"
+msgstr "“Ne? Cevaplayabileceğim pek bir şey yok.”"
+
+#. ses: sak1102_rad_0060  (rad)
+#: 桜ルート十一日目-02.ks:89
+msgctxt "page10.1"
+msgid "“No, this is about you, so you should be able to answer."
+msgstr "“Hayır, bu sizinle ilgili, o yüzden cevaplayabilmelisiniz."
+
+#. ses: sak1102_rad_0070  (rad)
+#: 桜ルート十一日目-02.ks:91
+msgctxt "page10.2"
+msgid "[line3]Emiya Shirou. I do not understand your previous statement."
+msgstr "[line3]Emiya Shirou. Önceki sözünüzü anlamıyorum."
+
+#. ses: sak1102_rad_0080  (rad)
+#: 桜ルート十一日目-02.ks:93
+msgctxt "page10.3"
+msgid "I refused to be your guard. How can you call that a good thing?”"
+msgstr "Koruyucunuz olmayı reddettim. Bunu nasıl iyi bir şey olarak niteleyebilirsiniz?”"
+
+#. ses: sak1102_shi_0070  (Shirou)
+#: 桜ルート十一日目-02.ks:97
+msgctxt "page11.0"
+msgid "“Huh? Oh, that’s your question?"
+msgstr "“Ha? Ah, sorun bu mu?"
+
+#. ses: sak1102_shi_0080  (Shirou)
+#: 桜ルート十一日目-02.ks:99
+msgctxt "page11.1"
+msgid "I’m sure I’d sleep better with knowing you were guarding me, but I’m a guy, and guys are supposed to protect themselves."
+msgstr "Beni koruduğunu bilsem eminim daha iyi uyurdum ama ben bir erkeğim ve erkekler kendilerini korumalı."
+
+#. ses: sak1102_shi_0090  (Shirou)
+#: 桜ルート十一日目-02.ks:101
+msgctxt "page11.2"
+msgid "Tohsaka is… well, I’m sure she would deal with anything that came her way.”"
+msgstr "Tohsaka… şey, eminim önüne çıkan her şeyle baş eder.”"
+
+#. ses: sak1102_rad_0090  (rad)
+#: 桜ルート十一日目-02.ks:103
+msgctxt "page11.3"
+msgid "“……You are going to protect yourself with that body of yours? It only sounds like a bluff to me.”"
+msgstr "“……O bedenle kendinizi mi koruyacaksınız? Bana sadece blöf gibi geliyor.”"
+
+#. ses: sak1102_shi_0100  (Shirou)
+#: 桜ルート十一日目-02.ks:107
+msgctxt "page12.0"
+msgid "“It is. We’re the weaker ones, so we’ll lose unless we bluff."
+msgstr "“Öyle. Biz zayıf olanlarız, blöf yapmazsak kaybederiz."
+
+#. ses: sak1102_shi_0110  (Shirou)
+#: 桜ルート十一日目-02.ks:109
+msgctxt "page12.1"
+msgid "…Well, to be honest, I can’t help but feel uneasy. But I still want you to keep this stance. It will tire Sakura if you move around. I don’t want Sakura to use any more magical energy.”"
+msgstr "…Neyse, dürüst olmak gerekirse huzursuz hissetmeden edemiyorum. Ama yine de bu duruşu korumanı istiyorum. Etrafta dolaşırsan Sakura yorulur. Sakura'nın daha fazla büyü enerjisi kullanmasını istemiyorum.”"
+
+#. ses: sak1102_rad_0100  (rad)
+#: 桜ルート十一日目-02.ks:113
+msgctxt "page13.0"
+msgid "“[line3]I see. Moving about will certainly burden her."
+msgstr "“[line3]Anlıyorum. Etrafta dolaşmak ona kesinlikle yük olur."
+
+#. ses: sak1102_rad_0110  (rad)
+#: 桜ルート十一日目-02.ks:115
+msgctxt "page13.1"
+msgid "I burden her just by taking form. So you do not want me to take on excess work?”"
+msgstr "Ben biçim almakla bile ona yük oluyorum. Yani gereksiz iş üstlenmemi istemiyorsunuz?”"
+
+#. ses: sak1102_shi_0120  (Shirou)
+#: 桜ルート十一日目-02.ks:119
+msgctxt "page14.0"
+msgid "“Right. I just want you to protect Sakura."
+msgstr "“Doğru. Sadece Sakura'yı korumanı istiyorum."
+
+#. ses: sak1102_shi_0130  (Shirou)
+#: 桜ルート十一日目-02.ks:121
+msgctxt "page14.1"
+msgid "And if I ever get killed, can you protect Illya as well?”"
+msgstr "Ve ben öldürülürsem Illya'yı da koruyabilir misin?”"
+
+#. ses: sak1102_rad_0120  (rad)
+#: 桜ルート十一日目-02.ks:123
+msgctxt "page14.2"
+msgid "“…How convenient of you. You know I am a burden, but you want to rely on me in the worst case?”"
+msgstr "“…Ne kadar da işinize gelir. Yük olduğumu biliyorsunuz ama en kötü durumda bana güvenmek istiyorsunuz?”"
+
+#. ses: sak1102_shi_0140  (Shirou)
+#: 桜ルート十一日目-02.ks:127
+msgctxt "page15.0"
+msgid "“Yeah… Is that asking too much?”"
+msgstr "“Evet… Çok mu şey istiyorum?”"
+
+#: 桜ルート十一日目-02.ks:128
+msgctxt "page15.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-02.ks:129
+msgctxt "page15.2"
+msgid "Rider doesn’t answer."
+msgstr "Rider cevap vermiyor."
+
+#: 桜ルート十一日目-02.ks:130
+msgctxt "page15.3"
+msgid "Her blindfolded eyes stare directly at me."
+msgstr "Gözleri bağlı bakışı doğrudan bana dikili."
+
+#. ses: sak1102_shi_0150  (Shirou)
+#: 桜ルート十一日目-02.ks:134
+msgctxt "page16.0"
+msgid "“Um… why not make a deal? I’ll definitely help you if you’re in danger. It’s give and take, so can you take Illya into account as well?”"
+msgstr "“Şey… bir anlaşma yapmaya ne dersin? Tehlikede olursan kesinlikle yardım ederim. Karşılıklı bir takas, o yüzden Illya'yı da hesaba katabilir misin?”"
+
+#. ses: sak1102_rad_0130  (rad)
+#: 桜ルート十一日目-02.ks:139
+msgctxt "page17.0"
+msgid "“I cannot respond to that. There is a high probability that you would already be dead if I were in danger. Your proposal is not attractive.”"
+msgstr "“Buna karşılık veremem. Ben tehlikede olsam sizin çoktan ölmüş olma ihtimaliniz yüksek. Teklifiniz çekici değil.”"
+
+#. ses: sak1102_shi_0160  (Shirou)
+#: 桜ルート十一日目-02.ks:143
+msgctxt "page18.0"
+msgid "“Gah. You’re right. It’s meaningless if I’m dead before you’re in danger. …Oh, I’m sorry. I was really being convenient.”"
+msgstr "“Gah. Haklısın. Sen tehlikeye girmeden ben ölmüşsem anlamsız. …Ah, özür dilerim. Gerçekten işime gelen şekilde davrandım.”"
+
+#: 桜ルート十一日目-02.ks:147
+msgctxt "page19.0"
+msgid "…But I’m troubled now."
+msgstr "…Ama şimdi sıkıntıdayım."
+
+#: 桜ルート十一日目-02.ks:148
+msgctxt "page19.1"
+msgid "That means it’s better to take Illya to a safer place."
+msgstr "Bu, Illya'yı daha güvenli bir yere götürmenin daha iyi olduğu anlamına geliyor."
+
+#: 桜ルート十一日目-02.ks:149
+msgctxt "page19.2"
+msgid "She doesn’t want to go the church, but leaving her alone in her castle is even more[line4]"
+msgstr "Kiliseye gitmek istemiyor ama onu şatosunda yalnız bırakmak daha da[line4]"
+
+#. ses: sak1102_rad_0140  (rad)
+#: 桜ルート十一日目-02.ks:153
+msgctxt "page20.0"
+msgid "“[line3]Geez. You really are unreliable.”"
+msgstr "“[line3]Tüh. Gerçekten güvenilmezsiniz.”"
+
+#. ses: sak1102_shi_0170  (Shirou)
+#: 桜ルート十一日目-02.ks:155
+msgctxt "page20.1"
+msgid "“Huh? Did you say something, Rider?”"
+msgstr "“Ha? Bir şey mi dedin, Rider?”"
+
+#. ses: sak1102_rad_0150  (rad)
+#: 桜ルート十一日目-02.ks:158
+msgctxt "page20.2"
+msgid "“Yes. I said I will consider your proposal. If you save me when I am in danger, I shall definitely do as you wish. Is that all right, Shirou?”"
+msgstr "“Evet. Teklifinizi düşüneceğimi söyledim. Tehlikedeyken beni kurtarırsanız, kesinlikle istediğinizi yaparım. Bu uygun mu, Shirou?”"
+
+#. ses: sak1102_shi_0180  (Shirou)
+#: 桜ルート十一日目-02.ks:162
+msgctxt "page21.0"
+msgid "“Oh[line3]really…!? I was being really convenient, you know!?”"
+msgstr "“Ah[line3]gerçekten mi…!? Gerçekten işime geldiği gibi davrandım, biliyorsun!?”"
+
+#. ses: sak1102_rad_0160  (rad)
+#: 桜ルート十一日目-02.ks:165
+msgctxt "page21.1"
+msgid "“This is reasonable. It is only if you save me first.”"
+msgstr "“Bu makul. Sadece beni önce kurtarırsanız geçerli.”"
+
+#: 桜ルート十一日目-02.ks:168
+msgctxt "page22.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-02.ks:169
+msgctxt "page22.1"
+msgid "I’m stunned."
+msgstr "Şaşkına dönüyorum."
+
+#: 桜ルート十一日目-02.ks:170
+msgctxt "page22.2"
+msgid "…Um, I’m glad that Rider accepted my proposal, but, more than that…"
+msgstr "…Şey, Rider'ın teklifimi kabul etmesine sevindim ama bundan daha önemlisi…"
+
+#. ses: sak1102_shi_0190  (Shirou)
+#: 桜ルート十一日目-02.ks:174
+msgctxt "page23.0"
+msgid "“Rider. Did you just smile?”"
+msgstr "“Rider. Az önce gülümsedin mi?”"
+
+#. ses: sak1102_rad_0170  (rad)
+#: 桜ルート十一日目-02.ks:177
+msgctxt "page23.1"
+msgid "“No. There was nothing to be happy about, so there is no reason to smile.”"
+msgstr "“Hayır. Sevinecek bir şey yoktu, o yüzden gülümsemek için sebep yok.”"
+
+#. ses: sak1102_shi_0200  (Shirou)
+#: 桜ルート十一日目-02.ks:179
+msgctxt "page23.2"
+msgid "“But you were smiling, even if there wasn’t a reason. It was really subtle, so I almost didn’t catch it.”"
+msgstr "“Ama sebep olmasa bile gülümsüyordun. Çok incelikliydi, neredeyse fark etmeyecektim.”"
+
+#. ses: sak1102_rad_0180  (rad)
+#: 桜ルート十一日目-02.ks:184
+msgctxt "page24.0"
+msgid "“That is not possible. You are mistaken as I am denying the fact.”"
+msgstr "“Bu mümkün değil. Gerçeği inkâr ettiğim için yanılıyorsunuz.”"
+
+#: 桜ルート十一日目-02.ks:185
+msgctxt "page24.1"
+msgid "Rider declares."
+msgstr "Rider ilan ediyor."
+
+#: 桜ルート十一日目-02.ks:186
+msgctxt "page24.2"
+msgid "Hmm, now that she mentions it, maybe she’s right."
+msgstr "Hmm, şimdi söyleyince belki haklıdır."
+
+#: 桜ルート十一日目-02.ks:189
+msgctxt "page25.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:190
+msgctxt "page25.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:191
+msgctxt "page25.2"
+msgid "Hm… The air is getting strangely tense now."
+msgstr "Hm… Hava şimdi tuhaf şekilde gerginleşiyor."
+
+#: 桜ルート十一日目-02.ks:192
+msgctxt "page25.3"
+msgid "I was going to go back to the main building, but I’m concerned about Rider."
+msgstr "Ana binaya dönecektim ama Rider'dan endişe ediyorum."
+
+#: 桜ルート十一日目-02.ks:193
+msgctxt "page25.4"
+msgid "She’s silent and cold like always, but it seems like she has something she wants to say."
+msgstr "Her zamanki gibi sessiz ve soğuk ama söylemek istediği bir şey varmış gibi."
+
+#: 桜ルート十一日目-02.ks:196
+msgctxt "page26.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:197
+msgctxt "page26.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:198
+msgctxt "page26.2"
+msgid "The air gets tense as if we’re facing off."
+msgstr "Hava, karşı karşıyaymışız gibi geriliyor."
+
+#: 桜ルート十一日目-02.ks:201
+msgctxt "page27.0"
+msgid "…But…"
+msgstr "…Ama…"
+
+#: 桜ルート十一日目-02.ks:202
+msgctxt "page27.1"
+msgid "I know this is abrupt, but Rider is tall."
+msgstr "Ani olduğunu biliyorum ama Rider uzun boylu."
+
+#: 桜ルート十一日目-02.ks:203
+msgctxt "page27.2"
+msgid "Long hair, slender limbs…"
+msgstr "Uzun saçlar, ince uzuvlar…"
+
+#: 桜ルート十一日目-02.ks:204
+msgctxt "page27.3"
+msgid "I’ve only seen it once, but her face under the mask was beautiful."
+msgstr "Yalnızca bir kez gördüm ama maskenin altındaki yüzü güzeldi."
+
+#: 桜ルート十一日目-02.ks:205
+msgctxt "page27.4"
+msgid "Tohsaka and Sakura are beautiful too, but Rider has an entirely different sort of beauty."
+msgstr "Tohsaka ve Sakura da güzel ama Rider'ın güzelliği tamamen başka türden."
+
+#. ses: sak1102_rad_0190  (rad)
+#: 桜ルート十一日目-02.ks:209
+msgctxt "page28.0"
+msgid "“Do you have a question, Shirou?”"
+msgstr "“Bir sorunuz mu var, Shirou?”"
+
+#. ses: sak1102_shi_0210  (Shirou)
+#: 桜ルート十一日目-02.ks:211
+msgctxt "page28.1"
+msgid "“Huh? Oh, it’s not much of a question, but can I ask it?”"
+msgstr "“Ha? Ah, pek soru sayılmaz ama sorabilir miyim?”"
+
+#. ses: sak1102_rad_0200  (rad)
+#: 桜ルート十一日目-02.ks:213
+msgctxt "page28.2"
+msgid "“I do not mind. What is it?”"
+msgstr "“Sakıncası yok. Nedir?”"
+
+#. ses: sak1102_shi_0220  (Shirou)
+#: 桜ルート十一日目-02.ks:215
+msgctxt "page28.3"
+msgid "“Okay. You’re tall, Rider. Exactly how tall are you?”"
+msgstr "“Tamam. Uzunsun, Rider. Tam olarak boyun ne kadar?”"
+
+#: 桜ルート十一日目-02.ks:216
+msgctxt "page28.4"
+msgid "I ask her straight-out."
+msgstr "Ona doğrudan soruyorum."
+
+#: 桜ルート十一日目-02.ks:225
+msgctxt "page29.0"
+msgid "…Wait."
+msgstr "…Dur."
+
+#: 桜ルート十一日目-02.ks:226
+msgctxt "page29.1"
+msgid "Why is she backing up?"
+msgstr "Neden geri çekiliyor?"
+
+#. ses: sak1102_shi_0230  (Shirou)
+#: 桜ルート十一日目-02.ks:230
+msgctxt "page30.0"
+msgid "“Rider?”"
+msgstr "“Rider?”"
+
+#. ses: sak1102_rad_0210  (rad)
+#: 桜ルート十一日目-02.ks:233
+msgctxt "page30.1"
+msgid "“N-No, it is nothing. Please do not mind me.”"
+msgstr "“H-Hayır, bir şey yok. Lütfen beni önemsemeyin.”"
+
+#. ses: sak1102_shi_0240  (Shirou)
+#: 桜ルート十一日目-02.ks:235
+msgctxt "page30.2"
+msgid "“…All right. So, how tall are you? You’re taller than me, so you must be over 170.”"
+msgstr "“…Tamam. Peki, boyun ne kadar? Benden uzunsun, o halde 170'in üzerinde olmalı.”"
+
+#. ses: sak1102_rad_0220  (rad)
+#: 桜ルート十一日目-02.ks:237
+msgctxt "page30.3"
+msgid "“I-I will not answer that question. Please ask me something different.”"
+msgstr "“B-Bu soruya cevap vermeyeceğim. Lütfen farklı bir şey sorun.”"
+
+#. ses: sak1102_shi_0250  (Shirou)
+#: 桜ルート十一日目-02.ks:241
+msgctxt "page31.0"
+msgid "“You won’t answer? You don’t know how tall you are?”"
+msgstr "“Cevap vermeyecek misin? Boyunun ne kadar olduğunu bilmiyor musun?”"
+
+#. ses: sak1102_rad_0230  (rad)
+#: 桜ルート十一日目-02.ks:243
+msgctxt "page31.1"
+msgid "“N-No, that is not the case. …Regardless, please ask me something different. I will be angry if you persist in this.”"
+msgstr "“H-Hayır, öyle değil. …Her neyse, lütfen farklı bir şey sorun. Israr ederseniz kızarım.”"
+
+#. ses: sak1102_shi_0260  (Shirou)
+#: 桜ルート十一日目-02.ks:247
+msgctxt "page32.0"
+msgid "“Hm.”"
+msgstr "“Hm.”"
+
+#: 桜ルート十一日目-02.ks:248
+msgctxt "page32.1"
+msgid "Rider is obviously disturbed."
+msgstr "Rider belli ki rahatsız."
+
+#: 桜ルート十一日目-02.ks:249
+msgctxt "page32.2"
+msgid "The usually cool Rider is flustered, so could it mean that[line4]"
+msgstr "Genelde soğukkanlı Rider telaşlı, yani şu anlama gelebilir mi[line4]"
+
+#. ses: sak1102_shi_0270  (Shirou)
+#: 桜ルート十一日目-02.ks:253
+msgctxt "page33.0"
+msgid "“Rider. Are you self-conscious about your height?”"
+msgstr "“Rider. Boyun konusunda mı kendinden utanıyorsun?”"
+
+#. ses: sak1102_rad_0240  (rad)
+#: 桜ルート十一日目-02.ks:260
+msgctxt "page33.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 桜ルート十一日目-02.ks:261
+msgctxt "page33.2"
+msgid "Rider freezes."
+msgstr "Rider donup kalıyor."
+
+#: 桜ルート十一日目-02.ks:262
+msgctxt "page33.3"
+msgid "It seems I guessed right."
+msgstr "Doğru tahmin etmişim gibi."
+
+#: 桜ルート十一日目-02.ks:265
+msgctxt "page34.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:266
+msgctxt "page34.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:267
+msgctxt "page34.2"
+msgid "We both shut our mouths."
+msgstr "İkimiz de susuyoruz."
+
+#: 桜ルート十一日目-02.ks:268
+msgctxt "page34.3"
+msgid "She must not be able to bear the silence…"
+msgstr "Sessizliğe dayanamamış olmalı…"
+
+#. ses: sak1102_rad_0250  (rad)
+#: 桜ルート十一日目-02.ks:277
+msgctxt "page35.0"
+msgid "“…I-Is it strange…? For me to be worried about such a thing?”"
+msgstr "“…T-Tuhaf mı…? Böyle bir şey için endişelenmem?”"
+
+#. ses: sak1102_shi_0280  (Shirou)
+#: 桜ルート十一日目-02.ks:279
+msgctxt "page35.1"
+msgid "“Huh? No, I was just wondering why, and not because I found it strange. Why does it bother you?”"
+msgstr "“Ha? Hayır, sadece neden diye merak ettim, tuhaf bulduğumdan değil. Seni neden rahatsız ediyor?”"
+
+#. ses: sak1102_rad_0260  (rad)
+#: 桜ルート十一日目-02.ks:284
+msgctxt "page36.0"
+msgid "“…Is it not obvious? A tall woman like me is unsightly, unattractive[line4]”"
+msgstr "“…Belli değil mi? Benim gibi uzun boylu bir kadın göze hoş gelmez, çekici değildir[line4]”"
+
+#. ses: sak1102_shi_0290  (Shirou)
+#: 桜ルート十一日目-02.ks:286
+msgctxt "page36.1"
+msgid "“Why? It’s good-looking.”"
+msgstr "“Neden? Güzel görünüyor.”"
+
+#: 桜ルート十一日目-02.ks:288
+msgctxt "page36.2"
+msgid "Actually, she’s asking too much."
+msgstr "Aslında fazlasını istiyor."
+
+#: 桜ルート十一日目-02.ks:289
+msgctxt "page36.3"
+msgid "I want her height. Really."
+msgstr "O boyu ben istiyorum. Gerçekten."
+
+#: 桜ルート十一日目-02.ks:292
+msgctxt "page37.0"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:293
+msgctxt "page37.1"
+msgid "“…………”"
+msgstr "“…………”"
+
+#: 桜ルート十一日目-02.ks:294
+msgctxt "page37.2"
+msgid "And silence again."
+msgstr "Ve yine sessizlik."
+
+#: 桜ルート十一日目-02.ks:295
+msgctxt "page37.3"
+msgid "It finally occurs to me that I could be distracting her from guard duty."
+msgstr "Sonunda onun nöbetini bölüyor olabileceğim aklıma geliyor."
+
+#. ses: sak1102_shi_0300  (Shirou)
+#: 桜ルート十一日目-02.ks:299
+msgctxt "page38.0"
+msgid "“Um. Am I bothering you, Rider?”"
+msgstr "“Şey. Seni rahatsız mı ediyorum, Rider?”"
+
+#. ses: sak1102_rad_0270  (rad)
+#: 桜ルート十一日目-02.ks:302
+msgctxt "page38.1"
+msgid "“…Yes. I am hiding in preparation for Matou Zouken’s surprise attack. However, it will do little good if you are talking to me like this.”"
+msgstr "“…Evet. Matou Zouken'in sürpriz saldırısına karşı saklanıyorum. Ancak bana böyle konuşuyorsanız pek faydası olmaz.”"
+
+#. ses: sak1102_shi_0310  (Shirou)
+#: 桜ルート十一日目-02.ks:304
+msgctxt "page38.2"
+msgid "“Right. Then I’ll be going back now. I’m sorry I bothered you.”"
+msgstr "“Doğru. O zaman ben dönüyorum. Rahatsız ettiğim için özür dilerim.”"
+
+#. ses: sak1102_rad_0280  (rad)
+#: 桜ルート十一日目-02.ks:307
+msgctxt "page38.3"
+msgid "“Oh[line3]hold on, Shirou.”"
+msgstr "“Ah[line3]bekleyin, Shirou.”"
+
+#: 桜ルート十一日目-02.ks:310
+msgctxt "page39.0"
+msgid "She stops me, and I turn around for a second time."
+msgstr "Beni durduruyor ve ikinci kez dönüyorum."
+
+#: 桜ルート十一日目-02.ks:312
+msgctxt "page39.1"
+msgid "Rider bites her lip in annoyance, then…"
+msgstr "Rider sıkıntıyla dudağını ısırıyor, sonra…"
+
+#. ses: sak1102_rad_0290  (rad)
+#: 桜ルート十一日目-02.ks:317
+msgctxt "page40.0"
+msgid "“[line3]If you have free time, please go nurse Sakura. It really matters to Sakura if you are there with her or not.”"
+msgstr "“[line3]Boş vaktiniz varsa lütfen gidip Sakura'ya bakın. Yanında olup olmamanız Sakura için gerçekten önemli.”"
+
+#. ses: sak1102_shi_0320  (Shirou)
+#: 桜ルート十一日目-02.ks:319
+msgctxt "page40.1"
+msgid "“Oh… you’re right, I’ll go right away. Sakura pushes herself when I’m not watching. I’ll go see if she’s really resting or not.”"
+msgstr "“Ah… haklısın, hemen gidiyorum. Ben izlemezken Sakura kendini zorluyor. Gerçekten dinlenip dinlenmediğine bakacağım.”"
+
+#: 桜ルート十一日目-02.ks:323
+msgctxt "page41.0"
+msgid "Rider’s right."
+msgstr "Rider haklı."
+
+#: 桜ルート十一日目-02.ks:324
+msgctxt "page41.1"
+msgid "Sakura’s room is near here, so I’ll take care of her this afternoon."
+msgstr "Sakura'nın odası buraya yakın, bu öğleden sonra ona bakacağım."
+
+#. ses: sak1102_shi_0330  (Shirou)
+#: 桜ルート十一日目-02.ks:328
+msgctxt "page42.0"
+msgid "“[line3]Oh. That’s right. I remember why I came here.”"
+msgstr "“[line3]Ah. Doğru. Buraya neden geldiğimi hatırladım.”"
+
+#: 桜ルート十一日目-02.ks:330
+msgctxt "page42.1"
+msgid "I turn to Rider for the third time."
+msgstr "Üçüncü kez Rider'a dönüyorum."
+
+#. ses: sak1102_rad_0300  (rad)
+#: 桜ルート十一日目-02.ks:334
+msgctxt "page43.0"
+msgid "“W-What is it, Shirou?”"
+msgstr "“N-Nedir, Shirou?”"
+
+#. ses: sak1102_shi_0340  (Shirou)
+#: 桜ルート十一日目-02.ks:336
+msgctxt "page43.1"
+msgid "“Good morning, Rider. I haven’t greeted you yet, right?”"
+msgstr "“Günaydın, Rider. Seni henüz selamlamadım, değil mi?”"
+
+#: 桜ルート十一日目-02.ks:337
+msgctxt "page43.2"
+msgid "Good, good."
+msgstr "İyi, iyi."
+
+#: 桜ルート十一日目-02.ks:338
+msgctxt "page43.3"
+msgid "It’d just be stupid if I forgot to greet her when this is the whole reason I came here."
+msgstr "Buraya gelme sebebim bu olduğu halde selamlamayı unutursam saçma olur."
+
+#: 桜ルート十一日目-02.ks:341
+msgctxt "page44.0"
+msgid "…Then."
+msgstr "…Sonra."
+
+#. ses: sak1102_rad_0310  (rad)
+#: 桜ルート十一日目-02.ks:344
+msgctxt "page44.1"
+msgid "“[line3]Good morning, Shirou. Then I shall also say something I held back.”"
+msgstr "“[line3]Günaydın, Shirou. O zaman ben de tuttuğum bir şeyi söyleyeyim.”"
+
+#: 桜ルート十一日目-02.ks:345
+msgctxt "page44.2"
+msgid "Rider regains her composure and looks down at me coldly."
+msgstr "Rider soğukkanlılığını geri kazanıp bana soğuk soğuk bakıyor."
+
+#. ses: sak1102_shi_0350  (Shirou)
+#: 桜ルート十一日目-02.ks:349
+msgctxt "page45.0"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: sak1102_rad_0320  (rad)
+#: 桜ルート十一日目-02.ks:351
+msgctxt "page45.1"
+msgid "“You waste effort on useless matters. It is too late for a morning greeting. It is already after noon.”"
+msgstr "“Gereksiz konulara emek harcıyorsunuz. Sabah selamı için çok geç. Öğleden sonra bile oldu.”"
+
+#. ses: sak1102_shi_0360  (Shirou)
+#: 桜ルート十一日目-02.ks:355
+msgctxt "page46.0"
+msgid "“Ugh, I’m sorry. I honestly forgot about you until just now.”"
+msgstr "“Ugh, özür dilerim. Dürüst olmak gerekirse şimdiye kadar seni unutmuştum.”"
+
+#. ses: sak1102_rad_0330  (rad)
+#: 桜ルート十一日目-02.ks:357
+msgctxt "page46.1"
+msgid "“I thought as much. Please take better care in the future."
+msgstr "“Öyle düşünmüştüm. Lütfen bundan sonra daha dikkatli olun."
+
+#. ses: sak1102_rad_0340  (rad)
+#: 桜ルート十一日目-02.ks:359
+msgctxt "page46.2"
+msgid "And please forget what I said earlier.”"
+msgstr "Ve lütfen daha önce söylediklerimi unutun.”"
+
+#. ses: sak1102_shi_0370  (Shirou)
+#: 桜ルート十一日目-02.ks:361
+msgctxt "page46.3"
+msgid "“…? What do you mean?”"
+msgstr "“…? Ne demek istiyorsun?”"
+
+#. ses: sak1102_rad_0350  (rad)
+#: 桜ルート十一日目-02.ks:363
+msgctxt "page46.4"
+msgid "“How you must think I am a nuisance. I misunderstood you, so I take it back.”"
+msgstr "“Beni ne kadar başınıza bela biri sandığınızı düşünüyorum. Sizi yanlış anlamıştım, o yüzden geri alıyorum.”"
+
+#. ses: sak1102_shi_0380  (Shirou)
+#: 桜ルート十一日目-02.ks:367
+msgctxt "page47.0"
+msgid "“I don’t think you’re a nuisance.”"
+msgstr "“Seni başıma bela biri olarak görmüyorum.”"
+
+#. ses: sak1102_rad_0360  (rad)
+#: 桜ルート十一日目-02.ks:370
+msgctxt "page47.1"
+msgid "“I understand that. I would expect no less from a person who comes out to greet me.”"
+msgstr "“Bunu anlıyorum. Beni selamlamaya gelen birinden daha azını beklemezdim.”"
+
+#: 桜ルート十一日目-02.ks:374
+msgctxt "page48.0"
+msgid "[line3]She smiles."
+msgstr "[line3]Gülümsüyor."
+
+#: 桜ルート十一日目-02.ks:375
+msgctxt "page48.1"
+msgid "I’m not mistaken."
+msgstr "Yanılmıyorum."
+
+#: 桜ルート十一日目-02.ks:377
+msgctxt "page48.2"
+msgid "I’m not mistaken."
+msgstr "Yanılmıyorum."
+
+#: 桜ルート十一日目-02.ks:379
+msgctxt "page48.3"
+msgid "She’s really smiling."
+msgstr "Gerçekten gülümsüyor."
+

@@ -1,0 +1,84 @@
+# Fate/stay night Realta Nua - セイバールート四日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート四日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート四日目-07.ks:15
+msgctxt "page0.0"
+msgid "I’m worried about Saber’s body, after she was wounded so much."
+msgstr "Bu kadar yaralandıktan sonra Saber'ın bedeni için endişeleniyorum."
+
+#. ses: sav0407_shi_0000  (Shirou)
+#: セイバールート四日目-07.ks:19
+msgctxt "page1.0"
+msgid "“More importantly, Saber."
+msgstr "“Daha önemlisi, Saber."
+
+#. ses: sav0407_shi_0010  (Shirou)
+#: セイバールート四日目-07.ks:21
+msgctxt "page1.1"
+msgid "…Um, are you all right? The wound you took from Berserker was pretty bad.”"
+msgstr "…Şey, iyi misin? Berserker'ın açtığı yara oldukça kötüydü.”"
+
+#. ses: sav0407_sav_0000  (sav)
+#: セイバールート四日目-07.ks:24
+msgctxt "page1.2"
+msgid "“…? My body is just as it appears."
+msgstr "“…? Bedenim göründüğü gibi."
+
+#. ses: sav0407_sav_0010  (sav)
+#: セイバールート四日目-07.ks:26
+msgctxt "page1.3"
+msgid "That wound was certainly one that would have led to my defeat, but it was not fatal. I finished healing it about an hour after Berserker left.”"
+msgstr "O yara kesinlikle yenilgime yol açabilecek bir yaraydı ama ölümcül değildi. Berserker gittikten yaklaşık bir saat sonra iyileşmeyi tamamladım.”"
+
+#. ses: sav0407_shi_0020  (Shirou)
+#: セイバールート四日目-07.ks:30
+msgctxt "page2.0"
+msgid "“Huh… then, you’re completely healed now…?”"
+msgstr "“Ha… o zaman şimdi tamamen iyileştin mi…?”"
+
+#. ses: sav0407_sav_0020  (sav)
+#: セイバールート四日目-07.ks:33
+msgctxt "page2.1"
+msgid "“Of course. But I am not back up to my normal condition yet."
+msgstr "“Elbette. Ama henüz normal durumuma dönmedim."
+
+#. ses: sav0407_sav_0030  (sav)
+#: セイバールート四日目-07.ks:35
+msgctxt "page2.2"
+msgid "Berserker’s hit was a simple one, so it could be healed[if exp=sf.gtext!='realta'] easily[endif], but the wound made by Lancer’s Noble Phantasm is different."
+msgstr "Berserker'ın vuruşu basit bir vuruştu, bu yüzden[if exp=sf.gtext!='realta'] kolayca[endif] iyileşebildi ama Lancer'ın Asil İmgesinin açtığı yara farklı."
+
+#. ses: sav0407_sav_0040  (sav)
+#: セイバールート四日目-07.ks:37
+msgctxt "page2.3"
+msgid "That lance must bear a special curse as the wound from him is not completely healed yet.”"
+msgstr "O mızrak özel bir lanet taşıyor olmalı, çünkü ondan aldığım yara henüz tamamen iyileşmedi.”"
+
+#: セイバールート四日目-07.ks:41
+msgctxt "page3.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート四日目-07.ks:42
+msgctxt "page3.1"
+msgid "…Not completely healed, huh?"
+msgstr "…Tamamen iyileşmedi ha?"
+
+#: セイバールート四日目-07.ks:43
+msgctxt "page3.2"
+msgid "It doesn’t look that way, but Saber isn’t one to talk about her pain."
+msgstr "Öyle görünmüyor ama Saber acısından bahseden biri değil."
+
+#: セイバールート四日目-07.ks:44
+msgctxt "page3.3"
+msgid "As long as I am fighting alongside Saber, I should pay attention and worry about her body."
+msgstr "Saber'la yan yana savaştığım sürece dikkatli olmalı ve bedeni için endişelenmeliyim."
+

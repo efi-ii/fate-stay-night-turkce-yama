@@ -1,0 +1,556 @@
+# Fate/stay night Realta Nua - 凛ルート十日目-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 凛ルート十日目-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 凛ルート十日目-00.ks:12
+msgctxt "page0.0"
+msgid "I cut the codfish."
+msgstr "Morina balığını doğruyorum."
+
+#: 凛ルート十日目-00.ks:13
+msgctxt "page0.1"
+msgid "I’ve cut up the cabbage, and the white radish is grated."
+msgstr "Lahanayı doğradım, beyaz turp da rendelendi."
+
+#. ses: rin1000_shi_0000  (Shirou)
+#: 凛ルート十日目-00.ks:15
+msgctxt "page0.2"
+msgid "“…All right. All I need to do is put these in the soup and put it on the stove…”"
+msgstr "“…Tamam. Tek yapmam gereken bunları çorbaya koyup ocağa koymak…”"
+
+#: 凛ルート十日目-00.ks:19
+msgctxt "page1.0"
+msgid "The pot is boiling."
+msgstr "Tencere kaynıyor."
+
+#: 凛ルート十日目-00.ks:20
+msgctxt "page1.1"
+msgid "It’s a simple dish, so the soup is like the only thing I can work on."
+msgstr "Basit bir yemek, o yüzden üzerinde çalışabileceğim tek şey çorba gibi."
+
+#: 凛ルート十日目-00.ks:21
+msgctxt "page1.2"
+msgid "That went well, so all that’s left is to prepare the plates[line4]"
+msgstr "İyi gitti, geriye sadece tabakları hazırlamak kaldı[line4]"
+
+#. ses: rin1000_tig_0000  (Taiga)
+#: 凛ルート十日目-00.ks:31
+msgctxt "page2.0"
+msgid "“I’m home! Man, it’s so cold that it started snowing.”"
+msgstr "“Döndüm! Ya, hava o kadar soğuk ki kar yağmaya başladı.”"
+
+#: 凛ルート十日目-00.ks:32
+msgctxt "page2.1"
+msgid "There’s commotion as Fuji-nee comes home."
+msgstr "Fuji-nee eve dönünce ortalık şenleniyor."
+
+#. ses: rin1000_shi_0010  (Shirou)
+#: 凛ルート十日目-00.ks:34
+msgctxt "page2.2"
+msgid "“Welcome home. It started snowing outside?”"
+msgstr "“Hoş geldin. Dışarıda kar mı yağmaya başladı?”"
+
+#. ses: rin1000_tig_0010  (Taiga)
+#: 凛ルート十日目-00.ks:39
+msgctxt "page3.0"
+msgid "“Yeah. It’s not much, but it looks like it’ll pile up. Wow, we’re having pot food for dinner? Great going, Shirou. Wow, I feel good. Maybe I should have some alcohol.”"
+msgstr "“Evet. Pek değil ama birikecek gibi görünüyor. Vay, akşam yemeği için güveç mi yapıyoruz? Aferin sana, Shirou. Vay, çok iyi hissediyorum. Belki biraz alkol almalıyım.”"
+
+#: 凛ルート十日目-00.ks:40
+msgctxt "page3.1"
+msgid "Fuji-nee goes into the living room, saying scary things."
+msgstr "Fuji-nee korkutucu şeyler söyleyerek oturma odasına giriyor."
+
+#. ses: rin1000_rin_0000  (Rin)
+#: 凛ルート十日目-00.ks:45
+msgctxt "page4.0"
+msgid "“Hello, Fujimura-sensei.”"
+msgstr "“Merhaba, Fujimura-sensei.”"
+
+#. ses: rin1000_tig_0020  (Taiga)
+#: 凛ルート十日目-00.ks:48
+msgctxt "page4.1"
+msgid "“Oh, it’s Tohsaka-san. What’s going on? It’s rare for me to see you here.”"
+msgstr "“Ah, Tohsaka-san. Ne oluyor? Seni burada görmek nadir.”"
+
+#: 凛ルート十日目-00.ks:52
+msgctxt "page5.0"
+msgid "……?"
+msgstr "……?"
+
+#: 凛ルート十日目-00.ks:53
+msgctxt "page5.1"
+msgid "Fuji-nee naturally accepts Tohsaka’s greeting."
+msgstr "Fuji-nee, Tohsaka’nın selamını doğal bir şekilde kabul ediyor."
+
+#: 凛ルート十日目-00.ks:54
+msgctxt "page5.2"
+msgid "She hums, goes past the living room, and comes into the kitchen."
+msgstr "Mırıldanarak oturma odasından geçip mutfağa geliyor."
+
+#. ses: rin1000_tig_0030  (Taiga)
+#: 凛ルート十日目-00.ks:64
+msgctxt "page6.0"
+msgid "“Wow, that’s a good codfish. They say white codfish is the best, so sake’s really gonna taste good with that.”"
+msgstr "“Vay, ne güzel morina. Beyaz morinanın en iyisi olduğunu söylerler, onunla sake gerçekten çok güzel gider.”"
+
+#: 凛ルート十日目-00.ks:71
+msgctxt "page7.0"
+msgid "Fuji-nee opens the refrigerator."
+msgstr "Fuji-nee buzdolabını açıyor."
+
+#: 凛ルート十日目-00.ks:72
+msgctxt "page7.1"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート十日目-00.ks:74
+msgctxt "page7.2"
+msgid "After taking out a snack and eating it…"
+msgstr "Bir atıştırmalık çıkarıp yedikten sonra…"
+
+#. ses: rin1000_tig_0040  (Taiga)
+#: 凛ルート十日目-00.ks:108
+msgctxt "page8.0"
+msgid "“WAIT, WHY IS TOHSAKA-SAN HERE!!!!!?”"
+msgstr "“DUR, TOHSAKA-SAN NEDEN BURADA!!!!!?”"
+
+#. ses: rin1000_tig_0050  (Taiga)
+#: 凛ルート十日目-00.ks:119
+msgctxt "page9.0"
+msgid "“Hey, Tohsaka-san! It’s not ‘hello’. What are you doing here at this time!?”"
+msgstr "“Hey, Tohsaka-san! ‘Merhaba’ denmez. Bu saatte burada ne yapıyorsun!?”"
+
+#: 凛ルート十日目-00.ks:120
+msgctxt "page9.1"
+msgid "After swallowing her snack, Fuji-nee marches into the living room."
+msgstr "Atıştırmalığını yutan Fuji-nee oturma odasına dalıyor."
+
+#. ses: rin1000_rin_0010  (Rin)
+#: 凛ルート十日目-00.ks:125
+msgctxt "page10.0"
+msgid "“Emiya-kun is treating me to dinner. As for you, aren’t you lacking a bit of common courtesy, coming in here without ringing the doorbell?”"
+msgstr "“Emiya-kun bana akşam yemeği ısmarlıyor. Sana gelince, zili çalmadan buraya girmekle biraz görgüden yoksun değil misin?”"
+
+#: 凛ルート十日目-00.ks:127
+msgctxt "page10.1"
+msgid "The Tohsaka army calmly counterattacks Fuji-nee."
+msgstr "Tohsaka ordusu Fuji-nee’ye sakince karşı saldırıya geçiyor."
+
+#. ses: rin1000_tig_0060  (Taiga)
+#: 凛ルート十日目-00.ks:132
+msgctxt "page11.0"
+msgid "“Ugh… I-I’m a supervisor here!"
+msgstr "“Ugh… B-Ben buranın vasisiyim!"
+
+#. ses: rin1000_tig_0070  (Taiga)
+#: 凛ルート十日目-00.ks:134
+msgctxt "page11.1"
+msgid "Shir[line3]Emiya-kun’s dad put me in charge here, so I’m like family here!”"
+msgstr "Shir[line3]Emiya-kun’un babası beni buranın başına geçirdi, o yüzden burada aile gibiyim!”"
+
+#. ses: rin1000_rin_0020  (Rin)
+#: 凛ルート十日目-00.ks:139
+msgctxt "page12.0"
+msgid "“I see. Then I shall formally greet you."
+msgstr "“Anlıyorum. O halde sizi resmen selamlayayım."
+
+#. ses: rin1000_rin_0030  (Rin)
+#: 凛ルート十日目-00.ks:141
+msgctxt "page12.1"
+msgid "Hello, Fujimura-sensei. I spent the whole day here. I will continue to study for the exam with Emiya-kun after dinner, but please do not mind us.”"
+msgstr "Merhaba, Fujimura-sensei. Bütün günü burada geçirdim. Akşam yemeğinden sonra Emiya-kun ile sınava çalışmaya devam edeceğiz, lütfen bize aldırmayın.”"
+
+#. ses: rin1000_tig_0080  (Taiga)
+#: 凛ルート十日目-00.ks:149
+msgctxt "page13.0"
+msgid "“Wha[line3]Shirou… no, Emiya-kun! What is the meaning of this!? Since when did you decide to hold a study session with Tohsaka-san!?”"
+msgstr "“Ne[line3]Shirou… hayır, Emiya-kun! Bu da ne demek oluyor!? Tohsaka-san ile ne zamandan beri çalışma seansı yapmaya karar verdiniz!?”"
+
+#. ses: rin1000_rin_0040  (Rin)
+#: 凛ルート十日目-00.ks:154
+msgctxt "page14.0"
+msgid "“Sensei? Please do not push yourself if it is hard to address him that way."
+msgstr "“Sensei? O şekilde hitap etmek zorsa lütfen kendinizi zorlamayın."
+
+#. ses: rin1000_rin_0050  (Rin)
+#: 凛ルート十日目-00.ks:156
+msgctxt "page14.1"
+msgid "It does not concern me how you may call Emiya-kun. I do not care if you call him by his name or with ‘-chan’ added on. I respect people’s privacy.”"
+msgstr "Emiya-kun’a nasıl seslendiğiniz beni ilgilendirmez. Adıyla çağırmanız ya da sonuna ‘-chan’ eklemeniz umurumda değil. İnsanların mahremiyetine saygı duyarım.”"
+
+#. ses: rin1000_tig_0090  (Taiga)
+#: 凛ルート十日目-00.ks:161
+msgctxt "page15.0"
+msgid "“Ugh[line3]Tohsaka-san, did you hear about it from Sakura-chan…?”"
+msgstr "“Ugh[line3]Tohsaka-san, bunu Sakura-chan’dan mı duydun…?”"
+
+#. ses: rin1000_rin_0060  (Rin)
+#: 凛ルート十日目-00.ks:164
+msgctxt "page15.1"
+msgid "“I cannot say what Matou-san was talking about, since I must respect her privacy as well. But I wish it is as you imagine.”"
+msgstr "“Matou-san’ın ne konuştuğunu söyleyemem, çünkü onun mahremiyetine de saygı göstermeliyim. Ama umarım sizin hayal ettiğiniz gibidir.”"
+
+#: 凛ルート十日目-00.ks:168
+msgctxt "page16.0"
+msgid "Fuji-nee falters in front of Tohsaka’s smile."
+msgstr "Fuji-nee, Tohsaka’nın gülümsemesi karşısında sendeliyor."
+
+#: 凛ルート十日目-00.ks:169
+msgctxt "page16.1"
+msgid "…I understand how Fuji-nee feels."
+msgstr "…Fuji-nee’nin nasıl hissettiğini anlıyorum."
+
+#: 凛ルート十日目-00.ks:170
+msgctxt "page16.2"
+msgid "You feel pressured and cornered when she makes that smile…"
+msgstr "O gülümsemeyi yaptığında baskı altında ve köşeye sıkışmış hissediyorsun…"
+
+#. ses: rin1000_shi_0020  (Shirou)
+#: 凛ルート十日目-00.ks:175
+msgctxt "page17.0"
+msgid "“[line3]I guess the match is decided. I can leave them now.”"
+msgstr "“[line3]Sanırım maç kararlaştı. Artık onları bırakabilirim.”"
+
+#: 凛ルート十日目-00.ks:177
+msgctxt "page17.1"
+msgid "Actually, it wasn’t even a match to begin with."
+msgstr "Aslında en baştan maç bile değildi."
+
+#: 凛ルート十日目-00.ks:178
+msgctxt "page17.2"
+msgid "It’s only a matter of time before Tohsaka talks Fuji-nee down."
+msgstr "Tohsaka’nın Fuji-nee’yi susturması an meselesi."
+
+#: 凛ルート十日目-00.ks:179
+msgctxt "page17.3"
+msgid "I’ll let Tohsaka take care of it and I’ll go cook dinner[line4]"
+msgstr "Tohsaka’ya bırakıp akşam yemeğini pişirmeye gideceğim[line4]"
+
+#: 凛ルート十日目-00.ks:185
+msgctxt "page18.0"
+msgid "The snow stops before the pot is empty."
+msgstr "Tencere boşalmadan kar duruyor."
+
+#: 凛ルート十日目-00.ks:186
+msgctxt "page18.1"
+msgid "It only snowed for about two hours, so I bet there’s only a bit of snow out there."
+msgstr "Yalnızca yaklaşık iki saat kar yağdı, dışarıda sadece biraz kar vardır, eminim."
+
+#. ses: rin1000_tig_0100  (Taiga)
+#: 凛ルート十日目-00.ks:191
+msgctxt "page19.0"
+msgid "“Shirou, I put the dishes in the sink.”"
+msgstr "“Shirou, tabakları lavaboya koydum.”"
+
+#. ses: rin1000_shi_0030  (Shirou)
+#: 凛ルート十日目-00.ks:193
+msgctxt "page19.1"
+msgid "“Oh, thanks. I’ll go wash them real quick.”"
+msgstr "“Ah, sağ ol. Hemen yıkarım.”"
+
+#: 凛ルート十日目-00.ks:195
+msgctxt "page19.2"
+msgid "I get up and head to the kitchen."
+msgstr "Kalkıp mutfağa gidiyorum."
+
+#. ses: rin1000_rin_0070  (Rin)
+#: 凛ルート十日目-00.ks:200
+msgctxt "page20.0"
+msgid "“Are you doing the dishes? Maybe I should do it. It doesn’t balance out if I’m the only one getting treated.”"
+msgstr "“Bulaşıkları sen mi yıkıyorsun? Belki ben yıkmalıyım. Sadece benim ağırlanmam dengeli değil.”"
+
+#: 凛ルート十日目-00.ks:201
+msgctxt "page20.1"
+msgid "Tohsaka gets up as Fuji-nee sits down."
+msgstr "Fuji-nee otururken Tohsaka kalkıyor."
+
+#: 凛ルート十日目-00.ks:202
+msgctxt "page20.2"
+msgid "The proposal is delightful, but I can’t let a guest do the dishes."
+msgstr "Teklif hoş ama bir misafirin bulaşık yıkamasına izin veremem."
+
+#. ses: rin1000_shi_0040  (Shirou)
+#: 凛ルート十日目-00.ks:206
+msgctxt "page21.0"
+msgid "“No, you’ll just owe me one. Just sit there since you just ate. And Fuji-nee, you’re to go prepare the bath.”"
+msgstr "“Hayır, bana bir borcun olur. Yeni yemek yediğin için orada otur. Ve Fuji-nee, sen gidip banyoyu hazırla.”"
+
+#. ses: rin1000_tig_0110  (Taiga)
+#: 凛ルート十日目-00.ks:209
+msgctxt "page21.1"
+msgid "“All right, I know.”"
+msgstr "“Tamam, biliyorum.”"
+
+#: 凛ルート十日目-00.ks:210
+msgctxt "page21.2"
+msgid "Fuji-nee is obedient, maybe because she’s full now."
+msgstr "Fuji-nee itaatkâr, belki karnı doyduğu için."
+
+#: 凛ルート十日目-00.ks:211
+msgctxt "page21.3"
+msgid "It’d be easy for me if she were always like this, but that’d be kind of boring as well."
+msgstr "Hep böyle olsa benim için kolay olurdu ama bu da biraz sıkıcı olurdu."
+
+#. ses: rin1000_shi_0050  (Shirou)
+#: 凛ルート十日目-00.ks:220
+msgctxt "page22.0"
+msgid "“Oh.”"
+msgstr "“Ah.”"
+
+#: 凛ルート十日目-00.ks:221
+msgctxt "page22.1"
+msgid "I dropped another plate."
+msgstr "Bir tabak daha düşürdüm."
+
+#: 凛ルート十日目-00.ks:222
+msgctxt "page22.2"
+msgid "It’s been twenty minutes since I started doing the dishes. This is the second plate I’ve dropped on the floor."
+msgstr "Bulaşıkları yıkamaya başlayalı yirmi dakika oldu. Yere düşürdüğüm ikinci tabak bu."
+
+#. ses: rin1000_shi_0060  (Shirou)
+#: 凛ルート十日目-00.ks:226
+msgctxt "page23.0"
+msgid "“……Hm.”"
+msgstr "“……Hm.”"
+
+#: 凛ルート十日目-00.ks:227
+msgctxt "page23.1"
+msgid "I can’t excuse myself saying that it’s because my left hand is numb. I must be lacking concentration if I’m dropping dishes because of such a small problem."
+msgstr "Sol elim uyuştu diye mazeret üretemem. Bu kadar küçük bir sorun yüzünden tabak düşürüyorsam konsantrasyonum eksik olmalı."
+
+#: 凛ルート十日目-00.ks:230
+msgctxt "page24.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-00.ks:231
+msgctxt "page24.1"
+msgid "I calmly think for a second that I should put it off until my left arm heals, but I shake off the idea."
+msgstr "Sol kolum iyileşene kadar ertelemem gerektiğini sakince bir an düşünüyorum ama bu fikri silkip atıyorum."
+
+#: 凛ルート十日目-00.ks:234
+msgctxt "page25.0"
+msgid "I roll up my sleeves and continue with the dishes."
+msgstr "Kollarımı sıvayıp bulaşıklara devam ediyorum."
+
+#: 凛ルート十日目-00.ks:235
+msgctxt "page25.1"
+msgid "I can only accept it if it’s some outside factor, but I can’t accept an internal factor causing it."
+msgstr "Dış bir etken olursa kabul edebilirim ama iç bir etkenin buna yol açmasını kabul edemem."
+
+#: 凛ルート十日目-00.ks:236
+msgctxt "page25.2"
+msgid "There’s no way I can’t win against myself, so I can’t admit defeat."
+msgstr "Kendime karşı kazanamamam mümkün değil, bu yüzden yenilgiyi kabul edemem."
+
+#. ses: rin1000_shi_0070  (Shirou)
+#: 凛ルート十日目-00.ks:242
+msgctxt "page26.0"
+msgid "“Hm[line4]”"
+msgstr "“Hm[line4]”"
+
+#: 凛ルート十日目-00.ks:243
+msgctxt "page26.1"
+msgid "As a result, I recklessly increase the damage."
+msgstr "Sonuç olarak hasarı pervasızca artırıyorum."
+
+#: 凛ルート十日目-00.ks:244
+msgctxt "page26.2"
+msgid "This is the third plate I’ve dropped."
+msgstr "Bu düşürdüğüm üçüncü tabak."
+
+#: 凛ルート十日目-00.ks:245
+msgctxt "page26.3"
+msgid "I put a towel below me after I dropped the first one, so it fortunately did not break."
+msgstr "İlkini düşürdükten sonra altıma havlu serdim, şans eseri kırılmadı."
+
+#: 凛ルート十日目-00.ks:248
+msgctxt "page27.0"
+msgid "So it shouldn’t be a problem, but[line4]"
+msgstr "Yani sorun olmamalı ama[line4]"
+
+#: 凛ルート十日目-00.ks:255
+msgctxt "page27.1"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-00.ks:256
+msgctxt "page27.2"
+msgid "It’s really awkward having Tohsaka’s eyes on me every time I drop a plate."
+msgstr "Her tabak düşürdüğümde Tohsaka’nın gözlerinin üzerimde olması gerçekten garip."
+
+#. ses: rin1000_rin_0080  (Rin)
+#: 凛ルート十日目-00.ks:261
+msgctxt "page28.0"
+msgid "“…Fujimura-sensei. Is Emiya-kun always like that?”"
+msgstr "“…Fujimura-sensei. Emiya-kun hep böyle midir?”"
+
+#: 凛ルート十日目-00.ks:262
+msgctxt "page28.1"
+msgid "I can hear Tohsaka from the living room."
+msgstr "Tohsaka’yı oturma odasından duyabiliyorum."
+
+#. ses: rin1000_tig_0120  (Taiga)
+#: 凛ルート十日目-00.ks:266
+msgctxt "page29.0"
+msgid "“Don’t be stupid. Shirou has never broken a plate before. I bet he’s nervous because you’re here.”"
+msgstr "“Saçmalama. Shirou daha önce hiç tabak kırmadı. Sen buradasın diye gergin, eminim.”"
+
+#. ses: rin1000_tig_0121  (Taiga)
+#: 凛ルート十日目-00.ks:270
+msgctxt "page29.1"
+msgid "Because you’re his enemy."
+msgstr "Çünkü sen onun düşmanısın."
+
+#: 凛ルート十日目-00.ks:273
+msgctxt "page29.2"
+msgid "Fuji-nee adds."
+msgstr "Fuji-nee ekliyor."
+
+#: 凛ルート十日目-00.ks:277
+msgctxt "page30.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-00.ks:278
+msgctxt "page30.1"
+msgid "Tohsaka ignores her and stares at me."
+msgstr "Tohsaka onu görmezden gelip bana bakıyor."
+
+#: 凛ルート十日目-00.ks:281
+msgctxt "page31.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート十日目-00.ks:282
+msgctxt "page31.1"
+msgid "…This is hard."
+msgstr "…Bu zor bir karar."
+
+#: 凛ルート十日目-00.ks:284
+msgctxt "page31.2"
+msgid "Half my body is numb, so if she watches me and distracts me[line3]whoa."
+msgstr "Vücudumun yarısı uyuşuk, o beni izleyip dikkatimi dağıtırsa[line3]hop."
+
+#. ses: rin1000_shi_0080  (Shirou)
+#: 凛ルート十日目-00.ks:290
+msgctxt "page32.0"
+msgid "“Damn.”"
+msgstr "“Kahretsin.”"
+
+#: 凛ルート十日目-00.ks:291
+msgctxt "page32.1"
+msgid "I cluck my tongue and look down at the broken plate."
+msgstr "Dilimi şaklatıp kırık tabağa bakıyorum."
+
+#: 凛ルート十日目-00.ks:292
+msgctxt "page32.2"
+msgid "This is the fourth one now. I knew I was going to drop it, but I couldn’t move my left hand quickly enough."
+msgstr "Bu şimdi dördüncüsü. Düşüreceğimi biliyordum ama sol elimi yeterince hızlı kımıldatamadım."
+
+#: 凛ルート十日目-00.ks:293
+msgctxt "page32.3"
+msgid "“……”"
+msgstr "“……”"
+
+#: 凛ルート十日目-00.ks:294
+msgctxt "page32.4"
+msgid "I slowly look behind me…"
+msgstr "Yavaşça arkama bakıyorum…"
+
+#: 凛ルート十日目-00.ks:298
+msgctxt "page33.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-00.ks:299
+msgctxt "page33.1"
+msgid "…She’s watching me."
+msgstr "…Beni izliyor."
+
+#: 凛ルート十日目-00.ks:300
+msgctxt "page33.2"
+msgid "Tohsaka is observing me really closely."
+msgstr "Tohsaka beni gerçekten yakından gözlemliyor."
+
+#: 凛ルート十日目-00.ks:309
+msgctxt "page34.0"
+msgid "Then."
+msgstr "Sonra."
+
+#: 凛ルート十日目-00.ks:310
+msgctxt "page34.1"
+msgid "She suddenly gets up and comes over here."
+msgstr "Birdenbire kalkıp buraya geliyor."
+
+#. ses: rin1000_rin_0090  (Rin)
+#: 凛ルート十日目-00.ks:320
+msgctxt "page35.0"
+msgid "“Emiya-kun. I’ll do it, so you go and rest.”"
+msgstr "“Emiya-kun. Ben yaparım, sen git dinlen.”"
+
+#. ses: rin1000_shi_0090  (Shirou)
+#: 凛ルート十日目-00.ks:322
+msgctxt "page35.1"
+msgid "“But…”"
+msgstr "“Ama…”"
+
+#. ses: rin1000_rin_0100  (Rin)
+#: 凛ルート十日目-00.ks:325
+msgctxt "page35.2"
+msgid "“Don’t step on the broken plate, okay? I can figure out where to put what, so you can go drink some tea.”"
+msgstr "“Kırık tabağa basma, tamam mı? Neyi nereye koyacağımı bulabilirim, sen git çay iç.”"
+
+#: 凛ルート十日目-00.ks:330
+msgctxt "page35.3"
+msgid "Tohsaka rolls up her sleeves and stands by the sink."
+msgstr "Tohsaka kollarını sıvayıp lavabonun başında duruyor."
+
+#: 凛ルート十日目-00.ks:333
+msgctxt "page36.0"
+msgid "“[line8]”"
+msgstr "“[line8]”"
+
+#: 凛ルート十日目-00.ks:334
+msgctxt "page36.1"
+msgid "I guess it can’t be helped."
+msgstr "Sanırım elde değil."
+
+#: 凛ルート十日目-00.ks:335
+msgctxt "page36.2"
+msgid "It’s hard to stop Tohsaka once she makes up her mind, and to be honest…"
+msgstr "Tohsaka bir kez karar verdi mi onu durdurmak zor ve dürüst olmak gerekirse…"
+
+#: 凛ルート十日目-00.ks:336
+msgctxt "page36.3"
+msgid "…It’s vexing, but Tohsaka looks so beautiful when she’s washing the dishes that I’m fascinated by her figure."
+msgstr "…Sinir bozucu ama Tohsaka bulaşık yıkarken o kadar güzel görünüyor ki görüntüsüne hayran kalıyorum."
+
+#: 凛ルート十日目-00.ks:346
+msgctxt "page37.0"
+msgid "Fuji-nee’s the only one in the living room when I get out of the bath."
+msgstr "Banyodan çıktığımda oturma odasında yalnızca Fuji-nee var."
+
+#: 凛ルート十日目-00.ks:347
+msgctxt "page37.1"
+msgid "Tohsaka’s shoes are still at the entrance, and I bet Saber’s at the dojo."
+msgstr "Tohsaka’nın ayakkabıları hâlâ girişte ve Saber dojoda, eminim."
+
+#: 凛ルート十日目-00.ks:348
+msgctxt "page37.2"
+msgid "It’s almost nine o’clock now."
+msgstr "Saat neredeyse dokuz oldu."
+
+#: 凛ルート十日目-00.ks:349
+msgctxt "page37.3"
+msgid "I[line4]"
+msgstr "Ben[line4]"
+

@@ -1,0 +1,1348 @@
+# Fate/stay night Realta Nua - セイバールート十一日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート十一日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート十一日目-06.ks:14
+msgctxt "page0.0"
+msgid "And the battle between the two ends."
+msgstr "Ve ikisinin arasındaki savaş sona erer."
+
+#: セイバールート十一日目-06.ks:15
+msgctxt "page0.1"
+msgid "They killed and exterminated each other with all their might, and it ended with the annihilation of the red knight."
+msgstr "Tüm güçleriyle birbirlerini öldürüp yok etmeye çalışmışlar ve savaş kızıl şövalyenin yok olmasıyla bitmiştir."
+
+#: セイバールート十一日目-06.ks:23
+msgctxt "page1.0"
+msgid "The gorgeous hall is completely transformed."
+msgstr "Görkemli salon tamamen tanınmaz hâle gelmiştir."
+
+#: セイバールート十一日目-06.ks:24
+msgctxt "page1.1"
+msgid "The floor is cracked in numerous places."
+msgstr "Zemin sayısız yerden çatlamıştır."
+
+#: セイバールート十一日目-06.ks:25
+msgctxt "page1.2"
+msgid "Many walls have been knocked down."
+msgstr "Birçok duvar yıkılmıştır."
+
+#: セイバールート十一日目-06.ks:26
+msgctxt "page1.3"
+msgid "The stairs have collapsed and the smashed marble has scattered in the wind."
+msgstr "Merdivenler çökmüş ve parçalanan mermerler rüzgârda savrulmuştur."
+
+#: セイバールート十一日目-06.ks:28
+msgctxt "page1.4"
+msgid "The space has been completely destroyed, leaving no trace of its former beauty."
+msgstr "Mekân eski güzelliğinden tek bir iz kalmayacak şekilde tamamen yok edilmiştir."
+
+#: セイバールート十一日目-06.ks:29
+msgctxt "page1.5"
+msgid "You could say it has also destroyed time."
+msgstr "Zamanı bile yok ettiği söylenebilir."
+
+#: セイバールート十一日目-06.ks:30
+msgctxt "page1.6"
+msgid "Because the remains of the destruction hide what the place looked like just two hours ago."
+msgstr "Çünkü yıkımın kalıntıları, buranın sadece iki saat önce nasıl göründüğünü gizlemektedir."
+
+#: セイバールート十一日目-06.ks:35
+msgctxt "page2.0"
+msgid "“[line2]”"
+msgstr "“[line2]”"
+
+#: セイバールート十一日目-06.ks:36
+msgctxt "page2.1"
+msgid "In the middle of the destruction stands a suitable sculpture."
+msgstr "Yıkımın ortasında bu manzaraya yakışır bir heykel durur."
+
+#: セイバールート十一日目-06.ks:37
+msgctxt "page2.2"
+msgid "It stands over two meters tall, looking like a figure of a man carved out of a large stone."
+msgstr "İki metreden uzun boyuyla, kocaman bir taştan yontulmuş bir adam figürüne benzer."
+
+#: セイバールート十一日目-06.ks:38
+msgctxt "page2.3"
+msgid "It does not even need to be said."
+msgstr "Söylemeye bile gerek yoktur."
+
+#: セイバールート十一日目-06.ks:39
+msgctxt "page2.4"
+msgid "It is Illyasviel’s Servant, Berserker."
+msgstr "O, Illyasviel’in Hizmetkarı Berserker’dır."
+
+#: セイバールート十一日目-06.ks:43
+msgctxt "page3.0"
+msgid "The giant does not move."
+msgstr "Dev kıpırdamaz."
+
+#: セイバールート十一日目-06.ks:44
+msgctxt "page3.1"
+msgid "His body is dyed in red and filled with holes."
+msgstr "Bedeni kızıla boyanmış ve deliklerle dolmuştur."
+
+#: セイバールート十一日目-06.ks:45
+msgctxt "page3.2"
+msgid "There is no place on the giant’s body that is not wounded."
+msgstr "Devin bedeninde yara almadık tek bir yer yoktur."
+
+#: セイバールート十一日目-06.ks:49
+msgctxt "page4.0"
+msgid "First, both his legs are [if exp=sf.gmature]almost melted[else]broken down[endif]."
+msgstr "Birinci olarak, iki bacağı da [if exp=sf.gmature]neredeyse erimiştir[else]parçalanmıştır[endif]."
+
+#: セイバールート十一日目-06.ks:50
+msgctxt "page4.1"
+msgid "Second, there is the mark of a cut on his neck."
+msgstr "İkinci olarak, boynunda bir kesik izi vardır."
+
+#: セイバールート十一日目-06.ks:51
+msgctxt "page4.2"
+msgid "Third, his arm is barely hanging from his elbow."
+msgstr "Üçüncü olarak, kolu dirseğinden zar zor tutunmaktadır."
+
+#: セイバールート十一日目-06.ks:52
+msgctxt "page4.3"
+msgid "Fourth, he is slashed from his shoulder to his groin."
+msgstr "Dördüncü olarak, omzundan kasığına kadar yarılmıştır."
+
+#: セイバールート十一日目-06.ks:53
+msgctxt "page4.4"
+msgid "Fifth, a large amount of blood is gushing out from his chest."
+msgstr "Beşinci olarak, göğsünden bol miktarda kan fışkırmaktadır."
+
+#: セイバールート十一日目-06.ks:54
+msgctxt "page4.5"
+msgid "Sixth, [if exp=sf.gmature]his internal organs can be seen at[else]there is a hole bored into[endif] his stomach."
+msgstr "Altıncı olarak, karnında [if exp=sf.gmature]iç organları dışarıdan görünmektedir[else]bir delik açılmıştır[endif]."
+
+#: セイバールート十一日目-06.ks:56
+msgctxt "page4.6"
+msgid "Berserker does not move."
+msgstr "Berserker kıpırdamaz."
+
+#: セイバールート十一日目-06.ks:58
+msgctxt "page4.7"
+msgid "It is only natural."
+msgstr "Bu son derece doğaldır."
+
+#: セイバールート十一日目-06.ks:59
+msgctxt "page4.8"
+msgid "It is a corpse, no matter how one looks at it."
+msgstr "Nereden bakılırsa bakılsın o bir cesettir."
+
+#: セイバールート十一日目-06.ks:63
+msgctxt "page5.0"
+msgid "The battle itself has ended much earlier."
+msgstr "Savaşın kendisi çok daha önce bitmiştir."
+
+#: セイバールート十一日目-06.ks:64
+msgctxt "page5.1"
+msgid "But Berserker’s Master has forgotten to act as this result is too surprising and unexpected."
+msgstr "Fakat Berserker’ın Efendisi, bu sonuç fazlasıyla şaşırtıcı ve beklenmedik olduğundan harekete geçmeyi unutmuştur."
+
+#: セイバールート十一日目-06.ks:65
+msgctxt "page5.2"
+msgid "She has to pursue her prey, but she is only looking at this scene in astonishment."
+msgstr "Avının peşine düşmesi gerekir ama yalnızca şaşkınlık içinde bu manzaraya bakmaktadır."
+
+#. ses: sav1106_iri_0000  (Illya)
+#: セイバールート十一日目-06.ks:71
+msgctxt "page6.0"
+msgid "“[line2]I can’t believe it. Who was he?”"
+msgstr "“[line2]İnanamıyorum. Kimdi o?”"
+
+#: セイバールート十一日目-06.ks:73
+msgctxt "page6.1"
+msgid "She murmurs angrily."
+msgstr "Öfkeyle mırıldanır."
+
+#: セイバールート十一日目-06.ks:74
+msgctxt "page6.2"
+msgid "The battle that took place here was nothing but humiliation for her."
+msgstr "Burada yaşanan savaş, onun için aşağılanmadan başka bir şey değildir."
+
+#: セイバールート十一日目-06.ks:79
+msgctxt "page7.0"
+msgid "Her Servant is the most powerful."
+msgstr "Onun Hizmetkarı en güçlüsüdür."
+
+#: セイバールート十一日目-06.ks:80
+msgctxt "page7.1"
+msgid "There should only be one or two Servants able to match Heracles, the most famous of all the heroic spirits."
+msgstr "Tüm Kahraman Ruhlar arasında en ünlüsü olan Heracles’le boy ölçüşebilecek sadece bir ya da iki Hizmetkar olmalıdır."
+
+#: セイバールート十一日目-06.ks:81
+msgctxt "page7.2"
+msgid "But Archer, a heroic spirit of unknown identity, has defeated him."
+msgstr "Ama kimliği belirsiz bir Kahraman Ruh olan Archer onu yenmiştir."
+
+#: セイバールート十一日目-06.ks:82
+msgctxt "page7.3"
+msgid "That red knight has matched Berserker equally and has succeeded in killing Berserker, something no one has been able to do before."
+msgstr "O kızıl şövalye, Berserker’la başa baş dövüşmüş ve daha önce kimsenin başaramadığı bir şeyi yapıp Berserker’ı öldürmeyi başarmıştır."
+
+#: セイバールート十一日目-06.ks:86
+msgctxt "page8.0"
+msgid "[line2]Such actions cannot be forgiven."
+msgstr "[line2]Böyle bir şey affedilemez."
+
+#: セイバールート十一日目-06.ks:88
+msgctxt "page8.1"
+msgid "For her, this is like being stabbed in the heart by a bug on the roadside."
+msgstr "Onun için bu, yol kenarındaki bir böcek tarafından kalbinden bıçaklanmak gibidir."
+
+#: セイバールート十一日目-06.ks:89
+msgctxt "page8.2"
+msgid "The pride of a girl who considers herself the strongest cannot allow her to be cornered by someone who should be stepped on, begging for sympathy."
+msgstr "Kendini en güçlü gören bir kızın gururu, üzerine basılıp geçilmesi gereken ve merhamet dilenmesi gereken biri tarafından köşeye sıkıştırılmayı kabul edemez."
+
+#. ses: sav1106_iri_0010  (Illya)
+#: セイバールート十一日目-06.ks:95
+msgctxt "page9.0"
+msgid "“Geez, that pisses me off!"
+msgstr "“Of, bu beni sinir ediyor!"
+
+#. ses: sav1106_iri_0020  (Illya)
+#: セイバールート十一日目-06.ks:97
+msgctxt "page9.1"
+msgid "Getting defeated six times… you weren’t going easy on him, were you!?”"
+msgstr "Altı kez yenilmek ha… ona karşı insaflı davranmıyordun, değil mi!?”"
+
+#: セイバールート十一日目-06.ks:99
+msgctxt "page9.2"
+msgid "“[line4]”"
+msgstr "“[line4]”"
+
+#: セイバールート十一日目-06.ks:102
+msgctxt "page9.3"
+msgid "The sculpture does not answer."
+msgstr "Heykel cevap vermez."
+
+#: セイバールート十一日目-06.ks:103
+msgctxt "page9.4"
+msgid "It might be unable to afford an answer, or perhaps it sees no need for one."
+msgstr "Cevap verecek gücü kalmamış olabilir ya da buna gerek görmüyordur."
+
+#: セイバールート十一日目-06.ks:104
+msgctxt "page9.5"
+msgid "Berserker just stands there and devotes himself to healing his wounds."
+msgstr "Berserker yalnızca orada durur ve kendini yaralarını iyileştirmeye adar."
+
+#: セイバールート十一日目-06.ks:109
+msgctxt "page10.0"
+msgid "…This battle was too strange for him as well."
+msgstr "…Bu savaş onun için de fazlasıyla tuhaftır."
+
+#: セイバールート十一日目-06.ks:110
+msgctxt "page10.1"
+msgid "His “Noble Phantasm” nullifies any attack."
+msgstr "Onun “Asil İmge”si her türlü saldırıyı etkisiz kılar."
+
+#: セイバールート十一日目-06.ks:111
+msgctxt "page10.2"
+msgid "No attack can affect his body unless it is of the highest grade."
+msgstr "En yüksek derecede olmadığı sürece hiçbir saldırı bedenine etki edemez."
+
+#: セイバールート十一日目-06.ks:113
+msgctxt "page10.3"
+msgid "So, he rarely takes wounds."
+msgstr "Bu yüzden nadiren yara alır."
+
+#: セイバールート十一日目-06.ks:114
+msgctxt "page10.4"
+msgid "In the age of gods, no one could scratch him after he had accomplished his great deeds."
+msgstr "Tanrılar çağında, büyük kahramanlıklarını tamamladıktan sonra kimse onu çizememiştir bile."
+
+#: セイバールート十一日目-06.ks:118
+msgctxt "page11.0"
+msgid "But still, six times."
+msgstr "Ama yine de, altı kez."
+
+#: セイバールート十一日目-06.ks:119
+msgctxt "page11.1"
+msgid "Archer delivered a fatal blow six times."
+msgstr "Archer altı kez ölümcül darbe indirmiştir."
+
+#: セイバールート十一日目-06.ks:121
+msgctxt "page11.2"
+msgid "It does not even need to be said that every one of the attacks was by a different method."
+msgstr "Saldırıların her birinin farklı bir yöntemle yapıldığını söylemeye bile gerek yoktur."
+
+#: セイバールート十一日目-06.ks:122
+msgctxt "page11.3"
+msgid "Even the greatest attacks cannot be effective on Berserker twice."
+msgstr "En büyük saldırılar bile Berserker üzerinde iki kez etkili olamaz."
+
+#: セイバールート十一日目-06.ks:126
+msgctxt "page12.0"
+msgid "…If one seeks strangeness, that is the strange part."
+msgstr "…Eğer bir tuhaflık aranacaksa, tuhaf olan kısım budur."
+
+#: セイバールート十一日目-06.ks:128
+msgctxt "page12.1"
+msgid "If Archer is a hero with such varied abilities, his true identity should have been clear."
+msgstr "Eğer Archer böylesine çeşitli yeteneklere sahip bir kahramansa, gerçek kimliği apaçık ortada olmalıydı."
+
+#: セイバールート十一日目-06.ks:129
+msgctxt "page12.2"
+msgid "But his true identity still remained unknown even after his body was pulverized."
+msgstr "Ama bedeni un ufak olduktan sonra bile gerçek kimliği belirsiz kalmıştır."
+
+#: セイバールート十一日目-06.ks:130
+msgctxt "page12.3"
+msgid "What was really surprising was his way of being, contradictory to that of a Servant."
+msgstr "Asıl şaşırtıcı olan, bir Hizmetkarın doğasıyla çelişen varoluş biçimiydi."
+
+#: セイバールート十一日目-06.ks:135
+msgctxt "page13.0"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十一日目-06.ks:137
+msgctxt "page13.1"
+msgid "…A dim light grows in Berserker’s eyes."
+msgstr "…Berserker’ın gözlerinde sönük bir ışık belirir."
+
+#: セイバールート十一日目-06.ks:138
+msgctxt "page13.2"
+msgid "If he had been summoned as a normal Servant, he would have grieved that this battle “deserved better”."
+msgstr "Eğer normal bir Hizmetkar olarak çağrılmış olsaydı, bu savaşın “daha iyisini hak ettiği” için üzülürdü."
+
+#: セイバールート十一日目-06.ks:140
+msgctxt "page13.3"
+msgid "No matter who he really was, Archer was a rare great enemy."
+msgstr "Gerçekte kim olursa olsun, Archer nadir rastlanan büyük bir düşmandı."
+
+#: セイバールート十一日目-06.ks:141
+msgctxt "page13.4"
+msgid "If he had not been mad, he could have matched sword techniques with Archer to his heart’s content and passed a satisfying time."
+msgstr "Deliliğe kapılmamış olsaydı, Archer’la gönlünce kılıç tekniklerini yarıştırabilir ve tatmin edici bir vakit geçirebilirdi."
+
+#. ses: sav1106_iri_0030  (Illya)
+#: セイバールート十一日目-06.ks:147
+msgctxt "page14.0"
+msgid "“…I won’t forgive them. I will never forgive them. How could they insult me so…!”"
+msgstr "“…Onları affetmeyeceğim. Onları asla affetmeyeceğim. Bana nasıl böyle hakaret ederler…!”"
+
+#: セイバールート十一日目-06.ks:149
+msgctxt "page14.1"
+msgid "His Master’s voice echoes."
+msgstr "Efendisinin sesi yankılanır."
+
+#: セイバールート十一日目-06.ks:150
+msgctxt "page14.2"
+msgid "With that, the small light of rationality vanishes."
+msgstr "Bununla birlikte, aklın o küçük ışığı sönüp gider."
+
+#: セイバールート十一日目-06.ks:151
+msgctxt "page14.3"
+msgid "He is only a Berserker now."
+msgstr "Artık yalnızca bir Berserker’dır."
+
+#: セイバールート十一日目-06.ks:152
+msgctxt "page14.4"
+msgid "His role is to defeat his opponents and to crush them as his Master pleases."
+msgstr "Görevi, rakiplerini yenmek ve Efendisinin dilediği gibi onları ezip geçmektir."
+
+#. ses: sav1106_iri_0040  (Illya)
+#: セイバールート十一日目-06.ks:161
+msgctxt "page15.0"
+msgid "“Have you healed, Berserker!?”"
+msgstr "“İyileştin mi, Berserker!?”"
+
+#: セイバールート十一日目-06.ks:163
+msgctxt "page15.1"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十一日目-06.ks:164
+msgctxt "page15.2"
+msgid "He does not even need to answer."
+msgstr "Cevap vermesine bile gerek yoktur."
+
+#: セイバールート十一日目-06.ks:165
+msgctxt "page15.3"
+msgid "Wounds that are not fatal will be fully healed within few minutes."
+msgstr "Ölümcül olmayan yaralar birkaç dakika içinde tamamen iyileşir."
+
+#: セイバールート十一日目-06.ks:166
+msgctxt "page15.4"
+msgid "But[line2]restoring everything would take three days."
+msgstr "Fakat[line2]her şeyi geri kazanmak üç gün sürecektir."
+
+#. ses: sav1106_iri_0050  (Illya)
+#: セイバールート十一日目-06.ks:169
+msgctxt "page15.5"
+msgid "“I can’t wait that long! It’s fine, we’re going to go kill them right now!”"
+msgstr "“O kadar bekleyemem! Sorun değil, hemen şimdi gidip onları öldüreceğiz!”"
+
+#: セイバールート十一日目-06.ks:172
+msgctxt "page15.6"
+msgid "“[line5]”"
+msgstr "“[line5]”"
+
+#: セイバールート十一日目-06.ks:176
+msgctxt "page16.0"
+msgid "The giant silently objects."
+msgstr "Dev sessizce itiraz eder."
+
+#: セイバールート十一日目-06.ks:177
+msgctxt "page16.1"
+msgid "It is his instinct."
+msgstr "Bu onun içgüdüsüdür."
+
+#: セイバールート十一日目-06.ks:178
+msgctxt "page16.2"
+msgid "Berserker has an intuition like Saber’s when it comes to fighting."
+msgstr "Savaş söz konusu olduğunda Berserker da Saber’ınki gibi bir sezgiye sahiptir."
+
+#: セイバールート十一日目-06.ks:182
+msgctxt "page17.0"
+msgid "The enemies can certainly be mowed away easily."
+msgstr "Düşmanlar elbette kolayca biçilip geçilebilir."
+
+#: セイバールート十一日目-06.ks:183
+msgctxt "page17.1"
+msgid "But it will be a different story if Servant Saber has recovered enough to use her Noble Phantasm."
+msgstr "Ama Hizmetkar Saber Asil İmgesini kullanabilecek kadar toparlandıysa işler değişir."
+
+#: セイバールート十一日目-06.ks:184
+msgctxt "page17.2"
+msgid "Berserker will not yield to a mere holy sword, but there is a small chance."
+msgstr "Berserker sıradan bir kutsal kılıca boyun eğmeyecektir ama küçük de olsa bir ihtimal vardır."
+
+#: セイバールート十一日目-06.ks:185
+msgctxt "page17.3"
+msgid "His instinct tells him that if he is to fight that Servant, he should engage her in perfect condition."
+msgstr "İçgüdüsü, o Hizmetkarla dövüşecekse onunla kusursuz durumdayken yüzleşmesi gerektiğini söyler."
+
+#. ses: sav1106_iri_0060  (Illya)
+#: セイバールート十一日目-06.ks:191
+msgctxt "page18.0"
+msgid "“…What? Five should be enough, right? They are no match for you even without the God Hand."
+msgstr "“…Ne? Beş tane yeterli olmalı, değil mi? God Hand olmasa bile senin dengin değiller."
+
+#. ses: sav1106_iri_0070  (Illya)
+#: セイバールート十一日目-06.ks:193
+msgctxt "page18.1"
+msgid "Or what? Are you going to let them go after they made fun of me so much?”"
+msgstr "Yoksa ne? Benimle o kadar dalga geçtikten sonra gitmelerine izin mi vereceksin?”"
+
+#: セイバールート十一日目-06.ks:195
+msgctxt "page18.2"
+msgid "“……”"
+msgstr "“……”"
+
+#. ses: sav1106_iri_0080  (Illya)
+#: セイバールート十一日目-06.ks:201
+msgctxt "page18.3"
+msgid "“Right? I won’t let anyone escape my forest. Yeah, I’ll give you Rin and Saber. Kill them or [if exp=sf.gmature]rape[else]toy with[endif] them, you can do whatever you want with them.”"
+msgstr "“Değil mi? Ormanımdan kimsenin kaçmasına izin vermeyeceğim. Evet, Rin ve Saber’ı sana vereceğim. Onları öldür ya da [if exp=sf.gmature]onlara tecavüz et[else]onlarla oyna[endif], canın ne isterse yapabilirsin.”"
+
+#: セイバールート十一日目-06.ks:207
+msgctxt "page18.4"
+msgid "The girl jumps down from the stairs."
+msgstr "Kız merdivenlerden aşağı atlar."
+
+#: セイバールート十一日目-06.ks:208
+msgctxt "page18.5"
+msgid "Through the rubble, she walks to the exit without a care for the bloody Berserker."
+msgstr "Molozların arasından geçerek kanlar içindeki Berserker’a aldırmadan çıkışa doğru yürür."
+
+#: セイバールート十一日目-06.ks:212
+msgctxt "page19.0"
+msgid "In that moment."
+msgstr "O anda."
+
+#: セイバールート十一日目-06.ks:213
+msgctxt "page19.1"
+msgid "The girl stops once as if remembering something."
+msgstr "Kız bir şey hatırlamış gibi bir an durur."
+
+#. ses: sav1106_iri_0090  (Illya)
+#: セイバールート十一日目-06.ks:217
+msgctxt "page19.2"
+msgid "“Then let’s start the hunt, Berserker."
+msgstr "“Öyleyse ava başlayalım, Berserker."
+
+#. ses: sav1106_iri_0100  (Illya)
+#: セイバールート十一日目-06.ks:219
+msgctxt "page19.3"
+msgid "But you can’t kill Saber’s Master quickly, okay?"
+msgstr "Ama Saber’ın Efendisini çabucak öldüremezsin, tamam mı?"
+
+#. ses: sav1106_iri_0110  (Illya)
+#: セイバールート十一日目-06.ks:221
+msgctxt "page19.4"
+msgid "I’m going to kill Shirou in the worst way possible.”"
+msgstr "Shirou’yu mümkün olan en berbat şekilde öldüreceğim.”"
+
+#: セイバールート十一日目-06.ks:224
+msgctxt "page19.5"
+msgid "Smiling, the girl leaves the castle."
+msgstr "Gülümseyen kız kaleden ayrılır."
+
+#: セイバールート十一日目-06.ks:233
+msgctxt "page20.0"
+msgid "[line2]The sun should come up soon."
+msgstr "[line2]Güneş yakında doğacaktır."
+
+#: セイバールート十一日目-06.ks:234
+msgctxt "page20.1"
+msgid "The forest is like her yard."
+msgstr "Orman onun arka bahçesi gibidir."
+
+#: セイバールート十一日目-06.ks:235
+msgctxt "page20.2"
+msgid "No matter where her prey are hiding, it should be no problem for her to find them."
+msgstr "Avları nerede saklanırsa saklansın, onları bulmak onun için hiç sorun olmayacaktır."
+
+#: セイバールート十一日目-06.ks:236
+msgctxt "page20.3"
+msgid "As her targets, they only have a few minutes of life remaining."
+msgstr "Hedeflerinin yaşayacak yalnızca birkaç dakikaları kalmıştır."
+
+#: セイバールート十一日目-06.ks:251
+msgctxt "page21.0"
+msgid "So."
+msgstr "İşte."
+
+#: セイバールート十一日目-06.ks:252
+msgctxt "page21.1"
+msgid "I don’t know why, but I was forced to leave the ruin."
+msgstr "Nedenini bilmiyorum ama harabeden çıkmak zorunda bırakıldım."
+
+#: セイバールート十一日目-06.ks:254
+msgctxt "page21.2"
+msgid "[if exp=sf.ghentai]…Um, it’s fine that I shared my magical energy with Saber, but [endif]Tohsaka pushed me out saying that girls have adjustments afterward… changing and all that."
+msgstr "[if exp=sf.ghentai]…Şey, Büyü Enerjimi Saber’la paylaşmam sorun değil ama [endif]Tohsaka, kızların sonrasında toparlanması gerektiğini… giyinmek falan… söyleyip beni dışarı itti."
+
+#. ses: sav1106_shi_0000  (Shirou)
+#: セイバールート十一日目-06.ks:258
+msgctxt "page22.0"
+msgid "“[line2]Damn, what is she saying? Guys have a lot of stuff too.”"
+msgstr "“[line2]Lanet olsun, ne diyor bu ya? Erkeklerin de bir sürü derdi var.”"
+
+#: セイバールート十一日目-06.ks:259
+msgctxt "page22.1"
+msgid "I grumble, leaning against the wall."
+msgstr "Duvara yaslanarak homurdanıyorum."
+
+#: セイバールート十一日目-06.ks:260
+msgctxt "page22.2"
+msgid "It sounds like an excuse because it is."
+msgstr "Kulağa bahane gibi geliyor, çünkü öyle."
+
+#: セイバールート十一日目-06.ks:269
+msgctxt "page23.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-06.ks:271
+msgctxt "page23.1"
+msgid "I look up at the sky."
+msgstr "Gökyüzüne bakıyorum."
+
+#: セイバールート十一日目-06.ks:272
+msgctxt "page23.2"
+msgid "…Is it almost dawn?"
+msgstr "…Şafak sökmek üzere mi?"
+
+#: セイバールート十一日目-06.ks:273
+msgctxt "page23.3"
+msgid "The sky in the east is getting redder, and the forest is slowly getting lighter."
+msgstr "Doğudaki gökyüzü kızarıyor ve orman yavaş yavaş aydınlanıyor."
+
+#: セイバールート十一日目-06.ks:278
+msgctxt "page24.0"
+msgid "The forest is calm and quiet."
+msgstr "Orman sakin ve sessiz."
+
+#: セイバールート十一日目-06.ks:279
+msgctxt "page24.1"
+msgid "When it’s this quiet, I can’t believe we are being pursued or that we were doing something like that until a moment ago."
+msgstr "Burası bu kadar sessizken, kovalandığımıza ya da daha bir an önce öyle bir şey yaptığımıza inanamıyorum."
+
+#. ses: sav1106_shi_0010  (Shirou)
+#: セイバールート十一日目-06.ks:284
+msgctxt "page25.0"
+msgid "“[line3]Uh”"
+msgstr "“[line3]Ihh”"
+
+#: セイバールート十一日目-06.ks:286
+msgctxt "page25.1"
+msgid "Remembering, I frantically shake off my worldly desires."
+msgstr "Hatırlayınca dünyevi arzularımı panikle kafamdan atmaya çalışıyorum."
+
+#: セイバールート十一日目-06.ks:287
+msgctxt "page25.2"
+msgid "I have to forget about it for now."
+msgstr "Şimdilik bunu unutmak zorundayım."
+
+#: セイバールート十一日目-06.ks:288
+msgctxt "page25.3"
+msgid "I won’t survive if I’m submerged in [if exp=sf.ghentai]thoughts of her sensations[else]memories of Saber[endif]. And more than anything, it’s impolite to Saber."
+msgstr "Eğer [if exp=sf.ghentai]onun teninin hissettirdiklerine[else]Saber’ın anılarına[endif] dalarsam hayatta kalamam. Hem her şeyden önce, Saber’a karşı saygısızlık olur."
+
+#: セイバールート十一日目-06.ks:291
+msgctxt "page26.0"
+msgid "After all, I made [if exp=sf.ghentai]love to[else]contact with[endif] Saber to save her."
+msgstr "Sonuçta, Saber’ı kurtarmak için onunla [if exp=sf.ghentai]seviştim[else]temas kurdum[endif]."
+
+#: セイバールート十一日目-06.ks:292
+msgctxt "page26.1"
+msgid "So I shouldn’t have any other emotion for Saber."
+msgstr "Bu yüzden Saber’a karşı başka hiçbir duygu beslememeliyim."
+
+#: セイバールート十一日目-06.ks:295
+msgctxt "page26.2"
+msgid "No matter how soft Saber is and how good it felt, that was[line2]"
+msgstr "Saber ne kadar yumuşak olursa olsun ve ne kadar iyi hissettirirse hissettirsin, o sadece[line2]"
+
+#. ses: sav1106_shi_0020  (Shirou)
+#: セイバールート十一日目-06.ks:300
+msgctxt "page27.0"
+msgid "“[line4]!”"
+msgstr "“[line4]!”"
+
+#: セイバールート十一日目-06.ks:302
+msgctxt "page27.1"
+msgid "I’m a big liar."
+msgstr "Koca bir yalancıyım ben."
+
+#: セイバールート十一日目-06.ks:303
+msgctxt "page27.2"
+msgid "I can’t deceive myself about it with excuses like that."
+msgstr "Bununla ilgili kendimi böyle bahanelerle kandıramam."
+
+#: セイバールート十一日目-06.ks:304
+msgctxt "page27.3"
+msgid "I can’t forget [if exp=sf.ghentai]Saber’s sensations[else]the spectacle I saw inside Saber[endif]."
+msgstr "[if exp=sf.ghentai]Saber’ın hissettirdiklerini[else]Saber’ın içinde gördüğüm o manzarayı[endif] unutamıyorum."
+
+#: セイバールート十一日目-06.ks:305
+msgctxt "page27.4"
+msgid "But I have to forget about [if exp=sf.ghentai]them[else]it[endif] for now."
+msgstr "Ama şimdilik [if exp=sf.ghentai]bunları[else]bunu[endif] unutmak zorundayım."
+
+#: セイバールート十一日目-06.ks:306
+msgctxt "page27.5"
+msgid "…Geez, this is no time to worry about such things."
+msgstr "…Of, böyle şeyler için endişelenmenin sırası değil."
+
+#: セイバールート十一日目-06.ks:307
+msgctxt "page27.6"
+msgid "What we should be worrying about right now is how to take on Berserker[line2]"
+msgstr "Şu an endişelenmemiz gereken şey, Berserker’la nasıl başa çıkacağımız[line2]"
+
+#. ses: sav1106_shi_0030  (Shirou)
+#: セイバールート十一日目-06.ks:312
+msgctxt "page28.0"
+msgid "“…That’s right. I have to do whatever I can do. He told me that at the very end.”"
+msgstr "“…Doğru. Elimden gelen ne varsa yapmalıyım. En sonunda bana bunu söyledi.”"
+
+#: セイバールート十一日目-06.ks:315
+msgctxt "page28.1"
+msgid "I remember Archer’s back."
+msgstr "Archer’ın sırtını hatırlıyorum."
+
+#: セイバールート十一日目-06.ks:316
+msgctxt "page28.2"
+msgid "…I could never like him, but all of his words have stuck in my head."
+msgstr "…Ondan hiç hoşlanamadım ama bütün sözleri aklıma kazındı."
+
+#: セイバールート十一日目-06.ks:323
+msgctxt "page29.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-06.ks:324
+msgctxt "page29.1"
+msgid "I stare at a tree branch."
+msgstr "Bir ağaç dalına bakıyorum."
+
+#: セイバールート十一日目-06.ks:325
+msgctxt "page29.2"
+msgid "…There are only a few things I can do."
+msgstr "…Yapabileceğim sadece birkaç şey var."
+
+#: セイバールート十一日目-06.ks:326
+msgctxt "page29.3"
+msgid "Even if it isn’t much right now, I can only do them to the best of my abilities."
+msgstr "Şu an pek bir şey olmasa bile, onları elimden gelenin en iyisiyle yapmak zorundayım."
+
+#: セイバールート十一日目-06.ks:330
+msgctxt "page30.0"
+msgid "I pluck a handy branch."
+msgstr "Kullanışlı bir dal koparıyorum."
+
+#: セイバールート十一日目-06.ks:331
+msgctxt "page30.1"
+msgid "And I also find a few more branches that are straight."
+msgstr "Ve düz olan birkaç dal daha buluyorum."
+
+#. ses: sav1106_rin_0000  (Rin)
+#: セイバールート十一日目-06.ks:334
+msgctxt "page30.2"
+msgid "“Shirou! We’re done, so come in!”"
+msgstr "“Shirou! İşimiz bitti, içeri gel!”"
+
+#: セイバールート十一日目-06.ks:336
+msgctxt "page30.3"
+msgid "I hear Tohsaka’s voice."
+msgstr "Tohsaka’nın sesini duyuyorum."
+
+#: セイバールート十一日目-06.ks:337
+msgctxt "page30.4"
+msgid "I return to the ruin carrying the branches I found."
+msgstr "Bulduğum dalları taşıyarak harabeye dönüyorum."
+
+#: セイバールート十一日目-06.ks:341
+msgctxt "page31.0"
+msgid "…Well, the only other problem is…"
+msgstr "…Neyse, diğer tek sorun…"
+
+#: セイバールート十一日目-06.ks:342
+msgctxt "page31.1"
+msgid "Whether I’m able to [if exp=sf.ghentai]face Saber like I did before after something like that[else]act normally after seeing into Saber’s heart even for a moment[endif]."
+msgstr "[if exp=sf.ghentai]Böyle bir şeyden sonra Saber’ın yüzüne eskisi gibi bakıp bakamayacağım[else]Bir anlığına bile olsa Saber’ın kalbinin içine baktıktan sonra normal davranıp davranamayacağım[endif]."
+
+#. ses: sav1106_sav_0000  (sav)
+#: セイバールート十一日目-06.ks:354
+msgctxt "page32.0"
+msgid "“This way, Shirou. Rin has something to tell you.”"
+msgstr "“Bu taraftan, Shirou. Rin’in sana söyleyecek bir şeyi var.”"
+
+#: セイバールート十一日目-06.ks:357
+msgctxt "page32.1"
+msgid "[line2]I guess such worries were only on my part."
+msgstr "[line2]Sanırım bu tür endişeler sadece bendeymiş."
+
+#: セイバールート十一日目-06.ks:360
+msgctxt "page33.0"
+msgid "Saber is acting resolutely as always."
+msgstr "Saber her zamanki gibi kararlı davranıyor."
+
+#: セイバールート十一日目-06.ks:361
+msgctxt "page33.1"
+msgid "She must have completely accepted the incident, unlike me."
+msgstr "Benim aksime, olanları tamamen kabullenmiş olmalı."
+
+#. ses: sav1106_shi_0040  (Shirou)
+#: セイバールート十一日目-06.ks:365
+msgctxt "page34.0"
+msgid "“Y[line2]Yeah, I’ll go right away.”"
+msgstr "“E[line2]Evet, hemen geliyorum.”"
+
+#: セイバールート十一日目-06.ks:366
+msgctxt "page34.1"
+msgid "…Damn, I won’t lose."
+msgstr "…Lanet olsun, yenilmeyeceğim."
+
+#: セイバールート十一日目-06.ks:367
+msgctxt "page34.2"
+msgid "It’s stupid to be the only one blushing, so I’ll try my best to act calm."
+msgstr "Yüzü kızaran tek kişi olmak aptalca, o yüzden sakin davranmak için elimden geleni yapacağım."
+
+#. ses: sav1106_rin_0010  (Rin)
+#: セイバールート十一日目-06.ks:372
+msgctxt "page35.0"
+msgid "“You’re finally here. Then I’ll start the strategy meeting, but we don’t have the time to argue."
+msgstr "“Sonunda geldin. Öyleyse strateji toplantısını başlatıyorum ama tartışacak vaktimiz yok."
+
+#. ses: sav1106_rin_0020  (Rin)
+#: セイバールート十一日目-06.ks:374
+msgctxt "page35.1"
+msgid "There are only a few ways to defeat Berserker, so can you listen to my side first?”"
+msgstr "Berserker’ı yenmenin sadece birkaç yolu var, o yüzden önce beni dinler misin?”"
+
+#: セイバールート十一日目-06.ks:376
+msgctxt "page35.2"
+msgid "Saber and I nod."
+msgstr "Saber ve ben başımızı sallıyoruz."
+
+#. ses: sav1106_rin_0030  (Rin)
+#: セイバールート十一日目-06.ks:384
+msgctxt "page36.0"
+msgid "“The plan is pretty simple."
+msgstr "“Plan oldukça basit."
+
+#. ses: sav1106_rin_0040  (Rin)
+#: セイバールート十一日目-06.ks:386
+msgctxt "page36.1"
+msgid "We won’t be a match with ordinary tactics."
+msgstr "Sıradan taktiklerle ona denk olamayız."
+
+#. ses: sav1106_rin_0050  (Rin)
+#: セイバールート十一日目-06.ks:388
+msgctxt "page36.2"
+msgid "We need to execute a surprise attack to win. And if we do that, the absolute requirement is that we kill him in one blow and don’t let him counterattack.”"
+msgstr "Kazanmak için bir sürpriz saldırı gerçekleştirmemiz gerekiyor. Ve bunu yapacaksak, mutlak şart onu tek darbede öldürmek ve karşı saldırıya geçmesine izin vermemek.”"
+
+#. ses: sav1106_sav_0010  (sav)
+#: セイバールート十一日目-06.ks:393
+msgctxt "page37.0"
+msgid "“…I feel the same way. Even if I do exchange blows with Berserker, I will not be able to deliver a fatal wound. If we are to defeat him, we should do so outside of battle.”"
+msgstr "“…Ben de aynı fikirdeyim. Berserker’la darbe alışverişine girsem bile ona ölümcül bir yara veremem. Onu yeneceksek bunu doğrudan bir çarpışmanın dışında yapmalıyız.”"
+
+#. ses: sav1106_shi_0050  (Shirou)
+#: セイバールート十一日目-06.ks:397
+msgctxt "page38.0"
+msgid "“…Outside of battle… you mean we’ll attack Berserker before he notices us…?"
+msgstr "“…Çarpışmanın dışında… yani Berserker bizi fark etmeden önce ona saldıracağımızı mı söylüyorsun…?"
+
+#. ses: sav1106_shi_0060  (Shirou)
+#: セイバールート十一日目-06.ks:399
+msgctxt "page38.1"
+msgid "Well, you’re right that it’s reckless to fight him straight on, but that plan is even more reckless. He’s not the type that’ll allow us to take him by surprise.”"
+msgstr "Pekâlâ, onunla kafa kafaya dövüşmenin pervasızlık olduğu konusunda haklısın ama bu plan daha da pervasızca. O, kendisini gafil avlamamıza izin verecek türden biri değil.”"
+
+#. ses: sav1106_rin_0060  (Rin)
+#: セイバールート十一日目-06.ks:404
+msgctxt "page39.0"
+msgid "“Yeah, we won’t make any optimistic plans that assume we can get near Berserker without being noticed."
+msgstr "“Evet, Berserker’a fark edilmeden yaklaşabileceğimizi varsayan iyimser planlar yapmayacağız."
+
+#. ses: sav1106_rin_0070  (Rin)
+#: セイバールート十一日目-06.ks:406
+msgctxt "page39.1"
+msgid "They have Illyasviel. She’ll sense Shirou and Saber’s presence easily. I’m fine since I can hide my presence.”"
+msgstr "Yanlarında Illyasviel var. Shirou ve Saber’ın varlığını kolayca hissedecektir. Ben varlığımı gizleyebildiğim için sorun yok.”"
+
+#: セイバールート十一日目-06.ks:409
+msgctxt "page40.0"
+msgid "…Hm."
+msgstr "…Hm."
+
+#: セイバールート十一日目-06.ks:410
+msgctxt "page40.1"
+msgid "I don’t know how it works, but Illya can feel Saber and my presence, huh?"
+msgstr "Nasıl işlediğini bilmiyorum ama Illya benim ve Saber’ın varlığını hissedebiliyor, ha?"
+
+#: セイバールート十一日目-06.ks:411
+msgctxt "page40.2"
+msgid "If Tohsaka is the only one who can hide, then[line2]"
+msgstr "Saklanabilen tek kişi Tohsaka ise, o zaman[line2]"
+
+#. ses: sav1106_shi_0070  (Shirou)
+#: セイバールート十一日目-06.ks:415
+msgctxt "page41.0"
+msgid "“…Don’t tell me that you’re going to be the one doing the surprise attack.”"
+msgstr "“…Sürpriz saldırıyı senin yapacağını söyleme bana.”"
+
+#. ses: sav1106_rin_0080  (Rin)
+#: セイバールート十一日目-06.ks:420
+msgctxt "page42.0"
+msgid "“Of course. You’re the one she’s after the most, and I’m the best suited for this role. Leave it to me to slash Berserker from behind.”"
+msgstr "“Elbette. Onun en çok peşinde olduğu kişi sensin ve bu rol için en uygun olan da benim. Berserker’ı arkadan biçme işini bana bırak.”"
+
+#. ses: sav1106_shi_0080  (Shirou)
+#: セイバールート十一日目-06.ks:422
+msgctxt "page42.1"
+msgid "“You say so, but Berserker can’t be that off guard.”"
+msgstr "“Öyle diyorsun ama Berserker o kadar savunmasız kalamaz.”"
+
+#. ses: sav1106_rin_0090  (Rin)
+#: セイバールート十一日目-06.ks:427
+msgctxt "page43.0"
+msgid "“Of course not. That’s why I’m going to have Saber create an opening."
+msgstr "“Elbette kalmaz. Bu yüzden Saber’ın bir açık yaratmasını sağlayacağım."
+
+#. ses: sav1106_rin_0100  (Rin)
+#: セイバールート十一日目-06.ks:429
+msgctxt "page43.1"
+msgid "Saber, how much have you recovered?”"
+msgstr "Saber, ne kadar toparlandın?”"
+
+#. ses: sav1106_sav_0020  (sav)
+#: セイバールート十一日目-06.ks:434
+msgctxt "page44.0"
+msgid "“Normal battle should not be a problem, but I should avoid using my Noble Phantasm."
+msgstr "“Normal bir savaş sorun olmayacaktır ama Asil İmgemi kullanmaktan kaçınmalıyım."
+
+#. ses: sav1106_sav_0030  (sav)
+#: セイバールート十一日目-06.ks:436
+msgctxt "page44.1"
+msgid "With the amount of magical energy [if exp=sf.ghentai]Shirou gave me[else]I have now[endif], I will no longer be able to maintain my body the instant I use my Noble Phantasm. Even if I do use it, it will not be full force, so I do not think it would be able to defeat Berserker.”"
+msgstr "[if exp=sf.ghentai]Shirou’nun bana verdiği[else]Şu an sahip olduğum[endif] Büyü Enerjisi miktarıyla, Asil İmgemi kullandığım anda bedenimi artık koruyamam. Kullansam bile tam güçte olmayacağından Berserker’ı yenebileceğini sanmıyorum.”"
+
+#. ses: sav1106_rin_0110  (Rin)
+#: セイバールート十一日目-06.ks:441
+msgctxt "page45.0"
+msgid "“Yeah, that’s more than enough. I’ll have you fight Berserker. Shirou as well, of course."
+msgstr "“Evet, bu fazlasıyla yeterli. Berserker’la senin dövüşmeni istiyorum. Elbette Shirou’nun da."
+
+#. ses: sav1106_rin_0120  (Rin)
+#: セイバールート十一日目-06.ks:443
+msgctxt "page45.1"
+msgid "And I’ll watch while hiding. I’m only an extra for Illyasviel, so I think she’ll assume I’ve run away if I’m not there.”"
+msgstr "Ben de saklanıp izleyeceğim. Illyasviel için sadece bir fazlalığım, o yüzden orada olmazsam kaçtığımı varsayacaktır.”"
+
+#. ses: sav1106_sav_0040  (sav)
+#: セイバールート十一日目-06.ks:448
+msgctxt "page46.0"
+msgid "“…Okay. Well… I think that’s possible, but…”"
+msgstr "“…Pekâlâ. Şey… bunun mümkün olduğunu düşünüyorum ama…”"
+
+#. ses: sav1106_rin_0130  (Rin)
+#: セイバールート十一日目-06.ks:451
+msgctxt "page46.1"
+msgid "“If the probability’s low, raise it."
+msgstr "“İhtimal düşükse, yükseltiriz."
+
+#. ses: sav1106_rin_0140  (Rin)
+#: セイバールート十一日目-06.ks:453
+msgctxt "page46.2"
+msgid "You seem to be on good terms with Illyasviel, so you may be able to trick her.”"
+msgstr "Illyasviel’le aran iyi görünüyor, o yüzden onu kandırabilirsin belki.”"
+
+#: セイバールート十一日目-06.ks:454
+msgctxt "page46.3"
+msgid "Tohsaka looks at me meaningfully."
+msgstr "Tohsaka bana manidar bir bakış atıyor."
+
+#. ses: sav1106_shi_0090  (Shirou)
+#: セイバールート十一日目-06.ks:458
+msgctxt "page47.0"
+msgid "“…I have some objections, but I’ll take that."
+msgstr "“…Bazı itirazlarım var ama şimdilik kabul edeceğim."
+
+#. ses: sav1106_shi_0100  (Shirou)
+#: セイバールート十一日目-06.ks:460
+msgctxt "page47.1"
+msgid "Illya would believe me if I told her you ran away. I don’t think she would doubt anyone.”"
+msgstr "Ona senin kaçtığını söylersem Illya bana inanır. Kimseden şüphe edeceğini sanmıyorum.”"
+
+#. ses: sav1106_sav_0050  (sav)
+#: セイバールート十一日目-06.ks:469
+msgctxt "page48.0"
+msgid "“But there is still a problem."
+msgstr "“Ama hâlâ bir sorun var."
+
+#. ses: sav1106_sav_0060  (sav)
+#: セイバールート十一日目-06.ks:471
+msgctxt "page48.1"
+msgid "I am fine fighting Berserker, but I cannot have Shirou do the same. Shirou cannot stand Berserker’s attacks.”"
+msgstr "Benim Berserker’la dövüşmemde bir sakınca yok ama Shirou’nun aynı şeyi yapmasına izin veremem. Shirou, Berserker’ın saldırılarına dayanamaz.”"
+
+#. ses: sav1106_rin_0150  (Rin)
+#: セイバールート十一日目-06.ks:476
+msgctxt "page49.0"
+msgid "“I’m not telling Shirou to go hand-to-hand against Berserker."
+msgstr "“Shirou’ya Berserker’la göğüs göğüse çarpışmasını söylemiyorum zaten."
+
+#. ses: sav1106_rin_0160  (Rin)
+#: セイバールート十一日目-06.ks:478
+msgctxt "page49.1"
+msgid "Shirou will support you from the back. It’s going to be difficult for Saber to fight Berserker alone, so help her when she’s in trouble.”"
+msgstr "Shirou sana arkadan destek verecek. Saber’ın Berserker’la tek başına dövüşmesi zor olacak, bu yüzden başı sıkıştığında ona yardım et.”"
+
+#. ses: sav1106_sav_0070  (sav)
+#: セイバールート十一日目-06.ks:481
+msgctxt "page49.2"
+msgid "“Ridiculous. Shirou does not excel in magic like you do, Rin."
+msgstr "“Saçmalık. Shirou senin gibi büyücülükte usta değil, Rin."
+
+#. ses: sav1106_sav_0080  (sav)
+#: セイバールート十一日目-06.ks:483
+msgctxt "page49.3"
+msgid "How would he be able to support me?”"
+msgstr "Bana nasıl destek olabilecek ki?”"
+
+#. ses: sav1106_rin_0170  (Rin)
+#: セイバールート十一日目-06.ks:488
+msgctxt "page50.0"
+msgid "“Shirou will think of a way."
+msgstr "“Shirou bir yolunu bulacaktır."
+
+#. ses: sav1106_rin_0180  (Rin)
+#: セイバールート十一日目-06.ks:490
+msgctxt "page50.1"
+msgid "…But, well, there won’t really be any room for a Master to interfere against Berserker. Even I wouldn’t be much help if I did something.”"
+msgstr "…Ama gerçi, Berserker’a karşı bir Efendinin araya girebileceği pek bir alan olmayacak. Ben bile bir şey yapsam pek faydam dokunmaz.”"
+
+#. ses: sav1106_rin_0190  (Rin)
+#: セイバールート十一日目-06.ks:495
+msgctxt "page51.0"
+msgid "“But we don’t have enough to spare to let anyone stay idle."
+msgstr "“Ama kimsenin boş durmasına göz yumacak lüksümüz yok."
+
+#. ses: sav1106_rin_0200  (Rin)
+#: セイバールート十一日目-06.ks:497
+msgctxt "page51.1"
+msgid "I know Saber is done for if Shirou dies, but I’ll still have him do this. …After all, this battle is a gamble from the very beginning.”"
+msgstr "Shirou ölürse Saber’ın işinin biteceğini biliyorum ama yine de bunu ona yaptıracağım. …Sonuçta bu savaş en başından beri bir kumar.”"
+
+#. ses: sav1106_sav_0090  (sav)
+#: セイバールート十一日目-06.ks:500
+msgctxt "page51.2"
+msgid "“That… is true.”"
+msgstr "“Bu… doğru.”"
+
+#: セイバールート十一日目-06.ks:504
+msgctxt "page52.0"
+msgid "Saber grows silent with a troubled face."
+msgstr "Saber endişeli bir yüzle sessizleşiyor."
+
+#: セイバールート十一日目-06.ks:505
+msgctxt "page52.1"
+msgid "As Tohsaka is silent too, she must know she’s saying something unreasonable."
+msgstr "Tohsaka da sustuğuna göre, mantıksız bir şey söylediğinin kendisi de farkında olmalı."
+
+#: セイバールート十一日目-06.ks:508
+msgctxt "page53.0"
+msgid "The two’s concern is only natural."
+msgstr "İkisinin endişesi de son derece doğal."
+
+#: セイバールート十一日目-06.ks:509
+msgctxt "page53.1"
+msgid "That night I met Saber…"
+msgstr "Saber’la tanıştığım o gece…"
+
+#: セイバールート十一日目-06.ks:510
+msgctxt "page53.2"
+msgid "When we were attacked by Berserker, I could only use my body to defend her."
+msgstr "Berserker’ın saldırısına uğradığımızda onu korumak için yalnızca kendi bedenimi siper edebilmiştim."
+
+#: セイバールート十一日目-06.ks:511
+msgctxt "page53.3"
+msgid "There’s a high probability that would happen again."
+msgstr "Aynı şeyin yeniden yaşanma ihtimali yüksek."
+
+#: セイバールート十一日目-06.ks:512
+msgctxt "page53.4"
+msgid "So I should stay away from the battlefield, but I would have no intention of doing that even if she didn’t tell me to be there."
+msgstr "Yani savaş alanından uzak durmalıyım ama o bana orada olmamı söylemese bile bunu yapmaya hiç niyetim yok."
+
+#. ses: sav1106_shi_0110  (Shirou)
+#: セイバールート十一日目-06.ks:516
+msgctxt "page54.0"
+msgid "“I know. I’ll do something to back her up.”"
+msgstr "“Biliyorum. Onu arkadan kollamak için bir şeyler yapacağım.”"
+
+#. ses: sav1106_twh_0000  (twh)
+#: セイバールート十一日目-06.ks:519
+msgctxt "page54.1"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#: セイバールート十一日目-06.ks:521
+msgctxt "page54.2"
+msgid "Both of them turn around."
+msgstr "İkisi birden dönüp bakıyor."
+
+#: セイバールート十一日目-06.ks:523
+msgctxt "page54.3"
+msgid "Whoa, were my words that surprising?"
+msgstr "Vay canına, sözlerim o kadar mı şaşırtıcıydı?"
+
+#. ses: sav1106_shi_0120  (Shirou)
+#: セイバールート十一日目-06.ks:527
+msgctxt "page55.0"
+msgid "“I just have to support her from a distance, right?"
+msgstr "“Ona sadece uzaktan destek olmam gerekiyor, değil mi?"
+
+#. ses: sav1106_shi_0130  (Shirou)
+#: セイバールート十一日目-06.ks:529
+msgctxt "page55.1"
+msgid "Then I think I’ll be able to do something.”"
+msgstr "O hâlde bir şeyler yapabileceğimi düşünüyorum.”"
+
+#: セイバールート十一日目-06.ks:530
+msgctxt "page55.2"
+msgid "Saying that, I hold up the branch I just collected."
+msgstr "Bunu söyleyerek az önce topladığım dalı havaya kaldırıyorum."
+
+#: セイバールート十一日目-06.ks:538
+msgctxt "page56.0"
+msgid "The length is perfect. The flexibility is good as well."
+msgstr "Uzunluğu kusursuz. Esnekliği de gayet iyi."
+
+#: セイバールート十一日目-06.ks:539
+msgctxt "page56.1"
+msgid "…This is the first time I’ve done this kind of “strengthening”."
+msgstr "…Bu tür bir “Güçlendirme”yi ilk kez yapıyorum."
+
+#: セイバールート十一日目-06.ks:540
+msgctxt "page56.2"
+msgid "But I don’t think there’s any flaw in the principle."
+msgstr "Ama prensipte hiçbir kusur olduğunu sanmıyorum."
+
+#: セイバールート十一日目-06.ks:541
+msgctxt "page56.3"
+msgid "The point is, I just need to keep reinforcing it until it becomes a real one."
+msgstr "Mesele şu ki, gerçeğine dönüşene kadar onu güçlendirmeye devam etmem gerekiyor."
+
+#: セイバールート十一日目-06.ks:544
+msgctxt "page57.0"
+msgid "And for this, I also have a reference since he had one too."
+msgstr "Üstelik bunun için bir referansım da var, çünkü onda da bir tane vardı."
+
+#: セイバールート十一日目-06.ks:545
+msgctxt "page57.1"
+msgid "And on top of that, magical energy has been flowing in my body for a while now."
+msgstr "Ve bunun üstüne, bir süredir bedenimde Büyü Enerjisi akıyor."
+
+#: セイバールート十一日目-06.ks:546
+msgctxt "page57.2"
+msgid "I just have to repeat the usual process now."
+msgstr "Şimdi sadece her zamanki süreci tekrarlamam gerek."
+
+#: セイバールート十一日目-06.ks:550
+msgctxt "page58.0"
+msgid "I analyze the basic structure and modify it."
+msgstr "Temel yapıyı analiz edip değiştiriyorum."
+
+#: セイバールート十一日目-06.ks:552
+msgctxt "page58.1"
+msgid "I analyze the composition materials and reinforce them."
+msgstr "Bileşen malzemeleri analiz edip onları güçlendiriyorum."
+
+#: セイバールート十一日目-06.ks:556
+msgctxt "page58.2"
+msgid "…But that’s not enough if the original is a branch and the finished product is his bow."
+msgstr "…Ama aslı bir ağaç dalı ve ortaya çıkacak ürün onun yayıysa bu yeterli değil."
+
+#: セイバールート十一日目-06.ks:557
+msgctxt "page58.3"
+msgid "I have to imagine it from the concept of creation."
+msgstr "Onu yaratılış konseptinden itibaren hayal etmeliyim."
+
+#: セイバールート十一日目-06.ks:558
+msgctxt "page58.4"
+msgid "If I am to get it close enough to the real one, I have to formulate every hypothesis, at least in my head."
+msgstr "Onu gerçeğine yeterince yaklaştıracaksam, en azından kafamın içinde her hipotezi kurmalıyım."
+
+#: セイバールート十一日目-06.ks:567
+msgctxt "page59.0"
+msgid "…I open my eyes."
+msgstr "…Gözlerimi açıyorum."
+
+#: セイバールート十一日目-06.ks:568
+msgctxt "page59.1"
+msgid "The branch is shaped right, but, um[line2]"
+msgstr "Dal doğru şekli aldı ama, şey[line2]"
+
+#. ses: sav1106_shi_0140  (Shirou)
+#: セイバールート十一日目-06.ks:574
+msgctxt "page60.0"
+msgid "“Man. It’s not even close.”"
+msgstr "“Vay be. Yakınından bile geçmiyor.”"
+
+#: セイバールート十一日目-06.ks:576
+msgctxt "page60.1"
+msgid "It’s ugly and crooked."
+msgstr "Çirkin ve yamuk."
+
+#: セイバールート十一日目-06.ks:577
+msgctxt "page60.2"
+msgid "But I know it will work as a bow."
+msgstr "Ama bir yay olarak iş göreceğini biliyorum."
+
+#: セイバールート十一日目-06.ks:578
+msgctxt "page60.3"
+msgid "I just have to make the arrows in the same way."
+msgstr "Okları da aynı şekilde yapmam yeterli."
+
+#. ses: sav1106_rin_0210  (Rin)
+#: セイバールート十一日目-06.ks:588
+msgctxt "page61.0"
+msgid "“[line2]Shirou, that was…”"
+msgstr "“[line2]Shirou, az önceki…”"
+
+#. ses: sav1106_shi_0150  (Shirou)
+#: セイバールート十一日目-06.ks:590
+msgctxt "page61.1"
+msgid "“Yeah. I think I got the hang of it after the thing with Shinji. You said so too that I shouldn’t strain myself too much.”"
+msgstr "“Evet. Shinji olayından sonra işin püf noktasını kaptım sanırım. Kendimi fazla zorlamamam gerektiğini sen de söylemiştin.”"
+
+#. ses: sav1106_rin_0220  (Rin)
+#: セイバールート十一日目-06.ks:593
+msgctxt "page61.2"
+msgid "“…I see. Well, it’s good that we have a way to attack, so it’s enough for now.”"
+msgstr "“…Anlıyorum. Pekâlâ, bir saldırı yöntemimizin olması iyi, şimdilik bu kadarı yeterli.”"
+
+#. ses: sav1106_rin_0230  (Rin)
+#: セイバールート十一日目-06.ks:597
+msgctxt "page62.0"
+msgid "“Going back to the original topic."
+msgstr "“Asıl konumuza dönelim."
+
+#. ses: sav1106_rin_0240  (Rin)
+#: セイバールート十一日目-06.ks:599
+msgctxt "page62.1"
+msgid "I will have you two fight Berserker. I’ll get on top of a tree beforehand and watch from above."
+msgstr "İkinizin Berserker’la dövüşmesini istiyorum. Ben önceden bir ağacın tepesine çıkıp yukarıdan izleyeceğim."
+
+#. ses: sav1106_rin_0250  (Rin)
+#: セイバールート十一日目-06.ks:601
+msgctxt "page62.2"
+msgid "When Saber creates an opening in Berserker’s defense, I’ll skewer Berserker from above using all of my reserve jewels."
+msgstr "Saber, Berserker’ın savunmasında bir açık yarattığında, yedek mücevherlerimin tamamını kullanarak Berserker’ı yukarıdan şişleyeceğim."
+
+#. ses: sav1106_rin_0260  (Rin)
+#: セイバールート十一日目-06.ks:604
+msgctxt "page62.3"
+msgid "It’s a simple plan.”"
+msgstr "Basit bir plan.”"
+
+#: セイバールート十一日目-06.ks:606
+msgctxt "page62.4"
+msgid "Tohsaka’s expression asks for questions."
+msgstr "Tohsaka’nın ifadesi sorusu olan var mı der gibi."
+
+#. ses: sav1106_sav_0100  (sav)
+#: セイバールート十一日目-06.ks:611
+msgctxt "page63.0"
+msgid "“… Jewels… is that your magic?"
+msgstr "“…Mücevherler… senin büyün bu mu?"
+
+#. ses: sav1106_sav_0110  (sav)
+#: セイバールート十一日目-06.ks:613
+msgctxt "page63.1"
+msgid "But a normal magic will not harm Berserker. We need a full-purity attack to injure him.”"
+msgstr "Ama sıradan bir büyü Berserker’a zarar vermeyecektir. Onu yaralamak için tam saflıkta bir saldırıya ihtiyacımız var.”"
+
+#. ses: sav1106_rin_0270  (Rin)
+#: セイバールート十一日目-06.ks:618
+msgctxt "page64.0"
+msgid "“I know. So in other words, we need an attack with an A rating, right?”"
+msgstr "“Biliyorum. Yani başka bir deyişle, A dereceli bir saldırıya ihtiyacımız var, değil mi?”"
+
+#: セイバールート十一日目-06.ks:619
+msgctxt "page64.1"
+msgid "Saying that, Tohsaka takes a jewel out of her pocket."
+msgstr "Bunu söyleyerek Tohsaka cebinden bir mücevher çıkarıyor."
+
+#. ses: sav1106_sav_0120  (sav)
+#: セイバールート十一日目-06.ks:624
+msgctxt "page65.0"
+msgid "“[line2]What is that jewel?”"
+msgstr "“[line2]O mücevher de ne?”"
+
+#. ses: sav1106_rin_0280  (Rin)
+#: セイバールート十一日目-06.ks:626
+msgctxt "page65.1"
+msgid "“This is like my savings that I’ve been building up since I was small. One of these can instantly generate an A-rank great magic. I had ten, but I used one on you.”"
+msgstr "“Küçüklüğümden beri biriktirdiğim tasarrufum gibi bir şey bu. Bunlardan tek bir tanesi anında A rütbeli büyük bir büyü üretebilir. On tane vardı ama birini senin üzerinde kullandım.”"
+
+#. ses: sav1106_sav_0130  (sav)
+#: セイバールート十一日目-06.ks:631
+msgctxt "page66.0"
+msgid "“I see[line2]if it is the magic from that time, Berserker will certainly not be able to block it."
+msgstr "“Anlıyorum[line2]eğer o zamanki büyüyse, Berserker onu kesinlikle engelleyemeyecektir."
+
+#. ses: sav1106_sav_0140  (sav)
+#: セイバールート十一日目-06.ks:633
+msgctxt "page66.1"
+msgid "He does not have magic resistance like I do. Even if it is magic, an A-rank will penetrate him without any problems[line2]”"
+msgstr "Benimki gibi bir büyü direncine sahip değil. Büyü olsa bile A rütbeli bir saldırı onu hiç sorunsuz delip geçecektir[line2]”"
+
+#. ses: sav1106_rin_0290  (Rin)
+#: セイバールート十一日目-06.ks:641
+msgctxt "page67.0"
+msgid "“That’s right. I thought about using it in small amounts, but I can’t be saying things like that now. I’ll give Berserker two or three of these.”"
+msgstr "“Aynen öyle. Azar azar kullanmayı düşünmüştüm ama şimdi böyle şeyler söyleyecek durumda değilim. Berserker’a bunlardan iki ya da üç tane vereceğim.”"
+
+#: セイバールート十一日目-06.ks:643
+msgctxt "page67.1"
+msgid "Tohsaka sticks out her chest in confidence."
+msgstr "Tohsaka özgüvenle göğsünü kabartıyor."
+
+#: セイバールート十一日目-06.ks:644
+msgctxt "page67.2"
+msgid "…But."
+msgstr "…Ama."
+
+#. ses: sav1106_shi_0160  (Shirou)
+#: セイバールート十一日目-06.ks:649
+msgctxt "page68.0"
+msgid "“…Hey. Aren’t you being a bit stingy?”"
+msgstr "“…Hey. Biraz cimrilik etmiyor musun?”"
+
+#. ses: sav1106_sav_0150  (sav)
+#: セイバールート十一日目-06.ks:652
+msgctxt "page68.1"
+msgid "“…I feel the same way. I should not be saying this, but I believe you should be generous enough to at least use half of these.”"
+msgstr "“…Ben de aynı fikirdeyim. Bunu söylemem doğru değil ama en azından yarısını kullanacak kadar cömert olman gerektiğine inanıyorum.”"
+
+#. ses: sav1106_rin_0300  (Rin)
+#: セイバールート十一日目-06.ks:657
+msgctxt "page69.0"
+msgid "“Ugh… w-what? It’s my business, right!?"
+msgstr "“Öf… n-ne var? Bu beni ilgilendirir, tamam mı!?"
+
+#. ses: sav1106_rin_0310  (Rin)
+#: セイバールート十一日目-06.ks:660
+msgctxt "page69.1"
+msgid "Do you guys know how hard it was to save this much!?”"
+msgstr "Bu kadarını biriktirmenin ne kadar zor olduğunu biliyor musunuz siz!?”"
+
+#: セイバールート十一日目-06.ks:664
+msgctxt "page70.0"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-06.ks:665
+msgctxt "page70.1"
+msgid "“……”"
+msgstr "“……”"
+
+#: セイバールート十一日目-06.ks:666
+msgctxt "page70.2"
+msgid "Saber and I protest silently."
+msgstr "Saber ve ben sessizce protesto ediyoruz."
+
+#: セイバールート十一日目-06.ks:667
+msgctxt "page70.3"
+msgid "Tohsaka’s life depends on this as well, so it won’t be funny if she gets stingy and we end up failing because of that."
+msgstr "Tohsaka’nın hayatı da buna bağlı, o yüzden cimrilik edip bu yüzden başarısız olursak hiç komik olmaz."
+
+#. ses: sav1106_rin_0320  (Rin)
+#: セイバールート十一日目-06.ks:675
+msgctxt "page71.0"
+msgid "“…Fine. I’ll use half of them, okay!?"
+msgstr "“…İyi. Yarısını kullanacağım, oldu mu!?"
+
+#. ses: sav1106_rin_0330  (Rin)
+#: セイバールート十一日目-06.ks:678
+msgctxt "page71.1"
+msgid "…Come on, I just wanted to say that. I get what you guys are saying too.”"
+msgstr "…Hadi ama, sadece öylesine söyledim. Sizin ne dediğinizi ben de anlıyorum.”"
+
+#. ses: sav1106_rin_0340  (Rin)
+#: セイバールート十一日目-06.ks:686
+msgctxt "page72.0"
+msgid "“[line2]Anyways, that’s the plan."
+msgstr "“[line2]Neyse, plan bu."
+
+#. ses: sav1106_rin_0350  (Rin)
+#: セイバールート十一日目-06.ks:688
+msgctxt "page72.1"
+msgid "Now, we have to find somewhere where I can hide and where it’ll be easy for Shirou to support Saber. Let’s find a good spot before Illyasviel gets here.”"
+msgstr "Şimdi benim saklanabileceğim ve Shirou’nun Saber’a kolayca destek olabileceği bir yer bulmalıyız. Illyasviel buraya gelmeden iyi bir nokta bulalım.”"
+
+#: セイバールート十一日目-06.ks:692
+msgctxt "page73.0"
+msgid "…Yeah, we can’t stay in this ruin now."
+msgstr "…Evet, artık bu harabede kalamayız."
+
+#: セイバールート十一日目-06.ks:693
+msgctxt "page73.1"
+msgid "As Tohsaka says, all that’s left is to find a spot to wait for Berserker."
+msgstr "Tohsaka’nın dediği gibi, geriye sadece Berserker’ı bekleyecek bir nokta bulmak kaldı."
+
+#: セイバールート十一日目-06.ks:694
+msgctxt "page73.2"
+msgid "But before that[line2]"
+msgstr "Ama ondan önce[line2]"
+

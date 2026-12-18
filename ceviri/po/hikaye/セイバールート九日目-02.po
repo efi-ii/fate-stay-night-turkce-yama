@@ -1,0 +1,37 @@
+# Fate/stay night Realta Nua - セイバールート九日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn セイバールート九日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: セイバールート九日目-02.ks:9
+msgctxt "page0.0"
+msgid "No, I’ll stay here obediently."
+msgstr "Hayır, burada uslu uslu kalacağım."
+
+#: セイバールート九日目-02.ks:10
+msgctxt "page0.1"
+msgid "Tohsaka must have gone outside for a reason, so I should handle the part assigned to me."
+msgstr "Tohsaka’nın dışarı çıkmak için bir sebebi olmalı, bana düşen kısmı halletmeliyim."
+
+#. ses: sav0902_shi_0000  (Shirou)
+#: セイバールート九日目-02.ks:14
+msgctxt "page1.0"
+msgid "“…Right. After yesterday’s mistakes, I should succeed at as many as possible today.”"
+msgstr "“…Doğru. Dünkü hatalardan sonra bugün mümkün olduğunca çoğunu başarmalıyım.”"
+
+#: セイバールート九日目-02.ks:16
+msgctxt "page1.1"
+msgid "I face the lamps with renewed spirit."
+msgstr "Yenilenmiş bir ruhla lambaların karşısına geçiyorum."
+
+#: セイバールート九日目-02.ks:17
+msgctxt "page1.2"
+msgid "There’s twenty more left. I should finish them up before Tohsaka gets back."
+msgstr "Yirmi tane daha kaldı. Tohsaka dönmeden bitirmeliyim."
+

@@ -1,0 +1,958 @@
+# Fate/stay night Realta Nua - 桜ルート八日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fsn 桜ルート八日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 桜ルート八日目-15.ks:12
+msgctxt "page0.0"
+msgid "And the girl[line3]Tohsaka Rin reaches her destination."
+msgstr "Ve kız[line3]Tohsaka Rin varış noktasına ulaşıyor."
+
+#: 桜ルート八日目-15.ks:13
+msgctxt "page0.1"
+msgid "The Matou household."
+msgstr "Matou evi."
+
+#: 桜ルート八日目-15.ks:14
+msgctxt "page0.2"
+msgid "The workshop of the old family of magi who came to this town two hundred years ago."
+msgstr "İki yüz yıl önce bu kasabaya gelen eski büyücü ailesinin atölyesi."
+
+#: 桜ルート八日目-15.ks:15
+msgctxt "page0.3"
+msgid "Even though her family gave them land as a cooperator, the Matou family are outsiders they never concerned themselves with."
+msgstr "Ailesi onlara bir iş birlikçi olarak toprak verse de Matou ailesi, kendilerini hiç ilgilendirmeyen yabancılardı."
+
+#: 桜ルート八日目-15.ks:16
+msgctxt "page0.4"
+msgid "The two families formed a non-aggression pact, and bound themselves to not be concerned with each other’s affairs."
+msgstr "İki aile bir saldırmazlık anlaşması yapmış ve birbirlerinin işlerine karışmamak üzere kendilerini bağlamıştı."
+
+#: 桜ルート八日目-15.ks:20
+msgctxt "page1.0"
+msgid "“[line7]”"
+msgstr "“——”"
+
+#: 桜ルート八日目-15.ks:21
+msgctxt "page1.1"
+msgid "She walks on, uncaring."
+msgstr "Aldırmadan yürüyor."
+
+#: 桜ルート八日目-15.ks:22
+msgctxt "page1.2"
+msgid "If there was a pact forbidding the two families to associate, it was broken eleven years ago."
+msgstr "İki ailenin ilişki kurmasını yasaklayan bir anlaşma varsa bile on bir yıl önce bozuldu."
+
+#: 桜ルート八日目-15.ks:23
+msgctxt "page1.3"
+msgid "It was originally formed by the heads of the two families."
+msgstr "Başlangıçta iki ailenin reisleri tarafından yapılmıştı."
+
+#: 桜ルート八日目-15.ks:24
+msgctxt "page1.4"
+msgid "They had abided by it for two hundred years, though its purpose had been forgotten."
+msgstr "Amacı unutulmuş olsa da iki yüz yıl boyunca ona uymuşlardı."
+
+#: 桜ルート八日目-15.ks:28
+msgctxt "page2.0"
+msgid "Neither Tohsaka nor Matou have obtained the Holy Grail during that time."
+msgstr "Bu süre içinde ne Tohsaka ne de Matou Kutsal Kaseyi elde edebildi."
+
+#: 桜ルート八日目-15.ks:29
+msgctxt "page2.1"
+msgid "Their pact was made to obtain the Holy Grail."
+msgstr "Anlaşmaları Kutsal Kaseyi elde etmek için yapılmıştı."
+
+#: 桜ルート八日目-15.ks:30
+msgctxt "page2.2"
+msgid "But since their wish never came true, there is no reason to follow such an ancient pact now."
+msgstr "Ama dilekleri hiç gerçekleşmediği için artık böyle eski bir anlaşmaya uymak için bir sebep yok."
+
+#: 桜ルート八日目-15.ks:37
+msgctxt "page3.0"
+msgid "She strides through the front door without ringing the doorbell."
+msgstr "Kapı zilini çalmadan ön kapıdan içeri giriyor."
+
+#: 桜ルート八日目-15.ks:38
+msgctxt "page3.1"
+msgid "She did not come here as a guest."
+msgstr "Buraya misafir olarak gelmedi."
+
+#: 桜ルート八日目-15.ks:39
+msgctxt "page3.2"
+msgid "She is here as a Master, to eliminate one of her competitors in this game."
+msgstr "Bu oyundaki rakiplerinden birini ortadan kaldırmak için bir Efendi olarak burada."
+
+#. ses: sak0815_rin_0000  (Rin)
+#: 桜ルート八日目-15.ks:44
+msgctxt "page4.0"
+msgid "“Well, that’s true, but…”"
+msgstr "“Şey, doğru ama…”"
+
+#: 桜ルート八日目-15.ks:45
+msgctxt "page4.1"
+msgid "Rin searches through the Matou household with a sour expression."
+msgstr "Rin ekşi bir ifadeyle Matou evini arıyor."
+
+#: 桜ルート八日目-15.ks:46
+msgctxt "page4.2"
+msgid "…The Holy Grail War provided her with the reason to come here."
+msgstr "…Kutsal Kase Savaşı ona buraya gelmek için bir sebep sağladı."
+
+#: 桜ルート八日目-15.ks:47
+msgctxt "page4.3"
+msgid "Therefore, she is not bound by the pact between their families."
+msgstr "Bu yüzden aileleri arasındaki anlaşmaya bağlı değil."
+
+#: 桜ルート八日目-15.ks:48
+msgctxt "page4.4"
+msgid "[line3]Even though she persuades herself, she cannot change her personality."
+msgstr "[line3]Kendini ikna etse de kişiliğini değiştiremiyor."
+
+#. ses: sak0815_rin_0010  (Rin)
+#: 桜ルート八日目-15.ks:53
+msgctxt "page5.0"
+msgid "“…I see. This is the first time I’ve gone against my dad’s instruction.”"
+msgstr "“…Anlıyorum. Babamın talimatına ilk kez karşı geliyorum.”"
+
+#: 桜ルート八日目-15.ks:54
+msgctxt "page5.1"
+msgid "She mutters to herself."
+msgstr "Kendi kendine mırıldanıyor."
+
+#: 桜ルート八日目-15.ks:55
+msgctxt "page5.2"
+msgid "But it’s nothing special."
+msgstr "Ama özel bir şey değil."
+
+#: 桜ルート八日目-15.ks:56
+msgctxt "page5.3"
+msgid "It’s not like something important was destroyed by disobeying her father."
+msgstr "Babasına itaatsizlik edince önemli bir şey yıkılmış değil."
+
+#: 桜ルート八日目-15.ks:60
+msgctxt "page6.0"
+msgid "If she regrets anything…"
+msgstr "Pişman olduğu bir şey varsa…"
+
+#. ses: sak0815_rin_0020  (Rin)
+#: 桜ルート八日目-15.ks:62
+msgctxt "page6.1"
+msgid "“…How stupid of me. I should’ve came here earlier if I was going to break the pact anyway.”"
+msgstr "“…Ne aptalım. Zaten anlaşmayı bozacaksam buraya daha önce gelmeliydim.”"
+
+#: 桜ルート八日目-15.ks:63
+msgctxt "page6.2"
+msgid "…It’s the remorse towards someone who has endured it for over ten years."
+msgstr "…On yıldan fazladır buna katlanan birine duyulan vicdan azabı bu."
+
+#. ses: sak0815_arc_0000  (Archer)
+#: 桜ルート八日目-15.ks:73
+msgctxt "page7.0"
+msgid "“[line3]Rin. It’s about the layout of the house. There are two blank areas.”"
+msgstr "“[line3]Rin. Evin planıyla ilgili. İki boş alan var.”"
+
+#. ses: sak0815_rin_0030  (Rin)
+#: 桜ルート八日目-15.ks:75
+msgctxt "page7.1"
+msgid "“Huh? Where is that? Is it on the first floor?”"
+msgstr "“Ha? Neresi? Birinci katta mı?”"
+
+#. ses: sak0815_arc_0010  (Archer)
+#: 桜ルート八日目-15.ks:77
+msgctxt "page7.2"
+msgid "“The second. It’s a bit small to be a stairway, but it probably goes down to the basement.”"
+msgstr "“İkinci kat. Merdiven olmak için biraz küçük ama muhtemelen bodruma iniyor.”"
+
+#. ses: sak0815_rin_0040  (Rin)
+#: 桜ルート八日目-15.ks:79
+msgctxt "page7.3"
+msgid "“…Okay. By the way, have you noticed it, Archer?”"
+msgstr "“…Tamam. Bu arada fark ettin mi, Archer?”"
+
+#. ses: sak0815_arc_0020  (Archer)
+#: 桜ルート八日目-15.ks:81
+msgctxt "page7.4"
+msgid "“Of course. But it shouldn’t be harmful. If you choose to ignore it, I will as well. Our target is that monster.”"
+msgstr "“Elbette. Ama zararlı olmamalı. Görmezden gelmeyi seçersen ben de gelirim. Hedefimiz o canavar.”"
+
+#: 桜ルート八日目-15.ks:82
+msgctxt "page7.5"
+msgid "She nods to his words and goes to the second floor."
+msgstr "Sözlerine başını sallıyor ve ikinci kata çıkıyor."
+
+#: 桜ルート八日目-15.ks:86
+msgctxt "page8.0"
+msgid "[line3]Even though the red knight is not visible, he is by her side."
+msgstr "[line3]Kırmızılı şövalye görünmese de yanında."
+
+#: 桜ルート八日目-15.ks:87
+msgctxt "page8.1"
+msgid "She brought him in case of combat, but it seems he takes notice of small details."
+msgstr "Onu çatışma ihtimaline karşı getirdi ama küçük ayrıntıları fark ediyor gibi."
+
+#: 桜ルート八日目-15.ks:88
+msgctxt "page8.2"
+msgid "After traversing the house once, he has come up with a blueprint and can point out where the empty spaces are."
+msgstr "Evi bir kez dolaştıktan sonra bir plan çıkarmış ve boş alanların nerede olduğunu gösterebiliyor."
+
+#: 桜ルート八日目-15.ks:89
+msgctxt "page8.3"
+msgid "Rin has come to realize that Archer is skilled in analyzing the design and structure of objects."
+msgstr "Rin, Archer’ın nesnelerin tasarımını ve yapısını analiz etmekte yetenekli olduğunu fark etmiş."
+
+#. ses: sak0815_rin_0050  (Rin)
+#: 桜ルート八日目-15.ks:94
+msgctxt "page9.0"
+msgid "“…I’ve been thinking. That strong point of yours isn’t suited for an archer.”"
+msgstr "“…Düşünüyordum. Şu güçlü yönün bir okçuya uygun değil.”"
+
+#. ses: sak0815_arc_0030  (Archer)
+#: 桜ルート八日目-15.ks:96
+msgctxt "page9.1"
+msgid "“You can whine later. Here, I got it open. It’s dark, so watch[line3]”"
+msgstr "“Sonra sızlanırsın. Al, açtım. Karanlık, o yüzden dikkat[line3]”"
+
+#: 桜ルート八日目-15.ks:97
+msgctxt "page9.2"
+msgid "They stop talking."
+msgstr "Konuşmayı kesiyorlar."
+
+#: 桜ルート八日目-15.ks:98
+msgctxt "page9.3"
+msgid "From the opening in the wall…"
+msgstr "Duvardaki açıklıktan…"
+
+#: 桜ルート八日目-15.ks:99
+msgctxt "page9.4"
+msgid "Damp air flows out of the pathway to the basement."
+msgstr "Bodruma giden geçitten nemli hava dışarı akıyor."
+
+#: 桜ルート八日目-15.ks:100
+msgctxt "page9.5"
+msgid "The rotten smell is unbearable even for Archer, who has not taken form."
+msgstr "Çürük koku, biçim almamış Archer için bile dayanılmaz."
+
+#: 桜ルート八日目-15.ks:109
+msgctxt "page10.0"
+msgid "They come down to a damp, stone paving."
+msgstr "Nemli, taş döşeli bir zemine iniyorlar."
+
+#: 桜ルート八日目-15.ks:110
+msgctxt "page10.1"
+msgid "Murky greenish darkness engulfs them."
+msgstr "Bulanık yeşilimsi karanlık onları sarıyor."
+
+#: 桜ルート八日目-15.ks:111
+msgctxt "page10.2"
+msgid "The numerous holes must be to bury dead people."
+msgstr "Sayısız çukur ölüleri gömmek için olmalı."
+
+#: 桜ルート八日目-15.ks:112
+msgctxt "page10.3"
+msgid "In these stone chambers, the corpses decompose and fade away, leaving the holes empty to await their next occupant."
+msgstr "Bu taş odalarda cesetler çürüyüp kayboluyor ve çukurlar bir sonraki sakini beklemek üzere boş kalıyor."
+
+#: 桜ルート八日目-15.ks:114
+msgctxt "page10.4"
+msgid "It is like the process of burial above ground."
+msgstr "Yer üstündeki gömme sürecine benziyor."
+
+#: 桜ルート八日目-15.ks:115
+msgctxt "page10.5"
+msgid "The only difference is the process of decomposition."
+msgstr "Tek fark çürüme süreci."
+
+#: 桜ルート八日目-15.ks:116
+msgctxt "page10.6"
+msgid "It is not the soil that decomposes the corpse here, but the writhing mass of worms."
+msgstr "Cesedi burada çürüten toprak değil, kıvranan kurt yığını."
+
+#. ses: sak0815_rin_0060  (Rin)
+#: 桜ルート八日目-15.ks:121
+msgctxt "page11.0"
+msgid "“This is the training ground of the Matou[line4]the Makiri[line4]”"
+msgstr "“Burası Matou’nun eğitim alanı[line4]Makiri’nin[line4]”"
+
+#: 桜ルート八日目-15.ks:123
+msgctxt "page11.1"
+msgid "She gets dizzy."
+msgstr "Başı dönüyor."
+
+#: 桜ルート八日目-15.ks:124
+msgctxt "page11.2"
+msgid "It’s not because of disgust or chill."
+msgstr "Bunun nedeni tiksinti ya da ürperti değil."
+
+#: 桜ルート八日目-15.ks:125
+msgctxt "page11.3"
+msgid "It is anger that causes her to shudder, repent, and vomit."
+msgstr "Onu titreten, pişman eden ve kusturan öfke."
+
+#: 桜ルート八日目-15.ks:126
+msgctxt "page11.4"
+msgid "This is the training ground."
+msgstr "Burası eğitim alanı."
+
+#: 桜ルート八日目-15.ks:127
+msgctxt "page11.5"
+msgid "A place like this is used as a training ground."
+msgstr "Böyle bir yer eğitim alanı olarak kullanılıyor."
+
+#: 桜ルート八日目-15.ks:128
+msgctxt "page11.6"
+msgid "This space containing rotten moisture, the smell of corpses, and infinite worms is the “room” given to the successor of the Matou family."
+msgstr "Çürük nem, ceset kokusu ve sonsuz kurt barındıran bu alan, Matou ailesinin varisine verilen “oda”."
+
+#. ses: sak0815_rin_0070  (Rin)
+#: 桜ルート八日目-15.ks:135
+msgctxt "page12.0"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート八日目-15.ks:137
+msgctxt "page12.1"
+msgid "What can one learn in such a place?"
+msgstr "Böyle bir yerde ne öğrenilebilir?"
+
+#: 桜ルート八日目-15.ks:138
+msgctxt "page12.2"
+msgid "The only thing here is breeding stock."
+msgstr "Burada yalnızca üretim materyali var."
+
+#: 桜ルート八日目-15.ks:139
+msgctxt "page12.3"
+msgid "Worms to breed. Worms to raise. Worms to train."
+msgstr "Üretilecek kurtlar. Yetiştirilecek kurtlar. Eğitilecek kurtlar."
+
+#: 桜ルート八日目-15.ks:140
+msgctxt "page12.4"
+msgid "The people of Matou have trained, urged, and bred their successor with these worms[line4]"
+msgstr "Matou halkı varislerini bu kurtlarla eğitmiş, zorlamış ve yetiştirmiş[line4]"
+
+#: 桜ルート八日目-15.ks:154
+msgctxt "page13.0"
+msgid "[line3]How different is this world from her own?"
+msgstr "[line3]Bu dünya onunkinden ne kadar farklı?"
+
+#: 桜ルート八日目-15.ks:158
+msgctxt "page14.0"
+msgid "The cold-hearted ways, the difficulty of the tasks, and the pain of the engraved Magic Circuit."
+msgstr "Soğuk kalpli yöntemler, görevlerin zorluğu ve kazınan Büyü Devresinin acısı."
+
+#: 桜ルート八日目-15.ks:159
+msgctxt "page14.1"
+msgid "She’s not comparing the severity as the successor."
+msgstr "Varis olarak şiddeti kıyaslamıyor."
+
+#: 桜ルート八日目-15.ks:160
+msgctxt "page14.2"
+msgid "If one is to talk about the burdened sufferings and the harshness, hers is incomparable."
+msgstr "Yüklenilen çileler ve sertlikten bahsedilecekse, onunki kıyaslanamaz."
+
+#: 桜ルート八日目-15.ks:161
+msgctxt "page14.3"
+msgid "She overcame more difficulties and hardships than anyone."
+msgstr "Herkesten daha çok zorluğun ve çilenin üstesinden geldi."
+
+#: 桜ルート八日目-15.ks:162
+msgctxt "page14.4"
+msgid "That is why she is a genius magus and an Average One, the user of the five elements, that the Magic Association is accepting as a scholarship student."
+msgstr "Bu yüzden Büyücüler Birliğinin burslu öğrenci olarak kabul ettiği dahi bir büyücü ve beş elementin kullanıcısı bir Average One."
+
+#: 桜ルート八日目-15.ks:180
+msgctxt "page15.0"
+msgid "If one orders her to command the worms in this room, she will be able to create a superior spell in half a year."
+msgstr "Ona bu odadaki kurtlara hükmetmesi emredilirse yarım yılda üstün bir büyü yaratabilir."
+
+#: 桜ルート八日目-15.ks:181
+msgctxt "page15.1"
+msgid "Rin can create a spell that the successor of the Matou family has been unable to create even after ten years."
+msgstr "Rin, Matou ailesinin varisinin on yılda bile yaratamadığı bir büyüyü yaratabilir."
+
+#: 桜ルート八日目-15.ks:185
+msgctxt "page16.0"
+msgid "But[line3]this method of learning is madness."
+msgstr "Ama[line3]bu öğrenme yöntemi delilik."
+
+#: 桜ルート八日目-15.ks:186
+msgctxt "page16.1"
+msgid "If asked whether she could withstand being violated by these worms, she can only hesitate."
+msgstr "Bu kurtlar tarafından ihlal edilmeye dayanıp dayanamayacağı sorulsa, yalnızca tereddüt edebilir."
+
+#: 桜ルート八日目-15.ks:198
+msgctxt "page17.0"
+msgid "The inheritance of the magic here is not a study, but a torture."
+msgstr "Buradaki büyü mirası bir eğitim değil, işkence."
+
+#: 桜ルート八日目-15.ks:199
+msgctxt "page17.1"
+msgid "A magic that is taught not to the mind, but to the body."
+msgstr "Zihne değil, bedene öğretilen bir büyü."
+
+#: 桜ルート八日目-15.ks:200
+msgctxt "page17.2"
+msgid "That is how the Makiris pass on their magic, and this is the preference of the old magus, Matou Zouken."
+msgstr "Makiri’ler büyülerini böyle aktarıyor ve bu yaşlı büyücü Matou Zouken’in tercihi."
+
+#: 桜ルート八日目-15.ks:202
+msgctxt "page17.3"
+msgid "Therefore…"
+msgstr "Bu yüzden…"
+
+#: 桜ルート八日目-15.ks:203
+msgctxt "page17.4"
+msgid "To be chosen as the successor of the Matou family means to be tortured forever[line4]"
+msgstr "Matou ailesinin varisi seçilmek, sonsuza dek işkence görmek demek[line4]"
+
+#. ses: sak0815_arc_0040  (Archer)
+#: 桜ルート八日目-15.ks:209
+msgctxt "page18.0"
+msgid "“[line4]Rin.”"
+msgstr "“[line4]Rin.”"
+
+#. ses: sak0815_rin_0080  (Rin)
+#: 桜ルート八日目-15.ks:211
+msgctxt "page18.1"
+msgid "“…I know. Zouken isn’t here. He either ran away or has another secret base. …Either way, there aren’t any clues here, so we should get going.”"
+msgstr "“…Biliyorum. Zouken burada değil. Ya kaçtı ya da başka bir gizli üssü var. …Her iki durumda da burada ipucu yok, o yüzden gidelim.”"
+
+#: 桜ルート八日目-15.ks:212
+msgctxt "page18.2"
+msgid "She leaves the stone room, suppressing her urge to scream."
+msgstr "Çığlık atma isteğini bastırarak taş odadan çıkıyor."
+
+#: 桜ルート八日目-15.ks:216
+msgctxt "page19.0"
+msgid "Her footsteps fade."
+msgstr "Ayak sesleri siliniyor."
+
+#: 桜ルート八日目-15.ks:217
+msgctxt "page19.1"
+msgid "…After that."
+msgstr "…Sonrasında."
+
+#: 桜ルート八日目-15.ks:218
+msgctxt "page19.2"
+msgid "The worms swarm around what she has vomited out."
+msgstr "Kurtlar kustuğu şeyin etrafında toplanıyor."
+
+#: 桜ルート八日目-15.ks:225
+msgctxt "page20.0"
+msgid "She returns to the ground floor."
+msgstr "Zemin kata dönüyor."
+
+#: 桜ルート八日目-15.ks:226
+msgctxt "page20.1"
+msgid "Her business finished, she makes for the door, and[line4]"
+msgstr "İşi bitmiş, kapıya yöneliyor ve[line4]"
+
+#. ses: sak0815_rin_0090  (Rin)
+#: 桜ルート八日目-15.ks:229
+msgctxt "page20.2"
+msgid "“Shinji. You’re there, aren’t you? It’s no use hiding.”"
+msgstr "“Shinji. Oradasın, değil mi? Saklanmanın faydası yok.”"
+
+#: 桜ルート八日目-15.ks:231
+msgctxt "page20.3"
+msgid "She calls out to the person hiding in the other secret pathway."
+msgstr "Diğer gizli geçitte saklanan kişiye sesleniyor."
+
+#. ses: sak0815_sin_0000  (sin)
+#: 桜ルート八日目-15.ks:237
+msgctxt "page21.0"
+msgid "“[line4]! Tohsaka, you…”"
+msgstr "“[line4]! Tohsaka, sen…”"
+
+#. ses: sak0815_rin_0100  (Rin)
+#: 桜ルート八日目-15.ks:239
+msgctxt "page21.1"
+msgid "“…Hmph. I was going to ignore you and go home, but I’ve changed my mind. Let’s talk for a bit, Matou-kun.”"
+msgstr "“…Hmph. Seni görmezden gelip eve gitmeyi düşünüyordum ama fikrimi değiştirdim. Biraz konuşalım, Matou-kun.”"
+
+#. ses: sak0815_sin_0010  (sin)
+#: 桜ルート八日目-15.ks:241
+msgctxt "page21.2"
+msgid "“[line8]!”"
+msgstr "“[line8]!”"
+
+#: 桜ルート八日目-15.ks:242
+msgctxt "page21.3"
+msgid "Matou Shinji glares at Rin, but follows her request."
+msgstr "Matou Shinji Rin’e dik dik bakıyor ama isteğine uyuyor."
+
+#: 桜ルート八日目-15.ks:247
+msgctxt "page22.0"
+msgid "…He is obviously afraid of her."
+msgstr "…Ondan belli ki korkuyor."
+
+#: 桜ルート八日目-15.ks:248
+msgctxt "page22.1"
+msgid "His fear is not because of facing a Master and her Servant, but rather because of the threatening attitude she’s taking."
+msgstr "Korkusu bir Efendi ve Hizmetkarıyla karşılaşmasından değil, takındığı tehditkâr tavırdan."
+
+#. ses: sak0815_sin_0020  (sin)
+#: 桜ルート八日目-15.ks:253
+msgctxt "page23.0"
+msgid "“D-Don’t kid me. I have nothing to talk about. First of all, the Tohsaka family shouldn’t associate with the Matou family. Why are you here?”"
+msgstr "“B-Benimle dalga geçme. Konuşacak bir şeyim yok. Her şeyden önce Tohsaka ailesi Matou ailesiyle ilişki kurmamalı. Burada ne işin var?”"
+
+#. ses: sak0815_rin_0110  (Rin)
+#: 桜ルート八日目-15.ks:255
+msgctxt "page23.1"
+msgid "“Oh? We both go to the same school. I don’t think it’s strange for me to come over.”"
+msgstr "“Ha? İkimiz de aynı okula gidiyoruz. Uğramamın tuhaf olduğunu sanmıyorum.”"
+
+#. ses: sak0815_sin_0030  (sin)
+#: 桜ルート八日目-15.ks:260
+msgctxt "page24.0"
+msgid "“Hah, don’t make me laugh. You break the lock, search through my house, and then call it ‘coming over’? …Heh, so I guess it’s true that you lost your manners after your dad died. What a pack of morons. Since when did the Tohsaka family start acting like burglars?”"
+msgstr "“Hah, güldürme beni. Kilidi kırıp evimi arıyorsun ve buna ‘uğramak’ mı diyorsun? …Heh, demek babanın ölümünden sonra görgü kurallarını kaybettiğin doğruymuş. Ne aptal bir sürü. Tohsaka ailesi ne zamandan beri hırsız gibi davranıyor?”"
+
+#. ses: sak0815_rin_0120  (Rin)
+#: 桜ルート八日目-15.ks:265
+msgctxt "page25.0"
+msgid "“Is that how I looked? …Hmm, that’s not such a bad idea."
+msgstr "“Öyle mi göründüm? …Hmm, hiç de fena bir fikir değil."
+
+#. ses: sak0815_rin_0130  (Rin)
+#: 桜ルート八日目-15.ks:267
+msgctxt "page25.1"
+msgid "There’s nothing here worth stealing, but burglars do more than that, don’t they?"
+msgstr "Burada çalmaya değer bir şey yok ama hırsızlar bundan fazlasını yapar, değil mi?"
+
+#. ses: sak0815_rin_0140  (Rin)
+#: 桜ルート八日目-15.ks:269
+msgctxt "page25.2"
+msgid "They go into violent rages when they’re found."
+msgstr "Yakalandıklarında şiddetli öfke nöbetlerine girerler."
+
+#. ses: sak0815_rin_0150  (Rin)
+#: 桜ルート八日目-15.ks:271
+msgctxt "page25.3"
+msgid "[line3]Yes, I do want to act like a burglar right now.”"
+msgstr "[line3]Evet, şu an gerçekten hırsız gibi davranmak istiyorum.”"
+
+#: 桜ルート八日目-15.ks:273
+msgctxt "page25.4"
+msgid "She’s joking."
+msgstr "Şaka yapıyor."
+
+#: 桜ルート八日目-15.ks:274
+msgctxt "page25.5"
+msgid "But she isn’t smiling at all."
+msgstr "Ama hiç gülümsemiyor."
+
+#: 桜ルート八日目-15.ks:275
+msgctxt "page25.6"
+msgid "Tohsaka Rin is coldly staring at Matou Shinji, who has his back to the wall."
+msgstr "Tohsaka Rin, sırtı duvara dayalı Matou Shinji’ye soğuk soğuk bakıyor."
+
+#. ses: sak0815_sin_0040  (sin)
+#: 桜ルート八日目-15.ks:280
+msgctxt "page26.0"
+msgid "“……! Y-You idiot, you’re wrong! I have nothing to do with Zouken! I didn’t know what that old bastard was doing until now…!”"
+msgstr "“……! S-Seni aptal, yanılıyorsun! Zouken’le bir ilgim yok! O ihtiyarın ne yaptığını şimdiye kadar bilmiyordum…!”"
+
+#. ses: sak0815_rin_0160  (Rin)
+#: 桜ルート八日目-15.ks:282
+msgctxt "page26.1"
+msgid "“[line4]Yeah? So why did you become a Master?”"
+msgstr "“[line4]Öyle mi? Peki neden Efendi oldun?”"
+
+#. ses: sak0815_sin_0050  (sin)
+#: 桜ルート八日目-15.ks:284
+msgctxt "page26.2"
+msgid "“…! That’s because[line4]”"
+msgstr "“…! Çünkü[line4]”"
+
+#: 桜ルート八日目-15.ks:288
+msgctxt "page27.0"
+msgid "A gritting sound."
+msgstr "Bir diş gıcırdatma sesi."
+
+#: 桜ルート八日目-15.ks:289
+msgctxt "page27.1"
+msgid "Even though he is cornered by Tohsaka, he swallows his words."
+msgstr "Tohsaka tarafından köşeye sıkıştırılmış olsa da sözlerini yutuyor."
+
+#: 桜ルート八日目-15.ks:290
+msgctxt "page27.2"
+msgid "He was willing to tell her anything she wanted to know about the old man."
+msgstr "İhtiyar hakkında bilmek istediği her şeyi ona anlatmaya hazırdı."
+
+#: 桜ルート八日目-15.ks:291
+msgctxt "page27.3"
+msgid "This girl is dangerous right now. There’s no telling what she will do if he keeps quiet."
+msgstr "Bu kız şu an tehlikeli. Sessiz kalırsa ne yapacağı belli olmaz."
+
+#: 桜ルート八日目-15.ks:292
+msgctxt "page27.4"
+msgid "[line3]In the worst case…"
+msgstr "[line3]En kötü ihtimalle…"
+
+#: 桜ルート八日目-15.ks:293
+msgctxt "page27.5"
+msgid "She might simply kill him out of rage."
+msgstr "Öfkeyle onu öldürebilir."
+
+#. ses: sak0815_rin_0170  (Rin)
+#: 桜ルート八日目-15.ks:298
+msgctxt "page28.0"
+msgid "“Because?”"
+msgstr "“Çünkü?”"
+
+#. ses: sak0815_sin_0060  (sin)
+#: 桜ルート八日目-15.ks:300
+msgctxt "page28.1"
+msgid "“[line4]Because…”"
+msgstr "“[line4]Çünkü…”"
+
+#: 桜ルート八日目-15.ks:301
+msgctxt "page28.2"
+msgid "But he can’t say it."
+msgstr "Ama söyleyemiyor."
+
+#: 桜ルート八日目-15.ks:302
+msgctxt "page28.3"
+msgid "Telling her why he became a Master is like asking for death."
+msgstr "Neden Efendi olduğunu söylemek ölüm istemek gibi."
+
+#: 桜ルート八日目-15.ks:304
+msgctxt "page28.4"
+msgid "Even if…"
+msgstr "Olsa bile…"
+
+#. ses: sak0815_rin_0180  (Rin)
+#: 桜ルート八日目-15.ks:313
+msgctxt "page29.0"
+msgid "“Then I’ll say it for you. You just wanted to act like a magus. You’re a failure and can’t be a magus, so you wanted the Holy Grail to make you one."
+msgstr "“O zaman senin yerine ben söyleyeyim. Sadece büyücü gibi davranmak istedin. Bir başarısızsın ve büyücü olamazsın, o yüzden seni büyücü yapması için Kutsal Kaseyi istedin."
+
+#. ses: sak0815_rin_0190  (Rin)
+#: 桜ルート八日目-15.ks:315
+msgctxt "page29.1"
+msgid "You have no other goal. You’re a coward that wanted proof to hide your powerlessness.”"
+msgstr "Başka bir hedefin yok. Güçsüzlüğünü saklamak için kanıt isteyen bir korkaksın.”"
+
+#: 桜ルート八日目-15.ks:319
+msgctxt "page30.0"
+msgid "…It’s something trivial for others."
+msgstr "…Başkaları için önemsiz bir şey."
+
+#. ses: sak0815_sin_0070  (sin)
+#: 桜ルート八日目-15.ks:324
+msgctxt "page31.0"
+msgid "“……! Tohsaka, you…!”"
+msgstr "“……! Tohsaka, sen…!”"
+
+#. ses: sak0815_rin_0200  (Rin)
+#: 桜ルート八日目-15.ks:326
+msgctxt "page31.1"
+msgid "“Am I wrong? You didn’t have a Magic Circuit even though you were born to the Matou family. But that’s not your fault. The Matou blood was fading away anyway. The duty of the Matou family as the seeker was fading away from the time you people came here."
+msgstr "“Yanılıyor muyum? Matou ailesine doğduğun hâlde Büyü Devren yoktu. Ama bu senin suçun değil. Matou kanı zaten sönüyordu. Matou ailesinin arayıcı olarak görevi, siz buraya geldiğinizden beri sönüyordu."
+
+#. ses: sak0815_rin_0210  (Rin)
+#: 桜ルート八日目-15.ks:328
+msgctxt "page31.2"
+msgid "But you persisted."
+msgstr "Ama sen ısrar ettin."
+
+#. ses: sak0815_rin_0220  (Rin)
+#: 桜ルート八日目-15.ks:330
+msgctxt "page31.3"
+msgid "You thought it was special to be special, and you demanded something you didn’t need. You can’t be a magus even if you obtained a Magic Circuit like that, but you clung to the special right that should’ve been given to you.”"
+msgstr "Özel olmanın özel olduğunu sandın ve ihtiyacın olmayan bir şey talep ettin. Böyle bir Büyü Devresi edinsen bile büyücü olamazsın ama sana verilmesi gereken o özel hakka tutundun.”"
+
+#. ses: sak0815_sin_0080  (sin)
+#: 桜ルート八日目-15.ks:335
+msgctxt "page32.0"
+msgid "“D-Don’t talk like you know everything…! Don’t talk bullshit! I can’t be a magus…!? How do you know that[line4]!?”"
+msgstr "“B-Her şeyi biliyormuş gibi konuşma…! Saçmalama! Büyücü olamam mı…!? Bunu nereden biliyorsun[line4]!?”"
+
+#. ses: sak0815_rin_0230  (Rin)
+#: 桜ルート八日目-15.ks:337
+msgctxt "page32.1"
+msgid "“I can tell. I can say with certainty that you will never be a magus, even if you obtain the Holy Grail."
+msgstr "“Anlayabiliyorum. Kutsal Kaseyi elde etsen bile asla büyücü olamayacağını kesinlikle söyleyebilirim."
+
+#. ses: sak0815_rin_0240  (Rin)
+#: 桜ルート八日目-15.ks:339
+msgctxt "page32.2"
+msgid "You just don’t have the talent. That’s the difference between you and Emiya-kun.”"
+msgstr "Sadece yeteneğin yok. Seninle Emiya-kun arasındaki fark bu.”"
+
+#. ses: sak0815_sin_0090  (sin)
+#: 桜ルート八日目-15.ks:344
+msgctxt "page33.0"
+msgid "“What…?”"
+msgstr "“Ne…?”"
+
+#: 桜ルート八日目-15.ks:345
+msgctxt "page33.1"
+msgid "His jaw drops."
+msgstr "Çenesi düşüyor."
+
+#: 桜ルート八日目-15.ks:346
+msgctxt "page33.2"
+msgid "That name is unexpected for Matou Shinji."
+msgstr "Bu isim Matou Shinji için beklenmedik."
+
+#: 桜ルート八日目-15.ks:347
+msgctxt "page33.3"
+msgid "It’s fine if Tohsaka Rin opposes him as a Master. He expected that."
+msgstr "Tohsaka Rin’in bir Efendi olarak ona karşı çıkması sorun değil. Bunu bekliyordu."
+
+#: 桜ルート八日目-15.ks:351
+msgctxt "page34.0"
+msgid "But it cannot be possible for Emiya Shirou’s name to come from her lips."
+msgstr "Ama Emiya Shirou’nun isminin onun dudaklarından çıkması mümkün olmamalı."
+
+#: 桜ルート八日目-15.ks:352
+msgctxt "page34.1"
+msgid "He is just an amateur."
+msgstr "O sadece bir amatör."
+
+#: 桜ルート八日目-15.ks:353
+msgctxt "page34.2"
+msgid "He isn’t from a family of magi, nor is he suited to be a Master."
+msgstr "Ne büyücü bir aileden geliyor ne de Efendi olmaya uygun."
+
+#: 桜ルート八日目-15.ks:354
+msgctxt "page34.3"
+msgid "It’s too much for him to have Saber, so why is his name coming out of Tohsaka Rin’s mouth[line4]!?"
+msgstr "Saber’ı olması bile fazla, peki neden onun ismi Tohsaka Rin’in ağzından çıkıyor[line4]!?"
+
+#. ses: sak0815_sin_0100  (sin)
+#: 桜ルート八日目-15.ks:359
+msgctxt "page35.0"
+msgid "“Ha[line4]Hah. What? Stop that, Tohsaka. Why are you talking about Emiya!?”"
+msgstr "“Ha[line4]Hah. Ne? Kes şunu, Tohsaka. Neden Emiya’dan bahsediyorsun!?”"
+
+#. ses: sak0815_rin_0250  (Rin)
+#: 桜ルート八日目-15.ks:361
+msgctxt "page35.1"
+msgid "“Because he’s stronger than you. And he has the right qualities to be a magus. Emiya Shirou has something Matou Shinji does not."
+msgstr "“Çünkü senden güçlü. Üstelik büyücü olmanın doğru niteliklerine sahip. Emiya Shirou’da Matou Shinji’de olmayan bir şey var."
+
+#. ses: sak0815_rin_0260  (Rin)
+#: 桜ルート八日目-15.ks:363
+msgctxt "page35.2"
+msgid "…Yes, he doesn’t have the talent, just like you. But he has the quality to be a magus. He is the best at it, and it’s something he won’t lose in.”"
+msgstr "…Evet, o da tıpkı senin gibi yeteneğe sahip değil. Ama büyücü olmanın niteliği onda var. Bu konuda en iyisi ve kaybetmeyeceği bir şey bu.”"
+
+#. ses: sak0815_sin_0110  (sin)
+#: 桜ルート八日目-15.ks:368
+msgctxt "page36.0"
+msgid "“He’s the best!? Him!? Hah, don’t make me laugh, Tohsaka…!"
+msgstr "“En iyisi mi!? O mu!? Hah, güldürme beni, Tohsaka…!"
+
+#. ses: sak0815_sin_0120  (sin)
+#: 桜ルート八日目-15.ks:370
+msgctxt "page36.1"
+msgid "There’s nothing he has that I don’t have! He’s the one who’s got nothing! He’s just a lucky bastard that made a contract with Saber…!”"
+msgstr "Onda benim olmayan hiçbir şey yok! Hiçbir şeyi olmayan o! Saber’la sözleşme yapmış şanslı bir herif sadece…!”"
+
+#: 桜ルート八日目-15.ks:374
+msgctxt "page37.0"
+msgid "Shinji’s hatred for Shirou must have blown his fears away, as he now faces Rin straight on."
+msgstr "Shinji’nin Shirou’ya duyduğu nefret korkularını uçurmuş olmalı, çünkü şimdi Rin’le doğrudan yüzleşiyor."
+
+#: 桜ルート八日目-15.ks:375
+msgctxt "page37.1"
+msgid "The girl sighs and shrugs her shoulders."
+msgstr "Kız iç çekip omuz silkiyor."
+
+#. ses: sak0815_rin_0270  (Rin)
+#: 桜ルート八日目-15.ks:380
+msgctxt "page38.0"
+msgid "“……I see. I guess you really are beyond help if you don’t understand after all this. I thought I’d hold you responsible, but you’re not even worth it. I’ll let you go, so go run to the church before Emiya-kun beats you.”"
+msgstr "“……Anlıyorum. Bunca şeyden sonra hâlâ anlamıyorsan gerçekten ümitsizsin. Seni sorumlu tutacağımı sanmıştım ama buna bile değmezsin. Bırakıyorum seni, Emiya-kun seni yenmeden kiliseye koş.”"
+
+#: 桜ルート八日目-15.ks:384
+msgctxt "page39.0"
+msgid "She turns her back on him."
+msgstr "Ona sırtını dönüyor."
+
+#: 桜ルート八日目-15.ks:385
+msgctxt "page39.1"
+msgid "Telling him she has no business here."
+msgstr "Burada işi olmadığını söylüyor."
+
+#: 桜ルート八日目-15.ks:386
+msgctxt "page39.2"
+msgid "She heads for the door, not even bothering to treat Shinji as an enemy."
+msgstr "Shinji’yi düşman olarak görmeye bile zahmet etmeden kapıya yöneliyor."
+
+#. ses: sak0815_sin_0130  (sin)
+#: 桜ルート八日目-15.ks:391
+msgctxt "page40.0"
+msgid "“I[line4]I’m inferior to Emiya…?”"
+msgstr "“B[line4]Ben Emiya’dan aşağı mıyım…?”"
+
+#: 桜ルート八日目-15.ks:393
+msgctxt "page40.1"
+msgid "His voice burns with hatred."
+msgstr "Sesi nefretle yanıyor."
+
+#: 桜ルート八日目-15.ks:394
+msgctxt "page40.2"
+msgid "But he can do nothing but watch her go."
+msgstr "Ama gidişini izlemekten başka bir şey yapamıyor."
+
+#: 桜ルート八日目-15.ks:395
+msgctxt "page40.3"
+msgid "He’ll surely be killed if he attacks her here."
+msgstr "Ona burada saldırırsa kesinlikle öldürülür."
+
+#: 桜ルート八日目-15.ks:396
+msgctxt "page40.4"
+msgid "Even Matou Shinji can see the difference in their powers."
+msgstr "Matou Shinji bile güçleri arasındaki farkı görebiliyor."
+
+#. ses: sak0815_sin_0140  (sin)
+#: 桜ルート八日目-15.ks:401
+msgctxt "page41.0"
+msgid "“Tohsaka[line4]you, you……!”"
+msgstr "“Tohsaka[line4]sen, sen……!”"
+
+#: 桜ルート八日目-15.ks:402
+msgctxt "page41.1"
+msgid "A voice filled with deep resentment."
+msgstr "Derin bir kinle dolu bir ses."
+
+#. ses: sak0815_rin_0280  (Rin)
+#: 桜ルート八日目-15.ks:404
+msgctxt "page41.2"
+msgid "“[line6]Geez, I guess it can’t be helped.”"
+msgstr "“[line6]Tüh, galiba elde değil.”"
+
+#: 桜ルート八日目-15.ks:405
+msgctxt "page41.3"
+msgid "She stops, and says goodbye to the boy that used to be the successor."
+msgstr "Duruyor ve eskiden varis olan çocuğa veda ediyor."
+
+#. ses: sak0815_rin_0290  (Rin)
+#: 桜ルート八日目-15.ks:410
+msgctxt "page42.0"
+msgid "“Fine, this is the end, so I’ll tell you."
+msgstr "“Tamam, bu son, o yüzden söyleyeceğim."
+
+#. ses: sak0815_rin_0300  (Rin)
+#: 桜ルート八日目-15.ks:412
+msgctxt "page42.1"
+msgid "Those who aim farther for others’ sake. Those who think of others before themselves. …And those who hate themselves more than anyone."
+msgstr "Başkaları için daha uzağı hedefleyenler. Kendinden önce başkalarını düşünenler. …Ve kendinden herkesten çok nefret edenler."
+
+#. ses: sak0815_rin_0310  (Rin)
+#: 桜ルート八日目-15.ks:414
+msgctxt "page42.2"
+msgid "These are the qualities of a magus. There is a place you can’t reach, no matter how much talent you have."
+msgstr "Bunlar bir büyücünün nitelikleri. Ne kadar yeteneğin olursa olsun ulaşamayacağın bir yer var."
+
+#. ses: sak0815_rin_0320  (Rin)
+#: 桜ルート八日目-15.ks:416
+msgctxt "page42.3"
+msgid "…Humph. I never thought anyone would meet this condition. This is a contradiction you can only have if you’re born broken.”"
+msgstr "…Hmph. Birinin bu koşulu karşılayacağını hiç düşünmemiştim. Bu, ancak bozuk doğan birinde olabilecek bir çelişki.”"
+
+#. ses: sak0815_rin_0330  (Rin)
+#: 桜ルート八日目-15.ks:421
+msgctxt "page43.0"
+msgid "“Shinji. You’re a good example of someone who nurtures a needless inferiority complex by despising others. You love yourself so much that you believe everyone else is below you, even when they are superior in every way."
+msgstr "“Shinji. Başkalarını küçümseyerek gereksiz bir aşağılık kompleksi besleyen birinin iyi bir örneğisin. Kendini o kadar çok seviyorsun ki herkesin senden aşağı olduğuna inanıyorsun, her yönden üstün olsalar bile."
+
+#. ses: sak0815_rin_0340  (Rin)
+#: 桜ルート八日目-15.ks:423
+msgctxt "page43.1"
+msgid "…You’re empty inside. The only one who thinks you’re full is you, and you’re just like a balloon. Your destination changes depending on the wind.”"
+msgstr "…İçin boş. Dolu olduğunu düşünen tek kişi sensin ve tıpkı bir balon gibisin. Gideceğin yer rüzgâra göre değişiyor.”"
+
+#. ses: sak0815_sin_0150  (sin)
+#: 桜ルート八日目-15.ks:425
+msgctxt "page43.2"
+msgid "“Uh[line6]guh.”"
+msgstr "“Uh[line6]guh.”"
+
+#. ses: sak0815_rin_0350  (Rin)
+#: 桜ルート八日目-15.ks:430
+msgctxt "page44.0"
+msgid "“Do you understand? One such as you is unfit to be a magus. A Servant would never obey such a person."
+msgstr "“Anlıyor musun? Senin gibi biri büyücü olmaya uygun değil. Bir Hizmetkar böyle birine asla itaat etmez."
+
+#. ses: sak0815_rin_0360  (Rin)
+#: 桜ルート八日目-15.ks:432
+msgctxt "page44.1"
+msgid "This world is unrelated to you. No matter how much you consider yourself to be a Master, you can never be a Master.”"
+msgstr "Bu dünya seninle ilgisiz. Kendini ne kadar Efendi sanırsan san, asla Efendi olamazsın.”"
+
+#: 桜ルート八日目-15.ks:436
+msgctxt "page45.0"
+msgid "[line3]The sound of retreating footsteps."
+msgstr "[line3]Uzaklaşan ayak sesleri."
+
+#: 桜ルート八日目-15.ks:437
+msgctxt "page45.1"
+msgid "Tohsaka Rin leaves Matou Shinji alone in the dark room."
+msgstr "Tohsaka Rin, Matou Shinji’yi karanlık odada yalnız bırakıp gidiyor."
+
+#. ses: sak0815_sin_0160  (sin)
+#: 桜ルート八日目-15.ks:442
+msgctxt "page46.0"
+msgid "“[line4]Ha. Haha, hahaha.”"
+msgstr "“[line4]Ha. Haha, hahaha.”"
+
+#: 桜ルート八日目-15.ks:444
+msgctxt "page46.1"
+msgid "He drops down the wall."
+msgstr "Duvardan aşağı kayıyor."
+
+#: 桜ルート八日目-15.ks:445
+msgctxt "page46.2"
+msgid "Matou Shinji crumples down like a puppet with its strings cut and keeps laughing."
+msgstr "Matou Shinji, ipleri kesilmiş bir kukla gibi yığılıp gülmeye devam ediyor."
+
+#. ses: sak0815_sin_0170  (sin)
+#: 桜ルート八日目-15.ks:450
+msgctxt "page47.0"
+msgid "“I see. So that’s how it is?”"
+msgstr "“Anlıyorum. Demek böyle?”"
+
+#: 桜ルート八日目-15.ks:452
+msgctxt "page47.1"
+msgid "His tongue licks over dry lips."
+msgstr "Dili kuru dudaklarını yalıyor."
+
+#: 桜ルート八日目-15.ks:455
+msgctxt "page47.2"
+msgid "A dull sound."
+msgstr "Donuk bir ses."
+
+#: 桜ルート八日目-15.ks:456
+msgctxt "page47.3"
+msgid "The boy smacks his head hard against the wall behind him, as if trying to break his skull."
+msgstr "Çocuk, kafatasını kırmaya çalışırcasına başını arkasındaki duvara sertçe çarpıyor."
+
+#. ses: sak0815_sin_0180  (sin)
+#: 桜ルート八日目-15.ks:459
+msgctxt "page47.4"
+msgid "“[line4]In short…"
+msgstr "“[line4]Kısacası…"
+
+#. ses: sak0815_sin_0190  (sin)
+#: 桜ルート八日目-15.ks:461
+msgctxt "page47.5"
+msgid "He just has to disappear, right, Tohsaka?”"
+msgstr "O sadece ortadan kaybolmalı, değil mi, Tohsaka?”"
+
+#: 桜ルート八日目-15.ks:463
+msgctxt "page47.6"
+msgid "His laughter continues."
+msgstr "Kahkahası devam ediyor."
+
