@@ -114,8 +114,7 @@ Oyunun kendi dosyalarına dokunulmaz; çıktı ayrı bir `patch_lang_turkish.xp3
 
 ```
 ceviri/
-  po/hikaye/        Hikâye metni — senaryo dosyası başına bir .po (732 dosya)
-  po/hikaye/h/      H sahneleri
+  po/hikaye/        Hikâye metni — senaryo dosyası başına bir .po (723 dosya)
   po/arayuz/        Menüler, arayüz, karakter adları
   ekler/            Pakete eklenen dil ayarları (language.dic)
   proje.ini         Oyun klasörü, kaynak/hedef dil ayarları
@@ -160,7 +159,7 @@ Ek bir SDK gerekmez; Windows'taki .NET Framework 4 C# derleyicisi (`csc.exe`) ku
 ## Hakkında
 
 - Çeviri ve yama: **efi**
-- Çeviri, Ultimate Edition'ın İngilizce metni temel alınarak yapılmıştır.
+- Çeviri, Ultimate Edition'ın İngilizce metninden yapay zekâ yardımıyla yapılmış ve elle kontrol edilmiştir.
 - Android uygulaması: Kirikiroid2 (debloated sürüm); lisans ve kaynak bilgisi `ANDROID_KURULUM.txt` içindedir.
 
 Fate/stay night ve Réalta Nua'nın tüm hakları © TYPE-MOON'a aittir.

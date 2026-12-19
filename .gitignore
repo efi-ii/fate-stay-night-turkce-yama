@@ -1,24 +1,8 @@
-# Derlenmiş araçlar
 tool/bin/
 *.exe
 *.dll
-*.pdb
-
-# Oyun dosyaları ve üretilen paketler (repoya konmaz)
 *.xp3
 *.zip
-ceviri/kaynak/
-ceviri/ekler/images*/
-ilerleme/
-dagitim/
-
-# Yazı tipleri (lisanslı, dağıtılamaz)
 *.ttf
 *.otf
-
-# Sistem
-Thumbs.db
-desktop.ini
-
-# Derleme çıktısı
 ceviri/cikti/

@@ -17,7 +17,6 @@ Bütün metinler `ceviri/po/` altında, standart **gettext .po** biçimindedir:
 | Klasör | İçerik |
 |---|---|
 | `ceviri/po/hikaye/` | Hikâye metni (her senaryo dosyası için bir `.po`) |
-| `ceviri/po/hikaye/h/` | H sahneleri |
 | `ceviri/po/arayuz/` | Menüler, arayüz, karakter adları |
 
 Her girdide `msgid` İngilizce metin, `msgstr` Türkçe çeviridir. **Yalnızca `msgstr` satırlarını değiştirin.**
