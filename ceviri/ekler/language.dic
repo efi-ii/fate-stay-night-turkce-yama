@@ -11,6 +11,9 @@
   "Zapf Humanist 601" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], ",Calibri"],
   "Tomes New Roman" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], "Times New Roman"],
   ",Sabon Next LT Pro Display" => [["ğ", "Ğ", "ş", "Ş", "ı", "İ"], "Times New Roman"],
-  ",FZShuTi" => [["’", "ğ", "Ğ"], ",Bernhard Modern Std Roman"]
+  ",FZShuTi" => [["’", "ğ", "Ğ"], ",Bernhard Modern Std Roman"],
+  "DFGRyuSeki-W9" => [["’"], ",Calibri"],
+  "DFGLeiSho-SB" => [["’"], ",Calibri"],
+  "DFPLeiSho-SB" => [["’"], ",Calibri"]
  ],
 ]

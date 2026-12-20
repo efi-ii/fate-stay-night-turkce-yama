@@ -313,6 +313,45 @@ namespace FsnCeviri
             return Glyphs.Count - 1;
         }
 
+        public int UnitsPerEm { get { return U16(Tables["head"], 18); } }
+
+        /// <summary>Copy of only the topmost contour of a simple glyph (the dot of i).</summary>
+        public int AddTopContourOnly(int g)
+        {
+            var s = ParseSimple(g);
+            if (s.EndPts.Count < 2) return -1;
+            int top = -1, topY = int.MinValue, start = 0, ts = 0;
+            for (int c = 0; c < s.EndPts.Count; c++)
+            {
+                int minY = int.MaxValue;
+                for (int p = start; p <= s.EndPts[c]; p++) minY = Math.Min(minY, s.Y[p]);
+                if (minY > topY) { topY = minY; top = c; ts = start; }
+                start = s.EndPts[c] + 1;
+            }
+            var r = new Simple();
+            for (int p = ts; p <= s.EndPts[top]; p++) { r.X.Add(s.X[p]); r.Y.Add(s.Y[p]); r.OnCurve.Add(s.OnCurve[p]); }
+            r.EndPts.Add(r.X.Count - 1);
+            Glyphs.Add(EncodeSimple(r));
+            Advance.Add(0);
+            Lsb.Add((short)r.X.Min());
+            return Glyphs.Count - 1;
+        }
+
+        /// <summary>New simple glyph from contours of (x, y, onCurve) points (clockwise = filled).</summary>
+        public int AddSimple(List<List<int[]>> contours, int advance)
+        {
+            var r = new Simple();
+            foreach (var c in contours)
+            {
+                foreach (var p in c) { r.X.Add(p[0]); r.Y.Add(p[1]); r.OnCurve.Add(p[2] != 0); }
+                r.EndPts.Add(r.X.Count - 1);
+            }
+            Glyphs.Add(EncodeSimple(r));
+            Advance.Add((ushort)advance);
+            Lsb.Add((short)r.X.Min());
+            return Glyphs.Count - 1;
+        }
+
         // ------------------------------------------------------------------ save
         public void Save(string path, IEnumerable<int> addedCodepoints)
         {
@@ -500,6 +539,7 @@ namespace FsnCeviri
         public static List<int> Fix(TrueTypeFont f, Action<string> log, int dxLowerOverride = int.MinValue)
         {
             var added = new List<int>();
+            SynthesizeAccents(f, log);
             // reference accent heights measured on letters the font has: ê/Ê (circumflex), else ö/Ö (dieresis)
             int lowTop, capTop;
             MeasureAccentBottom(f, out lowTop, out capTop, log);
@@ -547,6 +587,79 @@ namespace FsnCeviri
                 log(string.Format("  {0}: '{1}' + U+{2:X4}  (dx={3}, dy={4})", target, bch, accentCp, dx, dy));
             }
             return added;
+        }
+
+        /// <summary>
+        /// Fonts with no breve / dot / cedilla at all (Japanese fonts): the dot is taken from the font's own i,
+        /// breve and cedilla are drawn with a stroke as thick as that dot.
+        /// </summary>
+        static void SynthesizeAccents(TrueTypeFont f, Action<string> log)
+        {
+            Func<int[], bool> has = cps => cps.Any(c => f.GlyphOf(c) > 0);
+            int em = f.UnitsPerEm;
+            if (has(new[] { 0x02D9, 0x0307 }) && has(new[] { 0x02D8, 0x0306 }) && has(new[] { 0x00B8, 0x0327 })) return;
+            int ig = f.GlyphOf('i');
+            int dotG = -1;
+            if (ig >= 0 && !f.IsComposite(ig)) dotG = f.AddTopContourOnly(ig);
+            int thick = dotG >= 0 ? Math.Min(f.Box(dotG).W, f.Box(dotG).H) : em / 12;
+            thick = Math.Max(em / 30, (int)(thick * 0.8));
+
+            if (!has(new[] { 0x02D9, 0x0307 }) && dotG >= 0) { f.Cmap[0x02D9] = dotG; log("  nokta (U+02D9): 'i' harfinin noktasindan"); }
+
+            if (!has(new[] { 0x02D8, 0x0306 }))
+            {
+                int dg = f.GlyphOf(0x00A8);
+                int a = dg > 0 ? (int)(f.Box(dg).W * 0.46) : em / 7;
+                int b = (int)(a * 0.8);
+                int t = Math.Min(thick, a / 2);
+                // lower half ring centred at (0, b), clockwise: outer right->bottom->left, inner left->bottom->right
+                var c = new List<int[]>();
+                c.AddRange(Arc(0, b, a, b, 0, -180));
+                c.AddRange(Arc(0, b, a - t, b - t, -180, 0));
+                f.Cmap[0x02D8] = f.AddSimple(new List<List<int[]>> { c }, 0);
+                log("  breve (U+02D8): cizildi, kalinlik " + t);
+            }
+
+            if (!has(new[] { 0x00B8, 0x0327 }))
+            {
+                int t = Math.Min(thick, em / 14);
+                int ro = Math.Max((int)(em * 0.06), (int)(t * 1.7));
+                int ri = ro - t;
+                int stemTop = t / 3, stemBot = -(int)(em * 0.045);
+                int cy = stemBot - ri;
+                var stem = Rect(-t / 2, stemBot - t / 2, t - t / 2, stemTop);
+                var hook = new List<int[]>();
+                hook.AddRange(Arc(0, cy, ro, ro, 90, -90));
+                hook.AddRange(Arc(0, cy, ri, ri, -90, 90));
+                var tail = Rect(-(int)(ro * 0.85), cy - ro, 0, cy - ri);
+                f.Cmap[0x00B8] = f.AddSimple(new List<List<int[]>> { stem, hook, tail }, 0);
+                log("  cedilla (U+00B8): cizildi, kalinlik " + t);
+            }
+        }
+
+        static List<int[]> Rect(int x0, int y0, int x1, int y1)
+        {
+            // clockwise (filled) in y-up coordinates
+            return new List<int[]> { new[] { x0, y1, 1 }, new[] { x1, y1, 1 }, new[] { x1, y0, 1 }, new[] { x0, y0, 1 } };
+        }
+
+        /// <summary>Elliptic arc from angle a0 to a1 (degrees) as quadratic segments of at most 45°.</summary>
+        static List<int[]> Arc(int cx, int cy, int rx, int ry, double a0, double a1)
+        {
+            var pts = new List<int[]>();
+            int n = (int)Math.Ceiling(Math.Abs(a1 - a0) / 45.0);
+            double step = (a1 - a0) / n;
+            for (int i = 0; i <= n; i++)
+            {
+                double a = (a0 + step * i) * Math.PI / 180;
+                pts.Add(new[] { cx + (int)Math.Round(rx * Math.Cos(a)), cy + (int)Math.Round(ry * Math.Sin(a)), 1 });
+                if (i < n)
+                {
+                    double m = (a0 + step * (i + 0.5)) * Math.PI / 180, k = 1 / Math.Cos(step / 2 * Math.PI / 180);
+                    pts.Add(new[] { cx + (int)Math.Round(rx * k * Math.Cos(m)), cy + (int)Math.Round(ry * k * Math.Sin(m)), 0 });
+                }
+            }
+            return pts;
         }
 
         static void MeasureAccentBottom(TrueTypeFont f, out int low, out int cap, Action<string> log)

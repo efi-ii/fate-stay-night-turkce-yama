@@ -32,6 +32,7 @@ namespace FsnCeviri
                     case "coz": case "decode": return CmdDecode(a);
                     case "font-bilgi": return CmdFontInfo(a);
                     case "font-tamamla": return CmdFontFix(a);
+                    case "font-tamamla-ttc": return CmdFontFixTtc(a);
                     case "yardim": case "help": Usage(); return 0;
                     default:
                         Console.Error.WriteLine("Bilinmeyen komut: " + cmd);
@@ -242,6 +243,143 @@ ORNEK
             Console.WriteLine("Eklenen: " + string.Join(" ", added.Select(c => (char)c)) + "   -> " + a.Pos[2]);
             if (still.Count > 0) Console.WriteLine("Hala eksik: " + string.Join(" ", still));
             return still.Count > 0 ? 3 : 0;
+        }
+
+        /// <summary>font-tamamla for every face of a TrueType collection; identical tables are shared again.</summary>
+        static int CmdFontFixTtc(Args a)
+        {
+            if (a.Pos.Count < 3) throw new Exception("kullanim: font-tamamla-ttc <girdi.ttc> <cikti.ttc>");
+            byte[] src = File.ReadAllBytes(a.Pos[1]);
+            if (Encoding.ASCII.GetString(src, 0, 4) != "ttcf") throw new Exception("TTC dosyasi degil");
+            int nFaces = (int)TrueTypeFont.U32(src, 8);
+            string tmp = Path.Combine(Path.GetTempPath(), "fsn_ttc_" + Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(tmp);
+            var faces = new List<SortedDictionary<string, byte[]>>();
+            var versions = new List<uint>();
+            int worst = 0;
+            try
+            {
+                for (int i = 0; i < nFaces; i++)
+                {
+                    int off = (int)TrueTypeFont.U32(src, 12 + 4 * i);
+                    int nt = TrueTypeFont.U16(src, off + 4);
+                    // standalone TTF of this face
+                    var w = new MemoryStream();
+                    var tags = new List<string>(); var datas = new List<byte[]>();
+                    for (int t = 0; t < nt; t++)
+                    {
+                        int o = off + 12 + 16 * t;
+                        tags.Add(Encoding.ASCII.GetString(src, o, 4));
+                        int to = (int)TrueTypeFont.U32(src, o + 8), tl = (int)TrueTypeFont.U32(src, o + 12);
+                        var d = new byte[tl]; Buffer.BlockCopy(src, to, d, 0, tl); datas.Add(d);
+                    }
+                    string inTtf = Path.Combine(tmp, "yuz" + i + ".ttf"), outTtf = Path.Combine(tmp, "yuz" + i + "_tr.ttf");
+                    File.WriteAllBytes(inTtf, BuildSfnt(TrueTypeFont.U32(src, off), tags, datas));
+                    var f = TrueTypeFont.Load(inTtf);
+                    Console.WriteLine("Yuz " + i + ":");
+                    var missing = TurkishChars.Where(c => f.GlyphOf(c) < 0).ToList();
+                    Console.WriteLine("  Eksik Turkce harfler: " + (missing.Count == 0 ? "yok" : string.Join(" ", missing)));
+                    var added = TurkishFontFixer.Fix(f, s => Console.WriteLine("  " + s.Trim()));
+                    f.Save(outTtf, added);
+                    var check = TrueTypeFont.Load(outTtf);
+                    var still = TurkishChars.Where(c => check.GlyphOf(c) < 0).ToList();
+                    if (still.Count > 0) { Console.WriteLine("  Hala eksik: " + string.Join(" ", still)); worst = 3; }
+                    byte[] fb = File.ReadAllBytes(outTtf);
+                    versions.Add(TrueTypeFont.U32(fb, 0));
+                    var dict = new SortedDictionary<string, byte[]>(StringComparer.Ordinal);
+                    int n2 = TrueTypeFont.U16(fb, 4);
+                    for (int t = 0; t < n2; t++)
+                    {
+                        int o = 12 + 16 * t;
+                        int to = (int)TrueTypeFont.U32(fb, o + 8), tl = (int)TrueTypeFont.U32(fb, o + 12);
+                        var d = new byte[tl]; Buffer.BlockCopy(fb, to, d, 0, tl);
+                        dict[Encoding.ASCII.GetString(fb, o, 4)] = d;
+                    }
+                    faces.Add(dict);
+                }
+            }
+            finally { try { Directory.Delete(tmp, true); } catch { } }
+
+            // assemble the collection: header, one table directory per face, shared table data
+            var unique = new List<byte[]>();
+            var faceRefs = new List<List<KeyValuePair<string, int>>>();
+            foreach (var face in faces)
+            {
+                var refs = new List<KeyValuePair<string, int>>();
+                foreach (var kv in face)
+                {
+                    int idx = unique.FindIndex(u => u.Length == kv.Value.Length && u.SequenceEqual(kv.Value));
+                    if (idx < 0) { unique.Add(kv.Value); idx = unique.Count - 1; }
+                    refs.Add(new KeyValuePair<string, int>(kv.Key, idx));
+                }
+                faceRefs.Add(refs);
+            }
+            int header = 12 + 4 * faces.Count;
+            var dirOffsets = new List<int>();
+            int pos = header;
+            foreach (var r in faceRefs) { dirOffsets.Add(pos); pos += 12 + 16 * r.Count; }
+            pos = (pos + 3) & ~3;
+            var dataOffsets = new List<int>();
+            foreach (var u in unique) { dataOffsets.Add(pos); pos += (u.Length + 3) & ~3; }
+            var outb = new byte[pos];
+            Buffer.BlockCopy(Encoding.ASCII.GetBytes("ttcf"), 0, outb, 0, 4);
+            TrueTypeFont.W32(outb, 4, 0x00010000);
+            TrueTypeFont.W32(outb, 8, (uint)faces.Count);
+            for (int i = 0; i < faces.Count; i++) TrueTypeFont.W32(outb, 12 + 4 * i, (uint)dirOffsets[i]);
+            for (int i = 0; i < faces.Count; i++)
+            {
+                int d = dirOffsets[i], n = faceRefs[i].Count;
+                int es = (int)Math.Floor(Math.Log(n, 2));
+                TrueTypeFont.W32(outb, d, versions[i]);
+                TrueTypeFont.W16(outb, d + 4, n); TrueTypeFont.W16(outb, d + 6, (1 << es) * 16);
+                TrueTypeFont.W16(outb, d + 8, es); TrueTypeFont.W16(outb, d + 10, n * 16 - (1 << es) * 16);
+                for (int t = 0; t < n; t++)
+                {
+                    int o = d + 12 + 16 * t;
+                    var kv = faceRefs[i][t];
+                    Buffer.BlockCopy(Encoding.ASCII.GetBytes(kv.Key), 0, outb, o, 4);
+                    TrueTypeFont.W32(outb, o + 4, TableChecksum(unique[kv.Value]));
+                    TrueTypeFont.W32(outb, o + 8, (uint)dataOffsets[kv.Value]);
+                    TrueTypeFont.W32(outb, o + 12, (uint)unique[kv.Value].Length);
+                }
+            }
+            for (int u = 0; u < unique.Count; u++) Buffer.BlockCopy(unique[u], 0, outb, dataOffsets[u], unique[u].Length);
+            File.WriteAllBytes(a.Pos[2], outb);
+            Console.WriteLine(string.Format("{0} yuz, {1} ortak tablo -> {2} ({3:N0} bayt)", faces.Count, unique.Count, a.Pos[2], outb.Length));
+            return worst;
+        }
+
+        static byte[] BuildSfnt(uint version, List<string> tags, List<byte[]> datas)
+        {
+            int n = tags.Count, es = (int)Math.Floor(Math.Log(n, 2));
+            int pos = 12 + 16 * n;
+            var offs = new List<int>();
+            foreach (var d in datas) { offs.Add(pos); pos += (d.Length + 3) & ~3; }
+            var b = new byte[pos];
+            TrueTypeFont.W32(b, 0, version); TrueTypeFont.W16(b, 4, n); TrueTypeFont.W16(b, 6, (1 << es) * 16);
+            TrueTypeFont.W16(b, 8, es); TrueTypeFont.W16(b, 10, n * 16 - (1 << es) * 16);
+            for (int i = 0; i < n; i++)
+            {
+                int o = 12 + 16 * i;
+                Buffer.BlockCopy(Encoding.ASCII.GetBytes(tags[i]), 0, b, o, 4);
+                TrueTypeFont.W32(b, o + 4, TableChecksum(datas[i]));
+                TrueTypeFont.W32(b, o + 8, (uint)offs[i]);
+                TrueTypeFont.W32(b, o + 12, (uint)datas[i].Length);
+                Buffer.BlockCopy(datas[i], 0, b, offs[i], datas[i].Length);
+            }
+            return b;
+        }
+
+        static uint TableChecksum(byte[] b)
+        {
+            uint sum = 0;
+            for (int i = 0; i < b.Length; i += 4)
+            {
+                uint v = 0;
+                for (int k = 0; k < 4; k++) v = (v << 8) | (i + k < b.Length ? b[i + k] : (byte)0);
+                sum += v;
+            }
+            return sum;
         }
 
         static int CmdDecode(Args a)
