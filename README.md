@@ -95,8 +95,6 @@ Kayıt dosyalarınız etkilenmez.
 
 **İngilizceye geri dönebilir miyim?** Evet, istediğiniz an dil menüsünden.
 
-**Discord'da oyun durumu görünüyor, kapatabilir miyim?** Evet. Kurulumda "Discord'da oyun durumunu göster" kutusunun işaretini kaldırın ya da oyun klasörüne `discord_kapali.txt` adında boş bir dosya koyun.
-
 **Hata buldum, nereye bildireyim?** Bu sayfadaki [Issues](../../issues) bölümüne;
 mümkünse ekran görüntüsüyle ve hangi sahne olduğunu yazarak.
 
