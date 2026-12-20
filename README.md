@@ -39,7 +39,7 @@ Zip'in içinde:
 
 ## ⚠️ Hangi sürüm?
 
-Yama **Fate/stay night Réalta Nua Ultimate Edition (Ultimate Patch v1.1.4)** içindir.
+Yama **Fate/stay night Réalta Nua Ultimate Edition (Ultimate Patch v1.1.4 veya v1.1.5)** içindir.
 
 Steam'de satılan **Fate/stay night REMASTERED ile çalışmaz.** Oyun bu pakette yoktur;
 kendi kopyanızın olması gerekir.

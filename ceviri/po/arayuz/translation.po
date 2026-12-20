@@ -15511,3 +15511,147 @@ msgctxt "Days"
 msgid "Days"
 msgstr "Days"
 
+
+#. ja: 最近傍点
+#. 1.1.5
+msgctxt "最近傍点"
+msgid "Nearest neighbor"
+msgstr "En yakın komşu"
+
+#. ja: 低精度の線形
+#. 1.1.5
+msgctxt "低精度の線形"
+msgid "Low precision Linear"
+msgstr "Düşük hassasiyetli doğrusal"
+
+#. ja: 固定小数線形
+#. 1.1.5
+msgctxt "固定小数線形"
+msgid "Fixed decimal Linear"
+msgstr "Sabit noktalı doğrusal"
+
+#. ja: 線形
+#. 1.1.5
+msgctxt "線形"
+msgid "Linear"
+msgstr "Doğrusal"
+
+#. ja: 固定小数３次元
+#. 1.1.5
+msgctxt "固定小数３次元"
+msgid "Fixed decimal Cubic"
+msgstr "Sabit noktalı kübik"
+
+#. ja: ３次元
+#. 1.1.5
+msgctxt "３次元"
+msgid "Cubic"
+msgstr "Kübik"
+
+#. ja: 固定小数Lanczos 4x4
+#. 1.1.5
+msgctxt "固定小数Lanczos 4x4"
+msgid "Fixed decimal Lanczos 4x4"
+msgstr "Sabit noktalı Lanczos 4x4"
+
+#. ja: Lanczos 4x4
+#. 1.1.5
+msgctxt "Lanczos 4x4"
+msgid "Lanczos 4x4"
+msgstr "Lanczos 4x4"
+
+#. ja: 固定小数Lanczos 6x6
+#. 1.1.5
+msgctxt "固定小数Lanczos 6x6"
+msgid "Fixed decimal Lanczos 6x6"
+msgstr "Sabit noktalı Lanczos 6x6"
+
+#. ja: Lanczos 6x6
+#. 1.1.5
+msgctxt "Lanczos 6x6"
+msgid "Lanczos 6x6"
+msgstr "Lanczos 6x6"
+
+#. ja: 固定小数スプライン4x4
+#. 1.1.5
+msgctxt "固定小数スプライン4x4"
+msgid "Fixed decimal Spline 4x4"
+msgstr "Sabit noktalı Spline 4x4"
+
+#. ja: スプライン4x4
+#. 1.1.5
+msgctxt "スプライン4x4"
+msgid "Spline 4x4"
+msgstr "Spline 4x4"
+
+#. ja: 固定小数スプライン6x6
+#. 1.1.5
+msgctxt "固定小数スプライン6x6"
+msgid "Fixed decimal Spline 6x6"
+msgstr "Sabit noktalı Spline 6x6"
+
+#. ja: スプライン6x6
+#. 1.1.5
+msgctxt "スプライン6x6"
+msgid "Spline 6x6"
+msgstr "Spline 6x6"
+
+#. ja: 固定小数面積平均縮小
+#. 1.1.5
+msgctxt "固定小数面積平均縮小"
+msgid "Fixed decimal Area average"
+msgstr "Sabit noktalı alan ortalaması"
+
+#. ja: 面積平均縮小
+#. 1.1.5
+msgctxt "面積平均縮小"
+msgid "Area average"
+msgstr "Alan ortalaması"
+
+#. ja: 固定小数ガウス4x4
+#. 1.1.5
+msgctxt "固定小数ガウス4x4"
+msgid "Fixed decimal Gaussian 4x4"
+msgstr "Sabit noktalı Gauss 4x4"
+
+#. ja: ガウス4x4
+#. 1.1.5
+msgctxt "ガウス4x4"
+msgid "Gaussian 4x4"
+msgstr "Gauss 4x4"
+
+#. ja: 固定小数Blackman-Sinc 8x8
+#. 1.1.5
+msgctxt "固定小数Blackman-Sinc 8x8"
+msgid "Fixed decimal Blackman-Sinc 8x8"
+msgstr "Sabit noktalı Blackman-Sinc 8x8"
+
+#. ja: Blackman-Sinc 8x8
+#. 1.1.5
+msgctxt "Blackman-Sinc 8x8"
+msgid "Blackman-Sinc 8x8"
+msgstr "Blackman-Sinc 8x8"
+
+#. ja: レンダリングスケール(&R)
+#. 1.1.5
+msgctxt "レンダリングスケール(&R)"
+msgid "&Render Scale"
+msgstr "Çizim ö&lçeği"
+
+#. ja: 低いx%.1f(&L)
+#. 1.1.5
+msgctxt "低いx%.1f(&L)"
+msgid "&Low (x%.1f)"
+msgstr "&Düşük (x%.1f)"
+
+#. ja: 拡大メソッド(&U)
+#. 1.1.5
+msgctxt "拡大メソッド(&U)"
+msgid "&Upscale method"
+msgstr "&Büyütme yöntemi"
+
+#. ja: 縮小メソッド(&D)
+#. 1.1.5
+msgctxt "縮小メソッド(&D)"
+msgid "&Downscale method"
+msgstr "&Küçültme yöntemi"

@@ -465,6 +465,18 @@ namespace FsnCeviri
                 }
                 outPo.Entries.Add(o);
             }
+            // translated entries the source does not have (strings of newer game versions, e.g. UE 1.1.5 menus)
+            var seen = new HashSet<string>(src.Entries.Where(s => !s.IsHeader).Select(s => UiKey(s)));
+            foreach (var kv in tr)
+            {
+                var t = kv.Value;
+                if (file != "translation.po") break;   // game entries there: msgid = Japanese, no context
+                if (t.IsHeader || !t.IsTranslated || seen.Contains(kv.Key)) continue;
+                var before = rep.Errors;
+                ValidateUi(t, rep, file);
+                if (rep.Errors != before) continue;
+                outPo.Entries.Add(new PoEntry { Context = null, Id = t.Context, Str = new List<string>(t.Str) });
+            }
             return outPo;
         }
 
