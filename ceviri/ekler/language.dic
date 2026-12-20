@@ -1,4 +1,5 @@
-%[
+(function() {
+var d = %[
  "fontFiles" => ["calibri.ttf", "SabonNextLTPro-Display_0.ttf", "BernhardModernStd-Roman.ttf", "FZST.ttf"],
  // Turkce: bernhardmodernstd-roman.ttf ve fzst.ttf'e eksik harfler eklendi (fsnceviri font-tamamla).
  // Eksik Turkce glifleri olan fontlar (Helvetica Light, Zapf Humanist 601, Tomes New Roman, Sabon, FZShuTi, MS Gothic) uygun yedek fonttan cizilir.
@@ -16,4 +17,10 @@
   "DFGLeiSho-SB" => [["’"], ",Calibri"],
   "DFPLeiSho-SB" => [["’"], ",Calibri"]
  ],
-]
+];
+// Paket PC'de "turkish", Android'de "portuguese" adiyla yukleniyor. Kayitlardaki gecmis sayfalari
+// kaydedildigi dilin ayarlarini istedigi icin iki ad da ayni ayarlara baglanir (aksi halde oyun coker).
+if (global.languageSettings["turkish"] === void) global.languageSettings["turkish"] = d;
+if (global.languageSettings["portuguese"] === void) global.languageSettings["portuguese"] = d;
+return d;
+})()

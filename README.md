@@ -80,7 +80,6 @@ Zip'teki `Android` klasöründe hazır **Kirikiroid2** uygulaması ve adım adı
 
 PC'deki kayıtlarla devam etmek için `faterealtanua_savedata` klasörünün içindekileri
 telefondaki oyun klasörünün `savedata` klasörüne kopyalayın.
-> Bilinen sorun: PC'den kopyalanan bazı kayıtlar Android'de yüklenirken oyun hata verebiliyor; düzeltmesi bir sonraki sürümde.
 
 Android'de oyun 4:3 oranında çalışır (Kirikiroid2'nin motoru HD/geniş ekran modunu desteklemiyor).
 **iOS** için oyunu çalıştıran bir uygulama yok.

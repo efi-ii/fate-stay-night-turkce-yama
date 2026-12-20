@@ -366,6 +366,7 @@ namespace FsnCeviri
                                 return t;
                             });
                             total += ks.Units.Count; translated += n;
+                            result = TranslateLabelCaptions(result);
                             if (n > 0 || forceReencode) data = TextCodec.EncodeCompressed(result);
                         }
                     }
@@ -395,6 +396,28 @@ namespace FsnCeviri
             }
             Console.WriteLine(string.Format("Cevrilmis girdi: {0} / {1}  (%{2:0.0})", translated, total, total == 0 ? 0 : translated * 100.0 / total));
             return outPath;
+        }
+
+        Dictionary<string, PoEntry> uiTranslations;
+
+        /// <summary>
+        /// Label captions written directly in a script (*page0|Last Episode) become the save title.
+        /// They are translated with the matching entry of the UI translation.po, if there is one.
+        /// </summary>
+        string TranslateLabelCaptions(string ks)
+        {
+            if (uiTranslations == null)
+            {
+                string p = Path.Combine(UiPoDir, "translation.po");
+                uiTranslations = File.Exists(p) ? PoFile.Load(p).ByContext() : new Dictionary<string, PoEntry>();
+            }
+            return Regex.Replace(ks, @"^(\*[^|\r\n]*\|)([^&\r\n][^\r\n]*?)(\r?)$", m =>
+            {
+                PoEntry pe;
+                if (uiTranslations.TryGetValue(m.Groups[2].Value, out pe) && !string.IsNullOrEmpty(pe.Translation))
+                    return m.Groups[1].Value + pe.Translation + m.Groups[3].Value;
+                return m.Value;
+            }, RegexOptions.Multiline);
         }
 
         static readonly string[] KrTextExts = { ".ks", ".dic", ".tjs", ".txt", ".fcf" };
