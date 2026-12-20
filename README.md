@@ -4,8 +4,9 @@
 [![İndirme](https://img.shields.io/github/downloads/efi-ii/fate-stay-night-turkce-yama/total?label=indirme)](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-blue)
 [![Lisans: MIT](https://img.shields.io/badge/ara%C3%A7lar-MIT-green)](LICENSE)
+![Discord: efi_ii](https://img.shields.io/badge/Discord-efi__ii-5865F2?logo=discord&logoColor=white)
 
-**Türkçe yama: efi**
+**Türkçe yama: efi** · Soru ve yardım için Discord: **efi_ii**
 
 Fate/stay night Réalta Nua **Ultimate Edition** için tam Türkçe çeviri yaması.
 Hikâyenin tamamı (88.238 satır, üç rota: Fate, Unlimited Blade Works, Heaven's Feel),
