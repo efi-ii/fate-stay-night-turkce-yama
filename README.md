@@ -23,9 +23,7 @@ menüler, arayüz, oyun içi görseller ve akış şeması Türkçedir.
 
 ## ⬇️ İndir
 
-**[⬇️ Türkçe Yama — en son sürümü indir (468 MB)](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases/latest/download/FateSN.Turkce.Yama.zip)**
-
-Tüm sürümler: [Releases](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases)
+**[⬇️ Türkçe Yama — en son sürümü indir](https://github.com/efi-ii/fate-stay-night-turkce-yama/releases/latest)**
 
 Zip'in içinde:
 
