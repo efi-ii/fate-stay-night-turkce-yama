@@ -22,5 +22,79 @@ var d = %[
 // kaydedildigi dilin ayarlarini istedigi icin iki ad da ayni ayarlara baglanir (aksi halde oyun coker).
 if (global.languageSettings["turkish"] === void) global.languageSettings["turkish"] = d;
 if (global.languageSettings["portuguese"] === void) global.languageSettings["portuguese"] = d;
+
+// Discord: oyunun kendi Rich Presence'i rota ve sahne adini Turkce gosterecek sekilde genisletilir.
+// Sadece PC (Android'de DiscordRPC yok). Oyun klasorunde discord_kapali.txt varsa hic gosterilmez.
+try
+{
+ if (typeof(global.DiscordRPC) === "Object" && typeof(global.trDiscord) === "undefined")
+ {
+  global.trDiscord = %[ "uygulama" => "1584120711763595316", "asil" => global.DiscordRPC.UpdatePresence ];
+  var kapali = false;
+  try { kapali = Storages.isExistentStorage(System.exePath + "discord_kapali.txt"); } catch (e) {}
+  if (kapali)
+  {
+   try { global.DiscordRPC.ClearPresence(); } catch (e) {}
+   global.DiscordRPC.UpdatePresence = function(dic) {};
+  }
+  else
+  {
+   if (global.trDiscord.uygulama !== "" && global.trDiscord.uygulama !== "UYGULAMA_ID")
+   {
+    try { global.DiscordRPC.ClearPresence(); global.DiscordRPC.Shutdown(); } catch (e) {}
+    global.DiscordRPC.Initialize(global.trDiscord.uygulama, void, false, "");
+    global.trDiscord.asil = global.DiscordRPC.UpdatePresence;
+   }
+   global.trDiscord.guncelle = function(dic)
+   {
+    var dosya = "", sayfa = "", durum = "";
+    try { var s = global.kag.conductor.curStorage; if (typeof(s) === "String") dosya = s; } catch (e) {}
+    try { sayfa = global.kag.currentPageName; } catch (e) {}
+    var etiket = "";
+    try { var et = global.kag.currentLabel; if (typeof(et) === "String") etiket = et; } catch (e) {}
+    var dojo = dosya.indexOf("タイガー") >= 0 || dosya.indexOf("tiger") >= 0 || dosya.indexOf("道場") >= 0 || etiket.indexOf("tiger") >= 0 || etiket.indexOf("道場") >= 0 || (typeof(sayfa) === "String" && (sayfa.indexOf("タイガー道場") >= 0 || sayfa.indexOf("Tiger Dojo") >= 0));
+    if (dic !== void && dic.state !== void) durum = dic.state;
+    var y = %[];
+    if (dic !== void && dic.startTimestamp !== void) y.startTimestamp = dic.startTimestamp;
+    y.smallImageKey = "logo";
+    y.smallImageText = "Türkçe yama: efi";
+    var rota = "", resim = "logo";
+     if (dojo) { rota = "Kaplan Dojo"; resim = "tiger"; }
+     else if (dosya.indexOf("ラストエピソード") >= 0) { rota = "Last Episode"; resim = "lastep"; }
+     else if (dosya.indexOf("プロローグ") >= 0) { rota = "Önsöz"; resim = "logo"; }
+     else if (dosya.indexOf("セイバー") >= 0) { rota = "Fate"; resim = "fate"; }
+     else if (dosya.indexOf("凛") >= 0) { rota = "Unlimited Blade Works"; resim = "ubw"; }
+     else if (dosya.indexOf("桜") >= 0) { rota = "Heaven's Feel"; resim = "hf"; }
+    if (dojo && (durum === "" || durum === "Title Menu" || durum === "Just initialized"))
+    {
+     durum = "";
+     try { if (typeof(sayfa) === "String" && sayfa !== "") durum = global.__(sayfa); } catch (e) {}
+    }
+    if (rota === "" || (!dojo && (durum === "Title Menu" || durum === "Just initialized")))
+    {
+     y.largeImageKey = "logo";
+     y.largeImageText = "Fate/stay night [Réalta Nua]";
+     y.details = "Ana menüde";
+     delete y.smallImageKey; delete y.smallImageText;
+    }
+    else
+    {
+     y.largeImageKey = resim;
+     y.largeImageText = rota !== "" ? rota : "Fate/stay night [Réalta Nua]";
+     if (resim === "logo") { delete y.smallImageKey; delete y.smallImageText; }
+     if (rota !== "") y.details = rota;
+     if (durum.length > 120) durum = durum.substring(0, 120) + "…";
+     y.state = (durum.length >= 2 && durum !== rota) ? durum : "Okuyor";
+    }
+    global.trDiscord.asil(y);
+   };
+   global.DiscordRPC.UpdatePresence = function(dic) { try { global.trDiscord.guncelle(dic); } catch (e) {} };
+   var bas = (new global.Date()).getTime() \ 1000;
+   try { if (global.kag.discord_start_timestamp > 0) bas = global.kag.discord_start_timestamp; } catch (e) {}
+   try { global.trDiscord.guncelle(%[ "state" => "Title Menu", "startTimestamp" => bas ]); } catch (e) {}
+  }
+ }
+}
+catch (e) { try { Debug.message("Türkçe yama Discord: " + e.message); } catch (e2) {} }
 return d;
 })()

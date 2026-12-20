@@ -164,6 +164,8 @@ class Pencere : Form
     readonly Button gozat = new Button(), kur = new Button(), kaldir = new Button();
     readonly ProgressBar ilerleme = new ProgressBar();
     readonly Label durum = new Label();
+    readonly CheckBox discord = new CheckBox();
+    const string DiscordKapali = "discord_kapali.txt";
 
     public Pencere()
     {
@@ -186,7 +188,15 @@ class Pencere : Form
         ilerleme.Location = new Point(20, 198); ilerleme.Width = 580; ilerleme.Height = 18;
         durum.Location = new Point(20, 224); durum.Size = new Size(580, 66);
         var imza = new Label { Text = "Türkçe yama: efi", ForeColor = SystemColors.GrayText, AutoSize = false, Size = new Size(200, 20), TextAlign = ContentAlignment.MiddleRight, Location = new Point(400, 294) };
-        Controls.AddRange(new Control[] { baslik, imza, aciklama, klasor, gozat, kur, kaldir, ilerleme, durum });
+        discord.Text = "Discord'da oyun durumunu göster"; discord.Checked = true;
+        discord.Location = new Point(380, 145); discord.Size = new Size(225, 40);
+        Controls.AddRange(new Control[] { baslik, imza, aciklama, klasor, gozat, kur, kaldir, discord, ilerleme, durum });
+        EventHandler discordOku = delegate
+        {
+            string d = (klasor.Text ?? "").Trim().Trim('"');
+            if (Kurulum.OyunKlasoruMu(d)) discord.Checked = !File.Exists(Path.Combine(d, DiscordKapali));
+        };
+        klasor.SelectedIndexChanged += discordOku; klasor.TextChanged += discordOku;
 
         gozat.Click += delegate
         {
@@ -261,11 +271,15 @@ class Pencere : Form
         }
         kur.Enabled = kaldir.Enabled = gozat.Enabled = klasor.Enabled = false;
         durum.ForeColor = SystemColors.ControlText; durum.Text = "Kopyalanıyor...";
+        bool discordAcik = discord.Checked;
         var th = new Thread(() =>
         {
             string hata = null;
             try
             {
+                string kapali = Path.Combine(d, DiscordKapali);
+                if (discordAcik) { if (File.Exists(kapali)) File.Delete(kapali); }
+                else File.WriteAllText(kapali, "Bu dosya varken Türkçe yama Discord'da oyun durumunu göstermez.\r\nGöstermesi için bu dosyayı silin.\r\n", new System.Text.UTF8Encoding(true));
                 string gecici = hedef + ".kurulum";
                 using (var src = new FileStream(kaynak, FileMode.Open, FileAccess.Read, FileShare.Read))
                 using (var dst = new FileStream(gecici, FileMode.Create, FileAccess.Write))
@@ -303,7 +317,7 @@ class Pencere : Form
         string hedef = Path.Combine(d, "patch_lang_turkish.xp3");
         if (!File.Exists(hedef)) { MessageBox.Show(this, "Bu klasörde Türkçe yama kurulu değil.", "Kaldır", MessageBoxButtons.OK, MessageBoxIcon.Information); return; }
         if (MessageBox.Show(this, "Türkçe yama (patch_lang_turkish.xp3) silinsin mi?\nKayıtlarınız etkilenmez.", "Kaldır", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
-        try { File.Delete(hedef); durum.ForeColor = SystemColors.ControlText; durum.Text = "Türkçe yama kaldırıldı."; ilerleme.Value = 0; }
+        try { File.Delete(hedef); try { File.Delete(Path.Combine(d, DiscordKapali)); } catch { } durum.ForeColor = SystemColors.ControlText; durum.Text = "Türkçe yama kaldırıldı."; ilerleme.Value = 0; }
         catch (Exception ex) { durum.ForeColor = Color.Firebrick; durum.Text = "Silinemedi: " + ex.Message + " (Oyun açıksa kapatın; gerekirse yönetici olarak çalıştırın.)"; }
     }
 }
