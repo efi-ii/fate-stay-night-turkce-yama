@@ -515,14 +515,18 @@ static class Gorsel
         int w, h; var P = ReadPremul(src, out w, out h);
         // mürekkep kutusu ve rengi
         int x0 = w, y0 = h, x1 = -1, y1 = -1; double r = 0, g = 0, b = 0, n = 0; float amax = 0;
+        double kr = 0, kg = 0, kb = 0, kn = 0;
         for (int i = 0; i < w * h; i++) amax = Math.Max(amax, P[i * 4 + 3]);
         for (int y = 0; y < h; y++) for (int x = 0; x < w; x++)
             {
                 int o = (y * w + x) * 4; float A = P[o + 3];
                 if (A > amax * 0.3f) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
                 if (A > amax * 0.8f) { r += P[o] / A; g += P[o + 1] / A; b += P[o + 2] / A; n++; }
+                if (A > amax * 0.15f && A < amax * 0.55f) { kr += P[o] / A; kg += P[o + 1] / A; kb += P[o + 2] / A; kn++; }
             }
         r /= n; g /= n; b /= n;
+        if (kn > 0) { kr /= kn; kg /= kn; kb /= kn; } else { kr = r * 0.6; kg = g * 0.6; kb = b * 0.6; }
+        Console.WriteLine(string.Format("kenar rengi {0:0},{1:0},{2:0}", kr * 255, kg * 255, kb * 255));
         Console.WriteLine("en yuksek alfa: " + amax);
         Console.WriteLine(string.Format("yazi kutusu {0},{1}-{2},{3} renk {4:0},{5:0},{6:0}", x0, y0, x1, y1, r * 255, g * 255, b * 255));
         // orijinal yazıyı küçült (yüksek kaliteli), dikey ortasını koru
@@ -567,6 +571,13 @@ static class Gorsel
         {
             var br = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb((byte)Math.Round(r * 255), (byte)Math.Round(g * 255), (byte)Math.Round(b * 255)));
             dc.PushOpacity(amax);
+            var kbr = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb((byte)Math.Round(kr * 255), (byte)Math.Round(kg * 255), (byte)Math.Round(kb * 255)));
+            double kw = Environment.GetEnvironmentVariable("IMZA_KONTUR") != null ? double.Parse(Environment.GetEnvironmentVariable("IMZA_KONTUR"), System.Globalization.CultureInfo.InvariantCulture) : 0;
+            if (kw > 0)
+            {
+                double ko = Environment.GetEnvironmentVariable("IMZA_KONTUR_OPAK") != null ? double.Parse(Environment.GetEnvironmentVariable("IMZA_KONTUR_OPAK"), System.Globalization.CultureInfo.InvariantCulture) : 0.5;
+                for (int kk = 3; kk >= 1; kk--) { var kp = new System.Windows.Media.Pen(kbr, em * kw * kk / 3) { LineJoin = System.Windows.Media.PenLineJoin.Round }; dc.PushOpacity(ko); dc.DrawGeometry(null, kp, grp); dc.DrawGeometry(null, kp, dot); dc.Pop(); }
+            }
             dc.DrawGeometry(br, new System.Windows.Media.Pen(br, em * (Environment.GetEnvironmentVariable("IMZA_KALIN") != null ? double.Parse(Environment.GetEnvironmentVariable("IMZA_KALIN"), System.Globalization.CultureInfo.InvariantCulture) : 0.025)), grp);
             dc.DrawGeometry(br, null, dot);
             dc.Pop();

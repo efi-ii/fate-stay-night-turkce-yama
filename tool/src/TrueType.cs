@@ -10,7 +10,7 @@ namespace FsnCeviri
     /// Minimal TrueType (glyf outlines) editor: enough to add accented letters built from glyphs the font
     /// already has (composite glyphs), plus a dotless i cut out of 'i'.
     /// </summary>
-    public class TrueTypeFont
+    public partial class TrueTypeFont
     {
         public Dictionary<string, byte[]> Tables = new Dictionary<string, byte[]>();
         public uint SfntVersion;
@@ -43,7 +43,6 @@ namespace FsnCeviri
             var f = new TrueTypeFont();
             byte[] b = File.ReadAllBytes(path);
             f.SfntVersion = U32(b, 0);
-            if (f.SfntVersion == 0x4F54544F) throw new Exception("CFF (OpenType/PostScript) fontlar desteklenmiyor, sadece TrueType (glyf).");
             int n = U16(b, 4);
             for (int i = 0; i < n; i++)
             {
@@ -54,10 +53,13 @@ namespace FsnCeviri
                 Buffer.BlockCopy(b, off, t, 0, len);
                 f.Tables[tag] = t;
             }
-            foreach (var req in new[] { "head", "maxp", "loca", "glyf", "hhea", "hmtx", "cmap" })
+            bool cff = f.SfntVersion == 0x4F54544F;
+            if (cff) f.ConvertCff();
+            foreach (var req in new[] { "head", "maxp", "hhea", "hmtx", "cmap" })
                 if (!f.Tables.ContainsKey(req)) throw new Exception("Fontta '" + req + "' tablosu yok.");
 
             int numGlyphs = U16(f.Tables["maxp"], 4);
+            if (!cff) {
             bool longLoca = S16(f.Tables["head"], 50) == 1;
             byte[] loca = f.Tables["loca"], glyf = f.Tables["glyf"];
             for (int g = 0; g < numGlyphs; g++)
@@ -67,6 +69,7 @@ namespace FsnCeviri
                 var gd = new byte[Math.Max(0, e - s)];
                 if (gd.Length > 0) Buffer.BlockCopy(glyf, s, gd, 0, gd.Length);
                 f.Glyphs.Add(gd);
+            }
             }
             int nhm = U16(f.Tables["hhea"], 34);
             byte[] hmtx = f.Tables["hmtx"];
@@ -353,8 +356,63 @@ namespace FsnCeviri
         }
 
         // ------------------------------------------------------------------ save
+        /// <summary>Contours of a glyph with composite parts resolved (offsets only). Null if a part is scaled.</summary>
+        Simple Flatten(int g, int dx, int dy, int depth)
+        {
+            if (depth > 8) return null;
+            var r = new Simple();
+            if (Glyphs[g].Length < 10) return r;
+            if (!IsComposite(g))
+            {
+                var s = ParseSimple(g);
+                int b = r.X.Count;
+                for (int i = 0; i < s.X.Count; i++) { r.X.Add(s.X[i] + dx); r.Y.Add(s.Y[i] + dy); r.OnCurve.Add(s.OnCurve[i]); }
+                foreach (var e in s.EndPts) r.EndPts.Add(e + b);
+                return r;
+            }
+            var d = Glyphs[g];
+            int p = 10;
+            while (true)
+            {
+                int flags = U16(d, p); p += 4;
+                p += (flags & 1) != 0 ? 4 : 2;
+                if ((flags & 2) == 0 || (flags & (8 | 0x40 | 0x80)) != 0) return null;
+                if ((flags & 0x20) == 0) break;
+            }
+            foreach (var c in Components(g))
+            {
+                var part = Flatten(c[0], dx + c[1], dy + c[2], depth + 1);
+                if (part == null) return null;
+                int b = r.X.Count;
+                r.X.AddRange(part.X); r.Y.AddRange(part.Y); r.OnCurve.AddRange(part.OnCurve);
+                foreach (var e in part.EndPts) r.EndPts.Add(e + b);
+            }
+            return r;
+        }
+
+        /// <summary>
+        /// Turns the composite glyphs of the given characters into simple outlines. Some renderers
+        /// (the game's outlined/glowing titles) draw nothing for composite glyphs.
+        /// </summary>
+        public int FlattenComposites(IEnumerable<int> codepoints)
+        {
+            int n = 0;
+            foreach (int cp in codepoints)
+            {
+                int g = GlyphOf(cp);
+                if (g < 0 || !IsComposite(g)) continue;
+                var s = Flatten(g, 0, 0, 0);
+                if (s == null || s.X.Count == 0) continue;
+                Glyphs[g] = EncodeSimple(s);
+                Lsb[g] = (short)s.X.Min();
+                n++;
+            }
+            return n;
+        }
+
         public void Save(string path, IEnumerable<int> addedCodepoints)
         {
+            if (addedCodepoints != null) FlattenComposites(addedCodepoints);
             int numGlyphs = Glyphs.Count;
             // glyf + loca (always long format: simplest and always valid)
             var glyf = new BE(); var loca = new BE();
@@ -693,8 +751,12 @@ namespace FsnCeviri
                     var comp = f.Components(c).FirstOrDefault(x => x[0] == ag);
                     if (comp != null) return comp[2];
                 }
-                // simple ç: align bottoms
-                return f.Box(c).YMin - f.Box(ag).YMin;
+                // simple ç (e.g. converted CFF fonts): the standalone cedilla may float below the letter,
+                // so raise it until its top reaches just above the baseline and joins the stroke
+                int dy = f.Box(c).YMin - f.Box(ag).YMin;
+                int top = f.Box(ag).YMax + dy, want = f.UnitsPerEm / 20;
+                if (top < want) dy += want - top;
+                return dy;
             }
             return 0;
         }

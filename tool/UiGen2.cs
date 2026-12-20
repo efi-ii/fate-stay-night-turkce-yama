@@ -91,7 +91,8 @@ class UiGen2
             }
             using (var path = new GraphicsPath())
             {
-                path.AddString(text, ff, (int)style, cur, rect2x, sf);
+                if (fontName == "Georgia" && System.Text.RegularExpressions.Regex.IsMatch(text, "[0-9]")) AddLiningDigits(g, path, text, ff, style, cur, rect2x);
+                else path.AddString(text, ff, (int)style, cur, rect2x, sf);
                 if (glow.HasValue && glowPx > 0)
                 {
                     for (int r = glowPx; r >= 2; r -= 2)
@@ -110,6 +111,32 @@ class UiGen2
                     }
                 }
                 using (var br = new SolidBrush(fill)) g.FillPath(br, path);
+            }
+        }
+    }
+
+    // Georgia has old-style figures (a short 1); digits are set in Cambria (lining) on the same baseline.
+    static void AddLiningDigits(Graphics g, GraphicsPath path, string text, FontFamily ff, FontStyle style, float size, RectangleF rect)
+    {
+        var tf = (StringFormat)StringFormat.GenericTypographic.Clone();
+        tf.FormatFlags |= StringFormatFlags.MeasureTrailingSpaces;
+        using (var df = new FontFamily("Cambria"))
+        {
+            Func<FontFamily, float> asc = f => size * f.GetCellAscent(FontStyle.Regular) / f.GetEmHeight(FontStyle.Regular);
+            float lineH = size * ff.GetLineSpacing(FontStyle.Regular) / ff.GetEmHeight(FontStyle.Regular);
+            float baseline = rect.Y + (rect.Height - lineH) / 2 + asc(ff);
+            float x = rect.X + size / 6f;
+            int i = 0;
+            while (i < text.Length)
+            {
+                bool dig = char.IsDigit(text[i]);
+                int j = i; while (j < text.Length && char.IsDigit(text[j]) == dig) j++;
+                string run = text.Substring(i, j - i);
+                var fam = dig ? df : ff;
+                path.AddString(run, fam, (int)style, size, new PointF(x, baseline - asc(fam)), tf);
+                using (var font = new Font(fam, size, style, GraphicsUnit.Pixel))
+                    x += g.MeasureString(run, font, new PointF(0, 0), tf).Width;
+                i = j;
             }
         }
     }

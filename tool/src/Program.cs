@@ -237,6 +237,7 @@ ORNEK
             Console.WriteLine("Eksik Turkce harfler: " + (missing.Count == 0 ? "yok" : string.Join(" ", missing)));
             if (missing.Count == 0 && !a.Has("zorla")) return 0;
             var added = TurkishFontFixer.Fix(f, Console.WriteLine);
+            if (a.Get("ad-eki", "") != "") f.Tables["name"] = RenameFamily(f.Tables["name"], a.Get("ad-eki", ""));
             f.Save(a.Pos[2], added);
             var check = TrueTypeFont.Load(a.Pos[2]);
             var still = TurkishChars.Where(c => check.GlyphOf(c) < 0).ToList();
@@ -246,6 +247,39 @@ ORNEK
         }
 
         /// <summary>font-tamamla for every face of a TrueType collection; identical tables are shared again.</summary>
+        /// <summary>
+        /// Appends a suffix to the family, full, unique and PostScript names of a 'name' table, so the
+        /// patched font can be loaded beside the original without the two being confused.
+        /// </summary>
+        static byte[] RenameFamily(byte[] t, string suffix)
+        {
+            int count = TrueTypeFont.U16(t, 2), strOff = TrueTypeFont.U16(t, 4);
+            var recs = new List<int[]>(); var strs = new List<byte[]>();
+            for (int i = 0; i < count; i++)
+            {
+                int o = 6 + 12 * i;
+                int pid = TrueTypeFont.U16(t, o), eid = TrueTypeFont.U16(t, o + 2), lid = TrueTypeFont.U16(t, o + 4), nid = TrueTypeFont.U16(t, o + 6);
+                int len = TrueTypeFont.U16(t, o + 8), off = TrueTypeFont.U16(t, o + 10);
+                var s = new byte[len]; Buffer.BlockCopy(t, strOff + off, s, 0, len);
+                if (nid == 1 || nid == 3 || nid == 4 || nid == 6 || nid == 16 || nid == 18)
+                {
+                    string add = nid == 6 ? suffix.Replace(" ", "") : suffix;
+                    bool wide = pid == 0 || pid == 3;
+                    if (pid == 3 && eid != 1 && eid != 0 && eid != 10) wide = false;
+                    if (wide) { var e = Encoding.BigEndianUnicode; s = e.GetBytes(e.GetString(s) + add); }
+                    else if (pid == 1 && eid == 0) { s = s.Concat(Encoding.ASCII.GetBytes(add)).ToArray(); }
+                }
+                recs.Add(new[] { pid, eid, lid, nid }); strs.Add(s);
+            }
+            var w = new MemoryStream();
+            Action<int> u16 = v => { w.WriteByte((byte)(v >> 8)); w.WriteByte((byte)v); };
+            u16(0); u16(count); u16(6 + 12 * count);
+            int p = 0;
+            for (int i = 0; i < count; i++) { u16(recs[i][0]); u16(recs[i][1]); u16(recs[i][2]); u16(recs[i][3]); u16(strs[i].Length); u16(p); p += strs[i].Length; }
+            foreach (var s in strs) w.Write(s, 0, s.Length);
+            return w.ToArray();
+        }
+
         static int CmdFontFixTtc(Args a)
         {
             if (a.Pos.Count < 3) throw new Exception("kullanim: font-tamamla-ttc <girdi.ttc> <cikti.ttc>");
@@ -294,6 +328,12 @@ ORNEK
                         int to = (int)TrueTypeFont.U32(fb, o + 8), tl = (int)TrueTypeFont.U32(fb, o + 12);
                         var d = new byte[tl]; Buffer.BlockCopy(fb, to, d, 0, tl);
                         dict[Encoding.ASCII.GetString(fb, o, 4)] = d;
+                    }
+                    string suffix = a.Get("ad-eki", "");
+                    if (suffix != "" && dict.ContainsKey("name"))
+                    {
+                        dict["name"] = RenameFamily(dict["name"], suffix);
+                        Console.WriteLine("  Ad eki eklendi: '" + suffix + "'");
                     }
                     faces.Add(dict);
                 }

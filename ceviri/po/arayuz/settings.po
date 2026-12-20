@@ -296,7 +296,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:92
 msgctxt "ss_className_text_fontFace|DFGLeiSho-SB"
 msgid ",Bernhard Modern Std Roman"
-msgstr ""
+msgstr "DFGLeiSho-SB TR"
 
 #. anahtar: ss_className_text_fontHeight
 #. ja: 50
@@ -527,7 +527,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:284
 msgctxt "ss_details_title_fontFace|DFLeiSho-SB"
 msgid ",Sabon Next LT Pro Display"
-msgstr ""
+msgstr "DFLeiSho-SB TR"
 
 #. anahtar: ss_details_title_fontHeight
 #. ja: 40
@@ -590,7 +590,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:329
 msgctxt "ss_skillsTitle_title_fontFace|DFGLeiSho-SB"
 msgid ",Sabon Next LT Pro Display"
-msgstr ""
+msgstr "DFGLeiSho-SB TR"
 
 #. anahtar: ss_skillsTitle_title_fontHeight
 #. ja: 26
@@ -681,7 +681,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:392
 msgctxt "ss_noblePhantasmText_title_fontFace|DFGLeiSho-SB"
 msgid ",FZShuTi"
-msgstr ""
+msgstr "DFGLeiSho-SB TR"
 
 #. anahtar: ss_noblePhantasmText_title_fontHeight
 #. ja: 25
@@ -870,7 +870,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:543
 msgctxt "ss_weaponsTitle_title_fontFace|DFGLeiSho-SB"
 msgid "DFGLeiSho-SB"
-msgstr ""
+msgstr "DFGLeiSho-SB TR"
 
 #. anahtar: ss_weaponsTitle_title_fontHeight
 #. ja: 26
@@ -919,7 +919,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:578
 msgctxt "ss_weaponsUser_text_fontFace|DFGRyuSeki-W9"
 msgid "DFGRyuSeki-W9"
-msgstr ""
+msgstr "DFGRyuSeki-W9 TR"
 
 #. anahtar: ss_weaponsUser_text_fontHeight
 #. ja: 26
@@ -947,7 +947,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:607
 msgctxt "ss_weaponsText_text_fontFace|DFGRyuSeki-W9"
 msgid "DFGRyuSeki-W9"
-msgstr ""
+msgstr "DFGRyuSeki-W9 TR"
 
 #. anahtar: ss_weaponsText_text_fontHeight
 #. ja: 17
@@ -989,7 +989,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:638
 msgctxt "ss_weaponsName_text_fontFace|DFGLeiSho-SB"
 msgid "DFGLeiSho-SB"
-msgstr ""
+msgstr "DFGLeiSho-SB TR"
 
 #. anahtar: ss_weaponsName_text_fontHeight
 #. ja: 20
@@ -1325,7 +1325,7 @@ msgstr ""
 #: TextDrawerSettings.tjs:1106
 msgctxt "ss_titleMenuButtons_text_topOffset|-1"
 msgid "-1"
-msgstr ""
+msgstr "-3"
 
 #. anahtar: ss_titleMenuButtons_text_trial_fontFace
 #. ja: Zapf Humanist 601
@@ -1367,7 +1367,7 @@ msgstr "Segoe UI Light"
 #: TextDrawerSettings.tjs:1151
 msgctxt "ss_titleMenuButtons_text_fontHeight|24"
 msgid "24"
-msgstr ""
+msgstr "22"
 
 #. anahtar: yesno_font_face
 #. ja: ＭＳ ゴシック
@@ -2027,7 +2027,7 @@ msgstr ""
 #: status_details.dic:355
 msgctxt "ss_details_title_fontFace_Hassan|DFGLeiSho-SB"
 msgid ",Sabon Next LT Pro Display"
-msgstr ""
+msgstr "DFGLeiSho-SB TR"
 
 #. anahtar: ss_id_text_fontHeight_MasterIllya
 #. ja: 15
@@ -2048,7 +2048,7 @@ msgstr ""
 #: status_noble_phantasm_buttons.dic:4
 msgctxt "ss_noblePhantasmButtons_title_fontHeight_SaberBoundary|22"
 msgid "10"
-msgstr ""
+msgstr "9"
 
 #. anahtar: ss_noblePhantasmButtons_rubyTitle_fontHeight_LancerPiercing
 #. ja: 10

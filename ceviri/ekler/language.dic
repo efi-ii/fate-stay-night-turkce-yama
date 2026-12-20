@@ -1,6 +1,6 @@
 (function() {
 var d = %[
- "fontFiles" => ["calibri.ttf", "SabonNextLTPro-Display_0.ttf", "BernhardModernStd-Roman.ttf", "FZST.ttf"],
+ "fontFiles" => ["calibri.ttf", "dfleisho-sb-tr.ttc", "dfryuseki-w9-tr.ttc", "SabonNextLTPro-Display_0.ttf", "BernhardModernStd-Roman.ttf", "FZST.ttf"],
  // Turkce: bernhardmodernstd-roman.ttf ve fzst.ttf'e eksik harfler eklendi (fsnceviri font-tamamla).
  // Eksik Turkce glifleri olan fontlar (Helvetica Light, Zapf Humanist 601, Tomes New Roman, Sabon, FZShuTi, MS Gothic) uygun yedek fonttan cizilir.
  "special_characters" => %[
@@ -15,7 +15,13 @@ var d = %[
   ",FZShuTi" => [["’", "ğ", "Ğ"], ",Bernhard Modern Std Roman"],
   "DFGRyuSeki-W9" => [["’"], ",Calibri"],
   "DFGLeiSho-SB" => [["’"], ",Calibri"],
-  "DFPLeiSho-SB" => [["’"], ",Calibri"]
+  "DFPLeiSho-SB" => [["’"], ",Calibri"],
+  "DFGRyuSeki-W9 TR" => [["’", "Ⅱ"], ",Calibri"],
+  "DFRyuSeki-W9 TR" => [["’", "Ⅱ"], ",Calibri"],
+  "DFPRyuSeki-W9 TR" => [["’", "Ⅱ"], ",Calibri"],
+  "DFGLeiSho-SB TR" => [["’", "Ⅱ"], ",Calibri"],
+  "DFLeiSho-SB TR" => [["’", "Ⅱ"], ",Calibri"],
+  "DFPLeiSho-SB TR" => [["’", "Ⅱ"], ",Calibri"]
  ],
 ];
 // Paket PC'de "turkish", Android'de "portuguese" adiyla yukleniyor. Kayitlardaki gecmis sayfalari
@@ -96,5 +102,6 @@ try
  }
 }
 catch (e) { try { Debug.message("Türkçe yama Discord: " + e.message); } catch (e2) {} }
+
 return d;
 })()
