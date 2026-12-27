@@ -77,7 +77,7 @@ msgstr "“Canım öyle istedi. Şuraya gel."
 #: セイバールート五日目-06.ks:45
 msgctxt "page4.2"
 msgid "It’s windy out here and people might see us.”"
-msgstr "Burada rüzgâr var, insanlar bizi görebilir.”"
+msgstr "Burada rüzgar var, insanlar bizi görebilir.”"
 
 #: セイバールート五日目-06.ks:49
 msgctxt "page5.0"
@@ -227,7 +227,7 @@ msgstr "O kadar geniş kurulmuş ki neredeyse bütün okulu çevreliyor.”"
 #: セイバールート五日目-06.ks:132
 msgctxt "page15.0"
 msgid "“This boundary field is the type that steals blood and meat from the humans inside it. It’s still in the preparation phase, but haven’t you noticed everyone’s kind of listless?”"
-msgstr "“Bu Sınır Alanı, içindeki insanların kanını ve etini çalan türden. Hâlâ hazırlık aşamasında ama herkesin biraz halsiz olduğunu fark etmedin mi?”"
+msgstr "“Bu Sınır Alanı, içindeki insanların kanını ve etini çalan türden. Hala hazırlık aşamasında ama herkesin biraz halsiz olduğunu fark etmedin mi?”"
 
 #: セイバールート五日目-06.ks:135
 msgctxt "page16.0"
@@ -383,7 +383,7 @@ msgstr "“…Ya. Gerçekten maske takıyormuşsun."
 #: セイバールート五日目-06.ks:219
 msgctxt "page28.2"
 msgid "Just how are you an honor student, you imposter?”"
-msgstr "Sen nasıl örnek öğrencisin, sahtekâr?”"
+msgstr "Sen nasıl örnek öğrencisin, sahtekar?”"
 
 #. ses: sav0506_rin_0260  (Rin)
 #: セイバールート五日目-06.ks:224
@@ -489,7 +489,7 @@ msgstr "Tohsaka'ya göre ben de tuhafım."
 #: セイバールート五日目-06.ks:277
 msgctxt "page36.0"
 msgid "“I understand. But if it’s a Master who barely knows magic, wouldn’t it be impossible for him to create such a boundary field?”"
-msgstr "“Anladım. Ama büyüyü zar zor bilen bir Efendiyse böyle bir Sınır Alanı yaratması imkânsız olmaz mı?”"
+msgstr "“Anladım. Ama büyüyü zar zor bilen bir Efendiyse böyle bir Sınır Alanı yaratması imkansız olmaz mı?”"
 
 #. ses: sav0506_rin_0340  (Rin)
 #: セイバールート五日目-06.ks:282
@@ -525,7 +525,7 @@ msgstr "Neyse, Sınır Alanına dönersek… bu Sınır Alanı gerçekten ileri 
 #: セイバールート五日目-06.ks:297
 msgctxt "page39.2"
 msgid "It’s almost at the level of sorcery. If a magus can create such a boundary field, it should be impossible for them to hide their magical energy. So I believe this must be the actions of a Servant.”"
-msgstr "Neredeyse Gerçek Büyü seviyesinde. Bir büyücü böyle bir Sınır Alanı yaratabilse büyü enerjisini saklaması imkânsız olurdu. O yüzden bunun bir Hizmetkarın işi olduğuna inanıyorum.”"
+msgstr "Neredeyse Gerçek Büyü seviyesinde. Bir büyücü böyle bir Sınır Alanı yaratabilse büyü enerjisini saklaması imkansız olurdu. O yüzden bunun bir Hizmetkarın işi olduğuna inanıyorum.”"
 
 #. ses: sav0506_shi_0240  (Shirou)
 #: セイバールート五日目-06.ks:301
@@ -701,12 +701,12 @@ msgstr "“[line5]”"
 #: セイバールート五日目-06.ks:403
 msgctxt "page56.1"
 msgid "There’s no way I am feeling good."
-msgstr "Kendimi iyi hissetmemin imkânı yok."
+msgstr "Kendimi iyi hissetmemin imkanı yok."
 
 #: セイバールート五日目-06.ks:404
 msgctxt "page56.2"
 msgid "There’s no way I can have a calm mind, after finding out that the talk of Masters only attacking other Masters [if exp=sf.gtext=='realta']can’t even give me peace of mind[else]was pointless[endif]."
-msgstr "Efendilerin yalnızca diğer Efendilere saldırdığı sözünün [if exp=sf.gtext=='realta']içimi bile rahatlatamadığını[else]boşuna olduğunu[endif] öğrendikten sonra zihnimin sakin kalmasının imkânı yok."
+msgstr "Efendilerin yalnızca diğer Efendilere saldırdığı sözünün [if exp=sf.gtext=='realta']içimi bile rahatlatamadığını[else]boşuna olduğunu[endif] öğrendikten sonra zihnimin sakin kalmasının imkanı yok."
 
 #. ses: sav0506_shi_0310  (Shirou)
 #: セイバールート五日目-06.ks:408

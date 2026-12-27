@@ -122,7 +122,7 @@ msgstr "Bulutlar hızlı hareket ediyor."
 #: セイバールート六日目-06.ks:84
 msgctxt "page7.1"
 msgid "There is a strong wind way up in the sky."
-msgstr "Gökyüzünün çok yukarısında kuvvetli bir rüzgâr var."
+msgstr "Gökyüzünün çok yukarısında kuvvetli bir rüzgar var."
 
 #. ses: sav0606_sav_0030  (sav)
 #: セイバールート六日目-06.ks:89
@@ -144,7 +144,7 @@ msgstr "Başımla onaylayıp shinai çantamı alıyorum."
 #: セイバールート六日目-06.ks:95
 msgctxt "page9.1"
 msgid "Inside is a wooden sword I found in the shed."
-msgstr "İçinde kulübede bulduğum bir tahta kılıç var."
+msgstr "İçinde depoda bulduğum bir tahta kılıç var."
 
 #: セイバールート六日目-06.ks:96
 msgctxt "page9.2"
@@ -242,7 +242,7 @@ msgstr "Ryuudou Tapınağı'ndaki Sınır Alanının etkisi olabilir, Saber'ın 
 #: セイバールート六日目-06.ks:146
 msgctxt "page16.0"
 msgid "“[line2]This is not a good wind.[if exp=sf.gtext!='realta'] This place was an ominous place last time, but it is worse now.[endif] …Shirou, please do not leave my side even for a moment.”"
-msgstr "“[line2]Bu iyi bir rüzgâr değil.[if exp=sf.gtext!='realta'] Burası geçen sefer uğursuz bir yerdi ama şimdi daha kötü.[endif] …Shirou, lütfen bir an bile yanımdan ayrılma.”"
+msgstr "“[line2]Bu iyi bir rüzgar değil.[if exp=sf.gtext!='realta'] Burası geçen sefer uğursuz bir yerdi ama şimdi daha kötü.[endif] …Shirou, lütfen bir an bile yanımdan ayrılma.”"
 
 #: セイバールート六日目-06.ks:147
 msgctxt "page16.1"
@@ -460,7 +460,7 @@ msgstr "Ama bu-"
 #: セイバールート六日目-06.ks:271
 msgctxt "page29.0"
 msgid "“Enforced transference…!? Impossible! Transference magic in this age[line2]I see, Caster…!”"
-msgstr "“Zorunlu nakil…!? İmkânsız! Bu çağda nakil büyüsü[line2]Anlıyorum, Caster…!”"
+msgstr "“Zorunlu nakil…!? İmkansız! Bu çağda nakil büyüsü[line2]Anlıyorum, Caster…!”"
 
 #: セイバールート六日目-06.ks:272
 msgctxt "page29.1"
@@ -618,7 +618,7 @@ msgstr "Kim olduğuna bakacak zaman yok."
 #: セイバールート六日目-06.ks:444
 msgctxt "page31.2"
 msgid "I swing my wooden sword, still in the bag, behind me."
-msgstr "Hâlâ çantadaki tahta kılıcımı arkama savuruyorum."
+msgstr "Hala çantadaki tahta kılıcımı arkama savuruyorum."
 
 #. ses: sav0606_cas_0010  (Caster)
 #: セイバールート六日目-06.ks:448

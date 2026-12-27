@@ -343,7 +343,7 @@ msgstr "Kurtulmaya çalışıyor ama buna gücü yok."
 #: 桜ルート九日目-18.ks:170
 msgctxt "page12.2"
 msgid "[if exp=sf.gmature]The man pulls her in and grabs her neck.[else]The man pulls her in, still feigning calm.[endif]"
-msgstr "[if exp=sf.gmature]Adam onu kendine çekip boynunu yakalıyor.[else]Adam, hâlâ sakin görünmeye çalışarak onu kendine çekiyor.[endif]"
+msgstr "[if exp=sf.gmature]Adam onu kendine çekip boynunu yakalıyor.[else]Adam, hala sakin görünmeye çalışarak onu kendine çekiyor.[endif]"
 
 #. ses: sak0918_sin_0040  (sin)
 #: 桜ルート九日目-18.ks:175
@@ -695,7 +695,7 @@ msgstr "Peki neden?"
 #: 桜ルート九日目-18.ks:347
 msgctxt "page26.1"
 msgid "Why did I believe such a convenient story[line4]!?"
-msgstr "Neden böyle elverişli bir hikâyeye inandım—!?"
+msgstr "Neden böyle elverişli bir hikayeye inandım—!?"
 
 #: 桜ルート九日目-18.ks:355
 msgctxt "page27.0"
@@ -784,7 +784,7 @@ msgstr "“Düşünüyorum. Sen kaçtın. Her şey o an kararlaştırıldı.”"
 #: 桜ルート九日目-18.ks:410
 msgctxt "page32.0"
 msgid "“It’s not decided…! That’s the difference in our Servants, not your power! I wouldn’t have run away if Saber wasn’t there! There’s no way I’ll lose if Saber doesn’t come…!”"
-msgstr "“Kararlaşmadı…! Bu Hizmetkarlarımız arasındaki fark, senin gücün değil! Saber orada olmasaydı kaçmazdım! Saber gelmezse kaybetmem imkânsız…!”"
+msgstr "“Kararlaşmadı…! Bu Hizmetkarlarımız arasındaki fark, senin gücün değil! Saber orada olmasaydı kaçmazdım! Saber gelmezse kaybetmem imkansız…!”"
 
 #: 桜ルート九日目-18.ks:413
 msgctxt "page33.0"
@@ -900,7 +900,7 @@ msgstr "[if exp=sf.gmature]“Hah…! Şaka mı bu? Neden bu pisliğin ağabeyi 
 #: 桜ルート九日目-18.ks:470
 msgctxt "page38.0"
 msgid "“[line4]All right."
-msgstr "“—Pekâlâ."
+msgstr "“—Pekala."
 
 #. ses: sak0918_shi_0120  (Shirou)
 #: 桜ルート九日目-18.ks:472
@@ -973,7 +973,7 @@ msgstr "[if exp=sf.gmature]Ama vaktimiz yok.[else]Ama vakit kaybedemeyiz.[endif]
 #: 桜ルート九日目-18.ks:505
 msgctxt "page41.2"
 msgid "[if exp=sf.gmature]I can still hear her moans in my mind.[else]I can still hear that laugh in my mind.[endif]"
-msgstr "[if exp=sf.gmature]Zihnimde hâlâ onun inlemelerini duyabiliyorum.[else]Zihnimde hâlâ o gülüşü duyabiliyorum.[endif]"
+msgstr "[if exp=sf.gmature]Zihnimde hala onun inlemelerini duyabiliyorum.[else]Zihnimde hala o gülüşü duyabiliyorum.[endif]"
 
 #. ses: sak0918_shi_0140  (Shirou)
 #: 桜ルート九日目-18.ks:509

@@ -355,7 +355,7 @@ msgstr "Gülerek Fuji-nee masaya oturup çay döküyor."
 #: セイバールート二日目-03.ks:202
 msgctxt "page19.0"
 msgid "“…Geez, she must still be off dreaming. What’s so fun about cooking for school?”"
-msgstr "“…Of, hâlâ rüyalarda olmalı. Okul için yemek yapmanın nesi bu kadar eğlenceli?”"
+msgstr "“…Of, hala rüyalarda olmalı. Okul için yemek yapmanın nesi bu kadar eğlenceli?”"
 
 #: セイバールート二日目-03.ks:203
 msgctxt "page19.1"
@@ -599,7 +599,7 @@ msgstr "Cevap yok."
 #: セイバールート二日目-03.ks:314
 msgctxt "page35.3"
 msgid "She[if exp=sf.gtext!='realta'] just[endif] blankly stares at my hand like she’s still in a daze, then…"
-msgstr "Hâlâ sersemlemiş gibi[if exp=sf.gtext!='realta'] öylece[endif] elime bakıyor, sonra…"
+msgstr "Hala sersemlemiş gibi[if exp=sf.gtext!='realta'] öylece[endif] elime bakıyor, sonra…"
 
 #. ses: sav0203_sak_0210  (Sakura)
 #: セイバールート二日目-03.ks:318
@@ -796,5 +796,5 @@ msgstr "“[line8]”"
 #: セイバールート二日目-03.ks:426
 msgctxt "page50.1"
 msgid "…Fuji-nee will be at the archery range, so I don’t think there’ll be a problem there. But I should go and check on her after school or sometime…"
-msgstr "…Fuji-nee okçuluk sahasında olacak, o yüzden orada sorun olacağını sanmıyorum. Ama okuldan sonra ya da bir ara gidip ona bakmalıyım…"
+msgstr "…Fuji-nee okçuluk salonunda olacak, o yüzden orada sorun olacağını sanmıyorum. Ama okuldan sonra ya da bir ara gidip ona bakmalıyım…"
 

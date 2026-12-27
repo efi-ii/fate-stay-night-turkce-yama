@@ -17,7 +17,7 @@ msgstr "Ay kararıyor."
 #: 桜ルート七日目-11.ks:10
 msgctxt "page0.1"
 msgid "The clouds, blown by the strong wind, hide the white moon."
-msgstr "Sert rüzgârın savurduğu bulutlar beyaz ayı gizliyor."
+msgstr "Sert rüzgarın savurduğu bulutlar beyaz ayı gizliyor."
 
 #: 桜ルート七日目-11.ks:17
 msgctxt "page1.0"
@@ -37,7 +37,7 @@ msgstr "Caster'ın yenilgisinden sonra gardımı düşürdüğüm sürece kasaba
 #: 桜ルート七日目-11.ks:22
 msgctxt "page2.1"
 msgid "If Caster is still alive and collecting energy from people, I have to defeat her for sure tonight."
-msgstr "Caster hâlâ hayattaysa ve insanlardan enerji topluyorsa bu gece onu kesinlikle yenmeliyim."
+msgstr "Caster hala hayattaysa ve insanlardan enerji topluyorsa bu gece onu kesinlikle yenmeliyim."
 
 #: 桜ルート七日目-11.ks:30
 msgctxt "page3.0"
@@ -318,7 +318,7 @@ msgstr "…Daha önce yendiğimiz biri onu korumak için beliriyor."
 #: 桜ルート七日目-11.ks:172
 msgctxt "page20.0"
 msgid "“Caster…! Damn, so she really is still alive…!”"
-msgstr "“Caster…! Kahretsin, demek gerçekten hâlâ hayatta…!”"
+msgstr "“Caster…! Kahretsin, demek gerçekten hala hayatta…!”"
 
 #. ses: sak0711_sav_0050  (sav)
 #: 桜ルート七日目-11.ks:176
@@ -394,7 +394,7 @@ msgstr "Sonuçta sen en büyük Hizmetkarsın."
 #: 桜ルート七日目-11.ks:214
 msgctxt "page24.3"
 msgid "Then it is best to make you[if exp=sf.gmature], rather than this corpse, into my slave[else] submit to me, rather than this corpse[endif]. I shall let my worms eat you alive and have you follow this corpse’s fate.”"
-msgstr "O halde seni bu cesedin yerine [if exp=sf.gmature]kölem yapmak[else]bana boyun eğdirmek[endif] en iyisi. Solucanlarımın seni diri diri yemesine izin verip bu cesedin akıbetini paylaştıracağım.”"
+msgstr "O halde seni bu cesedin yerine [if exp=sf.gmature]kölem yapmak[else]bana boyun eğdirmek[endif] en iyisi. Kurtlarımın seni diri diri yemesine izin verip bu cesedin akıbetini paylaştıracağım.”"
 
 #. ses: sak0711_sav_0100  (sav)
 #: 桜ルート七日目-11.ks:219
@@ -546,7 +546,7 @@ msgstr "Sürüklenme sesi."
 #: 桜ルート七日目-11.ks:319
 msgctxt "page35.2"
 msgid "Even though blood and entrails are spilling from his bisected body, the old man still lives."
-msgstr "İkiye bölünmüş bedeninden kan ve bağırsaklar dökülse de ihtiyar hâlâ yaşıyor."
+msgstr "İkiye bölünmüş bedeninden kan ve bağırsaklar dökülse de ihtiyar hala yaşıyor."
 
 #: 桜ルート七日目-11.ks:320
 msgctxt "page35.3"
@@ -733,12 +733,12 @@ msgstr "Varlığı o kadar hafif ki üflesen uçup gidecek."
 #: 桜ルート七日目-11.ks:447
 msgctxt "page46.3"
 msgid "And yet, its presence dominates this place."
-msgstr "Yine de varlığı bu yeri hâkimiyeti altına alıyor."
+msgstr "Yine de varlığı bu yeri hakimiyeti altına alıyor."
 
 #: 桜ルート七日目-11.ks:451
 msgctxt "page47.0"
 msgid "It lacks intelligence or reason, and it probably is not even alive."
-msgstr "Zekâdan ya da mantıktan yoksun, muhtemelen yaşıyor bile değil."
+msgstr "Zekadan ya da mantıktan yoksun, muhtemelen yaşıyor bile değil."
 
 #: 桜ルート七日目-11.ks:452
 msgctxt "page47.1"
@@ -760,7 +760,7 @@ msgstr "Neden bu kadar tanıdık geliyor?"
 #: 桜ルート七日目-11.ks:501
 msgctxt "page49.0"
 msgid "“Impossible[line3]”"
-msgstr "“İmkânsız[line3]”"
+msgstr "“İmkansız[line3]”"
 
 #: 桜ルート七日目-11.ks:503
 msgctxt "page49.1"
@@ -776,7 +776,7 @@ msgstr "Burada konuşabilen tek kişi, ölmek üzere olan ihtiyar."
 #: 桜ルート七日目-11.ks:508
 msgctxt "page50.0"
 msgid "“Impossible, impossible, impossible[line4]!”"
-msgstr "“İmkânsız, imkânsız, imkânsız[line4]!”"
+msgstr "“İmkansız, imkansız, imkansız[line4]!”"
 
 #: 桜ルート七日目-11.ks:510
 msgctxt "page50.1"
@@ -987,5 +987,5 @@ msgstr "Midem bulanıyor, yanlış, midem bulanıyor, yanlış, m-m-m-m-midem bu
 #: 桜ルート七日目-11.ks:673
 msgctxt "page62.3"
 msgid "Rabbit’s corpse. One eye missing. Rotten, soft, and fresh. Forced into my mouth. Rabbit’s corpse smears my esophagus. A clear sensation of eating a life. Life is life, even if it is rotten. It’s real. I can’t taste this with cooked food. It feels good. There’s no taste. But I’m forced to eat it as long as it is in front of me. A popular place. A big line. A place that will eat rabbits. There is only one clerk. The line consists of rabbits. Lines and lines. They rot as soon as they get in the line. Infested with maggots. Which is rotten? Which is infested with maggots? Which is alive? Which is doing the eating[line4]"
-msgstr "Tavşan cesedi. Bir gözü eksik. Çürümüş, yumuşak ve taze. Zorla ağzıma sokulmuş. Tavşan cesedi yemek borumu lekeliyor. Bir yaşamı yemenin net hissi. Çürümüş olsa da yaşam yaşamdır. Gerçek. Bunu pişmiş yemekle tadamazsın. Güzel hissettiriyor. Tadı yok. Ama önümde durdukça onu yemeye zorlanıyorum. Popüler bir yer. Uzun bir kuyruk. Tavşan yiyecek bir yer. Tek bir tezgâhtar var. Kuyruk tavşanlardan oluşuyor. Kuyruklar ve kuyruklar. Kuyruğa girer girmez çürüyorlar. Kurtlanmış. Hangisi çürümüş? Hangisi kurtlanmış? Hangisi canlı? Hangisi yiyen[line4]"
+msgstr "Tavşan cesedi. Bir gözü eksik. Çürümüş, yumuşak ve taze. Zorla ağzıma sokulmuş. Tavşan cesedi yemek borumu lekeliyor. Bir yaşamı yemenin net hissi. Çürümüş olsa da yaşam yaşamdır. Gerçek. Bunu pişmiş yemekle tadamazsın. Güzel hissettiriyor. Tadı yok. Ama önümde durdukça onu yemeye zorlanıyorum. Popüler bir yer. Uzun bir kuyruk. Tavşan yiyecek bir yer. Tek bir tezgahtar var. Kuyruk tavşanlardan oluşuyor. Kuyruklar ve kuyruklar. Kuyruğa girer girmez çürüyorlar. Kurtlanmış. Hangisi çürümüş? Hangisi kurtlanmış? Hangisi canlı? Hangisi yiyen[line4]"
 

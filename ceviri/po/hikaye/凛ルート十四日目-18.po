@@ -323,7 +323,7 @@ msgstr "……Öyle düşünmüştüm."
 #: 凛ルート十四日目-18.ks:180
 msgctxt "page19.1"
 msgid "There’s no way that this man would not notice our trick."
-msgstr "Bu adamın hilemizi fark etmemesi imkânsız."
+msgstr "Bu adamın hilemizi fark etmemesi imkansız."
 
 #: 凛ルート十四日目-18.ks:181
 msgctxt "page19.2"
@@ -419,7 +419,7 @@ msgstr "Yenilmemiz ya da Tohsaka'nın ondan önce Caster'ı yenmesi fark etmez. 
 #: 凛ルート十四日目-18.ks:221
 msgctxt "page24.0"
 msgid "“Well, let us start. This is the third time I’ve fought you. [if exp=sf.gtext=='realta']I’ll finally[else]I’m getting tired of seeing your face, so I’ll[endif] settle this right here.”"
-msgstr "“Pekâlâ, başlayalım. Seninle üçüncü dövüşüşüm. [if exp=sf.gtext=='realta']Sonunda[else]Yüzünü görmekten bıktım, o yüzden[endif] bunu burada bitireceğim.”"
+msgstr "“Pekala, başlayalım. Seninle üçüncü dövüşüşüm. [if exp=sf.gtext=='realta']Sonunda[else]Yüzünü görmekten bıktım, o yüzden[endif] bunu burada bitireceğim.”"
 
 #: 凛ルート十四日目-18.ks:222
 msgctxt "page24.1"

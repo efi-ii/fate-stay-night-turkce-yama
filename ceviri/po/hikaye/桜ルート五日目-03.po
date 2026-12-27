@@ -256,7 +256,7 @@ msgstr "“…Bu da ne?”"
 #: 桜ルート五日目-03.ks:161
 msgctxt "page16.2"
 msgid "[line3]I find a strange piece of paper in my desk."
-msgstr "[line3]Sıramda tuhaf bir kâğıt parçası buluyorum."
+msgstr "[line3]Sıramda tuhaf bir kağıt parçası buluyorum."
 
 #: 桜ルート五日目-03.ks:176
 msgctxt "page17.0"
@@ -467,7 +467,7 @@ msgstr "Sesi benimkinden daha uzun yankılanıyor."
 #: 桜ルート五日目-03.ks:289
 msgctxt "page28.0"
 msgid "“…Wow, that’s amazing, Tohsaka. I bet they heard you in the archery range.”"
-msgstr "“…Vay, harikasın Tohsaka. Eminim okçuluk alanında bile duydular.”"
+msgstr "“…Vay, harikasın Tohsaka. Eminim okçuluk salonunda bile duydular.”"
 
 #. ses: sak0503_rin_0020  (Rin)
 #: 桜ルート五日目-03.ks:296
@@ -594,7 +594,7 @@ msgstr "“Bu.”"
 #: 桜ルート五日目-03.ks:353
 msgctxt "page36.2"
 msgid "I show her the piece of paper that was in my desk."
-msgstr "Sıramda bulunan kâğıt parçasını ona gösteriyorum."
+msgstr "Sıramda bulunan kağıt parçasını ona gösteriyorum."
 
 #. ses: sak0503_rin_0100  (Rin)
 #: 桜ルート五日目-03.ks:358
@@ -650,7 +650,7 @@ msgstr "“Hı? Hayır, mektubun kendisi normaldi. Ama nasıl bakarsan bak bu bi
 #: 桜ルート五日目-03.ks:388
 msgctxt "page41.0"
 msgid "“I-I couldn’t help it. I didn’t have time, and it’s not like I could write you a formal letter. So that’s all I could do.”"
-msgstr "“E-Elimde değildi. Vaktim yoktu ve sana resmî bir mektup yazacak halim de yoktu. Yapabileceğim tek şey buydu.”"
+msgstr "“E-Elimde değildi. Vaktim yoktu ve sana resmi bir mektup yazacak halim de yoktu. Yapabileceğim tek şey buydu.”"
 
 #. ses: sak0503_shi_0160  (Shirou)
 #: 桜ルート五日目-03.ks:392
@@ -881,7 +881,7 @@ msgstr "“……Haklısın. Peki neden Sakura'nın tehlikede olduğunu düşün
 #: 桜ルート五日目-03.ks:524
 msgctxt "page59.1"
 msgid "[if exp=sf.gmature]“I told you that Shinji is dangerous right now. He might take out his anger on Sakura, and who knows what’ll happen if he does something even worse.[else]“I told you that Shinji is unstable right now. If he stays that way, who knows if Sakura will be able to stay uninvolved, since she lives with him.[endif]"
-msgstr "[if exp=sf.gmature]“Shinji'nin şu an tehlikeli olduğunu söylemiştim. Öfkesini Sakura'dan çıkarabilir ve daha da kötü bir şey yaparsa ne olacağını kim bilir.[else]“Shinji'nin şu an dengesiz olduğunu söylemiştim. O hâlde kalırsa, onunla yaşayan Sakura'nın olayın dışında kalıp kalamayacağını kim bilir.[endif]"
+msgstr "[if exp=sf.gmature]“Shinji'nin şu an tehlikeli olduğunu söylemiştim. Öfkesini Sakura'dan çıkarabilir ve daha da kötü bir şey yaparsa ne olacağını kim bilir.[else]“Shinji'nin şu an dengesiz olduğunu söylemiştim. O halde kalırsa, onunla yaşayan Sakura'nın olayın dışında kalıp kalamayacağını kim bilir.[endif]"
 
 #. ses: sak0503_shi_0340  (Shirou)
 #: 桜ルート五日目-03.ks:526
@@ -1091,7 +1091,7 @@ msgstr "“Hey, Tohsaka…!”"
 #: 桜ルート五日目-03.ks:632
 msgctxt "page73.1"
 msgid "I stop Tohsaka, but she ignores me and walks to the archery range."
-msgstr "Tohsaka'yı durduruyorum ama beni umursamadan okçuluk alanına doğru yürüyor."
+msgstr "Tohsaka'yı durduruyorum ama beni umursamadan okçuluk salonuna doğru yürüyor."
 
 #: 桜ルート五日目-03.ks:635
 msgctxt "page74.0"
@@ -1106,7 +1106,7 @@ msgstr "…Bu da neydi?"
 #: 桜ルート五日目-03.ks:637
 msgctxt "page74.2"
 msgid "Tohsaka was in a bad mood all this time, but something was different at the end there."
-msgstr "Tohsaka bunca zaman kötü bir ruh hâlindeydi ama sonunda bir şey farklıydı."
+msgstr "Tohsaka bunca zaman kötü bir ruh halindeydi ama sonunda bir şey farklıydı."
 
 #. ses: sak0503_shi_0430  (Shirou)
 #: 桜ルート五日目-03.ks:642

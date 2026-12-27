@@ -218,7 +218,7 @@ msgstr "“Şey… Senpai. İçeri girebilir miyim?”"
 #: 桜ルート九日目-30.ks:96
 msgctxt "page13.1"
 msgid "“Yeah. What’s wrong, why are you being so formal?”"
-msgstr "“Evet. Ne oldu, neden bu kadar resmîsin?”"
+msgstr "“Evet. Ne oldu, neden bu kadar resmisin?”"
 
 #: 桜ルート九日目-30.ks:98
 msgctxt "page13.2"
@@ -420,7 +420,7 @@ msgstr "Çıldırtıcı bir sessizlik var."
 #: 桜ルート九日目-30.ks:190
 msgctxt "page23.1"
 msgid "Sakura draws towards me as though blown by wind."
-msgstr "Sakura rüzgârla savrulmuş gibi bana doğru yaklaşıyor."
+msgstr "Sakura rüzgarla savrulmuş gibi bana doğru yaklaşıyor."
 
 #: 桜ルート九日目-30.ks:191
 msgctxt "page23.2"
@@ -565,7 +565,7 @@ msgstr "“[line8]”"
 #: 桜ルート九日目-30.ks:267
 msgctxt "page31.1"
 msgid "There’s no way that I can see her as family now."
-msgstr "Onu artık aile olarak görmemin imkânı yok."
+msgstr "Onu artık aile olarak görmemin imkanı yok."
 
 #: 桜ルート九日目-30.ks:268
 msgctxt "page31.2"
@@ -1080,7 +1080,7 @@ msgstr "Konuşmadan birbirimize bakıyoruz."
 #: 桜ルート九日目-30.ks:582
 msgctxt "page57.1"
 msgid "Sakura’s condition seems to have returned to normal, but she still looks forlorn."
-msgstr "Sakura'nın durumu normale dönmüş gibi ama hâlâ kederli görünüyor."
+msgstr "Sakura'nın durumu normale dönmüş gibi ama hala kederli görünüyor."
 
 #. ses: sak0930s_shi_0370  (Shirou)
 #: 桜ルート九日目-30.ks:586
@@ -1389,7 +1389,7 @@ msgstr "Seni daha iyi hissettirecekse bu benim için daha da mutluluk verici.”
 #: 桜ルート九日目-30.ks:753
 msgctxt "page74.2"
 msgid "…I’m glad that I fell in love with Sakura."
-msgstr "…Sakura'ya âşık olduğuma sevindim."
+msgstr "…Sakura'ya aşık olduğuma sevindim."
 
 #: 桜ルート九日目-30.ks:754
 msgctxt "page74.3"
@@ -1461,7 +1461,7 @@ msgstr "Sakura titremeyi bırakıp gözyaşları arasından gülümsüyor."
 #: 桜ルート九日目-30.ks:799
 msgctxt "page78.2"
 msgid "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.桜[1]\"]“……I’m glad, Senpai.”[else]“…I’m glad that I fell in love with you, Senpai.”[endif]"
-msgstr "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.桜[1]\"]“……Çok sevindim, Senpai.”[else]“…Sana âşık olduğuma çok sevindim, Senpai.”[endif]"
+msgstr "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.桜[1]\"]“……Çok sevindim, Senpai.”[else]“…Sana aşık olduğuma çok sevindim, Senpai.”[endif]"
 
 #: 桜ルート九日目-30.ks:803
 msgctxt "page79.0"
@@ -1658,7 +1658,7 @@ msgstr "Yaratmak nazik bir haz ise yıkmak yoğun bir haz."
 #: 桜ルート九日目-30.ks:909
 msgctxt "page89.2"
 msgid "You see, they are both an undeniable catharsis."
-msgstr "Görüyorsun, ikisi de inkâr edilemez bir arınma."
+msgstr "Görüyorsun, ikisi de inkar edilemez bir arınma."
 
 #: 桜ルート九日目-30.ks:913
 msgctxt "page90.0"

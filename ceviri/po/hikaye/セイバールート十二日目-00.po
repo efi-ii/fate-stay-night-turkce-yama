@@ -153,7 +153,7 @@ msgstr "Berserker artık aradan çıktığına göre geriye sadece Caster, Lance
 #: セイバールート十二日目-00.ks:98
 msgctxt "page9.0"
 msgid "“[line2]I do not know. [if exp=sf.gtext=='realta']Lancer and Assassin are not enemies[else]Lancer’s Master is still a mystery, and Assassin is not an enemy[endif] that can be defeated by ordinary methods."
-msgstr "“[line2]Bilemiyorum. [if exp=sf.gtext=='realta']Lancer ve Assassin, sıradan yöntemlerle alt edilebilecek düşmanlar değil[else]Lancer’ın Efendisi hâlâ bir gizem ve Assassin, sıradan yöntemlerle alt edilebilecek bir düşman değil[endif]."
+msgstr "“[line2]Bilemiyorum. [if exp=sf.gtext=='realta']Lancer ve Assassin, sıradan yöntemlerle alt edilebilecek düşmanlar değil[else]Lancer’ın Efendisi hala bir gizem ve Assassin, sıradan yöntemlerle alt edilebilecek bir düşman değil[endif]."
 
 #. ses: sav1200_sav_0030  (sav)
 #: セイバールート十二日目-00.ks:100
@@ -248,7 +248,7 @@ msgstr "Saber da bunu pek umursamıyor gibi görünüyor."
 #: セイバールート十二日目-00.ks:143
 msgctxt "page15.2"
 msgid "She rather seems to be agreeing with Tohsaka’s opinion and shows no sign of denying anything."
-msgstr "Hatta Tohsaka’nın fikrine katılıyor gibi görünüyor ve hiçbir şeyi inkâr etme belirtisi göstermiyor."
+msgstr "Hatta Tohsaka’nın fikrine katılıyor gibi görünüyor ve hiçbir şeyi inkar etme belirtisi göstermiyor."
 
 #: セイバールート十二日目-00.ks:148
 msgctxt "page16.0"
@@ -288,7 +288,7 @@ msgstr "Kral Arthur efsanesinin sonu kralın ölümüyle biter."
 #: セイバールート十二日目-00.ks:169
 msgctxt "page18.2"
 msgid "No, they are still human even though they are heroes."
-msgstr "Hayır, kahraman olsalar bile hâlâ insan onlar."
+msgstr "Hayır, kahraman olsalar bile hala insan onlar."
 
 #: セイバールート十二日目-00.ks:170
 msgctxt "page18.3"
@@ -446,7 +446,7 @@ msgstr "Tohsaka onunla Kotomine’nin ilgilenmesine izin vermemiz gerektiğini s
 #: セイバールート十二日目-00.ks:252
 msgctxt "page29.0"
 msgid "“Shirou. Your thoughts are honorable, but it is dangerous to associate yourself with Illyasviel. You still have time. You must let the church take care of her or remove her Command Spell.”"
-msgstr "“Shirou. Düşüncelerin onurlu, ancak Illyasviel ile ilişki kurmak tehlikelidir. Hâlâ vaktin var. Onu kiliseye teslim etmeli ya da Komut Büyüsünü elinden almalısın.”"
+msgstr "“Shirou. Düşüncelerin onurlu, ancak Illyasviel ile ilişki kurmak tehlikelidir. Hala vaktin var. Onu kiliseye teslim etmeli ya da Komut Büyüsünü elinden almalısın.”"
 
 #: セイバールート十二日目-00.ks:256
 msgctxt "page30.0"
@@ -478,7 +478,7 @@ msgstr "“N-Ne? Onu öylece bırakamazdık."
 #: セイバールート十二日目-00.ks:266
 msgctxt "page31.1"
 msgid "Illya is still a child, and she was acting strangely too. And I’d feel sorry just leaving her in Kotomine’s care.”"
-msgstr "Illya hâlâ bir çocuk ve tuhaf da davranıyordu. Hem onu öylece Kotomine’nin eline bırakırsam içim sızlar.”"
+msgstr "Illya hala bir çocuk ve tuhaf da davranıyordu. Hem onu öylece Kotomine’nin eline bırakırsam içim sızlar.”"
 
 #. ses: sav1200_rin_0180  (Rin)
 #: セイバールート十二日目-00.ks:271
@@ -540,7 +540,7 @@ msgstr "Ama."
 #: セイバールート十二日目-00.ks:301
 msgctxt "page37.0"
 msgid "“I see. Then you’re saying you’ll forgive everything Illyasviel did? I’m sure you know she has attacked other Masters as well. She might have killed several Masters already. You’re saying you’ll save her in spite of that?”"
-msgstr "“Anlıyorum. O hâlde Illyasviel’in yaptığı her şeyi affedeceğini mi söylüyorsun? Diğer Efendilere de saldırdığını biliyorsundur eminim. Şimdiden birkaç Efendiyi öldürmüş bile olabilir. Buna rağmen onu kurtaracağını mı söylüyorsun?”"
+msgstr "“Anlıyorum. O halde Illyasviel’in yaptığı her şeyi affedeceğini mi söylüyorsun? Diğer Efendilere de saldırdığını biliyorsundur eminim. Şimdiden birkaç Efendiyi öldürmüş bile olabilir. Buna rağmen onu kurtaracağını mı söylüyorsun?”"
 
 #. ses: sav1200_shi_0100  (Shirou)
 #: セイバールート十二日目-00.ks:310
@@ -796,7 +796,7 @@ msgstr "“Heh, küstah olan kimmiş? Bir Hizmetkarın bana fikrini söylemesi i
 #: セイバールート十二日目-00.ks:484
 msgctxt "page53.1"
 msgid "“I have no obligation nor desire to obey you…! If you have time to talk back, get away from Shirou right away…!”"
-msgstr "“Sana itaat etmek gibi bir zorunluluğum da arzum da yok…! Laf yetiştirecek vaktin varsa derhâl Shirou’dan uzaklaş…!”"
+msgstr "“Sana itaat etmek gibi bir zorunluluğum da arzum da yok…! Laf yetiştirecek vaktin varsa derhal Shirou’dan uzaklaş…!”"
 
 #. ses: sav1200_iri_0080  (Illya)
 #: セイバールート十二日目-00.ks:492
@@ -874,7 +874,7 @@ msgstr "Boğazım sıkılıyor.[if exp=sf.gtext!='realta'] Hayatım tehlikede.[e
 #: セイバールート十二日目-00.ks:570
 msgctxt "page58.2"
 msgid "Well, let’s check the current situation."
-msgstr "Pekâlâ, mevcut durumu bir gözden geçirelim."
+msgstr "Pekala, mevcut durumu bir gözden geçirelim."
 
 #: セイバールート十二日目-00.ks:572
 msgctxt "page58.3"
@@ -1002,7 +1002,7 @@ msgstr "“Şey… yani. Iı, seninle ne yapacağımız hakkında. Hizmetkarın�
 #: セイバールート十二日目-00.ks:644
 msgctxt "page68.0"
 msgid "“It’s already decided. We have the church protect her or kick her back to her castle. Either way, she doesn’t have the option of staying here.”"
-msgstr "“Çoktan karar verildi. Ya kilisenin onu korumasını sağlarız ya da onu şatosuna geri postalarız. Her iki hâlde de burada kalma seçeneği yok.”"
+msgstr "“Çoktan karar verildi. Ya kilisenin onu korumasını sağlarız ya da onu şatosuna geri postalarız. Her iki halde de burada kalma seçeneği yok.”"
 
 #. ses: sav1200_iri_0110  (Illya)
 #: セイバールート十二日目-00.ks:649

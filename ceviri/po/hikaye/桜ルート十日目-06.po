@@ -217,7 +217,7 @@ msgstr "Bu beni kızartıyorsa Sakura'yı nasıl karşılayacağım ki…?"
 #: 桜ルート十日目-06.ks:133
 msgctxt "page11.0"
 msgid "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.士郎[1]\"]“[line6]Phew.”[else]“[line6]All right, I’m going.”[endif]"
-msgstr "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.士郎[1]\"]“[line6]Off.”[else]“[line6]Pekâlâ, gidiyorum.”[endif]"
+msgstr "[if exp=\"sf.gtext=='classic'&&!sf.voiceSetting.士郎[1]\"]“[line6]Off.”[else]“[line6]Pekala, gidiyorum.”[endif]"
 
 #: 桜ルート十日目-06.ks:136
 msgctxt "page11.1"
@@ -243,7 +243,7 @@ msgstr "Zor bir şey değil. Onu daha önce sayısız kez selamladım, gergin ol
 #: 桜ルート十日目-06.ks:147
 msgctxt "page13.0"
 msgid "“All right, I’m going.”"
-msgstr "“Pekâlâ, gidiyorum.”"
+msgstr "“Pekala, gidiyorum.”"
 
 #: 桜ルート十日目-06.ks:148
 msgctxt "page13.1"
@@ -269,7 +269,7 @@ msgstr "Sonra."
 #: 桜ルート十日目-06.ks:166
 msgctxt "page14.2"
 msgid "Sakura, who I thought would still be in the kitchen, is in the living room, putting breakfast on the table."
-msgstr "Hâlâ mutfakta olacağını sandığım Sakura oturma odasında, kahvaltıyı masaya koyuyor."
+msgstr "Hala mutfakta olacağını sandığım Sakura oturma odasında, kahvaltıyı masaya koyuyor."
 
 #. ses: sak1006_sak_0000  (Sakura)
 #: 桜ルート十日目-06.ks:171
@@ -435,7 +435,7 @@ msgstr "“Evet, itadakimasu.”"
 #: 桜ルート十日目-06.ks:266
 msgctxt "page24.2"
 msgid "Even though we can do all the usual formalities, I’m still nervous."
-msgstr "Her zamanki bütün formaliteleri yapabilsek de hâlâ geriliyorum."
+msgstr "Her zamanki bütün formaliteleri yapabilsek de hala geriliyorum."
 
 #: 桜ルート十日目-06.ks:269
 msgctxt "page25.0"
@@ -467,7 +467,7 @@ msgstr "“…? Bir şey mi var? Ah, daha fazla miso çorbası ister misin?”"
 #: 桜ルート十日目-06.ks:279
 msgctxt "page26.1"
 msgid "“[line3]No, I’m still on my first bowl. But it’s good. Yeah, it’s really good.”"
-msgstr "“[line3]Hayır, hâlâ ilk kâsemdeyim. Ama çok güzel. Evet, gerçekten güzel.”"
+msgstr "“[line3]Hayır, hala ilk kasemdeyim. Ama çok güzel. Evet, gerçekten güzel.”"
 
 #. ses: sak1006_sak_0060  (Sakura)
 #: 桜ルート十日目-06.ks:282

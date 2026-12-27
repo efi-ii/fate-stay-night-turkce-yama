@@ -18,7 +18,7 @@ msgstr "“Bu da ne böyle[line3]!?”"
 #: セイバールート六日目-10.ks:16
 msgctxt "page0.1"
 msgid "What greets me at the Ryuudou Temple is a typhoon-like sound of wind."
-msgstr "Ryuudou Tapınağı'nda beni karşılayan, tayfun gibi bir rüzgâr sesi."
+msgstr "Ryuudou Tapınağı'nda beni karşılayan, tayfun gibi bir rüzgar sesi."
 
 #. ses: sav0610_shi_0010  (Shirou)
 #: セイバールート六日目-10.ks:20
@@ -34,7 +34,7 @@ msgstr "Merdivenlerin tepesinde, tapınak kapılarının önünde Saber gibi zı
 #: セイバールート六日目-10.ks:27
 msgctxt "page1.2"
 msgid "[if exp=sf.gtext=='classic']The wind must be surrounding Saber as the trees on the mountain are creaking as if being pushed by her.[else]The wind surrounds Saber, and the trees are creaking as if being pushed by her.[endif]"
-msgstr "[if exp=sf.gtext=='classic']Rüzgâr Saber'ı sarmış olmalı, çünkü dağdaki ağaçlar sanki onun tarafından itiliyormuş gibi gıcırdıyor.[else]Rüzgâr Saber'ı sarıyor ve ağaçlar sanki onun tarafından itiliyormuş gibi gıcırdıyor.[endif]"
+msgstr "[if exp=sf.gtext=='classic']Rüzgar Saber'ı sarmış olmalı, çünkü dağdaki ağaçlar sanki onun tarafından itiliyormuş gibi gıcırdıyor.[else]Rüzgar Saber'ı sarıyor ve ağaçlar sanki onun tarafından itiliyormuş gibi gıcırdıyor.[endif]"
 
 #. ses: sav0610_shi_0020  (Shirou)
 #: セイバールート六日目-10.ks:31
@@ -45,12 +45,12 @@ msgstr "“Guh… Lanet olsun, böyle bir durumda ona yaklaşmak mümkün mü…
 #: セイバールート六日目-10.ks:32
 msgctxt "page2.1"
 msgid "I can’t even open my eyes because of the strong wind."
-msgstr "Güçlü rüzgâr yüzünden gözlerimi bile açamıyorum."
+msgstr "Güçlü rüzgar yüzünden gözlerimi bile açamıyorum."
 
 #: セイバールート六日目-10.ks:33
 msgctxt "page2.2"
 msgid "I manage to get to the steps looking down, but the wind gets stronger."
-msgstr "Başım aşağıda merdivenlere ulaşmayı başarıyorum ama rüzgâr daha da şiddetleniyor."
+msgstr "Başım aşağıda merdivenlere ulaşmayı başarıyorum ama rüzgar daha da şiddetleniyor."
 
 #. ses: sav0610_shi_0030  (Shirou)
 #: セイバールート六日目-10.ks:37
@@ -71,7 +71,7 @@ msgstr "Saber'ın orada çok yukarıda biriyle dövüştüğünü görebiliyorum
 #: セイバールート六日目-10.ks:43
 msgctxt "page4.0"
 msgid "No, first of all, even if I do make it up there in all this wind, I’ll only be a burden to her[line2]"
-msgstr "Hayır, zaten bu rüzgârda oraya çıksam bile ona yalnızca yük olurum[line2]"
+msgstr "Hayır, zaten bu rüzgarda oraya çıksam bile ona yalnızca yük olurum[line2]"
 
 #. ses: sav0610_shi_0040  (Shirou)
 #: セイバールート六日目-10.ks:51
@@ -118,7 +118,7 @@ msgstr "Gözlerim kapalı, merdivenlere uzanıyorum."
 #: セイバールート六日目-10.ks:69
 msgctxt "page6.2"
 msgid "I lie down, trying not to be blown by the wind, and start to move upwards."
-msgstr "Rüzgâr beni savurmasın diye yere yatıyor ve yukarı doğru ilerlemeye başlıyorum."
+msgstr "Rüzgar beni savurmasın diye yere yatıyor ve yukarı doğru ilerlemeye başlıyorum."
 
 #. ses: sav0610_shi_0060  (Shirou)
 #: セイバールート六日目-10.ks:75
@@ -129,7 +129,7 @@ msgstr "“…!”"
 #: セイバールート六日目-10.ks:76
 msgctxt "page7.1"
 msgid "The wind just gets stronger."
-msgstr "Rüzgâr daha da güçleniyor."
+msgstr "Rüzgar daha da güçleniyor."
 
 #: セイバールート六日目-10.ks:77
 msgctxt "page7.2"
@@ -144,7 +144,7 @@ msgstr "Komut Büyüm zonkluyor."
 #: セイバールート六日目-10.ks:86
 msgctxt "page8.1"
 msgid "It is as if it is warning me about the wind, and about something that is going to happen above me."
-msgstr "Sanki beni rüzgâr hakkında ve yukarıda olacak bir şey hakkında uyarıyor."
+msgstr "Sanki beni rüzgar hakkında ve yukarıda olacak bir şey hakkında uyarıyor."
 
 #. ses: sav0610_shi_0070  (Shirou)
 #: セイバールート六日目-10.ks:90
@@ -244,7 +244,7 @@ msgstr "…Hiç şüphe yok."
 #: セイバールート六日目-10.ks:131
 msgctxt "page13.3"
 msgid "I didn’t notice because of the strong wind before, but someone else is hiding near here…!"
-msgstr "Daha önce güçlü rüzgâr yüzünden fark etmemiştim ama yakınlarda başka biri saklanıyor…!"
+msgstr "Daha önce güçlü rüzgar yüzünden fark etmemiştim ama yakınlarda başka biri saklanıyor…!"
 
 #. ses: sav0610_shi_0120  (Shirou)
 #: セイバールート六日目-10.ks:135
@@ -260,7 +260,7 @@ msgstr "Sesimi yükseltiyorum."
 #: セイバールート六日目-10.ks:137
 msgctxt "page14.2"
 msgid "That voice that should have been drowned out by the wind…"
-msgstr "Rüzgârda boğulması gereken o ses…"
+msgstr "Rüzgarda boğulması gereken o ses…"
 
 #: セイバールート六日目-10.ks:141
 msgctxt "page14.3"
@@ -271,7 +271,7 @@ msgstr "…Bölgede yankılanıyor, beni bile şaşırtıyor."
 #: セイバールート六日目-10.ks:145
 msgctxt "page15.0"
 msgid "“[line2]The wind… stopped?”"
-msgstr "“[line2]Rüzgâr… durdu mu?”"
+msgstr "“[line2]Rüzgar… durdu mu?”"
 
 #: セイバールート六日目-10.ks:146
 msgctxt "page15.1"
@@ -601,7 +601,7 @@ msgstr "“T-T-T-T-T-T-Tohsaka…!?”"
 #: セイバールート六日目-10.ks:299
 msgctxt "page34.1"
 msgid "“Why are you looking at me if you’ve seen a ghost? I don’t have any complaints, so you can continue. I only got up to take a drink.”"
-msgstr "“Hayalet görmüş gibi neden bana bakıyorsun? Bir şikâyetim yok, devam edebilirsin. Ben sadece su içmek için kalktım.”"
+msgstr "“Hayalet görmüş gibi neden bana bakıyorsun? Bir şikayetim yok, devam edebilirsin. Ben sadece su içmek için kalktım.”"
 
 #. ses: sav0610_shi_0210  (Shirou)
 #: セイバールート六日目-10.ks:303
@@ -613,7 +613,7 @@ msgstr "“Ee[line2]şey, yanlış anlıyorsun! Yanlış, tamamen yanlış!"
 #: セイバールート六日目-10.ks:305
 msgctxt "page35.1"
 msgid "Um, it’s a long story, but I’m only trying to take Saber to her room… do you understand…!?”"
-msgstr "Şey, uzun hikâye ama ben sadece Saber'ı odasına götürmeye çalışıyorum… anlıyor musun…!?”"
+msgstr "Şey, uzun hikaye ama ben sadece Saber'ı odasına götürmeye çalışıyorum… anlıyor musun…!?”"
 
 #. ses: sav0610_rin_0020  (Rin)
 #: セイバールート六日目-10.ks:310
@@ -735,7 +735,7 @@ msgstr "Neyse, yoksa yok."
 #: セイバールート六日目-10.ks:388
 msgctxt "page46.2"
 msgid "I decide she can complain if she wants and I make the tea with a teabag."
-msgstr "Şikâyet edecekse etsin diyerek çayı poşetle yapıyorum."
+msgstr "Şikayet edecekse etsin diyerek çayı poşetle yapıyorum."
 
 #. ses: sav0610_rin_0080  (Rin)
 #: セイバールート六日目-10.ks:392
@@ -806,7 +806,7 @@ msgstr "“S-Sen[line2]”"
 #: セイバールート六日目-10.ks:428
 msgctxt "page50.3"
 msgid "Seeing her usual attitude, my complaints return."
-msgstr "Her zamanki tavrını görünce şikâyetlerim geri geliyor."
+msgstr "Her zamanki tavrını görünce şikayetlerim geri geliyor."
 
 #. ses: sav0610_shi_0320  (Shirou)
 #: セイバールート六日目-10.ks:432
@@ -1052,7 +1052,7 @@ msgstr "“D-Denemeden bilemeyiz! O sefer sadece hazırlıksızdım. Şimdi elim
 #: セイバールート六日目-10.ks:572
 msgctxt "page68.0"
 msgid "“Ridiculous. A shield prepared by you would be no better than paper.”"
-msgstr "“Saçma. Senin hazırladığın bir kalkan kâğıttan farksız olur.”"
+msgstr "“Saçma. Senin hazırladığın bir kalkan kağıttan farksız olur.”"
 
 #. ses: sav0610_shi_0440  (Shirou)
 #: セイバールート六日目-10.ks:574
@@ -1244,7 +1244,7 @@ msgstr "“Dur bir dakika. Bu aklındaki duygusal fazlalık, Saber."
 #: セイバールート六日目-10.ks:684
 msgctxt "page83.1"
 msgid "Teaching Shirou swordsmanship? Cut it out. There’s no way you can match a Servant with something like that.”"
-msgstr "Shirou'ya kılıç ustalığı mı öğreteceksin? Boş ver. Böyle bir şeyle bir Hizmetkara denk olmasının imkânı yok.”"
+msgstr "Shirou'ya kılıç ustalığı mı öğreteceksin? Boş ver. Böyle bir şeyle bir Hizmetkara denk olmasının imkanı yok.”"
 
 #. ses: sav0610_sav_0210  (sav)
 #: セイバールート六日目-10.ks:689

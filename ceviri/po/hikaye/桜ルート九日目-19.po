@@ -176,7 +176,7 @@ msgstr "…Sakura. Sakura, Sakura, Sakura, SakuraSakuraSakuraSakuraSakura…!"
 #: 桜ルート九日目-19.ks:110
 msgctxt "page13.2"
 msgid "[if exp=sf.gmature]I don’t believe this! Are you still concerned about it!? She’s just a quiet bitch that shrinks with fear! Look, I’m a Master![else]I don’t believe this! Are you the same as Emiya!? Look, I’m a Master![endif]"
-msgstr "[if exp=sf.gmature]İnanamıyorum! Hâlâ onu mu dert ediyorsun!? O korkudan büzülen sessiz bir sürtük! Bak, ben bir Efendiyim![else]İnanamıyorum! Sen de Emiya gibi misin!? Bak, ben bir Efendiyim![endif]"
+msgstr "[if exp=sf.gmature]İnanamıyorum! Hala onu mu dert ediyorsun!? O korkudan büzülen sessiz bir sürtük! Bak, ben bir Efendiyim![else]İnanamıyorum! Sen de Emiya gibi misin!? Bak, ben bir Efendiyim![endif]"
 
 #. ses: sak0919_sin_0080  (sin)
 #: 桜ルート九日目-19.ks:112
@@ -221,7 +221,7 @@ msgstr "O parkta yanıp giden Shinji’nin Komut Büyüsü."
 #: 桜ルート九日目-19.ks:130
 msgctxt "page15.3"
 msgid "He still has it…!?"
-msgstr "Hâlâ onda mı…!?"
+msgstr "Hala onda mı…!?"
 
 #. ses: sak0919_sin_0100  (sin)
 #: 桜ルート九日目-19.ks:135
@@ -328,7 +328,7 @@ msgstr "Durup arkamı dönüyorum."
 #: 桜ルート九日目-19.ks:188
 msgctxt "page23.2"
 msgid "[if exp=sf.gmature]Clutching her stomach, she[else]She[endif] moans as if in the throes of a nightmare."
-msgstr "[if exp=sf.gmature]Karnını tutarak[else]Kâbus görüyormuş gibi[endif] inliyor."
+msgstr "[if exp=sf.gmature]Karnını tutarak[else]Kabus görüyormuş gibi[endif] inliyor."
 
 #. ses: sak0919_sin_0130  (sin)
 #: 桜ルート九日目-19.ks:199
@@ -350,12 +350,12 @@ msgstr "“[line4]Ne?”"
 #: 桜ルート九日目-19.ks:210
 msgctxt "page25.1"
 msgid "Wind blows inside the enclosed hallway."
-msgstr "Kapalı koridorun içinde rüzgâr esiyor."
+msgstr "Kapalı koridorun içinde rüzgar esiyor."
 
 #: 桜ルート九日目-19.ks:211
 msgctxt "page25.2"
 msgid "It’s coming from Rider, who was lying on the ground, and from Sakura, who is still crouching."
-msgstr "Yerde yatan Rider’dan ve hâlâ çömelmiş duran Sakura’dan geliyor."
+msgstr "Yerde yatan Rider’dan ve hala çömelmiş duran Sakura’dan geliyor."
 
 #. ses: sak0919_rin_0080  (Rin)
 #: 桜ルート九日目-19.ks:229
@@ -475,7 +475,7 @@ msgstr "“Ne[line3]?”"
 #: 桜ルート九日目-19.ks:311
 msgctxt "page33.1"
 msgid "“You are a fraud. You have lost the book which granted you false ownership, so I can no longer obey you.”"
-msgstr "“Sen bir sahtekârsın. Sana sahte sahipliği veren kitabı kaybettin, artık sana itaat edemem.”"
+msgstr "“Sen bir sahtekarsın. Sana sahte sahipliği veren kitabı kaybettin, artık sana itaat edemem.”"
 
 #: 桜ルート九日目-19.ks:319
 msgctxt "page34.0"
@@ -745,7 +745,7 @@ msgstr "Yeniden Hizmetkarım olduğunda başına ne geleceğini biliyor musun[li
 #: 桜ルート九日目-19.ks:475
 msgctxt "page52.0"
 msgid "“It’s useless, Shinji. It’s almost impossible to entrust a Servant to a human, and someone that’s not a magus at that. The transfer using the Command Spell made it possible.”"
-msgstr "“Boşuna, Shinji. Bir Hizmetkarı bir insana, üstelik büyücü olmayan birine emanet etmek neredeyse imkânsız. Komut Büyüsüyle yapılan devir bunu mümkün kıldı.”"
+msgstr "“Boşuna, Shinji. Bir Hizmetkarı bir insana, üstelik büyücü olmayan birine emanet etmek neredeyse imkansız. Komut Büyüsüyle yapılan devir bunu mümkün kıldı.”"
 
 #. ses: sak0919_sin_0230  (sin)
 #: 桜ルート九日目-19.ks:479
@@ -803,7 +803,7 @@ msgstr "Bir sesle birlikte Matou Shinji’nin varlığı kırılıyor."
 #: 桜ルート九日目-19.ks:511
 msgctxt "page57.0"
 msgid "“Ha[line4]Ha. I see, so it was impossible from the beginning. I have no talent. The old man cast me aside as a failure, and I was pitied by my sister."
-msgstr "“Ha[line4]Ha. Anlıyorum, demek en başından imkânsızmış. Yeteneğim yok. İhtiyar beni başarısız diye kenara attı, kız kardeşim de bana acıdı."
+msgstr "“Ha[line4]Ha. Anlıyorum, demek en başından imkansızmış. Yeteneğim yok. İhtiyar beni başarısız diye kenara attı, kız kardeşim de bana acıdı."
 
 #. ses: sak0919_sin_0270  (sin)
 #: 桜ルート九日目-19.ks:513
@@ -944,7 +944,7 @@ msgstr "İçimden bir ürperti geçiyor ve o anda…"
 #: 桜ルート九日目-19.ks:597
 msgctxt "page66.2"
 msgid "[if exp=sf.gmature]“[line3]All right. Then you can die.”[else]“[line3]Then I’ll let you have it your way.”[endif]"
-msgstr "[if exp=sf.gmature]“[line3]Pekâlâ. O zaman öl.”[else]“[line3]O zaman istediğin gibi olsun.”[endif]"
+msgstr "[if exp=sf.gmature]“[line3]Pekala. O zaman öl.”[else]“[line3]O zaman istediğin gibi olsun.”[endif]"
 
 #: 桜ルート九日目-19.ks:600
 msgctxt "page66.3"
@@ -1232,7 +1232,7 @@ msgstr "Archer saldırıyor."
 #: 桜ルート九日目-19.ks:770
 msgctxt "page84.1"
 msgid "…Without heed for the corrosive boundary field, he rushes at where Sakura still crouches on the ground."
-msgstr "…Aşındırıcı Sınır Alanına aldırmadan Sakura’nın hâlâ yerde çömeldiği yere saldırıyor."
+msgstr "…Aşındırıcı Sınır Alanına aldırmadan Sakura’nın hala yerde çömeldiği yere saldırıyor."
 
 #: 桜ルート九日目-19.ks:787
 msgctxt "page84.2"
@@ -1322,7 +1322,7 @@ msgstr "Archer benim gözümde bile ezici."
 #: 桜ルート九日目-19.ks:847
 msgctxt "page91.2"
 msgid "In terms of pure power, he is stronger. There’s no way that Rider can hold him back."
-msgstr "Saf güç olarak o daha güçlü. Rider’ın onu durdurması imkânsız."
+msgstr "Saf güç olarak o daha güçlü. Rider’ın onu durdurması imkansız."
 
 #: 桜ルート九日目-19.ks:855
 msgctxt "page92.0"
@@ -1480,7 +1480,7 @@ msgstr "“Beni yenemezsin dedim. Asil İmgeni kullanmıyorsun. Efendin sana bun
 #: 桜ルート九日目-19.ks:954
 msgctxt "page100.2"
 msgid "Regardless, if you will not use it, this is it. You cannot defeat me.”"
-msgstr "Her halükârda kullanmayacaksan bu kadar. Beni yenemezsin.”"
+msgstr "Her halükarda kullanmayacaksan bu kadar. Beni yenemezsin.”"
 
 #: 桜ルート九日目-19.ks:957
 msgctxt "page101.0"

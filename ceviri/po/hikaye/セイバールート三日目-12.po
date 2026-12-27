@@ -47,7 +47,7 @@ msgstr "Zemindeki canlılar olgun meyve gibi erimiş durumda ve burada zaman bil
 #: セイバールート三日目-12.ks:25
 msgctxt "page1.0"
 msgid "This space is worn out after a long period of time."
-msgstr "Bu mekân uzun bir zamanın ardından yıpranmış."
+msgstr "Bu mekan uzun bir zamanın ardından yıpranmış."
 
 #: セイバールート三日目-12.ks:26
 msgctxt "page1.1"
@@ -68,22 +68,22 @@ msgstr "Karanlığın ortasında en büyük çürüme kıpırdanıyor."
 #: セイバールート三日目-12.ks:41
 msgctxt "page3.1"
 msgid "The sound of worms and [if exp=sf.gmature]the smell of rotten meat[else]an unpleasant smell[endif]."
-msgstr "Solucan sesleri ve [if exp=sf.gmature]çürük et kokusu[else]hoş olmayan bir koku[endif]."
+msgstr "Kurtçuk sesleri ve [if exp=sf.gmature]çürük et kokusu[else]hoş olmayan bir koku[endif]."
 
 #: セイバールート三日目-12.ks:42
 msgctxt "page3.2"
 msgid "The master of this basement room is [if exp=sf.gmature]rotten[else]decayed[endif] but alive, and swarmed by the otherworldly worms."
-msgstr "Bu bodrum odasının efendisi [if exp=sf.gmature]çürümüş[else]bozulmuş[endif] ama yaşıyor ve öte dünyadan gelen solucanlarla sarılmış."
+msgstr "Bu bodrum odasının efendisi [if exp=sf.gmature]çürümüş[else]bozulmuş[endif] ama yaşıyor ve öte dünyadan gelen kurtlarla sarılmış."
 
 #: セイバールート三日目-12.ks:43
 msgctxt "page3.3"
 msgid "The worms that crawl up his feet suck on the skin at the ankles and use their suckers to consume the meat and burrow into it."
-msgstr "Ayaklarından tırmanan solucanlar bileklerindeki deriyi emiyor, vantuzlarıyla eti yiyip içine gömülüyor."
+msgstr "Ayaklarından tırmanan kurtlar bileklerindeki deriyi emiyor, vantuzlarıyla eti yiyip içine gömülüyor."
 
 #: セイバールート三日目-12.ks:47
 msgctxt "page4.0"
 msgid "There aren’t merely a hundred or so of these swarming worms."
-msgstr "Bu kaynaşan solucanlar yüz tane falan değil."
+msgstr "Bu kaynaşan kurtlar yüz tane falan değil."
 
 #: セイバールート三日目-12.ks:48
 msgctxt "page4.1"
@@ -93,13 +93,13 @@ msgstr "Herhangi bir canlı bu siyah halıyla sarılsa, bir dakika bile dayanama
 #: セイバールート三日目-12.ks:49
 msgctxt "page4.2"
 msgid "[if exp=sf.gmature]A human would have all their meat and bones taken by the worms and would crumble as a boneless skin[else]Though the outward appearance of the body would remain the same, all the innards would be replaced with worms[endif]."
-msgstr "[if exp=sf.gmature]Bir insanın tüm eti ve kemikleri solucanlar tarafından alınır ve kemiksiz bir deri olarak çökerdi[else]Bedenin dış görünüşü aynı kalsa da tüm iç organlar solucanlarla değişirdi[endif]."
+msgstr "[if exp=sf.gmature]Bir insanın tüm eti ve kemikleri kurtlar tarafından alınır ve kemiksiz bir deri olarak çökerdi[else]Bedenin dış görünüşü aynı kalsa da tüm iç organlar kurtlarla değişirdi[endif]."
 
 #. ses: sav0312_zok_0010  (zok)
 #: セイバールート三日目-12.ks:59
 msgctxt "page5.0"
 msgid "“Not enough. These worms need to be replaced soon.”"
-msgstr "“Yetersiz. Bu solucanların yakında değiştirilmesi gerek.”"
+msgstr "“Yetersiz. Bu kurtların yakında değiştirilmesi gerek.”"
 
 #: セイバールート三日目-12.ks:63
 msgctxt "page6.0"
@@ -109,17 +109,17 @@ msgstr "Ama o şey çökmüyor."
 #: セイバールート三日目-12.ks:64
 msgctxt "page6.1"
 msgid "No, the more the worms enter his body through the ankles, the more complete his body becomes."
-msgstr "Hayır, solucanlar bileklerinden bedenine girdikçe bedeni daha da tamamlanıyor."
+msgstr "Hayır, kurtlar bileklerinden bedenine girdikçe bedeni daha da tamamlanıyor."
 
 #: セイバールート三日目-12.ks:65
 msgctxt "page6.2"
 msgid "[line3]That thing is not being consumed by the worms."
-msgstr "[line3]O şey solucanlar tarafından yenmiyor."
+msgstr "[line3]O şey kurtlar tarafından yenmiyor."
 
 #: セイバールート三日目-12.ks:66
 msgctxt "page6.3"
 msgid "The worms swarming the room are the ones being eaten."
-msgstr "Odada kaynaşan solucanlar yenen taraf."
+msgstr "Odada kaynaşan kurtlar yenen taraf."
 
 #: セイバールート三日目-12.ks:67
 msgctxt "page6.4"
@@ -129,7 +129,7 @@ msgstr "Depolanan miktar yüz yıl yetecek."
 #: セイバールート三日目-12.ks:68
 msgctxt "page6.5"
 msgid "If this is something that eats only worms, it means that much more life is already guaranteed."
-msgstr "Sadece solucan yiyen bir şeyse, bu kadar daha fazla yaşamın zaten garanti olduğu anlamına geliyor."
+msgstr "Sadece kurt yiyen bir şeyse, bu kadar daha fazla yaşamın zaten garanti olduğu anlamına geliyor."
 
 #. ses: sav0312_zok_0020  (zok)
 #: セイバールート三日目-12.ks:78
@@ -145,7 +145,7 @@ msgstr "“Neyse,” diyor figür gülümseyerek."
 #: セイバールート三日目-12.ks:83
 msgctxt "page8.1"
 msgid "The “place” this time is far from perfect."
-msgstr "Bu seferki “mekân” mükemmelden çok uzak."
+msgstr "Bu seferki “mekan” mükemmelden çok uzak."
 
 #: セイバールート三日目-12.ks:84
 msgctxt "page8.2"
@@ -321,7 +321,7 @@ msgstr "Duyguları onu değiştirecek anahtar olacak."
 #: セイバールート三日目-12.ks:176
 msgctxt "page17.0"
 msgid "“[line3]You’re here. Then I shall create that small opening.”"
-msgstr "“[line3]Geldin. O hâlde o küçük açıklığı ben yaratacağım.”"
+msgstr "“[line3]Geldin. O halde o küçük açıklığı ben yaratacağım.”"
 
 #: セイバールート三日目-12.ks:180
 msgctxt "page18.0"
@@ -331,7 +331,7 @@ msgstr "Karanlıkta ayak sesleri yankılanıyor."
 #: セイバールート三日目-12.ks:181
 msgctxt "page18.1"
 msgid "The appearing person walks to the worms in the middle of the decay, and…"
-msgstr "Beliren kişi çürümenin ortasındaki solucanlara doğru yürüyor ve…"
+msgstr "Beliren kişi çürümenin ortasındaki kurtlara doğru yürüyor ve…"
 
 #: セイバールート三日目-12.ks:183
 msgctxt "page18.2"
@@ -454,5 +454,5 @@ msgstr "[if exp=sf.gmature]Çürük et[else]O[endif] gülüyor."
 #: セイバールート三日目-12.ks:256
 msgctxt "page26.1"
 msgid "Swarmed by worms and still rotting, it continues to laugh, still holding a human shape."
-msgstr "Solucanlarla sarılmış ve hâlâ çürürken, insan şeklini koruyarak gülmeye devam ediyor."
+msgstr "Kurtlarla sarılmış ve hala çürürken, insan şeklini koruyarak gülmeye devam ediyor."
 

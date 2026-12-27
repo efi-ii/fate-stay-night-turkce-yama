@@ -10,6 +10,7 @@ class UiGen2
     static string ExtDir = @"ilerleme\tmp\ui_png_ext";
     static string BaseDir = @"ilerleme\tmp\ui_png";
     static string OutDir = @"ilerleme\tmp\ui_out_ext_1920";
+    static string TitleBgDir = @"ilerleme\tmp\ui_png_ext"; // ta_back_hf/ubw (hd_tum webp -> png)
 
     static void Main()
     {
@@ -63,6 +64,8 @@ class UiGen2
 
     static string PickCautionBg(string name)
     {
+        if (name.StartsWith("ta_caution_hf")) return Path.Combine(TitleBgDir, "ta_back_hf.png");
+        if (name.StartsWith("ta_caution_ubw")) return Path.Combine(TitleBgDir, "ta_back_ubw.png");
         if (name.StartsWith("ta_caution")) return Path.Combine(ExtDir, "ta_back.png");
         if (name.StartsWith("tc_caution")) return Path.Combine(ExtDir, "tc_back.png");
         if (name.Contains("_norealta")) return Path.Combine(BaseDir, "tb_back_norealta.png");
@@ -257,6 +260,8 @@ class UiGen2
                 Color textCol = Color.White;
                 Color glowCol = dark ? Color.FromArgb(110, 190, 255) : Color.FromArgb(90, 130, 145);
                 Color shadCol = dark ? Color.FromArgb(180, 10, 25, 55) : Color.FromArgb(165, 55, 85, 95);
+                if (origCautionPath.Contains("ta_caution_hf")) { glowCol = Color.FromArgb(255, 120, 180); shadCol = Color.FromArgb(180, 60, 10, 35); }
+                if (origCautionPath.Contains("ta_caution_ubw")) { glowCol = Color.FromArgb(255, 170, 90); shadCol = Color.FromArgb(180, 60, 25, 10); }
 
                 // Draw "U  Y  A  R  I" header at 2x
                 using (var hi = new Bitmap(900 * 2, 110 * 2, PixelFormat.Format32bppArgb))
@@ -271,7 +276,7 @@ class UiGen2
                 // Draw body text at 2x
                 var lines = new List<string> {
                     "Bu bir kurgu eseridir.",
-                    "Bu hikâyedeki tüm olaylar ve ortamlar kurgusaldır;",
+                    "Bu hikayedeki tüm olaylar ve ortamlar kurgusaldır;",
                     "gerçek kişi ya da kurumlarla hiçbir ilgisi yoktur."
                 };
                 if (isH) lines.Add("Bu oyunda yer alan tüm karakterler 18 yaşından büyüktür.");

@@ -29,7 +29,7 @@ msgstr "Bu kapıyı açmadan önce küçük kız kardeşinin cevabını hiç bek
 #: 桜ルート十一日目-11.ks:28
 msgctxt "page1.0"
 msgid "“What, she’s not home yet? [if exp=sf.gmature]What a slug[else]She really is a problem[endif].”"
-msgstr "“Ne, hâlâ eve gelmemiş mi? [if exp=sf.gmature]Ne salyangoz[else]Gerçekten başımıza bela[endif].”"
+msgstr "“Ne, hala eve gelmemiş mi? [if exp=sf.gmature]Ne salyangoz[else]Gerçekten başımıza bela[endif].”"
 
 #: 桜ルート十一日目-11.ks:30
 msgctxt "page1.1"
@@ -167,7 +167,7 @@ msgstr "Büyücü kan bağı Matou için babası kuşağında sona erdi ve Matou
 #: 桜ルート十一日目-11.ks:104
 msgctxt "page8.3"
 msgid "But the Matou family still has the records."
-msgstr "Ama Matou ailesinin hâlâ kayıtları var."
+msgstr "Ama Matou ailesinin hala kayıtları var."
 
 #: 桜ルート十一日目-11.ks:105
 msgctxt "page8.4"
@@ -373,7 +373,7 @@ msgstr "[if exp=sf.gmature]Odanın ortasında çıplak bir kız yatıyordu.[else
 #: 桜ルート十一日目-11.ks:208
 msgctxt "page17.5"
 msgid "[if exp=sf.gmature]Around her were swarms of black worms and his terrifying grandfather.[else]Around her were swarms of black squirming things and his terrifying grandfather.[endif]"
-msgstr "[if exp=sf.gmature]Çevresinde kara solucan sürüleri ve korkunç büyükbabası vardı.[else]Çevresinde kara, kıvranan şeylerden oluşan sürüler ve korkunç büyükbabası vardı.[endif]"
+msgstr "[if exp=sf.gmature]Çevresinde kara kurt sürüleri ve korkunç büyükbabası vardı.[else]Çevresinde kara, kıvranan şeylerden oluşan sürüler ve korkunç büyükbabası vardı.[endif]"
 
 #: 桜ルート十一日目-11.ks:209
 msgctxt "page17.6"
@@ -480,7 +480,7 @@ msgstr "İkisi de olmalı."
 #: 桜ルート十一日目-11.ks:270
 msgctxt "page22.6"
 msgid "At that time, as he went back to the mansion with unsteady steps, he realized."
-msgstr "O sırada, düzensiz adımlarla malikaneye dönerken fark etti."
+msgstr "O sırada, düzensiz adımlarla konağa dönerken fark etti."
 
 #: 桜ルート十一日目-11.ks:274
 msgctxt "page23.0"
@@ -600,7 +600,7 @@ msgstr "[if exp=sf.gmature]Katlandığı onca küçümsemeyi düşününce bunu 
 #: 桜ルート十一日目-11.ks:346
 msgctxt "page30.0"
 msgid "“Hah[line4]is she still over at Emiya’s?"
-msgstr "“Hah[line4]hâlâ Emiya'nın evinde mi?"
+msgstr "“Hah[line4]hala Emiya'nın evinde mi?"
 
 #. ses: sak1111_sin_0100  (sin)
 #: 桜ルート十一日目-11.ks:348
@@ -621,7 +621,7 @@ msgstr "Ama bu beklenen bir şey."
 #: 桜ルート十一日目-11.ks:356
 msgctxt "page31.2"
 msgid "Matou Sakura’s “room” is the underground[if exp=sf.gmature] worm’s[endif] nest, and this is merely for show."
-msgstr "Matou Sakura'nın “odası” yeraltındaki [if exp=sf.gmature]solucan [endif]yuvası ve burası sadece gösteriş için."
+msgstr "Matou Sakura'nın “odası” yeraltındaki [if exp=sf.gmature]kurt [endif]yuvası ve burası sadece gösteriş için."
 
 #: 桜ルート十一日目-11.ks:357
 msgctxt "page31.3"

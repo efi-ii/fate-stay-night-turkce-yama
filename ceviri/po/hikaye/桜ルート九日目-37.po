@@ -22,7 +22,7 @@ msgstr "Bu sesler tanıdık."
 #: 桜ルート九日目-37.ks:18
 msgctxt "page0.2"
 msgid "They are the sounds of crawling worms."
-msgstr "Sürünen solucanların sesleri."
+msgstr "Sürünen kurtların sesleri."
 
 #: 桜ルート九日目-37.ks:22
 msgctxt "page1.0"
@@ -223,7 +223,7 @@ msgstr "Onu öldürmek zorunda olmasa bile sadece onunla savaşmak zorunda kalma
 #: 桜ルート九日目-37.ks:125
 msgctxt "page13.0"
 msgid "“Is that still not enough? …My, you are a troubling one. That cowardice will prevent you from ever obtaining what you desire. Look, this is a good opportunity. If you want something, take it by force."
-msgstr "“Hâlâ yetmedi mi? …Vay, sorun çıkarıyorsun. Bu korkaklık istediğin şeye ulaşmanı hiç engeller. Bak, bu iyi bir fırsat. Bir şey istiyorsan zorla al."
+msgstr "“Hala yetmedi mi? …Vay, sorun çıkarıyorsun. Bu korkaklık istediğin şeye ulaşmanı hiç engeller. Bak, bu iyi bir fırsat. Bir şey istiyorsan zorla al."
 
 #. ses: sak0937_zok_0040  (zok)
 #: 桜ルート九日目-37.ks:127
@@ -300,7 +300,7 @@ msgstr "Ona itaatsizliğin sonunda onu neyin beklediğini biliyor."
 #: 桜ルート九日目-37.ks:169
 msgctxt "page18.2"
 msgid "The fear of being thrown to the worms, of losing one’s sensation, is something one can never get used to."
-msgstr "Solucanlara atılmanın, hissini yitirmenin korkusuna insan hiçbir zaman alışamaz."
+msgstr "Kurtlara atılmanın, hissini yitirmenin korkusuna insan hiçbir zaman alışamaz."
 
 #: 桜ルート九日目-37.ks:170
 msgctxt "page18.3"
@@ -562,7 +562,7 @@ msgstr "Ona değil, duvarlara vuran yağmurun sesine odaklanıyor."
 #: 桜ルート九日目-37.ks:323
 msgctxt "page35.0"
 msgid "“All right. Then get changed quickly. Tohsaka Rin and Emiya Shirou are waiting in the next room. We have to explain your situation to them. You cannot run after that if you are [if exp=sf.gmature]naked[else]in that state[endif], right?”"
-msgstr "“Pekâlâ. O zaman çabuk giyin. Tohsaka Rin ve Emiya Shirou yan odada bekliyor. Durumunu onlara açıklamamız gerek. [if exp=sf.gmature]Çıplak[else]O halde[endif] kaçamazsın, değil mi?”"
+msgstr "“Pekala. O zaman çabuk giyin. Tohsaka Rin ve Emiya Shirou yan odada bekliyor. Durumunu onlara açıklamamız gerek. [if exp=sf.gmature]Çıplak[else]O halde[endif] kaçamazsın, değil mi?”"
 
 #. ses: sak0937_sak_0060  (Sakura)
 #: 桜ルート九日目-37.ks:325

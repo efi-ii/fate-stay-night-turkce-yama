@@ -506,7 +506,7 @@ msgstr "○  "
 #: FlowChartLayer.tjs:853
 msgctxt "○無条件"
 msgid "○  Otherwise"
-msgstr "○  Aksi hâlde"
+msgstr "○  Aksi halde"
 
 #. ja: %s: シーン
 #: FlowChartLayer.tjs:858
@@ -704,13 +704,13 @@ msgstr "Burada bir sorun yok."
 #: FlowTrackerPlugin.ks:1743
 msgctxt "壁紙『%s』が追加されました。"
 msgid "Wallpaper 『%s』 has been added."
-msgstr "『%s』 duvar kâğıdı eklendi."
+msgstr "『%s』 duvar kağıdı eklendi."
 
 #. ja: Specialメニューに壁紙が追加されました。
 #: FlowTrackerPlugin.ks:1744
 msgctxt "Specialメニューに壁紙が追加されました。"
 msgid "Wallpaper added to the Special menu."
-msgstr "Duvar kâğıdı Özel menüsüne eklendi."
+msgstr "Duvar kağıdı Özel menüsüne eklendi."
 
 #. ja: 金の湯舟
 #: FlowTrackerPlugin.ks:1759
@@ -952,7 +952,7 @@ msgstr "Görseli orijinal boyutunda masaüstünü dolduracak şekilde döşe."
 #: GalleryImageLayer.tjs:52 GalleryImageLayer.tjs:55
 msgctxt "現在の画像を壁紙に設定します。"
 msgid "Set the current image as desktop wallpaper."
-msgstr "Mevcut görseli masaüstü duvar kâğıdı yap."
+msgstr "Mevcut görseli masaüstü duvar kağıdı yap."
 
 #. ja: 上記以外のイベント画像を表示します。
 #: GalleryMenuLayer.tjs:409
@@ -964,7 +964,7 @@ msgstr "Diğer Etkinlik görselleri."
 #: GalleryThumbnailListLayer.tjs:39
 msgctxt "並びをデフォルト状態に戻します。"
 msgid "Return icons to their defaults."
-msgstr "Simgeleri varsayılan hâline döndür."
+msgstr "Simgeleri varsayılan haline döndür."
 
 #. ja: ページNo.%dへ移動します。
 #: GalleryThumbnailListLayer.tjs:253 GalleryThumbnailListLayer.tjs:255
@@ -4166,7 +4166,7 @@ msgid ""
 "If no other instance of the game is active but you still got this message, please restart your system and try again."
 msgstr ""
 "\n"
-"Oyunun başka bir kopyası açık değilse ve hâlâ bu mesajı alıyorsanız, lütfen sisteminizi yeniden başlatıp tekrar deneyin."
+"Oyunun başka bir kopyası açık değilse ve hala bu mesajı alıyorsanız, lütfen sisteminizi yeniden başlatıp tekrar deneyin."
 
 #. ja: セーブフォルダ(%s)の作成先を指定してください。\n(キャンセルした場合、インストールフォルダに作成します。)
 #: patch_savedatalocation_override.tjs:209
@@ -4605,7 +4605,7 @@ msgid ""
 "However, the rank of presence concealment drops substantially when he switches to attack mode."
 msgstr ""
 "Bir Hizmetkar olarak kişinin varlığını gizler. Casusluk için uygundur.\n"
-"Varlığını bir kez sildiğinde onu bulmak neredeyse imkânsızdır.\n"
+"Varlığını bir kez sildiğinde onu bulmak neredeyse imkansızdır.\n"
 "Ancak saldırı moduna geçtiğinde varlık gizleme seviyesi ciddi ölçüde düşer."
 
 #. ja: 魔術発動における詠唱が三節以下のものを無効化する。\n大魔術、儀礼呪法等を以ってしても、彼女を傷つけるのは難しい。\n……闇属性に染まっている為、対魔力が低下している。
@@ -4699,7 +4699,7 @@ msgstr ""
 "Biri safkan bir Britanyalı olan Arthur’du.\n"
 "Diğeri ise bir Romalı olan Artorius’tu.\n"
 "\n"
-"Bu görüşe göre günümüzde bilinen Kral Arthur efsanesi, bu iki kişinin başarılarının birleştirilmesinden oluşan tek bir hikâyedir."
+"Bu görüşe göre günümüzde bilinen Kral Arthur efsanesi, bu iki kişinin başarılarının birleştirilmesinden oluşan tek bir hikayedir."
 
 #. ja: アーサー王の伝説は\nあまりにも有名である。\n\n稀代の魔術師マーリンによって用意された\n\n“この剣を抜いた者はイングランドの王である”\n\nと銘を打たれた剣を引き抜き、\nイングランド王として認められたアーサー王は、\n彼の下に集まった円卓の騎士たちと共に\n多くの物語を繰り広げる。
 #: status_details.dic:20
@@ -4786,7 +4786,7 @@ msgid ""
 msgstr ""
 "Merlin, Arthur’u Uther’ın sadık şövalyesi Sör Ector’a emanet etti ve Arthur, seçilmiş kılıcı çekip çıkardığı güne kadar onun evlatlığı olarak büyütüldü.\n"
 "\n"
-"Kılıcı çekip kral olduktan sonra yaşadığı savaşlar ve sıkıntılarla dolu günler, büyük bir Orta Çağ şövalyelik hikâyesine dönüştü.\n"
+"Kılıcı çekip kral olduktan sonra yaşadığı savaşlar ve sıkıntılarla dolu günler, büyük bir Orta Çağ şövalyelik hikayesine dönüştü.\n"
 "\n"
 "Şövalyelerin büyük kralı olarak Camelot’u yöneten ve nice büyük insana önderlik ederek İngiltere’yi kurtaran Kral Arthur’un yüce başarıları, bir kahramandan beklenebilecek her şeyi karşılar."
 
@@ -4847,7 +4847,7 @@ msgid ""
 msgstr ""
 "Kral Arthur, Yuvarlak Masa Şövalyelerine “Kutsal Kase”yi aramalarını emretti.\n"
 "\n"
-"Kral Arthur efsanesinde Kutsal Kase arayışı, Yuvarlak Masa Şövalyeleri hikâyesinin temel bölümlerini oluşturur ancak yalnızca üç şövalyeye arama emri verilmiş ve Kral Arthur’un kendisi bu yolculuğa çıkmamıştır.\n"
+"Kral Arthur efsanesinde Kutsal Kase arayışı, Yuvarlak Masa Şövalyeleri hikayesinin temel bölümlerini oluşturur ancak yalnızca üç şövalyeye arama emri verilmiş ve Kral Arthur’un kendisi bu yolculuğa çıkmamıştır.\n"
 "\n"
 "Bu üç şövalyeden kusursuz şövalye Lancelot sadakatsiz ilişkisi yüzünden Kutsal Kaseye ulaşamamış, oğlu Galahad ise Kutsal Kaseyi elde etmiş fakat açgözlülükten uzak olduğu için onu terk etmiştir."
 
@@ -4917,7 +4917,7 @@ msgstr ""
 "\n"
 "Kral Arthur’un naaşı gölün hanımları tarafından kahramanların uyuduğu diyar olan Avalon’a taşındı. İngiltere tehlikeye düştüğünde Kral Arthur’un yurdunu kurtarmak için Avalon’daki uykusundan uyanacağına dair bir efsane nesilden nesile aktarılır.\n"
 "\n"
-"Arthur, Britanya halkını simgeleyen kızıl ejderhayı taşır ve kendisi de ejderha niteliklerine sahiptir. İlahi gizemin ve aşkın olanın somutlaşmış hâli olan ejderhanın karmasını taşıdığı için güçlü büyü özelliklerine sahiptir. Öte yandan, geçmişte ejderha yenmiş kahramanlara karşı zayıftır."
+"Arthur, Britanya halkını simgeleyen kızıl ejderhayı taşır ve kendisi de ejderha niteliklerine sahiptir. İlahi gizemin ve aşkın olanın somutlaşmış hali olan ejderhanın karmasını taşıdığı için güçlü büyü özelliklerine sahiptir. Öte yandan, geçmişte ejderha yenmiş kahramanlara karşı zayıftır."
 
 #. ja: クー・フーリン
 #: status_details.dic:68 status_details.dic:75 status_details.dic:82
@@ -5014,7 +5014,7 @@ msgstr ""
 "\n"
 "Cu Chulainn pek çok zorluğu aşarak Gölgeler Ülkesine ulaştı. O ülkenin hükümdarı olan cadı Scathach’ın sevgisini kazandı, onun yanında eğitim gördü ve pek çok büyü ile teknik öğrendi.\n"
 "\n"
-"Daha sonra Cu Chulainn’in simgesi hâline gelecek lanetli mızrak Gae Bolg’u elde etti ve Gölgeler Ülkesinden ayrıldı."
+"Daha sonra Cu Chulainn’in simgesi haline gelecek lanetli mızrak Gae Bolg’u elde etti ve Gölgeler Ülkesinden ayrıldı."
 
 #. ja: 伝説では、クー・フーリンは\n勇敢で慈悲深く\n気持ちのいい若者と伝えられている。\n\n戦場では容赦なく敵を倒したクー・フーリンだが、\n信義を重んじ、一度交わした誓いは決して破らない\nという高潔さを持っていた。\n\nケルトの戦士には“誓約（ゲッシュ）”\nと呼ばれる、各々の戒めを誓う習慣があり、\n誓約を破った戦士には呪いがかかった。\n\nクー・フーリンはその二つ名の通り\n“生涯犬は食べない”という誓約を持っていたが、\n誠実にも、それを決して破ろうとはしなかった。
 #: status_details.dic:90
@@ -5184,7 +5184,7 @@ msgid ""
 msgstr ""
 "Heyecan verici, büyük bir adam olan Cu Chulainn, ölüm ve yıkıma hükmeden tanrıça Morrigan’ın koruması altındaydı.\n"
 "\n"
-"Ama hikâye o kadar basit değildir.\n"
+"Ama hikaye o kadar basit değildir.\n"
 "\n"
 "Başlangıçta Cu Chulainn tanrıçanın korumasını reddetti.\n"
 "\n"
@@ -5329,11 +5329,11 @@ msgid ""
 msgstr ""
 "Kahraman İason ortaya çıktıktan sonra kaderi altüst oldu.\n"
 "\n"
-"İason’u destekleyen Tanrıça Afrodit, Kolhis Kralının sarsılmaz olduğunu fark edince kızı Medea’nın zihnini kontrol ederek onun İason’a körü körüne âşık olmasını sağladı.\n"
+"İason’u destekleyen Tanrıça Afrodit, Kolhis Kralının sarsılmaz olduğunu fark edince kızı Medea’nın zihnini kontrol ederek onun İason’a körü körüne aşık olmasını sağladı.\n"
 "\n"
 "Bunun sonucunda Medea, daha önce hiç görmediği İason adlı bir yabancı uğruna babasına ve ülkesine ihanet etti.\n"
 "\n"
-"Medea babasının büyüsünü, hatta ateş püskürten büyülü öküzleri bile etkisiz hâle getirerek İason’un Altın Post’u ele geçirmesini sağladı."
+"Medea babasının büyüsünü, hatta ateş püskürten büyülü öküzleri bile etkisiz hale getirerek İason’un Altın Post’u ele geçirmesini sağladı."
 
 #. ja: コルキス王は当然怒り、\nイアソンを国から出さぬよう\n彼を捕らえるべく自ら出陣する。\n\nその追跡からイアソンを逃れさせる為、\nメディアはまたも女神によって利用される。\n\nメディアは名前しか知らない\n愛しい男の船「アルゴー船」に同乗し、\n追ってきた父王の前で弟アプシュルトスを\n八つ裂きにしてしまう。\n\n父王は嘆き、\n八つ裂きにされた息子の肉片を集めさせる。\n\nその隙にアルゴー船は追跡を逃れ、\nイアソンは無事故郷である\nイオルコス王国に生還した。
 #: status_details.dic:153
@@ -5371,7 +5371,7 @@ msgstr ""
 "\n"
 "İason’un kaçışına yardım etmek için Medea bir kez daha Tanrıça tarafından kullanıldı.\n"
 "\n"
-"Medea, âşık olduğu ama yalnızca adını bildiği adamın gemisi Argo’ya bindi ve peşlerinden gelen babasının gözleri önünde kardeşi Apsyrtos’u parçalara ayırdı.\n"
+"Medea, aşık olduğu ama yalnızca adını bildiği adamın gemisi Argo’ya bindi ve peşlerinden gelen babasının gözleri önünde kardeşi Apsyrtos’u parçalara ayırdı.\n"
 "\n"
 "Kral kederden yıkıldı ve ölü oğlunun parçalarının toplanmasını emretti.\n"
 "\n"
@@ -5510,7 +5510,7 @@ msgid ""
 msgstr ""
 "Bundan sonraki eylemleri gerçekten de bir cadıya yaraşır türdendi.\n"
 "\n"
-"Medea, İason’un düğününde ortaya çıktı ve büyüsünü kullanarak Korint Kralı ile kızı da dâhil törene katılan herkesi yakıp kül etti.\n"
+"Medea, İason’un düğününde ortaya çıktı ve büyüsünü kullanarak Korint Kralı ile kızı da dahil törene katılan herkesi yakıp kül etti.\n"
 "Hayatta bırakılan tek kişi İason’du.\n"
 "\n"
 "Korint’ten ayrıldıktan sonraki kaderi bilinmiyor. Hayatı yalnızca ihanetle dolu olduğundan, prensesin gerçek bir cadıya dönüşüp Yunan topraklarında dolaşmaya devam ettiği söylenir."
@@ -5550,7 +5550,7 @@ msgid ""
 msgstr ""
 "Yunan mitolojisinde yer alan, baktığı her şeyi taşa çevirebilen yarı insan, yarı tanrı dişi bir canavar.\n"
 "\n"
-"Çoğunlukla yılan biçiminde tasvir edilen bir iblis. Kahraman Perseus tarafından yenilmiştir. Karanlık düşünceleri yüzünden bu hâle gelmiş bir anti-kahramandır.\n"
+"Çoğunlukla yılan biçiminde tasvir edilen bir iblis. Kahraman Perseus tarafından yenilmiştir. Karanlık düşünceleri yüzünden bu hale gelmiş bir anti-kahramandır.\n"
 "\n"
 "Üç Gorgon kız kardeş---\n"
 "Güçlü kadın Stheno\n"
@@ -5644,7 +5644,7 @@ msgid ""
 msgstr ""
 "Adı günümüze ulaşsa da varlığı şüpheli olan bir kılıç ustası. “Monohoshizao” adlı 90 cm’lik uzun bir kılıç kullanan yakışıklı bir kılıç ustasıdır.\n"
 "\n"
-"Eiroku döneminde doğduğu ve ününü Keichou döneminin 10 ile 17. yılları arasında kazandığı iddia edilir ancak gerçek hâlâ bir gizemdir.\n"
+"Eiroku döneminde doğduğu ve ününü Keichou döneminin 10 ile 17. yılları arasında kazandığı iddia edilir ancak gerçek hala bir gizemdir.\n"
 "\n"
 "Bunun nedeni, ondan söz eden tüm kitapların yıllar konusunda tutarsız olması ve en büyük rakibi Miyamoto Musashi’nin yazdığı “Gorin no Sho” kitabında adının bile geçmemesidir."
 
@@ -5805,7 +5805,7 @@ msgstr ""
 "\n"
 "Eurystheus, güçlü kahraman Heracles’i kıskanıyordu; ona pek çok zorlu görev verdi ve bu görevleri tamamlayana kadar onu köle olarak tutacağını ilan etti.\n"
 "\n"
-"Bunlar normal insan becerileriyle tamamlanması imkânsız nice zorlu görevdi. Heracles’in meşhur on iki görevi bunlardı."
+"Bunlar normal insan becerileriyle tamamlanması imkansız nice zorlu görevdi. Heracles’in meşhur on iki görevi bunlardı."
 
 #. ja: 神々がヘラクレスの罰として示した\n難行の数は十なのだが、\nうち二つの達成をエウリュステスが認めなかった為、\nさらに二つの難行が\nエウリュステスより足された。\n\nが、それもヘラクレスは無事潜り抜け、\n奴隷の身から開放されたばかりか、\n偉業の証として不死の体まで手に入れたのだ。\n\nギリシャ最大の英雄。\nトロイア戦争、\nアルゴー探検隊と肩を並べる大事を\nたった一人で達成した\n大英雄・ヘラクレスの誕生である。\nだが、その後のヘラクレスの人生も\n狂気に彩られたものだった。
 #: status_details.dic:251
@@ -5864,9 +5864,9 @@ msgid ""
 msgstr ""
 "Hera’nın nefreti son bulmadı ve ölümsüz olması gereken Heracles, eşlerinden biri tarafından zehirlenerek öldürüldü.\n"
 "\n"
-"İnsan hâliyle bile güneş tanrısıyla denk olan bu büyük kahraman, sonunda bir Tanrıçanın bitmek bilmeyen kıskançlığı yüzünden yavaşça öldürüldü.\n"
+"İnsan haliyle bile güneş tanrısıyla denk olan bu büyük kahraman, sonunda bir Tanrıçanın bitmek bilmeyen kıskançlığı yüzünden yavaşça öldürüldü.\n"
 "\n"
-"Ölümün eşiğinde Heracles, hâlâ zehirle kirlenmiş olan bedenini yaktı ve kendini Zeus’un yargısına bıraktı."
+"Ölümün eşiğinde Heracles, hala zehirle kirlenmiş olan bedenini yaktı ve kendini Zeus’un yargısına bıraktı."
 
 #. ja: 神々は協議のもと\nヘラクレスの偉業を認め、\n彼の死後はオリュンポスに一席を用意し\n神として祭ったという。\n\n神話上何度も発狂するヘラクレスだが、\n本来はあらゆる武具を使いこなす\n卓絶した戦士であった。\n\nキャスターを除く\n六つのクラスに該当する資質を持ち、\n所持する中でも最高の宝具は十二の難行で得た\n“射殺す百頭 （ナインライブズ）”\nと呼ばれる弓矢である。
 #: status_details.dic:265
@@ -5932,7 +5932,7 @@ msgid ""
 msgstr ""
 "Milattan önceki yıllarda Sümer şehir devleti Uruk’u yöneten yarı tanrı, yarı insan bir kral.\n"
 "\n"
-"Yalnızca bir efsane değil, gerçekten yaşadığı söylenir. Hikâyesi insanlığın en eski destanı olan\n"
+"Yalnızca bir efsane değil, gerçekten yaşadığı söylenir. Hikayesi insanlığın en eski destanı olan\n"
 "“Gılgamış Destanı”nda kaydedilmiş kahramanlar kralıydı.\n"
 "\n"
 "2/3 tanrı ve 1/3 insan olacak kadar ilahiydi, dünyada hiç kimse ona denk değildi; bu dünyadaki her şeye sahip olan nihai, aşkın bir varlıktı."
@@ -6004,7 +6004,7 @@ msgstr ""
 "\n"
 "Bundan sonra Gilgamesh o kadar güçlendi ki tanrılar bile onun varlığını görmezden gelemedi.\n"
 "\n"
-"Bir tanrıça bu Gilgamesh’e âşık oldu. Bereket tanrıçası İştar, kusursuz kral Gilgamesh’e evlenme teklif etti ama o bunu derhâl reddetti.\n"
+"Bir tanrıça bu Gilgamesh’e aşık oldu. Bereket tanrıçası İştar, kusursuz kral Gilgamesh’e evlenme teklif etti ama o bunu derhal reddetti.\n"
 "\n"
 "Çünkü onun sadakatsiz, zalim ve tüm erkekleri yoldan çıkaran bir cadı olduğunu biliyordu."
 
@@ -6174,9 +6174,9 @@ msgstr ""
 "\n"
 "Orta Doğu kökenli suikast örgütünün lideri. “Dağın İhtiyarı” olarak da bilinen, Assassin (suikastçı) kelimesinin kökeni olmuş efsanevi liderdir.\n"
 "\n"
-"Orta Doğu’daki büyük bir dinî örgütün bir koluydular ve nasıl bir suikast örgütüne dönüştüklerinin tarihi uzun ve karmaşıktır. Açıkçası, daha katı ve fanatik doktrinleri sonuna kadar izlediler.\n"
+"Orta Doğu’daki büyük bir dini örgütün bir koluydular ve nasıl bir suikast örgütüne dönüştüklerinin tarihi uzun ve karmaşıktır. Açıkçası, daha katı ve fanatik doktrinleri sonuna kadar izlediler.\n"
 "\n"
-"Şiddet kullanmaya istekli dinî kollar arasında, “mutlak güce itaati” vaaz eden tek aşırı gruptular."
+"Şiddet kullanmaya istekli dini kollar arasında, “mutlak güce itaati” vaaz eden tek aşırı gruptular."
 
 #. ja: 組織化された彼らは、\nその政治的手段の一つとして「暗殺」を用いた。\n彼の流派の暗殺者は\n大麻を服用する事で精神を高揚させ、\n人間以上の仕事をやってのけたのである。\n暗殺者の代名詞・アサシンとは大麻の意である。\n\n彼らをそこまで過激化させた人物こそが\n山の老翁、ハサン・サッバーハである。\n\n彼は山中の城を占拠し、\nそこを拠点として徹底した教団組織に組み上げた。\n\n現代に続く「暗殺機関」は\nハサン・サッバーハが作り上げた歯車であり、\n結成以後、何十年経とうと彼の流派には\n「山の老翁」が存在したという。
 #: status_details.dic:332
@@ -6209,9 +6209,9 @@ msgid ""
 msgstr ""
 "Bir örgüte dönüştüklerinde “suikastı” siyasi bir araç olarak kullandılar. Onun emrindeki suikastçılar zihinsel durumlarını güçlendirmek için uyuşturucu maddeler kullanır ve insan kapasitesini aşan görevleri yerine getirirlerdi. Bu gizli katillerin Assassin lakabı işte bu maddelerden gelir.\n"
 "\n"
-"Grubu bu denli aşırı hâle getiren kişi, Dağın İhtiyarı Hassan Sabbah’tı.\n"
+"Grubu bu denli aşırı hale getiren kişi, Dağın İhtiyarı Hassan Sabbah’tı.\n"
 "\n"
-"Dağda bir kaleyi ele geçirdi ve burayı üs olarak kullanarak eksiksiz bir dinî örgüt kurdu.\n"
+"Dağda bir kaleyi ele geçirdi ve burayı üs olarak kullanarak eksiksiz bir dini örgüt kurdu.\n"
 "\n"
 "Bugün bile varlığını sürdüren “suikast teşkilatı”, Hassan Sabbah’ın yarattığı bir dişlidir ve kuruluşunun üzerinden kaç yıl geçerse geçsin “Dağın İhtiyarı”nın tarikatta var olmaya devam ettiği söylenir."
 
@@ -6241,9 +6241,9 @@ msgid ""
 "Their existence was exaggerated as time passed, and now they have established themselves as an illusion that is no way inferior to the legendary heroes."
 msgstr ""
 "İşleri kusursuz ve benzersizdi, adları uzak ülkelerde bile biliniyordu. Dağlarda saklanır, kendilerini asla göstermez ve tanrıya karşı çıkanları öldürürlerdi.\n"
-"Yaşam biçimleri Avrupalı şairler için mükemmel bir konu hâline geldi.\n"
+"Yaşam biçimleri Avrupalı şairler için mükemmel bir konu haline geldi.\n"
 "\n"
-"Hassan’ın hikâyesi abartılarak anlatılsa da yine de bir efsaneye dönüştü. Bir süre sonra Assassin, “gizli katil” şeklinde yeni bir anlam kazandı.\n"
+"Hassan’ın hikayesi abartılarak anlatılsa da yine de bir efsaneye dönüştü. Bir süre sonra Assassin, “gizli katil” şeklinde yeni bir anlam kazandı.\n"
 "\n"
 "Zaman geçtikçe varlıkları abartıldı ve sonunda kendilerini efsanevi kahramanlardan aşağı kalmayan bir yanılsama olarak kabul ettirdiler."
 
@@ -6276,14 +6276,14 @@ msgid ""
 "\n"
 "…Their real name and appearance before they became an assassin, before they became Hassan, is still lost."
 msgstr ""
-"Pek çok hikâyede yer alan Dağın İhtiyarı Hassan Sabbah. Kimliği belirsiz suikastçıların başıydı ve örgütün lideri olan herkesin onun adını ve görünüşünü taklit ettiği söylenir. Daha doğrusu, başka hiçbir varoluş biçimine izin verilmediği söylenmelidir.\n"
+"Pek çok hikayede yer alan Dağın İhtiyarı Hassan Sabbah. Kimliği belirsiz suikastçıların başıydı ve örgütün lideri olan herkesin onun adını ve görünüşünü taklit ettiği söylenir. Daha doğrusu, başka hiçbir varoluş biçimine izin verilmediği söylenmelidir.\n"
 "\n"
 "Bu oyundaki Kutsal Kase Savaşında çağrılan her Hizmetkar Assassin, işte bu\n"
 "“Dağın İhtiyarı” olmuştur.\n"
 "\n"
 "Görev her devredildiğinde Hassan Sabbah yeniden doğar. Pek çok liderden biri günümüze Hassan olarak çağrılır.\n"
 "\n"
-"…Bir suikastçı olmadan, Hassan olmadan önceki gerçek adları ve görünüşleri hâlâ kayıptır."
+"…Bir suikastçı olmadan, Hassan olmadan önceki gerçek adları ve görünüşleri hala kayıptır."
 
 #. ja: セイバーが謎の影に汚染されたもの。\n\n彼女を最強たらしめているものは\n剣士としての能力ではなく、\n竜種の因子を持つが故の膨大な魔力量である。\n満足な魔力提供を受けられない\nサーヴァントの身では\n生前の戦闘力を発揮できなかったが。\nこの状態の彼女は\n生前以上の破壊力を誇っている。\n\n単純な攻撃力でなら、最強の存在。
 #: status_details.dic:361
@@ -6313,7 +6313,7 @@ msgstr ""
 "\n"
 "Onu en güçlü kılan şey kılıç ustalığı değil, ejderhanın karması nedeniyle sahip olduğu muazzam miktardaki Büyü Enerjisidir.\n"
 "\n"
-"Yeterli Büyü Enerjisi alamayan bir Hizmetkar olarak hayattayken sahip olduğu gücü sergileyemiyordu ancak bu hâliyle hayattaki hâlinden bile daha fazla güce sahiptir.\n"
+"Yeterli Büyü Enerjisi alamayan bir Hizmetkar olarak hayattayken sahip olduğu gücü sergileyemiyordu ancak bu haliyle hayattaki halinden bile daha fazla güce sahiptir.\n"
 "\n"
 "Doğrudan saldırı gücünde en güçlüsüdür."
 
@@ -6992,7 +6992,7 @@ msgid ""
 "\n"
 "It is the most efficient Noble Phantasm, as it requires little magical energy to activate, and each activation is a sure kill."
 msgstr ""
-"Mızrak daha saplanmadan önce kalbi delmiş olduğu için, bu sonuç bir kez belirlendikten sonra ondan kaçınmak veya onu engellemek imkânsızdır.\n"
+"Mızrak daha saplanmadan önce kalbi delmiş olduğu için, bu sonuç bir kez belirlendikten sonra ondan kaçınmak veya onu engellemek imkansızdır.\n"
 "\n"
 "Gae Bolg’dan kaçınmak için yüksek ÇEV (çeviklik) değil, bunun yerine Gae Bolg uygulanmadan önce bu kaderi değiştirme yeteneği,\n"
 "yani ŞNS (şans) en önemlisidir.\n"
@@ -7211,9 +7211,9 @@ msgid ""
 msgstr ""
 "Her türlü büyüyü yok edebilen bir hançer.\n"
 "\n"
-"Büyüyle güçlendirilmiş, sözleşmeyle bağlanmış herhangi bir nesneyi veya büyüyle yaratılmış herhangi bir yaşam formunu “yaratılışından” önceki hâline döndüren nihai bir büyü karşıtı Asil İmgedir.\n"
+"Büyüyle güçlendirilmiş, sözleşmeyle bağlanmış herhangi bir nesneyi veya büyüyle yaratılmış herhangi bir yaşam formunu “yaratılışından” önceki haline döndüren nihai bir büyü karşıtı Asil İmgedir.\n"
 "\n"
-"İhanet cadısının ilahîliğini somutlaştıran büyülü bir silahtır.\n"
+"İhanet cadısının ilahiliğini somutlaştıran büyülü bir silahtır.\n"
 "\n"
 "Görünüşü gibi saldırı gücü de zayıftır ve yalnızca sıradan bir bıçağın öldürme gücüne sahiptir."
 
@@ -7280,7 +7280,7 @@ msgid ""
 msgstr ""
 "Altın başkente açılan bir kılıç.\n"
 "\n"
-"Mekânları birbirine bağlar ve kullanıcının hazine odasından istediği aleti özgürce çıkarmasını sağlar.\n"
+"Mekanları birbirine bağlar ve kullanıcının hazine odasından istediği aleti özgürce çıkarmasını sağlar.\n"
 "\n"
 "Söylemeye gerek yok, bu Asil İmge kişinin serveti arttıkça daha da güçlenir."
 
@@ -7308,7 +7308,7 @@ msgid ""
 msgstr ""
 "Ayrılık Kılıcı Ea ile uzamın kesilmesi.\n"
 "\n"
-"Sıkıştırılıp hızlandırılan bir rüzgar katmanı, karşısına çıkan herkesi ezen sahte bir zaman ve mekân katmanına dönüşür.\n"
+"Sıkıştırılıp hızlandırılan bir rüzgar katmanı, karşısına çıkan herkesi ezen sahte bir zaman ve mekan katmanına dönüşür.\n"
 "\n"
 "Saldırı gücü o kadar yüksektir ki bu Asil İmgeye karşı savunma yapmak için yok etme seviyesinde bir AC veya eşdeğer hasar düzeyinde bir karşı saldırı gerekir.\n"
 "\n"
@@ -7599,7 +7599,7 @@ msgstr ""
 "Savaştan kaçma yeteneği.\n"
 "\n"
 "\n"
-"Ayrıca aleyhte giden bir savaşı başlangıcına (1. tura) döndürebilir ve koşullarla teknikleri ilk hâllerine getirebilir."
+"Ayrıca aleyhte giden bir savaşı başlangıcına (1. tura) döndürebilir ve koşullarla teknikleri ilk hallerine getirebilir."
 
 #. ja: ルーン
 #: status_skills.dic:53
@@ -8569,7 +8569,7 @@ msgid ""
 msgstr ""
 "Shinai, başlangıçta Japonya’nın önde gelen kılıç ustalarından Kamiizumi Nobutsuna tarafından müsabakalarda gerçek kılıçlar ve ahşap kılıçlar yerine kullanılacak bir silah olarak önerilmişti ama...\n"
 "\n"
-"Tüm bu karmaşık hikâyeleri bir kenara bırakırsak,\n"
+"Tüm bu karmaşık hikayeleri bir kenara bırakırsak,\n"
 "\n"
 "Tora-Shinai, Fuji-nee’nin gözde kılıcıdır."
 
@@ -8597,11 +8597,11 @@ msgid ""
 msgstr ""
 "Beş yıl geriye gidelim.\n"
 "\n"
-"Shinai’deki kaplan kayışı görgüsüzlük sayıldığı için bazı resmî turnuvalara katılmasına izin verilmedi.\n"
+"Shinai’deki kaplan kayışı görgüsüzlük sayıldığı için bazı resmi turnuvalara katılmasına izin verilmedi.\n"
 "\n"
 "Kendo kulübü üyeleri bu shinai olmasaydı adının tüm Japonya’da bilineceğinden yakınıyordu ama tanınmadan kalmasına epey rahatlamışlardı.\n"
 "\n"
-"Kan tadana kadar dinmeyecek, Fujimura ailesi tarafından hâlâ mühürlü tutulan bir iblis kılıcı."
+"Kan tadana kadar dinmeyecek, Fujimura ailesi tarafından hala mühürlü tutulan bir iblis kılıcı."
 
 #. ja: ライダーが使用する巨大な“釘”。\n\n出典は不明だが、\n彼女の内面を表した武装と思われる。
 #: weapons_text.dic:5
@@ -8639,7 +8639,7 @@ msgstr ""
 "Kılıç ustası Sasaki Kojirou’nun taşıdığı söylenen uzun bir kılıç.\n"
 "Monohoshizao (kelime anlamıyla ‘çamaşır asma sırığı’) yalnızca bir takma addır ve gerçek adı bilinmemektedir.\n"
 "\n"
-"Kayıtlara göre 90 cm uzunluğunda olduğu söylenir ancak Assassin’in bu hikâyede kullandığı Monohoshizao 150 cm uzunluğundadır ve menzili bir mızrağınkine yakındır."
+"Kayıtlara göre 90 cm uzunluğunda olduğu söylenir ancak Assassin’in bu hikayede kullandığı Monohoshizao 150 cm uzunluğundadır ve menzili bir mızrağınkine yakındır."
 
 #. ja: 実戦闘において、\n攻撃範囲の長さはそれだけで有利な点となる。\nが、刀という武器から見れば、\nこれほどの長さは論外と言わざるを得ない。\n\n一対一の戦いならば十分に効果を発揮するが、\n合戦においてはその長さ、重さが使用者を苦しめる。\n\n人の域を逸脱した“秘剣”を操るアサシン以外、\nこの長刀を満足に扱える剣士はいないだろう。
 #: weapons_text.dic:7
@@ -8839,7 +8839,7 @@ msgstr ""
 "\n"
 "Kral Arthur efsanesindeki Caliburn’ün modelidir. Caliburn taşa saplı seçilmiş bir kılıç olduğu gibi, Gram da Volsunga kralının ulu ağacına saplı seçilmiş bir kılıçtı.\n"
 "\n"
-"Gram’ın ve sahibi Sigurd’un efsanesi, büyük bir kahramandan bekleneceği üzere ihtişam ve yıkımla dolu bir hikâyedir."
+"Gram’ın ve sahibi Sigurd’un efsanesi, büyük bir kahramandan bekleneceği üzere ihtişam ve yıkımla dolu bir hikayedir."
 
 #. ja: 後に中世ドイツにおいて編幕された\n『ニーベルンゲンの指輪』は\nアーサー王伝説に並ぶ騎士の物語であり、\nグラムはバルムンクと名を変えて出現する。\n\n“最強の聖剣”に匹敵する“最強の魔剣”にして、\n竜殺しの特性すら兼ね備える。\n\nかの騎士王にとって、この剣こそが天敵と呼べるだろう。
 #: weapons_text.dic:14
@@ -8860,7 +8860,7 @@ msgid ""
 "\n"
 "This sword could be called the King of Knight’s natural enemy."
 msgstr ""
-"Daha sonra Orta Çağ Almanyasında bestelenen “Der Ring des Nibelungen”, Kral Arthur efsanesine denk bir şövalye hikâyesidir ve Gram kılıcı adını değiştirerek burada Balmung olarak ortaya çıkar.\n"
+"Daha sonra Orta Çağ Almanyasında bestelenen “Der Ring des Nibelungen”, Kral Arthur efsanesine denk bir şövalye hikayesidir ve Gram kılıcı adını değiştirerek burada Balmung olarak ortaya çıkar.\n"
 "\n"
 "“En güçlü kutsal kılıca” denk olan “en güçlü iblis kılıcı” olarak “ejderha avcısı” özel niteliğine bile sahiptir.\n"
 "\n"
@@ -8895,7 +8895,7 @@ msgid ""
 msgstr ""
 "Eski Hint mitolojisinden, şimşek tanrısı İndra’nın ilahi sembollerinden biri.\n"
 "\n"
-"İndra başlangıçta Ariler tarafından getirilen bir olguydu ve Vajra resmî olarak Vijya diye adlandırılırdı.\n"
+"İndra başlangıçta Ariler tarafından getirilen bir olguydu ve Vajra resmi olarak Vijya diye adlandırılırdı.\n"
 "\n"
 "Ancak çağ Budizme dönüp adı Taishakuten olarak değiştiğinde ilahi sembolünün adı da değişti.\n"
 "\n"
@@ -9077,7 +9077,7 @@ msgid ""
 msgstr ""
 "Hilal şeklindeki bıçağa hilal bıçak denir ve bu bıçaklardan yalnızca birine sahip silahlara Seiryugeki adını veririz.\n"
 "\n"
-"Pek çok teber arasından yalnızca bu teber, muhtemelen ünlü bir askerî komutan tarafından kullanıldığı için “Asil İmge” seviyesine yükseltilmiştir."
+"Pek çok teber arasından yalnızca bu teber, muhtemelen ünlü bir askeri komutan tarafından kullanıldığı için “Asil İmge” seviyesine yükseltilmiştir."
 
 #. ja: 白い髑髏面のアサシンが使用する短剣。\n\n手に持って切りつける物ではなく、\n投擲用として作られた物。
 #: weapons_text.dic:22
@@ -9437,7 +9437,7 @@ msgstr "7. Gün: Akşam yemeğinden sonra/Büyü Dersi (Büyü Mührü)"
 #: セイバールート七日目.fcf:4 セイバールート七日目.fcf:13
 msgctxt "サーヴァントになる前のセイバーを知りたい。"
 msgid "I want to know about Saber before she became a Servant."
-msgstr "Saber’ın Hizmetkar olmadan önceki hâlini bilmek istiyorum."
+msgstr "Saber’ın Hizmetkar olmadan önceki halini bilmek istiyorum."
 
 #. ja: 七日目・午前・剣の修行/ライフ・ガード
 #: セイバールート七日目.fcf:4
@@ -9473,7 +9473,7 @@ msgstr "7. Gün: Saber’la sohbet/Kaseye ne dökülecek"
 #: セイバールート七日目.fcf:7
 msgctxt "七日目・セイバーとの会話/英雄黙示譚"
 msgid "7th Day: Conversation with Saber/Hero apocalypse story"
-msgstr "7. Gün: Saber’la sohbet/Kahramanın kıyamet hikâyesi"
+msgstr "7. Gün: Saber’la sohbet/Kahramanın kıyamet hikayesi"
 
 #. ja: 七日目・セイバーとの会話/セイバーさんご立腹
 #: セイバールート七日目.fcf:8
@@ -9503,7 +9503,7 @@ msgstr "Bir maymunun bile anlayabileceği süper bir hamle."
 #: セイバールート七日目.fcf:11
 msgctxt "サーヴァントになる前のセイバーが知りたい。"
 msgid "I want to know about Saber before she became a Servant."
-msgstr "Saber’ın Hizmetkar olmadan önceki hâlini bilmek istiyorum."
+msgstr "Saber’ın Hizmetkar olmadan önceki halini bilmek istiyorum."
 
 #. ja: 稽古中の小休止。何を話す？
 #: セイバールート七日目.fcf:11 セイバールート七日目.fcf:12
@@ -9534,7 +9534,7 @@ msgstr "Saber’ın neden savaştığını bilmek istiyorum."
 #: セイバールート七日目.fcf:14 セイバールート七日目.fcf:19
 msgctxt "八日目・セイバーとの会話/英雄黙示譚"
 msgid "8th Day: Conversation with Saber/Hero apocalypse story"
-msgstr "8. Gün: Saber’la sohbet/Kahramanın kıyamet hikâyesi"
+msgstr "8. Gün: Saber’la sohbet/Kahramanın kıyamet hikayesi"
 
 #. ja: 八日目・セイバーとの会話/セイバーさんご立腹
 #: セイバールート七日目.fcf:15 セイバールート七日目.fcf:17
@@ -10254,7 +10254,7 @@ msgstr "11. Gün: Uyanış-Dışarısı/Kralın anıları-Sonuna kadar gitmek"
 #: セイバールート十一日目.fcf:3
 msgctxt "十一日目・アインツベルン城/天のドレス"
 msgid "11th Day: Einzbern Castle/Heaven’s dress"
-msgstr "11. Gün: Einzbern Kalesi/Cennetin elbisesi"
+msgstr "11. Gün: Einzbern Şatosu/Cennetin elbisesi"
 
 #. ja: ………………あのベッドなどいかがなものか？
 #: セイバールート十一日目.fcf:4
@@ -10278,25 +10278,25 @@ msgstr "Savaşmalıyım. Kapı açıldığında ilk hamleyi ben yapacağım."
 #: セイバールート十一日目.fcf:4
 msgctxt "十一日目・アインツベルン城/拒絶と脱出"
 msgid "11th Day: Einzbern Castle/Refusal and escape"
-msgstr "11. Gün: Einzbern Kalesi/Ret ve kaçış"
+msgstr "11. Gün: Einzbern Şatosu/Ret ve kaçış"
 
 #. ja: 十一日目・アインツベルン城/小さな抵抗
 #: セイバールート十一日目.fcf:5
 msgctxt "十一日目・アインツベルン城/小さな抵抗"
 msgid "11th Day: Einzbern Castle/Small resistance"
-msgstr "11. Gün: Einzbern Kalesi/Küçük direniş"
+msgstr "11. Gün: Einzbern Şatosu/Küçük direniş"
 
 #. ja: 十一日目・アインツベルン城/活路を見出す
 #: セイバールート十一日目.fcf:6
 msgctxt "十一日目・アインツベルン城/活路を見出す"
 msgid "11th Day: Einzbern Castle/Means of escape"
-msgstr "11. Gün: Einzbern Kalesi/Kaçış yolu"
+msgstr "11. Gün: Einzbern Şatosu/Kaçış yolu"
 
 #. ja: 十一日目・アインツベルン城/ぬいぐるみ部屋殺人事件
 #: セイバールート十一日目.fcf:7
 msgctxt "十一日目・アインツベルン城/ぬいぐるみ部屋殺人事件"
 msgid "11th Day: Einzbern Castle/Stuffed animal room murder case"
-msgstr "11. Gün: Einzbern Kalesi/Peluş hayvan odası cinayeti vakası"
+msgstr "11. Gün: Einzbern Şatosu/Peluş hayvan odası cinayeti vakası"
 
 #. ja: セイバーが気にかかる。
 #: セイバールート十一日目.fcf:8
@@ -10410,7 +10410,7 @@ msgstr "11. Gün: Parkta sabah/Büyüleyici beyaz gözler-Illya (III)"
 #: セイバールート十一日目.fcf:19
 msgctxt "十一日目・アインツベルン城ロビー/遠い背中"
 msgid "11th Day: Einzbern Castle lobby/A distant back"
-msgstr "11. Gün: Einzbern Kalesi lobisi/Uzak bir sırt"
+msgstr "11. Gün: Einzbern Şatosu lobisi/Uzak bir sırt"
 
 #. ja: 十一日目・森の廃墟/竜の炉心
 #: セイバールート十一日目.fcf:20
@@ -10428,7 +10428,7 @@ msgstr "11. Gün: Ormandaki harabeler/Oğlan kızla ve kızla tanışır"
 #: セイバールート十一日目.fcf:22
 msgctxt "十一日目・アインツベルン城脱出/逃避行"
 msgid "11th Day: Escape from Einzbern Castle/Elopement"
-msgstr "11. Gün: Einzbern Kalesinden kaçış/Kaçamak"
+msgstr "11. Gün: Einzbern Şatosundan kaçış/Kaçamak"
 
 #. ja: タイガー道場7
 #: セイバールート十一日目.fcf:23
@@ -10615,19 +10615,19 @@ msgstr "Olur da, bugün neden tam vaktindesin?"
 #: セイバールート十二日目.fcf:5
 msgctxt "よし、昼食にしよう。"
 msgid "All right, let’s have lunch."
-msgstr "Pekâlâ, öğle yemeği yiyelim."
+msgstr "Pekala, öğle yemeği yiyelim."
 
 #. ja: 十二日目・午前〜昼/剣の修行〜やっぱりおかしなセイバー
 #: セイバールート十二日目.fcf:5
 msgctxt "十二日目・午前〜昼/剣の修行〜やっぱりおかしなセイバー"
 msgid "12th Day: Morning-Noon/Training swordsmanship-Saber still acting strangely"
-msgstr "12. Gün: Sabah-Öğle/Kılıç antrenmanı-Saber hâlâ tuhaf davranıyor"
+msgstr "12. Gün: Sabah-Öğle/Kılıç antrenmanı-Saber hala tuhaf davranıyor"
 
 #. ja: お昼の時間/素直に頷く
 #: セイバールート十二日目.fcf:6
 msgctxt "お昼の時間/素直に頷く"
 msgid "Lunchtime/Obedient nod"
-msgstr "Öğle arası/İtaatkâr kafa sallayış"
+msgstr "Öğle arası/İtaatkar kafa sallayış"
 
 #. ja: お昼の時間/セイバー、赤面
 #: セイバールート十二日目.fcf:7
@@ -11144,7 +11144,7 @@ msgstr "4. Gün: Rin’in sorusu/Daveti reddetme"
 #: セイバールート四日目.fcf:6
 msgctxt "……分かった、手を組もう。"
 msgid "…All right. Let’s cooperate."
-msgstr "…Pekâlâ. İş birliği yapalım."
+msgstr "…Pekala. İş birliği yapalım."
 
 #. ja: ……悪いが、組めない。
 #: セイバールート四日目.fcf:6
@@ -11510,7 +11510,7 @@ msgstr "9. Gün: Pusu/Karşı saldırı, Yansıtma büyüsü"
 #: 凛ルート九日目.fcf:9
 msgctxt "幕間/ある騎士の物語。"
 msgid "Intermission/A story of a knight"
-msgstr "Ara sahne/Bir şövalyenin hikâyesi"
+msgstr "Ara sahne/Bir şövalyenin hikayesi"
 
 #. ja: 九日目・朝〜放課後/柳洞寺の客人
 #: 凛ルート九日目.fcf:10
@@ -11684,7 +11684,7 @@ msgstr "Rider’a Karşı/Çetin dövüş"
 #: 凛ルート五日目.fcf:15
 msgctxt "五日目・雑木林〜遠坂邸/凛の治療"
 msgid "5th Day: Woods-Tohsaka residence/Rin’s treatment"
-msgstr "5. Gün: Orman-Tohsaka malikânesi/Rin’in tedavisi"
+msgstr "5. Gün: Orman-Tohsaka konağı/Rin’in tedavisi"
 
 #. ja: 五日目・凛の部屋/自然治癒の体
 #: 凛ルート五日目.fcf:16
@@ -11696,7 +11696,7 @@ msgstr "5. Gün: Rin’in odası/Kendiliğinden iyileşen beden"
 #: 凛ルート五日目.fcf:17
 msgctxt "五日目・凛の部屋/治癒健在"
 msgid "5th Day: Rin’s room/Healing still present"
-msgstr "5. Gün: Rin’in odası/İyileşme hâlâ mevcut"
+msgstr "5. Gün: Rin’in odası/İyileşme hala mevcut"
 
 #. ja: そういう事になるな
 #: 凛ルート五日目.fcf:18
@@ -12801,7 +12801,7 @@ msgstr "Sohbet/Kendi kendini iyileştirme"
 #: 凛ルート四日目.fcf:5
 msgctxt "このまま弓道場にいる。"
 msgid "Stay at the archery range."
-msgstr "Okçuluk alanında kal."
+msgstr "Okçuluk salonunda kal."
 
 #. ja: セイバーに学校案内をする。
 #: 凛ルート四日目.fcf:5
@@ -12825,7 +12825,7 @@ msgstr "Öğrenci konseyi odasına git."
 #: 凛ルート四日目.fcf:6
 msgctxt "四日目・弓道場/立射"
 msgid "4th Day: Archery range/Shooting"
-msgstr "4. Gün: Okçuluk alanı/Atış"
+msgstr "4. Gün: Okçuluk salonu/Atış"
 
 #. ja: 四日目・生徒会室/是の呼吸
 #: 凛ルート四日目.fcf:7

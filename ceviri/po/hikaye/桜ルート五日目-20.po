@@ -103,7 +103,7 @@ msgstr "Bakışı beni yakıyormuş gibi hissettiriyor."
 #: 桜ルート五日目-20.ks:59
 msgctxt "page5.0"
 msgid "The moral of the story is…"
-msgstr "Hikâyenin ana fikri şu…"
+msgstr "Hikayenin ana fikri şu…"
 
 #: 桜ルート五日目-20.ks:60
 msgctxt "page5.1"
@@ -460,7 +460,7 @@ msgstr "Bunu onun yaptığını anlayınca Shinji’ye vurdum[line3]ama bir kız
 #: 桜ルート五日目-20.ks:254
 msgctxt "page22.4"
 msgid "But I’m still uneasy."
-msgstr "Ama hâlâ içim rahat değil."
+msgstr "Ama hala içim rahat değil."
 
 #: 桜ルート五日目-20.ks:255
 msgctxt "page22.5"
@@ -549,7 +549,7 @@ msgstr "Sakura ağabeyini savunuyor."
 #: 桜ルート五日目-20.ks:301
 msgctxt "page25.2"
 msgid "If the person who got hit isn’t complaining, I definitely can’t."
-msgstr "Darbeyi alan kişi şikâyet etmiyorsa ben kesinlikle edemem."
+msgstr "Darbeyi alan kişi şikayet etmiyorsa ben kesinlikle edemem."
 
 #: 桜ルート五日目-20.ks:303
 msgctxt "page25.3"
@@ -605,7 +605,7 @@ msgstr "Pes etmedi."
 #: 桜ルート五日目-20.ks:319
 msgctxt "page27.5"
 msgid "[if exp=sf.gmature]Sakura is a convenient outlet for his violent personality.[else]I can’t say it’s impossible that he’d use violence on Sakura.[endif]"
-msgstr "[if exp=sf.gmature]Sakura, onun şiddet eğilimli kişiliği için kullanışlı bir çıkış yolu.[else]Shinji’nin Sakura’ya şiddet uygulamasının imkânsız olduğunu söyleyemem.[endif]"
+msgstr "[if exp=sf.gmature]Sakura, onun şiddet eğilimli kişiliği için kullanışlı bir çıkış yolu.[else]Shinji’nin Sakura’ya şiddet uygulamasının imkansız olduğunu söyleyemem.[endif]"
 
 #. ses: sak0520_sak_0150  (Sakura)
 #: 桜ルート五日目-20.ks:324

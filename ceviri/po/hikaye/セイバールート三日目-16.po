@@ -98,12 +98,12 @@ msgstr "“…Ha… ben ne yapıyorum…?”"
 #: セイバールート三日目-16.ks:64
 msgctxt "page5.1"
 msgid "I’m still confused."
-msgstr "Hâlâ kafam karışıktı."
+msgstr "Hala kafam karışıktı."
 
 #: セイバールート三日目-16.ks:65
 msgctxt "page5.2"
 msgid "Why do I still[if exp=sf.gtext!='realta'] think I[endif] have to clean up, when I’ve just met something totally outrageous and been killed instantly? Am I an idiot?"
-msgstr "Tamamen akıl almaz bir şeyle karşılaşıp anında öldürülmüşken neden hâlâ[if exp=sf.gtext!='realta'] temizlemem gerektiğini düşünüyorum[endif]? Aptal mıyım ben?"
+msgstr "Tamamen akıl almaz bir şeyle karşılaşıp anında öldürülmüşken neden hala[if exp=sf.gtext!='realta'] temizlemem gerektiğini düşünüyorum[endif]? Aptal mıyım ben?"
 
 #. ses: sav0316_shi_0060  (Shirou)
 #: セイバールート三日目-16.ks:70
@@ -129,7 +129,7 @@ msgstr "…Belki delilleri yok ediyorum."
 #: セイバールート三日目-16.ks:76
 msgctxt "page6.4"
 msgid "I’m still in a daze, so perhaps that’s why I’m doing something so absurd."
-msgstr "Hâlâ sersemdim, belki de bu yüzden böyle saçma bir şey yapıyordum."
+msgstr "Hala sersemdim, belki de bu yüzden böyle saçma bir şey yapıyordum."
 
 #. ses: sav0316_shi_0070  (Shirou)
 #: セイバールート三日目-16.ks:81
@@ -233,7 +233,7 @@ msgstr "Az kalsın öldürülmedim… gerçekten öldürüldüm."
 #: セイバールート三日目-16.ks:129
 msgctxt "page11.3"
 msgid "But I’m still alive in spite of that, because someone saved me."
-msgstr "Ama buna rağmen hâlâ hayattayım, çünkü biri beni kurtardı."
+msgstr "Ama buna rağmen hala hayattayım, çünkü biri beni kurtardı."
 
 #. ses: sav0316_shi_0110  (Shirou)
 #: セイバールート三日目-16.ks:133
@@ -308,12 +308,12 @@ msgstr "Bir mızrak ucunun bedenime girmesi gibi nahoş bir his, kolay kolay unu
 #: セイバールート三日目-16.ks:163
 msgctxt "page13.10"
 msgid "“…Damn, I’ll have nightmares about this for a while.”"
-msgstr "“…Lanet olsun, bir süre bundan kâbus göreceğim.”"
+msgstr "“…Lanet olsun, bir süre bundan kabus göreceğim.”"
 
 #: セイバールート三日目-16.ks:165
 msgctxt "page13.11"
 msgid "If I close my eyes, it feels like the lance is still in me."
-msgstr "Gözlerimi kapatsam mızrak hâlâ içimdeymiş gibi hissediyordum."
+msgstr "Gözlerimi kapatsam mızrak hala içimdeymiş gibi hissediyordum."
 
 #: セイバールート三日目-16.ks:166
 msgctxt "page13.12"
@@ -620,7 +620,7 @@ msgstr "Kendi hayatımı bile koruyamıyorsam son sekiz yıldır ne öğreniyord
 #: セイバールート三日目-16.ks:309
 msgctxt "page31.0"
 msgid "“…All right, let’s do it.”"
-msgstr "“…Pekâlâ, yapalım şunu.”"
+msgstr "“…Pekala, yapalım şunu.”"
 
 #: セイバールート三日目-16.ks:311
 msgctxt "page31.1"
@@ -1011,7 +1011,7 @@ msgstr "Ama onu engelleyen, yeni yaptığım kılıcımdı."
 #: セイバールート三日目-16.ks:515
 msgctxt "page53.2"
 msgid "He must have thought it was just paper."
-msgstr "Herhalde onun sadece kâğıt olduğunu düşünmüştü."
+msgstr "Herhalde onun sadece kağıt olduğunu düşünmüştü."
 
 #: セイバールート三日目-16.ks:516
 msgctxt "page53.3"
@@ -1622,7 +1622,7 @@ msgstr "Açılan afiş mızrağı engelledi ama yeterince güçlü değildi."
 #: セイバールート三日目-16.ks:915
 msgctxt "page85.3"
 msgid "It’s pierced through and transforms back into its original paper."
-msgstr "Delinip eski kâğıt haline döndü."
+msgstr "Delinip eski kağıt haline döndü."
 
 #. ses: sav0316_shi_0590  (Shirou)
 #: セイバールート三日目-16.ks:927
@@ -1953,7 +1953,7 @@ msgstr "Adama karşı gardını korurken sessizce bana döndü."
 #: セイバールート三日目-16.ks:1115
 msgctxt "page101.0"
 msgid "The wind is strong today."
-msgstr "Bugün rüzgâr güçlüydü."
+msgstr "Bugün rüzgar güçlüydü."
 
 #: セイバールート三日目-16.ks:1116
 msgctxt "page101.1"

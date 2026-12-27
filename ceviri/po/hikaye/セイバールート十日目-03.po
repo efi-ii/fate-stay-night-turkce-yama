@@ -292,7 +292,7 @@ msgstr "“…Ah[line3]”"
 #: セイバールート十日目-03.ks:184
 msgctxt "page16.1"
 msgid "…She’s still breathing."
-msgstr "…Hâlâ nefes alıyor."
+msgstr "…Hala nefes alıyor."
 
 #: セイバールート十日目-03.ks:185
 msgctxt "page16.2"
@@ -313,12 +313,12 @@ msgstr "…Saber burada ve Rider ortalarda görünmüyor."
 #: セイバールート十日目-03.ks:192
 msgctxt "page17.2"
 msgid "So leaving the process aside, the result is clear."
-msgstr "O hâlde nasıl geliştiğini bir kenara bırakırsak, sonuç açık."
+msgstr "O halde nasıl geliştiğini bir kenara bırakırsak, sonuç açık."
 
 #: セイバールート十日目-03.ks:193
 msgctxt "page17.3"
 msgid "If Rider was still here, she would not have let Saber go as weakened as she is."
-msgstr "Rider hâlâ burada olsaydı, bu kadar zayıf düşmüş hâldeki Saber’ı bırakıp gitmezdi."
+msgstr "Rider hala burada olsaydı, bu kadar zayıf düşmüş haldeki Saber’ı bırakıp gitmezdi."
 
 #: セイバールート十日目-03.ks:194
 msgctxt "page17.4"
@@ -400,7 +400,7 @@ msgstr "“Peki, ne oldu?"
 #: セイバールート十日目-03.ks:237
 msgctxt "page22.1"
 msgid "I thought you came back from searching for Shinji, and Saber was like that. I can tell that something happened, but can you explain the details?”"
-msgstr "Shinji’yi aramaktan döndün sandım ama Saber bu hâldeydi. Bir şeyler olduğunu anlayabiliyorum ama ayrıntıları açıklayabilir misin?”"
+msgstr "Shinji’yi aramaktan döndün sandım ama Saber bu haldeydi. Bir şeyler olduğunu anlayabiliyorum ama ayrıntıları açıklayabilir misin?”"
 
 #. ses: sav1003_shi_0170  (Shirou)
 #: セイバールート十日目-03.ks:241
@@ -522,7 +522,7 @@ msgstr "Bu, Rider’ın yaptığı gibi masum insanları öldürmek anlamına ge
 #: セイバールート十日目-03.ks:300
 msgctxt "page32.0"
 msgid "“…That’s impossible. Saber won’t do that. She said herself that she wouldn’t do such a thing.”"
-msgstr "“…Bu imkânsız. Saber öyle bir şey yapmaz. Bunu kendisi de söyledi, asla böyle bir şey yapmayacağını belirtti.”"
+msgstr "“…Bu imkansız. Saber öyle bir şey yapmaz. Bunu kendisi de söyledi, asla böyle bir şey yapmayacağını belirtti.”"
 
 #. ses: sav1003_rin_0140  (Rin)
 #: セイバールート十日目-03.ks:305
@@ -561,7 +561,7 @@ msgstr "Ama bu demek oluyor ki[line2]"
 #: セイバールート十日目-03.ks:319
 msgctxt "page35.0"
 msgid "“Of course Saber will protest. But if you let things be, Saber will disappear, and you will be targeted by the other Masters.”"
-msgstr "“Elbette Saber itiraz edecektir. Ama işleri akışına bırakırsan Saber yok olacak ve sen de diğer Efendilerin hedefi hâline geleceksin.”"
+msgstr "“Elbette Saber itiraz edecektir. Ama işleri akışına bırakırsan Saber yok olacak ve sen de diğer Efendilerin hedefi haline geleceksin.”"
 
 #: セイバールート十日目-03.ks:322
 msgctxt "page36.0"
@@ -581,7 +581,7 @@ msgstr "Böyle bir şeyi hayal bile edemiyorum."
 #: セイバールート十日目-03.ks:325
 msgctxt "page36.3"
 msgid "I[if exp=sf.gtext!='realta'] still[endif] feel her body heat in my hands which were carrying her."
-msgstr "Onu taşıyan ellerimde vücut ısısını[if exp=sf.gtext!='realta'] hâlâ[endif] hissediyorum."
+msgstr "Onu taşıyan ellerimde vücut ısısını[if exp=sf.gtext!='realta'] hala[endif] hissediyorum."
 
 #. ses: sav1003_rin_0180  (Rin)
 #: セイバールート十日目-03.ks:330
@@ -593,7 +593,7 @@ msgstr "“[line2]Kararı sana bırakıyorum."
 #: セイバールート十日目-03.ks:332
 msgctxt "page37.1"
 msgid "Saber should calm down if she sleeps, but her limit is still near. If you’re going to make a decision, tomorrow morning will be the time limit.”"
-msgstr "Saber uyursa biraz sakinleşir ama sınırına hâlâ çok yakın. Bir karar vereceksen, yarın sabah son vaktin.”"
+msgstr "Saber uyursa biraz sakinleşir ama sınırına hala çok yakın. Bir karar vereceksen, yarın sabah son vaktin.”"
 
 #: セイバールート十日目-03.ks:336
 msgctxt "page38.0"
@@ -1063,7 +1063,7 @@ msgstr "[line2]Ha?"
 #: セイバールート十日目-03.ks:591
 msgctxt "page65.1"
 msgid "It… seems… I’m… still… alive[line4]"
-msgstr "Görünüşe… göre… hâlâ… hayattayım[line4]"
+msgstr "Görünüşe… göre… hala… hayattayım[line4]"
 
 #. ses: sav1003_riz_0000  (riz)
 #: セイバールート十日目-03.ks:599

@@ -441,7 +441,7 @@ msgstr "Gözlerimi kapatırsam hareket eden karanlık Büyü Enerjisini hissedeb
 #: 凛ルート五日目-09.ks:265
 msgctxt "page21.0"
 msgid "“Behind the archery range[line4]in the woods..!”"
-msgstr "“Okçuluk poligonunun arkasında[line4]korulukta..!”"
+msgstr "“Okçuluk salonunun arkasında[line4]korulukta..!”"
 
 #: 凛ルート五日目-09.ks:272
 msgctxt "page21.1"
@@ -1212,7 +1212,7 @@ msgstr "“Guh…! Agh[line4]!”"
 #: 凛ルート五日目-09.ks:743
 msgctxt "page60.1"
 msgid "[if exp=sf.gmature]My arm’s about to be torn off.[else]Ignoring my agony, it lifts me up.[endif]"
-msgstr "[if exp=sf.gmature]Kolum kopmak üzere.[else]Izdırabımı hiçe sayarak beni yukarı kaldırıyor.[endif]"
+msgstr "[if exp=sf.gmature]Kolum kopmak üzere.[else]Istırabımı hiçe sayarak beni yukarı kaldırıyor.[endif]"
 
 #: 凛ルート五日目-09.ks:744
 msgctxt "page60.2"
