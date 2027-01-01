@@ -12,6 +12,8 @@ Fate/stay night Réalta Nua **Ultimate Edition** için tam Türkçe çeviri yama
 Hikâyenin tamamı (88.238 satır, üç rota: Fate, Unlimited Blade Works, Heaven's Feel),
 menüler, arayüz, oyun içi görseller ve akış şeması Türkçedir.
 
+Fate/hollow ataraxia'nın Türkçe yaması: [fate-hollow-ataraxia-turkce-yama](https://github.com/efi-ii/fate-hollow-ataraxia-turkce-yama)
+
 <p align="center">
   <img src="docs/ekran/baslik.webp" width="49%" alt="Türkçe başlık ekranı">
   <img src="docs/ekran/saber.webp" width="49%" alt="Saber: Sen benim Efendim misin?">
